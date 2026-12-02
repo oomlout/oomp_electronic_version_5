@@ -5,7 +5,13 @@
 LED Green Tint 5_MM is an OOMP electronic led definition. It uses the 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm.
 
 
-![LED Green Tint 5_MM pinout](data/working_svg_square_pins.svg)
+![LED Green Tint 5_MM studio render](data/display_render/render.png)
+
+Unpowered, green-tinted 5 mm radial LED. The KiCad model includes the flange and two leads. Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted. Shown unmarked. No product inscription is established for this illustration.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_THT.3dshapes/LED_D5.0mm_Green.step)
+
+Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 
 
@@ -29,6 +35,7 @@ LED Green Tint 5_MM is an OOMP electronic led definition. It uses the 5 mm packa
 | 3 | `5_mm` |
 | 4 | `green` |
 | 5 | `tint` |
+
 
 
 
@@ -68,6 +75,7 @@ LED Green Tint 5_MM is an OOMP electronic led definition. It uses the 5 mm packa
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -100,6 +108,7 @@ LED Green Tint 5_MM is an OOMP electronic led definition. It uses the 5 mm packa
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_5_mm_green_tint.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

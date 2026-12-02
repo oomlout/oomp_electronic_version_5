@@ -5,7 +5,13 @@
 Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER is an OOMP electronic sensor definition. It uses the accelerometer package or form factor. Its nominal drawing size is 5.0 &#x00D7; 3.0 mm. The definition includes 14 documented pins.
 
 
-![Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER pinout](data/working_svg_square_pins.svg)
+![Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER studio render](data/display_render/render.png)
+
+KiCad 14-pad LGA with a pin-one recess. Its 0.78 mm height is scaled to the nominal 0.95 mm. Pad thickness, recess depth and finishes are approximate. ADXL343 is illustrative lettering. Production text, typography and lot code are unverified.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_LGA.3dshapes/LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y.step)
+
+Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 
 
@@ -31,6 +37,7 @@ Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER is an OOMP electronic sensor 
 | 4 | `lga_14` |
 | 14 | `analog_devices` |
 | 15 | `adxl343` |
+
 
 
 
@@ -97,6 +104,7 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -129,6 +137,7 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

@@ -5,7 +5,13 @@
 Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. It uses the hc 49s smd package or form factor. Its nominal drawing size is 11.4 &#x00D7; 4.8 mm. The definition includes 2 documented pins.
 
 
-![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin pinout](data/working_svg_square_pins.svg)
+![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin studio render](data/display_render/render.png)
+
+Low-profile oval metal HC-49SMD can with two underside terminals based on the YXC family drawing. Can curvature, carrier and finish are illustrative; frequency marking is illustrative and logo omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Frequency inscription, ink and placement are illustrative; exact production marking is unknown.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_yxc_hc49smd.py)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 
@@ -33,6 +39,7 @@ Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. 
 | 6 | `10_mhz` |
 | 7 | `20_pf` |
 | 8 | `60_ohm_esr` |
+
 
 
 
@@ -84,6 +91,7 @@ Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. 
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr)
@@ -95,6 +103,7 @@ Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -132,6 +141,7 @@ Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. 
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

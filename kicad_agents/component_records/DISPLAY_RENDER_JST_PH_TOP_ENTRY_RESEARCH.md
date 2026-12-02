@@ -1,0 +1,7 @@
+# JST PH top-entry 2- and 3-position header display research
+
+The local JST PH family drawing `parts/electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_2_pin_jst_b2b_ph_k_s/data/datasheet.pdf` is identical to the 3-position record's copy (SHA-256 `447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96`). Page 3 was visually reviewed. The top-entry through-hole table explicitly lists B2B-PH-K-S and B3B-PH-K-S, 2.0 mm pitch, body lengths 5.9 and 7.9 mm, body depth 4.5 mm, body height 6 mm and 3.4 mm reference tails. It specifies natural white PA and tin-plated copper alloy posts.
+
+The KiCad models `JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.step` and `JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.step` have overall bounds 5.90 × 4.55 × 9.40 and 7.90 × 4.55 × 9.40 mm, respectively. Their white housing faces span z=0 to 6.0 mm and contacts extend to z=-3.4 mm. Housing depth is 0.05 mm greater than the nominal drawing. The STEP files are generic KiCad library geometry by Rene Poeschl. Rendered natural-white plastic and tin colour are illustrative. Verify entry, contact count and pin-one features in the preview before publication. The source record's 2-pin 6.31 × 4.91 mm values come from the KiCad footprint outline, not the manufacturer's physical body dimensions.
+
+STEP hashes are `cab512a9b16c7568ed6e0047c17de04c4dd11893cdee71cb33fb51768543f927` (2 positions) and `00cbe1522070150893f96728ffaa78070972f025d63c45f899e18b3060a41f2d` (3 positions). White housing source colour is `0.894,0.890,0.812`; metallic contacts use `0.824,0.820,0.780`.

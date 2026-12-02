@@ -1,5 +1,10 @@
 # Display models, package markings and studio renders
 
+For connectors, LEDs, diodes, crystals, switches and sensors, start with
+[the backlog agent handoff](DISPLAY_RENDER_BACKLOG_AGENT.md). It includes a
+read-only model probe, six additional tinted LED candidates and exact commands
+for inspecting, rendering and publishing a bounded batch.
+
 The user has withdrawn the earlier beige-body preference. Restore the original
 blue axial-resistor render finish (`#7ca6ab`) across affected displays. Body
 colour remains illustrative when a manufacturer specifies another finish;

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_3_mm_red_tint",
+  "purpose": "display_only",
+  "recipe": {
+    "family": "led",
+    "package": "radial_3mm_tinted",
+    "represented_manufacturer": "Unspecified",
+    "represented_mpn": "generic 3 mm red tinted LED",
+    "model": {
+      "relative_path": "LED_THT.3dshapes/LED_D3.0mm.step",
+      "sha256": "e83c2186ad887c36d869f44e28c7b80646ea10cb388697b4380f5a2777268371",
+      "expected_bounds_mm": [
+        3.4,
+        3.8,
+        10.8
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "role_by_source_colour": {
+        "0.700,0.100,0.050": "ceramic",
+        "0.824,0.820,0.781": "termination"
+      },
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "copyright": "2017 kicad StepUp",
+      "license": "CC-BY-SA-4.0 with KiCad library exception",
+      "license_url": "https://www.kicad.org/libraries/license/",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_THT.3dshapes/LED_D3.0mm.step"
+    },
+    "unlit_lens_linear_rgb": [
+      0.48,
+      0.012,
+      0.006
+    ],
+    "appearance_status": "Unpowered, red-tinted 3 mm radial LED. The KiCad model includes the flange and two leads. Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted.",
+    "schema_version": 1,
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "appearance_status": "Shown unmarked. No product inscription is established for this illustration.",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_TINTED_RADIAL_LED_PILOT.md",
+        "sha256": "e790f4631f4f5ac2f96eb27efe6b73a80ed54b1614dcf9a3caf33737f1720d2e",
+        "document": "DISPLAY_RENDER_TINTED_RADIAL_LED_PILOT",
+        "source_record": "parts_source/electronic_led_3_mm_red_tint/working.yaml"
+      }
+    },
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "169cb2354fca481baaaa0650ea775534a50492d8824cf5eecd4cd74e3538109f",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "fe70544bc3f28a2dbf08d3f962b303f795d55c17f642b301dc45581ec39d0da6",
+  "model": {
+    "relative_path": "LED_THT.3dshapes/LED_D3.0mm.step",
+    "sha256": "e83c2186ad887c36d869f44e28c7b80646ea10cb388697b4380f5a2777268371",
+    "actual_bounds_mm": [
+      3.4,
+      3.8,
+      10.8
+    ],
+    "source_face_colours": {
+      "0.700,0.100,0.050": 6,
+      "0.824,0.820,0.781": 10
+    },
+    "triangle_count": 7545,
+    "source_header": "ISO-10303-21;\nHEADER;\n"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e790f4631f4f5ac2f96eb27efe6b73a80ed54b1614dcf9a3caf33737f1720d2e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 3638.03,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.012,
+            0.006
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.38,
+        "eta": 1.5
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 10.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "009782f7b6ff0e1998f4a6498255fb5c25875cf8ae5ed5efdd653949c5afd5cc",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f031888a68c396954edb75eba8574f0632db202321c024d43d39bff550fdd3c8",
+      "bytes": 135565
+    },
+    "preview.webp": {
+      "sha256": "cdd215e2d48ae0b7e121756f007d557819c5e3dd51bb4b7aec8c0445fa91bf97",
+      "bytes": 3804
+    }
+  }
+}

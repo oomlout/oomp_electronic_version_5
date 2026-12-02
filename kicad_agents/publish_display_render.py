@@ -21,10 +21,10 @@ def publish(part_id):
         raise ValueError('Render is missing, outdated or damaged. Re-render and inspect it before publishing.')
     # Only display metadata changes. Preserve source notes, local overrides and
     # datasheet-sharing pointers rather than repopulating the whole catalogue.
-    source.write_text(yaml.safe_dump(part, allow_unicode=True), encoding='utf-8')
     import working_oomp
     from kicad_agents.readme_action import regenerate_readmes
     from kicad_agents.web_manifest_action import build_web_manifest
+    source.write_text(yaml.safe_dump(part, allow_unicode=True), encoding='utf-8')
     working_oomp.main(exact_part_ids=[part_id], regenerate_pngs=False)
     regenerate_readmes(part_ids={part_id}, output_names={'README.md'})
     build_web_manifest({'directory': str(ROOT / 'parts' / part_id)})

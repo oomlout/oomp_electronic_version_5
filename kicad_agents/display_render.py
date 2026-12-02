@@ -350,6 +350,17 @@ def render_scene(groups, lower, upper, recipe, studio, scratch, pixels, samples)
                      'metallic': 1., 'roughness': .24, 'anisotropic': .22},
             'ink': {'type': 'roughplastic', 'diffuse_reflectance': rgb([.018, .019, .021]),
                     'alpha': .4, 'int_ior': 1.48}}
+    if 'unlit_lens_linear_rgb' in recipe:
+        colour = recipe['unlit_lens_linear_rgb']
+        if (recipe['family'] != 'led' or 'ceramic' not in groups
+                or recipe['marking']['policy'] != 'unmarked_illustration'
+                or not isinstance(colour, list) or len(colour) != 3
+                or not all(type(channel) in (int, float) and 0 <= channel <= 1 for channel in colour)):
+            raise ValueError('A tinted lens requires three linear RGB channels and a reviewed unmarked LED lens region')
+        # The reviewed two-lead models have no die or bond wire. A lightly
+        # transmitting resin keeps their unpowered silhouette and specular highlight.
+        materials['ceramic'] = {'type': 'principled', 'base_color': rgb(colour),
+                                'roughness': .19, 'spec_trans': .38, 'eta': 1.50}
     scale = write_meshes(groups, lower, upper, scratch)
     height = float((upper[2] - lower[2]) / scale)
     target = np.array([0., 0., height * .48])
