@@ -11,10 +11,17 @@ generator: kicad_agents/jst_crimp_3d.py
 render:
   renderer: Mitsuba 3 path tracer
   material: Natural white PBT
-  samples_per_pixel: 32
+  samples_per_pixel: 256
   size_px:
-  - 768
-  - 768
+  - 1400
+  - 1400
+  camera_fov_degrees: 33
+  framing_adapter: kicad_agents/display_render_shr04_reframe.py
+  framing_adapter_sha256: f0c9874cd7321dd8215cb5d6f2016d4f7e3e20f79f22ed5e8127507c8062d1d8
+  model_sha256: f47e9652c659173fc560112cc2e0fd9c582b1d9b4d63221f510f53fabab49c7f
+  studio_sha256: 397adda17aa197d1086be11a3bd6d792ef0f64624d1b12d7fa246729c04a00e0
+  render_sha256: e7218cd819adff0bea61bee6eafd3fa4e2c0874b75072ec8755137ec656b0b8f
+  note: Reframed existing drawing-based reference model; geometry unchanged.
   studio_reference: https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/THREE_D_MODELS.md
 positions: 4
 pitch_mm: 1

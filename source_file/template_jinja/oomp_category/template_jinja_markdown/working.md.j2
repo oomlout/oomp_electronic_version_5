@@ -9,7 +9,7 @@
 
 {{ p.display_render.description }}
 
-[Render recipe and provenance]({{ p.display_render.provenance }}) · [KiCad model]({{ p.display_render.model_source }})
+[Render recipe and provenance]({{ p.display_render.provenance }}) · [Model source]({{ p.display_render.model_source }})
 
 Model credit: {{ p.display_render.model_credit }}. {{ p.display_render.license }}.
 {% elif p.part_page.main_image.svg %}
@@ -40,12 +40,20 @@ Model credit: {{ p.display_render.model_credit }}. {{ p.display_render.license }
 {% if p.model_3d is defined and p.model_3d %}
 ## 3D reference model
 
+{% if p.display_render is defined and p.display_render and p.model_3d.archived_render is defined %}
+[Archived earlier reference render]({{ p.model_3d.archived_render }}) · [Original render provenance]({{ p.model_3d.archived_provenance }})
+{% else %}
 ![{{ p.name_short }} 3D reference render]({{ p.model_3d.render }})
+{% endif %}
 
 {% if p.model_3d.step is defined %}[Download STEP]({{ p.model_3d.step }}) · {% endif %}{% if p.model_3d.rear_render is defined %}[Rear render]({{ p.model_3d.rear_render }}) · {% endif %}[Model source and limitations]({{ p.model_3d.provenance }})
 
 {% if p.model_3d.step is defined %}
+{% if p.model_3d.reference_note is defined %}
+{{ p.model_3d.reference_note }}
+{% else %}
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+{% endif %}
 {% else %}
 Display model based on the supplier drawing, with nominal outer dimensions and simplified thread and contact geometry.
 {% endif %}

@@ -1,6 +1,10 @@
 # {{ p.name_short | default(p.name_proper, true) }}
 
+{% if p.display_render is defined and p.display_render %}
+Display render and reference-model instructions. Geometry limitations are described below.
+{% else %}
 AI-generated CAD reference and instructions. Errors possible.
+{% endif %}
 
 ## Summary
 
@@ -17,12 +21,14 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 {{ p.display_render.description }}
 
-[Render recipe and provenance]({{ p.display_render.provenance }}) · [KiCad model]({{ p.display_render.model_source }})
+[Render recipe and provenance]({{ p.display_render.provenance }}) · [Model source]({{ p.display_render.model_source }})
 
 Model credit: {{ p.display_render.model_credit }}. {{ p.display_render.license }}.
 {% endif %}
 
-{% if p.model_3d.render is defined %}
+{% if p.display_render is defined and p.display_render and p.model_3d.archived_render is defined %}
+[Archived labelled reference illustration]({{ p.model_3d.archived_render }}) · [Original illustration provenance]({{ p.model_3d.archived_provenance }})
+{% elif p.model_3d.render is defined %}
 ![AI-generated header reference]({{ p.model_3d.render }})
 {% endif %}
 
@@ -53,7 +59,11 @@ LCSC C343639 supplies a **40-position strip**. The shorter generic `header_long`
 {% endif %}
 
 {% if p.model_3d.arrangement_step is defined %}
+{% if p.display_render is defined and p.display_render and p.model_3d.archived_arrangement is defined %}
+[Archived labelled three-strip arrangement illustration]({{ p.model_3d.archived_arrangement }}) · [Original illustration provenance]({{ p.model_3d.archived_provenance }})
+{% else %}
 ![AI-generated three-strip vertical arrangement]({{ p.model_3d.arrangement_render }})
+{% endif %}
 
 [Three-strip arrangement STEP]({{ p.model_3d.arrangement_step }}) · [Three insulators STL](data/model_3d_3_strip_body.stl) · [All retained contacts STL](data/model_3d_3_strip_pins.stl)
 

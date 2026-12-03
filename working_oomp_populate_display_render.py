@@ -139,6 +139,7 @@ def composite_sources_valid(manifest, recipe, studio):
 
 
 def apply_extras(extras_dict):
+    from kicad_agents.display_render_studio import studio_for_recipe
     recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_text(encoding='utf-8'))
     studio = json.loads((ROOT / 'source_file/display_render/studio.json').read_text(encoding='utf-8'))
     for part_id, recipe in recipes.items():
@@ -151,12 +152,15 @@ def apply_extras(extras_dict):
             continue
         manifest = json.loads(path.read_text(encoding='utf-8'))
         recipe_hash = hashlib.sha256(json.dumps(recipe, sort_keys=True).encode()).hexdigest()
+        expected_studio = studio_for_recipe(studio, recipe)
+        if expected_studio is None:
+            continue
         if (manifest.get('part_id') != part_id or manifest.get('recipe_sha256') != recipe_hash
-            or manifest.get('studio') != studio
+            or manifest.get('studio') != expected_studio
             or not renderer_source_available(manifest.get('renderer_source_sha256'))
             or not renderer_supports_marking(manifest.get('renderer_source_sha256'), recipe.get('marking', {}))
-            or not composite_sources_valid(manifest, recipe, studio)
-            or not reused_image_valid(manifest, recipe, studio)):
+            or not composite_sources_valid(manifest, recipe, expected_studio)
+            or not reused_image_valid(manifest, recipe, expected_studio)):
             continue
         evidence = recipe.get('marking', {}).get('evidence', {})
         evidence_file = (ROOT / evidence.get('file', '')).resolve()
