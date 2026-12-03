@@ -104,6 +104,12 @@ def _row_details(stem, files):
 
 def file_table(paths):
     """One row per view or resource, with alternate formats in the same cell."""
+    paths = set(paths)
+    archived_reference = (
+        "data/display_render/render.png" in paths
+        and "data/archive/model_3d_render.png" in paths
+    )
+    archived_arrangement = archived_reference and "data/archive/model_3d_arrangement.png" in paths
     groups = defaultdict(list)
     previews = {}
     for name in sorted(paths):
@@ -128,7 +134,15 @@ def file_table(paths):
         images = [str(f) for f in files if f.suffix.lower() in IMAGE_FORMATS]
         preview = previews.get(stem) or next(iter(images), None)
         image = "—"
-        if preview:
+        # Retain both downloadable links, but do not promote the superseded
+        # labelled reference as another competing thumbnail beside the studio.
+        is_archived_reference = archived_reference and stem in {
+            "data/model_3d_render", "data/archive/model_3d_render"
+        }
+        is_archived_arrangement = archived_arrangement and stem in {
+            "data/model_3d_arrangement", "data/archive/model_3d_arrangement"
+        }
+        if preview and not is_archived_reference and not is_archived_arrangement:
             image = f'<img src="{quote(preview)}" alt="{safe_title}" width="160">'
         links = []
         for f in sorted(files, key=lambda f: (str(f) == previews.get(stem), f.suffix != ".svg", str(f))):

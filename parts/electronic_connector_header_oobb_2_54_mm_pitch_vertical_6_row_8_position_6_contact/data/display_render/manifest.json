@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "oobb_vertical_header_2_54_6",
+    "represented_manufacturer": "Generic",
+    "represented_mpn": "Unspecified",
+    "model": {
+      "relative_path": "kicad_agents/display_model_oobb_vertical.py",
+      "sha256": "1bf3e568c6872735e56c2ec3dd62d052a3adfa327f48e1b1a1a01104dc4a04de",
+      "source_url": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_oobb_vertical.py",
+      "copyright": "Existing catalogue STEP and project display adapter",
+      "license": "Project source; display-only geometry",
+      "expected_bounds_mm": [
+        2.5,
+        15.0,
+        20.32
+      ],
+      "dimension_tolerance_mm": 0.02,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "batch_source_sha256": "73ecd7b26b230af2c750c08464c8ffcce8ee43e0c72e757604c0ce0026100dc4"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_HEADER_OOBB_VERTICAL_2_6_SOURCE_CHECK.md",
+        "sha256": "d94e437328c6a924b3ec0693678afb2a16249b2d095ea1756ba0fa36199a0fe8",
+        "document": "HOAUC reference drawing and OOBB source map review",
+        "source_record": "parts_source/electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact/working.yaml"
+      },
+      "appearance_status": "Unmarked generic illustration."
+    },
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    },
+    "appearance_status": "Existing drawing-based upright OOBB header with bottom-to-top contacts at positions [2, 3, 4, 5, 6, 7]; positions [1, 8] are empty. Black housing and gold-coloured contacts are illustrative. HOAUC drawing is a stock-family reference; exact manufacturer and finish are unspecified. Snap grooves and pin bevels are illustrative. Display only."
+  },
+  "input_fingerprint": "7c3c877848d3b4f9070e2a775f3fe8ea19ba7a377717f5bddad615f820fcc020",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "fb2fa7ad42e0b56f8cc6a82b76687fa61d3c29ba768ff17e3866953c4500c613",
+  "model": {
+    "relative_path": "kicad_agents/display_model_oobb_vertical.py",
+    "sha256": "1bf3e568c6872735e56c2ec3dd62d052a3adfa327f48e1b1a1a01104dc4a04de",
+    "actual_bounds_mm": [
+      2.5,
+      15.0,
+      20.32
+    ],
+    "source_face_colours": {
+      "coating": 84,
+      "termination": 84
+    },
+    "triangle_count": 4268,
+    "source_header": "\"\"\"Transient display mesh from a vertical OOBB header's existing STEP solids.\n\nThe source strip runs along Z and contacts along Y. Preserve that orientation\nso the catalogue render represents the intended upright arrangement. No mesh\nor CAD export is written.\n\"\"\"\nfrom collections import defaultdict\n\nimport cadquery as cq\nimport numpy as np\n\n\ndef build(path, positions, retained):\n    shape = cq.importers.importStep(str(path)).val()\n    if not shape.isValid():\n        raise ValueError('Invalid source vertical header STEP')\n    solids = shape.Solids()\n    if len(solids) != len(retained) + 1:\n        raise ValueError('Body/contact solid count differs from source map')\n    groups = defaultdict(lambda: dict(vertices=[], normals=[], triangles=[]))\n    counts = defaultdict(int)\n    contact_centres = []\n    bodies = []\n    for solid in solids:\n        box = solid.BoundingBox()\n        if abs(box.ylen - 15.0) < .01 and abs(box.zlen - .64) < .02 and abs(box.xlen - .64) < .02:\n            role = 'termination'\n            contact_centres.append((box.zmin + box.zmax) / 2)\n        elif abs(box.ylen - 2.5) < .02 and abs(box.xlen - 2.5) < .02:\n            role = 'coating'\n            bodies.append(solid)\n        else:\n            raise ValueError('Unexpected vertical-header solid bounds')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(index + offset for index in triangle) for triangle in triangles)\n            counts[role] += 1\n    if set(groups) != {'coating', 'termination'} or len(bodies) != 1:\n        raise ValueError('Exactly one body and its contacts are required')\n    body = bodies[0].BoundingBox()\n    expected = [body.zmin + 1.27 + 2.54 * (n - 1) for n in retained]\n    if len(contact_centres) != len(expected) or not np.allclose(sorted(contact_centres), expected, atol=.02):\n        raise ValueError('Vertical contact positions differ from source map')\n    points = np.array([p for group in groups.values() for p in group['vertices']])\n    lower, upper = points.min(axis=0), points.max(axis=0)\n    if not np.allclose(upper - lower, [2.5, 15, 2.54 * positions], atol=.02):\n        raise ValueError('Unexpected vertical display bounds')\n    return dict(groups), lower, upper, dict(counts)\n",
+    "source_step": "parts_source/electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact/model_3d.step",
+    "source_step_sha256": "d1d60212455cf07f84de4d5243dbad1a5a6c6b8fd31f17f05d125b18bb320daf",
+    "generator_sha256": "1bf3e568c6872735e56c2ec3dd62d052a3adfa327f48e1b1a1a01104dc4a04de",
+    "adapter_sha256": "ea16404554f1b4046bd935b1520a8767cd718f1339753ada4ebf974ea07de302",
+    "queue_sha256": "b237f98f442331e14925bf14fcebdefdb2d9acf94cb0945c1f14a57d2de384c1",
+    "batch_source_sha256": "73ecd7b26b230af2c750c08464c8ffcce8ee43e0c72e757604c0ce0026100dc4",
+    "material_note": "Gold-coloured contacts are an illustrative family finish."
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d94e437328c6a924b3ec0693678afb2a16249b2d095ea1756ba0fa36199a0fe8"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 1208.39,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.8,
+            0.57,
+            0.22
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 20.32,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "009782f7b6ff0e1998f4a6498255fb5c25875cf8ae5ed5efdd653949c5afd5cc",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0165a40f72415a629991b2f65a600529afb1e4786a14672945f0c3a214184a2d",
+      "bytes": 168654
+    },
+    "preview.webp": {
+      "sha256": "7621f6662f9ba3ae7b7f1eb93743c39bb0e2fbabdeeb51dcbac5d3fe547922f8",
+      "bytes": 6232
+    }
+  }
+}

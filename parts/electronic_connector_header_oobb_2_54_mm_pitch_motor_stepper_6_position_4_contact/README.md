@@ -1,12 +1,20 @@
 # OOBB motor stepper header, 6 positions / 4 contacts
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 ## Summary
 
 Prepared `header_long` for a printed OOBB connector. Pins extend 6.25 mm from both faces of the 2.5 mm insulator, giving 15 mm overall length. The full plastic strip locates the contacts while selected pins are pushed out.
 
-![AI-generated header reference](data/model_3d_render.png)
+![OOBB motor stepper header, 6 positions / 4 contacts studio render](data/display_render/render.png)
+
+Existing drawing-based OOBB header with contacts at positions [2, 3, 4, 5]; positions [1, 6] are empty. Black housing and gold-coloured contacts are illustrative. HOAUC drawing is a stock-family reference; exact manufacturer and finish are unspecified. Snap grooves and pin bevels are illustrative. Display only. Unmarked generic illustration.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_long_header.py)
+
+Model credit: Existing catalogue STEP and project display adapter. Project source; display-only geometry.
+
+[Archived labelled reference illustration](data/archive/model_3d_render.png) · [Original illustration provenance](data/archive/model_3d_source.json)
 
 ## Details
 
@@ -48,12 +56,17 @@ Count from negative X, the key side for the basic, power and I²C types. Motor v
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
 | **Insulator mesh** | — | [STL](data/model_3d_body.stl) |
 | **Contact mesh** | — | [STL](data/model_3d_pins.stl) |
-| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [JSON](data/model_3d_source.json) |
+| **Model 3d render** | — | [PNG](data/archive/model_3d_render.png) |
+| **Model 3d source** | — | [JSON](data/archive/model_3d_source.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
 | **Part definition and build recipe** | — | [YAML](working.yaml) |
 
 <!-- /oomp-part-file-table -->

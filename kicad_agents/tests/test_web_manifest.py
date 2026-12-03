@@ -1,14 +1,69 @@
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import yaml
 
 import working_oomp
 from kicad_agents.web_manifest_action import build_web_manifest
+from kicad_agents.part_file_table import file_table
+from kicad_agents import archive_header_reference
 
 
 class WebManifestTests(unittest.TestCase):
+    def test_archived_reference_keeps_download_links_without_thumbnails(self):
+        original = "data/model_3d_render.png"
+        archived = "data/archive/model_3d_render.png"
+        studio = "data/display_render/render.png"
+        table = file_table({original, archived, studio})
+        self.assertIn(f'[PNG]({original})', table)
+        self.assertIn(f'[PNG]({archived})', table)
+        self.assertNotIn(f'<img src="{original}"', table)
+        self.assertNotIn(f'<img src="{archived}"', table)
+        self.assertIn(f'<img src="{studio}"', table)
+        self.assertIn(f'<img src="{original}"', file_table({original}))
+
+    def test_archived_arrangement_retains_links_without_competing_thumbnails(self):
+        original = "data/model_3d_arrangement.png"
+        archived = "data/archive/model_3d_arrangement.png"
+        reference = "data/archive/model_3d_render.png"
+        studio = "data/display_render/render.png"
+        table = file_table({original, archived, reference, studio})
+        self.assertIn(f'[PNG]({original})', table)
+        self.assertIn(f'[PNG]({archived})', table)
+        self.assertNotIn(f'<img src="{original}"', table)
+        self.assertNotIn(f'<img src="{archived}"', table)
+        self.assertIn(f'<img src="{studio}"', table)
+        self.assertIn(f'<img src="{original}"', file_table({original}))
+
+    def test_arrangement_archive_preserves_files_and_is_idempotent(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            part = 'electronic_connector_test_vertical'
+            source = root / 'parts_source' / part
+            page = root / 'parts' / part / 'data'
+            source.mkdir(parents=True)
+            page.mkdir(parents=True)
+            data = {'model_3d': {'provenance': 'data/model_3d_source.json',
+                                 'arrangement_render': 'data/model_3d_arrangement.png'},
+                    'file_copy': [{'file_destination': 'original', 'file_source': 'source'}]}
+            (source / 'working.yaml').write_text(yaml.safe_dump(data), encoding='utf-8')
+            for name in ('model_3d_render.png', 'model_3d_source.json', 'model_3d_arrangement.png'):
+                (source / name).write_bytes(name.encode())
+                (page / name).write_bytes(name.encode())
+            with patch.object(archive_header_reference, 'ROOT', root):
+                archive_header_reference.archive(part)
+                first = (source / 'working.yaml').read_bytes()
+                archive_header_reference.archive(part)
+                self.assertEqual(first, (source / 'working.yaml').read_bytes())
+            updated = yaml.safe_load(first)
+            self.assertEqual(updated['model_3d']['archived_arrangement'], 'data/archive/model_3d_arrangement.png')
+            self.assertEqual(len(updated['file_copy']), 4)
+            for name in ('model_3d_render.png', 'model_3d_source.json', 'model_3d_arrangement.png'):
+                self.assertEqual((source / 'archive' / name).read_bytes(), (source / name).read_bytes())
+                self.assertEqual((page / 'archive' / name).read_bytes(), (source / name).read_bytes())
+
     def test_manifest_has_metadata_inventory_stats_descriptions_and_urls(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             part_directory = Path(temporary_directory) / "electronic_test_part"

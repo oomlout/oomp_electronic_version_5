@@ -1,6 +1,6 @@
 # Connector Header ZX-PZ2.54-1-16PZZ
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 ## Summary
 
@@ -10,11 +10,11 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 Generic KiCad 16-position header with black body and illustrative gold-coloured brass contacts. Gold flash plating is documented but its exact shade is illustrative; the referenced local drawing is absent; legacy model and render are present. The generic model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x16_P2.54mm_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x16_P2.54mm_Vertical.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
-![AI-generated header reference](data/model_3d_render.png)
+[Archived labelled reference illustration](data/archive/model_3d_render.png) · [Original illustration provenance](data/archive/model_3d_source.json)
 
 ## Details
 
@@ -81,8 +81,10 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
 | **Insulator mesh** | — | [STL](data/model_3d_body.stl) |
 | **Contact mesh** | — | [STL](data/model_3d_pins.stl) |
-| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [JSON](data/model_3d_source.json) |
+| **Model 3d render** | — | [PNG](data/archive/model_3d_render.png) |
+| **Model 3d source** | — | [JSON](data/archive/model_3d_source.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

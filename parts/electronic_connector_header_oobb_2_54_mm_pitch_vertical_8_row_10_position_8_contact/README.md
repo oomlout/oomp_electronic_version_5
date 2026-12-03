@@ -1,12 +1,20 @@
 # OOBB vertical 8 row header, 10 positions / 8 contacts
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 ## Summary
 
 Prepared `header_long` for a printed OOBB connector. Pins extend 6.25 mm from both faces of the 2.5 mm insulator, giving 15 mm overall length. The full plastic strip locates the contacts while selected pins are pushed out.
 
-![AI-generated header reference](data/model_3d_render.png)
+![OOBB vertical 8 row header, 10 positions / 8 contacts studio render](data/display_render/render.png)
+
+Existing drawing-based upright OOBB header with bottom-to-top contacts at positions [2, 3, 4, 5, 6, 7, 8, 9]; positions [1, 10] are empty. Black housing and gold-coloured contacts are illustrative. HOAUC drawing is a stock-family reference; exact manufacturer and finish are unspecified. Snap grooves and pin bevels are illustrative. Display only. Unmarked generic illustration.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_oobb_vertical.py)
+
+Model credit: Existing catalogue STEP and project display adapter. Project source; display-only geometry.
+
+[Archived labelled reference illustration](data/archive/model_3d_render.png) · [Original illustration provenance](data/archive/model_3d_source.json)
 
 ## Details
 
@@ -27,7 +35,7 @@ The drawing specifies 1–40 positions, 2.54 mm pitch, 6.25 mm at each end, a 2.
 
 LCSC C343639 supplies a **40-position strip**. The shorter generic `header_long` entries represent sections cut to length; they are not separate verified LCSC SKUs. Cut between plastic cells, keeping the pins centred so both exposed ends remain equal.
 
-![AI-generated three-strip vertical arrangement](data/model_3d_arrangement.png)
+[Archived labelled three-strip arrangement illustration](data/archive/model_3d_arrangement.png) · [Original illustration provenance](data/archive/model_3d_source.json)
 
 [Three-strip arrangement STEP](data/model_3d_3_strip.step) · [Three insulators STL](data/model_3d_3_strip_body.stl) · [All retained contacts STL](data/model_3d_3_strip_pins.stl)
 
@@ -53,16 +61,22 @@ Count from the bottom. Use three identical vertical strips side by side, with th
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
 | **Three-strip assembly model** | — | [STEP](data/model_3d_3_strip.step) |
 | **Three-strip insulator mesh** | — | [STL](data/model_3d_3_strip_body.stl) |
 | **Three-strip contact mesh** | — | [STL](data/model_3d_3_strip_pins.stl) |
-| **Three-strip assembly render** | <img src="data/model_3d_arrangement.png" alt="Three-strip assembly render" width="160"> | [PNG](data/model_3d_arrangement.png) |
+| **Three-strip assembly render** | — | [PNG](data/model_3d_arrangement.png) |
 | **Insulator mesh** | — | [STL](data/model_3d_body.stl) |
 | **Contact mesh** | — | [STL](data/model_3d_pins.stl) |
-| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [JSON](data/model_3d_source.json) |
+| **Model 3d arrangement** | — | [PNG](data/archive/model_3d_arrangement.png) |
+| **Model 3d render** | — | [PNG](data/archive/model_3d_render.png) |
+| **Model 3d source** | — | [JSON](data/archive/model_3d_source.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
 | **Part definition and build recipe** | — | [YAML](working.yaml) |
 
 <!-- /oomp-part-file-table -->

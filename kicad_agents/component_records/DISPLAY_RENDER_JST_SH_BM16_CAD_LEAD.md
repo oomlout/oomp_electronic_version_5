@@ -1,0 +1,5 @@
+# JST BM16B-SRSS-TB CAD lead
+
+Exact part `electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb` has no selected footprint or installed matching KiCad STEP. [JST SH product page](https://www.jst-mfg.com/product/index.php?lang=en&series=231) lists BM16B-SRSS-TB in its 3D/2D table, including a STEP download. The [STEP link](https://www.jst-mfg.com/product/index.php?doc=2&filename=BM16B-SRSS-TB.zip&series=231&type=10) displays a licence agreement. No model has been downloaded or accepted and no geometry has been inspected. Follow the site workflow and review the licence before using or distributing the model; record the actual downloaded file, source, hash, licence and measured geometry. Manufacturer drawing page 3 lists 18 mm body width, 2.9 mm depth, 4.25 mm height and 1 mm pitch. Do not substitute a 15-position model.
+
+A fresh in-app browser attempt to open the STEP licence/download URL timed out after 30 seconds and reset its automation kernel. No local model or licence acceptance was obtained. Continue with supported parts; do not claim this file was captured.

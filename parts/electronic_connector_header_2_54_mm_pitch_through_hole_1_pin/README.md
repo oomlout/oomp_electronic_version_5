@@ -1,12 +1,20 @@
 # Connector Header ZX-PZ2.54-1-1PZZ
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 ## Summary
 
 Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 mm square insulator, 0.64 mm square contacts, 6.1 mm mating ends and 3 mm tails.
 
-![AI-generated header reference](data/model_3d_render.png)
+![Connector Header ZX-PZ2.54-1-1PZZ studio render](data/display_render/render.png)
+
+Generic KiCad 1-position header shown with black body and illustrative gold contacts. The distributor listing identifies gold contacts, a 2.5 mm insulator, 6 mm mating pins and 3 mm tails. The model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+[Archived labelled reference illustration](data/archive/model_3d_render.png) · [Original illustration provenance](data/archive/model_3d_source.json)
 
 ## Details
 
@@ -33,6 +41,7 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -68,11 +77,14 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
 | **Insulator mesh** | — | [STL](data/model_3d_body.stl) |
 | **Contact mesh** | — | [STL](data/model_3d_pins.stl) |
-| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [JSON](data/model_3d_source.json) |
+| **Model 3d render** | — | [PNG](data/archive/model_3d_render.png) |
+| **Model 3d source** | — | [JSON](data/archive/model_3d_source.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

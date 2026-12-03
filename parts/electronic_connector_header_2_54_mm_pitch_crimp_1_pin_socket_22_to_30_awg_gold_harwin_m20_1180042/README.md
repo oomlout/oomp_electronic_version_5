@@ -42,6 +42,18 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 
 
+## 3D reference model
+
+![Header crimp contact 2.54 mm socket 22-30 AWG gold (Harwin M20-1180042) 3D reference render](data/model_3d_render.png)
+
+[Model source and limitations](data/model_3d_source.yaml)
+
+
+Display model based on the supplier drawing, with nominal outer dimensions and simplified thread and contact geometry.
+
+
+
+
 
 ## Connector details
 
@@ -131,6 +143,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_gold_harwin_m20_1180042)
@@ -158,6 +171,8 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model sources** | — | [YAML](data/model_3d_source.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

@@ -15,6 +15,7 @@ import yaml
 from kicad_agents.display_render import ROOT, RECIPES, STUDIO, digest, locate_model
 from kicad_agents import display_render_package_pilots as pilots
 from kicad_agents.package_markings import marking_text
+from kicad_agents.display_render_studio import studio_for_recipe
 from working_oomp_populate_display_render import renderer_source_available
 
 
@@ -35,6 +36,49 @@ def validate(part_id, folder, queue=None):
         check(module.PART == part_id, 'Queue selects another part')
         expected = module.prepare(recipes)
         adapter = Path(module.__file__).with_name(queue.removesuffix('_queue') + '.py')
+        # These reviewed header queues share one renderer per batch. Select
+        # only the exact known queue/implementation pair, retaining the same
+        # hash check used for single-part adapters.
+        if not adapter.is_file():
+            family = getattr(getattr(module, 'prepare_for', None), '__module__', '')
+            if (re.fullmatch(r'display_render_long_header_(?:1|2|4|5)p_queue', queue)
+                and family == 'kicad_agents.display_render_long_header_batch'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:6|7|8|9|10)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_06_10'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_06_10.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:11|12|13|14|15)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_11_15'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_11_15.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:16|17|18|19|20)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_16_20'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_16_20.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:21|22|23|24|25)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_21_25'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_21_25.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:26|27|28|29|30)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_26_30'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_26_30.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:31|32|33|34|35)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_31_35'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_31_35.py')
+            elif (re.fullmatch(r'display_render_long_header_(?:36|37|38|39|40)p_queue', queue)
+                  and family == 'kicad_agents.display_render_long_header_batch_36_40'):
+                adapter = Path(module.__file__).with_name('display_render_long_header_family_36_40.py')
+            elif (re.fullmatch(r'display_render_oobb_(?:basic|i2c|motor|stepper|power)_queue', queue)
+                  and family == 'kicad_agents.display_render_oobb_basic_batch'):
+                adapter = Path(module.__file__).with_name('display_render_oobb_basic_family.py')
+            elif (re.fullmatch(r'display_render_oobb_vertical_(?:2|3|4|5|6)_queue', queue)
+                  and family == 'kicad_agents.display_render_oobb_vertical_2_6_batch'):
+                adapter = Path(module.__file__).with_name('display_render_oobb_vertical_2_6_family.py')
+            elif (re.fullmatch(r'display_render_oobb_vertical_(?:7|8|9|10)_queue', queue)
+                  and family == 'kicad_agents.display_render_oobb_vertical_7_10_batch'):
+                adapter = Path(module.__file__).with_name('display_render_oobb_vertical_7_10_family.py')
+            elif (re.fullmatch(r'display_render_harwin_m20_detail_[1-5]p_queue', queue)
+                  and family == 'kicad_agents.display_render_harwin_m20_detail_batch'):
+                adapter = Path(module.__file__).with_name('display_render_harwin_m20_detail_family.py')
+                batch_source = Path(module.__file__).with_name('display_render_harwin_m20_detail_batch.py')
+                check(geometry.get('batch_source_sha256') == digest(batch_source), 'Changed Harwin detail batch source')
         if adapter.is_file() or 'adapter_sha256' in geometry:
             check(adapter.is_file() and geometry.get('adapter_sha256') == digest(adapter), 'Missing or changed model adapter')
         if 'queue_sha256' in geometry:
@@ -43,7 +87,8 @@ def validate(part_id, folder, queue=None):
         expected = pilots.prepare(part_id)
     check(m['part_id'] == part_id and m['recipe'] == recipe == expected, 'Source identity or selected recipe differs')
     check(m['recipe_sha256'] == hashlib.sha256(json.dumps(recipe, sort_keys=True).encode()).hexdigest(), 'Recipe digest differs')
-    check(m['studio'] == json.loads(STUDIO.read_bytes()) and renderer_source_available(m['renderer_source_sha256']),
+    expected_studio = studio_for_recipe(json.loads(STUDIO.read_bytes()), recipe)
+    check(expected_studio is not None and m['studio'] == expected_studio and renderer_source_available(m['renderer_source_sha256']),
           'Unknown renderer source or studio setup')
     check(not m.get('reused_image') and not m.get('composite'), 'Use the separate reuse/composite validation workflow')
     model = recipe['model']

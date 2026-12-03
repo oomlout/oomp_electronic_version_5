@@ -1,0 +1,11 @@
+# OOBB vertical headers: 2–6 contacts
+
+The records, retained/removed maps, dimensions and generated family drawings below were checked on 2026-12-03. Their generated drawing matches SHA-256 `68ed67cc43fa488827e50a944b13b6c45f0f91fb9fdbbd92586e278e0bf2869c`; it specifies generic stock geometry, not the OOBB-specific contact removal. The source orientation is vertical: positions run bottom to top along Z and the contacts lie along Y. Preserve this orientation in the display model and do not confuse the part with its separate three-strip arrangement. Earlier labelled illustrations were visually checked in `report/studio_connector_oobb_vertical_2_6_existing.png`; archive them with provenance when replacing them. Exact source manufacturer and finish remain unspecified.
+
+- `electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact`: retained [2, 3], STEP `578ab16268dae9ed8197f4c1282ff28471d1ca3b0239905fde1889220aa2a00c`.
+- `electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact`: retained [2, 3, 4], STEP `43d981d89b85d8a0953c0f1b74625574d8dc403ee7705785e1dc8a67f58b3789`.
+- `electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact`: retained [2, 3, 4, 5], STEP `c4305175b92262c2fc7b803effd108135b6c070e0d2925acc6389353848b2324`.
+- `electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact`: retained [2, 3, 4, 5, 6], STEP `448b80711fb679d2bfd15320dc9b3a62d24f28ab2a312339a2278335f01d8d4e`.
+- `electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact`: retained [2, 3, 4, 5, 6, 7], STEP `d1d60212455cf07f84de4d5243dbad1a5a6c6b8fd31f17f05d125b18bb320daf`.
+
+Each STEP passed `display_model_oobb_vertical.py` with its final orientation-preserving code, checking body/contact solid counts, retained position centres and bounds. Previews and final images require individual inspection. Each page also has a separate labelled three-strip arrangement image and model; that illustrates a different assembly rather than the individual component. Review whether its placement remains useful after publication and preserve its distinct context and provenance rather than treating it as the single-strip image.

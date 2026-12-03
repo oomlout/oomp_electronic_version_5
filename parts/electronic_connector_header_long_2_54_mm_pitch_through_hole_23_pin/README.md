@@ -1,12 +1,20 @@
 # Long equal-pin header, 23 positions, 2.54 mm pitch
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 ## Summary
 
 Long single-row 2.54 mm breakaway header with equal 6.25 mm exposed pins on both sides. The insulator is 2.5 mm thick and the pins are 15 mm long overall, with a 0.64 mm square section.
 
-![AI-generated header reference](data/model_3d_render.png)
+![Long equal-pin header, 23 positions, 2.54 mm pitch studio render](data/display_render/render.png)
+
+Existing drawing-based equal-pin model rendered with black housing and illustrative gold contacts. HOAUC drawing is a family reference; exact manufacturer and finish are unspecified. Snap grooves and pin bevels are illustrative. Display only. Unmarked generic illustration.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_long_header.py)
+
+Model credit: Existing catalogue STEP and project display adapter. Project source; display-only geometry.
+
+[Archived labelled reference illustration](data/archive/model_3d_render.png) · [Original illustration provenance](data/archive/model_3d_source.json)
 
 ## Details
 
@@ -43,12 +51,17 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
 | **Insulator mesh** | — | [STL](data/model_3d_body.stl) |
 | **Contact mesh** | — | [STL](data/model_3d_pins.stl) |
-| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [JSON](data/model_3d_source.json) |
+| **Model 3d render** | — | [PNG](data/archive/model_3d_render.png) |
+| **Model 3d source** | — | [JSON](data/archive/model_3d_source.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
 | **Part definition and build recipe** | — | [YAML](working.yaml) |
 
 <!-- /oomp-part-file-table -->
