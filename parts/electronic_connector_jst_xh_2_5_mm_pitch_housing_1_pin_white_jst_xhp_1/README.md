@@ -5,7 +5,13 @@
 JST XH 2.5 mm 1-position white housing (XHP-1) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 4.8 &#x00D7; 7.75 mm.
 
 
-![JST XH 2.5 mm 1-position white housing (XHP-1) top view](data/working_svg_top.svg)
+![JST XH 2.5 mm 1-position white housing (XHP-1) studio render](data/display_render/render.png)
+
+Drawing-based XHP-1 single-circuit housing with illustrative natural-white PA 6. The latch, cavity and edge details are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_xhp1.py)
+
+Model credit: OOMP drawing-based procedural reconstruction. Project source; display-only geometry.
 
 
 
@@ -41,11 +47,18 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 ## 3D reference model
 
-![JST XH 2.5 mm 1-position white housing (XHP-1) 3D reference render](data/model_3d_render.png)
+
+[Archived earlier reference render](data/archive/model_3d_render.png) · [Original render provenance](data/archive/model_3d_source.yaml)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
-OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+The earlier STEP is a simplified reference and does not include the distinctive single-circuit latch shown in the studio render. The studio model is a separate display-only reconstruction.
+
+
+
 
 
 
@@ -112,6 +125,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_xh_2_5_mm_pitch_housing_1_pin_white_jst_xhp_1)
@@ -123,6 +137,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -139,9 +154,12 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
-| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [YAML](data/model_3d_source.yaml) |
+| **Model 3d render** | — | [PNG](data/archive/model_3d_render.png) |
+| **Model 3d source** | — | [YAML](data/archive/model_3d_source.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

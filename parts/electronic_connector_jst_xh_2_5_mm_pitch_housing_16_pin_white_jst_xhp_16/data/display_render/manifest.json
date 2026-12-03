@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_jst_xh_2_5_mm_pitch_housing_16_pin_white_jst_xhp_16",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "jst_xhp_housing_16p",
+    "represented_manufacturer": "JST",
+    "represented_mpn": "XHP-16",
+    "model": {
+      "relative_path": "kicad_agents/display_model_xh_housing.py",
+      "sha256": "78416ebeed46481042f1887c981361becec38fba6ff99acefdb3dbb7726fa75e",
+      "source_url": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_xh_housing.py",
+      "copyright": "Existing drawing-based OOMP reference and display adapter",
+      "license": "Project source; display-only geometry",
+      "expected_bounds_mm": [
+        42.3,
+        7.75,
+        5.7
+      ],
+      "dimension_tolerance_mm": 0.02,
+      "required_roles": [
+        "coating"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_JST_XH_HOUSING_12_16_REVIEW.md",
+        "sha256": "ead470a4414ced64966e5326645afefc9e9d693e3e83aefe504b615cfc70239d",
+        "document": "JST XH drawing page 4 and existing reference-model review",
+        "source_record": "parts_source/electronic_connector_jst_xh_2_5_mm_pitch_housing_16_pin_white_jst_xhp_16/working.yaml"
+      },
+      "appearance_status": "Unmarked illustration; mould marks are not reproduced."
+    },
+    "disable_bump_for": [
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    },
+    "appearance_status": "Drawing-based XHP-16 housing reference with illustrative natural-white PA 6. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only."
+  },
+  "input_fingerprint": "bd034cadbd3db58ba570d5e0701fbabfba80257e393a5bed7adc9c042c406b01",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "9900aac74cdbff8eed6b0666e0919686ccf1807457b4742dac6487bc46d8f440",
+  "model": {
+    "relative_path": "kicad_agents/display_model_xh_housing.py",
+    "sha256": "78416ebeed46481042f1887c981361becec38fba6ff99acefdb3dbb7726fa75e",
+    "actual_bounds_mm": [
+      42.3,
+      7.75,
+      5.7
+    ],
+    "source_face_colours": {
+      "reference_housing": 313
+    },
+    "triangle_count": 2696,
+    "source_header": "\"\"\"Build a transient display mesh from an existing XH housing reference STEP.\"\"\"\nimport cadquery as cq\nimport numpy as np\n\n\ndef build(path, expected_bounds):\n    shape = cq.importers.importStep(str(path)).val()\n    if not shape.isValid() or len(shape.Solids()) != 1:\n        raise ValueError('Expected one valid housing solid')\n    b = shape.BoundingBox()\n    if not np.allclose([b.xlen, b.ylen, b.zlen], expected_bounds, atol=.02):\n        raise ValueError('Housing STEP bounds differ from its drawing reference')\n    group = dict(vertices=[], normals=[], triangles=[])\n    for face in shape.Faces():\n        vertices, triangles = face.tessellate(.003, .08)\n        offset = len(group['vertices'])\n        group['vertices'].extend(v.toTuple() for v in vertices)\n        group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n        group['triangles'].extend(tuple(j + offset for j in t) for t in triangles)\n    points = np.array(group['vertices'])\n    if not len(points):\n        raise ValueError('No housing faces found')\n    return {'coating': group}, points.min(axis=0), points.max(axis=0), {'reference_housing': len(shape.Faces())}\n",
+    "source_step": "parts_source/electronic_connector_jst_xh_2_5_mm_pitch_housing_16_pin_white_jst_xhp_16/model_3d.step",
+    "source_step_sha256": "5cb3edf04f0c52933bf5692ca7e866887be497baa5101ef9ed792851b48ecbe7",
+    "generator_sha256": "78416ebeed46481042f1887c981361becec38fba6ff99acefdb3dbb7726fa75e",
+    "adapter_sha256": "8709224bcab9b1558c21a6009170129e40b3b865a83fcc8f97bdfd0810fc827a",
+    "queue_sha256": "ff53a75dc0159080e1ccaa711017b9f6c25f0d4a53d383a6938c22a7184e4ca1",
+    "material_note": "Natural-white PA 6 is an illustrative material appearance."
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ead470a4414ced64966e5326645afefc9e9d693e3e83aefe504b615cfc70239d"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 1373.5,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.48,
+              0.47,
+              0.43
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 42.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "009782f7b6ff0e1998f4a6498255fb5c25875cf8ae5ed5efdd653949c5afd5cc",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d873679fcddcc32b3ff284f9c0c3ae228e26268d815222cb15c72e2c637569ff",
+      "bytes": 112988
+    },
+    "preview.webp": {
+      "sha256": "189533159aa296f3c973bc0d054c98686fb381afccb7aaeeeeb7a07376973342",
+      "bytes": 3534
+    }
+  }
+}

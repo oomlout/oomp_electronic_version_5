@@ -5,7 +5,13 @@
 Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It uses the usb c package or form factor. Its nominal drawing size is 8.94 &#x00D7; 7.35 mm. The definition includes 16 documented pins.
 
 
-![Connector USB-C TYPE-C-31-M-12 top view](data/working_svg_top.svg)
+![Connector USB-C TYPE-C-31-M-12 studio render](data/display_render/render.png)
+
+Drawing-based HRO USB-C receptacle with illustrative dark tongue and gold contact appearance. Shell apertures, stakes and internal details are simplified; not manufacturer CAD. Display only. Unmarked illustration; small shell marks are not reproduced.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_usb_c_hro.py)
+
+Model credit: OOMP drawing-based procedural reconstruction. Project source; display-only geometry.
 
 
 
@@ -32,6 +38,7 @@ Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It us
 | 5 | `16_pin` |
 | 14 | `korean_hroparts_elec` |
 | 15 | `typec31m12` |
+
 
 
 
@@ -95,6 +102,7 @@ Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It us
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12)
@@ -106,6 +114,7 @@ Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It us
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -130,6 +139,7 @@ Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It us
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

@@ -5,7 +5,13 @@
 Connector JST Xh S13B-XH-A is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 2.54 &#x00D7; 33.02 mm. The definition includes 13 documented pins.
 
 
-![Connector JST Xh S13B-XH-A top view](data/working_svg_top.svg)
+![Connector JST Xh S13B-XH-A studio render](data/display_render/render.png)
+
+KiCad generic side-entry JST XH 13-position model with natural-white housing and tin-coloured contacts. Drawing datum and body profile need visual review; source dimensions reference an unrelated generic pin header. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_XH_S13B-XH-A_1x13_P2.50mm_Horizontal.step)
+
+Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -33,6 +39,7 @@ Connector JST Xh S13B-XH-A is an OOMP electronic connector definition. It uses t
 | 6 | `13_pin` |
 | 14 | `jst` |
 | 15 | `s13b_xh_a` |
+
 
 
 
@@ -92,6 +99,7 @@ Connector JST Xh S13B-XH-A is an OOMP electronic connector definition. It uses t
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_13_pin_jst_s13b_xh_a)
@@ -103,6 +111,7 @@ Connector JST Xh S13B-XH-A is an OOMP electronic connector definition. It uses t
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -137,6 +146,7 @@ Connector JST Xh S13B-XH-A is an OOMP electronic connector definition. It uses t
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_13_pin_jst_s13b_xh_a.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

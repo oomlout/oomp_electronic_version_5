@@ -15,8 +15,24 @@ dimensions_mm:
   height: 2.5
   length: 55.88
   width: 15.0
+display_render:
+  description: Existing drawing-based equal-pin model rendered with black housing
+    and illustrative gold contacts. HOAUC drawing is a family reference; exact manufacturer
+    and finish are unspecified. Snap grooves and pin bevels are illustrative. Display
+    only. Unmarked generic illustration.
+  image: data/display_render/render.png
+  license: Project source; display-only geometry
+  marking: ''
+  model_credit: Existing catalogue STEP and project display adapter
+  model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_long_header.py
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 file_copy:
+- file_destination: archive/model_3d_render.png
+  file_source: parts_source/electronic_connector_header_long_2_54_mm_pitch_through_hole_22_pin/archive/model_3d_render.png
+- file_destination: archive/model_3d_source.json
+  file_source: parts_source/electronic_connector_header_long_2_54_mm_pitch_through_hole_22_pin/archive/model_3d_source.json
 - file_destination: datasheet.pdf
   file_source: parts_source/electronic_connector_header_long_2_54_mm_pitch_through_hole_40_pin/datasheet.pdf
 - file_destination: model_3d.step
@@ -45,6 +61,8 @@ kicad:
 lcsc_search: 2.54mm header 22 pin through hole
 manufacturers: []
 model_3d:
+  archived_provenance: data/archive/model_3d_source.json
+  archived_render: data/archive/model_3d_render.png
   generator: kicad_agents/header_oobb_3d.py
   provenance: data/model_3d_source.json
   render: data/model_3d_render.png

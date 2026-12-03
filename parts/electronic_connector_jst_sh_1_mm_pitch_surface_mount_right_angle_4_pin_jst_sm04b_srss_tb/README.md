@@ -5,7 +5,13 @@
 Connector JST Sh SM04B-SRSS-TB is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 6.0 &#x00D7; 4.25 mm. The definition includes 4 documented pins.
 
 
-![Connector JST Sh SM04B-SRSS-TB top view](data/working_svg_top.svg)
+![Connector JST Sh SM04B-SRSS-TB studio render](data/display_render/render.png)
+
+KiCad generic side-entry JST SH 4-position model with natural-ivory housing and tin-coloured contacts. Housing height and depth match the drawing; stand-off differs by 0.01 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step)
+
+Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -33,6 +39,7 @@ Connector JST Sh SM04B-SRSS-TB is an OOMP electronic connector definition. It us
 | 6 | `4_pin` |
 | 14 | `jst` |
 | 15 | `sm04b_srss_tb` |
+
 
 
 
@@ -84,6 +91,7 @@ Connector JST Sh SM04B-SRSS-TB is an OOMP electronic connector definition. It us
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb)
@@ -95,6 +103,7 @@ Connector JST Sh SM04B-SRSS-TB is an OOMP electronic connector definition. It us
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -129,6 +138,7 @@ Connector JST Sh SM04B-SRSS-TB is an OOMP electronic connector definition. It us
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
