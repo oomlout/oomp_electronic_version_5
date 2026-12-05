@@ -156,9 +156,15 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 {% if not p.part_page.has_datasheet and p.datasheet_url is defined and p.datasheet_url %}
 ## Datasheet
 
+{% if p.zcode_part_source is defined %}
+[Datasheet (PDF)]({{ p.datasheet_url }}){% if p.product_url is defined and p.product_url %} · [Part listing]({{ p.product_url }}){% endif %}
+
+{{ p.datasheet_note | default('') }}
+{% else %}
 [Manufacturer drawing]({{ p.datasheet_url }}){% if p.product_url is defined and p.product_url %} · [Manufacturer product page]({{ p.product_url }}){% endif %}
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+{% endif %}
 
 {% endif %}
 {% if p.project_usage_url is defined and p.project_usage_url %}

@@ -67,6 +67,46 @@ def test_full_population_includes_the_new_definition(tmp_path, monkeypatch):
     assert any(row.get("taxonomy_2") == "ic" for row in records)
 
 
+def test_add_creates_only_one_source_and_preserves_it_on_retry(tmp_path):
+    text = definition(tmp_path / "proposed").read_text(encoding="utf-8")
+    root = tmp_path / "catalogue"
+    with pytest.raises(ValueError, match="unsupported part field"):
+        intake.add_definition(text + "file_copy: []\n", root=root)
+    assert list((root / intake.SOURCE).iterdir()) == []
+    created = intake.add_definition(text, root=root)
+    assert created == root / intake.SOURCE / PART / "working.yaml"
+    assert [item for item in root.rglob("*") if item.is_file()] == [created]
+    assert created.read_text(encoding="utf-8") == text
+    with pytest.raises(FileExistsError):
+        intake.add_definition(text, root=root)
+    [part] = intake.load_definitions([], root=root)
+    import working_oomp_populate_svg
+    working_oomp_populate_svg.add_svg_details(part)
+    assert "svg_details" not in part
+
+
+def test_pinned_step_verification_and_offline_rerun(tmp_path, monkeypatch):
+    import hashlib
+    from io import BytesIO
+
+    blob = b"ISO-10303-21;\nmodel fixture"
+    url = "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/Fixture.3dshapes/Test.step"
+    record = {"kicad": {"machine_solder": "Fixture:Test"},
+              "kicad_step": {"url": url, "sha256": hashlib.sha256(blob).hexdigest()}}
+    report = {"models": [], "issues": []}
+    monkeypatch.setattr(assets, "urlopen", lambda *args, **kwargs: BytesIO(b"HTML error page"))
+    assets.collect_pinned_step(record, tmp_path, report)
+    assert report["issues"] and not list(tmp_path.rglob("*.step"))
+    monkeypatch.setattr(assets, "urlopen", lambda *args, **kwargs: BytesIO(blob))
+    report = {"models": [], "issues": []}
+    assets.collect_pinned_step(record, tmp_path, report)
+    assert (tmp_path / report["models"][0]["file"]).read_bytes() == blob
+    monkeypatch.setattr(assets, "urlopen", lambda *args, **kwargs: pytest.fail("downloaded cached STEP"))
+    offline = {"models": [], "issues": []}
+    assets.collect_pinned_step(record, tmp_path, offline)
+    assert offline == report
+
+
 def test_assets_are_sourced_and_reconciled(tmp_path, monkeypatch):
     path = definition(tmp_path)
     path.with_name("datsheet.pdf").write_bytes(b"%PDF-test fixture")

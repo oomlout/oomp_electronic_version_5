@@ -1,7 +1,7 @@
 # Electronic / IC / Power Management
 
 [Up one level](../README.md)
-This category contains 87 parts in total.
+This category contains 88 parts in total.
 
 ## Categories
 

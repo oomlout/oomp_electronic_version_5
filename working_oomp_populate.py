@@ -6,7 +6,7 @@ from oomp_populate_helper import build_oomp_id, write_extras
 from zcode_part_details import load_definitions
 
 
-def main(**kwargs):
+def legacy_options(**kwargs):
     
     options = []
     
@@ -90,7 +90,11 @@ def main(**kwargs):
                 svg_details["svg_height"] = option.get("height", None)
                 option["svg_details"] = svg_details
 
-    #load the options into full list
+    return options
+
+
+def main(**kwargs):
+    options = legacy_options(**kwargs)
     exact_part_id = kwargs.get("exact_part_id")
     configured = load_definitions(options, exact_part_id)
     if exact_part_id:

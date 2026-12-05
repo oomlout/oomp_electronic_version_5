@@ -1,0 +1,49 @@
+taxonomy_2: "ic"
+taxonomy_3: "power_management"
+taxonomy_4: "battery_charger_ic"
+taxonomy_5: "sot_23_5"
+taxonomy_14: "microchip"
+taxonomy_15: "mcp73831t_2aci_ot"
+name_readable_override: "Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger"
+part_number_manufacturer: "MCP73831T-2ACI/OT"
+part_number_digikey: "MCP73831T-2ACI/OTTR-ND"
+part_number_lcsc: "C424093"
+part_number_jlcpcb: "C424093"
+product_url: "https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ACI-OT/964301"
+datasheet_url: "https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf"
+datasheet_note: >-
+  Microchip DS20001984H. Table 3-1 (p. 11) gives the SOT-23-5 pinout.
+  Pages 22–23 give the OT outline, p. 24 the land pattern, and p. 26 the exact ordering example.
+  DigiKey listing 964301 identifies the reel SKU. Mouser also hosts revision H at
+  https://www.mouser.com/datasheet/3/282/1/MCP73831_Family_Data_Sheet_DS20001984H.pdf.
+procurement_notes: >-
+  The T suffix specifies tape and reel. Voltage code 2 selects 4.20 V regulation.
+  AC specifies the charging options and I the −40 to +85 °C industrial range.
+  This MCP73831 variant has a three-state STAT output. JLCPCB lists the exact order code at
+  https://jlcpcb.com/partdetail/MicrochipTech-MCP73831T_2ACIOT/C424093.
+pins:
+  pin_1: {number: "1", name: "STAT", type: "tri_state"}
+  pin_2: {number: "2", name: "VSS", type: "power_in"}
+  pin_3: {number: "3", name: "VBAT", type: "power_out"}
+  pin_4: {number: "4", name: "VDD", type: "power_in"}
+  pin_5: {number: "5", name: "PROG", type: "input"}
+dimensions_mm:
+  length: 2.90
+  width: 1.60
+  overall_width_across_leads: 2.80
+  maximum_height: 1.45
+  lead_pitch: 0.95
+kicad:
+  symbol: "Battery_Management:MCP73831-2-OT"
+  machine_solder: "Package_TO_SOT_SMD:SOT-23-5"
+kicad_step:
+  url: "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+  sha256: "3b70f1b6dd947543fda90b947f91f2e2804766c39b78e56c87f1448dfd575ed8"
+drawing_handoff:
+  package_reference: "Microchip drawing C04-091-OT Rev F, sheets 1 and 2, DS20001984H pp. 22–23. Use the separate land pattern on p. 24 for PCB work."
+  dimensions: "D and E1 are the basic body length and width. E is the basic outside lead span. A is 0.90–1.45 mm above the seating plane. A1 standoff is at most 0.15 mm."
+  terminals: "Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic. Lead width 0.20–0.51 mm, foot length 0.30–0.60 mm. Use the section view on p. 23 for lead bend details."
+  orientation: "In the KiCad top view, pads 1, 2, 3 run down the left side. Pads 4 and 5 run up the right. Pin 1 is STAT. Page 19 gives the KD device marking followed by the trace code."
+  model_reference: "KiCad 9.0.0 SOT-23-5, checked against the five-pad footprint. Its model has zero translation, zero rotation and unit scale."
+  board_evidence: "Independent cross-check: U1, LCSC C424093, in https://github.com/bablokb/pcb-lipo-charger/tree/5a9ef45338d130616a599df9897cf3b1250d248a/lipo-charger.kicad. All five PCB pad functions agree with Table 3-1."
+  open_questions: "The queue estimates 49 positions. The audit's underlying board rows are unavailable here, so individual matches remain unconfirmed."

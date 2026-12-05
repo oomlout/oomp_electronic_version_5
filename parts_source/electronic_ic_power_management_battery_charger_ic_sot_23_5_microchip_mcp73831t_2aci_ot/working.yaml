@@ -1,0 +1,107 @@
+category: power_management
+category_name: Power management
+datasheet_note: Microchip DS20001984H. Table 3-1 (p. 11) gives the SOT-23-5 pinout.
+  Pages 22–23 give the OT outline, p. 24 the land pattern, and p. 26 the exact ordering
+  example. DigiKey listing 964301 identifies the reel SKU. Mouser also hosts revision
+  H at https://www.mouser.com/datasheet/3/282/1/MCP73831_Family_Data_Sheet_DS20001984H.pdf.
+datasheet_url: https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf
+dimensions_mm:
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: lcsc
+  part_number: C424093
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C424093.html
+- key: jlcpcb
+  part_number: C424093
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C424093
+- key: digikey
+  part_number: MCP73831T-2ACI/OTTR-ND
+  title: DigiKey
+  url: https://www.digikey.com/en/products/result?keywords=MCP73831T-2ACI/OTTR-ND
+drawing_handoff:
+  board_evidence: 'Independent cross-check: U1, LCSC C424093, in https://github.com/bablokb/pcb-lipo-charger/tree/5a9ef45338d130616a599df9897cf3b1250d248a/lipo-charger.kicad.
+    All five PCB pad functions agree with Table 3-1.'
+  dimensions: D and E1 are the basic body length and width. E is the basic outside
+    lead span. A is 0.90–1.45 mm above the seating plane. A1 standoff is at most 0.15
+    mm.
+  model_reference: KiCad 9.0.0 SOT-23-5, checked against the five-pad footprint. Its
+    model has zero translation, zero rotation and unit scale.
+  open_questions: The queue estimates 49 positions. The audit's underlying board rows
+    are unavailable here, so individual matches remain unconfirmed.
+  orientation: In the KiCad top view, pads 1, 2, 3 run down the left side. Pads 4
+    and 5 run up the right. Pin 1 is STAT. Page 19 gives the KD device marking followed
+    by the trace code.
+  package_reference: Microchip drawing C04-091-OT Rev F, sheets 1 and 2, DS20001984H
+    pp. 22–23. Use the separate land pattern on p. 24 for PCB work.
+  terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic. Lead width
+    0.20–0.51 mm, foot length 0.30–0.60 mm. Use the section view on p. 23 for lead
+    bend details.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Battery_Management:MCP73831-2-OT
+kicad_step:
+  sha256: 3b70f1b6dd947543fda90b947f91f2e2804766c39b78e56c87f1448dfd575ed8
+  url: https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step
+lcsc_search: MCP73831T-2ACI/OT
+manufacturers:
+- manufacturer: ''
+  part_number: MCP73831T-2ACI/OT
+name_proper: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger
+name_readable: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger
+name_readable_override: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer
+  charger
+name_short: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger
+part_number_digikey: MCP73831T-2ACI/OTTR-ND
+part_number_jlcpcb: C424093
+part_number_lcsc: C424093
+part_number_manufacturer: MCP73831T-2ACI/OT
+pins:
+  pin_1:
+    name: STAT
+    number: '1'
+    type: tri_state
+  pin_2:
+    name: VSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VBAT
+    number: '3'
+    type: power_out
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: PROG
+    number: '5'
+    type: input
+procurement_notes: The T suffix specifies tape and reel. Voltage code 2 selects 4.20
+  V regulation. AC specifies the charging options and I the −40 to +85 °C industrial
+  range. This MCP73831 variant has a three-state STAT output. JLCPCB lists the exact
+  order code at https://jlcpcb.com/partdetail/MicrochipTech-MCP73831T_2ACIOT/C424093.
+product_url: https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ACI-OT/964301
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp73831t_2aci_ot
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_charger_ic
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot/working.yaml

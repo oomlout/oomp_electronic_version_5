@@ -5,6 +5,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.request import urlopen
 
 import yaml
 
@@ -15,7 +16,7 @@ if str(ROOT) not in sys.path:
 from kicad_agents import kicad_sexpr as sx
 from kicad_agents.display_render import locate_model
 from kicad_agents.kicad_library_agent import Masters, build_part, retire_obsolete, write_changed, write_report
-from zcode_part_details import SOURCE, read_definition
+from zcode_part_details import KICAD_STEP_URL, SOURCE, read_definition
 
 
 def collect_models(footprint_id, masters, data, report):
@@ -57,6 +58,28 @@ def collect_models(footprint_id, masters, data, report):
             break
         else:
             report["issues"].append(f"Model file unavailable: {reference}")
+
+
+def collect_pinned_step(definition, data, report):
+    step = definition.get("kicad_step")
+    if not step or any(model.get("file") for model in report["models"]):
+        return
+    relative = Path("kicad_models") / KICAD_STEP_URL.fullmatch(step["url"])[1]
+    path = data / relative
+    entry = {"footprint": definition["kicad"]["machine_solder"], "reference": step["url"]}
+    report["models"].append(entry)
+    if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != step["sha256"]:
+        try:
+            with urlopen(step["url"], timeout=20) as response:
+                payload = response.read(64 * 1024 * 1024 + 1)
+        except OSError as error:
+            report["issues"].append(f"KiCad STEP download unavailable: {error}")
+            return
+        if not payload.startswith(b"ISO-10303-21;") or hashlib.sha256(payload).hexdigest() != step["sha256"]:
+            report["issues"].append("KiCad STEP failed format or checksum verification")
+            return
+        write_changed(path, payload)
+    entry.update(file=relative.as_posix(), sha256=step["sha256"])
 
 
 def publish(directory, root=ROOT):
@@ -108,6 +131,7 @@ def publish(directory, root=ROOT):
         build_part(directory, masters=masters, candidates={})
         for footprint in footprints:
             collect_models(footprint, masters, data, report)
+    collect_pinned_step(definition, data, report)
     active = {row["file"] for row in report["models"] if "file" in row}
     for old in previous.get("models", []):
         filename = old.get("file")

@@ -1,6 +1,7 @@
 """Read one additive catalogue definition per folder. Only data fields are accepted."""
 import math
 import re
+import tempfile
 from pathlib import Path
 
 import yaml
@@ -11,6 +12,10 @@ from oomp_populate_helper import build_oomp_id
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = Path("config/zcode_part_details")
+KICAD_STEP_URL = re.compile(
+    r"https://gitlab\.com/kicad/libraries/kicad-packages3D/-/raw/"
+    r"(?:\d+\.\d+\.\d+|[0-9a-f]{40})/([A-Za-z0-9_.+-]+\.3dshapes/[A-Za-z0-9_.+-]+\.step)"
+)
 TAXONOMY = {f"taxonomy_{level}" for level in range(1, 16)}
 TEXT_FIELDS = {
     "name_readable_override", "part_number_manufacturer", "part_number_lcsc",
@@ -25,7 +30,7 @@ def read_definition(path):
         part = yaml.safe_load(stream)
     if not isinstance(part, dict):
         raise ValueError("working.yaml must be a mapping")
-    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "pins", "kicad", "drawing_handoff"}
+    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "pins", "kicad", "kicad_step", "drawing_handoff"}
     for field, value in part.items():
         if field not in allowed:
             raise ValueError(f"unsupported part field {field!r}")
@@ -66,6 +71,13 @@ def read_definition(path):
     # Only explicitly verified masters may be selected for a YAML part.
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")
     part["kicad"].update(selections, allow_project_fallback=False)
+    if "kicad_step" in part:
+        step = part["kicad_step"]
+        if (not isinstance(step, dict) or set(step) != {"url", "sha256"}
+                or not KICAD_STEP_URL.fullmatch(str(step["url"]))
+                or not re.fullmatch(r"[0-9a-f]{64}", str(step["sha256"]))
+                or not selections.get("machine_solder")):
+            raise ValueError("kicad_step requires a versioned official STEP URL, SHA-256 and machine_solder footprint")
     pdf = path.with_name("datsheet.pdf")
     if pdf.is_file():
         with pdf.open("rb") as stream:
@@ -106,3 +118,47 @@ def load_definitions(legacy_options, exact_id=None, root=None):
         except (ValueError, yaml.YAMLError) as error:
             raise ValueError(f"{path}: {error}") from error
     return definitions
+
+
+def add_definition(text, root=None):
+    """Publish a complete new definition where the next population run discovers it."""
+    from working_oomp_populate import legacy_options
+
+    root = ROOT if root is None else Path(root)
+    part = yaml.safe_load(text)
+    if not isinstance(part, dict):
+        raise ValueError("working.yaml must be a mapping")
+    part.setdefault("taxonomy_1", "electronic")
+    part_id = build_oomp_id(part)
+    if not re.fullmatch(r"[a-z0-9_]+", part_id):
+        raise ValueError("invalid taxonomy for a canonical part ID")
+    source = root / SOURCE
+    source.mkdir(parents=True, exist_ok=True)
+    folder = source / part_id
+    if any(path.exists() for path in (folder, root / "parts" / part_id, root / "parts_source" / part_id)):
+        raise FileExistsError(f"Catalogue folder already exists for {part_id}")
+    if any(build_oomp_id(option) == part_id for option in legacy_options()):
+        raise ValueError(f"{part_id} is already defined in the catalogue population")
+    # Stage one level below the scanner's */working.yaml glob. A concurrent
+    # build sees either no definition or the entire validated folder.
+    with tempfile.TemporaryDirectory(dir=source) as staging:
+        pending = Path(staging) / part_id
+        pending.mkdir()
+        definition = pending / "working.yaml"
+        definition.write_text(text, encoding="utf-8")
+        read_definition(definition)
+        pending.rename(folder)
+    return folder / "working.yaml"
+
+
+if __name__ == "__main__":
+    import argparse
+    import sys
+
+    parser = argparse.ArgumentParser(description="Add one new part from YAML on standard input.")
+    parser.add_argument("command", choices=["add"])
+    parser.parse_args()
+    try:
+        print(add_definition(sys.stdin.buffer.read().decode("utf-8-sig")))
+    except (ValueError, OSError, yaml.YAMLError) as error:
+        parser.exit(1, f"{error}\n")

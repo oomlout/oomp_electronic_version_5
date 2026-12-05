@@ -354,6 +354,8 @@ def get_dimensions_mm(option):
 
 
 def add_svg_details(option):
+    if option.get("zcode_part_source"):
+        return
     # Family defaults may be applied twice (populate and working_oomp). Keep
     # explicit datasheet dimensions from the populate-extra definition.
     explicit_geometry = {}

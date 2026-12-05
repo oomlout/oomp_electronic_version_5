@@ -1,72 +1,50 @@
-# Add one OOMP component
+# Add one queued OOMP part
 
-Use this file as the assignment for a part-intake agent. Your deliverable is one new folder named for the canonical OOMP ID. Write the part definition and its research notes together in `working.yaml`. If you obtain the manufacturer's PDF, save the original alongside it as `datsheet.pdf`. The publisher gives the public copy the conventional name `data/datasheet.pdf`.
+Work from the root of `oomp_electronic_version_5`. Your deliverable is one new `config/zcode_part_details/<oomp-id>/working.yaml`. The catalogue's Make All job discovers this file automatically. Use the create-only command below. Leave generated output, the queue, existing parts and family Python files to the maintainer.
 
-## 1. Identify one part
+## 1. Identify the part
 
-Read the assigned row in `queue/recommended_parts_ranked.md`. Record the full order code or, for a generic passive, its value, package and applicable ratings. Search the installed catalogue, family population data, existing intake folders and supplier IDs for the exact part and plausible aliases. Report an existing match with its path. If two variants remain plausible, identify the board reference or drawing that would distinguish them.
+Read the assigned rank in [the queue](../../queue/recommended_parts_ranked.md). Search the full order code, its normalised spelling and any supplier code in `config/zcode_part_details`, `parts` and the appropriate `working_oomp_populate_<family>*.py` files. If the same variant exists, return its path and stop. For a generic passive, match the value, package, tolerance and rating that distinguish the queued item.
 
-The recommended pilot is rank 1, Microchip `MCP73831T-2ACI/OT`. The queue attributes 49 references across 49 projects to it. JLCPCB identifies the same order code as `C424093`, SOT-23-5. Microchip's DS20001984H covers multiple variants. Use Table 3-1 on page 11 for the five-lead pinout, the package drawing in section 7 for mechanical data, and page 26 for the ordering options. Match a named board symbol before attributing even one resolved project reference. The queue's links to `catalog_additions.csv` and `missing_parts.csv` did not resolve in this checkout during review. Record that gap if the original board evidence is still unavailable. [JLCPCB listing](https://jlcpcb.com/partdetail/MicrochipTech-MCP73831T_2ACIOT/C424093) · [Microchip datasheet](https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf)
+**Next trial — rank 2, Diodes Incorporated DMG2305UX-7.** Search for `DMG2305UX` and `dmg2305ux_7`. In `working_oomp_populate_transistor.py`, find `si2301cds_t1_ge3` for the SOT-23 P-channel MOSFET taxonomy. Verify the new device's ratings and numbered gate, source and drain from its own PDF. The queue estimates 37 positions across 24 projects. Record a board match only if you inspect the board.
 
-## 2. Choose the canonical ID
+## 2. Find the evidence
 
-Read the taxonomy from a nearby component. The catalogue joins the nonempty levels in numeric order with underscores. For ICs, levels 3, 4, 5, 14 and 15 hold function, subtype, package, manufacturer and normalized MPN. Keep the literal ordering code, including slashes and suffixes, in `part_number_manufacturer`. The existing BQ24070RHLR row in `working_oomp_populate_ic.py` demonstrates the `power_management / battery_charger_ic` classification. Its QFN drawing and pinout belong to that TI part.
+1. Search DigiKey or Mouser for the exact MPN. Open the matching listing and follow its **Datasheet** link. One verified copy is enough. If unavailable, try the other distributor or the manufacturer.
+2. Check the manufacturer, ordering suffix, package, and the relevant table column. Record the listing URL, direct PDF URL, document number, revision and page numbers. Copy supplier SKUs exactly, including packaging suffixes.
+3. Read the package drawing. Record general dimensions in millimetres. Name basic, nominal or maximum values explicitly. In `drawing_handoff`, record the drawing number and view, pitch, terminal geometry, pin-1 or polarity cue, tolerances and specific unknowns. Keep the lead span distinct from the body width. A land pattern describes PCB copper.
+4. If present, match a KiCad library symbol and footprint to the documented pin functions, pad numbering, pitch and package envelope. Preserve their exact library IDs. A verified existing model may be used. If unavailable, record the missing evidence and continue with dimensions. The later modelling agent owns drawing and geometry creation.
 
-Create `config/zcode_part_details/<oomp-id>/working.yaml`. Quote taxonomy values, especially sizes such as `"0603"`. Put your findings in the new file. Shared family modules, generators and existing component folders are maintained outside the intake assignment.
+## 3. Write one YAML mapping
 
-## 3. Collect just the facts needed to publish and hand off
+Use the [completed MCP73831T-2ACI/OT definition](electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot/working.yaml) to see the format. Pick the **taxonomy** from a nearby part of the **new part's family**. An IC uses levels 3/4/5 for function/subtype/package. Other families have their own level order. Quote all taxonomy strings, particularly `"0603"`. Level 14 is the manufacturer and 15 the normalised MPN when the family uses them. Keep the printed MPN in `part_number_manufacturer`.
 
-For ICs, start with the complete manufacturer order code on DigiKey or Mouser and open the listing's **Datasheet** link. Either distributor can be the best route to the manufacturer's PDF. For example, search for `"MCP73831T-2ACI/OT" DigiKey datasheet` or enter the same MPN in Mouser's catalogue. One verified copy is enough. If a link is missing or the document is ambiguous, try the other distributor or the manufacturer.
-
-Match the manufacturer and MPN on the listing, then check the ordering table and package in the PDF. A family datasheet is usable when it covers the requested suffix and pinout. If copies differ, compare revision dates and check the manufacturer's revision history. Save the verified PDF as `datsheet.pdf`, store the direct document URL in `datasheet_url`, and use `datasheet_note` for the distributor listing URL, document number, revision and relevant pages. Keep distributor SKUs in their own purchasing fields.
-
-Use the verified datasheet for identity, pin functions and geometry. Match the supplier's complete manufacturer order code before recording a C-number. Read the dimensioned package drawing and preserve its revision, page, drawing number and units. If identity or package is unresolved, return the specific question that blocks the addition. An unresolved 3D model can be recorded and the electrical catalogue entry can proceed.
-
-The following is a partial YAML example for the pilot. Its canonical folder would be `electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`. Complete the evidence before submitting it.
-
-```yaml
-taxonomy_2: "ic"
-taxonomy_3: "power_management"
-taxonomy_4: "battery_charger_ic"
-taxonomy_5: "sot_23_5"
-taxonomy_14: "microchip"
-taxonomy_15: "mcp73831t_2aci_ot"
-part_number_manufacturer: "MCP73831T-2ACI/OT"
-part_number_jlcpcb: "C424093"
-product_url: "https://jlcpcb.com/partdetail/MicrochipTech-MCP73831T_2ACIOT/C424093"
-datasheet_url: "https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf"
-drawing_handoff:
-  package_reference: "Microchip DS20001984H, section 7, five-lead SOT-23 package."
-  electrical_reference: "Table 3-1, page 11. Use the SOT-23-5 column."
-  open_questions: "Verify the dimensioned outline, KiCad footprint and the pin map on an affected board."
-```
-
-Extend the same YAML with the following evidence as it becomes available.
-
-| Field | What to enter |
+| Field | What goes here |
 | --- | --- |
-| `dimensions_mm` | Numeric, positive general dimensions in millimetres, e.g. keys `length`, `width`, `height`. Identify body versus overall span, nominal versus maximum, and the source in the handoff. Omit unknown values. |
-| `pins` | A mapping such as `pin_1: {number: "1", name: "STAT", type: "output"}`. Transcribe every verified terminal, exposed pad and mechanical tab as applicable. |
-| `kicad` | Verified installed library IDs under `symbol`, `machine_solder` or `hand_solder`. Compare package code, pitch, pad numbering and orientation with the source. Omit unverified selections. |
-| `drawing_handoff` | Named text notes. Include source URLs and pages, drawing revision and view, pin-1 or polarity cue, package variant, pitch and lead span, terminal style, tolerances and mounting plane where documented. Record each unresolved measurement or orientation and where the next agent should look. Distinguish package dimensions from the recommended PCB land pattern. |
-| Purchasing | Use verified `part_number_manufacturer` and applicable `part_number_lcsc`, `part_number_jlcpcb`, `part_number_digikey`, `part_number_mouser`, `part_number_farnell` or `part_number_sparkfun`. Keep variant limitations and ratings in `procurement_notes`. |
+| `taxonomy_2`, other applicable `taxonomy_N` | Family and identity tokens in catalogue order. Level 1 defaults to electronic. |
+| `product_url`, `datasheet_url`, `datasheet_note` | Exact listing, direct document, revision and pages. Keep references in YAML for this single-file workflow. |
+| `pins` | For numbered terminals use `pin_1: {number: "1", name: "G", type: "input"}` and continue with the actual pinout. For arrays record verified pairs. For unpolarised two-terminal parts, avoid inventing polarity. |
+| `dimensions_mm`, `drawing_handoff` | Positive numeric dimensions, plus a mapping of named text notes. State which values remain unknown. |
+| Purchasing | Optional `part_number_digikey`, `part_number_mouser`, `part_number_lcsc`, `part_number_jlcpcb`, and `procurement_notes` for ratings or variant details. |
+| `kicad`, optional `kicad_step` | Verified `symbol` and `machine_solder` IDs, plus `hand_solder` only if verified. To preserve a library STEP when local libraries are absent, supply the official versioned KiCad model URL and the SHA-256 of its downloaded bytes, as in the example. Omit unavailable fields. |
 
-Publish general dimensions as text. Detailed drawings and original CAD belong to a later modelling assignment. For a verified footprint the publisher reads its official KiCad model references, preserves their placement and copies available library files byte-for-byte. Missing references and files are recorded in `data/intake_assets.yaml`. A package-level KiCad model does not establish manufacturer markings, colour or variant-specific dimensions.
+## 4. Add and check
 
-## 4. Check and hand off
-
-From the catalogue root, set `$partId` to the actual folder name. The first command checks the new YAML, including ownership and ID collisions, without generating catalogue files.
+In PowerShell, replace the placeholder with the complete YAML. The command validates it, derives the canonical folder and refuses an existing ID. It creates one source file. A failed validation prints the problem. Correct the proposed YAML and retry. On a duplicate, inspect the existing definition and stop.
 
 ```powershell
+$OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+@'
+<complete YAML mapping here>
+'@ | python -B zcode_part_details.py add
+```
+
+Copy the folder name from the printed path. Run these two read-only checks.
+
+```powershell
+$partId = '<printed folder name>'
 python -B action_generate.py --filter $partId --exact --check
+git status --short --untracked-files=all -- "config/zcode_part_details/$partId"
 ```
 
-Return the folder path, exact supplier identity or generic specification, source pages, the check result and open modelling questions. State board-match evidence separately from the queue's estimated coverage. Stop after the assigned part.
-
-The catalogue maintainer or publishing job runs the following after intake. Generated files belong to the publisher. It also refreshes navigation and the installable library bundle.
-
-```powershell
-python action_generate.py --filter $partId --exact
-```
-
-Inspect `parts/<id>/README.md`, `working.yaml`, `web.yaml` and `data/intake_assets.yaml`. Compare the displayed dimensions, units, pins and model references with the evidence. Open the PDF if supplied. For each available model, compare its source and published checksums. Report an unavailable model or missing board evidence explicitly.
+Return the path, the validation result, the PDF revision and the page supporting the pinout or other distinguishing specification. Report remaining CAD or board-match questions. Stop after this part. The maintainer runs `python action_make_all.py`; for a one-part preview they can use `python action_generate.py --filter $partId --exact`.
