@@ -3,6 +3,7 @@ import copy
 import itertools
 
 from oomp_populate_helper import build_oomp_id, write_extras
+from zcode_part_details import load_definitions
 
 
 def main(**kwargs):
@@ -91,10 +92,16 @@ def main(**kwargs):
 
     #load the options into full list
     exact_part_id = kwargs.get("exact_part_id")
+    configured = load_definitions(options, exact_part_id)
     if exact_part_id:
         options = [option for option in options if build_oomp_id(option) == exact_part_id]
-        if len(options) != 1:
-            raise ValueError(f"Expected one population record for {exact_part_id}; found {len(options)}")
+        match_count = len(options) + len(configured)
+        if match_count != 1:
+            raise ValueError(f"Expected one population record for {exact_part_id}; found {match_count}")
+        if kwargs.get("check_definition"):
+            if not configured:
+                raise ValueError(f"No config/zcode_part_details definition for {exact_part_id}")
+            return
     extras = []
     for option in options:
         extra = {}
@@ -104,7 +111,9 @@ def main(**kwargs):
     
     ######### add notes from an id string
     import working_oomp_populate_extra_detail
-    working_oomp_populate_extra_detail.main(extras=extras)
+    if extras:
+        working_oomp_populate_extra_detail.main(extras=extras)
+    extras.extend(configured)
 
     import working_oomp_populate_category
     for extra in extras:

@@ -1,6 +1,10 @@
 # Adding components
 
-Edit population data here and run `python action_generate.py --filter <oomp-id>`.
+For **new components**, follow the [single-file part intake guide](config/zcode_part_details/README.md).
+Each new part owns one YAML definition and may include its source PDF in the same folder.
+The Python family examples below describe existing catalogue definitions.
+
+For an existing family-defined part, edit its population data and run `python action_generate.py --filter <oomp-id>`.
 Add `--exact` when supplying one full ID to limit source population and
 generation to that record. The relevant navigation pages are still refreshed.
 Boards live in the [project repository](https://github.com/oomlout/oomp_electronic_project_version_5).

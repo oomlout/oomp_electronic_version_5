@@ -20,6 +20,16 @@ Model credit: {{ p.display_render.model_credit }}. {{ p.display_render.license }
 {{ p.drawing_note }}
 
 {% endif %}
+{% if p.zcode_part_source is defined %}
+## Drawing and model handoff
+
+{% for field, detail in p.drawing_handoff.items() -%}
+- **{{ field | replace('_', ' ') }}** — {{ detail }}
+{% endfor %}
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+{% endif %}
 
 ## At a glance
 
@@ -102,7 +112,7 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 {% endif %}
 
 {% if p.dimensions_mm is defined and p.dimensions_mm %}
-## Nominal dimensions
+## {{ 'General dimensions' if p.zcode_part_source is defined else 'Nominal dimensions' }}
 
 | Measurement | Value |
 | --- | ---: |

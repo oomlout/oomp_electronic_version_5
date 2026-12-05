@@ -174,7 +174,10 @@ def add_part_page_details(part):
     if package_name != "":
         summary_sentences.append(f"It uses the {package_name} package or form factor.")
     if dimension_text != "":
-        summary_sentences.append(f"Its nominal drawing size is {dimension_text}.")
+        if part.get("zcode_part_source"):
+            summary_sentences.append(f"Its listed length and width are {dimension_text}.")
+        else:
+            summary_sentences.append(f"Its nominal drawing size is {dimension_text}.")
     if len(pins) > 0:
         summary_sentences.append(f"The definition includes {len(pins)} documented {'pin' if len(pins) == 1 else 'pins'}.")
 
@@ -185,7 +188,8 @@ def add_part_page_details(part):
     if package_name != "":
         quick_facts.append({"title": "Package / style", "value": package_name})
     if dimension_text != "":
-        quick_facts.append({"title": "Nominal size", "value": dimension_text})
+        size_label = "Length × width" if part.get("zcode_part_source") else "Nominal size"
+        quick_facts.append({"title": size_label, "value": dimension_text})
     if len(pins) > 0:
         quick_facts.append({"title": "Documented pins", "value": len(pins)})
 
@@ -242,11 +246,32 @@ def add_part_page_details(part):
         "navigation_link": working_oomp_metadata.navigation_link_for_part(part),
         "datasheet_path": f"{DATA_DIRECTORY}/datasheet.pdf",
     }
+    if part.get("zcode_part_source"):
+        page = part["part_page"]
+        page.update(main_image={}, diagrams=[], file_previews=[])
+        page["has_datasheet"] = os.path.isfile(os.path.join(
+            os.path.dirname(__file__), os.path.dirname(part["zcode_part_source"]), "datsheet.pdf"
+        ))
     return part
 
 
 def add_part_build_actions(part, count):
     """Add the deterministic SVG, PNG-preview, and README preparation block."""
+    if part.get("zcode_part_source"):
+        count += 1
+        part[f"oomlout_ai_roboclick_{count}"] = {
+            "actions": [{
+                "command": "run_python",
+                "file_python": "kicad_agents/zcode_part_assets.py",
+                "file_output": "data/intake_assets.yaml",
+                "description": "Publish sourced assets and record missing KiCad models.",
+                "timeout": "600",
+            }],
+            "description": "Publish the YAML part's verified library assets.",
+            "file_test": "",
+            "retries_until_complete": 0,
+        }
+        return count
     library_actions = [
         {
             "command": "run_python",
@@ -524,7 +549,8 @@ def create_generic(**kwargs):
             from repository_config import project_usage_url
             part["project_usage_url"] = project_usage_url(thing)
             import working_oomp_populate_svg
-            working_oomp_populate_svg.add_svg_details(part)
+            if not part.get("zcode_part_source"):
+                working_oomp_populate_svg.add_svg_details(part)
             import working_oomp_populate_kicad
             working_oomp_populate_kicad.add_kicad_details(part)
             add_part_page_details(part)

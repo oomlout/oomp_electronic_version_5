@@ -21,8 +21,9 @@ def generate(filter_text, *, exact=False):
         working_oomp_populate.main()
         working_oomp.main(filter=filters, regenerate_pngs=False)
     action_generate_navigation.generate(filter_text=filter_text)
+    selection = {"exact_part_id": filter_text} if exact else {"filter_text": filters}
     action_count, skipped = run_actions(
-        filter_text=filters,
+        **selection,
         regenerate_pngs=False,
         honour_normal_gates=True,
     )
@@ -41,7 +42,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--filter", required=True, help="OOMP part ID or family prefix to generate")
     parser.add_argument("--exact", action="store_true", help="Populate and generate just the supplied full part ID")
+    parser.add_argument("--check", action="store_true", help="Validate one new YAML definition without writing catalogue outputs")
     args = parser.parse_args()
+    if args.check:
+        if not args.exact:
+            parser.error("--check requires --exact and a full part ID")
+        working_oomp_populate.main(exact_part_id=args.filter, check_definition=True)
+        print(f"Validated {args.filter}")
+        return
     generate(args.filter, exact=args.exact)
 
 

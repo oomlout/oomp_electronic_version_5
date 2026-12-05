@@ -92,12 +92,14 @@ def _normal_gate_is_complete(part_directory, mode_details):
     return any(successful_paths)
 
 
-def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False):
+def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False, exact_part_id=None):
     discovered_actions = oomlout_roboclick.build_action_lookup()
     parts_directory = REPOSITORY_ROOT / "parts"
     action_count = 0
     skipped_browser_count = 0
-    for part_directory in sorted(parts_directory.iterdir(), key=lambda path: path.name.lower()):
+    directories = ([parts_directory / exact_part_id] if exact_part_id
+                   else sorted(parts_directory.iterdir(), key=lambda path: path.name.lower()))
+    for part_directory in directories:
         if not part_directory.is_dir() or not _matches_filter(part_directory.name, filter_text):
             continue
         working_file = part_directory / "working.yaml"
@@ -161,6 +163,8 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False)
                 print(f"Logged failure; skipping remaining modes for this part: {message}")
                 part_failed = True
             if part_failed:
+                if exact_part_id:
+                    raise RuntimeError(message)
                 break
     return action_count, skipped_browser_count
 

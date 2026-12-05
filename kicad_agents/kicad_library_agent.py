@@ -225,7 +225,7 @@ def select_sources(part, masters, candidates):
         selections['hand_solder'] = selections.get('hand_solder') or machine
         selections['machine_solder'] = ''
         issues.append('Only a hand-solder source is known; no machine-solder geometry guessed.')
-    if not selections.get('hand_solder'):
+    if not selections.get('hand_solder') and not part.get('zcode_part_source'):
         selections['hand_solder'] = masters.hand_solder(selections.get('machine_solder', ''))
     return selections, issues
 
