@@ -104,6 +104,15 @@ class IntakeRenderTests(unittest.TestCase):
         report['models'][0]['sha256'] = 'different'
         with self.assertRaisesRegex(ValueError, 'model'):
             intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        report['models'][0]['sha256'] = 'abc'
+        source_record = source / 'working.yaml'
+        source_record.write_text('source: photo evidence\n', encoding='utf-8')
+        part['package_marking'].pop('datasheet_page')
+        part['package_marking']['photo_url'] = 'https://example.test/reference.jpg'
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['evidence']['url'], 'https://example.test/reference.jpg')
+        self.assertEqual(recipe['marking']['evidence']['sha256'], hashlib.sha256(source_record.read_bytes()).hexdigest())
+        self.assertIn('reference-only', recipe['marking']['appearance_status'])
 
 
 if __name__ == '__main__': unittest.main()

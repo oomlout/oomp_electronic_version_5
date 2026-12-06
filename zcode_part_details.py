@@ -87,14 +87,17 @@ def read_definition(path):
             raise ValueError("kicad_step requires a versioned official STEP URL, SHA-256 and machine_solder footprint")
     if "package_marking" in part:
         marking = part["package_marking"]
-        required = {"text", "datasheet_page", "evidence_note", "template_part_id"}
-        if (not isinstance(marking, dict) or set(marking) != required
+        common = {"text", "evidence_note", "template_part_id"}
+        valid_fields = (common | {"datasheet_page"}, common | {"photo_url"})
+        if (not isinstance(marking, dict) or set(marking) not in valid_fields
                 or not isinstance(marking["text"], str) or not re.fullmatch(r"[A-Za-z0-9 .+-]{1,20}", marking["text"])
-                or type(marking["datasheet_page"]) is not int or marking["datasheet_page"] < 1
+                or ("datasheet_page" in marking and (type(marking["datasheet_page"]) is not int or marking["datasheet_page"] < 1))
+                or ("photo_url" in marking and (not isinstance(marking["photo_url"], str)
+                    or not re.fullmatch(r"https://[^\s]+", marking["photo_url"])))
                 or not isinstance(marking["evidence_note"], str) or not marking["evidence_note"].strip()
                 or not isinstance(marking["template_part_id"], str)
                 or not re.fullmatch(r"electronic_[a-z0-9_]+", marking["template_part_id"])):
-            raise ValueError("package_marking needs text, a positive datasheet_page, evidence_note and template_part_id")
+            raise ValueError("package_marking needs text, evidence_note, template_part_id and either a positive datasheet_page or HTTPS photo_url")
         if not selections.get("machine_solder"):
             raise ValueError("package_marking requires a verified footprint")
     pdf = path.with_name("datsheet.pdf")

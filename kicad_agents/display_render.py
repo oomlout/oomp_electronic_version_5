@@ -297,15 +297,26 @@ def repair_nonfinite_pixels(linear):
     return repaired, count
 
 
+def render_variant():
+    import drjit as dr
+    backend = os.environ.get('OOMP_RENDER_BACKEND', 'auto')
+    if backend not in ('auto', 'auto_cuda', 'scalar', 'cuda'):
+        raise ValueError('OOMP_RENDER_BACKEND must be auto, auto_cuda, scalar or cuda')
+    if backend in ('cuda', 'auto_cuda') and dr.has_backend(dr.JitBackend.CUDA):
+        return 'cuda_ad_rgb'
+    if backend == 'cuda':
+        raise RuntimeError('CUDA rendering requested but the CUDA backend is unavailable')
+    if backend in ('auto', 'auto_cuda') and dr.has_backend(dr.JitBackend.LLVM):
+        return 'llvm_ad_rgb'
+    return 'scalar_rgb'
+
+
 def render_scene(groups, lower, upper, recipe, studio, scratch, pixels, samples):
     import numpy as np
     import mitsuba as mi
     import drjit as dr
     # The scalar backend is a portable multithreaded fallback when LLVM is absent.
-    backend = os.environ.get('OOMP_RENDER_BACKEND', 'auto')
-    if backend not in ('auto', 'scalar'):
-        raise ValueError('OOMP_RENDER_BACKEND must be auto or scalar')
-    variant = 'llvm_ad_rgb' if backend == 'auto' and dr.has_backend(dr.JitBackend.LLVM) else 'scalar_rgb'
+    variant = render_variant()
     mi.set_variant(variant)
     T = mi.ScalarTransform4f
     rgb = lambda value: {'type': 'rgb', 'value': value}
@@ -450,6 +461,7 @@ def generate(part_id, *, model_root=None, output=None, pixels=None, samples=None
     runtime = {name: version(name) for name in ('cadquery', 'cadquery-ocp', 'mitsuba', 'drjit', 'numpy', 'Pillow', 'opencv-python-headless')}
     axial = recipe.get('family') == 'axial_resistor'
     inputs = {'recipe': recipe, 'studio': studio, 'pixels': pixels, 'samples': samples,
+              'variant': render_variant(),
               'renderer_sha256': digest(__file__), 'marking_code_sha256': digest(Path(__file__).with_name('package_markings.py')),
               'font_sha256': digest(find_font(recipe['marking']['font_file'])) if text and not axial else None,
               'runtime': runtime}

@@ -8,6 +8,10 @@ from kicad_agents import display_render
 
 
 def main():
+    # Avoid exhausting Windows worker-thread resources when denoising after a
+    # GPU render. This does not change the marking or rendering recipe.
+    import cv2
+    cv2.setNumThreads(1)
     parser = argparse.ArgumentParser()
     parser.add_argument('part_id')
     parser.add_argument('recipe_path', type=Path)

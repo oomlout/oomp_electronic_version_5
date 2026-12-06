@@ -35,20 +35,32 @@ def intake_recipe(part, report, directory, recipes):
                and m.get('sha256') == model.get('sha256')]
     if not matches:
         raise ValueError('Render template model does not match the verified intake footprint and model hash')
-    pdf = ROOT / 'config/zcode_part_details' / directory.name / 'datsheet.pdf'
-    if not pdf.is_file():
-        raise FileNotFoundError('A saved datsheet.pdf is required to substantiate the package marking')
-    from pypdf import PdfReader
-    if marking['datasheet_page'] > len(PdfReader(str(pdf)).pages):
-        raise ValueError('Package marking page is outside the saved datasheet')
+    source_record = ROOT / part['zcode_part_source']
+    if 'photo_url' in marking:
+        evidence_file = source_record
+        evidence = {'file': evidence_file.relative_to(ROOT).as_posix(),
+                    'sha256': hashlib.sha256(evidence_file.read_bytes()).hexdigest(),
+                    'document': 'Reference-only distributor product image; URL recorded in intake',
+                    'url': marking['photo_url'], 'rule': marking['evidence_note'],
+                    'source_record': part['zcode_part_source']}
+        appearance = 'Marking observed in reference-only distributor image; production lots may vary. Font, ink and placement are illustrative.'
+    else:
+        evidence_file = ROOT / 'config/zcode_part_details' / directory.name / 'datsheet.pdf'
+        if not evidence_file.is_file():
+            raise FileNotFoundError('A saved datsheet.pdf is required to substantiate the package marking')
+        from pypdf import PdfReader
+        if marking['datasheet_page'] > len(PdfReader(str(evidence_file)).pages):
+            raise ValueError('Package marking page is outside the saved datasheet')
+        evidence = {'file': evidence_file.relative_to(ROOT).as_posix(),
+                    'sha256': hashlib.sha256(evidence_file.read_bytes()).hexdigest(),
+                    'page': marking['datasheet_page'], 'document': 'Intake part datasheet',
+                    'rule': marking['evidence_note'], 'source_record': part['zcode_part_source']}
+        appearance = 'Marking text is documented; font, ink and placement are illustrative.'
     recipe = copy.deepcopy(template)
     recipe['represented_manufacturer'] = 'Manufacturer identified in intake evidence'
     recipe['represented_mpn'] = part.get('part_number_manufacturer', directory.name)
-    recipe['marking'].update(policy='verified_literal', text=marking['text'], evidence={
-        'file': pdf.relative_to(ROOT).as_posix(), 'sha256': hashlib.sha256(pdf.read_bytes()).hexdigest(),
-        'page': marking['datasheet_page'], 'document': 'Intake part datasheet', 'rule': marking['evidence_note'],
-        'source_record': part['zcode_part_source']})
-    recipe['marking']['appearance_status'] = 'Marking text is documented; font, ink and placement are illustrative.'
+    recipe['marking'].update(policy='verified_literal', text=marking['text'], evidence=evidence)
+    recipe['marking']['appearance_status'] = appearance
     return recipe
 
 def apply_placement(mesh_path, placement):
@@ -108,9 +120,11 @@ def run(part, report, directory):
         with tempfile.TemporaryDirectory(prefix='oomp-intake-recipe-') as temporary:
             recipe_file = Path(temporary) / 'recipe.json'
             recipe_file.write_text(json.dumps(recipe), encoding='utf-8')
+            render_env = os.environ.copy()
+            render_env.setdefault('OOMP_RENDER_BACKEND', 'auto_cuda')
             subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON', cad_python()), '-m',
                             'kicad_agents.intake_detailed_render', directory.name, str(recipe_file)],
-                           cwd=ROOT, check=True, timeout=1800)
+                           cwd=ROOT, env=render_env, check=True, timeout=1800)
         from working_oomp_populate_display_render import apply_extras
         apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
         if not part.get('display_render'):

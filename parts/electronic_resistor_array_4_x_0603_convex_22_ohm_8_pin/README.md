@@ -5,9 +5,13 @@
 FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network is an OOMP electronic resistor array definition. It uses the 4 x 0603 convex package or form factor. Its listed length and width are 3.2 &#x00D7; 1.6 mm.
 
 
-![FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network provisional KiCad model](data/intake_render/render.png)
+![FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network studio render](data/display_render/render.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+Generic KiCad four-resistor array with illustrative ceramic, coating and metal terminations. Marking observed in reference-only distributor image; production lots may vary. Font, ink and placement are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step)
+
+Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
 
 
 
@@ -104,6 +108,7 @@ FH thick-film chip network resistor family datasheet, local datsheet.pdf: PDF pa
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -116,6 +121,7 @@ FH thick-film chip network resistor family datasheet, local datsheet.pdf: PDF pa
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_resistor_array_4_x_0603_convex_22_ohm_8_pin.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

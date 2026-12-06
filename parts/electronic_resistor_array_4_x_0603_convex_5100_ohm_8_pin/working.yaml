@@ -121,6 +121,18 @@ oomlout_ai_roboclick_1:
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -199,6 +211,24 @@ oomlout_ai_roboclick_2:
         description: Publish the YAML part's verified library assets.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      package_marking:
+        evidence_note: LCSC's C2961563 front image shows 5101 on the listed FH RC-ML08W5101FT.
+          LCSC labels images as reference only; production marking may vary.
+        photo_url: https://assets.lcsc.com/images/lcsc/900x900/20230128_FH--Guangdong-Fenghua-Advanced-Tech-RC-ML08W5101FT_C2961563_front.jpg
+        template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
+        text: '5101'
       part_number_jlcpcb: C2961563
       part_number_lcsc: C2961563
       part_number_manufacturer: RC-ML08W5101FT
@@ -333,7 +363,7 @@ oomlout_ai_roboclick_2:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -359,7 +389,7 @@ oomlout_ai_roboclick_3:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -373,6 +403,12 @@ oomlout_ai_roboclick_4:
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin
+package_marking:
+  evidence_note: LCSC's C2961563 front image shows 5101 on the listed FH RC-ML08W5101FT.
+    LCSC labels images as reference only; production marking may vary.
+  photo_url: https://assets.lcsc.com/images/lcsc/900x900/20230128_FH--Guangdong-Fenghua-Advanced-Tech-RC-ML08W5101FT_C2961563_front.jpg
+  template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
+  text: '5101'
 part_number_jlcpcb: C2961563
 part_number_lcsc: C2961563
 part_number_manufacturer: RC-ML08W5101FT
@@ -569,9 +605,14 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: '5101'
+  description: Generic KiCad four-resistor array with illustrative ceramic, coating
+    and metal terminations. Marking observed in reference-only distributor image;
+    production lots may vary. Font, ink and placement are illustrative.
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step
+  license: GPL-3.0-or-later with exception in source STEP header
