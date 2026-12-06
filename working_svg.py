@@ -1,9 +1,22 @@
 from component_taxonomy import package_token
 import copy
+import os
+import sys
+from pathlib import Path
+
+# Batch-launched Python may not load the user-site .pth file. Prefer the
+# sibling SVG checkout, with the user's OneDrive checkout as a fallback.
+svg_candidates = [
+    Path(__file__).resolve().parent.parent / "oomlout_svg_version_5",
+    Path(os.environ.get("USERPROFILE", "~")).expanduser() / "OneDrive/Documents/GitHub/oomlout_svg_version_5",
+]
+for svg_repository in svg_candidates:
+    if (svg_repository / "opsvg.py").is_file():
+        sys.path.insert(1, str(svg_repository))
+        break
+
 import opsvg
 import yaml
-import os
-from pathlib import Path
 import svg_help
 import svg_styles
 
