@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Converter Thermocouple To Digital Converter Maxim TSSOP_14](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856) — `electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856`
+- [IC Converter Thermocouple To Digital Converter TSSOP_14](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856) — `electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856`
 
 ---
 

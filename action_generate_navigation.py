@@ -22,6 +22,7 @@ TEMPLATE_DIR = REPOSITORY_ROOT / "source_file" / "template_jinja" / "navigation"
 
 def _collect_part_rows(parts_directory: Path, filter_text: str = ""):
     parts = []
+    last_group = None
     for part_directory in sorted(parts_directory.iterdir(), key=lambda path: path.name.lower()):
         if not part_directory.is_dir():
             continue
@@ -42,6 +43,10 @@ def _collect_part_rows(parts_directory: Path, filter_text: str = ""):
                 taxonomy.append(value)
         if taxonomy == []:
             continue
+        group = str(working.get("category_name") or working.get("category") or taxonomy[0])
+        if group != last_group:
+            print(f"Reading parts: {group}", flush=True)
+            last_group = group
         parts.append(working)
     return parts
 
@@ -61,7 +66,9 @@ def generate(filter_text=""):
         raise FileNotFoundError(f"Missing parts directory: {parts_directory}")
 
     # Shared ancestors must describe every sibling, even in a targeted build.
+    print("Collecting component details for navigation...", flush=True)
     source_parts = _collect_part_rows(parts_directory)
+    print(f"Collected {len(source_parts)} parts; preparing navigation pages...", flush=True)
     selected_categories = None
     if filter_text:
         filters = (filter_text,) if isinstance(filter_text, str) else tuple(filter_text)
@@ -80,6 +87,7 @@ def generate(filter_text=""):
     # Only a full (unfiltered) build may sweep existing pages: a filtered run
     # regenerates just its own pages and must leave other categories intact.
     if NAVIGATION_ROOT.exists() and not filter_text:
+        print("Replacing existing generated navigation pages...", flush=True)
         for path in sorted(NAVIGATION_ROOT.rglob("README.md"), key=lambda item: len(item.relative_to(NAVIGATION_ROOT).parts), reverse=True):
             path.unlink()
         for path in sorted(NAVIGATION_ROOT.rglob("*"), key=lambda item: (len(item.relative_to(NAVIGATION_ROOT).parts), str(item)), reverse=True):
@@ -91,6 +99,8 @@ def generate(filter_text=""):
         category_path = part.get("navigation", {}).get("category_path", [])
         if selected_categories is not None and tuple(category_path) not in selected_categories:
             continue
+        if 0 < len(category_path) <= 2:
+            print(f"Writing navigation: {' / '.join(map(str, category_path))}", flush=True)
         # Strip only the leading output-root component.  A taxonomy value may
         # itself be named ``navigation``; a global replacement would silently
         # collapse that real category out of the generated path.
@@ -101,6 +111,7 @@ def generate(filter_text=""):
         page_path.parent.mkdir(parents=True, exist_ok=True)
         page_path.write_text(_render_navigation_page(part["navigation"]), encoding="utf-8")
 
+    print("Navigation generation complete.", flush=True)
     return NAVIGATION_ROOT
 
 

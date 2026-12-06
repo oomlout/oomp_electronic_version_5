@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Logic Io Expander Texas Instruments TSSOP_16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw) — `electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw`
+- [IC Logic Io Expander TSSOP_16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw) — `electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw`
 
 ---
 

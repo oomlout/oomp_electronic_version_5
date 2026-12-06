@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Amplifier Operational Amplifier Sg Micro MSOP_8](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr) — `electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr`
+- [IC Amplifier Operational Amplifier MSOP_8](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr) — `electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr`
 
 ---
 

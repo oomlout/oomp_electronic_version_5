@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Sensor Hall Effect Current Sensor Allegro SOIC_8](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) — `electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712`
+- [IC Sensor Hall Effect Current Sensor SOIC_8](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) — `electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712`
 
 ---
 

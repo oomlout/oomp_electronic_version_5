@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Audio Audio Player My Semi SO_16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s) — `electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s`
+- [IC Audio Audio Player SO_16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s) — `electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s`
 
 ---
 

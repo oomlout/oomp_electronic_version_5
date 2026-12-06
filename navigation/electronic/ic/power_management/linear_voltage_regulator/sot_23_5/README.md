@@ -9,8 +9,8 @@ This category contains 3 parts in total.
 
 ## Parts
 
-- [IC Power Management Linear Voltage Regulator SE5218 SOT_23_5](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218) — `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218`
-- [IC Power Management Linear Voltage Regulator SE5218ALG SOT_23_5](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg) — `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg`
+- [IC Power Management Linear Voltage Regulator SOT_23_5](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218) — `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218`
+- [IC Power Management Linear Voltage Regulator SOT_23_5](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg) — `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg`
 
 ---
 

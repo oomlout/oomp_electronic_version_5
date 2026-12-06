@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Power Monitor Current Monitor Texas Instruments SOT_23_8](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219) — `electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219`
+- [IC Power Monitor Current Monitor SOT_23_8](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219) — `electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219`
 
 ---
 

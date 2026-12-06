@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Converter Usb To Serial Converter Wch MSOP_10](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) — `electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`
+- [IC Converter Usb To Serial Converter MSOP_10](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) — `electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`
 
 ---
 

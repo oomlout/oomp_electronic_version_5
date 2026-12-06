@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Microcontroller STM32 St LQFP_48](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx) — `electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx`
+- [IC Microcontroller STM32 LQFP_48](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx) — `electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx`
 
 ---
 

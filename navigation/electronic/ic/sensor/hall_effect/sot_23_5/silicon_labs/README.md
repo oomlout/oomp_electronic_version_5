@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [IC Sensor Hall Effect Silicon Labs SOT_23_5](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv) — `electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv`
+- [IC Sensor Hall Effect SOT_23_5](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv) — `electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv`
 
 ---
 

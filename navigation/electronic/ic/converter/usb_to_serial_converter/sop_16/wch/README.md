@@ -6,7 +6,7 @@ This category contains 2 parts in total.
 
 ## Parts
 
-- [IC Converter Usb To Serial Converter Wch SOP_16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g) — `electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g`
+- [IC Converter Usb To Serial Converter SOP_16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g) — `electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g`
 - [USB-Serial CH340C SOP-16](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) — `electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`
 
 ---
