@@ -1,7 +1,7 @@
 # Electronic / Resistor Array / 4 X 0603 Convex
 
 [Up one level](../README.md)
-This category contains 15 parts in total.
+This category contains 16 parts in total.
 
 ## Categories
 
@@ -19,6 +19,7 @@ This category contains 15 parts in total.
 - [36000 Ohm](36000_ohm/README.md)
 - [4700 Ohm](4700_ohm/README.md)
 - [510 Ohm](510_ohm/README.md)
+- [5100 Ohm](5100_ohm/README.md)
 - [6800 Ohm](6800_ohm/README.md)
 
 
