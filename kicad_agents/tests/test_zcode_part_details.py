@@ -85,6 +85,19 @@ def test_add_creates_only_one_source_and_preserves_it_on_retry(tmp_path):
     assert "svg_details" not in part
 
 
+def test_add_accepts_research_folder_without_overwriting(tmp_path):
+    text = definition(tmp_path / "proposal").read_text(encoding="utf-8")
+    root = tmp_path / "catalogue"
+    research = root / intake.SOURCE / PART / "research"
+    research.mkdir(parents=True)
+    (research / "datasheet.pdf").write_bytes(b"research")
+    created = intake.add_definition(text, root=root)
+    assert (research / "datasheet.pdf").read_bytes() == b"research"
+    assert created.read_text(encoding="utf-8") == text
+    with pytest.raises(FileExistsError):
+        intake.add_definition(text, root=root)
+
+
 def test_pinned_step_verification_and_offline_rerun(tmp_path, monkeypatch):
     import hashlib
     from io import BytesIO

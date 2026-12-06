@@ -1,5 +1,6 @@
 """Read one additive catalogue definition per folder. Only data fields are accepted."""
 import math
+import os
 import re
 import tempfile
 from pathlib import Path
@@ -135,8 +136,14 @@ def add_definition(text, root=None):
     source = root / SOURCE
     source.mkdir(parents=True, exist_ok=True)
     folder = source / part_id
-    if any(path.exists() for path in (folder, root / "parts" / part_id, root / "parts_source" / part_id)):
+    if any(path.exists() for path in (root / "parts" / part_id, root / "parts_source" / part_id)):
         raise FileExistsError(f"Catalogue folder already exists for {part_id}")
+    if folder.exists():
+        if folder.is_symlink() or not folder.is_dir() or any(
+            child.name != "research" or child.is_symlink() or not child.is_dir()
+            for child in folder.iterdir()
+        ):
+            raise FileExistsError(f"Catalogue folder already exists for {part_id}")
     if any(build_oomp_id(option) == part_id for option in legacy_options()):
         raise ValueError(f"{part_id} is already defined in the catalogue population")
     # Stage one level below the scanner's */working.yaml glob. A concurrent
@@ -147,7 +154,17 @@ def add_definition(text, root=None):
         definition = pending / "working.yaml"
         definition.write_text(text, encoding="utf-8")
         read_definition(definition)
-        pending.rename(folder)
+        if folder.exists():
+            # A research-only folder may be prepared before the definition.
+            # Linking publishes the validated file atomically and never overwrites.
+            if folder.is_symlink() or any(
+                child.name != "research" or child.is_symlink() or not child.is_dir()
+                for child in folder.iterdir()
+            ):
+                raise FileExistsError(f"Catalogue folder already exists for {part_id}")
+            os.link(definition, folder / "working.yaml")
+        else:
+            pending.rename(folder)
     return folder / "working.yaml"
 
 
