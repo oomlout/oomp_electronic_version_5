@@ -43,9 +43,7 @@ def collect_models(footprint_id, masters, data, report):
             continue
         # Some KiCad releases ship the identical library model under its STEP
         # counterpart while the master footprint still references the WRL.
-        paths = [relative]
-        if relative.suffix.lower() == ".wrl":
-            paths.append(relative.with_suffix(".step"))
+        paths = [relative.with_suffix(".step"), relative] if relative.suffix.lower() == ".wrl" else [relative]
         for candidate in paths:
             try:
                 source = locate_model(candidate)
@@ -141,6 +139,15 @@ def publish(directory, root=ROOT):
                 stale.unlink()
     report["model_status"] = ("partial" if report["issues"] else "available") if active else "unavailable"
     write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
+    from kicad_agents.intake_render import run as render_intake
+    result = render_intake(working, report, directory)
+    report['display_render'] = result
+    write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
+    if result.get('status') == 'placeholder':
+        working['intake_render'] = result
+    else:
+        working.pop('intake_render', None)
+    write_changed(directory / 'working.yaml', yaml.safe_dump(working, sort_keys=False, allow_unicode=True))
     return report
 
 

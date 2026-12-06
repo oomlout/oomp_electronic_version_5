@@ -1,0 +1,107 @@
+"""Create an explicitly labelled Blender studio placeholder from an intake STEP."""
+from __future__ import annotations
+import hashlib
+import json
+import os
+import math
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+AGENTS = Path(__file__).resolve().parent
+
+def apply_placement(mesh_path, placement):
+    """Apply the footprint's KiCad model scale, XYZ rotation and offset in mm."""
+    values={'offset':(0.,0.,0.),'scale':(1.,1.,1.),'rotate':(0.,0.,0.)}
+    for expression in placement:
+        match=re.fullmatch(r'\(\s*(offset|scale|rotate)\s+\(\s*xyz\s+([^\s]+)\s+([^\s]+)\s+([^\s\)]+)\s*\)\s*\)', expression)
+        if not match: raise ValueError('Unsupported KiCad model placement: '+str(expression))
+        values[match[1]]=tuple(float(match[i]) for i in (2,3,4))
+    if any(not math.isfinite(v) for triple in values.values() for v in triple):
+        raise ValueError('Non-finite KiCad model placement')
+    if any(v <= 0 for v in values['scale']): raise ValueError('Invalid KiCad model scale')
+    groups=json.loads(mesh_path.read_text(encoding='utf-8'))
+    angles=[math.radians(x) for x in values['rotate']]
+    for group in groups:
+        for point in group['vertices']:
+            x,y,z=(point[i]*values['scale'][i] for i in range(3))
+            for axis,angle in enumerate(angles):
+                c,s=math.cos(angle),math.sin(angle)
+                if axis==0: y,z=y*c-z*s,y*s+z*c
+                elif axis==1: x,z=x*c+z*s,-x*s+z*c
+                else: x,y=x*c-y*s,x*s+y*c
+            point[:]=[x+values['offset'][0],y+values['offset'][1],z+values['offset'][2]]
+    mesh_path.write_text(json.dumps(groups),encoding='utf-8')
+
+def blender_path():
+    configured = os.environ.get('OOMP_BLENDER')
+    if configured: return configured
+    found = shutil.which('blender')
+    if found: return found
+    base = Path(os.environ.get('ProgramFiles', 'C:/Program Files')) / 'Blender Foundation'
+    paths = sorted(base.glob('Blender */blender.exe'), reverse=True) if base.is_dir() else []
+    if not paths: raise FileNotFoundError('Install Blender or set OOMP_BLENDER to blender.exe')
+    return str(paths[0])
+
+def cad_python():
+    configured = os.environ.get('OOMP_INTAKE_CAD_PYTHON')
+    if configured: return configured
+    local = Path('C:/ai_local_z_ai/intake_render_env/Scripts/python.exe')
+    return str(local) if local.is_file() else sys.executable
+
+def run(part, report, directory):
+    directory=Path(directory).resolve(); data=directory/'data'
+    detailed_recipe=ROOT/'source_file/display_render/recipes.json'
+    recipes=json.loads(detailed_recipe.read_text(encoding='utf-8')) if detailed_recipe.is_file() else {}
+    if directory.name in recipes:
+        recipe=recipes[directory.name]
+        module='kicad_agents.display_render_radial' if recipe.get('family')=='radial_aluminum_capacitor' else 'kicad_agents.display_render'
+        subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON',sys.executable),'-m',module,directory.name],cwd=ROOT,check=True,timeout=1800)
+        from working_oomp_populate_display_render import apply_extras
+        apply_extras({directory.name:part})
+        if not part.get('display_render'):
+            raise ValueError('Detailed render did not pass provenance verification')
+        return {'status':'detailed','image':'data/display_render/render.png'}
+    if part.get('model_3d') or part.get('display_render'):
+        return {'status':'detailed_existing'}
+    available=[m for m in report.get('models',[]) if str(m.get('file','')).lower().endswith(('.step','.stp'))]
+    if not available: return {'status':'no_step_model'}
+    model=(data/available[0]['file']).resolve()
+    if not model.is_relative_to((data/'kicad_models').resolve()) or not model.is_file():
+        raise ValueError('Intake model is missing or outside the part model directory')
+    folder=data/'intake_render'; folder.mkdir(parents=True,exist_ok=True)
+    label=part.get('part_number_manufacturer') or part.get('name_readable_override') or directory.name
+    placement=available[0].get('placement',[])
+    input_hash=hashlib.sha256(model.read_bytes()+str(label).encode('utf-8')+json.dumps(placement).encode('utf-8')+
+        Path(__file__).read_bytes()+
+        (AGENTS/'intake_step_mesh.py').read_bytes()+(AGENTS/'intake_blender_scene.py').read_bytes()).hexdigest()
+    manifest_path=folder/'manifest.json'
+    if manifest_path.is_file():
+        try:
+            old=json.loads(manifest_path.read_text(encoding='utf-8'))
+            files=('render.png','preview.webp','scene.blend')
+            if old.get('input_sha256')==input_hash and all((folder/x).is_file() and
+                hashlib.sha256((folder/x).read_bytes()).hexdigest()==old.get('artifacts',{}).get(x) for x in files):
+                return {'status':'placeholder','image':'data/intake_render/render.png','preview':'data/intake_render/preview.webp',
+                        'provenance':'data/intake_render/manifest.json','scene':'data/intake_render/scene.blend'}
+        except (OSError,ValueError,TypeError): pass
+    with tempfile.TemporaryDirectory(prefix='oomp_intake_render_') as temp:
+        mesh=Path(temp)/'mesh.json'
+        subprocess.run([cad_python(),str(AGENTS/'intake_step_mesh.py'),str(model),str(mesh)],check=True,timeout=300)
+        apply_placement(mesh,placement)
+        subprocess.run([blender_path(),'--background','--factory-startup','--python-exit-code','1','--python',str(AGENTS/'intake_blender_scene.py'),'--',str(mesh),str(folder),str(label)],check=True,timeout=900)
+    from PIL import Image
+    with Image.open(folder/'render.png') as im:
+        im.thumbnail((300,300)); im.save(folder/'preview.webp',quality=90)
+    manifest={'status':'placeholder','part_id':directory.name,'source_model':available[0]['file'],
+              'source_model_sha256':hashlib.sha256(model.read_bytes()).hexdigest(),
+              'label':str(label),'label_note':'Scene label, not an assertion of package markings.',
+              'placement':placement,'renderer':'Blender Cycles CPU', 'image':'render.png','scene':'scene.blend','input_sha256':input_hash,
+              'artifacts':{x:hashlib.sha256((folder/x).read_bytes()).hexdigest() for x in ('render.png','preview.webp','scene.blend')}}
+    (folder/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+    return {'status':'placeholder','image':'data/intake_render/render.png','preview':'data/intake_render/preview.webp',
+            'provenance':'data/intake_render/manifest.json','scene':'data/intake_render/scene.blend'}

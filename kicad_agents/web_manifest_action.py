@@ -28,6 +28,7 @@ DEFAULT_CONFIG_FILE = REPOSITORY_ROOT / "config_web_manifest.yaml"
 
 FILE_MIME_TYPES = {
     ".bat": "text/plain",
+    ".blend": "application/x-blender",
     ".c": "text/x-c",
     ".cpp": "text/x-c++",
     ".csv": "text/csv",

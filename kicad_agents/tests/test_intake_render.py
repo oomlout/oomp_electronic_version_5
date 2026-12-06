@@ -1,0 +1,79 @@
+import hashlib
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from kicad_agents import intake_render
+
+
+class IntakeRenderTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        self.part = self.root / 'parts' / 'electronic_test'
+        self.model = self.part / 'data/kicad_models/example.step'
+        self.model.parent.mkdir(parents=True)
+        self.model.write_bytes(b'ISO-10303-21; sample')
+        self.report = {'models': [{'file': 'kicad_models/example.step'}]}
+        self.recipes = self.root / 'source_file/display_render/recipes.json'
+        self.recipes.parent.mkdir(parents=True)
+        self.recipes.write_text('{}', encoding='utf-8')
+        self.root_patch = patch.object(intake_render, 'ROOT', self.root)
+        self.root_patch.start()
+
+    def tearDown(self):
+        self.root_patch.stop()
+        self.temp.cleanup()
+
+    def test_no_step_is_not_fabricated(self):
+        self.assertEqual(intake_render.run({}, {'models': []}, self.part)['status'], 'no_step_model')
+
+    def test_path_outside_part_is_rejected(self):
+        with self.assertRaises(ValueError):
+            intake_render.run({}, {'models': [{'file': '../escape.step'}]}, self.part)
+
+    def test_existing_detailed_model_wins(self):
+        result = intake_render.run({'model_3d': {'render': 'detailed.png'}}, self.report, self.part)
+        self.assertEqual(result['status'], 'detailed_existing')
+        self.assertFalse((self.part / 'data/intake_render').exists())
+
+    def test_existing_valid_placeholder_is_reused(self):
+        part = {'part_number_manufacturer': 'example'}
+        folder = self.part / 'data/intake_render'
+        folder.mkdir()
+        files = ['render.png', 'preview.webp', 'scene.blend']
+        for name in files:
+            (folder / name).write_bytes(name.encode())
+        input_hash = hashlib.sha256(self.model.read_bytes() + b'example' + b'[]' +
+            Path(intake_render.__file__).read_bytes() +
+            (intake_render.AGENTS / 'intake_step_mesh.py').read_bytes() +
+            (intake_render.AGENTS / 'intake_blender_scene.py').read_bytes()).hexdigest()
+        manifest = {'input_sha256': input_hash, 'artifacts': {
+            name: hashlib.sha256((folder / name).read_bytes()).hexdigest() for name in files}}
+        (folder / 'manifest.json').write_text(json.dumps(manifest), encoding='utf-8')
+        with patch.object(intake_render.subprocess, 'run', side_effect=AssertionError('must use cache')):
+            self.assertEqual(intake_render.run(part, self.report, self.part)['status'], 'placeholder')
+
+    def test_detailed_recipe_is_generated_before_placeholder(self):
+        self.recipes.write_text(json.dumps({'electronic_test': {'family': 'chip_resistor'}}), encoding='utf-8')
+        def advertise(extras):
+            extras['electronic_test']['display_render'] = {'image': 'data/display_render/render.png'}
+        part = {}
+        with patch.object(intake_render.subprocess, 'run') as run, patch(
+                'working_oomp_populate_display_render.apply_extras', side_effect=advertise):
+            result = intake_render.run(part, self.report, self.part)
+        self.assertEqual(result['status'], 'detailed')
+        self.assertIn('kicad_agents.display_render', run.call_args.args[0])
+        self.assertFalse((self.part / 'data/intake_render').exists())
+
+    def test_placement_is_applied_to_vertices(self):
+        mesh = self.root / 'mesh.json'
+        mesh.write_text(json.dumps([{'vertices': [[1, 0, 0]], 'triangles': []}]), encoding='utf-8')
+        intake_render.apply_placement(mesh, ['(scale (xyz 2 1 1))', '(rotate (xyz 0 0 90))', '(offset (xyz 1 2 3))'])
+        point = json.loads(mesh.read_text(encoding='utf-8'))[0]['vertices'][0]
+        for actual, expected in zip(point, [1, 4, 3]): self.assertAlmostEqual(actual, expected)
+
+
+if __name__ == '__main__': unittest.main()

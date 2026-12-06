@@ -1,7 +1,16 @@
+import argparse
 import copy
 #import working_scad
 
 def main(**kwargs):
+
+    part_id = kwargs.pop("part_id", None)
+    if part_id:
+        # Use the same populate, enrichment and Roboclick build actions as the
+        # full run, limited to one exact part and without touching other parts.
+        from action_generate import generate
+        generate(part_id, exact=True)
+        return
 
     if False:
         import action_delete_generated_files
@@ -24,5 +33,6 @@ def main(**kwargs):
     working.run(**kwargs)
 
 if __name__ == '__main__':
-    kwargs = {}
-    main(**kwargs)
+    parser = argparse.ArgumentParser(description='Run the full OOMP build, or one exact part through its build pipeline.')
+    parser.add_argument('--part', dest='part_id', help='Build only this exact OOMP part ID')
+    main(**vars(parser.parse_args()))

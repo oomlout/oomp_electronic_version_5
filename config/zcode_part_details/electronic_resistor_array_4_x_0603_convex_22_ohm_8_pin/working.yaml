@@ -1,49 +1,36 @@
-taxonomy_2: "resistor_array"
-taxonomy_3: "4_x_0603_convex"
-taxonomy_4: "22_ohm"
-taxonomy_5: "8_pin"
-name_readable_override: "FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network"
-part_number_manufacturer: "RC-ML08W220JT"
-part_number_lcsc: "C880304"
-part_number_jlcpcb: "C172476"
-product_url: "https://jlcpcb.com/partdetail/RC-ML08W220JT/C172476"
-datasheet_url: "https://datasheet.lcsc.com/lcsc/2010141935_FH-Guangdong-Fenghua-Advanced-Tech-RCML08W220JT-22R_C880304.pdf"
-datasheet_note: >-
-  FH RC-ML08W series datasheet on LCSC (C880304). The Uniroyal Chip Resistor Array Series specification (2017/06/12)
-  anchors the 4D03 convex family already used by other arrays in this catalogue. Page 4 gives the type designation and
-  equivalent circuit; page 5 the 4D03 convex dimensions; page 6 the ratings table. The FH RC-ML08W uses the same
-  ROHM MNR14-style envelope. JLCPCB C172476 confirms 22 ohm, 4 elements, 62.5 mW, +-5%, +-100 ppm/C, 0603x4 package, 8 pins.
-pins:
-  pin_1: {number: "1", name: "R1.1", type: "passive"}
-  pin_2: {number: "2", name: "R2.1", type: "passive"}
-  pin_3: {number: "3", name: "R3.1", type: "passive"}
-  pin_4: {number: "4", name: "R4.1", type: "passive"}
-  pin_5: {number: "5", name: "R4.2", type: "passive"}
-  pin_6: {number: "6", name: "R3.2", type: "passive"}
-  pin_7: {number: "7", name: "R2.2", type: "passive"}
-  pin_8: {number: "8", name: "R1.2", type: "passive"}
+taxonomy_2: resistor_array
+taxonomy_3: 4_x_0603_convex
+taxonomy_4: 22_ohm
+taxonomy_5: 8_pin
+name_readable_override: FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network
+part_number_manufacturer: RC-ML08W220JT
+part_number_jlcpcb: C172476
+product_url: https://jlcpcb.com/partdetail/RC-ML08W220JT/C172476
+datasheet_note: 'FH thick-film chip network resistor family datasheet, local datsheet.pdf:
+  PDF page 1 gives RC-ML08W ordering and convex terminations; page 2 gives RCML08
+  dimensions and four independent resistors; page 3 gives family ratings. JLCPCB C172476
+  lists RC-ML08W220JT as a 22 ohm array. The LCSC C880304 listing uses a different
+  displayed ordering code and is not asserted to be the same SKU.'
 dimensions_mm:
   length: 3.2
   width: 1.6
   height: 0.5
 drawing_handoff:
-  package_reference: >-
-    Uniroyal Chip Resistor Array Series specification, 2017/06/12 (anchors the 4D03 family used by C1980).
-    FH RC-ML08W uses the same ROHM MNR14-style envelope. Page 5 gives 4D03 convex dimensions: L 3.20+-0.20, W 1.60+-0.20,
-    T 0.50+-0.10 mm; pad pitch P 0.80+-0.10 mm."
-  dimensions: >-
-    Body length 3.20 mm basic +-0.20 mm tolerance. Body width 1.60 mm basic +-0.20 mm. Height 0.50 mm +-0.10 mm above seating plane."
-  terminals: >-
-    Eight gull-wing leads in two columns of four. Pad pitch 0.80 mm +-0.10 mm. Lead width 0.20-0.51 mm, foot length 0.30-0.60 mm."
-  orientation: >-
-    Pads 1-4 on the left side, pads 5-8 on the right. No pin-1 indicator; the convex package is symmetric. Equivalent circuit
-    pairs: R1 = pins 1-8, R2 = 2-7, R3 = 3-6, R4 = 4-5 (per Uniroyal datasheet page 4)."
-  model_reference: >-
-    KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603 footprint verified against the eight-pad layout."
-  board_evidence: >-
-    The audit identifies 6 references on 1 project for 22 ohm arrays. Individual board footprints were not inspected here."
-  open_questions: >-
-    Whether the queue's target boards all use +-5% tolerance (J-suffix). Power per element is 1/16 W (62.5 mW), max working voltage 50 V, TCR +-100 ppm/C."
+  package_reference: 'FH thick-film chip network resistor family datasheet, PDF pages
+    1–3, RCML08: convex surface-mount terminations and four isolated resistors.'
+  dimensions: RCML08 body length 3.20 ±0.15 mm, width 1.60 ±0.15 mm, height 0.50 ±0.10
+    mm; adjacent termination pitch 0.80 ±0.10 mm (PDF page 2).
+  terminals: Eight convex chip terminations, four on each long edge. See the package
+    drawing on PDF page 2 for termination dimensions.
+  orientation: The datasheet drawing shows four independent resistor elements but
+    does not label numbered terminal pairs. Numbering and board mapping require separate
+    verification.
+  model_reference: KiCad Resistor_SMD:R_Array_Convex_4x0603 is a provisional package
+    visual. Check the footprint against the intended board and documented terminal
+    numbering before design use.
+  board_evidence: Queue audit reports 6 references on 1 project; individual boards
+    were not inspected.
+  open_questions: Verify JLCPCB part selection and board tolerances and confirm numbered
+    terminal mapping before using an electrical symbol.
 kicad:
-  symbol: "Device:R_Pack04"
-  machine_solder: "Resistor_SMD:R_Array_Convex_4x0603"
+  machine_solder: Resistor_SMD:R_Array_Convex_4x0603

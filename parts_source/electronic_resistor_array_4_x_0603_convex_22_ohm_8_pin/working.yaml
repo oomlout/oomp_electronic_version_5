@@ -1,0 +1,65 @@
+category: resistor
+category_name: Resistor
+datasheet_note: 'FH thick-film chip network resistor family datasheet, local datsheet.pdf:
+  PDF page 1 gives RC-ML08W ordering and convex terminations; page 2 gives RCML08
+  dimensions and four independent resistors; page 3 gives family ratings. JLCPCB C172476
+  lists RC-ML08W220JT as a 22 ohm array. The LCSC C880304 listing uses a different
+  displayed ordering code and is not asserted to be the same SKU.'
+dimensions_mm:
+  height: 0.5
+  length: 3.2
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C172476
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C172476
+drawing_handoff:
+  board_evidence: Queue audit reports 6 references on 1 project; individual boards
+    were not inspected.
+  dimensions: RCML08 body length 3.20 ±0.15 mm, width 1.60 ±0.15 mm, height 0.50 ±0.10
+    mm; adjacent termination pitch 0.80 ±0.10 mm (PDF page 2).
+  model_reference: KiCad Resistor_SMD:R_Array_Convex_4x0603 is a provisional package
+    visual. Check the footprint against the intended board and documented terminal
+    numbering before design use.
+  open_questions: Verify JLCPCB part selection and board tolerances and confirm numbered
+    terminal mapping before using an electrical symbol.
+  orientation: The datasheet drawing shows four independent resistor elements but
+    does not label numbered terminal pairs. Numbering and board mapping require separate
+    verification.
+  package_reference: 'FH thick-film chip network resistor family datasheet, PDF pages
+    1–3, RCML08: convex surface-mount terminations and four isolated resistors.'
+  terminals: Eight convex chip terminations, four on each long edge. See the package
+    drawing on PDF page 2 for termination dimensions.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Resistor_SMD:R_Array_Convex_4x0603
+  symbol: ''
+lcsc_search: 0603 22Ω resistor array
+manufacturers:
+- manufacturer: ''
+  part_number: RC-ML08W220JT
+name_proper: FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network
+name_readable: FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network
+name_readable_override: FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network
+name_short: FH RC-ML08W220JT 4x 22 ohm isolated convex resistor network
+part_number_jlcpcb: C172476
+part_number_manufacturer: RC-ML08W220JT
+product_url: https://jlcpcb.com/partdetail/RC-ML08W220JT/C172476
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor_array
+taxonomy_3: 4_x_0603_convex
+taxonomy_4: 22_ohm
+taxonomy_5: 8_pin
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_array_4_x_0603_convex_22_ohm_8_pin/working.yaml

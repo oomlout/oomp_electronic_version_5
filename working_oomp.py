@@ -629,6 +629,8 @@ def create_generic(**kwargs):
                     "file_test": "",
                     "convert_to_pdf": False,
                     "convert_to_png": False,
+                    "dict_data_files_exists": ({"intake_render_file": "data/intake_render/render.png"}
+                                               if part.get("zcode_part_source") else {}),
                 }
             )
             #templates.append({"template_folder": "source_file\\template_jinja\\template_jinja_postcard_image_main_oomlout_152_4_mm_101_6_mm", "output_filename": "postcard_oomp.svg"})

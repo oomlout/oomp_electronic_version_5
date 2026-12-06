@@ -1,7 +1,7 @@
 # Electronic / Resistor Array
 
 [Up one level](../README.md)
-This category contains 30 parts in total.
+This category contains 31 parts in total.
 
 ## Categories
 
