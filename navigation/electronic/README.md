@@ -1,7 +1,7 @@
 # Electronic
 
 [Up one level](../README.md)
-This category contains 3071 parts in total.
+This category contains 3072 parts in total.
 
 ## Categories
 

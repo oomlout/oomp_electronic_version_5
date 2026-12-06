@@ -1,7 +1,7 @@
 # Electronic / Diode / Tvs Array
 
 [Up one level](../README.md)
-This category contains 6 parts in total.
+This category contains 7 parts in total.
 
 ## Categories
 
@@ -9,6 +9,7 @@ This category contains 6 parts in total.
 - [Sot 23](sot_23/README.md)
 - [Sot 23 6](sot_23_6/README.md)
 - [Sot 26](sot_26/README.md)
+- [Sot 886](sot_886/README.md)
 
 
 ---
