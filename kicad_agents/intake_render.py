@@ -1,6 +1,7 @@
 """Create an explicitly labelled Blender studio placeholder from an intake STEP."""
 from __future__ import annotations
 import hashlib
+import copy
 import json
 import os
 import math
@@ -13,6 +14,42 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 AGENTS = Path(__file__).resolve().parent
+
+def intake_recipe(part, report, directory, recipes):
+    """Adapt a reviewed array scene only with explicit, part-specific marking evidence."""
+    marking = part.get('package_marking')
+    if not marking:
+        return None
+    template_id = marking['template_part_id']
+    template = recipes.get(template_id)
+    source = ROOT / 'parts' / template_id / 'working.yaml'
+    if not template or not source.is_file() or template.get('family') != 'chip_resistor_array':
+        raise ValueError('No reviewed resistor-array template available for this marking')
+    import yaml
+    reference = yaml.safe_load(source.read_text(encoding='utf-8'))
+    if any(reference.get(k) != part.get(k) for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
+        raise ValueError('Render template package does not match the intake part')
+    model = template.get('model', {})
+    matches = [m for m in report.get('models', []) if m.get('footprint') == part.get('kicad', {}).get('machine_solder')
+               and str(m.get('file', '')).replace('\\', '/').endswith('/' + str(model.get('relative_path', '')))
+               and m.get('sha256') == model.get('sha256')]
+    if not matches:
+        raise ValueError('Render template model does not match the verified intake footprint and model hash')
+    pdf = ROOT / 'config/zcode_part_details' / directory.name / 'datsheet.pdf'
+    if not pdf.is_file():
+        raise FileNotFoundError('A saved datsheet.pdf is required to substantiate the package marking')
+    from pypdf import PdfReader
+    if marking['datasheet_page'] > len(PdfReader(str(pdf)).pages):
+        raise ValueError('Package marking page is outside the saved datasheet')
+    recipe = copy.deepcopy(template)
+    recipe['represented_manufacturer'] = 'Manufacturer identified in intake evidence'
+    recipe['represented_mpn'] = part.get('part_number_manufacturer', directory.name)
+    recipe['marking'].update(policy='verified_literal', text=marking['text'], evidence={
+        'file': pdf.relative_to(ROOT).as_posix(), 'sha256': hashlib.sha256(pdf.read_bytes()).hexdigest(),
+        'page': marking['datasheet_page'], 'document': 'Intake part datasheet', 'rule': marking['evidence_note'],
+        'source_record': part['zcode_part_source']})
+    recipe['marking']['appearance_status'] = 'Marking text is documented; font, ink and placement are illustrative.'
+    return recipe
 
 def apply_placement(mesh_path, placement):
     """Apply the footprint's KiCad model scale, XYZ rotation and offset in mm."""
@@ -60,11 +97,24 @@ def run(part, report, directory):
     if directory.name in recipes:
         recipe=recipes[directory.name]
         module='kicad_agents.display_render_radial' if recipe.get('family')=='radial_aluminum_capacitor' else 'kicad_agents.display_render'
-        subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON',sys.executable),'-m',module,directory.name],cwd=ROOT,check=True,timeout=1800)
+        subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON',cad_python()),'-m',module,directory.name],cwd=ROOT,check=True,timeout=1800)
         from working_oomp_populate_display_render import apply_extras
         apply_extras({directory.name:part})
         if not part.get('display_render'):
             raise ValueError('Detailed render did not pass provenance verification')
+        return {'status':'detailed','image':'data/display_render/render.png'}
+    recipe = intake_recipe(part, report, directory, recipes)
+    if recipe:
+        with tempfile.TemporaryDirectory(prefix='oomp-intake-recipe-') as temporary:
+            recipe_file = Path(temporary) / 'recipe.json'
+            recipe_file.write_text(json.dumps(recipe), encoding='utf-8')
+            subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON', cad_python()), '-m',
+                            'kicad_agents.intake_detailed_render', directory.name, str(recipe_file)],
+                           cwd=ROOT, check=True, timeout=1800)
+        from working_oomp_populate_display_render import apply_extras
+        apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
+        if not part.get('display_render'):
+            raise ValueError('Detailed intake render did not pass provenance verification')
         return {'status':'detailed','image':'data/display_render/render.png'}
     if part.get('model_3d') or part.get('display_render'):
         return {'status':'detailed_existing'}

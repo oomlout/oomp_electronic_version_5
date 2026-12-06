@@ -121,6 +121,9 @@ def test_pinned_step_verification_and_offline_rerun(tmp_path, monkeypatch):
 
 
 def test_assets_are_sourced_and_reconciled(tmp_path, monkeypatch):
+    # This fixture checks asset copying and intentionally uses a fake STEP;
+    # rendering real geometry is covered by the intake render tests.
+    monkeypatch.setattr('kicad_agents.intake_render.run', lambda *args: {'status': 'test_stub'})
     path = definition(tmp_path)
     path.with_name("datsheet.pdf").write_bytes(b"%PDF-test fixture")
     with path.open("a", encoding="utf-8") as out:
@@ -168,5 +171,6 @@ def test_assets_are_sourced_and_reconciled(tmp_path, monkeypatch):
     working_oomp.add_part_page_details(part)
     assert not part["part_page"]["diagrams"]
     count = working_oomp.add_part_build_actions(part, 0)
-    actions = part[f"oomlout_ai_roboclick_{count}"]["actions"]
-    assert [action["file_python"] for action in actions] == ["kicad_agents/zcode_part_assets.py"]
+    actions = [action["file_python"] for number in range(1, count + 1)
+               for action in part[f"oomlout_ai_roboclick_{number}"]["actions"]]
+    assert actions == ["kicad_agents/zcode_part_assets.py", "kicad_agents/kicad_render_action.py"]

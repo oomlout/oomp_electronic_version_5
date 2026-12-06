@@ -4,6 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+import yaml
+from pypdf import PdfWriter
 
 from kicad_agents import intake_render
 
@@ -74,6 +76,34 @@ class IntakeRenderTests(unittest.TestCase):
         intake_render.apply_placement(mesh, ['(scale (xyz 2 1 1))', '(rotate (xyz 0 0 90))', '(offset (xyz 1 2 3))'])
         point = json.loads(mesh.read_text(encoding='utf-8'))[0]['vertices'][0]
         for actual, expected in zip(point, [1, 4, 3]): self.assertAlmostEqual(actual, expected)
+
+    def test_marking_recipe_requires_matching_package_model_and_pdf_page(self):
+        template_id = 'electronic_resistor_array_example'
+        template_dir = self.root / 'parts' / template_id
+        template_dir.mkdir(parents=True)
+        reference = {'taxonomy_2': 'resistor_array', 'taxonomy_3': '4_x_0603_convex', 'taxonomy_5': '8_pin'}
+        (template_dir / 'working.yaml').write_text(yaml.safe_dump(reference), encoding='utf-8')
+        template = {'family': 'chip_resistor_array', 'model': {'relative_path': 'example.step', 'sha256': 'abc'},
+                    'marking': {'policy': 'verified_literal', 'text': 'old'}}
+        source = self.root / 'config/zcode_part_details' / self.part.name
+        source.mkdir(parents=True)
+        writer = PdfWriter(); writer.add_blank_page(width=72, height=72)
+        with (source / 'datsheet.pdf').open('wb') as pdf: writer.write(pdf)
+        part = dict(reference, zcode_part_source='config/zcode_part_details/electronic_test/working.yaml',
+                    kicad={'machine_solder': 'Lib:Footprint'}, package_marking={
+                        'text': '123', 'datasheet_page': 1, 'evidence_note': 'Test evidence',
+                        'template_part_id': template_id})
+        report = {'models': [{'footprint': 'Lib:Footprint', 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['text'], '123')
+        self.assertEqual(template['marking']['text'], 'old')
+        part['package_marking']['datasheet_page'] = 2
+        with self.assertRaisesRegex(ValueError, 'page'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        part['package_marking']['datasheet_page'] = 1
+        report['models'][0]['sha256'] = 'different'
+        with self.assertRaisesRegex(ValueError, 'model'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
 
 
 if __name__ == '__main__': unittest.main()

@@ -22,7 +22,7 @@ TEXT_FIELDS = {
     "name_readable_override", "part_number_manufacturer", "part_number_lcsc",
     "part_number_jlcpcb", "part_number_digikey", "part_number_mouser",
     "part_number_farnell", "part_number_sparkfun", "part_number_generic",
-    "datasheet_url", "product_url", "datasheet_note", "procurement_notes",
+    "datasheet_url", "product_url", "datasheet_note", "procurement_notes", "diagram_evidence",
 }
 
 
@@ -31,7 +31,7 @@ def read_definition(path):
         part = yaml.safe_load(stream)
     if not isinstance(part, dict):
         raise ValueError("working.yaml must be a mapping")
-    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "pins", "kicad", "kicad_step", "drawing_handoff"}
+    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "pins", "kicad", "kicad_step", "drawing_handoff", "package_marking"}
     for field, value in part.items():
         if field not in allowed:
             raise ValueError(f"unsupported part field {field!r}")
@@ -72,6 +72,12 @@ def read_definition(path):
     # Only explicitly verified masters may be selected for a YAML part.
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")
     part["kicad"].update(selections, allow_project_fallback=False)
+    if part.get('diagram_evidence'):
+        if (part.get('taxonomy_2') != 'resistor_array' or part.get('taxonomy_3') != '4_x_0603_convex'
+                or set(pins) != {f'pin_{n}' for n in range(1, 9)}
+                or not selections.get('symbol') or not selections.get('machine_solder')
+                or not all(k in dimensions for k in ('length', 'width', 'height'))):
+            raise ValueError('diagram_evidence requires a 4x0603 array with eight verified pins, dimensions, symbol and footprint')
     if "kicad_step" in part:
         step = part["kicad_step"]
         if (not isinstance(step, dict) or set(step) != {"url", "sha256"}
@@ -79,6 +85,18 @@ def read_definition(path):
                 or not re.fullmatch(r"[0-9a-f]{64}", str(step["sha256"]))
                 or not selections.get("machine_solder")):
             raise ValueError("kicad_step requires a versioned official STEP URL, SHA-256 and machine_solder footprint")
+    if "package_marking" in part:
+        marking = part["package_marking"]
+        required = {"text", "datasheet_page", "evidence_note", "template_part_id"}
+        if (not isinstance(marking, dict) or set(marking) != required
+                or not isinstance(marking["text"], str) or not re.fullmatch(r"[A-Za-z0-9 .+-]{1,20}", marking["text"])
+                or type(marking["datasheet_page"]) is not int or marking["datasheet_page"] < 1
+                or not isinstance(marking["evidence_note"], str) or not marking["evidence_note"].strip()
+                or not isinstance(marking["template_part_id"], str)
+                or not re.fullmatch(r"electronic_[a-z0-9_]+", marking["template_part_id"])):
+            raise ValueError("package_marking needs text, a positive datasheet_page, evidence_note and template_part_id")
+        if not selections.get("machine_solder"):
+            raise ValueError("package_marking requires a verified footprint")
     pdf = path.with_name("datsheet.pdf")
     if pdf.is_file():
         with pdf.open("rb") as stream:
@@ -140,7 +158,8 @@ def add_definition(text, root=None):
         raise FileExistsError(f"Catalogue folder already exists for {part_id}")
     if folder.exists():
         if folder.is_symlink() or not folder.is_dir() or any(
-            child.name != "research" or child.is_symlink() or not child.is_dir()
+            child.is_symlink() or not ((child.name == "research" and child.is_dir())
+                                       or (child.name == "datsheet.pdf" and child.is_file()))
             for child in folder.iterdir()
         ):
             raise FileExistsError(f"Catalogue folder already exists for {part_id}")
@@ -153,12 +172,15 @@ def add_definition(text, root=None):
         pending.mkdir()
         definition = pending / "working.yaml"
         definition.write_text(text, encoding="utf-8")
+        if (folder / 'datsheet.pdf').is_file():
+            (pending / 'datsheet.pdf').write_bytes((folder / 'datsheet.pdf').read_bytes())
         read_definition(definition)
         if folder.exists():
-            # A research-only folder may be prepared before the definition.
+            # A research folder and verified datasheet may be prepared before the definition.
             # Linking publishes the validated file atomically and never overwrites.
             if folder.is_symlink() or any(
-                child.name != "research" or child.is_symlink() or not child.is_dir()
+                child.is_symlink() or not ((child.name == "research" and child.is_dir())
+                                           or (child.name == "datsheet.pdf" and child.is_file()))
                 for child in folder.iterdir()
             ):
                 raise FileExistsError(f"Catalogue folder already exists for {part_id}")

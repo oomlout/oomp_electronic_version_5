@@ -138,9 +138,11 @@ def composite_sources_valid(manifest, recipe, studio):
         for name, info in artifacts.items())
 
 
-def apply_extras(extras_dict):
+def apply_extras(extras_dict, recipes_override=None):
     from kicad_agents.display_render_studio import studio_for_recipe
     recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_text(encoding='utf-8'))
+    if recipes_override:
+        recipes.update(recipes_override)
     studio = json.loads((ROOT / 'source_file/display_render/studio.json').read_text(encoding='utf-8'))
     for part_id, recipe in recipes.items():
         if part_id not in extras_dict:

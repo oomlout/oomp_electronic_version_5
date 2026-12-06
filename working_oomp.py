@@ -248,7 +248,8 @@ def add_part_page_details(part):
     }
     if part.get("zcode_part_source"):
         page = part["part_page"]
-        page.update(main_image={}, diagrams=[], file_previews=[])
+        if not part.get("diagram_evidence"):
+            page.update(main_image={}, diagrams=[], file_previews=[])
         page["has_datasheet"] = os.path.isfile(os.path.join(
             os.path.dirname(__file__), os.path.dirname(part["zcode_part_source"]), "datsheet.pdf"
         ))
@@ -271,6 +272,32 @@ def add_part_build_actions(part, count):
             "file_test": "",
             "retries_until_complete": 0,
         }
+        if part.get('diagram_evidence') and part.get('svg_details'):
+            count += 1
+            part[f"oomlout_ai_roboclick_{count}"] = {
+                "actions": [{"command": "run_python", "file_python": "kicad_agents/component_svg_action.py",
+                             "file_output": f"{DATA_DIRECTORY}/working_svg_assembly.svg",
+                             "part_id": part.get("name", ""), "regenerate_pngs": True, "timeout": "600"}],
+                "description": "Generate reviewed intake component diagrams.",
+                "file_test": "", "retries_until_complete": 0,
+            }
+        selections = part.get("kicad", {})
+        if isinstance(selections, dict) and any(selections.get(key) for key in ("symbol", "machine_solder", "hand_solder")):
+            count += 1
+            part[f"oomlout_ai_roboclick_{count}"] = {
+                "actions": [{
+                    "command": "run_python",
+                    "file_python": "kicad_agents/kicad_render_action.py",
+                    "file_output": f"{DATA_DIRECTORY}/kicad/contact_sheet.png",
+                    "description": "Render the intake part's verified KiCad assets.",
+                    "part_id": part.get("name", ""),
+                    "regenerate_pngs": as_boolean(part.get("regenerate_pngs", False)),
+                    "timeout": "600",
+                }],
+                "description": "Render verified KiCad assets.",
+                "file_test": "",
+                "retries_until_complete": 0,
+            }
         return count
     library_actions = [
         {

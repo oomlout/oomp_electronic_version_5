@@ -109,6 +109,18 @@ oomlout_ai_roboclick_1:
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_array_4_x_0603_convex_22_ohm_8_pin
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -174,6 +186,18 @@ oomlout_ai_roboclick_2:
           file_python: kicad_agents/zcode_part_assets.py
           timeout: '600'
         description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_array_4_x_0603_convex_22_ohm_8_pin
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C172476
@@ -246,7 +270,7 @@ oomlout_ai_roboclick_2:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -272,7 +296,7 @@ oomlout_ai_roboclick_3:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
