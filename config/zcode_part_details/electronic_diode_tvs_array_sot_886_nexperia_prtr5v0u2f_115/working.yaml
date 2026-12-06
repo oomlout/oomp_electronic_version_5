@@ -1,0 +1,43 @@
+taxonomy_2: "diode"
+taxonomy_3: "tvs_array"
+taxonomy_4: "sot_886"
+taxonomy_14: "nexperia"
+taxonomy_15: "prtr5v0u2f_115"
+name_readable_override: "Nexperia PRTR5V0U2F,115 dual-line ESD protection (XSON-6)"
+part_number_manufacturer: "PRTR5V0U2F,115"
+part_number_digikey: "1727-4161-2-ND"
+part_number_lcsc: "C478118"
+part_number_jlcpcb: "C478118"
+product_url: "https://www.lcsc.com/product-detail/C478118.html"
+datasheet_url: "https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2F_PRTR5V0U2K.pdf"
+datasheet_note: >-
+  Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, 19 February 2009, 12 pages.
+  Table 3 (p. 2) gives the six-pin pinout for SOT886. Table 4 (p. 3) confirms PRTR5V0U2F in XSON-6/SOT886 with body 1 x 1.45 x 0.5 mm.
+  Table 5 (p. 3) gives marking code "PF". Fig 6 (p. 8) is the package outline drawing.
+  Fig 8 (p. 9) is the reflow soldering footprint. DigiKey listing 1727-4161-2-ND identifies
+  the reel SKU; part is discontinued at DigiKey but LCSC has 80,000+ in stock.
+procurement_notes: >-
+  The ,115 suffix specifies SOT886/XSON-6(1x1.5) package with T1 normal taping on 4 mm pitch,
+  8 mm tape and reel (5000 per reel). Dual-channel rail-to-rail ESD protection rated to
+  8 kV contact discharge (IEC 61000-4-2, level 4). AEC-Q101 qualified. Unidirectional channels.
+  Standoff voltage 5.5 V max, breakdown 9 V typ. Operating temperature -40 to +85 deg C.
+pins:
+  pin_1: {number: "1", name: "I/O1", type: "signal"}
+  pin_2: {number: "2", name: "GND", type: "gnd"}
+  pin_3: {number: "3", name: "I/O2", type: "signal"}
+  pin_4: {number: "4", name: "I/O2", type: "signal"}
+  pin_5: {number: "5", name: "VCC", type: "power_in"}
+  pin_6: {number: "6", name: "I/O1", type: "signal"}
+dimensions_mm:
+  length: 1.45
+  width: 1.0
+  maximum_height: 0.5
+  overall_width_across_leads: 1.70
+drawing_handoff:
+  package_reference: "Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, Fig 6 (p. 8) for SOT886 package outline and Fig 8 (p. 9) for the reflow soldering footprint."
+  dimensions: "Body is basic 1.45 mm length x 1.0 mm width with max height 0.5 mm above seating plane. Footprint occupied area is 1.700 x 1.250 mm."
+  terminals: "Six XSON terminations - no projecting leads, all four sides have terminals. Solder lands are 0.425 x 0.325 mm each (x6). Reflow soldering is the only recommended method per p. 9."
+  orientation: "Bottom view in datasheet: pins 1, 2, 3 on one long side (left to right), pins 6, 5, 4 on opposite long side. Pin 1 is I/O1."
+  model_reference: "No KiCad symbol or footprint for SOT886/XSON-6 dual ESD found in official libraries (Package_DFN_QFN, Package_TO_SOT_SMD, Power_Protection searched exhaustively). Model and symbol creation needed."
+  board_evidence: "The queue estimates 19 positions across 18 projects. Individual board matches remain unconfirmed without inspecting each board file."
+  open_questions: "Solder mask clearance and pad spacing details should be confirmed with the foundry datasheet annex SOT886 (available from Nexperia). The exact pin-1 marking on the device body is not shown in the datasheet outline; marking code PF is documented but its placement on the package top is not dimensioned."

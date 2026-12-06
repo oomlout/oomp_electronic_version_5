@@ -1,11 +1,40 @@
 # Local Qwen capacity and early compaction for large browser outputs.
 model_context_window = 155648
 model_auto_compact_token_limit = 100000
+web_search = "disabled"
+sandbox_mode = "workspace-write"
+approval_policy = "never"
+
+[sandbox_workspace_write]
+network_access = false
+
+[windows]
+sandbox = "mxc"
+
+[features]
+apps = false
+browser_use = false
+computer_use = false
+
+# This project hosts the local Qwen intake workflow; web access is routed
+# through search_tool_robo. These settings are project-wide for any model.
+[plugins."browser@openai-bundled"]
+enabled = false
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = false
+
+[plugins."computer-use@openai-bundled"]
+enabled = false
+
+[mcp_servers.node_repl]
+enabled = false
 
 [mcp_servers.search_tool_robo]
 command = 'C:\Users\aaron\AppData\Local\Programs\Python\Python312\python.exe'
 args = ['C:\ai_local_z_ai\search_tool_robo\server.py']
 startup_timeout_sec = 30
+env = { SEARCH_TOOL_ROBO_DISTRIBUTOR_ONLY = "1" }
 
 [mcp_servers.kicad_tool_robo]
 command = 'C:\Users\aaron\AppData\Local\Programs\Python\Python312\python.exe'
