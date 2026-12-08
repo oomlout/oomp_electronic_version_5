@@ -1,0 +1,559 @@
+bip_39_2_word_array:
+- girl
+- push
+bip_39_2_word_no_space: girlpush
+bip_39_2_word_space: girl push
+bip_39_2_word_underscore: girl_push
+bip_39_3_word_array:
+- girl
+- push
+- icon
+bip_39_3_word_no_space: girlpushicon
+bip_39_3_word_space: girl push icon
+bip_39_3_word_underscore: girl_push_icon
+bip_39_full_array:
+- girl
+- push
+- icon
+- daughter
+- decline
+- need
+- deny
+- empower
+- kiss
+- neglect
+- agree
+- usual
+bip_39_full_no_space: girlpushicondaughterdeclineneeddenyempowerkissneglectagreeusual
+bip_39_full_space: girl push icon daughter decline need deny empower kiss neglect
+  agree usual
+bip_39_full_underscore: girl_push_icon_daughter_decline_need_deny_empower_kiss_neglect_agree_usual
+category: led
+category_name: LED
+datasheet_note: Guangdong OPSO Technology SK6805-EC15 datasheet SK6805-EC15-001, Rev
+  A/1, 13 pages. Page 3 covers the product overview (5V @ 5mA per channel output,
+  160 deg viewing angle, translucent lens, built-in reset circuit, 256-level grayscale,
+  single-line zero code protocol, 800 Kbps data rate). Page 4 gives mechanical dimensions
+  (1.5 x 1.5 mm body, height 0.65 mm, ±0.1 mm tolerance), pin configuration (1=DIN,
+  2=VDD, 3=DOUT, 4=GND) and recommended pad size reference on page 5 (0.55 x 0.40
+  mm per corner pad). Page 5 has operating voltage VDD 3.7 to 5.5 V, operation temperature
+  -40 to +80 C, ESD 2 kV human mode. Page 6 gives IC electrical parameters (VDD typ
+  5.0 V, B/G/R output drive current typ 5 mA range 4.7-6.3 mA at VDS=1V, PWM frequency
+  1 kHz). Page 7 shows suggested data transmission timing. The downloaded PDF is image-based
+  with bilingual Chinese/English text.
+datasheet_url: https://www.opscoled.com/
+dimensions_mm:
+  length: 1.5
+  maximum_height: 0.65
+  width: 1.5
+directory: parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+distributors:
+- key: lcsc
+  part_number: C2890035
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C2890035.html
+- key: jlcpcb
+  part_number: C2890035
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2890035
+drawing_handoff:
+  board_evidence: The audit identifies 17 references on 17 projects (queue rank 14).
+    Individual board footprints were not inspected here. Some boards carry a mixed
+    WS2812B/SK6805 label requiring per-board verification of pin order and data direction.
+  dimensions: Body 1.5 x 1.5 mm nominal with ±0.1 mm tolerance. Height 0.65 mm. Four
+    corner leads for bottom-side PCB mounting.
+  model_reference: No suitable KiCad footprint for 1515 package found in installed
+    libraries (version 10.99). The existing LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm
+    is for a larger variant. Symbol LED:SK6805 has incompatible pin mapping (1=DOUT,
+    2=VSS, 3=DIN, 4=VDD vs datasheet 1=DIN, 2=VDD, 3=DOUT, 4=GND).
+  open_questions: Whether all queued boards use this exact OPSCO EC15 variant or a
+    compatible SK6805 replacement in 1515 package. Quiescent current value not found
+    in extractable text from datasheet.
+  orientation: Pin configuration on page 4 shows DIN at pin 1 (bottom-left), VDD at
+    pin 2 (bottom-right), GND at pin 4 (top-left), DOUT at pin 3 (top-right). The
+    bottom view shows a V-notch mark between the upper two pads as orientation indicator.
+    Top face has translucent lens with IC block on left and RGB LED dies arranged
+    vertically on right side.
+  package_reference: OPSO SK6805-EC15 datasheet SK6805-EC15-001 Rev A/1, page 4 mechanical
+    dimensions and pin configuration views.
+  terminals: Four SMD pads at package corners. Recommended pad size 0.55 x 0.40 mm
+    per pad. Corner arrangement matching the 1.5 mm square body outline. Pin 1 is
+    bottom-left, pin 2 is bottom-right on the bottom view.
+id: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+id_no_class: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+id_no_size: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+id_no_type: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: 1515 led
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+manufacturers:
+- manufacturer: ''
+  part_number: SK6805-EC15
+md5: 6255d5c11be38f278eaa487ad2801478
+md5_10: 6255d5c11b
+md5_10_upper: 6255D5C11B
+md5_5: 6255d
+md5_5_upper: 6255D
+md5_6: 6255d5
+md5_6_alpha: 3u4lx
+md5_6_alpha_upper: 3U4LX
+md5_6_upper: 6255D5
+name: Electronic Led 1515 Rgb Sk6805 Opsco Sk6805 Ec15
+name_no_class: Electronic Led 1515 Rgb Sk6805 Opsco Sk6805 Ec15
+name_no_size: Electronic Led 1515 Rgb Sk6805 Opsco Sk6805 Ec15
+name_no_type: Electronic Led 1515 Rgb Sk6805 Opsco Sk6805 Ec15
+name_proper: OPSCO SK6805-EC15 intelligent control RGB LED
+name_readable: OPSCO SK6805-EC15 intelligent control RGB LED
+name_readable_override: OPSCO SK6805-EC15 intelligent control RGB LED
+name_short: OPSCO SK6805-EC15 intelligent control RGB LED
+name_space: electronic led 1515 rgb sk6805 opsco sk6805 ec15
+name_upper: ELECTRONIC LED 1515 RGB SK6805 OPSCO SK6805 EC15
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: led
+      category_name: LED
+      datasheet_note: Guangdong OPSO Technology SK6805-EC15 datasheet SK6805-EC15-001,
+        Rev A/1, 13 pages. Page 3 covers the product overview (5V @ 5mA per channel
+        output, 160 deg viewing angle, translucent lens, built-in reset circuit, 256-level
+        grayscale, single-line zero code protocol, 800 Kbps data rate). Page 4 gives
+        mechanical dimensions (1.5 x 1.5 mm body, height 0.65 mm, ±0.1 mm tolerance),
+        pin configuration (1=DIN, 2=VDD, 3=DOUT, 4=GND) and recommended pad size reference
+        on page 5 (0.55 x 0.40 mm per corner pad). Page 5 has operating voltage VDD
+        3.7 to 5.5 V, operation temperature -40 to +80 C, ESD 2 kV human mode. Page
+        6 gives IC electrical parameters (VDD typ 5.0 V, B/G/R output drive current
+        typ 5 mA range 4.7-6.3 mA at VDS=1V, PWM frequency 1 kHz). Page 7 shows suggested
+        data transmission timing. The downloaded PDF is image-based with bilingual
+        Chinese/English text.
+      datasheet_url: https://www.opscoled.com/
+      dimensions_mm:
+        length: 1.5
+        maximum_height: 0.65
+        width: 1.5
+      directory: parts\electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+      distributors:
+      - key: lcsc
+        part_number: C2890035
+        title: LCSC
+        url: https://www.lcsc.com/product-detail/C2890035.html
+      - key: jlcpcb
+        part_number: C2890035
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C2890035
+      drawing_handoff:
+        board_evidence: The audit identifies 17 references on 17 projects (queue rank
+          14). Individual board footprints were not inspected here. Some boards carry
+          a mixed WS2812B/SK6805 label requiring per-board verification of pin order
+          and data direction.
+        dimensions: Body 1.5 x 1.5 mm nominal with ±0.1 mm tolerance. Height 0.65
+          mm. Four corner leads for bottom-side PCB mounting.
+        model_reference: No suitable KiCad footprint for 1515 package found in installed
+          libraries (version 10.99). The existing LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm
+          is for a larger variant. Symbol LED:SK6805 has incompatible pin mapping
+          (1=DOUT, 2=VSS, 3=DIN, 4=VDD vs datasheet 1=DIN, 2=VDD, 3=DOUT, 4=GND).
+        open_questions: Whether all queued boards use this exact OPSCO EC15 variant
+          or a compatible SK6805 replacement in 1515 package. Quiescent current value
+          not found in extractable text from datasheet.
+        orientation: Pin configuration on page 4 shows DIN at pin 1 (bottom-left),
+          VDD at pin 2 (bottom-right), GND at pin 4 (top-left), DOUT at pin 3 (top-right).
+          The bottom view shows a V-notch mark between the upper two pads as orientation
+          indicator. Top face has translucent lens with IC block on left and RGB LED
+          dies arranged vertically on right side.
+        package_reference: OPSO SK6805-EC15 datasheet SK6805-EC15-001 Rev A/1, page
+          4 mechanical dimensions and pin configuration views.
+        terminals: Four SMD pads at package corners. Recommended pad size 0.55 x 0.40
+          mm per pad. Corner arrangement matching the 1.5 mm square body outline.
+          Pin 1 is bottom-left, pin 2 is bottom-right on the bottom view.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: 1515 led
+      manufacturers:
+      - manufacturer: ''
+        part_number: SK6805-EC15
+      name: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+      name_proper: OPSCO SK6805-EC15 intelligent control RGB LED
+      name_readable: OPSCO SK6805-EC15 intelligent control RGB LED
+      name_readable_override: OPSCO SK6805-EC15 intelligent control RGB LED
+      name_short: OPSCO SK6805-EC15 intelligent control RGB LED
+      name_space: electronic led 1515 rgb sk6805 opsco sk6805 ec15
+      name_upper: ELECTRONIC LED 1515 RGB SK6805 OPSCO SK6805 EC15
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C2890035
+      part_number_lcsc: C2890035
+      part_number_manufacturer: SK6805-EC15
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: SK6805-EC15
+        - title: LCSC
+          url: https://www.lcsc.com/product-detail/C2890035.html
+          value: C2890035
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C2890035
+          value: C2890035
+        main_image: {}
+        navigation_link: ../../navigation/electronic/led/1515/rgb/sk6805/opsco/README.md
+        oomp_id: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+        pins:
+        - name: DIN
+          number: '1'
+          type: input
+        - name: VDD
+          number: '2'
+          type: power_in
+        - name: DOUT
+          number: '3'
+          type: output
+        - name: GND
+          number: '4'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+        - title: Type
+          value: Led
+        - title: Package / style
+          value: '1515'
+        - title: Length × width
+          value: 1.5 × 1.5 mm
+        - title: Documented pins
+          value: 4
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+        summary: OPSCO SK6805-EC15 intelligent control RGB LED is an OOMP electronic
+          led definition. It uses the 1515 package or form factor. Its listed length
+          and width are 1.5 × 1.5 mm. The definition includes 4 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: led
+        - level: 3
+          value: '1515'
+        - level: 4
+          value: rgb
+        - level: 5
+          value: sk6805
+        - level: 6
+          value: opsco
+        - level: 7
+          value: sk6805_ec15
+      pins:
+        pin_1:
+          name: DIN
+          number: '1'
+          type: input
+        pin_2:
+          name: VDD
+          number: '2'
+          type: power_in
+        pin_3:
+          name: DOUT
+          number: '3'
+          type: output
+        pin_4:
+          name: GND
+          number: '4'
+          type: power_in
+      product_url: https://www.lcsc.com/product-detail/C2890035.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: led
+      taxonomy_3: '1515'
+      taxonomy_4: rgb
+      taxonomy_5: sk6805
+      taxonomy_6: opsco
+      taxonomy_7: sk6805_ec15
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+part_number_jlcpcb: C2890035
+part_number_lcsc: C2890035
+part_number_manufacturer: SK6805-EC15
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: SK6805-EC15
+  - title: LCSC
+    url: https://www.lcsc.com/product-detail/C2890035.html
+    value: C2890035
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C2890035
+    value: C2890035
+  main_image: {}
+  navigation_link: ../../navigation/electronic/led/1515/rgb/sk6805/opsco/README.md
+  oomp_id: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+  pins:
+  - name: DIN
+    number: '1'
+    type: input
+  - name: VDD
+    number: '2'
+    type: power_in
+  - name: DOUT
+    number: '3'
+    type: output
+  - name: GND
+    number: '4'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+  - title: Type
+    value: Led
+  - title: Package / style
+    value: '1515'
+  - title: Length × width
+    value: 1.5 × 1.5 mm
+  - title: Documented pins
+    value: 4
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+  summary: OPSCO SK6805-EC15 intelligent control RGB LED is an OOMP electronic led
+    definition. It uses the 1515 package or form factor. Its listed length and width
+    are 1.5 × 1.5 mm. The definition includes 4 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: led
+  - level: 3
+    value: '1515'
+  - level: 4
+    value: rgb
+  - level: 5
+    value: sk6805
+  - level: 6
+    value: opsco
+  - level: 7
+    value: sk6805_ec15
+pins:
+  pin_1:
+    name: DIN
+    number: '1'
+    type: input
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: DOUT
+    number: '3'
+    type: output
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C2890035.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: led
+taxonomy_2_capital: Led
+taxonomy_2_first_letter: l
+taxonomy_2_first_letter_upper: L
+taxonomy_2_length_1: l
+taxonomy_2_length_2: le
+taxonomy_2_length_3: led
+taxonomy_2_length_4: led
+taxonomy_2_length_5: led
+taxonomy_2_upper: LED
+taxonomy_2_upper_length_1: L
+taxonomy_2_upper_length_2: LE
+taxonomy_2_upper_length_3: LED
+taxonomy_2_upper_length_4: LED
+taxonomy_2_upper_length_5: LED
+taxonomy_3: '1515'
+taxonomy_3_capital: '1515'
+taxonomy_3_first_letter: '1'
+taxonomy_3_first_letter_upper: '1'
+taxonomy_3_length_1: '1'
+taxonomy_3_length_2: '15'
+taxonomy_3_length_3: '151'
+taxonomy_3_length_4: '1515'
+taxonomy_3_length_5: '1515'
+taxonomy_3_upper: '1515'
+taxonomy_3_upper_length_1: '1'
+taxonomy_3_upper_length_2: '15'
+taxonomy_3_upper_length_3: '151'
+taxonomy_3_upper_length_4: '1515'
+taxonomy_3_upper_length_5: '1515'
+taxonomy_4: rgb
+taxonomy_4_capital: Rgb
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rg
+taxonomy_4_length_3: rgb
+taxonomy_4_length_4: rgb
+taxonomy_4_length_5: rgb
+taxonomy_4_upper: RGB
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RG
+taxonomy_4_upper_length_3: RGB
+taxonomy_4_upper_length_4: RGB
+taxonomy_4_upper_length_5: RGB
+taxonomy_5: sk6805
+taxonomy_5_capital: Sk6805
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: sk
+taxonomy_5_length_3: sk6
+taxonomy_5_length_4: sk68
+taxonomy_5_length_5: sk680
+taxonomy_5_upper: SK6805
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SK
+taxonomy_5_upper_length_3: SK6
+taxonomy_5_upper_length_4: SK68
+taxonomy_5_upper_length_5: SK680
+taxonomy_6: opsco
+taxonomy_6_capital: Opsco
+taxonomy_6_first_letter: o
+taxonomy_6_first_letter_upper: O
+taxonomy_6_length_1: o
+taxonomy_6_length_2: op
+taxonomy_6_length_3: ops
+taxonomy_6_length_4: opsc
+taxonomy_6_length_5: opsco
+taxonomy_6_upper: OPSCO
+taxonomy_6_upper_length_1: O
+taxonomy_6_upper_length_2: OP
+taxonomy_6_upper_length_3: OPS
+taxonomy_6_upper_length_4: OPSC
+taxonomy_6_upper_length_5: OPSCO
+taxonomy_7: sk6805_ec15
+taxonomy_7_capital: Sk6805 Ec15
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: sk
+taxonomy_7_length_3: sk6
+taxonomy_7_length_4: sk68
+taxonomy_7_length_5: sk680
+taxonomy_7_upper: SK6805_EC15
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: SK
+taxonomy_7_upper_length_3: SK6
+taxonomy_7_upper_length_4: SK68
+taxonomy_7_upper_length_5: SK680
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/working.yaml

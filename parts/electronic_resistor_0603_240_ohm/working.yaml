@@ -1,0 +1,467 @@
+bip_39_2_word_array:
+- hover
+- long
+bip_39_2_word_no_space: hoverlong
+bip_39_2_word_space: hover long
+bip_39_2_word_underscore: hover_long
+bip_39_3_word_array:
+- hover
+- long
+- crouch
+bip_39_3_word_no_space: hoverlongcrouch
+bip_39_3_word_space: hover long crouch
+bip_39_3_word_underscore: hover_long_crouch
+bip_39_full_array:
+- hover
+- long
+- crouch
+- cycle
+- often
+- kite
+- air
+- claim
+- armed
+- rate
+- young
+- latin
+bip_39_full_no_space: hoverlongcrouchcycleoftenkiteairclaimarmedrateyounglatin
+bip_39_full_space: hover long crouch cycle often kite air claim armed rate young latin
+bip_39_full_underscore: hover_long_crouch_cycle_often_kite_air_claim_armed_rate_young_latin
+category: resistor
+category_name: Resistor
+datasheet_note: 'YAGEO RC_L series general purpose chip resistors, Product Specification
+  V.12 dated August 02 2022 (11 pages). Page 2 decodes the global part number RC0603JR-07240RL:
+  0603 package / J = ±5% tolerance / R = paper tape reel / standard power rating /
+  resistance code 240 = 240 Ω / L default suffix. Page 3 marking rules for RC0603
+  ±5% E24 series use 3-digit body codes (first two digits significant figure, third
+  digit number of zeros); body marking for this value is "241". Page 4 dimension table:
+  RC0603 L 1.60±0.10, W 0.80±0.10, H 0.45±0.10 mm. Standard power for 0603 is 1/10
+  W (100 mW). Voltage rating 75 V, operating temperature -55 to +155 C, temperature
+  coefficient ±100 ppm/C per the LCSC specifications table.'
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+dimensions_mm:
+  length: 1.6
+  maximum_height: 0.45
+  width: 0.8
+directory: parts/electronic_resistor_0603_240_ohm
+distributors:
+- key: lcsc
+  part_number: C137645
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C137645.html
+- key: jlcpcb
+  part_number: C137645
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C137645
+drawing_handoff:
+  dimensions: Body 1.60 ±0.10 mm length × 0.80 ±0.10 mm width. Height 0.45 ±0.10 mm.
+    End termination width 0.25 ±0.15 mm, end termination length 0.25 ±0.15 mm measured
+    from body edge.
+  model_reference: KiCad installed library (version 10.99) Resistor_SMD:R_0603_1608Metric
+    with model reference ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step.
+  package_reference: YAGEO RC_L series datasheet V.12, page 4 Table 1 Chip Resistor
+    Outlines, outline drawing Fig. 9.
+  terminals: Two SMD end terminations with Ni matte tin inner electrode on ceramic
+    substrate.
+id: electronic_resistor_0603_240_ohm
+id_no_class: electronic_resistor_0603_240_ohm
+id_no_size: electronic_resistor_0603_240_ohm
+id_no_type: electronic_resistor_0603_240_ohm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  symbol: Device:R_Small
+lcsc_search: 0603 240Ω
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_240_ohm
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_240_ohm
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_240_ohm
+manufacturers:
+- manufacturer: ''
+  part_number: RC0603JR-07240RL
+md5: 6e7078d09b699af641594d0bd647fd3e
+md5_10: 6e7078d09b
+md5_10_upper: 6E7078D09B
+md5_5: 6e707
+md5_5_upper: 6E707
+md5_6: 6e7078
+md5_6_alpha: 4b4oo
+md5_6_alpha_upper: 4B4OO
+md5_6_upper: 6E7078
+name: Electronic Resistor 0603 240 Ohm
+name_no_class: Electronic Resistor 0603 240 Ohm
+name_no_size: Electronic Resistor 0603 240 Ohm
+name_no_type: Electronic Resistor 0603 240 Ohm
+name_proper: Resistor 240 Ohm 0603
+name_readable: Resistor 240 Ohm 0603
+name_short: Resistor 240 Ohm 0603
+name_space: electronic resistor 0603 240 ohm
+name_upper: ELECTRONIC RESISTOR 0603 240 OHM
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0603_240_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: resistor
+      category_name: Resistor
+      datasheet_note: 'YAGEO RC_L series general purpose chip resistors, Product Specification
+        V.12 dated August 02 2022 (11 pages). Page 2 decodes the global part number
+        RC0603JR-07240RL: 0603 package / J = ±5% tolerance / R = paper tape reel /
+        standard power rating / resistance code 240 = 240 Ω / L default suffix. Page
+        3 marking rules for RC0603 ±5% E24 series use 3-digit body codes (first two
+        digits significant figure, third digit number of zeros); body marking for
+        this value is "241". Page 4 dimension table: RC0603 L 1.60±0.10, W 0.80±0.10,
+        H 0.45±0.10 mm. Standard power for 0603 is 1/10 W (100 mW). Voltage rating
+        75 V, operating temperature -55 to +155 C, temperature coefficient ±100 ppm/C
+        per the LCSC specifications table.'
+      datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+      dimensions_mm:
+        length: 1.6
+        maximum_height: 0.45
+        width: 0.8
+      directory: parts\electronic_resistor_0603_240_ohm
+      distributors:
+      - key: lcsc
+        part_number: C137645
+        title: LCSC
+        url: https://www.lcsc.com/product-detail/C137645.html
+      - key: jlcpcb
+        part_number: C137645
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C137645
+      drawing_handoff:
+        dimensions: Body 1.60 ±0.10 mm length × 0.80 ±0.10 mm width. Height 0.45 ±0.10
+          mm. End termination width 0.25 ±0.15 mm, end termination length 0.25 ±0.15
+          mm measured from body edge.
+        model_reference: KiCad installed library (version 10.99) Resistor_SMD:R_0603_1608Metric
+          with model reference ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step.
+        package_reference: YAGEO RC_L series datasheet V.12, page 4 Table 1 Chip Resistor
+          Outlines, outline drawing Fig. 9.
+        terminals: Two SMD end terminations with Ni matte tin inner electrode on ceramic
+          substrate.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Resistor_SMD:R_0603_1608Metric
+        symbol: Device:R_Small
+      lcsc_search: 0603 240Ω
+      manufacturers:
+      - manufacturer: ''
+        part_number: RC0603JR-07240RL
+      name: electronic_resistor_0603_240_ohm
+      name_proper: Resistor 240 Ohm 0603
+      name_readable: Resistor 240 Ohm 0603
+      name_short: Resistor 240 Ohm 0603
+      name_space: electronic resistor 0603 240 ohm
+      name_upper: ELECTRONIC RESISTOR 0603 240 OHM
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0603_240_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C137645
+      part_number_lcsc: C137645
+      part_number_manufacturer: RC0603JR-07240RL
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: RC0603JR-07240RL
+        - title: LCSC
+          url: https://www.lcsc.com/product-detail/C137645.html
+          value: C137645
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C137645
+          value: C137645
+        main_image: {}
+        navigation_link: ../../navigation/electronic/resistor/0603/README.md
+        oomp_id: electronic_resistor_0603_240_ohm
+        pins:
+        - name: '1'
+          number: '1'
+          type: passive
+        - name: '2'
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_resistor_0603_240_ohm
+        - title: Type
+          value: Resistor
+        - title: Package / style
+          value: '0603'
+        - title: Length × width
+          value: 1.6 × 0.8 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_240_ohm
+        summary: Resistor 240 Ohm 0603 is an OOMP electronic resistor definition.
+          It uses the 0603 package or form factor. Its listed length and width are
+          1.6 × 0.8 mm. The definition includes 2 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: resistor
+        - level: 3
+          value: '0603'
+        - level: 4
+          value: 240_ohm
+      pins:
+        pin_1:
+          name: '1'
+          number: '1'
+          type: passive
+        pin_2:
+          name: '2'
+          number: '2'
+          type: passive
+      product_url: https://www.lcsc.com/product-detail/C137645.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0603_240_ohm
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: resistor
+      taxonomy_3: '0603'
+      taxonomy_4: 240_ohm
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_resistor_0603_240_ohm/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_resistor_0603_240_ohm
+part_number_jlcpcb: C137645
+part_number_lcsc: C137645
+part_number_manufacturer: RC0603JR-07240RL
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: RC0603JR-07240RL
+  - title: LCSC
+    url: https://www.lcsc.com/product-detail/C137645.html
+    value: C137645
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C137645
+    value: C137645
+  main_image: {}
+  navigation_link: ../../navigation/electronic/resistor/0603/README.md
+  oomp_id: electronic_resistor_0603_240_ohm
+  pins:
+  - name: '1'
+    number: '1'
+    type: passive
+  - name: '2'
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_resistor_0603_240_ohm
+  - title: Type
+    value: Resistor
+  - title: Package / style
+    value: '0603'
+  - title: Length × width
+    value: 1.6 × 0.8 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_240_ohm
+  summary: Resistor 240 Ohm 0603 is an OOMP electronic resistor definition. It uses
+    the 0603 package or form factor. Its listed length and width are 1.6 × 0.8 mm.
+    The definition includes 2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: resistor
+  - level: 3
+    value: '0603'
+  - level: 4
+    value: 240_ohm
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C137645.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0603_240_ohm
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: resistor
+taxonomy_2_capital: Resistor
+taxonomy_2_first_letter: r
+taxonomy_2_first_letter_upper: R
+taxonomy_2_length_1: r
+taxonomy_2_length_2: re
+taxonomy_2_length_3: res
+taxonomy_2_length_4: resi
+taxonomy_2_length_5: resis
+taxonomy_2_upper: RESISTOR
+taxonomy_2_upper_length_1: R
+taxonomy_2_upper_length_2: RE
+taxonomy_2_upper_length_3: RES
+taxonomy_2_upper_length_4: RESI
+taxonomy_2_upper_length_5: RESIS
+taxonomy_3: '0603'
+taxonomy_3_capital: '0603'
+taxonomy_3_first_letter: '0'
+taxonomy_3_first_letter_upper: '0'
+taxonomy_3_length_1: '0'
+taxonomy_3_length_2: '06'
+taxonomy_3_length_3: '060'
+taxonomy_3_length_4: '0603'
+taxonomy_3_length_5: '0603'
+taxonomy_3_upper: '0603'
+taxonomy_3_upper_length_1: '0'
+taxonomy_3_upper_length_2: '06'
+taxonomy_3_upper_length_3: '060'
+taxonomy_3_upper_length_4: '0603'
+taxonomy_3_upper_length_5: '0603'
+taxonomy_4: 240_ohm
+taxonomy_4_capital: 240 Ohm
+taxonomy_4_first_letter: '2'
+taxonomy_4_first_letter_upper: '2'
+taxonomy_4_length_1: '2'
+taxonomy_4_length_2: '24'
+taxonomy_4_length_3: '240'
+taxonomy_4_length_4: '240_'
+taxonomy_4_length_5: 240_o
+taxonomy_4_upper: 240_OHM
+taxonomy_4_upper_length_1: '2'
+taxonomy_4_upper_length_2: '24'
+taxonomy_4_upper_length_3: '240'
+taxonomy_4_upper_length_4: '240_'
+taxonomy_4_upper_length_5: 240_O
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0603_240_ohm/working.yaml

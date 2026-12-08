@@ -165,3 +165,26 @@ Paste the search terms into LCSC or the JLCPCB parts library for assembly codes,
 | 124 | 0.058 Ω | 2512 | 1 | 1 | `2512 0.058 ohm current sense SMD resistor` |
 
 For board IDs, reference designators, source values and footprint evidence, see the [catalogue additions audit](catalog_additions.csv) and [per-reference audit](missing_parts.csv).
+
+## 6 December audit additions
+
+The following candidates extend the queue without changing existing rank numbers or completion records. Counts are from the 6 December audit of 904 board reports, before matcher fixes; confirm numbered pads against board symbols. Candidates described as pending variant identification require evidence before creating a record.
+
+The audit also revisits existing queue entries: MCP73831T-2ACI/OT (rank 1; 49 boards, 49 placements), DMG2305UX-7 (rank 2; 24 boards, 37 placements), PRTR5V0U2F (rank 13; 19 boards, 20 placements), NCP1117ST50T3G (rank 17; 8 boards, 8 placements), and SK6805 1515 (rank 14; 28 boards, 28 placements). For the latter, verify emitting face, data direction, pad order and complete ordering code.
+
+| Rank | Component | Boards | Placements | Checks from 6 December audit |
+|---:|---|---:|---:|---|
+| 125 | **MBT3904DW1T1** dual NPN transistor | 14 | 15 | Verify both transistor pinouts in SC70-6 and retain the ordering suffix. |
+| 126 | **XC6222B331MR-G** 3.3 V regulator | 6 | 8 | Verify enable polarity and all five pins on the SOT-23-5 footprint. |
+| 127 | **CUSB31-CFM2AX-01-X** USB-C receptacle | 61 | 61 | Find the supplier drawing for this Adafruit land pattern. Compare contacts, shell stakes and cutout with existing OOMP receptacles. |
+| 128 | **KMR2** tactile switch | 58 | 73 | Establish force, grounding option and land pattern. The count excludes RKB2, slim and conflicting 6 mm records. |
+| 129 | **MIC5225**, fixed 3.3 V | 38 | 38 | Resolve the ordering suffix and confirm the five-lead pinout. Count other output voltages separately. |
+| 130 | **4UCON 20329** micro-USB connector | 34 | 34 | Compare the original and V2 lands with the drawing and the existing RocketScream connector. |
+| 131 | **MBR120**, SOD-123 | 24 | 28 | Verify the suffix, polarity and termination. The count covers the SOD-123 sites only. |
+| 132 | **DMG2307L** MOSFET | 18 | 18 | Resolve the ordering suffix and check gate, source and drain. |
+| 133 | **DMG3415U**, SOT-23 | 16 | 21 | Start with explicit −7 examples and compare rotated footprints. Count the DFN version separately. |
+| 134 | **MAX17048** battery gauge | 15 | 15 | Check package dimensions and the exposed pad across the DFN variants. |
+
+The USB-C land-pattern name is present in the [Adafruit source schematic](https://github.com/adafruit/Adafruit-USB-C-Downstream-Breakout/blob/master/Adafruit%20USB%20Type%20C%20Downstream%20Breakout%20rev%20B.sch). The [KMR2 datasheet](https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-kmr2-series-datasheet?assetguid=f782bfc7-b600-4ab5-8c8d-a2a094a642e3) distinguishes actuation force and grounding options.
+
+The audit also notes that AP2127K-3.3 already has a catalogue record and that BAT20J needs its manufacturer field reconciled; see the [ST BAT20J datasheet](https://www.st.com/resource/en/datasheet/bat20j.pdf). These are existing-record reviews, not new intake entries.

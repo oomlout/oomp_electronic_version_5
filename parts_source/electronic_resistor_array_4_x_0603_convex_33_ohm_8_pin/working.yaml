@@ -1,0 +1,117 @@
+category: resistor
+category_name: Resistor
+datasheet_note: 'YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025), local
+  datsheet.pdf. Page 2 gives ordering code structure and convex termination style
+  for YC164; page 3 gives marking rules — YC164 uses 1-digit marking with E-24 series
+  3-digit code (first two digits significant figure, 3rd digit zeros). For 33 ohm
+  the code is "330". Page 5 gives equivalent circuit for isolated arrays. Page 6 gives
+  YC164 dimensions: L 3.20+-0.15, W 1.60+-0.15, H 0.65+-0.05 / H1 0.50+-0.15 mm, pad
+  pitch P 0.80+-0.05 mm. Page 7 gives YC164 electrical ratings: 1/16 W per element,
+  -55 to +155 deg C, 50 V MWV, E24 +-5%, +-200 ppm/C. Mouser listing confirms 33 ohm,
+  +-5%, isolated, 4 resistor, 8 pin, 3.2 x 1.6 x 0.6 mm.'
+dimensions_mm:
+  height: 0.5
+  length: 3.2
+  width: 1.6
+distributors:
+- key: mouser
+  part_number: 603-YC164-JR-0733RL
+  title: Mouser
+  url: https://www.mouser.com/c/?q=603-YC164-JR-0733RL
+drawing_handoff:
+  board_evidence: The audit identifies 14 references on 2 projects for 33 ohm arrays.
+    Individual board footprints were not inspected here.
+  dimensions: Body length 3.20 mm basic +-0.15 mm. Body width 1.60 mm +-0.15 mm. Height
+    0.50 mm +-0.15 mm above seating plane (H1). Total height including terminations
+    0.65 mm +-0.05 mm (H).
+  model_reference: KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603
+    footprint verified against the eight-pad layout. 3D model exists in both WRL and
+    STEP (HTTP 200, KiCad 9.0.0 official library).
+  open_questions: Whether the queue target boards all use +-5% tolerance (-JR-) or
+    require +-1% (-FR-). Power per element is 1/16 W (62.5 mW), max working voltage
+    50 V, TCR +-200 ppm/C. Package marking "330" comes from the YAGEO marking table
+    (page 3); no product photo available for visual confirmation.
+  orientation: 'Pads 1-4 on left side, pads 5-8 on right. No pin-1 indicator; the
+    convex package is symmetric. Equivalent circuit pairs: R1 = pins 1-8, R2 = 2-7,
+    R3 = 3-6, R4 = 4-5 (per YAGEO datasheet page 5).'
+  package_reference: 'YAGEO YC/TC datasheet V.11 (Sep 25, 2025). YC164 convex surface-mount
+    array with four isolated resistors. Page 6 gives dimensions: L 3.20+-0.15 mm,
+    W 1.60+-0.15 mm, H 0.65+-0.05 / H1 0.50+-0.15 mm, pitch P 0.80+-0.05 mm, termination
+    width T 0.60+-0.10 mm. Page 3 confirms YC164 uses 1-digit marking per E-24 series
+    3-digit code. The -JR- suffix denotes +-5% tolerance; for +-1% use -FR-.'
+  terminals: Eight convex chip terminations, four on each long side. Pad pitch 0.80
+    mm +-0.05 mm. Termination width 0.60 mm +-0.10 mm. Convex termination geometry
+    per datasheet page 6.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Resistor_SMD:R_Array_Convex_4x0603
+  symbol: Device:R_Pack04
+lcsc_search: 0603 33Ω resistor array
+manufacturers:
+- manufacturer: ''
+  part_number: YC164-JR-0733RL
+name_proper: YAGEO YC164-JR-0733RL 4x 33 ohm isolated convex resistor network
+name_readable: YAGEO YC164-JR-0733RL 4x 33 ohm isolated convex resistor network
+name_readable_override: YAGEO YC164-JR-0733RL 4x 33 ohm isolated convex resistor network
+name_short: YAGEO YC164-JR-0733RL 4x 33 ohm isolated convex resistor network
+package_marking:
+  datasheet_page: 3
+  evidence_note: Marking code from YAGEO YC/TC datasheet V.11 page 3 marking table.
+    YC124/164/324 use E-24 series 3-digit code with first two digits as significant
+    figure and 3rd digit as number of zeros. For 33 ohm this yields '330'. No product
+    photo available for visual confirmation; marking is datasheet-verified.
+  template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
+  text: '330'
+part_number_manufacturer: YC164-JR-0733RL
+part_number_mouser: 603-YC164-JR-0733RL
+pins:
+  pin_1:
+    name: R1.1
+    number: '1'
+    type: passive
+  pin_2:
+    name: R2.1
+    number: '2'
+    type: passive
+  pin_3:
+    name: R3.1
+    number: '3'
+    type: passive
+  pin_4:
+    name: R4.1
+    number: '4'
+    type: passive
+  pin_5:
+    name: R4.2
+    number: '5'
+    type: passive
+  pin_6:
+    name: R3.2
+    number: '6'
+    type: passive
+  pin_7:
+    name: R2.2
+    number: '7'
+    type: passive
+  pin_8:
+    name: R1.2
+    number: '8'
+    type: passive
+product_url: https://eu.mouser.com/en/ProductDetail/YAGEO/YC164-JR-0733RL?qs=o9qB%2F%252BVTi4Vtxhdi6sXU3Q%3D%3D
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor_array
+taxonomy_3: 4_x_0603_convex
+taxonomy_4: 33_ohm
+taxonomy_5: 8_pin
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_array_4_x_0603_convex_33_ohm_8_pin/working.yaml

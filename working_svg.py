@@ -4,16 +4,32 @@ import os
 import sys
 from pathlib import Path
 
-# Batch-launched Python may not load the user-site .pth file. Prefer the
-# sibling SVG checkout, with the user's OneDrive checkout as a fallback.
+# Keep this project's SVG helpers ahead of the sibling checkout, even if a
+# launcher or a .pth file has changed sys.path before this module is imported.
+project_directory = Path(__file__).resolve().parent
+sys.path.insert(0, str(project_directory))
+
+# Batch-launched Python may not load the user-site .pth file.
 svg_candidates = [
     Path(__file__).resolve().parent.parent / "oomlout_svg_version_5",
     Path(os.environ.get("USERPROFILE", "~")).expanduser() / "OneDrive/Documents/GitHub/oomlout_svg_version_5",
 ]
 for svg_repository in svg_candidates:
     if (svg_repository / "opsvg.py").is_file():
-        sys.path.insert(1, str(svg_repository))
+        sys.path.append(str(svg_repository))
         break
+
+# CairoSVG needs native Cairo DLLs on Windows. Inkscape includes them, but its
+# bin directory is not necessarily on PATH in a batch-launched process.
+if os.name == "nt":
+    cairo_candidates = [
+        Path(os.environ.get("PROGRAMFILES", r"C:\Program Files")) / "Inkscape" / "bin",
+        Path(os.environ.get("PROGRAMFILES(X86)", r"C:\Program Files (x86)")) / "Inkscape" / "bin",
+    ]
+    for cairo_directory in cairo_candidates:
+        if (cairo_directory / "libcairo-2.dll").is_file():
+            os.environ["PATH"] = str(cairo_directory) + os.pathsep + os.environ.get("PATH", "")
+            break
 
 import opsvg
 import yaml
