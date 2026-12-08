@@ -5,13 +5,8 @@
 Fuse RF1404-000 1812 is an OOMP electronic fuse definition. It uses the 1812 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 3.2 mm. The definition includes 2 documented pins.
 
 
-![Fuse RF1404-000 1812 studio render](data/display_render/render.png)
+![Fuse RF1404-000 1812 pinout](data/working_svg_square_pins.svg)
 
-Drawing-based concave-end display geometry adjusted from 0.76 to 0.50 mm high, with 4.55 x 3.24 x 0.50 mm bounds within manufacturer limits. The source height 2.4 mm exceeds the drawing maximum 0.62 mm, and the distributor field 5.4 mm length exceeds the drawing maximum 4.73 mm. The code 7 is documented; body colour, ink, omitted logo, exact notch shape and finish are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Manufacturer code 7; omitted logo, ink, typeface and placement are illustrative.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_minismdc.py)
-
-Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 
@@ -37,6 +32,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 4 | `resettable` |
 | 14 | `littelfuse` |
 | 15 | `rf1404_000` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

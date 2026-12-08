@@ -10,6 +10,7 @@ Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the 
 | 4 | `character` |
 | 5 | `16_by_2` |
 | 6 | `backlight_yellow` |
+
 
 
 

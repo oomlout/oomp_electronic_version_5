@@ -10,6 +10,7 @@ Diode BZX55C6V2 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode BZX55C6V2 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 | 4 | `do_35` |
 | 14 | `st_semtech` |
 | 15 | `bzx55c6v2` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode BZX55C6V2 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

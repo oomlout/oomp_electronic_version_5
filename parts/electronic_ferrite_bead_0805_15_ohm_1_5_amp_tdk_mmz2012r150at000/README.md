@@ -10,6 +10,7 @@ Ferrite Bead MMZ2012R150AT000 0805 is an OOMP electronic ferrite bead definition
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Ferrite Bead MMZ2012R150AT000 0805 is an OOMP electronic ferrite bead definition
 | 5 | `1_5_amp` |
 | 14 | `tdk` |
 | 15 | `mmz2012r150at000` |
+
 
 
 
@@ -76,6 +78,7 @@ Ferrite Bead MMZ2012R150AT000 0805 is an OOMP electronic ferrite bead definition
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

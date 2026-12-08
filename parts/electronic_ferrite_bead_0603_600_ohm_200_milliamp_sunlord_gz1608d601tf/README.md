@@ -10,6 +10,7 @@ Ferrite Bead GZ1608D601TF 0603 is an OOMP electronic ferrite bead definition. It
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Ferrite Bead GZ1608D601TF 0603 is an OOMP electronic ferrite bead definition. It
 | 5 | `200_milliamp` |
 | 14 | `sunlord` |
 | 15 | `gz1608d601tf` |
+
 
 
 
@@ -78,6 +80,7 @@ Ferrite Bead GZ1608D601TF 0603 is an OOMP electronic ferrite bead definition. It
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

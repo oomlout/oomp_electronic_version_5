@@ -9,9 +9,10 @@ Fuse MF-FSMF 0603 is an OOMP electronic fuse definition. It uses the 0603 packag
 
 Family-level 1.6 x 0.8 x 0.65 mm concave-end illustration; actual current variant and marking are unspecified. The real device is marked according to its variant; this illustration deliberately omits the mark. Body shade, exact notch shape and gold-coloured terminal finish are illustrative. Display only; not manufacturer CAD or a PCB footprint. Unmarked illustration: the unspecified current variant determines the actual marking.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_minismdc.py)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_minismdc.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 4 | `resettable` |
 | 14 | `bourns` |
 | 15 | `mf_fsmf` |
+
 
 
 
@@ -81,9 +83,11 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.bourns.com/docs/product-datasheets/mffsmf.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

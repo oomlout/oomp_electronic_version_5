@@ -9,9 +9,10 @@ IC Amplifier Operational Amplifier MSOP_8 is an OOMP electronic ic definition. I
 
 Illustrative KiCad MSOP-8 model is 0.95 mm high; manufacturer drawing allows 0.82&#x2013;1.10 mm and catalogue specifies 1.1 mm. Manufacturer and MPN are inferred from the catalogue ID; this is not a verified mechanical model or footprint. SGM358 / YMS are fixed manufacturer marking lines; date/vendor characters are omitted, so this marking is incomplete. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `msop_8` |
 | 14 | `sg_micro` |
 | 15 | `sgm358yms_tr` |
+
 
 
 

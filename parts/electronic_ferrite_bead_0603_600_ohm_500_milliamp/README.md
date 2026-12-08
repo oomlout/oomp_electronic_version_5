@@ -10,6 +10,7 @@ Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead defini
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead defini
 | 3 | `0603` |
 | 4 | `600_ohm` |
 | 5 | `500_milliamp` |
+
 
 
 

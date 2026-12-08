@@ -10,6 +10,7 @@ Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. 
 | 5 | `2_amp` |
 | 14 | `murata` |
 | 15 | `blm18pg121sn1d` |
+
 
 
 

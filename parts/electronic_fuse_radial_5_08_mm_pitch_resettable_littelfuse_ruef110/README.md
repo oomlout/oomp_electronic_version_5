@@ -5,13 +5,8 @@
 Fuse RUEF110 RADIAL 5 08 MM PITCH is an OOMP electronic fuse definition. It uses the radial 5 08 mm pitch package or form factor. Its nominal drawing size is 7.4 &#x00D7; 6.6 mm. The definition includes 2 documented pins.
 
 
-![Fuse RUEF110 RADIAL 5 08 MM PITCH studio render](data/display_render/render.png)
+![Fuse RUEF110 RADIAL 5 08 MM PITCH pinout](data/working_svg_square_pins.svg)
 
-Drawing-inspired RUEF110 radial fuse displayed lying face-up, with 5.08 mm lead pitch. Manufacturer drawing provides maximum dimensions, not the exact nominal body size. Rounded rectangular body, yellow finish, lead shape and marking layout are illustrative; manufacturer logo and lot code omitted. Display illustration only; not manufacturing CAD or a footprint. Manufacturer code U110; omitted logo and lot code, ink, typeface and placement are illustrative.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_ruef110.py)
-
-Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 
@@ -37,6 +32,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 4 | `resettable` |
 | 14 | `littelfuse` |
 | 15 | `ruef110` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

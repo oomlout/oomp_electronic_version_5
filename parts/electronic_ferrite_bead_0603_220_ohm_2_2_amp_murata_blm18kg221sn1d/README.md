@@ -10,6 +10,7 @@ Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 is an OOMP electronic fe
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 is an OOMP electronic fe
 | 5 | `2_2_amp` |
 | 14 | `murata` |
 | 15 | `blm18kg221sn1d` |
+
 
 
 

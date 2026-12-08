@@ -10,6 +10,7 @@ Diode 1N4752A DO-41 is an OOMP electronic diode definition. It uses the do 41 pa
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode 1N4752A DO-41 is an OOMP electronic diode definition. It uses the do 41 pa
 | 4 | `do_41` |
 | 14 | `st_semtech` |
 | 15 | `1n4752a` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode 1N4752A DO-41 is an OOMP electronic diode definition. It uses the do 41 pa
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

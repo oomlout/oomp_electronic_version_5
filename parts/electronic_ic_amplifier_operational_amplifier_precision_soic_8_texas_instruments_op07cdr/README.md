@@ -5,13 +5,8 @@
 IC OP07CDR SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
-![IC OP07CDR SOIC 8 studio render](data/display_render/render.png)
+![IC OP07CDR SOIC 8 pinout](data/working_svg_square_pins.svg)
 
-Illustrative KiCad SOIC-8 model; TI D0008A drawing specifies 1.75 mm maximum height. Inspect pin-one and text orientation. TI lists OP07C as the package marking. Typeface, placement, logos and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -38,6 +33,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8` |
 | 14 | `texas_instruments` |
 | 15 | `op07cdr` |
+
 
 
 
@@ -95,6 +91,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_amplifier_operational_amplifier_precision_soic_8_texas_instruments_op07cdr)
@@ -137,7 +134,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_amplifier_operational_amplifier_precision_soic_8_texas_instruments_op07cdr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
-| **Archived KiCad footprint** | — | [KICAD_MOD](data/kicad/previous_generated/7009c9d94fec0eccbaeb54df2623aa645ee174b05040af0c69c54e7d60990f8f/hand_solder/electronic_ic_amplifier_operational_amplifier_precision_soic_8_texas_instruments_op07cdr.kicad_mod) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |

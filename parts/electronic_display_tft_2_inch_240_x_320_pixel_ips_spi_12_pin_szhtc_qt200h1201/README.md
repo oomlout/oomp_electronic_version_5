@@ -10,6 +10,7 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -35,6 +36,7 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 | 8 | `12_pin` |
 | 14 | `szhtc` |
 | 15 | `qt200h1201` |
+
 
 
 
@@ -88,6 +90,7 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

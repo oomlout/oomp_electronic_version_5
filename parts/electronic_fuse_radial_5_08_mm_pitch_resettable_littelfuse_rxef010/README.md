@@ -5,13 +5,8 @@
 Fuse RXEF010 RADIAL 5 08 MM PITCH is an OOMP electronic fuse definition. It uses the radial 5 08 mm pitch package or form factor. Its nominal drawing size is 7.4 &#x00D7; 6.6 mm. The definition includes 2 documented pins.
 
 
-![Fuse RXEF010 RADIAL 5 08 MM PITCH studio render](data/display_render/render.png)
+![Fuse RXEF010 RADIAL 5 08 MM PITCH pinout](data/working_svg_square_pins.svg)
 
-Drawing-inspired RXEF010 radial fuse displayed lying face-up, with 5.08 mm lead pitch. Manufacturer drawing provides maximum dimensions, not the exact nominal body size. Body curvature, yellow finish, lead shape and marking layout are illustrative; manufacturer logo and lot code omitted. The drawing gives 0.10 A hold while one source note says 1 A. Display illustration only; not manufacturing CAD or a footprint. Manufacturer code X10; omitted logo and lot code, ink, typeface and placement are illustrative.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_rxef010.py)
-
-Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 
@@ -37,6 +32,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 4 | `resettable` |
 | 14 | `littelfuse` |
 | 15 | `rxef010` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

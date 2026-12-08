@@ -10,6 +10,7 @@ Diode BZX55C18 DO-35 is an OOMP electronic diode definition. It uses the do 35 p
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode BZX55C18 DO-35 is an OOMP electronic diode definition. It uses the do 35 p
 | 4 | `do_35` |
 | 14 | `st_semtech` |
 | 15 | `bzx55c18` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode BZX55C18 DO-35 is an OOMP electronic diode definition. It uses the do 35 p
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

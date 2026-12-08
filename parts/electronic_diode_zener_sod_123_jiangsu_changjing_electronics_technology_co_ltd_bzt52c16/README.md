@@ -5,13 +5,8 @@
 Diode BZT52C16 SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
-![Diode BZT52C16 SOD-123 studio render](data/display_render/render.png)
+![Diode BZT52C16 SOD-123 pinout](data/working_svg_square_pins.svg)
 
-KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall; the cathode band is on the pin-1 side. Its height exceeds the local drawing maximum by about 0.01 mm; source dimensions use a different envelope. Fine details are illustrative; not manufacturing CAD or a footprint. JSCJ family table specifies WK and a cathode bar; the optional green-moulding dot is omitted. Typeface, placement and finish are illustrative. The family PDF is stored with BZT52C10; exact orderable and production marking variation are not independently confirmed. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -37,6 +32,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `sod_123` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `bzt52c16` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

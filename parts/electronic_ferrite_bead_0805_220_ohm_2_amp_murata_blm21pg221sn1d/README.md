@@ -10,6 +10,7 @@ Ferrite Bead BLM21PG221SN1D 0805 is an OOMP electronic ferrite bead definition. 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Ferrite Bead BLM21PG221SN1D 0805 is an OOMP electronic ferrite bead definition. 
 | 5 | `2_amp` |
 | 14 | `murata` |
 | 15 | `blm21pg221sn1d` |
+
 
 
 

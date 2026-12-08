@@ -9,9 +9,10 @@ IC LM358DR2G SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 pack
 
 Illustrative KiCad SOIC-8 model; onsemi case 751-07 specifies 1.75 mm maximum height. Catalogue source lists 1.75 mm height. LM358 is the device code shown by onsemi for this orderable; logo and variable manufacturing codes are omitted, and typography and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8` |
 | 14 | `onsemi` |
 | 15 | `lm358dr2g` |
+
 
 
 
@@ -95,6 +97,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_amplifier_operational_amplifier_dual_soic_8_onsemi_lm358dr2g)
@@ -137,7 +140,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_amplifier_operational_amplifier_dual_soic_8_onsemi_lm358dr2g.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
-| **Archived KiCad footprint** | — | [KICAD_MOD](data/kicad/previous_generated/1665491ce7a24dab6ab1123e9c916e6b4c69854739cd878c8f63b1826178b267/hand_solder/electronic_ic_amplifier_operational_amplifier_dual_soic_8_onsemi_lm358dr2g.kicad_mod) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |

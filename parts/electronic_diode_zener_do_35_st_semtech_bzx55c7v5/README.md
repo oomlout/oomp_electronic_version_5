@@ -10,6 +10,7 @@ Diode BZX55C7V5 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode BZX55C7V5 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 | 4 | `do_35` |
 | 14 | `st_semtech` |
 | 15 | `bzx55c7v5` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode BZX55C7V5 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

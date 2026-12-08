@@ -5,13 +5,8 @@
 Fuse 5F.1600210000R1 5 2 X 20 MM GLASS PLUGIN is an OOMP electronic fuse definition. It uses the 5 2 x 20 mm glass plugin package or form factor. Its nominal drawing size is 20.0 &#x00D7; 5.2 mm. The definition includes 2 documented pins.
 
 
-![Fuse 5F.1600210000R1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png)
+![Fuse 5F.1600210000R1 5 2 X 20 MM GLASS PLUGIN pinout](data/working_svg_square_pins.svg)
 
-Transparent hollow glass fuse with visible alloy element and nickel-coloured caps, nominal 20 x 5.2 mm source dimensions. Source height 6.5 mm conflicts with the cylindrical diameter. The sibling 2 A PDF does not establish the exact 1.6 A marking. Cap marking, glass wall, wire size and finish are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative F1.6A 250V marking based on 5F family and distributor rating; production marking not established.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_xucheng_5f_2a.py)
-
-Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 
@@ -37,6 +32,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 4 | `disposable` |
 | 14 | `xucheng_elec` |
 | 15 | `5f_1600210000r1` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

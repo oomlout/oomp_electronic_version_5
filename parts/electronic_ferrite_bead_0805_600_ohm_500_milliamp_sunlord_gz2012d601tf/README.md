@@ -10,6 +10,7 @@ Ferrite Bead GZ2012D601TF 0805 is an OOMP electronic ferrite bead definition. It
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Ferrite Bead GZ2012D601TF 0805 is an OOMP electronic ferrite bead definition. It
 | 5 | `500_milliamp` |
 | 14 | `sunlord` |
 | 15 | `gz2012d601tf` |
+
 
 
 
@@ -78,6 +80,7 @@ Ferrite Bead GZ2012D601TF 0805 is an OOMP electronic ferrite bead definition. It
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 
