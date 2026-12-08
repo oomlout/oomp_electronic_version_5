@@ -9,9 +9,10 @@ IC SL2.1A SOP 16 is an OOMP electronic ic definition. It uses the sop 16 package
 
 Illustrative KiCad SOIC-16 model is 1.75 mm high. Catalogue lists 9.9 x 3.9 mm without height or footprint; manufacturer field is absent and CoreChips identity is inferred. Model height is unverified; not a verified mechanical model or PCB footprint. SL2.1A is an illustrative family identifier; the exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sop_16` |
 | 14 | `corechips` |
 | 15 | `sl21a` |
+
 
 
 
@@ -96,6 +98,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

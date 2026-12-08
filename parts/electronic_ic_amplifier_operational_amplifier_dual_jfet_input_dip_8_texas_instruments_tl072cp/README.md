@@ -5,7 +5,13 @@
 IC TL072CP DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![IC TL072CP DIP 8 pinout](data/working_svg_square_pins.svg)
+![IC TL072CP DIP 8 studio render](data/display_render/render.png)
+
+Illustrative KiCad DIP-8 model has 6.98 mm overall height including projecting pins. Catalogue source gives 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint; TI P package nominal body is 9.81 &#x00D7; 6.35 mm. Not a verified mechanical model or PCB footprint. TI lists TL072CP as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-8_W7.62mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

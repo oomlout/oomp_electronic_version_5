@@ -5,7 +5,13 @@
 Capacitor 1000 uF 10 V Electrolytic 8 mm diameter x 12 mm tall is an OOMP electronic capacitor definition. It uses the 8 mm diameter 12 mm tall package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 1000 uF 10 V Electrolytic 8 mm diameter x 12 mm tall pinout](data/working_svg_square_pins.svg)
+![Capacitor 1000 uF 10 V Electrolytic 8 mm diameter x 12 mm tall studio render](data/display_render/render.png)
+
+Illustrative KiCad radial model with straight sleeve extended to 12 mm. Green sleeve and gold lettering follow the exact manufacturer specification; shades, stripe, proportions and finish are illustrative. Value, voltage and GR marking layout are illustrative; exact typography and production artwork are unverified.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step)
+
+Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

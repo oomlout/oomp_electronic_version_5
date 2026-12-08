@@ -5,7 +5,13 @@
 Diode KBP206 KBP is an OOMP electronic diode definition. It uses the kbp package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![Diode KBP206 KBP pinout](data/working_svg_square_pins.svg)
+![Diode KBP206 KBP studio render](data/display_render/render.png)
+
+Procedural KBP body is 14.0 x 10.6 x 3.2 mm with 3.81 mm lead pitch and 13.2 mm projection. The bevel and lead details are illustrative. Source 10 x 5 mm dimensions appear to be placeholders and no footprint is selected. Display illustration only; not manufacturing CAD or a PCB footprint. Part identifier and +, ~, ~, - polarity labels follow the family drawing; typeface, exact placement, finish and production details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_mdd_kbp.py)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 

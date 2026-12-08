@@ -9,9 +9,10 @@ IC Converter Thermocouple To Digital Converter TSSOP_14 is an OOMP electronic ic
 
 Illustrative KiCad TSSOP-14 model measures 1.0 mm high; Catalogue lists 1.2 mm height and no footprint; manufacturer and exact MPN fields are absent, so MAX31856MUD+ is a represented example. Not a verified mechanical model. MAX31856 is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_14` |
 | 14 | `maxim` |
 | 15 | `max31856` |
+
 
 
 
@@ -88,9 +90,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/max31856.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

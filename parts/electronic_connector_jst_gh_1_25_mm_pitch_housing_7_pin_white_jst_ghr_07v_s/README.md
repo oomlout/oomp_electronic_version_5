@@ -5,7 +5,13 @@
 JST GH 1.25 mm 7-position white housing (GHR-07V-S) is an OOMP electronic connector definition. It uses the jst gh package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.7 mm.
 
 
+![JST GH 1.25 mm 7-position white housing (GHR-07V-S) studio render](data/display_render/render.png)
 
+Drawing-based GHR-07V-S housing reference with illustrative natural-white PBT. Cavities, taper and the positive latch are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_gh_housing.py)
+
+Model credit: Existing drawing-based OOMP reference and display adapter. Project source; display-only geometry.
 
 
 

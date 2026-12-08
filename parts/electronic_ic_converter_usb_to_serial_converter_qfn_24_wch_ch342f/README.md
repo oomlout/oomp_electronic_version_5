@@ -9,9 +9,10 @@ IC Converter Usb To Serial Converter QFN_24 is an OOMP electronic ic definition.
 
 KiCad QFN-24 model has 4.0 x 4.0 mm body, 0.77 mm height and 0.5 mm pitch. WCH confirms body size and an exposed ground pad, which contradicts the source note claiming no pad. Source manufacturer and part number are missing and identity is inferred from catalogue ID. Pad dimensions and marking remain unverified; not a verified mechanical model or footprint. CH342F is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_24` |
 | 14 | `wch` |
 | 15 | `ch342f` |
+
 
 
 
@@ -98,9 +100,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.wch-ic.com/downloads/CH342DS1_PDF.html)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

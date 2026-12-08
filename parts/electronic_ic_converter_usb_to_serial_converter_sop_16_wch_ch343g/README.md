@@ -9,9 +9,10 @@ IC Converter Usb To Serial Converter SOP_16 is an OOMP electronic ic definition.
 
 Illustrative KiCad SOIC-16 model is 1.75 mm high. Catalogue lists 10 x 4 x 1.75 mm without footprint; manufacturer and MPN are inferred from the catalogue ID. This is not a verified PCB footprint. CH343G is an illustrative family identifier; the exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sop_16` |
 | 14 | `wch` |
 | 15 | `ch343g` |
+
 
 
 
@@ -90,9 +92,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.wch-ic.com/downloads/CH343DS1_PDF.html)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

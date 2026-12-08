@@ -5,7 +5,13 @@
 Capacitor 91 pF 0603 is an OOMP electronic capacitor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
 
 
-![Capacitor 91 pF 0603 pinout](data/working_svg_square_pins.svg)
+![Capacitor 91 pF 0603 studio render](data/display_render/render.png)
+
+Generic KiCad nominal 0603 MLCC geometry with illustrative ceramic colour and metallic terminations; represents the selected Fenghua part. Dimensions and ratings were checked against a secondary supplier listing; the original drawing was not independently accessed. Unmarked body is an illustration: this exact part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

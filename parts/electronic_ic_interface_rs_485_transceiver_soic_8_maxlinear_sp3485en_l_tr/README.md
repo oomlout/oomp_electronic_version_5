@@ -9,9 +9,10 @@ IC SP3485EN-L/TR SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 
 
 Illustrative KiCad SOIC-8 model measures 1.75 mm high; catalogue height is unspecified. Not a verified manufacturer mechanical model. SP3485 is an illustrative family identifier; exact physical marking for this orderable is not confirmed. Suffix, logo and variable date/lot codes are omitted; typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8` |
 | 14 | `maxlinear` |
 | 15 | `sp3485en_l_tr` |
+
 
 
 

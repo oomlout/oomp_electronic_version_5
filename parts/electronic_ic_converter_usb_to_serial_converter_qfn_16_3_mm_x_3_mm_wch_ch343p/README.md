@@ -9,9 +9,10 @@ IC CH343P QFN 16 3 MM X 3 MM is an OOMP electronic ic definition. It uses the qf
 
 KiCad QFN-16 model has 3.0 x 3.0 mm body, 0.77 mm overall height and 0.5 mm pitch. WCH confirms body size and pitch; catalogue manufacturer is missing and WCH is inferred. Manufacturer height and exposed pad details remain unverified. Not a verified mechanical model or footprint. CH343P is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_16_3_mm_x_3_mm` |
 | 14 | `wch` |
 | 15 | `ch343p` |
+
 
 
 
@@ -97,6 +99,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

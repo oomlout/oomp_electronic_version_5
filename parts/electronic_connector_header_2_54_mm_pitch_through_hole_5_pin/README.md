@@ -1,7 +1,7 @@
 # Connector Header PH2.54-1X5P-H25
 
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 
 ## Summary
@@ -10,6 +10,14 @@ AI-generated CAD reference and instructions. Errors possible.
 Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 mm square insulator, 0.64 mm square contacts, 6.1 mm mating ends and 3 mm tails.
 
 
+
+![Connector Header PH2.54-1X5P-H25 studio render](data/display_render/render.png)
+
+Generic KiCad five-position header shown with black body and illustrative gold contacts. The manufacturer drawing identifies gold-flash contacts, a 2.5 mm insulator, 6 mm mating pins and 3 mm tails. The model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

@@ -5,7 +5,13 @@
 Capacitor 6800 uF 25 V Electrolytic 18 mm diameter x 30 mm tall is an OOMP electronic capacitor definition. It uses the 18 mm diameter 30 mm tall package or form factor. Its nominal drawing size is 18.0 &#x00D7; 18.0 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 6800 uF 25 V Electrolytic 18 mm diameter x 30 mm tall pinout](data/working_svg_square_pins.svg)
+![Capacitor 6800 uF 25 V Electrolytic 18 mm diameter x 30 mm tall studio render](data/display_render/render.png)
+
+Illustrative KiCad radial model with the straight sleeve extended to 30 mm, leaving ends and leads unchanged. The black sleeve and white printing follow the manufacturer code; stripe, shades and finish are illustrative. Supplier temperature information conflicts with the source record. Value, voltage and series text are illustrative; exact typography and production artwork are unverified.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D18.0mm_P7.50mm.step)
+
+Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

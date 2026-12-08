@@ -5,7 +5,13 @@
 Diode BAT54C SOT-23 is an OOMP electronic diode definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.6 mm.
 
 
-![Diode BAT54C SOT-23 pinout](data/working_svg_square_pins.svg)
+![Diode BAT54C SOT-23 studio render](data/display_render/render.png)
+
+KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm for display; the JSCJ family drawing permits 0.90&#x2013;1.15 mm height. The local JCST PDF is from a different manufacturer and does not verify JSCJ markings. Finish and fine details are illustrative; not a manufacturing model or footprint. KL3 is an illustrative JCST family code from a different manufacturer; the exact JSCJ marking is unverified. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

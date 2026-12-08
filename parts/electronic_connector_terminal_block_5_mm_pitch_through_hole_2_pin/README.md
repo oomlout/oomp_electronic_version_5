@@ -5,7 +5,13 @@
 Connector Terminal Block WJ127-5.0-02P-14-00A is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm. The definition includes 2 documented pins.
 
 
-![Connector Terminal Block WJ127-5.0-02P-14-00A top view](data/working_svg_top.svg)
+![Connector Terminal Block WJ127-5.0-02P-14-00A studio render](data/display_render/render.png)
+
+Drawing-based green WJ127 terminal illustration: nominal 10 x 8.12 x 10.14 mm body, 5 mm pitch and 4.2 mm pin projection. Recesses, wire openings, screw slots, cages, green shade and finish are illustrative. Source width 5 mm differs from the drawing depth 8.12 mm; the selected KiCad Phoenix model is a different manufacturer and size. Display illustration only; not manufacturing CAD or a PCB footprint. Deliberately unmarked illustration; no logo or contact numbering is established by the drawing.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_kangnex_wj127_2p.py)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 

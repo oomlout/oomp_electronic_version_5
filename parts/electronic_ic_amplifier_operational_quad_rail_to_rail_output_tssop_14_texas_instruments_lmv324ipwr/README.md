@@ -9,9 +9,10 @@ IC LMV324IPWR TSSOP 14 is an OOMP electronic ic definition. It uses the tssop 14
 
 Illustrative KiCad TSSOP-14 model has 1.0 mm height versus TI 1.2 mm maximum. Catalogue 5.0 x 6.4 mm omits width reference, height and footprint; 6.4 mm matches lead span, not nominal 4.4 mm body width. Not a verified footprint. TI lists MV324I as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_14` |
 | 14 | `texas_instruments` |
 | 15 | `lmv324ipwr` |
+
 
 
 
@@ -94,6 +96,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

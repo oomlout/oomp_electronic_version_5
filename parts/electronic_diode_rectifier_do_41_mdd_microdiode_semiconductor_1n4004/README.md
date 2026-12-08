@@ -5,7 +5,13 @@
 Diode 1N4004 DO-41 is an OOMP electronic diode definition. It uses the do 41 package or form factor. Its nominal drawing size is 5.2 &#x00D7; 2.7 mm. The definition includes 2 documented pins.
 
 
-![Diode 1N4004 DO-41 pinout](data/working_svg_square_pins.svg)
+![Diode 1N4004 DO-41 studio render](data/display_render/render.png)
+
+KiCad DO-41 model has bent leads at 10.16 mm pitch; the manufacturer drawing shows straight leads. Its approximately 0.80 mm lead diameter exceeds the 0.65 mm drawing maximum by 0.15 mm. The source drawing for non-G versions calls the package A-405. Display illustration only; not manufacturing CAD or a footprint. 1N4004 is an illustrative partial identifier from MDD family markings; the MDD logo and production details are omitted. Typeface, placement and stripe width are illustrative. No local PDF is stored for this entry; see family evidence.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

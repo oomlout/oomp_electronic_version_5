@@ -5,7 +5,13 @@
 Fuse Resettable 1206 is an OOMP electronic fuse definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
 
 
-![Fuse Resettable 1206 pinout](data/working_svg_square_pins.svg)
+![Fuse Resettable 1206 studio render](data/display_render/render.png)
+
+Generic KiCad 1206 fuse model with 3.20 x 1.60 x 0.55 mm bounds; the exact device height is not established. The source has no manufacturer, MPN, rating or datasheet; Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Fuse.3dshapes/Fuse_1206_3216Metric.step)
+
+Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

@@ -5,7 +5,13 @@
 IC OP07CDR SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
-![IC OP07CDR SOIC 8 pinout](data/working_svg_square_pins.svg)
+![IC OP07CDR SOIC 8 studio render](data/display_render/render.png)
+
+Illustrative KiCad SOIC-8 model; TI D0008A drawing specifies 1.75 mm maximum height. Inspect pin-one and text orientation. TI lists OP07C as the package marking. Typeface, placement, logos and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

@@ -5,7 +5,13 @@
 Capacitor 22 nF 0805 is an OOMP electronic capacitor definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 22 nF 0805 pinout](data/working_svg_square_pins.svg)
+![Capacitor 22 nF 0805 studio render](data/display_render/render.png)
+
+Generic KiCad 0805 model scaled to the Samsung part&#x2019;s 0.65 mm nominal height. The existing source lists 1.25 mm height and requires catalogue review. Shape details, ceramic colour and metallic terminations are illustrative. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

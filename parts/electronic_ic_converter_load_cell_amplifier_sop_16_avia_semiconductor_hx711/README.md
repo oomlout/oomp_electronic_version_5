@@ -9,9 +9,10 @@ IC Converter Load Cell Amplifier SOP_16 is an OOMP electronic ic definition. It 
 
 Illustrative KiCad SOIC-16 model scaled from 1.75 mm to 1.50 mm height, within manufacturer 1.2&#x2013;1.6 mm thickness range. Catalogue lists 9.9 x 3.9 mm without height or footprint; manufacturer and MPN are absent and AVIA HX711 identity is inferred from the ID. Not a verified mechanical model or footprint. HX711 is an illustrative family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sop_16` |
 | 14 | `avia_semiconductor` |
 | 15 | `hx711` |
+
 
 
 

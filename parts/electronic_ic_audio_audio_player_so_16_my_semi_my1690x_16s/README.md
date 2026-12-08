@@ -9,9 +9,10 @@ IC Audio Audio Player SO_16 is an OOMP electronic ic definition. It uses the so 
 
 Illustrative KiCad SOIC-16 model scaled from 1.75 mm to 1.65 mm height, within manual 1.30&#x2013;1.70 mm range. Catalogue height 1.75 mm exceeds this maximum; manufacturer and MPN fields absent. Shenzhen Maiyou identity is inferred, and relation to MY Semi in catalogue ID is unconfirmed. Not a verified mechanical model or footprint. MY1690X is an illustrative family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `so_16` |
 | 14 | `my_semi` |
 | 15 | `my1690x_16s` |
+
 
 
 

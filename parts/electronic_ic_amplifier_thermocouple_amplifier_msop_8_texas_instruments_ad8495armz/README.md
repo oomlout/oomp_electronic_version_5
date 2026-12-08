@@ -9,9 +9,10 @@ IC Amplifier Thermocouple Amplifier MSOP_8 is an OOMP electronic ic definition. 
 
 Illustrative KiCad MSOP-8 model is 0.95 mm high; manufacturer drawing specifies 1.10 mm maximum and catalogue specifies 1.1 mm. Manufacturer and MPN fields are absent; catalogue ID incorrectly names Texas Instruments, whereas AD8495ARMZ is an Analog Devices example. This is not a verified mechanical model or footprint. Analog Devices lists Y33 for AD8495ARMZ; additional production marks are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `msop_8` |
 | 14 | `texas_instruments` |
 | 15 | `ad8495armz` |
+
 
 
 

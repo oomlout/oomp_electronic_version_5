@@ -5,7 +5,13 @@
 Crystal 10 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It uses the hc 49s package or form factor. Its nominal drawing size is 11.5 &#x00D7; 4.5 mm. The definition includes 2 documented pins.
 
 
-![Crystal 10 MHz 20 pF HC_49S 2-pin pinout](data/working_svg_square_pins.svg)
+![Crystal 10 MHz 20 pF HC_49S 2-pin studio render](data/display_render/render.png)
+
+Low-profile oval metal HC-49US can with two leads based on the YXC family drawing. Can curvature, flange and finish are illustrative; frequency marking is illustrative and logo omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Frequency inscription, ink and placement are illustrative; exact production marking is unknown.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_yxc_hc49us.py)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
 
 
 

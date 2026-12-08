@@ -5,7 +5,13 @@
 Diode FR107 DO-41 is an OOMP electronic diode definition. It uses the do 41 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![Diode FR107 DO-41 pinout](data/working_svg_square_pins.svg)
+![Diode FR107 DO-41 studio render](data/display_render/render.png)
+
+KiCad DO-41 model has bent leads at 10.16 mm pitch; the manufacturer drawing shows straight leads at least 25.4 mm long. Display illustration only; not manufacturing CAD or a PCB footprint. The source 10 x 5 mm dimensions are placeholders and no KiCad footprint is selected. FR107 is an illustrative partial identifier from the MDD family marking; the MDD logo is omitted. Typeface, placement and stripe width are illustrative. No local FR107 PDF is stored; the FR104 family PDF covers it.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

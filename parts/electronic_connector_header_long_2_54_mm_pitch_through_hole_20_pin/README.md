@@ -1,7 +1,7 @@
 # Long equal-pin header, 20 positions, 2.54 mm pitch
 
 
-AI-generated CAD reference and instructions. Errors possible.
+Display render and reference-model instructions. Geometry limitations are described below.
 
 
 ## Summary
@@ -10,6 +10,14 @@ AI-generated CAD reference and instructions. Errors possible.
 Long single-row 2.54 mm breakaway header with equal 6.25 mm exposed pins on both sides. The insulator is 2.5 mm thick and the pins are 15 mm long overall, with a 0.64 mm square section.
 
 
+
+![Long equal-pin header, 20 positions, 2.54 mm pitch studio render](data/display_render/render.png)
+
+Existing drawing-based equal-pin model rendered with black housing and illustrative gold contacts. HOAUC drawing is a family reference; exact manufacturer and finish are unspecified. Snap grooves and pin bevels are illustrative. Display only. Unmarked generic illustration.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_long_header.py)
+
+Model credit: Existing catalogue STEP and project display adapter. Project source; display-only geometry.
 
 
 

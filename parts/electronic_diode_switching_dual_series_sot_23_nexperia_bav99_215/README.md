@@ -5,7 +5,13 @@
 Diode BAV99,215 SOT-23 is an OOMP electronic diode definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
 
 
-![Diode BAV99,215 SOT-23 pinout](data/working_svg_square_pins.svg)
+![Diode BAV99,215 SOT-23 studio render](data/display_render/render.png)
+
+KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm for display; the Nexperia sheet lists a nominal 1.0 mm body height. Finish and fine details are illustrative; not a manufacturing model or footprint. Nexperia specifies A7 followed by a variable manufacturing-site code, which is omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

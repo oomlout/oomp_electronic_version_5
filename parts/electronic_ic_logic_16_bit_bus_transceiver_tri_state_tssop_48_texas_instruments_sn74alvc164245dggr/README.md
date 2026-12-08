@@ -9,9 +9,10 @@ IC SN74ALVC164245DGGR TSSOP 48 is an OOMP electronic ic definition. It uses the 
 
 Illustrative KiCad TSSOP-48 model is 1.0 mm high; catalogue lists 1.1 mm and TI DGG0048A maximum is 1.2 mm. This is not a verified mechanical model. TI lists ALVC164245 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-48_6.1x12.5mm_P0.5mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-48_6.1x12.5mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_48` |
 | 14 | `texas_instruments` |
 | 15 | `sn74alvc164245dggr` |
+
 
 
 
@@ -130,6 +132,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

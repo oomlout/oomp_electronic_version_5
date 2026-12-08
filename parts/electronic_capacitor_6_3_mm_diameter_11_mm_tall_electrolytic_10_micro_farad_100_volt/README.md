@@ -5,7 +5,13 @@
 Capacitor 10 uF 100 V Electrolytic 6.3 mm diameter x 11 mm tall is an OOMP electronic capacitor definition. It uses the 6 3 mm diameter 11 mm tall package or form factor. Its nominal drawing size is 6.3 &#x00D7; 6.3 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 10 uF 100 V Electrolytic 6.3 mm diameter x 11 mm tall pinout](data/working_svg_square_pins.svg)
+![Capacitor 10 uF 100 V Electrolytic 6.3 mm diameter x 11 mm tall studio render](data/display_render/render.png)
+
+Illustrative KiCad radial model with straight sleeve extended to 11 mm, leaving ends and leads unchanged. Sleeve, stripe, shape and finish may differ. The supplier temperature rating conflicts with the source record. Value, voltage and series are illustrative; exact printing, logo and production code are unverified.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step)
+
+Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

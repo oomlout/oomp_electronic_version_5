@@ -5,7 +5,13 @@
 Capacitor 2.7 pF 0402 is an OOMP electronic capacitor definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm.
 
 
-![Capacitor 2.7 pF 0402 pinout](data/working_svg_square_pins.svg)
+![Capacitor 2.7 pF 0402 studio render](data/display_render/render.png)
+
+Generic KiCad nominal 0402 MLCC geometry matches the selected Fenghua part dimensions; ceramic colour and metallic terminations are illustrative. The source record omits tolerance; a secondary listing specifies &#x00B1;0.25 pF. Dimensions were reported by a secondary distributor; the original manufacturer drawing was not independently accessed. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

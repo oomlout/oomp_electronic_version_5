@@ -9,9 +9,10 @@ IC CP2102-GMR QFN 28 5 MM X 5 MM is an OOMP electronic ic definition. It uses th
 
 KiCad QFN-28 model has 5.0 x 5.0 mm body and 0.92 mm overall height; Silicon Labs specifies 0.80 to 1.00 mm overall height and 0.5 mm pitch. Catalogue omits height. Surface and marking remain illustrative; not a verified mechanical model or footprint. CP2102 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_28_5_mm_x_5_mm` |
 | 14 | `silicon_labs` |
 | 15 | `cp2102_gmr` |
+
 
 
 
@@ -110,6 +112,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

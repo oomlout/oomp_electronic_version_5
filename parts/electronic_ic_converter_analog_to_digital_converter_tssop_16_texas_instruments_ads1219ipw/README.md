@@ -9,9 +9,10 @@ IC Converter Analog To Digital Converter TSSOP_16 is an OOMP electronic ic defin
 
 TI ADS1219IPW manufacturer example: the source ID names the part but source manufacturer and manufacturer part number fields are absent. Generic KiCad TSSOP-16 model measures 1.1 mm high; source lists 1.2 mm and TI PW0016A allows up to 1.2 mm. Texas Instruments lists ADS1219 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_16` |
 | 14 | `texas_instruments` |
 | 15 | `ads1219ipw` |
+
 
 
 
