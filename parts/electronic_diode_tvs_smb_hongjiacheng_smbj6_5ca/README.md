@@ -10,6 +10,7 @@ Diode SMBJ6.5CA SMB is an OOMP electronic diode definition. It uses the smb pack
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode SMBJ6.5CA SMB is an OOMP electronic diode definition. It uses the smb pack
 | 4 | `smb` |
 | 14 | `hongjiacheng` |
 | 15 | `smbj6_5ca` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode SMBJ6.5CA SMB is an OOMP electronic diode definition. It uses the smb pack
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

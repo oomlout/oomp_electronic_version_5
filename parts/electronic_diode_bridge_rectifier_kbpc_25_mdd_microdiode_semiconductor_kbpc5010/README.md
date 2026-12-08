@@ -10,6 +10,7 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 | 4 | `kbpc_25` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `kbpc5010` |
+
 
 
 
@@ -79,6 +81,7 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

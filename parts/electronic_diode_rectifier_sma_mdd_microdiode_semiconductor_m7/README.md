@@ -10,6 +10,7 @@ Diode M7 SMA is an OOMP electronic diode definition. It uses the sma package or 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode M7 SMA is an OOMP electronic diode definition. It uses the sma package or 
 | 4 | `sma` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `m7` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode M7 SMA is an OOMP electronic diode definition. It uses the sma package or 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

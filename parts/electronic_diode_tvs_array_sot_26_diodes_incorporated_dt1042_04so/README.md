@@ -10,6 +10,7 @@ Diode DT1042-04SO SOT-26 is an OOMP electronic diode definition. It uses the sot
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode DT1042-04SO SOT-26 is an OOMP electronic diode definition. It uses the sot
 | 4 | `sot_26` |
 | 14 | `diodes_incorporated` |
 | 15 | `dt1042_04so` |
+
 
 
 

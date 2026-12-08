@@ -10,6 +10,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 12 pin Screw Terminal 1X12 P3
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 12 pin Screw Terminal 1X12 P3
 | 5 | `through_hole` |
 | 6 | `12_pin` |
 | 15 | `screw_terminal_1x12_p3_5_mm` |
+
 
 
 

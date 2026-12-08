@@ -10,6 +10,7 @@ Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It use
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It use
 | 5 | `9_pin` |
 | 14 | `rocketscream` |
 | 15 | `micro_usb` |
+
 
 
 
@@ -83,9 +85,11 @@ Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It use
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://github.com/rocketscream/RocketScreamKicadLibrary/blob/master/RocketScreamKicadLibrary.pretty/MICRO-USB.kicad_mod)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

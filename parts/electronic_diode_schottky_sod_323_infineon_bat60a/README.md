@@ -10,6 +10,7 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 | 4 | `sod_323` |
 | 14 | `infineon` |
 | 15 | `bat60a` |
+
 
 
 

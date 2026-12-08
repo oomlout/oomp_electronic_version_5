@@ -10,6 +10,7 @@ Crystal 7.3728 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definiti
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Crystal 7.3728 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definiti
 | 6 | `7_3728_mhz` |
 | 7 | `20_pf` |
 | 8 | `70_ohm_esr` |
+
 
 
 
@@ -79,6 +81,7 @@ Crystal 7.3728 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definiti
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

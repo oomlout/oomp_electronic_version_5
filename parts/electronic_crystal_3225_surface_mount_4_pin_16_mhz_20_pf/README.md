@@ -10,6 +10,7 @@ Crystal 16 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It use
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Crystal 16 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It use
 | 5 | `4_pin` |
 | 6 | `16_mhz` |
 | 7 | `20_pf` |
+
 
 
 

@@ -10,6 +10,7 @@ Crystal 5 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It us
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Crystal 5 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It us
 | 6 | `5_mhz` |
 | 7 | `20_pf` |
 | 8 | `80_ohm_esr` |
+
 
 
 
@@ -79,6 +81,7 @@ Crystal 5 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It us
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Crystal 26 MHz 20 pF 2016 4-pin is an OOMP electronic crystal definition. It use
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -34,6 +35,7 @@ Crystal 26 MHz 20 pF 2016 4-pin is an OOMP electronic crystal definition. It use
 | 7 | `20_pf` |
 | 14 | `txc` |
 | 15 | `nx3225gd` |
+
 
 
 

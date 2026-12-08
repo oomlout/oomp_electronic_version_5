@@ -5,11 +5,12 @@
 JST XH crimp socket 28&#x2013;22 AWG, tin (SXH-001T-P0.6) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 6.1 &#x00D7; 1.95 mm. The definition includes 1 documented pin.
 
 
-![JST XH crimp socket 28&#x2013;22 AWG, tin (SXH-001T-P0.6) top view](data/working_svg_top.svg)
+
 
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
+
 
 
 
@@ -44,11 +45,18 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 ## 3D reference model
 
+
 ![JST XH crimp socket 28&#x2013;22 AWG, tin (SXH-001T-P0.6) 3D reference render](data/model_3d_render.png)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
+
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
 
 
 
@@ -167,6 +175,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

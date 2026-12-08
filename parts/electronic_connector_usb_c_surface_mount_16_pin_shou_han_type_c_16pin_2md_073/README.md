@@ -10,6 +10,7 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 | 5 | `16_pin` |
 | 14 | `shou_han` |
 | 15 | `type_c_16pin_2md_073` |
+
 
 
 
@@ -97,6 +99,7 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073)
@@ -136,7 +139,6 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 | **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
-| **Archived KiCad footprint** | — | [KICAD_MOD](data/kicad/previous_generated/710ae2b1d0dbd04f873c3e380963dd274bb4c528f53e4d594bd7c62a2734d751/machine_solder/electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073.kicad_mod) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

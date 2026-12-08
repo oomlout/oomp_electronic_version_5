@@ -10,6 +10,7 @@ Connector Terminal Block 5 mm pitch through-hole 6 pin Screw Terminal 1X06 P5 Mm
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Terminal Block 5 mm pitch through-hole 6 pin Screw Terminal 1X06 P5 Mm
 | 5 | `through_hole` |
 | 6 | `6_pin` |
 | 15 | `screw_terminal_1x06_p5_mm` |
+
 
 
 

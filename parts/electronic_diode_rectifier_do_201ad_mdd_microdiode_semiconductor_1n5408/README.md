@@ -9,9 +9,10 @@ Diode 1N5408 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 
 KiCad DO-201AD model has bent leads at 12.70 mm pitch; manufacturer drawing shows straight leads. Model width is 5.22 mm, within the drawing body diameter range. Source 10 x 5 mm dimensions and missing footprint do not match the manufacturer drawing. Display illustration only; not manufacturer CAD or PCB footprint. 1N5408 is the documented identifier, with MDD logo omitted; actual typography and placement are illustrative. The family PDF is stored with 1N5401.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-201AD_P12.70mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-201AD_P12.70mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 

@@ -10,6 +10,7 @@ Connector Rf Cable Assembly Ipx To Sma Ipx Connector With Sma is an OOMP electro
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Connector Rf Cable Assembly Ipx To Sma Ipx Connector With Sma is an OOMP electro
 | 3 | `rf_cable_assembly` |
 | 7 | `ipx_to_sma` |
 | 15 | `ipx_connector_with_sma` |
+
 
 
 

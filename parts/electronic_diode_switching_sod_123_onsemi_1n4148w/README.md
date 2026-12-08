@@ -10,6 +10,7 @@ Diode Switching SOD-123 is an OOMP electronic diode definition. It uses the sod 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode Switching SOD-123 is an OOMP electronic diode definition. It uses the sod 
 | 4 | `sod_123` |
 | 14 | `onsemi` |
 | 15 | `1n4148w` |
+
 
 
 

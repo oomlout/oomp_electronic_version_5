@@ -10,6 +10,7 @@ Crystal 3.57954 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. I
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Crystal 3.57954 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. I
 | 5 | `4_pin` |
 | 6 | `3_579545_mhz` |
 | 7 | `20_pf` |
+
 
 
 

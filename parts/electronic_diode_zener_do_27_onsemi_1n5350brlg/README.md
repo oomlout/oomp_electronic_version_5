@@ -10,6 +10,7 @@ Diode 1N5350BRLG DO-27 is an OOMP electronic diode definition. It uses the do 27
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode 1N5350BRLG DO-27 is an OOMP electronic diode definition. It uses the do 27
 | 4 | `do_27` |
 | 14 | `onsemi` |
 | 15 | `1n5350brlg` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode 1N5350BRLG DO-27 is an OOMP electronic diode definition. It uses the do 27
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

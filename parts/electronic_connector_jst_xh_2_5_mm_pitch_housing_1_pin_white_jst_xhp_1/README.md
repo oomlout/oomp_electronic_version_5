@@ -5,17 +5,12 @@
 JST XH 2.5 mm 1-position white housing (XHP-1) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 4.8 &#x00D7; 7.75 mm.
 
 
-![JST XH 2.5 mm 1-position white housing (XHP-1) studio render](data/display_render/render.png)
 
-Drawing-based XHP-1 single-circuit housing with illustrative natural-white PA 6. The latch, cavity and edge details are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_xhp1.py)
-
-Model credit: OOMP drawing-based procedural reconstruction. Project source; display-only geometry.
 
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
+
 
 
 
@@ -48,14 +43,14 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 ## 3D reference model
 
 
-[Archived earlier reference render](data/archive/model_3d_render.png) · [Original render provenance](data/archive/model_3d_source.yaml)
+![JST XH 2.5 mm 1-position white housing (XHP-1) 3D reference render](data/model_3d_render.png)
 
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
 
 
-The earlier STEP is a simplified reference and does not include the distinctive single-circuit latch shown in the studio render. The studio model is a separate display-only reconstruction.
+OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
 
 
 

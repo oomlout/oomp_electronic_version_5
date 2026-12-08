@@ -10,6 +10,7 @@ Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connect
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connect
 | 3 | `micro_sd` |
 | 7 | `push_push` |
 | 15 | `micro_sd_external_pin` |
+
 
 
 

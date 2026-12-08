@@ -10,6 +10,7 @@ Diode FR307 DO-201AD is an OOMP electronic diode definition. It uses the do 201a
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode FR307 DO-201AD is an OOMP electronic diode definition. It uses the do 201a
 | 4 | `do_201ad` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `fr307` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode FR307 DO-201AD is an OOMP electronic diode definition. It uses the do 201a
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

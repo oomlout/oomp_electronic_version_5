@@ -10,6 +10,7 @@ Diode SF28 Tape DO-15 is an OOMP electronic diode definition. It uses the do 15 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode SF28 Tape DO-15 is an OOMP electronic diode definition. It uses the do 15 
 | 4 | `do_15` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `sf28_tape` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode SF28 Tape DO-15 is an OOMP electronic diode definition. It uses the do 15 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

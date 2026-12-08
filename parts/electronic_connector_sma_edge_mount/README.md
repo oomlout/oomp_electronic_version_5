@@ -10,6 +10,7 @@ Connector Sma Edge Mount is an OOMP electronic connector definition. It uses the
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ Connector Sma Edge Mount is an OOMP electronic connector definition. It uses the
 | 2 | `connector` |
 | 3 | `sma` |
 | 4 | `edge_mount` |
+
 
 
 

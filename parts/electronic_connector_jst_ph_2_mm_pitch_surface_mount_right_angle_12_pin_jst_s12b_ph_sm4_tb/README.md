@@ -10,6 +10,7 @@ Connector JST Ph S12B-PH-SM4-TB is an OOMP electronic connector definition. It u
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Connector JST Ph S12B-PH-SM4-TB is an OOMP electronic connector definition. It u
 | 6 | `12_pin` |
 | 14 | `jst` |
 | 15 | `s12b_ph_sm4_tb` |
+
 
 
 
@@ -86,6 +88,7 @@ Connector JST Ph S12B-PH-SM4-TB is an OOMP electronic connector definition. It u
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

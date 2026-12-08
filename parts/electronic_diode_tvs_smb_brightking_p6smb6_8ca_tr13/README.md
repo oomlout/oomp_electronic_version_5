@@ -10,6 +10,7 @@ Diode P6SMB6.8CA/TR13 SMB is an OOMP electronic diode definition. It uses the sm
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode P6SMB6.8CA/TR13 SMB is an OOMP electronic diode definition. It uses the sm
 | 4 | `smb` |
 | 14 | `brightking` |
 | 15 | `p6smb6_8ca_tr13` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode P6SMB6.8CA/TR13 SMB is an OOMP electronic diode definition. It uses the sm
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

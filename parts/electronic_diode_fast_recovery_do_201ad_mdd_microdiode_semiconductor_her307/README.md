@@ -10,6 +10,7 @@ Diode HER307 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode HER307 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 | 4 | `do_201ad` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `her307` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode HER307 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

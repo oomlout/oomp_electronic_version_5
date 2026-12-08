@@ -10,6 +10,7 @@ Connector U Fl surface-mount I Pex U Fl R SMT 1 is an OOMP electronic connector 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Connector U Fl surface-mount I Pex U Fl R SMT 1 is an OOMP electronic connector 
 | 4 | `surface_mount` |
 | 14 | `i_pex` |
 | 15 | `u_fl_r_smt_1` |
+
 
 
 

@@ -10,6 +10,7 @@ Connector Terminal Block 5 mm pitch through-hole 7 pin Screw Terminal 1X07 P5 Mm
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Terminal Block 5 mm pitch through-hole 7 pin Screw Terminal 1X07 P5 Mm
 | 5 | `through_hole` |
 | 6 | `7_pin` |
 | 15 | `screw_terminal_1x07_p5_mm` |
+
 
 
 

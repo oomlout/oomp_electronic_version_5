@@ -9,9 +9,10 @@ Diode ES2JB SMB is an OOMP electronic diode definition. It uses the smb package 
 
 KiCad SMB model has 5.30 x 3.55 x 2.15 mm bounds and cathode band; Source 10 x 5 mm dimensions conflict with the drawing. ES2JB lettering is illustrative because the manufacturer marking code is not established. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative ES2JB identifier; the manufacturer drawing does not establish a physical text marking.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMB.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMB.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `smb` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `es2jb` |
+
 
 
 
@@ -73,6 +75,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

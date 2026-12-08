@@ -5,11 +5,12 @@
 JST SH 1 mm 9-position white housing (SHR-09V-S-B) is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 12 &#x00D7; 5 mm.
 
 
-![JST SH 1 mm 9-position white housing (SHR-09V-S-B) top view](data/working_svg_top.svg)
+
 
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
+
 
 
 
@@ -42,11 +43,18 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 ## 3D reference model
 
+
 ![JST SH 1 mm 9-position white housing (SHR-09V-S-B) 3D reference render](data/model_3d_render.png)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
+
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
 
 
 
@@ -103,6 +111,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

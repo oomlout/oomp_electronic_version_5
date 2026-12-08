@@ -13,6 +13,7 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -36,6 +37,7 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 | 6 | `6_pin` |
 | 14 | `boomele_boom_precision_elec` |
 | 15 | `ph_6aw` |
+
 
 
 
@@ -86,6 +88,7 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

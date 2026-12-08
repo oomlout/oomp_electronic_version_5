@@ -10,6 +10,7 @@ Crystal 12 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It use
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Crystal 12 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It use
 | 5 | `4_pin` |
 | 6 | `12_mhz` |
 | 7 | `20_pf` |
+
 
 
 
@@ -101,7 +103,6 @@ Crystal 12 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It use
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
-| **Archived KiCad symbol** | — | [KICAD_SYM](data/kicad/previous_generated/9fda9ec5a99b9cd9697a5fe3b84beea33ed64e1856229406a0aaa06247b878c3/electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf.kicad_sym) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

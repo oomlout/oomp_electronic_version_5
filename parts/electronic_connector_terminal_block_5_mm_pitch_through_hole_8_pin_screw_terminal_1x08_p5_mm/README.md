@@ -10,6 +10,7 @@ Connector Terminal Block 5 mm pitch through-hole 8 pin Screw Terminal 1X08 P5 Mm
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Terminal Block 5 mm pitch through-hole 8 pin Screw Terminal 1X08 P5 Mm
 | 5 | `through_hole` |
 | 6 | `8_pin` |
 | 15 | `screw_terminal_1x08_p5_mm` |
+
 
 
 

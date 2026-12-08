@@ -10,6 +10,7 @@ Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 
 | 4 | `sod_523f` |
 | 14 | `onsemi` |
 | 15 | `1n4148wt` |
+
 
 
 
@@ -76,9 +78,11 @@ Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.lcsc.com/datasheet/C232841.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C232841.html)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

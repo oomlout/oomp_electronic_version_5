@@ -10,6 +10,7 @@ Crystal 19.0699 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition.
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Crystal 19.0699 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition.
 | 5 | `2_pin` |
 | 6 | `19_0699_mhz` |
 | 7 | `20_pf` |
+
 
 
 
@@ -78,6 +80,7 @@ Crystal 19.0699 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition.
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

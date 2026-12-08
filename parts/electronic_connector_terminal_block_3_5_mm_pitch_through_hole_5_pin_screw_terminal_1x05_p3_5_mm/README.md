@@ -10,6 +10,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 5 pin Screw Terminal 1X05 P3 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 5 pin Screw Terminal 1X05 P3 
 | 5 | `through_hole` |
 | 6 | `5_pin` |
 | 15 | `screw_terminal_1x05_p3_5_mm` |
+
 
 
 

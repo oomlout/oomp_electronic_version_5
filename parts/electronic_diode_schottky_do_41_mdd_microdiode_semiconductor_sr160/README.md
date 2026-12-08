@@ -10,6 +10,7 @@ Diode SR160 DO-41 is an OOMP electronic diode definition. It uses the do 41 pack
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode SR160 DO-41 is an OOMP electronic diode definition. It uses the do 41 pack
 | 4 | `do_41` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `sr160` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode SR160 DO-41 is an OOMP electronic diode definition. It uses the do 41 pack
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

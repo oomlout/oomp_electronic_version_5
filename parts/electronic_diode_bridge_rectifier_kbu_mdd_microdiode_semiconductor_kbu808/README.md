@@ -10,6 +10,7 @@ Diode KBU808 KBU is an OOMP electronic diode definition. It uses the kbu package
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode KBU808 KBU is an OOMP electronic diode definition. It uses the kbu package
 | 4 | `kbu` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `kbu808` |
+
 
 
 
@@ -79,6 +81,7 @@ Diode KBU808 KBU is an OOMP electronic diode definition. It uses the kbu package
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Diode 1N5819 DO-41 is an OOMP electronic diode definition. It uses the do 41 pac
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode 1N5819 DO-41 is an OOMP electronic diode definition. It uses the do 41 pac
 | 4 | `do_41` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `1n5819` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode 1N5819 DO-41 is an OOMP electronic diode definition. It uses the do 41 pac
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

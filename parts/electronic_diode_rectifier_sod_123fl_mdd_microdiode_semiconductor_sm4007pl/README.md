@@ -10,6 +10,7 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 | 4 | `sod_123fl` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `sm4007pl` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

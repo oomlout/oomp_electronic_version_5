@@ -10,6 +10,7 @@ Crystal 32.768 kHz 12.5 pF 3215 2-pin is an OOMP electronic crystal definition. 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Crystal 32.768 kHz 12.5 pF 3215 2-pin is an OOMP electronic crystal definition. 
 | 5 | `2_pin` |
 | 6 | `32_768_khz` |
 | 7 | `12_5_pf` |
+
 
 
 
@@ -77,6 +79,7 @@ Crystal 32.768 kHz 12.5 pF 3215 2-pin is an OOMP electronic crystal definition. 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Diode 6A10 R-6 is an OOMP electronic diode definition. It uses the r 6 package o
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode 6A10 R-6 is an OOMP electronic diode definition. It uses the r 6 package o
 | 4 | `r_6` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `6a10` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode 6A10 R-6 is an OOMP electronic diode definition. It uses the r 6 package o
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

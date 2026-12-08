@@ -10,6 +10,7 @@ Diode BAS40T-05 SOT-523 is an OOMP electronic diode definition. It uses the sot 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -38,6 +39,12 @@ Diode BAS40T-05 SOT-523 is an OOMP electronic diode definition. It uses the sot 
 
 
 
+## Purchasing notes
+
+Supplier research manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+
+
+
 
 
 
@@ -57,7 +64,6 @@ Diode BAS40T-05 SOT-523 is an OOMP electronic diode definition. It uses the sot 
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `BAS40T-05` |
-| LCSC | [`C51315104`](https://www.lcsc.com/product-detail/C51315104.html) |
 
 
 

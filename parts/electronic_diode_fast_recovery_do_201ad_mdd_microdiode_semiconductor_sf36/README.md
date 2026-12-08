@@ -10,6 +10,7 @@ Diode SF36 DO-201AD is an OOMP electronic diode definition. It uses the do 201ad
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode SF36 DO-201AD is an OOMP electronic diode definition. It uses the do 201ad
 | 4 | `do_201ad` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `sf36` |
+
 
 
 
@@ -77,6 +79,7 @@ Diode SF36 DO-201AD is an OOMP electronic diode definition. It uses the do 201ad
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Diode GBU808 GBU is an OOMP electronic diode definition. It uses the gbu package
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode GBU808 GBU is an OOMP electronic diode definition. It uses the gbu package
 | 4 | `gbu` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `gbu808` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode GBU808 GBU is an OOMP electronic diode definition. It uses the gbu package
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

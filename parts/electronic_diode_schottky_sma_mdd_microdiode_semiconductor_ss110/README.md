@@ -5,13 +5,8 @@
 Diode SS110 SMA is an OOMP electronic diode definition. It uses the sma package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.8 mm. The definition includes 2 documented pins.
 
 
-![Diode SS110 SMA studio render](data/display_render/render.png)
+![Diode SS110 SMA pinout](data/working_svg_square_pins.svg)
 
-KiCad SMA model is 5.0 x 2.7 x 2.22 mm overall, with the cathode band on the pin-1 side. Its body is approximately 0.06 mm longer than the drawing maximum. Fine details are illustrative; not manufacturing CAD or a footprint. SS110 is the family table identifier with the MDD logo omitted; actual typeface, placement and production details are illustrative. The family PDF is stored with SS14.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -37,6 +32,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `sma` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `ss110` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

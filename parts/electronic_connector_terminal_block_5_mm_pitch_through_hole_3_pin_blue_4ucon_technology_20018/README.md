@@ -10,6 +10,7 @@ Connector Terminal Block 20018 is an OOMP electronic connector definition. It us
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -34,6 +35,7 @@ Connector Terminal Block 20018 is an OOMP electronic connector definition. It us
 | 7 | `blue` |
 | 14 | `4ucon_technology` |
 | 15 | `20018` |
+
 
 
 

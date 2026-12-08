@@ -10,6 +10,7 @@ Diode KBPC1010 KBPC-8 is an OOMP electronic diode definition. It uses the kbpc 8
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode KBPC1010 KBPC-8 is an OOMP electronic diode definition. It uses the kbpc 8
 | 4 | `kbpc_8` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `kbpc1010` |
+
 
 
 
@@ -79,6 +81,7 @@ Diode KBPC1010 KBPC-8 is an OOMP electronic diode definition. It uses the kbpc 8
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

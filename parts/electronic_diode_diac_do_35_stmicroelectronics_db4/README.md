@@ -10,6 +10,7 @@ Diode DB4 DO-35 is an OOMP electronic diode definition. It uses the do 35 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode DB4 DO-35 is an OOMP electronic diode definition. It uses the do 35 packag
 | 4 | `do_35` |
 | 14 | `stmicroelectronics` |
 | 15 | `db4` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode DB4 DO-35 is an OOMP electronic diode definition. It uses the do 35 packag
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

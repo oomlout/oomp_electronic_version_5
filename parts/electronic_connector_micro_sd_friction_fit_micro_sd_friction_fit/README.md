@@ -10,6 +10,7 @@ Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic conn
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic conn
 | 3 | `micro_sd` |
 | 7 | `friction_fit` |
 | 15 | `micro_sd_friction_fit` |
+
 
 
 

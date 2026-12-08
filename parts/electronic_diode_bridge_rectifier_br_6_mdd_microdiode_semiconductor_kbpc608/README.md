@@ -10,6 +10,7 @@ Diode KBPC608 BR-6 is an OOMP electronic diode definition. It uses the br 6 pack
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode KBPC608 BR-6 is an OOMP electronic diode definition. It uses the br 6 pack
 | 4 | `br_6` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `kbpc608` |
+
 
 
 
@@ -79,6 +81,7 @@ Diode KBPC608 BR-6 is an OOMP electronic diode definition. It uses the br 6 pack
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

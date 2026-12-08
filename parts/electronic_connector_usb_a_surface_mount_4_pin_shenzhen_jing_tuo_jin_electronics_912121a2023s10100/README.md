@@ -10,6 +10,7 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 | 5 | `4_pin` |
 | 14 | `shenzhen_jing_tuo_jin_electronics` |
 | 15 | `912121a2023s10100` |
+
 
 
 
@@ -80,6 +82,7 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

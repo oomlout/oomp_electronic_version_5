@@ -10,6 +10,7 @@ Black Qwiic 4-pin right-angle connector (SparkFun PRT-14417) is an OOMP electron
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -34,6 +35,7 @@ Black Qwiic 4-pin right-angle connector (SparkFun PRT-14417) is an OOMP electron
 | 7 | `black` |
 | 14 | `jst` |
 | 15 | `sm04b_srss_tb` |
+
 
 
 
@@ -85,6 +87,7 @@ Rejected 2026-11-16. The standard JST supplier listing does not establish SparkF
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

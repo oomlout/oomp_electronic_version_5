@@ -5,13 +5,8 @@
 Connector JST Xh B6B-XH-A is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 17.4 &#x00D7; 5.75 mm. The definition includes 6 documented pins.
 
 
-![Connector JST Xh B6B-XH-A studio render](data/display_render/render.png)
+![Connector JST Xh B6B-XH-A top view](data/working_svg_top.svg)
 
-KiCad generic top-entry JST XH 6-position model with natural-white housing and tin-coloured contacts. Drawing body depth is 5.75 mm; model bounds match the drawing. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical.step)
-
-Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

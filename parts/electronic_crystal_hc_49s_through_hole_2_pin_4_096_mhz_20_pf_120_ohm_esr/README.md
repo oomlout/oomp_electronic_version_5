@@ -10,6 +10,7 @@ Crystal 4.096 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. I
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Crystal 4.096 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. I
 | 6 | `4_096_mhz` |
 | 7 | `20_pf` |
 | 8 | `120_ohm_esr` |
+
 
 
 
@@ -79,6 +81,7 @@ Crystal 4.096 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. I
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

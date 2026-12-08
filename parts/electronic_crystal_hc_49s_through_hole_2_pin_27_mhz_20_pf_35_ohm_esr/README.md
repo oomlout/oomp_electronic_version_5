@@ -10,6 +10,7 @@ Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It u
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It u
 | 6 | `27_mhz` |
 | 7 | `20_pf` |
 | 8 | `35_ohm_esr` |
+
 
 
 
@@ -79,6 +81,7 @@ Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It u
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

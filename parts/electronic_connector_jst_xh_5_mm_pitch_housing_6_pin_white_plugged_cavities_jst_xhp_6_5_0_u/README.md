@@ -19,6 +19,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -49,13 +50,15 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 ## 3D reference model
 
 
-[Archived earlier reference render](data/archive/model_3d_render.png) · [Original render provenance](data/archive/model_3d_source.yaml)
+![JST XH 5 mm 6-position white housing (XHP-6(5.0)-U) 3D reference render](data/model_3d_render.png)
 
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
 
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
 
 
 

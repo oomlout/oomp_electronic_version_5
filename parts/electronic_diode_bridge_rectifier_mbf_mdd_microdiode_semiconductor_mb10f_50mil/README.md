@@ -10,6 +10,7 @@ Diode MB10F-50MIL MBF is an OOMP electronic diode definition. It uses the mbf pa
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode MB10F-50MIL MBF is an OOMP electronic diode definition. It uses the mbf pa
 | 4 | `mbf` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `mb10f_50mil` |
+
 
 
 
@@ -79,6 +81,7 @@ Diode MB10F-50MIL MBF is an OOMP electronic diode definition. It uses the mbf pa
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

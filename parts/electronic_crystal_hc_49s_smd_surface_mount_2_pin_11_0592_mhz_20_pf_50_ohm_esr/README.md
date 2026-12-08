@@ -10,6 +10,7 @@ Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 | 6 | `11_0592_mhz` |
 | 7 | `20_pf` |
 | 8 | `50_ohm_esr` |
+
 
 
 
@@ -79,6 +81,7 @@ Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

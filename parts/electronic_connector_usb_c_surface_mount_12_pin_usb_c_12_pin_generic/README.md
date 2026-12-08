@@ -10,6 +10,7 @@ Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic 
 | 4 | `surface_mount` |
 | 5 | `12_pin` |
 | 15 | `usb_c_12_pin_generic` |
+
 
 
 

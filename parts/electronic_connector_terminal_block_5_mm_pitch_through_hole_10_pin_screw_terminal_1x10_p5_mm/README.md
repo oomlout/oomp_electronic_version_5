@@ -10,6 +10,7 @@ Connector Terminal Block 5 mm pitch through-hole 10 pin Screw Terminal 1X10 P5 M
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Terminal Block 5 mm pitch through-hole 10 pin Screw Terminal 1X10 P5 M
 | 5 | `through_hole` |
 | 6 | `10_pin` |
 | 15 | `screw_terminal_1x10_p5_mm` |
+
 
 
 

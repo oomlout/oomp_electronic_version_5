@@ -9,9 +9,10 @@ Diode RS1M (SMTonly) SMA is an OOMP electronic diode definition. It uses the sma
 
 KiCad SMA model has 5.0 x 2.7 x 2.22 mm bounds and cathode band; its body is about 0.06 mm longer than the drawing maximum. Source 10 x 5 mm dimensions conflict with the drawing. RS1M lettering is illustrative because the manufacturer marking code is not established. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative RS1M identifier; the manufacturer drawing does not establish a physical text marking.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `sma` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `rs1m` |
+
 
 
 
@@ -73,6 +75,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 12 pin Blue is an OOMP electr
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 12 pin Blue is an OOMP electr
 | 6 | `12_pin` |
 | 7 | `blue` |
 | 15 | `screw_terminal_1x12_p3_5_mm_blue` |
+
 
 
 

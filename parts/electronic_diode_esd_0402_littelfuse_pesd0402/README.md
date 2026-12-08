@@ -10,6 +10,7 @@ Diode PESD0402 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -38,6 +39,12 @@ Diode PESD0402 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 
 
 
+## Purchasing notes
+
+Supplier research manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+
+
+
 
 
 
@@ -57,7 +64,6 @@ Diode PESD0402 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `PESD0402` |
-| LCSC | [`C316059`](https://www.lcsc.com/product-detail/C316059.html) |
 
 
 

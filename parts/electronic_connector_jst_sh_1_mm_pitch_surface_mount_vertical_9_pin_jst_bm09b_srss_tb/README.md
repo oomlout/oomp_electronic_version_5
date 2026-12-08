@@ -9,9 +9,10 @@ Connector JST Sh BM09B-SRSS-TB is an OOMP electronic connector definition. It us
 
 KiCad generic top-entry JST SH 9-position model with natural-ivory housing and tin-coloured contacts. Housing height and depth match the drawing; stand-off differs by 0.02 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_BM09B-SRSS-TB_1x09-1MP_P1.00mm_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_BM09B-SRSS-TB_1x09-1MP_P1.00mm_Vertical.step)
 
 Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 

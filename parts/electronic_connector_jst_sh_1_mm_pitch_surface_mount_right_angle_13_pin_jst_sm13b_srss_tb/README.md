@@ -10,6 +10,7 @@ Connector JST Sh SM13B-SRSS-TB is an OOMP electronic connector definition. It us
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -40,6 +41,12 @@ Connector JST Sh SM13B-SRSS-TB is an OOMP electronic connector definition. It us
 
 
 
+## Purchasing notes
+
+Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+
+
+
 
 
 
@@ -59,7 +66,6 @@ Connector JST Sh SM13B-SRSS-TB is an OOMP electronic connector definition. It us
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `SM13B-SRSS-TB` |
-| LCSC | [`C160412`](https://www.lcsc.com/product-detail/C160412.html) |
 
 
 
@@ -88,6 +94,7 @@ Connector JST Sh SM13B-SRSS-TB is an OOMP electronic connector definition. It us
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Connector JST Ph B14B-PH-SM4-TB is an OOMP electronic connector definition. It u
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Connector JST Ph B14B-PH-SM4-TB is an OOMP electronic connector definition. It u
 | 6 | `14_pin` |
 | 14 | `jst` |
 | 15 | `b14b_ph_sm4_tb` |
+
 
 
 
@@ -93,6 +95,7 @@ Rejected 2026-11-16. C2875161 identifies a TECH PUBLIC ESD9X5V diode, not this J
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -5,11 +5,12 @@
 JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H) is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 3.9 &#x00D7; 0.8 mm. The definition includes 1 documented pin.
 
 
-![JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H) top view](data/working_svg_top.svg)
+
 
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
+
 
 
 
@@ -44,11 +45,18 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 ## 3D reference model
 
+
 ![JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H) 3D reference render](data/model_3d_render.png)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
+
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
 
 
 
@@ -200,6 +208,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

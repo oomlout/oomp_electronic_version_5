@@ -10,6 +10,7 @@ Connector JST Xh B13B-XH-A is an OOMP electronic connector definition. It uses t
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Connector JST Xh B13B-XH-A is an OOMP electronic connector definition. It uses t
 | 6 | `13_pin` |
 | 14 | `jst` |
 | 15 | `b13b_xh_a` |
+
 
 
 
@@ -92,6 +94,7 @@ Rejected 2026-11-16. C2875161 identifies a TECH PUBLIC ESD9X5V diode, not this J
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

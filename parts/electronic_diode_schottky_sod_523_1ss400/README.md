@@ -10,6 +10,7 @@ Diode 1SS400SMT2R SOD-523 is an OOMP electronic diode definition. It uses the so
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode 1SS400SMT2R SOD-523 is an OOMP electronic diode definition. It uses the so
 | 3 | `schottky` |
 | 4 | `sod_523` |
 | 15 | `1ss400` |
+
 
 
 

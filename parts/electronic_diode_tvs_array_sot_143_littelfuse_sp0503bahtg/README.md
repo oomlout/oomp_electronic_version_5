@@ -10,6 +10,7 @@ Diode SP0503BAHTG SOT-143 is an OOMP electronic diode definition. It uses the so
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode SP0503BAHTG SOT-143 is an OOMP electronic diode definition. It uses the so
 | 4 | `sot_143` |
 | 14 | `littelfuse` |
 | 15 | `sp0503bahtg` |
+
 
 
 
@@ -78,6 +80,7 @@ Diode SP0503BAHTG SOT-143 is an OOMP electronic diode definition. It uses the so
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

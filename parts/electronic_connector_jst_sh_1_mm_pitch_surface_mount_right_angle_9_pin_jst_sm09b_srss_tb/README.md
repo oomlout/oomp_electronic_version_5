@@ -10,6 +10,7 @@ Connector JST Sh SM09B-SRSS-TB is an OOMP electronic connector definition. It us
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Connector JST Sh SM09B-SRSS-TB is an OOMP electronic connector definition. It us
 | 6 | `9_pin` |
 | 14 | `jst` |
 | 15 | `sm09b_srss_tb` |
+
 
 
 
@@ -84,6 +86,7 @@ Connector JST Sh SM09B-SRSS-TB is an OOMP electronic connector definition. It us
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

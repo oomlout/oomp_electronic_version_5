@@ -10,6 +10,7 @@ Diode 1N5819WS SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode 1N5819WS SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 | 4 | `sod_323` |
 | 14 | `guangdong_hottech` |
 | 15 | `1n5819ws` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode 1N5819WS SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

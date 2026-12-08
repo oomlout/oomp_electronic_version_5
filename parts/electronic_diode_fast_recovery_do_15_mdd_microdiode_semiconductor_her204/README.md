@@ -9,9 +9,10 @@ Diode HER204 DO-15 is an OOMP electronic diode definition. It uses the do 15 pac
 
 KiCad DO-15 model has bent leads at 10.16 mm pitch; manufacturer drawing shows straight leads. Model body diameter is approximately 3.62 mm, 0.02 mm above drawing maximum. Source 10 x 5 mm dimensions and missing footprint conflict with the drawing. Display illustration only; not manufacturer CAD or PCB footprint. HER204 is the documented identifier, with MDD logo omitted; actual typography and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-15_P10.16mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-15_P10.16mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `do_15` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `her204` |
+
 
 
 
@@ -73,6 +75,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

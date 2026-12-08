@@ -5,11 +5,12 @@
 JST PH 2 mm 15-position white housing (PHR-15) is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 31.8 &#x00D7; 6.85 mm.
 
 
-![JST PH 2 mm 15-position white housing (PHR-15) top view](data/working_svg_top.svg)
+
 
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
+
 
 
 
@@ -41,11 +42,18 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 ## 3D reference model
 
+
 ![JST PH 2 mm 15-position white housing (PHR-15) 3D reference render](data/model_3d_render.png)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
+
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
 
 
 
@@ -107,6 +115,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

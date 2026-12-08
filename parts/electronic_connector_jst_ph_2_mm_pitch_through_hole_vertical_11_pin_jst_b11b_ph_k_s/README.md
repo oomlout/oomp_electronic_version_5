@@ -5,13 +5,8 @@
 Connector JST Ph B11B-PH-K-S is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 24.31 &#x00D7; 4.91 mm. The definition includes 11 documented pins.
 
 
-![Connector JST Ph B11B-PH-K-S studio render](data/display_render/render.png)
+![Connector JST Ph B11B-PH-K-S top view](data/working_svg_top.svg)
 
-KiCad generic top-entry JST PH 11-position model with natural-white housing and tin-coloured contacts. Drawing body depth is 4.5 mm; the model measures 4.55 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_PH_B11B-PH-K_1x11_P2.00mm_Vertical.step)
-
-Model credit: 2017 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 

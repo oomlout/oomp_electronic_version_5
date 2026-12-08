@@ -10,6 +10,7 @@ Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package o
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package o
 | 4 | `r_1` |
 | 14 | `mdd_microdiode_semiconductor` |
 | 15 | `1a7g` |
+
 
 
 
@@ -67,6 +69,7 @@ Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package o
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

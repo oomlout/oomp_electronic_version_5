@@ -10,6 +10,7 @@ Diode Tvs Array SOT-143 is an OOMP electronic diode definition. It uses the sot 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Diode Tvs Array SOT-143 is an OOMP electronic diode definition. It uses the sot 
 | 4 | `sot_143` |
 | 14 | `nxp` |
 | 15 | `prtr5v0u2x` |
+
 
 
 

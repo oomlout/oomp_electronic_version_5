@@ -10,6 +10,7 @@ Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition.
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition.
 | 6 | `32_768_khz` |
 | 7 | `12_5_pf` |
 | 8 | `50000_ohm_esr` |
+
 
 
 
@@ -79,6 +81,7 @@ Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition.
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

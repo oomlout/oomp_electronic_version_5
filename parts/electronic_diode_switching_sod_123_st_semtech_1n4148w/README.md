@@ -5,13 +5,8 @@
 Diode 1N4148W SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![Diode 1N4148W SOD-123 studio render](data/display_render/render.png)
+![Diode 1N4148W SOD-123 pinout](data/working_svg_square_pins.svg)
 
-KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall, with a cathode stripe on the pin-1 side. Its height exceeds the Semtech drawing maximum by 0.11 mm. The source 10 x 5 mm dimensions appear to be placeholders and no footprint is selected. Fine details are approximate; not manufacturing CAD. W1 is the code shown in the Semtech datasheet; typeface, placement and finish are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -36,6 +31,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `sod_123` |
 | 14 | `st_semtech` |
 | 15 | `1n4148w` |
+
 
 
 
@@ -73,6 +69,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 
