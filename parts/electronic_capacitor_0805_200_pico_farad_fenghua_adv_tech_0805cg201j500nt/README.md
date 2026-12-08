@@ -9,9 +9,10 @@ Capacitor 200 pF 0805 is an OOMP electronic capacitor definition. It uses the 08
 
 Illustrative KiCad 0805 model at 0.8 mm thickness, one of several thicknesses in the Fenghua family specification. Exact part thickness, ceramic colour, termination finish and marking are not verified. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `200_pico_farad` |
 | 5 | `fenghua_adv_tech` |
 | 6 | `0805cg201j500nt` |
+
 
 
 
@@ -73,6 +75,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

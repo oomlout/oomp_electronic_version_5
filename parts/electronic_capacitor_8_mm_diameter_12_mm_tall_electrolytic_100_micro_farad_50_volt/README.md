@@ -9,9 +9,10 @@ Capacitor 100 uF 50 V Electrolytic 8 mm diameter x 12 mm tall is an OOMP electro
 
 Illustrative KiCad radial model with its straight sleeve stretched to 12 mm, leaving leads and end details unchanged. Black sleeve, white printing, negative stripe, body proportions and finish may differ from the physical part. Value, voltage and series are illustrative; exact ink, logo, production code and layout are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step)
 
 Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | 4 | `electrolytic` |
 | 5 | `100_micro_farad` |
 | 6 | `50_volt` |
+
 
 
 
@@ -83,6 +85,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

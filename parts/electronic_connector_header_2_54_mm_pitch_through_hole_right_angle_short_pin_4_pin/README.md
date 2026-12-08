@@ -10,6 +10,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 4 pin is an OO
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 4 pin is an OO
 | 4 | `2_54_mm_pitch` |
 | 5 | `through_hole_right_angle_short_pin` |
 | 6 | `4_pin` |
+
 
 
 
@@ -69,6 +71,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 4 pin is an OO
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

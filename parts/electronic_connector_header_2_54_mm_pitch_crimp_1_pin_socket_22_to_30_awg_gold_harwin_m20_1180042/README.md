@@ -13,6 +13,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -39,17 +40,6 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 | 9 | `gold` |
 | 14 | `harwin` |
 | 15 | `m20_1180042` |
-
-
-
-## 3D reference model
-
-![Header crimp contact 2.54 mm socket 22-30 AWG gold (Harwin M20-1180042) 3D reference render](data/model_3d_render.png)
-
-[Model source and limitations](data/model_3d_source.yaml)
-
-
-Display model based on the supplier drawing, with nominal outer dimensions and simplified thread and contact geometry.
 
 
 

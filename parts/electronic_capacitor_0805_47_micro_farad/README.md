@@ -5,13 +5,8 @@
 Capacitor 47 uF 0805 is an OOMP electronic capacitor definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
 
 
-![Capacitor 47 uF 0805 studio render](data/display_render/render.png)
+![Capacitor 47 uF 0805 pinout](data/working_svg_square_pins.svg)
 
-Generic KiCad nominal 0805 MLCC geometry matches the selected Samsung part dimensions; ceramic colour and metallic terminations are illustrative. The source record lacks electrical fields; ratings were checked against the manufacturer page. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -34,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `capacitor` |
 | 3 | `0805` |
 | 4 | `47_micro_farad` |
+
 
 
 
@@ -71,6 +67,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

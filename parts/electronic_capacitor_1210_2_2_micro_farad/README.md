@@ -5,13 +5,8 @@
 Capacitor 2.2 uF 1210 is an OOMP electronic capacitor definition. It uses the 1210 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 2.5 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 2.2 uF 1210 studio render](data/display_render/render.png)
+![Capacitor 2.2 uF 1210 pinout](data/working_svg_square_pins.svg)
 
-Generic KiCad 1210 geometry is scaled to the manufacturer-listed nominal 1.6 mm height. Ceramic colour, terminations and unmarked appearance are illustrative. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1210_3225Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -35,6 +30,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `capacitor` |
 | 3 | `1210` |
 | 4 | `2_2_micro_farad` |
+
 
 
 
@@ -81,6 +77,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

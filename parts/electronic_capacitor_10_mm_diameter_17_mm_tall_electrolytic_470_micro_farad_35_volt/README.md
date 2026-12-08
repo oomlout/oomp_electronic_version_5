@@ -5,13 +5,8 @@
 Capacitor 470 uF 35 V Electrolytic 10 mm diameter x 17 mm tall is an OOMP electronic capacitor definition. It uses the 10 mm diameter 17 mm tall package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 470 uF 35 V Electrolytic 10 mm diameter x 17 mm tall studio render](data/display_render/render.png)
+![Capacitor 470 uF 35 V Electrolytic 10 mm diameter x 17 mm tall pinout](data/working_svg_square_pins.svg)
 
-Illustrative KiCad radial model with the straight sleeve extended to 17 mm; leads and ends remain unchanged. Black sleeve, white print, negative stripe, body proportions and finish may differ from the physical part. The supplier temperature rating conflicts with the source record. Value, voltage and series are illustrative; exact printing, logo and production code are unverified.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step)
-
-Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -37,6 +32,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | 4 | `electrolytic` |
 | 5 | `470_micro_farad` |
 | 6 | `35_volt` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

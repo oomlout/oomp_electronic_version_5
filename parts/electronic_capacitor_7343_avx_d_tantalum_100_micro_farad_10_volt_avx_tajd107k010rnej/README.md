@@ -9,9 +9,10 @@ Capacitor 100 uF 10 V Tantalum 7343 AVX D is an OOMP electronic capacitor defini
 
 Generic KiCad Kemet D-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Marking is composited from shared material passes; indirect reflections are approximate. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -39,6 +40,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 6 | `10_volt` |
 | 14 | `avx` |
 | 15 | `tajd107k010rnej` |
+
 
 
 
@@ -85,6 +87,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ Capacitor 56 nF 0603 is an OOMP electronic capacitor definition. It uses the 060
 
 Generic KiCad nominal 0603 MLCC geometry with illustrative ceramic colour and metallic terminations; represents the selected Fenghua part. Dimensions use the nominal Fenghua 0603 family specification; exact part thickness, finish and marking are not independently verified. Ratings were checked against supplier listings. Unmarked body is an illustration: this exact part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `56_nano_farad` |
 | 5 | `fenghua_adv_tech` |
 | 6 | `0603f563m500nt` |
+
 
 
 
@@ -73,6 +75,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

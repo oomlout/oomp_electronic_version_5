@@ -10,6 +10,7 @@ Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trr
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trr
 | 7 | `trrs` |
 | 8 | `3_5_mm` |
 | 15 | `audio_jack_3_5_mm_trrs` |
+
 
 
 

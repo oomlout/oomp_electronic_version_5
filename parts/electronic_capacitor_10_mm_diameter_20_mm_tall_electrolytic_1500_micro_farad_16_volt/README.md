@@ -5,13 +5,8 @@
 Capacitor 1500 uF 16 V Electrolytic 10 mm diameter x 20 mm tall is an OOMP electronic capacitor definition. It uses the 10 mm diameter 20 mm tall package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 1500 uF 16 V Electrolytic 10 mm diameter x 20 mm tall studio render](data/display_render/render.png)
+![Capacitor 1500 uF 16 V Electrolytic 10 mm diameter x 20 mm tall pinout](data/working_svg_square_pins.svg)
 
-Illustrative KiCad radial model with its straight sleeve extended to 20 mm; ends and leads remain unchanged. Sleeve and ink colours follow the manufacturer part-number key; shades, negative stripe, proportions and finish are illustrative. Value, voltage and GR series marking are illustrative; actual printing, logo and production code are unverified.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step)
-
-Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -37,6 +32,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | 4 | `electrolytic` |
 | 5 | `1500_micro_farad` |
 | 6 | `16_volt` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

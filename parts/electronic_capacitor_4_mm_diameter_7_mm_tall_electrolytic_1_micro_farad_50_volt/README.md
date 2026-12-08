@@ -5,13 +5,8 @@
 Capacitor 1 uF 50 V Electrolytic 4 mm diameter x 7 mm tall is an OOMP electronic capacitor definition. It uses the 4 mm diameter 7 mm tall package or form factor. Its nominal drawing size is 4.0 &#x00D7; 4.0 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 1 uF 50 V Electrolytic 4 mm diameter x 7 mm tall studio render](data/display_render/render.png)
+![Capacitor 1 uF 50 V Electrolytic 4 mm diameter x 7 mm tall pinout](data/working_svg_square_pins.svg)
 
-Illustrative 4 mm KiCad radial model with sleeve extended to 7 mm and unvented top based on a related KS drawing. Black and white appearance, negative stripe, top depth, shape and finish are illustrative; this sibling part&#x2019;s exact artwork was not verified. Value, voltage and series are illustrative; actual ink layout, logo and production code are unverified.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D4.0mm_P1.50mm.step)
-
-Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -37,6 +32,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | 4 | `electrolytic` |
 | 5 | `1_micro_farad` |
 | 6 | `50_volt` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In is an OOMP electro
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In is an OOMP electro
 | 6 | `20_pin` |
 | 7 | `plug_in` |
 | 15 | `conn_02x10_gnss_plug_in_header` |
+
 
 
 

@@ -10,6 +10,7 @@ Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector d
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector d
 | 3 | `coin_cell_holder` |
 | 4 | `through_hole` |
 | 5 | `cr1220` |
+
 
 
 

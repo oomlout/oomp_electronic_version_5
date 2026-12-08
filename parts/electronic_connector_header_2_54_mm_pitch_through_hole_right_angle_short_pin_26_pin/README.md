@@ -10,6 +10,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 26 pin is an O
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 26 pin is an O
 | 4 | `2_54_mm_pitch` |
 | 5 | `through_hole_right_angle_short_pin` |
 | 6 | `26_pin` |
+
 
 
 
@@ -91,6 +93,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 26 pin is an O
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

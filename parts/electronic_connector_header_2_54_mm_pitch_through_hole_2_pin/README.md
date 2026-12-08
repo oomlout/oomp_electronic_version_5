@@ -1,20 +1,20 @@
 # Connector Header PZ254V-11-02P
 
-Display render and reference-model instructions. Geometry limitations are described below.
+
+AI-generated CAD reference and instructions. Errors possible.
+
 
 ## Summary
 
+
 Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 mm square insulator, 0.64 mm square contacts, 6.1 mm mating ends and 3 mm tails.
 
-![Connector Header PZ254V-11-02P studio render](data/display_render/render.png)
 
-Generic KiCad two-position header shown with black body and illustrative gold contacts; the XFCN family drawing permits tin or gold and does not establish the exact unit finish. The model body is 2.54 mm wide and high versus the drawing 2.50 mm; it has 6.00 mm mating pins and 3.00 mm tails. Source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step)
 
-Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
-[Archived labelled reference illustration](data/archive/model_3d_render.png) · [Original illustration provenance](data/archive/model_3d_source.json)
+![AI-generated header reference](data/model_3d_render.png)
+
 
 ## Details
 
@@ -22,18 +22,27 @@ Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA-4.0 with KiCad lib
 
 [STEP model](data/model_3d.step) · [Plastic STL](data/model_3d_body.stl) · [Contact STL](data/model_3d_pins.stl) · [Model provenance](data/model_3d_source.json)
 
+
 Nominal reference geometry derived from the [Harwin M20 six-position dimensions](https://www.harwin.com/products/M20-9990645) and extended at 2.54 mm pitch. The snap grooves are on the top and bottom of a horizontal strip. Existing KiCad models are retained separately. OOBB connectors use the separate `header_long` family.
+
+
+
+
 
 
 
 
 ## Parts
 
+
 One full plastic strip with every contact populated. Separate material meshes are provided for assembly rendering.
+
 
 ## Assembly
 
+
 Select the required strip length. For OOBB connectors, use the matching prepared-header definition to determine which pins to remove.
+
 
 ## Files
 

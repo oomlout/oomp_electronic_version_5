@@ -5,11 +5,12 @@
 Header crimp contact 2.54 mm socket 22-30 AWG tin (Harwin M20-1180046) is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 11.7 &#x00D7; 2.3 mm. The definition includes 1 documented pin.
 
 
-![Header crimp contact 2.54 mm socket 22-30 AWG tin (Harwin M20-1180046) top view](data/working_svg_top.svg)
+
 
 
 
 Dimensioned envelope only: contact spring, crimp wings and housing cavities are not detailed. Not a PCB footprint or crimp-tool drawing.
+
 
 
 
@@ -44,11 +45,18 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 ## 3D reference model
 
+
 ![Header crimp contact 2.54 mm socket 22-30 AWG tin (Harwin M20-1180046) 3D reference render](data/model_3d_render.png)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
+
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
 
 
 
@@ -135,6 +143,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

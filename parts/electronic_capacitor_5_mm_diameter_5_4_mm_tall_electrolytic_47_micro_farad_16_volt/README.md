@@ -9,9 +9,10 @@ Capacitor 47 uF 16 V Electrolytic 5 mm diameter x 5.4 mm tall is an OOMP electro
 
 Display-only KiCad 5 mm polarized can; body finish, black negative-polarity sector and marking layout are illustrative. Value and voltage layout are illustrative; exact ink, maker mark and production code are not verified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/CP_Elec_5x5.4.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/CP_Elec_5x5.4.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `electrolytic` |
 | 5 | `47_micro_farad` |
 | 6 | `16_volt` |
+
 
 
 
@@ -83,6 +85,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

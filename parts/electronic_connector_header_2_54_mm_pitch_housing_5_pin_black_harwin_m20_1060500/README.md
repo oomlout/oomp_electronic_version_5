@@ -5,11 +5,12 @@
 Header housing 2.54 mm 5-position black (Harwin M20-1060500) is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 12.9 &#x00D7; 14.0 mm.
 
 
-![Header housing 2.54 mm 5-position black (Harwin M20-1060500) top view](data/working_svg_top.svg)
+
 
 
 
 Dimensioned envelope only: contact spring, crimp wings and housing cavities are not detailed. Not a PCB footprint or crimp-tool drawing.
+
 
 
 
@@ -41,11 +42,18 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 ## 3D reference model
 
+
 ![Header housing 2.54 mm 5-position black (Harwin M20-1060500) 3D reference render](data/model_3d_render.png)
+
 
 [Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
 
+
+
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
 
 
 
@@ -108,6 +116,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

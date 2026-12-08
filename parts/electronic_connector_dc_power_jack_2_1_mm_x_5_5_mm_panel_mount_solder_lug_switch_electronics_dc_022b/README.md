@@ -5,11 +5,12 @@
 2.1 &#x00D7; 5.5 mm Panel Mount DC Power Socket DC-022B is an OOMP electronic connector definition. It uses the dc power jack package or form factor. Its nominal drawing size is 17.8 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
 
 
-![2.1 &#x00D7; 5.5 mm Panel Mount DC Power Socket DC-022B top view](data/working_svg_top.svg)
+
 
 
 
 Panel opening &#x00D8;8 mm, maximum panel thickness 4 mm, M8 &#x00D7; 1 thread. For anti-rotation, use a double-D opening based on &#x00D8;8 mm arcs and 6.8 mm across flats. These are nominal shaft dimensions. Check the actual socket and allow clearance before cutting. Rated 30 V DC / 0.5 A. The supplier lists 18.2 &#x00D7; &#x00D8;10.2 mm (length &#x00D7; body diameter). The mechanical drawing and model use the datasheet nominal 17.8 &#x00D7; &#x00D8;10.0 mm, excluding nut. Lug 4 is centre and lug 5 is sleeve. Circuit polarity is set by the wiring.
+
 
 
 
@@ -41,7 +42,9 @@ Panel opening &#x00D8;8 mm, maximum panel thickness 4 mm, M8 &#x00D7; 1 thread. 
 
 ## 3D reference model
 
+
 ![2.1 &#x00D7; 5.5 mm Panel Mount DC Power Socket DC-022B 3D reference render](data/model_3d_render.png)
+
 
 [Rear render](data/model_3d_rear.png) · [Model source and limitations](data/model_3d_source.json)
 

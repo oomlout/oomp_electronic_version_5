@@ -5,13 +5,8 @@
 Capacitor 220 uF 10 V Electrolytic 8 mm diameter x 6.5 mm tall is an OOMP electronic capacitor definition. It uses the 8 mm diameter 6 5 mm tall package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm.
 
 
-![Capacitor 220 uF 10 V Electrolytic 8 mm diameter x 6.5 mm tall studio render](data/display_render/render.png)
+![Capacitor 220 uF 10 V Electrolytic 8 mm diameter x 6.5 mm tall pinout](data/working_svg_square_pins.svg)
 
-Illustrative W&#x00FC;rth 865090249008 220 uF / 10 V SMD example, not a selected procurement part. The generic source has no electrical fields, symbol or footprint and omits height from its dimensions; those remain unresolved. KiCad shape, base, polarity sector, ink and finish are illustrative. Simplified illustrative marking omits the variable production date line; exact artwork is not asserted.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/CP_Elec_8x6.5.step)
-
-Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -36,6 +31,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `electrolytic` |
 | 5 | `220_micro_farad` |
 | 6 | `10_volt` |
+
 
 
 

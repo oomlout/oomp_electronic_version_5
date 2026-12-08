@@ -5,13 +5,8 @@
 Capacitor 68 uF 1210 is an OOMP electronic capacitor definition. It uses the 1210 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![Capacitor 68 uF 1210 studio render](data/display_render/render.png)
+![Capacitor 68 uF 1210 pinout](data/working_svg_square_pins.svg)
 
-Illustrative TDK 68 uF 1210 example, 3.2 x 2.5 x 2.0 mm. The generic source record instead lists 10 x 5 mm: this dimension conflict needs correction. The example is not a selected procurement part, and its 6.3 V rating is not an asserted rating of the generic item. Colour and terminal finish are illustrative. The unmarked ceramic appearance is illustrative; the generic item has no selected part or confirmed voltage rating.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1210_3225Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -34,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `capacitor` |
 | 3 | `1210` |
 | 4 | `68_micro_farad` |
+
 
 
 

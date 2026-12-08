@@ -10,6 +10,7 @@ Connector Header 2.54 mm pitch through-hole dual row 14 pin is an OOMP electroni
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Connector Header 2.54 mm pitch through-hole dual row 14 pin is an OOMP electroni
 | 4 | `2_54_mm_pitch` |
 | 5 | `through_hole` |
 | 6 | `dual_row_14_pin` |
+
 
 
 

@@ -2,10 +2,11 @@
 
 `electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_1_pin`
 
-Connector Header 2.54 mm pitch through hole right angle long pin 1 pin is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 2.54 &#x00D7; 2.54 mm. The definition includes 1 documented pins.
+Connector Header 2.54 mm pitch through hole right angle long pin 1 pin is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 2.54 &#x00D7; 2.54 mm. The definition includes 1 documented pin.
 
 
 ![Connector Header 2.54 mm pitch through hole right angle long pin 1 pin top view](data/working_svg_top.svg)
+
 
 
 
@@ -42,6 +43,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 1 pin is an OOM
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -66,6 +68,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 1 pin is an OOM
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

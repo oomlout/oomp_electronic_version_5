@@ -5,13 +5,8 @@
 Capacitor 330 uF 10 V Tantalum 7343 AVX E is an OOMP electronic capacitor definition. It uses the 7343 avx e package or form factor. Its nominal drawing size is 7.3 &#x00D7; 4.3 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 330 uF 10 V Tantalum 7343 AVX E studio render](data/display_render/render.png)
+![Capacitor 330 uF 10 V Tantalum 7343 AVX E pinout](data/working_svg_square_pins.svg)
 
-Generic KiCad Kemet X-case model scaled in all three dimensions to the TAJ E nominal envelope; yellow body, stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Marking is composited from shared material passes; indirect reflections are approximate. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-43_Kemet-X.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -39,6 +34,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 6 | `10_volt` |
 | 14 | `avx` |
 | 15 | `taje337k010rnej` |
+
 
 
 
@@ -85,6 +81,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

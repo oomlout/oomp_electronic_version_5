@@ -5,13 +5,8 @@
 Capacitor 470 uF 25 V Electrolytic 8 mm diameter x 14 mm tall is an OOMP electronic capacitor definition. It uses the 8 mm diameter 14 mm tall package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 470 uF 25 V Electrolytic 8 mm diameter x 14 mm tall studio render](data/display_render/render.png)
+![Capacitor 470 uF 25 V Electrolytic 8 mm diameter x 14 mm tall pinout](data/working_svg_square_pins.svg)
 
-Illustrative KiCad radial model with straight sleeve extended to 14 mm, preserving ends and leads. Sleeve and ink colours follow the Chengx code; shades, stripe, shape and finish are illustrative. Value, voltage and GR marking layout are illustrative; actual typography and production artwork are unverified.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step)
-
-Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -37,6 +32,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | 4 | `electrolytic` |
 | 5 | `470_micro_farad` |
 | 6 | `25_volt` |
+
 
 
 
@@ -83,6 +79,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

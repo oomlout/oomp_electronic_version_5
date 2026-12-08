@@ -10,6 +10,7 @@ Connector Header 61030621121 is an OOMP electronic connector definition. It uses
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Connector Header 61030621121 is an OOMP electronic connector definition. It uses
 | 6 | `dual_row_6_pin` |
 | 14 | `wurth_electronics` |
 | 15 | `61030621121` |
+
 
 
 
@@ -68,9 +70,11 @@ Connector Header 61030621121 is an OOMP electronic connector definition. It uses
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.we-online.com/components/products/datasheet/61030621121.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

@@ -9,9 +9,10 @@ Capacitor 220 pF 0805 is an OOMP electronic capacitor definition. It uses the 08
 
 Generic KiCad 0805 model scaled to the manufacturer&#x2019;s nominal 0.6 mm height; edge radii, termination proportions, colour and finish are illustrative. The source record states 1.25 mm and its attached 01005 datasheet is for a different package; both require catalogue review. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `capacitor` |
 | 3 | `0805` |
 | 4 | `220_pico_farad` |
+
 
 
 
@@ -81,6 +83,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

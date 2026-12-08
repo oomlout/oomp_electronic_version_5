@@ -5,13 +5,8 @@
 Capacitor 22 nF 1206 is an OOMP electronic capacitor definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
 
 
-![Capacitor 22 nF 1206 studio render](data/display_render/render.png)
+![Capacitor 22 nF 1206 pinout](data/working_svg_square_pins.svg)
 
-Generic KiCad 1206 geometry is shown at 0.8 mm height as an illustration; the available manufacturer table does not cover these Y5V parts, so actual thickness is unverified. Ceramic colour, terminations and unmarked appearance are illustrative. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1206_3216Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -36,6 +31,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `22_nano_farad` |
 | 5 | `fenghua_adv_tech` |
 | 6 | `1206f223m500nt` |
+
 
 
 
@@ -73,6 +69,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition.
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -34,6 +35,7 @@ Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition.
 | 7 | `socket` |
 | 14 | `kinghelm` |
 | 15 | `kh_2_54fh_1x3p_h8_5` |
+
 
 
 
@@ -79,6 +81,7 @@ Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition.
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 
