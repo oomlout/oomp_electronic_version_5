@@ -9,9 +9,10 @@ IC SN74AHC125DBR SSOP 14 208MIL is an OOMP electronic ic definition. It uses the
 
 Illustrative KiCad SSOP-14 model scaled vertically from 2.1 mm to catalogue 1.98 mm; TI DB0014A maximum is 2.0 mm. This is not a verified mechanical model. TI lists HA125 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-14_5.3x6.2mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-14_5.3x6.2mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `ssop_14_208mil` |
 | 14 | `texas_instruments` |
 | 15 | `sn74ahc125dbr` |
+
 
 
 
@@ -96,6 +98,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

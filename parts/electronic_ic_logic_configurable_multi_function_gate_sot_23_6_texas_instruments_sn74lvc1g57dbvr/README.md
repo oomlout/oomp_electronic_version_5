@@ -9,9 +9,10 @@ IC SN74LVC1G57DBVR SOT 23 6 is an OOMP electronic ic definition. It uses the sot
 
 Illustrative display-only KiCad SOT-23-6; original 1.55 mm model vertically scaled to the TI DBV0006A 1.45 mm maximum. Catalogue source omits manufacturer, footprint and height; TI is inferred from the exact orderable. Model is not a verified PCB or mechanical footprint. TI lists CA7R and CA7O as alternative package markings; CA7R is shown. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_6` |
 | 14 | `texas_instruments` |
 | 15 | `sn74lvc1g57dbvr` |
+
 
 
 
@@ -86,6 +88,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

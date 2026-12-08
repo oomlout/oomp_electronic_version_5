@@ -9,9 +9,10 @@ IC 74HC14D,653 SOIC 14 is an OOMP electronic ic definition. It uses the soic 14 
 
 Illustrative KiCad SOIC-14 model with nominal moulded body and plated leads. Inspect the pin-one indicator and marking orientation against the source before publication. Nexperia lists 74HC14D as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_14` |
 | 14 | `nexperia` |
 | 15 | `74hc14d_653` |
+
 
 
 
@@ -101,6 +103,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 
 
+
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_74hc14d_653)
@@ -143,7 +146,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_74hc14d_653.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
-| **Archived KiCad footprint** | — | [KICAD_MOD](data/kicad/previous_generated/255dc54bf29ba13a784d12d41e248ae29d2335035ea31544ec50ea02567065b5/hand_solder/electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_74hc14d_653.kicad_mod) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |

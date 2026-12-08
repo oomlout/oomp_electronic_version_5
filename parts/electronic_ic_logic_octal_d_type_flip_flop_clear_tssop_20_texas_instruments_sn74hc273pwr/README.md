@@ -9,9 +9,10 @@ IC SN74HC273PWR TSSOP 20 is an OOMP electronic ic definition. It uses the tssop 
 
 Illustrative KiCad TSSOP-20 model; catalogue height is 1.1 mm while the model is 1.2 mm high, matching TI PW0020A maximum. Typeface and placement are illustrative. Texas Instruments lists HC273 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_20` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hc273pwr` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

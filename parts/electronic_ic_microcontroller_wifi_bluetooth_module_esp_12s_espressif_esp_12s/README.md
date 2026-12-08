@@ -9,9 +9,10 @@ IC Microcontroller Wifi Bluetooth MODULE_ESP_12S is an OOMP electronic ic defini
 
 Illustrative ESP-12S family appearance using a KiCad ESP-12E source model, with its six extra end contacts recoloured as PCB and height scaled from 3.2 to 3.0 mm. End notches, PCB antenna and component details remain approximate. Source identity does not establish module manufacturer; its pin drawing conflicts with its two-row description. Not a verified footprint or mechanical model. ESP-12S is an illustrative family label; exact shield printing, logo, certifications, placement and production details are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP-12E.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP-12E.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `module_esp_12s` |
 | 14 | `espressif` |
 | 15 | `esp_12s` |
+
 
 
 

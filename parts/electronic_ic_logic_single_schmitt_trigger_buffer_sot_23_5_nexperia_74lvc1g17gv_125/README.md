@@ -9,9 +9,10 @@ IC 74LVC1G17GV,125 SOT 23 5 is an OOMP electronic ic definition. It uses the sot
 
 Illustrative KiCad TSOT-23-5 model measures 0.95 mm high, within Nexperia SOT753 0.9&#x2013;1.1 mm range; catalogue lists 1.1 mm. Not a verified mechanical model. Nexperia lists V17 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_5` |
 | 14 | `nexperia` |
 | 15 | `74lvc1g17gv_125` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM is an OOMP electronic ic definit
 
 Microchip specifies 5 x 5 mm QFN-32 with 0.5 mm pitch; manufacturer and orderable are inferred from the catalogue ID. KiCad model exposed pad is 3.3 mm, 0.05 mm above manufacturer maximum. The source package drawing has inconsistent 6.2 mm overall width and 0.625 mm pin spacing. Not a verified mechanical model or footprint. MEGA328P is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_32_5_mm_x_5_mm` |
 | 14 | `microchip` |
 | 15 | `atmega328p_mu` |
+
 
 
 
@@ -106,9 +108,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS40002061B.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

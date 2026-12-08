@@ -9,9 +9,10 @@ IC SN74HC373DWR SOIC 20 300MIL is an OOMP electronic ic definition. It uses the 
 
 Illustrative KiCad SOIC-20W model; the 2.75 mm source model is scaled vertically to the Texas Instruments 2.65 mm maximum height as a display-only approximation. Typeface and placement are illustrative. Texas Instruments lists HC373 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_20_300mil` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hc373dwr` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

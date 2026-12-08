@@ -9,9 +9,10 @@ IC SN74HC175N DIP 16 is an OOMP electronic ic definition. It uses the dip 16 pac
 
 Illustrative KiCad DIP-16 model; TI N0016E body is about 19.32 x 6.35 mm; catalogue lists 21.3 x 6.35 x 3.3 mm. Model bounds 7.874 x 19.177 x 6.98 mm include projecting pins. This is not a verified mechanical model. Texas Instruments lists SN74HC175N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-16_W7.62mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-16_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `dip_16` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hc175n` |
+
 
 
 
@@ -98,6 +100,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

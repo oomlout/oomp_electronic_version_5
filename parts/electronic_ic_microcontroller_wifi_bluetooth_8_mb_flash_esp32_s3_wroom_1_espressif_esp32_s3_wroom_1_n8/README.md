@@ -9,9 +9,10 @@ WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB is an OOMP electronic ic definition. It 
 
 Display-only KiCad RF module with assigned dark PCB, gold contacts and metallic shield; antenna trace detail and shield printing are illustrative. Model and text are not a verified production image or mechanical model. Illustrative family label on shield; actual typography, placement, production marks, logos and certifications are not verified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP32-S3-WROOM-1.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP32-S3-WROOM-1.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `esp32_s3_wroom_1` |
 | 14 | `espressif` |
 | 15 | `esp32_s3_wroom_1_n8` |
+
 
 
 
@@ -75,9 +77,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.lcsc.com/datasheet/C2913198.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C2913198.html)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

@@ -9,9 +9,10 @@ IC TPS5430DDAR SOIC 8 EP is an OOMP electronic ic definition. It uses the soic 8
 
 KiCad SOIC-8 PowerPAD display has 3.9 x 4.9 mm body, 6.0 mm lead span, 1.55 mm overall height, 1.27 mm pitch and an approximate 2.29 x 3 mm exposed pad. Source lists generic 10 x 5 mm dimensions without a documented reference. Not a verified mechanical model or footprint. TI specifies 5430 for TPS5430DDAR; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8_ep` |
 | 14 | `texas_instruments` |
 | 15 | `tps5430ddar` |
+
 
 
 

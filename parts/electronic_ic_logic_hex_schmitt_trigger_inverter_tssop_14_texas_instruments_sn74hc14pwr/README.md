@@ -9,9 +9,10 @@ IC SN74HC14PWR TSSOP 14 is an OOMP electronic ic definition. It uses the tssop 1
 
 Illustrative KiCad TSSOP-14 model: nominal model height 1.0 mm versus the catalogue 1.1 mm; TI outline specifies a 1.2 mm maximum. Inspect pin-one and lettering orientation before publication. TI lists HC14 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_14` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hc14pwr` |
+
 
 
 
@@ -96,6 +98,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ IC LTV-817S-TA1-C SMD 4P is an OOMP electronic ic definition. It uses the smd 4p
 
 Illustrative four-lead model is adapted from onsemi FOD817, with 6.5 x 4.6 mm body, 3.85 mm overall height, 10.16 mm lead span and 2.54 mm pitch. Lite-On drawing text suggests corresponding dimensions but has not been visually confirmed. Catalogue lists generic 10 x 5 mm without height or footprint. Lead profile, body height, surface and anode indicator are approximate; not a verified mechanical model or footprint. A Lite-On manufacturer drawing shows 817; rank may be omitted and variable production codes are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_onsemi_fod817_smd4.py)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_onsemi_fod817_smd4.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 5 | `smd_4p` |
 | 14 | `lite_on` |
 | 15 | `ltv_817s_ta1_c` |
+
 
 
 

@@ -9,9 +9,10 @@ MCU ATmega328P-AU 8-bit AVR TQFP-32 is an OOMP electronic ic definition. It uses
 
 KiCad TQFP-32 model has 7 x 7 mm body, 9 x 9 mm nominal lead span, 1.1 mm overall height and 0.8 mm pitch. Microchip identifies ATmega328P-AU in TQFP32. Not a verified mechanical model or footprint. MEGA328P is an illustrative identifier based on a related automotive variant; the exact marking of ATmega328P-AU is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/TQFP-32_7x7mm_P0.8mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/TQFP-32_7x7mm_P0.8mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tqfp_32_7_mm_x_7_mm` |
 | 14 | `microchip` |
 | 15 | `atmega328p_au` |
+
 
 
 
@@ -114,9 +116,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS40002061B.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C14877.html)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

@@ -9,9 +9,10 @@ IC 74LVC2G14GW,125 SOT 363 is an OOMP electronic ic definition. It uses the sot 
 
 Illustrative KiCad SOT-363 model, 1.1 mm high; catalogue specifies 1.0 mm and Nexperia drawing permits up to 1.1 mm. Not a verified mechanical model or PCB footprint. Nexperia lists VK for this orderable; typeface, orientation, placement and variable production details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_363` |
 | 14 | `nexperia` |
 | 15 | `74lvc2g14gw_125` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

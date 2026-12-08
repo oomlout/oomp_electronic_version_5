@@ -9,9 +9,10 @@ IC LTV-217-B-G SOP 4 175MIL is an OOMP electronic ic definition. It uses the sop
 
 KiCad SOP-4 display uses a 4.4 x 2.6 mm nominal body, 7.0 mm lead span and 2.1 mm overall height. Source 10 x 5 mm dimensions are generic. Manufacturer drawing dimensions have only been text-extracted, not visually confirmed; geometry and indicator are approximate and not a verified mechanical model or footprint. L217 is shown in the manufacturer drawing. Typeface, orientation and placement are illustrative; optional rank, date and other production markings are omitted. The KiCad indicator is illustrative and should not be interpreted as the manufacturer halogen-option mark.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOP-4_4.4x2.6mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOP-4_4.4x2.6mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sop_4_175mil` |
 | 14 | `lite_on` |
 | 15 | `ltv_217_b_g` |
+
 
 
 

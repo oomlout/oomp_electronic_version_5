@@ -9,9 +9,10 @@ IC 74ACT244MTCX TSSOP 20 is an OOMP electronic ic definition. It uses the tssop 
 
 Illustrative KiCad narrow TSSOP-20 model is 1.2 mm high; catalogue specifies 6.5 x 4.4 x 1.1 mm. Distributor lists 4.4 mm body width, but onsemi shows narrow and wide drawings without assigning a case to this exact orderable. Exact case remains unconfirmed; this is not a verified mechanical model. onsemi lists ACT / 244 as a two-line package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_20` |
 | 14 | `onsemi` |
 | 15 | `74act244mtcx` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

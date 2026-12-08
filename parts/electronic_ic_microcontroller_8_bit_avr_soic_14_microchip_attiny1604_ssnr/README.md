@@ -9,9 +9,10 @@ IC Microcontroller 8 Bit Avr SOIC_14 is an OOMP electronic ic definition. It use
 
 Illustrative KiCad SOIC-14 model with 1.75 mm overall height matching catalogue. Manufacturer and MPN fields are absent; the Microchip ATtiny1604-SSNR example is inferred from the catalogue ID. Not a verified mechanical model. TINY1604 is an illustrative family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_14` |
 | 14 | `microchip` |
 | 15 | `attiny1604_ssnr` |
+
 
 
 

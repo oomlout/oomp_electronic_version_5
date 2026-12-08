@@ -9,9 +9,10 @@ IC AiP74LVC1T45GC363.TR SOT 363 6 is an OOMP electronic ic definition. It uses t
 
 Illustrative KiCad SOT-363 model, 1.1 mm high; catalogue omits height and footprint. Manufacturer field absent; Wuxi I-CORE identity is inferred from ID and manufacturer ordering table. Not a verified mechanical model or PCB footprint. Wuxi lists CXXX for this orderable; C is an illustrative partial marking with variable characters omitted. Typeface, orientation and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_363_6` |
 | 14 | `wuxi_i_core_elec` |
 | 15 | `aip74lvc1t45gc363_tr` |
+
 
 
 
@@ -86,6 +88,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

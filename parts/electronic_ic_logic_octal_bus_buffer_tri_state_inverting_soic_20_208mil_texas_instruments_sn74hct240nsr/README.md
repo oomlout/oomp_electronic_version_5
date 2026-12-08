@@ -9,9 +9,10 @@ IC SN74HCT240NSR SOIC 20 208MIL is an OOMP electronic ic definition. It uses the
 
 Illustrative KiCad SOIC-20W model scaled to 75% width and from 2.75 to 2.00 mm height for TI NS-20 display. The scaled body is approximately 5.625 mm wide versus TI 5.60 mm maximum; catalogue 7.2 mm length and 0.65 mm footprint conflict with the 12.30&#x2013;12.90 mm body and 1.27 mm pitch drawing. Not a verified mechanical model or PCB footprint. Texas Instruments lists HCT240 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_20_208mil` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hct240nsr` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

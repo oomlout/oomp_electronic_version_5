@@ -9,9 +9,10 @@ IC LM393DR2G SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 pack
 
 Illustrative KiCad SOIC-8 model; onsemi case 751-07 specifies 1.75 mm maximum height. Catalogue source lists 1.75 mm height. LM393 is the device code shown by onsemi for this orderable; logo and variable manufacturing codes are omitted, and typography and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `comparator` |
 | 5 | `soic_8` |
 | 15 | `lm393` |
+
 
 
 
@@ -89,6 +91,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

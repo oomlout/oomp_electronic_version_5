@@ -9,9 +9,10 @@ IC RP2040 QFN 56 7 MM X 7 MM is an OOMP electronic ic definition. It uses the qf
 
 KiCad QFN-56 model has 7 x 7 x 0.9 mm overall bounds and 0.4 mm pitch. Raspberry Pi specifies a 7 x 7 mm reduced-pad QFN-56 with 0.9 mm maximum height and 3.0 to 3.2 mm exposed pad. Source does not select a footprint or specify height. Not a verified mechanical model or footprint. RP2040 is an illustrative identifier; actual package markings include a logo and production-specific details. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_56_7_mm_x_7_mm` |
 | 14 | `raspberry_pi` |
 | 15 | `rp2040` |
+
 
 
 
@@ -138,6 +140,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

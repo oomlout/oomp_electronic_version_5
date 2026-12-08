@@ -9,9 +9,10 @@ IC Microcontroller STM32 LQFP_48 is an OOMP electronic ic definition. It uses th
 
 KiCad LQFP-48 model has a 7 x 7 mm body, 9 x 9 mm nominal lead span, 1.5 mm overall height and 0.5 mm pitch. ST and the family are inferred from the catalogue ID; Tx is a wildcard, not a confirmed exact orderable. The source lists 9.7 x 9.7 mm dimensions without a clear reference, which differs from the nominal lead span. Not a verified mechanical model or footprint. STM32F103C8 is an illustrative family identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `lqfp_48` |
 | 14 | `st` |
 | 15 | `stm32f103c8tx` |
+
 
 
 
@@ -122,9 +124,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

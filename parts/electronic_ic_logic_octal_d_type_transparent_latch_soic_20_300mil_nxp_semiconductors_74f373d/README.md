@@ -9,9 +9,10 @@ IC 74F373D SOIC 20 300MIL is an OOMP electronic ic definition. It uses the soic 
 
 Illustrative KiCad SOIC-20W model scaled vertically from 2.75 mm to catalogue 2.65 mm; Philips/Nexperia SOT163-1 specifies 2.65 mm maximum; source 74F373D differs from datasheet order code N74F373D. Display approximation, not a verified mechanical model. 74F373 is an illustrative family identifier; exact physical marking and the orderable prefix are not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_20_300mil` |
 | 14 | `nxp_semiconductors` |
 | 15 | `74f373d` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

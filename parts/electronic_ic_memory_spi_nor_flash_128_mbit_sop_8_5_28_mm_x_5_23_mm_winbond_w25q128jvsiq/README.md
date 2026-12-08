@@ -9,9 +9,10 @@ IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM is an OOMP electronic ic definition. It 
 
 KiCad SOIC-8 model uses 5.3 x 5.3 mm body and 2.16 mm overall height; manufacturer specifies 5.28 mm nominal body and 1.75 to 2.16 mm overall height. Catalogue gives 5.28 x 5.23 mm without height or footprint. Package details remain illustrative; not a verified mechanical model or PCB footprint. Winbond lists 25Q128JVSQ as the package type marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sop_8_5_28_mm_x_5_23_mm` |
 | 14 | `winbond` |
 | 15 | `w25q128jvsiq` |
+
 
 
 
@@ -89,6 +91,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

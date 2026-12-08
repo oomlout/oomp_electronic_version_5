@@ -9,9 +9,10 @@ IC Memory SPI Nor Flash USON_8 is an OOMP electronic ic definition. It uses the 
 
 Inferred Winbond identity; KiCad 2 x 2.98 x 0.77 mm model is vertically scaled to 0.55 mm. Its 0.61 x 2.2 mm exposed pad is illustrative and not established in the extracted maker UX drawing. Source selects a 2 x 2 mm footprint and draws terminals on four sides, conflicting with the maker 3 x 2 mm two-row package. Not a verified mechanical model or footprint. Winbond specifies 1P as the fixed prefix for W25Q16JVUXIQ; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `uson_8` |
 | 14 | `winbond` |
 | 15 | `w25q16jvuxiq` |
+
 
 
 
@@ -82,9 +84,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2025-Product-Selection-Guide-Winbond-Code-Storage-Flash-Memory.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

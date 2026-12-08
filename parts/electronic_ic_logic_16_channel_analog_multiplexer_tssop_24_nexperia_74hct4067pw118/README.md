@@ -9,9 +9,10 @@ IC 74HCT4067PW,118 TSSOP 24 is an OOMP electronic ic definition. It uses the tss
 
 Illustrative KiCad TSSOP-24 model is 0.97 mm high, below Nexperia SOT355-1 1.2 mm maximum. Catalogue omits manufacturer field, height and footprint; this is not a verified PCB footprint. Nexperia lists HCT4067 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `tssop_24` |
 | 14 | `nexperia` |
 | 15 | `74hct4067pw118` |
+
 
 
 
@@ -104,6 +106,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ IC SN74HC04NSR SOIC 14 208MIL is an OOMP electronic ic definition. It uses the s
 
 Illustrative procedural SOP-14 model with 1.27 mm pitch and 10.3 x 5.3 mm nominal body from TI. Catalogue incorrectly specifies 6.2 x 5.3 mm SSOP and 0.65 mm pitch footprint. Lead profile and pin-one dot are approximate; not a verified mechanical model or footprint. TI lists HC04 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_ti_sop14.py)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_ti_sop14.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | 5 | `soic_14_208mil` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hc04nsr` |
+
 
 
 
@@ -96,6 +98,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

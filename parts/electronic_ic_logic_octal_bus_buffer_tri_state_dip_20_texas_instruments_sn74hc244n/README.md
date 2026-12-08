@@ -9,9 +9,10 @@ IC SN74HC244N DIP 20 is an OOMP electronic ic definition. It uses the dip 20 pac
 
 Illustrative KiCad DIP-20 model: catalogue 25.7 mm length, KiCad 26.162 mm overall length and TI 24.33 mm package summary use potentially different measurement references; exact comparison is unresolved. Overall model height 6.98 mm includes projecting pins; source lists 3.3 mm. Not a verified mechanical model. TI lists SN74HC244N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-20_W7.62mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-20_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `dip_20` |
 | 14 | `texas_instruments` |
 | 15 | `sn74hc244n` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ IC XL1509-5.0E1 SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 p
 
 KiCad SOIC-8 display has 3.9 x 4.9 mm body, 6.0 mm lead span, 1.75 mm overall height and 1.27 mm pitch, within XLSEMI package ranges. Catalogue 4.9 x 3.9 mm dimensions describe the body rather than the 6.0 mm overall lead span. Not a verified mechanical model or footprint. XLSEMI lists XL1509-5.0E1 as the marking ID; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8` |
 | 14 | `xlsemi` |
 | 15 | `xl1509_5_0e1` |
+
 
 
 

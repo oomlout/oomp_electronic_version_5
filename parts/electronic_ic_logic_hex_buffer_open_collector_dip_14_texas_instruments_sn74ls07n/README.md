@@ -9,9 +9,10 @@ IC SN74LS07N DIP 14 is an OOMP electronic ic definition. It uses the dip 14 pack
 
 Illustrative KiCad DIP-14 model with moulded pin-one notch; total model height 6.98 mm includes projecting leads, while catalogue body height is 3.3 mm. Not a verified mechanical model. Texas Instruments lists SN74LS07N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-14_W7.62mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-14_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `dip_14` |
 | 14 | `texas_instruments` |
 | 15 | `sn74ls07n` |
+
 
 
 
@@ -96,6 +98,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ IC 74ACT08SCX SOIC 14 is an OOMP electronic ic definition. It uses the soic 14 p
 
 Illustrative KiCad SOIC-14 model with 1.75 mm overall height. Catalogue lists 1.75 mm height. onsemi case 751EF drawing specifies 1.75 mm maximum; exact case is not asserted where the ordering table only lists SOIC-14. Not a verified mechanical model. onsemi lists ACT08 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_14` |
 | 14 | `onsemi` |
 | 15 | `74act08scx` |
+
 
 
 
@@ -96,6 +98,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

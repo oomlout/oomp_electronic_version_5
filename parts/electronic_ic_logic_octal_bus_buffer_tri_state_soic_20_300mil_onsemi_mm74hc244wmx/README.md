@@ -9,9 +9,10 @@ IC MM74HC244WMX SOIC 20 300MIL is an OOMP electronic ic definition. It uses the 
 
 Illustrative KiCad SOIC-20W model scaled vertically from 2.75 mm to catalogue 2.65 mm; onsemi case 751BJ specifies 2.64 mm maximum. Display approximation, not a verified mechanical model. HC244A is an illustrative example shown in the SOIC diagram; the legend says HC240A and the order table does not explicitly map a mark to this orderable. Typeface, placement and variable codes are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_20_300mil` |
 | 14 | `onsemi` |
 | 15 | `mm74hc244wmx` |
+
 
 
 
@@ -102,6 +104,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 
