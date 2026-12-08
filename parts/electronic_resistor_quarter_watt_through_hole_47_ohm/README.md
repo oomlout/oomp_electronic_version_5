@@ -9,9 +9,10 @@ Resistor 47 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definit
 
 Selected CCO MOF3WS is rated 3 W despite the legacy quarter-watt catalogue ID. The 15.5 &#x00D7; 5 mm KiCad body matches nominal dimensions; formed leads are 20.32 mm apart. The existing catalogue footprint and dimensions describe a much smaller part and need review. Blue coating is illustrative; CCO specifies gray or pink. Blue body shade is illustrative. Documented four-band value code; stripe spacing and shades are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -45,6 +46,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -59,7 +61,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 
 | Identifier | Value |
 | --- | --- |
-| Manufacturer part number | `MOF3WS-47&#x03A9;&#x00B1;5% T` |
+| Manufacturer part number | `T` |
 | LCSC | [`C121800`](https://www.lcsc.com/product-detail/C121800.html) |
 
 

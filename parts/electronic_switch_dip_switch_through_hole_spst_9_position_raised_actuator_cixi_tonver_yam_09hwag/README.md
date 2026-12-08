@@ -10,6 +10,7 @@ Switch YAM-09HWAG DIP SWITCH is an OOMP electronic switch definition. It uses th
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Switch YAM-09HWAG DIP SWITCH is an OOMP electronic switch definition. It uses th
 | 6 | `raised_actuator` |
 | 14 | `cixi_tonver` |
 | 15 | `yam_09hwag` |
+
 
 
 
@@ -95,6 +97,7 @@ Switch YAM-09HWAG DIP SWITCH is an OOMP electronic switch definition. It uses th
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

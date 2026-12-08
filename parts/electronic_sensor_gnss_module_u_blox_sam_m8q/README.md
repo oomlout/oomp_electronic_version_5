@@ -10,6 +10,7 @@ Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It us
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It us
 | 4 | `module` |
 | 14 | `u_blox` |
 | 15 | `sam_m8q` |
+
 
 
 

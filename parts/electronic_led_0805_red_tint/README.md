@@ -10,6 +10,7 @@ LED Red Tint 0805 is an OOMP electronic led definition. It uses the 0805 package
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Red Tint 0805 is an OOMP electronic led definition. It uses the 0805 package
 | 3 | `0805` |
 | 4 | `red` |
 | 5 | `tint` |
+
 
 
 

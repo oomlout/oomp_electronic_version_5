@@ -9,9 +9,10 @@ Resistor 6.8e+06 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor de
 
 Selected UNI-ROYAL part is rated 2 W despite the quarter-watt catalogue ID. The KiCad 15.5 &#x00D7; 5 mm body matches the listed body size; formed leads are 20.32 mm apart. The existing smaller footprint and dimensions need review. Blue coating is illustrative. Standard value code; exact manufacturer band count, placement and shades are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | 2 | `resistor` |
 | 3 | `quarter_watt_through_hole` |
 | 4 | `6800000_ohm` |
+
 
 
 

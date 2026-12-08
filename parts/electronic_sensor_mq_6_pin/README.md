@@ -10,6 +10,7 @@ Sensor 6 Pin MQ is an OOMP electronic sensor definition. It uses the mq package 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ Sensor 6 Pin MQ is an OOMP electronic sensor definition. It uses the mq package 
 | 2 | `sensor` |
 | 3 | `mq` |
 | 4 | `6_pin` |
+
 
 
 

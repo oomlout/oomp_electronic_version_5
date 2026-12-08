@@ -10,6 +10,7 @@ Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch
 | 4 | `surface_mount` |
 | 14 | `alps_alpine` |
 | 15 | `skrpace010` |
+
 
 
 

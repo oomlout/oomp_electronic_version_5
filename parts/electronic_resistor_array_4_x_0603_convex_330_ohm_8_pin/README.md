@@ -2,16 +2,17 @@
 
 `electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin`
 
-Resistor array 330 Ohm 4 X 0603 Convex is an OOMP electronic resistor array definition. It uses the 4 x 0603 convex package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
+Resistor array 330 Ohm 4 X 0603 Convex is an OOMP electronic resistor array definition. It uses the 4 x 0603 convex package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
 ![Resistor array 330 Ohm 4 X 0603 Convex studio render](data/display_render/render.png)
 
 Illustrates UNI-ROYAL 4D03WGJ0331T5E, a 5% example; this generic entry has no selected manufacturer or tolerance. KiCad geometry and materials are illustrative. Documented value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step)
 
 Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
+
 
 
 
@@ -23,7 +24,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 | OOMP ID | `electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin` |
 | Type | Resistor Array |
 | Package / style | 4 x 0603 convex |
-| Nominal size | 3.2 &#x00D7; 1.6 mm |
+| Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
 ## Classification
@@ -46,12 +47,13 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 3.2 mm |
-| Width | 1.6 mm |
+| Length | 10.0 mm |
+| Width | 5.0 mm |
 
 
 

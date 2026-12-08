@@ -10,6 +10,7 @@ LED XL-1010RGBC-2812B 1010 is an OOMP electronic led definition. It uses the 101
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ LED XL-1010RGBC-2812B 1010 is an OOMP electronic led definition. It uses the 101
 | 5 | `ws2812b` |
 | 6 | `xinglight` |
 | 7 | `1010rgbc` |
+
 
 
 

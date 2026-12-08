@@ -9,9 +9,10 @@ Resistor 56000 Ohm 1206 is an OOMP electronic resistor definition. It uses the 1
 
 Generic KiCad display geometry with illustrative coating and terminations; KiCad 1206 model is 3.20 mm long, 0.05 mm longer than the manufacturer maximum. Represents one supplier choice. Documented value code; approximate ink, typeface and placement, not a photograph of a production lot. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `56000_ohm` |
 | 14 | `ralec` |
 | 15 | `rtt065602ftp` |
+
 
 
 
@@ -73,6 +75,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

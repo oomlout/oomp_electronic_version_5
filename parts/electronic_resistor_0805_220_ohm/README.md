@@ -9,9 +9,10 @@ Resistor 220 Ohm 0805 is an OOMP electronic resistor definition. It uses the 080
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. Documented value code; approximate ink, typeface and placement, not a photograph of a production lot. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0805_2012Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0805_2012Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0805` |
 | 4 | `220_ohm` |
+
 
 
 
@@ -71,6 +73,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Prototyping 170 Point White Color BREADBOARD is an OOMP electronic prototyping d
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Prototyping 170 Point White Color BREADBOARD is an OOMP electronic prototyping d
 | 3 | `breadboard` |
 | 4 | `170_point` |
 | 5 | `white_color` |
+
 
 
 

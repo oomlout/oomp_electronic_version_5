@@ -9,9 +9,10 @@ Resistor 10 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definit
 
 Selected Huaxing wirewound part is rated 2 W, despite the legacy quarter-watt catalogue ID. The 15.5 &#x00D7; 5 mm KiCad body matches its listed dimensions; formed leads are 20.32 mm apart. The existing catalogue footprint and dimensions describe a much smaller part and need review. Blue coating is illustrative. Blue body shade is illustrative. Blue body shade is illustrative. Standard four-band code; the selected part&#x2019;s exact band count, order and spacing are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | 2 | `resistor` |
 | 3 | `quarter_watt_through_hole` |
 | 4 | `10_ohm` |
+
 
 
 

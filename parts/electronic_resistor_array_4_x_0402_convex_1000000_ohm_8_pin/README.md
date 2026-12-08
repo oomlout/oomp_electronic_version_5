@@ -9,9 +9,10 @@ Resistor array 1e+06 Ohm 4 X 0402 Convex is an OOMP electronic resistor array de
 
 Illustrates UNI-ROYAL 4D02WGJ0105TCE, a 5% example; this generic entry has no selected manufacturer or tolerance. KiCad geometry and materials are illustrative. Documented value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
 
 Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 | 3 | `4_x_0402_convex` |
 | 4 | `1000000_ohm` |
 | 5 | `8_pin` |
+
 
 
 

@@ -10,6 +10,7 @@ Prototyping 800 Point Transparent Color BREADBOARD is an OOMP electronic prototy
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Prototyping 800 Point Transparent Color BREADBOARD is an OOMP electronic prototy
 | 3 | `breadboard` |
 | 4 | `800_point` |
 | 5 | `transparent_color` |
+
 
 
 

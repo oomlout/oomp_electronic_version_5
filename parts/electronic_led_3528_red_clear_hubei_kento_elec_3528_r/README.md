@@ -10,6 +10,7 @@ LED 3528R 3528 is an OOMP electronic led definition. It uses the 3528 package or
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ LED 3528R 3528 is an OOMP electronic led definition. It uses the 3528 package or
 | 5 | `clear` |
 | 6 | `hubei_kento_elec` |
 | 7 | `3528_r` |
+
 
 
 
@@ -78,6 +80,7 @@ LED 3528R 3528 is an OOMP electronic led definition. It uses the 3528 package or
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

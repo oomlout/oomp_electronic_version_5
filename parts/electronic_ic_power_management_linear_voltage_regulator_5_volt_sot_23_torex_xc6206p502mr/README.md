@@ -9,9 +9,10 @@ Regulator XC6206P502MR 5V SOT-23 is an OOMP electronic ic definition. It uses th
 
 The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm source bounds; it is scaled vertically to 1.1 mm for display, within the Torex TO-236 maximum 1.15 mm height. Source drawing lists 2.8 mm overall width, conflicting with the Torex 2.4 mm nominal lead span. Not a verified mechanical model or footprint. Torex specifies 66M as the fixed 5.0 V marking portion; the variable production-lot character is omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23` |
 | 14 | `torex` |
 | 15 | `xc6206p502mr` |
+
 
 
 
@@ -83,6 +85,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ LED Red Tint 0603 is an OOMP electronic led definition. It uses the 0603 package
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Red Tint 0603 is an OOMP electronic led definition. It uses the 0603 package
 | 3 | `0603` |
 | 4 | `red` |
 | 5 | `tint` |
+
 
 
 

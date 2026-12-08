@@ -9,9 +9,10 @@ Resistor 68000 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor defi
 
 Selected Huaxing part is rated 125 mW, despite the legacy quarter-watt catalogue ID. The 3.6 &#x00D7; 1.6 mm KiCad body approximates the selected 3.2 &#x00D7; 1.8 mm part; the existing catalogue footprint and dimensions depict a larger body. Bent leads at 7.62 mm pitch and blue coating are illustrative; the manufacturer describes blue coating. Blue body shade is illustrative. Standard five-band code; exact stripe spacing and shades are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | 2 | `resistor` |
 | 3 | `quarter_watt_through_hole` |
 | 4 | `68000_ohm` |
+
 
 
 

@@ -9,9 +9,10 @@ IC Power Management Linear Voltage Regulator DFN_8 is an OOMP electronic ic defi
 
 KiCad DFN model has 3.0 x 2.98 x 0.6 mm overall bounds. The source 0.8 mm height, 2 x 2 mm footprint and four-sided contact drawing conflict with the manufacturer 3 x 3 mm, two-row package. Diodes and AP7361C-33 are inferred; exact orderable is unspecified. Not a verified mechanical model or footprint. Diodes lists SZ as the 3.3 V U-DFN identification code; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.5x2.25mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.5x2.25mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `dfn_8` |
 | 14 | `diodes` |
 | 15 | `ap7361c_3_3v` |
+
 
 
 
@@ -82,9 +84,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.diodes.com/datasheet/download/AP7361C.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

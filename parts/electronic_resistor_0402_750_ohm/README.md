@@ -9,9 +9,10 @@ Resistor 750 Ohm 0402 is an OOMP electronic resistor definition. It uses the 040
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. YAGEO documents RC0402 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0402` |
 | 4 | `750_ohm` |
+
 
 
 

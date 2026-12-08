@@ -9,9 +9,10 @@ IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM is an OOMP
 
 Infineon SLB9665 family identity is inferred from the catalogue ID; exact variant is unspecified. KiCad display has 5 x 5 mm body, 0.85 mm height, 0.5 mm pitch and 3.7 mm exposed pad. The source drawing uses 0.625 mm pitch and a 2.1 mm centre box; the manufacturer recommends a 3.6 mm PCB land. Manufacturer drawing was not visually confirmed. Display is not a verified footprint or mechanical model. SLB9665 is an illustrative family marking. Exact variant, firmware, production codes and logo are omitted; typeface, layout and orientation are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_32_5_mm_x_5_mm` |
 | 14 | `infineon` |
 | 15 | `slb9665` |
+
 
 
 

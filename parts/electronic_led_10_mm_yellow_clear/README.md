@@ -10,6 +10,7 @@ LED Yellow Clear 10_MM is an OOMP electronic led definition. It uses the 10 mm p
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Yellow Clear 10_MM is an OOMP electronic led definition. It uses the 10 mm p
 | 3 | `10_mm` |
 | 4 | `yellow` |
 | 5 | `clear` |
+
 
 
 

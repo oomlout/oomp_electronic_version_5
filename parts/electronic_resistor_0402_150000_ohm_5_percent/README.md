@@ -9,9 +9,10 @@ Resistor 150000 Ohm 0402 is an OOMP electronic resistor definition. It uses the 
 
 Illustrates Yageo RC0402JR-07150KL; the selected FH (Guangdong Fenghua Advanced Tech) RS-02K154JT appearance is unverified. Same nominal value and tolerance do not establish full interchangeability. Generic KiCad geometry and materials are illustrative. Yageo RC0402 bodies are unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 3 | `0402` |
 | 4 | `150000_ohm` |
 | 5 | `5_percent` |
+
 
 
 
@@ -82,6 +84,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

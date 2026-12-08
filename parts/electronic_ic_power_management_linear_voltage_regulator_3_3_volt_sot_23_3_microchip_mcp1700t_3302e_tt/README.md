@@ -9,9 +9,10 @@ IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_3 is an OOMP electr
 
 Illustrative KiCad SOT-23 model scaled from 1.2 mm to catalogue 1.1 mm height; Microchip package maximum is 1.12 mm. Manufacturer and MPN are inferred from the catalogue identifier because both fields are absent. This is not a verified mechanical model or PCB footprint. Microchip lists CS as the 3.3 V device code; this is a partial marking with variable traceability characters omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_3` |
 | 14 | `microchip` |
 | 15 | `mcp1700t_3302e_tt` |
+
 
 
 
@@ -77,9 +79,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/21826E.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

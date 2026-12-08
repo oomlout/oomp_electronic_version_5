@@ -10,6 +10,7 @@ LED Clear 0402 is an OOMP electronic led definition. It uses the 0402 package or
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ LED Clear 0402 is an OOMP electronic led definition. It uses the 0402 package or
 | 2 | `led` |
 | 3 | `0402` |
 | 5 | `clear` |
+
 
 
 

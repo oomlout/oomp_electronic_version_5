@@ -9,9 +9,10 @@ Resistor 510000 Ohm 0201 is an OOMP electronic resistor definition. It uses the 
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. YAGEO documents RC0201 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0201_0603Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0201_0603Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0201` |
 | 4 | `510000_ohm` |
+
 
 
 

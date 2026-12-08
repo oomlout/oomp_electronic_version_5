@@ -9,9 +9,10 @@ Inductor SDFL1608Q4R7KTF 0603 is an OOMP electronic inductor definition. It uses
 
 Generic KiCad 0603 inductor model matches the nominal 1.6 x 0.8 x 0.8 mm drawing dimensions. Dark body and metal ends follow the family illustration; exact finish and any omitted marking are illustrative. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the manufacturer drawing does not establish the production marking.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `inductor` |
 | 3 | `0603` |
 | 4 | `4_7_micro_henry` |
+
 
 
 
@@ -81,6 +83,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

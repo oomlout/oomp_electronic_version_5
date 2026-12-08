@@ -9,9 +9,10 @@ IC 78L05G-AB3-R SOT 89 3 is an OOMP electronic ic definition. It uses the sot 89
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry; catalogue 4.5 x 2.5 mm dimensions do not specify their reference; the maker marking diagram was not visually confirmed. Not a verified mechanical model or footprint. UTC specifies 78L05 and G for this SOT-89 part; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_89_3` |
 | 14 | `utc_unisonic_tech` |
 | 15 | `78l05g_ab3_r` |
+
 
 
 

@@ -10,6 +10,7 @@ Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY is an OOMP electronic sensor de
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY is an OOMP electronic sensor de
 | 4 | `ch_6` |
 | 14 | `liteon` |
 | 15 | `ltr_507als_01` |
+
 
 
 

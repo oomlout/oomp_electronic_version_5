@@ -9,9 +9,10 @@ Inductor CMI201209U2R2KT 0805 is an OOMP electronic inductor definition. It uses
 
 Generic KiCad 0805 inductor model scaled vertically from 1.25 to 0.9 mm to match the drawing nominal. The 1.25 mm model width and 0.85 mm source height differ from the drawing nominal 1.2 mm and 0.9 mm but are within its tolerances. Dark body and metal ends are illustrative; the drawing does not verify body shade or any omitted marking. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the manufacturer drawing does not establish the production marking.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0805_2012Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0805_2012Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `inductor` |
 | 3 | `0805` |
 | 4 | `2_2_micro_henry` |
+
 
 
 
@@ -81,6 +83,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

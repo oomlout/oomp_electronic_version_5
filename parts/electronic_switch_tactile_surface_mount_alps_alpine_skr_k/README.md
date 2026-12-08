@@ -10,6 +10,7 @@ Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch defi
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch defi
 | 4 | `surface_mount` |
 | 14 | `alps_alpine` |
 | 15 | `skr_k` |
+
 
 
 

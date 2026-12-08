@@ -9,9 +9,10 @@ Resistor 68000 Ohm 1206 is an OOMP electronic resistor definition. It uses the 1
 
 Generic KiCad nominal package geometry with illustrative materials; represents one supplier choice. Documented Fenghua value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `1206` |
 | 4 | `68000_ohm` |
+
 
 
 
@@ -78,13 +80,12 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
-
-
 ## Datasheet
 
-[Manufacturer drawing](https://datasheet.lcsc.com/lcsc/Guangdong-Fenghua-Advanced-Tech-RS-06000JT_C115323.pdf) · [Manufacturer product page](https://jlcpcb.com/partdetail/1856-RS06K683JT/C1504)
+[View the datasheet](data/datasheet.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+
+
 
 
 
@@ -138,6 +139,7 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_resistor_1206_68000_ohm.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

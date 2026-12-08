@@ -10,6 +10,7 @@ Switch HAM-10LWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Switch HAM-10LWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 | 6 | `recessed_actuator` |
 | 14 | `cixi_tonver` |
 | 15 | `ham_10lwa_r` |
+
 
 
 
@@ -97,6 +99,7 @@ Switch HAM-10LWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

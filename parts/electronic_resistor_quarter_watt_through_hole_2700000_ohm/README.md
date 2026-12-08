@@ -9,9 +9,10 @@ Resistor 2.7e+06 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor de
 
 The 6.3 &#x00D7; 2.5 mm KiCad body approximates the selected 6.5 &#x00D7; 2.2 mm body; formed leads are 7.62 mm apart. Blue coating is illustrative. Blue body shade is illustrative. Standard value code; exact manufacturer band count, placement and shades are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | 2 | `resistor` |
 | 3 | `quarter_watt_through_hole` |
 | 4 | `2700000_ohm` |
+
 
 
 

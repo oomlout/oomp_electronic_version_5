@@ -10,6 +10,7 @@ Switch Surface Mount Dpdt Ck DSHP03TS S SLIDE is an OOMP electronic switch defin
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Switch Surface Mount Dpdt Ck DSHP03TS S SLIDE is an OOMP electronic switch defin
 | 5 | `dpdt` |
 | 14 | `ck` |
 | 15 | `dshp03ts_s` |
+
 
 
 

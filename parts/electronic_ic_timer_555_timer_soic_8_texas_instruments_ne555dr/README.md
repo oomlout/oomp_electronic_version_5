@@ -9,9 +9,10 @@ IC Timer 555 Timer SOIC_8 is an OOMP electronic ic definition. It uses the soic 
 
 Generic KiCad nominal SOIC-8 geometry with illustrative moulded body and plated leads. TI documents NE555 as the device marking; typeface, placement and pin-one feature are illustrative, not an exact production-lot image.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8` |
 | 14 | `texas_instruments` |
 | 15 | `ne555dr` |
+
 
 
 

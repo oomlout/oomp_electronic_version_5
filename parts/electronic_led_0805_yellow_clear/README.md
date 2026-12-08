@@ -10,6 +10,7 @@ LED Yellow Clear 0805 is an OOMP electronic led definition. It uses the 0805 pac
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Yellow Clear 0805 is an OOMP electronic led definition. It uses the 0805 pac
 | 3 | `0805` |
 | 4 | `yellow` |
 | 5 | `clear` |
+
 
 
 

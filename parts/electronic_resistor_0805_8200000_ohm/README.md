@@ -9,9 +9,10 @@ Resistor 8.2e+06 Ohm 0805 is an OOMP electronic resistor definition. It uses the
 
 Illustrates Yageo RC0805JR-078M2L, a 5% example; the selected FOJAN identity is truncated and its appearance unverified. Same nominal value and tolerance do not establish full interchangeability. KiCad geometry and materials are illustrative. Documented value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0805_2012Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0805_2012Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0805` |
 | 4 | `8200000_ohm` |
+
 
 
 

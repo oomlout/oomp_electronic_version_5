@@ -9,9 +9,10 @@ Resistor 7500 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor defin
 
 Generic KiCad axial package with bent leads at the selected 7.62 mm footprint pitch; body dimensions are within the manufacturer tolerance. Blue body shade is illustrative. The five-band value code is documented; blue coating, stripe spacing and shades are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | 2 | `resistor` |
 | 3 | `quarter_watt_through_hole` |
 | 4 | `7500_ohm` |
+
 
 
 

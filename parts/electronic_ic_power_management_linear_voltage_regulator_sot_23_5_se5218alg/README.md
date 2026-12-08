@@ -9,9 +9,10 @@ IC Power Management Linear Voltage Regulator SOT_23_5 is an OOMP electronic ic d
 
 KiCad SOT-23-5 model has 2.8 x 2.9 x 1.55 mm source bounds and is scaled vertically to 1.1 mm, within Seaward 0.9&#x2013;1.3 mm range. Manufacturer and device family are inferred, exact orderable is unspecified. The KiCad pin-one dot is illustrative and distinct from the manufacturer lead-free dot. Not a verified mechanical model or footprint. Seaward lists 218A as the fixed 3.3 V variant code; the source identity is inferred and variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 4 | `linear_voltage_regulator` |
 | 5 | `sot_23_5` |
 | 15 | `se5218alg` |
+
 
 
 

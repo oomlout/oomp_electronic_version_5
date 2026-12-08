@@ -9,9 +9,10 @@ Inductor AHW1608FE100KTF 0603 is an OOMP electronic inductor definition. It uses
 
 Generic KiCad 0603 model measures 1.6 x 0.8 x 0.8 mm, within the manufacturer drawing maxima; exact manufacturer geometry is not verified. Dark body and metal ends are illustrative; exact finish and any omitted marking are not established. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the source record does not establish production marking.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `inductor` |
 | 3 | `0603` |
 | 4 | `10_micro_henry` |
+
 
 
 

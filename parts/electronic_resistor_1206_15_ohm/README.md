@@ -9,9 +9,10 @@ Resistor 15 Ohm 1206 is an OOMP electronic resistor definition. It uses the 1206
 
 Generic KiCad 1206 package with illustrative ceramic, coating and terminations; represents the selected FOJAN FRP high-power series choice; generic 3.20 mm body length is at the manufacturer maximum. Documented value code; ink, typeface and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `1206` |
 | 4 | `15_ohm` |
+
 
 
 

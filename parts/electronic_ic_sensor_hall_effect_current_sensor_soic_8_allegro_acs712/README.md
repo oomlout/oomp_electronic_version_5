@@ -9,9 +9,10 @@ IC Sensor Hall Effect Current Sensor SOIC_8 is an OOMP electronic ic definition.
 
 KiCad SOIC-8 display has 3.9 x 4.9 mm body, 6.0 mm lead span, 1.75 mm overall height and 1.27 mm pitch. Allegro and ACS712 are inferred; exact orderable and current range are unspecified. Not a verified mechanical model or footprint. ACS712 is an illustrative family identifier; current range and physical marking are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `soic_8` |
 | 14 | `allegro` |
 | 15 | `acs712` |
+
 
 
 

@@ -9,9 +9,10 @@ IC Power Meter Energy Metering QFN_28 is an OOMP electronic ic definition. It us
 
 Analog Devices ADE7953ACPZ identity is inferred from the catalogue ID. KiCad model height 0.92 mm is vertically scaled to 0.75 mm; its measured 3.15 mm pad fits the maker 3.04-3.24 mm range. Source height is 0.9 mm, drawing uses about 0.714 mm pitch and 2.1 mm centre box, and selected footprint names a 3.35 mm land. Manufacturer drawing was not visually confirmed. Display is not a verified footprint or mechanical model. ADE7953 is an illustrative family identifier; physical package text is not verified. Typeface, placement, orientation and omitted logo and production codes are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `qfn_28` |
 | 14 | `analog_devices` |
 | 15 | `ade7953acpz` |
+
 
 
 

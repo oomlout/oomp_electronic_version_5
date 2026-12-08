@@ -10,6 +10,7 @@ Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition.
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition.
 | 4 | `lga_16` |
 | 14 | `st` |
 | 15 | `lis3dhtr` |
+
 
 
 
@@ -82,9 +84,11 @@ Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition.
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.st.com/resource/en/datasheet/lis3dh.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

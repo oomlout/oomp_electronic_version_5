@@ -9,9 +9,10 @@ IC Power Monitor Current Monitor SOT_23_8 is an OOMP electronic ic definition. I
 
 The KiCad SOT-23-8 model has 2.8 x 2.9 x 1.2 mm source bounds; it is scaled vertically to 1.1 mm for display. Texas Instruments and INA219 are inferred from the ID; exact orderable is unspecified. Source selects a VSSOP-8 0.5 mm pitch footprint and separately depicts 0.4 mm pitch, while TI DCN uses SOT-23-8 at 0.65 mm pitch. Not a verified mechanical model or footprint. TI specifies A219 for INA219AIDCNR; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-8.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-8.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_8` |
 | 14 | `texas_instruments` |
 | 15 | `ina219` |
+
 
 
 

@@ -10,6 +10,7 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 | 6 | `raised_actuator` |
 | 14 | `cixi_tonver` |
 | 15 | `ham_05hwa_r` |
+
 
 
 
@@ -87,6 +89,7 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

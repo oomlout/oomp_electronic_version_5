@@ -10,6 +10,7 @@ LED Red Clear 0805 is an OOMP electronic led definition. It uses the 0805 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Red Clear 0805 is an OOMP electronic led definition. It uses the 0805 packag
 | 3 | `0805` |
 | 4 | `red` |
 | 5 | `clear` |
+
 
 
 

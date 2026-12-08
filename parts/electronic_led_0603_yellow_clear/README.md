@@ -10,6 +10,7 @@ LED Yellow Clear 0603 is an OOMP electronic led definition. It uses the 0603 pac
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Yellow Clear 0603 is an OOMP electronic led definition. It uses the 0603 pac
 | 3 | `0603` |
 | 4 | `yellow` |
 | 5 | `clear` |
+
 
 
 

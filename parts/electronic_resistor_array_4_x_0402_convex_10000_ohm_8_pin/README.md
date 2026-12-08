@@ -9,9 +9,10 @@ Resistor array 10000 Ohm 4 X 0402 Convex is an OOMP electronic resistor array de
 
 Generic KiCad four-resistor array with illustrative materials; model height is at the manufacturer tolerance limit. Documented value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
 
 Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
+
 
 
 
@@ -46,6 +47,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -68,13 +70,6 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 
 
 
-
-
-## Datasheet
-
-[Manufacturer drawing](https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C326872.html)
-
-A local PDF has not been captured. The linked source is not an offline datasheet.
 
 
 

@@ -9,9 +9,10 @@ Resistor 36 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0402
 
 Generic KiCad nominal package geometry with illustrative materials; represents one supplier choice. Fenghua documents RC-02 0402 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0402` |
 | 4 | `36_ohm` |
+
 
 
 
@@ -68,13 +70,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
-
-
-## Datasheet
-
-[Manufacturer drawing](https://datasheet.lcsc.com/datasheet/pdf/8d58778925076bf80f4c3e6ed51a56f5.pdf?productCode=C115306) · [Manufacturer product page](https://jlcpcb.com/partdetail/1445-RC02K360JT/C1093)
-
-A local PDF has not been captured. The linked source is not an offline datasheet.
 
 
 

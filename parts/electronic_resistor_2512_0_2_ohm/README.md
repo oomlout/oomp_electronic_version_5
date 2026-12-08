@@ -9,9 +9,10 @@ Resistor 0.2 Ohm 2512 is an OOMP electronic resistor definition. It uses the 251
 
 Generic KiCad 2512 geometry with illustrative materials. Represents Yageo PT current-sense part; other characteristics must be checked for the intended design. Documented PT value code; ink, typeface and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_2512_6332Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_2512_6332Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -45,6 +46,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -59,8 +61,8 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Identifier | Value |
 | --- | --- |
-| Manufacturer part number | `PT2512FK-7W0R2L` |
-| LCSC | [`C309535`](https://www.lcsc.com/product-detail/C309535.html) |
+| Manufacturer part number | `RPL-12L2R00FT` |
+| LCSC | [`C5119990`](https://www.lcsc.com/product-detail/C5119990.html) |
 
 
 

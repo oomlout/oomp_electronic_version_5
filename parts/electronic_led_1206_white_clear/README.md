@@ -10,6 +10,7 @@ LED White Clear 1206 is an OOMP electronic led definition. It uses the 1206 pack
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED White Clear 1206 is an OOMP electronic led definition. It uses the 1206 pack
 | 3 | `1206` |
 | 4 | `white` |
 | 5 | `clear` |
+
 
 
 

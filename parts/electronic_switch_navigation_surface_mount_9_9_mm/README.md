@@ -10,6 +10,7 @@ Switch Surface Mount 9 9 Mm NAVIGATION is an OOMP electronic switch definition. 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Switch Surface Mount 9 9 Mm NAVIGATION is an OOMP electronic switch definition. 
 | 3 | `navigation` |
 | 4 | `surface_mount` |
 | 5 | `9_9_mm` |
+
 
 
 

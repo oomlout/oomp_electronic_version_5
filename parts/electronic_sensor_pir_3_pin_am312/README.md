@@ -10,6 +10,7 @@ Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir 
 | 3 | `pir` |
 | 4 | `3_pin` |
 | 15 | `am312` |
+
 
 
 

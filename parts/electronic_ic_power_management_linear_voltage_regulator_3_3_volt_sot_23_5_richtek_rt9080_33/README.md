@@ -9,9 +9,10 @@ IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 is an OOMP electr
 
 KiCad TSOT-23-5 model has 2.8 x 2.9 x 0.95 mm overall bounds. Richtek and RT9080 are inferred from the ID; exact orderable is unspecified. Source selects a SOT-23-5 footprint and omits height; Richtek specifies the thinner TSOT-23-5 package. Not a verified mechanical model or footprint. RT9080 is an illustrative family identifier; Richtek does not publish its physical marking in the data sheet. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_5` |
 | 14 | `richtek` |
 | 15 | `rt9080_33` |
+
 
 
 

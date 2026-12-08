@@ -10,6 +10,7 @@ LED Yellow Clear 1206 is an OOMP electronic led definition. It uses the 1206 pac
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Yellow Clear 1206 is an OOMP electronic led definition. It uses the 1206 pac
 | 3 | `1206` |
 | 4 | `yellow` |
 | 5 | `clear` |
+
 
 
 

@@ -10,6 +10,7 @@ Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses
 | 2 | `inductor` |
 | 3 | `0806` |
 | 4 | `2_2_micro_henry` |
+
 
 
 

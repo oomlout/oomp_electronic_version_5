@@ -9,9 +9,10 @@ LED Red Tint 3_MM is an OOMP electronic led definition. It uses the 3 mm package
 
 Unpowered, red-tinted 3 mm radial LED. The KiCad model includes the flange and two leads. Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted. Shown unmarked. No product inscription is established for this illustration.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_THT.3dshapes/LED_D3.0mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_THT.3dshapes/LED_D3.0mm.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
+
 
 
 

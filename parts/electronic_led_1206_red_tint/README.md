@@ -10,6 +10,7 @@ LED Red Tint 1206 is an OOMP electronic led definition. It uses the 1206 package
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Red Tint 1206 is an OOMP electronic led definition. It uses the 1206 package
 | 3 | `1206` |
 | 4 | `red` |
 | 5 | `tint` |
+
 
 
 

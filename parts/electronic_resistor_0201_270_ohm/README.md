@@ -9,9 +9,10 @@ Resistor 270 Ohm 0201 is an OOMP electronic resistor definition. It uses the 020
 
 Illustrates Yageo RC0201JR-07270RL; the selected HWA CHN HRC0201J271 CNTO appearance is unverified. Same nominal value and tolerance do not establish full interchangeability. Generic KiCad geometry and materials are illustrative. Yageo RC0201 bodies are unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0201_0603Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0201_0603Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -45,6 +46,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -59,7 +61,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Identifier | Value |
 | --- | --- |
-| Manufacturer part number | `HRC0201J271 CNTO` |
+| Manufacturer part number | `CNTO` |
 | LCSC | [`C55098252`](https://www.lcsc.com/product-detail/C55098252.html) |
 
 

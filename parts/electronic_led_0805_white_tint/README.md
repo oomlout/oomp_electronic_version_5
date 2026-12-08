@@ -10,6 +10,7 @@ LED White Tint 0805 is an OOMP electronic led definition. It uses the 0805 packa
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED White Tint 0805 is an OOMP electronic led definition. It uses the 0805 packa
 | 3 | `0805` |
 | 4 | `white` |
 | 5 | `tint` |
+
 
 
 

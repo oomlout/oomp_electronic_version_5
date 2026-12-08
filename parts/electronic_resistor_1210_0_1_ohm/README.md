@@ -9,9 +9,10 @@ Resistor 0.1 Ohm 1210 is an OOMP electronic resistor definition. It uses the 121
 
 Illustrates Yageo RL1210FR-070R1L, a 1% current-sense example; this generic entry has no selected manufacturer, tolerance or power rating. The example does not establish interchangeability. Generic KiCad geometry and materials are illustrative. The KiCad 1210 body length is at the manufacturer tolerance limit. Documented Yageo RL code; ink, typeface and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1210_3225Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1210_3225Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `1210` |
 | 4 | `0_1_ohm` |
+
 
 
 

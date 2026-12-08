@@ -9,9 +9,10 @@ LED  1206 is an OOMP electronic led definition. It uses the 1206 package or form
 
 Unlit generic KiCad 1206 LED package; the emitted colour is unspecified. No exact manufacturer, lens appearance or local datasheet is specified. Model bounds are 3.2 x 1.6 x 1.1 mm; its height is a generic model property, not an exact-part specification. The green orientation region is underneath. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_1206_3216Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_1206_3216Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -33,6 +34,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 1 | `electronic` |
 | 2 | `led` |
 | 3 | `1206` |
+
 
 
 

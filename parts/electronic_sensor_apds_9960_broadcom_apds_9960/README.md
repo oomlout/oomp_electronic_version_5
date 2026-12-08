@@ -10,6 +10,7 @@ Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It 
 | 3 | `apds_9960` |
 | 14 | `broadcom` |
 | 15 | `apds_9960` |
+
 
 
 

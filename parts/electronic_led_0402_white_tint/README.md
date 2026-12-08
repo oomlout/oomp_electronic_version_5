@@ -10,6 +10,7 @@ LED White Tint 0402 is an OOMP electronic led definition. It uses the 0402 packa
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED White Tint 0402 is an OOMP electronic led definition. It uses the 0402 packa
 | 3 | `0402` |
 | 4 | `white` |
 | 5 | `tint` |
+
 
 
 

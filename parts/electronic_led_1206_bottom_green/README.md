@@ -10,6 +10,7 @@ LED IN-S126ATG 1206 BOTTOM is an OOMP electronic led definition. It uses the 120
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED IN-S126ATG 1206 BOTTOM is an OOMP electronic led definition. It uses the 120
 | 2 | `led` |
 | 3 | `1206_bottom` |
 | 4 | `green` |
+
 
 
 

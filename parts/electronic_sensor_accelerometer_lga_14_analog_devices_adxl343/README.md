@@ -9,9 +9,10 @@ Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER is an OOMP electronic sensor 
 
 KiCad 14-pad LGA with a pin-one recess. Its 0.78 mm height is scaled to the nominal 0.95 mm. Pad thickness, recess depth and finishes are approximate. ADXL343 is illustrative lettering. Production text, typography and lot code are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_LGA.3dshapes/LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_LGA.3dshapes/LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
+
 
 
 
@@ -87,9 +88,11 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL343.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

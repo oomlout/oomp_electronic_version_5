@@ -9,9 +9,10 @@ IC Sensor Hall Effect SOT_23_5 is an OOMP electronic ic definition. It uses the 
 
 The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm bounds; its 2.5 mm lead span differs from the Silicon Labs 2.75 mm nominal drawing. Identity is inferred from the catalogue ID. The source specifies a five-pin footprint, while the specific Silicon Labs data sheet and current product selector specify three pins; a separate Silicon Labs selector guide contradicts them with five pins. Not a verified mechanical model or footprint. 7211 is an illustrative family identifier, not an established production marking; the manufacturer specifies a manufacturing code. Typeface, orientation, placement and variable lot/date details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -37,6 +38,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_5` |
 | 14 | `silicon_labs` |
 | 15 | `si7211_b_00_iv` |
+
 
 
 

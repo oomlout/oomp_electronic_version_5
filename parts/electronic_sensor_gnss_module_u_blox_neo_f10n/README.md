@@ -10,6 +10,7 @@ Sensor Module U Blox Neo F10N GNSS is an OOMP electronic sensor definition. It u
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Module U Blox Neo F10N GNSS is an OOMP electronic sensor definition. It u
 | 4 | `module` |
 | 14 | `u_blox` |
 | 15 | `neo_f10n` |
+
 
 
 

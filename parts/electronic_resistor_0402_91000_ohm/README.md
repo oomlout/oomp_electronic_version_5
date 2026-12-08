@@ -9,9 +9,10 @@ Resistor 91000 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0
 
 Generic KiCad nominal package geometry with illustrative materials; represents one supplier choice. Fenghua documents RC-02 0402 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0402` |
 | 4 | `91000_ohm` |
+
 
 
 
@@ -78,13 +80,12 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
-
-
 ## Datasheet
 
-[Manufacturer drawing](https://datasheet.lcsc.com/datasheet/pdf/8d58778925076bf80f4c3e6ed51a56f5.pdf?productCode=C115306) · [Manufacturer product page](https://jlcpcb.com/partdetail/1513-RC02K913JT/C1161)
+[View the datasheet](data/datasheet.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+
+
 
 
 
@@ -138,6 +139,7 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_resistor_0402_91000_ohm.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

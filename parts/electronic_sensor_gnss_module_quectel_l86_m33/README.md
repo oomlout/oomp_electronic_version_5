@@ -10,6 +10,7 @@ Sensor Module Quectel L86 M33 GNSS is an OOMP electronic sensor definition. It u
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Module Quectel L86 M33 GNSS is an OOMP electronic sensor definition. It u
 | 4 | `module` |
 | 14 | `quectel` |
 | 15 | `l86_m33` |
+
 
 
 

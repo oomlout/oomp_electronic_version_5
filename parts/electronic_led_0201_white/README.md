@@ -9,9 +9,10 @@ LED White 0201 is an OOMP electronic led definition. It uses the 0201 package or
 
 Unlit generic KiCad 0201 LED package; White describes emitted light, not necessarily lens colour. No exact manufacturer, lens appearance or local datasheet is specified. The 0.65 x 0.35 x 0.20 mm model is larger than the 0.60 x 0.30 mm nominal catalogue dimensions. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_0201_0603Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_0201_0603Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `led` |
 | 3 | `0201` |
 | 4 | `white` |
+
 
 
 

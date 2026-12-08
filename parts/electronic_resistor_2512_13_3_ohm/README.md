@@ -9,9 +9,10 @@ Resistor 13.3 Ohm 2512 is an OOMP electronic resistor definition. It uses the 25
 
 Generic KiCad 2512 geometry with illustrative materials. Represents selected Yageo AC automotive-grade part; other characteristics must be checked for the intended design. Documented AC value code; ink, typeface and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_2512_6332Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_2512_6332Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -45,6 +46,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -59,8 +61,8 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Identifier | Value |
 | --- | --- |
-| Manufacturer part number | `AC2512FK-0713R3L` |
-| JLCPCB | [`C3925735`](https://jlcpcb.com/partdetail/YAGEO-AC2512FK0713R3L/C3925735) |
+| Manufacturer part number | `RMEF2512FT133R` |
+| LCSC | [`C6981998`](https://www.lcsc.com/product-detail/C6981998.html) |
 
 
 

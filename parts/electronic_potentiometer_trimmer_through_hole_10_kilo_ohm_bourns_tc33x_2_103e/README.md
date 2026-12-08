@@ -10,6 +10,7 @@ Potentiometer Through Hole 10 Kilo Ohm Bourns TC33X 2 103E TRIMMER is an OOMP el
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Potentiometer Through Hole 10 Kilo Ohm Bourns TC33X 2 103E TRIMMER is an OOMP el
 | 5 | `10_kilo_ohm` |
 | 14 | `bourns` |
 | 15 | `tc33x_2_103e` |
+
 
 
 
@@ -70,9 +72,11 @@ Potentiometer Through Hole 10 Kilo Ohm Bourns TC33X 2 103E TRIMMER is an OOMP el
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.bourns.com/docs/Product-Datasheets/TC33.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

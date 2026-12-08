@@ -10,6 +10,7 @@ Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. 
 | 4 | `4_pin` |
 | 14 | `vishay` |
 | 15 | `tcrt5000l` |
+
 
 
 

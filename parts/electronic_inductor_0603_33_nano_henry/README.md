@@ -9,9 +9,10 @@ Inductor 33 Nano Henry 0603 is an OOMP electronic inductor definition. It uses t
 
 Generic KiCad 0603 chip illustration; manufacturer, MPN, footprint and height are unspecified. The 1.6 x 0.8 x 0.8 mm model height is an example, not a verified source dimension. The source value is retained as named; measurement frequency and construction are unspecified. Dark body, metallic ends and any omitted markings are illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration; no manufacturer or exact part is specified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `inductor` |
 | 3 | `0603` |
 | 4 | `33_nano_henry` |
+
 
 
 

@@ -9,9 +9,10 @@ IC AP2127K-3.3TRG1 SOT 23 5 is an OOMP electronic ic definition. It uses the sot
 
 Illustrative KiCad SOT-23-5 model vertically scaled from 1.55 mm to 1.45 mm, the manufacturer package maximum. Catalogue source omits manufacturer and height; manufacturer is inferred from the orderable and ID; not a verified mechanical or PCB model. Diodes lists GET as the marking ID; this is incomplete because variable date/internal codes and logo are omitted. Typeface, orientation and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -38,6 +39,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 5 | `sot_23_5` |
 | 14 | `diodes` |
 | 15 | `ap2127k_3_3trg1` |
+
 
 
 
@@ -85,6 +87,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

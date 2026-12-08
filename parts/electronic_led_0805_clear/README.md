@@ -10,6 +10,7 @@ LED Clear 0805 is an OOMP electronic led definition. It uses the 0805 package or
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ LED Clear 0805 is an OOMP electronic led definition. It uses the 0805 package or
 | 2 | `led` |
 | 3 | `0805` |
 | 5 | `clear` |
+
 
 
 

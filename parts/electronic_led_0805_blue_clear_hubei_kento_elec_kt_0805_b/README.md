@@ -10,6 +10,7 @@ LED KT-0805B 0805 is an OOMP electronic led definition. It uses the 0805 package
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ LED KT-0805B 0805 is an OOMP electronic led definition. It uses the 0805 package
 | 5 | `clear` |
 | 6 | `hubei_kento_elec` |
 | 7 | `kt_0805_b` |
+
 
 
 
@@ -78,6 +80,7 @@ LED KT-0805B 0805 is an OOMP electronic led definition. It uses the 0805 package
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

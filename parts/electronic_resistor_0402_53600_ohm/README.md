@@ -9,9 +9,10 @@ Resistor 53600 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0
 
 Illustrates Yageo RC0402FR-0753K6L, a 1% example; this generic entry has no selected manufacturer or tolerance. KiCad geometry and materials are illustrative. Yageo RC0402 bodies are unmarked. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0402_1005Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `resistor` |
 | 3 | `0402` |
 | 4 | `53600_ohm` |
+
 
 
 

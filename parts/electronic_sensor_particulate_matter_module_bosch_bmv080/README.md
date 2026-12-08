@@ -10,6 +10,7 @@ Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor defin
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor defin
 | 4 | `module` |
 | 14 | `bosch` |
 | 15 | `bmv080` |
+
 
 
 
@@ -79,9 +81,11 @@ Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor defin
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmv080-ds000.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

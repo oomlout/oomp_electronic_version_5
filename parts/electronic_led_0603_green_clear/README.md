@@ -10,6 +10,7 @@ LED Green Clear 0603 is an OOMP electronic led definition. It uses the 0603 pack
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Green Clear 0603 is an OOMP electronic led definition. It uses the 0603 pack
 | 3 | `0603` |
 | 4 | `green` |
 | 5 | `clear` |
+
 
 
 

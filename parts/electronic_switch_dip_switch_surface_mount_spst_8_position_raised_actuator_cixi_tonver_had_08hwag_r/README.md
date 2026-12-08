@@ -10,6 +10,7 @@ Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -33,6 +34,7 @@ Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses 
 | 6 | `raised_actuator` |
 | 14 | `cixi_tonver` |
 | 15 | `had_08hwag_r` |
+
 
 
 
@@ -93,6 +95,7 @@ Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

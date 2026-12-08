@@ -9,9 +9,10 @@ Resistor 100 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor defini
 
 Selected CCO part is 5 W despite the legacy quarter-watt ID. The generic 25 &#x00D7; 9 mm KiCad body is longer and narrower than the listed 22 &#x00D7; 9.5 mm body; its formed leads are 27.94 mm apart. The existing smaller footprint and dimensions need review. Body finish is illustrative. Illustrative value and power text; the exact factory marking, font and placement are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_Power_L25.0mm_W9.0mm_P27.94mm.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_Power_L25.0mm_W9.0mm_P27.94mm.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
+
 
 
 
@@ -45,6 +46,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -59,7 +61,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 | Identifier | Value |
 | --- | --- |
-| Manufacturer part number | `CR-L5W100&#x03A9; 5% P` |
+| Manufacturer part number | `P` |
 | LCSC | [`C216402`](https://www.lcsc.com/product-detail/C216402.html) |
 
 

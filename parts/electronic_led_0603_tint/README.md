@@ -10,6 +10,7 @@ LED Tint 0603 is an OOMP electronic led definition. It uses the 0603 package or 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ LED Tint 0603 is an OOMP electronic led definition. It uses the 0603 package or 
 | 2 | `led` |
 | 3 | `0603` |
 | 5 | `tint` |
+
 
 
 

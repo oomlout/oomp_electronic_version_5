@@ -10,6 +10,7 @@ Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor def
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor def
 | 4 | `lga_10` |
 | 14 | `bosch` |
 | 15 | `bmp388` |
+
 
 
 
@@ -76,9 +78,11 @@ Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor def
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp388-ds001.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

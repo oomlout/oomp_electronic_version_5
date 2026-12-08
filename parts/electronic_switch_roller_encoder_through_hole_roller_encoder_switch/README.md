@@ -10,6 +10,7 @@ Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic s
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic s
 | 3 | `roller_encoder` |
 | 4 | `through_hole` |
 | 15 | `roller_encoder_switch` |
+
 
 
 

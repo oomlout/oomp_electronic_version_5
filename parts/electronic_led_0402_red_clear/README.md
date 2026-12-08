@@ -10,6 +10,7 @@ LED Red Clear 0402 is an OOMP electronic led definition. It uses the 0402 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Red Clear 0402 is an OOMP electronic led definition. It uses the 0402 packag
 | 3 | `0402` |
 | 4 | `red` |
 | 5 | `clear` |
+
 
 
 

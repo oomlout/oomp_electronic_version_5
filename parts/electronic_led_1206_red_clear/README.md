@@ -10,6 +10,7 @@ LED Red Clear 1206 is an OOMP electronic led definition. It uses the 1206 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Red Clear 1206 is an OOMP electronic led definition. It uses the 1206 packag
 | 3 | `1206` |
 | 4 | `red` |
 | 5 | `clear` |
+
 
 
 

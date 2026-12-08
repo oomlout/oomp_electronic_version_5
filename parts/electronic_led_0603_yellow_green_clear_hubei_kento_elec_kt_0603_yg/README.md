@@ -10,6 +10,7 @@ LED KT-0603YG 0603 is an OOMP electronic led definition. It uses the 0603 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ LED KT-0603YG 0603 is an OOMP electronic led definition. It uses the 0603 packag
 | 5 | `clear` |
 | 6 | `hubei_kento_elec` |
 | 7 | `kt_0603_yg` |
+
 
 
 
@@ -78,6 +80,7 @@ LED KT-0603YG 0603 is an OOMP electronic led definition. It uses the 0603 packag
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

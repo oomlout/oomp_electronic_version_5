@@ -9,9 +9,10 @@ Resistor array 3300 Ohm 4 X 0402 Convex is an OOMP electronic resistor array def
 
 Generic KiCad four-resistor array with illustrative ceramic, coating and metal terminations. Model height is at the manufacturer tolerance limit. Manufacturer shows a top value code; font, ink and placement are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
 
 Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
+
 
 
 
@@ -36,6 +37,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 | 3 | `4_x_0402_convex` |
 | 4 | `3300_ohm` |
 | 5 | `8_pin` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

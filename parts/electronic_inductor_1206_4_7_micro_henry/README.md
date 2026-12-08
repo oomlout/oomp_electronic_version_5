@@ -9,9 +9,10 @@ Inductor CMI321609U4R7KT 1206 is an OOMP electronic inductor definition. It uses
 
 Generic KiCad 1206 inductor model scaled vertically from 1.6 to 0.9 mm to match the drawing nominal; length and width are unchanged. Dark body and metal ends are illustrative; the drawing does not verify body shade or any omitted marking. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the manufacturer drawing does not establish the production marking. Image reused from an identical unmarked package and material setup.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_1206_3216Metric.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_1206_3216Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 2 | `inductor` |
 | 3 | `1206` |
 | 4 | `4_7_micro_henry` |
+
 
 
 
@@ -81,6 +83,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

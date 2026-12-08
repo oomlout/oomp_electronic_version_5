@@ -9,9 +9,10 @@ Resistor 680000 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor def
 
 Selected CCO MF1/8W is rated 125 mW despite the legacy quarter-watt catalogue ID. The 3.6 &#x00D7; 1.6 mm KiCad body approximates the selected 3.2 &#x00D7; 1.8 mm part; the existing catalogue footprint and dimensions depict a larger body. Bent leads at 7.62 mm pitch and blue coating are illustrative; CCO specifies sky blue. Blue body shade is illustrative. Standard five-band code; stripe spacing and shades are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -45,6 +46,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -59,7 +61,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 
 | Identifier | Value |
 | --- | --- |
-| Manufacturer part number | `MF1/8W-680K&#x03A9;&#x00B1;1% T` |
+| Manufacturer part number | `T` |
 | LCSC | [`C119242`](https://www.lcsc.com/product-detail/C119242.html) |
 
 

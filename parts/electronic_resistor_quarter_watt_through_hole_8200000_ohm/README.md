@@ -9,9 +9,10 @@ Resistor 8.2e+06 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor de
 
 The selected Stackpole part is rated 500 mW despite the quarter-watt catalogue ID. The 9 &#x00D7; 3.2 mm KiCad body approximates the selected 9.5 &#x00D7; 3.6 mm body; formed leads are 12.70 mm apart. The existing smaller footprint needs review. Blue coating is illustrative. Blue body shade is illustrative. Standard value code; exact manufacturer band count, placement and shades are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP header.
+
 
 
 
@@ -34,6 +35,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | 2 | `resistor` |
 | 3 | `quarter_watt_through_hole` |
 | 4 | `8200000_ohm` |
+
 
 
 

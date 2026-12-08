@@ -10,6 +10,7 @@ Relay JQC-3FF/12-1HS(551) THROUGH HOLE is an OOMP electronic relay definition. I
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Relay JQC-3FF/12-1HS(551) THROUGH HOLE is an OOMP electronic relay definition. I
 | 5 | `spst_no` |
 | 14 | `hongfa` |
 | 15 | `jqc_3ff_12_1hs_551` |
+
 
 
 
@@ -80,6 +82,7 @@ Relay JQC-3FF/12-1HS(551) THROUGH HOLE is an OOMP electronic relay definition. I
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

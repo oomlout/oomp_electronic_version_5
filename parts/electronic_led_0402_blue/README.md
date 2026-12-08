@@ -10,6 +10,7 @@ LED SZYY0402B 0402 is an OOMP electronic led definition. It uses the 0402 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -28,6 +29,7 @@ LED SZYY0402B 0402 is an OOMP electronic led definition. It uses the 0402 packag
 | 2 | `led` |
 | 3 | `0402` |
 | 4 | `blue` |
+
 
 
 
@@ -65,9 +67,11 @@ LED SZYY0402B 0402 is an OOMP electronic led definition. It uses the 0402 packag
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://www.lcsc.com/datasheet/C434447.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C434447.html)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

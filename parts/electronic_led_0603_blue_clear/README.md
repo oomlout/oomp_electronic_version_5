@@ -10,6 +10,7 @@ LED Blue Clear 0603 is an OOMP electronic led definition. It uses the 0603 packa
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ LED Blue Clear 0603 is an OOMP electronic led definition. It uses the 0603 packa
 | 3 | `0603` |
 | 4 | `blue` |
 | 5 | `clear` |
+
 
 
 

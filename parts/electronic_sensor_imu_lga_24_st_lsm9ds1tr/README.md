@@ -10,6 +10,7 @@ Sensor Lga 24 St LSM9DS1TR IMU is an OOMP electronic sensor definition. It uses 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Sensor Lga 24 St LSM9DS1TR IMU is an OOMP electronic sensor definition. It uses 
 | 4 | `lga_24` |
 | 14 | `st` |
 | 15 | `lsm9ds1tr` |
+
 
 
 

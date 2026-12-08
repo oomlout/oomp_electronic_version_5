@@ -10,6 +10,7 @@ LED NCD0805R1 0805 is an OOMP electronic led definition. It uses the 0805 packag
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ LED NCD0805R1 0805 is an OOMP electronic led definition. It uses the 0805 packag
 | 5 | `clear` |
 | 6 | `foshan_nationstar_optoelectronics` |
 | 7 | `ncd0805r1` |
+
 
 
 
@@ -78,6 +80,7 @@ LED NCD0805R1 0805 is an OOMP electronic led definition. It uses the 0805 packag
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 
