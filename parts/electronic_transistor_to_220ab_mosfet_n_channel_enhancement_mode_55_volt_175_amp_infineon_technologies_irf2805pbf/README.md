@@ -9,9 +9,10 @@ Transistor IRF2805PBF TO 220AB is an OOMP electronic transistor definition. It u
 
 KiCad TO-220-3 model is laid face-up for display and measures 10.25 x 4.455 x 28.525 mm including leads. Source dimensions are generic body measurements. The local manufacturer PDF identifies IRF2805PbF but does not establish the exact device marking. Lead proportions and finish are illustrative, not a verified mechanical model or footprint. IRF2805 is an illustrative device identifier; the exact marking, typeface, logo, orientation and variable lot/date details are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `175_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irf2805pbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

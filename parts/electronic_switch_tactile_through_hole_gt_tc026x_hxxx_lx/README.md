@@ -10,6 +10,7 @@ Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch defin
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch defin
 | 3 | `tactile` |
 | 4 | `through_hole` |
 | 15 | `gt_tc026x_hxxx_lx` |
+
 
 
 

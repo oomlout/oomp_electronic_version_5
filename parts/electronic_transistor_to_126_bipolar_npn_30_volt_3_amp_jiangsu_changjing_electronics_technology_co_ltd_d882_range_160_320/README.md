@@ -9,9 +9,10 @@ Transistor D882(RANGE:160-320) TO 126 is an OOMP electronic transistor definitio
 
 KiCad TO-126 model has geometry-checked material regions and leads extended to 15.50 mm. Body is approximately 0.2 mm wider and 0.35 mm thicker than the drawing maxima; finish and details are approximate. Coating surface bump is omitted for renderer stability. Not verified manufacturing CAD or a footprint. D882 is the manufacturer device code; typeface and placement are illustrative. Optional green dot and variable code are omitted.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-126-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-126-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `3_amp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `d882_range_160_320` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

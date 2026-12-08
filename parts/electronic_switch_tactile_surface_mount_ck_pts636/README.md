@@ -10,6 +10,7 @@ Switch Surface Mount Ck PTS636 TACTILE is an OOMP electronic switch definition. 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Switch Surface Mount Ck PTS636 TACTILE is an OOMP electronic switch definition. 
 | 4 | `surface_mount` |
 | 14 | `ck` |
 | 15 | `pts636` |
+
 
 
 

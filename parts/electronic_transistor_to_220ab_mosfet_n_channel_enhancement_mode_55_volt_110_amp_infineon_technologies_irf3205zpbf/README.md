@@ -9,9 +9,10 @@ Transistor IRF3205ZPBF TO 220AB is an OOMP electronic transistor definition. It 
 
 KiCad TO-220-3 model is laid face-up and measures 10.25 x 4.455 x 28.525 mm including leads. Source dimensions are generic; lead proportions and finish are approximate, not a verified mechanical model or footprint. The model lead projection is about 0.035 mm shorter than the drawing minimum. IRF3205Z is an illustrative partial identifier; exact marking, typeface, logo and lot/date are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `110_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irf3205zpbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

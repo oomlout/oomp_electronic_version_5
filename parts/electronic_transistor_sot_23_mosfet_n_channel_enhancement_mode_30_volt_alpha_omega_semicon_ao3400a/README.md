@@ -9,9 +9,10 @@ Transistor AO3400A SOT 23 is an OOMP electronic transistor definition. It uses t
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local manufacturer PDF identifies the device; the manufacturer marking sheet identifies fixed code X0 and variable production fields omitted here. Appearance is illustrative, not a verified mechanical model or footprint. Alpha & Omega identifies X0 as the fixed part-number code; variable year/week, assembly and lot codes are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `30_volt` |
 | 14 | `alpha_omega_semicon` |
 | 15 | `ao3400a` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

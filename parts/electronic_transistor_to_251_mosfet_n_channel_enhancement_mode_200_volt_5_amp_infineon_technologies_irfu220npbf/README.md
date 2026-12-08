@@ -9,9 +9,10 @@ Transistor IRFU220NPBF TO 251 is an OOMP electronic transistor definition. It us
 
 The KiCad TO-251 model is laid face-up, with three full leads approximately 9.56 mm long. Its main dimensions fit the reviewed drawing; finish and fine details are approximate. Not verified manufacturing CAD or a footprint. IRFU220N is an illustrative partial identifier; exact top marking, typeface, logo and production codes are unverified. The drawing example shows another part.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-251-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-251-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `5_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irfu220npbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

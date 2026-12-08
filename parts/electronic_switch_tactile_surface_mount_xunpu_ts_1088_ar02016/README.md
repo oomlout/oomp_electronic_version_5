@@ -9,9 +9,10 @@ Switch TS-1088-AR02016 TACTILE is an OOMP electronic switch definition. It uses 
 
 Two-terminal switch with a 3.9 mm body and a 5 mm terminal span. The plunger is at rest. Metal finish and housing colour are illustrative. Shown unmarked. No product inscription is established for this illustration.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_TS-1088-xR020.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_TS-1088-xR020.step)
 
 Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception.
+
 
 
 
@@ -129,7 +130,6 @@ Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception.
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
-| **Archived KiCad footprint** | — | [KICAD_MOD](data/kicad/previous_generated/1ccb9bc5996f35612116809825767ccf663a7a450a49fb31eacd76eb25bfff05/machine_solder/electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016.kicad_mod) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |

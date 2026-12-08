@@ -9,9 +9,10 @@ N-channel MOSFET 2N7002 SOT-23 (generic) is an OOMP electronic transistor defini
 
 Generic 2N7002 record has no specified manufacturer or exact orderable; the local Nexperia PDF provides an example. KiCad SOT-23 2.5 x 3.0 x 1.2 mm display model is scaled vertically to 1.1 mm. Finish and fine details are illustrative; not manufacturing CAD or a footprint. 12 is an illustrative Nexperia family example, not a verified marking for this generic record. The manufacturing-site code, typeface and placement are illustrative or omitted. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -39,6 +40,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 6 | `enhancement_mode` |
 | 7 | `60_volt` |
 | 15 | `2n7002` |
+
 
 
 
@@ -83,6 +85,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 Representative Nexperia datasheet for this generic family. Check the exact manufacturer variant before relying on electrical or thermal limits.

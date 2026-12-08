@@ -9,9 +9,10 @@ Transistor MJD45H11G TO 252 is an OOMP electronic transistor definition. It uses
 
 The KiCad TO-252-2 display model approximates the drawing with two full leads, a short centre stub and a metal tab; its overall bounds are 9.9 x 6.5 x 2.32 mm. The catalogue footprint remains TO-252-3_TabPin2. Stub dimensions, finish and marking are approximate; not a manufacturing model. The family PDF is stored with electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g; this part has no separate local PDF. The fixed device code and G mark follow the onsemi family diagram; variable production codes are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-252-2.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-252-2.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `8_amp` |
 | 14 | `onsemi` |
 | 15 | `mjd45h11g` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -9,9 +9,10 @@ N-channel MOSFET BSS138 SOT-23 (generic) is an OOMP electronic transistor defini
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is scaled vertically to 1.1 mm for display. This part has no separate local PDF. Manufacturer/orderable and marking limitations are stated above. Finish and fine details are illustrative; not manufacturing CAD or a footprint. SS is an illustrative onsemi BSS138 example; the generic part manufacturer and exact marking are unspecified. Typeface, placement and variable production details are illustrative or omitted. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -39,6 +40,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 6 | `enhancement_mode` |
 | 7 | `50_volt` |
 | 15 | `bss138` |
+
 
 
 
@@ -83,6 +85,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 Representative onsemi datasheet for this generic family. Check the exact manufacturer variant before relying on electrical, thermal or package tolerance limits.

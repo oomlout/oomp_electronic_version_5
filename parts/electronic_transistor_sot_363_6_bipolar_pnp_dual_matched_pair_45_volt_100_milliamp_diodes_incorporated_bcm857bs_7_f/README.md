@@ -9,9 +9,10 @@ Transistor BCM857BS-7-F SOT 363 6 is an OOMP electronic transistor definition. I
 
 KiCad SOT-363 2.1 x 2.0 x 1.1 mm model is vertically scaled to 1.0 mm to match the manufacturer drawing. Finish and fine details are illustrative; not a manufacturing model or footprint. The manufacturer specifies M3W; typeface, placement and omitted variable production markings are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `100_milliamp` |
 | 14 | `diodes_incorporated` |
 | 15 | `bcm857bs_7_f` |
+
 
 
 
@@ -89,6 +91,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

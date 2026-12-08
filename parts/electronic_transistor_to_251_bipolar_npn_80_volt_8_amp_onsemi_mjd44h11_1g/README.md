@@ -9,9 +9,10 @@ Transistor MJD44H11-1G TO 251 is an OOMP electronic transistor definition. It us
 
 The KiCad TO-251 model is laid face-up, with three full leads approximately 9.56 mm long. Its main dimensions fit the reviewed drawing; finish and fine details are approximate. Not verified manufacturing CAD or a footprint. The fixed device code and G mark follow the onsemi family diagram; variable assembly and date codes are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-251-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-251-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `8_amp` |
 | 14 | `onsemi` |
 | 15 | `mjd44h11_1g` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

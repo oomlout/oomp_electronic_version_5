@@ -9,9 +9,10 @@ N-channel MOSFET 2N7002,215 SOT-23 is an OOMP electronic transistor definition. 
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; source dimensions differ from overall model bounds. The source has no local PDF; the Nexperia sheet specifies fixed code 12 with a variable site code omitted. Source height is unspecified, so 1.1 mm is illustrative. Appearance is illustrative, not a verified mechanical model or footprint. The source has no local PDF; the Nexperia sheet specifies fixed code 12 with a variable site code omitted. Source height is unspecified, so 1.1 mm is illustrative. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `300_milliamp` |
 | 14 | `nexperia` |
 | 15 | `2n7002_215` |
+
 
 
 
@@ -86,6 +88,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

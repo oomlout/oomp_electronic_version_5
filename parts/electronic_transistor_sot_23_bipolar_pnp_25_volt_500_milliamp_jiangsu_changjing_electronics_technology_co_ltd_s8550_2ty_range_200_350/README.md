@@ -9,9 +9,10 @@ Transistor S8550 2TY(RANGE:200-350) SOT 23 is an OOMP electronic transistor defi
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local linked PDF is JCST rather than JSCJ; the shown 2TY marking is an illustrative family reference, not verified for JSCJ. Appearance is illustrative, not a verified mechanical model or footprint. 2TY is illustrative, taken from the local JCST family sheet, not verified for the listed JSCJ manufacturer; typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `500_milliamp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `s8550_2ty_range_200_350` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

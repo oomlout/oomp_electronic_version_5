@@ -10,6 +10,7 @@ Mounting Hole 3.302 mm Round Unplated is an OOMP mechanical mounting hole defini
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 3.302 mm Round Unplated is an OOMP mechanical mounting hole defini
 | 3 | `3_302_mm` |
 | 4 | `round` |
 | 5 | `unplated` |
+
 
 
 

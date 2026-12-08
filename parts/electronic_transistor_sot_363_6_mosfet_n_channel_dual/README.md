@@ -9,9 +9,10 @@ Transistor Mosfet N Channel Dual SOT 363 6 is an OOMP electronic transistor defi
 
 Generic KiCad SOT-363 2.1 x 2.0 x 1.1 mm model is vertically scaled to 0.95 mm. No exact manufacturer or device is specified and there is no separate local PDF. The pin indicator and finish are illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or part number is specified, and actual devices may carry different codes.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -47,6 +48,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -66,9 +68,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://assets.nexperia.com/documents/package-information/SOT363.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

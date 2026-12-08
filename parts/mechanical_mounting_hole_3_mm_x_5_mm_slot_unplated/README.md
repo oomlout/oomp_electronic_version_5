@@ -10,6 +10,7 @@ Mounting Hole 3 mm x 5 mm Slot Unplated is an OOMP mechanical mounting hole defi
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 3 mm x 5 mm Slot Unplated is an OOMP mechanical mounting hole defi
 | 3 | `3_mm_x_5_mm` |
 | 4 | `slot` |
 | 5 | `unplated` |
+
 
 
 

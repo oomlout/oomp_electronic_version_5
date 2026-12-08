@@ -9,9 +9,10 @@ Transistor 2SA1213(RANGE:120-240) SOT 89 3 is an OOMP electronic transistor defi
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The local PDF is from JCST, a different manufacturer; JSCJ package and marking were independently reviewed online. Finish and marking placement are approximate; not a verified mechanical model or footprint. NY1 is the manufacturer code for the Y gain range; typeface, orientation, placement and variable production details are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `2_amp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `2sa1213_range_120_240` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

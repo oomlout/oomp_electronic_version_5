@@ -10,6 +10,7 @@ Mounting Hole 1.2 mm x 2.4 mm Slot Plated is an OOMP mechanical mounting hole de
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 1.2 mm x 2.4 mm Slot Plated is an OOMP mechanical mounting hole de
 | 3 | `1_2_mm_x_2_4_mm` |
 | 4 | `slot` |
 | 5 | `plated` |
+
 
 
 

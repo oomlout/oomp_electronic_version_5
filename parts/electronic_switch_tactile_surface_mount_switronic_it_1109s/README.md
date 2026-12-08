@@ -10,6 +10,7 @@ Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tac
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -31,6 +32,7 @@ Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tac
 | 4 | `surface_mount` |
 | 14 | `switronic` |
 | 15 | `it_1109s` |
+
 
 
 
@@ -77,9 +79,11 @@ Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tac
 
 ## Datasheet
 
+
 [Manufacturer drawing](https://cdn.promelec.ru/upload/items/2022/08/10/IT-1102W--IT1109_.pdf)
 
 A local PDF has not been captured. The linked source is not an offline datasheet.
+
 
 
 

@@ -1,0 +1,13 @@
+# KiCad assets: electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz
+
+
+
+## Review
+
+- Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `2HV3T`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

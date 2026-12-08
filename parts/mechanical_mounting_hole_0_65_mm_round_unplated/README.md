@@ -10,6 +10,7 @@ Mounting Hole 0.65 mm Round Unplated is an OOMP mechanical mounting hole definit
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 0.65 mm Round Unplated is an OOMP mechanical mounting hole definit
 | 3 | `0_65_mm` |
 | 4 | `round` |
 | 5 | `unplated` |
+
 
 
 

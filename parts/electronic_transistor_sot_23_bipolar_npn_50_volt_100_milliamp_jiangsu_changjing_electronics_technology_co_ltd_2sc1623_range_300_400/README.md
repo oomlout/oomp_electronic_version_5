@@ -9,9 +9,10 @@ Transistor 2SC1623(RANGE:300-400) SOT 23 is an OOMP electronic transistor defini
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local linked PDF is JCST rather than JSCJ; both manufacturer sheets give overlapping L6 and L7 gain ranges. L6 is illustrative, not a verified source grade. Appearance is illustrative, not a verified mechanical model or footprint. L6 is a chosen illustrative 2SC1623 family grade; the source 300-400 range overlaps both L6 and L7 and does not determine its actual marking. Exact orderable, typeface, placement and variable details remain unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `100_milliamp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `2sc1623_range_300_400` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

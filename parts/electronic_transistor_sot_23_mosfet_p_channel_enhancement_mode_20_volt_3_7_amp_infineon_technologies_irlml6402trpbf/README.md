@@ -9,9 +9,10 @@ Transistor IRLML6402TRPBF SOT 23 is an OOMP electronic transistor definition. It
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local International Rectifier manufacturer sheet identifies IRLML6402 and fixed code E; variable production fields are omitted. Appearance is illustrative, not a verified mechanical model or footprint. Infineon identifies E as the fixed part-number code for IRLML6402; variable year, week and lot codes and process indicators are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `3_7_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irlml6402trpbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

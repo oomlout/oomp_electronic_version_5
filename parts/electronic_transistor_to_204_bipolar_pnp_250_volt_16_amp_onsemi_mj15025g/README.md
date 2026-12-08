@@ -9,9 +9,10 @@ Transistor MJ15025G TO 204 is an OOMP electronic transistor definition. It uses 
 
 KiCad TO-3 metal can has a 40.2 x 27.2 mm flange and 9.0 mm height above the seating plane, slightly oversized compared with the manufacturer drawing. The catalogue 26 x 20 x 10.5 mm dimensions use a different envelope. Finish and fine details are illustrative; not a manufacturing model or footprint. The fixed device code and G suffix follow the manufacturer marking diagram; variable production details are omitted. Typeface, ink and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-3.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-3.step)
 
 Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 | 7 | `16_amp` |
 | 14 | `onsemi` |
 | 15 | `mj15025g` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

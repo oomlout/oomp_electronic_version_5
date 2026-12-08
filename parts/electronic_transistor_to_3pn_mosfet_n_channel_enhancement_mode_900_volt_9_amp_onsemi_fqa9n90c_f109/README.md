@@ -9,9 +9,10 @@ Transistor FQA9N90C-F109 TO 3PN is an OOMP electronic transistor definition. It 
 
 KiCad TO-3P model is laid face-up with display-only leads adjusted from 20.7 mm to 20.0 mm below the body. Body and lead transitions are approximate; catalogue dimensions differ from the drawing. Not a manufacturing model or footprint. FQA9N90C is an illustrative partial identifier; exact marking, typeface, logo, placement and variable production details are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-3P-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-3P-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `9_amp` |
 | 14 | `onsemi` |
 | 15 | `fqa9n90c_f109` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

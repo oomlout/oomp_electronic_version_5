@@ -9,9 +9,10 @@ Transistor MMDT3906DW SOT 363 6 is an OOMP electronic transistor definition. It 
 
 KiCad SOT-363 model has 2.1 x 2.0 x 1.1 mm overall bounds; its lead span is about 0.05 mm narrower than the drawing minimum. Finish and fine details are illustrative; not a manufacturing model or footprint. The manufacturer specifies K3N; typeface, placement and omitted variable production markings are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `200_milliamp` |
 | 14 | `cbi` |
 | 15 | `mmdt3906dw` |
+
 
 
 
@@ -89,6 +91,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

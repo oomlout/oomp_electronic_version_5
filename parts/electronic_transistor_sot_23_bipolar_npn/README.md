@@ -9,9 +9,10 @@ Transistor Bipolar Npn SOT 23 is an OOMP electronic transistor definition. It us
 
 Generic KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is vertically scaled to 1.1 mm. No exact manufacturer or device is specified and there is no separate local PDF. Finish and fine details are illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or part number is specified, and actual devices may carry different codes. Unmarked image derived from a shared path-traced package material pass.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -35,6 +36,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 3 | `sot_23` |
 | 4 | `bipolar` |
 | 5 | `npn` |
+
 
 
 

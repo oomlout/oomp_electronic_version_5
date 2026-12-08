@@ -9,9 +9,10 @@ Transistor 2N5401-TA(RANGE:150-200) TO 92 is an OOMP electronic transistor defin
 
 Generic KiCad TO-92 model lies flat-face-up; 5.0 mm straight leads are shorter than typical uncut leads, and source body dimensions differ. Local PDF is JCET rather than JSCJ. Single-line device code is illustrative and omits gain and variable production codes. Not a verified mechanical model or footprint. 2N5401 is an illustrative device identifier; the exact marking, typeface, logo, orientation and variable lot/date details are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-92_Inline.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-92_Inline.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `600_milliamp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `2n5401_ta_range_150_200` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

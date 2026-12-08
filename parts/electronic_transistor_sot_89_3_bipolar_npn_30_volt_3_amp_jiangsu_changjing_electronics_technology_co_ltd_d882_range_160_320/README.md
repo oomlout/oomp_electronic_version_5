@@ -9,9 +9,10 @@ Transistor D882(RANGE:160-320) SOT 89 3 is an OOMP electronic transistor definit
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The local PDF is from JCST, a different manufacturer; JSCJ package was independently reviewed online; its SOT-89 marking remains unverified. Finish and marking placement are approximate; not a verified mechanical model or footprint. D882 is an illustrative identifier; the SOT-89 top marking, typeface, orientation, placement and production codes are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `3_amp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `d882_range_160_320` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

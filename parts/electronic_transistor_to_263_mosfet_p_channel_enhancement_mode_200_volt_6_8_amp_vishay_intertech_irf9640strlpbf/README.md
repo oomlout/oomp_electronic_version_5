@@ -9,9 +9,10 @@ Transistor IRF9640STRLPBF TO 263 is an OOMP electronic transistor definition. It
 
 The KiCad TO-263 model is adapted for display by trimming its centre lead to an approximate 0.5 mm external stub. Its body and overall dimensions fit the reviewed drawing; stub shape, finish and details are approximate. Not verified manufacturing CAD or a footprint. Catalogue 6.8 A is the datasheet rating at 100 C; the 25 C rating is 11 A. IRF9640S is an illustrative partial identifier; exact top marking, typeface, placement and production codes are unverified in the local family sheets. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-263-3_TabPin2.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-263-3_TabPin2.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `6_8_amp` |
 | 14 | `vishay_intertech` |
 | 15 | `irf9640strlpbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

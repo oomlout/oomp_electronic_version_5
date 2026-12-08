@@ -9,9 +9,10 @@ Transistor IRFP250MPBF TO 247AC is an OOMP electronic transistor definition. It 
 
 KiCad TO-247 model laid face-up with original 20.15 mm leads, within the drawing's 19.80&#x2013;20.32 mm range. The original model body fits its stated drawing envelope. Finish, marking and fine details are approximate; not a verified manufacturing model or footprint. Body surface bump is omitted to avoid numerical instability in the rendering backend. IRFP250M is an illustrative partial identifier; exact top marking, typeface, placement and variable production details are unverified. The drawing example is a different device.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `30_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irfp250mpbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

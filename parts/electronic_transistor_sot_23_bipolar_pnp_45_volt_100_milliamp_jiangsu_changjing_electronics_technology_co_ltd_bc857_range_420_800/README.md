@@ -9,9 +9,10 @@ Transistor BC857(RANGE:420-800) SOT 23 is an OOMP electronic transistor definiti
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local PDF is JCST rather than JSCJ. 3G corresponds to BC857C in the JSCJ sheet; the grade is inferred from the source gain range and typography is illustrative. Appearance is illustrative, not a verified mechanical model or footprint. 3G corresponds to BC857C in the JSCJ sheet; the grade is inferred from the source gain range and typography is illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `100_milliamp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `bc857_range_420_800` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

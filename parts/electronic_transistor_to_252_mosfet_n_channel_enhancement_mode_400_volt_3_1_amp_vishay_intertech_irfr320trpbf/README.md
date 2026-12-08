@@ -9,9 +9,10 @@ Transistor IRFR320TRPbF TO 252 is an OOMP electronic transistor definition. It u
 
 The KiCad TO-252-2 display model approximates the drawing with two full leads, a short centre stub and a metal tab; its overall bounds are 9.9 x 6.5 x 2.32 mm. The catalogue footprint remains TO-252-3_TabPin2. Stub dimensions, finish and marking are approximate; not a manufacturing model. IRFR320 is an illustrative partial identifier; exact top marking, typeface, placement and variable production details are unverified. The exact device marking is not established by the drawing. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-252-2.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-252-2.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `3_1_amp` |
 | 14 | `vishay_intertech` |
 | 15 | `irfr320trpbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

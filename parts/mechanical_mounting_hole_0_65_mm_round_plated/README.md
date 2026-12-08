@@ -10,6 +10,7 @@ Mounting Hole 0.65 mm Round Plated is an OOMP mechanical mounting hole definitio
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 0.65 mm Round Plated is an OOMP mechanical mounting hole definitio
 | 3 | `0_65_mm` |
 | 4 | `round` |
 | 5 | `plated` |
+
 
 
 

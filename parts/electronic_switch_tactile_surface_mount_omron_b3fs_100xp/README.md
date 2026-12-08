@@ -9,9 +9,10 @@ Switch Surface Mount Omron B3FS 100XP TACTILE is an OOMP electronic switch defin
 
 Black-plunger B3FS-1000P illustrates the B3FS-100xP family. Other force variants use ivory or blue. Nominal body is 6 mm square. The plunger is at rest. Metal finish and housing colour are illustrative. Shown unmarked. No product inscription is established for this illustration.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_Omron_B3FS-100xP.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_Omron_B3FS-100xP.step)
 
 Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception.
+
 
 
 

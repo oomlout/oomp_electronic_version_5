@@ -9,9 +9,10 @@ Transistor IRFP4110PBF TO 247AC is an OOMP electronic transistor definition. It 
 
 KiCad TO-247 model laid face-up, with display-only lead adjustment from 20.15 mm to 15.15 mm below body. Lead features and transition remain approximate, and the 20.95 mm body height and 15.9 mm width slightly exceed the local drawing maxima. Source generic dimensions differ. The datasheet marking illustration is an unrelated example. Not a verified mechanical model or footprint. IRFP4110 is an illustrative family identifier; exact package marking, typeface, logo, orientation, placement and variable lot/date details are unverified.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `180_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irfp4110pbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

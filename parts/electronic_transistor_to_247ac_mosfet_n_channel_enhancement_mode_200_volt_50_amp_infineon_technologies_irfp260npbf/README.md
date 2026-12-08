@@ -9,9 +9,10 @@ Transistor IRFP260NPBF TO 247AC is an OOMP electronic transistor definition. It 
 
 KiCad TO-247 model laid face-up, with display-only lead adjustment from 20.15 mm to 14.50 mm, within this drawing's 14.20&#x2013;14.80 mm range. The 20.95 mm body height exceeds the drawing maximum while the 15.9 mm width is at its maximum. Lead features and finish are approximate; not a verified manufacturing model or footprint. IRFP260N is an illustrative partial identifier; exact top marking, typeface, placement and variable production details are unverified. The drawing example is a different device. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `50_amp` |
 | 14 | `infineon_technologies` |
 | 15 | `irfp260npbf` |
+
 
 
 
@@ -88,6 +90,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

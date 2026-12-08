@@ -9,9 +9,10 @@ Transistor BC2301T-2.8A SOT 523 is an OOMP electronic transistor definition. It 
 
 Procedural SOT-523 display geometry follows nominal dimensions from the manufacturer drawing: 1.6 mm body length, 1.6 mm overall width and 0.7 mm height. Lead bends, bevels and finish are illustrative; not manufacturing CAD or a PCB footprint. CBI specifies 2301; exact typeface, size, position and additional production markings are illustrative.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_cbi_sot523.py)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_cbi_sot523.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
 
 
 
@@ -48,6 +49,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 
 
+## Purchasing notes
+
+Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+
+
+
 
 
 
@@ -67,7 +74,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `BC2301T-2.8A` |
-| LCSC | [`C21714127`](https://www.lcsc.com/product-detail/C21714127.html) |
 
 
 
@@ -86,6 +92,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

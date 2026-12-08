@@ -9,9 +9,10 @@ Transistor MMBT7002K SOT 23 is an OOMP electronic transistor definition. It uses
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is scaled vertically to 1.1 mm and approximates the CBI outline. The K72 marking comes from a different manufacturer and is illustrative. Finish and fine details are approximate; not a manufacturing model or footprint. K72 is an illustrative Diotec family marking; the CBI datasheet does not establish the actual CBI marking. Typeface, placement and production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -41,6 +42,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 8 | `300_milliamp` |
 | 14 | `cbi` |
 | 15 | `mmbt7002k` |
+
 
 
 
@@ -86,6 +88,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

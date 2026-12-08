@@ -9,9 +9,10 @@ Transistor MMBT3906 2A(RANGE:100-300) SOT 23 is an OOMP electronic transistor de
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local linked PDF is JCST rather than JSCJ; the JSCJ manufacturer sheet supports 2A for MMBT3906. Appearance is illustrative, not a verified mechanical model or footprint. JSCJ lists 2A for MMBT3906; the exact complete manufacturer orderable, typeface, placement and variable details remain illustrative. No separate dot is asserted.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `200_milliamp` |
 | 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
 | 15 | `mmbt3906_2a_range_100_300` |
+
 
 
 
@@ -87,6 +89,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

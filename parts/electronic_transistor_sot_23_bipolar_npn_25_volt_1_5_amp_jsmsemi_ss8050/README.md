@@ -9,9 +9,10 @@ Transistor SS8050 SOT 23 is an OOMP electronic transistor definition. It uses th
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm to fit the datasheet drawing; the source SOT-23W footprint is retained unchanged. Surface finish and fine details are illustrative, not verified manufacturing CAD. The local JSMICRO datasheet illustrates Y1 on SS8050; exact typeface, placement and additional production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -40,6 +41,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `1_5_amp` |
 | 14 | `jsmsemi` |
 | 15 | `ss8050` |
+
 
 
 
@@ -85,6 +87,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 

@@ -10,6 +10,7 @@ Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -32,6 +33,7 @@ Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 | 6 | `to_aligator_clip` |
 | 7 | `300_mm_length` |
 | 8 | `bundle_of_7` |
+
 
 
 

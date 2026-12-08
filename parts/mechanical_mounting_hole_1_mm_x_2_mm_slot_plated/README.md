@@ -10,6 +10,7 @@ Mounting Hole 1 mm x 2 mm Slot Plated is an OOMP mechanical mounting hole defini
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 1 mm x 2 mm Slot Plated is an OOMP mechanical mounting hole defini
 | 3 | `1_mm_x_2_mm` |
 | 4 | `slot` |
 | 5 | `plated` |
+
 
 
 

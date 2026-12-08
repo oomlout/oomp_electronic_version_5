@@ -10,6 +10,7 @@ Mounting Hole 2 mm x 4 mm Slot Unplated is an OOMP mechanical mounting hole defi
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 2 mm x 4 mm Slot Unplated is an OOMP mechanical mounting hole defi
 | 3 | `2_mm_x_4_mm` |
 | 4 | `slot` |
 | 5 | `unplated` |
+
 
 
 

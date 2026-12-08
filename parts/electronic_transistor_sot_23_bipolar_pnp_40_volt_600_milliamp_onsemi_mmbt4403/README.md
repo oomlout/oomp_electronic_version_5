@@ -9,9 +9,10 @@ Transistor Bipolar Pnp 40 Volt 600 Milliamp Onsemi MMBT4403 SOT 23 is an OOMP el
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is scaled vertically to 1.1 mm for display. This part has no separate local PDF. Manufacturer/orderable and marking limitations are stated above. Finish and fine details are illustrative; not manufacturing CAD or a footprint. 2T is an illustrative onsemi MMBT4403 family code; the exact orderable is unspecified and manufacturer is inferred from the ID. Typeface, placement and variable production details are illustrative or omitted. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
 
 
 
@@ -39,6 +40,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | 7 | `600_milliamp` |
 | 14 | `onsemi` |
 | 15 | `mmbt4403` |
+
 
 
 

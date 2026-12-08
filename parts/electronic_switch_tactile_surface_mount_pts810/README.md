@@ -10,6 +10,7 @@ Switch Surface Mount PTS810 TACTILE is an OOMP electronic switch definition. It 
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -30,6 +31,7 @@ Switch Surface Mount PTS810 TACTILE is an OOMP electronic switch definition. It 
 | 3 | `tactile` |
 | 4 | `surface_mount` |
 | 15 | `pts810` |
+
 
 
 

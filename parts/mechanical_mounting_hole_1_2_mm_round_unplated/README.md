@@ -10,6 +10,7 @@ Mounting Hole 1.2 mm Round Unplated is an OOMP mechanical mounting hole definiti
 
 
 
+
 ## At a glance
 
 | Detail | Value |
@@ -29,6 +30,7 @@ Mounting Hole 1.2 mm Round Unplated is an OOMP mechanical mounting hole definiti
 | 3 | `1_2_mm` |
 | 4 | `round` |
 | 5 | `unplated` |
+
 
 
 
