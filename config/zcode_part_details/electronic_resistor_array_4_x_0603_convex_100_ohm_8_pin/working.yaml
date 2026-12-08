@@ -1,0 +1,67 @@
+taxonomy_2: resistor_array
+taxonomy_3: 4_x_0603_convex
+taxonomy_4: 100_ohm
+taxonomy_5: 8_pin
+name_readable_override: YAGEO YC164-JR-07100RL 4x 100 ohm isolated convex resistor network
+part_number_manufacturer: YC164-JR-07100RL
+part_number_mouser: 603-YC164-JR-07100RL
+part_number_lcsc: C424283
+product_url: https://eu.mouser.com/en/ProductDetail/YAGEO/YC164-JR-07100RL?qs=sGAEpiMZZMtlubZbdhIBIJJZF3s3y67IlK6jbhf7%2F4I%3D
+datasheet_note: >-
+  YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025), local datsheet.pdf.
+  Page 2 gives ordering code structure and convex termination style for YC164;
+  page 3 gives marking rules — YC164 uses E-24 series 3-digit code with first two digits
+  as significant figure and 3rd digit as number of zeros. For 100 ohm the code is "101".
+  Page 5 gives equivalent circuit for isolated arrays. Page 6 gives YC164 dimensions:
+  L 3.20+-0.15, W 1.60+-0.15, H 0.65+-0.05 / H1 0.50+-0.15 mm, pad pitch P 0.80+-0.05 mm.
+  Page 7 gives YC164 electrical ratings: 1/16 W per element, -55 to +155 deg C,
+  50 V MWV, E24 +-5%, +-200 ppm/C. Mouser listing confirms 100 ohm, +-5%, isolated,
+  4 resistor, 8 pin, 3.2 x 1.6 x 0.6 mm. LCSC C424283 confirms same part.
+pins:
+  pin_1: {number: "1", name: "R1.1", type: "passive"}
+  pin_2: {number: "2", name: "R2.1", type: "passive"}
+  pin_3: {number: "3", name: "R3.1", type: "passive"}
+  pin_4: {number: "4", name: "R4.1", type: "passive"}
+  pin_5: {number: "5", name: "R4.2", type: "passive"}
+  pin_6: {number: "6", name: "R3.2", type: "passive"}
+  pin_7: {number: "7", name: "R2.2", type: "passive"}
+  pin_8: {number: "8", name: "R1.2", type: "passive"}
+dimensions_mm:
+  length: 3.2
+  width: 1.6
+  height: 0.5
+drawing_handoff:
+  package_reference: >-
+    YAGEO YC/TC datasheet V.11 (Sep 25, 2025). YC164 convex surface-mount array with
+    four isolated resistors. Page 6 gives dimensions: L 3.20+-0.15 mm, W 1.60+-0.15 mm,
+    H 0.65+-0.05 / H1 0.50+-0.15 mm, pitch P 0.80+-0.05 mm, termination width T 0.60+-0.10 mm.
+    Page 3 confirms YC164 uses E-24 series 3-digit marking code.
+    The -JR- suffix denotes +-5% tolerance; for +-1% use -FR-.
+  dimensions: >-
+    Body length 3.20 mm basic +-0.15 mm. Body width 1.60 mm +-0.15 mm.
+    Height 0.50 mm +-0.15 mm above seating plane (H1). Total height including terminations 0.65 mm +-0.05 mm (H).
+  terminals: >-
+    Eight convex chip terminations, four on each long side. Pad pitch 0.80 mm +-0.05 mm.
+    Termination width 0.60 mm +-0.10 mm. Convex termination geometry per datasheet page 6.
+  orientation: >-
+    Pads 1-4 on left side, pads 5-8 on right. No pin-1 indicator; the convex package is symmetric.
+    Equivalent circuit pairs: R1 = pins 1-8, R2 = 2-7, R3 = 3-6, R4 = 4-5 (per YAGEO datasheet page 5).
+  model_reference: >-
+    KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603 footprint verified against the eight-pad layout.
+    Pad positions match: left side at x=-0.9 mm (pads 1-4), right side at x=+0.9 mm (pads 5-8).
+    Y coordinates +-0.4 and +-1.2 mm give 0.80 mm pitch, consistent with datasheet P=0.80+-0.05 mm.
+    3D STEP model installed locally at KICAD10_3DMODEL_DIR/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step.
+  board_evidence: >-
+    The audit identifies 2 references on 2 projects for 100 ohm arrays. Individual board footprints were not inspected here.
+  open_questions: >-
+    Whether the queue target boards all use +-5% tolerance (-JR-) or require +-1% (-FR-).
+    Power per element is 1/16 W (62.5 mW), max working voltage 50 V, TCR +-200 ppm/C.
+    Package marking "101" follows the YAGEO marking rule (page 3); no product photo available for visual confirmation.
+kicad:
+  symbol: Device:R_Pack04
+  machine_solder: Resistor_SMD:R_Array_Convex_4x0603
+package_marking:
+  text: "101"
+  evidence_note: "YAGEO YC/TC datasheet V.11 page 3 gives the YC124/164/324 E-24 three-digit marking rule: first two digits are significant figures and the third is the number of zeros. For 100 ohm this yields '101'. No product photo available for visual confirmation; the code is derived from the datasheet rule."
+  template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
+  datasheet_page: 3

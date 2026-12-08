@@ -1,5 +1,10 @@
 import argparse
 import copy
+from datetime import datetime
+import os
+from pathlib import Path
+import subprocess
+import sys
 #import working_scad
 
 def main(**kwargs):
@@ -32,7 +37,59 @@ def main(**kwargs):
     import working
     working.run(**kwargs)
 
-if __name__ == '__main__':
+def run_with_log():
+    """Run the CLI in a child so native tools' output is captured too."""
+    started = datetime.now().astimezone()
+    log_dir = Path(__file__).resolve().parent / 'logs' / 'action_make_all'
+    log_dir.mkdir(parents=True, exist_ok=True)
+    stamp = started.strftime('%Y-%m-%d_%H-%M-%S_%f')
+    log_path = log_dir / f'{stamp}.log'
+    suffix = 0
+    while True:
+        try:
+            log = log_path.open('xb')
+            break
+        except FileExistsError:
+            suffix += 1
+            log_path = log_dir / f'{stamp}_{suffix}.log'
+    env = os.environ.copy()
+    env['_OOMP_MAKE_ALL_LOG_CHILD'] = '1'
+    with log:
+        header = f'Started: {started.isoformat()}\nLog: {log_path}\n\n'.encode('utf-8')
+        log.write(header)
+        log.flush()
+        print(f'Logging to: {log_path}', flush=True)
+        process = subprocess.Popen(
+            [sys.executable, '-u', str(Path(__file__).resolve()), *sys.argv[1:]],
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env,
+        )
+        try:
+            while True:
+                chunk = process.stdout.read1(8192)
+                if not chunk:
+                    break
+                log.write(chunk)
+                log.flush()
+                sys.stdout.buffer.write(chunk)
+                sys.stdout.buffer.flush()
+            returncode = process.wait()
+        except KeyboardInterrupt:
+            process.terminate()
+            process.wait()
+            log.write(b'\nInterrupted by user.\n')
+            raise
+        log.write(f'\nFinished: {datetime.now().astimezone().isoformat()}\nExit code: {returncode}\n'.encode('utf-8'))
+        return returncode
+
+
+def cli():
     parser = argparse.ArgumentParser(description='Run the full OOMP build, or one exact part through its build pipeline.')
     parser.add_argument('--part', dest='part_id', help='Build only this exact OOMP part ID')
     main(**vars(parser.parse_args()))
+
+
+if __name__ == '__main__':
+    if os.environ.pop('_OOMP_MAKE_ALL_LOG_CHILD', None) == '1':
+        cli()
+    else:
+        sys.exit(run_with_log())

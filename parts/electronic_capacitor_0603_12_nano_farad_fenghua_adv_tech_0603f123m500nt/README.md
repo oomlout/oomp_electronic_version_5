@@ -5,13 +5,8 @@
 Capacitor 12 nF 0603 is an OOMP electronic capacitor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
 
 
-![Capacitor 12 nF 0603 studio render](data/display_render/render.png)
+![Capacitor 12 nF 0603 pinout](data/working_svg_square_pins.svg)
 
-Generic KiCad nominal 0603 MLCC geometry with illustrative ceramic colour and metallic terminations; represents the selected Fenghua part. Dimensions and ratings were checked against a secondary supplier listing; the original drawing was not independently accessed. Unmarked body is an illustration: this exact part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [KiCad model](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -36,6 +31,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | 4 | `12_nano_farad` |
 | 5 | `fenghua_adv_tech` |
 | 6 | `0603f123m500nt` |
+
 
 
 
@@ -73,6 +69,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Datasheet
 
 [View the datasheet](data/datasheet.pdf)
+
 
 
 
@@ -133,8 +130,41 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Thing** | — | [YAML](thing.yaml) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
 | **Part definition and build recipe** | — | [YAML](working.yaml) |
+| **Working svg assembly** | <img src="working_svg_assembly.svg" alt="Working svg assembly" width="160"> | [SVG](working_svg_assembly.svg) |
+| **Working svg assembly a4 assembly** | <img src="working_svg_assembly_a4_assembly.svg" alt="Working svg assembly a4 assembly" width="160"> | [SVG](working_svg_assembly_a4_assembly.svg) |
+| **Working svg assembly pins** | <img src="working_svg_assembly_pins.svg" alt="Working svg assembly pins" width="160"> | [SVG](working_svg_assembly_pins.svg) |
+| **Working svg assembly pins a4 assembly pins** | <img src="working_svg_assembly_pins_a4_assembly_pins.svg" alt="Working svg assembly pins a4 assembly pins" width="160"> | [SVG](working_svg_assembly_pins_a4_assembly_pins.svg) |
+| **Working svg bip 39 3 word** | <img src="working_svg_bip_39_3_word.svg" alt="Working svg bip 39 3 word" width="160"> | [SVG](working_svg_bip_39_3_word.svg) |
+| **Working svg bip 39 3 word a4 bip 39 3 word** | <img src="working_svg_bip_39_3_word_a4_bip_39_3_word.svg" alt="Working svg bip 39 3 word a4 bip 39 3 word" width="160"> | [SVG](working_svg_bip_39_3_word_a4_bip_39_3_word.svg) |
+| **Working svg dimensioned** | <img src="working_svg_dimensioned.svg" alt="Working svg dimensioned" width="160"> | [SVG](working_svg_dimensioned.svg) |
+| **Working svg dimensioned a4 dimensioned** | <img src="working_svg_dimensioned_a4_dimensioned.svg" alt="Working svg dimensioned a4 dimensioned" width="160"> | [SVG](working_svg_dimensioned_a4_dimensioned.svg) |
+| **Working svg dimensioned titles** | <img src="working_svg_dimensioned_titles.svg" alt="Working svg dimensioned titles" width="160"> | [SVG](working_svg_dimensioned_titles.svg) |
+| **Working svg dimensioned titles a4 dimensioned titles** | <img src="working_svg_dimensioned_titles_a4_dimensioned_titles.svg" alt="Working svg dimensioned titles a4 dimensioned titles" width="160"> | [SVG](working_svg_dimensioned_titles_a4_dimensioned_titles.svg) |
+| **Working svg md5 6 alpha** | <img src="working_svg_md5_6_alpha.svg" alt="Working svg md5 6 alpha" width="160"> | [SVG](working_svg_md5_6_alpha.svg) |
+| **Working svg md5 6 alpha a4 md5 6 alpha** | <img src="working_svg_md5_6_alpha_a4_md5_6_alpha.svg" alt="Working svg md5 6 alpha a4 md5 6 alpha" width="160"> | [SVG](working_svg_md5_6_alpha_a4_md5_6_alpha.svg) |
+| **Working svg outline** | <img src="working_svg_outline.svg" alt="Working svg outline" width="160"> | [SVG](working_svg_outline.svg) |
+| **Working svg outline a4 outline** | <img src="working_svg_outline_a4_outline.svg" alt="Working svg outline a4 outline" width="160"> | [SVG](working_svg_outline_a4_outline.svg) |
+| **Working svg part id** | <img src="working_svg_part_id.svg" alt="Working svg part id" width="160"> | [SVG](working_svg_part_id.svg) |
+| **Working svg part id a4 part id** | <img src="working_svg_part_id_a4_part_id.svg" alt="Working svg part id a4 part id" width="160"> | [SVG](working_svg_part_id_a4_part_id.svg) |
+| **Working svg schematic** | <img src="working_svg_schematic.svg" alt="Working svg schematic" width="160"> | [SVG](working_svg_schematic.svg) |
+| **Working svg schematic a4 schematic** | <img src="working_svg_schematic_a4_schematic.svg" alt="Working svg schematic a4 schematic" width="160"> | [SVG](working_svg_schematic_a4_schematic.svg) |
+| **Working svg schematic bip 39 3 word** | <img src="working_svg_schematic_bip_39_3_word.svg" alt="Working svg schematic bip 39 3 word" width="160"> | [SVG](working_svg_schematic_bip_39_3_word.svg) |
+| **Working svg schematic bip 39 3 word a4 schematic bip 39 3 word** | <img src="working_svg_schematic_bip_39_3_word_a4_schematic_bip_39_3_word.svg" alt="Working svg schematic bip 39 3 word a4 schematic bip 39 3 word" width="160"> | [SVG](working_svg_schematic_bip_39_3_word_a4_schematic_bip_39_3_word.svg) |
+| **Working svg schematic md5 6 alpha** | <img src="working_svg_schematic_md5_6_alpha.svg" alt="Working svg schematic md5 6 alpha" width="160"> | [SVG](working_svg_schematic_md5_6_alpha.svg) |
+| **Working svg schematic md5 6 alpha a4 schematic md5 6 alpha** | <img src="working_svg_schematic_md5_6_alpha_a4_schematic_md5_6_alpha.svg" alt="Working svg schematic md5 6 alpha a4 schematic md5 6 alpha" width="160"> | [SVG](working_svg_schematic_md5_6_alpha_a4_schematic_md5_6_alpha.svg) |
+| **Working svg schematic part id** | <img src="working_svg_schematic_part_id.svg" alt="Working svg schematic part id" width="160"> | [SVG](working_svg_schematic_part_id.svg) |
+| **Working svg schematic part id a4 schematic part id** | <img src="working_svg_schematic_part_id_a4_schematic_part_id.svg" alt="Working svg schematic part id a4 schematic part id" width="160"> | [SVG](working_svg_schematic_part_id_a4_schematic_part_id.svg) |
+| **Working svg schematic pins** | <img src="working_svg_schematic_pins.svg" alt="Working svg schematic pins" width="160"> | [SVG](working_svg_schematic_pins.svg) |
+| **Working svg schematic pins a4 schematic pins** | <img src="working_svg_schematic_pins_a4_schematic_pins.svg" alt="Working svg schematic pins a4 schematic pins" width="160"> | [SVG](working_svg_schematic_pins_a4_schematic_pins.svg) |
+| **Working svg square** | <img src="working_svg_square.svg" alt="Working svg square" width="160"> | [SVG](working_svg_square.svg) |
+| **Working svg square a4 square** | <img src="working_svg_square_a4_square.svg" alt="Working svg square a4 square" width="160"> | [SVG](working_svg_square_a4_square.svg) |
+| **Working svg square pins** | <img src="working_svg_square_pins.svg" alt="Working svg square pins" width="160"> | [SVG](working_svg_square_pins.svg) |
+| **Working svg square pins a4 square pins** | <img src="working_svg_square_pins_a4_square_pins.svg" alt="Working svg square pins a4 square pins" width="160"> | [SVG](working_svg_square_pins_a4_square_pins.svg) |
+| **Working svg square schematic** | <img src="working_svg_square_schematic.svg" alt="Working svg square schematic" width="160"> | [SVG](working_svg_square_schematic.svg) |
+| **Working svg square schematic a4 square schematic** | <img src="working_svg_square_schematic_a4_square_schematic.svg" alt="Working svg square schematic a4 square schematic" width="160"> | [SVG](working_svg_square_schematic_a4_square_schematic.svg) |
 
 <!-- /oomp-part-file-table -->
 

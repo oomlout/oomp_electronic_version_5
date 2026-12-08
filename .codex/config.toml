@@ -1,6 +1,6 @@
 # Local Qwen capacity and early compaction for large browser outputs.
 model_context_window = 155648
-model_auto_compact_token_limit = 100000
+model_auto_compact_token_limit = 125000
 web_search = "disabled"
 sandbox_mode = "workspace-write"
 approval_policy = "never"
@@ -34,7 +34,7 @@ enabled = false
 command = 'C:\Users\aaron\AppData\Local\Programs\Python\Python312\python.exe'
 args = ['C:\ai_local_z_ai\search_tool_robo\server.py']
 startup_timeout_sec = 30
-env = { SEARCH_TOOL_ROBO_DISTRIBUTOR_ONLY = "1" }
+env = { SEARCH_TOOL_ROBO_DISTRIBUTOR_ONLY = "1", SEARCH_TOOL_ROBO_COMPACT = "1" }
 
 [mcp_servers.kicad_tool_robo]
 command = 'C:\Users\aaron\AppData\Local\Programs\Python\Python312\python.exe'

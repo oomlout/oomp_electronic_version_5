@@ -1,6 +1,6 @@
 
 param(
-    [int]$BatchSize = 1000,
+    [int]$BatchSize = 5000,
     [string]$Remote = "origin"
 )
 

@@ -13,6 +13,8 @@ masters fail loudly when rendering breaks.
 """
 
 import argparse
+from contextlib import contextmanager
+import errno
 import json
 import math
 import os
@@ -20,6 +22,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
@@ -57,6 +60,37 @@ RENDER_HEIGHT_PX = 600
 # re-render within this per-channel tolerance of the stored PNG keeps the
 # stored bytes; only a genuinely different render replaces the file.
 RENDER_JITTER_TOLERANCE = 24
+
+
+@contextmanager
+def render_lock():
+    """Serialize this pipeline's KiCad 3D renders across local processes."""
+    lock_path = Path(tempfile.gettempdir()) / "oomp_kicad_3d_render.lock"
+    with lock_path.open("a+b") as lock_file:
+        if os.name == "nt":
+            import msvcrt
+
+            while True:
+                try:
+                    lock_file.seek(0)
+                    msvcrt.locking(lock_file.fileno(), msvcrt.LK_NBLCK, 1)
+                    break
+                except OSError as error:
+                    if error.errno not in (errno.EACCES, errno.EAGAIN, errno.EDEADLK):
+                        raise
+                    time.sleep(0.5)
+        else:
+            import fcntl
+
+            fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            if os.name == "nt":
+                lock_file.seek(0)
+                msvcrt.locking(lock_file.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                fcntl.flock(lock_file.fileno(), fcntl.LOCK_UN)
 
 def find_inkscape():
     explicit = str(os.environ.get("INKSCAPE") or "").strip()
@@ -440,28 +474,30 @@ def render_footprint_3d(kicad_cli, kicad_directory, footprint_file, variant_name
             pass
         else:
             write_changed(step_destination, step_text)
-        run_command(
-            [
-                kicad_cli,
-                "pcb",
-                "render",
-                "-o",
-                Path(temporary) / "render.png",
-                "--side",
-                "top",
-                "--rotate",
-                RENDER_ROTATE,
-                "--zoom",
-                RENDER_ZOOM,
-                "--width",
-                str(RENDER_WIDTH_PX),
-                "--height",
-                str(RENDER_HEIGHT_PX),
-                "--background",
-                "transparent",
-                board_path,
-            ]
-        )
+        with render_lock():
+            print(f"Rendering KiCad 3D view for {footprint_file}", flush=True)
+            run_command(
+                [
+                    kicad_cli,
+                    "pcb",
+                    "render",
+                    "-o",
+                    Path(temporary) / "render.png",
+                    "--side",
+                    "top",
+                    "--rotate",
+                    RENDER_ROTATE,
+                    "--zoom",
+                    RENDER_ZOOM,
+                    "--width",
+                    str(RENDER_WIDTH_PX),
+                    "--height",
+                    str(RENDER_HEIGHT_PX),
+                    "--background",
+                    "transparent",
+                    board_path,
+                ]
+            )
         render_path = Path(temporary) / "render.png"
         if not render_path.is_file():
             raise RuntimeError(f"kicad-cli produced no 3D render for variant '{variant_name}'.")
