@@ -5,6 +5,7 @@ taxonomy_5: "sot_23_5"
 taxonomy_14: "microchip"
 taxonomy_15: "mcp73831t_2aci_ot"
 name_readable_override: "Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger"
+manufacturer: "Microchip Technology"
 part_number_manufacturer: "MCP73831T-2ACI/OT"
 part_number_digikey: "MCP73831T-2ACI/OTTR-ND"
 part_number_lcsc: "C424093"
@@ -21,6 +22,11 @@ procurement_notes: >-
   AC specifies the charging options and I the −40 to +85 °C industrial range.
   This MCP73831 variant has a three-state STAT output. JLCPCB lists the exact order code at
   https://jlcpcb.com/partdetail/MicrochipTech-MCP73831T_2ACIOT/C424093.
+electrical:
+  charge_regulation_voltage: "4.20 V"
+  operating_temperature: "-40 to +85 °C"
+  status_output: "Three-state"
+  cell_count: 1
 pins:
   pin_1: {number: "1", name: "STAT", type: "tri_state"}
   pin_2: {number: "2", name: "VSS", type: "power_in"}
@@ -46,4 +52,5 @@ drawing_handoff:
   orientation: "In the KiCad top view, pads 1, 2, 3 run down the left side. Pads 4 and 5 run up the right. Pin 1 is STAT. Page 19 gives the KD device marking followed by the trace code."
   model_reference: "KiCad 9.0.0 SOT-23-5, checked against the five-pad footprint. Its model has zero translation, zero rotation and unit scale."
   board_evidence: "Independent cross-check: U1, LCSC C424093, in https://github.com/bablokb/pcb-lipo-charger/tree/5a9ef45338d130616a599df9897cf3b1250d248a/lipo-charger.kicad. All five PCB pad functions agree with Table 3-1."
-  open_questions: "The queue estimates 49 positions. The audit's underlying board rows are unavailable here, so individual matches remain unconfirmed."
+  open_questions: "The queue estimates 49 positions. The audit's underlying board rows are unavailable here, so individual matches remain unconfirmed."
+

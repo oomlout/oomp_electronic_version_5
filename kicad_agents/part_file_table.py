@@ -36,6 +36,8 @@ DIAGRAMS = {
 }
 
 TITLES = {
+    "data/display_render/mat": "Measuring-mat render",
+    "data/display_render/mat_manifest": "Measuring-mat render settings",
     "data/display_render/render": "Studio render",
     "data/display_render/manifest": "Studio render sources and recipe",
     "data/model_3d_render": "Reference model render",
@@ -95,7 +97,7 @@ def _row_details(stem, files):
             title = "KiCad symbol, " + path.name.removeprefix("kicad_symbol_").replace("_square", " (square view)").replace("_", " ")
         return (2, stem), title, ""
 
-    if stem == "data/display_render/render":
+    if stem in {"data/display_render/mat", "data/display_render/render"}:
         return (0, stem), title, ""
     if stem.startswith(("data/display_render/", "data/model_3d")):
         return (3, stem), title, ""
@@ -121,6 +123,9 @@ def file_table(paths):
         stem = str(path.with_suffix(""))
         if name.endswith("_300.png"):
             stem = stem.removesuffix("_300")
+            previews[stem] = name
+        elif name == "data/display_render/mat_preview.webp":
+            stem = "data/display_render/mat"
             previews[stem] = name
         elif name == "data/display_render/preview.webp":
             stem = "data/display_render/render"

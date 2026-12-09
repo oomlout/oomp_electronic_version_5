@@ -141,6 +141,10 @@ def publish(directory, root=ROOT):
     write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
     from kicad_agents.intake_render import run as render_intake
     result = render_intake(working, report, directory)
+    if result['status'] in ('detailed', 'detailed_existing') and working.get('display_render'):
+        from kicad_agents.mat_render_action import build as render_mat
+        render_mat(directory)
+        result['mat_image'] = 'data/display_render/mat.png'
     report['display_render'] = result
     write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
     if result.get('status') == 'placeholder':

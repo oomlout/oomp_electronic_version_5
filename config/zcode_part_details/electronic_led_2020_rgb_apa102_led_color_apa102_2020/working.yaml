@@ -5,6 +5,7 @@ taxonomy_5: "apa102"
 taxonomy_6: "led_color"
 taxonomy_7: "apa102_2020"
 name_readable_override: "LED Color APA102-2020 clocked RGB LED"
+manufacturer: Shenzhen LED Color Opto Electronic
 part_number_manufacturer: "APA102-2020"
 part_number_lcsc: "C22439302"
 part_number_jlcpcb: "C22439302"
@@ -20,13 +21,11 @@ datasheet_note: >-
   -0.3 to 6.0V, operating -40 to +70 C), electrical characteristics (VDD typ 5.0/max 5.5V, VREG 4.4-4.7V),
   and cascading data structure diagrams. Pages 4-5 cover brightness settings, PWM timing and reliability.
   The downloaded PDF is image-based with headers containing manufacturer text on each page.
-pins:
-  pin_1: {number: "1", name: "VDD", type: "power_in"}
-  pin_2: {number: "2", name: "CKO", type: "output"}
-  pin_3: {number: "3", name: "SDO", type: "output"}
-  pin_4: {number: "4", name: "SDI", type: "input"}
-  pin_5: {number: "5", name: "CKI", type: "input"}
-  pin_6: {number: "6", name: "GND", type: "power_in"}
+electrical:
+  supply_voltage: "5.0 V typical, 5.5 V maximum (electrical characteristics)"
+  absolute_maximum_supply_voltage: "-0.3 to 6.0 V"
+  operating_temperature: "-40 to +70 °C"
+  viewing_angle: "160°"
 dimensions_mm:
   length: 2.0
   width: 2.0
@@ -36,27 +35,26 @@ drawing_handoff:
     APA102-2020 Super LED datasheet (Shenzhen LED Color Opto Electronic), page 2 physical dimensions drawing
     and product specifications table. Manufacturer www.led-color.com.
   dimensions: >-
-    Body 2.0 x 2.0 mm nominal with height 0.9 mm. Six SMD pads arranged around the package perimeter,
-    three on each long side plus two wider center-edge pads at top and bottom edges of the package.
+    Body 2.0 x 2.0 mm nominal with height 0.9 mm. Six SMD contacts around the package perimeter;
+    inspect the manufacturer drawing for pad details.
     Viewing angle 160 degrees. Operating voltage 5V typical, maximum 5.5V. Operating temperature -40 to +70 C.
   terminals: >-
-    Six SMD pads on the perimeter. Left side (top to bottom): VDD at pin 1, GND at pin 2 center position,
-    CKO at pin 3. Right side (top to bottom): SDI at pin 4, CKI at pin 5 center position, SDO at pin 6.
-    Two additional wider pads shared with pins 1 and 6 at the top and bottom edges respectively.
+    The manufacturer page 2 identifies SDI, CKI, SDO, CKO, GND and VCC, but the reproduced
+    drawing is too small to verify numerical assignments against the KiCad symbol.
   orientation: >-
-    The datasheet shows VDD on one side and data/clock signals distributed across both sides.
-    Pin numbering follows KiCad symbol LED:APA102-2020 which maps to the footprint pad numbering.
+    The datasheet shows data/clock signals and supply contacts but does not clearly provide numerical terminal labels.
     No pin-1 polarity marking documented on the package itself; the lens face is top-side.
   model_reference: >-
-    KiCad 10.99 installed libraries. Footprint LED_SMD:LED-APA102-2020 verified with six numbered pads
-    plus two wider center-edge pads sharing numbers 1 and 6. Symbol LED:APA102-2020 has the correct
-    six-pin function mapping matching the datasheet pin table. No 3D model found locally or on GitLab.
+    KiCad 10.99 installed libraries. Footprint LED_SMD:LED-APA102-2020 has six numbered pads
+    plus two wider center-edge pads sharing numbers 1 and 6. Symbol LED:APA102-2020 has
+    six pins, but numerical mapping to the selected manufacturer's drawing needs verification.
+    No 3D model found locally or on GitLab.
   board_evidence: >-
     The audit identifies 60 references on SparkFun's LuMini ring project (queue rank 12). Individual board
     footprints were not inspected here; the SparkFun hookup guide confirms APA102 in 2020 package.
   open_questions: >-
+    Obtain a legible exact-part terminal drawing or other evidence mapping KiCad numbers to physical functions.
     LCSC C22439302 is currently out of stock. Package marking could not be verified at this scale (2x2mm).
     Whether all LuMini ring revisions use this exact Led-Color variant or a compatible APA102-2020 replacement.
 kicad:
-  symbol: "LED:APA102-2020"
   machine_solder: "LED_SMD:LED-APA102-2020"

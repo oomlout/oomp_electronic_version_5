@@ -7,6 +7,10 @@ from pathlib import Path
 import re
 
 from PIL import Image, ImageDraw, ImageFont
+if __package__:
+    from .mat_render_action import current
+else:
+    from mat_render_action import current
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -20,7 +24,8 @@ def create_contact_sheet(parts, output, tile=660, columns=None):
     for part_id, label in parts:
         if not re.fullmatch(r'electronic_[a-z0-9_]+', part_id):
             raise ValueError(f'Invalid exact component ID: {part_id}')
-        path = ROOT / 'parts' / part_id / 'data/display_render/render.png'
+        folder = ROOT / 'parts' / part_id / 'data/display_render'
+        path = folder / ('mat.png' if current(folder) else 'render.png')
         with Image.open(path) as source:
             image = source.convert('RGB')
             image.thumbnail((tile, tile), Image.Resampling.LANCZOS)

@@ -17,7 +17,14 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 {% endif %}
 
 {% if p.display_render is defined and p.display_render %}
+{% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
+{% if mat %}
+![{{ p.name_short }} on the millimetre mat]({{ mat }})
+
+[Plain studio close-up]({{ p.display_render.image }}) · [Mat render settings](data/display_render/mat_manifest.json)
+{% else %}
 ![{{ p.name_short }} studio render]({{ p.display_render.image }})
+{% endif %}
 
 {{ p.display_render.description }}
 

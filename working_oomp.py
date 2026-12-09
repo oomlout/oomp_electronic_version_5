@@ -266,7 +266,7 @@ def add_part_build_actions(part, count):
                 "file_python": "kicad_agents/zcode_part_assets.py",
                 "file_output": "data/intake_assets.yaml",
                 "description": "Publish sourced assets and record missing KiCad models.",
-                "timeout": "600",
+                "timeout": "3600",
             }],
             "description": "Publish the YAML part's verified library assets.",
             "file_test": "",
@@ -299,6 +299,15 @@ def add_part_build_actions(part, count):
                 "retries_until_complete": 0,
             }
         return count
+    if part.get("display_render"):
+        count += 1
+        part[f"oomlout_ai_roboclick_{count}"] = {
+            "actions": [{"command": "run_python", "file_python": "kicad_agents/mat_render_action.py",
+                         "file_output": "data/display_render/mat.png", "timeout": "1800"}],
+            "description": "Render the reviewed package on the millimetre mat.",
+            "file_test": "",
+            "retries_until_complete": 0,
+        }
     library_actions = [
         {
             "command": "run_python",
@@ -656,8 +665,11 @@ def create_generic(**kwargs):
                     "file_test": "",
                     "convert_to_pdf": False,
                     "convert_to_png": False,
-                    "dict_data_files_exists": ({"intake_render_file": "data/intake_render/render.png"}
-                                               if part.get("zcode_part_source") else {}),
+                    "dict_data_files_exists": {
+                        "mat_render_file": "data/display_render/mat.png",
+                        **({"intake_render_file": "data/intake_render/render.png"}
+                           if part.get("zcode_part_source") else {}),
+                    },
                 }
             )
             #templates.append({"template_folder": "source_file\\template_jinja\\template_jinja_postcard_image_main_oomlout_152_4_mm_101_6_mm", "output_filename": "postcard_oomp.svg"})
