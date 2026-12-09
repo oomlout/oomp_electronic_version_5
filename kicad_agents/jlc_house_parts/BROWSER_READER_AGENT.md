@@ -109,7 +109,7 @@ fs.writeFileSync("<OUT>", JSON.stringify({ official_url: url, ...capture }, null
 ```
 
 `stage-capture` sets `captured_on` to today and `capture_method` to
-`zcode_inapp_browser_visible_page`; the reader must not set them by hand.
+`interactive_browser_visible_page` for a new capture.
 
 ## Staged capture schema
 

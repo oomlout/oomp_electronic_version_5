@@ -12,6 +12,18 @@ from kicad_agents import zcode_part_assets as assets
 PART = "electronic_resistor_0603_240_ohm"
 
 
+def test_yageo_yc164_five_percent_markings_match_resistance():
+    for path in (intake.ROOT / intake.SOURCE).glob('*resistor_array*/working.yaml'):
+        part = intake.read_definition(path)
+        if part.get('part_number_manufacturer', '').startswith('YC164-JR-') and part.get('package_marking'):
+            # Yageo YC/TC V.11, p.3 specifies two significant digits and a multiplier.
+            value = int(part['taxonomy_4'].removesuffix('_ohm'))
+            if value >= 10:
+                code = part['package_marking']['text']
+                assert len(code) == 3 and code.isdigit()
+                assert int(code[:2]) * 10 ** int(code[2]) == value, path
+
+
 def definition(root):
     path = root / intake.SOURCE / PART / "working.yaml"
     path.parent.mkdir(parents=True)

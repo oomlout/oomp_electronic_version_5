@@ -1,0 +1,36 @@
+taxonomy_2: "ic"
+taxonomy_3: "power_management"
+taxonomy_4: "linear_voltage_regulator_5_volt"
+taxonomy_5: "sot_223_3"
+taxonomy_14: "onsemi"
+taxonomy_15: "ncp1117st50t3g"
+name_readable_override: "onsemi NCP1117ST50T3G fixed 5 V linear regulator"
+part_number_manufacturer: "NCP1117ST50T3G"
+datasheet_url: "https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf"
+datasheet_note: "NCP1117/D Rev. 31. Pages 1-2 show the fixed-output pinout. Page 12 lists this exact 5.0 V SOT-223 order code, Pb-free, 4000 per reel."
+pins:
+  pin_1: {number: "1", name: "GND", type: "power_in"}
+  pin_2: {number: "2", name: "OUT", type: "power_out"}
+  pin_3: {number: "3", name: "IN", type: "power_in"}
+dimensions_mm:
+  length: 6.50
+  width: 3.50
+  overall_width_across_leads: 7.00
+  maximum_height: 1.80
+  lead_pitch: 2.30
+kicad:
+  symbol: "Regulator_Linear:NCP1117-5.0_SOT223"
+  machine_solder: "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+drawing_handoff:
+  package_reference: "NCP1117/D PDF page 17, onsemi case 318H issue B, drawing 98ASH70634A."
+  dimensions: "Body D and E1 and lead span E are nominal. Height A is a maximum. Pitch e is basic."
+  terminals: "Three leads on one edge, output heatsink tab opposite. The recommended mounting drawing shows four copper lands."
+  orientation: "Top view on pages 1 and 17. With the tab at the top, leads are GND, OUT, IN from left to right. The tab is electrically pin 2."
+  model_reference: "The installed KiCad footprint references SOT-223.step with identity placement and duplicate pad 2 for the tab. The reviewed SOT-223 studio template pins the same STEP hash."
+  board_evidence: "Adafruit Metro RP2040, data/kicad_file.kicad_pcb, value NCP1117ST50T3G. Pads 1/2/3/4 connect to GND/+5V/VIN/+5V. The imported board calls its output tab pad 4."
+  open_questions: "The other seven audit boards still need matching. The assembly/year/week line and the optional Pb-free microdot vary and are omitted from the illustration."
+package_marking:
+  text: "117-5"
+  datasheet_page: 14
+  evidence_note: "The upper SOT-223 5.0 V drawing shows fixed code 117-5 beneath variable AYW. The lower DPAK drawing uses a different code. Only the fixed device text is shown."
+  template_part_id: "electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5"

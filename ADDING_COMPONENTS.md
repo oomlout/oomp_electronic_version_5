@@ -1,5 +1,7 @@
 # Adding components
 
+For ranked project intakes with Astra, start with the [Astra intake guide](kicad_agents/ASTRA_PART_INTAKE.md).
+
 For **new components**, follow the [single-file part intake guide](config/zcode_part_details/README.md).
 Each new part owns one YAML definition and may include its source PDF in the same folder.
 The Python family examples below describe existing catalogue definitions.

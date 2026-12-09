@@ -22,7 +22,7 @@ TEXT_FIELDS = {
     "name_readable_override", "part_number_manufacturer", "part_number_lcsc",
     "part_number_jlcpcb", "part_number_digikey", "part_number_mouser",
     "part_number_farnell", "part_number_sparkfun", "part_number_generic",
-    "datasheet_url", "product_url", "datasheet_note", "procurement_notes", "diagram_evidence",
+    "datasheet_url", "product_url", "datasheet_note", "procurement_notes", "diagram_evidence", "manufacturer",
 }
 
 
@@ -31,7 +31,7 @@ def read_definition(path):
         part = yaml.safe_load(stream)
     if not isinstance(part, dict):
         raise ValueError("working.yaml must be a mapping")
-    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "pins", "kicad", "kicad_step", "drawing_handoff", "package_marking"}
+    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "electrical", "pins", "kicad", "kicad_step", "drawing_handoff", "package_marking"}
     for field, value in part.items():
         if field not in allowed:
             raise ValueError(f"unsupported part field {field!r}")
@@ -45,6 +45,14 @@ def read_definition(path):
     validate_ic_taxonomy(part)
     if build_oomp_id(part) != path.parent.name:
         raise ValueError("folder must match the canonical ID derived from taxonomy")
+    electrical = part.get("electrical", {})
+    if not isinstance(electrical, dict) or any(
+        not isinstance(key, str) or not re.fullmatch(r"[a-z][a-z0-9_]*", key)
+        or type(value) not in (str, bool, int, float)
+        or (isinstance(value, float) and not math.isfinite(value))
+        for key, value in electrical.items()
+    ):
+        raise ValueError("electrical must map property names to scalar ratings or flags")
     dimensions = part.get("dimensions_mm", {})
     if not isinstance(dimensions, dict) or any(
         not isinstance(key, str) or type(value) not in (int, float) or not math.isfinite(value) or value <= 0
@@ -73,11 +81,16 @@ def read_definition(path):
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")
     part["kicad"].update(selections, allow_project_fallback=False)
     if part.get('diagram_evidence'):
-        if (part.get('taxonomy_2') != 'resistor_array' or part.get('taxonomy_3') != '4_x_0603_convex'
-                or set(pins) != {f'pin_{n}' for n in range(1, 9)}
-                or not selections.get('symbol') or not selections.get('machine_solder')
+        array = (part['taxonomy_2'] == 'resistor_array' and part.get('taxonomy_3') == '4_x_0603_convex'
+                 and set(pins) == {f'pin_{n}' for n in range(1, 9)})
+        mlcc = (part['taxonomy_2'] == 'capacitor' and part.get('taxonomy_3') == '1210'
+                and selections.get('machine_solder') == 'Capacitor_SMD:C_1210_3225Metric'
+                and selections.get('symbol') in {'Device:C', 'Device:C_Small'}
+                and electrical.get('polarized') is False and set(pins) == {'pin_1', 'pin_2'}
+                and all(pin.get('type') == 'passive' for pin in pins.values()))
+        if (not (array or mlcc) or not selections.get('symbol') or not selections.get('machine_solder')
                 or not all(k in dimensions for k in ('length', 'width', 'height'))):
-            raise ValueError('diagram_evidence requires a 4x0603 array with eight verified pins, dimensions, symbol and footprint')
+            raise ValueError('diagram_evidence requires a supported package with verified pins, dimensions, symbol and footprint')
     if "kicad_step" in part:
         step = part["kicad_step"]
         if (not isinstance(step, dict) or set(step) != {"url", "sha256"}
@@ -89,8 +102,11 @@ def read_definition(path):
         marking = part["package_marking"]
         common = {"text", "evidence_note", "template_part_id"}
         valid_fields = (common | {"datasheet_page"}, common | {"photo_url"})
-        if (not isinstance(marking, dict) or set(marking) not in valid_fields
-                or not isinstance(marking["text"], str) or not re.fullmatch(r"[A-Za-z0-9 .+-]{1,20}", marking["text"])
+        unmarked_mlcc = (isinstance(marking, dict) and marking.get("text") == ""
+                         and part["taxonomy_2"] == "capacitor" and part.get("taxonomy_3") == "1210")
+        if (not isinstance(marking, dict) or set(marking) - {"underline", "underline_character"} not in valid_fields
+                or not isinstance(marking["text"], str)
+                or (not unmarked_mlcc and not re.fullmatch(r"[A-Za-z0-9 .+-]{1,20}", marking["text"]))
                 or ("datasheet_page" in marking and (type(marking["datasheet_page"]) is not int or marking["datasheet_page"] < 1))
                 or ("photo_url" in marking and (not isinstance(marking["photo_url"], str)
                     or not re.fullmatch(r"https://[^\s]+", marking["photo_url"])))
@@ -98,6 +114,14 @@ def read_definition(path):
                 or not isinstance(marking["template_part_id"], str)
                 or not re.fullmatch(r"electronic_[a-z0-9_]+", marking["template_part_id"])):
             raise ValueError("package_marking needs text, evidence_note, template_part_id and either a positive datasheet_page or HTTPS photo_url")
+        if unmarked_mlcc and ("underline" in marking or "underline_character" in marking):
+            raise ValueError("An unmarked illustration cannot have underlined characters")
+        if "underline" in marking and type(marking["underline"]) is not bool:
+            raise ValueError("package_marking underline must be a boolean")
+        if "underline_character" in marking:
+            index = marking["underline_character"]
+            if type(index) is not int or not 0 <= index < len(marking["text"]) or marking.get("underline"):
+                raise ValueError("underline_character needs one valid zero-based index without a full underline")
         if not selections.get("machine_solder"):
             raise ValueError("package_marking requires a verified footprint")
     pdf = path.with_name("datsheet.pdf")

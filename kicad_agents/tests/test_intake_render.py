@@ -77,6 +77,44 @@ class IntakeRenderTests(unittest.TestCase):
         point = json.loads(mesh.read_text(encoding='utf-8'))[0]['vertices'][0]
         for actual, expected in zip(point, [1, 4, 3]): self.assertAlmostEqual(actual, expected)
 
+    def test_detailed_intake_reuses_verified_final_on_retry(self):
+        def verify(extras, recipes_override):
+            self.assertIn(self.part.name, recipes_override)
+            extras[self.part.name]['display_render'] = {'marking': '117-5'}
+        with patch.object(intake_render, 'intake_recipe', return_value={'family': 'integrated_circuit'}), patch(
+                'working_oomp_populate_display_render.apply_extras', side_effect=verify), patch.object(
+                intake_render.subprocess, 'run', side_effect=AssertionError('valid final should be reused')):
+            self.assertEqual(intake_render.run({}, self.report, self.part)['status'], 'detailed')
+
+    def test_unmarked_mlcc_uses_selected_height_and_identity(self):
+        template_id = 'electronic_capacitor_1210_reference'
+        reference = self.root / 'parts' / template_id / 'working.yaml'
+        reference.parent.mkdir(parents=True)
+        reference.write_text('taxonomy_2: capacitor\n')
+        evidence = self.root / 'config/zcode_part_details/example/working.yaml'
+        evidence.parent.mkdir(parents=True)
+        evidence.write_text('evidence: exact-part photo\n')
+        footprint = 'Capacitor_SMD:C_1210_3225Metric'
+        template = {'family': 'chip_capacitor', 'package': '1210_imperial_3225_metric',
+                    'model': {'relative_path': 'c.step', 'sha256': 'abc',
+                              'expected_bounds_mm': [3.2, 2.5, 2.5], 'display_scale_xyz': [1, 1, .64]},
+                    'marking': {'policy': 'unmarked_illustration'}}
+        part = {'taxonomy_2': 'capacitor', 'taxonomy_3': '1210', 'manufacturer': 'KEMET',
+                'dimensions_mm': {'length': 3.2, 'width': 2.5, 'height': 2.5},
+                'zcode_part_source': evidence.relative_to(self.root).as_posix(),
+                'kicad': {'machine_solder': footprint},
+                'package_marking': {'text': '', 'template_part_id': template_id,
+                                    'photo_url': 'https://example.test/item', 'evidence_note': 'Unmarked package.'}}
+        report = {'models': [{'file': 'kicad_models/c.step', 'sha256': 'abc', 'footprint': footprint}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['model']['display_scale_xyz'], [1, 1, 1])
+        self.assertEqual(recipe['represented_manufacturer'], 'KEMET')
+        self.assertEqual(recipe['marking']['policy'], 'unmarked_illustration')
+        self.assertEqual(recipe['marking']['text'], '')
+        part['dimensions_mm']['width'] = 1.6
+        with self.assertRaisesRegex(ValueError, 'matching length and width'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+
     def test_marking_recipe_requires_matching_package_model_and_pdf_page(self):
         template_id = 'electronic_resistor_array_example'
         template_dir = self.root / 'parts' / template_id
@@ -84,7 +122,7 @@ class IntakeRenderTests(unittest.TestCase):
         reference = {'taxonomy_2': 'resistor_array', 'taxonomy_3': '4_x_0603_convex', 'taxonomy_5': '8_pin'}
         (template_dir / 'working.yaml').write_text(yaml.safe_dump(reference), encoding='utf-8')
         template = {'family': 'chip_resistor_array', 'model': {'relative_path': 'example.step', 'sha256': 'abc'},
-                    'marking': {'policy': 'verified_literal', 'text': 'old'}}
+                    'marking': {'policy': 'verified_literal', 'text': 'old', 'underline': True}}
         source = self.root / 'config/zcode_part_details' / self.part.name
         source.mkdir(parents=True)
         writer = PdfWriter(); writer.add_blank_page(width=72, height=72)
@@ -96,6 +134,8 @@ class IntakeRenderTests(unittest.TestCase):
         report = {'models': [{'footprint': 'Lib:Footprint', 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
         recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
         self.assertEqual(recipe['marking']['text'], '123')
+        self.assertNotIn('underline', recipe['marking'])
+        part['package_marking']['underline_character'] = 0
         self.assertEqual(template['marking']['text'], 'old')
         part['package_marking']['datasheet_page'] = 2
         with self.assertRaisesRegex(ValueError, 'page'):
@@ -111,6 +151,7 @@ class IntakeRenderTests(unittest.TestCase):
         part['package_marking']['photo_url'] = 'https://example.test/reference.jpg'
         recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
         self.assertEqual(recipe['marking']['evidence']['url'], 'https://example.test/reference.jpg')
+        self.assertEqual(recipe['marking']['underline_character'], 0)
         self.assertEqual(recipe['marking']['evidence']['sha256'], hashlib.sha256(source_record.read_bytes()).hexdigest())
         self.assertIn('reference-only', recipe['marking']['appearance_status'])
 

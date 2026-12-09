@@ -140,6 +140,7 @@ def composite_sources_valid(manifest, recipe, studio):
 
 def apply_extras(extras_dict, recipes_override=None):
     from kicad_agents.display_render_studio import studio_for_recipe
+    from kicad_agents.mat_render_action import current
     recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_text(encoding='utf-8'))
     if recipes_override:
         recipes.update(recipes_override)
@@ -153,6 +154,13 @@ def apply_extras(extras_dict, recipes_override=None):
         if not path.is_file():
             continue
         manifest = json.loads(path.read_text(encoding='utf-8'))
+        if recipes_override and part_id in recipes_override:
+            settings = manifest.get('render', {})
+            samples = settings.get('samples_per_master') if manifest.get('composite') else settings.get('samples')
+            if (settings.get('pixels') != recipe['output']['pixels'] or samples != recipe['output']['samples']
+                or manifest.get('model', {}).get('sha256') != recipe['model']['sha256']
+                or manifest.get('marking', {}).get('text') != recipe['marking']['text']):
+                continue
         recipe_hash = hashlib.sha256(json.dumps(recipe, sort_keys=True).encode()).hexdigest()
         expected_studio = studio_for_recipe(studio, recipe)
         if expected_studio is None:
@@ -194,3 +202,6 @@ def apply_extras(extras_dict, recipes_override=None):
             'model_source': recipe['model']['source_url'],
             'license': recipe['model']['license'],
         }
+        if current(folder):
+            extras_dict[part_id]['display_render'].update(
+                mat_image='data/display_render/mat.png', mat_preview='data/display_render/mat_preview.webp')

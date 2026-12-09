@@ -9,6 +9,7 @@ datasheet_note: 'YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025),
   pitch P 0.80+-0.05 mm. Page 7 gives YC164 electrical ratings: 1/16 W per element,
   -55 to +155 deg C, 50 V MWV, E24 +-5%, +-200 ppm/C. Mouser listing confirms 33 ohm,
   +-5%, isolated, 4 resistor, 8 pin, 3.2 x 1.6 x 0.6 mm.'
+datasheet_url: https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf
 dimensions_mm:
   height: 0.5
   length: 3.2
@@ -25,15 +26,19 @@ drawing_handoff:
     0.50 mm +-0.15 mm above seating plane (H1). Total height including terminations
     0.65 mm +-0.05 mm (H).
   model_reference: KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603
-    footprint verified against the eight-pad layout. 3D model exists in both WRL and
-    STEP (HTTP 200, KiCad 9.0.0 official library).
-  open_questions: Whether the queue target boards all use +-5% tolerance (-JR-) or
-    require +-1% (-FR-). Power per element is 1/16 W (62.5 mW), max working voltage
-    50 V, TCR +-200 ppm/C. Package marking "330" comes from the YAGEO marking table
-    (page 3); no product photo available for visual confirmation.
-  orientation: 'Pads 1-4 on left side, pads 5-8 on right. No pin-1 indicator; the
-    convex package is symmetric. Equivalent circuit pairs: R1 = pins 1-8, R2 = 2-7,
-    R3 = 3-6, R4 = 4-5 (per YAGEO datasheet page 5).'
+    footprint use pairs 1-8, 2-7, 3-6 and 4-5, unlike the manufacturer drawing's numbering.
+    The discrepancy needs a reviewed symbol and footprint numbering solution. 3D model
+    exists in both WRL and STEP (HTTP 200, KiCad 9.0.0 official library).
+  open_questions: KiCad terminal numbering does not match the YAGEO equivalent circuit
+    on page 5; do not treat the current symbol and footprint as a verified numbered
+    assignment. Whether the queue target boards all use +-5% tolerance (-JR-) or require
+    +-1% (-FR-). Power per element is 1/16 W (62.5 mW), max working voltage 50 V,
+    TCR +-200 ppm/C. Package marking "330" comes from the YAGEO marking table (page
+    3); no product photo available for visual confirmation.
+  orientation: YAGEO page 5 numbers paired terminals 1-5, 2-6, 3-7 and 4-8. The copied
+    KiCad symbol and footprint use a different numbering convention, so their numbered
+    pin assignments are not verified against the manufacturer drawing. No pin-1 indicator
+    is shown.
   package_reference: 'YAGEO YC/TC datasheet V.11 (Sep 25, 2025). YC164 convex surface-mount
     array with four isolated resistors. Page 6 gives dimensions: L 3.20+-0.15 mm,
     W 1.60+-0.15 mm, H 0.65+-0.05 / H1 0.50+-0.15 mm, pitch P 0.80+-0.05 mm, termination
@@ -42,14 +47,23 @@ drawing_handoff:
   terminals: Eight convex chip terminations, four on each long side. Pad pitch 0.80
     mm +-0.05 mm. Termination width 0.60 mm +-0.10 mm. Convex termination geometry
     per datasheet page 6.
+electrical:
+  maximum_working_voltage: 50 V
+  operating_temperature: -55 to +155 °C
+  power_per_element: 1/16 W at 70 °C
+  resistance_per_element: 33 Ω
+  resistance_tolerance: ±5%
+  resistor_count: 4
+  temperature_coefficient: ±200 ppm/°C
 kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: Resistor_SMD:R_Array_Convex_4x0603
   symbol: Device:R_Pack04
 lcsc_search: 0603 33Ω resistor array
+manufacturer: YAGEO
 manufacturers:
-- manufacturer: ''
+- manufacturer: YAGEO
   part_number: YC164-JR-0733RL
 name_proper: YAGEO YC164-JR-0733RL 4x 33 ohm isolated convex resistor network
 name_readable: YAGEO YC164-JR-0733RL 4x 33 ohm isolated convex resistor network
@@ -83,19 +97,19 @@ pins:
     number: '4'
     type: passive
   pin_5:
-    name: R4.2
+    name: R1.2
     number: '5'
     type: passive
   pin_6:
-    name: R3.2
+    name: R2.2
     number: '6'
     type: passive
   pin_7:
-    name: R2.2
+    name: R3.2
     number: '7'
     type: passive
   pin_8:
-    name: R1.2
+    name: R4.2
     number: '8'
     type: passive
 product_url: https://eu.mouser.com/en/ProductDetail/YAGEO/YC164-JR-0733RL?qs=o9qB%2F%252BVTi4Vtxhdi6sXU3Q%3D%3D

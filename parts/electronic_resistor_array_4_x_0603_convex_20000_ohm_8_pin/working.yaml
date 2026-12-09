@@ -34,12 +34,13 @@ datasheet_note: 'YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025),
   family datasheet as used for 220 ohm intake. Page 2 gives ordering code structure
   and convex termination style for YC164; page 3 gives marking rules — YC164 uses
   E-24 series 3-digit code with first two digits as significant figure and 3rd digit
-  as number of zeros. For 20 kohm the code is "202". Page 5 gives equivalent circuit
+  as number of zeros. For 20 kohm the code is "203". Page 5 gives equivalent circuit
   for isolated arrays. Page 6 gives YC164 dimensions: L 3.20+-0.15, W 1.60+-0.15,
   H 0.65+-0.05 / H1 0.50+-0.15 mm, pad pitch P 0.80+-0.05 mm. Page 7 gives YC164 electrical
   ratings: 1/16 W per element, -55 to +155 deg C, 50 V MWV, E24 +-5%, +-200 ppm/C.
   Mouser listing confirms 20 kohm, +-5%, isolated, 4 resistor, 8 pin, SMD/SMT, 10,000
   in stock.'
+datasheet_url: https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf
 dimensions_mm:
   height: 0.5
   length: 3.2
@@ -62,7 +63,7 @@ drawing_handoff:
     and +-1.2 mm give 0.80 mm pitch, consistent with datasheet P=0.80+-0.05 mm.'
   open_questions: Whether the queue target boards all use +-5% tolerance (-JR-) or
     require +-1% (-FR-). Power per element is 1/16 W (62.5 mW), max working voltage
-    50 V, TCR +-200 ppm/C. Package marking "202" comes from the YAGEO marking table
+    50 V, TCR +-200 ppm/C. Package marking "203" comes from the YAGEO marking table
     (page 3); no product photo available for visual confirmation.
   orientation: 'Pads 1-4 on left side, pads 5-8 on right. No pin-1 indicator; the
     convex package is symmetric. Equivalent circuit pairs: R1 = pins 1-8, R2 = 2-7,
@@ -145,12 +146,13 @@ oomlout_ai_roboclick_3:
         same family datasheet as used for 220 ohm intake. Page 2 gives ordering code
         structure and convex termination style for YC164; page 3 gives marking rules
         — YC164 uses E-24 series 3-digit code with first two digits as significant
-        figure and 3rd digit as number of zeros. For 20 kohm the code is "202". Page
+        figure and 3rd digit as number of zeros. For 20 kohm the code is "203". Page
         5 gives equivalent circuit for isolated arrays. Page 6 gives YC164 dimensions:
         L 3.20+-0.15, W 1.60+-0.15, H 0.65+-0.05 / H1 0.50+-0.15 mm, pad pitch P 0.80+-0.05
         mm. Page 7 gives YC164 electrical ratings: 1/16 W per element, -55 to +155
         deg C, 50 V MWV, E24 +-5%, +-200 ppm/C. Mouser listing confirms 20 kohm, +-5%,
         isolated, 4 resistor, 8 pin, SMD/SMT, 10,000 in stock.'
+      datasheet_url: https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf
       dimensions_mm:
         height: 0.5
         length: 3.2
@@ -174,7 +176,7 @@ oomlout_ai_roboclick_3:
           mm.'
         open_questions: Whether the queue target boards all use +-5% tolerance (-JR-)
           or require +-1% (-FR-). Power per element is 1/16 W (62.5 mW), max working
-          voltage 50 V, TCR +-200 ppm/C. Package marking "202" comes from the YAGEO
+          voltage 50 V, TCR +-200 ppm/C. Package marking "203" comes from the YAGEO
           marking table (page 3); no product photo available for visual confirmation.
         orientation: 'Pads 1-4 on left side, pads 5-8 on right. No pin-1 indicator;
           the convex package is symmetric. Equivalent circuit pairs: R1 = pins 1-8,
@@ -232,17 +234,17 @@ oomlout_ai_roboclick_3:
         evidence_note: Marking code from YAGEO YC/TC datasheet V.11 page 3 marking
           table. YC124/164/324 use E-24 series 3-digit code with first two digits
           as significant figure and 3rd digit as number of zeros. For 20 kohm this
-          yields '202'. No product photo available for visual confirmation; marking
+          yields '203'. No product photo available for visual confirmation; marking
           is datasheet-verified.
         template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
-        text: '202'
+        text: '203'
       part_number_manufacturer: YC164-JR-0720KL
       part_number_mouser: 603-YC164-JR-0720KL
       part_page:
         datasheet_path: data/datasheet.pdf
         diagrams: []
         file_previews: []
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -410,17 +412,17 @@ package_marking:
   datasheet_page: 3
   evidence_note: Marking code from YAGEO YC/TC datasheet V.11 page 3 marking table.
     YC124/164/324 use E-24 series 3-digit code with first two digits as significant
-    figure and 3rd digit as number of zeros. For 20 kohm this yields '202'. No product
+    figure and 3rd digit as number of zeros. For 20 kohm this yields '203'. No product
     photo available for visual confirmation; marking is datasheet-verified.
   template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
-  text: '202'
+  text: '203'
 part_number_manufacturer: YC164-JR-0720KL
 part_number_mouser: 603-YC164-JR-0720KL
 part_page:
   datasheet_path: data/datasheet.pdf
   diagrams: []
   file_previews: []
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -606,3 +608,15 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin/working.yaml
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: '203'
+  description: Generic KiCad four-resistor array with illustrative ceramic, coating
+    and metal terminations. Marking text is documented; font, ink and placement are
+    illustrative. Marking composited in linear light from shared path-traced material
+    passes; indirect reflections are approximate.
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step
+  license: GPL-3.0-or-later with exception in source STEP header

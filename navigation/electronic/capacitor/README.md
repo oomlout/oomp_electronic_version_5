@@ -1,7 +1,7 @@
 # Electronic / Capacitor
 
 [Up one level](../README.md)
-This category contains 537 parts in total.
+This category contains 538 parts in total.
 
 ## Categories
 

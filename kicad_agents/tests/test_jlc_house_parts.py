@@ -12,6 +12,16 @@ from working_oomp_metadata import add_distributor_links
 
 
 class HousePartsTests(unittest.TestCase):
+    def test_full_queue_waits_for_intake_and_handles_exhaustion(self):
+        from kicad_agents.jlc_house_parts_agent import select_task, stage_ready
+        state = {'intake': {'status': 'deferred'}, 'full': {'status': 'pending'}}
+        with patch('kicad_agents.jlc_house_parts_agent.progress_for', return_value=state):
+            self.assertFalse(stage_ready(state, "full"))
+            self.assertIsNone(select_task([{'code': 'C1'}], stage="full"))
+            state['intake']['status'] = 'complete'
+            self.assertTrue(stage_ready(state, "full"))
+            self.assertEqual(select_task([{'code': 'C1'}], stage="full"), {'code': 'C1'})
+
     def test_population_has_unique_ids_for_house_part_matching(self):
         _, duplicates = population()
         self.assertEqual(duplicates, {})
@@ -40,18 +50,27 @@ class HousePartsTests(unittest.TestCase):
         _, _, extended_record = build_intake_scaffold(extended_row, dict(observed, tier_label="Extended"))
         self.assertEqual(extended_record["jlc_selection"]["tier"], "preferred_extended")
         with self.assertRaisesRegex(ValueError, "class differs"):
+            build_intake_scaffold(extended_row, dict(observed, tier_label="Basic"))
+        with self.assertRaisesRegex(ValueError, "recognised house-part class"):
             build_intake_scaffold(extended_row, dict(observed, tier_label="Ordinary Extended"))
 
     def test_capture_covers_all_rows_without_retired_queue_items(self):
         rows = normalize_capture(read_json(SOURCE))
-        self.assertEqual(len(rows), 1574)
+        self.assertEqual(len(rows), 1580)
         active = [r for r in rows if not r["retired"]]
-        self.assertEqual(len(active), 1574)
+        self.assertEqual(len(active), 1580)
+        self.assertEqual(sum(r["tier"] == "unverified" for r in active), 6)
         self.assertEqual(sum(r["tier"] == "basic" for r in active), 83)
         self.assertTrue(all(r["last_seen"] == "2026-09-26" for r in active))
 
     def test_bad_capture_fails_closed(self):
-        rows = read_json(SOURCE)[:1]
+        capture = {"pages": {"1": [{"code": "C1", "badges": ["Basic"]}],
+                             "2": [{"code": "C1", "badges": ["Basic"]}]}, "raw_rows": 2, "unique_codes": 1}
+        self.assertEqual(len(normalize_capture(capture)), 1)
+        for field in ("raw_rows", "unique_codes"):
+            with self.assertRaisesRegex(ValueError, field):
+                normalize_capture(dict(capture, **{field: 3}))
+        rows = read_json(SOURCE.with_name("catalogue-browser-2026-09-24.json"))[:1]
         with self.assertRaises(ValueError): normalize_capture(rows + rows)
         rows[0]["cells"][1] = "extended"
         with self.assertRaises(ValueError): normalize_capture(rows)
@@ -166,7 +185,7 @@ class HousePartsTests(unittest.TestCase):
         self.assertEqual(parts[generic_id]["part_number_lcsc"], "C368809")
         self.assertEqual(parts[rated_id]["part_number_jlcpcb"], "C23733")
         self.assertEqual(parts[rated_id]["generic_oomp_id"], generic_id)
-        self.assertEqual(parts[rated_id]["electrical"]["tolerance"], "+/-20%")
+        self.assertEqual(parts[rated_id]["electrical"]["tolerance"], "+-20% (M)")
 
         generic_id = "electronic_capacitor_0805_10_micro_farad"
         rated_id = generic_id + "_50_volt"

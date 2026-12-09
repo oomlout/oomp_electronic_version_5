@@ -18,6 +18,7 @@ import math
 from pathlib import Path
 import re
 import sys
+import tempfile
 import time
 from unittest.mock import patch
 
@@ -38,10 +39,25 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def write_json(path, value):
+@contextlib.contextmanager
+def atomic_output(path, **options):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False, **options) as handle:
+        temporary = Path(handle.name)
+        try:
+            yield handle
+            handle.close()
+            temporary.replace(path)
+        finally:
+            handle.close()
+            temporary.unlink(missing_ok=True)
+
+
+def write_json(path, value):
+    with atomic_output(path, mode="w", encoding="utf-8") as handle:
+        json.dump(value, handle, indent=2, ensure_ascii=False)
+        handle.write("\n")
 
 
 def normalize_capture(capture):
@@ -84,6 +100,10 @@ def normalize_capture(capture):
                 ))
         if not result:
             raise ValueError("The active browser category capture is empty")
+        counts = {"raw_rows": sum(map(len, capture["pages"].values())), "unique_codes": len(seen)}
+        for field, actual in counts.items():
+            if field in capture and capture[field] != actual:
+                raise ValueError(f"Category capture {field}: declared {capture[field]}, found {actual}")
         return sorted(result, key=lambda x: int(x["code"][1:]))
 
     """Parse saved visible table rows; reject truncation, duplicates and schema drift."""
@@ -117,14 +137,13 @@ _POPULATION_CACHE = None
 
 
 def _population_key():
-    """Inputs the in-memory population depends on: populate modules + registry."""
-    entries = []
-    for path in sorted(Path(ROOT).glob("working_oomp_populate*.py")):
-        entries.append((path.name, path.stat().st_mtime_ns))
-    registry = Path(ROOT) / "kicad_agents/jlc_house_parts/reviewed_choices.json"
-    if registry.is_file():
-        entries.append((registry.name, registry.stat().st_mtime_ns))
-    return entries
+    """Include additive definitions as well as the legacy population sources."""
+    inputs = list(ROOT.glob("working_oomp_populate*.py"))
+    for pattern in ("working_oomp_metadata.py", "oomp_populate_helper.py", "component_taxonomy.py",
+                    "zcode_part_details.py", "config/zcode_part_details/*/working.yaml",
+                    "config/zcode_part_details/*/datsheet.pdf", "kicad_agents/jlc_house_parts/reviewed_choices.json"):
+        inputs.extend(ROOT.glob(pattern))
+    return [(path.relative_to(ROOT).as_posix(), path.stat().st_mtime_ns) for path in sorted(inputs)]
 
 
 def population():
@@ -132,14 +151,13 @@ def population():
 
     The chain costs ~40s per call and nothing changes between consecutive
     checks in a batch, so the result is memoised in-process and pickled to
-    kicad_agents/generated/population_cache.pkl (invalidated by mtimes of the
-    populate modules and the reviewed-choices registry).
+    tmp/jlc_intake/population_cache.pkl, keyed by the population sources.
     """
     global _POPULATION_CACHE
     key = _population_key()
     if _POPULATION_CACHE and _POPULATION_CACHE[0] == key:
         return _POPULATION_CACHE[1]
-    cache_path = Path(ROOT) / "kicad_agents/generated/population_cache.pkl"
+    cache_path = ROOT / "tmp/jlc_intake/population_cache.pkl"
     if cache_path.is_file():
         try:
             import pickle
@@ -155,9 +173,11 @@ def population():
     import action_dedupe_datasheets
     # population must be strictly read-only: the dedupe pass inside main()
     # deletes duplicate PDFs, which races parallel workers that still need them
-    with contextlib.redirect_stdout(io.StringIO()),             patch.object(populate, "write_extras") as output,             patch.object(action_dedupe_datasheets, "restore_common_with_keys",
-                         lambda *a, **k: None),             patch.object(action_dedupe_datasheets, "deduplicate",
-                         lambda *a, **k: None):
+    with (contextlib.redirect_stdout(io.StringIO()),
+          patch.object(populate, "write_extras") as output,
+          patch.object(action_dedupe_datasheets, "collect_common_with_keys", dict),
+          patch.object(action_dedupe_datasheets, "restore_common_with_keys"),
+          patch.object(action_dedupe_datasheets, "deduplicate")):
         populate.main()
     records = output.call_args.args[0]
     counts = Counter(build_oomp_id(x) for x in records)
@@ -166,8 +186,7 @@ def population():
     _POPULATION_CACHE = (key, result)
     try:
         import pickle
-        cache_path.parent.mkdir(parents=True, exist_ok=True)
-        with open(cache_path, "wb") as fh:
+        with atomic_output(cache_path, mode="wb") as fh:
             pickle.dump((key, result[0], result[1]), fh, protocol=4)
     except OSError:
         pass  # cache write is best-effort
@@ -417,7 +436,7 @@ def plan_workers(queue, stage, workers):
     Sharing a category between workers is safe: claims arbitrate individual
     codes, and the family edit lock serialises populate-file changes.
     """
-    pending = [row for row in queue if progress_for(row["code"])[stage]["status"] == "pending"]
+    pending = [row for row in queue if stage_ready(progress_for(row["code"]), stage)]
     counts = Counter(row["category"] for row in pending)
     target = max(1, -(-len(pending) // workers))
     assignments = [[] for _ in range(workers)]
@@ -527,6 +546,10 @@ def build_intake_scaffold(row, observed):
     return capture, "\n".join(lines) + "\n", record
 
 
+def stage_ready(state, stage):
+    return state[stage]["status"] == "pending" and (stage == "intake" or state["intake"]["status"] == "complete")
+
+
 def select_task(queue, code=None, stage="intake", *, skip=(), categories=None, staged_hours=None):
     for row in queue:
         if code and row["code"] != code:
@@ -542,7 +565,9 @@ def select_task(queue, code=None, stage="intake", *, skip=(), categories=None, s
             continue
         if code or state[stage]["status"] == "pending":
             return row
-    raise ValueError("No pending candidate" if not code else "Code is not in active snapshot")
+    if code:
+        raise ValueError(f"{code} is absent or ineligible for the requested stage and filters")
+    return None
 
 
 def check_intake_record(row, path, *, population_required=True):
@@ -720,10 +745,15 @@ def main():
         print(json.dumps(prepare(), indent=2)); return
     queue = read_json(DATA / "queue.json")
     if args.command == "status":
-        states = {stage: dict(Counter(progress_for(row["code"])[stage]["status"] for row in queue))
+        progress = {row["code"]: progress_for(row["code"]) for row in queue}
+        states = {stage: dict(Counter(state[stage]["status"] for state in progress.values()))
                   for stage in ("intake", "full")}
         claimed = {stage: len(claim_records(stage)) for stage in ("intake", "full")}
-        print(json.dumps(dict(total=len(queue), stages=states, claimed=claimed), indent=2)); return
+        conflicts = [code for code, state in progress.items()
+                     if state["full"]["status"] == "complete" and state["intake"]["status"] != "complete"]
+        print(json.dumps(dict(total=len(queue), stages=states, claimed=claimed,
+                              full_ready=sum(stage_ready(state, "full") for state in progress.values()),
+                              full_complete_without_intake=conflicts), indent=2)); return
     if args.command == "plan":
         if not args.workers or args.workers < 1:
             parser.error("--workers N is required for plan")
@@ -755,7 +785,7 @@ def main():
         print(json.dumps(dict(unlocked=args.family, worker=args.worker), indent=2)); return
     if args.command == "stage-plan":
         picked = [row for row in queue
-                  if progress_for(row["code"])[args.stage]["status"] == "pending"
+                  if stage_ready(progress_for(row["code"]), args.stage)
                   and not staged_capture_fresh(row["code"], args.staged_hours)][:max(1, args.count)]
         print(json.dumps([dict(code=r["code"], category=r["category"], tier=r["tier"],
                                tier_label=r["tier_label"],
@@ -782,7 +812,7 @@ def main():
             if staged_hours is not None and not staged_capture_fresh(candidate["code"], staged_hours):
                 continue
             state = progress_for(candidate["code"])
-            if state[stage]["status"] != "pending" or (stage == "full" and state["intake"]["status"] != "complete"):
+            if not stage_ready(state, stage):
                 continue
             if claim_code(candidate["code"], stage, args.worker):
                 row = candidate
@@ -796,6 +826,9 @@ def main():
         row = select_task(queue, args.code, stage,
                           skip=() if args.code else set(claim_records(stage)),
                           categories=categories, staged_hours=staged_hours)
+        if row is None:
+            print(json.dumps(dict(task=None, stage=stage, note="No pending item in scope"), indent=2))
+            return
     if args.command == "next":
         guide = "JLC_PART_INTEGRATION_AGENT.md" if stage == "full" else "JLC_PART_INTAKE_AGENT.md"
         instructions = f"Read kicad_agents/{guide}. Follow its steps in order. Process ONLY this code; hints are not verified matches. Take time to verify evidence."
@@ -836,7 +869,7 @@ def main():
         if datasheet and (not datasheet.startswith("https://") or "?" in datasheet):
             raise SystemExit("Datasheet URL must be a query-free HTTPS URL")
         capture["captured_on"] = datetime.now(timezone.utc).date().isoformat()
-        capture["capture_method"] = "zcode_inapp_browser_visible_page"
+        capture["capture_method"] = "interactive_browser_visible_page"
         target = staged_capture_path(row["code"])
         if target.exists() and not args.force:
             raise SystemExit("Capture already exists; recapture only with --force after review")
@@ -913,10 +946,18 @@ def main():
         else:
             reason = args.reason
         stage_state = dict(status="deferred", reason=reason)
-    state = progress_for(row["code"])
-    state[stage] = dict(stage_state, updated_at=datetime.now(timezone.utc).isoformat())
-    write_json(DATA / "progress" / (row["code"] + ".json"), state)
-    release_claim(row["code"], stage)
+    lock = acquire_lock("progress_" + row["code"], args.worker or args.command)
+    try:
+        state = progress_for(row["code"])
+        if stage == "intake" and stage_state["status"] == "deferred" and state["full"]["status"] == "complete":
+            raise SystemExit("Review the completed full record before deferring its intake")
+        if stage == "full" and stage_state["status"] == "complete" and state["intake"]["status"] != "complete":
+            raise SystemExit("Complete first-pass intake before the full validation stage")
+        state[stage] = dict(stage_state, updated_at=datetime.now(timezone.utc).isoformat())
+        write_json(DATA / "progress" / (row["code"] + ".json"), state)
+        release_claim(row["code"], stage)
+    finally:
+        release_lock(lock)
 
 
 if __name__ == "__main__":

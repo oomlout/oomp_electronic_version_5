@@ -8,8 +8,11 @@ import argparse
 from collections import Counter, defaultdict
 import json
 from pathlib import Path
+import yaml
 
+from kicad_agents.intake_render import intake_recipe
 from working_oomp_populate_display_render import ROOT, apply_extras
+from zcode_part_details import read_definition
 
 
 def inventory(root=ROOT):
@@ -18,8 +21,22 @@ def inventory(root=ROOT):
     # evidence, studio, renderer and output hashes, including archived renderers.
     if root.resolve() != ROOT.resolve():
         raise ValueError('Inventory must use the active repository root')
-    extras = {part_id: {} for part_id in recipes}
-    apply_extras(extras)
+    derived = {}
+    issues = {}
+    for source in (root / 'config/zcode_part_details').glob('*/working.yaml'):
+        part_id = source.parent.name
+        part_dir = root / 'parts' / part_id
+        if part_id in recipes:
+            continue
+        try:
+            definition = read_definition(source)
+            if definition.get('package_marking'):
+                report = yaml.safe_load((part_dir / 'data/intake_assets.yaml').read_bytes())
+                derived[part_id] = intake_recipe(definition, report, part_dir, recipes)
+        except (ValueError, OSError) as error:
+            issues[part_id] = str(error)
+    extras = {part_id: {} for part_id in recipes.keys() | derived.keys()}
+    apply_extras(extras, recipes_override=derived)
     result = []
     for directory in sorted((root / 'parts_source').glob('electronic_*')):
         if not directory.is_dir() or not (directory / 'working.yaml').is_file():
@@ -32,16 +49,20 @@ def inventory(root=ROOT):
         legacy = part / 'data/model_3d_render.png'
         if extras.get(part_id, {}).get('display_render'):
             state = 'render_valid'
-        elif part_id in recipes and manifest.is_file():
+        elif part_id in issues or (part_id in extras and manifest.is_file()):
             state = 'render_needs_validation'
-        elif part_id in recipes:
+        elif part_id in extras:
             state = 'recipe_prepared'
+        elif (part / 'data/intake_render/manifest.json').is_file() and (part / 'data/intake_render/render.png').is_file():
+            state = 'intake_placeholder_present'
         elif legacy.is_file():
             state = 'legacy_render_needs_review'
         else:
             state = 'needs_research'
         result.append({'id': part_id, 'category': category, 'state': state,
                        'generated_record_exists': (part / 'working.yaml').is_file()})
+        if part_id in issues:
+            result[-1]['intake_issue'] = issues[part_id]
     return result
 
 

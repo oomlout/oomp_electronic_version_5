@@ -30,11 +30,17 @@ def _template(name):
 def render_component(directory, working, template_name):
     paths = local_files(directory)
     part = {key: value for key, value in working.items() if not key.startswith("oomlout_")}
+    if part.get("display_render"):
+        if __package__:
+            from .mat_render_action import current
+        else:
+            from mat_render_action import current
+        part["mat_render_file"] = "data/display_render/mat.png" if current(directory / "data/display_render") else ""
     if template_name == COMPONENT_TEMPLATE:
         # Match Roboclick's text encoding for generated component descriptions.
         part = fix_search_replace_special_characters(part)
         page = part["part_page"]
-        if page["main_image"]["svg"] not in paths:
+        if page["main_image"].get("svg") not in paths:
             page["main_image"]["svg"] = ""
         page["has_datasheet"] = page["datasheet_path"] in paths
         if not (directory / page["navigation_link"]).is_file():

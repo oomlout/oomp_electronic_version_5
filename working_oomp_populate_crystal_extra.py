@@ -1296,6 +1296,7 @@ def main(**kwargs):
             "notes": "SMD 3225 4-pad crystal, 3.2 x 2.5 x 0.7 mm (pads 1/3 terminals, 2/4 ground).",
         }
         part["electrical"] = {
+            **part.get("electrical", {}),
             "frequency": "12 MHz",
             "device_type": "quartz crystal",
             "padout": "pad 1 input, pad 3 output, pads 2 and 4 ground"

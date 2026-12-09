@@ -1,4 +1,4 @@
 @echo off
 setlocal
-call "C:\gh\oomlout_roboclick\action_run_codex_intake_one.bat"
+python "%~dp0kicad_agents\astra_part_intake.py" --count 1
 exit /b %errorlevel%

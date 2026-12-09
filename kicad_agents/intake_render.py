@@ -10,24 +10,37 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import warnings
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 AGENTS = Path(__file__).resolve().parent
 
 def intake_recipe(part, report, directory, recipes):
-    """Adapt a reviewed array scene only with explicit, part-specific marking evidence."""
+    """Reuse package geometry with explicit, part-specific marking evidence."""
     marking = part.get('package_marking')
     if not marking:
         return None
     template_id = marking['template_part_id']
     template = recipes.get(template_id)
     source = ROOT / 'parts' / template_id / 'working.yaml'
-    if not template or not source.is_file() or template.get('family') != 'chip_resistor_array':
-        raise ValueError('No reviewed resistor-array template available for this marking')
+    if not template or not source.is_file():
+        raise ValueError('No reviewed package template available for this marking')
     import yaml
     reference = yaml.safe_load(source.read_text(encoding='utf-8'))
-    if any(reference.get(k) != part.get(k) for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
+    array = template.get('family') == 'chip_resistor_array' and part.get('taxonomy_2') == 'resistor_array'
+    regulator = (template.get('family') == 'integrated_circuit' and template.get('package') == 'sot_223_3'
+                 and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_223_3'
+                 and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-223-3_TabPin2'
+                 and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder'])
+    capacitor = (template.get('family') == 'chip_capacitor' and template.get('package') == '1210_imperial_3225_metric'
+                 and template.get('marking', {}).get('policy') == 'unmarked_illustration'
+                 and part.get('taxonomy_2') == 'capacitor' and part.get('taxonomy_3') == '1210'
+                 and part.get('kicad', {}).get('machine_solder') == 'Capacitor_SMD:C_1210_3225Metric'
+                 and marking['text'] == '')
+    if not (array or regulator or capacitor):
+        raise ValueError('Unsupported package template for this marking')
+    if not capacitor and any(reference.get(k) != part.get(k) for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
         raise ValueError('Render template package does not match the intake part')
     model = template.get('model', {})
     matches = [m for m in report.get('models', []) if m.get('footprint') == part.get('kicad', {}).get('machine_solder')
@@ -57,8 +70,23 @@ def intake_recipe(part, report, directory, recipes):
                     'rule': marking['evidence_note'], 'source_record': part['zcode_part_source']}
         appearance = 'Marking text is documented; font, ink and placement are illustrative.'
     recipe = copy.deepcopy(template)
-    recipe['represented_manufacturer'] = 'Manufacturer identified in intake evidence'
+    recipe['represented_manufacturer'] = part.get('manufacturer') or part.get('taxonomy_14') or 'Manufacturer identified in intake evidence'
     recipe['represented_mpn'] = part.get('part_number_manufacturer', directory.name)
+    if capacitor:
+        dimensions = part.get('dimensions_mm', {})
+        bounds = model['expected_bounds_mm']
+        if ([dimensions.get('length'), dimensions.get('width')] != bounds[:2]
+                or not dimensions.get('height') or bounds[2] <= 0):
+            raise ValueError('A 1210 MLCC illustration requires matching length and width and a nominal height')
+        recipe['model']['display_scale_xyz'] = [1., 1., dimensions['height'] / bounds[2]]
+        recipe['appearance_status'] = ('KiCad 1210 package scaled to the nominal component height of '
+                                       f"{dimensions['height']:g} mm. Body colour and terminal finish are illustrative.")
+        recipe['marking'].update(text='', evidence=evidence, appearance_status=marking['evidence_note'])
+        return recipe
+    for key in ('underline', 'underline_character'):
+        recipe['marking'].pop(key, None)
+        if key in marking:
+            recipe['marking'][key] = marking[key]
     recipe['marking'].update(policy='verified_literal', text=marking['text'], evidence=evidence)
     recipe['marking']['appearance_status'] = appearance
     return recipe
@@ -100,7 +128,10 @@ def cad_python():
     configured = os.environ.get('OOMP_INTAKE_CAD_PYTHON')
     if configured: return configured
     local = Path('C:/ai_local_z_ai/intake_render_env/Scripts/python.exe')
-    return str(local) if local.is_file() else sys.executable
+    for candidate in (ROOT / 'tmp/intake_render_env/Scripts/python.exe', local):
+        if candidate.is_file():
+            return str(candidate)
+    return sys.executable
 
 def run(part, report, directory):
     directory=Path(directory).resolve(); data=directory/'data'
@@ -117,18 +148,31 @@ def run(part, report, directory):
         return {'status':'detailed','image':'data/display_render/render.png'}
     recipe = intake_recipe(part, report, directory, recipes)
     if recipe:
+        from working_oomp_populate_display_render import apply_extras
+        apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
+        if part.get('display_render'):
+            return {'status':'detailed','image':'data/display_render/render.png'}
         with tempfile.TemporaryDirectory(prefix='oomp-intake-recipe-') as temporary:
             recipe_file = Path(temporary) / 'recipe.json'
             recipe_file.write_text(json.dumps(recipe), encoding='utf-8')
             render_env = os.environ.copy()
-            render_env.setdefault('OOMP_RENDER_BACKEND', 'auto_cuda')
-            subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON', cad_python()), '-m',
-                            'kicad_agents.intake_detailed_render', directory.name, str(recipe_file)],
-                           cwd=ROOT, env=render_env, check=True, timeout=1800)
-        from working_oomp_populate_display_render import apply_extras
-        apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
+            render_env.setdefault('OOMP_RENDER_BACKEND', 'auto')
+            render_env['OOMP_KICAD_3DMODEL_DIR'] = str(data / 'kicad_models')
+            command = [os.environ.get('OOMP_DETAILED_RENDER_PYTHON', cad_python()), '-m',
+                       'kicad_agents.intake_detailed_render', directory.name, str(recipe_file)]
+            result = subprocess.run(command, cwd=ROOT, env=render_env, timeout=1800)
+            apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
+            if (not part.get('display_render') and result.returncode
+                    and render_env['OOMP_RENDER_BACKEND'] in ('auto', 'auto_cuda')):
+                warnings.warn('Automatic renderer failed to produce a verified final. Retrying with the scalar backend.')
+                render_env['OOMP_RENDER_BACKEND'] = 'scalar'
+                result = subprocess.run(command, cwd=ROOT, env=render_env, timeout=1800)
+                apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
         if not part.get('display_render'):
+            result.check_returncode()
             raise ValueError('Detailed intake render did not pass provenance verification')
+        if result.returncode:
+            warnings.warn(f'Renderer exited with code {result.returncode} after producing verified final assets')
         return {'status':'detailed','image':'data/display_render/render.png'}
     if part.get('model_3d') or part.get('display_render'):
         return {'status':'detailed_existing'}

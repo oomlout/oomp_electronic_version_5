@@ -1,0 +1,540 @@
+bip_39_2_word_array:
+- inform
+- property
+bip_39_2_word_no_space: informproperty
+bip_39_2_word_space: inform property
+bip_39_2_word_underscore: inform_property
+bip_39_3_word_array:
+- inform
+- property
+- trophy
+bip_39_3_word_no_space: informpropertytrophy
+bip_39_3_word_space: inform property trophy
+bip_39_3_word_underscore: inform_property_trophy
+bip_39_full_array:
+- inform
+- property
+- trophy
+- awkward
+- balcony
+- miss
+- lizard
+- inspire
+- coyote
+- unveil
+- ecology
+- income
+bip_39_full_no_space: informpropertytrophyawkwardbalconymisslizardinspirecoyoteunveilecologyincome
+bip_39_full_space: inform property trophy awkward balcony miss lizard inspire coyote
+  unveil ecology income
+bip_39_full_underscore: inform_property_trophy_awkward_balcony_miss_lizard_inspire_coyote_unveil_ecology_income
+category: power_management
+category_name: Power management
+datasheet_note: NCP1117/D Rev. 31. Pages 1-2 show the fixed-output pinout. Page 12
+  lists this exact 5.0 V SOT-223 order code, Pb-free, 4000 per reel.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf
+dimensions_mm:
+  lead_pitch: 2.3
+  length: 6.5
+  maximum_height: 1.8
+  overall_width_across_leads: 7.0
+  width: 3.5
+directory: parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+distributors: []
+drawing_handoff:
+  board_evidence: Adafruit Metro RP2040, data/kicad_file.kicad_pcb, value NCP1117ST50T3G.
+    Pads 1/2/3/4 connect to GND/+5V/VIN/+5V. The imported board calls its output tab
+    pad 4.
+  dimensions: Body D and E1 and lead span E are nominal. Height A is a maximum. Pitch
+    e is basic.
+  model_reference: The installed KiCad footprint references SOT-223.step with identity
+    placement and duplicate pad 2 for the tab. The reviewed SOT-223 studio template
+    pins the same STEP hash.
+  open_questions: The other seven audit boards still need matching. The assembly/year/week
+    line and the optional Pb-free microdot vary and are omitted from the illustration.
+  orientation: Top view on pages 1 and 17. With the tab at the top, leads are GND,
+    OUT, IN from left to right. The tab is electrically pin 2.
+  package_reference: NCP1117/D PDF page 17, onsemi case 318H issue B, drawing 98ASH70634A.
+  terminals: Three leads on one edge, output heatsink tab opposite. The recommended
+    mounting drawing shows four copper lands.
+id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+id_no_class: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+id_no_size: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+id_no_type: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+  symbol: Regulator_Linear:NCP1117-5.0_SOT223
+lcsc_search: NCP1117ST50T3G
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+manufacturers:
+- manufacturer: ''
+  part_number: NCP1117ST50T3G
+md5: 73958fa388611d1ba0b3aa31bdcd1839
+md5_10: 73958fa388
+md5_10_upper: 73958FA388
+md5_5: '73958'
+md5_5_upper: '73958'
+md5_6: 73958f
+md5_6_alpha: 4icun
+md5_6_alpha_upper: 4ICUN
+md5_6_upper: 73958F
+name: Electronic Ic Power Management Linear Voltage Regulator 5 Volt Sot 223 3 Onsemi
+  Ncp1117St50T3G
+name_no_class: Electronic Ic Power Management Linear Voltage Regulator 5 Volt Sot
+  223 3 Onsemi Ncp1117St50T3G
+name_no_size: Electronic Ic Power Management Linear Voltage Regulator 5 Volt Sot 223
+  3 Onsemi Ncp1117St50T3G
+name_no_type: Electronic Ic Power Management Linear Voltage Regulator 5 Volt Sot 223
+  3 Onsemi Ncp1117St50T3G
+name_proper: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+name_readable: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+name_readable_override: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+name_short: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+name_space: electronic ic power management linear voltage regulator 5 volt sot 223
+  3 onsemi ncp1117st50t3g
+name_upper: ELECTRONIC IC POWER MANAGEMENT LINEAR VOLTAGE REGULATOR 5 VOLT SOT 223
+  3 ONSEMI NCP1117ST50T3G
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: power_management
+      category_name: Power management
+      datasheet_note: NCP1117/D Rev. 31. Pages 1-2 show the fixed-output pinout. Page
+        12 lists this exact 5.0 V SOT-223 order code, Pb-free, 4000 per reel.
+      datasheet_url: https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf
+      dimensions_mm:
+        lead_pitch: 2.3
+        length: 6.5
+        maximum_height: 1.8
+        overall_width_across_leads: 7.0
+        width: 3.5
+      directory: parts\electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+      distributors: []
+      drawing_handoff:
+        board_evidence: Adafruit Metro RP2040, data/kicad_file.kicad_pcb, value NCP1117ST50T3G.
+          Pads 1/2/3/4 connect to GND/+5V/VIN/+5V. The imported board calls its output
+          tab pad 4.
+        dimensions: Body D and E1 and lead span E are nominal. Height A is a maximum.
+          Pitch e is basic.
+        model_reference: The installed KiCad footprint references SOT-223.step with
+          identity placement and duplicate pad 2 for the tab. The reviewed SOT-223
+          studio template pins the same STEP hash.
+        open_questions: The other seven audit boards still need matching. The assembly/year/week
+          line and the optional Pb-free microdot vary and are omitted from the illustration.
+        orientation: Top view on pages 1 and 17. With the tab at the top, leads are
+          GND, OUT, IN from left to right. The tab is electrically pin 2.
+        package_reference: NCP1117/D PDF page 17, onsemi case 318H issue B, drawing
+          98ASH70634A.
+        terminals: Three leads on one edge, output heatsink tab opposite. The recommended
+          mounting drawing shows four copper lands.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+        symbol: Regulator_Linear:NCP1117-5.0_SOT223
+      lcsc_search: NCP1117ST50T3G
+      manufacturers:
+      - manufacturer: ''
+        part_number: NCP1117ST50T3G
+      name: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+      name_proper: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+      name_readable: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+      name_readable_override: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+      name_short: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+      name_space: electronic ic power management linear voltage regulator 5 volt sot
+        223 3 onsemi ncp1117st50t3g
+      name_upper: ELECTRONIC IC POWER MANAGEMENT LINEAR VOLTAGE REGULATOR 5 VOLT SOT
+        223 3 ONSEMI NCP1117ST50T3G
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      package_marking:
+        datasheet_page: 14
+        evidence_note: The upper SOT-223 5.0 V drawing shows fixed code 117-5 beneath
+          variable AYW. The lower DPAK drawing uses a different code. Only the fixed
+          device text is shown.
+        template_part_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5
+        text: 117-5
+      part_number_manufacturer: NCP1117ST50T3G
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: NCP1117ST50T3G
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_223_3/onsemi/README.md
+        oomp_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+        pins:
+        - name: GND
+          number: '1'
+          type: power_in
+        - name: OUT
+          number: '2'
+          type: power_out
+        - name: IN
+          number: '3'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: sot 223 3
+        - title: Length × width
+          value: 6.5 × 3.5 mm
+        - title: Documented pins
+          value: 3
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+        summary: onsemi NCP1117ST50T3G fixed 5 V linear regulator is an OOMP electronic
+          ic definition. It uses the sot 223 3 package or form factor. Its listed
+          length and width are 6.5 × 3.5 mm. The definition includes 3 documented
+          pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: power_management
+        - level: 4
+          value: linear_voltage_regulator_5_volt
+        - level: 5
+          value: sot_223_3
+        - level: 14
+          value: onsemi
+        - level: 15
+          value: ncp1117st50t3g
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: power_in
+        pin_2:
+          name: OUT
+          number: '2'
+          type: power_out
+        pin_3:
+          name: IN
+          number: '3'
+          type: power_in
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: onsemi
+      taxonomy_15: ncp1117st50t3g
+      taxonomy_2: ic
+      taxonomy_3: power_management
+      taxonomy_4: linear_voltage_regulator_5_volt
+      taxonomy_5: sot_223_3
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+package_marking:
+  datasheet_page: 14
+  evidence_note: The upper SOT-223 5.0 V drawing shows fixed code 117-5 beneath variable
+    AYW. The lower DPAK drawing uses a different code. Only the fixed device text
+    is shown.
+  template_part_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5
+  text: 117-5
+part_number_manufacturer: NCP1117ST50T3G
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: NCP1117ST50T3G
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_223_3/onsemi/README.md
+  oomp_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+  pins:
+  - name: GND
+    number: '1'
+    type: power_in
+  - name: OUT
+    number: '2'
+    type: power_out
+  - name: IN
+    number: '3'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: sot 223 3
+  - title: Length × width
+    value: 6.5 × 3.5 mm
+  - title: Documented pins
+    value: 3
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+  summary: onsemi NCP1117ST50T3G fixed 5 V linear regulator is an OOMP electronic
+    ic definition. It uses the sot 223 3 package or form factor. Its listed length
+    and width are 6.5 × 3.5 mm. The definition includes 3 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: power_management
+  - level: 4
+    value: linear_voltage_regulator_5_volt
+  - level: 5
+    value: sot_223_3
+  - level: 14
+    value: onsemi
+  - level: 15
+    value: ncp1117st50t3g
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_2:
+    name: OUT
+    number: '2'
+    type: power_out
+  pin_3:
+    name: IN
+    number: '3'
+    type: power_in
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_14_capital: Onsemi
+taxonomy_14_first_letter: o
+taxonomy_14_first_letter_upper: O
+taxonomy_14_length_1: o
+taxonomy_14_length_2: 'on'
+taxonomy_14_length_3: ons
+taxonomy_14_length_4: onse
+taxonomy_14_length_5: onsem
+taxonomy_14_upper: ONSEMI
+taxonomy_14_upper_length_1: O
+taxonomy_14_upper_length_2: 'ON'
+taxonomy_14_upper_length_3: ONS
+taxonomy_14_upper_length_4: ONSE
+taxonomy_14_upper_length_5: ONSEM
+taxonomy_15: ncp1117st50t3g
+taxonomy_15_capital: Ncp1117St50T3G
+taxonomy_15_first_letter: n
+taxonomy_15_first_letter_upper: N
+taxonomy_15_length_1: n
+taxonomy_15_length_2: nc
+taxonomy_15_length_3: ncp
+taxonomy_15_length_4: ncp1
+taxonomy_15_length_5: ncp11
+taxonomy_15_upper: NCP1117ST50T3G
+taxonomy_15_upper_length_1: N
+taxonomy_15_upper_length_2: NC
+taxonomy_15_upper_length_3: NCP
+taxonomy_15_upper_length_4: NCP1
+taxonomy_15_upper_length_5: NCP11
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: power_management
+taxonomy_3_capital: Power Management
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER_MANAGEMENT
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_4_capital: Linear Voltage Regulator 5 Volt
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: li
+taxonomy_4_length_3: lin
+taxonomy_4_length_4: line
+taxonomy_4_length_5: linea
+taxonomy_4_upper: LINEAR_VOLTAGE_REGULATOR_5_VOLT
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LI
+taxonomy_4_upper_length_3: LIN
+taxonomy_4_upper_length_4: LINE
+taxonomy_4_upper_length_5: LINEA
+taxonomy_5: sot_223_3
+taxonomy_5_capital: Sot 223.3
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: so
+taxonomy_5_length_3: sot
+taxonomy_5_length_4: sot_
+taxonomy_5_length_5: sot_2
+taxonomy_5_upper: SOT_223_3
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SO
+taxonomy_5_upper_length_3: SOT
+taxonomy_5_upper_length_4: SOT_
+taxonomy_5_upper_length_5: SOT_2
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g/working.yaml
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: 117-5
+  description: KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Pin marker
+    and appearance are illustrative; not a verified mechanical model or footprint.
+    Marking text is documented; font, ink and placement are illustrative.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-223.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

@@ -7,7 +7,7 @@ FH RC-ML08W5101FT 4x 5.1 kOhm isolated convex resistor network is an OOMP electr
 
 ![FH RC-ML08W5101FT 4x 5.1 kOhm isolated convex resistor network studio render](data/display_render/render.png)
 
-Generic KiCad four-resistor array with illustrative ceramic, coating and metal terminations. Marking observed in reference-only distributor image; production lots may vary. Font, ink and placement are illustrative.
+Generic KiCad four-resistor array with illustrative ceramic, coating and metal terminations. Marking observed in reference-only distributor image; production lots may vary. Font, ink and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step)
 
@@ -19,12 +19,12 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 ## Drawing and model handoff
 
 - **board evidence** — The audit identifies 4 references on 4 projects for 5.1 kOhm arrays. Individual board footprints were not inspected here.
-- **dimensions** — Body length 3.20 mm basic +-0.20 mm tolerance. Body width 1.60 mm basic +-0.20 mm. Height 0.50 mm +-0.10 mm above seating plane.
+- **dimensions** — Nominal comparison envelope 3.2 x 1.6 x 0.5 mm. Exact FH tolerances remain to be verified.
 - **model reference** — KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603 footprint verified against the eight-pad layout. 3D model exists in both WRL and STEP (HTTP 200, KiCad 9.0.0 official library).
 - **open questions** — Whether the queue's target boards all use +-1% tolerance (F-suffix). Power per element is 1/16 W (62.5 mW), max working voltage 50 V, TCR +-100 ppm/C. The downloaded datasheet is image-based with no extractable text; the series spec covers the whole family so individual value-specific ratings are not separately confirmed beyond distributor listing data.
 - **orientation** — Pads 1-4 on the left side, pads 5-8 on the right. No pin-1 indicator; the convex package is symmetric. Equivalent circuit pairs: R1 = pins 1-8, R2 = 2-7, R3 = 3-6, R4 = 4-5 (per Uniroyal datasheet page 4).
-- **package reference** — Uniroyal Chip Resistor Array Series specification (anchors the 4D03 family used by C2961563). FH RC-ML08W uses the same ROHM MNR14-style envelope. Page 5 gives 4D03 convex dimensions: L 3.20+-0.20, W 1.60+-0.20, T 0.50+-0.10 mm; pad pitch P 0.80+-0.10 mm.
-- **terminals** — Eight gull-wing leads in two columns of four. Pad pitch 0.80 mm +-0.10 mm. Lead width 0.20-0.51 mm, foot length 0.30-0.60 mm.
+- **package reference** — KiCad R_Array_Convex_4x0603 package and LCSC C2961563 product reference image. The Uniroyal 4D03 drawing provides a comparison envelope only.
+- **terminals** — Eight convex chip terminations along the two long edges, four per side. The selected footprint has 0.80 mm pitch.
 
 
 [KiCad model availability, sources and placement](data/intake_assets.yaml)
@@ -108,7 +108,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 
 [Datasheet (PDF)](https://www.lcsc.com/datasheet/C2961563.pdf) · [Part listing](https://jlcpcb.com/partdetail/FH-RC-ML08W5101FT/C2961563)
 
-FH RC-ML08W series datasheet via LCSC (C2961563). The Uniroyal Chip Resistor Array Series specification covers the 4D03 convex family used by this catalogue. Page 4 gives the type designation and equivalent circuit; page 5 the 4D03 convex dimensions; page 6 the ratings table. The FH RC-ML08W uses the same ROHM MNR14-style envelope. JLCPCB C2961563 confirms 5.1 kOhm, 4 elements, 62.5 mW, +-1%, +-100 ppm/C, 0603x4 package, 8 pins. An in-stock alternative is RC-ML08W512FT (C2991671) at the same value and tolerance on LCSC.
+LCSC lists the FH RC-ML08W5101FT as a 5.1 kOhm, 4-element, 62.5 mW, +-1%, 0603x4 array. The linked Uniroyal specification describes a comparable package from another manufacturer. Confirm FH mechanical tolerances against an FH drawing before using them for design.
 
 
 

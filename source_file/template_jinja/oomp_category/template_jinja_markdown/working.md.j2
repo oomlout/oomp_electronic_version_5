@@ -5,7 +5,14 @@
 {{ p.part_page.summary }}
 
 {% if p.display_render is defined and p.display_render %}
+{% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
+{% if mat %}
+![{{ p.name_short }} on the millimetre mat]({{ mat }})
+
+[Plain studio close-up]({{ p.display_render.image }}) · [Mat render settings](data/display_render/mat_manifest.json)
+{% else %}
 ![{{ p.name_short }} studio render]({{ p.display_render.image }})
+{% endif %}
 
 {{ p.display_render.description }}
 
@@ -41,9 +48,21 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 | Detail | Value |
 | --- | --- |
+{% if p.zcode_part_source is defined and p.manufacturer -%}
+| Manufacturer | {{ p.manufacturer }} |
+{% endif -%}
 {% for fact in p.part_page.quick_facts -%}
 | {{ fact.title }} | {% if fact.title == 'OOMP ID' %}`{{ fact.value }}`{% else %}{{ fact.value }}{% endif %} |
 {% endfor %}
+{% if p.zcode_part_source is defined and p.electrical is mapping and p.electrical %}
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+{% for key, value in p.electrical.items() -%}
+| {{ key | replace('_', ' ') | capitalize }} | {{ 'Yes' if value is sameas true else 'No' if value is sameas false else value }} |
+{% endfor %}
+{% endif %}
 
 ## Classification
 

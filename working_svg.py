@@ -2366,6 +2366,9 @@ def _smd_main_marking(thing):
     standard_packages = {"0201", "0402", "0603", "0805", "1206", "1210", "1812", "2010", "2512"}
     if package not in standard_packages:
         return ""
+    marking = thing.get("package_marking", {})
+    if component_type == "capacitor" and isinstance(marking, dict) and "text" in marking:
+        return marking["text"]
     if component_type == "resistor":
         return _smd_resistor_marking(thing)
     if component_type == "capacitor":
