@@ -1,0 +1,1041 @@
+bip_39_2_word_array:
+- cake
+- rate
+bip_39_2_word_no_space: cakerate
+bip_39_2_word_space: cake rate
+bip_39_2_word_underscore: cake_rate
+bip_39_3_word_array:
+- cake
+- rate
+- dignity
+bip_39_3_word_no_space: cakeratedignity
+bip_39_3_word_space: cake rate dignity
+bip_39_3_word_underscore: cake_rate_dignity
+bip_39_full_array:
+- cake
+- rate
+- dignity
+- cereal
+- fury
+- panel
+- aspect
+- thought
+- shine
+- april
+- fade
+- domain
+bip_39_full_no_space: cakeratedignitycerealfurypanelaspectthoughtshineaprilfadedomain
+bip_39_full_space: cake rate dignity cereal fury panel aspect thought shine april
+  fade domain
+bip_39_full_underscore: cake_rate_dignity_cereal_fury_panel_aspect_thought_shine_april_fade_domain
+category: other
+category_name: Other
+datasheet_note: 'Espressif ESP32-S2-WROVER & WROVER-I datasheet v1.4: p. 3 identifies
+  the PCB-antenna WROVER, 4 MB flash, 2 MB PSRAM and end-of-life status; pp. 9–11
+  give the pinout, p. 14 operating limits, p. 23 dimensions, and p. 25 land pattern.
+  Figure 3 labels the exposed ground as pin 43.'
+datasheet_url: https://www.espressif.com/sites/default/files/documentation/esp32-s2-wrover_esp32-s2-wrover-i_datasheet_en.pdf
+dimensions_mm:
+  height: 3.3
+  length: 31.0
+  width: 18.0
+directory: parts/electronic_module_wifi_espressif_esp32_s2_wrover
+distributors: []
+drawing_handoff:
+  antenna: PCB antenna with keepout zone; see datasheet pp. 9 and 25.
+  dimensions: 31.0 ±0.2 × 18.0 ±0.2 × 3.3 ±0.15 mm module.
+  marking: Verify the actual shield marking for this exact PCB-antenna variant; serial
+    and certification markings may vary.
+  model_reference: KiCad RF_Module:ESP32-S2-WROVER references RF_Module.3dshapes/ESP32-S2-WROVER.step;
+    inspect actual file and hash before accepting.
+  package_reference: Espressif datasheet pp. 23 and 25, figures 8 and 10.
+  terminals: 42 castellated terminals and exposed ground pad 43; see datasheet pp.
+    9–11 and 25.
+electrical:
+  flash: 4 MB
+  lifecycle: End of life
+  operating_temperature: −40 to +85 °C
+  psram: 2 MB
+  supply_current: external supply must deliver at least 0.5 A
+  supply_voltage: 3.0–3.6 V, 3.3 V typical
+  wireless: 2.4 GHz Wi-Fi
+id: electronic_module_wifi_espressif_esp32_s2_wrover
+id_no_class: electronic_module_wifi_espressif_esp32_s2_wrover
+id_no_size: electronic_module_wifi_espressif_esp32_s2_wrover
+id_no_type: electronic_module_wifi_espressif_esp32_s2_wrover
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_Module:ESP32-S2-WROVER
+  symbol: RF_Module:ESP32-S2-WROVER
+lcsc_search: ESP32-S2-WROVER
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_wifi_espressif_esp32_s2_wrover
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_wifi_espressif_esp32_s2_wrover
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_wifi_espressif_esp32_s2_wrover
+manufacturer: Espressif Systems
+manufacturers:
+- manufacturer: Espressif Systems
+  part_number: ESP32-S2-WROVER
+md5: 205644f812c5e73f035f07c5e15d4720
+md5_10: 205644f812
+md5_10_upper: 205644F812
+md5_5: '20564'
+md5_5_upper: '20564'
+md5_6: '205644'
+md5_6_alpha: 19f7o
+md5_6_alpha_upper: 19F7O
+md5_6_upper: '205644'
+name: Electronic Module Wifi Espressif Esp32 S2 Wrover
+name_no_class: Electronic Module Wifi Espressif Esp32 S2 Wrover
+name_no_size: Electronic Module Wifi Espressif Esp32 S2 Wrover
+name_no_type: Electronic Module Wifi Espressif Esp32 S2 Wrover
+name_proper: Module ESP32-S2-WROVER WIFI
+name_readable: Module ESP32-S2-WROVER WIFI
+name_short: Module ESP32-S2-WROVER WIFI
+name_space: electronic module wifi espressif esp32 s2 wrover
+name_upper: ELECTRONIC MODULE WIFI ESPRESSIF ESP32 S2 WROVER
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_module_wifi_espressif_esp32_s2_wrover
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      datasheet_note: 'Espressif ESP32-S2-WROVER & WROVER-I datasheet v1.4: p. 3 identifies
+        the PCB-antenna WROVER, 4 MB flash, 2 MB PSRAM and end-of-life status; pp.
+        9–11 give the pinout, p. 14 operating limits, p. 23 dimensions, and p. 25
+        land pattern. Figure 3 labels the exposed ground as pin 43.'
+      datasheet_url: https://www.espressif.com/sites/default/files/documentation/esp32-s2-wrover_esp32-s2-wrover-i_datasheet_en.pdf
+      dimensions_mm:
+        height: 3.3
+        length: 31.0
+        width: 18.0
+      directory: parts\electronic_module_wifi_espressif_esp32_s2_wrover
+      distributors: []
+      drawing_handoff:
+        antenna: PCB antenna with keepout zone; see datasheet pp. 9 and 25.
+        dimensions: 31.0 ±0.2 × 18.0 ±0.2 × 3.3 ±0.15 mm module.
+        marking: Verify the actual shield marking for this exact PCB-antenna variant;
+          serial and certification markings may vary.
+        model_reference: KiCad RF_Module:ESP32-S2-WROVER references RF_Module.3dshapes/ESP32-S2-WROVER.step;
+          inspect actual file and hash before accepting.
+        package_reference: Espressif datasheet pp. 23 and 25, figures 8 and 10.
+        terminals: 42 castellated terminals and exposed ground pad 43; see datasheet
+          pp. 9–11 and 25.
+      electrical:
+        flash: 4 MB
+        lifecycle: End of life
+        operating_temperature: −40 to +85 °C
+        psram: 2 MB
+        supply_current: external supply must deliver at least 0.5 A
+        supply_voltage: 3.0–3.6 V, 3.3 V typical
+        wireless: 2.4 GHz Wi-Fi
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: RF_Module:ESP32-S2-WROVER
+        symbol: RF_Module:ESP32-S2-WROVER
+      lcsc_search: ESP32-S2-WROVER
+      manufacturer: Espressif Systems
+      manufacturers:
+      - manufacturer: Espressif Systems
+        part_number: ESP32-S2-WROVER
+      name: electronic_module_wifi_espressif_esp32_s2_wrover
+      name_proper: Module ESP32-S2-WROVER WIFI
+      name_readable: Module ESP32-S2-WROVER WIFI
+      name_short: Module ESP32-S2-WROVER WIFI
+      name_space: electronic module wifi espressif esp32 s2 wrover
+      name_upper: ELECTRONIC MODULE WIFI ESPRESSIF ESP32 S2 WROVER
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_module_wifi_espressif_esp32_s2_wrover
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: ESP32-S2-WROVER
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: ESP32-S2-WROVER
+        main_image: {}
+        navigation_link: ../../navigation/electronic/module/wifi/espressif/README.md
+        oomp_id: electronic_module_wifi_espressif_esp32_s2_wrover
+        pins:
+        - name: GND
+          number: '1'
+          type: power
+        - name: 3V3
+          number: '2'
+          type: power
+        - name: IO0
+          number: '3'
+          type: bidirectional
+        - name: IO1
+          number: '4'
+          type: bidirectional
+        - name: IO2
+          number: '5'
+          type: bidirectional
+        - name: IO3
+          number: '6'
+          type: bidirectional
+        - name: IO4
+          number: '7'
+          type: bidirectional
+        - name: IO5
+          number: '8'
+          type: bidirectional
+        - name: IO6
+          number: '9'
+          type: bidirectional
+        - name: IO7
+          number: '10'
+          type: bidirectional
+        - name: IO8
+          number: '11'
+          type: bidirectional
+        - name: IO9
+          number: '12'
+          type: bidirectional
+        - name: IO10
+          number: '13'
+          type: bidirectional
+        - name: IO11
+          number: '14'
+          type: bidirectional
+        - name: IO12
+          number: '15'
+          type: bidirectional
+        - name: IO13
+          number: '16'
+          type: bidirectional
+        - name: IO14
+          number: '17'
+          type: bidirectional
+        - name: IO15
+          number: '18'
+          type: bidirectional
+        - name: IO16
+          number: '19'
+          type: bidirectional
+        - name: IO17
+          number: '20'
+          type: bidirectional
+        - name: IO18
+          number: '21'
+          type: bidirectional
+        - name: IO19
+          number: '22'
+          type: bidirectional
+        - name: IO20
+          number: '23'
+          type: bidirectional
+        - name: IO21
+          number: '24'
+          type: bidirectional
+        - name: IO26
+          number: '25'
+          type: bidirectional
+        - name: GND
+          number: '26'
+          type: power
+        - name: IO33
+          number: '27'
+          type: bidirectional
+        - name: IO34
+          number: '28'
+          type: bidirectional
+        - name: IO35
+          number: '29'
+          type: bidirectional
+        - name: IO36
+          number: '30'
+          type: bidirectional
+        - name: IO37
+          number: '31'
+          type: bidirectional
+        - name: IO38
+          number: '32'
+          type: bidirectional
+        - name: IO39
+          number: '33'
+          type: bidirectional
+        - name: IO40
+          number: '34'
+          type: bidirectional
+        - name: IO41
+          number: '35'
+          type: bidirectional
+        - name: IO42
+          number: '36'
+          type: bidirectional
+        - name: TXD0
+          number: '37'
+          type: bidirectional
+        - name: RXD0
+          number: '38'
+          type: bidirectional
+        - name: IO45
+          number: '39'
+          type: bidirectional
+        - name: IO46
+          number: '40'
+          type: input
+        - name: EN
+          number: '41'
+          type: input
+        - name: GND
+          number: '42'
+          type: power
+        - name: GND
+          number: '43'
+          type: power
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_module_wifi_espressif_esp32_s2_wrover
+        - title: Type
+          value: Module
+        - title: Package / style
+          value: wifi
+        - title: Length × width
+          value: 31.0 × 18.0 mm
+        - title: Documented pins
+          value: 43
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_wifi_espressif_esp32_s2_wrover
+        summary: Module ESP32-S2-WROVER WIFI is an OOMP electronic module definition.
+          It uses the wifi package or form factor. Its listed length and width are
+          31.0 × 18.0 mm. The definition includes 43 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: module
+        - level: 3
+          value: wifi
+        - level: 4
+          value: espressif
+        - level: 5
+          value: esp32_s2_wrover
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: power
+        pin_10:
+          name: IO7
+          number: '10'
+          type: bidirectional
+        pin_11:
+          name: IO8
+          number: '11'
+          type: bidirectional
+        pin_12:
+          name: IO9
+          number: '12'
+          type: bidirectional
+        pin_13:
+          name: IO10
+          number: '13'
+          type: bidirectional
+        pin_14:
+          name: IO11
+          number: '14'
+          type: bidirectional
+        pin_15:
+          name: IO12
+          number: '15'
+          type: bidirectional
+        pin_16:
+          name: IO13
+          number: '16'
+          type: bidirectional
+        pin_17:
+          name: IO14
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: IO15
+          number: '18'
+          type: bidirectional
+        pin_19:
+          name: IO16
+          number: '19'
+          type: bidirectional
+        pin_2:
+          name: 3V3
+          number: '2'
+          type: power
+        pin_20:
+          name: IO17
+          number: '20'
+          type: bidirectional
+        pin_21:
+          name: IO18
+          number: '21'
+          type: bidirectional
+        pin_22:
+          name: IO19
+          number: '22'
+          type: bidirectional
+        pin_23:
+          name: IO20
+          number: '23'
+          type: bidirectional
+        pin_24:
+          name: IO21
+          number: '24'
+          type: bidirectional
+        pin_25:
+          name: IO26
+          number: '25'
+          type: bidirectional
+        pin_26:
+          name: GND
+          number: '26'
+          type: power
+        pin_27:
+          name: IO33
+          number: '27'
+          type: bidirectional
+        pin_28:
+          name: IO34
+          number: '28'
+          type: bidirectional
+        pin_29:
+          name: IO35
+          number: '29'
+          type: bidirectional
+        pin_3:
+          name: IO0
+          number: '3'
+          type: bidirectional
+        pin_30:
+          name: IO36
+          number: '30'
+          type: bidirectional
+        pin_31:
+          name: IO37
+          number: '31'
+          type: bidirectional
+        pin_32:
+          name: IO38
+          number: '32'
+          type: bidirectional
+        pin_33:
+          name: IO39
+          number: '33'
+          type: bidirectional
+        pin_34:
+          name: IO40
+          number: '34'
+          type: bidirectional
+        pin_35:
+          name: IO41
+          number: '35'
+          type: bidirectional
+        pin_36:
+          name: IO42
+          number: '36'
+          type: bidirectional
+        pin_37:
+          name: TXD0
+          number: '37'
+          type: bidirectional
+        pin_38:
+          name: RXD0
+          number: '38'
+          type: bidirectional
+        pin_39:
+          name: IO45
+          number: '39'
+          type: bidirectional
+        pin_4:
+          name: IO1
+          number: '4'
+          type: bidirectional
+        pin_40:
+          name: IO46
+          number: '40'
+          type: input
+        pin_41:
+          name: EN
+          number: '41'
+          type: input
+        pin_42:
+          name: GND
+          number: '42'
+          type: power
+        pin_43:
+          name: GND
+          number: '43'
+          type: power
+        pin_5:
+          name: IO2
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: IO3
+          number: '6'
+          type: bidirectional
+        pin_7:
+          name: IO4
+          number: '7'
+          type: bidirectional
+        pin_8:
+          name: IO5
+          number: '8'
+          type: bidirectional
+        pin_9:
+          name: IO6
+          number: '9'
+          type: bidirectional
+      procurement_notes: ESP32-S2-WROVER (PCB antenna) is end-of-life according to
+        manufacturer datasheet v1.4; WROVER-I has an external antenna connector and
+        is a different variant.
+      product_url: https://www.espressif.com/en/products/modules/esp32-s2
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_wifi_espressif_esp32_s2_wrover
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: module
+      taxonomy_3: wifi
+      taxonomy_4: espressif
+      taxonomy_5: esp32_s2_wrover
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_s2_wrover/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_module_wifi_espressif_esp32_s2_wrover
+part_number_manufacturer: ESP32-S2-WROVER
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: ESP32-S2-WROVER
+  main_image: {}
+  navigation_link: ../../navigation/electronic/module/wifi/espressif/README.md
+  oomp_id: electronic_module_wifi_espressif_esp32_s2_wrover
+  pins:
+  - name: GND
+    number: '1'
+    type: power
+  - name: 3V3
+    number: '2'
+    type: power
+  - name: IO0
+    number: '3'
+    type: bidirectional
+  - name: IO1
+    number: '4'
+    type: bidirectional
+  - name: IO2
+    number: '5'
+    type: bidirectional
+  - name: IO3
+    number: '6'
+    type: bidirectional
+  - name: IO4
+    number: '7'
+    type: bidirectional
+  - name: IO5
+    number: '8'
+    type: bidirectional
+  - name: IO6
+    number: '9'
+    type: bidirectional
+  - name: IO7
+    number: '10'
+    type: bidirectional
+  - name: IO8
+    number: '11'
+    type: bidirectional
+  - name: IO9
+    number: '12'
+    type: bidirectional
+  - name: IO10
+    number: '13'
+    type: bidirectional
+  - name: IO11
+    number: '14'
+    type: bidirectional
+  - name: IO12
+    number: '15'
+    type: bidirectional
+  - name: IO13
+    number: '16'
+    type: bidirectional
+  - name: IO14
+    number: '17'
+    type: bidirectional
+  - name: IO15
+    number: '18'
+    type: bidirectional
+  - name: IO16
+    number: '19'
+    type: bidirectional
+  - name: IO17
+    number: '20'
+    type: bidirectional
+  - name: IO18
+    number: '21'
+    type: bidirectional
+  - name: IO19
+    number: '22'
+    type: bidirectional
+  - name: IO20
+    number: '23'
+    type: bidirectional
+  - name: IO21
+    number: '24'
+    type: bidirectional
+  - name: IO26
+    number: '25'
+    type: bidirectional
+  - name: GND
+    number: '26'
+    type: power
+  - name: IO33
+    number: '27'
+    type: bidirectional
+  - name: IO34
+    number: '28'
+    type: bidirectional
+  - name: IO35
+    number: '29'
+    type: bidirectional
+  - name: IO36
+    number: '30'
+    type: bidirectional
+  - name: IO37
+    number: '31'
+    type: bidirectional
+  - name: IO38
+    number: '32'
+    type: bidirectional
+  - name: IO39
+    number: '33'
+    type: bidirectional
+  - name: IO40
+    number: '34'
+    type: bidirectional
+  - name: IO41
+    number: '35'
+    type: bidirectional
+  - name: IO42
+    number: '36'
+    type: bidirectional
+  - name: TXD0
+    number: '37'
+    type: bidirectional
+  - name: RXD0
+    number: '38'
+    type: bidirectional
+  - name: IO45
+    number: '39'
+    type: bidirectional
+  - name: IO46
+    number: '40'
+    type: input
+  - name: EN
+    number: '41'
+    type: input
+  - name: GND
+    number: '42'
+    type: power
+  - name: GND
+    number: '43'
+    type: power
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_module_wifi_espressif_esp32_s2_wrover
+  - title: Type
+    value: Module
+  - title: Package / style
+    value: wifi
+  - title: Length × width
+    value: 31.0 × 18.0 mm
+  - title: Documented pins
+    value: 43
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_wifi_espressif_esp32_s2_wrover
+  summary: Module ESP32-S2-WROVER WIFI is an OOMP electronic module definition. It
+    uses the wifi package or form factor. Its listed length and width are 31.0 × 18.0
+    mm. The definition includes 43 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: module
+  - level: 3
+    value: wifi
+  - level: 4
+    value: espressif
+  - level: 5
+    value: esp32_s2_wrover
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power
+  pin_10:
+    name: IO7
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO8
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO9
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO10
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO11
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: IO12
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: IO13
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO14
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO15
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: IO16
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: 3V3
+    number: '2'
+    type: power
+  pin_20:
+    name: IO17
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IO18
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: IO19
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO20
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO21
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO26
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GND
+    number: '26'
+    type: power
+  pin_27:
+    name: IO33
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO34
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO35
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: IO0
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: IO36
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO37
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: IO38
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: IO39
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: IO40
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: IO41
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO42
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: TXD0
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: RXD0
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: IO45
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: IO1
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: IO46
+    number: '40'
+    type: input
+  pin_41:
+    name: EN
+    number: '41'
+    type: input
+  pin_42:
+    name: GND
+    number: '42'
+    type: power
+  pin_43:
+    name: GND
+    number: '43'
+    type: power
+  pin_5:
+    name: IO2
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: IO3
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: IO4
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: IO5
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO6
+    number: '9'
+    type: bidirectional
+procurement_notes: ESP32-S2-WROVER (PCB antenna) is end-of-life according to manufacturer
+  datasheet v1.4; WROVER-I has an external antenna connector and is a different variant.
+product_url: https://www.espressif.com/en/products/modules/esp32-s2
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_wifi_espressif_esp32_s2_wrover
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: module
+taxonomy_2_capital: Module
+taxonomy_2_first_letter: m
+taxonomy_2_first_letter_upper: M
+taxonomy_2_length_1: m
+taxonomy_2_length_2: mo
+taxonomy_2_length_3: mod
+taxonomy_2_length_4: modu
+taxonomy_2_length_5: modul
+taxonomy_2_upper: MODULE
+taxonomy_2_upper_length_1: M
+taxonomy_2_upper_length_2: MO
+taxonomy_2_upper_length_3: MOD
+taxonomy_2_upper_length_4: MODU
+taxonomy_2_upper_length_5: MODUL
+taxonomy_3: wifi
+taxonomy_3_capital: Wifi
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wif
+taxonomy_3_length_4: wifi
+taxonomy_3_length_5: wifi
+taxonomy_3_upper: WIFI
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIF
+taxonomy_3_upper_length_4: WIFI
+taxonomy_3_upper_length_5: WIFI
+taxonomy_4: espressif
+taxonomy_4_capital: Espressif
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: es
+taxonomy_4_length_3: esp
+taxonomy_4_length_4: espr
+taxonomy_4_length_5: espre
+taxonomy_4_upper: ESPRESSIF
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: ES
+taxonomy_4_upper_length_3: ESP
+taxonomy_4_upper_length_4: ESPR
+taxonomy_4_upper_length_5: ESPRE
+taxonomy_5: esp32_s2_wrover
+taxonomy_5_capital: Esp32 S2 Wrover
+taxonomy_5_first_letter: e
+taxonomy_5_first_letter_upper: E
+taxonomy_5_length_1: e
+taxonomy_5_length_2: es
+taxonomy_5_length_3: esp
+taxonomy_5_length_4: esp3
+taxonomy_5_length_5: esp32
+taxonomy_5_upper: ESP32_S2_WROVER
+taxonomy_5_upper_length_1: E
+taxonomy_5_upper_length_2: ES
+taxonomy_5_upper_length_3: ESP
+taxonomy_5_upper_length_4: ESP3
+taxonomy_5_upper_length_5: ESP32
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_s2_wrover/working.yaml

@@ -15,6 +15,7 @@ def test_new_intake_retries_failed_mat_without_touching_old_renders(tmp_path, mo
     def render(working, report, directory):
         studio.parent.mkdir(parents=True, exist_ok=True)
         studio.write_bytes(b'studio')
+        (studio.parent / 'manifest.json').write_text('{}')
         working['display_render'] = {'image': 'data/display_render/render.png'}
         return {'status': 'detailed'}
 
@@ -58,7 +59,7 @@ def test_provisional_mat_freshness_checks_model_and_studio(tmp_path, monkeypatch
     assert not intake_mat_render.current(folder, False)
 
 
-def test_provisional_intake_retries_and_preserves_preexisting_render(tmp_path, monkeypatch):
+def test_provisional_intake_retries_and_builds_existing_render(tmp_path, monkeypatch):
     folder = tmp_path / 'new'
     studio = folder / 'data/intake_render/render.png'
     calls = []
@@ -88,8 +89,8 @@ def test_provisional_intake_retries_and_preserves_preexisting_render(tmp_path, m
     old_studio.parent.mkdir(parents=True)
     old_studio.write_bytes(b'old provisional')
     monkeypatch.setattr(intake_render, 'run', lambda *args: {'status': 'placeholder'})
-    assert 'mat_image' not in zcode_part_assets.render_intake_with_mat({}, {}, old)
-    assert len(calls) == 2
+    assert zcode_part_assets.render_intake_with_mat({}, {}, old)['mat_image'] == 'data/intake_render/mat.png'
+    assert len(calls) == 3
 
     legacy = tmp_path / 'legacy'
     monkeypatch.setattr(intake_render, 'run', lambda *args: {'status': 'detailed_existing'})
@@ -103,4 +104,18 @@ def test_provisional_intake_retries_and_preserves_preexisting_render(tmp_path, m
     monkeypatch.setattr(intake_render, 'run', lambda *args: {'status': 'detailed_existing'})
     result = zcode_part_assets.render_intake_with_mat({'display_render': {'image': 'old'}}, {}, old)
     assert 'mat_image' not in result
-    assert len(calls) == 2
+    assert len(calls) == 3
+
+
+def test_existing_reviewed_studio_gets_mat(tmp_path, monkeypatch):
+    folder = tmp_path / 'existing'
+    studio = folder / 'data/display_render'
+    studio.mkdir(parents=True)
+    (studio / 'render.png').write_bytes(b'studio')
+    (studio / 'manifest.json').write_text('{}')
+    calls = []
+    monkeypatch.setattr(intake_render, 'run', lambda *args: {'status': 'detailed'})
+    monkeypatch.setattr(mat_render_action, 'build', lambda directory: calls.append(directory))
+    result = zcode_part_assets.render_intake_with_mat({'display_render': {'image': 'data/display_render/render.png'}}, {}, folder)
+    assert result['mat_image'] == 'data/display_render/mat.png'
+    assert calls == [folder]

@@ -1,0 +1,466 @@
+bip_39_2_word_array:
+- poem
+- can
+bip_39_2_word_no_space: poemcan
+bip_39_2_word_space: poem can
+bip_39_2_word_underscore: poem_can
+bip_39_3_word_array:
+- poem
+- can
+- shallow
+bip_39_3_word_no_space: poemcanshallow
+bip_39_3_word_space: poem can shallow
+bip_39_3_word_underscore: poem_can_shallow
+bip_39_full_array:
+- poem
+- can
+- shallow
+- cram
+- meat
+- plunge
+- tiger
+- kiss
+- outer
+- trade
+- bird
+- circle
+bip_39_full_no_space: poemcanshallowcrammeatplungetigerkissoutertradebirdcircle
+bip_39_full_space: poem can shallow cram meat plunge tiger kiss outer trade bird circle
+bip_39_full_underscore: poem_can_shallow_cram_meat_plunge_tiger_kiss_outer_trade_bird_circle
+category: diode
+category_name: Diode
+datasheet_note: onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies the exact
+  order code, 3000-piece 7-inch reel, cathode band, fixed L2V marking and variable
+  date code. Page 2 specifies 20 V peak repetitive reverse voltage, 1 A average forward
+  current at 119 °C lead temperature, and 0.340 V maximum forward voltage at 1 A and
+  25 °C. PDF p. 6 gives case 498 dimensions and the manufacturer's recommended land
+  pattern.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/mbr120vlsft1-d.pdf
+dimensions_mm:
+  length: 2.7
+  maximum_height: 0.98
+  overall_length_across_leads: 3.6
+  width: 1.65
+directory: parts/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+distributors: []
+drawing_handoff:
+  dimensions: Body length 2.50–2.90 mm, body width 1.50–1.80 mm; overall lead span
+    3.40–3.80 mm; height 0.90–0.98 mm.
+  marking: Fixed device code L2V followed by a variable date character; the band indicates
+    the cathode. Font and trace code are not specified.
+  open_questions: Compare the installed D_SOD-123F land pattern with onsemi's PDF
+    p. 6 recommended 4.20 mm overall land span and 1.25 × 1.22 mm lands. The installed
+    footprint has a 3.90 mm outer span and 1.10 × 1.10 mm lands; determine whether
+    it is appropriate or create a manufacturer-specific footprint. Verify the model
+    and rendering adapter before using the package drawing or 3D output.
+  package_reference: onsemi case 498 issue E, PDF p. 6.
+  terminals: Two flat leads; terminal 1 is the banded cathode and terminal 2 the anode.
+electrical:
+  average_forward_current: 1 A at lead temperature 119 °C
+  maximum_forward_voltage: 0.340 V at 1 A, 25 °C
+  operating_junction_temperature: -65 to +125 °C
+  peak_repetitive_reverse_voltage: 20 V
+id: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+id_no_class: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+id_no_size: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+id_no_type: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: MBR120VLSFT1G
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: MBR120VLSFT1G
+md5: a7041f141918a14df87bd69d5cd45a14
+md5_10: a7041f1419
+md5_10_upper: A7041F1419
+md5_5: a7041
+md5_5_upper: A7041
+md5_6: a7041f
+md5_6_alpha: 6ilnj
+md5_6_alpha_upper: 6ILNJ
+md5_6_upper: A7041F
+name: Electronic Diode Schottky Sod 123Fl Onsemi Mbr120Vlsft1G
+name_no_class: Electronic Diode Schottky Sod 123Fl Onsemi Mbr120Vlsft1G
+name_no_size: Electronic Diode Schottky Sod 123Fl Onsemi Mbr120Vlsft1G
+name_no_type: Electronic Diode Schottky Sod 123Fl Onsemi Mbr120Vlsft1G
+name_proper: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+name_readable: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+name_readable_override: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+name_short: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+name_space: electronic diode schottky sod 123fl onsemi mbr120vlsft1g
+name_upper: ELECTRONIC DIODE SCHOTTKY SOD 123FL ONSEMI MBR120VLSFT1G
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: diode
+      category_name: Diode
+      datasheet_note: onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies
+        the exact order code, 3000-piece 7-inch reel, cathode band, fixed L2V marking
+        and variable date code. Page 2 specifies 20 V peak repetitive reverse voltage,
+        1 A average forward current at 119 °C lead temperature, and 0.340 V maximum
+        forward voltage at 1 A and 25 °C. PDF p. 6 gives case 498 dimensions and the
+        manufacturer's recommended land pattern.
+      datasheet_url: https://www.onsemi.com/pdf/datasheet/mbr120vlsft1-d.pdf
+      dimensions_mm:
+        length: 2.7
+        maximum_height: 0.98
+        overall_length_across_leads: 3.6
+        width: 1.65
+      directory: parts\electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+      distributors: []
+      drawing_handoff:
+        dimensions: Body length 2.50–2.90 mm, body width 1.50–1.80 mm; overall lead
+          span 3.40–3.80 mm; height 0.90–0.98 mm.
+        marking: Fixed device code L2V followed by a variable date character; the
+          band indicates the cathode. Font and trace code are not specified.
+        open_questions: Compare the installed D_SOD-123F land pattern with onsemi's
+          PDF p. 6 recommended 4.20 mm overall land span and 1.25 × 1.22 mm lands.
+          The installed footprint has a 3.90 mm outer span and 1.10 × 1.10 mm lands;
+          determine whether it is appropriate or create a manufacturer-specific footprint.
+          Verify the model and rendering adapter before using the package drawing
+          or 3D output.
+        package_reference: onsemi case 498 issue E, PDF p. 6.
+        terminals: Two flat leads; terminal 1 is the banded cathode and terminal 2
+          the anode.
+      electrical:
+        average_forward_current: 1 A at lead temperature 119 °C
+        maximum_forward_voltage: 0.340 V at 1 A, 25 °C
+        operating_junction_temperature: -65 to +125 °C
+        peak_repetitive_reverse_voltage: 20 V
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: MBR120VLSFT1G
+      manufacturer: onsemi
+      manufacturers:
+      - manufacturer: onsemi
+        part_number: MBR120VLSFT1G
+      name: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+      name_proper: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+      name_readable: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+      name_readable_override: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+      name_short: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+      name_space: electronic diode schottky sod 123fl onsemi mbr120vlsft1g
+      name_upper: ELECTRONIC DIODE SCHOTTKY SOD 123FL ONSEMI MBR120VLSFT1G
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: MBR120VLSFT1G
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: MBR120VLSFT1G
+        main_image: {}
+        navigation_link: ../../navigation/electronic/diode/schottky/sod_123fl/onsemi/README.md
+        oomp_id: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+        pins:
+        - name: K
+          number: '1'
+          type: passive
+        - name: A
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+        - title: Type
+          value: Diode
+        - title: Package / style
+          value: sod 123fl
+        - title: Length × width
+          value: 2.7 × 1.65 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+        summary: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier is an OOMP electronic
+          diode definition. It uses the sod 123fl package or form factor. Its listed
+          length and width are 2.7 × 1.65 mm. The definition includes 2 documented
+          pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: diode
+        - level: 3
+          value: schottky
+        - level: 4
+          value: sod_123fl
+        - level: 14
+          value: onsemi
+        - level: 15
+          value: mbr120vlsft1g
+      pins:
+        pin_1:
+          name: K
+          number: '1'
+          type: passive
+        pin_2:
+          name: A
+          number: '2'
+          type: passive
+      procurement_notes: MBR120VLSFT1G is supplied as 3000 devices on a 7-inch tape-and-reel.
+      product_url: https://www.findchips.com/search/MBR120VLSFT1G
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: onsemi
+      taxonomy_15: mbr120vlsft1g
+      taxonomy_2: diode
+      taxonomy_3: schottky
+      taxonomy_4: sod_123fl
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+part_number_manufacturer: MBR120VLSFT1G
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: MBR120VLSFT1G
+  main_image: {}
+  navigation_link: ../../navigation/electronic/diode/schottky/sod_123fl/onsemi/README.md
+  oomp_id: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+  pins:
+  - name: K
+    number: '1'
+    type: passive
+  - name: A
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+  - title: Type
+    value: Diode
+  - title: Package / style
+    value: sod 123fl
+  - title: Length × width
+    value: 2.7 × 1.65 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+  summary: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier is an OOMP electronic
+    diode definition. It uses the sod 123fl package or form factor. Its listed length
+    and width are 2.7 × 1.65 mm. The definition includes 2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: diode
+  - level: 3
+    value: schottky
+  - level: 4
+    value: sod_123fl
+  - level: 14
+    value: onsemi
+  - level: 15
+    value: mbr120vlsft1g
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+procurement_notes: MBR120VLSFT1G is supplied as 3000 devices on a 7-inch tape-and-reel.
+product_url: https://www.findchips.com/search/MBR120VLSFT1G
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_14_capital: Onsemi
+taxonomy_14_first_letter: o
+taxonomy_14_first_letter_upper: O
+taxonomy_14_length_1: o
+taxonomy_14_length_2: 'on'
+taxonomy_14_length_3: ons
+taxonomy_14_length_4: onse
+taxonomy_14_length_5: onsem
+taxonomy_14_upper: ONSEMI
+taxonomy_14_upper_length_1: O
+taxonomy_14_upper_length_2: 'ON'
+taxonomy_14_upper_length_3: ONS
+taxonomy_14_upper_length_4: ONSE
+taxonomy_14_upper_length_5: ONSEM
+taxonomy_15: mbr120vlsft1g
+taxonomy_15_capital: Mbr120Vlsft1G
+taxonomy_15_first_letter: m
+taxonomy_15_first_letter_upper: M
+taxonomy_15_length_1: m
+taxonomy_15_length_2: mb
+taxonomy_15_length_3: mbr
+taxonomy_15_length_4: mbr1
+taxonomy_15_length_5: mbr12
+taxonomy_15_upper: MBR120VLSFT1G
+taxonomy_15_upper_length_1: M
+taxonomy_15_upper_length_2: MB
+taxonomy_15_upper_length_3: MBR
+taxonomy_15_upper_length_4: MBR1
+taxonomy_15_upper_length_5: MBR12
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: diode
+taxonomy_2_capital: Diode
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dio
+taxonomy_2_length_4: diod
+taxonomy_2_length_5: diode
+taxonomy_2_upper: DIODE
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIO
+taxonomy_2_upper_length_4: DIOD
+taxonomy_2_upper_length_5: DIODE
+taxonomy_3: schottky
+taxonomy_3_capital: Schottky
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: sc
+taxonomy_3_length_3: sch
+taxonomy_3_length_4: scho
+taxonomy_3_length_5: schot
+taxonomy_3_upper: SCHOTTKY
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SC
+taxonomy_3_upper_length_3: SCH
+taxonomy_3_upper_length_4: SCHO
+taxonomy_3_upper_length_5: SCHOT
+taxonomy_4: sod_123fl
+taxonomy_4_capital: Sod 123Fl
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: so
+taxonomy_4_length_3: sod
+taxonomy_4_length_4: sod_
+taxonomy_4_length_5: sod_1
+taxonomy_4_upper: SOD_123FL
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SO
+taxonomy_4_upper_length_3: SOD
+taxonomy_4_upper_length_4: SOD_
+taxonomy_4_upper_length_5: SOD_1
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g/working.yaml

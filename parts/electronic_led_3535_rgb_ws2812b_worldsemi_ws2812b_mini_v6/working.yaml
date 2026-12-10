@@ -55,33 +55,32 @@ distributors:
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/C52941386
 drawing_handoff:
+  appearance: The exact-SKU LCSC reference photo shows a colourless optical window
+    and no legible top code. The blue aperture in the studio and mat images comes
+    from the provisional KiCad model.
   board_evidence: The audit identifies 83 references on 17 projects. Individual board
     footprints were not inspected here; some boards may use SK6812MINI variants with
     different pin mapping - see queue entry for Feather RP2040 comparison.
   dimensions: The drawing labels one body direction 3.46 ±0.5 mm and lens diameter
     2.85 ±0.03 mm. Height is 1.9 mm with +0/-0.1 mm tolerance. The other body direction
     is not dimensioned in the pictured view.
-  model_reference: KiCad 9.0.0 LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm has pads at
-    (-1.64, -0.89), (-1.64, 0.89), (1.64, 0.89), (1.64, -0.89) mm with 1.5 x 0.8 mm
-    roundrect pads; its 3.28 mm horizontal centres and pad dimensions differ from
-    the manufacturer's recommendation. Symbol LED:WS2812B has the same four-pin function
-    mapping. Both WRL and STEP 3D models verified present (HTTP 200).
-  open_questions: The other body direction is not dimensioned on datasheet page 2.
-    Review the difference between KiCad's land pattern and the manufacturer's recommended
-    3.13 mm horizontal centres and 1.8 x 1.0 mm pads before design use. Whether the
-    queue's target boards all use this Worldsemi V6 variant or a compatible replacement.
-    The WS2812B-Mini-V6 and OPSCO SK6812MINI series share the same package outline
-    but may differ in pin mapping, brightness binning, or data protocol timing. Quiescent
-    current max 1 uA; operating voltage range +3.3 to +5.3 V per absolute max ratings.
+  model_reference: The reflow footprint adapts KiCad LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm
+    to the V1.3 drawing, retaining its pin positions by quadrant and its pin-3 orientation
+    cue. Symbol LED:WS2812B matches all four pin functions. The KiCad STEP and fabrication
+    outline remain provisional package illustrations.
+  open_questions: The second body axis is unspecified in the mechanical drawing. The
+    exact package marking and geometry still need verification. Each target board
+    needs a variant check. The Feather RP2040's identified OPSCO SK6812MINI-B-012
+    uses a different pin map.
   orientation: Pin configuration on page 2 shows VDD at pin 1 (left-top), DIN at pin
     4 (right-top), VSS at pin 3 (right-bottom), DOUT at pin 2 (left-bottom). The recommended
     pad diagram numbers the same positions. The triangular cut corner is at the pin-3
     position in the manufacturer view.
   package_reference: Worldsemi WS2812B-Mini-V6 datasheet V1.3, page 2 mechanical dimensions
     and pin configuration views.
-  terminals: 'Four SMD pads at package corners. Recommended pad size 1.80 x 1.00 mm.
-    Pad centres 3.13 mm horizontally and 1.78 mm vertically. Pin 1 is top-left, pin
-    4 is top-right. Pins run clockwise from pin 1: VDD, DIN, VSS, DOUT.'
+  terminals: Four SMD pads at package corners. The reflow footprint uses the recommended
+    oval 1.80 x 1.00 mm lands on 3.13 mm horizontal and 1.78 mm vertical centres.
+    The 3.50 x 3.50 mm nominal outline in that diagram is a board layout reference.
 electrical:
   operating_temperature: -40 to +85 °C
   oscillator_frequency: 800 kHz typical
@@ -96,6 +95,7 @@ kicad:
   hand_solder: ''
   machine_solder: LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm
   symbol: LED:WS2812B
+kicad_land_pattern: worldsemi_ws2812b_mini_v6
 kicad_step:
   sha256: b505c9b42f73800ae91f3df52a55895ce806f028c3f33a0b99f4bdd420336f72
   url: https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/LED_SMD.3dshapes/LED_WS2812B-Mini_PLCC4_3.5x3.5mm.step
@@ -181,6 +181,9 @@ oomlout_ai_roboclick_3:
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/C52941386
       drawing_handoff:
+        appearance: The exact-SKU LCSC reference photo shows a colourless optical
+          window and no legible top code. The blue aperture in the studio and mat
+          images comes from the provisional KiCad model.
         board_evidence: The audit identifies 83 references on 17 projects. Individual
           board footprints were not inspected here; some boards may use SK6812MINI
           variants with different pin mapping - see queue entry for Feather RP2040
@@ -188,30 +191,24 @@ oomlout_ai_roboclick_3:
         dimensions: The drawing labels one body direction 3.46 ±0.5 mm and lens diameter
           2.85 ±0.03 mm. Height is 1.9 mm with +0/-0.1 mm tolerance. The other body
           direction is not dimensioned in the pictured view.
-        model_reference: KiCad 9.0.0 LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm has
-          pads at (-1.64, -0.89), (-1.64, 0.89), (1.64, 0.89), (1.64, -0.89) mm with
-          1.5 x 0.8 mm roundrect pads; its 3.28 mm horizontal centres and pad dimensions
-          differ from the manufacturer's recommendation. Symbol LED:WS2812B has the
-          same four-pin function mapping. Both WRL and STEP 3D models verified present
-          (HTTP 200).
-        open_questions: The other body direction is not dimensioned on datasheet page
-          2. Review the difference between KiCad's land pattern and the manufacturer's
-          recommended 3.13 mm horizontal centres and 1.8 x 1.0 mm pads before design
-          use. Whether the queue's target boards all use this Worldsemi V6 variant
-          or a compatible replacement. The WS2812B-Mini-V6 and OPSCO SK6812MINI series
-          share the same package outline but may differ in pin mapping, brightness
-          binning, or data protocol timing. Quiescent current max 1 uA; operating
-          voltage range +3.3 to +5.3 V per absolute max ratings.
+        model_reference: The reflow footprint adapts KiCad LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm
+          to the V1.3 drawing, retaining its pin positions by quadrant and its pin-3
+          orientation cue. Symbol LED:WS2812B matches all four pin functions. The
+          KiCad STEP and fabrication outline remain provisional package illustrations.
+        open_questions: The second body axis is unspecified in the mechanical drawing.
+          The exact package marking and geometry still need verification. Each target
+          board needs a variant check. The Feather RP2040's identified OPSCO SK6812MINI-B-012
+          uses a different pin map.
         orientation: Pin configuration on page 2 shows VDD at pin 1 (left-top), DIN
           at pin 4 (right-top), VSS at pin 3 (right-bottom), DOUT at pin 2 (left-bottom).
           The recommended pad diagram numbers the same positions. The triangular cut
           corner is at the pin-3 position in the manufacturer view.
         package_reference: Worldsemi WS2812B-Mini-V6 datasheet V1.3, page 2 mechanical
           dimensions and pin configuration views.
-        terminals: 'Four SMD pads at package corners. Recommended pad size 1.80 x
-          1.00 mm. Pad centres 3.13 mm horizontally and 1.78 mm vertically. Pin 1
-          is top-left, pin 4 is top-right. Pins run clockwise from pin 1: VDD, DIN,
-          VSS, DOUT.'
+        terminals: Four SMD pads at package corners. The reflow footprint uses the
+          recommended oval 1.80 x 1.00 mm lands on 3.13 mm horizontal and 1.78 mm
+          vertical centres. The 3.50 x 3.50 mm nominal outline in that diagram is
+          a board layout reference.
       electrical:
         operating_temperature: -40 to +85 °C
         oscillator_frequency: 800 kHz typical
@@ -222,6 +219,7 @@ oomlout_ai_roboclick_3:
         hand_solder: ''
         machine_solder: LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm
         symbol: LED:WS2812B
+      kicad_land_pattern: worldsemi_ws2812b_mini_v6
       kicad_step:
         sha256: b505c9b42f73800ae91f3df52a55895ce806f028c3f33a0b99f4bdd420336f72
         url: https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/LED_SMD.3dshapes/LED_WS2812B-Mini_PLCC4_3.5x3.5mm.step
@@ -610,3 +608,5 @@ intake_render:
   preview: data/intake_render/preview.webp
   provenance: data/intake_render/manifest.json
   scene: data/intake_render/scene.blend
+  mat_image: data/intake_render/mat.png
+  mat_preview: data/intake_render/mat_preview.webp

@@ -7,9 +7,17 @@ from unittest.mock import patch
 from kicad_agents import mat_render_action as mat
 from kicad_agents import readme_action
 from kicad_agents.part_file_table import file_table
+from working_oomp import add_part_build_actions
 
 
 class MatRenderTests(unittest.TestCase):
+    def test_reviewed_render_is_scheduled_in_normal_build(self):
+        part = {'name': 'electronic_example', 'display_render': {'image': 'data/display_render/render.png'}}
+        add_part_build_actions(part, 0)
+        action = part['oomlout_ai_roboclick_1']
+        self.assertEqual(action['actions'][0]['file_python'], 'kicad_agents/mat_render_action.py')
+        self.assertEqual(action['file_test'], '')
+
     def test_changed_inputs_or_incomplete_images_invalidate_cache(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
