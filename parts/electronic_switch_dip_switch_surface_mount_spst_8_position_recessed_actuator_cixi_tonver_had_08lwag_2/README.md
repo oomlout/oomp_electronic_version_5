@@ -22,6 +22,7 @@ Switch HAD-08LWAG-2 DIP SWITCH is an OOMP electronic switch definition. It uses 
 | Documented pins | 16 |
 
 
+
 ## Classification
 
 | Level | Value |

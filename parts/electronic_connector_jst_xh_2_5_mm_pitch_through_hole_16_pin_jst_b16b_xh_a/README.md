@@ -22,6 +22,7 @@ Connector JST Xh B16B-XH-A is an OOMP electronic connector definition. It uses t
 | Documented pins | 16 |
 
 
+
 ## Classification
 
 | Level | Value |

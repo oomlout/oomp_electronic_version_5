@@ -22,6 +22,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 10 pin Blue is an OOMP electr
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

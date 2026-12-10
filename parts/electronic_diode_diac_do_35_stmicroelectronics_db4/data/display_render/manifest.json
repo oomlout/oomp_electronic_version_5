@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_diac_do_35_stmicroelectronics_db4",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "st_db4_do35",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "DB4",
+    "model": {
+      "relative_path": "kicad_agents/display_model_st_db4.py",
+      "sha256": "4d694288d0fb0d353ca44bde14115a3ffd8e1770e08a8df2280a2e029ad0cd5c",
+      "source_url": "https://www.st.com/resource/en/datasheet/db3.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        15.8,
+        1.75,
+        1.75
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "DB4",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 2.2,
+      "maximum_height_mm": 0.75,
+      "evidence": {
+        "file": "parts_source/electronic_diode_diac_do_35_stmicroelectronics_db4/datasheet.pdf",
+        "sha256": "dc31e4a8ce977d64bd6a5d90da8956729e833a471d3d5510e23dadd30e1b9831",
+        "document": "ST DB3 DB4 SMDB3 datasheet, pages 3 and 4"
+      },
+      "appearance_status": "DB4 marking and blue body coat are specified; shade and typography are illustrative."
+    },
+    "appearance_status": "Drawing-based DB4 DIAC: blue body 3.8 x 1.75 mm; 0.5 mm diameter leads trimmed to 6 mm, versus at least 28 mm as supplied. Bidirectional device; no cathode band. Shape and ink are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 512
+    }
+  },
+  "input_fingerprint": "9c3faf328561e217d8f9d7c3998376e0febcec15b28f9f6b14dcb4e71f0ae220",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "7d672db9d6b3ea33fb653a86e4b956f9bb430b156f1d21f95190dcc349380131",
+  "model": {
+    "relative_path": "kicad_agents/display_model_st_db4.py",
+    "sha256": "4d694288d0fb0d353ca44bde14115a3ffd8e1770e08a8df2280a2e029ad0cd5c",
+    "actual_bounds_mm": [
+      15.8,
+      1.75,
+      1.75
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 1884,
+    "source_header": "\"\"\"Dimensioned display illustration of the ST DB4 DO-35 DIAC.\n\nThe manufacturer drawing specifies a 3.05\u20134.50 mm long, 1.53\u20132.00 mm\ndiameter body and 0.458\u20130.558 mm leads at least 28 mm long.  The leads\nhere are trimmed to 6 mm for readability.  This is not manufacturer CAD.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, start, length, radius):\n        solid = cq.Solid.makeCylinder(radius, length, cq.Vector(start, 0, .875), cq.Vector(1, 0, 0))\n        if not solid.isValid():\n            raise ValueError('Invalid DB4 display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('termination', -6., 6., .25)\n    add('coating', 0., 3.8, .875)\n    add('termination', 3.8, 6., .25)\n    return dict(groups), np.array([-6., -.875, 0.]), np.array([9.8, .875, 1.75]), {'drawing_based': 1}\n",
+    "generator_sha256": "4d694288d0fb0d353ca44bde14115a3ffd8e1770e08a8df2280a2e029ad0cd5c",
+    "adapter_sha256": "d22ce3dea51d5261af1365ac80b4505bb72465c8b469070b91448f219f23eb3f"
+  },
+  "marking": {
+    "text": "DB4",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "dc31e4a8ce977d64bd6a5d90da8956729e833a471d3d5510e23dadd30e1b9831"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 745.07,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.025,
+              0.1,
+              0.48
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 15.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "ded9c792df3d13df452cfe421587f85c2a955ee46216f1b8a30346fe14df94f1",
+      "bytes": 111672
+    },
+    "preview.webp": {
+      "sha256": "d8c646d44c4374df74580002cd168f3837fb743a7b1a9270a104ca5aba269a5e",
+      "bytes": 3232
+    }
+  }
+}

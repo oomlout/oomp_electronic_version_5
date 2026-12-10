@@ -5,7 +5,10 @@
 IC TPS793285DBVR SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
 
 
+
+
 ![IC TPS793285DBVR SOT 23 5 studio render](data/display_render/render.png)
+
 
 Illustrative display-only KiCad SOT-23-5; original 1.55 mm model vertically scaled to the TI DBV0005A 1.45 mm maximum. Catalogue source omits height. Model is not a verified PCB or mechanical footprint. TI lists PHII as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

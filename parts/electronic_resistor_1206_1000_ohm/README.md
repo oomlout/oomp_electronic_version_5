@@ -5,7 +5,10 @@
 Resistor 1000 Ohm 1206 is an OOMP electronic resistor definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.1 &#x00D7; 1.55 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Resistor 1000 Ohm 1206 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. Documented value code; approximate ink, typeface and placement, not a photograph of a production lot.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 1206 |
 | Nominal size | 3.1 &#x00D7; 1.55 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

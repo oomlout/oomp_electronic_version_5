@@ -22,6 +22,7 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

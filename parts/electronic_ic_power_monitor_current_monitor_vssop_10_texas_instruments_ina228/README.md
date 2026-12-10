@@ -5,7 +5,10 @@
 IC Power Monitor Current Monitor VSSOP_10 is an OOMP electronic ic definition. It uses the vssop 10 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.0 mm. The definition includes 10 documented pins.
 
 
+
+
 ![IC Power Monitor Current Monitor VSSOP_10 studio render](data/display_render/render.png)
+
 
 KiCad VSSOP-10 display has 3 x 3 mm body, 4.9 mm lead span, 1.1 mm overall height and 0.5 mm pitch. TI and INA228 are inferred from the catalogue ID and the exact orderable is unspecified. Source package drawing instead lists 4.9 mm body length, 6.2 mm span and 0.6 mm pitch. Not a verified mechanical model or footprint. TI specifies 228I for INA228AIDGSR; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | vssop 10 |
 | Nominal size | 4.9 &#x00D7; 3.0 mm |
 | Documented pins | 10 |
+
 
 
 ## Classification

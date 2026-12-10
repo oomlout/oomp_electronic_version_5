@@ -30,10 +30,11 @@ def main():
         except (EOFError, ValueError):
             parser.error("Enter a positive whole number.")
     start = (f"Start at rank {args.start_rank}." if args.start_rank else
-             "Start at the earliest rank without a matching definition. Check existing IDs first.")
-    prompt = (f"Read kicad_agents/ASTRA_PART_INTAKE.md. Work through up to {count} entries in "
-              f"queue/recommended_parts_ranked.md in rank order. {start} "
-              "Add or enrich parts and verify each result. Report the last rank reviewed and the next rank.")
+             "Start at the earliest remaining rank, including entries with incomplete definitions.")
+    prompt = (f"Read kicad_agents/ASTRA_PART_INTAKE.md and queue/terra_intake_progress.md. "
+              f"Use queue/recommended_parts_ranked.md to encounter families in rank order. {start} "
+              f"Aim to review {count} entries, but finish each encountered family together even if it exceeds that target. "
+              "Check existing IDs, add or enrich parts, verify each result, update the ledger and report the next family.")
     if args.show_prompt:
         print(prompt)
         return 0

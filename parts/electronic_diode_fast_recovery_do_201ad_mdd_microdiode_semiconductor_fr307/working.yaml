@@ -34,6 +34,24 @@ dimensions_mm:
   length: 10.0
   width: 5.0
 directory: parts/electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307
+display_render:
+  description: KiCad DO-201AD model has bent leads at 12.70 mm pitch; manufacturer
+    drawing shows straight leads. Model width is 5.22 mm, within the drawing body
+    diameter range. Source 10 x 5 mm dimensions and missing footprint do not match
+    the manufacturer drawing. Display illustration only; not manufacturer CAD or PCB
+    footprint. MDD and FR307 are documented marking text; logo styling, typography
+    and placement are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: 'MDD
+
+    FR307'
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-201AD_P12.70mm_Horizontal.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2469
@@ -132,6 +150,15 @@ name_upper: ELECTRONIC DIODE FAST RECOVERY DO 201AD MDD MICRODIODE SEMICONDUCTOR
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -140,7 +167,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -230,7 +257,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -242,6 +269,24 @@ oomlout_ai_roboclick_3:
         length: 10.0
         width: 5.0
       directory: parts\electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307
+      display_render:
+        description: KiCad DO-201AD model has bent leads at 12.70 mm pitch; manufacturer
+          drawing shows straight leads. Model width is 5.22 mm, within the drawing
+          body diameter range. Source 10 x 5 mm dimensions and missing footprint do
+          not match the manufacturer drawing. Display illustration only; not manufacturer
+          CAD or PCB footprint. MDD and FR307 are documented marking text; logo styling,
+          typography and placement are illustrative.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: 'MDD
+
+          FR307'
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: 2017 kicad StepUp
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-201AD_P12.70mm_Horizontal.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2469
@@ -321,6 +366,15 @@ oomlout_ai_roboclick_3:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -329,7 +383,7 @@ oomlout_ai_roboclick_3:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -715,13 +769,14 @@ oomlout_ai_roboclick_3:
       taxonomy_9: ''
       url_chat: ''
     dict_data_files: {}
-    dict_data_files_exists: {}
+    dict_data_files_exists:
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -747,7 +802,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -5,7 +5,10 @@
 Resistor 13.3 Ohm 2512 is an OOMP electronic resistor definition. It uses the 2512 package or form factor. Its nominal drawing size is 6.3 &#x00D7; 3.2 mm.
 
 
+
+
 ![Resistor 13.3 Ohm 2512 studio render](data/display_render/render.png)
+
 
 Generic KiCad 2512 geometry with illustrative materials. Represents selected Yageo AC automotive-grade part; other characteristics must be checked for the intended design. Documented AC value code; ink, typeface and placement are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 2512 |
 | Nominal size | 6.3 &#x00D7; 3.2 mm |
+
 
 
 ## Classification

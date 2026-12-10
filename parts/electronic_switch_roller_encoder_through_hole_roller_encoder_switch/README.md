@@ -22,6 +22,7 @@ Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic s
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

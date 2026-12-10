@@ -5,7 +5,10 @@
 Resistor 5.6 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
 
 
+
+
 ![Resistor 5.6 Ohm 0603 studio render](data/display_render/render.png)
+
 
 Illustrates Yageo RC0603JR-075R6L, a 5% example; this generic entry has no selected manufacturer or tolerance. KiCad geometry and materials are illustrative. Documented Yageo value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
 
 
 ## Classification

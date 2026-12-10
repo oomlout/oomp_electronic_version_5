@@ -5,7 +5,10 @@
 IC CD4028BE DIP 16 is an OOMP electronic ic definition. It uses the dip 16 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC CD4028BE DIP 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-16 model; TI N0016E body is about 19.32 x 6.35 mm. Catalogue lists 10 x 5 mm with no width reference, height or footprint. Model bounds 7.874 x 19.177 x 6.98 mm include projecting pins. This is not a verified mechanical model. Texas Instruments lists CD4028BE as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 16 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

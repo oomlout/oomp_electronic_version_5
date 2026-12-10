@@ -5,7 +5,10 @@
 Transistor MMBT4401(RANGE:100-300) SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor MMBT4401(RANGE:100-300) SOT 23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local linked PDF is JCST rather than JSCJ; the JSCJ manufacturer sheet supports 2X for MMBT4401. Appearance is illustrative, not a verified mechanical model or footprint. JSCJ lists 2X for MMBT4401; the exact complete manufacturer orderable, typeface, placement and variable details remain illustrative. No separate dot is asserted.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 1.3 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

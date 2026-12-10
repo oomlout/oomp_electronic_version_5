@@ -22,6 +22,7 @@ Diode MB10F-50MIL MBF is an OOMP electronic diode definition. It uses the mbf pa
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

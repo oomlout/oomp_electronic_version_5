@@ -22,6 +22,7 @@ Connector Terminal Block 5 mm pitch through-hole 3 pin Screw Terminal 1X03 P5 Mm
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

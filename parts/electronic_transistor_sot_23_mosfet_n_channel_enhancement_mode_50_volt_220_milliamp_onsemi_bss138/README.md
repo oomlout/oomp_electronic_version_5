@@ -5,7 +5,10 @@
 N-channel MOSFET BSS138 SOT-23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.4 mm. The definition includes 3 documented pins.
 
 
+
+
 ![N-channel MOSFET BSS138 SOT-23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; source height is unspecified, so this height is illustrative, and source dimensions differ from overall model bounds. The local onsemi sheet identifies SS as the device code; variable date and microdot are omitted. Appearance is illustrative, not a verified mechanical model or footprint. onsemi identifies SS as the device code; the variable date code and Pb-free microdot are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.4 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

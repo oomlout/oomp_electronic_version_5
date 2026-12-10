@@ -5,7 +5,10 @@
 IC BQ24070RHLR QFN 20 EP is an OOMP electronic ic definition. It uses the qfn 20 ep package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC BQ24070RHLR QFN 20 EP studio render](data/display_render/render.png)
+
 
 Illustrative procedural RHL20 model uses a 3.5 x 4.5 x 0.9 mm body and 20 signal contacts at 0.5 mm pitch plus exposed pad. Source lists 10 x 5 mm without a defined reference. Contacts extend 0.04 mm beyond each body edge for visibility; contact shape, exposed pad and pin-one indicator are approximate. Not a verified mechanical model or footprint. TI specifies BRQ as the fixed device marking; logo and variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | qfn 20 ep |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

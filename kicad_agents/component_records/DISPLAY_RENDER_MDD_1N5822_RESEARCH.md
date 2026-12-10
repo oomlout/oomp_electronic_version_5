@@ -4,7 +4,7 @@ The manufacturer family drawing, stored with `1n5822` and SHA-256
 `8045be1b3167d28c15ceb7da8d0b41b98cb80f5f24775ee01c0bde1d710b32ae`, was visually reviewed on page 1. It includes 1N5822,
 a DO-201AD body 7.2–9.5 mm long and 5.0–5.6 mm diameter, leads
 1.2–1.3 mm diameter, a polarity band and an MDD 1N5822 marking.
-The illustration omits the logo; typeface and placement are illustrative.
+The display uses the MDD and part-number text; logo styling, typeface and placement are illustrative.
 The PDF is held by this part source.
 
 KiCad DO-201AD STEP SHA-256

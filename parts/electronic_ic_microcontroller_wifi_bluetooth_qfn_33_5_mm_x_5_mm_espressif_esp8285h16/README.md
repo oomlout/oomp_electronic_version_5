@@ -5,7 +5,10 @@
 IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM is an OOMP electronic ic definition. It uses the qfn 33 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 33 documented pins.
 
 
+
+
 ![IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM studio render](data/display_render/render.png)
+
 
 Espressif ESP8285H16 identity is inferred from the catalogue ID. KiCad display has 32 perimeter contacts plus an exposed pad, 5 x 5 mm body and 0.85 mm height. Source drawing instead shows 33 perimeter contacts and a 2.1 mm centre box, and source height is 1.0 mm. Manufacturer package table gives 3.7 mm pad and 0.85 mm nominal height; its drawing image was not visually confirmed. Display is not a verified footprint or mechanical model. ESP8285 and H16 are fixed portions from Espressif change notice; variable week/year and lot codes are omitted. Typeface, layout, orientation and omitted logo are illustrative; notice illustration was not visually confirmed.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 33 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 33 |
+
 
 
 ## Classification

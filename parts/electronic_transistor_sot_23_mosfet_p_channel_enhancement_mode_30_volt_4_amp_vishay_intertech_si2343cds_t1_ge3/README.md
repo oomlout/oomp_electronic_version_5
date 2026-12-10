@@ -5,7 +5,10 @@
 Transistor SI2343CDS-T1-GE3 SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor SI2343CDS-T1-GE3 SOT 23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local PDF describes Si2343DS, not the listed Si2343CDS. An older exact Vishay sheet identifies P1; variable production fields are omitted. Appearance is illustrative, not a verified mechanical model or footprint. The older Vishay Si2343CDS sheet identifies P1 as the device code; current marking, typography and production details may vary and are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 1.3 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

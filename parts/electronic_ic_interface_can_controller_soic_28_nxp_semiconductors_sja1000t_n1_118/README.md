@@ -5,7 +5,10 @@
 IC SJA1000T/N1,118 SOIC 28 is an OOMP electronic ic definition. It uses the soic 28 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SJA1000T/N1,118 SOIC 28 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-28W model scaled from 2.75 to 2.65 mm overall; NXP reports 17.9 x 7.5 x 2.65 mm body. Catalogue lists 10 x 5 mm, conflicting with manufacturer body size, and omits height and footprint. Scaling is an approximation, not a verified mechanical model or footprint. SJA1000T is an illustrative partial identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 28 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

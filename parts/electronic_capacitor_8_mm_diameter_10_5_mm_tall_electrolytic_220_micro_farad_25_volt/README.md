@@ -5,7 +5,10 @@
 Capacitor 220 uF 25 V Electrolytic 8 mm diameter x 10.5 mm tall is an OOMP electronic capacitor definition. It uses the 8 mm diameter 10 5 mm tall package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 220 uF 25 V Electrolytic 8 mm diameter x 10.5 mm tall studio render](data/display_render/render.png)
+
 
 Display-only KiCad 8 x 10.5 mm polarized can; the supplier also lists a 10.2 mm seated height, so dimensions remain uncertain. Negative sector, metal finish and marking layout are illustrative. Value and voltage layout are illustrative; exact ink, maker mark and production code are not verified.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 8 mm diameter 10 5 mm tall |
 | Nominal size | 8.0 &#x00D7; 8.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 Resistor 6.8e+06 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 6.8e+06 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 Selected UNI-ROYAL part is rated 2 W despite the quarter-watt catalogue ID. The KiCad 15.5 &#x00D7; 5 mm body matches the listed body size; formed leads are 20.32 mm apart. The existing smaller footprint and dimensions need review. Blue coating is illustrative. Standard value code; exact manufacturer band count, placement and shades are unverified.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

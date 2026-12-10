@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 2 pin is an OOM
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_0603_blue_clear",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "tuozhan_0603_green",
+    "represented_manufacturer": "TUOZHAN (representative example)",
+    "represented_mpn": "F.0603.00026/P2-0603B1TS2-06T-001 (LCSC C7496819)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tuozhan_0603_green.py",
+      "sha256": "1bc2b145042773d8b1ee8bff892bb9266dab12d27b6fd9fb2e0fba36d5ed5785",
+      "source_url": "https://www.lcsc.com/product-detail/C7496819.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        1.6,
+        0.8,
+        0.6001
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_GENERIC_0603_BLUE_CLEAR_RESEARCH.md",
+        "sha256": "30da25ea432fad9935f1478a2a6dbb28f6b83541c8e2c9ebca3a861101e0a209",
+        "document": "TUOZHAN F.0603.00026/P2-0603B1TS2-06T-001 specification, pages 3 and 4",
+        "source_record": "parts_source/electronic_led_0603_blue_clear/working.yaml"
+      },
+      "appearance_status": "No printed code shown; the paired green corners mark the cathode."
+    },
+    "appearance_status": "Drawing-based 1.6 x 0.8 x 0.6 mm blue-emitting LED, unpowered with clear planar lens and paired green cathode corners and underside bar. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "2140980f37ec5eb0a9000746709d01cf6522cbb9d2a6dda714db9452b4a8170c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "0124e458b72366af6f05b23b16d9f9b64108dddf1b6fd3c8d08f9d4eadc560ee",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tuozhan_0603_green.py",
+    "sha256": "1bc2b145042773d8b1ee8bff892bb9266dab12d27b6fd9fb2e0fba36d5ed5785",
+    "actual_bounds_mm": [
+      1.6,
+      0.8,
+      0.6001
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 416,
+    "source_header": "\"\"\"Drawing-based TUOZHAN F.0603.00025/P2-0603G1TS2-06T-002 LED.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid 0603 geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('ceramic', cq.Workplane('XY').box(.8, .8, .28).translate((0, 0, .14)).val())\n    for x in (-.6, .6):\n        add('termination', cq.Workplane('XY').box(.4, .8, .28).translate((x, 0, .14)).val())\n    add('termination', cq.Workplane('XY').box(.2, .2, .01).translate((0, 0, .285)).val())\n    add('coating', cq.Workplane('XY').box(1.1, .8, .32).translate((0, 0, .44)).val())\n    # The top drawing shows two green patches on the cathode terminal.\n    for y in (-.28, .28):\n        add('pin_indicator', cq.Workplane('XY').box(.39, .22, .002).translate((.605, y, .281)).val())\n    # The underside symbol is a green bar with a semicircular protrusion.\n    mark = cq.Workplane('XY').box(.3, .8, .0001).translate((.15, 0, -.00005))\n    mark = mark.union(cq.Workplane('XY').circle(.2).extrude(.0001).translate((0, 0, -.0001)))\n    add('pin_indicator', mark.val())\n    return dict(groups), np.array([-.8, -.4, -.0001]), np.array([.8, .4, .6]), {'drawing_based': 1}\n",
+    "generator_sha256": "1bc2b145042773d8b1ee8bff892bb9266dab12d27b6fd9fb2e0fba36d5ed5785",
+    "adapter_sha256": "1d69a3b071ffacbfeffb8ede0792deef19abdf197a0f24c8335f949a151b887f"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "30da25ea432fad9935f1478a2a6dbb28f6b83541c8e2c9ebca3a861101e0a209"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 356.11,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.34,
+            0.025
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 1.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a63337a1c96dc53f532f463883691c1d52d7cf2cebcf5e5a837cf7734cdd72c6",
+      "bytes": 131009
+    },
+    "preview.webp": {
+      "sha256": "51be5070948ba3d7c4ea04ca55418a70694b7b440709cb30ca6283ee6ad09c28",
+      "bytes": 4500
+    }
+  }
+}

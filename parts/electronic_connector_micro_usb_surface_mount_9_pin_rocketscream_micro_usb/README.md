@@ -22,6 +22,7 @@ Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It use
 | Documented pins | 9 |
 
 
+
 ## Classification
 
 | Level | Value |

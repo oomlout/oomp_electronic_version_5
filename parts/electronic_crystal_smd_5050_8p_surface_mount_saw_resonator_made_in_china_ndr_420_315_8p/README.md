@@ -21,6 +21,7 @@ Crystal SMD_5050_8P is an OOMP electronic crystal definition. It uses the smd 50
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

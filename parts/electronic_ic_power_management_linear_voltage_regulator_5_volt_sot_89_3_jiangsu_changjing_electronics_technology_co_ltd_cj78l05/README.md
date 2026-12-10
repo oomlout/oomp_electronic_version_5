@@ -5,7 +5,10 @@
 IC CJ78L05 SOT 89 3 is an OOMP electronic ic definition. It uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![IC CJ78L05 SOT 89 3 studio render](data/display_render/render.png)
+
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry; catalogue 4.5 x 2.5 mm dimensions do not specify their reference; the maker marking diagram was not visually confirmed. Not a verified mechanical model or footprint. JSCJ specifies CJ and 78L05 on separate lines; the optional green-material dot is omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

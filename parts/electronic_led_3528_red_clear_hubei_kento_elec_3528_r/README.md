@@ -22,6 +22,7 @@ LED 3528R 3528 is an OOMP electronic led definition. It uses the 3528 package or
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

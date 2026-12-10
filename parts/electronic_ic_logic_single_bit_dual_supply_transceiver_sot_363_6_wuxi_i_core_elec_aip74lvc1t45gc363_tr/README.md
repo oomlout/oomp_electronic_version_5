@@ -5,7 +5,10 @@
 IC AiP74LVC1T45GC363.TR SOT 363 6 is an OOMP electronic ic definition. It uses the sot 363 6 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 6 documented pins.
 
 
+
+
 ![IC AiP74LVC1T45GC363.TR SOT 363 6 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOT-363 model, 1.1 mm high; catalogue omits height and footprint. Manufacturer field absent; Wuxi I-CORE identity is inferred from ID and manufacturer ordering table. Not a verified mechanical model or PCB footprint. Wuxi lists CXXX for this orderable; C is an illustrative partial marking with variable characters omitted. Typeface, orientation and placement are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 363 6 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 6 |
+
 
 
 ## Classification

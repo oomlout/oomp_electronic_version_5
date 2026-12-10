@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_5_mm_red_tint",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "radial_5mm_xinglight",
+    "represented_manufacturer": "XINGLIGHT (representative example)",
+    "represented_mpn": "XL-502SURD (LCSC C2895492)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_xinglight_radial_5mm_red_tint.py",
+      "sha256": "8f311b2ebbc2ed394bea1ba4c5d52f3ecd90bb372b9207f2fb49f251c55f96d1",
+      "source_url": "https://www.lcsc.com/product-detail/C2895492.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        5.5,
+        5.5,
+        26.7
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_GENERIC_5MM_RED_TINT_RESEARCH.md",
+        "sha256": "f399ea3976aaa3e4e8c13331ef904978dfc6c5057fca4c691ec1f6f5324e8f29",
+        "document": "XINGLIGHT XL-502SURD specification, pages 1 and 7",
+        "source_record": "parts_source/electronic_led_5_mm_red_tint/working.yaml"
+      },
+      "appearance_status": "Cathode is identified by the shorter lead; the drawing shows a round flange."
+    },
+    "appearance_status": "Drawing-based 5.0 mm diameter red-emitting LED, unpowered with a red-tinted domed lens with a shorter cathode lead. Internal metal features are illustrative; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "413e7e691cc50c87a4f3fedf7d220d073267efc9de10394f3f73400182535728",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "a394497328484d0af7eef0a7db5b905216412278d8062e65be083055056ac5f2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_xinglight_radial_5mm_red_tint.py",
+    "sha256": "8f311b2ebbc2ed394bea1ba4c5d52f3ecd90bb372b9207f2fb49f251c55f96d1",
+    "actual_bounds_mm": [
+      5.5,
+      5.5,
+      26.7
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 7701,
+    "source_header": "\"\"\"Drawing-based XINGLIGHT XL-502SURD red LED.\"\"\"\nfrom collections import defaultdict\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid radial LED geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.012, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n    # The cathode is on +X at the shorter lead; the drawing shows a round flange.\n    flange = cq.Workplane('XY').circle(2.75).extrude(1.)\n    tube = cq.Workplane('XY').circle(2.5).extrude(5.2).translate((0, 0, 1.))\n    cap = cq.Workplane('XY').sphere(2.5).translate((0, 0, 6.2))\n    lens = flange.union(tube).union(cap).val()\n    add('coating', lens)\n    add('termination', cq.Workplane('XY').box(.5,.5,18.).translate((-1.27, 0, -9.)).val())\n    add('termination', cq.Workplane('XY').box(.5,.5,16.).translate((1.27, 0, -8.)).val())\n    # Internal supports are representative only; the external drawing does not specify them.\n    for x in (-1.27, 1.27):\n        add('termination', cq.Workplane('XY').box(.35,.35,2.5).translate((x,0,1.25)).val())\n    add('termination', cq.Workplane('XY').box(1.0,.5,.4).translate((.9,0,2.3)).val())\n    return dict(groups), np.array([-2.75,-2.75,-18.]), np.array([2.75,2.75,8.7]), {'drawing_based':1}\n",
+    "generator_sha256": "8f311b2ebbc2ed394bea1ba4c5d52f3ecd90bb372b9207f2fb49f251c55f96d1",
+    "adapter_sha256": "324ae4a8597e08a8c8284650a88bc25ce3e5cc9958fdbe535910cc06de34f82c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f399ea3976aaa3e4e8c13331ef904978dfc6c5057fca4c691ec1f6f5324e8f29"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 180.77,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.02,
+            0.015
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 26.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a72edf7988b5a0c9414ced2e818fd819a58ca18ec9d5a22b471b66eefcacec63",
+      "bytes": 101801
+    },
+    "preview.webp": {
+      "sha256": "8a019ef8377a6ca30a27ce67e38928c20d26448a9357eef483937383d64c5269",
+      "bytes": 2802
+    }
+  }
+}

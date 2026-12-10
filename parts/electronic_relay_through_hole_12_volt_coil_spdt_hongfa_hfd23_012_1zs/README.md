@@ -21,6 +21,7 @@ Relay HFD23/012-1ZS THROUGH HOLE is an OOMP electronic relay definition. It uses
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

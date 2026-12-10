@@ -21,6 +21,7 @@ Mounting Hole 1.2 mm Round Plated is an OOMP mechanical mounting hole definition
 | Nominal size | 1.2 &#x00D7; 1.2 mm |
 
 
+
 ## Classification
 
 | Level | Value |

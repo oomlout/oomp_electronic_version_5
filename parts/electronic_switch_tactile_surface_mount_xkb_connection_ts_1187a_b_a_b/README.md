@@ -22,6 +22,7 @@ Switch TS-1187A-B-A-B TACTILE is an OOMP electronic switch definition. It uses t
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

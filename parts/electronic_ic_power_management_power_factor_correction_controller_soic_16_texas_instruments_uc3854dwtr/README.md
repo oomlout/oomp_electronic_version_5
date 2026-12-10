@@ -5,7 +5,10 @@
 IC UC3854DWTR SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC UC3854DWTR SOIC 16 studio render](data/display_render/render.png)
+
 
 KiCad SOIC-16W model is scaled vertically from 2.75 mm to 2.5 mm to meet the TI 2.65 mm height maximum. Catalogue 9.9 x 3.9 mm body and 6.04 mm overall width conflict with the manufacturer DW wide package, approximately 10.3 mm overall width; catalogue height and footprint are missing. Not a verified mechanical model or footprint. TI specifies UC3854DW for UC3854DWTR; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

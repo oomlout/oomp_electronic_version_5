@@ -5,7 +5,10 @@
 IC SP6201EM5-L-3-3/TR SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
 
 
+
+
 ![IC SP6201EM5-L-3-3/TR SOT 23 5 studio render](data/display_render/render.png)
+
 
 The KiCad SOT-23-5 model has 2.8 x 2.9 x 1.55 mm source bounds; it is scaled vertically to 1.3 mm for display to respect the manufacturer 1.45 mm maximum. Source 2.9 x 1.6 mm dimensions describe the body rather than the 2.8 mm overall lead span. Not a verified mechanical model or footprint. SP6201 is an illustrative family identifier; the actual production marking is not established. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

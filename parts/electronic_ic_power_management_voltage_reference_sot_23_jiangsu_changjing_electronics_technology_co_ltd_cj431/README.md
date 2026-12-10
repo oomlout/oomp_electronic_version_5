@@ -5,7 +5,10 @@
 IC CJ431 SOT 23 is an OOMP electronic ic definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
 
 
+
+
 ![IC CJ431 SOT 23 studio render](data/display_render/render.png)
+
 
 The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm source bounds; it is scaled vertically to 1.1 mm for display, within the local CJ431 SOT-23 drawing maximum 1.15 mm height. Source body dimensions differ from overall model bounds. Not a verified mechanical model or footprint. The JSCJ and local JCET documents specify 431; the optional green-material dot is omitted. The separate white pin-one indicator is illustrative and does not assert the material dot. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 1.3 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

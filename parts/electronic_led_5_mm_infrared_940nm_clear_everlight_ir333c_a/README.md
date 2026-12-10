@@ -22,6 +22,7 @@ LED IR333C-A 5 MM is an OOMP electronic led definition. It uses the 5 mm package
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

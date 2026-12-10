@@ -5,7 +5,10 @@
 Fuse 0466002.NRHF 1206 is an OOMP electronic fuse definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Fuse 0466002.NRHF 1206 studio render](data/display_render/render.png)
+
 
 Generic KiCad 1206 fuse model measures 3.2 x 1.6 x 0.55 mm within drawing tolerances; the source 1.1 mm height exceeds the drawing 0.66 mm maximum. The model omits the drawing end notches. Green coating and light ink follow the drawing artwork but exact finish is illustrative; not manufacturer CAD or a footprint. Manufacturer 2 A marking N; approximate ink, typeface and placement.
 
@@ -26,6 +29,7 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC IR2112SPBF SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC IR2112SPBF SOIC 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-16W model scaled vertically from 2.75 mm to 2.5 mm, within Infineon 2.35&#x2013;2.65 mm range. Catalogue 9.9 x 3.9 mm conflicts with manufacturer wide body 10.1&#x2013;10.5 x 7.4&#x2013;7.6 mm; catalogue height and footprint are missing. Not a verified mechanical model or footprint. IR2112 is an illustrative partial identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

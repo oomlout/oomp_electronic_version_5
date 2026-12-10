@@ -5,7 +5,10 @@
 IC SN74CBT3244DWR SOIC 20 300MIL is an OOMP electronic ic definition. It uses the soic 20 300mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SN74CBT3244DWR SOIC 20 300MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-20W model; the 2.75 mm source model is scaled vertically to the Texas Instruments 2.65 mm maximum height as a display-only approximation. Catalogue lists 10 x 5 mm without width reference, height or footprint, inconsistent with TI nominal 12.8 x 7.5 mm body. Not a verified mechanical model. Typeface and placement are illustrative. Texas Instruments lists CBT3244 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 20 300mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

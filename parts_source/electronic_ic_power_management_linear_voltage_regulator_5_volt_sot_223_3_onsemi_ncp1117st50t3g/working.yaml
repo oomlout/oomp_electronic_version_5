@@ -1,8 +1,13 @@
 category: power_management
 category_name: Power management
-datasheet_note: NCP1117/D Rev. 31. Pages 1-2 show the fixed-output pinout. Page 12
-  lists this exact 5.0 V SOT-223 order code, Pb-free, 4000 per reel.
+datasheet_note: NCP1117/D Rev. 31. Pages 1–2 show the fixed-output pinout, the electrically
+  connected tab and absolute maximum ratings. Pages 3–4 give electrical characteristics
+  and test conditions; page 12 lists this exact 5.0 V SOT-223 order code, Pb-free,
+  4000 per reel.
 datasheet_url: https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf
+diagram_evidence: onsemi NCP1117/D pp. 1–2 and 17 establish pin functions, output
+  tab, nominal SOT-223 dimensions and lead geometry. The selected KiCad symbol and
+  footprint were inspected.
 dimensions_mm:
   lead_pitch: 2.3
   length: 6.5
@@ -26,19 +31,59 @@ drawing_handoff:
   package_reference: NCP1117/D PDF page 17, onsemi case 318H issue B, drawing 98ASH70634A.
   terminals: Three leads on one edge, output heatsink tab opposite. The recommended
     mounting drawing shows four copper lands.
+electrical:
+  dropout_voltage: 1.20 V maximum at 800 mA
+  input_voltage_absolute_maximum: 20 V
+  operating_ambient_temperature: 0 to +125 °C
+  output_current: up to 1 A subject to thermal and input-voltage limits
+  output_voltage: 5.0 V nominal; 4.90 to 5.10 V under datasheet full-range test conditions
+  quiescent_current: 6 mA typical, 10 mA maximum at 15 V input
 kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
   symbol: Regulator_Linear:NCP1117-5.0_SOT223
 lcsc_search: NCP1117ST50T3G
+manufacturer: onsemi
 manufacturers:
-- manufacturer: ''
+- manufacturer: onsemi
   part_number: NCP1117ST50T3G
 name_proper: onsemi NCP1117ST50T3G fixed 5 V linear regulator
 name_readable: onsemi NCP1117ST50T3G fixed 5 V linear regulator
 name_readable_override: onsemi NCP1117ST50T3G fixed 5 V linear regulator
 name_short: onsemi NCP1117ST50T3G fixed 5 V linear regulator
+package_drawing:
+  body:
+  - 6.5
+  - 3.5
+  overall:
+  - 6.5
+  - 7.0
+  pins:
+  - - '1'
+    - bottom
+    - -2.3
+    - -2.625
+    - 0.74
+    - 1.75
+  - - '2'
+    - bottom
+    - 0
+    - -2.625
+    - 0.74
+    - 1.75
+  - - '3'
+    - bottom
+    - 2.3
+    - -2.625
+    - 0.74
+    - 1.75
+  - - '2'
+    - top
+    - 0
+    - 2.625
+    - 3.0
+    - 1.75
 package_marking:
   datasheet_page: 14
   evidence_note: The upper SOT-223 5.0 V drawing shows fixed code 117-5 beneath variable

@@ -21,6 +21,7 @@ Crystal 12 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It use
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 
 
+
 ## Classification
 
 | Level | Value |

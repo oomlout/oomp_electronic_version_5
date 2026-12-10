@@ -21,6 +21,7 @@ Fuse 5x20 Environmentally Friendly Fuse Clip/Socket 5 X 20 MM is an OOMP electro
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

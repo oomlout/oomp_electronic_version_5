@@ -9,7 +9,7 @@ import working_oomp
 import working_oomp_populate
 
 
-def generate(filter_text, *, exact=False):
+def generate(filter_text, *, exact=False, package_kicad=True, update_navigation=True):
     if not filter_text.strip():
         raise ValueError("Give a part ID or family prefix; use action_regenerate_all.bat for a full rebuild.")
     os.chdir(REPOSITORY_ROOT)
@@ -20,7 +20,10 @@ def generate(filter_text, *, exact=False):
     else:
         working_oomp_populate.main()
         working_oomp.main(filter=filters, regenerate_pngs=False)
-    action_generate_navigation.generate(filter_text=filter_text)
+    if update_navigation:
+        action_generate_navigation.generate(filter_text=filter_text)
+    else:
+        print("Navigation update deferred; regenerate navigation before considering this build complete.")
     selection = {"exact_part_id": filter_text} if exact else {"filter_text": filters}
     action_count, skipped = run_actions(
         **selection,
@@ -32,9 +35,11 @@ def generate(filter_text, *, exact=False):
         import yaml
         source = REPOSITORY_ROOT / "parts_source" / filter_text / "working.yaml"
         pcb_mountable = yaml.safe_load(source.read_text(encoding="utf-8")).get("pcb_mountable") is not False
-    if pcb_mountable:
+    if pcb_mountable and package_kicad:
         from kicad_agents.kicad_library_agent import package_libraries
         package_libraries(REPOSITORY_ROOT / "parts", REPOSITORY_ROOT / "kicad_libraries")
+    elif pcb_mountable:
+        print("Shared KiCad library packaging deferred; package the full library before considering this build complete.")
     print(f"Generated {filter_text}: {action_count} actions; {skipped} browser actions skipped. Existing PNGs retained.")
 
 

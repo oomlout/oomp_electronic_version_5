@@ -5,7 +5,10 @@
 Capacitor 100 uF 10 V Electrolytic 5 mm diameter x 5.4 mm tall is an OOMP electronic capacitor definition. It uses the 5 mm diameter 5 4 mm tall package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 100 uF 10 V Electrolytic 5 mm diameter x 5.4 mm tall studio render](data/display_render/render.png)
+
 
 Display-only KiCad 5 mm polarized can; body finish, black negative-polarity sector and marking layout are illustrative. Value and voltage layout are illustrative; exact ink, maker mark and production code are not verified.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 5 mm diameter 5 4 mm tall |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

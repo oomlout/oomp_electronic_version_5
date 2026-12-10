@@ -22,6 +22,7 @@ Crystal 8 MHz 20 pF 5032 2-pin is an OOMP electronic crystal definition. It uses
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

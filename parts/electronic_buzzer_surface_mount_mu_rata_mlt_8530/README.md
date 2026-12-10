@@ -22,6 +22,7 @@ Buzzer Mu Rata Mlt 8530 SURFACE MOUNT is an OOMP electronic buzzer definition. I
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

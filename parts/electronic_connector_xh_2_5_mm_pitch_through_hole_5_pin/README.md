@@ -21,6 +21,7 @@ Connector Xh XH-5A is an OOMP electronic connector definition. It uses the xh pa
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

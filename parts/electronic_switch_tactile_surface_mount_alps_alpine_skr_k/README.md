@@ -22,6 +22,7 @@ Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch defi
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

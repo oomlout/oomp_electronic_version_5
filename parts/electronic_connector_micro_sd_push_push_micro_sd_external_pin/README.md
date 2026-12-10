@@ -22,6 +22,7 @@ Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connect
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

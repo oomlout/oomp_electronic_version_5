@@ -5,7 +5,10 @@
 Transistor FQA28N50 TO 3P 3 is an OOMP electronic transistor definition. It uses the to 3p 3 package or form factor. Its nominal drawing size is 15.9 &#x00D7; 5.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor FQA28N50 TO 3P 3 studio render](data/display_render/render.png)
+
 
 KiCad TO-3P model is laid face-up with display-only leads adjusted from 20.7 mm to 16.5 mm below the body. Body and lead transitions are approximate; catalogue dimensions differ from the drawing. The local historical sheet calls this TO-3P, while a later onsemi family sheet says TO-3PN; the catalogue revision is uncertain. Not a manufacturing model or footprint. FQA28N50 is an illustrative partial identifier; exact marking, typeface, logo, placement and variable production details are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 3p 3 |
 | Nominal size | 15.9 &#x00D7; 5.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

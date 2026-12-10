@@ -5,7 +5,10 @@
 Switch TS-1088-AR02016 TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 3.9 &#x00D7; 3.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Switch TS-1088-AR02016 TACTILE studio render](data/display_render/render.png)
+
 
 Two-terminal switch with a 3.9 mm body and a 5 mm terminal span. The plunger is at rest. Metal finish and housing colour are illustrative. Shown unmarked. No product inscription is established for this illustration.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception.
 | Package / style | tactile |
 | Nominal size | 3.9 &#x00D7; 3.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

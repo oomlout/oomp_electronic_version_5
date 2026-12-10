@@ -585,8 +585,10 @@ def create_generic(**kwargs):
             from repository_config import project_usage_url
             part["project_usage_url"] = project_usage_url(thing)
             import working_oomp_populate_svg
-            if not part.get("zcode_part_source"):
-                working_oomp_populate_svg.add_svg_details(part)
+            # The SVG population function itself gates sourced parts on
+            # diagram_evidence; skipping all sourced parts here silently
+            # prevents verified intake drawings from entering the build.
+            working_oomp_populate_svg.add_svg_details(part)
             import working_oomp_populate_kicad
             working_oomp_populate_kicad.add_kicad_details(part)
             add_part_page_details(part)

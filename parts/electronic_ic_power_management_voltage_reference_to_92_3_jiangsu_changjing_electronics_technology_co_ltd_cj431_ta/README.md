@@ -5,7 +5,10 @@
 IC CJ431-TA TO 92 3 is an OOMP electronic ic definition. It uses the to 92 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC CJ431-TA TO 92 3 studio render](data/display_render/render.png)
+
 
 KiCad TO-92 body with representative formed leads: 1.27 mm at the body, 2.5 mm spread and 14.3 mm body-to-tip extent. Bend positions and taped lead length are approximate; body is slightly larger than the source drawing. Source 10 x 5 mm dimensions are generic. Display is not a verified footprint or mechanical model. CJ and TL431 are fixed family marking portions; line layout, typeface, placement and omitted production code are illustrative. Optional green-material dot is omitted.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | to 92 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

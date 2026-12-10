@@ -5,9 +5,18 @@
 Diodes Incorporated DMG2305UX-7 P-channel enhancement-mode MOSFET is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its listed length and width are 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
 
 
-![Diodes Incorporated DMG2305UX-7 P-channel enhancement-mode MOSFET provisional KiCad model](data/intake_render/render.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+![Diodes Incorporated DMG2305UX-7 P-channel enhancement-mode MOSFET on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+KiCad SOT-23 model scaled to the documented maximum package height; body colour, finish and marking placement are illustrative. Fixed product code is documented; the variable YM date code is omitted. Font, ink and placement are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -135,11 +144,35 @@ Diodes DS36196 Rev 8-2 (printed pages 1, 2, 5 of 6). Page 1: -7 = 3000/reel. Pag
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) |
+| **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) |
+| **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) |
+| **Outline**<br>External shape of the part. | <img src="data/working_svg_outline.png" alt="Outline" width="160"> | [SVG](data/working_svg_outline.svg) · [PNG](data/working_svg_outline.png) |
+| **Dimensions**<br>Package outline with dimension arrows. | <img src="data/working_svg_dimensioned.png" alt="Dimensions" width="160"> | [SVG](data/working_svg_dimensioned.svg) · [PNG](data/working_svg_dimensioned.png) |
+| **Dimensions with labels**<br>Labelled package measurements. | <img src="data/working_svg_dimensioned_titles.png" alt="Dimensions with labels" width="160"> | [SVG](data/working_svg_dimensioned_titles.svg) · [PNG](data/working_svg_dimensioned_titles.png) |
+| **Square summary**<br>Component identification card. | <img src="data/working_svg_square.png" alt="Square summary" width="160"> | [SVG](data/working_svg_square.svg) · [PNG](data/working_svg_square.png) |
+| **Square schematic**<br>Schematic symbol on an identification card. | <img src="data/working_svg_square_schematic.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) |
+| **Part ID**<br>Drawing labelled with the OOMP catalogue ID. | <img src="data/working_svg_part_id.png" alt="Part ID" width="160"> | [SVG](data/working_svg_part_id.svg) · [PNG](data/working_svg_part_id.png) |
+| **MD5 alpha**<br>Drawing labelled with the short OOMP code. | <img src="data/working_svg_md5_6_alpha.png" alt="MD5 alpha" width="160"> | [SVG](data/working_svg_md5_6_alpha.svg) · [PNG](data/working_svg_md5_6_alpha.png) |
+| **BIP 39 words**<br>Drawing labelled with the three-word identifier. | <img src="data/working_svg_bip_39_3_word.png" alt="BIP 39 words" width="160"> | [SVG](data/working_svg_bip_39_3_word.svg) · [PNG](data/working_svg_bip_39_3_word.png) |
+| **Schematic**<br>Electrical symbol for the part. | <img src="data/working_svg_schematic.png" alt="Schematic" width="160"> | [SVG](data/working_svg_schematic.svg) · [PNG](data/working_svg_schematic.png) |
+| **Schematic pinout**<br>Electrical symbol with pin labels. | <img src="data/working_svg_schematic_pins.png" alt="Schematic pinout" width="160"> | [SVG](data/working_svg_schematic_pins.svg) · [PNG](data/working_svg_schematic_pins.png) |
+| **Schematic with part ID**<br>Symbol labelled with the OOMP catalogue ID. | <img src="data/working_svg_schematic_part_id.png" alt="Schematic with part ID" width="160"> | [SVG](data/working_svg_schematic_part_id.svg) · [PNG](data/working_svg_schematic_part_id.png) |
+| **Schematic with MD5 alpha**<br>Symbol labelled with the short OOMP code. | <img src="data/working_svg_schematic_md5_6_alpha.png" alt="Schematic with MD5 alpha" width="160"> | [SVG](data/working_svg_schematic_md5_6_alpha.svg) · [PNG](data/working_svg_schematic_md5_6_alpha.png) |
+| **Schematic with BIP 39 words**<br>Symbol labelled with the three-word identifier. | <img src="data/working_svg_schematic_bip_39_3_word.png" alt="Schematic with BIP 39 words" width="160"> | [SVG](data/working_svg_schematic_bip_39_3_word.svg) · [PNG](data/working_svg_schematic_bip_39_3_word.png) |
+| **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
 | **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7.kicad_mod) |
+| **Hand-solder footprint drawing** | <img src="data/kicad/kicad_footprint_hand_solder.png" alt="Hand-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder.svg) · [PNG](data/kicad/kicad_footprint_hand_solder.png) |
+| **Hand-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_hand_solder_bare.png" alt="Hand-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_hand_solder_bare.png) |
+| **Hand-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_hand_solder_bare_square.png" alt="Hand-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_hand_solder_bare_square.png) |
+| **Hand-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_hand_solder_square.png" alt="Hand-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder_square.svg) · [PNG](data/kicad/kicad_footprint_hand_solder_square.png) |
 | **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
 | **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
 | **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
@@ -150,6 +183,8 @@ Diodes DS36196 Rev 8-2 (printed pages 1, 2, 5 of 6). Page 1: -7 = 3000/reel. Pag
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Intake contact sheet** | <img src="data/intake_contact_sheet.png" alt="Intake contact sheet" width="160"> | [PNG](data/intake_contact_sheet.png) |

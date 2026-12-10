@@ -1,5 +1,8 @@
 import unittest
 from unittest.mock import patch
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import action_make_all
 import working_oomp_metadata
 import working_oomp
 import action_generate
@@ -81,6 +84,45 @@ class PopulateWorkflowTests(unittest.TestCase):
         define.assert_called_once_with(filter=filters, regenerate_pngs=False)
         navigation.assert_called_once_with(filter_text='electronic_resistor_0603_2000_ohm')
         actions.assert_called_once_with(filter_text=filters, regenerate_pngs=False, honour_normal_gates=True)
+
+    def test_exact_generation_can_defer_shared_library_packaging(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / 'parts_source' / 'example'
+            source.mkdir(parents=True)
+            (source / 'working.yaml').write_text('pcb_mountable: true\n', encoding='utf-8')
+            with patch.object(action_generate, 'REPOSITORY_ROOT', root), patch.object(action_generate.os, 'chdir'), patch.object(action_generate.working_oomp_populate, 'main') as populate, patch.object(action_generate.working_oomp, 'main') as define, patch.object(action_generate.action_generate_navigation, 'generate') as navigation, patch.object(action_generate, 'run_actions', return_value=(3, 0)) as actions, patch('kicad_agents.kicad_library_agent.package_libraries') as package:
+                action_generate.generate('example', exact=True, package_kicad=False)
+                populate.assert_called_once_with(exact_part_id='example')
+                define.assert_called_once_with(exact_part_ids=['example'], regenerate_pngs=False)
+                navigation.assert_called_once_with(filter_text='example')
+                actions.assert_called_once_with(exact_part_id='example', regenerate_pngs=False, honour_normal_gates=True)
+                package.assert_not_called()
+                action_generate.generate('example', exact=True)
+                package.assert_called_once_with(root / 'parts', root / 'kicad_libraries')
+
+    def test_make_all_only_defers_packaging_for_an_exact_part(self):
+        with patch.object(action_generate, 'generate') as generate:
+            action_make_all.main(part_id='example', defer_kicad_package=True)
+        generate.assert_called_once_with('example', exact=True, package_kicad=False, update_navigation=True)
+        with self.assertRaises(ValueError):
+            action_make_all.main(defer_kicad_package=True)
+
+    def test_navigation_can_be_deferred_only_for_exact_part(self):
+        with patch.object(action_generate, 'generate') as generate:
+            action_make_all.main(part_id='example', defer_navigation=True)
+        generate.assert_called_once_with('example', exact=True, package_kicad=True, update_navigation=False)
+        with self.assertRaises(ValueError):
+            action_make_all.main(defer_navigation=True)
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / 'parts_source' / 'example'
+            source.mkdir(parents=True)
+            (source / 'working.yaml').write_text('pcb_mountable: true\n', encoding='utf-8')
+            with patch.object(action_generate, 'REPOSITORY_ROOT', root), patch.object(action_generate.os, 'chdir'), patch.object(action_generate.working_oomp_populate, 'main'), patch.object(action_generate.working_oomp, 'main'), patch.object(action_generate.action_generate_navigation, 'generate') as navigation, patch.object(action_generate, 'run_actions', return_value=(3, 0)) as actions:
+                action_generate.generate('example', exact=True, package_kicad=False, update_navigation=False)
+                navigation.assert_not_called()
+                actions.assert_called_once_with(exact_part_id='example', regenerate_pngs=False, honour_normal_gates=True)
 
     def test_name_and_datasheet_geometry_survive_default_generation(self):
         option = {'taxonomy_1': 'electronic', 'taxonomy_2': 'ic', 'taxonomy_3': 'amplifier', 'taxonomy_4': 'operational_single', 'taxonomy_5': 'sot_23_5', 'name_readable_override': 'Example op amp', 'ic_dimensions_mm': {'body_length': 3.01, 'body_height': 1.15}}

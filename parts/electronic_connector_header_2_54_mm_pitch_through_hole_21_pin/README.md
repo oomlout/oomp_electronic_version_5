@@ -11,7 +11,10 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 
 
+
+
 ![Connector Header HDGCPH-PZ01-21 studio render](data/display_render/render.png)
+
 
 Generic KiCad 21-position header with black body and illustrative gold-coloured brass contacts. Gold plating is listed but its exact shade is illustrative; the generated local PDF is a different manufacturer drawing; legacy model and render are present. The generic model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 

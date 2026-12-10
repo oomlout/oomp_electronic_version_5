@@ -5,7 +5,10 @@
 IC Logic Io Expander TSSOP_16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC Logic Io Expander TSSOP_16 studio render](data/display_render/render.png)
+
 
 TI PCA9554PWR manufacturer example: the source ID names the part but source manufacturer and manufacturer part number fields are absent. Generic KiCad TSSOP-16 model measures 1.1 mm high; source lists 1.2 mm and TI PW0016A allows up to 1.2 mm. Texas Instruments lists PD554 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

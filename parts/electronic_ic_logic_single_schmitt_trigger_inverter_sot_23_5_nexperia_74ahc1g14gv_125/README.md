@@ -5,7 +5,10 @@
 IC 74AHC1G14GV,125 SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 5 documented pins.
 
 
+
+
 ![IC 74AHC1G14GV,125 SOT 23 5 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSOT-23-5 model measures 0.95 mm high, within Nexperia SOT753 0.9&#x2013;1.1 mm range; catalogue lists 1.1 mm. Not a verified mechanical model. Nexperia lists A14 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 5 |
+
 
 
 ## Classification

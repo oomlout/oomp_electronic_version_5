@@ -22,6 +22,7 @@ Diode 1N4731A DO-41 is an OOMP electronic diode definition. It uses the do 41 pa
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

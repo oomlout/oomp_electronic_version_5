@@ -1,5 +1,7 @@
 # Recommended OOMP catalogue additions
 
+This is the remaining intake queue; completed entries have been removed while their original rank numbers are retained. See [the intake ledger](terra_intake_progress.md) and [starting snapshot](terra_intake_starting_queue.md) for completed work, evidence and the original audit. Audit counts below describe the historical snapshot, not remaining work.
+
 The [4 December 2026 matching audit](catalog_additions.csv) identified **124 catalogue candidates covering 654 unmatched component references**. A reference is one component position on a board. The counts show potential matching coverage in that audit.
 
 The first 12 entries follow the earlier recommendation. The two exact ordering codes and the eight resistor arrays come first because their source evidence is stronger. The two LED candidates follow because of their potential coverage and the variant checks they still need. After rank 12, more affected projects rank higher, with reference count breaking ties. Array values keep their audit order within the batch.
@@ -24,14 +26,7 @@ Search for `DMG2305UX-7 Diodes Incorporated SOT-23`. If you start from a SparkFu
 
 | Rank | Value per element | References | Projects | Search terms |
 |---:|---|---:|---:|---|
-| 3 | 33 Ω | 14 | 2 | `33 ohm 4 isolated convex 8 pin 4x0603 resistor array` |
-| 4 | 220 Ω | 12 | 5 | `220 ohm 4 isolated convex 8 pin 4x0603 resistor array` |
-| 5 | 22 Ω | 6 | 1 | `22 ohm 4 isolated convex 8 pin 4x0603 resistor array` |
 | 6 | 5.1 kΩ | 4 | 4 | `5.1 kohm 4 isolated convex 8 pin 4x0603 resistor array` |
-| 7 | 47 kΩ | 3 | 3 | `47 kohm 4 isolated convex 8 pin 4x0603 resistor array` |
-| 8 | 20 kΩ | 3 | 2 | `20 kohm 4 isolated convex 8 pin 4x0603 resistor array` |
-| 9 | 2.2 kΩ | 3 | 1 | `2.2 kohm 4 isolated convex 8 pin 4x0603 resistor array` |
-| 10 | 100 Ω | 2 | 2 | `100 ohm 4 isolated convex 8 pin 4x0603 resistor array` |
 
 ### 11. WS2812B3535 — four-pad addressable RGB LED candidate
 
@@ -53,7 +48,6 @@ Paste the search terms into LCSC or the JLCPCB parts library for assembly codes,
 |---:|---|---|---:|---:|---|
 | 13 | PRTR5V0U2F | SOT886, six pads | 19 | 18 | `Nexperia PRTR5V0U2F SOT886 datasheet`. Dual-line ESD protection. Check the six-pad SOT886 pin map against the PCB. [Nexperia](https://www.nexperia.com/product/PRTR5V0U2F) · Source `DIO-14084` |
 | 14 | SK6805_1515 | 1515, four pads | 17 | 17 | `OPSCO SK6805-EC15 C2890035 1515 datasheet`. LCSC identifies `C2890035` as OPSCO `SK6805-EC15`. Check pin 1 and the pad layout against boards with the mixed WS2812B/SK6805 label. [LCSC part drawing](https://www.lcsc.com/product-image/C2890035.html) |
-| 15 | 240 Ω | 0603 | 18 | 12 | `0603 240 ohm SMD resistor` · Source `RES-07849` |
 | 16 | 10 µF | 1210 | 13 | 11 | `1210 10 uF SMD capacitor` · Source `CAP-09824` |
 | 17 | NCP1117ST50T3G | SOT-223 | 8 | 8 | `onsemi NCP1117ST50T3G 5V SOT-223 datasheet`. Fixed 5 V regulator. Check the tab connection and the four footprint pads. |
 | 18 | 100 µF | 1210 | 10 | 6 | `1210 100 uF 6.3 V SMD capacitor`. 6.3 V is stated for some occurrences. Check each source. |
@@ -63,13 +57,9 @@ Paste the search terms into LCSC or the JLCPCB parts library for assembly codes,
 | 22 | 47 nF | 0402 | 9 | 4 | `0402 47 nF SMD capacitor` · Source `CAP-14243` |
 | 23 | 1.87 MΩ | 0805 | 8 | 4 | `0805 1.87 Mohm SMD resistor` |
 | 24 | 340 kΩ | 0805 | 6 | 4 | `0805 340 kohm SMD resistor` |
-| 25 | 240 Ω | 0402 | 5 | 4 | `0402 240 ohm SMD resistor` |
-| 26 | 5.62 kΩ | 0603 | 4 | 4 | `0603 5.62 kohm SMD resistor` · Source `RES-09823` |
-| 27 | 715 Ω | 0603 | 4 | 4 | `0603 715 ohm SMD resistor` · Source `RES-07850` |
 | 28 | B3F-1000 | B3F-10XX, four through-hole pads | 15 | 3 | `Omron B3F-1000 6 mm through-hole tactile switch datasheet`. Check actuator height, operating force and the two contact pairs. [Omron B3F datasheet](https://components.omron.com/us-en/datasheet_pdf/A070-E1.pdf) |
 | 29 | 49.9 Ω · 0.5 W | 1206 | 11 | 3 | `1206 49.9 ohm 0.5 W 1% SMD resistor` · Source `RES-16252` · Matcher prerequisite: parse resistance before wattage. |
 | 30 | TL3330AF260QG | SPST_TACTILE_RA, 2 contacts + 2 tabs | 9 | 3 | `E-Switch TL3330AF260QG C778159 datasheet`. Right-angle tactile switch. Check actuator direction, two electrical contacts and mounting tabs. [E-Switch](https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/?part-number=TL3330AF260QG) |
-| 31 | 10 pF | 0805 | 6 | 3 | `0805 10 pF SMD capacitor` |
 | 32 | 30.1 kΩ | 0603 | 6 | 3 | `0603 30.1 kohm SMD resistor` · Source `RES-14690` |
 | 33 | 910 Ω | 0603 | 6 | 3 | `0603 910 ohm SMD resistor` · Source `RES-13860` |
 | 34 | 0.47 Ω | 0603 | 3 | 3 | `0603 0.47 ohm current sense SMD resistor` |

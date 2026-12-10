@@ -21,6 +21,7 @@ Mounting Hole 3.2 mm Round Unplated is an OOMP mechanical mounting hole definiti
 | Nominal size | 3.2 &#x00D7; 3.2 mm |
 
 
+
 ## Classification
 
 | Level | Value |

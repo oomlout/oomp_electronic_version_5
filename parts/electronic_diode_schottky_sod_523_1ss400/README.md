@@ -22,6 +22,7 @@ Diode 1SS400SMT2R SOD-523 is an OOMP electronic diode definition. It uses the so
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

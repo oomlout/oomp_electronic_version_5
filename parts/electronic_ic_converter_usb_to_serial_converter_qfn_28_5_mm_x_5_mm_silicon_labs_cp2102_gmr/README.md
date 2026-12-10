@@ -5,7 +5,10 @@
 IC CP2102-GMR QFN 28 5 MM X 5 MM is an OOMP electronic ic definition. It uses the qfn 28 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 29 documented pins.
 
 
+
+
 ![IC CP2102-GMR QFN 28 5 MM X 5 MM studio render](data/display_render/render.png)
+
 
 KiCad QFN-28 model has 5.0 x 5.0 mm body and 0.92 mm overall height; Silicon Labs specifies 0.80 to 1.00 mm overall height and 0.5 mm pitch. Catalogue omits height. Surface and marking remain illustrative; not a verified mechanical model or footprint. CP2102 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 28 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 29 |
+
 
 
 ## Classification

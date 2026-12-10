@@ -295,6 +295,17 @@ def build_web_manifest(details: dict) -> dict:
     output_filename = output_path.relative_to(part_directory).as_posix()
 
     files, stats = _inventory(part_directory, output_filename, config)
+    if any(item['path'] == 'data/intake_render/mat_preview.webp' for item in files):
+        if not __package__:
+            import sys
+            sys.path.insert(0, str(REPOSITORY_ROOT))
+        from kicad_agents.intake_mat_render import current as intake_mat_current, lay_on_side
+        if not intake_mat_current(part_directory / 'data/intake_render', lay_on_side(working)):
+            files_for_primary = [item for item in files if item['path'] != 'data/intake_render/mat_preview.webp']
+        else:
+            files_for_primary = files
+    else:
+        files_for_primary = files
     part_id = str(working.get("id") or working.get("name") or part_directory.name)
     part_kind = "project" if working.get("taxonomy_1") == "oomp" and working.get("taxonomy_2") == "project" else "navigation" if working.get("taxonomy_1") == "navigation" else "component"
     taxonomy = _taxonomy(working)
@@ -330,7 +341,7 @@ def build_web_manifest(details: dict) -> dict:
             "manufacturer_count": len(working.get("manufacturers", [])) if isinstance(working.get("manufacturers", []), list) else 0,
             "distributor_count": len(working.get("distributors", [])) if isinstance(working.get("distributors", []), list) else 0,
         },
-        "primary_assets": _primary_assets(files, config),
+        "primary_assets": _primary_assets(files_for_primary, config),
         "file_stats": stats,
         "files": files,
         "generation": {

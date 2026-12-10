@@ -22,6 +22,7 @@ Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tac
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

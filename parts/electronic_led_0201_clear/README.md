@@ -21,6 +21,7 @@ LED Clear 0201 is an OOMP electronic led definition. It uses the 0201 package or
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+
 ## Classification
 
 | Level | Value |

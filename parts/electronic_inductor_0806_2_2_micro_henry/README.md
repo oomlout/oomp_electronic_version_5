@@ -21,6 +21,7 @@ Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

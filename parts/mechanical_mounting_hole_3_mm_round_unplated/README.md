@@ -21,6 +21,7 @@ Mounting Hole 3 mm Round Unplated is an OOMP mechanical mounting hole definition
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

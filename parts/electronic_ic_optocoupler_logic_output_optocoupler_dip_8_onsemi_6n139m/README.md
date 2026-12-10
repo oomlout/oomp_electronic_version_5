@@ -5,7 +5,10 @@
 IC 6N139M DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC 6N139M DIP 8 studio render](data/display_render/render.png)
+
 
 Illustrative generic KiCad DIP-8 model. Source lists 10 x 5 mm without width reference, height or footprint; onsemi case 646CQ nominal body is 9.655 x 6.6 mm. Model overall bounds 7.874 x 9.270 x 6.980 mm include projecting pins. Molded notch is an illustrative pin-one indicator and is not confirmed for this part. Not a verified mechanical model or footprint. 6N139 is an illustrative device identifier; onsemi does not confirm the exact top marking for this orderable. Typeface, placement and orientation are illustrative; manufacturer logo and variable lot/date details are omitted. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

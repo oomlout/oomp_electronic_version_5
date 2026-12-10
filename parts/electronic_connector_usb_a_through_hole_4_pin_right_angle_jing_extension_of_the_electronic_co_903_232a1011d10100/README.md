@@ -21,6 +21,7 @@ Connector USB-A 903-232A1011D10100 is an OOMP electronic connector definition. I
 | Nominal size | 14.3 &#x00D7; 10.6 mm |
 
 
+
 ## Classification
 
 | Level | Value |

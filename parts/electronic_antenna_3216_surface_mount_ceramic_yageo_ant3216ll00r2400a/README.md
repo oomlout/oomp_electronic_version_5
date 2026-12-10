@@ -22,6 +22,7 @@ Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216 is an OOMP electronic
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

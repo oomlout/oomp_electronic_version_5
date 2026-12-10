@@ -22,6 +22,7 @@ LED XL-1010RGBC-2812B 1010 is an OOMP electronic led definition. It uses the 101
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

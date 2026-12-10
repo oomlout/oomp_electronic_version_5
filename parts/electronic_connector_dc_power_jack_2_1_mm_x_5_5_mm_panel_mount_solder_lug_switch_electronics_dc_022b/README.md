@@ -25,6 +25,7 @@ Panel opening &#x00D8;8 mm, maximum panel thickness 4 mm, M8 &#x00D7; 1 thread. 
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

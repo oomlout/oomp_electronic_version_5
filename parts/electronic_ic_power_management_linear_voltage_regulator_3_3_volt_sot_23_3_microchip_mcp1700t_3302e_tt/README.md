@@ -5,7 +5,10 @@
 IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_3 is an OOMP electronic ic definition. It uses the sot 23 3 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 3 documented pins.
 
 
+
+
 ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_3 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOT-23 model scaled from 1.2 mm to catalogue 1.1 mm height; Microchip package maximum is 1.12 mm. Manufacturer and MPN are inferred from the catalogue identifier because both fields are absent. This is not a verified mechanical model or PCB footprint. Microchip lists CS as the 3.3 V device code; this is a partial marking with variable traceability characters omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 3 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

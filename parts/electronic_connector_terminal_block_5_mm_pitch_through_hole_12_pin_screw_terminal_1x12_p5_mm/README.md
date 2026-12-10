@@ -22,6 +22,7 @@ Connector Terminal Block 5 mm pitch through-hole 12 pin Screw Terminal 1X12 P5 M
 | Documented pins | 12 |
 
 
+
 ## Classification
 
 | Level | Value |

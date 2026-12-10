@@ -21,6 +21,7 @@ Ferrite Bead GZ2012D121TF 0805 is an OOMP electronic ferrite bead definition. It
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+
 ## Classification
 
 | Level | Value |

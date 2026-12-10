@@ -21,6 +21,7 @@ Connector Terminal Block WJ2EDGRC-5.08-02P-14-00A is an OOMP electronic connecto
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

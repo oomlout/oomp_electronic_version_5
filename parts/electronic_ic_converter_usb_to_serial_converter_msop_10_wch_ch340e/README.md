@@ -5,7 +5,10 @@
 IC Converter Usb To Serial Converter MSOP_10 is an OOMP electronic ic definition. It uses the msop 10 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 10 documented pins.
 
 
+
+
 ![IC Converter Usb To Serial Converter MSOP_10 studio render](data/display_render/render.png)
+
 
 KiCad MSOP-10 model has 3.0 x 3.0 mm body, 1.1 mm overall height and 0.5 mm pitch. WCH confirms CH340E MSOP-10 width and pitch; source manufacturer and part number are missing and identity is inferred from the catalogue ID. The source package drawing lists inconsistent 0.6 mm pin spacing. Not a verified mechanical model or footprint. CH340E is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | msop 10 |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 10 |
+
 
 
 ## Classification

@@ -1,0 +1,3 @@
+# KENTO KT-0805R display evidence
+
+The exact [LCSC C2295 listing](https://www.lcsc.com/product-detail/C2295.html) identifies KT-0805R as a red LED with water-clear lens and links the [KENTO red 0805 specification](https://datasheet.lcsc.com/datasheet/pdf/bc8c4840b3965494e9042779f7f06610.pdf?productCode=C2295). Page 2 specifies clear planar resin, 2.0 x 1.25 x 0.85 mm body, green cathode corner and underside polarity symbol. The linked document identifies the red family rather than explicitly spelling KT-0805R. Its visible top geometry matches the reviewed KENTO KT-0805G geometry; the underside mark is not visible in this view. Internal die appearance is illustrative. Downloaded evidence is in temporary research storage, not the part folder.

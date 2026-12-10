@@ -115,6 +115,48 @@ class IntakeRenderTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'matching length and width'):
             intake_render.intake_recipe(part, report, self.part, {template_id: template})
 
+    def test_0805_unmarked_mlcc_requires_matching_model_and_dimensions(self):
+        template_id = 'electronic_capacitor_0805_reference'
+        reference = self.root / 'parts' / template_id / 'working.yaml'
+        reference.parent.mkdir(parents=True)
+        reference.write_text('taxonomy_2: capacitor\n')
+        source = self.root / 'config/zcode_part_details' / self.part.name
+        source.mkdir(parents=True)
+        writer = PdfWriter(); writer.add_blank_page(width=72, height=72)
+        with (source / 'datsheet.pdf').open('wb') as pdf: writer.write(pdf)
+        footprint = 'Capacitor_SMD:C_0805_2012Metric'
+        template = {'family': 'chip_capacitor', 'package': '0805_imperial_2012_metric',
+                    'model': {'relative_path': 'c.step', 'sha256': 'abc',
+                              'expected_bounds_mm': [2., 1.25, 1.25]},
+                    'marking': {'policy': 'unmarked_illustration'}}
+        part = {'taxonomy_2': 'capacitor', 'taxonomy_3': '0805',
+                'dimensions_mm': {'length': 2., 'width': 1.25, 'height': .78},
+                'kicad': {'machine_solder': footprint},
+                'zcode_part_source': 'config/zcode_part_details/electronic_test/working.yaml',
+                'package_marking': {'text': '', 'datasheet_page': 1, 'evidence_note': 'Unmarked',
+                                    'template_part_id': template_id}}
+        report = {'models': [{'footprint': footprint, 'file': 'kicad_models/c.step', 'sha256': 'abc'}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['text'], '')
+        self.assertEqual(recipe['model']['display_scale_xyz'], [1., 1., .78 / 1.25])
+        report['models'][0]['sha256'] = 'wrong'
+        with self.assertRaisesRegex(ValueError, 'model'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        report['models'][0]['sha256'] = 'abc'
+        footprint_0402 = 'Capacitor_SMD:C_0402_1005Metric'
+        template['package'] = '0402_imperial_1005_metric'
+        template['model']['expected_bounds_mm'] = [1., .5, .5]
+        part['taxonomy_3'] = '0402'
+        part['dimensions_mm'] = {'length': 1., 'width': .5, 'height': .5}
+        part['kicad']['machine_solder'] = footprint_0402
+        report['models'][0]['footprint'] = footprint_0402
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['text'], '')
+        self.assertEqual(recipe['model']['display_scale_xyz'], [1., 1., 1.])
+        part['kicad']['machine_solder'] = 'Capacitor_SMD:C_0805_2012Metric'
+        with self.assertRaisesRegex(ValueError, 'Unsupported package'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+
     def test_marking_recipe_requires_matching_package_model_and_pdf_page(self):
         template_id = 'electronic_resistor_array_example'
         template_dir = self.root / 'parts' / template_id
@@ -135,11 +177,34 @@ class IntakeRenderTests(unittest.TestCase):
         recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
         self.assertEqual(recipe['marking']['text'], '123')
         self.assertNotIn('underline', recipe['marking'])
+        part.update(manufacturer='YAGEO', part_number_manufacturer='YC164-JR-0733RL',
+                    dimensions_mm={'length': 3.2, 'width': 1.6, 'height': .6})
+        template['model']['expected_bounds_mm'] = [1.6, 3.2, .5]
+        scaled = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(scaled['model']['display_scale_xyz'], [1., 1., 1.2])
+        part['dimensions_mm']['width'] = 1.5
+        with self.assertRaisesRegex(ValueError, 'matching package dimensions'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        part['dimensions_mm']['width'] = 1.6
         part['package_marking']['underline_character'] = 0
         self.assertEqual(template['marking']['text'], 'old')
         part['package_marking']['datasheet_page'] = 2
         with self.assertRaisesRegex(ValueError, 'page'):
             intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        part['package_marking']['datasheet_page'] = 1
+        secondary = source / 'marking_specification.pdf'
+        writer = PdfWriter(); writer.add_blank_page(width=72, height=72); writer.add_blank_page(width=72, height=72)
+        with secondary.open('wb') as pdf: writer.write(pdf)
+        part['package_marking']['evidence_pdf'] = secondary.name
+        part['package_marking']['datasheet_page'] = 2
+        secondary_recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(secondary_recipe['marking']['evidence']['page'], 2)
+        self.assertEqual(secondary_recipe['marking']['evidence']['sha256'], hashlib.sha256(secondary.read_bytes()).hexdigest())
+        self.assertTrue(secondary_recipe['marking']['evidence']['file'].endswith('/marking_specification.pdf'))
+        part['package_marking']['evidence_pdf'] = '../datsheet.pdf'
+        with self.assertRaisesRegex(ValueError, 'beside'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        part['package_marking'].pop('evidence_pdf')
         part['package_marking']['datasheet_page'] = 1
         report['models'][0]['sha256'] = 'different'
         with self.assertRaisesRegex(ValueError, 'model'):
@@ -154,6 +219,150 @@ class IntakeRenderTests(unittest.TestCase):
         self.assertEqual(recipe['marking']['underline_character'], 0)
         self.assertEqual(recipe['marking']['evidence']['sha256'], hashlib.sha256(source_record.read_bytes()).hexdigest())
         self.assertIn('reference-only', recipe['marking']['appearance_status'])
+
+    def test_large_resistor_render_scales_to_sourced_nominal_dimensions(self):
+        source = self.root / 'config/zcode_part_details' / self.part.name
+        source.mkdir(parents=True)
+        writer = PdfWriter(); writer.add_blank_page(width=72, height=72)
+        with (source / 'datsheet.pdf').open('wb') as pdf: writer.write(pdf)
+        for size, metric, bounds, dimensions in [('0805', '2012', [2.0, 1.2, .45], [2.0, 1.25, .5]),
+                                                    ('1206', '3216', [3.2, 1.6, .55], [3.1, 1.6, .55])]:
+            with self.subTest(size=size):
+                template_id = 'reference_' + size
+                footprint = f'Resistor_SMD:R_{size}_{metric}Metric'
+                template_dir = self.root / 'parts' / template_id
+                template_dir.mkdir(parents=True)
+                reference = {'taxonomy_2': 'resistor', 'taxonomy_3': size, 'taxonomy_5': '',
+                             'kicad': {'machine_solder': footprint}}
+                (template_dir / 'working.yaml').write_text(yaml.safe_dump(reference), encoding='utf-8')
+                template = {'family': 'chip_resistor', 'package': size + '_imperial',
+                            'model': {'relative_path': 'example.step', 'sha256': 'abc', 'expected_bounds_mm': bounds},
+                            'marking': {'policy': 'verified_literal', 'text': 'old'}}
+                part = dict(reference, manufacturer='YAGEO', part_number_manufacturer='example',
+                            dimensions_mm=dict(zip(('length', 'width', 'height'), dimensions)),
+                            zcode_part_source='config/zcode_part_details/electronic_test/working.yaml',
+                            package_marking={'text': 'R220', 'datasheet_page': 1, 'evidence_note': 'Marking table',
+                                             'template_part_id': template_id})
+                report = {'models': [{'footprint': footprint, 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+                recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+                for actual, target in zip(recipe['model']['display_scale_xyz'],
+                                          [a / b for a, b in zip(dimensions, bounds)]):
+                    self.assertAlmostEqual(actual, target)
+                self.assertEqual(recipe['marking']['text'], 'R220')
+                part['dimensions_mm']['length'] = 10
+                with self.assertRaisesRegex(ValueError, 'dimensions'):
+                    intake_render.intake_recipe(part, report, self.part, {template_id: template})
+
+    def test_charger_fixed_code_requires_exact_identity_geometry_and_model(self):
+        template_id = 'reviewed_sot23_5'
+        footprint = 'Package_TO_SOT_SMD:SOT-23-5'
+        reference = self.root / 'parts' / template_id / 'working.yaml'
+        reference.parent.mkdir(parents=True)
+        reference.write_text(yaml.safe_dump({'kicad': {'machine_solder': footprint}}), encoding='utf-8')
+        source = self.root / 'config' / 'charger'
+        source.mkdir(parents=True)
+        (source / 'working.yaml').write_text('source: manufacturer\n', encoding='utf-8')
+        writer = PdfWriter()
+        for _ in range(19): writer.add_blank_page(width=72, height=72)
+        with (source / 'datsheet.pdf').open('wb') as pdf: writer.write(pdf)
+        template = {'family': 'integrated_circuit', 'package': 'sot_23_5',
+                    'model': {'relative_path': 'example.step', 'sha256': 'abc', 'expected_bounds_mm': [2.8, 2.9, 1.55]},
+                    'marking': {'policy': 'verified_literal', 'text': 'old'}}
+        part = {'manufacturer': 'Microchip Technology', 'part_number_manufacturer': 'MCP73831T-2ACI/OT',
+                'taxonomy_2': 'ic', 'taxonomy_3': 'power_management', 'taxonomy_5': 'sot_23_5',
+                'zcode_part_source': 'config/charger/working.yaml', 'kicad': {'machine_solder': footprint},
+                'dimensions_mm': {'length': 2.9, 'width': 1.6, 'overall_width_across_leads': 2.8,
+                                  'maximum_height': 1.45, 'lead_pitch': .95},
+                'package_marking': {'template_part_id': template_id, 'text': 'KD', 'datasheet_page': 19,
+                                    'evidence_note': 'KD fixed; variable trace code omitted'}}
+        report = {'models': [{'footprint': footprint, 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['policy'], 'illustrative_literal')
+        self.assertEqual(recipe['marking']['text'], 'KD')
+        self.assertAlmostEqual(recipe['model']['display_scale_xyz'][2], 1.45 / 1.55)
+        self.assertIn('omitted', recipe['marking']['appearance_status'])
+        part['dimensions_mm']['length'] = 3.2
+        with self.assertRaisesRegex(ValueError, 'dimensions'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        part['dimensions_mm']['length'] = 2.9
+        report['models'][0]['sha256'] = 'different'
+        with self.assertRaisesRegex(ValueError, 'model'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        report['models'][0]['sha256'] = 'abc'
+        part['part_number_manufacturer'] = 'other'
+        with self.assertRaisesRegex(ValueError, 'Unsupported package'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+
+    def test_diodes_mosfet_fixed_codes_require_identity_geometry_and_model(self):
+        template_id = 'reviewed_sot23_3'
+        footprint = 'Package_TO_SOT_SMD:SOT-23'
+        reference = self.root / 'parts' / template_id / 'working.yaml'
+        reference.parent.mkdir(parents=True)
+        reference.write_text(yaml.safe_dump({'kicad': {'machine_solder': footprint}}), encoding='utf-8')
+        source = self.root / 'config' / 'mosfet'
+        source.mkdir(parents=True)
+        (source / 'working.yaml').write_text('source: manufacturer\n', encoding='utf-8')
+        writer = PdfWriter(); writer.add_blank_page(width=72, height=72)
+        with (source / 'datsheet.pdf').open('wb') as pdf: writer.write(pdf)
+        template = {'family': 'integrated_circuit', 'package': 'sot_23_3',
+                    'model': {'relative_path': 'example.step', 'sha256': 'abc', 'expected_bounds_mm': [2.5, 3.0, 1.2]},
+                    'marking': {'policy': 'verified_literal', 'text': 'old'}}
+        report = {'models': [{'footprint': footprint, 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+        for mpn, code, height in [('DMG2305UX-7', '23X', 1.15), ('DMG2307L-7', 'G24', 1.1), ('DMG3415U-7', '34P', 1.1)]:
+            with self.subTest(mpn=mpn):
+                part = {'manufacturer': 'Diodes Incorporated', 'part_number_manufacturer': mpn,
+                        'taxonomy_2': 'transistor', 'taxonomy_3': 'sot_23',
+                        'zcode_part_source': 'config/mosfet/working.yaml', 'kicad': {'machine_solder': footprint},
+                        'dimensions_mm': {'length': 2.9, 'width': 1.3, 'overall_width_across_leads': 2.4,
+                                          'maximum_height': height, 'lead_pitch': .915},
+                        'package_marking': {'template_part_id': template_id, 'text': code, 'datasheet_page': 1,
+                                            'evidence_note': 'Fixed code; variable date omitted'}}
+                recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+                self.assertEqual(recipe['marking']['policy'], 'illustrative_literal')
+                self.assertEqual(recipe['marking']['text'], code)
+                self.assertIn('omitted', recipe['marking']['appearance_status'])
+                self.assertAlmostEqual(recipe['model']['display_scale_xyz'][2], height / 1.2)
+                part['dimensions_mm']['length'] = 3.2
+                with self.assertRaisesRegex(ValueError, 'dimensions'):
+                    intake_render.intake_recipe(part, report, self.part, {template_id: template})
+                part['dimensions_mm']['length'] = 2.9
+                report['models'][0]['sha256'] = 'wrong'
+                with self.assertRaisesRegex(ValueError, 'model'):
+                    intake_render.intake_recipe(part, report, self.part, {template_id: template})
+                report['models'][0]['sha256'] = 'abc'
+                part['package_marking']['text'] = 'wrong'
+                with self.assertRaisesRegex(ValueError, 'Unsupported package'):
+                    intake_render.intake_recipe(part, report, self.part, {template_id: template})
+
+    def test_marked_0603_resistor_requires_reviewed_footprint_and_model(self):
+        template_id = 'electronic_resistor_0603_reference'
+        footprint = 'Resistor_SMD:R_0603_1608Metric'
+        template_dir = self.root / 'parts' / template_id
+        template_dir.mkdir(parents=True)
+        reference = {'taxonomy_2': 'resistor', 'taxonomy_3': '0603', 'taxonomy_5': '',
+                     'kicad': {'machine_solder': footprint}}
+        (template_dir / 'working.yaml').write_text(yaml.safe_dump(reference), encoding='utf-8')
+        source = self.root / 'config/zcode_part_details' / self.part.name
+        source.mkdir(parents=True)
+        writer = PdfWriter(); writer.add_blank_page(width=72, height=72)
+        with (source / 'datsheet.pdf').open('wb') as pdf: writer.write(pdf)
+        template = {'family': 'chip_resistor', 'package': '0603_imperial',
+                    'model': {'relative_path': 'example.step', 'sha256': 'abc'},
+                    'marking': {'policy': 'verified_literal', 'text': 'old'}}
+        part = dict(reference, manufacturer='YAGEO', part_number_manufacturer='example',
+                    zcode_part_source='config/zcode_part_details/electronic_test/working.yaml',
+                    package_marking={'text': '241', 'datasheet_page': 1, 'evidence_note': 'Marking table',
+                                     'template_part_id': template_id})
+        report = {'models': [{'footprint': footprint, 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['text'], '241')
+        self.assertEqual(recipe['represented_manufacturer'], 'YAGEO')
+        report['models'][0]['sha256'] = 'wrong'
+        with self.assertRaisesRegex(ValueError, 'model'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        part['kicad'] = {'machine_solder': 'Resistor_SMD:Other'}
+        with self.assertRaisesRegex(ValueError, 'Unsupported package'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
 
 
 if __name__ == '__main__': unittest.main()

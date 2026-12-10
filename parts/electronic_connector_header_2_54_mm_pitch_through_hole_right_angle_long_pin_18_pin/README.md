@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 18 pin is an OO
 | Documented pins | 18 |
 
 
+
 ## Classification
 
 | Level | Value |

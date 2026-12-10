@@ -5,7 +5,10 @@
 Capacitor 4.7 pF 0603 is an OOMP electronic capacitor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
 
 
+
+
 ![Capacitor 4.7 pF 0603 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal 0603 MLCC geometry with illustrative ceramic colour and metallic terminations; represents the selected Fenghua part. The source record omits tolerance; the manufacturer specifies &#x00B1;0.25 pF. Dimensions and ratings were checked against the manufacturer catalogue. Unmarked body is an illustration: this exact part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Capacitor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
 
 
 ## Classification

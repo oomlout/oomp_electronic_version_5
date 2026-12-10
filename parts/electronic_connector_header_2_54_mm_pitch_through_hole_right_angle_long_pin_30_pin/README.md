@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 30 pin is an OO
 | Documented pins | 30 |
 
 
+
 ## Classification
 
 | Level | Value |

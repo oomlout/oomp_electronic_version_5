@@ -5,7 +5,10 @@
 IC HEF4013BT,653 SOIC 14 is an OOMP electronic ic definition. It uses the soic 14 package or form factor. Its nominal drawing size is 8.69 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC HEF4013BT,653 SOIC 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-14 model. Nexperia SOT108-1 specifies 1.75 mm maximum height; catalogue source does not specify height. Inspect pin-one and text orientation. Nexperia lists HEF4013BT as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 14 |
 | Nominal size | 8.69 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

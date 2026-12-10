@@ -5,7 +5,10 @@
 Resistor 5600 Ohm 0201 is an OOMP electronic resistor definition. It uses the 0201 package or form factor. Its nominal drawing size is 0.6 &#x00D7; 0.3 mm.
 
 
+
+
 ![Resistor 5600 Ohm 0201 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. Manufacturer documents 0201 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
+
 
 
 ## Classification

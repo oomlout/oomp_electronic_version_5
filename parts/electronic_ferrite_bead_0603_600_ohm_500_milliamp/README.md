@@ -21,6 +21,7 @@ Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead defini
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
 
+
 ## Classification
 
 | Level | Value |

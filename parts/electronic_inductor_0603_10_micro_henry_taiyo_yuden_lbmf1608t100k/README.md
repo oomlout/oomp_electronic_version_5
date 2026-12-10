@@ -5,7 +5,10 @@
 Inductor 10 Micro Henry Taiyo Yuden LBMF1608T100K 0603 is an OOMP electronic inductor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Inductor 10 Micro Henry Taiyo Yuden LBMF1608T100K 0603 studio render](data/display_render/render.png)
+
 
 Taiyo Yuden and LBMF1608T100K are inferred from the folder ID; source manufacturer, MPN and footprint fields are empty. Generic KiCad 0603 model matches the online manufacturer nominal 1.6 x 0.8 x 0.8 mm dimensions. Dark body and metal ends follow the family illustration; exact finish and any omitted marking are illustrative. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the source record does not establish production marking.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

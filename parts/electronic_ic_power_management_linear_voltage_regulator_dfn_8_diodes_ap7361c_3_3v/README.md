@@ -5,7 +5,10 @@
 IC Power Management Linear Voltage Regulator DFN_8 is an OOMP electronic ic definition. It uses the dfn 8 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Power Management Linear Voltage Regulator DFN_8 studio render](data/display_render/render.png)
+
 
 KiCad DFN model has 3.0 x 2.98 x 0.6 mm overall bounds. The source 0.8 mm height, 2 x 2 mm footprint and four-sided contact drawing conflict with the manufacturer 3 x 3 mm, two-row package. Diodes and AP7361C-33 are inferred; exact orderable is unspecified. Not a verified mechanical model or footprint. Diodes lists SZ as the 3.3 V U-DFN identification code; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | dfn 8 |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

@@ -22,6 +22,7 @@ Connector JST 1.25 mm pitch surface-mount 6 pin Locking is an OOMP electronic co
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

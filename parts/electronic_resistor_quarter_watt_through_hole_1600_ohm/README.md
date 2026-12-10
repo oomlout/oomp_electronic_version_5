@@ -5,7 +5,10 @@
 Resistor 1600 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 1600 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 Illustrates Yageo CFR-25JB-52-1K6, a 5% example; this generic entry has no selected manufacturer or tolerance. Blue KiCad body and bent-lead presentation are illustrative. Blue body shade is illustrative. Documented value bands; blue coating, band spacing and shades are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

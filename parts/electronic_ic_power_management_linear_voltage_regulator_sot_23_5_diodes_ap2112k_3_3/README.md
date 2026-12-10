@@ -5,7 +5,10 @@
 IC Power Management Linear Voltage Regulator SOT_23_5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 5 documented pins.
 
 
+
+
 ![IC Power Management Linear Voltage Regulator SOT_23_5 studio render](data/display_render/render.png)
+
 
 The KiCad SOT-23-5 model has 2.8 x 2.9 x 1.55 mm source bounds; it is scaled vertically to 1.1 mm for display. Diodes and AP2112K are inferred from the ID; exact orderable is unspecified. Source package drawing lists 4.2 x 3.2 mm overall, while its dimensions record specifies 2.65 to 2.95 mm overall width. Not a verified mechanical model or footprint. Diodes specifies G3P for AP2112K-3.3TRG1; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 5 |
+
 
 
 ## Classification

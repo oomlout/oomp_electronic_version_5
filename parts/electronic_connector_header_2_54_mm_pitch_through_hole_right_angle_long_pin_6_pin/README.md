@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 6 pin is an OOM
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

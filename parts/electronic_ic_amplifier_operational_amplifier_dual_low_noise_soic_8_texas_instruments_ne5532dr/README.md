@@ -5,7 +5,10 @@
 IC NE5532DR SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC NE5532DR SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-8 model; TI D0008A drawing specifies 1.75 mm maximum height. Inspect pin-one and text orientation. TI lists N5532 as the device marking. Typeface, placement, logos and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

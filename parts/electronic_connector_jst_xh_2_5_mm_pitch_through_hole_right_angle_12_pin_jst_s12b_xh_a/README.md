@@ -5,7 +5,10 @@
 Connector JST Xh S12B-XH-A is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 2.54 &#x00D7; 30.48 mm. The definition includes 12 documented pins.
 
 
+
+
 ![Connector JST Xh S12B-XH-A studio render](data/display_render/render.png)
+
 
 KiCad generic side-entry JST XH 12-position model with natural-white housing and tin-coloured contacts. Drawing datum and body profile need visual review; source dimensions reference an unrelated generic pin header. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
@@ -26,6 +29,7 @@ Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | jst xh |
 | Nominal size | 2.54 &#x00D7; 30.48 mm |
 | Documented pins | 12 |
+
 
 
 ## Classification

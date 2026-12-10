@@ -5,7 +5,10 @@
 Capacitor 330 pF 0805 is an OOMP electronic capacitor definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
 
 
+
+
 ![Capacitor 330 pF 0805 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad 0805 model at 0.8 mm thickness, one of several thicknesses in the Fenghua family specification. Exact part thickness, ceramic colour, termination finish and marking are not verified. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Capacitor |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
 
 
 ## Classification

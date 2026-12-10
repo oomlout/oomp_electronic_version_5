@@ -21,6 +21,7 @@ Relay JQX-105F-1/012D-1HS THROUGH HOLE is an OOMP electronic relay definition. I
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

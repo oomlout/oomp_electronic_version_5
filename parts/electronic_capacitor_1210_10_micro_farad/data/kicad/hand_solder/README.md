@@ -1,5 +1,3 @@
 # Hand Solder
 
-[electronic_capacitor_1210_10_micro_farad](electronic_capacitor_1210_10_micro_farad.kicad_mod)
-
-Source: `Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder`. [License](../LICENSE.md).
+No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.

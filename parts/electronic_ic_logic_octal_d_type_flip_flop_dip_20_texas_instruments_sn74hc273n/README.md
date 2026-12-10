@@ -5,7 +5,10 @@
 IC SN74HC273N DIP 20 is an OOMP electronic ic definition. It uses the dip 20 package or form factor. Its nominal drawing size is 25.7 &#x00D7; 6.35 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC SN74HC273N DIP 20 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-20 model: catalogue 25.7 mm length, KiCad 26.162 mm overall length and TI 24.33 mm package summary use potentially different measurement references; exact comparison is unresolved. Overall model height 6.98 mm includes projecting pins; source lists 3.3 mm. Not a verified mechanical model. Texas Instruments lists SN74HC273N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | dip 20 |
 | Nominal size | 25.7 &#x00D7; 6.35 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

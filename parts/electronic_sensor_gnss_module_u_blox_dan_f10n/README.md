@@ -22,6 +22,7 @@ Sensor Module U Blox Dan F10N GNSS is an OOMP electronic sensor definition. It u
 | Documented pins | 56 |
 
 
+
 ## Classification
 
 | Level | Value |

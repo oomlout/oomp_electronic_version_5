@@ -22,6 +22,7 @@ Connector U Fl surface-mount I Pex U Fl R SMT 1 is an OOMP electronic connector 
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -42,15 +42,24 @@ dimensions_mm:
 kicad:
   symbol: "Battery_Management:MCP73831-2-OT"
   machine_solder: "Package_TO_SOT_SMD:SOT-23-5"
+  hand_solder: "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
 kicad_step:
   url: "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
   sha256: "3b70f1b6dd947543fda90b947f91f2e2804766c39b78e56c87f1448dfd575ed8"
 drawing_handoff:
   package_reference: "Microchip drawing C04-091-OT Rev F, sheets 1 and 2, DS20001984H pp. 22–23. Use the separate land pattern on p. 24 for PCB work."
   dimensions: "D and E1 are the basic body length and width. E is the basic outside lead span. A is 0.90–1.45 mm above the seating plane. A1 standoff is at most 0.15 mm."
-  terminals: "Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic. Lead width 0.20–0.51 mm, foot length 0.30–0.60 mm. Use the section view on p. 23 for lead bend details."
+  terminals: "Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic, outside lead pitch 1.90 mm basic. Lead width 0.20–0.51 mm, foot length 0.30–0.60 mm, and foot angle 0–10 degrees. Page 23 does not specify a nominal lead width or foot length; use an explicitly illustrative value within the stated range if drawing them. Use the section view on p. 23 for lead bend details."
   orientation: "In the KiCad top view, pads 1, 2, 3 run down the left side. Pads 4 and 5 run up the right. Pin 1 is STAT. Page 19 gives the KD device marking followed by the trace code."
   model_reference: "KiCad 9.0.0 SOT-23-5, checked against the five-pad footprint. Its model has zero translation, zero rotation and unit scale."
   board_evidence: "Independent cross-check: U1, LCSC C424093, in https://github.com/bablokb/pcb-lipo-charger/tree/5a9ef45338d130616a599df9897cf3b1250d248a/lipo-charger.kicad. All five PCB pad functions agree with Table 3-1."
   open_questions: "The queue estimates 49 positions. The audit's underlying board rows are unavailable here, so individual matches remain unconfirmed."
 
+
+package_marking:
+  text: "KD"
+  datasheet_page: 19
+  evidence_note: "Microchip DS20001984H page 19 specifies KD followed by a variable two-character traceability code; variable characters are omitted from the illustration."
+  template_part_id: "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_tps76333dbvr"
+
+diagram_evidence: "Microchip DS20001984H pp. 22–23, OT outline: basic 2.90 x 1.60 mm body, 2.80 mm span, 0.95 mm pitch. Lead width shown is an illustrative midpoint of the 0.20–0.51 mm range, not a nominal dimension."

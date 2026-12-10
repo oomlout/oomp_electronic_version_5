@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_0805_blue_clear",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "xinglight_0805_blue",
+    "represented_manufacturer": "XINGLIGHT (representative example)",
+    "represented_mpn": "XL-2012UBC (LCSC C965817)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_xinglight_0805_blue.py",
+      "sha256": "7c02cb0df28d2ad9d0ea9125437f98fc74dd0dd40152d5437983cfec3d1bef45",
+      "source_url": "https://www.lcsc.com/product-detail/C965817.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        2,
+        1.25,
+        0.8
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_GENERIC_0805_BLUE_CLEAR_RESEARCH.md",
+        "sha256": "2e349e6680c2e4b3c571f0fad01910dd843afcf2a01802e3bb7416d30267b746",
+        "document": "XINGLIGHT XL-2012UBC specification, pages 1 and 7",
+        "source_record": "parts_source/electronic_led_0805_blue_clear/working.yaml"
+      },
+      "appearance_status": "No printed code shown; the two green corner marks indicate the cathode."
+    },
+    "appearance_status": "Drawing-based 2 x 1.25 x 0.8 mm blue-emitting LED, unpowered with clear planar lens and two green cathode corner marks and underside triangle. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7b7fbeaa45b6134b9b34fd61ac3951ce82f06bc5c6efc8127ee11739b8657e51",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "f41dbfc9cb84656cf67d82096a162363a9ba7c5a0e51953714c782fdd06cb29e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_xinglight_0805_blue.py",
+    "sha256": "7c02cb0df28d2ad9d0ea9125437f98fc74dd0dd40152d5437983cfec3d1bef45",
+    "actual_bounds_mm": [
+      2.0,
+      1.25,
+      0.8
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 724,
+    "source_header": "\"\"\"Drawing-based XINGLIGHT XL-2012UBC 0805 LED display geometry.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid 0805 geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('ceramic', cq.Workplane('XY').box(1.0, 1.25, .28).translate((0, 0, .14)).val())\n    for x in (-.75, .75):\n        end = cq.Workplane('XY').box(.5, 1.25, .28).translate((x, 0, .14))\n        cutter = cq.Workplane('XY').center(-1.0 if x < 0 else 1.0, 0).circle(.25).extrude(.3)\n        add('termination', end.cut(cutter).val())\n    add('termination', cq.Workplane('XY').box(.22, .22, .006).translate((0, 0, .283)).val())\n    add('coating', cq.Workplane('XY').box(1.2, 1.25, .52).translate((0, 0, .54)).val())\n    for points in ([(-.99, -.61), (-.62, -.61), (-.62, -.35)],\n                   [(-.99, .61), (-.62, .61), (-.62, .35)]):\n        add('pin_indicator', cq.Workplane('XY').workplane(offset=.28).polyline(points).close().extrude(.002).val())\n    add('pin_indicator', cq.Workplane('XY').workplane(offset=-.0001).polyline([(-.16, 0), (.22, -.25), (.22, .25)]).close().extrude(.0001).val())\n    return dict(groups), np.array([-1., -.625, 0.]), np.array([1., .625, .8]), {'drawing_based': 1}\n",
+    "generator_sha256": "7c02cb0df28d2ad9d0ea9125437f98fc74dd0dd40152d5437983cfec3d1bef45",
+    "adapter_sha256": "fa17d380ddedcde72d2a01882d22766cd80f02660f0d4b8bfd00fb2e7d43f5a7"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2e349e6680c2e4b3c571f0fad01910dd843afcf2a01802e3bb7416d30267b746"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 328.4,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.34,
+            0.025
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "91aed1876fe6675c1926b58b903be02ae963ee04360aa59c66d6026cc50a7f9b",
+      "bytes": 121102
+    },
+    "preview.webp": {
+      "sha256": "9c04791453e972da8a24e5322e82454e800fedccdafcc5df6af27ade10813a53",
+      "bytes": 3916
+    }
+  }
+}

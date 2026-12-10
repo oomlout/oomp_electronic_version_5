@@ -21,6 +21,7 @@ Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic connector defin
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

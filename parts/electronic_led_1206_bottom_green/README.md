@@ -22,6 +22,7 @@ LED IN-S126ATG 1206 BOTTOM is an OOMP electronic led definition. It uses the 120
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

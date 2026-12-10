@@ -22,6 +22,7 @@ Diode Schottky SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

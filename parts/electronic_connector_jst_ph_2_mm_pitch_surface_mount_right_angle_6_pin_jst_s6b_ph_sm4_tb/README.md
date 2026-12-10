@@ -22,6 +22,7 @@ Connector JST Ph S6B-PH-SM4-TB is an OOMP electronic connector definition. It us
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

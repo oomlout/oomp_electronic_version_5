@@ -5,7 +5,10 @@
 Resistor 5.6 Ohm 1206 is an OOMP electronic resistor definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
 
 
+
+
 ![Resistor 5.6 Ohm 1206 studio render](data/display_render/render.png)
+
 
 Generic KiCad display geometry with illustrative coating and terminations; KiCad 1206 model is 3.20 mm long, 0.05 mm longer than the manufacturer maximum. Represents one supplier choice. Documented value code; approximate ink, typeface and placement, not a photograph of a production lot. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

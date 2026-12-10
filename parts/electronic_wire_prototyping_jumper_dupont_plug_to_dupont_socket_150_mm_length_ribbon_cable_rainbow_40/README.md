@@ -21,6 +21,7 @@ Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 P
 | Nominal size | 150 &#x00D7; 2.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

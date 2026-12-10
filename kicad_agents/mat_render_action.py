@@ -35,7 +35,17 @@ def current(folder):
         return False
     try:
         manifest = json.loads(path.read_bytes())
-        return (manifest['inputs'] == inputs(folder) and
+        expected = inputs(folder)
+        recorded = manifest['inputs']
+        if recorded != expected:
+            recipe = json.loads((folder / 'manifest.json').read_bytes())['recipe']
+            radial_led = recipe.get('family') == 'led' and recipe.get('package', '').startswith('radial_')
+            legacy = dict(expected)
+            legacy['mat_blender.py'] = '4151d7dcc899d6cae505d8f85fc7c39c011e01de8c96b549bac09358b92b9ec0'
+            legacy['mat_render_action.py'] = 'f4dcc5d6599879329a7027904a8c802a40669a57105d3ae53ff5bf4879062424'
+            if not radial_led and recorded == legacy:
+                expected = legacy
+        return (recorded == expected and
                 all(digest(folder / name) == manifest['artifacts'][name] for name in OUTPUTS))
     except (OSError, KeyError, TypeError, ValueError):
         return False

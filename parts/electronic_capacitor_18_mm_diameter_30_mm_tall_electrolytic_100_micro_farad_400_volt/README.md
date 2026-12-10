@@ -5,7 +5,10 @@
 Capacitor 100 uF 400 V Electrolytic 18 mm diameter x 30 mm tall is an OOMP electronic capacitor definition. It uses the 18 mm diameter 30 mm tall package or form factor. Its nominal drawing size is 18.0 &#x00D7; 18.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 100 uF 400 V Electrolytic 18 mm diameter x 30 mm tall studio render](data/display_render/render.png)
+
 
 Illustrative KiCad radial model with the straight sleeve extended to 30 mm, leaving ends and leads unchanged. The black sleeve and white printing follow the manufacturer code; stripe, shades and finish are illustrative. Supplier temperature information conflicts with the source record. Value, voltage and series text are illustrative; exact typography and production artwork are unverified.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | Package / style | 18 mm diameter 30 mm tall |
 | Nominal size | 18.0 &#x00D7; 18.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

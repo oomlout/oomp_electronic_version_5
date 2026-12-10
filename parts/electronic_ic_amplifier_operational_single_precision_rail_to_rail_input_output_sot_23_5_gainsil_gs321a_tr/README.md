@@ -5,7 +5,10 @@
 IC GS321A-TR SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.92 &#x00D7; 2.8 mm. The definition includes 5 documented pins.
 
 
+
+
 ![IC GS321A-TR SOT 23 5 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOT-23-5 model vertically scaled from 1.55 mm to 1.45 mm as an unverified display approximation. Catalogue source omits height; not a verified mechanical or PCB model. Gainsil lists 321 as the package marking. Typeface, orientation, placement and variable production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 5 |
 | Nominal size | 2.92 &#x00D7; 2.8 mm |
 | Documented pins | 5 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC 24LC256T-I/SN SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC 24LC256T-I/SN SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-8 model; Microchip C04-057 specifies 1.75 mm maximum height. Catalogue source does not specify height. Inspect pin-one and text orientation. Microchip shows 24LC256I as an example first line. Other lines, logo and variable date/traceability details are omitted; typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

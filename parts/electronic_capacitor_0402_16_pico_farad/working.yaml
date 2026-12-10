@@ -1,0 +1,939 @@
+bip_39_2_word_array:
+- arctic
+- gas
+bip_39_2_word_no_space: arcticgas
+bip_39_2_word_space: arctic gas
+bip_39_2_word_underscore: arctic_gas
+bip_39_3_word_array:
+- arctic
+- gas
+- subway
+bip_39_3_word_no_space: arcticgassubway
+bip_39_3_word_space: arctic gas subway
+bip_39_3_word_underscore: arctic_gas_subway
+bip_39_full_array:
+- arctic
+- gas
+- subway
+- mother
+- winner
+- exotic
+- shoot
+- fly
+- move
+- supply
+- jealous
+- win
+bip_39_full_no_space: arcticgassubwaymotherwinnerexoticshootflymovesupplyjealouswin
+bip_39_full_space: arctic gas subway mother winner exotic shoot fly move supply jealous
+  win
+bip_39_full_underscore: arctic_gas_subway_mother_winner_exotic_shoot_fly_move_supply_jealous_win
+category: capacitor
+category_name: Capacitor
+datasheet_note: KEMET C1003_C0G, 2025-02-20. Pages 1–2 decode 0402, 160 = 16 pF, J
+  ±5%, 5 = 50 V, G C0G, A standard, C matte tin and TU seven-inch reel with unmarked
+  parts. Page 5 Table 1A gives 16 pF in 0402 50 V BB; pages 3 and 10 give dimensions
+  and BB 0.50 ±0.05 mm thickness. Pages 1 and 4 give temperature limits and temperature
+  coefficient. Farnell and Avnet list this exact orderable part.
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C0402C160J5GACTU.pdf
+diagram_evidence: KEMET C1003_C0G pp. 2, 3, 5 and 10; Device:C has two passive pins
+  and the inspected KiCad 0402 reflow master has two corresponding nonpolar pads.
+dimensions_mm:
+  height: 0.5
+  length: 1.0
+  maximum_height: 0.55
+  width: 0.5
+directory: parts/electronic_capacitor_0402_16_pico_farad
+distributors: []
+drawing_handoff:
+  dimensions: Body 1.00 ±0.05 × 0.50 ±0.05 mm; BB thickness 0.50 ±0.05 mm; end band
+    0.30 ±0.10 mm; separation 0.30 mm minimum.
+  marking: Datasheet p. 2 states TU parts are unmarked.
+  model_reference: KiCad Capacitor_SMD:C_0402_1005Metric references C_0402_1005Metric.step.
+    Check hash during build.
+  package_reference: KEMET C1003_C0G pp. 3, 5 and 10.
+  terminals: Two interchangeable nonpolar wraparound terminations, matte tin.
+electrical:
+  capacitance: 16 pF
+  dielectric: C0G/NP0
+  operating_temperature: −55 to +125 °C
+  polarized: false
+  rated_voltage: 50 V DC
+  temperature_coefficient: 0 ±30 ppm/°C
+  tolerance: ±5%
+id: electronic_capacitor_0402_16_pico_farad
+id_no_class: electronic_capacitor_0402_16_pico_farad
+id_no_size: electronic_capacitor_0402_16_pico_farad
+id_no_type: electronic_capacitor_0402_16_pico_farad
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_SMD:C_0402_1005Metric
+  symbol: Device:C
+lcsc_search: 0402 16pF
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_16_pico_farad
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_16_pico_farad
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_16_pico_farad
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: C0402C160J5GACTU
+md5: 0b2c0360c81fbea031a2cf90db39de7d
+md5_10: 0b2c0360c8
+md5_10_upper: 0B2C0360C8
+md5_5: 0b2c0
+md5_5_upper: 0B2C0
+md5_6: 0b2c03
+md5_6_alpha: foxv
+md5_6_alpha_upper: FOXV
+md5_6_upper: 0B2C03
+name: Electronic Capacitor 0402 16 Pico Farad
+name_no_class: Electronic Capacitor 0402 16 Pico Farad
+name_no_size: Electronic Capacitor 0402 16 Pico Farad
+name_no_type: Electronic Capacitor 0402 16 Pico Farad
+name_proper: Capacitor 16 pF 0402
+name_readable: Capacitor 16 pF 0402
+name_short: Capacitor 16 pF 0402
+name_space: electronic capacitor 0402 16 pico farad
+name_upper: ELECTRONIC CAPACITOR 0402 16 PICO FARAD
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/working_svg_assembly.svg
+    file_python: kicad_agents/component_svg_action.py
+    part_id: electronic_capacitor_0402_16_pico_farad
+    regenerate_pngs: true
+    timeout: '600'
+  description: Generate reviewed intake component diagrams.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_0402_16_pico_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: capacitor
+      category_name: Capacitor
+      datasheet_note: KEMET C1003_C0G, 2025-02-20. Pages 1–2 decode 0402, 160 = 16
+        pF, J ±5%, 5 = 50 V, G C0G, A standard, C matte tin and TU seven-inch reel
+        with unmarked parts. Page 5 Table 1A gives 16 pF in 0402 50 V BB; pages 3
+        and 10 give dimensions and BB 0.50 ±0.05 mm thickness. Pages 1 and 4 give
+        temperature limits and temperature coefficient. Farnell and Avnet list this
+        exact orderable part.
+      datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C0402C160J5GACTU.pdf
+      diagram_evidence: KEMET C1003_C0G pp. 2, 3, 5 and 10; Device:C has two passive
+        pins and the inspected KiCad 0402 reflow master has two corresponding nonpolar
+        pads.
+      dimensions_mm:
+        height: 0.5
+        length: 1.0
+        maximum_height: 0.55
+        width: 0.5
+      directory: parts\electronic_capacitor_0402_16_pico_farad
+      distributors: []
+      drawing_handoff:
+        dimensions: Body 1.00 ±0.05 × 0.50 ±0.05 mm; BB thickness 0.50 ±0.05 mm; end
+          band 0.30 ±0.10 mm; separation 0.30 mm minimum.
+        marking: Datasheet p. 2 states TU parts are unmarked.
+        model_reference: KiCad Capacitor_SMD:C_0402_1005Metric references C_0402_1005Metric.step.
+          Check hash during build.
+        package_reference: KEMET C1003_C0G pp. 3, 5 and 10.
+        terminals: Two interchangeable nonpolar wraparound terminations, matte tin.
+      electrical:
+        capacitance: 16 pF
+        dielectric: C0G/NP0
+        operating_temperature: −55 to +125 °C
+        polarized: false
+        rated_voltage: 50 V DC
+        temperature_coefficient: 0 ±30 ppm/°C
+        tolerance: ±5%
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Capacitor_SMD:C_0402_1005Metric
+        symbol: Device:C
+      lcsc_search: 0402 16pF
+      manufacturer: KEMET
+      manufacturers:
+      - manufacturer: KEMET
+        part_number: C0402C160J5GACTU
+      name: electronic_capacitor_0402_16_pico_farad
+      name_proper: Capacitor 16 pF 0402
+      name_readable: Capacitor 16 pF 0402
+      name_short: Capacitor 16 pF 0402
+      name_space: electronic capacitor 0402 16 pico farad
+      name_upper: ELECTRONIC CAPACITOR 0402 16 PICO FARAD
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/working_svg_assembly.svg
+          file_python: kicad_agents/component_svg_action.py
+          part_id: electronic_capacitor_0402_16_pico_farad
+          regenerate_pngs: true
+          timeout: '600'
+        description: Generate reviewed intake component diagrams.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_0402_16_pico_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      package_marking:
+        datasheet_page: 2
+        evidence_note: KEMET C1003_C0G p. 2 explicitly specifies that TU packaging
+          contains unmarked parts.
+        template_part_id: electronic_capacitor_0402_100_pico_farad
+        text: ''
+      part_id: C1
+      part_number_manufacturer: C0402C160J5GACTU
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams:
+        - png: data/working_svg_assembly.png
+          preview: data/working_svg_assembly_300.png
+          svg: data/working_svg_assembly.svg
+          title: Assembly
+        - png: data/working_svg_assembly_pins.png
+          preview: data/working_svg_assembly_pins_300.png
+          svg: data/working_svg_assembly_pins.svg
+          title: Assembly pinout
+        - png: data/working_svg_outline.png
+          preview: data/working_svg_outline_300.png
+          svg: data/working_svg_outline.svg
+          title: Outline
+        - png: data/working_svg_part_id.png
+          preview: data/working_svg_part_id_300.png
+          svg: data/working_svg_part_id.svg
+          title: Part ID
+        - png: data/working_svg_md5_6_alpha.png
+          preview: data/working_svg_md5_6_alpha_300.png
+          svg: data/working_svg_md5_6_alpha.svg
+          title: MD5 alpha
+        - png: data/working_svg_bip_39_3_word.png
+          preview: data/working_svg_bip_39_3_word_300.png
+          svg: data/working_svg_bip_39_3_word.svg
+          title: BIP 39 words
+        - png: data/working_svg_square.png
+          preview: data/working_svg_square_300.png
+          svg: data/working_svg_square.svg
+          title: Square summary
+        - png: data/working_svg_square_schematic.png
+          preview: data/working_svg_square_schematic_300.png
+          svg: data/working_svg_square_schematic.svg
+          title: Square schematic
+        - png: data/working_svg_dimensioned.png
+          preview: data/working_svg_dimensioned_300.png
+          svg: data/working_svg_dimensioned.svg
+          title: Dimensions
+        - png: data/working_svg_dimensioned_titles.png
+          preview: data/working_svg_dimensioned_titles_300.png
+          svg: data/working_svg_dimensioned_titles.svg
+          title: Dimensions with labels
+        file_previews:
+        - preview: data/working_svg_square_pins_300.png
+          title: Pinout drawing
+        - preview: data/working_svg_assembly_300.png
+          title: Assembly
+        - preview: data/working_svg_assembly_pins_300.png
+          title: Assembly pinout
+        - preview: data/working_svg_outline_300.png
+          title: Outline
+        - preview: data/working_svg_part_id_300.png
+          title: Part ID
+        - preview: data/working_svg_md5_6_alpha_300.png
+          title: MD5 alpha
+        - preview: data/working_svg_bip_39_3_word_300.png
+          title: BIP 39 words
+        - preview: data/working_svg_square_300.png
+          title: Square summary
+        - preview: data/working_svg_square_schematic_300.png
+          title: Square schematic
+        - preview: data/working_svg_dimensioned_300.png
+          title: Dimensions
+        - preview: data/working_svg_dimensioned_titles_300.png
+          title: Dimensions with labels
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: C0402C160J5GACTU
+        main_image:
+          png: data/working_svg_square_pins.png
+          preview: data/working_svg_square_pins_300.png
+          svg: data/working_svg_square_pins.svg
+          title: Pinout
+        navigation_link: ../../navigation/electronic/capacitor/0402/README.md
+        oomp_id: electronic_capacitor_0402_16_pico_farad
+        pins:
+        - name: Terminal 1
+          number: '1'
+          type: passive
+        - name: Terminal 2
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_capacitor_0402_16_pico_farad
+        - title: Type
+          value: Capacitor
+        - title: Package / style
+          value: '0402'
+        - title: Length × width
+          value: 1.0 × 0.5 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_16_pico_farad
+        summary: Capacitor 16 pF 0402 is an OOMP electronic capacitor definition.
+          It uses the 0402 package or form factor. Its listed length and width are
+          1.0 × 0.5 mm. The definition includes 2 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: capacitor
+        - level: 3
+          value: '0402'
+        - level: 4
+          value: 16_pico_farad
+      pins:
+        pin_1:
+          name: Terminal 1
+          number: '1'
+          type: passive
+        pin_2:
+          name: Terminal 2
+          number: '2'
+          type: passive
+      procurement_notes: TU specifies unmarked components on a seven-inch reel; datasheet
+        p. 3 lists the 0402 case for reflow soldering only.
+      product_url: https://www.findchips.com/search/C0402C160J5GACTU
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_0402_16_pico_farad
+      regenerate_pngs: false
+      svg_details:
+      - filename_extra: assembly
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly
+        write_yaml: false
+      - filename_extra: assembly_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly_pins
+        write_yaml: false
+      - filename_extra: outline
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_outline
+        write_yaml: false
+      - filename_extra: part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_part_id
+        write_yaml: false
+      - filename_extra: md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_md5_6_alpha
+        write_yaml: false
+      - filename_extra: bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_bip_39_3_word
+        write_yaml: false
+      - filename_extra: square
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square
+        write_yaml: false
+      - filename_extra: square_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_pins
+        write_yaml: false
+      - filename_extra: square_schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_schematic
+        write_yaml: false
+      - filename_extra: dimensioned
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned
+        write_yaml: false
+      - filename_extra: dimensioned_titles
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned_titles
+        write_yaml: false
+      - filename_extra: schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic
+        write_yaml: false
+      - filename_extra: schematic_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_pins
+        write_yaml: false
+      - filename_extra: schematic_part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_part_id
+        write_yaml: false
+      - filename_extra: schematic_md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_md5_6_alpha
+        write_yaml: false
+      - filename_extra: schematic_bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_bip_39_3_word
+        write_yaml: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: capacitor
+      taxonomy_3: '0402'
+      taxonomy_4: 16_pico_farad
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_capacitor_0402_16_pico_farad/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_capacitor_0402_16_pico_farad
+package_marking:
+  datasheet_page: 2
+  evidence_note: KEMET C1003_C0G p. 2 explicitly specifies that TU packaging contains
+    unmarked parts.
+  template_part_id: electronic_capacitor_0402_100_pico_farad
+  text: ''
+part_id: C1
+part_number_manufacturer: C0402C160J5GACTU
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams:
+  - png: data/working_svg_assembly.png
+    preview: data/working_svg_assembly_300.png
+    svg: data/working_svg_assembly.svg
+    title: Assembly
+  - png: data/working_svg_assembly_pins.png
+    preview: data/working_svg_assembly_pins_300.png
+    svg: data/working_svg_assembly_pins.svg
+    title: Assembly pinout
+  - png: data/working_svg_outline.png
+    preview: data/working_svg_outline_300.png
+    svg: data/working_svg_outline.svg
+    title: Outline
+  - png: data/working_svg_part_id.png
+    preview: data/working_svg_part_id_300.png
+    svg: data/working_svg_part_id.svg
+    title: Part ID
+  - png: data/working_svg_md5_6_alpha.png
+    preview: data/working_svg_md5_6_alpha_300.png
+    svg: data/working_svg_md5_6_alpha.svg
+    title: MD5 alpha
+  - png: data/working_svg_bip_39_3_word.png
+    preview: data/working_svg_bip_39_3_word_300.png
+    svg: data/working_svg_bip_39_3_word.svg
+    title: BIP 39 words
+  - png: data/working_svg_square.png
+    preview: data/working_svg_square_300.png
+    svg: data/working_svg_square.svg
+    title: Square summary
+  - png: data/working_svg_square_schematic.png
+    preview: data/working_svg_square_schematic_300.png
+    svg: data/working_svg_square_schematic.svg
+    title: Square schematic
+  - png: data/working_svg_dimensioned.png
+    preview: data/working_svg_dimensioned_300.png
+    svg: data/working_svg_dimensioned.svg
+    title: Dimensions
+  - png: data/working_svg_dimensioned_titles.png
+    preview: data/working_svg_dimensioned_titles_300.png
+    svg: data/working_svg_dimensioned_titles.svg
+    title: Dimensions with labels
+  file_previews:
+  - preview: data/working_svg_square_pins_300.png
+    title: Pinout drawing
+  - preview: data/working_svg_assembly_300.png
+    title: Assembly
+  - preview: data/working_svg_assembly_pins_300.png
+    title: Assembly pinout
+  - preview: data/working_svg_outline_300.png
+    title: Outline
+  - preview: data/working_svg_part_id_300.png
+    title: Part ID
+  - preview: data/working_svg_md5_6_alpha_300.png
+    title: MD5 alpha
+  - preview: data/working_svg_bip_39_3_word_300.png
+    title: BIP 39 words
+  - preview: data/working_svg_square_300.png
+    title: Square summary
+  - preview: data/working_svg_square_schematic_300.png
+    title: Square schematic
+  - preview: data/working_svg_dimensioned_300.png
+    title: Dimensions
+  - preview: data/working_svg_dimensioned_titles_300.png
+    title: Dimensions with labels
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: C0402C160J5GACTU
+  main_image:
+    png: data/working_svg_square_pins.png
+    preview: data/working_svg_square_pins_300.png
+    svg: data/working_svg_square_pins.svg
+    title: Pinout
+  navigation_link: ../../navigation/electronic/capacitor/0402/README.md
+  oomp_id: electronic_capacitor_0402_16_pico_farad
+  pins:
+  - name: Terminal 1
+    number: '1'
+    type: passive
+  - name: Terminal 2
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_capacitor_0402_16_pico_farad
+  - title: Type
+    value: Capacitor
+  - title: Package / style
+    value: '0402'
+  - title: Length × width
+    value: 1.0 × 0.5 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_16_pico_farad
+  summary: Capacitor 16 pF 0402 is an OOMP electronic capacitor definition. It uses
+    the 0402 package or form factor. Its listed length and width are 1.0 × 0.5 mm.
+    The definition includes 2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: capacitor
+  - level: 3
+    value: '0402'
+  - level: 4
+    value: 16_pico_farad
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: TU specifies unmarked components on a seven-inch reel; datasheet
+  p. 3 lists the 0402 case for reflow soldering only.
+product_url: https://www.findchips.com/search/C0402C160J5GACTU
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_0402_16_pico_farad
+regenerate_pngs: false
+svg_details:
+- filename_extra: assembly
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly
+  write_yaml: false
+- filename_extra: assembly_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly_pins
+  write_yaml: false
+- filename_extra: outline
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_outline
+  write_yaml: false
+- filename_extra: part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_part_id
+  write_yaml: false
+- filename_extra: md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_md5_6_alpha
+  write_yaml: false
+- filename_extra: bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_bip_39_3_word
+  write_yaml: false
+- filename_extra: square
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square
+  write_yaml: false
+- filename_extra: square_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_pins
+  write_yaml: false
+- filename_extra: square_schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_schematic
+  write_yaml: false
+- filename_extra: dimensioned
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned
+  write_yaml: false
+- filename_extra: dimensioned_titles
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned_titles
+  write_yaml: false
+- filename_extra: schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic
+  write_yaml: false
+- filename_extra: schematic_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_pins
+  write_yaml: false
+- filename_extra: schematic_part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_part_id
+  write_yaml: false
+- filename_extra: schematic_md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_md5_6_alpha
+  write_yaml: false
+- filename_extra: schematic_bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_bip_39_3_word
+  write_yaml: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: capacitor
+taxonomy_2_capital: Capacitor
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: ca
+taxonomy_2_length_3: cap
+taxonomy_2_length_4: capa
+taxonomy_2_length_5: capac
+taxonomy_2_upper: CAPACITOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CA
+taxonomy_2_upper_length_3: CAP
+taxonomy_2_upper_length_4: CAPA
+taxonomy_2_upper_length_5: CAPAC
+taxonomy_3: '0402'
+taxonomy_3_capital: '0402'
+taxonomy_3_first_letter: '0'
+taxonomy_3_first_letter_upper: '0'
+taxonomy_3_length_1: '0'
+taxonomy_3_length_2: '04'
+taxonomy_3_length_3: '040'
+taxonomy_3_length_4: '0402'
+taxonomy_3_length_5: '0402'
+taxonomy_3_upper: '0402'
+taxonomy_3_upper_length_1: '0'
+taxonomy_3_upper_length_2: '04'
+taxonomy_3_upper_length_3: '040'
+taxonomy_3_upper_length_4: '0402'
+taxonomy_3_upper_length_5: '0402'
+taxonomy_4: 16_pico_farad
+taxonomy_4_capital: 16 Pico Farad
+taxonomy_4_first_letter: '1'
+taxonomy_4_first_letter_upper: '1'
+taxonomy_4_length_1: '1'
+taxonomy_4_length_2: '16'
+taxonomy_4_length_3: '16_'
+taxonomy_4_length_4: 16_p
+taxonomy_4_length_5: 16_pi
+taxonomy_4_upper: 16_PICO_FARAD
+taxonomy_4_upper_length_1: '1'
+taxonomy_4_upper_length_2: '16'
+taxonomy_4_upper_length_3: '16_'
+taxonomy_4_upper_length_4: 16_P
+taxonomy_4_upper_length_5: 16_PI
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_0402_16_pico_farad/working.yaml
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: ''
+  description: KiCad 0402 package scaled to the nominal component height of 0.5 mm.
+    Body colour and terminal finish are illustrative. KEMET C1003_C0G p. 2 explicitly
+    specifies that TU packaging contains unmarked parts.
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

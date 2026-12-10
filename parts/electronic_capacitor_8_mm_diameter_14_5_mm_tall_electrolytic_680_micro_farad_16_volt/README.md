@@ -21,6 +21,7 @@ Capacitor 680 uF 16 V Electrolytic 8 mm diameter x 14.5 mm tall is an OOMP elect
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

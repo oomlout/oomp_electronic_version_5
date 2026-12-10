@@ -5,7 +5,10 @@
 Capacitor 330 uF 25 V Electrolytic 8 mm diameter x 12 mm tall is an OOMP electronic capacitor definition. It uses the 8 mm diameter 12 mm tall package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 330 uF 25 V Electrolytic 8 mm diameter x 12 mm tall studio render](data/display_render/render.png)
+
 
 Illustrative KiCad radial model with its straight sleeve stretched to 12 mm, leaving leads and end details unchanged. Black sleeve, white printing, negative stripe, body proportions and finish may differ from the physical part. Value, voltage and series are illustrative; exact ink, logo, production code and layout are unverified.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | Package / style | 8 mm diameter 12 mm tall |
 | Nominal size | 8.0 &#x00D7; 8.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

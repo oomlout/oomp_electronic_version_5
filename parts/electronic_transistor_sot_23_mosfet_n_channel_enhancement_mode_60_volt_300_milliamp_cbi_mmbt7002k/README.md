@@ -5,7 +5,10 @@
 Transistor MMBT7002K SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.6 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor MMBT7002K SOT 23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is scaled vertically to 1.1 mm and approximates the CBI outline. The K72 marking comes from a different manufacturer and is illustrative. Finish and fine details are approximate; not a manufacturing model or footprint. K72 is an illustrative Diotec family marking; the CBI datasheet does not establish the actual CBI marking. Typeface, placement and production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.6 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

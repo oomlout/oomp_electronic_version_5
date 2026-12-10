@@ -22,6 +22,7 @@ Connector JST Xh B14B-XH-A is an OOMP electronic connector definition. It uses t
 | Documented pins | 14 |
 
 
+
 ## Classification
 
 | Level | Value |

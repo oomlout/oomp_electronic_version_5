@@ -22,6 +22,7 @@ Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trr
 | Documented pins | 5 |
 
 
+
 ## Classification
 
 | Level | Value |

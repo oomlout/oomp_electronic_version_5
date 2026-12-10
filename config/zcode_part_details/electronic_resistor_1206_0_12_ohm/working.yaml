@@ -1,0 +1,58 @@
+taxonomy_2: resistor
+taxonomy_3: '1206'
+taxonomy_4: 0_12_ohm
+name_readable_override: YAGEO RL1206FR-070R12L 0.12 ohm current-sense resistor
+manufacturer: YAGEO
+part_number_manufacturer: RL1206FR-070R12L
+product_url: https://www.findchips.com/search/RL1206FR-070R12L
+datasheet_url: https://yageogroup.com/component-documentation/download/specsheet/RL1206FR-070R12L
+datasheet_note: 'YAGEO exact-part specification p. 1: RL1206FR-070R12L, 0.12 Ω, ±1%,
+  0.25 W at 70 °C, ±600 ppm/°C, −55 to +155 °C, tin terminations, dimensions and 178
+  mm tape-and-reel packaging. Maximum continuous voltage at full rated power is listed
+  as 0.2 V. YAGEO chip-resistor marking specification V.0 p. 6 Table 4 specifies R120;
+  see marking_specification.pdf and https://datasheet.octopart.com/232273091002-Yageo-datasheet-640789.pdf.'
+electrical:
+  resistance: 0.12 Ω
+  resistance_tolerance: ±1%
+  power_rating: 0.25 W at 70 °C
+  maximum_continuous_voltage_at_rated_power: 0.2 V (manufacturer specification)
+  temperature_coefficient: ±600 ppm/°C
+  operating_temperature: −55 to +155 °C
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 3.1
+  width: 1.6
+  height: 0.55
+  maximum_height: 0.65
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_1206_3216Metric
+  hand_solder: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+diagram_evidence: YAGEO exact-part specification p. 1 depicts two interchangeable end terminations; the inspected symbol and reflow and hand-solder footprints have corresponding passive contacts.
+package_marking:
+  text: R120
+  datasheet_page: 6
+  evidence_pdf: marking_specification.pdf
+  evidence_note: YAGEO chip-resistor marking specification V.0 p. 6 Table 4 gives R120 for this resistance and tolerance. Font, ink and placement are illustrative. https://datasheet.octopart.com/232273091002-Yageo-datasheet-640789.pdf
+  template_part_id: electronic_resistor_1206_1000_ohm
+drawing_handoff:
+  package_reference: YAGEO RL1206FR-070R12L exact-part specification p. 1.
+  dimensions: Body 3.10 ±0.10 mm × 1.60 ±0.10 mm × 0.55 ±0.10 mm; B1 0.45 ±0.20 mm;
+    B2 0.40 ±0.20 mm.
+  terminals: Two nonpolar surface-mount tin end terminations.
+  model_reference: KiCad Resistor_SMD:R_1206_3216Metric references Resistor_SMD.3dshapes/R_1206_3216Metric.step;
+    inspect actual model and pads.
+  marking: YAGEO chip-resistor marking specification V.0 p. 6 Table 4 identifies R120;
+    inspect the detailed illustration after building.
+  cad_inspection: YAGEO exact-part specification p. 1 depicts two interchangeable
+    end terminations. Installed KiCad Device:R_Small has passive pins 1 and 2; the
+    1206 reflow and hand-solder masters each have pads 1 and 2 and reference the same
+    STEP.

@@ -5,7 +5,10 @@
 Capacitor 33 uF 10 V Tantalum 3528 AVX B is an OOMP electronic capacitor definition. It uses the 3528 avx b package or form factor. Its nominal drawing size is 3.5 &#x00D7; 2.8 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 33 uF 10 V Tantalum 3528 AVX B studio render](data/display_render/render.png)
+
 
 Generic KiCad Kemet B-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Marking is composited from shared material passes; indirect reflections are approximate. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 3528 avx b |
 | Nominal size | 3.5 &#x00D7; 2.8 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

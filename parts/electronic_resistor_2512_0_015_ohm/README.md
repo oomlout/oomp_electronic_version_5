@@ -5,7 +5,10 @@
 Resistor 0.015 Ohm 2512 is an OOMP electronic resistor definition. It uses the 2512 package or form factor. Its nominal drawing size is 6.3 &#x00D7; 3.2 mm.
 
 
+
+
 ![Resistor 0.015 Ohm 2512 studio render](data/display_render/render.png)
+
 
 Illustrates Yageo RL2512FK-070R015L, a 1% current-sense example; this generic entry has no selected manufacturer, tolerance or power rating. The example does not establish interchangeability. Generic KiCad geometry and materials are illustrative. Documented Yageo RL code; ink, typeface and placement are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 2512 |
 | Nominal size | 6.3 &#x00D7; 3.2 mm |
+
 
 
 ## Classification

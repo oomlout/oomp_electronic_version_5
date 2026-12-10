@@ -21,6 +21,7 @@ Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector is an OOMP elec
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -21,6 +21,7 @@ Connector Header 2.54 mm pitch through-hole triple row 21 pin is an OOMP electro
 | Nominal size | 53.34 &#x00D7; 2.48 mm |
 
 
+
 ## Classification
 
 | Level | Value |

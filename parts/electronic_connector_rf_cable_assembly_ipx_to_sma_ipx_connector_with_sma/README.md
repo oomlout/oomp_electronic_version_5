@@ -22,6 +22,7 @@ Connector Rf Cable Assembly Ipx To Sma Ipx Connector With Sma is an OOMP electro
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

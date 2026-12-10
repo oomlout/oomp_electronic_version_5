@@ -5,7 +5,10 @@
 Resistor 39 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 39 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 Illustrates the saved TyoHM C5200377 selection; the manufacturer part number is truncated and the supplier page was unavailable during review. The 6.3 &#x00D7; 2.5 mm model approximates the listed 6.5 &#x00D7; 2.4 mm body. Model leads are 7.62 mm apart. Blue coating is illustrative. Standard value code; exact manufacturer band count, placement and shades are unverified.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

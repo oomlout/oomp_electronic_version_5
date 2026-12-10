@@ -22,6 +22,7 @@ Connector JST Ph B3B-PH-SM4-TB is an OOMP electronic connector definition. It us
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

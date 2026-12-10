@@ -22,6 +22,7 @@ Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic conn
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

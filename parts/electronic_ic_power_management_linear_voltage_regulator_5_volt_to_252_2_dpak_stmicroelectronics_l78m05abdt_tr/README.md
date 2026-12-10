@@ -5,7 +5,10 @@
 IC L78M05ABDT-TR TO 252 2 DPAK is an OOMP electronic ic definition. It uses the to 252 2 dpak package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC L78M05ABDT-TR TO 252 2 DPAK studio render](data/display_render/render.png)
+
 
 KiCad TO-252-2 model has 9.9 x 6.5 x 2.32 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry, including a short central stub. Catalogue 10 x 5 mm dimensions are generic; manufacturer drawing variant and exact marking layout remain unverified. Not a verified mechanical model or footprint. L78M05AB is an illustrative partial identifier; exact package-top marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | to 252 2 dpak |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

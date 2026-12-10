@@ -22,6 +22,7 @@ Connector Terminal Block 17592 is an OOMP electronic connector definition. It us
 | Documented pins | 17 |
 
 
+
 ## Classification
 
 | Level | Value |

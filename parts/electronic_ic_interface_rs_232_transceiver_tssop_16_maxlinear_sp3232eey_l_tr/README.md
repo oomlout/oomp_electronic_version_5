@@ -5,7 +5,10 @@
 IC SP3232EEY-L/TR TSSOP 16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm.
 
 
+
+
 ![IC SP3232EEY-L/TR TSSOP 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-16 model is 1.1 mm high; MaxLinear TSSOP16 drawing permits up to 1.2 mm. Catalogue source omits height. SP3232E is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC TL431BCDBZR SOT 23 3 is an OOMP electronic ic definition. It uses the sot 23 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TL431BCDBZR SOT 23 3 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOT-23 model scaled vertically from 1.2 mm to TI DBZ0003A maximum 1.12 mm. Catalogue 10 x 5 mm conflicts with drawing and omits height. This is not a verified mechanical model or PCB footprint. TI lists T3G3, T3GG, T3GS and T3GU as possible markings; T3G3 shown as an example. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 23 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

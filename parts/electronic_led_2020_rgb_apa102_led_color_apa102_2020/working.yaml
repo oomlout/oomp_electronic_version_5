@@ -60,28 +60,32 @@ drawing_handoff:
   board_evidence: The audit identifies 60 references on SparkFun's LuMini ring project
     (queue rank 12). Individual board footprints were not inspected here; the SparkFun
     hookup guide confirms APA102 in 2020 package.
-  dimensions: Body 2.0 x 2.0 mm nominal with height 0.9 mm. Six SMD pads arranged
-    around the package perimeter, three on each long side plus two wider center-edge
-    pads at top and bottom edges of the package. Viewing angle 160 degrees. Operating
-    voltage 5V typical, maximum 5.5V. Operating temperature -40 to +70 C.
+  dimensions: Body 2.0 x 2.0 mm nominal with height 0.9 mm. Six SMD contacts around
+    the package perimeter; inspect the manufacturer drawing for pad details. Viewing
+    angle 160 degrees. Operating voltage 5V typical, maximum 5.5V. Operating temperature
+    -40 to +70 C.
   model_reference: KiCad 10.99 installed libraries. Footprint LED_SMD:LED-APA102-2020
-    verified with six numbered pads plus two wider center-edge pads sharing numbers
-    1 and 6. Symbol LED:APA102-2020 has the correct six-pin function mapping matching
-    the datasheet pin table. No 3D model found locally or on GitLab.
-  open_questions: LCSC C22439302 is currently out of stock. Package marking could
-    not be verified at this scale (2x2mm). Whether all LuMini ring revisions use this
-    exact Led-Color variant or a compatible APA102-2020 replacement.
-  orientation: The datasheet shows VDD on one side and data/clock signals distributed
-    across both sides. Pin numbering follows KiCad symbol LED:APA102-2020 which maps
-    to the footprint pad numbering. No pin-1 polarity marking documented on the package
-    itself; the lens face is top-side.
+    has six numbered pads plus two wider center-edge pads sharing numbers 1 and 6.
+    Symbol LED:APA102-2020 has six pins, but numerical mapping to the selected manufacturer's
+    drawing needs verification. No 3D model found locally or on GitLab.
+  open_questions: Obtain a legible exact-part terminal drawing or other evidence mapping
+    KiCad numbers to physical functions. LCSC C22439302 is currently out of stock.
+    Package marking could not be verified at this scale (2x2mm). Whether all LuMini
+    ring revisions use this exact Led-Color variant or a compatible APA102-2020 replacement.
+  orientation: The datasheet shows data/clock signals and supply contacts but does
+    not clearly provide numerical terminal labels. No pin-1 polarity marking documented
+    on the package itself; the lens face is top-side.
   package_reference: APA102-2020 Super LED datasheet (Shenzhen LED Color Opto Electronic),
     page 2 physical dimensions drawing and product specifications table. Manufacturer
     www.led-color.com.
-  terminals: 'Six SMD pads on the perimeter. Left side (top to bottom): VDD at pin
-    1, GND at pin 2 center position, CKO at pin 3. Right side (top to bottom): SDI
-    at pin 4, CKI at pin 5 center position, SDO at pin 6. Two additional wider pads
-    shared with pins 1 and 6 at the top and bottom edges respectively.'
+  terminals: The manufacturer page 2 identifies SDI, CKI, SDO, CKO, GND and VCC, but
+    the reproduced drawing is too small to verify numerical assignments against the
+    KiCad symbol.
+electrical:
+  absolute_maximum_supply_voltage: -0.3 to 6.0 V
+  operating_temperature: -40 to +70 °C
+  supply_voltage: 5.0 V typical, 5.5 V maximum (electrical characteristics)
+  viewing_angle: 160°
 id: electronic_led_2020_rgb_apa102_led_color_apa102_2020
 id_no_class: electronic_led_2020_rgb_apa102_led_color_apa102_2020
 id_no_size: electronic_led_2020_rgb_apa102_led_color_apa102_2020
@@ -90,13 +94,14 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: LED_SMD:LED-APA102-2020
-  symbol: LED:APA102-2020
+  symbol: ''
 lcsc_search: 2020 led
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020
+manufacturer: Shenzhen LED Color Opto Electronic
 manufacturers:
-- manufacturer: ''
+- manufacturer: Shenzhen LED Color Opto Electronic
   part_number: APA102-2020
 md5: 7f140c51af70a224218cb99c327aa311
 md5_10: 7f140c51af
@@ -123,7 +128,7 @@ oomlout_ai_roboclick_1:
     description: Publish sourced assets and record missing KiCad models.
     file_output: data/intake_assets.yaml
     file_python: kicad_agents/zcode_part_assets.py
-    timeout: '600'
+    timeout: '3600'
   description: Publish the YAML part's verified library assets.
   file_test: ''
   retries_until_complete: 0
@@ -178,38 +183,43 @@ oomlout_ai_roboclick_3:
         board_evidence: The audit identifies 60 references on SparkFun's LuMini ring
           project (queue rank 12). Individual board footprints were not inspected
           here; the SparkFun hookup guide confirms APA102 in 2020 package.
-        dimensions: Body 2.0 x 2.0 mm nominal with height 0.9 mm. Six SMD pads arranged
-          around the package perimeter, three on each long side plus two wider center-edge
-          pads at top and bottom edges of the package. Viewing angle 160 degrees.
-          Operating voltage 5V typical, maximum 5.5V. Operating temperature -40 to
-          +70 C.
+        dimensions: Body 2.0 x 2.0 mm nominal with height 0.9 mm. Six SMD contacts
+          around the package perimeter; inspect the manufacturer drawing for pad details.
+          Viewing angle 160 degrees. Operating voltage 5V typical, maximum 5.5V. Operating
+          temperature -40 to +70 C.
         model_reference: KiCad 10.99 installed libraries. Footprint LED_SMD:LED-APA102-2020
-          verified with six numbered pads plus two wider center-edge pads sharing
-          numbers 1 and 6. Symbol LED:APA102-2020 has the correct six-pin function
-          mapping matching the datasheet pin table. No 3D model found locally or on
-          GitLab.
-        open_questions: LCSC C22439302 is currently out of stock. Package marking
-          could not be verified at this scale (2x2mm). Whether all LuMini ring revisions
-          use this exact Led-Color variant or a compatible APA102-2020 replacement.
-        orientation: The datasheet shows VDD on one side and data/clock signals distributed
-          across both sides. Pin numbering follows KiCad symbol LED:APA102-2020 which
-          maps to the footprint pad numbering. No pin-1 polarity marking documented
-          on the package itself; the lens face is top-side.
+          has six numbered pads plus two wider center-edge pads sharing numbers 1
+          and 6. Symbol LED:APA102-2020 has six pins, but numerical mapping to the
+          selected manufacturer's drawing needs verification. No 3D model found locally
+          or on GitLab.
+        open_questions: Obtain a legible exact-part terminal drawing or other evidence
+          mapping KiCad numbers to physical functions. LCSC C22439302 is currently
+          out of stock. Package marking could not be verified at this scale (2x2mm).
+          Whether all LuMini ring revisions use this exact Led-Color variant or a
+          compatible APA102-2020 replacement.
+        orientation: The datasheet shows data/clock signals and supply contacts but
+          does not clearly provide numerical terminal labels. No pin-1 polarity marking
+          documented on the package itself; the lens face is top-side.
         package_reference: APA102-2020 Super LED datasheet (Shenzhen LED Color Opto
           Electronic), page 2 physical dimensions drawing and product specifications
           table. Manufacturer www.led-color.com.
-        terminals: 'Six SMD pads on the perimeter. Left side (top to bottom): VDD
-          at pin 1, GND at pin 2 center position, CKO at pin 3. Right side (top to
-          bottom): SDI at pin 4, CKI at pin 5 center position, SDO at pin 6. Two additional
-          wider pads shared with pins 1 and 6 at the top and bottom edges respectively.'
+        terminals: The manufacturer page 2 identifies SDI, CKI, SDO, CKO, GND and
+          VCC, but the reproduced drawing is too small to verify numerical assignments
+          against the KiCad symbol.
+      electrical:
+        absolute_maximum_supply_voltage: -0.3 to 6.0 V
+        operating_temperature: -40 to +70 °C
+        supply_voltage: 5.0 V typical, 5.5 V maximum (electrical characteristics)
+        viewing_angle: 160°
       kicad:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: LED_SMD:LED-APA102-2020
-        symbol: LED:APA102-2020
+        symbol: ''
       lcsc_search: 2020 led
+      manufacturer: Shenzhen LED Color Opto Electronic
       manufacturers:
-      - manufacturer: ''
+      - manufacturer: Shenzhen LED Color Opto Electronic
         part_number: APA102-2020
       name: electronic_led_2020_rgb_apa102_led_color_apa102_2020
       name_proper: LED Color APA102-2020 clocked RGB LED
@@ -224,7 +234,7 @@ oomlout_ai_roboclick_3:
           description: Publish sourced assets and record missing KiCad models.
           file_output: data/intake_assets.yaml
           file_python: kicad_agents/zcode_part_assets.py
-          timeout: '600'
+          timeout: '3600'
         description: Publish the YAML part's verified library assets.
         file_test: ''
         retries_until_complete: 0
@@ -247,7 +257,7 @@ oomlout_ai_roboclick_3:
         datasheet_path: data/datasheet.pdf
         diagrams: []
         file_previews: []
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -261,25 +271,7 @@ oomlout_ai_roboclick_3:
         main_image: {}
         navigation_link: ../../navigation/electronic/led/2020/rgb/apa102/led_color/README.md
         oomp_id: electronic_led_2020_rgb_apa102_led_color_apa102_2020
-        pins:
-        - name: VDD
-          number: '1'
-          type: power_in
-        - name: CKO
-          number: '2'
-          type: output
-        - name: SDO
-          number: '3'
-          type: output
-        - name: SDI
-          number: '4'
-          type: input
-        - name: CKI
-          number: '5'
-          type: input
-        - name: GND
-          number: '6'
-          type: power_in
+        pins: []
         quick_facts:
         - title: OOMP ID
           value: electronic_led_2020_rgb_apa102_led_color_apa102_2020
@@ -289,12 +281,10 @@ oomlout_ai_roboclick_3:
           value: '2020'
         - title: Length × width
           value: 2.0 × 2.0 mm
-        - title: Documented pins
-          value: 6
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020
         summary: LED Color APA102-2020 clocked RGB LED is an OOMP electronic led definition.
           It uses the 2020 package or form factor. Its listed length and width are
-          2.0 × 2.0 mm. The definition includes 6 documented pins.
+          2.0 × 2.0 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -310,31 +300,6 @@ oomlout_ai_roboclick_3:
           value: led_color
         - level: 7
           value: apa102_2020
-      pins:
-        pin_1:
-          name: VDD
-          number: '1'
-          type: power_in
-        pin_2:
-          name: CKO
-          number: '2'
-          type: output
-        pin_3:
-          name: SDO
-          number: '3'
-          type: output
-        pin_4:
-          name: SDI
-          number: '4'
-          type: input
-        pin_5:
-          name: CKI
-          number: '5'
-          type: input
-        pin_6:
-          name: GND
-          number: '6'
-          type: power_in
       product_url: https://www.lcsc.com/product-detail/C22439302.html
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_2020_rgb_apa102_led_color_apa102_2020
       regenerate_pngs: false
@@ -358,6 +323,7 @@ oomlout_ai_roboclick_3:
     dict_data_files: {}
     dict_data_files_exists:
       intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
@@ -410,7 +376,7 @@ part_page:
   datasheet_path: data/datasheet.pdf
   diagrams: []
   file_previews: []
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -424,25 +390,7 @@ part_page:
   main_image: {}
   navigation_link: ../../navigation/electronic/led/2020/rgb/apa102/led_color/README.md
   oomp_id: electronic_led_2020_rgb_apa102_led_color_apa102_2020
-  pins:
-  - name: VDD
-    number: '1'
-    type: power_in
-  - name: CKO
-    number: '2'
-    type: output
-  - name: SDO
-    number: '3'
-    type: output
-  - name: SDI
-    number: '4'
-    type: input
-  - name: CKI
-    number: '5'
-    type: input
-  - name: GND
-    number: '6'
-    type: power_in
+  pins: []
   quick_facts:
   - title: OOMP ID
     value: electronic_led_2020_rgb_apa102_led_color_apa102_2020
@@ -452,12 +400,10 @@ part_page:
     value: '2020'
   - title: Length × width
     value: 2.0 × 2.0 mm
-  - title: Documented pins
-    value: 6
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020
   summary: LED Color APA102-2020 clocked RGB LED is an OOMP electronic led definition.
     It uses the 2020 package or form factor. Its listed length and width are 2.0 ×
-    2.0 mm. The definition includes 6 documented pins.
+    2.0 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -473,31 +419,6 @@ part_page:
     value: led_color
   - level: 7
     value: apa102_2020
-pins:
-  pin_1:
-    name: VDD
-    number: '1'
-    type: power_in
-  pin_2:
-    name: CKO
-    number: '2'
-    type: output
-  pin_3:
-    name: SDO
-    number: '3'
-    type: output
-  pin_4:
-    name: SDI
-    number: '4'
-    type: input
-  pin_5:
-    name: CKI
-    number: '5'
-    type: input
-  pin_6:
-    name: GND
-    number: '6'
-    type: power_in
 product_url: https://www.lcsc.com/product-detail/C22439302.html
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_2020_rgb_apa102_led_color_apa102_2020
 regenerate_pngs: false

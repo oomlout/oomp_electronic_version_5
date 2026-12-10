@@ -5,7 +5,10 @@
 IC TC7S14FU,LF SOT 353 5 is an OOMP electronic ic definition. It uses the sot 353 5 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TC7S14FU,LF SOT 353 5 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOT-353 model vertically scaled from 1.1 to 0.9 mm, matching Toshiba listed height. Catalogue 10 x 5 mm conflicts with Toshiba 2.0 x 2.1 mm and omits height and footprint. Not a verified mechanical model or PCB footprint. Toshiba depicts EA in its marking illustration; exact production marking and variation are not established. Typeface, orientation and placement are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 353 5 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

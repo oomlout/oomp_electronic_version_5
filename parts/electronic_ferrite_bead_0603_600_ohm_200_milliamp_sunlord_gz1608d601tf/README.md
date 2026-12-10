@@ -22,6 +22,7 @@ Ferrite Bead GZ1608D601TF 0603 is an OOMP electronic ferrite bead definition. It
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

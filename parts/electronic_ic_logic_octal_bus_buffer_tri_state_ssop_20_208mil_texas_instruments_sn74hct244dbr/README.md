@@ -5,7 +5,10 @@
 IC SN74HCT244DBR SSOP 20 208MIL is an OOMP electronic ic definition. It uses the ssop 20 208mil package or form factor. Its nominal drawing size is 7.2 &#x00D7; 5.3 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC SN74HCT244DBR SSOP 20 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SSOP-20 model scaled vertically from 2.1 mm to catalogue 1.98 mm because TI DB0020A specifies 2.0 mm maximum overall height. Display-only approximation, not a verified mechanical model. TI lists HT244 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | ssop 20 208mil |
 | Nominal size | 7.2 &#x00D7; 5.3 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

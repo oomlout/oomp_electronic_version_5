@@ -22,6 +22,7 @@ Diode Switching SOD-123 is an OOMP electronic diode definition. It uses the sod 
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -21,6 +21,7 @@ Relay JZC-33F/012-HS3&#xFF08;555&#xFF09; THROUGH HOLE is an OOMP electronic rela
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -21,6 +21,7 @@ Mounting Hole 1 mm Round Plated is an OOMP mechanical mounting hole definition. 
 | Nominal size | 1.0 &#x00D7; 1.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 35 pin is an OO
 | Documented pins | 35 |
 
 
+
 ## Classification
 
 | Level | Value |

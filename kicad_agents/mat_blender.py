@@ -1,5 +1,6 @@
 """Render a prepared full-marking package on the approved millimetre mat."""
 import json
+import math
 from itertools import product
 from pathlib import Path
 import sys
@@ -91,12 +92,21 @@ def render(scratch, pixels):
     scene.frame_set(6)  # The whole-mat frame hides every study component.
     scene.timeline_markers.clear()
     package = json.loads((scratch / 'package.json').read_bytes())
-    center, field = place_camera(scene, package['bounds_mm'])
+    manifest = json.loads((scratch.parent / 'manifest.json').read_bytes())
+    recipe = manifest['recipe']
+    lay_down = recipe.get('family') == 'led' and recipe.get('package', '').startswith('radial_')
+    bounds = package['bounds_mm']
+    placed_bounds = [bounds[0], bounds[2], bounds[1]] if lay_down else bounds
+    center, field = place_camera(scene, placed_bounds)
     for role, spec in package['materials'].items():
         bpy.ops.wm.obj_import(filepath=str(scratch / (role + '.obj')), forward_axis='Y', up_axis='Z')
         obj = bpy.context.selected_objects[0]
         obj.scale = (package['unit_mm'],) * 3
-        obj.location = (center, center, .012)
+        if lay_down:
+            obj.rotation_euler.x = math.pi / 2
+            obj.location = (center, center + bounds[2] / 2, .012 + bounds[1] / 2)
+        else:
+            obj.location = (center, center, .012)
         bump = 0 if role in package['bump_disabled_roles'] else package['unit_mm'] * (.00035 if role == 'termination' else .00018)
         obj.data.materials.clear()
         obj.data.materials.append(package_material(role, spec, scratch, bump))
@@ -104,7 +114,8 @@ def render(scratch, pixels):
     scene.render.resolution_percentage = 100
     scene.render.filepath = str(scratch / 'mat.png')
     bpy.ops.render.render(write_still=True)
-    (scratch / 'view.json').write_text(json.dumps({'field_mm': field, 'bounds_mm': package['bounds_mm'],
+    (scratch / 'view.json').write_text(json.dumps({'field_mm': field, 'bounds_mm': placed_bounds,
+        'orientation': 'on_side' if lay_down else 'upright',
         'blender_version': bpy.app.version_string, 'pixels': pixels}), encoding='utf-8')
 
 

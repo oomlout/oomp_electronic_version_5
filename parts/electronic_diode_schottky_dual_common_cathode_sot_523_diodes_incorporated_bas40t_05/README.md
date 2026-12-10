@@ -22,6 +22,7 @@ Diode BAS40T-05 SOT-523 is an OOMP electronic diode definition. It uses the sot 
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

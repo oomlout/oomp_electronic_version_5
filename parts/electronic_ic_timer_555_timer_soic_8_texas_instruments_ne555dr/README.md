@@ -5,7 +5,10 @@
 IC Timer 555 Timer SOIC_8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Timer 555 Timer SOIC_8 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal SOIC-8 geometry with illustrative moulded body and plated leads. TI documents NE555 as the device marking; typeface, placement and pin-one feature are illustrative, not an exact production-lot image.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

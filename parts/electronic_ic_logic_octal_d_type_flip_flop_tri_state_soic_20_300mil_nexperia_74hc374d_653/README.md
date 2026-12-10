@@ -5,7 +5,10 @@
 IC 74HC374D,653 SOIC 20 300MIL is an OOMP electronic ic definition. It uses the soic 20 300mil package or form factor. Its nominal drawing size is 12.8 &#x00D7; 7.5 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC 74HC374D,653 SOIC 20 300MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-20W model with nominal moulded body and plated leads; the 2.75 mm source model is scaled vertically to the Nexperia 2.65 mm maximum height as a display-only approximation. Inspect the pin-one indicator and marking orientation against the source before publication. Nexperia lists 74HC374D as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 20 300mil |
 | Nominal size | 12.8 &#x00D7; 7.5 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

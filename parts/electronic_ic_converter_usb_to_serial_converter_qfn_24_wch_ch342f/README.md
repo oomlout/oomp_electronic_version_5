@@ -5,7 +5,10 @@
 IC Converter Usb To Serial Converter QFN_24 is an OOMP electronic ic definition. It uses the qfn 24 package or form factor. Its nominal drawing size is 4.0 &#x00D7; 4.0 mm. The definition includes 24 documented pins.
 
 
+
+
 ![IC Converter Usb To Serial Converter QFN_24 studio render](data/display_render/render.png)
+
 
 KiCad QFN-24 model has 4.0 x 4.0 mm body, 0.77 mm height and 0.5 mm pitch. WCH confirms body size and an exposed ground pad, which contradicts the source note claiming no pad. Source manufacturer and part number are missing and identity is inferred from catalogue ID. Pad dimensions and marking remain unverified; not a verified mechanical model or footprint. CH342F is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 24 |
 | Nominal size | 4.0 &#x00D7; 4.0 mm |
 | Documented pins | 24 |
+
 
 
 ## Classification

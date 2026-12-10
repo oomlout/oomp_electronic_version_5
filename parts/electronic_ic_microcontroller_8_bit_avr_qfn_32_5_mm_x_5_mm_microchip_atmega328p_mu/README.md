@@ -5,7 +5,10 @@
 IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM is an OOMP electronic ic definition. It uses the qfn 32 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 32 documented pins.
 
 
+
+
 ![IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM studio render](data/display_render/render.png)
+
 
 Microchip specifies 5 x 5 mm QFN-32 with 0.5 mm pitch; manufacturer and orderable are inferred from the catalogue ID. KiCad model exposed pad is 3.3 mm, 0.05 mm above manufacturer maximum. The source package drawing has inconsistent 6.2 mm overall width and 0.625 mm pin spacing. Not a verified mechanical model or footprint. MEGA328P is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 32 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 32 |
+
 
 
 ## Classification

@@ -157,9 +157,11 @@ def apply_extras(extras_dict, recipes_override=None):
         if recipes_override and part_id in recipes_override:
             settings = manifest.get('render', {})
             samples = settings.get('samples_per_master') if manifest.get('composite') else settings.get('samples')
+            marking = recipe.get('marking', {})
+            expected_text = '' if marking.get('policy') == 'none' else marking.get('text')
             if (settings.get('pixels') != recipe['output']['pixels'] or samples != recipe['output']['samples']
                 or manifest.get('model', {}).get('sha256') != recipe['model']['sha256']
-                or manifest.get('marking', {}).get('text') != recipe['marking']['text']):
+                or expected_text is None or manifest.get('marking', {}).get('text') != expected_text):
                 continue
         recipe_hash = hashlib.sha256(json.dumps(recipe, sort_keys=True).encode()).hexdigest()
         expected_studio = studio_for_recipe(studio, recipe)

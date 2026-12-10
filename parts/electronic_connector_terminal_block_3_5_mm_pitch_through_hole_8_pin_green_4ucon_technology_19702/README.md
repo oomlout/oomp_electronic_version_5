@@ -22,6 +22,7 @@ Connector Terminal Block 19702 is an OOMP electronic connector definition. It us
 | Documented pins | 8 |
 
 
+
 ## Classification
 
 | Level | Value |

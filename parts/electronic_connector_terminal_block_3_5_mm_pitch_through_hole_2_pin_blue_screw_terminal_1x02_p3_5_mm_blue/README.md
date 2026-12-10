@@ -22,6 +22,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 2 pin Blue is an OOMP electro
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

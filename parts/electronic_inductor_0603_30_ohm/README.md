@@ -5,7 +5,10 @@
 Inductor 30 Ohm 0603 is an OOMP electronic inductor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Inductor 30 Ohm 0603 studio render](data/display_render/render.png)
+
 
 Generic KiCad 0603 chip illustration; manufacturer, MPN, footprint and height are unspecified. The 1.6 x 0.8 x 0.8 mm model height is an example, not a verified source dimension. The source value is retained as named; measurement frequency and construction are unspecified. Dark body, metallic ends and any omitted markings are illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration; no manufacturer or exact part is specified. Image reused from an identical unmarked package and material setup.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

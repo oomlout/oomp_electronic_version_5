@@ -22,6 +22,7 @@ Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY is an OOMP electronic sensor definiti
 | Documented pins | 20 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -35,6 +35,9 @@ datasheet_note: Microchip DS20001984H. Table 3-1 (p. 11) gives the SOT-23-5 pino
   example. DigiKey listing 964301 identifies the reel SKU. Mouser also hosts revision
   H at https://www.mouser.com/datasheet/3/282/1/MCP73831_Family_Data_Sheet_DS20001984H.pdf.
 datasheet_url: https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf
+diagram_evidence: 'Microchip DS20001984H pp. 22–23, OT outline: basic 2.90 x 1.60
+  mm body, 2.80 mm span, 0.95 mm pitch. Lead width shown is an illustrative midpoint
+  of the 0.20–0.51 mm range, not a nominal dimension.'
 dimensions_mm:
   lead_pitch: 0.95
   length: 2.9
@@ -70,21 +73,36 @@ drawing_handoff:
     by the trace code.
   package_reference: Microchip drawing C04-091-OT Rev F, sheets 1 and 2, DS20001984H
     pp. 22–23. Use the separate land pattern on p. 24 for PCB work.
-  terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic. Lead width
-    0.20–0.51 mm, foot length 0.30–0.60 mm. Use the section view on p. 23 for lead
-    bend details.
+  terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic, outside lead
+    pitch 1.90 mm basic. Lead width 0.20–0.51 mm, foot length 0.30–0.60 mm, and foot
+    angle 0–10 degrees. Page 23 does not specify a nominal lead width or foot length;
+    use an explicitly illustrative value within the stated range if drawing them.
+    Use the section view on p. 23 for lead bend details.
 electrical:
   cell_count: 1
   charge_regulation_voltage: 4.20 V
   operating_temperature: -40 to +85 °C
   status_output: Three-state
+ic_dimensions_mm:
+  body_length: 2.92
+  body_length_max: 3.02
+  body_length_min: 2.82
+  body_width: 1.6
+  body_width_max: 1.7
+  body_width_min: 1.5
+  overall_width: 2.8
+  overall_width_max: 2.95
+  overall_width_min: 2.65
+  pin_length: 0.45
+  pin_pitch: 0.95
+  pin_width: 0.4
 id: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
 id_no_class: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
 id_no_size: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
 id_no_type: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
 kicad:
   allow_project_fallback: false
-  hand_solder: ''
+  hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
   symbol: Battery_Management:MCP73831-2-OT
 kicad_step:
@@ -130,11 +148,22 @@ oomlout_ai_roboclick_1:
     description: Publish sourced assets and record missing KiCad models.
     file_output: data/intake_assets.yaml
     file_python: kicad_agents/zcode_part_assets.py
-    timeout: '600'
+    timeout: '3600'
   description: Publish the YAML part's verified library assets.
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/working_svg_assembly.svg
+    file_python: kicad_agents/component_svg_action.py
+    part_id: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
+    regenerate_pngs: true
+    timeout: '600'
+  description: Generate reviewed intake component diagrams.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Render the intake part's verified KiCad assets.
@@ -146,7 +175,7 @@ oomlout_ai_roboclick_2:
   description: Render verified KiCad assets.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -159,6 +188,9 @@ oomlout_ai_roboclick_3:
         the exact ordering example. DigiKey listing 964301 identifies the reel SKU.
         Mouser also hosts revision H at https://www.mouser.com/datasheet/3/282/1/MCP73831_Family_Data_Sheet_DS20001984H.pdf.
       datasheet_url: https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf
+      diagram_evidence: 'Microchip DS20001984H pp. 22–23, OT outline: basic 2.90 x
+        1.60 mm body, 2.80 mm span, 0.95 mm pitch. Lead width shown is an illustrative
+        midpoint of the 0.20–0.51 mm range, not a nominal dimension.'
       dimensions_mm:
         lead_pitch: 0.95
         length: 2.9
@@ -194,17 +226,32 @@ oomlout_ai_roboclick_3:
           followed by the trace code.
         package_reference: Microchip drawing C04-091-OT Rev F, sheets 1 and 2, DS20001984H
           pp. 22–23. Use the separate land pattern on p. 24 for PCB work.
-        terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic. Lead
-          width 0.20–0.51 mm, foot length 0.30–0.60 mm. Use the section view on p.
-          23 for lead bend details.
+        terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic, outside
+          lead pitch 1.90 mm basic. Lead width 0.20–0.51 mm, foot length 0.30–0.60
+          mm, and foot angle 0–10 degrees. Page 23 does not specify a nominal lead
+          width or foot length; use an explicitly illustrative value within the stated
+          range if drawing them. Use the section view on p. 23 for lead bend details.
       electrical:
         cell_count: 1
         charge_regulation_voltage: 4.20 V
         operating_temperature: -40 to +85 °C
         status_output: Three-state
+      ic_dimensions_mm:
+        body_length: 2.92
+        body_length_max: 3.02
+        body_length_min: 2.82
+        body_width: 1.6
+        body_width_max: 1.7
+        body_width_min: 1.5
+        overall_width: 2.8
+        overall_width_max: 2.95
+        overall_width_min: 2.65
+        pin_length: 0.45
+        pin_pitch: 0.95
+        pin_width: 0.4
       kicad:
         allow_project_fallback: false
-        hand_solder: ''
+        hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
         machine_solder: Package_TO_SOT_SMD:SOT-23-5
         symbol: Battery_Management:MCP73831-2-OT
       kicad_step:
@@ -231,11 +278,22 @@ oomlout_ai_roboclick_3:
           description: Publish sourced assets and record missing KiCad models.
           file_output: data/intake_assets.yaml
           file_python: kicad_agents/zcode_part_assets.py
-          timeout: '600'
+          timeout: '3600'
         description: Publish the YAML part's verified library assets.
         file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/working_svg_assembly.svg
+          file_python: kicad_agents/component_svg_action.py
+          part_id: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
+          regenerate_pngs: true
+          timeout: '600'
+        description: Generate reviewed intake component diagrams.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Render the intake part's verified KiCad assets.
@@ -247,14 +305,122 @@ oomlout_ai_roboclick_3:
         description: Render verified KiCad assets.
         file_test: ''
         retries_until_complete: 0
+      package_drawing:
+        body:
+        - 2.9
+        - 1.6
+        overall:
+        - 2.9
+        - 2.8
+        pins:
+        - - '1'
+          - bottom
+          - -0.95
+          - -1.1
+          - 0.355
+          - 0.6
+        - - '2'
+          - bottom
+          - 0
+          - -1.1
+          - 0.355
+          - 0.6
+        - - '3'
+          - bottom
+          - 0.95
+          - -1.1
+          - 0.355
+          - 0.6
+        - - '4'
+          - top
+          - 0.95
+          - 1.1
+          - 0.355
+          - 0.6
+        - - '5'
+          - top
+          - -0.95
+          - 1.1
+          - 0.355
+          - 0.6
+      package_marking:
+        datasheet_page: 19
+        evidence_note: Microchip DS20001984H page 19 specifies KD followed by a variable
+          two-character traceability code; variable characters are omitted from the
+          illustration.
+        template_part_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_tps76333dbvr
+        text: KD
+      part_id: U1
       part_number_digikey: MCP73831T-2ACI/OTTR-ND
       part_number_jlcpcb: C424093
       part_number_lcsc: C424093
       part_number_manufacturer: MCP73831T-2ACI/OT
       part_page:
         datasheet_path: data/datasheet.pdf
-        diagrams: []
-        file_previews: []
+        diagrams:
+        - png: data/working_svg_assembly.png
+          preview: data/working_svg_assembly_300.png
+          svg: data/working_svg_assembly.svg
+          title: Assembly
+        - png: data/working_svg_assembly_pins.png
+          preview: data/working_svg_assembly_pins_300.png
+          svg: data/working_svg_assembly_pins.svg
+          title: Assembly pinout
+        - png: data/working_svg_outline.png
+          preview: data/working_svg_outline_300.png
+          svg: data/working_svg_outline.svg
+          title: Outline
+        - png: data/working_svg_part_id.png
+          preview: data/working_svg_part_id_300.png
+          svg: data/working_svg_part_id.svg
+          title: Part ID
+        - png: data/working_svg_md5_6_alpha.png
+          preview: data/working_svg_md5_6_alpha_300.png
+          svg: data/working_svg_md5_6_alpha.svg
+          title: MD5 alpha
+        - png: data/working_svg_bip_39_3_word.png
+          preview: data/working_svg_bip_39_3_word_300.png
+          svg: data/working_svg_bip_39_3_word.svg
+          title: BIP 39 words
+        - png: data/working_svg_square.png
+          preview: data/working_svg_square_300.png
+          svg: data/working_svg_square.svg
+          title: Square summary
+        - png: data/working_svg_square_schematic.png
+          preview: data/working_svg_square_schematic_300.png
+          svg: data/working_svg_square_schematic.svg
+          title: Square schematic
+        - png: data/working_svg_dimensioned.png
+          preview: data/working_svg_dimensioned_300.png
+          svg: data/working_svg_dimensioned.svg
+          title: Dimensions
+        - png: data/working_svg_dimensioned_titles.png
+          preview: data/working_svg_dimensioned_titles_300.png
+          svg: data/working_svg_dimensioned_titles.svg
+          title: Dimensions with labels
+        file_previews:
+        - preview: data/working_svg_square_pins_300.png
+          title: Pinout drawing
+        - preview: data/working_svg_assembly_300.png
+          title: Assembly
+        - preview: data/working_svg_assembly_pins_300.png
+          title: Assembly pinout
+        - preview: data/working_svg_outline_300.png
+          title: Outline
+        - preview: data/working_svg_part_id_300.png
+          title: Part ID
+        - preview: data/working_svg_md5_6_alpha_300.png
+          title: MD5 alpha
+        - preview: data/working_svg_bip_39_3_word_300.png
+          title: BIP 39 words
+        - preview: data/working_svg_square_300.png
+          title: Square summary
+        - preview: data/working_svg_square_schematic_300.png
+          title: Square schematic
+        - preview: data/working_svg_dimensioned_300.png
+          title: Dimensions
+        - preview: data/working_svg_dimensioned_titles_300.png
+          title: Dimensions with labels
         has_datasheet: true
         identifiers:
         - title: Manufacturer part number
@@ -269,7 +435,11 @@ oomlout_ai_roboclick_3:
         - title: DigiKey
           url: https://www.digikey.com/en/products/result?keywords=MCP73831T-2ACI/OTTR-ND
           value: MCP73831T-2ACI/OTTR-ND
-        main_image: {}
+        main_image:
+          png: data/working_svg_square_pins.png
+          preview: data/working_svg_square_pins_300.png
+          svg: data/working_svg_square_pins.svg
+          title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/battery_charger_ic/sot_23_5/microchip/README.md
         oomp_id: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
         pins:
@@ -347,6 +517,159 @@ oomlout_ai_roboclick_3:
       product_url: https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ACI-OT/964301
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
       regenerate_pngs: false
+      svg_details:
+      - filename_extra: assembly
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly
+        write_yaml: false
+      - filename_extra: assembly_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly_pins
+        write_yaml: false
+      - filename_extra: outline
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_outline
+        write_yaml: false
+      - filename_extra: part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_part_id
+        write_yaml: false
+      - filename_extra: md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_md5_6_alpha
+        write_yaml: false
+      - filename_extra: bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_bip_39_3_word
+        write_yaml: false
+      - filename_extra: square
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square
+        write_yaml: false
+      - filename_extra: square_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_pins
+        write_yaml: false
+      - filename_extra: square_schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_schematic
+        write_yaml: false
+      - filename_extra: dimensioned
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned
+        write_yaml: false
+      - filename_extra: dimensioned_titles
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned_titles
+        write_yaml: false
+      - filename_extra: schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic
+        write_yaml: false
+      - filename_extra: schematic_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_pins
+        write_yaml: false
+      - filename_extra: schematic_part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_part_id
+        write_yaml: false
+      - filename_extra: schematic_md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_md5_6_alpha
+        write_yaml: false
+      - filename_extra: schematic_bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_bip_39_3_word
+        write_yaml: false
       taxonomy_1: electronic
       taxonomy_10: ''
       taxonomy_11: ''
@@ -367,12 +690,13 @@ oomlout_ai_roboclick_3:
     dict_data_files: {}
     dict_data_files_exists:
       intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -398,7 +722,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -412,14 +736,121 @@ oomlout_ai_roboclick_5:
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
+package_drawing:
+  body:
+  - 2.9
+  - 1.6
+  overall:
+  - 2.9
+  - 2.8
+  pins:
+  - - '1'
+    - bottom
+    - -0.95
+    - -1.1
+    - 0.355
+    - 0.6
+  - - '2'
+    - bottom
+    - 0
+    - -1.1
+    - 0.355
+    - 0.6
+  - - '3'
+    - bottom
+    - 0.95
+    - -1.1
+    - 0.355
+    - 0.6
+  - - '4'
+    - top
+    - 0.95
+    - 1.1
+    - 0.355
+    - 0.6
+  - - '5'
+    - top
+    - -0.95
+    - 1.1
+    - 0.355
+    - 0.6
+package_marking:
+  datasheet_page: 19
+  evidence_note: Microchip DS20001984H page 19 specifies KD followed by a variable
+    two-character traceability code; variable characters are omitted from the illustration.
+  template_part_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_tps76333dbvr
+  text: KD
+part_id: U1
 part_number_digikey: MCP73831T-2ACI/OTTR-ND
 part_number_jlcpcb: C424093
 part_number_lcsc: C424093
 part_number_manufacturer: MCP73831T-2ACI/OT
 part_page:
   datasheet_path: data/datasheet.pdf
-  diagrams: []
-  file_previews: []
+  diagrams:
+  - png: data/working_svg_assembly.png
+    preview: data/working_svg_assembly_300.png
+    svg: data/working_svg_assembly.svg
+    title: Assembly
+  - png: data/working_svg_assembly_pins.png
+    preview: data/working_svg_assembly_pins_300.png
+    svg: data/working_svg_assembly_pins.svg
+    title: Assembly pinout
+  - png: data/working_svg_outline.png
+    preview: data/working_svg_outline_300.png
+    svg: data/working_svg_outline.svg
+    title: Outline
+  - png: data/working_svg_part_id.png
+    preview: data/working_svg_part_id_300.png
+    svg: data/working_svg_part_id.svg
+    title: Part ID
+  - png: data/working_svg_md5_6_alpha.png
+    preview: data/working_svg_md5_6_alpha_300.png
+    svg: data/working_svg_md5_6_alpha.svg
+    title: MD5 alpha
+  - png: data/working_svg_bip_39_3_word.png
+    preview: data/working_svg_bip_39_3_word_300.png
+    svg: data/working_svg_bip_39_3_word.svg
+    title: BIP 39 words
+  - png: data/working_svg_square.png
+    preview: data/working_svg_square_300.png
+    svg: data/working_svg_square.svg
+    title: Square summary
+  - png: data/working_svg_square_schematic.png
+    preview: data/working_svg_square_schematic_300.png
+    svg: data/working_svg_square_schematic.svg
+    title: Square schematic
+  - png: data/working_svg_dimensioned.png
+    preview: data/working_svg_dimensioned_300.png
+    svg: data/working_svg_dimensioned.svg
+    title: Dimensions
+  - png: data/working_svg_dimensioned_titles.png
+    preview: data/working_svg_dimensioned_titles_300.png
+    svg: data/working_svg_dimensioned_titles.svg
+    title: Dimensions with labels
+  file_previews:
+  - preview: data/working_svg_square_pins_300.png
+    title: Pinout drawing
+  - preview: data/working_svg_assembly_300.png
+    title: Assembly
+  - preview: data/working_svg_assembly_pins_300.png
+    title: Assembly pinout
+  - preview: data/working_svg_outline_300.png
+    title: Outline
+  - preview: data/working_svg_part_id_300.png
+    title: Part ID
+  - preview: data/working_svg_md5_6_alpha_300.png
+    title: MD5 alpha
+  - preview: data/working_svg_bip_39_3_word_300.png
+    title: BIP 39 words
+  - preview: data/working_svg_square_300.png
+    title: Square summary
+  - preview: data/working_svg_square_schematic_300.png
+    title: Square schematic
+  - preview: data/working_svg_dimensioned_300.png
+    title: Dimensions
+  - preview: data/working_svg_dimensioned_titles_300.png
+    title: Dimensions with labels
   has_datasheet: true
   identifiers:
   - title: Manufacturer part number
@@ -434,7 +865,11 @@ part_page:
   - title: DigiKey
     url: https://www.digikey.com/en/products/result?keywords=MCP73831T-2ACI/OTTR-ND
     value: MCP73831T-2ACI/OTTR-ND
-  main_image: {}
+  main_image:
+    png: data/working_svg_square_pins.png
+    preview: data/working_svg_square_pins_300.png
+    svg: data/working_svg_square_pins.svg
+    title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/battery_charger_ic/sot_23_5/microchip/README.md
   oomp_id: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
   pins:
@@ -512,6 +947,159 @@ procurement_notes: The T suffix specifies tape and reel. Voltage code 2 selects 
 product_url: https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ACI-OT/964301
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
 regenerate_pngs: false
+svg_details:
+- filename_extra: assembly
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly
+  write_yaml: false
+- filename_extra: assembly_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly_pins
+  write_yaml: false
+- filename_extra: outline
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_outline
+  write_yaml: false
+- filename_extra: part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_part_id
+  write_yaml: false
+- filename_extra: md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_md5_6_alpha
+  write_yaml: false
+- filename_extra: bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_bip_39_3_word
+  write_yaml: false
+- filename_extra: square
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square
+  write_yaml: false
+- filename_extra: square_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_pins
+  write_yaml: false
+- filename_extra: square_schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_schematic
+  write_yaml: false
+- filename_extra: dimensioned
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned
+  write_yaml: false
+- filename_extra: dimensioned_titles
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned_titles
+  write_yaml: false
+- filename_extra: schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic
+  write_yaml: false
+- filename_extra: schematic_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_pins
+  write_yaml: false
+- filename_extra: schematic_part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_part_id
+  write_yaml: false
+- filename_extra: schematic_md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_md5_6_alpha
+  write_yaml: false
+- filename_extra: schematic_bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_bip_39_3_word
+  write_yaml: false
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -627,9 +1215,17 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: KD
+  description: KiCad SOT-23-5 model is scaled to the 1.45 mm maximum height; body
+    colour, finish and marking placement are illustrative. Fixed KD product code is
+    documented; the variable two-character traceability code is omitted. Font, ink
+    and placement are illustrative.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp

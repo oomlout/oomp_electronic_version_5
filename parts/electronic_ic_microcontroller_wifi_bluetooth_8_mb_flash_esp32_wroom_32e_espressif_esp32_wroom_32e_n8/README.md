@@ -5,7 +5,10 @@
 IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E is an OOMP electronic ic definition. It uses the esp32 wroom 32e package or form factor. Its nominal drawing size is 18.0 &#x00D7; 25.5 mm. The definition includes 39 documented pins.
 
 
+
+
 ![IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E studio render](data/display_render/render.png)
+
 
 Display-only KiCad RF module with assigned dark PCB, gold contacts and metallic shield; antenna trace detail and shield printing are illustrative. Model and text are not a verified production image or mechanical model. Illustrative family label on shield; actual typography, placement, production marks, logos and certifications are not verified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | esp32 wroom 32e |
 | Nominal size | 18.0 &#x00D7; 25.5 mm |
 | Documented pins | 39 |
+
 
 
 ## Classification

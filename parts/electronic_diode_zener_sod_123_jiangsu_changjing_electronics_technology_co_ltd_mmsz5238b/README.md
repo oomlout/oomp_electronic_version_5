@@ -5,7 +5,10 @@
 Diode MMSZ5238B SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Diode MMSZ5238B SOD-123 studio render](data/display_render/render.png)
+
 
 KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall; cathode band is on the pin-1 side. No local dimensioned drawing is available. The source dimensions 10 x 5 mm appear to be placeholders and no footprint is selected. Fine details are approximate; not manufacturing CAD or a footprint. F3 is an illustrative different-manufacturer JCST example; the JSCJ factory marking is not confirmed. Typeface, placement and finish are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Diode |
 | Package / style | sod 123 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

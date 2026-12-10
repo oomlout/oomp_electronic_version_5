@@ -1,0 +1,13 @@
+# KiCad assets: electronic_capacitor_0603_110_pico_farad
+
+- [Symbol](electronic_capacitor_0603_110_pico_farad.kicad_sym) — `Device:C`
+- [Machine Solder](machine_solder/electronic_capacitor_0603_110_pico_farad.kicad_mod) — `Capacitor_SMD:C_0603_1608Metric`
+- [Hand Solder](hand_solder/electronic_capacitor_0603_110_pico_farad.kicad_mod) — `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder`
+
+## Review
+
+All three assets are available.
+
+Silkscreen code: `1VDF0`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

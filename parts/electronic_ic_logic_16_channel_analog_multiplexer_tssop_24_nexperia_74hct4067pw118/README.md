@@ -5,7 +5,10 @@
 IC 74HCT4067PW,118 TSSOP 24 is an OOMP electronic ic definition. It uses the tssop 24 package or form factor. Its nominal drawing size is 7.8 &#x00D7; 4.4 mm. The definition includes 24 documented pins.
 
 
+
+
 ![IC 74HCT4067PW,118 TSSOP 24 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-24 model is 0.97 mm high, below Nexperia SOT355-1 1.2 mm maximum. Catalogue omits manufacturer field, height and footprint; this is not a verified PCB footprint. Nexperia lists HCT4067 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 24 |
 | Nominal size | 7.8 &#x00D7; 4.4 mm |
 | Documented pins | 24 |
+
 
 
 ## Classification

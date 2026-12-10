@@ -22,6 +22,7 @@ Connector JST Ph S2B-PH-SM4-TB is an OOMP electronic connector definition. It us
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -21,6 +21,7 @@ Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. 
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
 
+
 ## Classification
 
 | Level | Value |

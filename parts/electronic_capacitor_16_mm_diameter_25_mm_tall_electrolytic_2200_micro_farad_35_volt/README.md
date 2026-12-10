@@ -5,7 +5,10 @@
 Capacitor 2200 uF 35 V Electrolytic 16 mm diameter x 25 mm tall is an OOMP electronic capacitor definition. It uses the 16 mm diameter 25 mm tall package or form factor. Its nominal drawing size is 16.0 &#x00D7; 16.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 2200 uF 35 V Electrolytic 16 mm diameter x 25 mm tall studio render](data/display_render/render.png)
+
 
 Illustrative KiCad radial model with the straight sleeve extended to 25 mm, leaving ends and leads unchanged. The black sleeve and white printing follow the manufacturer code; stripe, shades and finish are illustrative. Supplier temperature information conflicts with the source record. Value, voltage and series text are illustrative; exact typography and production artwork are unverified.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | Package / style | 16 mm diameter 25 mm tall |
 | Nominal size | 16.0 &#x00D7; 16.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

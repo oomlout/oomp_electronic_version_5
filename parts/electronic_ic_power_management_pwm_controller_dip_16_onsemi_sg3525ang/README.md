@@ -5,7 +5,10 @@
 IC SG3525ANG DIP 16 is an OOMP electronic ic definition. It uses the dip 16 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SG3525ANG DIP 16 studio render](data/display_render/render.png)
+
 
 Generic KiCad DIP-16 model has 19.177 mm overall length and 6.98 mm overall height including projecting pins. Source 10 x 5 mm dimensions are generic and conflict with onsemi body range 18.80-19.55 x 6.35-6.85 mm. The manufacturer drawing was text-extracted but not visually confirmed. Display only, not a verified footprint or mechanical model. SG3525AN is the fixed marking shown in the manufacturer diagram. Typeface, orientation and placement are illustrative; variable assembly, lot and date codes are omitted. The diagram has not been visually confirmed.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 16 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

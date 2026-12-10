@@ -5,7 +5,10 @@
 Diode US1M SMA is an OOMP electronic diode definition. It uses the sma package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Diode US1M SMA studio render](data/display_render/render.png)
+
 
 KiCad SMA model has 5.0 x 2.7 x 2.22 mm bounds and cathode band; its body is about 0.06 mm longer than the drawing maximum. Source 10 x 5 mm dimensions conflict with the drawing. US1M lettering is illustrative because the manufacturer marking code is not established. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative US1M identifier; the manufacturer drawing does not establish a physical text marking.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Diode |
 | Package / style | sma |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

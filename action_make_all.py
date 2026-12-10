@@ -10,11 +10,16 @@ import sys
 def main(**kwargs):
 
     part_id = kwargs.pop("part_id", None)
+    defer_kicad_package = kwargs.pop("defer_kicad_package", False)
+    defer_navigation = kwargs.pop("defer_navigation", False)
+    if (defer_kicad_package or defer_navigation) and not part_id:
+        raise ValueError("Deferred shared outputs require --part")
     if part_id:
         # Use the same populate, enrichment and Roboclick build actions as the
         # full run, limited to one exact part and without touching other parts.
         from action_generate import generate
-        generate(part_id, exact=True)
+        generate(part_id, exact=True, package_kicad=not defer_kicad_package,
+                 update_navigation=not defer_navigation)
         return
 
     if False:
@@ -85,6 +90,8 @@ def run_with_log():
 def cli():
     parser = argparse.ArgumentParser(description='Run the full OOMP build, or one exact part through its build pipeline.')
     parser.add_argument('--part', dest='part_id', help='Build only this exact OOMP part ID')
+    parser.add_argument('--defer-kicad-package', action='store_true', help='For a batch, defer shared KiCad library packaging; follow the final packaging and verification instructions in kicad_agents/ASTRA_PART_INTAKE.md')
+    parser.add_argument('--defer-navigation', action='store_true', help='For a batch, defer navigation generation; follow the final verification instructions in kicad_agents/ASTRA_PART_INTAKE.md')
     main(**vars(parser.parse_args()))
 
 

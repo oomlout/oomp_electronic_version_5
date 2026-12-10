@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 4 pin is an OO
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

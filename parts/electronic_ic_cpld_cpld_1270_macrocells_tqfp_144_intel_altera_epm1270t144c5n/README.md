@@ -5,7 +5,10 @@
 IC EPM1270T144C5N TQFP 144 is an OOMP electronic ic definition. It uses the tqfp 144 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC EPM1270T144C5N TQFP 144 studio render](data/display_render/render.png)
+
 
 KiCad TQFP-144 display has 22 x 22 mm overall span. Its 1.10 mm source height is vertically scaled to 1.54 mm, giving 1.40 mm body thickness and 0.14 mm clearance; the catalogue 10 x 5 mm dimensions are generic. Altera drawing was not visually confirmed. Display is not a verified footprint or mechanical model. EPM1270T144C5N is an illustrative identifier; exact physical marking is unverified. Typeface, orientation, placement and omitted logo and production codes are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tqfp 144 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

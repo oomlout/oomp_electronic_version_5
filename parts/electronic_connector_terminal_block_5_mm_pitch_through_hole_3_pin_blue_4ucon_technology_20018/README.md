@@ -22,6 +22,7 @@ Connector Terminal Block 20018 is an OOMP electronic connector definition. It us
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

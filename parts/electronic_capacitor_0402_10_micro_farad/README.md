@@ -5,7 +5,10 @@
 Capacitor 10 uF 0402 is an OOMP electronic capacitor definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm.
 
 
+
+
 ![Capacitor 10 uF 0402 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal 0402 MLCC geometry matches the selected Samsung part dimensions; ceramic colour and metallic terminations are illustrative. The source record lacks electrical fields; ratings were checked against the manufacturer page. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Capacitor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
 
 
 ## Classification

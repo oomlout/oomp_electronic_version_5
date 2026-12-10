@@ -22,6 +22,7 @@ Connector Terminal Block 19712 is an OOMP electronic connector definition. It us
 | Documented pins | 18 |
 
 
+
 ## Classification
 
 | Level | Value |

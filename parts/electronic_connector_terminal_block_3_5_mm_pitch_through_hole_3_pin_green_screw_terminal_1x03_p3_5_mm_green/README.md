@@ -22,6 +22,7 @@ Generic 3.5 mm 3-position green terminal block is an OOMP electronic connector d
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 Transistor 2SC1623(RANGE:300-400) SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor 2SC1623(RANGE:300-400) SOT 23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local linked PDF is JCST rather than JSCJ; both manufacturer sheets give overlapping L6 and L7 gain ranges. L6 is illustrative, not a verified source grade. Appearance is illustrative, not a verified mechanical model or footprint. L6 is a chosen illustrative 2SC1623 family grade; the source 300-400 range overlaps both L6 and L7 and does not determine its actual marking. Exact orderable, typeface, placement and variable details remain unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 1.3 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

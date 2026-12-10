@@ -5,7 +5,10 @@
 IC SN74CB3Q3257DBQR SSOP 16 4 4MM is an OOMP electronic ic definition. It uses the ssop 16 4 4mm package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SN74CB3Q3257DBQR SSOP 16 4 4MM studio render](data/display_render/render.png)
+
 
 TI identifies DBQ16 with 3.9 x 4.9 mm nominal body and 0.635 mm pitch. KiCad 6.0 x 4.9 x 1.85 mm model is scaled to 1.65 mm height because TI specifies 1.75 mm maximum. Catalogue name says 4.4 mm and its source dimensions 10 x 5 mm conflict with TI. Not a verified mechanical model or footprint. TI lists BU257 as the device marking for SN74CB3Q3257DBQR. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | ssop 16 4 4mm |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 is an OOMP electronic ic definition. It uses the sot 223 4 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 7.0 mm. The definition includes 4 documented pins.
 
 
+
+
 ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 studio render](data/display_render/render.png)
+
 
 KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Manufacturer ST is inferred from the ID; exact orderable is unspecified. The source package drawing incorrectly shows two small leads on each side, unlike the ST drawing with three leads and a tab. Pin marker and appearance are illustrative. Not a verified mechanical model or footprint. LD1117 and 3.3 are illustrative family and voltage identifiers; exact physical marking and production characters are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 223 4 |
 | Nominal size | 6.5 &#x00D7; 7.0 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification

@@ -22,6 +22,7 @@ Diode PESD0402 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

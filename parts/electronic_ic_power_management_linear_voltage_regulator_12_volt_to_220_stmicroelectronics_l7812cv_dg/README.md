@@ -5,7 +5,10 @@
 IC L7812CV-DG TO 220 is an OOMP electronic ic definition. It uses the to 220 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC L7812CV-DG TO 220 studio render](data/display_render/render.png)
+
 
 The generic KiCad TO-220-3 model is laid face-up for display. ST lists L7812CV-DG as dual-gauge TO-220; the model does not establish matching lead gauge. Overall bounds include straight leads. Not a verified mechanical model or footprint. L7812CV is an illustrative family identifier; the physical marking of L7812CV-DG is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | to 220 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

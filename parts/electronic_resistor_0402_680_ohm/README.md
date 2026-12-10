@@ -5,7 +5,10 @@
 Resistor 680 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm.
 
 
+
+
 ![Resistor 680 Ohm 0402 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. YAGEO documents RC0402 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
 
 
 ## Classification

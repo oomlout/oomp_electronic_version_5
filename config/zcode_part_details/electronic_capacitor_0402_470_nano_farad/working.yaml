@@ -1,0 +1,43 @@
+taxonomy_2: "capacitor"
+taxonomy_3: "0402"
+taxonomy_4: "470_nano_farad"
+manufacturer: "KEMET"
+part_number_manufacturer: "C0402C474K9PACTU"
+product_url: "https://www.findchips.com/search/C0402C474K9PACTU"
+datasheet_url: "https://search.kemet.com/component-documentation/download/datasheet/C1210C107M9PACTU.pdf"
+datasheet_note: >-
+  KEMET C1006_X5R (2026-09-07). Page 1 decodes 474 (470 nF), K ±10%, 9 6.3 V,
+  P X5R and matte-tin terminations. Page 2 states TU is unmarked, gives 0402 dimensions
+  and specifies reflow only; page 5 lists the 0.47 µF 6.3 V 0402 option with BB
+  thickness, and page 7 gives BB as 0.50 ±0.05 mm. Page 3 gives the temperature range.
+electrical:
+  capacitance: "470 nF"
+  tolerance: "±10%"
+  rated_voltage: "6.3 V DC"
+  dielectric: "X5R"
+  operating_temperature: "-55 to +85 °C"
+  polarized: false
+procurement_notes: "TU denotes unmarked parts on a seven-inch reel."
+dimensions_mm:
+  length: 1.0
+  width: 0.5
+  height: 0.5
+  maximum_height: 0.55
+pins:
+  pin_1: {number: "1", name: "Terminal 1", type: "passive"}
+  pin_2: {number: "2", name: "Terminal 2", type: "passive"}
+kicad:
+  symbol: "Device:C"
+  machine_solder: "Capacitor_SMD:C_0402_1005Metric"
+diagram_evidence: "KEMET C1006_X5R pp. 2, 5 and 7 provide dimensions and two nonpolar terminals. The inspected Device:C symbol and reflow footprint have matching passive contacts; p. 2 specifies reflow only."
+package_marking:
+  text: ""
+  datasheet_page: 2
+  evidence_note: "KEMET C1006_X5R p. 2 defines TU as a seven-inch reel containing unmarked parts. Body colour and finish are illustrative."
+  template_part_id: electronic_capacitor_0402_100_pico_farad
+drawing_handoff:
+  package_reference: "KEMET C1006_X5R pp. 2, 5 and 7: 0402 dimensions, 470 nF selection and BB thickness."
+  dimensions: "Length 1.00 ±0.05 mm, width 0.50 ±0.05 mm, thickness 0.50 ±0.05 mm, end bandwidth 0.30 ±0.10 mm, minimum separation 0.30 mm."
+  terminals: "Two interchangeable nonpolar surface-mount end terminations, matte tin."
+  model_reference: "Installed KiCad Capacitor_SMD:C_0402_1005Metric references Capacitor_SMD.3dshapes/C_0402_1005Metric.step."
+

@@ -22,6 +22,7 @@ Sensor Module U Blox Neo F10N GNSS is an OOMP electronic sensor definition. It u
 | Documented pins | 24 |
 
 
+
 ## Classification
 
 | Level | Value |

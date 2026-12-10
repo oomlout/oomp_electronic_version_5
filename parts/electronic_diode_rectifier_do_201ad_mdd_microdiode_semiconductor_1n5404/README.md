@@ -5,7 +5,18 @@
 Diode 1N5404 DO-201AD is an OOMP electronic diode definition. It uses the do 201ad package or form factor. Its nominal drawing size is 9.5 &#x00D7; 5.5 mm. The definition includes 2 documented pins.
 
 
-![Diode 1N5404 DO-201AD pinout](data/working_svg_square_pins.svg)
+
+
+![Diode 1N5404 DO-201AD on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+KiCad DO-201AD model has bent leads at 12.70 mm pitch; manufacturer drawing shows straight leads. Model width is 5.22 mm, within the drawing body diameter range. Source 4 mm height is not the specified body diameter. Display illustration only; not manufacturer CAD or PCB footprint. MDD and 1N5404 are documented marking text; logo styling, typography and placement are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-201AD_P12.70mm_Horizontal.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -20,6 +31,7 @@ Diode 1N5404 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 | Package / style | do 201ad |
 | Nominal size | 9.5 &#x00D7; 5.5 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification
@@ -96,6 +108,8 @@ Diode 1N5404 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -129,6 +143,8 @@ Diode 1N5404 DO-201AD is an OOMP electronic diode definition. It uses the do 201
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_rectifier_do_201ad_mdd_microdiode_semiconductor_1n5404.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

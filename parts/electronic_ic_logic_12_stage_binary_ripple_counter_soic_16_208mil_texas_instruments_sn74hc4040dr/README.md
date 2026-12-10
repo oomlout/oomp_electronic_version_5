@@ -5,7 +5,10 @@
 IC SN74HC4040DR SOIC 16 208MIL is an OOMP electronic ic definition. It uses the soic 16 208mil package or form factor. Its nominal drawing size is 6.2 &#x00D7; 5.3 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC SN74HC4040DR SOIC 16 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-16 model depicts TI SN74HC4040DR: TI specifies D0016A with 1.75 mm maximum height. The catalogue currently specifies an incompatible SSOP footprint and dimensions; this unresolved source conflict means the image is not a verified PCB footprint. Texas Instruments lists HC4040 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 16 208mil |
 | Nominal size | 6.2 &#x00D7; 5.3 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

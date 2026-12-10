@@ -5,7 +5,10 @@
 IC Microcontroller STM32 LQFP_48 is an OOMP electronic ic definition. It uses the lqfp 48 package or form factor. Its nominal drawing size is 9.7 &#x00D7; 9.7 mm. The definition includes 48 documented pins.
 
 
+
+
 ![IC Microcontroller STM32 LQFP_48 studio render](data/display_render/render.png)
+
 
 KiCad LQFP-48 model has a 7 x 7 mm body, 9 x 9 mm nominal lead span, 1.5 mm overall height and 0.5 mm pitch. ST and the family are inferred from the catalogue ID; Tx is a wildcard, not a confirmed exact orderable. The source lists 9.7 x 9.7 mm dimensions without a clear reference, which differs from the nominal lead span. Not a verified mechanical model or footprint. STM32F103C8 is an illustrative family identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | lqfp 48 |
 | Nominal size | 9.7 &#x00D7; 9.7 mm |
 | Documented pins | 48 |
+
 
 
 ## Classification

@@ -21,6 +21,7 @@ Heatsink 23X16X20mm 23 16 20 is an OOMP electronic heatsink definition. It uses 
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

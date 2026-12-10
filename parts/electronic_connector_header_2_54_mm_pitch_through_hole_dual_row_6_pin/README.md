@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through-hole dual row 6 pin is an OOMP electronic
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

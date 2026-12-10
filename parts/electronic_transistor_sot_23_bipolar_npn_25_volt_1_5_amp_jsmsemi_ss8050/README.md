@@ -5,7 +5,10 @@
 Transistor SS8050 SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.4 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor SS8050 SOT 23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm to fit the datasheet drawing; the source SOT-23W footprint is retained unchanged. Surface finish and fine details are illustrative, not verified manufacturing CAD. The local JSMICRO datasheet illustrates Y1 on SS8050; exact typeface, placement and additional production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.4 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

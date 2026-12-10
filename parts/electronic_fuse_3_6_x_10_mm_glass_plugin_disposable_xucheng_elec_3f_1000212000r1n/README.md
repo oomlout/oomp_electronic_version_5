@@ -21,6 +21,7 @@ Fuse 3F.1000212000R1N 3 6 X 10 MM GLASS PLUGIN is an OOMP electronic fuse defini
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

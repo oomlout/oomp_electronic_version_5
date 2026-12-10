@@ -22,6 +22,7 @@ Connector JST Ph B16B-PH-SM4-TB is an OOMP electronic connector definition. It u
 | Documented pins | 16 |
 
 
+
 ## Classification
 
 | Level | Value |

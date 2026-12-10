@@ -25,6 +25,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 | Documented pins | 1 |
 
 
+
 ## Classification
 
 | Level | Value |

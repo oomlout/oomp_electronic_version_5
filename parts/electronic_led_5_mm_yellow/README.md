@@ -21,6 +21,7 @@ LED Yellow 5_MM is an OOMP electronic led definition. It uses the 5 mm package o
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

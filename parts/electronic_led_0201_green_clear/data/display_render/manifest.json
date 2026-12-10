@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_0201_green_clear",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "meihua_0201",
+    "represented_manufacturer": "MEIHUA (representative example)",
+    "represented_mpn": "MHT126UGCT (LCSC C55613447)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_meihua_0201.py",
+      "sha256": "9b5baea93d7d398f764f07d3c26dcadb1899995d5368236982874b85319ed4d2",
+      "source_url": "https://www.lcsc.com/product-detail/C55613447.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        0.57,
+        0.32,
+        0.39
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_GENERIC_0201_GREEN_CLEAR_RESEARCH.md",
+        "sha256": "9ba83d69936f526af0a099e4273c10185cb8a7627d223b39ba8bf5fba070abff",
+        "document": "MEIHUA MHT126UGCT specification, pages 2 and 3",
+        "source_record": "parts_source/electronic_led_0201_green_clear/working.yaml"
+      },
+      "appearance_status": "No printed top marking is shown; the underside anode terminal is chamfered."
+    },
+    "appearance_status": "Drawing-based 0.57 x 0.32 x 0.39 mm green-emitting LED, unpowered with clear planar lens with no top polarity marking, and a chamfered underside anode contact. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "22852a1ec46a68ed49af9ee879e883b2a87ec8e23729c6e7b65f65fa5c22c16b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "03956625378358852d98c76e9898dfbeb11ade0d0f108685f75fcac3f4211b7d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_meihua_0201.py",
+    "sha256": "9b5baea93d7d398f764f07d3c26dcadb1899995d5368236982874b85319ed4d2",
+    "actual_bounds_mm": [
+      0.57,
+      0.32,
+      0.39
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 64,
+    "source_header": "\"\"\"Drawing-based MEIHUA MHT126CRCT 0201 LED display geometry.\"\"\"\nfrom collections import defaultdict\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid 0201 geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.002, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n    add('ceramic', cq.Workplane('XY').box(.57, .32, .11).translate((0, 0, .065)).val())\n    add('termination', cq.Workplane('XY').box(.18, .2, .01).translate((-.175, 0, .005)).val())\n    terminal=cq.Workplane('XY').polyline([(.085,-.06),(.125,-.1),(.265,-.1),(.265,.1),(.085,.1)]).close().extrude(.01).val()\n    add('termination', terminal)\n    add('termination', cq.Workplane('XY').box(.12, .08, .006).translate((0, 0, .123)).val())\n    add('coating', cq.Workplane('XY').box(.57, .32, .27).translate((0, 0, .255)).val())\n    return dict(groups), np.array([-.285, -.16, 0.]), np.array([.285, .16, .39]), {'drawing_based': 1}\n",
+    "generator_sha256": "9b5baea93d7d398f764f07d3c26dcadb1899995d5368236982874b85319ed4d2",
+    "adapter_sha256": "d0ad4e62c9e0fc8d3f2fa5ebf272abfc7e8fe93dbc63e051561ed8085e1e61f8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9ba83d69936f526af0a099e4273c10185cb8a7627d223b39ba8bf5fba070abff"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 482.62,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 0.57,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "65b45adb4628cb7d033311a23f105c019626c6165590e610bc54a9bf7b717a15",
+      "bytes": 135125
+    },
+    "preview.webp": {
+      "sha256": "73e4226136fa6f8c3aeaa9118a8cc5bd61c30d574b913fdde46fb9845d9faa54",
+      "bytes": 3586
+    }
+  }
+}

@@ -5,7 +5,10 @@
 IC SN74HC04NSR SOIC 14 208MIL is an OOMP electronic ic definition. It uses the soic 14 208mil package or form factor. Its nominal drawing size is 6.2 &#x00D7; 5.3 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC SN74HC04NSR SOIC 14 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative procedural SOP-14 model with 1.27 mm pitch and 10.3 x 5.3 mm nominal body from TI. Catalogue incorrectly specifies 6.2 x 5.3 mm SSOP and 0.65 mm pitch footprint. Lead profile and pin-one dot are approximate; not a verified mechanical model or footprint. TI lists HC04 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Package / style | soic 14 208mil |
 | Nominal size | 6.2 &#x00D7; 5.3 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

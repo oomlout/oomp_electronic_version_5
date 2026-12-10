@@ -21,6 +21,7 @@ Connector Idc Box Header 2.54-2*5P2.54 mm pitch 2&#x00D7;5 pin IDC box header is
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

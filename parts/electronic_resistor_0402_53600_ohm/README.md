@@ -5,7 +5,10 @@
 Resistor 53600 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm.
 
 
+
+
 ![Resistor 53600 Ohm 0402 studio render](data/display_render/render.png)
+
 
 Illustrates Yageo RC0402FR-0753K6L, a 1% example; this generic entry has no selected manufacturer or tolerance. KiCad geometry and materials are illustrative. Yageo RC0402 bodies are unmarked. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
 
 
 ## Classification

@@ -21,6 +21,7 @@ Mounting Hole 1.2 mm x 2.4 mm Slot Unplated is an OOMP mechanical mounting hole 
 | Nominal size | 1.2 &#x00D7; 2.4 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -22,6 +22,7 @@ Switch HAM-10LWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 | Documented pins | 20 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 Resistor 100 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 100 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 Selected CCO part is 5 W despite the legacy quarter-watt ID. The generic 25 &#x00D7; 9 mm KiCad body is longer and narrower than the listed 22 &#x00D7; 9.5 mm body; its formed leads are 27.94 mm apart. The existing smaller footprint and dimensions need review. Body finish is illustrative. Illustrative value and power text; the exact factory marking, font and placement are unverified.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

@@ -22,6 +22,7 @@ Connector Terminal Block 5 mm pitch through-hole 4 pin Screw Terminal 1X04 P5 Mm
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

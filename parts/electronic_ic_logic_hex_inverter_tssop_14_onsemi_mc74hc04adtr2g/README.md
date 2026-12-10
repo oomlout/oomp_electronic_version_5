@@ -5,7 +5,10 @@
 IC MC74HC04ADTR2G TSSOP 14 is an OOMP electronic ic definition. It uses the tssop 14 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC MC74HC04ADTR2G TSSOP 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-14 model measures 1.0 mm high; onsemi case 948G drawing title describes 0.95 mm. Catalogue specifies 1.1 mm height and a footprint. Not a verified mechanical model. onsemi lists HC / 04A as a two-line package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

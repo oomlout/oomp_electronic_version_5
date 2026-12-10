@@ -47,6 +47,21 @@ dimensions_mm:
   maximum_height: 0.65
   width: 1.5
 directory: parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+display_render:
+  description: Drawing-based 1.5 x 1.5 x 0.65 mm unpowered RGB LED with translucent
+    cover, four corner terminals and visible chip. Internal shapes, pad materials
+    and wire bonds are simplified; illustration, not manufacturer CAD. No printed
+    code shown; four corner terminals, underside orientation mark and internal chip
+    indicated.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: ''
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.opscoled.com/
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2890035
@@ -120,7 +135,7 @@ oomlout_ai_roboclick_1:
     description: Publish sourced assets and record missing KiCad models.
     file_output: data/intake_assets.yaml
     file_python: kicad_agents/zcode_part_assets.py
-    timeout: '600'
+    timeout: '3600'
   description: Publish the YAML part's verified library assets.
   file_test: ''
   retries_until_complete: 0
@@ -150,6 +165,21 @@ oomlout_ai_roboclick_2:
         maximum_height: 0.65
         width: 1.5
       directory: parts\electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+      display_render:
+        description: Drawing-based 1.5 x 1.5 x 0.65 mm unpowered RGB LED with translucent
+          cover, four corner terminals and visible chip. Internal shapes, pad materials
+          and wire bonds are simplified; illustration, not manufacturer CAD. No printed
+          code shown; four corner terminals, underside orientation mark and internal
+          chip indicated.
+        image: data/display_render/render.png
+        license: Project source; display only
+        marking: ''
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: OOMP drawing-based display illustration
+        model_source: https://www.opscoled.com/
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2890035
@@ -205,7 +235,7 @@ oomlout_ai_roboclick_2:
           description: Publish sourced assets and record missing KiCad models.
           file_output: data/intake_assets.yaml
           file_python: kicad_agents/zcode_part_assets.py
-          timeout: '600'
+          timeout: '3600'
         description: Publish the YAML part's verified library assets.
         file_test: ''
         retries_until_complete: 0
@@ -313,6 +343,7 @@ oomlout_ai_roboclick_2:
     dict_data_files: {}
     dict_data_files_exists:
       intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []

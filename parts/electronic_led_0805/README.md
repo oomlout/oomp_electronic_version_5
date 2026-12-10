@@ -5,7 +5,10 @@
 LED  0805 is an OOMP electronic led definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
 
 
+
+
 ![LED  0805 studio render](data/display_render/render.png)
+
 
 Unlit generic KiCad 0805 LED package; the emitted colour is unspecified. No exact manufacturer, lens appearance or local datasheet is specified. Model bounds are 2 x 1.25 x 1.1 mm; its height is a generic model property, not an exact-part specification. The green orientation region is underneath. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Led |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
 
 
 ## Classification

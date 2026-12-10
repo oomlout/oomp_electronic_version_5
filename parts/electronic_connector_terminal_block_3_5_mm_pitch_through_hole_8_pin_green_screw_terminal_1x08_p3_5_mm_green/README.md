@@ -22,6 +22,7 @@ Generic 3.5 mm 8-position green terminal block is an OOMP electronic connector d
 | Documented pins | 8 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 IC SN74CBTD3384DBR SSOP 24 208MIL is an OOMP electronic ic definition. It uses the ssop 24 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SN74CBTD3384DBR SSOP 24 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SSOP-24 model scaled vertically from 2.1 mm to TI nominal 1.95 mm. Catalogue lists 10 x 5 mm without width reference, height or footprint; TI body nominal is 8.2 x 5.3 mm. This is not a verified mechanical model or footprint. TI lists CC384 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | ssop 24 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 JST XH 10 mm 2-position white housing (XHP-2(10.0)-U) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 14.8 &#x00D7; 7.75 mm.
 
 
+
+
 ![JST XH 10 mm 2-position white housing (XHP-2(10.0)-U) studio render](data/display_render/render.png)
+
 
 Drawing-based XHP-2(10.0)-U housing reference with illustrative natural-white PA 6. Two active openings at 10 mm pitch, with three intermediate positions filled. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -28,6 +31,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Type | Connector |
 | Package / style | jst xh |
 | Nominal size | 14.8 &#x00D7; 7.75 mm |
+
 
 
 ## Classification

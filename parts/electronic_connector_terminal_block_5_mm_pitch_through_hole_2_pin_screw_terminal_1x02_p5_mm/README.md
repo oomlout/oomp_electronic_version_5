@@ -22,6 +22,7 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin Screw Terminal 1X02 P5 Mm
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

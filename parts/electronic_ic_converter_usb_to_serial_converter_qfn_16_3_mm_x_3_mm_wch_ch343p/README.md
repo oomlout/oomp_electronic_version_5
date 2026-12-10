@@ -5,7 +5,10 @@
 IC CH343P QFN 16 3 MM X 3 MM is an OOMP electronic ic definition. It uses the qfn 16 3 mm x 3 mm package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 17 documented pins.
 
 
+
+
 ![IC CH343P QFN 16 3 MM X 3 MM studio render](data/display_render/render.png)
+
 
 KiCad QFN-16 model has 3.0 x 3.0 mm body, 0.77 mm overall height and 0.5 mm pitch. WCH confirms body size and pitch; catalogue manufacturer is missing and WCH is inferred. Manufacturer height and exposed pad details remain unverified. Not a verified mechanical model or footprint. CH343P is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 16 3 mm x 3 mm |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 17 |
+
 
 
 ## Classification

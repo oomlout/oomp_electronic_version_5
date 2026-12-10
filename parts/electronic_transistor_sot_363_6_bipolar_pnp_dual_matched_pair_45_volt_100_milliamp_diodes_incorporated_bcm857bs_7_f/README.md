@@ -5,7 +5,10 @@
 Transistor BCM857BS-7-F SOT 363 6 is an OOMP electronic transistor definition. It uses the sot 363 6 package or form factor. Its nominal drawing size is 2.15 &#x00D7; 2.1 mm. The definition includes 6 documented pins.
 
 
+
+
 ![Transistor BCM857BS-7-F SOT 363 6 studio render](data/display_render/render.png)
+
 
 KiCad SOT-363 2.1 x 2.0 x 1.1 mm model is vertically scaled to 1.0 mm to match the manufacturer drawing. Finish and fine details are illustrative; not a manufacturing model or footprint. The manufacturer specifies M3W; typeface, placement and omitted variable production markings are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 363 6 |
 | Nominal size | 2.15 &#x00D7; 2.1 mm |
 | Documented pins | 6 |
+
 
 
 ## Classification

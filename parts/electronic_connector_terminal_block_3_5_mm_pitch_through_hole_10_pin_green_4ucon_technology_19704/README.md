@@ -22,6 +22,7 @@ Connector Terminal Block 19704 is an OOMP electronic connector definition. It us
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

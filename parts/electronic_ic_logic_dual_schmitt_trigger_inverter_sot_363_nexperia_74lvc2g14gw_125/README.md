@@ -5,7 +5,10 @@
 IC 74LVC2G14GW,125 SOT 363 is an OOMP electronic ic definition. It uses the sot 363 package or form factor. Its nominal drawing size is 2.1 &#x00D7; 2.1 mm. The definition includes 6 documented pins.
 
 
+
+
 ![IC 74LVC2G14GW,125 SOT 363 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOT-363 model, 1.1 mm high; catalogue specifies 1.0 mm and Nexperia drawing permits up to 1.1 mm. Not a verified mechanical model or PCB footprint. Nexperia lists VK for this orderable; typeface, orientation, placement and variable production details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 363 |
 | Nominal size | 2.1 &#x00D7; 2.1 mm |
 | Documented pins | 6 |
+
 
 
 ## Classification

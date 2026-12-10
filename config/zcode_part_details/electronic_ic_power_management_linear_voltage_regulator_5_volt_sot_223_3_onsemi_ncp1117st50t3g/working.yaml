@@ -5,9 +5,17 @@ taxonomy_5: "sot_223_3"
 taxonomy_14: "onsemi"
 taxonomy_15: "ncp1117st50t3g"
 name_readable_override: "onsemi NCP1117ST50T3G fixed 5 V linear regulator"
+manufacturer: "onsemi"
 part_number_manufacturer: "NCP1117ST50T3G"
 datasheet_url: "https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf"
-datasheet_note: "NCP1117/D Rev. 31. Pages 1-2 show the fixed-output pinout. Page 12 lists this exact 5.0 V SOT-223 order code, Pb-free, 4000 per reel."
+datasheet_note: "NCP1117/D Rev. 31. Pages 1–2 show the fixed-output pinout, the electrically connected tab and absolute maximum ratings. Pages 3–4 give electrical characteristics and test conditions; page 12 lists this exact 5.0 V SOT-223 order code, Pb-free, 4000 per reel."
+electrical:
+  output_voltage: "5.0 V nominal; 4.90 to 5.10 V under datasheet full-range test conditions"
+  output_current: "up to 1 A subject to thermal and input-voltage limits"
+  dropout_voltage: "1.20 V maximum at 800 mA"
+  input_voltage_absolute_maximum: "20 V"
+  quiescent_current: "6 mA typical, 10 mA maximum at 15 V input"
+  operating_ambient_temperature: "0 to +125 °C"
 pins:
   pin_1: {number: "1", name: "GND", type: "power_in"}
   pin_2: {number: "2", name: "OUT", type: "power_out"}
@@ -21,6 +29,7 @@ dimensions_mm:
 kicad:
   symbol: "Regulator_Linear:NCP1117-5.0_SOT223"
   machine_solder: "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+diagram_evidence: "onsemi NCP1117/D pp. 1–2 and 17 establish pin functions, output tab, nominal SOT-223 dimensions and lead geometry. The selected KiCad symbol and footprint were inspected."
 drawing_handoff:
   package_reference: "NCP1117/D PDF page 17, onsemi case 318H issue B, drawing 98ASH70634A."
   dimensions: "Body D and E1 and lead span E are nominal. Height A is a maximum. Pitch e is basic."

@@ -5,7 +5,10 @@
 IC 74ACT244MTCX TSSOP 20 is an OOMP electronic ic definition. It uses the tssop 20 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 4.4 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC 74ACT244MTCX TSSOP 20 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad narrow TSSOP-20 model is 1.2 mm high; catalogue specifies 6.5 x 4.4 x 1.1 mm. Distributor lists 4.4 mm body width, but onsemi shows narrow and wide drawings without assigning a case to this exact orderable. Exact case remains unconfirmed; this is not a verified mechanical model. onsemi lists ACT / 244 as a two-line package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 20 |
 | Nominal size | 6.5 &#x00D7; 4.4 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

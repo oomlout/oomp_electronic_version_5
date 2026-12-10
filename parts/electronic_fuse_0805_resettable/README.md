@@ -5,7 +5,10 @@
 Fuse Resettable 0805 is an OOMP electronic fuse definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
 
 
+
+
 ![Fuse Resettable 0805 studio render](data/display_render/render.png)
+
 
 Generic KiCad 0805 fuse model with 2.00 x 1.25 x 0.45 mm bounds; the exact device height is not established. The source has no manufacturer, MPN, rating or datasheet; Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
 
@@ -25,6 +28,7 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Fuse |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
 
 
 ## Classification

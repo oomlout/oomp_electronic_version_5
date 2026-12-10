@@ -33,14 +33,48 @@ def intake_recipe(part, report, directory, recipes):
                  and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_223_3'
                  and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-223-3_TabPin2'
                  and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder'])
-    capacitor = (template.get('family') == 'chip_capacitor' and template.get('package') == '1210_imperial_3225_metric'
+    charger = (template.get('family') == 'integrated_circuit' and template.get('package') == 'sot_23_5'
+               and part.get('manufacturer') == 'Microchip Technology'
+               and part.get('part_number_manufacturer') == 'MCP73831T-2ACI/OT'
+               and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_23_5'
+               and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23-5'
+               and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+               and marking.get('text') == 'KD' and marking.get('datasheet_page') == 19)
+    mosfet_codes = {'DMG2305UX-7': ('23X', 1.15), 'DMG2307L-7': ('G24', 1.1),
+                    'DMG3415U-7': ('34P', 1.1)}
+    mosfet_identity = mosfet_codes.get(part.get('part_number_manufacturer'))
+    mosfet = (template.get('family') == 'integrated_circuit' and template.get('package') == 'sot_23_3'
+              and part.get('manufacturer') == 'Diodes Incorporated' and mosfet_identity is not None
+              and part.get('taxonomy_2') == 'transistor' and part.get('taxonomy_3') == 'sot_23'
+              and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23'
+              and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+              and marking.get('text') == mosfet_identity[0] and marking.get('datasheet_page') == 1)
+    capacitor = (template.get('family') == 'chip_capacitor' and
+                 (template.get('package'), part.get('taxonomy_3'), part.get('kicad', {}).get('machine_solder')) in {
+                     ('1210_imperial_3225_metric', '1210', 'Capacitor_SMD:C_1210_3225Metric'),
+                     ('0805_imperial_2012_metric', '0805', 'Capacitor_SMD:C_0805_2012Metric'),
+                     ('0603_imperial_1608_metric', '0603', 'Capacitor_SMD:C_0603_1608Metric'),
+                     ('0402_imperial_1005_metric', '0402', 'Capacitor_SMD:C_0402_1005Metric')}
                  and template.get('marking', {}).get('policy') == 'unmarked_illustration'
-                 and part.get('taxonomy_2') == 'capacitor' and part.get('taxonomy_3') == '1210'
-                 and part.get('kicad', {}).get('machine_solder') == 'Capacitor_SMD:C_1210_3225Metric'
+                 and part.get('taxonomy_2') == 'capacitor'
                  and marking['text'] == '')
-    if not (array or regulator or capacitor):
+    resistor = (template.get('family') == 'chip_resistor'
+                and (template.get('package'), part.get('taxonomy_3'), part.get('kicad', {}).get('machine_solder')) in {
+                    ('0603_imperial', '0603', 'Resistor_SMD:R_0603_1608Metric'),
+                    ('0805_imperial', '0805', 'Resistor_SMD:R_0805_2012Metric'),
+                    ('1206_imperial', '1206', 'Resistor_SMD:R_1206_3216Metric')}
+                and part.get('taxonomy_2') == 'resistor'
+                and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+                and bool(marking['text']))
+    unmarked_resistor = (template.get('family') == 'chip_resistor' and template.get('package') == '0402_imperial'
+                         and template.get('marking', {}).get('policy') == 'none'
+                         and part.get('taxonomy_2') == 'resistor' and part.get('taxonomy_3') == '0402'
+                         and part.get('kicad', {}).get('machine_solder') == 'Resistor_SMD:R_0402_1005Metric'
+                         and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+                         and marking['text'] == '' and 'datasheet_page' in marking)
+    if not (array or regulator or charger or mosfet or capacitor or resistor or unmarked_resistor):
         raise ValueError('Unsupported package template for this marking')
-    if not capacitor and any(reference.get(k) != part.get(k) for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
+    if not (capacitor or charger or mosfet) and any((reference.get(k) or '') != (part.get(k) or '') for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
         raise ValueError('Render template package does not match the intake part')
     model = template.get('model', {})
     matches = [m for m in report.get('models', []) if m.get('footprint') == part.get('kicad', {}).get('machine_solder')
@@ -58,7 +92,9 @@ def intake_recipe(part, report, directory, recipes):
                     'source_record': part['zcode_part_source']}
         appearance = 'Marking observed in reference-only distributor image; production lots may vary. Font, ink and placement are illustrative.'
     else:
-        evidence_file = ROOT / 'config/zcode_part_details' / directory.name / 'datsheet.pdf'
+        evidence_file = source_record.parent / marking.get('evidence_pdf', 'datsheet.pdf')
+        if evidence_file.resolve().parent != source_record.parent.resolve():
+            raise ValueError('Package marking evidence PDF must be beside the source definition')
         if not evidence_file.is_file():
             raise FileNotFoundError('A saved datsheet.pdf is required to substantiate the package marking')
         from pypdf import PdfReader
@@ -66,20 +102,75 @@ def intake_recipe(part, report, directory, recipes):
             raise ValueError('Package marking page is outside the saved datasheet')
         evidence = {'file': evidence_file.relative_to(ROOT).as_posix(),
                     'sha256': hashlib.sha256(evidence_file.read_bytes()).hexdigest(),
-                    'page': marking['datasheet_page'], 'document': 'Intake part datasheet',
+                    'page': marking['datasheet_page'], 'document': ('Intake marking evidence PDF' if 'evidence_pdf' in marking else 'Intake part datasheet'),
                     'rule': marking['evidence_note'], 'source_record': part['zcode_part_source']}
         appearance = 'Marking text is documented; font, ink and placement are illustrative.'
     recipe = copy.deepcopy(template)
     recipe['represented_manufacturer'] = part.get('manufacturer') or part.get('taxonomy_14') or 'Manufacturer identified in intake evidence'
     recipe['represented_mpn'] = part.get('part_number_manufacturer', directory.name)
+    if mosfet:
+        dimensions = part.get('dimensions_mm', {})
+        if [dimensions.get(k) for k in ('length', 'width', 'overall_width_across_leads', 'maximum_height', 'lead_pitch')] != [2.9, 1.3, 2.4, mosfet_identity[1], .915]:
+            raise ValueError('MOSFET illustration requires the sourced SOT-23 dimensions')
+        bounds = model.get('expected_bounds_mm', [])
+        if len(bounds) != 3 or bounds[:2] != [2.5, 3.0] or bounds[2] != 1.2:
+            raise ValueError('MOSFET illustration requires matching model bounds')
+        recipe['model']['display_scale_xyz'] = [1., 1., dimensions['maximum_height'] / bounds[2]]
+        recipe['appearance_status'] = ('KiCad SOT-23 model scaled to the documented maximum package height; '
+                                       'body colour, finish and marking placement are illustrative.')
+        recipe['marking'].update(policy='illustrative_literal', text=mosfet_identity[0], evidence=evidence,
+                                 appearance_status=('Fixed product code is documented; the variable YM date '
+                                                    'code is omitted. Font, ink and placement are illustrative.'))
+        return recipe
+    if charger:
+        dimensions = part.get('dimensions_mm', {})
+        if [dimensions.get(k) for k in ('length', 'width', 'overall_width_across_leads', 'maximum_height', 'lead_pitch')] != [2.9, 1.6, 2.8, 1.45, .95]:
+            raise ValueError('Charger illustration requires the sourced SOT-23-5 dimensions')
+        bounds = model.get('expected_bounds_mm', [])
+        if len(bounds) != 3 or bounds[:2] != [2.8, 2.9] or bounds[2] <= 0:
+            raise ValueError('Charger illustration requires matching model bounds')
+        recipe['model']['display_scale_xyz'] = [1., 1., dimensions['maximum_height'] / bounds[2]]
+        recipe['appearance_status'] = ('KiCad SOT-23-5 model is scaled to the 1.45 mm maximum height; '
+                                       'body colour, finish and marking placement are illustrative.')
+        recipe['marking'].update(policy='illustrative_literal', text='KD', evidence=evidence,
+                                 appearance_status=('Fixed KD product code is documented; the variable '
+                                                    'two-character traceability code is omitted. Font, ink '
+                                                    'and placement are illustrative.'))
+        return recipe
+    if resistor and part.get('taxonomy_3') in {'0805', '1206'}:
+        dimensions = part.get('dimensions_mm', {})
+        bounds = model.get('expected_bounds_mm', [])
+        nominal = [dimensions.get(k) for k in ('length', 'width', 'height')]
+        if (len(bounds) != 3 or any(not isinstance(v, (int, float)) or v <= 0 for v in nominal + bounds)
+                or any(not 0.85 <= target / actual <= 1.15 for target, actual in zip(nominal, bounds))):
+            raise ValueError('Resistor illustration requires sourced dimensions close to the verified model')
+        recipe['model']['display_scale_xyz'] = [target / actual for target, actual in zip(nominal, bounds)]
+        recipe['appearance_status'] = ('KiCad resistor model scaled to sourced nominal package dimensions; '
+                                       'body colour, terminal finish and marking placement are illustrative.')
+    if array and str(recipe['represented_mpn']).startswith('YC164-') and recipe['represented_manufacturer'] == 'YAGEO':
+        dimensions = part.get('dimensions_mm', {})
+        bounds = model.get('expected_bounds_mm', [])
+        if (len(bounds) != 3 or bounds[:2] != [dimensions.get('width'), dimensions.get('length')]
+                or dimensions.get('height') != 0.6 or bounds[2] <= 0):
+            raise ValueError('YC164 illustration requires matching package dimensions and sourced nominal thickness')
+        recipe['model']['display_scale_xyz'] = [1., 1., dimensions['height'] / bounds[2]]
+        recipe['appearance_status'] = ('KiCad array model scaled to the YC164 nominal 0.60 mm thickness; '
+                                       'body colour, terminal finish and marking placement are illustrative.')
+    if unmarked_resistor:
+        dimensions = part.get('dimensions_mm', {})
+        if [dimensions.get(k) for k in ('length', 'width', 'height')] != model['expected_bounds_mm']:
+            raise ValueError('An unmarked 0402 illustration requires matching nominal model dimensions')
+        recipe['marking'].update(policy='none', evidence=evidence, appearance_status=marking['evidence_note'])
+        recipe['marking'].pop('text', None)
+        return recipe
     if capacitor:
         dimensions = part.get('dimensions_mm', {})
         bounds = model['expected_bounds_mm']
         if ([dimensions.get('length'), dimensions.get('width')] != bounds[:2]
                 or not dimensions.get('height') or bounds[2] <= 0):
-            raise ValueError('A 1210 MLCC illustration requires matching length and width and a nominal height')
+            raise ValueError('An MLCC illustration requires matching length and width and a nominal height')
         recipe['model']['display_scale_xyz'] = [1., 1., dimensions['height'] / bounds[2]]
-        recipe['appearance_status'] = ('KiCad 1210 package scaled to the nominal component height of '
+        recipe['appearance_status'] = (f"KiCad {part['taxonomy_3']} package scaled to the nominal component height of "
                                        f"{dimensions['height']:g} mm. Body colour and terminal finish are illustrative.")
         recipe['marking'].update(text='', evidence=evidence, appearance_status=marking['evidence_note'])
         return recipe

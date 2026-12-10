@@ -5,7 +5,10 @@
 IC 74LVC32APW,118 TSSOP 14 is an OOMP electronic ic definition. It uses the tssop 14 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC 74LVC32APW,118 TSSOP 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-14 model: nominal model height 1.0 mm versus the catalogue 1.1 mm; manufacturer outline specifies a 1.2 mm maximum. Inspect pin-one and lettering orientation before publication. Nexperia lists LVC32A as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 Transistor BC547-TA(RANGE:200-450) TO 92 is an OOMP electronic transistor definition. It uses the to 92 package or form factor. Its nominal drawing size is 5.2 &#x00D7; 4.2 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor BC547-TA(RANGE:200-450) TO 92 studio render](data/display_render/render.png)
+
 
 Generic KiCad TO-92 model lies flat-face-up; 5.0 mm straight leads are shorter than typical uncut leads, and source body dimensions differ. Local PDF is JCST rather than JSCJ. Single-line device code is illustrative and omits gain and variable production codes. Not a verified mechanical model or footprint. BC547 is an illustrative device identifier; the exact marking, typeface, logo, orientation and variable lot/date details are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 92 |
 | Nominal size | 5.2 &#x00D7; 4.2 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

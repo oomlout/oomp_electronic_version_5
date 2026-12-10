@@ -21,6 +21,7 @@ Mounting Hole 1.78 mm Round Unplated is an OOMP mechanical mounting hole definit
 | Nominal size | 1.78 &#x00D7; 1.78 mm |
 
 
+
 ## Classification
 
 | Level | Value |

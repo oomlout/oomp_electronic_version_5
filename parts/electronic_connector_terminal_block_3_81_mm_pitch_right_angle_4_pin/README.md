@@ -21,6 +21,7 @@ Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic connect
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

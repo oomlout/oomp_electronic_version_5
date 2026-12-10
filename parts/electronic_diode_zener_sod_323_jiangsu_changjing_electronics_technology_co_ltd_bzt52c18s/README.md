@@ -5,7 +5,10 @@
 Diode BZT52C18S SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Diode BZT52C18S SOD-323 studio render](data/display_render/render.png)
+
 
 KiCad SOD-323 display model is 2.5 x 1.25 x 1.11 mm overall with cathode stripe on the pin-1 side. Its dimensions have not been verified against the manufacturer drawing. Source 10 x 5 mm dimensions appear to be placeholders. Fine details are illustrative; not manufacturing CAD or a footprint. JSCJ family table specifies WL; typeface, placement and finish are illustrative. The local PDF is a different-manufacturer JCST example; the second entry has no local PDF.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Diode |
 | Package / style | sod 323 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

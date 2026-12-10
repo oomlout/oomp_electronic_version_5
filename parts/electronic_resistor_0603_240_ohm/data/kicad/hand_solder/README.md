@@ -1,3 +1,5 @@
 # Hand Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_resistor_0603_240_ohm](electronic_resistor_0603_240_ohm.kicad_mod)
+
+Source: `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder`. [License](../LICENSE.md).

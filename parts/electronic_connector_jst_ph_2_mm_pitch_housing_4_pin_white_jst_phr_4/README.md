@@ -5,7 +5,10 @@
 JST PH 2 mm 4-position white housing (PHR-4) is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 9.8 &#x00D7; 6.85 mm.
 
 
+
+
 ![JST PH 2 mm 4-position white housing (PHR-4) studio render](data/display_render/render.png)
+
 
 Drawing-based PHR-4 housing reference with illustrative natural-white PA. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -28,6 +31,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 9.8 &#x00D7; 6.85 mm |
+
 
 
 ## Classification

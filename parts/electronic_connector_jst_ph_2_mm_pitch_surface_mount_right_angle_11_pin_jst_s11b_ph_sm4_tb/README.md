@@ -22,6 +22,7 @@ Connector JST Ph S11B-PH-SM4-TB is an OOMP electronic connector definition. It u
 | Documented pins | 11 |
 
 
+
 ## Classification
 
 | Level | Value |

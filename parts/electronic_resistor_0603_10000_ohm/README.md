@@ -7,9 +7,7 @@ Resistor 10000 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0
 
 
 
-![Resistor 10000 Ohm 0603 on the millimetre mat](data/display_render/mat.png)
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+![Resistor 10000 Ohm 0603 studio render](data/display_render/render.png)
 
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and tin-plated terminations. Represents one supplier choice for this generic catalogue part. Documented code; approximate ink, typeface and placement, not a photograph or exact production-lot reproduction.

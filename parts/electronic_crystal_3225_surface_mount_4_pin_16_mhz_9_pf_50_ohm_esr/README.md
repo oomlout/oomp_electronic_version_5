@@ -22,6 +22,7 @@ Crystal 16 MHz 9 pF 3225 4-pin is an OOMP electronic crystal definition. It uses
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

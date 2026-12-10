@@ -302,6 +302,33 @@ def _add_resistor_outline(
     return body_width, body_height
 
 
+def _add_yc164_array_outline(thing, width, height, pos=None):
+    """YC164 convex array top view, from YAGEO YC/TC V.11 pp. 5–6.
+
+    The pitch is 0.80 mm, terminal width H is 0.65 mm and end-band depth
+    0.30 mm on the 3.20 × 1.60 mm nominal body. Numbering follows the
+    manufacturer's illustrated pairs; the symmetric package has no pin-one mark.
+    """
+    pos = [0, 0, 0] if pos is None else copy.deepcopy(pos)
+    opsvg.se(thing, shape="rect", style="component.body",
+             size=[width, height, 0], pos=copy.deepcopy(pos))
+    terminal_width = width * (0.65 / 3.20)
+    terminal_depth = height * (0.30 / 1.60)
+    pitch = width * (0.80 / 3.20)
+    thing["diagram_pin_positions"] = []
+    for index in range(4):
+        x = pos[0] + (index - 1.5) * pitch
+        for side, number in ((-1, index + 1), (1, index + 5)):
+            terminal_pos = [x, pos[1] + side * (height - terminal_depth) / 2, 0]
+            terminal_size = [terminal_width, terminal_depth, 0]
+            opsvg.se(thing, shape="rect", style="component.terminal", css_class="pad",
+                     size=terminal_size, pos=terminal_pos)
+            thing["diagram_pin_positions"].append({"number": str(number),
+                "side": "bottom" if side < 0 else "top", "pos": terminal_pos,
+                "size": terminal_size})
+    return width, height
+
+
 def _add_through_hole_resistor_outline(thing, width=32, height=9, pos=None):
     if pos is None:
         pos = [0, 0, 0]
@@ -2266,6 +2293,11 @@ def _add_component_outline(thing, width=22, height=10, pos=None):
             return _add_through_hole_resistor_outline(thing, width=width, height=height, pos=pos)
         return _add_resistor_outline(thing, body_width=width, body_height=height, pos=pos)
     if component_type == "resistor_array":
+        if (thing.get("zcode_part_source") and thing.get("diagram_evidence")
+                and thing.get("manufacturer") == "YAGEO"
+                and str(thing.get("part_number_manufacturer", "")).startswith("YC164-")
+                and size == "4_x_0603_convex"):
+            return _add_yc164_array_outline(thing, width=width, height=height, pos=pos)
         return _add_ic_outline(thing, width=width, height=height, pos=pos)
     if component_type == "capacitor":
         return _add_capacitor_outline(thing, width=width, height=height, pos=pos)
@@ -2363,12 +2395,29 @@ def _smd_main_marking(thing):
     """Mark standard chip resistors/capacitors without labelling other parts."""
     component_type = str(thing.get("taxonomy_2", ""))
     package = str(package_token(thing))
+    if (component_type == "transistor" and package == "sot_23"
+            and thing.get("zcode_part_source")
+            and thing.get("part_number_manufacturer") in {"DMG2305UX-7", "DMG2307L-7", "DMG3415U-7"}):
+        marking = thing.get("package_marking", {})
+        return marking.get("text", "") if isinstance(marking, dict) else ""
+    if (component_type == "ic" and thing.get("zcode_part_source")
+            and thing.get("part_number_manufacturer") == "NCP1117ST50T3G"):
+        marking = thing.get("package_marking", {})
+        return marking.get("text", "") if isinstance(marking, dict) else ""
+    if (component_type == "resistor_array" and package == "4_x_0603_convex"
+            and thing.get("zcode_part_source")):
+        marking = thing.get("package_marking", {})
+        return marking.get("text", "") if isinstance(marking, dict) else ""
     standard_packages = {"0201", "0402", "0603", "0805", "1206", "1210", "1812", "2010", "2512"}
     if package not in standard_packages:
         return ""
     marking = thing.get("package_marking", {})
-    if component_type == "capacitor" and isinstance(marking, dict) and "text" in marking:
+    if component_type in ("capacitor", "resistor") and isinstance(marking, dict) and "text" in marking:
         return marking["text"]
+    # Sourced variants require explicit evidence: value codes differ by series,
+    # tolerance and package, and some packages are deliberately unmarked.
+    if thing.get("zcode_part_source"):
+        return ""
     if component_type == "resistor":
         return _smd_resistor_marking(thing)
     if component_type == "capacitor":
@@ -4064,6 +4113,22 @@ def _draw_schematic_symbol(thing, show_labels, max_height=21.0, color_bands=True
     """Dispatch the schematic symbol drawing for this component type."""
     pin_records = _schematic_pin_records(thing)
     component_type = str(thing.get("taxonomy_2", ""))
+    if (component_type == "resistor_array" and thing.get("zcode_part_source")
+            and thing.get("manufacturer") == "YAGEO"
+            and str(thing.get("part_number_manufacturer", "")).startswith("YC164-")
+            and thing.get("diagram_evidence")):
+        # Four separate resistors, using the actual datasheet pairs rather than
+        # a generic eight-pin box which hides electrical connectivity.
+        for index in range(4):
+            y = 9 - 6 * index
+            _add_schematic_wire(thing, [-16, y], [-5, y])
+            _add_schematic_wire(thing, [5, y], [16, y])
+            opsvg.se(thing, shape="rect", style="component.body",
+                     size=[10, 3, 0], pos=[0, y, 0])
+            if show_labels:
+                _add_text(thing, str(index + 1), "label.dimension", [-12, y + 1.5, 0], size=1.8)
+                _add_text(thing, str(index + 5), "label.dimension", [12, y + 1.5, 0], size=1.8)
+        return
     if str((thing.get("kicad") or {}).get("symbol", "")) == "Power_Protection:PRTR5V0U2X":
         _add_schematic_diode_array(thing, show_labels)
         return

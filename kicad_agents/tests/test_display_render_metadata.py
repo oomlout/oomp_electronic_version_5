@@ -42,6 +42,27 @@ def test_current_render_is_advertised_without_renderer_dependencies(published):
     assert parts['unrelated'] == {}
 
 
+def test_override_accepts_only_blank_render_for_unmarked_policy(published):
+    root, output = published
+    recipe = json.loads((root / 'source_file/display_render/recipes.json').read_text())['part']
+    recipe['marking']['policy'] = 'none'
+    recipe['model']['sha256'] = 'model-hash'
+    recipe['output'] = {'pixels': 1400, 'samples': 256}
+    manifest_path = output / 'manifest.json'
+    manifest = json.loads(manifest_path.read_text())
+    manifest.update(recipe_sha256=hashlib.sha256(json.dumps(recipe, sort_keys=True).encode()).hexdigest(),
+                    render={'pixels': 1400, 'samples': 256}, model={'sha256': 'model-hash'})
+    manifest['marking']['text'] = ''
+    manifest_path.write_text(json.dumps(manifest))
+    parts = {'part': {}}
+    metadata.apply_extras(parts, recipes_override={'part': recipe})
+    assert parts['part']['display_render']['marking'] == ''
+    manifest['marking']['text'] = 'unexpected'
+    manifest_path.write_text(json.dumps(manifest))
+    metadata.apply_extras(parts, recipes_override={'part': recipe})
+    assert not parts['part'].get('display_render')
+
+
 def test_older_render_remains_valid_only_with_matching_archived_renderer(published):
     root, output = published
     renderer = root / 'kicad_agents/display_render.py'

@@ -5,7 +5,10 @@
 Diode 1N4148WS SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 1.7 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Diode 1N4148WS SOD-323 studio render](data/display_render/render.png)
+
 
 KiCad SOD-323F flat-lead display model approximates the different-manufacturer onsemi SOD-323FL drawing, with a cathode stripe on the pin-1 side. The source record instead selects a SOD-323 footprint; this difference is unverified. The local PDF is a JCST example. Not manufacturing CAD or a footprint. S1 is an illustrative different-manufacturer onsemi example; the JSCJ factory marking and exact package variant are unconfirmed. Production codes are omitted; typeface and placement are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sod 323 |
 | Nominal size | 1.7 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

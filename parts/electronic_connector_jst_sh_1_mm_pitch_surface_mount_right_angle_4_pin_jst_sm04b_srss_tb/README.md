@@ -5,7 +5,10 @@
 Connector JST Sh SM04B-SRSS-TB is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 6.0 &#x00D7; 4.25 mm. The definition includes 4 documented pins.
 
 
+
+
 ![Connector JST Sh SM04B-SRSS-TB studio render](data/display_render/render.png)
+
 
 KiCad generic side-entry JST SH 4-position model with natural-ivory housing and tin-coloured contacts. Housing height and depth match the drawing; stand-off differs by 0.01 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | jst sh |
 | Nominal size | 6.0 &#x00D7; 4.25 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification

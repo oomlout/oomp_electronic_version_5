@@ -21,6 +21,7 @@ Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition. It uses
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

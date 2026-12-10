@@ -5,7 +5,10 @@
 IC AT93C86A-10SU-2.7-T SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC AT93C86A-10SU-2.7-T SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-8 model; Microchip SN drawing specifies 1.75 mm maximum overall height. Catalogue source does not specify height. 86A is the manufacturer catalog truncation code, shown only as a partial marking. The voltage suffix, logo, country, date and trace codes are omitted; typography, scale and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

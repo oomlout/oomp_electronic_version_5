@@ -1,0 +1,42 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_123fl
+taxonomy_14: onsemi
+taxonomy_15: mbr120vlsft1g
+name_readable_override: onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
+manufacturer: onsemi
+part_number_manufacturer: MBR120VLSFT1G
+product_url: https://www.findchips.com/search/MBR120VLSFT1G
+datasheet_url: https://www.onsemi.com/pdf/datasheet/mbr120vlsft1-d.pdf
+datasheet_note: >-
+  onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies the exact
+  order code, 3000-piece 7-inch reel, cathode band, fixed L2V marking and
+  variable date code. Page 2 specifies 20 V peak repetitive reverse voltage,
+  1 A average forward current at 119 °C lead temperature, and 0.340 V maximum
+  forward voltage at 1 A and 25 °C. PDF p. 6 gives case 498 dimensions and
+  the manufacturer's recommended land pattern.
+procurement_notes: MBR120VLSFT1G is supplied as 3000 devices on a 7-inch tape-and-reel.
+electrical:
+  peak_repetitive_reverse_voltage: 20 V
+  average_forward_current: 1 A at lead temperature 119 °C
+  maximum_forward_voltage: 0.340 V at 1 A, 25 °C
+  operating_junction_temperature: -65 to +125 °C
+pins:
+  pin_1: {number: '1', name: K, type: passive}
+  pin_2: {number: '2', name: A, type: passive}
+dimensions_mm:
+  length: 2.70
+  width: 1.65
+  maximum_height: 0.98
+  overall_length_across_leads: 3.60
+drawing_handoff:
+  package_reference: onsemi case 498 issue E, PDF p. 6.
+  dimensions: Body length 2.50–2.90 mm, body width 1.50–1.80 mm; overall lead span 3.40–3.80 mm; height 0.90–0.98 mm.
+  terminals: Two flat leads; terminal 1 is the banded cathode and terminal 2 the anode.
+  marking: Fixed device code L2V followed by a variable date character; the band indicates the cathode. Font and trace code are not specified.
+  open_questions: >-
+    Compare the installed D_SOD-123F land pattern with onsemi's PDF p. 6
+    recommended 4.20 mm overall land span and 1.25 × 1.22 mm lands. The installed
+    footprint has a 3.90 mm outer span and 1.10 × 1.10 mm lands; determine whether
+    it is appropriate or create a manufacturer-specific footprint. Verify the
+    model and rendering adapter before using the package drawing or 3D output.

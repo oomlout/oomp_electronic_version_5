@@ -7,14 +7,29 @@ assets:
   source: Device:R_Pack04
   file: electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin.kicad_sym
   source_sha256: 907a7bd62e1be3d200fcc6665d0c79ab534f8820cc1c1b8a916da3570978941c
-  sha256: 9c1c2c5fb52fb95f191f58035611997f6f685e188a759d121bd20fc162e7cd98
+  pin_remap: &id001
+    evidence: YAGEO YC/TC V.11 p. 5 Fig. 11 numbers the isolated resistor pairs 1–5,
+      2–6, 3–7 and 4–8. The KiCad Device:R_Pack04 and R_Array_Convex_4x0603 use 1–8,
+      2–7, 3–6 and 4–5; reverse numbering on one side of both assets. The symmetric
+      physical package has no indicated pin-1 mark.
+    numbers:
+      '1': '1'
+      '2': '2'
+      '3': '3'
+      '4': '4'
+      '5': '8'
+      '6': '7'
+      '7': '6'
+      '8': '5'
+  sha256: bcca8abbb27ef991674f944be5543c69bd247292096f15407214511a2519baa4
 - kind: machine_solder
   source: Resistor_SMD:R_Array_Convex_4x0603
   file: machine_solder/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin.kicad_mod
   source_sha256: f7c1fc5908de33317aa8a82025f0c00dc3d09063e18ac94cc12ca3672d009d82
   mark: 4NMR6
   mark_y_mm: -4.8
-  sha256: fdbbf7854b9af32e7bc7f6c7e35a43b38d24f5e36350fd0d0430f387145fedfa
+  pin_remap: *id001
+  sha256: 84928cde28224ed4e697aa7c5925fbfbc5e90d2daf31521530062f5ffa4de1aa
 issues:
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

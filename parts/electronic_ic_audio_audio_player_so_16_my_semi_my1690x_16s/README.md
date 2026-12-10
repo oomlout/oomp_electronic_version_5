@@ -5,7 +5,10 @@
 IC Audio Audio Player SO_16 is an OOMP electronic ic definition. It uses the so 16 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 4.0 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC Audio Audio Player SO_16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-16 model scaled from 1.75 mm to 1.65 mm height, within manual 1.30&#x2013;1.70 mm range. Catalogue height 1.75 mm exceeds this maximum; manufacturer and MPN fields absent. Shenzhen Maiyou identity is inferred, and relation to MY Semi in catalogue ID is unconfirmed. Not a verified mechanical model or footprint. MY1690X is an illustrative family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | so 16 |
 | Nominal size | 10.0 &#x00D7; 4.0 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

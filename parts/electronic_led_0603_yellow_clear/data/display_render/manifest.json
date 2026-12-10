@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_0603_yellow_clear",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "xinglight_0603_yellow",
+    "represented_manufacturer": "XINGLIGHT (representative example)",
+    "represented_mpn": "XL-1608UYC-06 (LCSC C965802)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_xinglight_0603_yellow.py",
+      "sha256": "1d7f989b414457ffb23c969ff607251c95f9d359038d2508d81ba3e4b8df420f",
+      "source_url": "https://www.lcsc.com/product-detail/C965802.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        1.6,
+        0.8,
+        0.6001
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_GENERIC_0603_YELLOW_CLEAR_RESEARCH.md",
+        "sha256": "c318cfde2b4b0f839133d0529a9dcf2f0cbe180f0cd223e6a781f91c8f416674",
+        "document": "XINGLIGHT XL-1608UYC-06 specification, pages 1 and 7",
+        "source_record": "parts_source/electronic_led_0603_yellow_clear/working.yaml"
+      },
+      "appearance_status": "No printed code shown; the paired green corners mark the cathode."
+    },
+    "appearance_status": "Drawing-based 1.6 x 0.8 x 0.6 mm yellow-emitting LED, unpowered with clear planar lens and paired green cathode corners and underside triangle. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f8306ec0a5f5db0c3ae29d6efe9a9bd776c40ec4fbdd35f2d0183a5d96811220",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "83d586cccf6625180ddecc7e380bd9d43684152535e0decd9a80d25b0add25f5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_xinglight_0603_yellow.py",
+    "sha256": "1d7f989b414457ffb23c969ff607251c95f9d359038d2508d81ba3e4b8df420f",
+    "actual_bounds_mm": [
+      1.6,
+      0.8,
+      0.6001
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 92,
+    "source_header": "\"\"\"Drawing-based XINGLIGHT XL-1608UYC-06 LED.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid 0603 geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('ceramic', cq.Workplane('XY').box(.9, .8, .28).translate((0, 0, .14)).val())\n    for x in (-.625, .625):\n        add('termination', cq.Workplane('XY').box(.35, .8, .28).translate((x, 0, .14)).val())\n    add('termination', cq.Workplane('XY').box(.2, .2, .01).translate((0, 0, .285)).val())\n    add('coating', cq.Workplane('XY').box(1.17, .8, .32).translate((0, 0, .44)).val())\n    # The top drawing shows two green patches on the cathode terminal.\n    for y in (-.28, .28):\n        add('pin_indicator', cq.Workplane('XY').box(.35, .22, .002).translate((.625, y, .281)).val())\n    # The underside triangle points toward cathode pin 1.\n    mark = cq.Workplane('XY').polyline([(-.18, -.18), (-.18, .18), (.18, 0)]).close().extrude(.0001).translate((0, 0, -.0001))\n    add('pin_indicator', mark.val())\n    return dict(groups), np.array([-.8, -.4, -.0001]), np.array([.8, .4, .6]), {'drawing_based': 1}\n",
+    "generator_sha256": "1d7f989b414457ffb23c969ff607251c95f9d359038d2508d81ba3e4b8df420f",
+    "adapter_sha256": "f38a1817c2f2af8e4c28f11789dd7cec3b224ee14922b1478a23da5cb8e753b9"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c318cfde2b4b0f839133d0529a9dcf2f0cbe180f0cd223e6a781f91c8f416674"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 246.34,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.34,
+            0.025
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 1.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0a6d68f265811c32a565cc4f5d2c961cadb6319c2bccbedd9437b4e06f2044a1",
+      "bytes": 130829
+    },
+    "preview.webp": {
+      "sha256": "2315236d68b3398bdb8be9c44394278147b5f3f982ad6ca248cc1d29afe0f1d1",
+      "bytes": 4410
+    }
+  }
+}

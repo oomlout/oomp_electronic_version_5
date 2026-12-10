@@ -5,7 +5,10 @@
 JST XH 2.5 mm 13-position white housing (XHP-13) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 34.8 &#x00D7; 7.75 mm.
 
 
+
+
 ![JST XH 2.5 mm 13-position white housing (XHP-13) studio render](data/display_render/render.png)
+
 
 Drawing-based XHP-13 housing reference with illustrative natural-white PA 6. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -28,6 +31,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Type | Connector |
 | Package / style | jst xh |
 | Nominal size | 34.8 &#x00D7; 7.75 mm |
+
 
 
 ## Classification

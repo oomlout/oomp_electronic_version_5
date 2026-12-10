@@ -24,6 +24,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 | Nominal size | 10.36 &#x00D7; 14.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

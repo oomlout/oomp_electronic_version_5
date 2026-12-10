@@ -5,7 +5,10 @@
 Regulator AMS1117-5.0 5V SOT-223 is an OOMP electronic ic definition. It uses the sot 223 3 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 7.0 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Regulator AMS1117-5.0 5V SOT-223 studio render](data/display_render/render.png)
+
 
 KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Pin marker and appearance are illustrative; not a verified mechanical model or footprint. Family and voltage text are illustrative; the physical marking, typeface, placement and variable production details are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 223 3 |
 | Nominal size | 6.5 &#x00D7; 7.0 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

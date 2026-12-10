@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "apa102_2020",
+    "represented_manufacturer": "Shenzhen LED Color",
+    "represented_mpn": "APA102-2020",
+    "model": {
+      "relative_path": "kicad_agents/display_model_apa102_2020.py",
+      "sha256": "e617e48d30494421c8a4b0f9a9ab1e7ac92d02afefc67e0c0a5fa3e8d78ee384",
+      "source_url": "https://cdn-learn.adafruit.com/assets/assets/000/084/593/original/APA102-2020_SMD_LED.pdf?1574117728",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        2.0,
+        2.0,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "source_file/display_render/evidence/apa102_2020.pdf",
+        "sha256": "d5ae0e04e28a481e77753f6f6d27ce4acd5d768f049b46767c0c0edd339d53cd",
+        "document": "LED Color APA102-2020 datasheet, pages 1-2",
+        "source_record": "parts_source/electronic_led_2020_rgb_apa102_led_color_apa102_2020/working.yaml"
+      },
+      "appearance_status": "No printed code visible in manufacturer photo; six terminals and internal chip shown."
+    },
+    "appearance_status": "Drawing-based 2 x 2 x 0.9 mm unpowered RGB LED with transparent cover, six gold terminals and visible chip. Internal contact shapes and wire bonds are simplified; illustration, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "6a3e77fa18407dc9dc8dc45c85edc5a4a248e5aafde59522a398d0b8b9ad0eda",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "fdf0bb44b3bf1bc3a22c794b6b799b3fd79160a6f315509f4d999c394198947a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_apa102_2020.py",
+    "sha256": "e617e48d30494421c8a4b0f9a9ab1e7ac92d02afefc67e0c0a5fa3e8d78ee384",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 168,
+    "source_header": "\"\"\"Simplified APA102-2020 RGB LED display geometry from datasheet page 2.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid APA102-2020 display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    # Package substrate, contacts, and simplified visible internals (mm).\n    add('ceramic', cq.Workplane('XY').box(2., 2., .18).translate((0, 0, .09)).val())\n    for x in (-.78, .78):\n        for y in (-.65, 0., .65):\n            add('termination', cq.Workplane('XY').box(.44, .35, .02).translate((x, y, .01)).val())\n    for y in (-.45, .45):\n        add('termination', cq.Workplane('XY').box(.45, .55, .02).translate((0, y, .01)).val())\n    add('pin_indicator', cq.Workplane('XY').box(.75, .75, .07).translate((.25, .20, .215)).val())\n    for x in (-.67, -.43, -.19):\n        add('termination', cq.Workplane('XY').box(.15, .15, .04).translate((x, -.37, .20)).val())\n    add('coating', cq.Workplane('XY').box(2., 2., .72).translate((0, 0, .54)).val())\n    return dict(groups), np.array([-1., -1., 0.]), np.array([1., 1., .9]), {'drawing_based': 1}\n",
+    "generator_sha256": "e617e48d30494421c8a4b0f9a9ab1e7ac92d02afefc67e0c0a5fa3e8d78ee384",
+    "adapter_sha256": "e541cc858186dd268fe5b339da96b9505fb6927fa184fd067f2b4af058b8519c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d5ae0e04e28a481e77753f6f6d27ce4acd5d768f049b46767c0c0edd339d53cd"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 667.17,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.75,
+            0.48,
+            0.08
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.025,
+            0.045,
+            0.025
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.06,
+            0.07,
+            0.055
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.95,
+            0.92,
+            0.76
+          ]
+        },
+        "roughness": 0.08,
+        "spec_trans": 0.91,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0dfdcfdd0fc250d9c8c2f48fe4baa7ce64bc8b22a58c517dbb3cff45b999c768",
+      "bytes": 393507
+    },
+    "preview.webp": {
+      "sha256": "4fe1788903e847deca922020ca0faf3e11a8eb5f5a0c53242e6831afb76880d0",
+      "bytes": 8882
+    }
+  }
+}

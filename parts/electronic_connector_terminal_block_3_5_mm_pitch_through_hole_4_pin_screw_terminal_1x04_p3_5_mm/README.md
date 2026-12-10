@@ -22,6 +22,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 4 pin Screw Terminal 1X04 P3 
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

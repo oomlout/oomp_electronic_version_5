@@ -22,6 +22,7 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 | Documented pins | 12 |
 
 
+
 ## Classification
 
 | Level | Value |

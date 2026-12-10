@@ -21,6 +21,7 @@ Mounting Hole 0.7 mm Round Plated is an OOMP mechanical mounting hole definition
 | Nominal size | 0.7 &#x00D7; 0.7 mm |
 
 
+
 ## Classification
 
 | Level | Value |

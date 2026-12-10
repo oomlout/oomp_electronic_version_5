@@ -21,6 +21,7 @@ Photointerrupter ITR8105 DIP 4 is an OOMP electronic photointerrupter definition
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

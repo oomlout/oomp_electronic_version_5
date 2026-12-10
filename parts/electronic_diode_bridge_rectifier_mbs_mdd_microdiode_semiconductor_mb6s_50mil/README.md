@@ -22,6 +22,7 @@ Diode MB6S-50MIL MBS is an OOMP electronic diode definition. It uses the mbs pac
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

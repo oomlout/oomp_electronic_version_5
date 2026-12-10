@@ -5,7 +5,10 @@
 Switch Surface Mount Omron B3FS 100XP TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm. The definition includes 4 documented pins.
 
 
+
+
 ![Switch Surface Mount Omron B3FS 100XP TACTILE studio render](data/display_render/render.png)
+
 
 Black-plunger B3FS-1000P illustrates the B3FS-100xP family. Other force variants use ivory or blue. Nominal body is 6 mm square. The plunger is at rest. Metal finish and housing colour are illustrative. Shown unmarked. No product inscription is established for this illustration.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception.
 | Package / style | tactile |
 | Nominal size | 8.0 &#x00D7; 8.0 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification

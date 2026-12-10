@@ -21,6 +21,7 @@ Connector Jumper Shunt 2.54Short Circuit Cap Opening is an OOMP electronic conne
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

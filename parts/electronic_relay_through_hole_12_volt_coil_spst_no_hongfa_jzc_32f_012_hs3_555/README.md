@@ -21,6 +21,7 @@ Relay JZC-32F/012-HS3(555) THROUGH HOLE is an OOMP electronic relay definition. 
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

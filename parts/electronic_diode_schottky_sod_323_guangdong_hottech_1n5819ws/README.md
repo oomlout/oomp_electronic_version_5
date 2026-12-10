@@ -21,6 +21,7 @@ Diode 1N5819WS SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 Transistor Mosfet N Channel Enhancement Mode SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.6 mm.
 
 
+
+
 ![Transistor Mosfet N Channel Enhancement Mode SOT 23 studio render](data/display_render/render.png)
+
 
 Generic KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is vertically scaled to 1.1 mm. No exact manufacturer or device is specified and there is no separate local PDF. Finish and fine details are illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or part number is specified, and actual devices may carry different codes. Unmarked image derived from a shared path-traced package material pass.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Transistor |
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.6 mm |
+
 
 
 ## Classification

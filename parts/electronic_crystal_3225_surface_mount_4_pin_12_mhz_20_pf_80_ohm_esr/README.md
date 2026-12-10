@@ -5,7 +5,10 @@
 Crystal 12 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It uses the 3225 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 2.5 mm. The definition includes 4 documented pins.
 
 
+
+
 ![Crystal 12 MHz 20 pF 3225 4-pin studio render](data/display_render/render.png)
+
 
 KiCad 3225 metal-capped crystal is within family drawing tolerances; the KiCad underside omits the four separate pads. Gold-coloured perimeter, dark base and marking are illustrative; manufacturer logo and date code omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Frequency inscription, typography and placement are illustrative; exact marking unknown.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 | Package / style | 3225 |
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification

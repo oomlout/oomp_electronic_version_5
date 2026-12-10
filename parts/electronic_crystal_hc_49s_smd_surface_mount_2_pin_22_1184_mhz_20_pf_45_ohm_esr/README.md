@@ -22,6 +22,7 @@ Crystal 22.1184 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

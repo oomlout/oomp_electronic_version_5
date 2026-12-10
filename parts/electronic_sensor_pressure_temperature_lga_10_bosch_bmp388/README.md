@@ -22,6 +22,7 @@ Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor def
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

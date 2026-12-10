@@ -22,6 +22,7 @@ Diode MB10S-50MIL MBS is an OOMP electronic diode definition. It uses the mbs pa
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

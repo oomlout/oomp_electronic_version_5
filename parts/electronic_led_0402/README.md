@@ -5,7 +5,10 @@
 LED  0402 is an OOMP electronic led definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm.
 
 
+
+
 ![LED  0402 studio render](data/display_render/render.png)
+
 
 Unlit generic KiCad 0402 LED package; the emitted colour is unspecified. No exact manufacturer, lens appearance or local datasheet is specified. Model bounds are 1 x 0.5 x 0.5 mm; its height is a generic model property, not an exact-part specification. The green orientation region is underneath. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Led |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
 
 
 ## Classification

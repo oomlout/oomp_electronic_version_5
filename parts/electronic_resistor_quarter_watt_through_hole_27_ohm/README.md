@@ -5,7 +5,10 @@
 Resistor 27 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 27 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 Selected CCO MF1/8W is rated 125 mW despite the legacy quarter-watt catalogue ID. The 3.6 &#x00D7; 1.6 mm KiCad body approximates the selected 3.2 &#x00D7; 1.8 mm part; the existing catalogue footprint and dimensions depict a larger body. Bent leads at 7.62 mm pitch and blue coating are illustrative; CCO specifies sky blue. Blue body shade is illustrative. Standard five-band code; stripe spacing and shades are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

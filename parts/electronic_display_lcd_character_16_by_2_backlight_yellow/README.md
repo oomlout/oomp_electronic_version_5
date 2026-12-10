@@ -22,6 +22,7 @@ Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the 
 | Documented pins | 16 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,6 +5,9 @@ datasheet_note: Microchip DS20001984H. Table 3-1 (p. 11) gives the SOT-23-5 pino
   example. DigiKey listing 964301 identifies the reel SKU. Mouser also hosts revision
   H at https://www.mouser.com/datasheet/3/282/1/MCP73831_Family_Data_Sheet_DS20001984H.pdf.
 datasheet_url: https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf
+diagram_evidence: 'Microchip DS20001984H pp. 22–23, OT outline: basic 2.90 x 1.60
+  mm body, 2.80 mm span, 0.95 mm pitch. Lead width shown is an illustrative midpoint
+  of the 0.20–0.51 mm range, not a nominal dimension.'
 dimensions_mm:
   lead_pitch: 0.95
   length: 2.9
@@ -39,9 +42,11 @@ drawing_handoff:
     by the trace code.
   package_reference: Microchip drawing C04-091-OT Rev F, sheets 1 and 2, DS20001984H
     pp. 22–23. Use the separate land pattern on p. 24 for PCB work.
-  terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic. Lead width
-    0.20–0.51 mm, foot length 0.30–0.60 mm. Use the section view on p. 23 for lead
-    bend details.
+  terminals: Five gull-wing leads, no exposed pad. Pitch 0.95 mm basic, outside lead
+    pitch 1.90 mm basic. Lead width 0.20–0.51 mm, foot length 0.30–0.60 mm, and foot
+    angle 0–10 degrees. Page 23 does not specify a nominal lead width or foot length;
+    use an explicitly illustrative value within the stated range if drawing them.
+    Use the section view on p. 23 for lead bend details.
 electrical:
   cell_count: 1
   charge_regulation_voltage: 4.20 V
@@ -49,7 +54,7 @@ electrical:
   status_output: Three-state
 kicad:
   allow_project_fallback: false
-  hand_solder: ''
+  hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
   symbol: Battery_Management:MCP73831-2-OT
 kicad_step:
@@ -65,6 +70,50 @@ name_readable: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger
 name_readable_override: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer
   charger
 name_short: Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger
+package_drawing:
+  body:
+  - 2.9
+  - 1.6
+  overall:
+  - 2.9
+  - 2.8
+  pins:
+  - - '1'
+    - bottom
+    - -0.95
+    - -1.1
+    - 0.355
+    - 0.6
+  - - '2'
+    - bottom
+    - 0
+    - -1.1
+    - 0.355
+    - 0.6
+  - - '3'
+    - bottom
+    - 0.95
+    - -1.1
+    - 0.355
+    - 0.6
+  - - '4'
+    - top
+    - 0.95
+    - 1.1
+    - 0.355
+    - 0.6
+  - - '5'
+    - top
+    - -0.95
+    - 1.1
+    - 0.355
+    - 0.6
+package_marking:
+  datasheet_page: 19
+  evidence_note: Microchip DS20001984H page 19 specifies KD followed by a variable
+    two-character traceability code; variable characters are omitted from the illustration.
+  template_part_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_tps76333dbvr
+  text: KD
 part_number_digikey: MCP73831T-2ACI/OTTR-ND
 part_number_jlcpcb: C424093
 part_number_lcsc: C424093

@@ -5,7 +5,10 @@
 Diode KBL406 KBL is an OOMP electronic diode definition. It uses the kbl package or form factor. Its nominal drawing size is 28.6 &#x00D7; 7.3 mm. The definition includes 4 documented pins.
 
 
+
+
 ![Diode KBL406 KBL studio render](data/display_render/render.png)
+
 
 Generic KiCad KBL model shown with its broad face up; its 19.5 mm body width is at the MDD drawing maximum. Model leads project about 14 mm rather than the drawing minimum 16.4 mm. Source 28.6 x 7.3 x 4.0 mm dimensions differ from the drawing body envelope. Display illustration only; not manufacturer CAD or a PCB footprint. KBL406 is a partial MDD family identifier; the logo is omitted. The +, ~, ~, - layout follows the manufacturer drawing and selected KiCad pad numbering. Typeface, placement and finish are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA 4.0 with KiCad lib
 | Package / style | kbl |
 | Nominal size | 28.6 &#x00D7; 7.3 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification

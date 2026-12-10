@@ -22,6 +22,7 @@ Sensor Lga 24 St LSM9DS1TR IMU is an OOMP electronic sensor definition. It uses 
 | Documented pins | 24 |
 
 
+
 ## Classification
 
 | Level | Value |

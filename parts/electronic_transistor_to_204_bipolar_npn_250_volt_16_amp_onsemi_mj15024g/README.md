@@ -5,7 +5,10 @@
 Transistor MJ15024G TO 204 is an OOMP electronic transistor definition. It uses the to 204 package or form factor. Its nominal drawing size is 26.0 &#x00D7; 20.0 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor MJ15024G TO 204 studio render](data/display_render/render.png)
+
 
 KiCad TO-3 metal can has a 40.2 x 27.2 mm flange and 9.0 mm height above the seating plane, slightly oversized compared with the manufacturer drawing. The catalogue 26 x 20 x 10.5 mm dimensions use a different envelope. Finish and fine details are illustrative; not a manufacturing model or footprint. The fixed device code and G suffix follow the manufacturer marking diagram; variable production details are omitted. Typeface, ink and placement are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 | Package / style | to 204 |
 | Nominal size | 26.0 &#x00D7; 20.0 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

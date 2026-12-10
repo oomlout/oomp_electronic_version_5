@@ -1,0 +1,39 @@
+taxonomy_2: resistor
+taxonomy_3: '1206'
+taxonomy_4: 0_05_ohm
+manufacturer: Vishay Dale
+part_number_manufacturer: WSL1206R0500FEA
+product_url: https://www.findchips.com/search/WSL1206R0500FEA
+datasheet_url: https://www.vishay.com/docs/30100/wsl.pdf
+datasheet_note: >-
+  Vishay Dale WSL document 30100, revision 20 November 2026, pages 1–3.
+  Findchips lists the exact MPN from Farnell. Page 1 decodes 1206, R0500 = 0.05 Ω,
+  F = ±1%, EA lead-free reel and 0.25 W at 70 °C; it says WSL marking was
+  removed effective 1 March 2023. Page 2 gives the 0.006–0.20 Ω 1206 geometry,
+  component TCR and temperature range; p. 3 gives terminal construction and packaging.
+electrical:
+  resistance: 0.05 Ω
+  resistance_tolerance: ±1%
+  power_rating: 0.25 W at 70 °C
+  continuous_rated_voltage: approximately 0.112 V at rated power
+  temperature_coefficient: ±75 ppm/°C component TCR
+  operating_temperature: −65 to +170 °C
+pins:
+  pin_1: {number: '1', name: Terminal 1, type: passive}
+  pin_2: {number: '2', name: Terminal 2, type: passive}
+dimensions_mm:
+  length: 3.20
+  width: 1.60
+  height: 0.635
+  maximum_height: 0.889
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_1206_3216Metric
+  hand_solder: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+drawing_handoff:
+  package_reference: Vishay WSL document 30100 page 2, WSL1206 0.006–0.20 Ω row.
+  dimensions: Body 3.20 ±0.254 × 1.60 ±0.254 × 0.635 ±0.254 mm; terminal dimension T 0.508 ±0.254 mm.
+  terminals: Two interchangeable copper terminations, 100% tin over nickel; welded metal-strip element.
+  marking: Datasheet p. 1 states WSL marking was removed effective 1 March 2023.
+  footprint_review: Compare KiCad generic 1206 lands with manufacturer p. 2 recommended 1.65 × 1.93 mm pads and 1.80 mm inner gap; inspect actual STEP before approving geometry.
+procurement_notes: EA is a lead-free 7-inch 4000-piece embossed-plastic reel; pre-March 2023 inventory may carry earlier markings.

@@ -41,6 +41,20 @@ dimensions_mm:
   length: 14.0
   width: 4.25
 directory: parts/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_12_pin_jst_sm12b_srss_tb
+display_render:
+  description: KiCad generic side-entry JST SH 12-position model with natural-ivory
+    housing and tin-coloured contacts. Housing height and depth match the drawing;
+    stand-off differs by 0.01 mm. Colours and fine mould details are illustrative.
+    Unmarked illustration; production mould marks are not reproduced.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: ''
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: 2025 KiCad
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_SM12B-SRSS-TB_1x12-1MP_P1.00mm_Horizontal.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 file_copy:
 - file_destination: datasheet.pdf
@@ -89,6 +103,15 @@ name_upper: ELECTRONIC CONNECTOR JST SH 1 MM PITCH SURFACE MOUNT RIGHT ANGLE 12 
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -97,7 +120,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: file_copy
     delete_before_copy: true
@@ -107,7 +130,7 @@ oomlout_ai_roboclick_2:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -218,7 +241,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -232,7 +255,7 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: data/kicad/contact_sheet.png
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -251,6 +274,20 @@ oomlout_ai_roboclick_5:
         length: 14.0
         width: 4.25
       directory: parts\electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_12_pin_jst_sm12b_srss_tb
+      display_render:
+        description: KiCad generic side-entry JST SH 12-position model with natural-ivory
+          housing and tin-coloured contacts. Housing height and depth match the drawing;
+          stand-off differs by 0.01 mm. Colours and fine mould details are illustrative.
+          Unmarked illustration; production mould marks are not reproduced.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: ''
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: 2025 KiCad
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_SM12B-SRSS-TB_1x12-1MP_P1.00mm_Horizontal.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors: []
       file_copy:
       - file_destination: datasheet.pdf
@@ -276,6 +313,15 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -284,7 +330,7 @@ oomlout_ai_roboclick_5:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: file_copy
           delete_before_copy: true
@@ -294,7 +340,7 @@ oomlout_ai_roboclick_5:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -406,7 +452,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -937,13 +983,14 @@ oomlout_ai_roboclick_5:
       taxonomy_9: ''
       url_chat: ''
     dict_data_files: {}
-    dict_data_files_exists: {}
+    dict_data_files_exists:
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -969,7 +1016,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

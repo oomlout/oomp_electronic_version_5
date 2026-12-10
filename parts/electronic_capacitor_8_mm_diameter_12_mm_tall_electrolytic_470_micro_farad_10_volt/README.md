@@ -5,7 +5,10 @@
 Capacitor 470 uF 10 V Electrolytic 8 mm diameter x 12 mm tall is an OOMP electronic capacitor definition. It uses the 8 mm diameter 12 mm tall package or form factor. Its nominal drawing size is 8.0 &#x00D7; 8.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 470 uF 10 V Electrolytic 8 mm diameter x 12 mm tall studio render](data/display_render/render.png)
+
 
 Illustrative KiCad radial model with straight sleeve extended to 12 mm, preserving ends and leads. Sleeve and ink colours follow the Chengx code; shades, stripe, shape and finish are illustrative. Value, voltage and GR marking layout are illustrative; actual typography and production artwork are unverified.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | Package / style | 8 mm diameter 12 mm tall |
 | Nominal size | 8.0 &#x00D7; 8.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

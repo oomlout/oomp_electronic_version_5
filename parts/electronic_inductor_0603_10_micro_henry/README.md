@@ -5,7 +5,10 @@
 Inductor AHW1608FE100KTF 0603 is an OOMP electronic inductor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Inductor AHW1608FE100KTF 0603 studio render](data/display_render/render.png)
+
 
 Generic KiCad 0603 model measures 1.6 x 0.8 x 0.8 mm, within the manufacturer drawing maxima; exact manufacturer geometry is not verified. Dark body and metal ends are illustrative; exact finish and any omitted marking are not established. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the source record does not establish production marking.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

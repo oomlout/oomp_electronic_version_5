@@ -1,0 +1,3 @@
+# Diodes Incorporated DT1042-04SO display evidence
+
+Manufacturer [DT1042-04SO datasheet](https://www.diodes.com/assets/Datasheets/DT1042-04SO.pdf), DS36292 Rev. 2-2, September 2013, SHA-256 `ec6bdb2990e6511d164c8e6a4ae53a162cd2cb6fff2dedb953da66d8c302b514`: page 1 documents SOT26, BC1 marking and pin-1 dot; variable YM date code omitted. Page 4 gives body length 2.90–3.10 mm, width 1.50–1.70 mm, span 2.70–3.00 mm, pitch 0.95 mm, height 1.00–1.30 mm. KiCad SOT-23-6 body 2.90 x 1.60 mm, span 2.80 mm and pitch 0.95 mm match; total height scaled from 1.55 to 1.29 mm to fit. Typography and positioning are illustrative.

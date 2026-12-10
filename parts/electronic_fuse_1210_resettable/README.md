@@ -5,7 +5,10 @@
 Fuse Resettable 1210 is an OOMP electronic fuse definition. It uses the 1210 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Fuse Resettable 1210 studio render](data/display_render/render.png)
+
 
 Generic KiCad 1210 fuse model with 3.20 x 2.50 x 1.60 mm bounds; the exact device height is not established. The source has no manufacturer, MPN, rating or datasheet; its 10 x 5 mm dimensions conflict with the stated 1210 package; Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
 
@@ -25,6 +28,7 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Fuse |
 | Package / style | 1210 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

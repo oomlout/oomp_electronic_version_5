@@ -22,6 +22,7 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 | Documented pins | 17 |
 
 
+
 ## Classification
 
 | Level | Value |

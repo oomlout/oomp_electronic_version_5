@@ -5,7 +5,10 @@
 IC CC1020RSSR QFN 32 EP is an OOMP electronic ic definition. It uses the qfn 32 ep package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC CC1020RSSR QFN 32 EP studio render](data/display_render/render.png)
+
 
 KiCad QFN-32 display has 7 x 7 x 0.87 mm bounds; source 10 x 5 mm dimensions are generic. Its measured 4.70 mm thermal pad is resized to 4.28 mm by a guarded display adapter; the scaled chamfer is approximate. The TI drawing was not visually confirmed. Display is not a verified footprint or mechanical model. TI lists CC1020 as the device marking. Typeface, orientation, placement and omitted logo and production codes are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | qfn 32 ep |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

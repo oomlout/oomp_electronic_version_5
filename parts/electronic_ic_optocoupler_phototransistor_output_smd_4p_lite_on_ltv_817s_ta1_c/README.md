@@ -5,7 +5,10 @@
 IC LTV-817S-TA1-C SMD 4P is an OOMP electronic ic definition. It uses the smd 4p package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC LTV-817S-TA1-C SMD 4P studio render](data/display_render/render.png)
+
 
 Illustrative four-lead model is adapted from onsemi FOD817, with 6.5 x 4.6 mm body, 3.85 mm overall height, 10.16 mm lead span and 2.54 mm pitch. Lite-On drawing text suggests corresponding dimensions but has not been visually confirmed. Catalogue lists generic 10 x 5 mm without height or footprint. Lead profile, body height, surface and anode indicator are approximate; not a verified mechanical model or footprint. A Lite-On manufacturer drawing shows 817; rank may be omitted and variable production codes are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | smd 4p |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

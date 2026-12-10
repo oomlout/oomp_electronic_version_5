@@ -5,7 +5,10 @@
 IC 74HC4094PW,118 TSSOP 16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm.
 
 
+
+
 ![IC 74HC4094PW,118 TSSOP 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-16 model is 1.1 mm high; Nexperia SOT403-1 permits up to 1.2 mm. Catalogue source omits height. Nexperia lists HC4094 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+
 
 
 ## Classification

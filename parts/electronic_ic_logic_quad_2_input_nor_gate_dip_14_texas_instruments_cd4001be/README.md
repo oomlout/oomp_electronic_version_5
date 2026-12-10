@@ -5,7 +5,10 @@
 IC CD4001BE DIP 14 is an OOMP electronic ic definition. It uses the dip 14 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC CD4001BE DIP 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-14 model; catalogue records 10 &#x00D7; 5 mm, with unspecified reference, no height or footprint, conflicting with TI nominal 19.3 &#x00D7; 6.4 mm PDIP body. Model total 6.98 mm height includes projecting pins; this is not a verified mechanical model or PCB footprint. Texas Instruments lists CD4001BE as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 14 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

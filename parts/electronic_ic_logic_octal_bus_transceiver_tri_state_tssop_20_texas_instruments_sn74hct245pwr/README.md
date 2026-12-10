@@ -5,7 +5,10 @@
 IC SN74HCT245PWR TSSOP 20 is an OOMP electronic ic definition. It uses the tssop 20 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 4.4 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC SN74HCT245PWR TSSOP 20 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-20 model; catalogue height is 1.1 mm while the model is 1.2 mm high, matching TI PW0020A maximum. Typeface and placement are illustrative. Texas Instruments lists HT245 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 20 |
 | Nominal size | 6.5 &#x00D7; 4.4 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

@@ -21,6 +21,7 @@ Phototransistor PT333-3B THROUGH HOLE is an OOMP electronic phototransistor defi
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

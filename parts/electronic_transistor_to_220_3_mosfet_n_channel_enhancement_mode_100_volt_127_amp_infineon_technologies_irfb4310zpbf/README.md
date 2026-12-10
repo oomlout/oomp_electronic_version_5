@@ -5,7 +5,10 @@
 Transistor IRFB4310ZPBF TO 220 3 is an OOMP electronic transistor definition. It uses the to 220 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 4.4 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor IRFB4310ZPBF TO 220 3 studio render](data/display_render/render.png)
+
 
 KiCad TO-220-3 model is laid face-up for display and measures 10.25 x 4.455 x 28.525 mm including leads. Source dimensions are generic body measurements. The linked local datasheet is for the different IRFB4310ZGPbF suffix; its example marking is not the selected orderable. Lead proportions and finish are illustrative, not a verified mechanical model or footprint. IRFB4310Z is an illustrative device identifier; the exact marking, typeface, logo, orientation and variable lot/date details are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 220 3 |
 | Nominal size | 10.0 &#x00D7; 4.4 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

@@ -36,6 +36,14 @@ def render_component(directory, working, template_name):
         else:
             from mat_render_action import current
         part["mat_render_file"] = "data/display_render/mat.png" if current(directory / "data/display_render") else ""
+    if part.get("intake_render", {}).get("mat_image"):
+        if not __package__:
+            import sys
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from kicad_agents.intake_mat_render import current as intake_mat_current, lay_on_side
+        if not intake_mat_current(directory / "data/intake_render", lay_on_side(part)):
+            part["intake_render"] = dict(part["intake_render"])
+            part["intake_render"].pop("mat_image", None)
     if template_name == COMPONENT_TEMPLATE:
         # Match Roboclick's text encoding for generated component descriptions.
         part = fix_search_replace_special_characters(part)

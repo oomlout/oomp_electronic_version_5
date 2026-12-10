@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_5_mm_red_clear",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "radial_5mm_tuozhan",
+    "represented_manufacturer": "TUOZHAN (representative example)",
+    "represented_mpn": "TZ-L2-05YYBR2TDJ30-001 (LCSC C779438)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tuozhan_radial_5mm.py",
+      "sha256": "d11bebfe05c82931d4015f3b9f11658beb22d514304b6ea40f9e02ad3fc385c3",
+      "source_url": "https://www.lcsc.com/product-detail/C779438.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        5.5,
+        5.8,
+        26.5
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_GENERIC_5MM_RED_CLEAR_RESEARCH.md",
+        "sha256": "8124cbbaa7f5900ae046ac83813f2dccd1a15086c908bb2e4983d0d3f67bb1cb",
+        "document": "TUOZHAN TZ-L2-05YYBR2TDJ30-001 specification, pages 1 and 2",
+        "source_record": "parts_source/electronic_led_5_mm_red_clear/working.yaml"
+      },
+      "appearance_status": "Cathode is identified by the shorter lead and flange flat."
+    },
+    "appearance_status": "Drawing-based 4.95 mm diameter red-emitting LED, unpowered with a clear domed lens with a flat and shorter cathode lead. Internal metal features are illustrative; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "92512c39e4a920572e6bce28c8ff2b92233cd6b5764350eadf8a8880249e18b0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "511173eea06dab2473374d52065c6cbafd8e8d14ab55c5de7df26e717f117a50",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tuozhan_radial_5mm.py",
+    "sha256": "d11bebfe05c82931d4015f3b9f11658beb22d514304b6ea40f9e02ad3fc385c3",
+    "actual_bounds_mm": [
+      5.5,
+      5.8,
+      26.5
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 7613,
+    "source_header": "\"\"\"Drawing-based TUOZHAN TZ-L2-05YYBR2TDJ30-001 red LED.\"\"\"\nfrom collections import defaultdict\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid radial LED geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.012, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n    # The cathode is on +X, next to the flange flat and the shorter lead.\n    flange = cq.Workplane('XY').circle(2.9).extrude(1.)\n    flange = flange.cut(cq.Workplane('XY').box(2., 8., 2.).translate((3.6, 0, .5)))\n    tube = cq.Workplane('XY').circle(2.475).extrude(5.025).translate((0, 0, 1.))\n    cap = cq.Workplane('XY').sphere(2.475).translate((0, 0, 6.025))\n    lens = flange.union(tube).union(cap).val()\n    add('coating', lens)\n    add('termination', cq.Workplane('XY').box(.5,.5,18.).translate((-1.27, 0, -9.)).val())\n    add('termination', cq.Workplane('XY').box(.5,.5,16.).translate((1.27, 0, -8.)).val())\n    # Internal supports are representative only; the external drawing does not specify them.\n    for x in (-1.27, 1.27):\n        add('termination', cq.Workplane('XY').box(.5,.5,3.5).translate((x,0,1.75)).val())\n    add('termination', cq.Workplane('XY').box(1.3,.5,.55).translate((.87,0,3.22)).val())\n    return dict(groups), np.array([-2.9,-2.9,-18.]), np.array([2.6,2.9,8.5]), {'drawing_based':1}\n",
+    "generator_sha256": "d11bebfe05c82931d4015f3b9f11658beb22d514304b6ea40f9e02ad3fc385c3",
+    "adapter_sha256": "82746766497febe6a1f85da738f956a598c37a4afeb874529e320bf3808e2c0d"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8124cbbaa7f5900ae046ac83813f2dccd1a15086c908bb2e4983d0d3f67bb1cb"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 560.76,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 26.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "220a07ca75366d3c18276813d3fa6253e7c258970f5698716cb928c796a2926e",
+      "bytes": 69176
+    },
+    "preview.webp": {
+      "sha256": "73db7cb7af48805dcab4b1086ea6a82e7803b5248b582ef2fda2c133ce5d24d1",
+      "bytes": 1734
+    }
+  }
+}

@@ -25,6 +25,7 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

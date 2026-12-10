@@ -1,0 +1,3 @@
+# Generic 0805 green-clear LED evidence
+
+On 2026-12-09 the stock-sorted LCSC `0805 green led` search placed [C2297](https://www.lcsc.com/product-detail/C2297.html), Hubei KENTO KT-0805G, first with 2,792,700 in stock. Stock and results change. This is the exact manufacturer part already reviewed as `electronic_led_0805_green_clear_hubei_kento_elec_kt_0805_g`: its specification page 2 shows the clear planar lens, 2.0 x 1.25 x 0.85 mm body and green cathode corner. Use the existing reviewed drawing-based model; internal die and terminal edges are illustrative. No datasheet is copied into this generic part folder.

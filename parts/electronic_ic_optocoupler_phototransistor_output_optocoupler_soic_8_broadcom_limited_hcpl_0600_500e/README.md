@@ -5,7 +5,10 @@
 IC HCPL-0600-500E SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC HCPL-0600-500E SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative procedural SO-8 optocoupler model uses 5.080 x 3.937 mm body, 3.175 mm nominal height and 1.27 mm pitch from Broadcom. Catalogue lists 4.9 x 3.9 mm and omits height. Lead profile, chamfers and pin-one dot are approximate; not a verified mechanical model or footprint. 0600 is an illustrative device identifier; package marking schemes vary over time. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

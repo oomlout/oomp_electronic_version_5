@@ -5,7 +5,10 @@
 IC TLP350(TP1,F) SOP 8 is an OOMP electronic ic definition. It uses the sop 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TLP350(TP1,F) SOP 8 studio render](data/display_render/render.png)
+
 
 Illustrative procedural 8-pin surface-mount DIP model uses 9.66 x 6.4 mm nominal body, 4.0 mm height and 2.54 mm pitch from Toshiba 11-10C401S. Catalogue lists 10 x 5 mm without height or footprint. Lead shape, placement and pin-one indicator are approximate; not a verified mechanical model or footprint. TLP350 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | sop 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

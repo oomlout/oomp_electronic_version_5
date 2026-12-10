@@ -5,7 +5,10 @@
 IC SN74LVCH16245ADLR SSOP 48 300MIL is an OOMP electronic ic definition. It uses the ssop 48 300mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SN74LVCH16245ADLR SSOP 48 300MIL studio render](data/display_render/render.png)
+
 
 TI identifies the orderable in the DL SSOP-48 package, approximately 15.88 x 10.35 mm overall. The KiCad model has 15.9 x 10.35 x 2.99 mm source bounds and 0.635 mm pitch. Its height is scaled to 2.70 mm for display because TI lists a 2.79 mm maximum. The catalogue lists 10 x 5 mm without specifying the measurement; that differs from TI overall package dimensions. Not a verified mechanical model or footprint. TI lists LVCH16245A as the device marking for SN74LVCH16245ADLR; typeface, placement, logo and variable manufacturing details are illustrative or omitted.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | ssop 48 300mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

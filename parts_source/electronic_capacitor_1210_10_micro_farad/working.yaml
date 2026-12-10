@@ -18,11 +18,9 @@ drawing_handoff:
     µF 50 V tolerance adjustments in footnote 5. Thickness 2.50 ±0.30 mm (FS). End
     bandwidth 0.50 ±0.25 mm. Minimum separation between end bands is 1.50 mm.
   model_reference: Installed KiCad 10.99 footprint pads 1 and 2 at x = -1.475 and
-    +1.475 mm measure 1.15 × 2.70 mm. The hand-solder variant has pads at x = -1.5625
-    and +1.5625 mm measuring 1.325 × 2.70 mm and uses the same model. Referenced installed
-    model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step, SHA-256
-    f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9. This generic
-    package model does not establish the manufacturer's chip thickness.
+    +1.475 mm measure 1.15 × 2.70 mm. Referenced installed model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step,
+    SHA-256 f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9. This
+    generic package model does not establish the manufacturer's chip thickness.
   package_reference: KEMET C1002_X7R, page 3, Dimensions – Millimeters (Inches), 1210
     row and footnote 5.
   terminals: Two interchangeable wraparound terminations, with no polarity. The drawing
@@ -37,7 +35,7 @@ electrical:
   tolerance: ±10%
 kicad:
   allow_project_fallback: false
-  hand_solder: Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder
+  hand_solder: ''
   machine_solder: Capacitor_SMD:C_1210_3225Metric
   symbol: Device:C
 lcsc_search: 1210 10uF
@@ -66,7 +64,8 @@ pins:
     number: '2'
     type: passive
 procurement_notes: The TU suffix specifies an unmarked component on a 7-inch reel.
-  The termination finish is matte tin.
+  The termination finish is matte tin. KEMET C1002_X7R page 3 specifies reflow soldering
+  only for the 1210 case.
 product_url: https://www.findchips.com/search/C1210C106K5RACTU
 taxonomy_1: electronic
 taxonomy_10: ''

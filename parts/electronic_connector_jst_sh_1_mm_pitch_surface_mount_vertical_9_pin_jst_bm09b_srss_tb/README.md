@@ -5,7 +5,10 @@
 Connector JST Sh BM09B-SRSS-TB is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 11.0 &#x00D7; 2.9 mm. The definition includes 9 documented pins.
 
 
+
+
 ![Connector JST Sh BM09B-SRSS-TB studio render](data/display_render/render.png)
+
 
 KiCad generic top-entry JST SH 9-position model with natural-ivory housing and tin-coloured contacts. Housing height and depth match the drawing; stand-off differs by 0.02 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | jst sh |
 | Nominal size | 11.0 &#x00D7; 2.9 mm |
 | Documented pins | 9 |
+
 
 
 ## Classification

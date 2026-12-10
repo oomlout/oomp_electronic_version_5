@@ -5,7 +5,10 @@
 IC 74AC138MTCX TSSOP 16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC 74AC138MTCX TSSOP 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-16 model measures 1.1 mm high, matching onsemi case 948AH maximum. Catalogue source lists 1.1 mm height. onsemi lists AC / 138 as a two-line package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

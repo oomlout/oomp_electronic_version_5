@@ -5,7 +5,10 @@
 IC AT89C2051-24PU DIP 20 is an OOMP electronic ic definition. It uses the dip 20 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC AT89C2051-24PU DIP 20 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-20 model; source lists 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint, conflicting with the approximately 25 mm model body length. Model total height includes projecting pins; this is not a verified mechanical model or PCB footprint. AT89C2051 is an illustrative family identifier; the exact complete physical marking is unconfirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 20 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

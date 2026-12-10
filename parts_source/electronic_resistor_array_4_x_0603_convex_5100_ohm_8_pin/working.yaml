@@ -1,65 +1,85 @@
 category: resistor
 category_name: Resistor
-datasheet_note: LCSC lists the FH RC-ML08W5101FT as a 5.1 kOhm, 4-element, 62.5 mW,
-  +-1%, 0603x4 array. The linked Uniroyal specification describes a comparable package
-  from another manufacturer. Confirm FH mechanical tolerances against an FH drawing
-  before using them for design.
-datasheet_url: https://www.lcsc.com/datasheet/C2961563.pdf
+datasheet_note: 'YAGEO YC/TC array chip resistors datasheet V.11 (25 Sep 2025), local
+  datsheet.pdf: p. 2 gives ordering code, paper tape and 7-inch reel; p. 3 specifies
+  5% YC164 three-digit marking 512; p. 5 Fig. 11 shows numbered isolated resistor
+  pairs; p. 6 gives YC164 package dimensions; p. 7 gives 1/16 W per resistor, 50 V
+  maximum working voltage, ±5%, ±200 ppm/°C and -55 to +155 °C. Findchips lists YC164-JR-075K1L
+  as a 5.1 kΩ four-element 5% convex array. Previously selected FH RC-ML08W5101FT
+  lacked numbered-terminal evidence; this generic request now selects the documented
+  YAGEO part.'
+datasheet_url: https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf
+diagram_evidence: YAGEO YC/TC V.11 pp. 3, 5 and 6 specify YC164 geometry and marking;
+  symbol pins and footprint pads are remapped together to the datasheet's four resistor
+  pairs.
 dimensions_mm:
-  height: 0.5
+  height: 0.6
   length: 3.2
   width: 1.6
-distributors:
-- key: lcsc
-  part_number: C2961563
-  title: LCSC
-  url: https://www.lcsc.com/product-detail/C2961563.html
-- key: jlcpcb
-  part_number: C2961563
-  title: JLCPCB
-  url: https://jlcpcb.com/partdetail/C2961563
+distributors: []
 drawing_handoff:
-  board_evidence: The audit identifies 4 references on 4 projects for 5.1 kOhm arrays.
-    Individual board footprints were not inspected here.
-  dimensions: Nominal comparison envelope 3.2 x 1.6 x 0.5 mm. Exact FH tolerances
-    remain to be verified.
-  model_reference: KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603
-    footprint verified against the eight-pad layout. 3D model exists in both WRL and
-    STEP (HTTP 200, KiCad 9.0.0 official library).
-  open_questions: Whether the queue's target boards all use +-1% tolerance (F-suffix).
-    Power per element is 1/16 W (62.5 mW), max working voltage 50 V, TCR +-100 ppm/C.
-    The downloaded datasheet is image-based with no extractable text; the series spec
-    covers the whole family so individual value-specific ratings are not separately
-    confirmed beyond distributor listing data.
-  orientation: 'Pads 1-4 on the left side, pads 5-8 on the right. No pin-1 indicator;
-    the convex package is symmetric. Equivalent circuit pairs: R1 = pins 1-8, R2 =
-    2-7, R3 = 3-6, R4 = 4-5 (per Uniroyal datasheet page 4).'
-  package_reference: KiCad R_Array_Convex_4x0603 package and LCSC C2961563 product
-    reference image. The Uniroyal 4D03 drawing provides a comparison envelope only.
-  terminals: Eight convex chip terminations along the two long edges, four per side.
-    The selected footprint has 0.80 mm pitch.
+  dimensions: Body length L 3.20 mm +-0.15 mm, width W2 1.60 mm +-0.15 mm, and thickness
+    T 0.60 mm +-0.10 mm, per datasheet page 6.
+  model_reference: Device:R_Pack04 and Resistor_SMD:R_Array_Convex_4x0603 are derived
+    from KiCad masters with a documented matching symbol-pin and footprint-pad remapping.
+    The footprint references the KiCad STEP model.
+  open_questions: The physical package has no pin-1 indicator. Font and placement
+    of the datasheet-derived marking are illustrative.
+  orientation: YAGEO YC/TC V.11 p. 5 Fig. 11 numbers resistor pairs 1–5, 2–6, 3–7
+    and 4–8. The symmetric physical package has no pin-1 indicator. Both KiCad assets
+    are renumbered together to the illustrated convention.
+  package_reference: 'YAGEO YC/TC datasheet V.11 (Sep 25, 2025). YC164 convex surface-mount
+    array with four isolated resistors. Page 6 gives dimensions: L 3.20+-0.15 mm,
+    W2 1.60+-0.15 mm, thickness T 0.60+-0.10 mm, termination widths H 0.65+-0.05 and
+    H1 0.50+-0.15 mm, pitch P 0.80+-0.05 mm. Page 3 confirms YC164 uses E-24 series
+    3-digit marking code. The -JR- suffix denotes +-5% tolerance; for +-1% use -FR-.'
+  terminals: Eight convex chip terminations, four on each long side. Pitch P 0.80
+    mm +-0.05 mm, widths H 0.65 mm +-0.05 mm and H1 0.50 mm +-0.15 mm, and band depth
+    B 0.30 mm +-0.15 mm, per datasheet pages 5–6.
+electrical:
+  maximum_working_voltage: 50 V maximum; rated voltage is the lower of 50 V and √(P
+    × R)
+  operating_temperature: -55 to +155 °C
+  power_per_element: 1/16 W at 70 °C
+  resistance_per_element: 5.1 kΩ
+  resistance_tolerance: ±5%
+  resistor_count: 4
+  temperature_coefficient: ±200 ppm/°C
 kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: Resistor_SMD:R_Array_Convex_4x0603
   symbol: Device:R_Pack04
+kicad_pin_remap:
+  evidence: YAGEO YC/TC V.11 p. 5 Fig. 11 numbers the isolated resistor pairs 1–5,
+    2–6, 3–7 and 4–8. The KiCad Device:R_Pack04 and R_Array_Convex_4x0603 use 1–8,
+    2–7, 3–6 and 4–5; reverse numbering on one side of both assets. The symmetric
+    physical package has no indicated pin-1 mark.
+  numbers:
+    '1': '1'
+    '2': '2'
+    '3': '3'
+    '4': '4'
+    '5': '8'
+    '6': '7'
+    '7': '6'
+    '8': '5'
 lcsc_search: 0603 5.1kΩ resistor array
+manufacturer: YAGEO
 manufacturers:
-- manufacturer: ''
-  part_number: RC-ML08W5101FT
-name_proper: FH RC-ML08W5101FT 4x 5.1 kOhm isolated convex resistor network
-name_readable: FH RC-ML08W5101FT 4x 5.1 kOhm isolated convex resistor network
-name_readable_override: FH RC-ML08W5101FT 4x 5.1 kOhm isolated convex resistor network
-name_short: FH RC-ML08W5101FT 4x 5.1 kOhm isolated convex resistor network
+- manufacturer: YAGEO
+  part_number: YC164-JR-075K1L
+name_proper: YAGEO YC164-JR-075K1L 4x 5.1 kΩ isolated convex resistor network
+name_readable: YAGEO YC164-JR-075K1L 4x 5.1 kΩ isolated convex resistor network
+name_readable_override: YAGEO YC164-JR-075K1L 4x 5.1 kΩ isolated convex resistor network
+name_short: YAGEO YC164-JR-075K1L 4x 5.1 kΩ isolated convex resistor network
 package_marking:
-  evidence_note: LCSC's C2961563 front image shows 5101 on the listed FH RC-ML08W5101FT.
-    LCSC labels images as reference only; production marking may vary.
-  photo_url: https://assets.lcsc.com/images/lcsc/900x900/20230128_FH--Guangdong-Fenghua-Advanced-Tech-RC-ML08W5101FT_C2961563_front.jpg
+  datasheet_page: 3
+  evidence_note: YAGEO YC/TC V.11 p. 3 specifies the three-digit E24 marking for 5%
+    YC164. For 5.1 kΩ the code is 512; font and placement are illustrative.
   template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
-  text: '5101'
-part_number_jlcpcb: C2961563
-part_number_lcsc: C2961563
-part_number_manufacturer: RC-ML08W5101FT
+  text: '512'
+part_number_manufacturer: YC164-JR-075K1L
 pins:
   pin_1:
     name: R1.1
@@ -78,22 +98,22 @@ pins:
     number: '4'
     type: passive
   pin_5:
-    name: R4.2
+    name: R1.2
     number: '5'
     type: passive
   pin_6:
-    name: R3.2
+    name: R2.2
     number: '6'
     type: passive
   pin_7:
-    name: R2.2
+    name: R3.2
     number: '7'
     type: passive
   pin_8:
-    name: R1.2
+    name: R4.2
     number: '8'
     type: passive
-product_url: https://jlcpcb.com/partdetail/FH-RC-ML08W5101FT/C2961563
+product_url: https://www.findchips.com/search/YC164-JR-075K1L
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

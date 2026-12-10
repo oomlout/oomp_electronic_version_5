@@ -22,6 +22,7 @@ Crystal 14.3182 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition.
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -1,0 +1,82 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: 'KEMET C1003_C0G dated 2025-02-20: pp. 1–2 decode 0603, 111 = 110
+  pF, J ±5%, 5 = 50 V, G C0G, A standard, C matte tin and TU seven-inch reel with
+  unmarked parts. Page 6 Table 1A gives the 110 pF 0603 50 V variant CF thickness;
+  pages 3 and 10 give geometry and CF 0.80 ±0.07 mm. Pages 1 and 4 cover operating
+  temperature and temperature coefficient. Farnell via Findchips lists the exact part.'
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C0603C111J5GACTU.pdf
+diagram_evidence: KEMET C1003_C0G pp. 2, 3, 6 and 10; Device:C has two passive pins
+  and the KiCad 0603 reflow and hand-solder footprints have corresponding nonpolar
+  pads.
+dimensions_mm:
+  height: 0.8
+  length: 1.6
+  maximum_height: 0.87
+  width: 0.8
+distributors: []
+drawing_handoff:
+  dimensions: Body 1.60 ±0.15 × 0.80 ±0.15 mm; CF thickness 0.80 ±0.07 mm; end band
+    0.35 ±0.15 mm; separation 0.50 mm minimum.
+  marking: Datasheet p. 2 states TU parts are unmarked.
+  model_reference: KiCad Capacitor_SMD:C_0603_1608Metric references C_0603_1608Metric.step.
+    Inspect STEP and both pad geometries before acceptance.
+  package_reference: KEMET C1003_C0G pp. 3, 6 and 10.
+  terminals: Two interchangeable nonpolar wraparound terminations, matte tin.
+electrical:
+  capacitance: 110 pF
+  dielectric: C0G/NP0
+  operating_temperature: −55 to +125 °C
+  polarized: false
+  rated_voltage: 50 V DC
+  temperature_coefficient: 0 ±30 ppm/°C
+  tolerance: ±5%
+kicad:
+  allow_project_fallback: false
+  hand_solder: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+  machine_solder: Capacitor_SMD:C_0603_1608Metric
+  symbol: Device:C
+kicad_land_pattern: kemet_c1003_c0g_0603_density_b
+lcsc_search: 0603 110pF
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: C0603C111J5GACTU
+name_proper: Capacitor 110 pF 0603
+name_readable: Capacitor 110 pF 0603
+name_short: Capacitor 110 pF 0603
+package_marking:
+  datasheet_page: 2
+  evidence_note: KEMET C1003_C0G p. 2 explicitly specifies that TU packaging contains
+    unmarked parts.
+  template_part_id: electronic_capacitor_0603_100_nano_farad_samsung_electro_mechanics_cl10b104kb8nnnc
+  text: ''
+part_number_manufacturer: C0603C111J5GACTU
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: TU specifies unmarked components on a seven-inch reel. The hand-solder
+  footprint is a generic KiCad extended land, not a KEMET hand-solder recommendation.
+product_url: https://www.findchips.com/search/C0603C111J5GACTU
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: capacitor
+taxonomy_3: '0603'
+taxonomy_4: 110_pico_farad
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_0603_110_pico_farad/working.yaml

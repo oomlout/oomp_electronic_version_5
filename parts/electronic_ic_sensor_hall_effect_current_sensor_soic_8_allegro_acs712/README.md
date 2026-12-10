@@ -5,7 +5,10 @@
 IC Sensor Hall Effect Current Sensor SOIC_8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Sensor Hall Effect Current Sensor SOIC_8 studio render](data/display_render/render.png)
+
 
 KiCad SOIC-8 display has 3.9 x 4.9 mm body, 6.0 mm lead span, 1.75 mm overall height and 1.27 mm pitch. Allegro and ACS712 are inferred; exact orderable and current range are unspecified. Not a verified mechanical model or footprint. ACS712 is an illustrative family identifier; current range and physical marking are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

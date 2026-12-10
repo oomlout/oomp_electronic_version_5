@@ -21,6 +21,7 @@ Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir 
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

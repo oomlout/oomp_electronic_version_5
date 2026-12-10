@@ -22,6 +22,7 @@ Diode BZX55C24 DO-35 is an OOMP electronic diode definition. It uses the do 35 p
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 12 pin is an OO
 | Documented pins | 12 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM is an OOMP electronic ic definition. It uses the qfn 32 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 32 documented pins.
 
 
+
+
 ![IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM studio render](data/display_render/render.png)
+
 
 Infineon SLB9670 family identity is inferred from the catalogue ID; exact variant is unspecified. KiCad display has 5 x 5 mm body, 0.85 mm height, 0.5 mm pitch and 3.7 mm exposed pad. The source drawing uses 0.625 mm pitch and a 2.1 mm centre box; the manufacturer recommends a 3.6 mm PCB land. Manufacturer drawing was not visually confirmed. Display is not a verified footprint or mechanical model. SLB9670 is an illustrative family marking. Exact variant, firmware, production codes and logo are omitted; typeface, layout and orientation are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 32 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 32 |
+
 
 
 ## Classification

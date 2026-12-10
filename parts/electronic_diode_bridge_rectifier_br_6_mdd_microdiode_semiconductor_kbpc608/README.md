@@ -22,6 +22,7 @@ Diode KBPC608 BR-6 is an OOMP electronic diode definition. It uses the br 6 pack
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

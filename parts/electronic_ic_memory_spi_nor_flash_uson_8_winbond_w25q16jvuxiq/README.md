@@ -5,7 +5,10 @@
 IC Memory SPI Nor Flash USON_8 is an OOMP electronic ic definition. It uses the uson 8 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 2.0 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Memory SPI Nor Flash USON_8 studio render](data/display_render/render.png)
+
 
 Inferred Winbond identity; KiCad 2 x 2.98 x 0.77 mm model is vertically scaled to 0.55 mm. Its 0.61 x 2.2 mm exposed pad is illustrative and not established in the extracted maker UX drawing. Source selects a 2 x 2 mm footprint and draws terminals on four sides, conflicting with the maker 3 x 2 mm two-row package. Not a verified mechanical model or footprint. Winbond specifies 1P as the fixed prefix for W25Q16JVUXIQ; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | uson 8 |
 | Nominal size | 3.0 &#x00D7; 2.0 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

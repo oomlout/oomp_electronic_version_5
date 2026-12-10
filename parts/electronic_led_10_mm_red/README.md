@@ -21,6 +21,7 @@ LED Red 10_MM is an OOMP electronic led definition. It uses the 10 mm package or
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

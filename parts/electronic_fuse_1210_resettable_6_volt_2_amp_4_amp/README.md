@@ -5,7 +5,10 @@
 Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 is an OOMP electronic fuse definition. It uses the 1210 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 2.5 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 studio render](data/display_render/render.png)
+
 
 Generic KiCad 1210 fuse model with 3.20 x 2.50 x 1.60 mm bounds; the exact device height is not established. The source has no manufacturer, MPN or datasheet; the source name lists 6 V, 2 A and 4 A without further detail; Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
 
@@ -26,6 +29,7 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 1210 |
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

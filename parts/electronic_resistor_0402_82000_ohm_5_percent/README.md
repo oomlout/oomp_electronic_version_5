@@ -5,7 +5,10 @@
 Resistor 82000 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Resistor 82000 Ohm 0402 studio render](data/display_render/render.png)
+
 
 Generic KiCad nominal package geometry with illustrative materials; represents one supplier choice. Fenghua documents RC-02 0402 bodies as unmarked. Image reused from an identical unmarked package and material setup.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

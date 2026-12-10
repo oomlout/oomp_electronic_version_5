@@ -79,6 +79,94 @@ def rename_symbol(symbol, name):
     return result
 
 
+def remap_pin_numbers(symbol, footprints, remap):
+    """Apply a documented permutation to both symbol pins and footprint pads."""
+    mapping = remap['numbers']
+    pins = [pin for unit in sx.children(symbol, 'symbol') for pin in sx.children(unit, 'pin')]
+    pin_numbers = [str(sx.child(pin, 'number')[1]) for pin in pins]
+    if len(pin_numbers) != len(set(pin_numbers)) or set(pin_numbers) != set(mapping):
+        raise ValueError('Pin remap does not exactly cover the master symbol pins')
+    for footprint in footprints:
+        pads = sx.children(footprint, 'pad')
+        pad_numbers = [str(pad[1]) for pad in pads if str(pad[1])]
+        if set(pad_numbers) != set(mapping):
+            raise ValueError('Pin remap does not exactly cover the master footprint pads')
+    for pin in pins:
+        number = sx.child(pin, 'number')
+        number[1] = sx.q(mapping[str(number[1])])
+    for footprint in footprints:
+        for pad in sx.children(footprint, 'pad'):
+            if str(pad[1]):
+                pad[1] = sx.q(mapping[str(pad[1])])
+
+
+def kemet_1210_high_capacitance_land_pattern(master):
+    """Apply KEMET C1006_X5R p. 9's 1210 >=22 uF recommended lands.
+
+    Retain the verified master body and 3D model. Remove its short silkscreen
+    strokes because they intersect the larger lands; enlarge the courtyard.
+    """
+    result = copy.deepcopy(master)
+    pads = sx.children(result, 'pad')
+    if (len(pads) != 2 or {str(p[1]) for p in pads} != {'1', '2'}
+            or any(str(p[2]) != 'smd' or sx.child(p, 'at') is None
+                   or sx.child(p, 'size') is None for p in pads)):
+        raise ValueError('KEMET land pattern requires the verified two-pad SMD master')
+    for pad in pads:
+        at, size = sx.child(pad, 'at'), sx.child(pad, 'size')
+        at[1:3] = [sx.Atom('-1.4' if str(pad[1]) == '1' else '1.4'), sx.Atom('0')]
+        size[1:3] = [sx.Atom('1.4'), sx.Atom('2.8')]
+        pad[3] = sx.Atom('rect')
+        pad[:] = [item for item in pad if sx.tag(item) != 'roundrect_rratio']
+    result[:] = [item for item in result if not (sx.tag(item) == 'fp_line'
+                 and sx.value(item, 'layer') == 'F.SilkS')]
+    courtyard = [item for item in sx.children(result, 'fp_rect') if sx.value(item, 'layer') == 'F.CrtYd']
+    if len(courtyard) != 1:
+        raise ValueError('KEMET land pattern requires a rectangular master courtyard')
+    sx.child(courtyard[0], 'start')[1:3] = [sx.Atom('-2.4'), sx.Atom('-1.7')]
+    sx.child(courtyard[0], 'end')[1:3] = [sx.Atom('2.4'), sx.Atom('1.7')]
+    return result
+
+
+def kemet_0603_x5r_land_pattern(master):
+    """Use the identical 0603 density B lands in C1006 p. 9 and C1003 p. 12."""
+    result = copy.deepcopy(master)
+    pads = sx.children(result, 'pad')
+    if (len(pads) != 2 or {str(p[1]) for p in pads} != {'1', '2'}
+            or any(str(p[2]) != 'smd' or sx.child(p, 'at') is None
+                   or sx.child(p, 'size') is None for p in pads)):
+        raise ValueError('KEMET 0603 land pattern requires a two-pad SMD master')
+    for pad in pads:
+        sx.child(pad, 'at')[1:3] = [sx.Atom('-0.8' if str(pad[1]) == '1' else '0.8'), sx.Atom('0')]
+        sx.child(pad, 'size')[1:3] = [sx.Atom('0.95'), sx.Atom('1.0')]
+        pad[3] = sx.Atom('rect')
+        pad[:] = [item for item in pad if sx.tag(item) != 'roundrect_rratio']
+    courtyard = [item for item in sx.children(result, 'fp_rect') if sx.value(item, 'layer') == 'F.CrtYd']
+    if len(courtyard) != 1:
+        raise ValueError('KEMET 0603 land pattern requires a rectangular master courtyard')
+    sx.child(courtyard[0], 'start')[1:3] = [sx.Atom('-1.55'), sx.Atom('-0.75')]
+    sx.child(courtyard[0], 'end')[1:3] = [sx.Atom('1.55'), sx.Atom('0.75')]
+    return result
+
+
+def diodes_sot23_ds36196_land_pattern(master):
+    """Use Diodes DS36196 p. 5's SOT-23 suggested reflow lands."""
+    result = copy.deepcopy(master)
+    pads = sx.children(result, 'pad')
+    if (len(pads) != 3 or {str(p[1]) for p in pads} != {'1', '2', '3'}
+            or any(str(p[2]) != 'smd' or sx.child(p, 'at') is None
+                   or sx.child(p, 'size') is None for p in pads)):
+        raise ValueError('Diodes SOT-23 land pattern requires the verified three-pad SMD master')
+    positions = {'1': ('-1', '-0.95'), '2': ('-1', '0.95'), '3': ('1', '0')}
+    for pad in pads:
+        x, y = positions[str(pad[1])]
+        sx.child(pad, 'at')[1:3] = [sx.Atom(x), sx.Atom(y)]
+        sx.child(pad, 'size')[1:3] = [sx.Atom('0.9'), sx.Atom('0.8')]
+        pad[3] = sx.Atom('rect')
+        pad[:] = [item for item in pad if sx.tag(item) != 'roundrect_rratio']
+    return result
+
+
 def symbol_signature(symbol):
     result = rename_symbol(symbol, 'comparison')
     # Placement fields, descriptive fields and footprint choices are instance
@@ -309,9 +397,25 @@ def build_part(part_directory, masters=None, candidates=None):
     if not re.fullmatch(r'[A-Z0-9]{1,6}', mark):
         raise ValueError(f'{part_id}: missing existing MD5 alpha identifier')
     symbol_id = selections.get('symbol', '')
+    remap = part.get('kicad_pin_remap')
+    remapped_symbol = None
+    remapped_footprints = {}
+    if remap:
+        remapped_symbol = copy.deepcopy(masters.symbol(symbol_id))
+        for variant in ('machine_solder', 'hand_solder'):
+            source_id = selections.get(variant, '')
+            if not source_id:
+                continue
+            source_path = masters.footprint_path(source_id)
+            if source_path is None:
+                raise ValueError(f'Cannot apply pin remap: {variant} master is unavailable')
+            remapped_footprints[variant] = sx.parse(source_path.read_text(encoding='utf-8'))
+        if not remapped_footprints:
+            raise ValueError('Cannot apply pin remap without a verified footprint')
+        remap_pin_numbers(remapped_symbol, list(remapped_footprints.values()), remap)
     try:
         symbol = masters.symbol(symbol_id)
-        renamed = rename_symbol(symbol, part_id)
+        renamed = rename_symbol(remapped_symbol if remap else symbol, part_id)
         for prop in sx.children(renamed, 'property'):
             if prop[1] == 'Value':
                 prop[2] = sx.q(part.get('name_readable', part_id))
@@ -330,6 +434,8 @@ def build_part(part_directory, masters=None, candidates=None):
         write_changed(output / filename, sx.document(symbol_root))
         assets.append({'kind': 'symbol', 'source': symbol_id, 'file': filename,
                        'source_sha256': hashlib.sha256(sx.dumps(symbol).encode()).hexdigest()})
+        if remap:
+            assets[-1]['pin_remap'] = remap
     except KeyError:
         issues.append(f'Official symbol master unavailable: {symbol_id or "not selected"}')
     for variant in ['machine_solder', 'hand_solder']:
@@ -340,7 +446,13 @@ def build_part(part_directory, masters=None, candidates=None):
             issues.append(f'Official {variant} footprint unavailable: {source_id or "not selected"}')
             write_changed(output / variant / 'README.md', f'# {variant.replace("_", " ").title()}\n\nNo verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.\n')
             continue
-        source = sx.parse(source_path.read_text(encoding='utf-8'))
+        source = remapped_footprints[variant] if remap else sx.parse(source_path.read_text(encoding='utf-8'))
+        if variant == 'machine_solder' and part.get('kicad_land_pattern') == 'kemet_c1006_x5r_1210_ge_22uf':
+            source = kemet_1210_high_capacitance_land_pattern(source)
+        if variant == 'machine_solder' and part.get('kicad_land_pattern') in ('kemet_c1006_x5r_0603_density_b', 'kemet_c1003_c0g_0603_density_b'):
+            source = kemet_0603_x5r_land_pattern(source)
+        if variant == 'machine_solder' and part.get('kicad_land_pattern') in ('diodes_ds36196_sot23', 'diodes_ds35415_sot23', 'diodes_ds31735_sot23'):
+            source = diodes_sot23_ds36196_land_pattern(source)
         footprint, mark_y = footprint_with_identity(source, part_id, mark, part.get('name_readable', part_id))
         filename = f'{variant}/{part_id}.kicad_mod'
         write_changed(output / filename, sx.document(footprint))
@@ -348,6 +460,18 @@ def build_part(part_directory, masters=None, candidates=None):
         assets.append({'kind': variant, 'source': source_id, 'file': filename,
                        'source_sha256': hashlib.sha256(source_path.read_bytes()).hexdigest(),
                        'mark': mark, 'mark_y_mm': mark_y})
+        if remap:
+            assets[-1]['pin_remap'] = remap
+        if variant == 'machine_solder' and part.get('kicad_land_pattern'):
+            assets[-1]['land_pattern'] = part['kicad_land_pattern']
+            assets[-1]['land_pattern_evidence'] = {
+                'kemet_c1006_x5r_1210_ge_22uf': 'KEMET C1006_X5R p. 9, 1210 >=22 uF',
+                'kemet_c1006_x5r_0603_density_b': 'KEMET C1006_X5R p. 9, 0603 density B',
+                'kemet_c1003_c0g_0603_density_b': 'KEMET C1003_C0G p. 12, 0603 density B',
+                'diodes_ds36196_sot23': 'Diodes DS36196 Rev 8-2 p. 5, suggested SOT-23 layout',
+                'diodes_ds35415_sot23': 'Diodes DS35415 Rev 6-3 p. 6, suggested SOT-23 layout',
+                'diodes_ds31735_sot23': 'Diodes DS31735 Rev 14-3 p. 6, suggested SOT-23 layout',
+            }.get(part['kicad_land_pattern'], 'Unknown land pattern; review required')
     # A part may legitimately declare no hand-solder master (e.g. the array
     # footprints ship machine-only); two assets then already mean complete.
     expected_assets = 3 if selections.get('hand_solder') else 2

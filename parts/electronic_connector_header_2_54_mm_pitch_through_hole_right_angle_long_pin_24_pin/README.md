@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 24 pin is an OO
 | Documented pins | 24 |
 
 
+
 ## Classification
 
 | Level | Value |

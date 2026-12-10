@@ -22,6 +22,7 @@ Switch Surface Mount 7 5 Mm NAVIGATION is an OOMP electronic switch definition. 
 | Documented pins | 5 |
 
 
+
 ## Classification
 
 | Level | Value |

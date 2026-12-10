@@ -1,0 +1,3 @@
+# Generic 0201 blue-clear LED evidence
+
+On 2026-12-09 the stock-sorted broad LCSC `0201 LED` results identified [C55613448](https://www.lcsc.com/product-detail/C55613448.html), MEIHUA MHT126UBCT, as the highest stocked matching blue example, with 56,020 in stock. Stock and results change. The [manufacturer specification](https://datasheet.lcsc.com/datasheet/pdf/538d50271e8606f33cd6d5a2815937c0.pdf?productCode=C55613448), pages 2 and 3, shows a water-clear lens, 0.57 x 0.32 x 0.39 mm body, no top polarity mark, and a chamfered underside anode contact. Its outline and visible marks match the reviewed MEIHUA 0201 green-clear body. Internal die and simplified terminal contours are illustrative. No datasheet is copied into the generic part folder.

@@ -1,0 +1,47 @@
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 0_47_ohm
+name_readable_override: YAGEO RL0603FR-070R47L 0.47 ohm current-sense resistor
+manufacturer: YAGEO
+part_number_manufacturer: RL0603FR-070R47L
+product_url: https://www.findchips.com/search/RL0603FR-070R47L
+datasheet_url: https://yageogroup.com/component-documentation/download/specsheet/RL0603FR-070R47L
+datasheet_note: >-
+  YAGEO exact-part specification, page 1: RL0603FR-070R47L, 470 milliohms,
+  ±1%, 0.1 W at 70 °C, ±800 ppm/°C, −55 to +155 °C, tin terminations,
+  0603 dimensions and 178 mm tape-and-reel packaging. The manufacturer's
+  printed maximum continuous voltage at full rated power is 0.2 V. YAGEO
+  chip-resistor marking specification V.0 page 6, Table 3, specifies R47
+  for 470 milliohms in RL0603; see marking_specification.pdf and
+  https://datasheet.octopart.com/232273091002-Yageo-datasheet-640789.pdf.
+electrical:
+  resistance: 0.47 Ω
+  resistance_tolerance: ±1%
+  power_rating: 0.1 W at 70 °C
+  maximum_continuous_voltage_at_rated_power: 0.2 V (manufacturer specification)
+  temperature_coefficient: ±800 ppm/°C
+  operating_temperature: −55 to +155 °C
+pins:
+  pin_1: {number: '1', name: '1', type: passive}
+  pin_2: {number: '2', name: '2', type: passive}
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.45
+  maximum_height: 0.55
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+drawing_handoff:
+  package_reference: YAGEO RL0603FR-070R47L exact-part specification page 1.
+  dimensions: Body 1.60 ±0.10 mm × 0.80 ±0.10 mm × 0.45 ±0.10 mm; both end bands 0.25 ±0.15 mm.
+  terminals: Two nonpolar surface-mount tin end terminations.
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric references Resistor_SMD.3dshapes/R_0603_1608Metric.step.
+diagram_evidence: YAGEO RL0603FR-070R47L specification p. 1 depicts two end terminations; Device:R_Small and the 0603 machine and hand-solder footprints have corresponding passive contacts.
+package_marking:
+  text: R47
+  evidence_pdf: marking_specification.pdf
+  datasheet_page: 6
+  evidence_note: YAGEO chip-resistor marking specification V.0 page 6 Table 3 specifies R47 for 470 milliohms in RL0603 for 1% and 5%. Font and placement are illustrative.
+  template_part_id: electronic_resistor_0603_102000_ohm

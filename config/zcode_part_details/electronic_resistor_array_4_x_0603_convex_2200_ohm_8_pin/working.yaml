@@ -7,74 +7,102 @@ manufacturer: YAGEO
 part_number_manufacturer: YC164-JR-072K2L
 part_number_mouser: 603-YC164-JR-072K2L
 product_url: https://eu.mouser.com/en/ProductDetail/YAGEO/YC164-JR-072K2L?qs=PUN631quMyewAJgo2NnHNw%3D%3D
-datasheet_url: "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf"
-datasheet_note: >-
-  YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025), same family datasheet as used for 220 ohm intake.
-  Page 2 gives ordering code structure and convex termination style for YC164;
-  page 3 gives marking rules — YC164 uses E-24 series 3-digit code with first two digits
-  as significant figure and 3rd digit as number of zeros. For 2.2 kohm the code is "222".
-  Page 5 gives equivalent circuit for isolated arrays. Page 6 gives YC164 dimensions:
-  L 3.20+-0.15, W 1.60+-0.15, H 0.65+-0.05 / H1 0.50+-0.15 mm, pad pitch P 0.80+-0.05 mm.
-  Page 7 gives YC164 electrical ratings: 1/16 W per element, -55 to +155 deg C,
-  50 V MWV, E24 +-5%, +-200 ppm/C. Mouser listing confirms 2.2 kohm, +-5%, isolated,
-  4 resistor, 8 pin, 3.2 x 1.6 x 0.6 mm, CONVEX SQUARE 4x0603, 9000 in stock.
+datasheet_url: https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-YC_TC_GROUP_51_ROHS_L.pdf
+datasheet_note: 'YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025), same family datasheet
+  as used for 220 ohm intake. Page 2 gives ordering code structure and convex termination style for YC164;
+  page 3 gives marking rules — YC164 uses E-24 series 3-digit code with first two digits as significant
+  figure and 3rd digit as number of zeros. For 2.2 kohm the code is "222". Page 5 gives equivalent circuit
+  for isolated arrays. Page 6 gives YC164 dimensions: L 3.20+-0.15, W 1.60+-0.15, H 0.65+-0.05 / H1 0.50+-0.15
+  mm, pad pitch P 0.80+-0.05 mm. Page 7 gives YC164 electrical ratings: 1/16 W per element, -55 to +155
+  deg C, 50 V MWV, E24 +-5%, +-200 ppm/C. Mouser listing confirms 2.2 kohm, +-5%, isolated, 4 resistor,
+  8 pin, 3.2 x 1.6 x 0.6 mm, CONVEX SQUARE 4x0603, 9000 in stock.'
 electrical:
-  resistance_per_element: "2.2 kΩ"
-  resistance_tolerance: "±5%"
-  power_per_element: "1/16 W at 70 °C"
-  maximum_working_voltage: "50 V"
-  temperature_coefficient: "±200 ppm/°C"
-  operating_temperature: "-55 to +155 °C"
+  resistance_per_element: 2.2 kΩ
+  resistance_tolerance: ±5%
+  power_per_element: 1/16 W at 70 °C
+  maximum_working_voltage: 50 V
+  temperature_coefficient: ±200 ppm/°C
+  operating_temperature: -55 to +155 °C
   resistor_count: 4
 pins:
-  pin_1: {number: "1", name: "R1.1", type: "passive"}
-  pin_2: {number: "2", name: "R2.1", type: "passive"}
-  pin_3: {number: "3", name: "R3.1", type: "passive"}
-  pin_4: {number: "4", name: "R4.1", type: "passive"}
-  pin_5: {number: "5", name: "R1.2", type: "passive"}
-  pin_6: {number: "6", name: "R2.2", type: "passive"}
-  pin_7: {number: "7", name: "R3.2", type: "passive"}
-  pin_8: {number: "8", name: "R4.2", type: "passive"}
+  pin_1:
+    number: '1'
+    name: R1.1
+    type: passive
+  pin_2:
+    number: '2'
+    name: R2.1
+    type: passive
+  pin_3:
+    number: '3'
+    name: R3.1
+    type: passive
+  pin_4:
+    number: '4'
+    name: R4.1
+    type: passive
+  pin_5:
+    number: '5'
+    name: R1.2
+    type: passive
+  pin_6:
+    number: '6'
+    name: R2.2
+    type: passive
+  pin_7:
+    number: '7'
+    name: R3.2
+    type: passive
+  pin_8:
+    number: '8'
+    name: R4.2
+    type: passive
 dimensions_mm:
   length: 3.2
   width: 1.6
-  height: 0.5
+  height: 0.6
 drawing_handoff:
-  package_reference: >-
-    YAGEO YC/TC datasheet V.11 (Sep 25, 2025). YC164 convex surface-mount array with
-    four isolated resistors. Page 6 gives dimensions: L 3.20+-0.15 mm, W 1.60+-0.15 mm,
-    H 0.65+-0.05 / H1 0.50+-0.15 mm, pitch P 0.80+-0.05 mm, termination width T 0.60+-0.10 mm.
-    Page 3 confirms YC164 uses E-24 series 3-digit marking code.
-    The -JR- suffix denotes +-5% tolerance; for +-1% use -FR-.
-  dimensions: >-
-    Body length 3.20 mm basic +-0.15 mm. Body width 1.60 mm +-0.15 mm.
-    Height 0.50 mm +-0.15 mm above seating plane (H1). Total height including terminations 0.65 mm +-0.05 mm (H).
-  terminals: >-
-    Eight convex chip terminations, four on each long side. Pad pitch 0.80 mm +-0.05 mm.
-    Termination width 0.60 mm +-0.10 mm. Convex termination geometry per datasheet page 6.
-  orientation: >-
-    YAGEO page 5 numbers paired terminals 1-5, 2-6, 3-7 and 4-8. The copied KiCad
-    symbol and footprint use a different numbering convention, so their numbered pin
-    assignments are not verified against the manufacturer drawing. No pin-1 indicator is shown.
-  model_reference: >-
-    KiCad Device:R_Pack04 symbol and Resistor_SMD:R_Array_Convex_4x0603 footprint use
-    pairs 1-8, 2-7, 3-6 and 4-5, unlike the manufacturer drawing's numbering.
-    The discrepancy needs a reviewed symbol and footprint numbering solution.
-    Pad positions match: left side at x=-0.9 mm (pads 1-4), right side at x=+0.9 mm (pads 5-8).
-    Y coordinates +-0.4 and +-1.2 mm give 0.80 mm pitch, consistent with datasheet P=0.80+-0.05 mm.
-  board_evidence: >-
-    The audit identifies 3 references on 1 projects for 2.2 kohm arrays. Individual board footprints were not inspected here.
-  open_questions: >-
-    KiCad terminal numbering does not match the YAGEO equivalent circuit on page 5;
-    do not treat the current symbol and footprint as a verified numbered assignment.
-    Whether the queue target boards all use +-5% tolerance (-JR-) or require +-1% (-FR-).
-    Power per element is 1/16 W (62.5 mW), max working voltage 50 V, TCR +-200 ppm/C.
-    Package marking "222" comes from the YAGEO marking table (page 3); no product photo available for visual confirmation.
+  package_reference: 'YAGEO YC/TC datasheet V.11 (Sep 25, 2025). YC164 convex surface-mount array with
+    four isolated resistors. Page 6 gives dimensions: L 3.20+-0.15 mm, W2 1.60+-0.15 mm, thickness T 0.60+-0.10
+    mm, termination widths H 0.65+-0.05 and H1 0.50+-0.15 mm, pitch P 0.80+-0.05 mm. Page 3 confirms YC164
+    uses E-24 series 3-digit marking code. The -JR- suffix denotes +-5% tolerance; for +-1% use -FR-.'
+  dimensions: Body length L 3.20 mm +-0.15 mm, width W2 1.60 mm +-0.15 mm, and thickness T 0.60 mm +-0.10
+    mm, per datasheet page 6.
+  terminals: Eight convex chip terminations, four on each long side. Pitch P 0.80 mm +-0.05 mm, widths
+    H 0.65 mm +-0.05 mm and H1 0.50 mm +-0.15 mm, and band depth B 0.30 mm +-0.15 mm, per datasheet pages
+    5–6.
+  orientation: YAGEO YC/TC V.11 p. 5 Fig. 11 numbers resistor pairs 1–5, 2–6, 3–7 and 4–8. The symmetric
+    physical package has no pin-1 indicator. Both KiCad assets are renumbered together to the illustrated
+    convention.
+  model_reference: Device:R_Pack04 and Resistor_SMD:R_Array_Convex_4x0603 are derived from KiCad masters
+    with a documented matching symbol-pin and footprint-pad remapping. The footprint references the KiCad
+    STEP model.
+  board_evidence: The audit identifies 3 references on 1 projects for 2.2 kohm arrays. Individual board
+    footprints were not inspected here.
+  open_questions: The physical package has no pin-1 indicator. Marking follows YAGEO YC/TC V.11 p. 3;
+    font and placement are illustrative.
 kicad:
   symbol: Device:R_Pack04
   machine_solder: Resistor_SMD:R_Array_Convex_4x0603
 package_marking:
-  text: "222"
-  evidence_note: "Marking code from YAGEO YC/TC datasheet V.11 page 3 marking table. YC124/164/324 use E-24 series 3-digit code with first two digits as significant figure and 3rd digit as number of zeros. For 2.2 kohm this yields '222'. No product photo available for visual confirmation; marking is datasheet-verified."
+  text: '222'
+  evidence_note: Marking code from YAGEO YC/TC datasheet V.11 page 3 marking table. YC124/164/324 use
+    E-24 series 3-digit code with first two digits as significant figure and 3rd digit as number of zeros.
+    For 2.2 kohm this yields '222'. No product photo available for visual confirmation; marking is datasheet-verified.
   template_part_id: electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin
   datasheet_page: 3
+kicad_pin_remap:
+  numbers:
+    '1': '1'
+    '2': '2'
+    '3': '3'
+    '4': '4'
+    '5': '8'
+    '6': '7'
+    '7': '6'
+    '8': '5'
+  evidence: YAGEO YC/TC V.11 p. 5 Fig. 11 numbers the isolated resistor pairs 1–5, 2–6, 3–7 and 4–8. The
+    KiCad Device:R_Pack04 and R_Array_Convex_4x0603 use 1–8, 2–7, 3–6 and 4–5; reverse numbering on one
+    side of both assets. The symmetric physical package has no indicated pin-1 mark.
+
+diagram_evidence: YAGEO YC/TC V.11 pp. 3, 5 and 6 specify YC164 geometry and marking; symbol pins and footprint pads are remapped together to the datasheet four resistor pairs.

@@ -5,7 +5,10 @@
 IC ME6211A33PG-N SOT 89 3 is an OOMP electronic ic definition. It uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![IC ME6211A33PG-N SOT 89 3 studio render](data/display_render/render.png)
+
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry; catalogue 4.5 x 2.5 mm dimensions do not specify their reference; manufacturer is inferred and the maker marking diagram was not visually confirmed; linked source datasheet is for ME6118, a different part. Not a verified mechanical model or footprint. MicrOne identifies 6211A for the P package; voltage and production markings are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

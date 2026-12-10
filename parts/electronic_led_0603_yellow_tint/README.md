@@ -21,6 +21,7 @@ LED Yellow Tint 0603 is an OOMP electronic led definition. It uses the 0603 pack
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
 
+
 ## Classification
 
 | Level | Value |

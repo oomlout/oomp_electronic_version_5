@@ -22,6 +22,7 @@ Connector Header 1.27 mm pitch surface-mount 10 pin Socket is an OOMP electronic
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

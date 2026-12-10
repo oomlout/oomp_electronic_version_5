@@ -5,7 +5,10 @@
 Capacitor 100 uF 16 V Tantalum 7343 AVX D is an OOMP electronic capacitor definition. It uses the 7343 avx d package or form factor. Its nominal drawing size is 7.3 &#x00D7; 4.3 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 100 uF 16 V Tantalum 7343 AVX D studio render](data/display_render/render.png)
+
 
 Generic KiCad Kemet D-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 7343 avx d |
 | Nominal size | 7.3 &#x00D7; 4.3 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC Converter Thermocouple To Digital Converter TSSOP_14 is an OOMP electronic ic definition. It uses the tssop 14 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC Converter Thermocouple To Digital Converter TSSOP_14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-14 model measures 1.0 mm high; Catalogue lists 1.2 mm height and no footprint; manufacturer and exact MPN fields are absent, so MAX31856MUD+ is a represented example. Not a verified mechanical model. MAX31856 is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

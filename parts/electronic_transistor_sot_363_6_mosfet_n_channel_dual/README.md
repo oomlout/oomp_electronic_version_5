@@ -5,7 +5,10 @@
 Transistor Mosfet N Channel Dual SOT 363 6 is an OOMP electronic transistor definition. It uses the sot 363 6 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
 
 
+
+
 ![Transistor Mosfet N Channel Dual SOT 363 6 studio render](data/display_render/render.png)
+
 
 Generic KiCad SOT-363 2.1 x 2.0 x 1.1 mm model is vertically scaled to 0.95 mm. No exact manufacturer or device is specified and there is no separate local PDF. The pin indicator and finish are illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or part number is specified, and actual devices may carry different codes.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Transistor |
 | Package / style | sot 363 6 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
 
 
 ## Classification

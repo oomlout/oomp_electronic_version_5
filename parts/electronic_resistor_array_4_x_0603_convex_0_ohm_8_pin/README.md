@@ -5,7 +5,10 @@
 Resistor array 0 Ohm 4 X 0603 Convex is an OOMP electronic resistor array definition. It uses the 4 x 0603 convex package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 8 documented pins.
 
 
+
+
 ![Resistor array 0 Ohm 4 X 0603 Convex studio render](data/display_render/render.png)
+
 
 Generic KiCad four-resistor array with illustrative ceramic, coating and metal terminations; model size is within the manufacturer dimensional tolerance. Manufacturer documents the value code; font, ink and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 | Package / style | 4 x 0603 convex |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

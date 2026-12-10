@@ -5,7 +5,18 @@
 LED Yellow Tint 10_MM is an OOMP electronic led definition. It uses the 10 mm package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm.
 
 
-![LED Yellow Tint 10_MM pinout](data/working_svg_square_pins.svg)
+
+
+![LED Yellow Tint 10_MM on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Unpowered, yellow-tinted 10 mm radial LED. The KiCad model includes the flange and two leads. Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted. Leads are clipped to equal 5 mm lengths; the flat identifies polarity. Shown unmarked. No product inscription is established for this illustration.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_THT.3dshapes/LED_D10.0mm.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 
 
@@ -19,6 +30,7 @@ LED Yellow Tint 10_MM is an OOMP electronic led definition. It uses the 10 mm pa
 | Type | Led |
 | Package / style | 10 mm |
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
+
 
 
 ## Classification
@@ -70,6 +82,8 @@ LED Yellow Tint 10_MM is an OOMP electronic led definition. It uses the 10 mm pa
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -102,6 +116,8 @@ LED Yellow Tint 10_MM is an OOMP electronic led definition. It uses the 10 mm pa
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_10_mm_yellow_tint.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

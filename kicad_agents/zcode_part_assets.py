@@ -139,12 +139,7 @@ def publish(directory, root=ROOT):
                 stale.unlink()
     report["model_status"] = ("partial" if report["issues"] else "available") if active else "unavailable"
     write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
-    from kicad_agents.intake_render import run as render_intake
-    result = render_intake(working, report, directory)
-    if result['status'] in ('detailed', 'detailed_existing') and working.get('display_render'):
-        from kicad_agents.mat_render_action import build as render_mat
-        render_mat(directory)
-        result['mat_image'] = 'data/display_render/mat.png'
+    result = render_intake_with_mat(working, report, directory)
     report['display_render'] = result
     write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
     if result.get('status') == 'placeholder':
@@ -153,6 +148,36 @@ def publish(directory, root=ROOT):
         working.pop('intake_render', None)
     write_changed(directory / 'working.yaml', yaml.safe_dump(working, sort_keys=False, allow_unicode=True))
     return report
+
+
+def render_intake_with_mat(working, report, directory):
+    """Remember a new studio render across retries until its mat succeeds."""
+    from kicad_agents.intake_render import run as render_intake
+    directory = Path(directory)
+    data = directory / 'data'
+    studio = data / 'display_render' / 'render.png'
+    mat = data / 'display_render' / 'mat.png'
+    pending = data / '.new-intake-mat-pending'
+    had_studio_render = (studio.is_file() or (data / 'intake_render' / 'render.png').is_file()
+                         or bool(working.get('model_3d') or working.get('display_render')))
+    had_mat = mat.is_file()
+    if not had_studio_render:
+        data.mkdir(parents=True, exist_ok=True)
+        pending.touch(exist_ok=True)
+    result = render_intake(working, report, directory)
+    if (result['status'] in ('detailed', 'detailed_existing') and working.get('display_render')
+            and (pending.is_file() or had_mat)):
+        from kicad_agents.mat_render_action import build as render_mat
+        render_mat(directory)
+        result['mat_image'] = 'data/display_render/mat.png'
+    intake_mat = data / 'intake_render' / 'mat.png'
+    if result['status'] == 'placeholder' and (pending.is_file() or intake_mat.is_file()):
+        from kicad_agents.intake_mat_render import build as render_intake_mat
+        render_intake_mat(directory, working)
+        result['mat_image'] = 'data/intake_render/mat.png'
+        result['mat_preview'] = 'data/intake_render/mat_preview.webp'
+    pending.unlink(missing_ok=True)
+    return result
 
 
 if __name__ == "__main__":

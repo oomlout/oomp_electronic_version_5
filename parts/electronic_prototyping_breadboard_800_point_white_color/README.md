@@ -21,6 +21,7 @@ Prototyping 800 Point White Color BREADBOARD is an OOMP electronic prototyping d
 | Nominal size | 165.0 &#x00D7; 55.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

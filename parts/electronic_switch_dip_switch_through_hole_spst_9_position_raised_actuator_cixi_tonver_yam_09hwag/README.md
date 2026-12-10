@@ -22,6 +22,7 @@ Switch YAM-09HWAG DIP SWITCH is an OOMP electronic switch definition. It uses th
 | Documented pins | 18 |
 
 
+
 ## Classification
 
 | Level | Value |

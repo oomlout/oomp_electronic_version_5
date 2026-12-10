@@ -21,6 +21,7 @@ Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition. It use
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

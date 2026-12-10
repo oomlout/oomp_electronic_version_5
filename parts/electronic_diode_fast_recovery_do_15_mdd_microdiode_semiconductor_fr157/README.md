@@ -5,7 +5,10 @@
 Diode FR157 DO-15 is an OOMP electronic diode definition. It uses the do 15 package or form factor. Its nominal drawing size is 7.6 &#x00D7; 3.6 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Diode FR157 DO-15 studio render](data/display_render/render.png)
+
 
 KiCad DO-15 model has bent leads at 10.16 mm pitch; manufacturer drawing shows straight leads. Model body diameter is approximately 3.62 mm, 0.02 mm above drawing maximum. Source 4 mm height is not the specified body diameter. Display illustration only; not manufacturer CAD or PCB footprint. FR157 is the documented identifier, with MDD logo omitted; actual typography and placement are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | do 15 |
 | Nominal size | 7.6 &#x00D7; 3.6 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

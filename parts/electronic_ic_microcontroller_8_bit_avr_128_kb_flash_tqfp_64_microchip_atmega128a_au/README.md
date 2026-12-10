@@ -5,7 +5,10 @@
 IC ATMEGA128A-AU TQFP 64 is an OOMP electronic ic definition. It uses the tqfp 64 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC ATMEGA128A-AU TQFP 64 studio render](data/display_render/render.png)
+
 
 Microchip identifies the orderable in a TQFP-64 package with 14 x 14 mm body and 0.8 mm pitch. KiCad model bounds include leads at 16 x 16 x 1.1 mm. Source lists 10 x 5 mm without a reference, differing from model dimensions. Not a verified mechanical model or footprint. MEGA128A is an illustrative identifier; the physical marking of ATMEGA128A-AU is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tqfp 64 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

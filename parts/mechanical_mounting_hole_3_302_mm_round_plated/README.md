@@ -21,6 +21,7 @@ Mounting Hole 3.302 mm Round Plated is an OOMP mechanical mounting hole definiti
 | Nominal size | 3.302 &#x00D7; 3.302 mm |
 
 
+
 ## Classification
 
 | Level | Value |

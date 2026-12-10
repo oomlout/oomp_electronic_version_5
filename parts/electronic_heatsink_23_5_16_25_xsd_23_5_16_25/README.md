@@ -21,6 +21,7 @@ Heatsink 23.5*16*25 23 5 16 25 is an OOMP electronic heatsink definition. It use
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

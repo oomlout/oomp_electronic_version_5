@@ -1,6 +1,7 @@
 taxonomy_2: "resistor"
 taxonomy_3: "0603"
 taxonomy_4: "240_ohm"
+manufacturer: "YAGEO"
 part_number_manufacturer: "RC0603JR-07240RL"
 part_number_lcsc: "C137645"
 part_number_jlcpcb: "C137645"
@@ -12,17 +13,32 @@ datasheet_note: >-
   rating / resistance code 240 = 240 Ω / L default suffix. Page 3 marking rules for RC0603 ±5% E24 series use 3-digit body codes
   (first two digits significant figure, third digit number of zeros); body marking for this value is "241".
   Page 4 dimension table: RC0603 L 1.60±0.10, W 0.80±0.10, H 0.45±0.10 mm. Standard power for 0603 is 1/10 W (100 mW).
-  Voltage rating 75 V, operating temperature -55 to +155 C, temperature coefficient ±100 ppm/C per the LCSC specifications table.
+  Page 5 gives 75 V maximum working voltage ceiling, -55 to +155 C and ±100 ppm/C for this resistance.
+  Page 7 limits continuous rated voltage to the lesser of that ceiling and sqrt(power x resistance),
+  approximately 4.9 V for 240 Ω at 0.1 W, at the rated ambient temperature of 70 C.
+electrical:
+  resistance: "240 Ω"
+  resistance_tolerance: "±5%"
+  power_rating: "0.1 W at 70 °C"
+  maximum_working_voltage_ceiling: "75 V"
+  continuous_rated_voltage: "approximately 4.9 V at rated power"
+  temperature_coefficient: "±100 ppm/°C"
+  operating_temperature: "-55 to +155 °C"
 pins:
   pin_1: {number: "1", name: "1", type: "passive"}
   pin_2: {number: "2", name: "2", type: "passive"}
 dimensions_mm:
   length: 1.6
   width: 0.8
-  maximum_height: 0.45
+  height: 0.45
+  maximum_height: 0.55
+diagram_evidence: >-
+  YAGEO RC_L V.12 page 4 depicts two interchangeable passive end terminations,
+  corresponding to Device:R_Small pins 1 and 2 and the two footprint pads.
 kicad:
   symbol: "Device:R_Small"
   machine_solder: "Resistor_SMD:R_0603_1608Metric"
+  hand_solder: "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 drawing_handoff:
   package_reference: >-
     YAGEO RC_L series datasheet V.12, page 4 Table 1 Chip Resistor Outlines, outline drawing Fig. 9.
@@ -34,3 +50,11 @@ drawing_handoff:
   model_reference: >-
     KiCad installed library (version 10.99) Resistor_SMD:R_0603_1608Metric with model reference
     ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step.
+package_marking:
+  text: "241"
+  evidence_note: >-
+    YAGEO RC_L datasheet V.12 page 3 specifies three digits for 0603 ±5% E24 values:
+    the first two are significant digits and the third is the number of zeros, so 240 Ω is 241.
+    Font, ink colour and position are illustrative.
+  datasheet_page: 3
+  template_part_id: "electronic_resistor_0603_102000_ohm"

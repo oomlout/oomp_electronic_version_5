@@ -5,7 +5,10 @@
 Fuse MINISMDC020F-2 1812 is an OOMP electronic fuse definition. It uses the 1812 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 3.2 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Fuse MINISMDC020F-2 1812 studio render](data/display_render/render.png)
+
 
 Drawing-based miniSMDC display geometry with concave ends and 4.55 x 3.24 x 0.76 mm bounds within manufacturer limits. The source height 2.4 mm exceeds the drawing maximum 0.89 mm. The code 2 is documented; body colour, ink, omitted logo, exact notch shape and finish are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Manufacturer code 2; omitted logo, ink, typeface and placement are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Package / style | 1812 |
 | Nominal size | 4.5 &#x00D7; 3.2 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

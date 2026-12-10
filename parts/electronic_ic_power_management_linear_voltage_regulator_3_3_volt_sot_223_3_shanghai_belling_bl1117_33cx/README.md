@@ -5,7 +5,10 @@
 IC BL1117-33CX SOT 223 3 is an OOMP electronic ic definition. It uses the sot 223 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC BL1117-33CX SOT 223 3 studio render](data/display_render/render.png)
+
 
 KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Source lists 10 x 5 mm without a defined reference, differing from the model. Shanghai Belling identifies the exact part in SOT-223. Pin marker and appearance are illustrative. Not a verified mechanical model or footprint. BL1117 and 33 are illustrative product and voltage identifiers; exact physical marking and production characters are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 223 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

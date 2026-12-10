@@ -5,7 +5,10 @@
 JST PH 2 mm 9-position white housing (PHR-9) is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 19.8 &#x00D7; 6.85 mm.
 
 
+
+
 ![JST PH 2 mm 9-position white housing (PHR-9) studio render](data/display_render/render.png)
+
 
 Drawing-based PHR-9 housing reference with illustrative natural-white PA. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -28,6 +31,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 19.8 &#x00D7; 6.85 mm |
+
 
 
 ## Classification

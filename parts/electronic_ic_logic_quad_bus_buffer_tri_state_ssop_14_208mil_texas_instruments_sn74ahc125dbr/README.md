@@ -5,7 +5,10 @@
 IC SN74AHC125DBR SSOP 14 208MIL is an OOMP electronic ic definition. It uses the ssop 14 208mil package or form factor. Its nominal drawing size is 6.2 &#x00D7; 5.3 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC SN74AHC125DBR SSOP 14 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SSOP-14 model scaled vertically from 2.1 mm to catalogue 1.98 mm; TI DB0014A maximum is 2.0 mm. This is not a verified mechanical model. TI lists HA125 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | ssop 14 208mil |
 | Nominal size | 6.2 &#x00D7; 5.3 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

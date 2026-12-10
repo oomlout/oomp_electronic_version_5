@@ -22,6 +22,7 @@ Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It us
 | Documented pins | 20 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -21,6 +21,7 @@ Connector IC Socket ICSocket-20PNarrow is an OOMP electronic connector definitio
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

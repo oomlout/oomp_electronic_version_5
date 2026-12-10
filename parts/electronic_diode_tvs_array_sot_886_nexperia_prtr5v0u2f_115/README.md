@@ -34,6 +34,7 @@ Nexperia PRTR5V0U2F,115 dual-line ESD protection (XSON-6) is an OOMP electronic 
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

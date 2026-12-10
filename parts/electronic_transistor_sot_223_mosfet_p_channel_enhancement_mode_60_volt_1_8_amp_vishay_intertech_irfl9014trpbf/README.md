@@ -5,7 +5,10 @@
 Transistor IRFL9014TRPBF SOT 223 is an OOMP electronic transistor definition. It uses the sot 223 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Transistor IRFL9014TRPBF SOT 223 studio render](data/display_render/render.png)
+
 
 The KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds and three leads plus tab, matching the drawing arrangement. The catalogue 10 x 5 mm dimensions differ from the manufacturer drawing. Finish and pin indicator are illustrative; not a verified manufacturing model or footprint. FE is the manufacturer-documented marking code. Typeface, location, variable production codes and the model pin indicator are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Transistor |
 | Package / style | sot 223 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

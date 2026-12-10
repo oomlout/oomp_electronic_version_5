@@ -21,6 +21,7 @@ Diode 2W10 WOM is an OOMP electronic diode definition. It uses the wom package o
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

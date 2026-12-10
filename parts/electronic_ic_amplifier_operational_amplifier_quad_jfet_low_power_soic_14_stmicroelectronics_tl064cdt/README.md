@@ -5,7 +5,10 @@
 IC TL064CDT SOIC 14 is an OOMP electronic ic definition. It uses the soic 14 package or form factor. Its nominal drawing size is 8.69 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC TL064CDT SOIC 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-14 model with 1.75 mm overall height. Catalogue height is unspecified; ST SO14 drawings specify 1.75 mm maximum. Not a verified mechanical model. ST lists 064C as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 14 |
 | Nominal size | 8.69 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

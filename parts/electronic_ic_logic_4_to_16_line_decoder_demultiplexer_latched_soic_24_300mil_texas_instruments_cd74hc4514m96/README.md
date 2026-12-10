@@ -5,7 +5,10 @@
 IC CD74HC4514M96 SOIC 24 300MIL is an OOMP electronic ic definition. It uses the soic 24 300mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC CD74HC4514M96 SOIC 24 300MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-24W model scaled vertically from 2.75 mm to TI nominal 2.35 mm. Catalogue lists 10 x 5 mm without width reference, height or footprint; TI body nominal is 15.4 x 7.5 mm. This is not a verified mechanical model or footprint. TI lists HC4514M as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 24 300mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

@@ -604,6 +604,23 @@ def render_square_variant(svg_path, inkscape, regenerate):
     return destination
 
 
+def retire_inactive_footprint_previews(kicad_directory, active_variants):
+    """Remove generated previews for variants no longer selected for this part."""
+    removed = False
+    for variant in FOOTPRINT_VARIANTS:
+        if variant in active_variants:
+            continue
+        stem = f"kicad_footprint_{variant}"
+        for suffix in (".svg", ".png", "_square.svg", "_square.png",
+                       "_bare.svg", "_bare.png", "_bare_square.svg", "_bare_square.png",
+                       ".step", "_3d.png"):
+            path = kicad_directory / f"{stem}{suffix}"
+            if path.is_file():
+                path.unlink()
+                removed = True
+    return removed
+
+
 def build(details):
     part_directory = Path(details.get("directory", "")).resolve()
     part_id = str(details.get("part_id", "")).strip()
@@ -648,6 +665,8 @@ def build(details):
     else:
         identical_hand_solder = False
 
+    removed_previews = retire_inactive_footprint_previews(kicad_directory, footprint_files)
+
     rendered_models = set()
     for variant, footprint_file in footprint_files.items():
         variant_label = variant.replace("_", " ")
@@ -686,7 +705,7 @@ def build(details):
         raise FileNotFoundError(f"No KiCad symbol or footprint files found for {part_id}.")
 
     contact_sheet = kicad_directory / "contact_sheet.png"
-    if regenerate or is_outdated(contact_sheet, [png_path for _, png_path in cells]):
+    if regenerate or removed_previews or is_outdated(contact_sheet, [png_path for _, png_path in cells]):
         build_contact_sheet(part_id, cells, contact_sheet)
     if not contact_sheet.is_file():
         raise RuntimeError(f"Contact sheet was not created: {contact_sheet}.")

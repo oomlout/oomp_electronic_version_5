@@ -5,7 +5,10 @@
 IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
 
 
+
+
 ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 studio render](data/display_render/render.png)
+
 
 KiCad TSOT-23-5 model has 2.8 x 2.9 x 0.95 mm overall bounds. Richtek and RT9080 are inferred from the ID; exact orderable is unspecified. Source selects a SOT-23-5 footprint and omits height; Richtek specifies the thinner TSOT-23-5 package. Not a verified mechanical model or footprint. RT9080 is an illustrative family identifier; Richtek does not publish its physical marking in the data sheet. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

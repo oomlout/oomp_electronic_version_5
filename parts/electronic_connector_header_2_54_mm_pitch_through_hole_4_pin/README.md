@@ -11,7 +11,10 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 
 
+
+
 ![Connector Header PZ2.54-S04P-A60 studio render](data/display_render/render.png)
+
 
 Generic KiCad four-position header shown with black body and illustrative gold contacts. Distributor listings identify gold contacts, a 2.5 mm insulator, 6 mm mating pins and 3 mm tails. The model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 

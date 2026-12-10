@@ -22,9 +22,9 @@ Model credit: {{ p.display_render.model_credit }}. {{ p.display_render.license }
 {% elif p.model_3d is defined and p.model_3d %}
 {# The detailed reference model is shown in its own section below. #}
 {% elif p.intake_render is defined and p.intake_render.status == 'placeholder' and p.intake_render_file %}
-![{{ p.name_short }} provisional KiCad model]({{ p.intake_render.image }})
+![{{ p.name_short }} provisional KiCad model]({{ p.intake_render.mat_image | default(p.intake_render.image) }})
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Open Blender scene]({{ p.intake_render.scene }}) · [Render provenance]({{ p.intake_render.provenance }})
+Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. {% if p.intake_render.mat_image is defined %}[Studio close-up]({{ p.intake_render.image }}) · {% endif %}[Open Blender scene]({{ p.intake_render.scene }}) · [Render provenance]({{ p.intake_render.provenance }})
 {% elif p.part_page.main_image.svg %}
 ![{{ p.name_short | default(p.name_proper, true) }} {{ p.part_page.main_image.title | lower }}]({{ p.part_page.main_image.svg }})
 {% endif %}

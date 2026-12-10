@@ -5,7 +5,10 @@
 IC LM358P DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC LM358P DIP 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-8 model has 6.98 mm overall height including projecting pins. Catalogue source gives 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint; TI P package nominal body is 9.81 &#x00D7; 6.35 mm. Not a verified mechanical model or PCB footprint. Texas Instruments lists LM358P as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

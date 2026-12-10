@@ -5,7 +5,10 @@
 IC TJA1040T/CM,118 SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC TJA1040T/CM,118 SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-8 model; NXP SOT96-1 specifies 1.75 mm maximum height. Catalogue source does not specify height. A1040/C is a representative part-number marking described by NXP support for a reported TJA1040 example. Other manufacturing variants may differ. Logo and variable traceability codes are omitted, and typography and placement are illustrative. NXP lists this orderable end of life. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

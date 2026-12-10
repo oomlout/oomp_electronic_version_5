@@ -22,6 +22,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 6 pin Screw Terminal 1X06 P3 
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

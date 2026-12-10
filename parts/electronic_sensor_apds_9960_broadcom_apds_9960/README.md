@@ -21,6 +21,7 @@ Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It 
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

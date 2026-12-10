@@ -5,7 +5,10 @@
 Diode BAV70 SOT-23 is an OOMP electronic diode definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.6 mm.
 
 
+
+
 ![Diode BAV70 SOT-23 studio render](data/display_render/render.png)
+
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm model is vertically scaled to 1.1 mm for display. Finish and fine details are illustrative; not a verified manufacturing model or footprint. The BAV70 PDF drawing did not render reliably; the related BAW56 family drawing provides package evidence. JSCJ specifies A4; optional green-moulding dot is omitted. Typeface, placement and production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Diode |
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.6 mm |
+
 
 
 ## Classification

@@ -34,6 +34,20 @@ dimensions_mm:
   length: 10.0
   width: 5.0
 directory: parts/electronic_diode_diac_do_35_stmicroelectronics_db4
+display_render:
+  description: 'Drawing-based DB4 DIAC: blue body 3.8 x 1.75 mm; 0.5 mm diameter leads
+    trimmed to 6 mm, versus at least 28 mm as supplied. Bidirectional device; no cathode
+    band. Shape and ink are illustrative, not manufacturer CAD. DB4 marking and blue
+    body coat are specified; shade and typography are illustrative.'
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: DB4
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.st.com/resource/en/datasheet/db3.pdf
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2499
@@ -130,6 +144,15 @@ name_upper: ELECTRONIC DIODE DIAC DO 35 STMICROELECTRONICS DB4
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -138,7 +161,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -228,7 +251,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -240,6 +263,21 @@ oomlout_ai_roboclick_3:
         length: 10.0
         width: 5.0
       directory: parts\electronic_diode_diac_do_35_stmicroelectronics_db4
+      display_render:
+        description: 'Drawing-based DB4 DIAC: blue body 3.8 x 1.75 mm; 0.5 mm diameter
+          leads trimmed to 6 mm, versus at least 28 mm as supplied. Bidirectional
+          device; no cathode band. Shape and ink are illustrative, not manufacturer
+          CAD. DB4 marking and blue body coat are specified; shade and typography
+          are illustrative.'
+        image: data/display_render/render.png
+        license: Project source; display only
+        marking: DB4
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: OOMP drawing-based display illustration
+        model_source: https://www.st.com/resource/en/datasheet/db3.pdf
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2499
@@ -318,6 +356,15 @@ oomlout_ai_roboclick_3:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -326,7 +373,7 @@ oomlout_ai_roboclick_3:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -711,13 +758,14 @@ oomlout_ai_roboclick_3:
       taxonomy_9: ''
       url_chat: ''
     dict_data_files: {}
-    dict_data_files_exists: {}
+    dict_data_files_exists:
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -743,7 +791,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -5,7 +5,10 @@
 Capacitor 1 uF 50 V Electrolytic 4 mm diameter x 5.4 mm tall is an OOMP electronic capacitor definition. It uses the 4 mm diameter 5 4 mm tall package or form factor. Its nominal drawing size is 4.0 &#x00D7; 4.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 1 uF 50 V Electrolytic 4 mm diameter x 5.4 mm tall studio render](data/display_render/render.png)
+
 
 Display-only KiCad 4 mm polarized can; body finish, black negative-polarity sector and marking layout are illustrative. Marking is composited from shared material passes; indirect reflections are approximate. Value and voltage layout are illustrative; exact ink, maker mark and production code are not verified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 4 mm diameter 5 4 mm tall |
 | Nominal size | 4.0 &#x00D7; 4.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

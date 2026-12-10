@@ -5,7 +5,10 @@
 JST GH 1.25 mm 13-position white housing (GHR-13V-S) is an OOMP electronic connector definition. It uses the jst gh package or form factor. Its nominal drawing size is 17.5 &#x00D7; 5.7 mm.
 
 
+
+
 ![JST GH 1.25 mm 13-position white housing (GHR-13V-S) studio render](data/display_render/render.png)
+
 
 Drawing-based GHR-13V-S housing reference with illustrative natural-white PBT. Cavities, taper and the positive latch are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -28,6 +31,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Type | Connector |
 | Package / style | jst gh |
 | Nominal size | 17.5 &#x00D7; 5.7 mm |
+
 
 
 ## Classification

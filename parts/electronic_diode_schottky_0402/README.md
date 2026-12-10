@@ -21,6 +21,7 @@ Diode Schottky 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

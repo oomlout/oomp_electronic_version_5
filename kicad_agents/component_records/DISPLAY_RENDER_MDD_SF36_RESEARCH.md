@@ -3,9 +3,7 @@
 The local manufacturer family PDF SHA-256 `f90c5c18eda8295857fc1c1496bd34061fbfca5741abed0b6946de05f52e27ec` page 1 was
 rendered and visually reviewed. It specifies DO-201AD with 7.2–9.5 mm
 body length, 5.0–5.6 mm body diameter, 1.2–1.3 mm lead diameter and a
-polarity band. The marking-code row appears blank in the drawing. SF36 in the display
-is an illustrative identifier rather than a verified physical marking;
-typography and placement are illustrative.
+polarity band. The table uses cells merged across the header and Marking Code row; the SF36 column shows MDD over SF36. The display includes both as plain text. Logo styling, typography and placement are illustrative.
 
 The source height 4 mm does not equal the drawn 5.0–5.6 mm body diameter. The KiCad bent-lead model uses 12.70 mm pitch whereas the
 manufacturer draws straight leads. The illustration is not manufacturer

@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 28 pin is an O
 | Documented pins | 28 |
 
 
+
 ## Classification
 
 | Level | Value |

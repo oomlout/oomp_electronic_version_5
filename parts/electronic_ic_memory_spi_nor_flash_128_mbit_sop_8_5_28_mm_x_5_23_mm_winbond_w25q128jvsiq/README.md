@@ -5,7 +5,10 @@
 IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM is an OOMP electronic ic definition. It uses the sop 8 5 28 mm x 5 23 mm package or form factor. Its nominal drawing size is 5.28 &#x00D7; 5.23 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM studio render](data/display_render/render.png)
+
 
 KiCad SOIC-8 model uses 5.3 x 5.3 mm body and 2.16 mm overall height; manufacturer specifies 5.28 mm nominal body and 1.75 to 2.16 mm overall height. Catalogue gives 5.28 x 5.23 mm without height or footprint. Package details remain illustrative; not a verified mechanical model or PCB footprint. Winbond lists 25Q128JVSQ as the package type marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sop 8 5 28 mm x 5 23 mm |
 | Nominal size | 5.28 &#x00D7; 5.23 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

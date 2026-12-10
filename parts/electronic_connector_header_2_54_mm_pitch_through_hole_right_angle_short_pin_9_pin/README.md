@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle short pin 9 pin is an OO
 | Documented pins | 9 |
 
 
+
 ## Classification
 
 | Level | Value |

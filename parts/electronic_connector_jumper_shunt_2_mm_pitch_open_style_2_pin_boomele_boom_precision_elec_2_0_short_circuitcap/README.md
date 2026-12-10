@@ -21,6 +21,7 @@ Connector Jumper Shunt 2.0 Short circuit cap is an OOMP electronic connector def
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

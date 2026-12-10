@@ -5,7 +5,10 @@
 LED Yellow 1206 is an OOMP electronic led definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
 
 
+
+
 ![LED Yellow 1206 studio render](data/display_render/render.png)
+
 
 Unlit generic KiCad 1206 LED package; Yellow describes emitted light, not necessarily lens colour. No exact manufacturer, lens appearance or local datasheet is specified. Model bounds are 3.2 x 1.6 x 1.1 mm; its height is a generic model property, not an exact-part specification. The green orientation region is underneath. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Led |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

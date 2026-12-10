@@ -22,6 +22,7 @@ Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST is an OOMP ele
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

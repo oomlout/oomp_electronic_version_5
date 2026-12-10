@@ -24,6 +24,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Nominal size | 3 &#x00D7; 5 mm |
 
 
+
 ## Classification
 
 | Level | Value |

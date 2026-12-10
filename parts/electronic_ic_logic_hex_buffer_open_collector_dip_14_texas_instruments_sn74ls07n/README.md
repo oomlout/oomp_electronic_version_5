@@ -5,7 +5,10 @@
 IC SN74LS07N DIP 14 is an OOMP electronic ic definition. It uses the dip 14 package or form factor. Its nominal drawing size is 19.2 &#x00D7; 6.35 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC SN74LS07N DIP 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-14 model with moulded pin-one notch; total model height 6.98 mm includes projecting leads, while catalogue body height is 3.3 mm. Not a verified mechanical model. Texas Instruments lists SN74LS07N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | dip 14 |
 | Nominal size | 19.2 &#x00D7; 6.35 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

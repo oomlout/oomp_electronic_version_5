@@ -22,6 +22,7 @@ Relay JQC-3FF/12-1HS(551) THROUGH HOLE is an OOMP electronic relay definition. I
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

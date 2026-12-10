@@ -22,6 +22,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 9 pin Screw Terminal 1X09 P3 
 | Documented pins | 9 |
 
 
+
 ## Classification
 
 | Level | Value |

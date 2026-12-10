@@ -22,6 +22,7 @@ Potentiometer Through Hole 10 Kilo Ohm Bourns TC33X 2 103E TRIMMER is an OOMP el
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

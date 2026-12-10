@@ -5,7 +5,10 @@
 Diode BZT52C3V3 SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Diode BZT52C3V3 SOD-123 studio render](data/display_render/render.png)
+
 
 KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall; the cathode band is on the pin-1 side. Its height exceeds the local drawing maximum by about 0.01 mm; source dimensions use a different envelope. Fine details are illustrative; not manufacturing CAD or a footprint. JSCJ family table specifies W3 and a cathode bar; the optional green-moulding dot is omitted. Typeface, placement and finish are illustrative. The family PDF is stored with BZT52C10; exact orderable and production marking variation are not independently confirmed. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sod 123 |
 | Nominal size | 1.6 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

@@ -1,7 +1,7 @@
 # Electronic / Resistor / 0402
 
 [Up one level](../README.md)
-This category contains 111 parts in total.
+This category contains 112 parts in total.
 
 ## Categories
 
@@ -54,6 +54,7 @@ This category contains 111 parts in total.
 - [Resistor 22000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_22000_ohm) — `electronic_resistor_0402_22000_ohm`
 - [Resistor 220000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_220000_ohm) — `electronic_resistor_0402_220000_ohm`
 - [Resistor 24.9 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_24_9_ohm) — `electronic_resistor_0402_24_9_ohm`
+- [Resistor 240 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_240_ohm) — `electronic_resistor_0402_240_ohm`
 - [Resistor 2400 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_2400_ohm) — `electronic_resistor_0402_2400_ohm`
 - [Resistor 24000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_24000_ohm) — `electronic_resistor_0402_24000_ohm`
 - [Resistor 27 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_27_ohm) — `electronic_resistor_0402_27_ohm`

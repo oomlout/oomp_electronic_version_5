@@ -1,0 +1,81 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: 'KEMET C1006_X5R (2026-09-07): p. 1 decodes 684 (680 nF), K ±10%,
+  9 6.3 V, P X5R and matte tin. Page 2 documents 0603 dimensions and unmarked TU reel;
+  p. 5 table 1A confirms the 0603 6.3 V option and CG thickness, p. 7 gives CG 0.80
+  ±0.10 mm, and p. 3 specifies operating temperature −55 to +85 °C.'
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C1210C107M9PACTU.pdf
+diagram_evidence: 'KEMET C1006_X5R pp. 2, 5 and 7 provide dimensions and two nonpolar
+  terminals. Inspect actual Device:C symbol, both footprint pads and STEP model before
+  acceptance. Reflow lands follow KEMET C1006_X5R p. 9 density B: 0.95 × 1.00 mm at
+  x ±0.80 mm. Hand-solder variant is a KiCad standard extended land, not a manufacturer-specific
+  recommendation.'
+dimensions_mm:
+  height: 0.8
+  length: 1.6
+  maximum_height: 0.9
+  width: 0.8
+distributors: []
+drawing_handoff:
+  dimensions: Body 1.60 ±0.15 × 0.80 ±0.15 mm; CG thickness 0.80 ±0.10 mm; end band
+    0.35 ±0.15 mm; separation 0.50 mm minimum.
+  marking: Datasheet p. 2 states TU parts are unmarked.
+  model_reference: KiCad Capacitor_SMD:C_0603_1608Metric references C_0603_1608Metric.step.
+    Inspect STEP and both pad geometries before acceptance.
+  package_reference: KEMET C1006_X5R pp. 2, 5 and 7.
+  terminals: Two interchangeable nonpolar wraparound terminations, matte tin.
+electrical:
+  capacitance: 680 nF
+  dielectric: X5R
+  operating_temperature: −55 to +85 °C
+  polarized: false
+  rated_voltage: 6.3 V DC
+  tolerance: ±10%
+kicad:
+  allow_project_fallback: false
+  hand_solder: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+  machine_solder: Capacitor_SMD:C_0603_1608Metric
+  symbol: Device:C
+kicad_land_pattern: kemet_c1006_x5r_0603_density_b
+lcsc_search: 0603 680nF
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: C0603C684K9PACTU
+name_proper: Capacitor 680 nF 0603
+name_readable: Capacitor 680 nF 0603
+name_short: Capacitor 680 nF 0603
+package_marking:
+  datasheet_page: 2
+  evidence_note: KEMET C1006_X5R p. 2 explicitly states TU packaging contains unmarked
+    parts.
+  template_part_id: electronic_capacitor_0603_100_nano_farad_samsung_electro_mechanics_cl10b104kb8nnnc
+  text: ''
+part_number_manufacturer: C0603C684K9PACTU
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: TU specifies unmarked components on a seven-inch reel.
+product_url: https://www.findchips.com/search/C0603C684K9PACTU
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: capacitor
+taxonomy_3: '0603'
+taxonomy_4: 680_nano_farad
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_0603_680_nano_farad/working.yaml

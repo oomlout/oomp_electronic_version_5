@@ -22,6 +22,7 @@ Connector Terminal Block 17582 is an OOMP electronic connector definition. It us
 | Documented pins | 7 |
 
 
+
 ## Classification
 
 | Level | Value |

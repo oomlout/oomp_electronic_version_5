@@ -21,6 +21,7 @@ Mounting Hole 0.8 mm x 1.6 mm Slot Plated is an OOMP mechanical mounting hole de
 | Nominal size | 0.8 &#x00D7; 1.6 mm |
 
 
+
 ## Classification
 
 | Level | Value |

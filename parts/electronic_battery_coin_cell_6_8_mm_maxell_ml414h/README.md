@@ -22,6 +22,7 @@ Battery 6 8 Mm Maxell ML414H COIN CELL is an OOMP electronic battery definition.
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

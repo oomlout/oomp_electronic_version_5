@@ -22,6 +22,7 @@ Diode SS14L SOD-123 is an OOMP electronic diode definition. It uses the sod 123 
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

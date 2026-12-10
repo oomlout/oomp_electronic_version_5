@@ -22,6 +22,7 @@ Buzzer HYG-9605B 5V SURFACE MOUNT is an OOMP electronic buzzer definition. It us
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

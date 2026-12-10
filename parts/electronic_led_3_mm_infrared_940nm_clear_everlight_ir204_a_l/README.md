@@ -21,6 +21,7 @@ LED IR204-A-L 3 MM is an OOMP electronic led definition. It uses the 3 mm packag
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

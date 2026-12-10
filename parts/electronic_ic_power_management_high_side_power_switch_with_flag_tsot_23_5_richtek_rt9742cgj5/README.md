@@ -5,7 +5,10 @@
 IC RT9742CGJ5 TSOT 23 5 is an OOMP electronic ic definition. It uses the tsot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 5 documented pins.
 
 
+
+
 ![IC RT9742CGJ5 TSOT 23 5 studio render](data/display_render/render.png)
+
 
 KiCad TSOT-23-5 model has 2.8 x 2.9 x 0.95 mm overall bounds, within Richtek limits. Manufacturer Richtek is inferred from the exact orderable, catalogue ID and local manufacturer sheet; source manufacturer and footprint are missing. Pin-indicator appearance is illustrative. Not a verified mechanical model or footprint. Richtek lists product code 0K= for RT9742CGJ5; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tsot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 5 |
+
 
 
 ## Classification

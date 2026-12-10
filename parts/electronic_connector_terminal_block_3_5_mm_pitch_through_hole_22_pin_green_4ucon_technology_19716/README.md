@@ -22,6 +22,7 @@ Connector Terminal Block 19716 is an OOMP electronic connector definition. It us
 | Documented pins | 22 |
 
 
+
 ## Classification
 
 | Level | Value |

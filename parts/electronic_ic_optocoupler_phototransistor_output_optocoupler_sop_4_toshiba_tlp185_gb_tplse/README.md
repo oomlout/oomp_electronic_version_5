@@ -5,7 +5,10 @@
 IC TLP185(GB-TPL,SE SOP 4 is an OOMP electronic ic definition. It uses the sop 4 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TLP185(GB-TPL,SE SOP 4 studio render](data/display_render/render.png)
+
 
 Illustrative procedural four-lead SO6 model uses nominal 4.55 x 3.7 mm body, 2.1 mm height and 2.54 mm pitch from Toshiba. Catalogue lists 10 x 5 mm without height or footprint; its orderable text is incomplete. Lead shape, placement and pin-one indicator are approximate; not a verified mechanical model or footprint. TLP185 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | sop 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

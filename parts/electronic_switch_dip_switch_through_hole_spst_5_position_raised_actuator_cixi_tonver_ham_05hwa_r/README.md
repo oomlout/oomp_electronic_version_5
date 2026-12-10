@@ -22,6 +22,7 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 | Documented pins | 10 |
 
 
+
 ## Classification
 
 | Level | Value |

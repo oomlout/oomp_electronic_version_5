@@ -22,6 +22,7 @@ Connector Terminal Block 19935 is an OOMP electronic connector definition. It us
 | Documented pins | 5 |
 
 
+
 ## Classification
 
 | Level | Value |

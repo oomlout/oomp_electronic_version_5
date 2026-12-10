@@ -21,6 +21,7 @@ LED Tint 1206 is an OOMP electronic led definition. It uses the 1206 package or 
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
 
+
 ## Classification
 
 | Level | Value |

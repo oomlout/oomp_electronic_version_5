@@ -7,9 +7,7 @@ Capacitor 10 uF 10 V Tantalum 3216 AVX A is an OOMP electronic capacitor definit
 
 
 
-![Capacitor 10 uF 10 V Tantalum 3216 AVX A on the millimetre mat](data/display_render/mat.png)
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+![Capacitor 10 uF 10 V Tantalum 3216 AVX A studio render](data/display_render/render.png)
 
 
 Generic KiCad Kemet A-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ.

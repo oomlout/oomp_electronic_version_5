@@ -5,7 +5,10 @@
 IC AT25DF321A-SH-T SOIC 8 208MIL is an OOMP electronic ic definition. It uses the soic 8 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC AT25DF321A-SH-T SOIC 8 208MIL studio render](data/display_render/render.png)
+
 
 KiCad SOIC-8 model has 5.3 x 5.3 mm body, 7.8 mm lead span and 2.16 mm overall height, within manufacturer limits. Catalogue gives generic 10 x 5 mm, conflicting with package dimensions, and omits height and footprint. Package details remain illustrative; not a verified mechanical model or PCB footprint. AT25DF321A is an illustrative partial identifier; exact package marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 8 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

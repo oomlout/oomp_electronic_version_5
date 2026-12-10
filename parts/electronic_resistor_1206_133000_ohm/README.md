@@ -5,7 +5,10 @@
 Resistor 133000 Ohm 1206 is an OOMP electronic resistor definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
 
 
+
+
 ![Resistor 133000 Ohm 1206 studio render](data/display_render/render.png)
+
 
 Generic KiCad 1206 package with illustrative ceramic, coating and terminations; represents the selected Yageo RT series choice. Documented value code; ink, typeface and placement are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

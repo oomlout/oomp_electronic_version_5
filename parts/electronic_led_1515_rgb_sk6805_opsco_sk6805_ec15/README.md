@@ -7,6 +7,19 @@ OPSCO SK6805-EC15 intelligent control RGB LED is an OOMP electronic led definiti
 
 
 
+![OPSCO SK6805-EC15 intelligent control RGB LED on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Drawing-based 1.5 x 1.5 x 0.65 mm unpowered RGB LED with translucent cover, four corner terminals and visible chip. Internal shapes, pad materials and wire bonds are simplified; illustration, not manufacturer CAD. No printed code shown; four corner terminals, underside orientation mark and internal chip indicated.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.opscoled.com/)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+
+
 
 ## Drawing and model handoff
 
@@ -32,6 +45,7 @@ OPSCO SK6805-EC15 intelligent control RGB LED is an OOMP electronic led definiti
 | Package / style | 1515 |
 | Length &#x00D7; width | 1.5 &#x00D7; 1.5 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification
@@ -114,8 +128,13 @@ Guangdong OPSO Technology SK6805-EC15 datasheet SK6805-EC15-001, Rev A/1, 13 pag
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
+| **Datsheet** | — | [PDF](data/datsheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -129,8 +148,6 @@ Guangdong OPSO Technology SK6805-EC15 datasheet SK6805-EC15-001, Rev A/1, 13 pag
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15)
 
 
-
-[Browse this category](../../navigation/electronic/led/1515/rgb/sk6805/opsco/README.md)
 
 
 ---

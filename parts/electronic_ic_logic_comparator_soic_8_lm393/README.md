@@ -5,7 +5,10 @@
 IC LM393DR2G SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC LM393DR2G SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-8 model; onsemi case 751-07 specifies 1.75 mm maximum height. Catalogue source lists 1.75 mm height. LM393 is the device code shown by onsemi for this orderable; logo and variable manufacturing codes are omitted, and typography and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

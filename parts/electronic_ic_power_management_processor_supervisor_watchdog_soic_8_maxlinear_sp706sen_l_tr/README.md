@@ -5,7 +5,10 @@
 IC SP706SEN-L/TR SOIC 8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC SP706SEN-L/TR SOIC 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-8 model; MaxLinear lists 1.75 mm package thickness. Catalogue source does not specify height. SP706SE is the historical first line from an Exar 2014 ordering table; the current MaxLinear datasheet does not verify the present marking. Date/lot lines and logo are omitted; typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

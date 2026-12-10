@@ -1,0 +1,3 @@
+# Generic 0402 yellow-clear LED evidence
+
+On 2026-12-09 the stock-sorted broad LCSC `0402 LED` results identified [C25503856](https://www.lcsc.com/product-detail/C25503856.html), XINGLIGHT XL-1005UYC, as the highest-stocked matching yellow example in the first 100 results, with 146,750 in stock. Stock changes. Its [manufacturer specification](https://datasheet.lcsc.com/datasheet/pdf/cca508f795cf6b2e43a998379b7431c6.pdf?productCode=C25503856), pages 1 and 7, shows a water-clear lens, 1 x 0.5 x 0.4 mm body, green cathode line and underside Y. These match the previously reviewed XINGLIGHT 0402 green-clear external drawing. Internal die and simplified terminal edges are illustrative. No datasheet is copied into the generic part folder.

@@ -21,6 +21,7 @@ Mounting Hole 4 mm Round Plated is an OOMP mechanical mounting hole definition. 
 | Nominal size | 4.0 &#x00D7; 4.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

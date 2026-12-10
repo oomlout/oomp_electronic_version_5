@@ -1,0 +1,50 @@
+taxonomy_2: capacitor
+taxonomy_3: "1210"
+taxonomy_4: "100_micro_farad"
+name_readable_override: "KEMET C1210C107M9PACTU 100 µF X5R capacitor"
+manufacturer: KEMET
+part_number_manufacturer: C1210C107M9PACTU
+product_url: https://www.findchips.com/search/C1210C107M9PACTU
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C1210C107M9PACTU.pdf
+datasheet_note: >-
+  KEMET X5R C1006_X5R dated 2026-09-07. Page 1 decodes the order code;
+  page 2 gives dimensions and identifies TU as a 7-inch reel of unmarked parts.
+  Page 6 lists 100 µF, 6.3 V, 1210, thickness FS, available in M tolerance only;
+  page 7 specifies FS thickness 2.50 ±0.30 mm. Page 9 gives a separate recommended
+  land pattern for 1210 capacitors of 22 µF or greater. The selected order code is
+  supported by the manufacturer's ordering table; Findchips lists this exact code from
+  Farnell with 100 µF, 6.3 V, ±20%, X5R and 1210.
+procurement_notes: "KEMET C1006_X5R page 2 specifies reflow soldering only for the 1210 case; TU is an unmarked seven-inch reel."
+electrical:
+  capacitance: "100 µF"
+  tolerance: "±20%"
+  rated_voltage: "6.3 V DC"
+  dielectric: X5R
+  operating_temperature: "-55 to +85 °C"
+  polarized: false
+  dc_bias_note: "Effective capacitance varies with applied voltage; consult part-specific DC-bias data."
+dimensions_mm:
+  length: 3.2
+  width: 2.5
+  height: 2.5
+  maximum_height: 2.8
+pins:
+  pin_1: {number: "1", name: "Terminal 1", type: passive}
+  pin_2: {number: "2", name: "Terminal 2", type: passive}
+kicad:
+  symbol: "Device:C"
+  machine_solder: "Capacitor_SMD:C_1210_3225Metric"
+kicad_land_pattern: kemet_c1006_x5r_1210_ge_22uf
+diagram_evidence: "KEMET C1006_X5R pp. 2, 6 and 7 provide the 1210 package dimensions, thickness and two nonpolar terminations. Page 9 specifies the derived reflow land pattern."
+drawing_handoff:
+  package_reference: "KEMET C1006_X5R, page 2, 1210 dimensions and footnote 4; page 6 and 7 thickness code FS."
+  dimensions: "Length 3.20 ±0.30 mm, width 2.50 ±0.30 mm, thickness 2.50 ±0.30 mm; termination bandwidth 0.50 +0.40/-0.25 mm; minimum separation 1.50 mm."
+  terminals: "Two interchangeable wraparound terminations, no polarity; Device:C pins 1 and 2 correspond to the two footprint pads."
+  model_reference: "KiCad C_1210_3225Metric STEP. Manufacturer page 9 specifies for >=22 µF a 1.40 x 2.80 mm nominal pad and 1.40 mm inner gap; the reflow footprint is derived from the KiCad master with those lands."
+  open_questions: "Consult part-specific DC-bias data for effective capacitance."
+package_marking:
+  text: ""
+  datasheet_page: 2
+  evidence_note: "Page 2 identifies TU as 7-inch reel containing parts without laser marking. Surface colour and finish are illustrative."
+  template_part_id: electronic_capacitor_1210_2_2_micro_farad
+

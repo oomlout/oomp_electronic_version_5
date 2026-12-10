@@ -1,7 +1,7 @@
 # Electronic / Capacitor / 0805
 
 [Up one level](../README.md)
-This category contains 134 parts in total.
+This category contains 135 parts in total.
 
 ## Categories
 
@@ -45,6 +45,7 @@ This category contains 134 parts in total.
 - [Capacitor 1.8 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_1_8_nano_farad) — `electronic_capacitor_0805_1_8_nano_farad`
 - [Capacitor 1.8 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_1_8_pico_farad) — `electronic_capacitor_0805_1_8_pico_farad`
 - [Capacitor 10 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_10_nano_farad) — `electronic_capacitor_0805_10_nano_farad`
+- [Capacitor 10 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_10_pico_farad) — `electronic_capacitor_0805_10_pico_farad`
 - [Capacitor 10 uF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_10_micro_farad) — `electronic_capacitor_0805_10_micro_farad`
 - [Capacitor 100 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_100_nano_farad) — `electronic_capacitor_0805_100_nano_farad`
 - [Capacitor 100 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_100_pico_farad) — `electronic_capacitor_0805_100_pico_farad`

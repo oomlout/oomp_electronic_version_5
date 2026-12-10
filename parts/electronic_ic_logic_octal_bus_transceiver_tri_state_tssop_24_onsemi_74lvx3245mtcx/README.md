@@ -5,7 +5,10 @@
 IC 74LVX3245MTCX TSSOP 24 is an OOMP electronic ic definition. It uses the tssop 24 package or form factor. Its nominal drawing size is 7.8 &#x00D7; 4.4 mm.
 
 
+
+
 ![IC 74LVX3245MTCX TSSOP 24 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-24 model is 0.97 mm high; manufacturer height for this orderable has not been verified. Catalogue lists 7.8 x 4.4 mm without height or footprint. Not a verified PCB footprint. 74LVX3245 is an illustrative device identifier; the manufacturer does not confirm the exact top marking for this orderable. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tssop 24 |
 | Nominal size | 7.8 &#x00D7; 4.4 mm |
+
 
 
 ## Classification

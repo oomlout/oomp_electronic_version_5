@@ -5,7 +5,10 @@
 Transistor BC2301T-2.8A SOT 523 is an OOMP electronic transistor definition. It uses the sot 523 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 1.6 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor BC2301T-2.8A SOT 523 studio render](data/display_render/render.png)
+
 
 Procedural SOT-523 display geometry follows nominal dimensions from the manufacturer drawing: 1.6 mm body length, 1.6 mm overall width and 0.7 mm height. Lead bends, bevels and finish are illustrative; not manufacturing CAD or a PCB footprint. CBI specifies 2301; exact typeface, size, position and additional production markings are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Package / style | sot 523 |
 | Nominal size | 1.6 &#x00D7; 1.6 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC Amplifier Operational Amplifier MSOP_8 is an OOMP electronic ic definition. It uses the msop 8 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Amplifier Operational Amplifier MSOP_8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad MSOP-8 model is 0.95 mm high; manufacturer drawing allows 0.82&#x2013;1.10 mm and catalogue specifies 1.1 mm. Manufacturer and MPN are inferred from the catalogue ID; this is not a verified mechanical model or footprint. SGM358 / YMS are fixed manufacturer marking lines; date/vendor characters are omitted, so this marking is incomplete. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | msop 8 |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

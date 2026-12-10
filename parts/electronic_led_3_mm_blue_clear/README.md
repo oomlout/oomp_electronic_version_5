@@ -21,6 +21,7 @@ LED Blue Clear 3_MM is an OOMP electronic led definition. It uses the 3 mm packa
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

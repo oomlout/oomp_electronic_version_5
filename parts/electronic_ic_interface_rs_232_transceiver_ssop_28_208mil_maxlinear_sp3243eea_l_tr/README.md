@@ -5,7 +5,10 @@
 IC SP3243EEA-L/TR SSOP 28 208MIL is an OOMP electronic ic definition. It uses the ssop 28 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC SP3243EEA-L/TR SSOP 28 208MIL studio render](data/display_render/render.png)
+
 
 The KiCad SSOP-28 model has 7.8 x 10.2 x 2.1 mm source bounds; it is scaled vertically to 1.9 mm for display because MaxLinear specifies a 2.0 mm maximum. Source lists generic 10 x 5 mm without a dimension reference. Not a verified mechanical model or footprint. SP3243E is an illustrative family identifier; exact physical top marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | ssop 28 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

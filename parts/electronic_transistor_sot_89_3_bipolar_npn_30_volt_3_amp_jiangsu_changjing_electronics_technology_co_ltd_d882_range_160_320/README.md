@@ -5,7 +5,10 @@
 Transistor D882(RANGE:160-320) SOT 89 3 is an OOMP electronic transistor definition. It uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor D882(RANGE:160-320) SOT 89 3 studio render](data/display_render/render.png)
+
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The local PDF is from JCST, a different manufacturer; JSCJ package was independently reviewed online; its SOT-89 marking remains unverified. Finish and marking placement are approximate; not a verified mechanical model or footprint. D882 is an illustrative identifier; the SOT-89 top marking, typeface, orientation, placement and production codes are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

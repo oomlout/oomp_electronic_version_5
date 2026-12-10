@@ -21,6 +21,7 @@ Connector Header 2.54 mm pitch through-hole triple row 63 pin is an OOMP electro
 | Nominal size | 160.02 &#x00D7; 2.48 mm |
 
 
+
 ## Classification
 
 | Level | Value |

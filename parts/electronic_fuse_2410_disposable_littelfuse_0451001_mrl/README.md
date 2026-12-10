@@ -5,7 +5,10 @@
 Fuse 0451001.MRL 2410 is an OOMP electronic fuse definition. It uses the 2410 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Fuse 0451001.MRL 2410 studio render](data/display_render/render.png)
+
 
 Drawing-based 451-series nominal 6.10 x 2.69 x 2.69 mm ceramic body with 1.45 mm end caps. The source dimensions 10 x 5 mm conflict with the drawing and the source has no KiCad footprint. LF 1A marking, layout, colour, cap finish and small edge rounding are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative brand and 1 A marking; exact layout, ink and typeface are not established.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Fuse |
 | Package / style | 2410 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

@@ -22,6 +22,7 @@ Connector Terminal Block 19717 is an OOMP electronic connector definition. It us
 | Documented pins | 23 |
 
 
+
 ## Classification
 
 | Level | Value |

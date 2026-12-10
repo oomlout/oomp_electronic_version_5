@@ -21,6 +21,7 @@ Connector Housing Contact XH-T is an OOMP electronic connector definition. It us
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -1,0 +1,958 @@
+bip_39_2_word_array:
+- cheese
+- success
+bip_39_2_word_no_space: cheesesuccess
+bip_39_2_word_space: cheese success
+bip_39_2_word_underscore: cheese_success
+bip_39_3_word_array:
+- cheese
+- success
+- license
+bip_39_3_word_no_space: cheesesuccesslicense
+bip_39_3_word_space: cheese success license
+bip_39_3_word_underscore: cheese_success_license
+bip_39_full_array:
+- cheese
+- success
+- license
+- blind
+- cactus
+- remind
+- meat
+- frozen
+- across
+- excite
+- maid
+- unlock
+bip_39_full_no_space: cheesesuccesslicenseblindcactusremindmeatfrozenacrossexcitemaidunlock
+bip_39_full_space: cheese success license blind cactus remind meat frozen across excite
+  maid unlock
+bip_39_full_underscore: cheese_success_license_blind_cactus_remind_meat_frozen_across_excite_maid_unlock
+category: capacitor
+category_name: Capacitor
+datasheet_note: KEMET X5R C1006_X5R dated 2026-09-07. Page 1 decodes the order code;
+  page 2 gives dimensions and identifies TU as a 7-inch reel of unmarked parts. Page
+  6 lists 100 µF, 6.3 V, 1210, thickness FS, available in M tolerance only; page 7
+  specifies FS thickness 2.50 ±0.30 mm. Page 9 gives a separate recommended land pattern
+  for 1210 capacitors of 22 µF or greater. The selected order code is supported by
+  the manufacturer's ordering table; Findchips lists this exact code from Farnell
+  with 100 µF, 6.3 V, ±20%, X5R and 1210.
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C1210C107M9PACTU.pdf
+diagram_evidence: KEMET C1006_X5R pp. 2, 6 and 7 provide the 1210 package dimensions,
+  thickness and two nonpolar terminations. Page 9 specifies the derived reflow land
+  pattern.
+dimensions_mm:
+  height: 2.5
+  length: 3.2
+  maximum_height: 2.8
+  width: 2.5
+directory: parts/electronic_capacitor_1210_100_micro_farad
+distributors: []
+drawing_handoff:
+  dimensions: Length 3.20 ±0.30 mm, width 2.50 ±0.30 mm, thickness 2.50 ±0.30 mm;
+    termination bandwidth 0.50 +0.40/-0.25 mm; minimum separation 1.50 mm.
+  model_reference: KiCad C_1210_3225Metric STEP. Manufacturer page 9 specifies for
+    >=22 µF a 1.40 x 2.80 mm nominal pad and 1.40 mm inner gap; the reflow footprint
+    is derived from the KiCad master with those lands.
+  open_questions: Consult part-specific DC-bias data for effective capacitance.
+  package_reference: KEMET C1006_X5R, page 2, 1210 dimensions and footnote 4; page
+    6 and 7 thickness code FS.
+  terminals: Two interchangeable wraparound terminations, no polarity; Device:C pins
+    1 and 2 correspond to the two footprint pads.
+electrical:
+  capacitance: 100 µF
+  dc_bias_note: Effective capacitance varies with applied voltage; consult part-specific
+    DC-bias data.
+  dielectric: X5R
+  operating_temperature: -55 to +85 °C
+  polarized: false
+  rated_voltage: 6.3 V DC
+  tolerance: ±20%
+id: electronic_capacitor_1210_100_micro_farad
+id_no_class: electronic_capacitor_1210_100_micro_farad
+id_no_size: electronic_capacitor_1210_100_micro_farad
+id_no_type: electronic_capacitor_1210_100_micro_farad
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_SMD:C_1210_3225Metric
+  symbol: Device:C
+kicad_land_pattern: kemet_c1006_x5r_1210_ge_22uf
+lcsc_search: 1210 100uF
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1210_100_micro_farad
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1210_100_micro_farad
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1210_100_micro_farad
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: C1210C107M9PACTU
+md5: 273b0a048be2016ba282ed0249da1877
+md5_10: 273b0a048b
+md5_10_upper: 273B0A048B
+md5_5: 273b0
+md5_5_upper: 273B0
+md5_6: 273b0a
+md5_6_alpha: 1j3t6
+md5_6_alpha_upper: 1J3T6
+md5_6_upper: 273B0A
+name: Electronic Capacitor 1210 100 Micro Farad
+name_no_class: Electronic Capacitor 1210 100 Micro Farad
+name_no_size: Electronic Capacitor 1210 100 Micro Farad
+name_no_type: Electronic Capacitor 1210 100 Micro Farad
+name_proper: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+name_readable: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+name_readable_override: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+name_short: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+name_space: electronic capacitor 1210 100 micro farad
+name_upper: ELECTRONIC CAPACITOR 1210 100 MICRO FARAD
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/working_svg_assembly.svg
+    file_python: kicad_agents/component_svg_action.py
+    part_id: electronic_capacitor_1210_100_micro_farad
+    regenerate_pngs: true
+    timeout: '600'
+  description: Generate reviewed intake component diagrams.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_1210_100_micro_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: capacitor
+      category_name: Capacitor
+      datasheet_note: KEMET X5R C1006_X5R dated 2026-09-07. Page 1 decodes the order
+        code; page 2 gives dimensions and identifies TU as a 7-inch reel of unmarked
+        parts. Page 6 lists 100 µF, 6.3 V, 1210, thickness FS, available in M tolerance
+        only; page 7 specifies FS thickness 2.50 ±0.30 mm. Page 9 gives a separate
+        recommended land pattern for 1210 capacitors of 22 µF or greater. The selected
+        order code is supported by the manufacturer's ordering table; Findchips lists
+        this exact code from Farnell with 100 µF, 6.3 V, ±20%, X5R and 1210.
+      datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C1210C107M9PACTU.pdf
+      diagram_evidence: KEMET C1006_X5R pp. 2, 6 and 7 provide the 1210 package dimensions,
+        thickness and two nonpolar terminations. Page 9 specifies the derived reflow
+        land pattern.
+      dimensions_mm:
+        height: 2.5
+        length: 3.2
+        maximum_height: 2.8
+        width: 2.5
+      directory: parts\electronic_capacitor_1210_100_micro_farad
+      distributors: []
+      drawing_handoff:
+        dimensions: Length 3.20 ±0.30 mm, width 2.50 ±0.30 mm, thickness 2.50 ±0.30
+          mm; termination bandwidth 0.50 +0.40/-0.25 mm; minimum separation 1.50 mm.
+        model_reference: KiCad C_1210_3225Metric STEP. Manufacturer page 9 specifies
+          for >=22 µF a 1.40 x 2.80 mm nominal pad and 1.40 mm inner gap; the reflow
+          footprint is derived from the KiCad master with those lands.
+        open_questions: Consult part-specific DC-bias data for effective capacitance.
+        package_reference: KEMET C1006_X5R, page 2, 1210 dimensions and footnote 4;
+          page 6 and 7 thickness code FS.
+        terminals: Two interchangeable wraparound terminations, no polarity; Device:C
+          pins 1 and 2 correspond to the two footprint pads.
+      electrical:
+        capacitance: 100 µF
+        dc_bias_note: Effective capacitance varies with applied voltage; consult part-specific
+          DC-bias data.
+        dielectric: X5R
+        operating_temperature: -55 to +85 °C
+        polarized: false
+        rated_voltage: 6.3 V DC
+        tolerance: ±20%
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Capacitor_SMD:C_1210_3225Metric
+        symbol: Device:C
+      kicad_land_pattern: kemet_c1006_x5r_1210_ge_22uf
+      lcsc_search: 1210 100uF
+      manufacturer: KEMET
+      manufacturers:
+      - manufacturer: KEMET
+        part_number: C1210C107M9PACTU
+      name: electronic_capacitor_1210_100_micro_farad
+      name_proper: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+      name_readable: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+      name_readable_override: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+      name_short: KEMET C1210C107M9PACTU 100 µF X5R capacitor
+      name_space: electronic capacitor 1210 100 micro farad
+      name_upper: ELECTRONIC CAPACITOR 1210 100 MICRO FARAD
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/working_svg_assembly.svg
+          file_python: kicad_agents/component_svg_action.py
+          part_id: electronic_capacitor_1210_100_micro_farad
+          regenerate_pngs: true
+          timeout: '600'
+        description: Generate reviewed intake component diagrams.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_1210_100_micro_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      package_marking:
+        datasheet_page: 2
+        evidence_note: Page 2 identifies TU as 7-inch reel containing parts without
+          laser marking. Surface colour and finish are illustrative.
+        template_part_id: electronic_capacitor_1210_2_2_micro_farad
+        text: ''
+      part_id: C1
+      part_number_manufacturer: C1210C107M9PACTU
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams:
+        - png: data/working_svg_assembly.png
+          preview: data/working_svg_assembly_300.png
+          svg: data/working_svg_assembly.svg
+          title: Assembly
+        - png: data/working_svg_assembly_pins.png
+          preview: data/working_svg_assembly_pins_300.png
+          svg: data/working_svg_assembly_pins.svg
+          title: Assembly pinout
+        - png: data/working_svg_outline.png
+          preview: data/working_svg_outline_300.png
+          svg: data/working_svg_outline.svg
+          title: Outline
+        - png: data/working_svg_part_id.png
+          preview: data/working_svg_part_id_300.png
+          svg: data/working_svg_part_id.svg
+          title: Part ID
+        - png: data/working_svg_md5_6_alpha.png
+          preview: data/working_svg_md5_6_alpha_300.png
+          svg: data/working_svg_md5_6_alpha.svg
+          title: MD5 alpha
+        - png: data/working_svg_bip_39_3_word.png
+          preview: data/working_svg_bip_39_3_word_300.png
+          svg: data/working_svg_bip_39_3_word.svg
+          title: BIP 39 words
+        - png: data/working_svg_square.png
+          preview: data/working_svg_square_300.png
+          svg: data/working_svg_square.svg
+          title: Square summary
+        - png: data/working_svg_square_schematic.png
+          preview: data/working_svg_square_schematic_300.png
+          svg: data/working_svg_square_schematic.svg
+          title: Square schematic
+        - png: data/working_svg_dimensioned.png
+          preview: data/working_svg_dimensioned_300.png
+          svg: data/working_svg_dimensioned.svg
+          title: Dimensions
+        - png: data/working_svg_dimensioned_titles.png
+          preview: data/working_svg_dimensioned_titles_300.png
+          svg: data/working_svg_dimensioned_titles.svg
+          title: Dimensions with labels
+        file_previews:
+        - preview: data/working_svg_square_pins_300.png
+          title: Pinout drawing
+        - preview: data/working_svg_assembly_300.png
+          title: Assembly
+        - preview: data/working_svg_assembly_pins_300.png
+          title: Assembly pinout
+        - preview: data/working_svg_outline_300.png
+          title: Outline
+        - preview: data/working_svg_part_id_300.png
+          title: Part ID
+        - preview: data/working_svg_md5_6_alpha_300.png
+          title: MD5 alpha
+        - preview: data/working_svg_bip_39_3_word_300.png
+          title: BIP 39 words
+        - preview: data/working_svg_square_300.png
+          title: Square summary
+        - preview: data/working_svg_square_schematic_300.png
+          title: Square schematic
+        - preview: data/working_svg_dimensioned_300.png
+          title: Dimensions
+        - preview: data/working_svg_dimensioned_titles_300.png
+          title: Dimensions with labels
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: C1210C107M9PACTU
+        main_image:
+          png: data/working_svg_square_pins.png
+          preview: data/working_svg_square_pins_300.png
+          svg: data/working_svg_square_pins.svg
+          title: Pinout
+        navigation_link: ../../navigation/electronic/capacitor/1210/README.md
+        oomp_id: electronic_capacitor_1210_100_micro_farad
+        pins:
+        - name: Terminal 1
+          number: '1'
+          type: passive
+        - name: Terminal 2
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_capacitor_1210_100_micro_farad
+        - title: Type
+          value: Capacitor
+        - title: Package / style
+          value: '1210'
+        - title: Length × width
+          value: 3.2 × 2.5 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1210_100_micro_farad
+        summary: KEMET C1210C107M9PACTU 100 µF X5R capacitor is an OOMP electronic
+          capacitor definition. It uses the 1210 package or form factor. Its listed
+          length and width are 3.2 × 2.5 mm. The definition includes 2 documented
+          pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: capacitor
+        - level: 3
+          value: '1210'
+        - level: 4
+          value: 100_micro_farad
+      pins:
+        pin_1:
+          name: Terminal 1
+          number: '1'
+          type: passive
+        pin_2:
+          name: Terminal 2
+          number: '2'
+          type: passive
+      procurement_notes: KEMET C1006_X5R page 2 specifies reflow soldering only for
+        the 1210 case; TU is an unmarked seven-inch reel.
+      product_url: https://www.findchips.com/search/C1210C107M9PACTU
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_1210_100_micro_farad
+      regenerate_pngs: false
+      svg_details:
+      - filename_extra: assembly
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly
+        write_yaml: false
+      - filename_extra: assembly_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly_pins
+        write_yaml: false
+      - filename_extra: outline
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_outline
+        write_yaml: false
+      - filename_extra: part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_part_id
+        write_yaml: false
+      - filename_extra: md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_md5_6_alpha
+        write_yaml: false
+      - filename_extra: bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_bip_39_3_word
+        write_yaml: false
+      - filename_extra: square
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square
+        write_yaml: false
+      - filename_extra: square_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_pins
+        write_yaml: false
+      - filename_extra: square_schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_schematic
+        write_yaml: false
+      - filename_extra: dimensioned
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned
+        write_yaml: false
+      - filename_extra: dimensioned_titles
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned_titles
+        write_yaml: false
+      - filename_extra: schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic
+        write_yaml: false
+      - filename_extra: schematic_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_pins
+        write_yaml: false
+      - filename_extra: schematic_part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_part_id
+        write_yaml: false
+      - filename_extra: schematic_md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_md5_6_alpha
+        write_yaml: false
+      - filename_extra: schematic_bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_bip_39_3_word
+        write_yaml: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: capacitor
+      taxonomy_3: '1210'
+      taxonomy_4: 100_micro_farad
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_capacitor_1210_100_micro_farad/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_capacitor_1210_100_micro_farad
+package_marking:
+  datasheet_page: 2
+  evidence_note: Page 2 identifies TU as 7-inch reel containing parts without laser
+    marking. Surface colour and finish are illustrative.
+  template_part_id: electronic_capacitor_1210_2_2_micro_farad
+  text: ''
+part_id: C1
+part_number_manufacturer: C1210C107M9PACTU
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams:
+  - png: data/working_svg_assembly.png
+    preview: data/working_svg_assembly_300.png
+    svg: data/working_svg_assembly.svg
+    title: Assembly
+  - png: data/working_svg_assembly_pins.png
+    preview: data/working_svg_assembly_pins_300.png
+    svg: data/working_svg_assembly_pins.svg
+    title: Assembly pinout
+  - png: data/working_svg_outline.png
+    preview: data/working_svg_outline_300.png
+    svg: data/working_svg_outline.svg
+    title: Outline
+  - png: data/working_svg_part_id.png
+    preview: data/working_svg_part_id_300.png
+    svg: data/working_svg_part_id.svg
+    title: Part ID
+  - png: data/working_svg_md5_6_alpha.png
+    preview: data/working_svg_md5_6_alpha_300.png
+    svg: data/working_svg_md5_6_alpha.svg
+    title: MD5 alpha
+  - png: data/working_svg_bip_39_3_word.png
+    preview: data/working_svg_bip_39_3_word_300.png
+    svg: data/working_svg_bip_39_3_word.svg
+    title: BIP 39 words
+  - png: data/working_svg_square.png
+    preview: data/working_svg_square_300.png
+    svg: data/working_svg_square.svg
+    title: Square summary
+  - png: data/working_svg_square_schematic.png
+    preview: data/working_svg_square_schematic_300.png
+    svg: data/working_svg_square_schematic.svg
+    title: Square schematic
+  - png: data/working_svg_dimensioned.png
+    preview: data/working_svg_dimensioned_300.png
+    svg: data/working_svg_dimensioned.svg
+    title: Dimensions
+  - png: data/working_svg_dimensioned_titles.png
+    preview: data/working_svg_dimensioned_titles_300.png
+    svg: data/working_svg_dimensioned_titles.svg
+    title: Dimensions with labels
+  file_previews:
+  - preview: data/working_svg_square_pins_300.png
+    title: Pinout drawing
+  - preview: data/working_svg_assembly_300.png
+    title: Assembly
+  - preview: data/working_svg_assembly_pins_300.png
+    title: Assembly pinout
+  - preview: data/working_svg_outline_300.png
+    title: Outline
+  - preview: data/working_svg_part_id_300.png
+    title: Part ID
+  - preview: data/working_svg_md5_6_alpha_300.png
+    title: MD5 alpha
+  - preview: data/working_svg_bip_39_3_word_300.png
+    title: BIP 39 words
+  - preview: data/working_svg_square_300.png
+    title: Square summary
+  - preview: data/working_svg_square_schematic_300.png
+    title: Square schematic
+  - preview: data/working_svg_dimensioned_300.png
+    title: Dimensions
+  - preview: data/working_svg_dimensioned_titles_300.png
+    title: Dimensions with labels
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: C1210C107M9PACTU
+  main_image:
+    png: data/working_svg_square_pins.png
+    preview: data/working_svg_square_pins_300.png
+    svg: data/working_svg_square_pins.svg
+    title: Pinout
+  navigation_link: ../../navigation/electronic/capacitor/1210/README.md
+  oomp_id: electronic_capacitor_1210_100_micro_farad
+  pins:
+  - name: Terminal 1
+    number: '1'
+    type: passive
+  - name: Terminal 2
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_capacitor_1210_100_micro_farad
+  - title: Type
+    value: Capacitor
+  - title: Package / style
+    value: '1210'
+  - title: Length × width
+    value: 3.2 × 2.5 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1210_100_micro_farad
+  summary: KEMET C1210C107M9PACTU 100 µF X5R capacitor is an OOMP electronic capacitor
+    definition. It uses the 1210 package or form factor. Its listed length and width
+    are 3.2 × 2.5 mm. The definition includes 2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: capacitor
+  - level: 3
+    value: '1210'
+  - level: 4
+    value: 100_micro_farad
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: KEMET C1006_X5R page 2 specifies reflow soldering only for the
+  1210 case; TU is an unmarked seven-inch reel.
+product_url: https://www.findchips.com/search/C1210C107M9PACTU
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_1210_100_micro_farad
+regenerate_pngs: false
+svg_details:
+- filename_extra: assembly
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly
+  write_yaml: false
+- filename_extra: assembly_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly_pins
+  write_yaml: false
+- filename_extra: outline
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_outline
+  write_yaml: false
+- filename_extra: part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_part_id
+  write_yaml: false
+- filename_extra: md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_md5_6_alpha
+  write_yaml: false
+- filename_extra: bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_bip_39_3_word
+  write_yaml: false
+- filename_extra: square
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square
+  write_yaml: false
+- filename_extra: square_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_pins
+  write_yaml: false
+- filename_extra: square_schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_schematic
+  write_yaml: false
+- filename_extra: dimensioned
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned
+  write_yaml: false
+- filename_extra: dimensioned_titles
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned_titles
+  write_yaml: false
+- filename_extra: schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic
+  write_yaml: false
+- filename_extra: schematic_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_pins
+  write_yaml: false
+- filename_extra: schematic_part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_part_id
+  write_yaml: false
+- filename_extra: schematic_md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_md5_6_alpha
+  write_yaml: false
+- filename_extra: schematic_bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_bip_39_3_word
+  write_yaml: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: capacitor
+taxonomy_2_capital: Capacitor
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: ca
+taxonomy_2_length_3: cap
+taxonomy_2_length_4: capa
+taxonomy_2_length_5: capac
+taxonomy_2_upper: CAPACITOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CA
+taxonomy_2_upper_length_3: CAP
+taxonomy_2_upper_length_4: CAPA
+taxonomy_2_upper_length_5: CAPAC
+taxonomy_3: '1210'
+taxonomy_3_capital: '1210'
+taxonomy_3_first_letter: '1'
+taxonomy_3_first_letter_upper: '1'
+taxonomy_3_length_1: '1'
+taxonomy_3_length_2: '12'
+taxonomy_3_length_3: '121'
+taxonomy_3_length_4: '1210'
+taxonomy_3_length_5: '1210'
+taxonomy_3_upper: '1210'
+taxonomy_3_upper_length_1: '1'
+taxonomy_3_upper_length_2: '12'
+taxonomy_3_upper_length_3: '121'
+taxonomy_3_upper_length_4: '1210'
+taxonomy_3_upper_length_5: '1210'
+taxonomy_4: 100_micro_farad
+taxonomy_4_capital: 100 Micro Farad
+taxonomy_4_first_letter: '1'
+taxonomy_4_first_letter_upper: '1'
+taxonomy_4_length_1: '1'
+taxonomy_4_length_2: '10'
+taxonomy_4_length_3: '100'
+taxonomy_4_length_4: '100_'
+taxonomy_4_length_5: 100_m
+taxonomy_4_upper: 100_MICRO_FARAD
+taxonomy_4_upper_length_1: '1'
+taxonomy_4_upper_length_2: '10'
+taxonomy_4_upper_length_3: '100'
+taxonomy_4_upper_length_4: '100_'
+taxonomy_4_upper_length_5: 100_M
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_1210_100_micro_farad/working.yaml
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: ''
+  description: KiCad 1210 package scaled to the nominal component height of 2.5 mm.
+    Body colour and terminal finish are illustrative. Page 2 identifies TU as 7-inch
+    reel containing parts without laser marking. Surface colour and finish are illustrative.
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1210_3225Metric.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp

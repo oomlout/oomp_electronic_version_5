@@ -5,7 +5,10 @@
 Transistor D882(RANGE:160-320) TO 126 is an OOMP electronic transistor definition. It uses the to 126 package or form factor. Its nominal drawing size is 9.0 &#x00D7; 4.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor D882(RANGE:160-320) TO 126 studio render](data/display_render/render.png)
+
 
 KiCad TO-126 model has geometry-checked material regions and leads extended to 15.50 mm. Body is approximately 0.2 mm wider and 0.35 mm thicker than the drawing maxima; finish and details are approximate. Coating surface bump is omitted for renderer stability. Not verified manufacturing CAD or a footprint. D882 is the manufacturer device code; typeface and placement are illustrative. Optional green dot and variable code are omitted.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 126 |
 | Nominal size | 9.0 &#x00D7; 4.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

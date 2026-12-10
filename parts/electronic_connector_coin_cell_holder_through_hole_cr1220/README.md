@@ -21,6 +21,7 @@ Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector d
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

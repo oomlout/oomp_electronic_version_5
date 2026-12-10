@@ -12,17 +12,64 @@ a compact WebP, a provenance manifest, and a component page displaying the image
 This is display work. It does not change electrical specifications, taxonomy,
 procurement identity, footprints, compatibility links, or component population.
 
-The default launch prompt covers at most five additional existing **0603 imperial
-(1608 metric) chip resistors** using the current adapter. A user's explicit list
-replaces discovery; do not silently substitute other IDs. For discovery, prefer
-verified variants of the pilot's UNI-ROYAL series, and process exact IDs in a
-stable sorted order. A smaller evidence-backed batch is an acceptable result.
-An unsupported family needs a separate adapter task, not an improvised recipe.
+The [current Terra goal](DISPLAY_RENDER_TERRA_PROMPT.md) covers LEDs, then
+diodes, then connectors, then the remaining backlog. It uses repeatable batches
+of up to five exact IDs. The 0603 resistor examples below illustrate individual
+review stages. Each newly created render includes the approved measuring-mat main
+image. Skip products that already have a render; do not add a mat to them.
 
 Do not change the shared studio or renderer during this routine batch. These are
 shared inputs and changing them makes other renders stale. Report an implementation
 blocker instead of bypassing a guard. Keep duplicate repair paused. Do not change
 the separate project checkout, generate the whole catalogue, commit, or push.
+
+### Mat delivery check
+
+For a newly created backfill render, start from its validated studio bundle.
+Build the mat and refresh that part's catalogue page
+with normal repository Python from the checkout root. In PowerShell, set
+`$id` to the exact catalogue ID and run each step after the previous one succeeds.
+
+```powershell
+python -m kicad_agents.mat_render_action --part $id
+```
+
+Open `parts/<id>/data/display_render/mat.png` and `mat_preview.webp`. Compare
+the body, lens or band, contacts and ink with the reviewed studio close-up.
+Check that the complete package fits in the frame, the millimetre grid gives
+the correct scale for the documented dimensions, and the thumbnail shows the
+part on that grid. Lay radial LEDs on their sides. Use the approved scene and its size-dependent camera framing.
+After visual review, refresh the metadata, README and web manifest.
+
+```powershell
+python -m kicad_agents.publish_display_render $id
+```
+
+Run this delivery check with the same ID:
+
+```powershell
+@'
+from pathlib import Path
+import re
+import sys
+import yaml
+from kicad_agents.mat_render_action import current
+
+part = Path("parts") / sys.argv[1]
+folder = part / "data/display_render"
+assert current(folder), "Stale mat inputs or artifacts"
+readme = (part / "README.md").read_text(encoding="utf-8")
+first = re.search(r"!\[[^\]]*\]\(([^)]+)\)", readme)
+assert first and first[1] == "data/display_render/mat.png", "README main image"
+assert "](data/display_render/render.png)" in readme, "Missing plain studio link"
+web = yaml.safe_load((part / "web.yaml").read_bytes())
+assert web["primary_assets"][0]["path"] == "data/display_render/mat_preview.webp", "Web main image"
+print("Verified mat delivery for", part.name)
+'@ | python - $id
+```
+
+Record completion after both visual review and the delivery check. Keep an ID
+open if its mat fails to render or the catalogue still selects the plain view.
 
 ## 2. Read and establish the baseline
 
@@ -220,8 +267,9 @@ renderer still needs its own preview and image review. The manifest records the
 backend. Use the documented scalar fallback if LLVM is unavailable or fails;
 never reduce the requested quality to speed up a render.
 
-The final folder is `parts/<exact-id>/data/display_render/`. It should contain only
-`render.png`, `preview.webp` and `manifest.json`. Inspect both images. Confirm PNG
+The final folder is `parts/<exact-id>/data/display_render/`. The studio bundle
+contains `render.png`, `preview.webp` and `manifest.json`. The mat action adds
+`mat.png`, `mat_preview.webp` and `mat_manifest.json`. Inspect both studio images. Confirm PNG
 dimensions, thumbnail readability, and the same visual criteria as the preview.
 Validate the manifest against the selected recipe and actual artifacts. This
 read-only command checks image sizes, IDs, hashes and recorded byte lengths:
@@ -239,7 +287,6 @@ assert manifest['part_id'] == part_id
 assert manifest['purpose'] == 'display_only'
 assert manifest['recipe'] == recipe
 assert set(manifest['artifacts']) == {'render.png', 'preview.webp'}
-assert {p.name for p in folder.iterdir()} == {'render.png', 'preview.webp', 'manifest.json'}
 sizes = {'render.png': recipe['output']['pixels'], 'preview.webp': recipe['output']['thumbnail_pixels']}
 for name, expected in manifest['artifacts'].items():
     path = folder / name
@@ -274,7 +321,7 @@ appearance limitations and model credit are present, and `display_render` has
 propagated to source/generated `working.yaml` and `web.yaml`. Compare the source
 record with its pre-edit version: only display metadata should change semantically.
 Do not manually patch generated YAML or README to conceal a publisher failure.
-No taxonomy, library index or electrical-image regeneration is needed here.
+Finish the [mat delivery check](#mat-delivery-check) before recording delivery.
 
 ## 7. Batch validation and recovery
 
@@ -319,7 +366,7 @@ as they happen. Suggested template:
 
 ```markdown
 # Display render batch <date> <number>
-Scope: up to five additional existing 0603 resistors; no ingestion or new adapters.
+Scope: current category, package family and up to five existing IDs.
 Workspace:
 Initial dirty files / baseline reference:
 Selected exact IDs:
@@ -327,7 +374,7 @@ Shared studio and renderer unchanged: yes/no (explain)
 
 ## <exact-id>
 State: selected | evidence_verified | recipe_checked | preview_reviewed |
-       final_reviewed | published | blocked
+       final_reviewed | studio_published | mat_reviewed | delivered | blocked
 Manufacturer / MPN / supporting local record:
 Value / tolerance / package:
 Model path / SHA-256 / dimensions / license:
@@ -339,6 +386,7 @@ Preview path and visual-check results:
 Final paths / visual-check results / dimensions / hashes / total bytes:
 Render elapsed time and cache status:
 Publisher result and source/generated/web/README checks:
+Mat PNG and WebP visual checks, manifest currency and primary image paths:
 Blocker and exact next step, if any:
 
 ## Batch validation

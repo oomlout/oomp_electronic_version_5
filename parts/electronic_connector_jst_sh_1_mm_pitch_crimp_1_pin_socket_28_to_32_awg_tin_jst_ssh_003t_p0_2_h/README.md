@@ -25,6 +25,7 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 | Documented pins | 1 |
 
 
+
 ## Classification
 
 | Level | Value |

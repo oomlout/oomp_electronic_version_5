@@ -5,7 +5,10 @@
 Diode W06 DIP-4 is an OOMP electronic diode definition. It uses the dip 4 package or form factor. Its nominal drawing size is 8.6 &#x00D7; 6.5 mm. The definition includes 4 documented pins.
 
 
+
+
 ![Diode W06 DIP-4 studio render](data/display_render/render.png)
+
 
 Procedural round WOM body 8.8 mm diameter x 5.5 mm tall with 0.75 mm leads on 5.1 mm centres; the positive lead is longer. The source record specifies a rectangular DIP footprint and 8.6 x 6.5 x 3.6 mm dimensions, which conflict with the manufacturer round-body drawing. This image follows the drawing; verify the source footprint before use. Display illustration only; not manufacturing CAD or a PCB footprint. W06 is a partial manufacturer family identifier; the MDD logo is omitted. The +, ~, ~, - positions follow the drawing connection arrangement, but their placement on the top face, typeface and production artwork are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Package / style | dip 4 |
 | Nominal size | 8.6 &#x00D7; 6.5 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification

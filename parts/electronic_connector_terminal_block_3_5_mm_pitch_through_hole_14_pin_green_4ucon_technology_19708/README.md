@@ -22,6 +22,7 @@ Connector Terminal Block 19708 is an OOMP electronic connector definition. It us
 | Documented pins | 14 |
 
 
+
 ## Classification
 
 | Level | Value |

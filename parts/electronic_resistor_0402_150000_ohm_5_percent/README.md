@@ -5,7 +5,10 @@
 Resistor 150000 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Resistor 150000 Ohm 0402 studio render](data/display_render/render.png)
+
 
 Illustrates Yageo RC0402JR-07150KL; the selected FH (Guangdong Fenghua Advanced Tech) RS-02K154JT appearance is unverified. Same nominal value and tolerance do not establish full interchangeability. Generic KiCad geometry and materials are illustrative. Yageo RC0402 bodies are unmarked. Image reused from an identical unmarked package and material setup.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

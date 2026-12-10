@@ -5,7 +5,10 @@
 IC SN74ALS688NSR SOIC 20 208MIL is an OOMP electronic ic definition. It uses the soic 20 208mil package or form factor. Its nominal drawing size is 7.2 &#x00D7; 5.3 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC SN74ALS688NSR SOIC 20 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-20W model scaled to 75% width and from 2.75 to 2.00 mm height for TI NS-20 display. The scaled body is approximately 5.625 mm wide versus TI 5.60 mm maximum; catalogue 7.2 mm length and 0.65 mm footprint conflict with the 12.30&#x2013;12.90 mm body and 1.27 mm pitch drawing. Not a verified mechanical model or PCB footprint. Texas Instruments lists ALS688 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 20 208mil |
 | Nominal size | 7.2 &#x00D7; 5.3 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

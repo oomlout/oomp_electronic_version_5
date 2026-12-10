@@ -22,6 +22,7 @@ Connector Terminal Block 3.5 mm pitch through-hole 12 pin Screw Terminal 1X12 P3
 | Documented pins | 12 |
 
 
+
 ## Classification
 
 | Level | Value |

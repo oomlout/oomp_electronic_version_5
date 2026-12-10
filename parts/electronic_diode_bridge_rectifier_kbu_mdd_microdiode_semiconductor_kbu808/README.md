@@ -22,6 +22,7 @@ Diode KBU808 KBU is an OOMP electronic diode definition. It uses the kbu package
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

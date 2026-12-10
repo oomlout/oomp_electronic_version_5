@@ -22,6 +22,7 @@ LED RGB WS2812B Worldsemi 5050 is an OOMP electronic led definition. It uses the
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

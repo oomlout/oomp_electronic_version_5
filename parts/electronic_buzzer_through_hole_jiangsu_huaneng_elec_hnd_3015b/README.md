@@ -21,6 +21,7 @@ Buzzer HND-3015B THROUGH HOLE is an OOMP electronic buzzer definition. It uses t
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

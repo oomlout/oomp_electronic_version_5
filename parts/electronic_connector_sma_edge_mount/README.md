@@ -21,6 +21,7 @@ Connector Sma Edge Mount is an OOMP electronic connector definition. It uses the
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

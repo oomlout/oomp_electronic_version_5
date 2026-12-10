@@ -21,6 +21,7 @@ Connector Header 1.27-1*50PStraight pin is an OOMP electronic connector definiti
 | Nominal size | 127.0 &#x00D7; 2.48 mm |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 Transistor IRFB3607PBF TO 220AB is an OOMP electronic transistor definition. It uses the to 220ab package or form factor. Its nominal drawing size is 10.0 &#x00D7; 4.4 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor IRFB3607PBF TO 220AB studio render](data/display_render/render.png)
+
 
 KiCad TO-220-3 model is laid face-up and measures 10.25 x 4.455 x 28.525 mm including leads. Source dimensions are generic; lead proportions and finish are approximate, not a verified mechanical model or footprint. IRFB3607 is an illustrative partial identifier; exact marking, typeface, logo and lot/date are unverified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 220ab |
 | Nominal size | 10.0 &#x00D7; 4.4 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

@@ -22,6 +22,7 @@ Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition.
 | Documented pins | 16 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,18 @@
 Diode R3000 DO-41 is an OOMP electronic diode definition. It uses the do 41 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![Diode R3000 DO-41 pinout](data/working_svg_square_pins.svg)
+
+
+![Diode R3000 DO-41 on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Drawing-based DO-41 body 4.6 x 2.4 mm and 0.80 mm leads within manufacturer ranges. Leads are shortened and bent at 10.16 mm pitch for display; the drawing shows straight leads at least 25.4 mm long. Cathode band and logo are illustrative; not manufacturer CAD. MDD and R3000 appear in the marking-code table; typography and band colour are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](http://www.microdiode.com/)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
 
 
 
@@ -19,6 +30,7 @@ Diode R3000 DO-41 is an OOMP electronic diode definition. It uses the do 41 pack
 | Type | Diode |
 | Package / style | do 41 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification
@@ -86,6 +98,8 @@ Diode R3000 DO-41 is an OOMP electronic diode definition. It uses the do 41 pack
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -119,6 +133,8 @@ Diode R3000 DO-41 is an OOMP electronic diode definition. It uses the do 41 pack
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

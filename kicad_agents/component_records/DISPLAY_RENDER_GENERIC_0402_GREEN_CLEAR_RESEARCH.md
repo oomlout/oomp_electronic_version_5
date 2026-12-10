@@ -1,0 +1,3 @@
+# Generic 0402 green-clear LED evidence
+
+On 2026-12-09 the stock-sorted LCSC `0402 green led` search placed [C965793](https://www.lcsc.com/product-detail/C965793.html), XINGLIGHT XL-1005UGC, first with 1,453,950 in stock. Results and stock change. Its [manufacturer specification](https://datasheet.lcsc.com/datasheet/pdf/96b6fda6ff8a59c056f9124a5f0121bc.pdf?productCode=C965793), pages 1 and 7, shows a water-clear lens on a 1.0 x 0.5 x 0.4 mm body, with a green line on the cathode and an underside Y polarity mark. The previously reviewed XINGLIGHT 0402 red-clear body has matching dimensions and visible polarity marks; its internal die and simplified terminal contours are illustrative. No datasheet is copied into the generic part folder.

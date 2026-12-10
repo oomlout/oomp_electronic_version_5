@@ -5,7 +5,10 @@
 IC TPS60110PWPR HTSSOP 20 EP is an OOMP electronic ic definition. It uses the htssop 20 ep package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TPS60110PWPR HTSSOP 20 EP studio render](data/display_render/render.png)
+
 
 KiCad HTSSOP-20 model has 6.4 x 6.6 x 1.2 mm overall bounds. Its 3.4 x 6.6 mm thermal pad is display-corrected to 2.0 x 2.7 mm and the underside is filled; the pad remains approximate. Catalogue 10 x 5 mm dimensions are generic and footprint is missing. A catalogue note says 3.3 V, while manufacturer and source ratings indicate 5 V. Not a verified mechanical model or footprint. TI specifies TPS60110 for TPS60110PWPR; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | htssop 20 ep |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

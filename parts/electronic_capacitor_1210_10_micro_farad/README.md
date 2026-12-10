@@ -5,7 +5,12 @@
 Capacitor 10 uF 1210 is an OOMP electronic capacitor definition. It uses the 1210 package or form factor. Its listed length and width are 3.2 &#x00D7; 2.5 mm. The definition includes 2 documented pins.
 
 
-![Capacitor 10 uF 1210 studio render](data/display_render/render.png)
+
+
+![Capacitor 10 uF 1210 on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
 
 KiCad 1210 package scaled to the nominal component height of 2.5 mm. Body colour and terminal finish are illustrative. Page 2 explicitly identifies TU as 7-inch reel, unmarked. Page 20 describes optional laser marking. Page 3 supplies the package drawing. Surface colours and finish in an illustration are illustrative.
 
@@ -19,7 +24,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Drawing and model handoff
 
 - **dimensions** — Overall length 3.20 &#x00B1;0.40 mm and width 2.50 &#x00B1;0.30 mm including the 10 &#x00B5;F 50 V tolerance adjustments in footnote 5. Thickness 2.50 &#x00B1;0.30 mm (FS). End bandwidth 0.50 &#x00B1;0.25 mm. Minimum separation between end bands is 1.50 mm.
-- **model reference** — Installed KiCad 10.99 footprint pads 1 and 2 at x = -1.475 and +1.475 mm measure 1.15 &#x00D7; 2.70 mm. The hand-solder variant has pads at x = -1.5625 and +1.5625 mm measuring 1.325 &#x00D7; 2.70 mm and uses the same model. Referenced installed model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step, SHA-256 f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9. This generic package model does not establish the manufacturer's chip thickness.
+- **model reference** — Installed KiCad 10.99 footprint pads 1 and 2 at x = -1.475 and +1.475 mm measure 1.15 &#x00D7; 2.70 mm. Referenced installed model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step, SHA-256 f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9. This generic package model does not establish the manufacturer's chip thickness.
 - **package reference** — KEMET C1002_X7R, page 3, Dimensions &#x2013; Millimeters (Inches), 1210 row and footnote 5.
 - **terminals** — Two interchangeable wraparound terminations, with no polarity. The drawing does not number them. Device:C passive pins 1 and 2 correspond to the two footprint lands. Either orientation is valid.
 
@@ -70,7 +75,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ## Purchasing notes
 
-The TU suffix specifies an unmarked component on a 7-inch reel. The termination finish is matte tin.
+The TU suffix specifies an unmarked component on a 7-inch reel. The termination finish is matte tin. KEMET C1002_X7R page 3 specifies reflow soldering only for the 1210 case.
 
 
 
@@ -132,6 +137,7 @@ KEMET C1002_X7R, 2026-09-01. Page 2 decodes the standard commercial ordering cod
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) |
@@ -155,11 +161,6 @@ KEMET C1002_X7R, 2026-09-01. Page 2 decodes the standard commercial ordering cod
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
 | **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_capacitor_1210_10_micro_farad.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_capacitor_1210_10_micro_farad.kicad_mod) |
-| **Hand-solder footprint drawing** | <img src="data/kicad/kicad_footprint_hand_solder.png" alt="Hand-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder.svg) · [PNG](data/kicad/kicad_footprint_hand_solder.png) |
-| **Hand-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_hand_solder_bare.png" alt="Hand-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_hand_solder_bare.png) |
-| **Hand-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_hand_solder_bare_square.png" alt="Hand-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_hand_solder_bare_square.png) |
-| **Hand-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_hand_solder_square.png" alt="Hand-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_hand_solder_square.svg) · [PNG](data/kicad/kicad_footprint_hand_solder_square.png) |
 | **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
 | **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
 | **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
@@ -171,6 +172,7 @@ KEMET C1002_X7R, 2026-09-01. Page 2 decodes the standard commercial ordering cod
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_capacitor_1210_10_micro_farad.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Intake contact sheet** | <img src="data/intake_contact_sheet.png" alt="Intake contact sheet" width="160"> | [PNG](data/intake_contact_sheet.png) |

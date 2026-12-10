@@ -22,6 +22,7 @@ Connector Header 2.54-1*40PStraight Bent Pin is an OOMP electronic connector def
 | Documented pins | 40 |
 
 
+
 ## Classification
 
 | Level | Value |

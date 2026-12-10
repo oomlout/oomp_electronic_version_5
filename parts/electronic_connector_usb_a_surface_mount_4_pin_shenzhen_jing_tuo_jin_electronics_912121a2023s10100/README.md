@@ -22,6 +22,7 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

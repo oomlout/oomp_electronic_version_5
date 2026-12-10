@@ -1,56 +1,21 @@
-# Launch prompt for GPT-6.1 Terra
+# Terra catalogue render backfill
 
-Select GPT-6.1 Terra in the new agent's model selector, open the electronics
-checkout as its workspace, and paste the text below. The instructions do not
-change the selected model themselves. This prompt is for the next render batch;
-it does not resume component ingestion or the paused duplicate audit.
+Open the electronics checkout in Terra and paste the goal below.
 
 ```text
-Continue the display-render pipeline in C:\gh\oomp_electronic_version_5.
-If the checkout is elsewhere, use the actual workspace root throughout.
+/goal Backfill catalogue parts missing 3D display renders with reviewed, appropriately marked renders. Deliver each newly rendered part with the approved OOMP millimetre measuring mat as its main image and a linked plain studio close-up. Skip parts that already have renders. Work through LEDs first, then diodes, then resume connectors, then finish the other outstanding catalogue families.
 
-Read in this order:
-1. Applicable AGENTS.md instructions, if any.
-2. ADDING_COMPONENTS.md.
-3. kicad_agents/DISPLAY_RENDER_AGENT.md.
-4. kicad_agents/DISPLAY_RENDER_TERRA_RUNBOOK.md.
-5. source_file/display_render/recipes.json and studio.json.
-Then inspect the renderer, marking policy and publisher listed in the runbook.
+Work locally in C:\gh\oomp_electronic_version_5. Read kicad_agents/DISPLAY_RENDER_BACKLOG_AGENT.md and DISPLAY_RENDER_AGENT.md in the same directory. Follow the current catalogue goal and mat delivery check in kicad_agents/DISPLAY_RENDER_TERRA_RUNBOOK.md. The resistor pilot illustrates the review process. Use batches of up to five exact IDs and continue automatically between batches.
 
-The approved pilot is electronic_resistor_0603_10000_ohm. Preserve its appearance.
-Your assignment is up to FIVE additional existing 0603 resistor catalogue parts
-that can use the reviewed chip-resistor adapter and whose selected manufacturer,
-exact MPN, tolerance and marking policy you can verify. Prefer the same UNI-ROYAL
-series as the pilot. Discover eligible parts from actual local source records;
-do not invent IDs, MPNs, supplier matches or printed codes. Skip already completed
-renders. If I supply exact IDs with this prompt, use only those IDs instead.
+Refresh the backlog with normal repository Python:
+python -m kicad_agents.display_render_inventory --output tmp/display_render/terra_backfill/inventory.json
+python -m kicad_agents.display_render_probe --output tmp/display_render/terra_backfill/probe.json
 
-Record the exact selected IDs and evidence before editing recipes. Then work
-through each selected part: evidence review, recipe, --check, scratch preview,
-visual inspection, final render, artifact validation, selected-part publication.
-Keep a resumable batch note using the runbook template. Proceed autonomously
-within this scope; you do not need approval between successful stages.
+Use the inventory across all categories. The probe adds footprint and STEP leads for six categories. Skip parts with existing renders. Add the mat to newly created backfill renders and new intake parts. Keep a resumable ledger with exact IDs, studio status, mat status, page checks, evidence and holds. If intake owns an ID, defer it and recheck before closing that category.
 
-Use actual KiCad geometry, manufacturer-backed markings, the existing materials
-and studio, and only PNG/WebP/provenance outputs. Reuse local datasheets and models.
-Do not guess markings from a procurement suffix or apply E96 just because a value
-fits. Unsupported values or missing evidence are blockers for that candidate.
-Do not expand into another package or family, implement a new adapter, change the
-shared studio, or weaken validation to complete the batch.
+Within each category group by physical package and referenced STEP. Check one representative body's geometry against the drawing, then check the dimensions, leads, orientation and visible appearance for each variant. For LEDs check the unpowered lens, tint, construction and polarity features. For diodes check the cathode band, printed code and terminal markings where applicable. Trace markings to the represented manufacturer and part. Keep an evidenced blank package blank. Reuse a finished image only for a verified identical visual recipe. If the model is missing, source it or build a dimensioned display adapter from the drawing and record provenance.
 
-Preserve unrelated edits. Do not resume duplicate repair or ingestion, modify the
-project repository, run whole-catalogue generation, commit, push, export persistent
-CAD/meshes, or rerender the approved pilot unnecessarily. Use the render virtual
-environment for rendering and normal repository Python for publishing/tests.
+Run the exact queue and adapter or the documented composite/reuse route. Use tmp/display_render_env/Scripts/python.exe for studio rendering and OOMP_RENDER_BACKEND=scalar. Inspect the preview and final, validate and install the reviewed studio bundle, then follow the runbook's mat delivery check. Lay radial LEDs on their sides on the mat. Inspect the full mat image and thumbnail for scale, framing, body, leads, polarity and markings. Verify the generated README leads with mat.png and web.yaml selects mat_preview.webp first.
 
-Inspect images with an available image-viewing tool. A successful command alone
-is not visual approval. Never publish an uninspected image. Do not claim files,
-downloads, test passes, or visual checks that you did not observe. If blocked on
-one candidate, record why and continue independently with another eligible one;
-finish with fewer than five if evidence does not support five.
-
-At completion report exact IDs, printed markings, preview links/images, tests,
-artifact sizes, evidence limitations and any unfinished stages. Link the batch
-note so another agent can resume without repeating completed work. Do not imply
-local changes are already on GitHub.
+Reconcile every ID in the current category before advancing. Record any genuine hold with the exact missing evidence or reproducible tool failure, try recoverable fixes, and continue with the other parts. Report delivered and held IDs separately. Resume connectors only after the LED and diode passes. Preserve unrelated work and keep publication local to the selected catalogue pages.
 ```

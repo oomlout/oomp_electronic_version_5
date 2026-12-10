@@ -21,6 +21,7 @@ Photointerrupter ITR8402-A DIP 4 is an OOMP electronic photointerrupter definiti
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

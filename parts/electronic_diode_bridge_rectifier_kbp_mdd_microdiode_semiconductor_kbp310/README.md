@@ -21,6 +21,7 @@ Diode KBP310 KBP is an OOMP electronic diode definition. It uses the kbp package
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

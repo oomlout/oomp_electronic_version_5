@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "do_41_bent",
+    "represented_manufacturer": "MDD Microdiode Semiconductor",
+    "represented_mpn": "R3000",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mdd_do41_08.py",
+      "sha256": "954533acf1458f3a43b48a6e624e7a41e7b9de3c9f79ce6cabdcb90e1436719e",
+      "source_url": "http://www.microdiode.com/",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        10.96,
+        2.41,
+        2.705
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "MDD\nR3000",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 2.05,
+      "maximum_height_mm": 0.9,
+      "offset_x_mm": 0.65,
+      "evidence": {
+        "file": "parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/datasheet.pdf",
+        "sha256": "703ceaa8d5a4acc156e361e10aec2b76c59c22f4c4ae4400c5cdff0aebacc16e",
+        "document": "MDD R2500 through R5000 datasheet, page 1",
+        "source_record": "parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/working.yaml"
+      },
+      "appearance_status": "MDD and R3000 appear in the marking-code table; typography and band colour are illustrative."
+    },
+    "appearance_status": "Drawing-based DO-41 body 4.6 x 2.4 mm and 0.80 mm leads within manufacturer ranges. Leads are shortened and bent at 10.16 mm pitch for display; the drawing shows straight leads at least 25.4 mm long. Cathode band and logo are illustrative; not manufacturer CAD.",
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 512
+    }
+  },
+  "input_fingerprint": "06c6120c96c2ba6066ed78c2cbd0c72ffc2cefaebd7ccb93f03b9679c2f85a3e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "34363dc43cc16105d7f15fb206946099837f93d8e28fd07bf7df283ab9fe02b8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mdd_do41_08.py",
+    "sha256": "954533acf1458f3a43b48a6e624e7a41e7b9de3c9f79ce6cabdcb90e1436719e",
+    "actual_bounds_mm": [
+      10.96,
+      2.41,
+      2.705
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 17154,
+    "source_header": "\"\"\"Drawing-based MDD R3000/SR160 DO-41 illustration with formed display leads.\n\nBody and lead diameters follow the MDD R2500--R5000 and SR120--SR1200 drawings. Leads are\ntrimmed and formed for display; the source drawing shows straight leads.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid 1N5819 display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.006, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    # 4.6 mm body length, 2.4 mm diameter; axis X at height 1.5 mm.\n    vec = cq.Vector\n    add('coating', cq.Solid.makeCylinder(1.2, 4.6, vec(-2.3, 0, 1.5), vec(1, 0, 0)))\n    # Raised pigment ring identifies the cathode; colour and width illustrative.\n    add('pin_indicator', cq.Solid.makeCylinder(1.205, .5, vec(-1.95, 0, 1.5), vec(1, 0, 0)))\n    # 0.80 mm wires, formed at 10.16 mm pitch. Spheres round the display bends.\n    for sign in (-1, 1):\n        add('termination', cq.Solid.makeCylinder(.4, 2.78, vec(sign * 2.3, 0, 1.5), vec(sign, 0, 0)))\n        add('termination', cq.Solid.makeSphere(.4, vec(sign * 5.08, 0, 1.5)))\n        add('termination', cq.Solid.makeCylinder(.4, 1.5, vec(sign * 5.08, 0, 0), vec(0, 0, 1)))\n    return dict(groups), np.array([-5.48, -1.205, 0.]), np.array([5.48, 1.205, 2.705]), {'drawing_based': 1}\n",
+    "generator_sha256": "954533acf1458f3a43b48a6e624e7a41e7b9de3c9f79ce6cabdcb90e1436719e",
+    "adapter_sha256": "baf80112fae6d41a46620d17df472b3dc83b61c96ff5860f829b514257dad556"
+  },
+  "marking": {
+    "text": "MDD\nR3000",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "703ceaa8d5a4acc156e361e10aec2b76c59c22f4c4ae4400c5cdff0aebacc16e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 434.9,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 10.96,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f22ae37b3453a16325395964d6a0209b773cbc4d08e8eba952e5abca904c1603",
+      "bytes": 170359
+    },
+    "preview.webp": {
+      "sha256": "4aa48a2281fb77e12c0150712b479cacd8a7c5dc4325192f42df292ed358b652",
+      "bytes": 4564
+    }
+  }
+}

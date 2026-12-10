@@ -21,6 +21,7 @@ Prototyping 400 Point Transparent Color BREADBOARD is an OOMP electronic prototy
 | Nominal size | 82.0 &#x00D7; 55.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

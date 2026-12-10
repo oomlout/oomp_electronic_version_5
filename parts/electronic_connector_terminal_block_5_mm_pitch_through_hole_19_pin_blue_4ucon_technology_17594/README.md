@@ -22,6 +22,7 @@ Connector Terminal Block 17594 is an OOMP electronic connector definition. It us
 | Documented pins | 19 |
 
 
+
 ## Classification
 
 | Level | Value |

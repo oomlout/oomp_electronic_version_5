@@ -5,7 +5,10 @@
 IC 74HC595PW,118 TSSOP 16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC 74HC595PW,118 TSSOP 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-16 model with nominal moulded body and plated leads; catalogue height is 1.1 mm; the KiCad model is 1.1 mm high and matches the catalogue; Nexperia permits up to 1.2 mm. Inspect the pin-one indicator and marking orientation against the source before publication. Nexperia lists HC595 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

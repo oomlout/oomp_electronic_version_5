@@ -5,7 +5,18 @@
 Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
-![Diode 1A7G R-1 pinout](data/working_svg_square_pins.svg)
+
+
+![Diode 1A7G R-1 on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Drawing-based R-1 body 3.20 x 2.45 mm, leads 0.60 mm diameter trimmed to 6 mm; supplied leads are at least 25.4 mm. Band width and edge geometry are illustrative; this is not manufacturer CAD. Device code and cathode stripe follow MDD; typography and stripe width are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlcpcb.com/partdetail/C3057)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
 
 
 
@@ -19,6 +30,7 @@ Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package o
 | Type | Diode |
 | Package / style | r 1 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification
@@ -86,6 +98,8 @@ Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package o
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -119,6 +133,8 @@ Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package o
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_rectifier_r_1_mdd_microdiode_semiconductor_1a7g.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

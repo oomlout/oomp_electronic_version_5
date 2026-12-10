@@ -21,6 +21,7 @@ Diode KBL608 KBL is an OOMP electronic diode definition. It uses the kbl package
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

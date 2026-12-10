@@ -5,7 +5,10 @@
 IC SL2.1A SOP 16 is an OOMP electronic ic definition. It uses the sop 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC SL2.1A SOP 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-16 model is 1.75 mm high. Catalogue lists 9.9 x 3.9 mm without height or footprint; manufacturer field is absent and CoreChips identity is inferred. Model height is unverified; not a verified mechanical model or PCB footprint. SL2.1A is an illustrative family identifier; the exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sop 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

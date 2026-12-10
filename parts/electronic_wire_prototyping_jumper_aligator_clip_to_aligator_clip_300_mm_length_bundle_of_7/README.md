@@ -21,6 +21,7 @@ Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 | Nominal size | 300 &#x00D7; 2.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

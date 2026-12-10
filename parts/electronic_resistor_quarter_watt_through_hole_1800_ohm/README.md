@@ -5,7 +5,10 @@
 Resistor 1800 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 1800 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 Selected TyoHM RN1WS is rated 1 W despite the legacy quarter-watt catalogue ID. The 9 &#x00D7; 3.2 mm KiCad body approximates the listed 9.2 &#x00D7; 3.3 mm body; formed leads are 12.70 mm apart. The existing catalogue footprint and dimensions describe a smaller part and need review. Blue coating is illustrative. Blue body shade is illustrative. Documented five-band value code; stripe spacing and shades are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

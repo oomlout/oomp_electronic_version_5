@@ -5,7 +5,10 @@
 Transistor IRFP140NPBF TO 247AC is an OOMP electronic transistor definition. It uses the to 247ac package or form factor. Its nominal drawing size is 15.9 &#x00D7; 5.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor IRFP140NPBF TO 247AC studio render](data/display_render/render.png)
+
 
 KiCad TO-247 model laid face-up, with display-only lead adjustment from 20.15 mm to 15.15 mm below body. Lead features and transition remain approximate, and the 20.95 mm body height and 15.9 mm width slightly exceed the local drawing maxima. Source generic dimensions differ. The datasheet marking illustration is an unrelated example. Not a verified mechanical model or footprint. IRFP140N is an illustrative family identifier; exact package marking, typeface, logo, orientation, placement and variable lot/date details are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 247ac |
 | Nominal size | 15.9 &#x00D7; 5.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

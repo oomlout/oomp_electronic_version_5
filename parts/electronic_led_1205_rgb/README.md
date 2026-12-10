@@ -22,6 +22,7 @@ LED RGB 1205 is an OOMP electronic led definition. It uses the 1205 package or f
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

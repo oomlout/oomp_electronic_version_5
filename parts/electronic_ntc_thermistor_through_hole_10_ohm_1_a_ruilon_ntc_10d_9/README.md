@@ -21,6 +21,7 @@ Ntc Thermistor NTC 10D-9 THROUGH HOLE is an OOMP electronic ntc thermistor defin
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

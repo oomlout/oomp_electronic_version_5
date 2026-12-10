@@ -22,6 +22,7 @@ Connector JST Sh BM16B-SRSS-TB is an OOMP electronic connector definition. It us
 | Documented pins | 16 |
 
 
+
 ## Classification
 
 | Level | Value |

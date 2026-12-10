@@ -21,6 +21,7 @@ Mounting Hole 3.1 mm Round Plated is an OOMP mechanical mounting hole definition
 | Nominal size | 3.1 &#x00D7; 3.1 mm |
 
 
+
 ## Classification
 
 | Level | Value |

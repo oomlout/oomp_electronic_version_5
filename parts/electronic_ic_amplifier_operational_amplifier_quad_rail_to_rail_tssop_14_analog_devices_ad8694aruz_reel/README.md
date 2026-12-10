@@ -5,7 +5,10 @@
 IC AD8694ARUZ-REEL TSSOP 14 is an OOMP electronic ic definition. It uses the tssop 14 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm.
 
 
+
+
 ![IC AD8694ARUZ-REEL TSSOP 14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-14 model measures 1.0 mm high; Analog Devices RU-14 drawing permits up to 1.2 mm. Catalogue height and footprint are unspecified. Not a verified mechanical model. AD8694 is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+
 
 
 ## Classification

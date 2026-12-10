@@ -5,7 +5,10 @@
 Capacitor 15 uF 400 V Electrolytic 10 mm diameter x 17 mm tall is an OOMP electronic capacitor definition. It uses the 10 mm diameter 17 mm tall package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 15 uF 400 V Electrolytic 10 mm diameter x 17 mm tall studio render](data/display_render/render.png)
+
 
 Illustrative KiCad radial model with the straight sleeve extended to 17 mm; leads and ends remain unchanged. Black sleeve, white print, negative stripe, body proportions and finish may differ from the physical part. The supplier temperature rating conflicts with the source record. Value, voltage and series are illustrative; exact printing, logo and production code are unverified.
 
@@ -26,6 +29,7 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 | Package / style | 10 mm diameter 17 mm tall |
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

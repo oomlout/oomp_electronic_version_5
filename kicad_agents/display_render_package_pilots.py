@@ -19,6 +19,8 @@ LED_MODELS = {
     (5, 'green'): '9aa25063ca05fb1d3573e1e427769b4f2ef9a5832d4a89322385d5913a37c8bf',
     (5, 'blue'): '5bcd77119f93de4a0025074960f21920e4b0153545fc4d5c1533504c7bdc6a71',
     (5, 'yellow'): '18bd4af52cbd06c12e58c725a95fbad80a3c3067b0c4c6469c588191b0857065',
+    **{(10, c): 'a0aacc9e1e22d95cc274881babb523f021670a37714b4b45a4a967f16d61f527'
+       for c in ('red', 'green', 'blue', 'yellow')},
 }
 PILOTS = {
     **{f'electronic_led_{size}_mm_{colour}_tint': (size, colour) for size, colour in LED_MODELS},
@@ -56,8 +58,11 @@ def led(part, selection):
         'yellow': ('0.980,0.840,0.064' if size == 3 else '0.980,0.840,0.066', [.72, .44, .012]),
     }[variant]
     bounds, author = {3: ([3.4, 3.8, 10.8], '2017 kicad StepUp'),
-                      5: ([5.4, 5.8, 14.1], '2018 kicad StepUp')}[size]
-    filename = f'LED_D{size}.0mm' + ('' if variant == 'red' else '_' + variant.title())
+                      5: ([5.4, 5.8, 14.1], '2018 kicad StepUp'),
+                      10: ([10.5, 11, 18.5], '2017 kicad StepUp')}[size]
+    filename = f'LED_D{size}.0mm' + ('' if variant == 'red' or size == 10 else '_' + variant.title())
+    if size == 10:
+        lens = '0.700,0.100,0.050'
     require(part.get('name_proper'), f'LED {variant.title()} Tint {size}_MM', 'lens')
     require(part['kicad']['machine_solder'], f'LED_THT:LED_D{size}.0mm', 'footprint')
     require(part['dimensions_mm'], dict(length=size, width=size), 'diameter')
@@ -68,7 +73,8 @@ def led(part, selection):
                             {lens: 'ceramic', SILVER: 'termination'}, author),
                 unlit_lens_linear_rgb=rgb,
                 appearance_status=f'Unpowered, {variant}-tinted {size} mm radial LED. The KiCad model includes the flange and two leads. '
-                                  'Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted.')
+                                  'Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted.' +
+                                  (' Leads are clipped to equal 5 mm lengths; the flat identifies polarity.' if size == 10 else ''))
 
 
 def switch(part, variant, source):
@@ -117,7 +123,9 @@ def prepare(part_id):
                    appearance_status='Shown unmarked. No product inscription is established for this illustration.')
     if family == 'led':
         recipe, evidence = led(part, variant), 'TINTED_RADIAL_LED'
-        if variant not in {(3, 'red'), (5, 'green')}:
+        if variant[0] == 10:
+            evidence = '10MM_RADIAL_LED_RESEARCH'
+        elif variant not in {(3, 'red'), (5, 'green')}:
             evidence = 'TINTED_RADIAL_LED_EXTENSION'
     elif family == 'switch':
         recipe, evidence = switch(part, variant, source), 'TS1088_B3FS'
@@ -125,7 +133,7 @@ def prepare(part_id):
         recipe, evidence = sensor(part, variant), 'ADXL34X_LGA'
         marking.update(policy='illustrative_literal', text=variant, maximum_width_mm=2.95, maximum_height_mm=.56,
                        rotation_degrees=90, appearance_status=f'{variant} is illustrative lettering. Production text, typography and lot code are unverified.')
-    path = Path('kicad_agents/component_records') / f'DISPLAY_RENDER_{evidence}_PILOT.md'
+    path = Path('kicad_agents/component_records') / (f'DISPLAY_RENDER_{evidence}.md' if evidence == '10MM_RADIAL_LED_RESEARCH' else f'DISPLAY_RENDER_{evidence}_PILOT.md')
     marking['evidence'] = dict(file=path.as_posix(), sha256=digest(ROOT / path),
                                document=path.stem, source_record=f'parts_source/{part_id}/working.yaml')
     recipe.update(schema_version=1, marking=marking, disable_bump_for=recipe['model']['required_roles'],

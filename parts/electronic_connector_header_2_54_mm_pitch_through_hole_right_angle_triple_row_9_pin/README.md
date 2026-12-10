@@ -21,6 +21,7 @@ Connector Header 2.54 mm pitch through-hole right angle triple row 9 pin is an O
 | Nominal size | 22.86 &#x00D7; 2.48 mm |
 
 
+
 ## Classification
 
 | Level | Value |

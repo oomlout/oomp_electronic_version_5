@@ -22,6 +22,7 @@ Connector JST Xh B12B-XH-A is an OOMP electronic connector definition. It uses t
 | Documented pins | 12 |
 
 
+
 ## Classification
 
 | Level | Value |

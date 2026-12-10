@@ -21,6 +21,7 @@ Switch Surface Mount Dpdt Ck DSHP03TS S SLIDE is an OOMP electronic switch defin
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

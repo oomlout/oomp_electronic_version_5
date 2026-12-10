@@ -5,7 +5,10 @@
 IC TLP250(F) DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TLP250(F) DIP 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-8 model has 6.98 mm overall height including projecting pins. Catalogue source gives 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint; Toshiba TLP250 body is approximately 9.66 &#x00D7; 6.4 mm; the parenthesized F ordering suffix is not independently explained by the manufacturer, and an F lead form exists with a different span. Not a verified mechanical model or PCB footprint. TLP250 is an illustrative family identifier; exact orderable marking and variable codes are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

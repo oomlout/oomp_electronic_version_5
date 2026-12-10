@@ -5,7 +5,10 @@
 IC 74VHC123AMX SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
 
 
+
+
 ![IC 74VHC123AMX SOIC 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-16 model depicts onsemi case 751BG, 1.75 mm maximum height. Catalogue body dimensions are 9.9 x 3.9 mm but height and footprint are missing. This is not a verified PCB footprint. onsemi lists 74VHC123A as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
+
 
 
 ## Classification

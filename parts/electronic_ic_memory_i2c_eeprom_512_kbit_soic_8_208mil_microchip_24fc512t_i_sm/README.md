@@ -5,7 +5,10 @@
 IC 24FC512T-I/SM SOIC 8 208MIL is an OOMP electronic ic definition. It uses the soic 8 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC 24FC512T-I/SM SOIC 8 208MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad 5.3 mm SOIJ model scaled vertically from 2.16 mm to Microchip 2.03 mm maximum. Catalogue lists 10 x 5 mm without width reference, height or footprint; Microchip body is 5.26 x 5.25 mm. This is not a verified mechanical model or footprint. 24FC512 is an inferred partial device identifier; the manufacturer example depicts a related 24LC512, not this exact part. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | soic 8 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 Transistor 2SA1213(RANGE:120-240) SOT 89 3 is an OOMP electronic transistor definition. It uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor 2SA1213(RANGE:120-240) SOT 89 3 studio render](data/display_render/render.png)
+
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The local PDF is from JCST, a different manufacturer; JSCJ package and marking were independently reviewed online. Finish and marking placement are approximate; not a verified mechanical model or footprint. NY1 is the manufacturer code for the Y gain range; typeface, orientation, placement and variable production details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

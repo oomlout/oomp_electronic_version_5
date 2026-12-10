@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_0603_red_clear_hubei_kento_elec_kt_0603_r",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "kento_kt0603r",
+    "represented_manufacturer": "Hubei KENTO",
+    "represented_mpn": "KT-0603R",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kento_kt0603r.py",
+      "sha256": "497c3fc867f64a03b18925fe6bb0cb2645411b2b35b2997b785886f61ce246ee",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8763907065041293312-C2286.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        1.6,
+        0.8,
+        0.6
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "parts_source/electronic_led_0603_red_clear_hubei_kento_elec_kt_0603_r/datasheet.pdf",
+        "sha256": "a3bac1cc9c59cb306ad03512945cce12c87bb54252abc223b796e1d20d41d4a1",
+        "document": "KENTO 0603-0.6 red specification, page 2",
+        "source_record": "parts_source/electronic_led_0603_red_clear_hubei_kento_elec_kt_0603_r/working.yaml"
+      },
+      "appearance_status": "No printed code shown; the green corner marks the cathode."
+    },
+    "appearance_status": "Drawing-based 1.6 x 0.8 x 0.6 mm red-emitting LED, unpowered with clear planar lens and green cathode corner. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "43fb023858f6b15d879a2b4e16f71ec09ff08fa6ec283a2df5f8adbbfb7cbf92",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "024f4bdd0fe24f3fdcadb0585cb5ad80254fc2fa94fa439c18b061bc9d2490c7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kento_kt0603r.py",
+    "sha256": "497c3fc867f64a03b18925fe6bb0cb2645411b2b35b2997b785886f61ce246ee",
+    "actual_bounds_mm": [
+      1.6,
+      0.8,
+      0.6
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 72,
+    "source_header": "\"\"\"Approximate display geometry from KENTO 0603-0.6 red specification p. 2.\n\nDimensions are in millimetres. The transparent lens, base, contacts and green\ncathode indication are simplified; the die and bond wires are not specified.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid KENTO display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    # 1.60 x .80 base with .28 profile; terminal metal is on the underside.\n    add('ceramic', cq.Workplane('XY').box(1.6, .8, .26).translate((0, 0, .15)).val())\n    for x in (-.65, .65):\n        add('termination', cq.Workplane('XY').box(.30, .8, .02).translate((x, 0, .01)).val())\n    # The dashed central square in the plan indicates an internal feature;\n    # a simple metallic pad represents it without inventing a bond wire.\n    add('termination', cq.Workplane('XY').box(.25, .25, .01).translate((0, 0, .286)).val())\n    # Planar 1 mm long clear colloid, rising to the .60 maximum height.\n    add('coating', cq.Workplane('XY').box(1.0, .8, .32).translate((0, 0, .44)).val())\n    # Drawing's green upper corner identifies terminal 2, the cathode.\n    add('pin_indicator', cq.Workplane('XY').box(.18, .18, .002).translate((-.71, -.31, .281)).val())\n    return dict(groups), np.array([-.8, -.4, 0.]), np.array([.8, .4, .6]), {'drawing_based': 1}\n",
+    "generator_sha256": "497c3fc867f64a03b18925fe6bb0cb2645411b2b35b2997b785886f61ce246ee",
+    "adapter_sha256": "86624af3b4f74b3dc41891650c344a1c1ff976d28d87ebee8a108f75998509a8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a3bac1cc9c59cb306ad03512945cce12c87bb54252abc223b796e1d20d41d4a1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 530.81,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.34,
+            0.025
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 1.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "19869b4f38b47d5c2d9c7a05649ee6dc7e5bae0120f56641b57a08250132db82",
+      "bytes": 115620
+    },
+    "preview.webp": {
+      "sha256": "f691f11cf1d3bd4b3e825f3db515433e79287a5771d5c69b20d0eb15d0a4af7c",
+      "bytes": 3684
+    }
+  }
+}

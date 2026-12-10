@@ -5,7 +5,10 @@
 IC TPS62000DGSR VSSOP 10 is an OOMP electronic ic definition. It uses the vssop 10 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TPS62000DGSR VSSOP 10 studio render](data/display_render/render.png)
+
 
 KiCad VSSOP-10 display has 3 x 3 mm body, 4.9 mm lead span, 1.1 mm overall height and 0.5 mm pitch. Source lists generic 10 x 5 mm dimensions without a documented reference. Not a verified mechanical model or footprint. TI specifies AIH for TPS62000DGSR; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | vssop 10 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

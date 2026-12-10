@@ -22,6 +22,7 @@ Potentiometer Through Hole 1 Mega Ohm Bourns TC33X 2 105E TRIMMER is an OOMP ele
 | Documented pins | 3 |
 
 
+
 ## Classification
 
 | Level | Value |

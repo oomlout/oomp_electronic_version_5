@@ -21,6 +21,7 @@ Ntc Thermistor NTC 5D-7 THROUGH HOLE is an OOMP electronic ntc thermistor defini
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

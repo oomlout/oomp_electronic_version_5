@@ -7,6 +7,19 @@ LED Color APA102-2020 clocked RGB LED is an OOMP electronic led definition. It u
 
 
 
+![LED Color APA102-2020 clocked RGB LED on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Drawing-based 2 x 2 x 0.9 mm unpowered RGB LED with transparent cover, six gold terminals and visible chip. Internal contact shapes and wire bonds are simplified; illustration, not manufacturer CAD. No printed code visible in manufacturer photo; six terminals and internal chip shown.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://cdn-learn.adafruit.com/assets/assets/000/084/593/original/APA102-2020_SMD_LED.pdf?1574117728)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+
+
 
 ## Drawing and model handoff
 
@@ -32,6 +45,7 @@ LED Color APA102-2020 clocked RGB LED is an OOMP electronic led definition. It u
 | Package / style | 2020 |
 | Length &#x00D7; width | 2.0 &#x00D7; 2.0 mm |
 | Documented pins | 6 |
+
 
 
 ## Classification
@@ -116,6 +130,8 @@ Shenzhen LED Color Opto Electronic APA102-2020 Super LED datasheet, 6 pages. Pag
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -131,6 +147,8 @@ Shenzhen LED Color Opto Electronic APA102-2020 Super LED datasheet, 6 pages. Pag
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_2020_rgb_apa102_led_color_apa102_2020.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -144,8 +162,6 @@ Shenzhen LED Color Opto Electronic APA102-2020 Super LED datasheet, 6 pages. Pag
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020)
 
 
-
-[Browse this category](../../navigation/electronic/led/2020/rgb/apa102/led_color/README.md)
 
 
 ---

@@ -21,6 +21,7 @@ Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. 
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

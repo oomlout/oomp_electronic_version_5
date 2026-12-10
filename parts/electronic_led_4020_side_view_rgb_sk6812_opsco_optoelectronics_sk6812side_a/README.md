@@ -5,7 +5,18 @@
 LED SK6812SIDE-A 4020 SIDE VIEW is an OOMP electronic led definition. It uses the 4020 side view package or form factor. Its nominal drawing size is 4.0 &#x00D7; 2.0 mm. The definition includes 4 documented pins.
 
 
-![LED SK6812SIDE-A 4020 SIDE VIEW pinout](data/working_svg_square_pins.svg)
+
+
+![LED SK6812SIDE-A 4020 SIDE VIEW on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Drawing-based 4.0 x 2.0 x 1.6 mm side-emitting RGB LED with a translucent lens and four simplified terminals. Internal components and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code or ink marking is shown; four terminals indicate orientation.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C5378721.html)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
 
 
 
@@ -20,6 +31,7 @@ LED SK6812SIDE-A 4020 SIDE VIEW is an OOMP electronic led definition. It uses th
 | Package / style | 4020 side view |
 | Nominal size | 4.0 &#x00D7; 2.0 mm |
 | Documented pins | 4 |
+
 
 
 ## Classification
@@ -91,6 +103,8 @@ LED SK6812SIDE-A 4020 SIDE VIEW is an OOMP electronic led definition. It uses th
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -112,6 +126,8 @@ LED SK6812SIDE-A 4020 SIDE VIEW is an OOMP electronic led definition. It uses th
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

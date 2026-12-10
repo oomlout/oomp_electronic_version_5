@@ -5,7 +5,10 @@
 IC SN74ALVC164245DGGR TSSOP 48 is an OOMP electronic ic definition. It uses the tssop 48 package or form factor. Its nominal drawing size is 12.5 &#x00D7; 6.2 mm. The definition includes 48 documented pins.
 
 
+
+
 ![IC SN74ALVC164245DGGR TSSOP 48 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-48 model is 1.0 mm high; catalogue lists 1.1 mm and TI DGG0048A maximum is 1.2 mm. This is not a verified mechanical model. TI lists ALVC164245 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | tssop 48 |
 | Nominal size | 12.5 &#x00D7; 6.2 mm |
 | Documented pins | 48 |
+
 
 
 ## Classification

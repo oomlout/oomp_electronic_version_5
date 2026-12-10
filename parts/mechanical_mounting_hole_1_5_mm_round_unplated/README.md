@@ -21,6 +21,7 @@ Mounting Hole 1.5 mm Round Unplated is an OOMP mechanical mounting hole definiti
 | Nominal size | 1.5 &#x00D7; 1.5 mm |
 
 
+
 ## Classification
 
 | Level | Value |

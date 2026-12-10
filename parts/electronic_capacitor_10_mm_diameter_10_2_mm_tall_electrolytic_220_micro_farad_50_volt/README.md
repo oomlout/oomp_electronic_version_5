@@ -5,7 +5,10 @@
 Capacitor 220 uF 50 V Electrolytic 10 mm diameter x 10.2 mm tall is an OOMP electronic capacitor definition. It uses the 10 mm diameter 10 2 mm tall package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 220 uF 50 V Electrolytic 10 mm diameter x 10.2 mm tall studio render](data/display_render/render.png)
+
 
 Display-only KiCad 10 mm polarized can scaled to 10.2 mm seated height; body finish, black negative-polarity sector and marking layout are illustrative. Marking is composited from shared material passes; indirect reflections are approximate. Value and voltage layout are illustrative; exact ink, maker mark and production code are not verified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 10 mm diameter 10 2 mm tall |
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

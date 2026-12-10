@@ -5,7 +5,10 @@
 Capacitor 10 uF 6.3 V Tantalum 2012 AVX R is an OOMP electronic capacitor definition. It uses the 2012 avx r package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Capacitor 10 uF 6.3 V Tantalum 2012 AVX R studio render](data/display_render/render.png)
+
 
 Generic KiCad Kemet R-case model scaled in X and Y to the TAJ nominal envelope; body colour, stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Voltage and capacitance marking layout are illustrative; ink, logo, lot code and any higher-rated substitute may differ.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 2012 avx r |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

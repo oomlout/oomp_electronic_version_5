@@ -5,7 +5,10 @@
 IC MOC3023M DIP 6 is an OOMP electronic ic definition. It uses the dip 6 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC MOC3023M DIP 6 studio render](data/display_render/render.png)
+
 
 Illustrative procedural DIP-6 model with 2.54 mm pitch and 8.51 x 6.35 mm nominal body from onsemi. Catalogue lists 10 x 5 mm without width reference, height or footprint. Body height, lead profile and pin-one dot are approximate; not a verified mechanical model or footprint. MOC3023 is an illustrative device identifier; the exact physical top marking is not confirmed by the manufacturer example. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | dip 6 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

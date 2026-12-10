@@ -5,7 +5,10 @@
 Resistor 110 Ohm 0805 is an OOMP electronic resistor definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Resistor 110 Ohm 0805 studio render](data/display_render/render.png)
+
 
 Illustrates Yageo RC0805JR-07110RL, a 5% example; selected FH (Guangdong Fenghua Advanced Tech) RS-05K111JT appearance is unverified. Same nominal value and tolerance do not establish full interchangeability. KiCad geometry and materials are illustrative. Documented value code; ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

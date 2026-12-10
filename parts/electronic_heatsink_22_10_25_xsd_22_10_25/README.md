@@ -21,6 +21,7 @@ Heatsink 22*10*25 22 10 25 is an OOMP electronic heatsink definition. It uses th
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

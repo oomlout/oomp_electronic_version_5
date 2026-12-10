@@ -5,7 +5,10 @@
 Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER is an OOMP electronic sensor definition. It uses the accelerometer package or form factor. Its nominal drawing size is 5.0 &#x00D7; 3.0 mm. The definition includes 14 documented pins.
 
 
+
+
 ![Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER studio render](data/display_render/render.png)
+
 
 KiCad 14-pad LGA with a pin-one recess. Its 0.78 mm height is scaled to the nominal 0.95 mm. Pad thickness, recess depth and finishes are approximate. ADXL345 is illustrative lettering. Production text, typography and lot code are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 | Package / style | accelerometer |
 | Nominal size | 5.0 &#x00D7; 3.0 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

@@ -5,7 +5,10 @@
 IC IR2520DPBF DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC IR2520DPBF DIP 8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad DIP-8 model. Source lists 10 x 5 mm without width reference, height or footprint; Infineon confirms an 8-lead PDIP package. Total model height 6.98 mm includes projecting pins. Not a verified mechanical model or footprint. IR2520D is an illustrative family identifier; the datasheet uses a generic part-number placeholder and exact complete marking is unconfirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | dip 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

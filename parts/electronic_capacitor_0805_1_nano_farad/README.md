@@ -5,7 +5,10 @@
 Capacitor 1 nF 0805 is an OOMP electronic capacitor definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
 
 
+
+
 ![Capacitor 1 nF 0805 studio render](data/display_render/render.png)
+
 
 Generic KiCad 0805 geometry scaled vertically to the selected Samsung part&#x2019;s nominal 0.85 mm height; shape details, ceramic colour and metallic terminations are illustrative. The source record lacks electrical fields; ratings were checked against the manufacturer page. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Capacitor |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
 
 
 ## Classification

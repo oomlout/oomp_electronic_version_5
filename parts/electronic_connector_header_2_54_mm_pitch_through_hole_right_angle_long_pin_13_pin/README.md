@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 13 pin is an OO
 | Documented pins | 13 |
 
 
+
 ## Classification
 
 | Level | Value |

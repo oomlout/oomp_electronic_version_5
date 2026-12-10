@@ -5,7 +5,10 @@
 Transistor MJD45H11-1G TO 251 is an OOMP electronic transistor definition. It uses the to 251 package or form factor. Its nominal drawing size is 6.6 &#x00D7; 6.2 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor MJD45H11-1G TO 251 studio render](data/display_render/render.png)
+
 
 The KiCad TO-251 model is laid face-up, with three full leads approximately 9.56 mm long. Its main dimensions fit the reviewed drawing; finish and fine details are approximate. Not verified manufacturing CAD or a footprint. The family PDF is stored with MJD44H11-1G; this part has no separate local PDF. The fixed device code and G mark follow the onsemi family diagram; variable assembly and date codes are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 251 |
 | Nominal size | 6.6 &#x00D7; 6.2 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

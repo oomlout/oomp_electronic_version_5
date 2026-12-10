@@ -5,7 +5,10 @@
 Transistor FQA9N90C-F109 TO 3PN is an OOMP electronic transistor definition. It uses the to 3pn package or form factor. Its nominal drawing size is 15.9 &#x00D7; 5.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor FQA9N90C-F109 TO 3PN studio render](data/display_render/render.png)
+
 
 KiCad TO-3P model is laid face-up with display-only leads adjusted from 20.7 mm to 20.0 mm below the body. Body and lead transitions are approximate; catalogue dimensions differ from the drawing. Not a manufacturing model or footprint. FQA9N90C is an illustrative partial identifier; exact marking, typeface, logo, placement and variable production details are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 3pn |
 | Nominal size | 15.9 &#x00D7; 5.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

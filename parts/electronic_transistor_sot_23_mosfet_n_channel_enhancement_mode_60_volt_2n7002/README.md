@@ -5,7 +5,10 @@
 N-channel MOSFET 2N7002 SOT-23 (generic) is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.3 mm. The definition includes 3 documented pins.
 
 
+
+
 ![N-channel MOSFET 2N7002 SOT-23 (generic) studio render](data/display_render/render.png)
+
 
 Generic 2N7002 record has no specified manufacturer or exact orderable; the local Nexperia PDF provides an example. KiCad SOT-23 2.5 x 3.0 x 1.2 mm display model is scaled vertically to 1.1 mm. Finish and fine details are illustrative; not manufacturing CAD or a footprint. 12 is an illustrative Nexperia family example, not a verified marking for this generic record. The manufacturing-site code, typeface and placement are illustrative or omitted. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.3 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

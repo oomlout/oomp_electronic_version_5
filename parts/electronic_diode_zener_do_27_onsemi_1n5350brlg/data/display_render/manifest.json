@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_zener_do_27_onsemi_1n5350brlg",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "onsemi_surmetic40",
+    "represented_manufacturer": "onsemi",
+    "represented_mpn": "1N5350BRLG",
+    "model": {
+      "relative_path": "kicad_agents/display_model_onsemi_surmetic40.py",
+      "sha256": "daaa962c160246b00b1f3292e7f913866876cce930d0ccfc4e6b9e98853bd70b",
+      "source_url": "https://www.onsemi.com/pdf/datasheet/1n5333b-d.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        20.65,
+        3.5,
+        3.5
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "1N\n5350B",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 3.8,
+      "maximum_height_mm": 1.8,
+      "offset_x_mm": 0.5,
+      "evidence": {
+        "file": "parts_source/electronic_diode_zener_do_27_onsemi_1n5338brlg/datasheet.pdf",
+        "sha256": "3f6fc7bbfc7573368b7929fe1ee8d10d4783cbeebfa8ad14a2948896336c76e5",
+        "document": "onsemi 1N53 series datasheet, pages 1-3 and 7"
+      },
+      "appearance_status": "Device number and cathode band follow onsemi; typography and assembly/date code are illustrative."
+    },
+    "appearance_status": "Drawing-based SURMETIC 40 body 8.65 x 3.50 mm, leads 1.00 mm diameter trimmed to 6 mm; supplied leads are at least 25.4 mm. Band width and edge geometry are illustrative; this is not manufacturer CAD.",
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 512
+    }
+  },
+  "input_fingerprint": "a9a73f539a4f157837937eff80e0a0dcf628715e17384625c46fd9d4dee219ab",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "970c64251fcbcfcf364b57ab4768757e296788da449b84bb74b6124859550708",
+  "model": {
+    "relative_path": "kicad_agents/display_model_onsemi_surmetic40.py",
+    "sha256": "daaa962c160246b00b1f3292e7f913866876cce930d0ccfc4e6b9e98853bd70b",
+    "actual_bounds_mm": [
+      20.65,
+      3.5,
+      3.5
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 3140,
+    "source_header": "\"\"\"Drawing-based onsemi SURMETIC 40 axial diode, dimensions in mm.\n\nBased on the 1N53 series datasheet, case 017AA, page 7.  The body is\n8.65 by 3.50. The 1.00 mm diameter leads are shown trimmed to 6.00 mm\neach for a readable close-up; supplied leads are at least 25.40 mm long.\nThe band and end transitions are simplified, not manufacturer CAD.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, start, length, radius):\n        solid = cq.Solid.makeCylinder(radius, length, cq.Vector(start, 0, 1.75), cq.Vector(1, 0, 0))\n        if not solid.isValid():\n            raise ValueError('Invalid SURMETIC 40 display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('termination', -6., 6., .5)\n    add('coating', 0, .50, 1.75)\n    add('pin_indicator', .50, .75, 1.75)\n    add('coating', 1.25, 7.40, 1.75)\n    add('termination', 8.65, 6., .5)\n    return dict(groups), np.array([-6., -1.75, 0.]), np.array([14.65, 1.75, 3.5]), {'drawing_based': 1}\n",
+    "generator_sha256": "daaa962c160246b00b1f3292e7f913866876cce930d0ccfc4e6b9e98853bd70b",
+    "adapter_sha256": "5291a647908b30d7937904c9060a21e57149f884edfabb7b1c81ea43ccaf0d7a"
+  },
+  "marking": {
+    "text": "1N\n5350B",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3f6fc7bbfc7573368b7929fe1ee8d10d4783cbeebfa8ad14a2948896336c76e5"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 1025.94,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 20.65,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "67c0ac7f98553d15de0333399b07a2e15a9203330b298baf8b6fc7b22a42e2f4",
+      "bytes": 148027
+    },
+    "preview.webp": {
+      "sha256": "80c865bb0c427318311b8cd5cf919b073391cd8749b552e0b192f0fb2f1f7fc3",
+      "bytes": 3872
+    }
+  }
+}

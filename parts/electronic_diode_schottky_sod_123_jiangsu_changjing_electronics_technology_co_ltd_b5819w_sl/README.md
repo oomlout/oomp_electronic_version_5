@@ -5,7 +5,10 @@
 Diode B5819W SL SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Diode B5819W SL SOD-123 studio render](data/display_render/render.png)
+
 
 KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall, with a cathode stripe on the pin-1 side. Its height exceeds the different-manufacturer drawing maximum by 0.01 mm. The source 10 x 5 mm dimensions appear to be placeholders and no footprint is selected. Fine details are approximate; not manufacturing CAD. SL is an illustrative different-manufacturer JCET example; the JSCJ factory marking and whether SL is an orderable suffix are unverified. The optional green dot is omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Diode |
 | Package / style | sod 123 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

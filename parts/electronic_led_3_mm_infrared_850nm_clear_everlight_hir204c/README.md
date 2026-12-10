@@ -22,6 +22,7 @@ LED HIR204C 3 MM is an OOMP electronic led definition. It uses the 3 mm package 
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

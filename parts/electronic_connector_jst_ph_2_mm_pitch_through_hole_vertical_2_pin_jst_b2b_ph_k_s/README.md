@@ -5,7 +5,10 @@
 Connector JST Ph B2B-PH-K-S is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 6.31 &#x00D7; 4.91 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Connector JST Ph B2B-PH-K-S studio render](data/display_render/render.png)
+
 
 KiCad generic top-entry JST PH 2-position model with natural-white housing and tin-coloured contacts. Drawing body depth is 4.5 mm; the model measures 4.55 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
@@ -26,6 +29,7 @@ Model credit: 2017 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | jst ph |
 | Nominal size | 6.31 &#x00D7; 4.91 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

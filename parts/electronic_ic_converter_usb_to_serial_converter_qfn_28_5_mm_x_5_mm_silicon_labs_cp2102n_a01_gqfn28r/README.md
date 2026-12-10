@@ -5,7 +5,10 @@
 USB-Serial CP2102N-A01-GQFN28R is an OOMP electronic ic definition. It uses the qfn 28 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![USB-Serial CP2102N-A01-GQFN28R studio render](data/display_render/render.png)
+
 
 KiCad QFN-28 model has 5.0 x 5.0 mm body and 0.92 mm original height, scaled for display to 0.75 mm; Silicon Labs specifies 0.70 to 0.80 mm overall height and 0.5 mm pitch. Catalogue omits height. Scaling affects all vertical features and is an approximation; not a verified mechanical model or footprint. CP2102N is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | qfn 28 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

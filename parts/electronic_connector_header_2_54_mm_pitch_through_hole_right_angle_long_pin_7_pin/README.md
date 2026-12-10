@@ -22,6 +22,7 @@ Connector Header 2.54 mm pitch through hole right angle long pin 7 pin is an OOM
 | Documented pins | 7 |
 
 
+
 ## Classification
 
 | Level | Value |

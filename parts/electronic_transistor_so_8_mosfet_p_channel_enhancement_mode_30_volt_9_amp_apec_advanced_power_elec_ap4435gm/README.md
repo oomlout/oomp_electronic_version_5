@@ -5,7 +5,10 @@
 Transistor AP4435GM SO 8 is an OOMP electronic transistor definition. It uses the so 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![Transistor AP4435GM SO 8 studio render](data/display_render/render.png)
+
 
 KiCad SOIC-8 6.0 x 4.9 x 1.75 mm overall model approximates the manufacturer SO-8 package. The catalogue 10 x 5 mm dimensions differ from the package. This part has no separate local PDF. Finish and details are illustrative; not manufacturing CAD or a footprint. 4435GM is the manufacturer-documented fixed code; typeface, logo, placement and omitted production details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Transistor |
 | Package / style | so 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

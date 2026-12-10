@@ -5,7 +5,10 @@
 WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB is an OOMP electronic ic definition. It uses the esp32 s3 wroom 1 package or form factor. Its nominal drawing size is 18.0 &#x00D7; 25.5 mm.
 
 
+
+
 ![WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB studio render](data/display_render/render.png)
+
 
 Display-only KiCad RF module with assigned dark PCB, gold contacts and metallic shield; antenna trace detail and shield printing are illustrative. Model and text are not a verified production image or mechanical model. Illustrative family label on shield; actual typography, placement, production marks, logos and certifications are not verified.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | esp32 s3 wroom 1 |
 | Nominal size | 18.0 &#x00D7; 25.5 mm |
+
 
 
 ## Classification

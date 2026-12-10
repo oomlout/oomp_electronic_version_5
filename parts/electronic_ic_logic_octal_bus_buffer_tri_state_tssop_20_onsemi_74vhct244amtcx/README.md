@@ -5,7 +5,10 @@
 IC 74VHCT244AMTCX TSSOP 20 is an OOMP electronic ic definition. It uses the tssop 20 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 4.4 mm.
 
 
+
+
 ![IC 74VHCT244AMTCX TSSOP 20 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad TSSOP-20 model is 1.2 mm high, matching onsemi case 948AQ maximum. Catalogue source omits height and machine-solder footprint; this is not a verified PCB footprint. onsemi lists VHCT / 244A as a two-line package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tssop 20 |
 | Nominal size | 6.5 &#x00D7; 4.4 mm |
+
 
 
 ## Classification

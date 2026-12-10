@@ -21,6 +21,7 @@ Prototyping 170 Point White Color BREADBOARD is an OOMP electronic prototyping d
 | Nominal size | 46.0 &#x00D7; 35.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

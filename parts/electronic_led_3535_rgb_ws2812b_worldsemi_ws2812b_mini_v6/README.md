@@ -2,7 +2,7 @@
 
 `electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6`
 
-Worldsemi WS2812B-Mini-V6 intelligent control RGB LED is an OOMP electronic led definition. It uses the 3535 package or form factor. Its listed length and width are 3.5 &#x00D7; 3.46 mm. The definition includes 4 documented pins.
+Worldsemi WS2812B-Mini-V6 intelligent control RGB LED is an OOMP electronic led definition. It uses the 3535 package or form factor. The definition includes 4 documented pins.
 
 
 ![Worldsemi WS2812B-Mini-V6 intelligent control RGB LED provisional KiCad model](data/intake_render/render.png)
@@ -15,12 +15,12 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 ## Drawing and model handoff
 
 - **board evidence** — The audit identifies 83 references on 17 projects. Individual board footprints were not inspected here; some boards may use SK6812MINI variants with different pin mapping - see queue entry for Feather RP2040 comparison.
-- **dimensions** — Body 3.50 x 3.46 mm nominal with +-/minus;0.15 mm tolerance. LED lens diameter 2.85 +-/minus;0.03 mm. Height 1.9 mm (-0.1/+0.5 mm). Four corner leads on the package corners for bottom-side PCB mounting.
-- **model reference** — KiCad 9.0.0 LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm footprint verified against the four-pad layout, pads at (-1.64, -0.89), (-1.64, 0.89), (1.64, 0.89), (1.64, -0.89) mm with 1.5 x 0.8 mm roundrect pads. Symbol LED:WS2812B has the same four-pin function mapping. Both WRL and STEP 3D models verified present (HTTP 200).
-- **open questions** — Whether the queue's target boards all use this Worldsemi V6 variant or a compatible replacement. The WS2812B-Mini-V6 and OPSCO SK6812MINI series share the same package outline but may differ in pin mapping, brightness binning, or data protocol timing. Quiescent current max 1 uA; operating voltage range +3.3 to +5.3 V per absolute max ratings.
-- **orientation** — Pin configuration on page 2 shows VDD at pin 1 (left-top), DIN at pin 4 (right-top), VSS at pin 3 (right-bottom), DOUT at pin 2 (left-bottom). The recommended pad diagram numbers the same positions. A triangular cut corner marks the pin-1 position on the package outline.
+- **dimensions** — The drawing labels one body direction 3.46 &#x00B1;0.5 mm and lens diameter 2.85 &#x00B1;0.03 mm. Height is 1.9 mm with +0/-0.1 mm tolerance. The other body direction is not dimensioned in the pictured view.
+- **model reference** — KiCad 9.0.0 LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm has pads at (-1.64, -0.89), (-1.64, 0.89), (1.64, 0.89), (1.64, -0.89) mm with 1.5 x 0.8 mm roundrect pads; its 3.28 mm horizontal centres and pad dimensions differ from the manufacturer's recommendation. Symbol LED:WS2812B has the same four-pin function mapping. Both WRL and STEP 3D models verified present (HTTP 200).
+- **open questions** — The other body direction is not dimensioned on datasheet page 2. Review the difference between KiCad's land pattern and the manufacturer's recommended 3.13 mm horizontal centres and 1.8 x 1.0 mm pads before design use. Whether the queue's target boards all use this Worldsemi V6 variant or a compatible replacement. The WS2812B-Mini-V6 and OPSCO SK6812MINI series share the same package outline but may differ in pin mapping, brightness binning, or data protocol timing. Quiescent current max 1 uA; operating voltage range +3.3 to +5.3 V per absolute max ratings.
+- **orientation** — Pin configuration on page 2 shows VDD at pin 1 (left-top), DIN at pin 4 (right-top), VSS at pin 3 (right-bottom), DOUT at pin 2 (left-bottom). The recommended pad diagram numbers the same positions. The triangular cut corner is at the pin-3 position in the manufacturer view.
 - **package reference** — Worldsemi WS2812B-Mini-V6 datasheet V1.3, page 2 mechanical dimensions and pin configuration views.
-- **terminals** — Four SMD pads at package corners. Recommended pad size 1.80 x 1.00 mm. Pad pitch 3.50 mm (left-right) and 3.13 mm (top-bottom). Pin 1 is top-left, pin 4 is top-right. Pins run clockwise from pin 1: VDD, DIN, VSS, DOUT.
+- **terminals** — Four SMD pads at package corners. Recommended pad size 1.80 x 1.00 mm. Pad centres 3.13 mm horizontally and 1.78 mm vertically. Pin 1 is top-left, pin 4 is top-right. Pins run clockwise from pin 1: VDD, DIN, VSS, DOUT.
 
 
 [KiCad model availability, sources and placement](data/intake_assets.yaml)
@@ -31,11 +31,22 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Worldsemi |
 | OOMP ID | `electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6` |
 | Type | Led |
 | Package / style | 3535 |
-| Length &#x00D7; width | 3.5 &#x00D7; 3.46 mm |
 | Documented pins | 4 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Operating temperature | -40 to +85 &#x00B0;C |
+| Oscillator frequency | 800 kHz typical |
+| Quiescent current | 1 &#x00B5;A maximum at VDD = 5 V, RGB off |
+| Supply voltage absolute maximum table | +3.3 to +5.3 V |
+
 
 
 ## Classification
@@ -65,7 +76,6 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 3.5 mm |
 | Maximum Height | 1.9 mm |
 | Width | 3.46 mm |
 
@@ -95,14 +105,14 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 
 
-
-
 ## Datasheet
 
+[View the datasheet](data/datasheet.pdf)
 
-[Datasheet (PDF)](https://www.world-semi.com/downloads/datasheets/en/ws2812b-mini-v6-1.0.pdf) · [Part listing](https://www.lcsc.com/product-detail/C52941386.html)
 
-Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3, 8 pages. Page 1 covers the feature set and package overview. Page 2 gives mechanical dimensions (3.50 x 3.46 mm, height 1.9 mm), pin configuration (1=VDD, 2=DOUT, 3=VSS, 4=DIN), recommended pad size (1.80 x 1.00 mm on 3.50/3.13 pitch) and the pin function table. Page 3 has absolute maximum ratings (VDD +3.3 to +5.3 V, operating -40 to +85 C), electrical characteristics at 5 V, and switching timing. Page 4 gives LED brightness at 12 mA/5 V and wavelength ranges. The downloaded PDF is image-based with no extractable text. LCSC C52941386 confirms the orderable MPN matches Worldsemi WS2812B-MINI-V6, SMD3535-4P package, in stock.
+
+Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3, 8 pages. Page 1 covers the feature set and package overview. Page 2 gives mechanical dimensions (3.46 &#x00B1;0.5 mm in the labelled direction, height 1.9 mm maximum), pin configuration (1=VDD, 2=DOUT, 3=VSS, 4=DIN), recommended pad size (1.80 x 1.00 mm on 3.13 by 1.78 mm centres) and the pin function table. Page 3 has absolute maximum ratings (VDD +3.3 to +5.3 V, operating -40 to +85 C), electrical characteristics at 5 V, and switching timing. Page 4 gives LED brightness at 12 mA/5 V and wavelength ranges. The downloaded PDF is image-based with no extractable text. LCSC C52941386 confirms the orderable MPN matches Worldsemi WS2812B-MINI-V6, SMD3535-4P package, in stock.
+
 
 
 
@@ -133,7 +143,9 @@ Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3, 8 pages. Page 
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Intake contact sheet** | <img src="data/intake_contact_sheet.png" alt="Intake contact sheet" width="160"> | [PNG](data/intake_contact_sheet.png) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
 | **Preview** | <img src="data/intake_render/preview.webp" alt="Preview" width="160"> | [WEBP](data/intake_render/preview.webp) |
 | **Render** | <img src="data/intake_render/render.png" alt="Render" width="160"> | [PNG](data/intake_render/render.png) |

@@ -5,7 +5,10 @@
 IC FOD817AS SOP 4 is an OOMP electronic ic definition. It uses the sop 4 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC FOD817AS SOP 4 studio render](data/display_render/render.png)
+
 
 Illustrative procedural four-lead gull-wing model uses 6.5 x 4.6 mm nominal body, 3.85 mm overall height, 10.16 mm lead span and 2.54 mm pitch from onsemi CASE 709AH. Catalogue lists 10 x 5 mm without height or footprint. Lead profile, surface and pin-one indicator are approximate; not a verified mechanical model or footprint. onsemi shows 817 as the device code in its family marking diagram. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Type | Ic |
 | Package / style | sop 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

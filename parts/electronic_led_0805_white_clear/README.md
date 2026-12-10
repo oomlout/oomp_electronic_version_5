@@ -21,6 +21,7 @@ LED White Clear 0805 is an OOMP electronic led definition. It uses the 0805 pack
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+
 ## Classification
 
 | Level | Value |

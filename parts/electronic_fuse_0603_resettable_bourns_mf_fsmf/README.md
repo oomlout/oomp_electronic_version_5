@@ -5,7 +5,10 @@
 Fuse MF-FSMF 0603 is an OOMP electronic fuse definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Fuse MF-FSMF 0603 studio render](data/display_render/render.png)
+
 
 Family-level 1.6 x 0.8 x 0.65 mm concave-end illustration; actual current variant and marking are unspecified. The real device is marked according to its variant; this illustration deliberately omits the mark. Body shade, exact notch shape and gold-coloured terminal finish are illustrative. Display only; not manufacturer CAD or a PCB footprint. Unmarked illustration: the unspecified current variant determines the actual marking.
 
@@ -26,6 +29,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

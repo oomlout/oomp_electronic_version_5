@@ -11,7 +11,10 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 
 
+
+
 ![Connector Header 2.54-1*10P&#x9488; studio render](data/display_render/render.png)
+
 
 Generic KiCad ten-position header shown with black body and illustrative gold contacts. The source PDF is a different manufacturer Cankemeng example, not BOOMELE evidence. Exact BOOMELE finish and pin lengths are unverified. The generic model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 

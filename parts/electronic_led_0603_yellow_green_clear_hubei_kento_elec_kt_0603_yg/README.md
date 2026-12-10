@@ -22,6 +22,7 @@ LED KT-0603YG 0603 is an OOMP electronic led definition. It uses the 0603 packag
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

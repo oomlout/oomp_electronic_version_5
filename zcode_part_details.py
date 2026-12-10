@@ -31,7 +31,7 @@ def read_definition(path):
         part = yaml.safe_load(stream)
     if not isinstance(part, dict):
         raise ValueError("working.yaml must be a mapping")
-    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "electrical", "pins", "kicad", "kicad_step", "drawing_handoff", "package_marking"}
+    allowed = TAXONOMY | TEXT_FIELDS | {"dimensions_mm", "electrical", "pins", "kicad", "kicad_step", "drawing_handoff", "package_marking", "kicad_pin_remap", "kicad_land_pattern"}
     for field, value in part.items():
         if field not in allowed:
             raise ValueError(f"unsupported part field {field!r}")
@@ -71,26 +71,133 @@ def read_definition(path):
         if not isinstance(pin, dict) or not pin.get("name") or not str(pin.get("number", "")) or key != f"pin_{pin['number']}":
             raise ValueError(f"invalid numbered pin {key!r}")
     selections = part.get("kicad", {})
+    remap = part.get("kicad_pin_remap")
+    if remap is not None:
+        if (not isinstance(remap, dict) or set(remap) != {"numbers", "evidence"}
+                or not isinstance(remap["evidence"], str) or not remap["evidence"].strip()
+                or not isinstance(remap["numbers"], dict) or not remap["numbers"]
+                or any(not isinstance(k, str) or not isinstance(v, str) or not k or not v
+                       for k, v in remap["numbers"].items())
+                or set(remap["numbers"]) != set(remap["numbers"].values())
+                or set(remap["numbers"].values()) != {str(p["number"]) for p in pins.values()}):
+            raise ValueError("kicad_pin_remap requires evidence and a complete pin-number permutation")
     if not isinstance(selections, dict) or any(
         k not in {"symbol", "machine_solder", "hand_solder"}
         or not isinstance(v, str) or (v and not re.fullmatch(r"[^:/\\]+:[^:/\\]+", v))
         for k, v in selections.items()
     ):
         raise ValueError("use KiCad library IDs for symbol, machine_solder or hand_solder")
+    if "kicad_land_pattern" in part:
+        kemet = (part["kicad_land_pattern"] == "kemet_c1006_x5r_1210_ge_22uf"
+                 and part.get("part_number_manufacturer") == "C1210C107M9PACTU"
+                 and selections.get("machine_solder") == "Capacitor_SMD:C_1210_3225Metric"
+                 and not selections.get("hand_solder"))
+        kemet_0603 = (part["kicad_land_pattern"] == "kemet_c1006_x5r_0603_density_b"
+                      and part.get("part_number_manufacturer") in {"C0603C394K9PACTU", "C0603C684K9PACTU"}
+                      and selections.get("machine_solder") == "Capacitor_SMD:C_0603_1608Metric")
+        kemet_0603 = kemet_0603 or (part["kicad_land_pattern"] == "kemet_c1003_c0g_0603_density_b"
+                      and part.get("part_number_manufacturer") == "C0603C111J5GACTU"
+                      and selections.get("machine_solder") == "Capacitor_SMD:C_0603_1608Metric")
+        diodes = ((part["kicad_land_pattern"], part.get("part_number_manufacturer")) in {
+                    ("diodes_ds36196_sot23", "DMG2305UX-7"),
+                    ("diodes_ds35415_sot23", "DMG2307L-7"),
+                    ("diodes_ds31735_sot23", "DMG3415U-7"),
+                  }
+                  and selections.get("machine_solder") == "Package_TO_SOT_SMD:SOT-23")
+        if not (kemet or kemet_0603 or diodes):
+            raise ValueError("unsupported or inconsistent manufacturer land pattern")
     # Only explicitly verified masters may be selected for a YAML part.
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")
     part["kicad"].update(selections, allow_project_fallback=False)
     if part.get('diagram_evidence'):
         array = (part['taxonomy_2'] == 'resistor_array' and part.get('taxonomy_3') == '4_x_0603_convex'
-                 and set(pins) == {f'pin_{n}' for n in range(1, 9)})
-        mlcc = (part['taxonomy_2'] == 'capacitor' and part.get('taxonomy_3') == '1210'
-                and selections.get('machine_solder') == 'Capacitor_SMD:C_1210_3225Metric'
+                 and part.get('manufacturer') == 'YAGEO'
+                 and str(part.get('part_number_manufacturer', '')).startswith('YC164-')
+                 and selections.get('symbol') == 'Device:R_Pack04'
+                 and selections.get('machine_solder') == 'Resistor_SMD:R_Array_Convex_4x0603'
+                 and set(pins) == {f'pin_{n}' for n in range(1, 9)}
+                 and all(pin.get('type') == 'passive' for pin in pins.values())
+                 and dimensions.get('length') == 3.2 and dimensions.get('width') == 1.6)
+        mlcc = (part['taxonomy_2'] == 'capacitor' and
+                (part.get('taxonomy_3'), selections.get('machine_solder')) in {
+                    ('1210', 'Capacitor_SMD:C_1210_3225Metric'),
+                    ('0805', 'Capacitor_SMD:C_0805_2012Metric'),
+                    ('0603', 'Capacitor_SMD:C_0603_1608Metric'),
+                    ('0402', 'Capacitor_SMD:C_0402_1005Metric')}
                 and selections.get('symbol') in {'Device:C', 'Device:C_Small'}
                 and electrical.get('polarized') is False and set(pins) == {'pin_1', 'pin_2'}
                 and all(pin.get('type') == 'passive' for pin in pins.values()))
-        if (not (array or mlcc) or not selections.get('symbol') or not selections.get('machine_solder')
-                or not all(k in dimensions for k in ('length', 'width', 'height'))):
+        chip_resistor = (part['taxonomy_2'] == 'resistor' and
+                         (part.get('taxonomy_3'), selections.get('machine_solder')) in {
+                             ('1206', 'Resistor_SMD:R_1206_3216Metric'),
+                             ('0805', 'Resistor_SMD:R_0805_2012Metric'),
+                             ('0603', 'Resistor_SMD:R_0603_1608Metric'),
+                             ('0402', 'Resistor_SMD:R_0402_1005Metric')}
+                         and selections.get('symbol') in {'Device:R', 'Device:R_Small'}
+                         and set(pins) == {'pin_1', 'pin_2'}
+                         and all(pin.get('type') == 'passive' for pin in pins.values()))
+        ncp1117 = (part.get('part_number_manufacturer') == 'NCP1117ST50T3G'
+                   and part.get('manufacturer') == 'onsemi'
+                   and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_223_3'
+                   and selections.get('symbol') == 'Regulator_Linear:NCP1117-5.0_SOT223'
+                   and selections.get('machine_solder') == 'Package_TO_SOT_SMD:SOT-223-3_TabPin2'
+                   and {k: v.get('name') for k, v in pins.items()} == {
+                       'pin_1': 'GND', 'pin_2': 'OUT', 'pin_3': 'IN'}
+                   and all(dimensions.get(k) == v for k, v in {
+                       'length': 6.5, 'width': 3.5, 'overall_width_across_leads': 7.0,
+                       'lead_pitch': 2.3, 'maximum_height': 1.8}.items()))
+        mcp73831 = (part.get('part_number_manufacturer') == 'MCP73831T-2ACI/OT'
+                    and part.get('manufacturer') == 'Microchip Technology'
+                    and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_23_5'
+                    and selections.get('symbol') == 'Battery_Management:MCP73831-2-OT'
+                    and selections.get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23-5'
+                    and {k: v.get('name') for k, v in pins.items()} == {
+                        'pin_1': 'STAT', 'pin_2': 'VSS', 'pin_3': 'VBAT', 'pin_4': 'VDD', 'pin_5': 'PROG'}
+                    and all(dimensions.get(k) == v for k, v in {
+                        'length': 2.9, 'width': 1.6, 'overall_width_across_leads': 2.8,
+                        'lead_pitch': .95, 'maximum_height': 1.45}.items()))
+        diodes_sot23 = (part.get('part_number_manufacturer') in {'DMG2305UX-7', 'DMG2307L-7', 'DMG3415U-7'}
+                        and part.get('manufacturer') == 'Diodes Incorporated'
+                        and part.get('taxonomy_2') == 'transistor' and part.get('taxonomy_3') == 'sot_23'
+                        and selections.get('symbol') == 'Transistor_FET:Q_PMOS_GSD'
+                        and selections.get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23'
+                        and {k: v.get('name') for k, v in pins.items()} == {'pin_1': 'G', 'pin_2': 'S', 'pin_3': 'D'}
+                        and all(dimensions.get(k) == v for k, v in {
+                            'length': 2.9, 'width': 1.3, 'overall_width_across_leads': 2.4,
+                            'lead_pitch': .915}.items()))
+        if (not (array or mlcc or chip_resistor or ncp1117 or mcp73831 or diodes_sot23) or not selections.get('symbol') or not selections.get('machine_solder')
+                or (not (ncp1117 or mcp73831 or diodes_sot23) and not all(k in dimensions for k in ('length', 'width', 'height')))):
             raise ValueError('diagram_evidence requires a supported package with verified pins, dimensions, symbol and footprint')
+        if ncp1117:
+            # onsemi NCP1117/D p. 17, case 318H: nominal body, span, pitch,
+            # lead and tab widths. The tab is electrically pin 2 (pp. 1–2).
+            part['package_drawing'] = {
+                'overall': [6.5, 7.0], 'body': [6.5, 3.5],
+                'pins': [['1', 'bottom', -2.3, -2.625, .74, 1.75],
+                         ['2', 'bottom', 0, -2.625, .74, 1.75],
+                         ['3', 'bottom', 2.3, -2.625, .74, 1.75],
+                         ['2', 'top', 0, 2.625, 3.0, 1.75]],
+            }
+        if mcp73831:
+            # Microchip DS20001984H pp. 22–23: basic body, span and pitch.
+            # Lead width .355 is illustrative, midway through .20–.51 mm.
+            part['package_drawing'] = {
+                'overall': [2.9, 2.8], 'body': [2.9, 1.6],
+                'pins': [['1', 'bottom', -.95, -1.1, .355, .6],
+                         ['2', 'bottom', 0, -1.1, .355, .6],
+                         ['3', 'bottom', .95, -1.1, .355, .6],
+                         ['4', 'top', .95, 1.1, .355, .6],
+                         ['5', 'top', -.95, 1.1, .355, .6]],
+            }
+        if diodes_sot23:
+            # Diodes datasheets: nominal body, span, pitch and 0.40 mm lead width.
+            # Onsemi SOT-23-3 case 318 establishes the package numbering orientation.
+            part['package_drawing'] = {
+                'overall': [2.9, 2.4], 'body': [2.9, 1.3],
+                'pins': [['1', 'bottom', -.915, -.925, .4, .55],
+                         ['2', 'bottom', .915, -.925, .4, .55],
+                         ['3', 'top', 0, .925, .4, .55]],
+            }
     if "kicad_step" in part:
         step = part["kicad_step"]
         if (not isinstance(step, dict) or set(step) != {"url", "sha256"}
@@ -101,20 +208,26 @@ def read_definition(path):
     if "package_marking" in part:
         marking = part["package_marking"]
         common = {"text", "evidence_note", "template_part_id"}
-        valid_fields = (common | {"datasheet_page"}, common | {"photo_url"})
+        valid_fields = (common | {"datasheet_page"}, common | {"datasheet_page", "evidence_pdf"}, common | {"photo_url"})
         unmarked_mlcc = (isinstance(marking, dict) and marking.get("text") == ""
-                         and part["taxonomy_2"] == "capacitor" and part.get("taxonomy_3") == "1210")
+                         and part["taxonomy_2"] == "capacitor" and part.get("taxonomy_3") in {"0402", "0603", "0805", "1210"})
+        unmarked_resistor = (isinstance(marking, dict) and marking.get("text") == ""
+                             and part["taxonomy_2"] == "resistor" and part.get("taxonomy_3") == "0402"
+                             and "datasheet_page" in marking)
+        unmarked = unmarked_mlcc or unmarked_resistor
         if (not isinstance(marking, dict) or set(marking) - {"underline", "underline_character"} not in valid_fields
                 or not isinstance(marking["text"], str)
-                or (not unmarked_mlcc and not re.fullmatch(r"[A-Za-z0-9 .+-]{1,20}", marking["text"]))
+                or (not unmarked and not re.fullmatch(r"[A-Za-z0-9 .+-]{1,20}", marking["text"]))
                 or ("datasheet_page" in marking and (type(marking["datasheet_page"]) is not int or marking["datasheet_page"] < 1))
+                or ("evidence_pdf" in marking and (not isinstance(marking["evidence_pdf"], str)
+                    or not re.fullmatch(r"[A-Za-z0-9_-]+\.pdf", marking["evidence_pdf"])))
                 or ("photo_url" in marking and (not isinstance(marking["photo_url"], str)
                     or not re.fullmatch(r"https://[^\s]+", marking["photo_url"])))
                 or not isinstance(marking["evidence_note"], str) or not marking["evidence_note"].strip()
                 or not isinstance(marking["template_part_id"], str)
                 or not re.fullmatch(r"electronic_[a-z0-9_]+", marking["template_part_id"])):
             raise ValueError("package_marking needs text, evidence_note, template_part_id and either a positive datasheet_page or HTTPS photo_url")
-        if unmarked_mlcc and ("underline" in marking or "underline_character" in marking):
+        if unmarked and ("underline" in marking or "underline_character" in marking):
             raise ValueError("An unmarked illustration cannot have underlined characters")
         if "underline" in marking and type(marking["underline"]) is not bool:
             raise ValueError("package_marking underline must be a boolean")
@@ -124,6 +237,11 @@ def read_definition(path):
                 raise ValueError("underline_character needs one valid zero-based index without a full underline")
         if not selections.get("machine_solder"):
             raise ValueError("package_marking requires a verified footprint")
+        if "evidence_pdf" in marking:
+            evidence_pdf = path.with_name(marking["evidence_pdf"])
+            if (not evidence_pdf.is_file() or evidence_pdf.resolve().parent != path.parent.resolve()
+                    or evidence_pdf.read_bytes()[:5] != b"%PDF-"):
+                raise ValueError("package_marking evidence_pdf must be a local PDF beside the definition")
     pdf = path.with_name("datsheet.pdf")
     if pdf.is_file():
         with pdf.open("rb") as stream:

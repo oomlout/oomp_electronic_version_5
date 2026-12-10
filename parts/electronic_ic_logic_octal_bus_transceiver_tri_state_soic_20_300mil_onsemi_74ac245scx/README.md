@@ -5,7 +5,10 @@
 IC 74AC245SCX SOIC 20 300MIL is an OOMP electronic ic definition. It uses the soic 20 300mil package or form factor. Its nominal drawing size is 12.8 &#x00D7; 7.5 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC 74AC245SCX SOIC 20 300MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-20W model scaled vertically from 2.75 mm to catalogue 2.65 mm; onsemi case 751BJ specifies 2.64 mm maximum. Display approximation, not a verified mechanical model. onsemi lists AC245 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 20 300mil |
 | Nominal size | 12.8 &#x00D7; 7.5 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

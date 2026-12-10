@@ -5,7 +5,10 @@
 IC Capacitive Touch Controller Controller SOIC_8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Capacitive Touch Controller Controller SOIC_8 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC8 model scaled from 1.75 to 1.70 mm, within Infineon 1.549&#x2013;1.727 mm height range. Catalogue 1.75 mm exceeds that maximum. Manufacturer and MPN fields are absent; Infineon and CY8CMBR3102-SX1I are inferred representative identity, and the exact orderable is not established. Not a verified mechanical model or footprint. 3102 is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

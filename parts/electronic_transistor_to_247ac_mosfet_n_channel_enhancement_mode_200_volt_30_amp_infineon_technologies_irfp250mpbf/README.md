@@ -5,7 +5,10 @@
 Transistor IRFP250MPBF TO 247AC is an OOMP electronic transistor definition. It uses the to 247ac package or form factor. Its nominal drawing size is 15.9 &#x00D7; 5.5 mm. The definition includes 3 documented pins.
 
 
+
+
 ![Transistor IRFP250MPBF TO 247AC studio render](data/display_render/render.png)
+
 
 KiCad TO-247 model laid face-up with original 20.15 mm leads, within the drawing's 19.80&#x2013;20.32 mm range. The original model body fits its stated drawing envelope. Finish, marking and fine details are approximate; not a verified manufacturing model or footprint. Body surface bump is omitted to avoid numerical instability in the rendering backend. IRFP250M is an illustrative partial identifier; exact top marking, typeface, placement and variable production details are unverified. The drawing example is a different device.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | to 247ac |
 | Nominal size | 15.9 &#x00D7; 5.5 mm |
 | Documented pins | 3 |
+
 
 
 ## Classification

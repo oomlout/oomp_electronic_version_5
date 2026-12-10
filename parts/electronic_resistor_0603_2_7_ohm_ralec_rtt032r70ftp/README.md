@@ -5,7 +5,10 @@
 Resistor 2.7 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
 
 
+
+
 ![Resistor 2.7 Ohm 0603 studio render](data/display_render/render.png)
+
 
 Generic KiCad package with illustrative ceramic, coating and terminations; represents one supplier choice. Underlined 2R7 inferred from RALEC rules; exact 2.7-ohm marking not pictured. Ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
 
 
 ## Classification

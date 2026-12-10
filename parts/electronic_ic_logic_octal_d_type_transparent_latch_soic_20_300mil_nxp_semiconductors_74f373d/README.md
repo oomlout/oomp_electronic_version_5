@@ -5,7 +5,10 @@
 IC 74F373D SOIC 20 300MIL is an OOMP electronic ic definition. It uses the soic 20 300mil package or form factor. Its nominal drawing size is 12.8 &#x00D7; 7.5 mm. The definition includes 20 documented pins.
 
 
+
+
 ![IC 74F373D SOIC 20 300MIL studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-20W model scaled vertically from 2.75 mm to catalogue 2.65 mm; Philips/Nexperia SOT163-1 specifies 2.65 mm maximum; source 74F373D differs from datasheet order code N74F373D. Display approximation, not a verified mechanical model. 74F373 is an illustrative family identifier; exact physical marking and the orderable prefix are not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 20 300mil |
 | Nominal size | 12.8 &#x00D7; 7.5 mm |
 | Documented pins | 20 |
+
 
 
 ## Classification

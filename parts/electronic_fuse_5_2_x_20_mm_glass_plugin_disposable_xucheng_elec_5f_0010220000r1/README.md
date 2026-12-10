@@ -5,7 +5,10 @@
 Fuse 5F.0010220000R1 5 2 X 20 MM GLASS PLUGIN is an OOMP electronic fuse definition. It uses the 5 2 x 20 mm glass plugin package or form factor. Its nominal drawing size is 20.0 &#x00D7; 5.2 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Fuse 5F.0010220000R1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png)
+
 
 Transparent hollow glass fuse with visible alloy element and nickel-coloured caps, nominal 20 x 5.0 mm drawing dimensions after diameter scaling. Source height 6.5 mm exceeds drawing diameter maximum 5.2 mm. The PDF does not identify its manufacturer or MPN. F10A 250V marking, cap lengths, glass wall, wire size and finish are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative F10A 250V cap marking based on rating and fast-blow type; exact production marking is not established.
 
@@ -26,6 +29,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Package / style | 5 2 x 20 mm glass plugin |
 | Nominal size | 20.0 &#x00D7; 5.2 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

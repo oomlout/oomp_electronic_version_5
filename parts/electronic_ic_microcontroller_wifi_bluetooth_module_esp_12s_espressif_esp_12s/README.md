@@ -5,7 +5,10 @@
 IC Microcontroller Wifi Bluetooth MODULE_ESP_12S is an OOMP electronic ic definition. It uses the module esp 12s package or form factor. Its nominal drawing size is 24.0 &#x00D7; 16.0 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC Microcontroller Wifi Bluetooth MODULE_ESP_12S studio render](data/display_render/render.png)
+
 
 Illustrative ESP-12S family appearance using a KiCad ESP-12E source model, with its six extra end contacts recoloured as PCB and height scaled from 3.2 to 3.0 mm. End notches, PCB antenna and component details remain approximate. Source identity does not establish module manufacturer; its pin drawing conflicts with its two-row description. Not a verified footprint or mechanical model. ESP-12S is an illustrative family label; exact shield printing, logo, certifications, placement and production details are unverified.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | module esp 12s |
 | Nominal size | 24.0 &#x00D7; 16.0 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

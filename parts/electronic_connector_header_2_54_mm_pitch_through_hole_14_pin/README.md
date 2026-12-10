@@ -11,7 +11,10 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 
 
+
+
 ![Connector Header KH-2.54PH180-1X14P-L11.5 studio render](data/display_render/render.png)
+
 
 Generic KiCad 14-position header with black body and illustrative gold-coloured brass contacts. Exact Kinghelm contact plating is unverified; the referenced local drawing is absent; legacy model and render are present. The generic model has a 2.54 mm body, 6 mm mating pins and 3 mm tails; source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 

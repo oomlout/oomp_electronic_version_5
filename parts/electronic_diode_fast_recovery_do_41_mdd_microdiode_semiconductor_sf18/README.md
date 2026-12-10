@@ -5,7 +5,10 @@
 Diode SF18 DO-41 is an OOMP electronic diode definition. It uses the do 41 package or form factor. Its nominal drawing size is 5.2 &#x00D7; 2.7 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Diode SF18 DO-41 studio render](data/display_render/render.png)
+
 
 KiCad DO-41 model has bent leads at 10.16 mm pitch; the manufacturer drawing shows straight leads at least 25.4 mm long. Display illustration only; not manufacturing CAD or a PCB footprint. The approximately 0.80 mm lead diameter exceeds the 0.64 mm drawing maximum by 0.16 mm. SF18 is an illustrative partial identifier from the MDD family marking; the MDD logo is omitted. Typeface, placement and stripe width are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | do 41 |
 | Nominal size | 5.2 &#x00D7; 2.7 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

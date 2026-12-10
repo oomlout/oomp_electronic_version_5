@@ -22,6 +22,7 @@ Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch defin
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 Capacitor 4.7 uF 16 V Tantalum 3216 AVX A is an OOMP electronic capacitor definition. It uses the 3216 avx a package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
 
 
+
+
 ![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A studio render](data/display_render/render.png)
+
 
 Illustrative AVX TAJA475K016RNJ 4.7 uF / 16 V A-case example. The currently linked Xiangyee CA45-B016K476T / C6387914 is listed as 47 uF, 16 V, 3528 B-case, conflicting with this item; do not treat it as interchangeable. The source procurement record is unresolved. Shape, marking, stripe and finish are illustrative. AVX example marking is illustrative; it does not depict the incompatible selected Xiangyee supplier part. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Capacitor |
 | Package / style | 3216 avx a |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
 
 
 ## Classification

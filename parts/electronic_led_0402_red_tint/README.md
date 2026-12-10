@@ -21,6 +21,7 @@ LED Red Tint 0402 is an OOMP electronic led definition. It uses the 0402 package
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+
 ## Classification
 
 | Level | Value |

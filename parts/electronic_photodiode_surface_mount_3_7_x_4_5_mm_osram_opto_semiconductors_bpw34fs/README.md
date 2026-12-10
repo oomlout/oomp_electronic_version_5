@@ -21,6 +21,7 @@ Photodiode BPW34FS SURFACE MOUNT is an OOMP electronic photodiode definition. It
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

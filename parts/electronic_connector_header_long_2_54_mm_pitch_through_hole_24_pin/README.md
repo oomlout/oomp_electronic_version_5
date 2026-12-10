@@ -11,7 +11,10 @@ Long single-row 2.54 mm breakaway header with equal 6.25 mm exposed pins on both
 
 
 
+
+
 ![Long equal-pin header, 24 positions, 2.54 mm pitch studio render](data/display_render/render.png)
+
 
 Existing drawing-based equal-pin model rendered with black housing and illustrative gold contacts. HOAUC drawing is a family reference; exact manufacturer and finish are unspecified. Snap grooves and pin bevels are illustrative. Display only. Unmarked generic illustration.
 

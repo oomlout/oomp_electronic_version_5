@@ -22,6 +22,7 @@ Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

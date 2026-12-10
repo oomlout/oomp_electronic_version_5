@@ -22,6 +22,7 @@ Ferrite Bead GZ2012D101TF 0805 is an OOMP electronic ferrite bead definition. It
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

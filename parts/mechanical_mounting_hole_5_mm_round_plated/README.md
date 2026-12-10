@@ -21,6 +21,7 @@ Mounting Hole 5 mm Round Plated is an OOMP mechanical mounting hole definition. 
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

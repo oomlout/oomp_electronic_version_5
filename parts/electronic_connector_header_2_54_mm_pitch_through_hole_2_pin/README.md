@@ -11,7 +11,10 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 
 
+
+
 ![Connector Header PZ254V-11-02P studio render](data/display_render/render.png)
+
 
 Generic KiCad two-position header shown with black body and illustrative gold contacts; the XFCN family drawing permits tin or gold and does not establish the exact unit finish. The model body is 2.54 mm wide and high versus the drawing 2.50 mm; it has 6.00 mm mating pins and 3.00 mm tails. Source width is 2.48 mm. Display illustration only; not manufacturer CAD or a PCB footprint. Unmarked generic package illustration; no printed markings are established.
 

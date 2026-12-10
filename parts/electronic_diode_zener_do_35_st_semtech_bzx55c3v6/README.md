@@ -22,6 +22,7 @@ Diode BZX55C3V6 DO-35 is an OOMP electronic diode definition. It uses the do 35 
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

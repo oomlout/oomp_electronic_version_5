@@ -22,6 +22,7 @@ Connector Terminal Block 17588 is an OOMP electronic connector definition. It us
 | Documented pins | 13 |
 
 
+
 ## Classification
 
 | Level | Value |

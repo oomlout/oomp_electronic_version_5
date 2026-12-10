@@ -49,11 +49,9 @@ drawing_handoff:
     µF 50 V tolerance adjustments in footnote 5. Thickness 2.50 ±0.30 mm (FS). End
     bandwidth 0.50 ±0.25 mm. Minimum separation between end bands is 1.50 mm.
   model_reference: Installed KiCad 10.99 footprint pads 1 and 2 at x = -1.475 and
-    +1.475 mm measure 1.15 × 2.70 mm. The hand-solder variant has pads at x = -1.5625
-    and +1.5625 mm measuring 1.325 × 2.70 mm and uses the same model. Referenced installed
-    model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step, SHA-256
-    f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9. This generic
-    package model does not establish the manufacturer's chip thickness.
+    +1.475 mm measure 1.15 × 2.70 mm. Referenced installed model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step,
+    SHA-256 f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9. This
+    generic package model does not establish the manufacturer's chip thickness.
   package_reference: KEMET C1002_X7R, page 3, Dimensions – Millimeters (Inches), 1210
     row and footnote 5.
   terminals: Two interchangeable wraparound terminations, with no polarity. The drawing
@@ -72,7 +70,7 @@ id_no_size: electronic_capacitor_1210_10_micro_farad
 id_no_type: electronic_capacitor_1210_10_micro_farad
 kicad:
   allow_project_fallback: false
-  hand_solder: Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder
+  hand_solder: ''
   machine_solder: Capacitor_SMD:C_1210_3225Metric
   symbol: Device:C
 lcsc_search: 1210 10uF
@@ -107,11 +105,22 @@ oomlout_ai_roboclick_1:
     description: Publish sourced assets and record missing KiCad models.
     file_output: data/intake_assets.yaml
     file_python: kicad_agents/zcode_part_assets.py
-    timeout: '600'
+    timeout: '3600'
   description: Publish the YAML part's verified library assets.
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/working_svg_assembly.svg
+    file_python: kicad_agents/component_svg_action.py
+    part_id: electronic_capacitor_1210_10_micro_farad
+    regenerate_pngs: true
+    timeout: '600'
+  description: Generate reviewed intake component diagrams.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Render the intake part's verified KiCad assets.
@@ -123,7 +132,7 @@ oomlout_ai_roboclick_2:
   description: Render verified KiCad assets.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -152,9 +161,7 @@ oomlout_ai_roboclick_3:
           mm (FS). End bandwidth 0.50 ±0.25 mm. Minimum separation between end bands
           is 1.50 mm.
         model_reference: Installed KiCad 10.99 footprint pads 1 and 2 at x = -1.475
-          and +1.475 mm measure 1.15 × 2.70 mm. The hand-solder variant has pads at
-          x = -1.5625 and +1.5625 mm measuring 1.325 × 2.70 mm and uses the same model.
-          Referenced installed model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step,
+          and +1.475 mm measure 1.15 × 2.70 mm. Referenced installed model ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step,
           SHA-256 f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9.
           This generic package model does not establish the manufacturer's chip thickness.
         package_reference: KEMET C1002_X7R, page 3, Dimensions – Millimeters (Inches),
@@ -171,7 +178,7 @@ oomlout_ai_roboclick_3:
         tolerance: ±10%
       kicad:
         allow_project_fallback: false
-        hand_solder: Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder
+        hand_solder: ''
         machine_solder: Capacitor_SMD:C_1210_3225Metric
         symbol: Device:C
       lcsc_search: 1210 10uF
@@ -191,11 +198,22 @@ oomlout_ai_roboclick_3:
           description: Publish sourced assets and record missing KiCad models.
           file_output: data/intake_assets.yaml
           file_python: kicad_agents/zcode_part_assets.py
-          timeout: '600'
+          timeout: '3600'
         description: Publish the YAML part's verified library assets.
         file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/working_svg_assembly.svg
+          file_python: kicad_agents/component_svg_action.py
+          part_id: electronic_capacitor_1210_10_micro_farad
+          regenerate_pngs: true
+          timeout: '600'
+        description: Generate reviewed intake component diagrams.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Render the intake part's verified KiCad assets.
@@ -214,6 +232,7 @@ oomlout_ai_roboclick_3:
           Surface colours and finish in an illustration are illustrative.
         template_part_id: electronic_capacitor_1210_2_2_micro_farad
         text: ''
+      part_id: C1
       part_number_manufacturer: C1210C106K5RACTU
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -334,10 +353,164 @@ oomlout_ai_roboclick_3:
           number: '2'
           type: passive
       procurement_notes: The TU suffix specifies an unmarked component on a 7-inch
-        reel. The termination finish is matte tin.
+        reel. The termination finish is matte tin. KEMET C1002_X7R page 3 specifies
+        reflow soldering only for the 1210 case.
       product_url: https://www.findchips.com/search/C1210C106K5RACTU
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_1210_10_micro_farad
       regenerate_pngs: false
+      svg_details:
+      - filename_extra: assembly
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly
+        write_yaml: false
+      - filename_extra: assembly_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp_assembly
+        svg_name: oomp_component_assembly_pins
+        write_yaml: false
+      - filename_extra: outline
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_outline
+        write_yaml: false
+      - filename_extra: part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_part_id
+        write_yaml: false
+      - filename_extra: md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_md5_6_alpha
+        write_yaml: false
+      - filename_extra: bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_bip_39_3_word
+        write_yaml: false
+      - filename_extra: square
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square
+        write_yaml: false
+      - filename_extra: square_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_pins
+        write_yaml: false
+      - filename_extra: square_schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_square_schematic
+        write_yaml: false
+      - filename_extra: dimensioned
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned
+        write_yaml: false
+      - filename_extra: dimensioned_titles
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        stylesheet: style_oomp
+        svg_name: oomp_component_dimensioned_titles
+        write_yaml: false
+      - filename_extra: schematic
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic
+        write_yaml: false
+      - filename_extra: schematic_pins
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_pins
+        write_yaml: false
+      - filename_extra: schematic_part_id
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_part_id
+        write_yaml: false
+      - filename_extra: schematic_md5_6_alpha
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_md5_6_alpha
+        write_yaml: false
+      - filename_extra: schematic_bip_39_3_word
+        make_a4: false
+        output_formats:
+        - svg
+        - png
+        padding: 0
+        png_minimum_size_px: 600
+        stylesheet: style_oomp
+        svg_name: oomp_component_schematic_bip_39_3_word
+        write_yaml: false
       taxonomy_1: electronic
       taxonomy_10: ''
       taxonomy_11: ''
@@ -358,12 +531,13 @@ oomlout_ai_roboclick_3:
     dict_data_files: {}
     dict_data_files_exists:
       intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -389,7 +563,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -410,6 +584,7 @@ package_marking:
     colours and finish in an illustration are illustrative.
   template_part_id: electronic_capacitor_1210_2_2_micro_farad
   text: ''
+part_id: C1
 part_number_manufacturer: C1210C106K5RACTU
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -530,10 +705,164 @@ pins:
     number: '2'
     type: passive
 procurement_notes: The TU suffix specifies an unmarked component on a 7-inch reel.
-  The termination finish is matte tin.
+  The termination finish is matte tin. KEMET C1002_X7R page 3 specifies reflow soldering
+  only for the 1210 case.
 product_url: https://www.findchips.com/search/C1210C106K5RACTU
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_1210_10_micro_farad
 regenerate_pngs: false
+svg_details:
+- filename_extra: assembly
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly
+  write_yaml: false
+- filename_extra: assembly_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp_assembly
+  svg_name: oomp_component_assembly_pins
+  write_yaml: false
+- filename_extra: outline
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_outline
+  write_yaml: false
+- filename_extra: part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_part_id
+  write_yaml: false
+- filename_extra: md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_md5_6_alpha
+  write_yaml: false
+- filename_extra: bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_bip_39_3_word
+  write_yaml: false
+- filename_extra: square
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square
+  write_yaml: false
+- filename_extra: square_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_pins
+  write_yaml: false
+- filename_extra: square_schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_square_schematic
+  write_yaml: false
+- filename_extra: dimensioned
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned
+  write_yaml: false
+- filename_extra: dimensioned_titles
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  stylesheet: style_oomp
+  svg_name: oomp_component_dimensioned_titles
+  write_yaml: false
+- filename_extra: schematic
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic
+  write_yaml: false
+- filename_extra: schematic_pins
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_pins
+  write_yaml: false
+- filename_extra: schematic_part_id
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_part_id
+  write_yaml: false
+- filename_extra: schematic_md5_6_alpha
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_md5_6_alpha
+  write_yaml: false
+- filename_extra: schematic_bip_39_3_word
+  make_a4: false
+  output_formats:
+  - svg
+  - png
+  padding: 0
+  png_minimum_size_px: 600
+  stylesheet: style_oomp
+  svg_name: oomp_component_schematic_bip_39_3_word
+  write_yaml: false
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -620,3 +949,5 @@ display_render:
   model_credit: 2017 kicad StepUp
   model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1210_3225Metric.step
   license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp

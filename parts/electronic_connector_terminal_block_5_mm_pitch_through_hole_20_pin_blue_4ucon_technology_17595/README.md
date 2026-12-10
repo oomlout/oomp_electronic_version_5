@@ -22,6 +22,7 @@ Connector Terminal Block 17595 is an OOMP electronic connector definition. It us
 | Documented pins | 20 |
 
 
+
 ## Classification
 
 | Level | Value |

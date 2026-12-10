@@ -5,7 +5,10 @@
 Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It uses the usb c package or form factor. Its nominal drawing size is 8.94 &#x00D7; 7.35 mm. The definition includes 16 documented pins.
 
 
+
+
 ![Connector USB-C TYPE-C-31-M-12 studio render](data/display_render/render.png)
+
 
 Drawing-based HRO USB-C receptacle with illustrative dark tongue and gold contact appearance. Shell apertures, stakes and internal details are simplified; not manufacturer CAD. Display only. Unmarked illustration; small shell marks are not reproduced.
 
@@ -26,6 +29,7 @@ Model credit: OOMP drawing-based procedural reconstruction. Project source; disp
 | Package / style | usb c |
 | Nominal size | 8.94 &#x00D7; 7.35 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

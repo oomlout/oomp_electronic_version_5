@@ -21,6 +21,7 @@ Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic 
 | Nominal size | 8.94 &#x00D7; 7.35 mm |
 
 
+
 ## Classification
 
 | Level | Value |

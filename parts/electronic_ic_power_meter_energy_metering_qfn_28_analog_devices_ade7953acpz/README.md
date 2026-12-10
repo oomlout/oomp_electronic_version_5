@@ -5,7 +5,10 @@
 IC Power Meter Energy Metering QFN_28 is an OOMP electronic ic definition. It uses the qfn 28 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 28 documented pins.
 
 
+
+
 ![IC Power Meter Energy Metering QFN_28 studio render](data/display_render/render.png)
+
 
 Analog Devices ADE7953ACPZ identity is inferred from the catalogue ID. KiCad model height 0.92 mm is vertically scaled to 0.75 mm; its measured 3.15 mm pad fits the maker 3.04-3.24 mm range. Source height is 0.9 mm, drawing uses about 0.714 mm pitch and 2.1 mm centre box, and selected footprint names a 3.35 mm land. Manufacturer drawing was not visually confirmed. Display is not a verified footprint or mechanical model. ADE7953 is an illustrative family identifier; physical package text is not verified. Typeface, placement, orientation and omitted logo and production codes are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | qfn 28 |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 28 |
+
 
 
 ## Classification

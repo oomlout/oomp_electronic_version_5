@@ -22,6 +22,7 @@ Diode KBPC1010 KBPC-8 is an OOMP electronic diode definition. It uses the kbpc 8
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

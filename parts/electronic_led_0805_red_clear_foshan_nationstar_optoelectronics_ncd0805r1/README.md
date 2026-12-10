@@ -22,6 +22,7 @@ LED NCD0805R1 0805 is an OOMP electronic led definition. It uses the 0805 packag
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -22,6 +22,7 @@ Connector Terminal Block 19700 is an OOMP electronic connector definition. It us
 | Documented pins | 6 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -21,6 +21,7 @@ Mounting Hole 1 mm x 2 mm Slot Unplated is an OOMP mechanical mounting hole defi
 | Nominal size | 1.0 &#x00D7; 2.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

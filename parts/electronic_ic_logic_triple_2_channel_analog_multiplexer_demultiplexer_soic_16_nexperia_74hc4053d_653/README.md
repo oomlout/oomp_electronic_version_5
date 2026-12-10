@@ -5,7 +5,10 @@
 IC 74HC4053D,653 SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm. The definition includes 16 documented pins.
 
 
+
+
 ![IC 74HC4053D,653 SOIC 16 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-16 model with nominal moulded body and plated leads; Nexperia specifies 1.75 mm maximum height. Inspect the pin-one indicator and marking orientation against the source before publication. Nexperia lists 74HC4053D as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 | Documented pins | 16 |
+
 
 
 ## Classification

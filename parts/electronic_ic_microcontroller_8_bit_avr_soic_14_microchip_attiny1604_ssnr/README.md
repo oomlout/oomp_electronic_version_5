@@ -5,7 +5,10 @@
 IC Microcontroller 8 Bit Avr SOIC_14 is an OOMP electronic ic definition. It uses the soic 14 package or form factor. Its nominal drawing size is 8.69 &#x00D7; 3.9 mm. The definition includes 14 documented pins.
 
 
+
+
 ![IC Microcontroller 8 Bit Avr SOIC_14 studio render](data/display_render/render.png)
+
 
 Illustrative KiCad SOIC-14 model with 1.75 mm overall height matching catalogue. Manufacturer and MPN fields are absent; the Microchip ATtiny1604-SSNR example is inferred from the catalogue ID. Not a verified mechanical model. TINY1604 is an illustrative family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | soic 14 |
 | Nominal size | 8.69 &#x00D7; 3.9 mm |
 | Documented pins | 14 |
+
 
 
 ## Classification

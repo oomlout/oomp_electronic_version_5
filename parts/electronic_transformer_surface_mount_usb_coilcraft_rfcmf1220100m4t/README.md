@@ -22,6 +22,7 @@ Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT is an OOMP electronic tr
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

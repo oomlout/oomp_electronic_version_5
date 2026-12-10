@@ -21,6 +21,7 @@ Mounting Hole 6 mm Round Unplated is an OOMP mechanical mounting hole definition
 | Nominal size | 6.0 &#x00D7; 6.0 mm |
 
 
+
 ## Classification
 
 | Level | Value |

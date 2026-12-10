@@ -22,6 +22,7 @@ Connector Terminal Block 19866 is an OOMP electronic connector definition. It us
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

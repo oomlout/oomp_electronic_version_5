@@ -22,6 +22,7 @@ Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor defin
 | Documented pins | 13 |
 
 
+
 ## Classification
 
 | Level | Value |

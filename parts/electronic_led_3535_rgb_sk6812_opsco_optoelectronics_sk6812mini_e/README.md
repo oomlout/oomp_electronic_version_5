@@ -22,6 +22,7 @@ LED SK6812MINI-E 3535 is an OOMP electronic led definition. It uses the 3535 pac
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -1,0 +1,48 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: through_hole
+taxonomy_5: omron
+taxonomy_6: b3f_1000
+manufacturer: Omron
+part_number_manufacturer: B3F-1000
+product_url: https://www.findchips.com/search/B3F-1000
+datasheet_url: https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf
+datasheet_note: 'Omron B3F datasheet pages 1–4: silver contacts, ivory flat plunger,
+  0.98 N nominal operating force; supplied 100 per bag. 6 mm × 6 mm body, 4.3 mm height,
+  four 1 mm holes on 6.5 × 4.5 mm pitch. Switch terminal numbers are not printed on
+  the physical device.'
+electrical:
+  contact_form: SPST normally open
+  rated_load: 1 to 50 mA at 3 to 24 V DC, resistive
+  contact_resistance: 100 mΩ maximum initially
+  operating_temperature: −25 to +70 °C, no condensation
+  mechanical_life: 1,000,000 operations minimum
+  operating_force: 0.98 ± 0.29 N
+dimensions_mm:
+  length: 6.0
+  width: 6.0
+  height: 4.3
+pins:
+  pin_1:
+    number: '1'
+    name: Contact A
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact B
+    type: passive
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x
+drawing_handoff:
+  package_reference: Omron B3F datasheet p. 4, B3F-1000 standard flat plunger without
+    ground terminal.
+  dimensions: Body 6.0 ±0.2 × 6.0 ±0.2 mm; plunger height 4.3 ±0.2 mm; 6.5 ±0.1 ×
+    4.5 ±0.1 mm hole pitch, four holes 1.0 ±0.1 mm.
+  terminals: Four legs, 0.7 mm wide and 0.3 mm thick. Manufacturer diagram pairs 3–4
+    and 1–2; KiCad footprint groups each pair as logical pads 1 and 2, respectively.
+    Orientation of the two interchangeable switch contacts is arbitrary.
+  marking: Omron logo appears on the datasheet bottom-view orientation illustration;
+    no exact B3F-1000 exterior marking specification or photo has been verified.
+  model_reference: KiCad Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x references
+    the matching KiCad STEP model; inspect geometry and appearance before acceptance.

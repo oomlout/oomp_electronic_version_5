@@ -22,6 +22,7 @@ Switch Surface Mount 9 9 Mm NAVIGATION is an OOMP electronic switch definition. 
 | Documented pins | 5 |
 
 
+
 ## Classification
 
 | Level | Value |

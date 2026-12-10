@@ -22,6 +22,7 @@ Connector JST Xh B20B-XH-A is an OOMP electronic connector definition. It uses t
 | Documented pins | 20 |
 
 
+
 ## Classification
 
 | Level | Value |

@@ -5,7 +5,10 @@
 Resistor 560 Ohm QUARTER_WATT_THROUGH_HOLE is an OOMP electronic resistor definition. It uses the quarter watt through hole package or form factor. Its nominal drawing size is 6.5 &#x00D7; 2.5 mm.
 
 
+
+
 ![Resistor 560 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png)
+
 
 The selected CCO MF1/2WS is rated 500 mW, despite the legacy quarter-watt catalogue ID. Generic KiCad axial body and bent leads at 7.62 mm pitch; blue coating is illustrative and the manufacturer specifies sky blue. Blue body shade is illustrative. Documented 1% five-band code; band spacing and shades are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
@@ -25,6 +28,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with exception in source STEP head
 | Type | Resistor |
 | Package / style | quarter watt through hole |
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
+
 
 
 ## Classification

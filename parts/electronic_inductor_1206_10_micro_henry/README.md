@@ -5,7 +5,10 @@
 Inductor CMI321609X100KT 1206 is an OOMP electronic inductor definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
 
 
+
+
 ![Inductor CMI321609X100KT 1206 studio render](data/display_render/render.png)
+
 
 Generic KiCad 1206 inductor model scaled vertically from 1.6 to 0.9 mm to match the drawing nominal; length and width are unchanged. Dark body and metal ends are illustrative; the drawing does not verify body shade or any omitted marking. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the manufacturer drawing does not establish the production marking.
 
@@ -26,6 +29,7 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
+
 
 
 ## Classification

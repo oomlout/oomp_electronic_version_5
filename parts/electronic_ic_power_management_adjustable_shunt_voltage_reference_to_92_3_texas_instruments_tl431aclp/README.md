@@ -5,7 +5,10 @@
 IC TL431ACLP TO 92 3 is an OOMP electronic ic definition. It uses the to 92 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC TL431ACLP TO 92 3 studio render](data/display_render/render.png)
+
 
 The generic KiCad TO-92 model is laid flat-face-up for display. Its 5.0 mm straight leads are shorter than TI minimum 12.7 mm. Source lists 10 x 5 mm without a defined reference. Not a verified mechanical model or footprint. TI specifies TL431AC as the fixed marking; its font, placement, logo and variable production details are illustrative. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | to 92 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification

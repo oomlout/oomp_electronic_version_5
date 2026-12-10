@@ -5,7 +5,10 @@
 IC Power Monitor Current Monitor SOT_23_8 is an OOMP electronic ic definition. It uses the sot 23 8 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 8 documented pins.
 
 
+
+
 ![IC Power Monitor Current Monitor SOT_23_8 studio render](data/display_render/render.png)
+
 
 The KiCad SOT-23-8 model has 2.8 x 2.9 x 1.2 mm source bounds; it is scaled vertically to 1.1 mm for display. Texas Instruments and INA219 are inferred from the ID; exact orderable is unspecified. Source selects a VSSOP-8 0.5 mm pitch footprint and separately depicts 0.4 mm pitch, while TI DCN uses SOT-23-8 at 0.65 mm pitch. Not a verified mechanical model or footprint. TI specifies A219 for INA219AIDCNR; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -26,6 +29,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Package / style | sot 23 8 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 8 |
+
 
 
 ## Classification

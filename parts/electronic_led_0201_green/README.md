@@ -5,7 +5,10 @@
 LED Green 0201 is an OOMP electronic led definition. It uses the 0201 package or form factor. Its nominal drawing size is 0.6 &#x00D7; 0.3 mm.
 
 
+
+
 ![LED Green 0201 studio render](data/display_render/render.png)
+
 
 Unlit generic KiCad 0201 LED package; Green describes emitted light, not necessarily lens colour. No exact manufacturer, lens appearance or local datasheet is specified. The 0.65 x 0.35 x 0.20 mm model is larger than the 0.60 x 0.30 mm nominal catalogue dimensions. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown. Image reused from an identical unmarked package and material setup.
 
@@ -25,6 +28,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Type | Led |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
+
 
 
 ## Classification

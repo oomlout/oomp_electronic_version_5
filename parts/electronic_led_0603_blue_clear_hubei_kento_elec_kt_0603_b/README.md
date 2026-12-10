@@ -22,6 +22,7 @@ LED KT-0603B 0603 is an OOMP electronic led definition. It uses the 0603 package
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

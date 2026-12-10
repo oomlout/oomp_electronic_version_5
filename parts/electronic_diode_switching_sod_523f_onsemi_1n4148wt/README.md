@@ -22,6 +22,7 @@ Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 
 | Documented pins | 2 |
 
 
+
 ## Classification
 
 | Level | Value |

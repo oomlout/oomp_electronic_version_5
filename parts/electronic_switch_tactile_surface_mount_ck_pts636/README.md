@@ -22,6 +22,7 @@ Switch Surface Mount Ck PTS636 TACTILE is an OOMP electronic switch definition. 
 | Documented pins | 4 |
 
 
+
 ## Classification
 
 | Level | Value |

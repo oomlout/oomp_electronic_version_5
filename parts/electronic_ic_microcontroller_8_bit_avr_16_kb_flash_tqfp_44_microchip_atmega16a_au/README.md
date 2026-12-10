@@ -5,7 +5,10 @@
 IC ATMEGA16A-AU TQFP 44 is an OOMP electronic ic definition. It uses the tqfp 44 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
 
 
+
+
 ![IC ATMEGA16A-AU TQFP 44 studio render](data/display_render/render.png)
+
 
 Microchip identifies the orderable in a TQFP-44 package with 10 x 10 mm body and 0.8 mm pitch. KiCad model bounds include leads at 12 x 12 x 1.1 mm. Source lists 10 x 5 mm without a reference, differing from model dimensions. Not a verified mechanical model or footprint. MEGA16A is an illustrative identifier; the physical marking of ATMEGA16A-AU is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
@@ -25,6 +28,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Type | Ic |
 | Package / style | tqfp 44 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 ## Classification
