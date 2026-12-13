@@ -7,7 +7,9 @@ IC AiP74HC595TA16.TR TSSOP 16 is an OOMP electronic ic definition. It uses the t
 
 
 
-![IC AiP74HC595TA16.TR TSSOP 16 studio render](data/display_render/render.png)
+![IC AiP74HC595TA16.TR TSSOP 16 on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Illustrative KiCad TSSOP-16 model is 1.1 mm high; Catalogue omits height and manufacturer field; Wuxi I-CORE identity is inferred from the ID and matching manufacturer orderable. Not a verified mechanical model. Wuxi lists 74HC595 as the marking for this orderable. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
@@ -119,6 +121,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -153,6 +156,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

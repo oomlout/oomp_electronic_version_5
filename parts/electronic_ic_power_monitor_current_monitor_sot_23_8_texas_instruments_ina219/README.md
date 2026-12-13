@@ -7,7 +7,9 @@ IC Power Monitor Current Monitor SOT_23_8 is an OOMP electronic ic definition. I
 
 
 
-![IC Power Monitor Current Monitor SOT_23_8 studio render](data/display_render/render.png)
+![IC Power Monitor Current Monitor SOT_23_8 on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 The KiCad SOT-23-8 model has 2.8 x 2.9 x 1.2 mm source bounds; it is scaled vertically to 1.1 mm for display. Texas Instruments and INA219 are inferred from the ID; exact orderable is unspecified. Source selects a VSSOP-8 0.5 mm pitch footprint and separately depicts 0.4 mm pitch, while TI DCN uses SOT-23-8 at 0.65 mm pitch. Not a verified mechanical model or footprint. TI specifies A219 for INA219AIDCNR; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
@@ -98,6 +100,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -129,6 +132,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

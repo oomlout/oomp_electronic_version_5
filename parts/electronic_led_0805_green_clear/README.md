@@ -9,7 +9,7 @@ LED Green Clear 0805 is an OOMP electronic led definition. It uses the 0805 pack
 
 ![LED Green Clear 0805 on the millimetre mat](data/display_render/mat.png)
 
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json) · [LCSC representative example](https://www.lcsc.com/product-detail/C2297.html)
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Drawing-based 2.0 x 1.25 x 0.85 mm green-emitting LED, unpowered with clear planar lens and green cathode corner. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code shown; the green corner marks the cathode.

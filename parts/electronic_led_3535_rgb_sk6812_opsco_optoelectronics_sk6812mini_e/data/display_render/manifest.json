@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "opsco_sk6812minie",
+    "represented_manufacturer": "OPSCO Optoelectronics",
+    "represented_mpn": "SK6812MINI-E",
+    "model": {
+      "relative_path": "kicad_agents/display_model_opsco_sk6812minie.py",
+      "sha256": "9d94654379be64d6bd9beb9eb17f3c1970967b6d8ae8ea702bbd8ae68c0989b0",
+      "source_url": "https://www.lcsc.com/product-detail/C5149201.html",
+      "copyright": "OOMP photo-informed display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        5.88,
+        2.8,
+        1.78
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "ceramic",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_OPSCO_SK6812MINIE_PHOTO_REVIEW.md",
+        "sha256": "a2cec9d5963fde34ce23d7de65adce0b5663c899887b07630d84791b8723f37a",
+        "document": "LCSC C5149201 listing and photographs; linked SK6812MINI-E-012 drawing page 4",
+        "source_record": "parts_source/electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e/working.yaml"
+      },
+      "appearance_status": "Chamfer at ground corner follows the linked manufacturer drawing."
+    },
+    "appearance_status": "Photo-informed and drawing-based LED: body 3.2 x 2.8 x 1.78 mm and 5.88 mm lead span. The catalogue 3535 name and 3.5 mm source dimensions conflict with the listing. The -012 drawing is an approximate listed variant and its pin numbering conflicts with the catalogue; optical details and lead profiles are simplified; not manufacturing CAD.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7b3be93ecf4a66d0220c516a2ea3dba2b6a1c4d5fd6fc69f74d82c9a4ae9d19c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "22ccc1be4242077d3ec7d075c15aee9cd287df62b194a7a933f9673c05606d99",
+  "model": {
+    "relative_path": "kicad_agents/display_model_opsco_sk6812minie.py",
+    "sha256": "9d94654379be64d6bd9beb9eb17f3c1970967b6d8ae8ea702bbd8ae68c0989b0",
+    "actual_bounds_mm": [
+      5.88,
+      2.8,
+      1.78
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 1336,
+    "source_header": "\"\"\"Display approximation of the OPSCO SK6812MINI-E package.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid OPSCO LED geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.008, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    # Drawing top view: chamfer at ground corner, four external leads.\n    body = cq.Workplane('XY').polyline([(-1.6,-1.4),(1.3,-1.4),(1.6,-1.1),\n                                        (1.6,1.4),(-1.6,1.4)]).close().extrude(1.78)\n    cavity = cq.Workplane('XY').circle(1.12).extrude(.72).translate((0,0,1.06))\n    add('ceramic', body.cut(cavity).val())\n    # Thin clear cover inside the cavity; inner chips are illustrative.\n    add('coating', cq.Workplane('XY').circle(1.115).extrude(.12).translate((0,0,1.64)).val())\n    for x in (-2.27, 2.27):\n        for y in (-.75, .75):\n            add('termination', cq.Workplane('XY').box(1.34,.68,.10).translate((x,y,.89)).val())\n    add('pin_indicator', cq.Workplane('XY').box(.42,.42,.08).translate((.35,0,1.10)).val())\n    return dict(groups), np.array([-2.94,-1.4,0.]), np.array([2.94,1.4,1.78]), {'drawing_based': 1}\n",
+    "generator_sha256": "9d94654379be64d6bd9beb9eb17f3c1970967b6d8ae8ea702bbd8ae68c0989b0",
+    "adapter_sha256": "18c388947312266f85eeab6f841969555bc1144044e45ee38d4f7962c2d83e39"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a2cec9d5963fde34ce23d7de65adce0b5663c899887b07630d84791b8723f37a"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 215.07,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.77,
+            0.7
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.5
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.06,
+            0.06,
+            0.06
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.85,
+            0.85,
+            0.82
+          ]
+        },
+        "roughness": 0.12,
+        "spec_trans": 0.8,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 5.88,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "76e60a84f827f9edbf9b98abc05ffde46ea221bd02b968135d237ac5100189ff",
+      "bytes": 108485
+    },
+    "preview.webp": {
+      "sha256": "596d815f8eee4897dc6a15367d68e99b932e21e4025bed4d5b77085455345074",
+      "bytes": 3086
+    }
+  }
+}

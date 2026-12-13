@@ -5,22 +5,23 @@
 Worldsemi WS2812B-Mini-V6 intelligent control RGB LED is an OOMP electronic led definition. It uses the 3535 package or form factor. The definition includes 4 documented pins.
 
 
-![Worldsemi WS2812B-Mini-V6 intelligent control RGB LED provisional KiCad model](data/intake_render/render.png)
+![Worldsemi WS2812B-Mini-V6 intelligent control RGB LED provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
 
 
 
 
 ## Drawing and model handoff
 
+- **appearance** — The exact-SKU LCSC reference photo shows a colourless optical window and no legible top code. The blue aperture in the studio and mat images comes from the provisional KiCad model.
 - **board evidence** — The audit identifies 83 references on 17 projects. Individual board footprints were not inspected here; some boards may use SK6812MINI variants with different pin mapping - see queue entry for Feather RP2040 comparison.
 - **dimensions** — The drawing labels one body direction 3.46 &#x00B1;0.5 mm and lens diameter 2.85 &#x00B1;0.03 mm. Height is 1.9 mm with +0/-0.1 mm tolerance. The other body direction is not dimensioned in the pictured view.
-- **model reference** — KiCad 9.0.0 LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm has pads at (-1.64, -0.89), (-1.64, 0.89), (1.64, 0.89), (1.64, -0.89) mm with 1.5 x 0.8 mm roundrect pads; its 3.28 mm horizontal centres and pad dimensions differ from the manufacturer's recommendation. Symbol LED:WS2812B has the same four-pin function mapping. Both WRL and STEP 3D models verified present (HTTP 200).
-- **open questions** — The other body direction is not dimensioned on datasheet page 2. Review the difference between KiCad's land pattern and the manufacturer's recommended 3.13 mm horizontal centres and 1.8 x 1.0 mm pads before design use. Whether the queue's target boards all use this Worldsemi V6 variant or a compatible replacement. The WS2812B-Mini-V6 and OPSCO SK6812MINI series share the same package outline but may differ in pin mapping, brightness binning, or data protocol timing. Quiescent current max 1 uA; operating voltage range +3.3 to +5.3 V per absolute max ratings.
+- **model reference** — The reflow footprint adapts KiCad LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm to the V1.3 drawing, retaining its pin positions by quadrant and its pin-3 orientation cue. Symbol LED:WS2812B matches all four pin functions. The KiCad STEP and fabrication outline remain provisional package illustrations.
+- **open questions** — The second body axis is unspecified in the mechanical drawing. The exact package marking and geometry still need verification. Each target board needs a variant check. The Feather RP2040's identified OPSCO SK6812MINI-B-012 uses a different pin map.
 - **orientation** — Pin configuration on page 2 shows VDD at pin 1 (left-top), DIN at pin 4 (right-top), VSS at pin 3 (right-bottom), DOUT at pin 2 (left-bottom). The recommended pad diagram numbers the same positions. The triangular cut corner is at the pin-3 position in the manufacturer view.
 - **package reference** — Worldsemi WS2812B-Mini-V6 datasheet V1.3, page 2 mechanical dimensions and pin configuration views.
-- **terminals** — Four SMD pads at package corners. Recommended pad size 1.80 x 1.00 mm. Pad centres 3.13 mm horizontally and 1.78 mm vertically. Pin 1 is top-left, pin 4 is top-right. Pins run clockwise from pin 1: VDD, DIN, VSS, DOUT.
+- **terminals** — Four SMD pads at package corners. The reflow footprint uses the recommended oval 1.80 x 1.00 mm lands on 3.13 mm horizontal and 1.78 mm vertical centres. The 3.50 x 3.50 mm nominal outline in that diagram is a board layout reference.
 
 
 [KiCad model availability, sources and placement](data/intake_assets.yaml)
@@ -147,6 +148,9 @@ Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3, 8 pages. Page 
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Intake contact sheet** | <img src="data/intake_contact_sheet.png" alt="Intake contact sheet" width="160"> | [PNG](data/intake_contact_sheet.png) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
+| **Mat** | <img src="data/intake_render/mat.png" alt="Mat" width="160"> | [PNG](data/intake_render/mat.png) |
+| **Mat manifest** | — | [JSON](data/intake_render/mat_manifest.json) |
+| **Mat preview** | <img src="data/intake_render/mat_preview.webp" alt="Mat preview" width="160"> | [WEBP](data/intake_render/mat_preview.webp) |
 | **Preview** | <img src="data/intake_render/preview.webp" alt="Preview" width="160"> | [WEBP](data/intake_render/preview.webp) |
 | **Render** | <img src="data/intake_render/render.png" alt="Render" width="160"> | [PNG](data/intake_render/render.png) |
 | **Scene** | — | [BLEND](data/intake_render/scene.blend) |

@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "nationstar_ncd0805r1",
+    "represented_manufacturer": "Foshan NationStar Optoelectronics",
+    "represented_mpn": "NCD0805R1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nationstar_ncd0805r1.py",
+      "sha256": "c715a0f5b4e7a30ed6806a8797c342938fc1abaed106561a6a3ae7668dd21216",
+      "source_url": "https://www.lcsc.com/product-detail/C84256.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        2.0,
+        1.2,
+        1.1
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_NATIONSTAR_NCD0805R1_REVIEW.md",
+        "sha256": "6eebe737a5fadb83cc0b60691a380b1b3d0abcd98629b437009089dec024914e",
+        "document": "NationStar NCD0805R1 specification, pages 1 and 2",
+        "source_record": "parts_source/electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1/working.yaml"
+      },
+      "appearance_status": "No printed code shown; the paired green corners mark the cathode."
+    },
+    "appearance_status": "Drawing-based 2.0 x 1.2 x 1.1 mm red-emitting LED, unpowered with clear raised lens and paired green cathode marks. Internal details and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "15ba2d3a0d753ebc06baf540e98571c04eb0fc9994a7d6e699fec30a58caa106",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "640225aa288c64a04a4d1d1c6ba82428bab0eab5a6e1fd970a8d5398d7ac5fa0",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nationstar_ncd0805r1.py",
+    "sha256": "c715a0f5b4e7a30ed6806a8797c342938fc1abaed106561a6a3ae7668dd21216",
+    "actual_bounds_mm": [
+      2.0,
+      1.2,
+      1.1
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 108,
+    "source_header": "\"\"\"Dimensioned display illustration of NationStar NCD0805R1.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid LED display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.003, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('ceramic', cq.Workplane('XY').box(1.2, 1.2, .6).translate((0, 0, .3)).val())\n    for x in (-.8, .8):\n        add('termination', cq.Workplane('XY').box(.4, 1.2, .6).translate((x, 0, .3)).val())\n    # The side elevation specifies 1.4 mm at the lens base, 1.2 mm at its top.\n    lens = (cq.Workplane('XY').workplane(offset=.6).rect(1.4, 1.2)\n            .workplane(offset=.5).rect(1.2, 1.2).loft(combine=True).val())\n    add('coating', lens)\n    # The size and exact print contour are illustrative; both marks are at K.\n    for y in (-.5, .5):\n        add('pin_indicator', cq.Workplane('XY').box(.16, .14, .002)\n            .translate((-.78, y, .601)).val())\n    vertices = np.asarray([vertex for group in groups.values() for vertex in group['vertices']])\n    lower, upper = vertices.min(axis=0), vertices.max(axis=0)\n    if not np.allclose(upper - lower, [2., 1.2, 1.1], atol=.003):\n        raise ValueError('LED display geometry has unexpected bounds')\n    return dict(groups), lower, upper, {'drawing_based': 1}\n",
+    "generator_sha256": "c715a0f5b4e7a30ed6806a8797c342938fc1abaed106561a6a3ae7668dd21216",
+    "adapter_sha256": "b96f2bedff37047e4d867e55bf5a5e66a476449c75bc622dd67161696624227a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6eebe737a5fadb83cc0b60691a380b1b3d0abcd98629b437009089dec024914e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 217.82,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.34,
+            0.025
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.78,
+            0.76
+          ]
+        },
+        "roughness": 0.19,
+        "spec_trans": 0.65,
+        "eta": 1.5
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "dc638c389e5f425d387698e8a3e875eb701b477f9c4c03ad97878c6ce4b23054",
+      "bytes": 123637
+    },
+    "preview.webp": {
+      "sha256": "24f5dcee292f7de013a0bf27d6a86451788aaf4fa2e50ee5575b5c7d2a59af28",
+      "bytes": 3942
+    }
+  }
+}

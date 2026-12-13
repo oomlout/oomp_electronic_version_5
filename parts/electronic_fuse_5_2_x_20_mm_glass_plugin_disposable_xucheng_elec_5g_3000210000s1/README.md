@@ -7,7 +7,9 @@ Fuse 5G.3000210000S1 5 2 X 20 MM GLASS PLUGIN is an OOMP electronic fuse definit
 
 
 
-![Fuse 5G.3000210000S1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png)
+![Fuse 5G.3000210000S1 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Transparent hollow glass fuse with visible alloy element and nickel-coloured caps, nominal 20 x 5.2 mm distributor dimensions. Source height 6.5 mm conflicts with the cylindrical diameter. Cap lengths, glass wall, wire size, finish and cap-mark placement are illustrative; logo and approval marks omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Manufacturer cap marking 5G3A 250V; typeface and placement illustrative; logo and approval marks omitted.
@@ -106,6 +108,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -140,6 +143,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_fuse_5_2_x_20_mm_glass_plugin_disposable_xucheng_elec_5g_3000210000s1.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

@@ -7,7 +7,9 @@ Fuse RUEF110 RADIAL 5 08 MM PITCH is an OOMP electronic fuse definition. It uses
 
 
 
-![Fuse RUEF110 RADIAL 5 08 MM PITCH studio render](data/display_render/render.png)
+![Fuse RUEF110 RADIAL 5 08 MM PITCH on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Drawing-inspired RUEF110 radial fuse displayed lying face-up, with 5.08 mm lead pitch. Manufacturer drawing provides maximum dimensions, not the exact nominal body size. Rounded rectangular body, yellow finish, lead shape and marking layout are illustrative; manufacturer logo and lot code omitted. Display illustration only; not manufacturing CAD or a footprint. Manufacturer code U110; omitted logo and lot code, ink, typeface and placement are illustrative.
@@ -106,6 +108,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -140,6 +143,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_fuse_radial_5_08_mm_pitch_resettable_littelfuse_ruef110.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
