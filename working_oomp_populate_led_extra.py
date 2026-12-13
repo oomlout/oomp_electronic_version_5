@@ -421,11 +421,11 @@ def main(**kwargs):
             "operating_temperature": "-30℃~+85℃",
             "polarized": True,
         }
-        part["dimensions_mm"] = {"length": 2.0, "width": 1.25, "height": 0.8}
+        part["dimensions_mm"] = {"length": 2.0, "width": 1.2, "height": 1.1}
         part["dimension_reference"] = {
             "document": "NCD0805R1 specification (own copy, C84256 provenance)",
             "pages": [2, 3],
-            "notes": "Package outline 2.0 x 1.25 x 0.8 mm per the specification drawing; polarity triangle/dot marks the cathode end. Pin convention follows the KiCad LED convention 1 = K / 2 = A as in the completed C2296 KENTO exemplar.",
+            "notes": "Page 2 shows a 2.0 x 1.2 mm base, 0.6 mm thick, with a 0.5 mm raised lens: approximately 1.1 mm total nominal height. Green marks indicate the cathode end. Pin convention follows the KiCad LED convention 1 = K / 2 = A.",
         }
         part["pins"] = {
             "pin_1": {"number": "1", "name": "K", "type": "passive"},
@@ -628,7 +628,7 @@ def main(**kwargs):
     current = "electronic_led_3528_red_clear_hubei_kento_elec_3528_r"
     if current in extras_dict:
         part = extras_dict[current]
-        part["package_name_manufacturer"] = "0805 (2012 metric, water clear)"
+        part["package_name_manufacturer"] = "3528 (3.5 x 2.8 mm, water clear)"
         part["datasheet_url"] = "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579710693219749888-C2305.pdf"
         part["electrical"] = {
             "led_color": "red (624nm)",
@@ -641,25 +641,25 @@ def main(**kwargs):
             "operating_temperature": "see live listing",
             "polarized": True,
         }
-        part["dimensions_mm"] = {"length": 2.0, "width": 1.25, "height": 0.8}
+        part["dimensions_mm"] = {"length": 3.5, "width": 2.8, "height": 1.88}
         part["dimension_reference"] = {
             "document": "3528R specification (own copy, C2305 provenance)",
-            "pages": [2, 3],
-            "notes": "Package outline 2.0 x 1.25 x 0.8 mm per the specification drawing; polarity triangle/dot marks the cathode end. Pin convention follows the KiCad LED convention 1 = K / 2 = A as in the completed C2296 KENTO exemplar.",
+            "pages": [2],
+            "notes": "The KT-3528 family drawing shows a nominal 3.5 x 2.8 x 1.88 mm package. Its corner mark indicates the cathode, numbered 2 in the manufacturer drawing; anode is 1. KiCad Device:LED uses the opposite pin numbering and requires a compatible remapped footprint.",
         }
         part["pins"] = {
-            "pin_1": {"number": "1", "name": "K", "type": "passive"},
-            "pin_2": {"number": "2", "name": "A", "type": "passive"},
+            "pin_1": {"number": "1", "name": "A", "type": "passive"},
+            "pin_2": {"number": "2", "name": "K", "type": "passive"},
         }
         part["kicad"] = {
             "symbol": "Device:LED",
-            "machine_solder": "LED_SMD:LED_0805_2012Metric",
-            "hand_solder": "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+            "machine_solder": None,
+            "hand_solder": None,
             "allow_project_fallback": False,
         }
         part["research_notes"] = [
             "The official JLC page lists Extended Hubei KENTO Elec 3528R (C2305): red (624nm) LED; identity and ratings observed live at intake 2026-09-29.",
-            "Family batch 2026-10-04: downloaded the 3528R specification into this part via the signed JLC OSS link; electrical values transcribed from the intake-observed listing, package outline from the specification drawing pages.",
+            "KT-3528 family specification page 2 checked: package dimensions and manufacturer pin numbers replace the incorrect 0805 data. Footprint selection remains unverified; KiCad symbol numbering differs from the manufacturer drawing.",
         ]
         part["file_copy"] = [
             {

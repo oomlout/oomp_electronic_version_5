@@ -2,15 +2,33 @@ category: diode
 category_name: Diode
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887196686831616-C2516.pdf
 dimension_reference:
-  document: ST BZX55C7V5 series specification (C2504 provenance)
-  notes: DO-35 axial glass body ~3.0 mm dia x 4.0 mm, 0.5 mm leads, 7.62 mm pitch
-    horizontal mount.
+  document: Semtech Electronics BZX55C, revision 01, 2013-09-02
+  notes: Illustrative 3.6 mm body length and 1.8 mm diameter within the 3.9 mm and
+    1.9 mm maxima; not measured or specified nominal dimensions. Straight leads extend
+    at least 27.5 mm each side.
   pages:
   - 1
+  - 2
 dimensions_mm:
-  height: 4.0
-  length: 3.0
+  height: 1.8
+  length: 3.6
   width: 1.8
+display_render:
+  description: Illustrative 3.6 x 1.8 mm glass body with 27.5 mm straight leads, within
+    drawing limits. Amber finish and internal appearance are illustrative; dimensions
+    are not measured values. Black part number, ST brand and cathode band follow the
+    drawing; typography and placement are illustrative.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: 'BZX55C7V5
+
+    ST'
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C2516.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2516
@@ -41,10 +59,10 @@ jlcpcb_selection:
     document: ST BZX55C7V5 series specification
     ratings:
     - 1
-  footprint_checked: true
+  footprint_checked: false
   official_url: https://jlcpcb.com/partdetail/ST_Semtech-BZX55C7V5/C2516
   pcba_min_qty_observed: null
-  pinout_checked: true
+  pinout_checked: false
   purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
@@ -69,9 +87,8 @@ jlcpcb_selection:
   tier: preferred_extended
   tier_label_observed: Extended
   verified_on: '2026-09-29'
-  visual_review: 'Family-inherited review 2026-10-05: DO-35 (SOD-27) THT axial template;
-    THT renders follow the package master like the completed axial/bridge exemplars;
-    differs only in value text.'
+  visual_review: Drawing specifies glass DO-35 and a black cathode band. Prior inherited
+    footprint review was not specific to this exact device.
 kicad:
   allow_project_fallback: false
   hand_solder: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal

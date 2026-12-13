@@ -104,7 +104,12 @@ def read_definition(path):
                     ("diodes_ds31735_sot23", "DMG3415U-7"),
                   }
                   and selections.get("machine_solder") == "Package_TO_SOT_SMD:SOT-23")
-        if not (kemet or kemet_0603 or diodes):
+        worldsemi = (part["kicad_land_pattern"] == "worldsemi_ws2812b_mini_v6"
+                     and path.parent.name == "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6"
+                     and part.get("part_number_manufacturer") == "WS2812B-Mini-V6"
+                     and selections.get("machine_solder") == "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm"
+                     and not selections.get("hand_solder"))
+        if not (kemet or kemet_0603 or diodes or worldsemi):
             raise ValueError("unsupported or inconsistent manufacturer land pattern")
     # Only explicitly verified masters may be selected for a YAML part.
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")

@@ -1,8 +1,30 @@
 category: diode
 category_name: Diode
+dimension_reference:
+  document: MDD SM4001PL–SM4007PL Rev 2025A4
+  notes: 'Midpoints of the drawing ranges: body length 2.50–3.00 mm, width 1.60–2.00
+    mm, height 0.90–1.35 mm; overall lead span 3.45–4.00 mm. Display values are midpoints,
+    not separately specified nominals.'
+  pages:
+  - 1
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 1.125
+  length: 2.75
+  width: 1.8
+display_render:
+  description: Drawing-based SOD-123FL model using midpoint body 2.75 x 1.8 x 1.125
+    mm, overall lead span 3.725 mm and terminal width 1.0 mm. Marking layout, edge
+    details and finish are illustrative; not manufacturing CAD. MDD specifies A7 and
+    illustrates a cathode stripe; typeface and placement are illustrative.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: A7
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C64898.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C64898
@@ -21,10 +43,10 @@ jlcpcb_selection:
     document: MDD SM4007PL specification
     ratings_package:
     - 1
-  footprint_checked: true
+  footprint_checked: false
   official_url: https://jlcpcb.com/partdetail/65968-SM4007PL/C64898
   pcba_min_qty_observed: null
-  pinout_checked: true
+  pinout_checked: false
   purchase_moq_observed: 1
   ratings:
     Current - Rectified: 1A
@@ -38,9 +60,8 @@ jlcpcb_selection:
   tier: basic
   tier_label_observed: Basic
   verified_on: '2026-09-24'
-  visual_review: 'Family-inherited review 2026-10-04: sod_123fl diode template identical
-    to completed exemplar renders of the same package (inspected post-build); this
-    part differs only in value text.'
+  visual_review: Prior inherited package review was not specific to this part; display
+    geometry reviewed from manufacturer drawing. No footprint assigned.
 kicad:
   hand_solder: ''
   machine_solder: ''

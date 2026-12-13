@@ -7,6 +7,13 @@ import copy
 
 ROOT = Path(__file__).resolve().parent
 
+# Stock-ranked package and white-emission examples recorded on 2026-12-09.
+# These examples use yellow encapsulant; they are not clear-lens matches.
+WHITE_TINT_LCSC_EXAMPLES = {
+    '0201': 'C52675959', '0402': 'C20613596', '0603': 'C965808',
+    '0805': 'C965818', '1206': 'C965828',
+}
+
 
 def unmarked_visual_recipe(recipe):
     """Keep every image-affecting field; remove only part identity/evidence."""
@@ -16,19 +23,31 @@ def unmarked_visual_recipe(recipe):
                                 ('led', 'unmarked_illustration'), ('chip_inductor', 'unmarked_illustration')}:
         raise ValueError('Only reviewed unmarked chip or LED illustrations can share this image')
     if family == 'led':
-        reviewed_packages = {'0201_metric_0603': ('0201', ('blue', 'green', 'red', 'white', 'yellow')),
+        generic = re.fullmatch(r'generic_smd_(0201|0402|0603|0805|1206)', str(recipe.get('package', '')))
+        if generic:
+            size = generic.group(1)
+            identity = re.fullmatch(r'generic (0201|0402|0603|0805|1206) (?:(blue|green|red|white|yellow) )?(clear|tint) LED',
+                                    str(recipe.get('represented_mpn', '')))
+            if (recipe.get('represented_manufacturer') != 'Unspecified' or not identity
+                    or identity.group(1) != size
+                    or recipe.get('unlit_lens_linear_rgb') !=
+                    ([.32, .32, .32] if identity.group(3) == 'tint' else [.78, .78, .76])
+                    or not recipe.get('model', {}).get('cathode_geometry_sha256')):
+                raise ValueError('Only reviewed generic LED packages and lens treatments can share this image')
+        else:
+            reviewed_packages = {'0201_metric_0603': ('0201', ('blue', 'green', 'red', 'white', 'yellow')),
                              '0402_metric_1005Metric': ('0402', ('green', 'red', 'white', 'yellow')),
                              '0603_metric_1608Metric': ('0603', ('blue', 'green', 'red', 'white', 'yellow')),
                              '0805_metric_2012Metric': ('0805', ('blue', 'green', 'red', 'white', 'yellow')),
                              '1206_metric_3216Metric': ('1206', ('blue', 'green', 'red', 'white', 'yellow'))}
-        specification = reviewed_packages.get(recipe.get('package'))
-        if not specification or recipe.get('represented_manufacturer') != 'Unspecified':
-            raise ValueError('Only reviewed unspecified-lens LED illustrations can share this image')
-        size, colours = specification
-        reviewed_leds = {f'generic {colour} {size} LED' for colour in colours}
-        reviewed_leds.add(f'generic {size} LED, emission colour unspecified')
-        if recipe.get('represented_mpn') not in reviewed_leds:
-            raise ValueError('Only reviewed unspecified-lens LED illustrations can share this image')
+            specification = reviewed_packages.get(recipe.get('package'))
+            if not specification or recipe.get('represented_manufacturer') != 'Unspecified':
+                raise ValueError('Only reviewed unspecified-lens LED illustrations can share this image')
+            size, colours = specification
+            reviewed_leds = {f'generic {colour} {size} LED' for colour in colours}
+            reviewed_leds.add(f'generic {size} LED, emission colour unspecified')
+            if recipe.get('represented_mpn') not in reviewed_leds:
+                raise ValueError('Only reviewed unspecified-lens LED illustrations can share this image')
     if family == 'chip_inductor':
         reviewed_inductors = {'CMI321609U2R2KT', 'CMI321609U4R7KT', 'CMI321609U5R6KT', 'CMI321609X100KT'}
         reviewed_generic = {'generic 0603 30 ohm', 'generic 0603 470 ohm', 'generic 0603 33 nano henry'}
@@ -65,6 +84,10 @@ def reused_image_valid(manifest, recipe, studio):
             or set(source.get('artifacts', {})) != {'render.png', 'preview.webp'}
             or source.get('artifacts') != manifest.get('artifacts')):
             return False
+        if recipe.get('package', '').startswith('generic_smd_'):
+            for key in ('adapter_sha256', 'material_adapter_sha256'):
+                if not source.get('model', {}).get(key) or source['model'][key] != manifest.get('model', {}).get(key):
+                    return False
         return all((path.parent / name).is_file() and hashlib.sha256((path.parent / name).read_bytes()).hexdigest() == details['sha256']
                    for name, details in source['artifacts'].items())
     except (KeyError, TypeError, ValueError, OSError):
@@ -187,6 +210,18 @@ def apply_extras(extras_dict, recipes_override=None):
         ):
             continue
         description = recipe['appearance_status'] + ' ' + recipe['marking']['appearance_status']
+        example = re.fullmatch(r'electronic_led_(0201|0402|0603|0805|1206)_white_tint', part_id)
+        if example and recipe.get('package') == 'generic_smd_' + example.group(1):
+            code = WHITE_TINT_LCSC_EXAMPLES[example.group(1)]
+            description += (f' [LCSC example with yellow encapsulant](https://www.lcsc.com/product-detail/{code}.html)'
+                            ' (stock-ranked search recorded 2026-12-09; actual generic parts vary).')
+        if part_id == 'electronic_led_0603_green_tint' and recipe.get('package') == 'generic_smd_0603':
+            description += (' [LCSC green-lens example](https://www.lcsc.com/product-detail/C7371905.html)'
+                            ' (candidate in a stock-ranked search recorded 2026-12-09; actual generic parts vary).')
+        if part_id == 'electronic_led_0603_clear' and recipe.get('package') == 'generic_smd_0603':
+            description += (' [LCSC example with a clear lens](https://www.lcsc.com/product-detail/C2286.html)'
+                            ' (red-emitting example from a stock-ranked search recorded 2026-12-09;'
+                            ' generic emission colours and construction vary).')
         if manifest.get('composite') and not manifest['marking']['text']:
             description += ' Unmarked image derived from a shared path-traced package material pass.'
         elif manifest.get('composite'):

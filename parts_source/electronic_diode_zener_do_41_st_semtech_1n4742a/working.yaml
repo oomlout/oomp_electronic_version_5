@@ -2,15 +2,32 @@ category: diode
 category_name: Diode
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887199751921664-C2545.pdf
 dimension_reference:
-  document: ST 1N4742A series specification (C2534 provenance)
-  notes: DO-41 axial molded body 5.2 x 2.7 mm, 10.16 mm pitch horizontal mount per
-    the KiCad master.
+  document: Semtech Electronics 1N4727A–1N4764A family specification
+  notes: Illustrative body 4.0 mm long and 2.6 mm diameter within the drawing's 4.2
+    mm length and 2.8 mm diameter maxima; not measured or specified nominal dimensions.
+    Straight leads extend at least 25.4 mm each side.
   pages:
   - 1
 dimensions_mm:
-  height: 4.0
-  length: 5.2
-  width: 2.7
+  height: 2.6
+  length: 4.0
+  width: 2.6
+display_render:
+  description: Illustrative 4.0 x 2.6 mm glass body with 25.4 mm straight leads, within
+    drawing limits. Amber finish and internal appearance are illustrative; dimensions
+    are not measured values. Black part number, ST brand and cathode band follow the
+    drawing; typography and placement are illustrative.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: '1N4742A
+
+    ST'
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C2545.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2545
@@ -41,10 +58,10 @@ jlcpcb_selection:
     document: ST 1N4742A series specification
     ratings:
     - 1
-  footprint_checked: true
+  footprint_checked: false
   official_url: https://jlcpcb.com/partdetail/ST_Semtech-1N4742A/C2545
   pcba_min_qty_observed: null
-  pinout_checked: true
+  pinout_checked: false
   purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
@@ -69,9 +86,8 @@ jlcpcb_selection:
   tier: preferred_extended
   tier_label_observed: Extended
   verified_on: '2026-09-29'
-  visual_review: 'Family-inherited review 2026-10-05: DO-41 (SOD-81) THT axial template;
-    THT renders follow the package master like the completed axial/bridge exemplars;
-    differs only in value text.'
+  visual_review: The family sheet specifies glass DO-41 with a black cathode band;
+    the inherited molded-body and footprint review was not specific to this device.
 kicad:
   allow_project_fallback: false
   hand_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal

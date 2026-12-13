@@ -319,7 +319,13 @@ def main(**kwargs):
         part["part_number_manufacturer"] = "BAT60A"
         part["part_number_lcsc"] = "C520634"
         part["product_url"] = "https://www.lcsc.com/product-detail/C520634.html"
-        part["dimensions_mm"] = {"length": 2.1, "width": 1.25}
+        part["dimensions_mm"] = {"length": 1.7, "width": 1.25, "height": 0.9}
+        part["datasheet_url"] = "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf"
+        part["dimension_reference"] = {
+            "document": "Infineon BAT60A datasheet, 2007-04-19",
+            "pages": [5],
+            "notes": "Nominal SOD323 body is 1.7 x 1.25 mm and 0.9 mm high; overall length including terminals is 2.5 mm. Cathode is pin 1.",
+        }
         part["pins"] = {
             "pin_1": {"number": "1", "name": "cathode", "type": "passive"},
             "pin_2": {"number": "2", "name": "anode", "type": "passive"},
@@ -3824,3 +3830,65 @@ def main(**kwargs):
 
     from working_oomp_populate_jlc import apply_reviewed_jlc_choices
     apply_reviewed_jlc_choices(extras_dict, family="diode")
+
+    for current in (
+        "electronic_diode_zener_do_35_st_semtech_bzx55c13",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c18",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c24",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c2v4",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c3v6",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c3v9",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c6v2",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c6v8",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c7v5",
+        "electronic_diode_zener_do_35_st_semtech_bzx55c9v1",
+    ):
+        if current not in extras_dict:
+            continue
+        part = extras_dict[current]
+        part["dimensions_mm"] = {"length": 3.6, "width": 1.8, "height": 1.8}
+        part["dimension_reference"] = {
+            "document": "Semtech Electronics BZX55C, revision 01, 2013-09-02",
+            "pages": [1, 2],
+            "notes": "Illustrative 3.6 mm body length and 1.8 mm diameter within the 3.9 mm and 1.9 mm maxima; not measured or specified nominal dimensions. Straight leads extend at least 27.5 mm each side.",
+        }
+        if isinstance(part.get("jlcpcb_selection"), dict):
+            part["jlcpcb_selection"]["footprint_checked"] = False
+            part["jlcpcb_selection"]["pinout_checked"] = False
+            part["jlcpcb_selection"]["visual_review"] = "Drawing specifies glass DO-35 and a black cathode band. Prior inherited footprint review was not specific to this exact device."
+
+    for current in (
+        "electronic_diode_zener_do_41_st_semtech_1n4731a",
+        "electronic_diode_zener_do_41_st_semtech_1n4732a",
+        "electronic_diode_zener_do_41_st_semtech_1n4735a",
+        "electronic_diode_zener_do_41_st_semtech_1n4742a",
+        "electronic_diode_zener_do_41_st_semtech_1n4752a",
+        "electronic_diode_zener_do_41_st_semtech_1n4753a",
+    ):
+        if current not in extras_dict:
+            continue
+        part = extras_dict[current]
+        part["dimensions_mm"] = {"length": 4.0, "width": 2.6, "height": 2.6}
+        part["dimension_reference"] = {
+            "document": "Semtech Electronics 1N4727A–1N4764A family specification",
+            "pages": [1],
+            "notes": "Illustrative body 4.0 mm long and 2.6 mm diameter within the drawing's 4.2 mm length and 2.8 mm diameter maxima; not measured or specified nominal dimensions. Straight leads extend at least 25.4 mm each side.",
+        }
+        if isinstance(part.get("jlcpcb_selection"), dict):
+            part["jlcpcb_selection"]["footprint_checked"] = False
+            part["jlcpcb_selection"]["pinout_checked"] = False
+            part["jlcpcb_selection"]["visual_review"] = "The family sheet specifies glass DO-41 with a black cathode band; the inherited molded-body and footprint review was not specific to this device."
+
+    current = "electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["dimensions_mm"] = {"length": 2.75, "width": 1.8, "height": 1.125}
+        part["dimension_reference"] = {
+            "document": "MDD SM4001PL–SM4007PL Rev 2025A4",
+            "pages": [1],
+            "notes": "Midpoints of the drawing ranges: body length 2.50–3.00 mm, width 1.60–2.00 mm, height 0.90–1.35 mm; overall lead span 3.45–4.00 mm. Display values are midpoints, not separately specified nominals.",
+        }
+        if isinstance(part.get("jlcpcb_selection"), dict):
+            part["jlcpcb_selection"]["footprint_checked"] = False
+            part["jlcpcb_selection"]["pinout_checked"] = False
+            part["jlcpcb_selection"]["visual_review"] = "Prior inherited package review was not specific to this part; display geometry reviewed from manufacturer drawing. No footprint assigned."

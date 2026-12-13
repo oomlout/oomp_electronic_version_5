@@ -3,16 +3,30 @@ category_name: LED
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8757972462891864064-C84256.pdf
 dimension_reference:
   document: NCD0805R1 specification (own copy, C84256 provenance)
-  notes: Package outline 2.0 x 1.25 x 0.8 mm per the specification drawing; polarity
-    triangle/dot marks the cathode end. Pin convention follows the KiCad LED convention
-    1 = K / 2 = A as in the completed C2296 KENTO exemplar.
+  notes: 'Page 2 shows a 2.0 x 1.2 mm base, 0.6 mm thick, with a 0.5 mm raised lens:
+    approximately 1.1 mm total nominal height. Green marks indicate the cathode end.
+    Pin convention follows the KiCad LED convention 1 = K / 2 = A.'
   pages:
   - 2
   - 3
 dimensions_mm:
-  height: 0.8
+  height: 1.1
   length: 2.0
-  width: 1.25
+  width: 1.2
+display_render:
+  description: Drawing-based 2.0 x 1.2 x 1.1 mm red-emitting LED, unpowered with clear
+    raised lens and paired green cathode marks. Internal details and exact terminal
+    contours are omitted; materials and simplified base are illustrative, not manufacturer
+    CAD. No printed code shown; the paired green corners mark the cathode.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: ''
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C84256.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C84256
