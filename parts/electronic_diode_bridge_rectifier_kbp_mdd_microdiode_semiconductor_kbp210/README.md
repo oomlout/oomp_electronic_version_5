@@ -7,7 +7,9 @@ Diode KBP210 KBP is an OOMP electronic diode definition. It uses the kbp package
 
 
 
-![Diode KBP210 KBP studio render](data/display_render/render.png)
+![Diode KBP210 KBP on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Procedural KBP body is 14.0 x 10.6 x 3.2 mm with 3.81 mm lead pitch and 13.2 mm projection. The bevel and lead details are illustrative. Source 10 x 5 mm dimensions appear to be placeholders and no footprint is selected. Display illustration only; not manufacturing CAD or a PCB footprint. Part identifier and +, ~, ~, - polarity labels follow the family drawing; typeface, exact placement, finish and production details are illustrative. No local PDF is stored for this entry; the KBP206 family PDF is the source.
@@ -90,6 +92,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -114,6 +117,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

@@ -167,6 +167,30 @@ def diodes_sot23_ds36196_land_pattern(master):
     return result
 
 
+def worldsemi_ws2812b_mini_v6_land_pattern(master):
+    """Apply Worldsemi V1.3 p. 2's oval lands to the matching four-pad master."""
+    result = copy.deepcopy(master)
+    pads = sx.children(result, 'pad')
+    master_x = {'1': -1.64, '2': -1.64, '3': 1.64, '4': 1.64}
+    master_y = {'1': -0.89, '2': 0.89, '3': 0.89, '4': -0.89}
+    if (len(pads) != 4 or {str(pad[1]) for pad in pads} != set(master_x)
+            or any(pad[2] != 'smd' or sx.child(pad, 'size') is None
+                   or tuple(map(float, (sx.child(pad, 'at') or [])[1:]))
+                   != (master_x[str(pad[1])], master_y[str(pad[1])]) for pad in pads)):
+        raise ValueError('Worldsemi V6 land pattern requires the reviewed four-pad orientation')
+    for pad in pads:
+        sx.child(pad, 'at')[1] = sx.Atom('-1.565' if master_x[str(pad[1])] < 0 else '1.565')
+        sx.child(pad, 'size')[1:3] = [sx.Atom('1.8'), sx.Atom('1')]
+        pad[3] = sx.Atom('oval')
+        pad[:] = [item for item in pad if sx.tag(item) != 'roundrect_rratio']
+    result[:] = [item for item in result if not (sx.tag(item) in ('fp_line', 'fp_rect')
+                 and sx.value(item, 'layer') == 'F.CrtYd')]
+    # Allow at least 0.25 mm around the lands and the stated body-axis maximum.
+    result.append(sx.parse('(fp_rect (start -2.72 -2.23) (end 2.72 2.23) '
+                           '(stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))'))
+    return result
+
+
 def symbol_signature(symbol):
     result = rename_symbol(symbol, 'comparison')
     # Placement fields, descriptive fields and footprint choices are instance
@@ -453,6 +477,8 @@ def build_part(part_directory, masters=None, candidates=None):
             source = kemet_0603_x5r_land_pattern(source)
         if variant == 'machine_solder' and part.get('kicad_land_pattern') in ('diodes_ds36196_sot23', 'diodes_ds35415_sot23', 'diodes_ds31735_sot23'):
             source = diodes_sot23_ds36196_land_pattern(source)
+        if variant == 'machine_solder' and part.get('kicad_land_pattern') == 'worldsemi_ws2812b_mini_v6':
+            source = worldsemi_ws2812b_mini_v6_land_pattern(source)
         footprint, mark_y = footprint_with_identity(source, part_id, mark, part.get('name_readable', part_id))
         filename = f'{variant}/{part_id}.kicad_mod'
         write_changed(output / filename, sx.document(footprint))
@@ -471,6 +497,7 @@ def build_part(part_directory, masters=None, candidates=None):
                 'diodes_ds36196_sot23': 'Diodes DS36196 Rev 8-2 p. 5, suggested SOT-23 layout',
                 'diodes_ds35415_sot23': 'Diodes DS35415 Rev 6-3 p. 6, suggested SOT-23 layout',
                 'diodes_ds31735_sot23': 'Diodes DS31735 Rev 14-3 p. 6, suggested SOT-23 layout',
+                'worldsemi_ws2812b_mini_v6': 'Worldsemi WS2812B-Mini-V6 V1.3 p. 2, recommended pad size and centres',
             }.get(part['kicad_land_pattern'], 'Unknown land pattern; review required')
     # A part may legitimately declare no hand-solder master (e.g. the array
     # footprints ship machine-only); two assets then already mean complete.

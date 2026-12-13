@@ -79,6 +79,21 @@ def validate(part_id, folder, queue=None):
                 adapter = Path(module.__file__).with_name('display_render_harwin_m20_detail_family.py')
                 batch_source = Path(module.__file__).with_name('display_render_harwin_m20_detail_batch.py')
                 check(geometry.get('batch_source_sha256') == digest(batch_source), 'Changed Harwin detail batch source')
+            elif (re.fullmatch(r'display_render_jst_ph_sm4_(?:[3-9]|1[0-6])p_queue', queue)
+                  and family == 'kicad_agents.display_render_jst_ph_sm4_family'):
+                adapter = Path(module.__file__).with_name('display_render_jst_ph_sm4_family.py')
+                legacy = 'a8c11522de6494d0de0b2bca5585cabfa78fa8d33e7b75e03035d9ceec9e51e1'
+                if re.fullmatch(r'display_render_jst_ph_sm4_[3-6]p_queue', queue) and geometry.get('adapter_sha256') == legacy:
+                    adapter = ROOT / 'source_file/display_render/renderer_versions' / (legacy + '.py')
+            elif (re.fullmatch(r'display_render_jst_ph_sm4_side_(?:[2-9]|1[0-4])p_queue', queue)
+                  and family == 'kicad_agents.display_render_jst_ph_sm4_side_family'):
+                adapter = Path(module.__file__).with_name('display_render_jst_ph_sm4_side_family.py')
+            elif (re.fullmatch(r'display_render_4ucon_1406_[4-8]p_queue', queue)
+                  and family == 'kicad_agents.display_render_4ucon_1406_family'):
+                adapter = Path(module.__file__).with_name('display_render_4ucon_1406_family.py')
+            elif (re.fullmatch(r'display_render_idc_box_header_(?:c340[56]|c566[15])_queue', queue)
+                  and family == 'kicad_agents.display_render_idc_box_header_family'):
+                adapter = Path(module.__file__).with_name('display_render_idc_box_header_family.py')
         if adapter.is_file() or 'adapter_sha256' in geometry:
             check(adapter.is_file() and geometry.get('adapter_sha256') == digest(adapter), 'Missing or changed model adapter')
         if 'queue_sha256' in geometry:

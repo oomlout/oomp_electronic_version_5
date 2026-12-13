@@ -206,6 +206,8 @@ reviewed unspecified-lens 0201, 0402, 0603, 0805 and 1206 variants are allowed. 
 generic pilot for a named manufacturer part without its own evidence. See
 `component_records/DISPLAY_RENDER_LED_OTHER_PACKAGE_INVENTORY.md` and the
 generic 0201/0402/0603/0805/1206 family evidence for the current boundaries.
+Use the [intake package convention](ASTRA_PART_INTAKE.md#generic-two-terminal-indicator-leds)
+for the cathode cue in generic two-terminal LED illustrations and intake review.
 
 For chip inductors, check the actual manufacturer and MPN in `working.yaml`:
 a generic-looking folder can contain a named part, and a named folder can have

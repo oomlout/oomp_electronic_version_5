@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_zener_do_35_st_semtech_bzx55c24",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "st_semtech_bzx55_glass",
+    "represented_manufacturer": "ST(Semtech)",
+    "represented_mpn": "BZX55C24",
+    "model": {
+      "relative_path": "kicad_agents/display_model_st_semtech_bzx55.py",
+      "sha256": "0d89294e2f210097fb9be99cced5af3b38d0cdf26db1db28c0f84abd3a0aad33",
+      "source_url": "https://www.lcsc.com/product-detail/C2528.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        58.6,
+        1.802,
+        1.8016
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "BZX55C24\nST",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 1.9,
+      "maximum_height_mm": 0.8,
+      "offset_x_mm": 0.3,
+      "physical_aspect": true,
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_ST_SEMTECH_BZX55_REVIEW.md",
+        "sha256": "40ad0db273c264a245c457b48dd2db13f5e813d943494e4e529dad4c62dd8bdd",
+        "document": "Semtech Electronics BZX55C family specification, pages 1\u20132",
+        "source_record": "parts_source/electronic_diode_zener_do_35_st_semtech_bzx55c24/working.yaml"
+      },
+      "appearance_status": "Black part number, ST brand and cathode band follow the drawing; typography and placement are illustrative."
+    },
+    "appearance_status": "Illustrative 3.6 x 1.8 mm glass body with 27.5 mm straight leads, within drawing limits. Amber finish and internal appearance are illustrative; dimensions are not measured values.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b4b3a00d79437e1b94fcebc2511660cb2161ec792f363e3d3517304becd5a629",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "3711c4db95de572e04ac32290ac3a88afed87fa5eab85d75cfb9568d372d77ef",
+  "model": {
+    "relative_path": "kicad_agents/display_model_st_semtech_bzx55.py",
+    "sha256": "0d89294e2f210097fb9be99cced5af3b38d0cdf26db1db28c0f84abd3a0aad33",
+    "actual_bounds_mm": [
+      58.6,
+      1.802,
+      1.8016437982456583
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 3148,
+    "source_header": "\"\"\"Illustrative untrimmed DO-35 glass envelope for Semtech BZX55C.\n\nDimensions are chosen within the family drawing's limits; they are not\nmeasurements of a particular diode. This model is for display, not PCB CAD.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid axial diode display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.01, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(vertex.toTuple() for vertex in vertices)\n            group['normals'].extend(face.normalAt(vertex).toTuple() for vertex in vertices)\n            group['triangles'].extend(tuple(offset + i for i in triangle) for triangle in triangles)\n\n    def cylinder(x, length, radius):\n        return cq.Workplane('YZ', origin=(x, 0, .9)).circle(radius).extrude(length).val()\n\n    # The drawing requires at least 27.5 mm of straight lead at either end.\n    add('coating', cylinder(-1.8, 3.6, .9))\n    add('termination', cylinder(-29.3, 27.5, .225))\n    add('termination', cylinder(1.8, 27.5, .225))\n    band = cylinder(-1.57, .28, .901).cut(cylinder(-1.571, .282, .899))\n    add('pin_indicator', band)\n    vertices = np.asarray([v for group in groups.values() for v in group['vertices']])\n    lower, upper = vertices.min(axis=0), vertices.max(axis=0)\n    if not np.allclose(upper - lower, [58.6, 1.802, 1.802], atol=.005):\n        raise ValueError('Unexpected BZX55C display envelope')\n    return dict(groups), lower, upper, {'drawing_based': 1}\n",
+    "generator_sha256": "0d89294e2f210097fb9be99cced5af3b38d0cdf26db1db28c0f84abd3a0aad33",
+    "adapter_sha256": "fc28dfce7c8c01c45e0d8cd7adbc321cb8fbeedbdd5b3c6083f16d474bb9d555"
+  },
+  "marking": {
+    "text": "BZX55C24\nST",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "40ad0db273c264a245c457b48dd2db13f5e813d943494e4e529dad4c62dd8bdd"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 178.35,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.012,
+            0.012
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.52,
+              0.22,
+              0.055
+            ]
+          },
+          "roughness": 0.2,
+          "spec_trans": 0.35,
+          "eta": 1.5
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.012,
+              0.012,
+              0.012
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.48
+        }
+      }
+    },
+    "normalized_unit_mm": 58.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "bd109894c5fdf169d2915d61df782b71c6193ac306696e76a79d9afa1adfd835",
+      "bytes": 69126
+    },
+    "preview.webp": {
+      "sha256": "fe0eee127f076c2485a8443f31f60917a5c906af411aa21a10db964dda89a0f4",
+      "bytes": 1774
+    }
+  }
+}

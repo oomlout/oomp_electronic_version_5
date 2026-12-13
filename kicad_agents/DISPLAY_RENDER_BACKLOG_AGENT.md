@@ -2,6 +2,12 @@
 
 ## Current catalogue priority
 
+First audit recent backfill mats for physical scale, starting with connectors
+and headers, and correct any failures. Follow and record the mandatory physical
+scale audit in the [runbook](DISPLAY_RENDER_TERRA_RUNBOOK.md#mandatory-physical-scale-audit).
+This correction applies to recent backfill renders, not products that already
+had a render before backfill. Resume the category order below after the audit.
+
 Complete the LED pass, then the diode pass, before resuming connectors. Group
 each pass by physical package. Add the measuring-mat main image to newly
 created renders and new intake parts. Use the [Terra goal](DISPLAY_RENDER_TERRA_PROMPT.md)

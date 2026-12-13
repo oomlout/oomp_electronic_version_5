@@ -7,7 +7,9 @@ Connector JST Ph S3B-PH-K-S is an OOMP electronic connector definition. It uses 
 
 
 
-![Connector JST Ph S3B-PH-K-S studio render](data/display_render/render.png)
+![Connector JST Ph S3B-PH-K-S on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 KiCad generic side-entry JST PH 3-position model with natural-white housing and tin-coloured contacts. Drawing body height is 4.8 mm; the model measures 4.85 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
@@ -106,6 +108,7 @@ Model credit: 2017 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -142,6 +145,7 @@ Model credit: 2017 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_3_pin_jst_s3b_ph_k_s.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

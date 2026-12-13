@@ -2,10 +2,21 @@
 
 `electronic_diode_schottky_sod_323_infineon_bat60a`
 
-Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 2.1 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
+Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 1.7 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
 
 
-![Diode BAT60A SOD-323 pinout](data/working_svg_square_pins.svg)
+
+
+![Diode BAT60A SOD-323 on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+KiCad SOD-323 illustration scaled to nominal 2.5 x 1.25 x 0.9 mm overall, with cathode stripe and white 3 code. The drawing gives a 1.7 x 1.25 mm nominal body. Scaled terminal proportions, moulding details, colours and finish are illustrative; not manufacturing CAD. Infineon specifies white/3 and a cathode stripe; typeface, placement and finish are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
 
 
 
@@ -18,7 +29,7 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 | OOMP ID | `electronic_diode_schottky_sod_323_infineon_bat60a` |
 | Type | Diode |
 | Package / style | sod 323 |
-| Nominal size | 2.1 &#x00D7; 1.25 mm |
+| Nominal size | 1.7 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
 
 
@@ -49,7 +60,8 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.1 mm |
+| Height | 0.9 mm |
+| Length | 1.7 mm |
 | Width | 1.25 mm |
 
 
@@ -77,6 +89,15 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 
 
 
+## Datasheet
+
+
+[Manufacturer drawing](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C520634.html)
+
+A local PDF has not been captured. The linked source is not an offline datasheet.
+
+
+
 
 ## Used in projects
 
@@ -89,6 +110,8 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -125,6 +148,8 @@ Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sod_323_infineon_bat60a.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

@@ -25,6 +25,92 @@ the separate project checkout, generate the whole catalogue, commit, or push.
 
 ### Mat delivery check
 
+#### Mandatory physical scale audit
+
+Before continuing the queue, review recently delivered backfill mat images,
+starting with connectors and headers, then other recent families. Existing
+products that already had renders before the backfill remain excluded; the
+user has specifically requested correction of wrong backfill mat renders.
+Track each audited ID, its source of dimensions, measurements, result, and
+any correction in the resumable ledger. Do not mark an unverified image as
+passing. Fix and republish failed backfill examples before resuming new work.
+
+Start with the [scale incident audit](component_records/DISPLAY_RENDER_MAT_SCALE_INCIDENT_AUDIT.md).
+Prioritize recent deliveries with parts that nearly fill the visible grid or
+approach the ruler or branding. Open every candidate at full size as well as
+catalogue thumbnail size.
+
+Use the approved tight crop for small packages, with the entire component and
+enough labelled grid visible to judge its size. The edges of the mat may extend
+outside the image. Check the 1 mm subdivisions and the physical 60 mm or 120 mm
+grid in the scene. In the image, verify the visible ruler on both axes and
+check that framing leaves clearance around the package. A tighter camera crop
+magnifies the part and grid together. Judge scale by the part-to-grid ratio.
+If the part and grid measure correctly but the framing is wrong, correct the
+camera. If the ruler measures incorrectly, repair the mat geometry or
+post-render scaling. If the model measures incorrectly, correct the model or
+its import transform using the part dimensions. Record the cause and correction
+in the audit ledger.
+
+For every new or corrected mat image, independently establish the physical
+dimensions from the part record, manufacturer drawing, or an appropriate
+documented family specification. Record the source and expected values in mm.
+Distinguish the housing from the total envelope including contacts, and identify
+which axes and features are being compared. For headers, check pitch, position
+count and overall housing length against the specification; nominal body length
+and pin-centre span are different measurements.
+
+Measure the final, placed model in the Blender scene after all import, unit,
+scale and orientation transforms. Check both horizontal dimensions and height
+against the independent source, allowing only its documented tolerances and
+explicitly recorded model simplifications. Verify that adjacent minor grid
+lines in that same scene are 1 mm apart. In the full-size PNG, measure a known
+feature against a labelled grid interval along the same axis. For the
+orthographic mat cameras, compare the lengths of these parallel image segments.
+Use a 10 mm ruler interval and several pin spacings where possible to reduce
+pixel rounding. For example, the distance from the first to last pin centre on
+an eight-position 2.54 mm header is 17.78 mm.
+Do not treat a model and a manifest agreeing with each other as independent
+proof of scale. A large camera frame or a larger physical mat must never
+change the model-to-grid scale. Do not shrink a model to fit the image. Use
+the extended mat when a placed footprint exceeds the standard 60 mm grid;
+connectors over 58 mm use it as well to leave clearance around raised
+housings. Inspect for overlap with the mat branding or ruler at any size.
+
+Record expected and measured values, grid spacing, evidence source, pass/fail,
+and reviewer in the ledger. If evidence is missing or a check fails, hold the
+part, identify whether the model, import transform or mat/grid is at fault,
+and correct the cause. Regenerate and inspect the full-size PNG and thumbnail,
+republish the exact affected backfill part, and verify its page and web main
+image. Preserve source assets and unrelated existing renders.
+
+For a repeatable measurement, prepare the exact package in a fresh scratch
+directory and run the Blender measurement script. Set `$id` to the exact part
+ID and `$scratch` to a new directory for that ID; do not point it at an existing
+part directory. Use the same CAD Python and Blender as the mat action:
+
+```powershell
+$scratch = "tmp/display_render/scale_audit/$id"
+New-Item -ItemType Directory -Force $scratch | Out-Null
+$cad = python -c "from kicad_agents.intake_render import cad_python; print(cad_python())"
+$blender = python -c "from kicad_agents.intake_render import blender_path; print(blender_path())"
+& $cad -m kicad_agents.mat_package "parts/$id" $scratch
+if ($LASTEXITCODE -ne 0) { throw "Package preparation failed" }
+$large = python -c "from kicad_agents.mat_render_action import needs_large_mat; from pathlib import Path; import sys; print(int(needs_large_mat(Path(sys.argv[1]))))" "parts/$id/data/display_render"
+$extra = @()
+if ($large -eq '1') { $extra = @('--large') }
+& $blender -b source_file/display_render/examples/oobb_mat_study/oobb_mat_study.blend --python-exit-code 1 -P kicad_agents/mat_scale_measure.py -- $scratch "parts/$id/data/display_render/manifest.json" @extra
+if ($LASTEXITCODE -ne 0) { throw "Scene measurement failed" }
+```
+
+Save the `MAT_SCALE_MEASUREMENT` output with the audit evidence. The script
+reconstructs the package import and orientation and checks the scene grid;
+it does not independently establish the part's correct dimensions or validate
+an already rendered image. It reports both the overall envelope and bounds for
+each material role; a role can contain multiple features, so do not assume it
+isolates the housing or pins without inspecting the geometry. Compare its bounds to source evidence, inspect the
+final image, and investigate if the rendering setup or script has changed.
+
 For a newly created backfill render, start from its validated studio bundle.
 Build the mat and refresh that part's catalogue page
 with normal repository Python from the checkout root. In PowerShell, set
@@ -38,7 +124,10 @@ Open `parts/<id>/data/display_render/mat.png` and `mat_preview.webp`. Compare
 the body, lens or band, contacts and ink with the reviewed studio close-up.
 Check that the complete package fits in the frame, the millimetre grid gives
 the correct scale for the documented dimensions, and the thumbnail shows the
-part on that grid. Lay radial LEDs on their sides. Use the approved scene and its size-dependent camera framing.
+part on that grid. Lay radial LEDs on their sides. Use the approved scene and
+its size-dependent camera framing. Small bridge rectifiers and 2.54 mm
+right-angle headers use the tighter crop that shows the package and ruler.
+Use the 120 mm grid when a long housing needs the extended mat for clearance.
 After visual review, refresh the metadata, README and web manifest.
 
 ```powershell

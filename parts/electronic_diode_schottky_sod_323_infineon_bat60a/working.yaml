@@ -30,10 +30,33 @@ bip_39_full_space: weekend also captain survey cup science vendor recipe visit w
 bip_39_full_underscore: weekend_also_captain_survey_cup_science_vendor_recipe_visit_weekend_arm_sport
 category: diode
 category_name: Diode
+datasheet_url: https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf
+dimension_reference:
+  document: Infineon BAT60A datasheet, 2007-04-19
+  notes: Nominal SOD323 body is 1.7 x 1.25 mm and 0.9 mm high; overall length including
+    terminals is 2.5 mm. Cathode is pin 1.
+  pages:
+  - 5
 dimensions_mm:
-  length: 2.1
+  height: 0.9
+  length: 1.7
   width: 1.25
 directory: parts/electronic_diode_schottky_sod_323_infineon_bat60a
+display_render:
+  description: KiCad SOD-323 illustration scaled to nominal 2.5 x 1.25 x 0.9 mm overall,
+    with cathode stripe and white 3 code. The drawing gives a 1.7 x 1.25 mm nominal
+    body. Scaled terminal proportions, moulding details, colours and finish are illustrative;
+    not manufacturing CAD. Infineon specifies white/3 and a cathode stripe; typeface,
+    placement and finish are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: '3'
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C520634
@@ -84,6 +107,15 @@ name_upper: ELECTRONIC DIODE SCHOTTKY SOD 323 INFINEON BAT60A
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -92,7 +124,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -182,7 +214,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -196,7 +228,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: data/kicad/contact_sheet.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -204,10 +236,33 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: diode
       category_name: Diode
+      datasheet_url: https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf
+      dimension_reference:
+        document: Infineon BAT60A datasheet, 2007-04-19
+        notes: Nominal SOD323 body is 1.7 x 1.25 mm and 0.9 mm high; overall length
+          including terminals is 2.5 mm. Cathode is pin 1.
+        pages:
+        - 5
       dimensions_mm:
-        length: 2.1
+        height: 0.9
+        length: 1.7
         width: 1.25
       directory: parts\electronic_diode_schottky_sod_323_infineon_bat60a
+      display_render:
+        description: KiCad SOD-323 illustration scaled to nominal 2.5 x 1.25 x 0.9
+          mm overall, with cathode stripe and white 3 code. The drawing gives a 1.7
+          x 1.25 mm nominal body. Scaled terminal proportions, moulding details, colours
+          and finish are illustrative; not manufacturing CAD. Infineon specifies white/3
+          and a cathode stripe; typeface, placement and finish are illustrative.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: '3'
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: 2025 KiCAD
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C520634
@@ -239,6 +294,15 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -247,7 +311,7 @@ oomlout_ai_roboclick_4:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -338,7 +402,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -451,12 +515,12 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sod 323
         - title: Nominal size
-          value: 2.1 × 1.25 mm
+          value: 1.7 × 1.25 mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_323_infineon_bat60a
         summary: Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses
-          the sod 323 package or form factor. Its nominal drawing size is 2.1 × 1.25
+          the sod 323 package or form factor. Its nominal drawing size is 1.7 × 1.25
           mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
@@ -660,7 +724,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -686,7 +750,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -799,12 +863,12 @@ part_page:
   - title: Package / style
     value: sod 323
   - title: Nominal size
-    value: 2.1 × 1.25 mm
+    value: 1.7 × 1.25 mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_323_infineon_bat60a
   summary: Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the
-    sod 323 package or form factor. Its nominal drawing size is 2.1 × 1.25 mm. The
+    sod 323 package or form factor. Its nominal drawing size is 1.7 × 1.25 mm. The
     definition includes 2 documented pins.
   taxonomy:
   - level: 1

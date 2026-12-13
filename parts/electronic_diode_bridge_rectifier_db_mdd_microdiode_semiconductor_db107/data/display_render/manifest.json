@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_bridge_rectifier_db_mdd_microdiode_semiconductor_db107",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "mdd_db",
+    "represented_manufacturer": "MDD(Microdiode Semiconductor)",
+    "represented_mpn": "DB107",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mdd_db107.py",
+      "sha256": "bb341d60b59de10f4d082fb8afa9322a812732e963bc1b6ba85ad97ae630edc1",
+      "source_url": "https://www.lcsc.com/product-detail/C2492.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        8.305,
+        8.25,
+        7.0515
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MDD\nDB107",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 3.8,
+      "maximum_height_mm": 1.3,
+      "physical_aspect": true,
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_MDD_DB107_THT_REVIEW.md",
+        "sha256": "e4bb54527325c9d0a1083fefd7afa9f9c47b6f9513a210459b905e982bcf9b08",
+        "document": "MDD DB101\u2013DB107 specification, page 1",
+        "source_record": "parts_source/electronic_diode_bridge_rectifier_db_mdd_microdiode_semiconductor_db107/working.yaml"
+      },
+      "appearance_status": "MDD specifies the marking and depicts +, \u2212 and AC symbols; print style and layout are illustrative."
+    },
+    "appearance_status": "Drawing-based DB body 8.305 x 6.35 x 2.8 mm, 8.25 mm terminal span and 5.1 mm pin pitch, chosen at drawing midpoints. Lead profiles, colour, markings and finish are illustrative; not manufacturing CAD. The catalogue 10 x 5 mm dimensions are placeholders and the footprint is unverified.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1f1f03bcc8c5ebd38f198b49a9b6d3ddede69613a269e00f8c2b2b8e5d93334c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "c3906bb457119381a1c479bb655fb8fb3439db68384354adc4bdca937214c72c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mdd_db107.py",
+    "sha256": "bb341d60b59de10f4d082fb8afa9322a812732e963bc1b6ba85ad97ae630edc1",
+    "actual_bounds_mm": [
+      8.305,
+      8.24990907169423,
+      7.051500000000001
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 2680,
+    "source_header": "\"\"\"MDD DB107 four-lead bridge; approximate display geometry in mm.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid DB107 display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.01, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(vertex.toTuple() for vertex in vertices)\n            group['normals'].extend(face.normalAt(vertex).toTuple() for vertex in vertices)\n            group['triangles'].extend(tuple(offset + i for i in triangle) for triangle in triangles)\n\n    add('coating', cq.Workplane('XY').box(8.305, 6.35, 2.8)\n        .translate((0, 0, 5.65)).val())\n    # Pins exit opposite edges. A short illustrative shoulder joins each pin\n    # to the body; lead length is measured down from the body underside.\n    for x in (-2.55, 2.55):\n        for sign in (-1, 1):\n            y = sign * 3.895\n            pin = cq.Workplane('XY').center(x, y).circle(.23).extrude(4.50).val()\n            add('termination', pin)\n            shoulder = (cq.Workplane('XY').box(.46, .95, .46)\n                        .translate((x, sign * 3.54, 4.34)).val())\n            add('termination', shoulder)\n\n    def ink_bar(x, y, length, width, angle=0):\n        bar = cq.Workplane('XY').box(length, width, .002).val()\n        bar = bar.rotate((0, 0, 0), (0, 0, 1), angle).translate((x, y, 7.0505))\n        add('pin_indicator', bar)\n\n    ink_bar(-2.55, 2.10, .58, .10)\n    ink_bar(2.55, 2.10, .58, .10)\n    ink_bar(2.55, 2.10, .58, .10, 90)\n    for x in (-2.55, 2.55):\n        for dx, dy, angle in ((-.22, -.035, 28), (0, .035, -28), (.22, -.035, 28)):\n            ink_bar(x + dx, -2.10 + dy, .27, .10, angle)\n\n    vertices = np.asarray([v for group in groups.values() for v in group['vertices']])\n    lower, upper = vertices.min(axis=0), vertices.max(axis=0)\n    if not np.allclose(upper - lower, [8.305, 8.25, 7.0515], atol=.001):\n        raise ValueError('Unexpected DB107 display envelope')\n    return dict(groups), lower, upper, {'drawing_based': 1}\n",
+    "generator_sha256": "bb341d60b59de10f4d082fb8afa9322a812732e963bc1b6ba85ad97ae630edc1",
+    "adapter_sha256": "6e88d2e1b5002a0b872955aeb0f7b15c022990b2d6a65aea32fb72b3744abfe6"
+  },
+  "marking": {
+    "text": "MDD\nDB107",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e4bb54527325c9d0a1083fefd7afa9f9c47b6f9513a210459b905e982bcf9b08"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 223.19,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 8.305,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f3a6e5fafdcfc8fddbe2e3827610c428d79a5d9146b8d74875e23d0e06e2e0eb",
+      "bytes": 179251
+    },
+    "preview.webp": {
+      "sha256": "80840a076809228cf6fa75342ed9d2ea79507986e26de75bd89f902f5dc8ef98",
+      "bytes": 5422
+    }
+  }
+}

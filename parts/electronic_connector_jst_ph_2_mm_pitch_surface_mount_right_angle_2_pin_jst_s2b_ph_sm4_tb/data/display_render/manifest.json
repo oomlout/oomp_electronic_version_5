@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_2_pin_jst_s2b_ph_sm4_tb",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "jst_ph_sm4_side_2p",
+    "represented_manufacturer": "JST",
+    "represented_mpn": "S2B-PH-SM4-TB",
+    "model": {
+      "relative_path": "kicad_agents/display_model_jst_ph_sm4_side.py",
+      "sha256": "a0ffce499b9d5a2d3a54d7c0292c9063b339f9c21ecbc868b35cfb2c735eded1",
+      "source_url": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_ph_sm4_side.py",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "expected_bounds_mm": [
+        7.9,
+        8.6,
+        5.5
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_JST_PH_SMT_SIDE_ENTRY_RESEARCH.md",
+        "sha256": "873d61410301f836fae4a43495f5b7979a5df3e60c38d65f0ae97fef26dc8d86",
+        "document": "JST PH SMT drawing page 4 and KiCad footprint",
+        "source_record": "parts_source/electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_2_pin_jst_s2b_ph_sm4_tb/working.yaml"
+      },
+      "appearance_status": "Moulded recess above circuit one on the mating face."
+    },
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    },
+    "appearance_status": "Procedural JST PH 2-position side-entry SMT illustration with ivory housing and tin-coloured contacts. Overall size, pitch, reinforcement locations and circuit-one indication follow the drawing and KiCad footprint. Internal, terminal and latch details are illustrative."
+  },
+  "input_fingerprint": "53d6466462a3e4c036f2a3b2c49252d40d44df1eb14814fee968a337f0bafcad",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "7b04e7a7622ca4e64e7c890efb83aad53ab6796717bbd648ec4edd08cebb7bb3",
+  "model": {
+    "relative_path": "kicad_agents/display_model_jst_ph_sm4_side.py",
+    "sha256": "a0ffce499b9d5a2d3a54d7c0292c9063b339f9c21ecbc868b35cfb2c735eded1",
+    "actual_bounds_mm": [
+      7.9,
+      8.600000000000001,
+      5.5
+    ],
+    "source_face_colours": {
+      "procedural": 1
+    },
+    "triangle_count": 172,
+    "source_header": "\"\"\"Drawing-based JST PH SM4 side-entry display geometry.\n\nThe envelope, signal pitch, anchor locations and circuit-one recess follow the\nJST drawing and KiCad footprint. Interior and terminal details are illustrative.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build(positions):\n    import cadquery as cq\n    import numpy as np\n\n    if positions not in range(2, 15):\n        raise ValueError('JST PH SM4 side-entry supports 2 to 14 catalogue positions')\n    pitch = 2.0\n    span = pitch * (positions - 1)\n    width = 2 * positions + 3.9\n    # The mating face is at negative Y and the rear solder feet point along Y.\n    profile = [(-4.4, 0), (1.6, 0), (1.6, 2.9), (.55, 3.65),\n               (.55, 5.5), (-4.4, 5.5)]\n    housing = cq.Workplane('YZ').polyline(profile).close().extrude(width / 2, both=True)\n\n    def box(x0, x1, y0, y1, z0, z1):\n        return cq.Workplane('XY').box(x1 - x0, y1 - y0, z1 - z0).translate(\n            ((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2))\n\n    housing = housing.cut(box(-span / 2 - .85, span / 2 + .85, -4.41, -.2, .8, 4.65))\n    pin_one_x = -span / 2\n    housing = housing.cut(box(pin_one_x - .34, pin_one_x + .34, -4.41, -3.6, 5.25, 5.51))\n    for index in range(positions - 1):\n        x = pin_one_x + 1 + index * pitch\n        housing = housing.union(box(x - .16, x + .16, -3.8, -.2, .8, 3.95))\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, workplane):\n        group = groups[role]\n        for face in workplane.faces().vals():\n            vertices, triangles = face.tessellate(.01, .1)\n            offset = len(group['vertices'])\n            group['vertices'].extend(vertex.toTuple() for vertex in vertices)\n            group['normals'].extend(face.normalAt(vertex).toTuple() for vertex in vertices)\n            group['triangles'].extend(tuple(offset + index for index in triangle) for triangle in triangles)\n\n    for side in (-1, 1):\n        x = side * (span / 2 + 2.35)\n        anchor = box(x - .53, x + .53, -4.14, -1.66, 0, .26)\n        housing = housing.cut(anchor)\n        add('termination', anchor)\n    add('coating', housing)\n\n    for index in range(positions):\n        x = pin_one_x + pitch * index\n        post = box(x - .225, x + .225, -3.5, .55, 2.25, 2.70)\n        foot = box(x - .30, x + .30, 1.58, 4.2, 0, .18)\n        add('termination', post)\n        add('termination', foot)\n\n    vertices = np.asarray([vertex for group in groups.values() for vertex in group['vertices']])\n    return dict(groups), vertices.min(axis=0), vertices.max(axis=0), {'procedural': 1}\n",
+    "generator_sha256": "a0ffce499b9d5a2d3a54d7c0292c9063b339f9c21ecbc868b35cfb2c735eded1",
+    "adapter_sha256": "ed781528636636a29337d1f276097ff9bbe77233e71ddc5bfdcab300105758ef",
+    "queue_sha256": "53044b0cdfe9493496d803f868c5071ebdf8726180845d31cfb0fdecf940f875",
+    "material_note": "Ivory housing and tin-coloured contacts follow the family drawing."
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "873d61410301f836fae4a43495f5b7979a5df3e60c38d65f0ae97fef26dc8d86"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 525.28,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.48,
+              0.47,
+              0.4
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 8.600000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "9963284f5ed2b39e84a95db742aaf8b140165d4610f47020516b012dd77ef3cd",
+      "bytes": 145227
+    },
+    "preview.webp": {
+      "sha256": "2c267c01d94da277e262bc041742fbcfe10d8bef063de632c3166e14db688703",
+      "bytes": 3432
+    }
+  }
+}

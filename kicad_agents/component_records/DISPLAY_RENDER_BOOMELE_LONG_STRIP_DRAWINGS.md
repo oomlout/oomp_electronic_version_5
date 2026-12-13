@@ -1,0 +1,18 @@
+# BOOMELE long through-hole header drawings
+
+The dimensions below come from the local supplier PDFs. Each PDF is in the source directory of the listed catalogue part. The product links identify the selected supplier variant. The drawings for C3408, C3411, C3412 and C2333 specify an unmarked black insulator and gold-plated brass pins. The catalogue renders use an illustrative surface finish.
+
+| LCSC | Catalogue ID | Drawing and dimensions in mm | PDF SHA-256 |
+| --- | --- | --- | --- |
+| [C3408](https://www.lcsc.com/product-detail/C3408.html) | `electronic_connector_header_1_27_mm_pitch_through_hole_50_pin` | `PZ1.27-1xNA-1.5MM`, page 1. One row of 50, 1.27 pitch, 63.50 × 2.35 × 1.50 housing, 0.40 square pin, 3.70 ± 0.20 mating post and 2.00 ± 0.20 tail. | `bbb833c6d58a29469508496232d66c256f3a17318e71ec0074ee9e7d15aacdbe` |
+| [C3411](https://www.lcsc.com/product-detail/C3411.html) | `electronic_connector_header_2_mm_pitch_through_hole_40_pin` | `PZ2.0-1xNA-L8.7MM`, page 1. One row of 40, 2.00 pitch, 80.00 × 2.00 × 2.00 housing, 0.50 square pin, 4.00 ± 0.20 mating post and 2.70 ± 0.20 tail. | `efee925e758156411ef3706297bbfa4c58ad5177cb1ccc2b01ac653a9c686417` |
+| [C3412](https://www.lcsc.com/product-detail/C3412.html) | `electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin` | `PZ2.0-2xNA-L8.7MM`, page 1. Two rows of 40, 2.00 pin and row pitch, 80.00 × 4.00 × 2.00 housing, 0.50 square pin, 4.00 ± 0.20 mating post and 2.70 ± 0.20 tail. | `68e7158c61f67af55054c1e267acb71739ee22ad8eb88f43f16b217d69d3147b` |
+| [C2333](https://www.lcsc.com/product-detail/C2333.html) | `electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin` | `PZ2.54-2xNA-11.4MM`, page 1. Two rows of 40, 2.54 pin and row pitch, 101.60 × 5.00 ± 0.10 × 2.54 housing, 0.64 square pin, 6.00 ± 0.20 mating post and 3.00 ± 0.20 tail. | `3f5333e8ca90f7b8a1e08c3be979d670ba16cb48a61cf163aab36c0f02a91eaa` |
+| [C7243](https://www.lcsc.com/product-detail/C7243.html) | `electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale` | `PY2.0-1xNA-4.3MM`, page 1. One row of 40 female contacts, 2.00 pitch, 80.00 × 2.40 × 4.30 housing, 0.50 × 0.20 solder tail projecting 2.80 mm. | `6b815c7dac908dfaaff7d3af9cb4cc7bd800b61fafc32e060eff065bb69744d5` |
+| [C3407](https://www.lcsc.com/product-detail/C3407.html) | `electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin` | BOOMELE `Du Pont2.0-2xnAW`, page 1. Two rows of 40, 2.00 pitch and row spacing, 80.00 × 4.00 × 2.00 housing shown with 0.50 square bent pins. Confirm the bent profile and body placement separately from the straight part. | `1200324fb545564b86209c170710e28c2a720788f124ea8e36dfed11a33e80ed` |
+
+The KiCad straight male 2.00 mm models have 2.80 mm tails within both 2.70 ± 0.20 mm drawing ranges. Their measured overall bounds are 2.00 × 80.00 × 8.80 mm for `PinHeader_1x40_P2.00mm_Vertical.step` and 4.00 × 80.00 × 8.80 mm for `PinHeader_2x40_P2.00mm_Vertical.step`. The 5.08 × 101.60 × 11.54 mm KiCad `PinHeader_2x40_P2.54mm_Vertical.step` housing width is within the 5.00 ± 0.10 mm drawing range. These are dimensionally checked display approximations.
+
+Use the extended mat and measure the long body edge and a parallel ruler interval. The 1 mm grid stays fixed at the model's millimetre scale.
+
+The local C3409 BOOMELE `Du Pont1.27` family PDF shows a 2×40 male header, with no 2×50 drawing. The local C7242 `Du Pont2.0` family PDF shows two female styles with different body dimensions and provides no exact 2×40 female size row. Confirm the exact styles before selecting models for those two items.

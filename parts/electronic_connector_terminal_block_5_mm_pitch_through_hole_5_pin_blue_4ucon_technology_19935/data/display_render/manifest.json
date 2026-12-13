@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_blue_4ucon_technology_19935",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "4ucon_1406_5p",
+    "represented_manufacturer": "4UCON Technology",
+    "represented_mpn": "19935",
+    "model": {
+      "relative_path": "kicad_agents/display_model_4ucon_1406.py",
+      "sha256": "321b8220a4322134f2f5e406cbd7102563cb387fdfb10dc08ea7c84ddaf0d805",
+      "source_url": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_4ucon_1406.py",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "expected_bounds_mm": [
+        26.0,
+        7.6,
+        13.5
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_4UCON_1406_RESEARCH.md",
+        "sha256": "5992f5e20966c5bf168659a1e66b0a08cc15c27ad8c17d1f72385201017be8b1",
+        "document": "4UCON series 1406 drawing 19935",
+        "source_record": "parts_source/electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_blue_4ucon_technology_19935/working.yaml"
+      },
+      "appearance_status": "The reviewed manufacturer drawing provides no case text or logo."
+    },
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    },
+    "appearance_status": "Drawing-based display illustration of the blue 4UCON 1406 screw terminal. Housing width, depth, height, wire openings, pin pitch and lead projection follow the drawing. Internal parts, mould details, screw finish and blue shade are illustrative."
+  },
+  "input_fingerprint": "6dabbce63d04286783c7077e04014c03ab376c72994f18c2d6c35a70d1c8fedd",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "8b900b19b9a83fdb1546debd7ccf453d857c1394a2bcd953b6af59ff675c4c00",
+  "model": {
+    "relative_path": "kicad_agents/display_model_4ucon_1406.py",
+    "sha256": "321b8220a4322134f2f5e406cbd7102563cb387fdfb10dc08ea7c84ddaf0d805",
+    "actual_bounds_mm": [
+      26.0,
+      7.6,
+      13.5
+    ],
+    "source_face_colours": {
+      "procedural": 1
+    },
+    "triangle_count": 11656,
+    "source_header": "\"\"\"Drawing-based 4UCON 1406 screw terminal display geometry.\n\nThe envelope, pitch, lead projection and wire-entry diameter follow the 4UCON\ndrawing. The mould details, screw heads and wire protectors are illustrative.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build(positions):\n    import cadquery as cq\n    import numpy as np\n\n    if positions not in range(4, 9):\n        raise ValueError('4UCON 1406 supports the reviewed 4\u20138 position drawings')\n\n    pitch = 5.0\n    half_width = positions * pitch / 2\n    start = -(positions - 1) * pitch / 2\n    profile = [(-3.8, 0), (3.8, 0), (3.8, 8.1), (2.7, 10.0),\n               (-2.65, 10.0), (-3.8, 7.75)]\n    body = cq.Workplane('YZ').polyline(profile).close().extrude(half_width, both=True)\n\n    def box(dx, dy, dz, x, y, z):\n        return cq.Workplane('XY').box(dx, dy, dz).translate((x, y, z))\n\n    body = body.union(box(.55, 1.05, 1.35, -half_width - .225, 2.45, 4.1))\n    body = body.union(box(.55, 1.05, 1.35, half_width + .225, -2.45, 4.1))\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, workplane):\n        group = groups[role]\n        for solid in workplane.solids().vals():\n            if not solid.isValid():\n                raise ValueError('Invalid 4UCON terminal-block solid')\n            for face in solid.Faces():\n                vertices, triangles = face.tessellate(.035, .09)\n                offset = len(group['vertices'])\n                group['vertices'].extend(vertex.toTuple() for vertex in vertices)\n                group['normals'].extend(face.normalAt(vertex).toTuple() for vertex in vertices)\n                group['triangles'].extend(tuple(offset + index for index in triangle) for triangle in triangles)\n\n    for index in range(positions):\n        x = start + pitch * index\n        screw_opening = cq.Workplane('XY').center(x, .15).circle(1.8).extrude(2.35).translate((0, 0, 7.7))\n        wire_opening = cq.Workplane('XZ').center(x, 3.55).circle(1.5).extrude(3.9)\n        rim = box(3.65, .45, 4.8, x, -3.77, 3.6)\n        body = body.cut(screw_opening).cut(rim).cut(wire_opening)\n        if index < positions - 1:\n            body = body.cut(box(.28, 3.55, .2, x + pitch / 2, .15, 10))\n\n        screw = cq.Workplane('XY').center(x, .15).circle(1.47).extrude(.58).translate((0, 0, 8.45))\n        screw = screw.cut(box(2.31, .48, .33, x, .15, 9.0)).cut(box(.48, 2.31, .33, x, .15, 9.0))\n        pin = cq.Workplane('XY').center(x, -.4).circle(.5).extrude(-3.5)\n        protector = box(2.72, .28, .44, x, -1.6, 4.08)\n        add('termination', screw)\n        add('termination', pin)\n        add('termination', protector)\n\n    add('coating', body)\n    vertices = np.asarray([vertex for group in groups.values() for vertex in group['vertices']])\n    return dict(groups), vertices.min(axis=0), vertices.max(axis=0), {'procedural': 1}\n",
+    "generator_sha256": "321b8220a4322134f2f5e406cbd7102563cb387fdfb10dc08ea7c84ddaf0d805",
+    "adapter_sha256": "1b6ae450cdecf62f6a1602d563fd14c6ca0c8d6f23637372c392b65f7d443817",
+    "queue_sha256": "c007c6621dd7f1de01b1a746eb366facf0db2edceda4b5873f8bc78b42f659c5",
+    "material_note": "Blue housing is specified by the drawing. The shade and screw finish are illustrative."
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5992f5e20966c5bf168659a1e66b0a08cc15c27ad8c17d1f72385201017be8b1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 701.29,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.028,
+              0.135,
+              0.42
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 26.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "69d321177f2fc23f02959a979a6790b3acc0fb6ecd03c42d2f7c77323f09e536",
+      "bytes": 296659
+    },
+    "preview.webp": {
+      "sha256": "3cd1443d668dcc8a9a3b2333f847a6d67d71a9b7bdb2374d2f00da03cacb66d1",
+      "bytes": 8784
+    }
+  }
+}

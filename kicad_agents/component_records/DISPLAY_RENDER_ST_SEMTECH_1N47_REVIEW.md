@@ -1,0 +1,7 @@
+# ST Semtech 1N47xxA glass Zener family: model preparation
+
+The distributor-linked family PDF at `parts_source/electronic_diode_zener_do_41_st_semtech_1n4731a/datasheet.pdf` (SHA-256 `b4504508e5b23338fc8cc561aaf4093c064cdcbe8415daa98f4a2e9645bf560c`) is the Semtech Electronics Ltd. 1N4727A–1N4764A sheet dated 12 June 2007. Page 1 specifies a glass DO-41 case, maximum 4.2 mm body length, maximum 2.8 mm diameter, maximum 0.7 mm lead diameter, at least 25.4 mm of straight lead at each end, and black cathode band, part number and ST brand. Page 2 includes 1N4731A, 1N4732A, 1N4735A, 1N4742A, 1N4752A and 1N4753A.
+
+`display_model_st_semtech_1n47.py` prepares an illustrative body of 4.0 mm by 2.6 mm diameter, 0.65 mm diameter leads, and 25.4 mm untrimmed straight leads each side. These are chosen within the documented limits, not measured nominal values. The band is at the negative lead. The catalogue's 5.2 mm molded-body claim exceeds the drawing's maximum length and must be corrected or explicitly resolved for each record before publishing.
+
+The drawing does not give the colour or internal construction of the glass. The model is geometry only: it still needs a reviewed glass material, black marking and band, an accurate full-part mat render, record corrections, exact-part evidence and inspection before publication. Its long leads make mat framing and scale especially important. A bent, board-mounted footprint is not evidence of the untrimmed part's appearance or overall dimensions.

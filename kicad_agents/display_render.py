@@ -201,6 +201,16 @@ def create_textures(marking, text, bounds_mm, folder):
             pixel_height = round(glyph.width * scale_mm * height / bounds_mm[1])
             glyph = glyph.transpose(Image.Transpose.ROTATE_90).resize(
                 (max(1, pixel_width), max(1, pixel_height)), Image.Resampling.LANCZOS)
+        elif marking.get('physical_aspect', False):
+            # Bitmap pixels represent different physical distances on each
+            # axis when a long leaded component has a narrow body.
+            along, across = marking['maximum_width_mm'], marking['maximum_height_mm']
+            if along > bounds_mm[0] * .7 or across > bounds_mm[1] * .75:
+                raise ValueError('Marking exceeds the reviewed central coating area')
+            scale_mm = min(along / glyph.width, across / glyph.height)
+            glyph = glyph.resize((max(1, round(glyph.width * scale_mm * width / bounds_mm[0])),
+                                  max(1, round(glyph.height * scale_mm * height / bounds_mm[1]))),
+                                 Image.Resampling.LANCZOS)
         else:
             max_width = width * marking['maximum_width_mm'] / bounds_mm[0]
             max_height = height * marking['maximum_height_mm'] / bounds_mm[1]
@@ -345,6 +355,19 @@ def render_scene(groups, lower, upper, recipe, studio, scratch, pixels, samples)
                      'alpha': .40, 'int_ior': 1.48},
             'ink': {'type': 'roughplastic', 'diffuse_reflectance': rgb([.025, .025, .022]),
                     'alpha': .45, 'int_ior': 1.48}}
+    if recipe.get('package') in ('st_semtech_1n47_glass', 'st_semtech_bzx55_glass'):
+        if recipe.get('family') != 'diode' or recipe.get('marking', {}).get('policy') != 'illustrative_literal':
+            raise ValueError('Glass Zener material requires the reviewed diode marking policy')
+        # Glass colour and internal construction are not specified in the sheet.
+        # Amber is an illustrative, lightly translucent finish, not a claim
+        # about an observed sample. The drawing specifies black ink and band.
+        materials['coating'] = {'type': 'blendbsdf', 'weight': bitmap('marking.png'),
+            'body': {'type': 'principled', 'base_color': rgb([.52, .22, .055]),
+                     'roughness': .2, 'spec_trans': .35, 'eta': 1.5},
+            'ink': {'type': 'roughplastic', 'diffuse_reflectance': rgb([.012, .012, .012]),
+                    'alpha': .4, 'int_ior': 1.48}}
+        materials['pin_indicator'] = {'type': 'roughplastic',
+            'diffuse_reflectance': rgb([.012, .012, .012]), 'alpha': .4, 'int_ior': 1.48}
     if recipe.get('family') == 'tantalum_capacitor':
         materials['coating'] = {'type': 'blendbsdf', 'weight': bitmap('marking.png'),
             'body': {'type': 'roughplastic', 'diffuse_reflectance': rgb([.72, .45, .055]),

@@ -40,6 +40,21 @@ dimensions_mm:
   length: 19.95
   width: 5.0
 directory: parts/electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_8_pin_jst_b8b_ph_sm4_tb
+display_render:
+  description: Procedural JST PH 8-position SMT illustration with ivory housing and
+    tin-coloured contacts. Overall size, pitch, mounting locations and circuit-one
+    indication follow the drawing and KiCad footprint. Cavity, wall thickness, terminal
+    bends and reinforcement detail are illustrative. Moulded recess at circuit one.
+    No printed ink shown.
+  image: data/display_render/render.png
+  license: Project source; procedural display geometry
+  marking: ''
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: Procedural model generated in this repository
+  model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_ph_sm4_top.py
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 file_copy:
 - file_destination: datasheet.pdf
@@ -88,6 +103,15 @@ name_upper: ELECTRONIC CONNECTOR JST PH 2 MM PITCH SURFACE MOUNT VERTICAL 8 PIN 
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -96,7 +120,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -207,7 +231,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -221,7 +245,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: data/kicad/contact_sheet.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -240,6 +264,21 @@ oomlout_ai_roboclick_4:
         length: 19.95
         width: 5.0
       directory: parts\electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_8_pin_jst_b8b_ph_sm4_tb
+      display_render:
+        description: Procedural JST PH 8-position SMT illustration with ivory housing
+          and tin-coloured contacts. Overall size, pitch, mounting locations and circuit-one
+          indication follow the drawing and KiCad footprint. Cavity, wall thickness,
+          terminal bends and reinforcement detail are illustrative. Moulded recess
+          at circuit one. No printed ink shown.
+        image: data/display_render/render.png
+        license: Project source; procedural display geometry
+        marking: ''
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: Procedural model generated in this repository
+        model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_ph_sm4_top.py
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors: []
       file_copy:
       - file_destination: datasheet.pdf
@@ -265,6 +304,15 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -273,7 +321,7 @@ oomlout_ai_roboclick_4:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -385,7 +433,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -869,7 +917,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -895,7 +943,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -32,16 +32,33 @@ category: diode
 category_name: Diode
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887200876670976-C2556.pdf
 dimension_reference:
-  document: ST 1N4753A series specification (C2534 provenance)
-  notes: DO-41 axial molded body 5.2 x 2.7 mm, 10.16 mm pitch horizontal mount per
-    the KiCad master.
+  document: Semtech Electronics 1N4727A–1N4764A family specification
+  notes: Illustrative body 4.0 mm long and 2.6 mm diameter within the drawing's 4.2
+    mm length and 2.8 mm diameter maxima; not measured or specified nominal dimensions.
+    Straight leads extend at least 25.4 mm each side.
   pages:
   - 1
 dimensions_mm:
-  height: 4.0
-  length: 5.2
-  width: 2.7
+  height: 2.6
+  length: 4.0
+  width: 2.6
 directory: parts/electronic_diode_zener_do_41_st_semtech_1n4753a
+display_render:
+  description: Illustrative 4.0 x 2.6 mm glass body with 25.4 mm straight leads, within
+    drawing limits. Amber finish and internal appearance are illustrative; dimensions
+    are not measured values. Black part number, ST brand and cathode band follow the
+    drawing; typography and placement are illustrative.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: '1N4753A
+
+    ST'
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C2556.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2556
@@ -75,10 +92,10 @@ jlcpcb_selection:
     document: ST 1N4753A series specification
     ratings:
     - 1
-  footprint_checked: true
+  footprint_checked: false
   official_url: https://jlcpcb.com/partdetail/ST_Semtech-1N4753A/C2556
   pcba_min_qty_observed: null
-  pinout_checked: true
+  pinout_checked: false
   purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
@@ -102,9 +119,8 @@ jlcpcb_selection:
   tier: preferred_extended
   tier_label_observed: Extended
   verified_on: '2026-09-29'
-  visual_review: 'Family-inherited review 2026-10-05: DO-41 (SOD-81) THT axial template;
-    THT renders follow the package master like the completed axial/bridge exemplars;
-    differs only in value text.'
+  visual_review: The family sheet specifies glass DO-41 with a black cathode band;
+    the inherited molded-body and footprint review was not specific to this device.
 kicad:
   allow_project_fallback: false
   hand_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
@@ -139,6 +155,15 @@ name_upper: ELECTRONIC DIODE ZENER DO 41 ST SEMTECH 1N4753A
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -147,7 +172,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: file_copy
     delete_before_copy: true
@@ -157,7 +182,7 @@ oomlout_ai_roboclick_2:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -247,7 +272,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -261,7 +286,7 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: data/kicad/contact_sheet.png
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -271,16 +296,33 @@ oomlout_ai_roboclick_5:
       category_name: Diode
       datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887200876670976-C2556.pdf
       dimension_reference:
-        document: ST 1N4753A series specification (C2534 provenance)
-        notes: DO-41 axial molded body 5.2 x 2.7 mm, 10.16 mm pitch horizontal mount
-          per the KiCad master.
+        document: Semtech Electronics 1N4727A–1N4764A family specification
+        notes: Illustrative body 4.0 mm long and 2.6 mm diameter within the drawing's
+          4.2 mm length and 2.8 mm diameter maxima; not measured or specified nominal
+          dimensions. Straight leads extend at least 25.4 mm each side.
         pages:
         - 1
       dimensions_mm:
-        height: 4.0
-        length: 5.2
-        width: 2.7
+        height: 2.6
+        length: 4.0
+        width: 2.6
       directory: parts\electronic_diode_zener_do_41_st_semtech_1n4753a
+      display_render:
+        description: Illustrative 4.0 x 2.6 mm glass body with 25.4 mm straight leads,
+          within drawing limits. Amber finish and internal appearance are illustrative;
+          dimensions are not measured values. Black part number, ST brand and cathode
+          band follow the drawing; typography and placement are illustrative.
+        image: data/display_render/render.png
+        license: Project source; display only
+        marking: '1N4753A
+
+          ST'
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: OOMP drawing-based display illustration
+        model_source: https://www.lcsc.com/product-detail/C2556.html
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2556
@@ -311,10 +353,10 @@ oomlout_ai_roboclick_5:
           document: ST 1N4753A series specification
           ratings:
           - 1
-        footprint_checked: true
+        footprint_checked: false
         official_url: https://jlcpcb.com/partdetail/ST_Semtech-1N4753A/C2556
         pcba_min_qty_observed: null
-        pinout_checked: true
+        pinout_checked: false
         purchase_moq_observed: null
         ratings:
           Assembly Type: Wave Soldering
@@ -339,9 +381,9 @@ oomlout_ai_roboclick_5:
         tier: preferred_extended
         tier_label_observed: Extended
         verified_on: '2026-09-29'
-        visual_review: 'Family-inherited review 2026-10-05: DO-41 (SOD-81) THT axial
-          template; THT renders follow the package master like the completed axial/bridge
-          exemplars; differs only in value text.'
+        visual_review: The family sheet specifies glass DO-41 with a black cathode
+          band; the inherited molded-body and footprint review was not specific to
+          this device.
       kicad:
         allow_project_fallback: false
         hand_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
@@ -361,6 +403,15 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -369,7 +420,7 @@ oomlout_ai_roboclick_5:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: file_copy
           delete_before_copy: true
@@ -379,7 +430,7 @@ oomlout_ai_roboclick_5:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -470,7 +521,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -596,12 +647,12 @@ oomlout_ai_roboclick_5:
         - title: Package / style
           value: do 41
         - title: Nominal size
-          value: 5.2 × 2.7 mm
+          value: 4.0 × 2.6 mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_zener_do_41_st_semtech_1n4753a
         summary: Diode 1N4753A DO-41 is an OOMP electronic diode definition. It uses
-          the do 41 package or form factor. Its nominal drawing size is 5.2 × 2.7
+          the do 41 package or form factor. Its nominal drawing size is 4.0 × 2.6
           mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
@@ -811,7 +862,7 @@ oomlout_ai_roboclick_5:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -837,7 +888,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -963,12 +1014,12 @@ part_page:
   - title: Package / style
     value: do 41
   - title: Nominal size
-    value: 5.2 × 2.7 mm
+    value: 4.0 × 2.6 mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_zener_do_41_st_semtech_1n4753a
   summary: Diode 1N4753A DO-41 is an OOMP electronic diode definition. It uses the
-    do 41 package or form factor. Its nominal drawing size is 5.2 × 2.7 mm. The definition
+    do 41 package or form factor. Its nominal drawing size is 4.0 × 2.6 mm. The definition
     includes 2 documented pins.
   taxonomy:
   - level: 1

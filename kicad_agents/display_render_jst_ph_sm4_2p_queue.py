@@ -5,7 +5,7 @@ from kicad_agents.display_render import ROOT, digest
 
 PART = 'electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_2_pin_jst_b2b_ph_sm4_tb'
 MODEL = 'kicad_agents/display_model_jst_ph_sm4_top.py'
-MODEL_SHA = '2a2f3340ee02eb62ab9a316122139a9c9359a525f2ec46945f59df847a636d4c'
+MODEL_SHA = 'bac3a7ad22e720b61abe4aae2f53734410bc32cbd5c4235d774b6f3d286d169e'
 EVIDENCE = Path('kicad_agents/component_records/DISPLAY_RENDER_JST_PH_SMT_VERTICAL_2_6_RESEARCH.md')
 
 
@@ -30,9 +30,9 @@ def prepare(recipes):
                     'evidence': {'file': EVIDENCE.as_posix(), 'sha256': digest(ROOT / EVIDENCE),
                                  'document': 'JST PH SMT drawing page 4 and KiCad footprint',
                                  'source_record': f'parts_source/{PART}/working.yaml'},
-                    'appearance_status': 'Unmarked illustration; moulded pin-one marks are not reproduced.'},
+                    'appearance_status': 'Moulded recess at circuit one. No printed ink shown.'},
         'disable_bump_for': ['coating', 'termination'],
         'output': {'pixels': 1400, 'samples': 256, 'thumbnail_pixels': 480},
         'appearance_status': ('Procedural JST PH two-position SMT illustration with ivory housing and tin-coloured contacts. '
-                              'Overall size, pitch and mounting locations follow the drawing and KiCad footprint. '
+                              'Overall size, pitch, mounting locations and circuit-one indication follow the drawing and KiCad footprint. '
                               'Cavity, wall thickness, terminal bends and reinforcement detail are illustrative.')}

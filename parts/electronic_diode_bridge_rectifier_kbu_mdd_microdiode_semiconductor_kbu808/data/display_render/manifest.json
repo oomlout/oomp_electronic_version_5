@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_bridge_rectifier_kbu_mdd_microdiode_semiconductor_kbu808",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "mdd_kbu",
+    "represented_manufacturer": "MDD(Microdiode Semiconductor)",
+    "represented_mpn": "KBU808",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mdd_kbu808.py",
+      "sha256": "c9136983dd730a977d169676c8b2b66b973a49338a23b84b38e533d409e2b84f",
+      "source_url": "https://www.lcsc.com/product-detail/C3087.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        38.3,
+        23.2,
+        6.552
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MDD\nKBU808",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 3.0,
+      "maximum_height_mm": 4.5,
+      "physical_aspect": true,
+      "offset_x_mm": 16.3,
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_MDD_KBU808_REVIEW.md",
+        "sha256": "54c4174dac8a70e12cce0c56e695cbd17e0abbc8e8b92840412c6960c123b852",
+        "document": "MDD KBU8005 through KBU810 specification, page 1",
+        "source_record": "parts_source/electronic_diode_bridge_rectifier_kbu_mdd_microdiode_semiconductor_kbu808/working.yaml"
+      },
+      "appearance_status": "MDD specifies the marking and depicts plus, minus and AC symbols; print style and layout are illustrative."
+    },
+    "appearance_status": "Drawing-based KBU body 23.2 x 19.3 x 6.55 mm with 5.1 mm lead pitch and round leads. The slot, body feet, marking layout and finish are illustrative; not manufacturing CAD. Source catalogue dimensions differ from the drawing, and the selected Vishay footprint has not been verified for this part.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d67a66f481fddec8db5323693f228281bbeda7f8916639c4687f850644633a66",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "27c91da89592c19c73cb3182f1493c590e9ae90d8633d1c3236dc1ad275dce10",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mdd_kbu808.py",
+    "sha256": "c9136983dd730a977d169676c8b2b66b973a49338a23b84b38e533d409e2b84f",
+    "actual_bounds_mm": [
+      38.3,
+      23.2,
+      6.5520000000000005
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 3280,
+    "source_header": "\"\"\"Drawing-based KBU808 illustration, face upwards and leads to the left.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid KBU display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.02, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    # Rotated from the drawing: x points from the leads toward the top;\n    # y follows its front-view left-to-right polarity order, - ~ ~ +.\n    body = cq.Workplane('XY').box(19.3, 23.2, 6.55).translate((0, 0, 3.275))\n    chamfer = (cq.Workplane('XY').polyline([(9.65,11.6), (5.65,11.6), (9.65,7.6)])\n               .close().extrude(6.7))\n    slot = cq.Workplane('XY').center(2.15, 0).slot2D(5.7, 3.8, 0).extrude(6.7)\n    add('coating', body.cut(chamfer).cut(slot).val())\n    for y in (-7.65, -2.55, 2.55, 7.65):\n        pin = cq.Workplane('YZ').center(y, 3.275).circle(.625).extrude(19.1).translate((-28.65, 0, 0))\n        add('termination', pin.val())\n\n    def bar(x, y, length, width):\n        add('pin_indicator', cq.Workplane('XY').box(length, width, .002)\n            .translate((x, y, 6.551)).val())\n    bar(-7.3, -7.65, .16, 1.0)\n    bar(-7.3, 7.65, .16, 1.0)\n    bar(-7.3, 7.65, 1.0, .16)\n    for y in (-2.55, 2.55):\n        # A small AC sign, approximated by three sloping strokes.\n        for dx, dy, angle in ((-.05,-.28,28), (.05,0,-28),(-.05,.28,28)):\n            solid = cq.Workplane('XY').box(.14, .32, .002).val()\n            add('pin_indicator', solid.rotate((0,0,0),(0,0,1),angle)\n                .translate((-7.3+dx,y+dy,6.551)))\n\n    vertices = np.asarray([v for g in groups.values() for v in g['vertices']])\n    lower, upper = vertices.min(axis=0), vertices.max(axis=0)\n    if not np.allclose(upper-lower, [38.3, 23.2, 6.552], atol=.001):\n        raise ValueError(f'Unexpected GBU envelope: {upper-lower}')\n    return dict(groups), lower, upper, {'drawing_based': 1}\n",
+    "generator_sha256": "c9136983dd730a977d169676c8b2b66b973a49338a23b84b38e533d409e2b84f",
+    "adapter_sha256": "a3085bb7c7a5e1b6611af80b51e95e3acf665b4c0523a7dab73e0f09e7cae3eb"
+  },
+  "marking": {
+    "text": "MDD\nKBU808",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "54c4174dac8a70e12cce0c56e695cbd17e0abbc8e8b92840412c6960c123b852"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 175.04,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 38.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "345f1a467de159bd6d90847aa65233fdeccbd30e19e8a95084e53825723ef853",
+      "bytes": 162036
+    },
+    "preview.webp": {
+      "sha256": "41f39c1e6b4d32d39e955cbdd571fbe4112338b2cf64bc4cab21656d848d3567",
+      "bytes": 4794
+    }
+  }
+}

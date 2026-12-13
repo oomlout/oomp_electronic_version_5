@@ -7,7 +7,9 @@ JST GH 1.25 mm 6-position white housing (GHR-06V-S) is an OOMP electronic connec
 
 
 
-![JST GH 1.25 mm 6-position white housing (GHR-06V-S) studio render](data/display_render/render.png)
+![JST GH 1.25 mm 6-position white housing (GHR-06V-S) on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Drawing-based GHR-06V-S housing reference with illustrative natural-white PBT. Cavities, taper and the positive latch are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
@@ -137,6 +139,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -155,6 +158,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Reference CAD model** | — | [STEP](data/model_3d.step) |
 | **Reference model render** | — | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [YAML](data/model_3d_source.yaml) |

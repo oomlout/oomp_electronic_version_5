@@ -7,7 +7,9 @@ Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. 
 
 
 
-![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin studio render](data/display_render/render.png)
+![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
 Low-profile oval metal HC-49SMD can with two underside terminals based on the YXC family drawing. Can curvature, carrier and finish are illustrative; frequency marking is illustrative and logo omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Frequency inscription, ink and placement are illustrative; exact production marking is unknown.
@@ -108,6 +110,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -147,6 +150,7 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

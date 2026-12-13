@@ -1,0 +1,5 @@
+# Infineon BAT60A display review
+
+Infineon's [BAT60A datasheet](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf), dated 2007-04-19, is retained in the exact part's source directory (SHA-256 `86aba710f6c93de0927f27879d199188f6227d87f497f179ebf7b9d43be654a0`). Page 1 identifies BAT60A, SOD323 and marking `white/3`; page 5 shows a cathode bar on pin 1, and dimensions of 1.7 × 1.25 × 0.9 mm nominal, with 2.5 mm overall lead span. The earlier 2.1 mm catalogue length is inconsistent with both body and overall dimensions.
+
+The KiCad D_SOD-323 STEP has 2.5 × 1.25 × 1.11 mm overall bounds, a pin-1 cathode stripe and is used as an illustrative display shape. Its height is scaled by 0.9 / 1.11 to the drawing's nominal height; lead and moulding details, the typeface, finish and mark placement remain approximate. The generic marking-layout illustration on page 5 is an example, while the BAT60A code is taken from page 1. This display illustration is not manufacturing CAD.

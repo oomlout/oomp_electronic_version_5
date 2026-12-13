@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "mdd_sm4007pl",
+    "represented_manufacturer": "MDD(Microdiode Semiconductor)",
+    "represented_mpn": "SM4007PL",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mdd_sm4007pl.py",
+      "sha256": "fc6831c6df46f7cfe29753c208071a3870a1a29cc8a1f90942d9da846a6e8e56",
+      "source_url": "https://www.lcsc.com/product-detail/C64898.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        3.725,
+        1.8,
+        1.125
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "A7",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 0.75,
+      "maximum_height_mm": 0.32,
+      "offset_x_mm": 0.2,
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_MDD_SM4007PL_REVIEW.md",
+        "sha256": "6cbf5bf16a280dd9994909d5eb31d00b920834d4448f820762dd9b3108d50597",
+        "document": "MDD SM4001PL\u2013SM4007PL specification, page 1",
+        "source_record": "parts_source/electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl/working.yaml"
+      },
+      "appearance_status": "MDD specifies A7 and illustrates a cathode stripe; typeface and placement are illustrative."
+    },
+    "appearance_status": "Drawing-based SOD-123FL model using midpoint body 2.75 x 1.8 x 1.125 mm, overall lead span 3.725 mm and terminal width 1.0 mm. Marking layout, edge details and finish are illustrative; not manufacturing CAD.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7637da4caea896bb7c3878293814272ec1eb21c2b434831aecd6c1c174d1dd51",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "38e8236e7f959a8f81ccb71a63f8efd8b80dc20758549ad524ca719993726698",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mdd_sm4007pl.py",
+    "sha256": "fc6831c6df46f7cfe29753c208071a3870a1a29cc8a1f90942d9da846a6e8e56",
+    "actual_bounds_mm": [
+      3.725,
+      1.8,
+      1.125
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 48,
+    "source_header": "\"\"\"Drawing-based SM4007PL display geometry, using range midpoints in mm.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid SM4007PL display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.004, .08)\n            g = groups[role]\n            offset = len(g['vertices'])\n            g['vertices'].extend(v.toTuple() for v in vertices)\n            g['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            g['triangles'].extend(tuple(offset + i for i in t) for t in triangles)\n\n    add('coating', cq.Workplane('XY').box(2.75, 1.8, 1.123)\n        .translate((0, 0, 1.123 / 2)).val())\n    for x in (-1.5375, 1.5375):\n        add('termination', cq.Workplane('XY').box(.65, 1.0, .15)\n            .translate((x, 0, .075)).val())\n    add('pin_indicator', cq.Workplane('XY').box(.22, 1.8, .002)\n        .translate((-1.02, 0, 1.124)).val())\n    vertices = np.asarray([v for g in groups.values() for v in g['vertices']])\n    lower, upper = vertices.min(axis=0), vertices.max(axis=0)\n    if not np.allclose(upper-lower, [3.725, 1.8, 1.125], atol=.003):\n        raise ValueError('Unexpected SM4007PL dimensions')\n    return dict(groups), lower, upper, {'drawing_based': 1}\n",
+    "generator_sha256": "fc6831c6df46f7cfe29753c208071a3870a1a29cc8a1f90942d9da846a6e8e56",
+    "adapter_sha256": "5e0b5c24fe103e1032e6fd8190a5bcbc01339a68ada9ac2c0fab9b07283c6e7c"
+  },
+  "marking": {
+    "text": "A7",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6cbf5bf16a280dd9994909d5eb31d00b920834d4448f820762dd9b3108d50597"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 178.91,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 3.725,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "1ca32ec076d318892217b69b94697e503f7ee518cf4031043faf3f7c242629af",
+  "artifacts": {
+    "render.png": {
+      "sha256": "757dfaf6a66bf0c1dda830250d88bd265bbb17fe8da4866c703c2b03cb3702e3",
+      "bytes": 154945
+    },
+    "preview.webp": {
+      "sha256": "3e47d2c18237a5baa169d7024289987d548bf644e5569f58680a3f0db0d8087f",
+      "bytes": 4516
+    }
+  }
+}

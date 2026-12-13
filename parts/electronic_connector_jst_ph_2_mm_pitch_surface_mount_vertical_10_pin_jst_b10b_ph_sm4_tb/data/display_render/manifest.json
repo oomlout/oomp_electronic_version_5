@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_10_pin_jst_b10b_ph_sm4_tb",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "jst_ph_sm4_top_10p",
+    "represented_manufacturer": "JST",
+    "represented_mpn": "B10B-PH-SM4-TB",
+    "model": {
+      "relative_path": "kicad_agents/display_model_jst_ph_sm4_top.py",
+      "sha256": "bac3a7ad22e720b61abe4aae2f53734410bc32cbd5c4235d774b6f3d286d169e",
+      "source_url": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_ph_sm4_top.py",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "expected_bounds_mm": [
+        23.95,
+        7.0,
+        6.6
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_JST_PH_SMT_VERTICAL_7_16_RESEARCH.md",
+        "sha256": "181d03c520ba989d57d0bcc8c7c1028ffa38789b46b0f4ea40df6bd65dbeb962",
+        "document": "JST PH SMT drawing page 4 and KiCad footprint",
+        "source_record": "parts_source/electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_10_pin_jst_b10b_ph_sm4_tb/working.yaml"
+      },
+      "appearance_status": "Moulded recess at circuit one. No printed ink shown."
+    },
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    },
+    "appearance_status": "Procedural JST PH 10-position SMT illustration with ivory housing and tin-coloured contacts. Overall size, pitch, mounting locations and circuit-one indication follow the drawing and KiCad footprint. Cavity, wall thickness, terminal bends and reinforcement detail are illustrative."
+  },
+  "input_fingerprint": "e78144ab86842c30a62495cc7c86a09c3f09b37d816eb4eaf28aba4787c9027d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "3691bc18fa4b05b69fef474c3ecff4cfb2452a51b7185350d922ee5f01945a26",
+  "model": {
+    "relative_path": "kicad_agents/display_model_jst_ph_sm4_top.py",
+    "sha256": "bac3a7ad22e720b61abe4aae2f53734410bc32cbd5c4235d774b6f3d286d169e",
+    "actual_bounds_mm": [
+      23.95,
+      7.0,
+      6.6
+    ],
+    "source_face_colours": {
+      "procedural": 1
+    },
+    "triangle_count": 388,
+    "source_header": "\"\"\"Display geometry for JST PH SM4 top-entry headers.\n\nNominal overall width follows the JST family drawing, the 5 mm housing depth,\n6.6 mm height and 2 mm contact pitch. The moulded pin-one indicator follows the\ndrawing and KiCad footprint. Recesses, wall thickness, terminal bends and\nreinforcement geometry are illustrative. This is a display model.\n\"\"\"\nfrom collections import defaultdict\n\n\ndef build(positions):\n    import cadquery as cq\n    import numpy as np\n\n    if positions not in range(2, 17):\n        raise ValueError('JST PH SM4 top-entry supports 2 to 16 positions')\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.01, .1)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(vertex.toTuple() for vertex in vertices)\n            group['normals'].extend(face.normalAt(vertex).toTuple() for vertex in vertices)\n            group['triangles'].extend(tuple(offset + index for index in triangle) for triangle in triangles)\n\n    width = 2 * (positions - 2) + 7.95\n    contact_span = 2 * (positions - 1)\n    housing = cq.Workplane('XY').box(width, 5.0, 6.6, centered=(True, True, False))\n    cavity = cq.Workplane('XY').box(contact_span + 1.3, 3.0, 5.0, centered=(True, True, False)).translate((0, 0, 2.0))\n    housing = housing.cut(cavity)\n    # A central latch opening interrupts the top of the rear wall.\n    notch = cq.Workplane('XY').box(contact_span + .5, .9, 2.0, centered=(True, True, False)).translate((0, 2.3, 4.8))\n    housing = housing.cut(notch)\n    # JST locates circuit one on the solder-foot side of the top rim.\n    pin_one = cq.Workplane('XY').box(.65, .55, .4, centered=(True, True, False))\n    housing = housing.cut(pin_one.translate((-contact_span / 2, -2.15, 6.35)))\n    for side in (-1, 1):\n        slot = cq.Workplane('XY').box(.85, .7, 3.0, centered=(True, True, False)).translate((side * (width / 2 - .85), -2.25, 1.4))\n        housing = housing.cut(slot)\n        recess = cq.Workplane('XY').box(1.15, 1.9, .35, centered=(True, True, False)).translate((side * (width / 2 - .575), 0, 0))\n        housing = housing.cut(recess)\n    add('coating', housing.val())\n\n    # Each post rises into the cavity and bends toward the external solder pad.\n    for index in range(positions):\n        x = 2.0 * index - contact_span / 2.0\n        post = cq.Workplane('XY').box(.45, .45, 5.6, centered=(True, True, False)).translate((x, .75, .5))\n        foot = cq.Workplane('XY').box(.65, 2.4, .18, centered=(True, True, False)).translate((x, -3.3, 0))\n        add('termination', post.val())\n        add('termination', foot.val())\n    # Side reinforcement anchors use the centres shown in the KiCad footprint.\n    for side in (-1, 1):\n        anchor = cq.Workplane('XY').box(1.15, 1.9, .35, centered=(True, True, False)).translate((side * (width / 2 - .575), 0, 0))\n        add('termination', anchor.val())\n\n    vertices = np.asarray([vertex for group in groups.values() for vertex in group['vertices']])\n    return dict(groups), vertices.min(axis=0), vertices.max(axis=0), {'procedural': 1}\n",
+    "generator_sha256": "bac3a7ad22e720b61abe4aae2f53734410bc32cbd5c4235d774b6f3d286d169e",
+    "adapter_sha256": "429d4e674e5e148cc6501536c21c4936eedd44b8c147c50333ebb4ce77dd2b74",
+    "queue_sha256": "880659b718c376efd75a12a4757d1e3fb7be8d368ab9bdbd6566f677d3727a8a",
+    "material_note": "Ivory housing and tin-coloured contacts are illustrative."
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "181d03c520ba989d57d0bcc8c7c1028ffa38789b46b0f4ea40df6bd65dbeb962"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 553.42,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.48,
+              0.47,
+              0.4
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 23.95,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "3feb7da5954d53dcec8e652f264b4c7a78c63e80732b4752a8b213a1322f26cf",
+      "bytes": 174171
+    },
+    "preview.webp": {
+      "sha256": "905633875be34a1c86cc9b55a48ca2d59b089d32f081f78377ed9bcb1ee1e3cf",
+      "bytes": 4662
+    }
+  }
+}

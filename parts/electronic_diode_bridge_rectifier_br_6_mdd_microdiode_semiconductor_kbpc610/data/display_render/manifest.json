@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_bridge_rectifier_br_6_mdd_microdiode_semiconductor_kbpc610",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "mdd_br6",
+    "represented_manufacturer": "MDD(Microdiode Semiconductor)",
+    "represented_mpn": "KBPC610",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mdd_br6.py",
+      "sha256": "1bc7a916df5fa2a14518dce5fbef2c2b3e3b7f8391cfec3f06def46b36fc0fbf",
+      "source_url": "https://www.lcsc.com/product-detail/C3085.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        15.2,
+        15.2,
+        25.4515
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ]
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MDD\nKBPC610",
+      "font_file": "arialbd.ttf",
+      "maximum_width_mm": 4.0,
+      "maximum_height_mm": 1.8,
+      "physical_aspect": true,
+      "offset_x_mm": 4.2,
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_MDD_BR6_REVIEW.md",
+        "sha256": "47d22867e417a4ec0fd6b65b91b4f1b4c7e47afd800939af8084f919bd14087e",
+        "document": "MDD KBPC6005 through KBPC610 specification, page 1",
+        "source_record": "parts_source/electronic_diode_bridge_rectifier_br_6_mdd_microdiode_semiconductor_kbpc610/working.yaml"
+      },
+      "appearance_status": "MDD specifies the marking and depicts plus, minus and AC symbols; print style and layout are illustrative."
+    },
+    "appearance_status": "Drawing-based BR-6 body 15.2 x 15.2 x 6.35 mm, 10.8 mm pin pitch and 19.1 mm leads. The screw hole, finish and marking layout are illustrative; not manufacturing CAD. The catalogue dimensions and selected flat-tab footprint are incompatible with the manufacturer drawing.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b31b2b6b5eadeeaf290841573b1800faf6c486d90ff89630229d0b9d3481f4c0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "030301ac0b6fd3f0cbcd0e756a9733bea3435dcd916ba2012d2cdbdb0149444a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mdd_br6.py",
+    "sha256": "1bc7a916df5fa2a14518dce5fbef2c2b3e3b7f8391cfec3f06def46b36fc0fbf",
+    "actual_bounds_mm": [
+      15.2,
+      15.2,
+      25.451500000000003
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 3272,
+    "source_header": "\"\"\"MDD BR-6 bridge, drawing-based display approximation in millimetres.\"\"\"\nfrom collections import defaultdict\n\n\ndef build():\n    import cadquery as cq\n    import numpy as np\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError('Invalid BR-6 display geometry')\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.02, .08)\n            group = groups[role]\n            offset = len(group['vertices'])\n            group['vertices'].extend(v.toTuple() for v in vertices)\n            group['normals'].extend(face.normalAt(v).toTuple() for v in vertices)\n            group['triangles'].extend(tuple(offset + i for i in tri) for tri in triangles)\n\n    body = cq.Workplane('XY').box(15.2, 15.2, 6.35).translate((0, 0, 22.275))\n    hole = cq.Workplane('XY').circle(1.8).extrude(6.6).translate((0, 0, 19.0))\n    corner = (cq.Workplane('XY').polyline([(-7.6, 7.6), (-6.3, 7.6), (-7.6, 6.3)])\n              .close().extrude(6.6).translate((0, 0, 19.0)))\n    add('coating', body.cut(hole).cut(corner).val())\n    for x in (-5.4, 5.4):\n        for y in (-5.4, 5.4):\n            add('termination', cq.Workplane('XY').center(x, y).circle(.525).extrude(19.2).val())\n\n    def bar(x, y, length, width, angle=0):\n        solid = cq.Workplane('XY').box(length, width, .002).val()\n        add('pin_indicator', solid.rotate((0, 0, 0), (0, 0, 1), angle)\n            .translate((x, y, 25.4505)))\n\n    bar(-4.65, 4.65, .8, .12)\n    bar(-4.65, 4.65, .8, .12, 90)\n    bar(4.65, -4.65, .8, .12)\n    for x, y in ((4.65, 4.65), (-4.65, -4.65)):\n        for dx, dy, angle in ((-.26, -.045, 28), (0, .045, -28), (.26, -.045, 28)):\n            bar(x + dx, y + dy, .32, .11, angle)\n\n    vertices = np.asarray([v for group in groups.values() for v in group['vertices']])\n    lower, upper = vertices.min(axis=0), vertices.max(axis=0)\n    if not np.allclose(upper - lower, [15.2, 15.2, 25.4515], atol=.001):\n        raise ValueError('Unexpected BR-6 display envelope')\n    return dict(groups), lower, upper, {'drawing_based': 1}\n",
+    "generator_sha256": "1bc7a916df5fa2a14518dce5fbef2c2b3e3b7f8391cfec3f06def46b36fc0fbf",
+    "adapter_sha256": "e627e98bac91538abc405fe8788e908da6717053a575fefb59e4845c7eac4d3f"
+  },
+  "marking": {
+    "text": "MDD\nKBPC610",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "47d22867e417a4ec0fd6b65b91b4f1b4c7e47afd800939af8084f919bd14087e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 287.16,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 25.451500000000003,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "68ff7139190c7c865decb94d17e2328a14c7a05a4f70ca3ede8fb36ef2c84113",
+      "bytes": 129324
+    },
+    "preview.webp": {
+      "sha256": "df25197267fd4d62fc6874111104e794b3f6ebfb37b0eec7608808cc6ce4906e",
+      "bytes": 3900
+    }
+  }
+}

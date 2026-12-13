@@ -87,8 +87,10 @@ def package_geometry(part, manifest, renderer):
                 positions = int(re.search(r'_(\d+)_pin', part.name)[1])
                 return generator.build(source, model['expected_bounds_mm'], positions)
             return generator.build(source, model['expected_bounds_mm'])
-        if generator.__name__.endswith('jst_ph_sm4_top'):
+        if generator.__name__.endswith(('jst_ph_sm4_top', 'jst_ph_sm4_side', '4ucon_1406')):
             return generator.build(int(re.search(r'_(\d+)_pin', part.name)[1]))
+        if generator.__name__.endswith('idc_box_header'):
+            return generator.build(model['supplier_reference'])
         return generator.build()
     local = part / 'data/kicad_models'
     source = display_render.locate_model(relative, local if (local / relative).is_file() else None)

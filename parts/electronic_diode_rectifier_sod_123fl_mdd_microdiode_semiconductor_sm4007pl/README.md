@@ -2,10 +2,21 @@
 
 `electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl`
 
-Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod 123fl package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod 123fl package or form factor. Its nominal drawing size is 2.75 &#x00D7; 1.8 mm.
 
 
-![Diode SM4007PL SOD-123FL pinout](data/working_svg_square_pins.svg)
+
+
+![Diode SM4007PL SOD-123FL on the millimetre mat](data/display_render/mat.png)
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+Drawing-based SOD-123FL model using midpoint body 2.75 x 1.8 x 1.125 mm, overall lead span 3.725 mm and terminal width 1.0 mm. Marking layout, edge details and finish are illustrative; not manufacturing CAD. MDD specifies A7 and illustrates a cathode stripe; typeface and placement are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C64898.html)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
 
 
 
@@ -18,7 +29,7 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 | OOMP ID | `electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl` |
 | Type | Diode |
 | Package / style | sod 123fl |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 2.75 &#x00D7; 1.8 mm |
 
 
 
@@ -48,8 +59,9 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 1.125 mm |
+| Length | 2.75 mm |
+| Width | 1.8 mm |
 
 
 
@@ -87,6 +99,8 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -112,6 +126,8 @@ Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |

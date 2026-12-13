@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "idc_box_header_c5661",
+    "model": {
+      "relative_path": "kicad_agents/display_model_idc_box_header.py",
+      "sha256": "4a6d6ce695cfda6a6515a4579b51bbf9d59789d6a8c88ff4cd1f9b76981c653b",
+      "source_url": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_idc_box_header.py",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "supplier_reference": "C5661",
+      "expected_bounds_mm": [
+        17.3,
+        5.5,
+        8.5
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "required_roles": [
+        "coating",
+        "termination"
+      ]
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "kicad_agents/component_records/DISPLAY_RENDER_IDC_BOX_HEADER_DRAWINGS.md",
+        "sha256": "b215f332c2b59057942a270997ec435b26a72d2db89f18c2ef31429b93756d67",
+        "document": "parts_source/electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin/datasheet.pdf",
+        "document_sha256": "cd85580a291258d4013bed5b68c7f39faa17b431c6fc9749feef9befc41a9646",
+        "source_record": "parts_source/electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin/working.yaml",
+        "url": "https://www.lcsc.com/product-detail/C5661.html"
+      },
+      "appearance_status": "The drawing shows a moulded circuit-one triangle and provides no printed case text."
+    },
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    },
+    "appearance_status": "Drawing-based illustration of the keyed black shroud, circuit-one triangle and square gold-coloured contacts. The mould texture and exact material finishes are illustrative."
+  },
+  "input_fingerprint": "f87409bfe54f7672412369a7d86f5aeaa13fdd41480765c55294cd1517ff90fe",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.7.1",
+    "drjit": "1.2.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "recipe_sha256": "703558be8bbb4744f24527b41bfbd53c969049298e860e79e4bc84084c1a7634",
+  "model": {
+    "relative_path": "kicad_agents/display_model_idc_box_header.py",
+    "sha256": "4a6d6ce695cfda6a6515a4579b51bbf9d59789d6a8c88ff4cd1f9b76981c653b",
+    "actual_bounds_mm": [
+      17.3,
+      5.5,
+      8.5
+    ],
+    "source_face_colours": {},
+    "triangle_count": 348,
+    "source_header": "\"\"\"Drawing-based display geometry for four vertical IDC box headers.\"\"\"\nfrom collections import defaultdict\nfrom dataclasses import dataclass\n\n\n@dataclass(frozen=True)\nclass Dimensions:\n    columns: int\n    pitch: float\n    length: float\n    depth: float\n    height: float\n    lead: float\n    standoff: float\n    contact: float\n    key_width: float\n    key_height: float\n    cavity_length: float\n    cavity_depth: float\n\n\nDIMENSIONS = {\n    'C5665': Dimensions(5, 2.54, 20.30, 9.00, 8.80, 3.50, .20, .64, 4.50, 6.30, 18.00, 6.57),\n    'C3406': Dimensions(8, 2.54, 27.92, 9.00, 8.80, 3.50, .20, .64, 4.50, 6.30, 25.62, 6.57),\n    'C3405': Dimensions(10, 2.54, 33.02, 8.90, 8.80, 3.25, .20, .64, 4.50, 7.10, 30.72, 6.50),\n    'C5661': Dimensions(5, 2.00, 17.30, 5.50, 5.70, 2.80, 0, .50, 4.00, 4.00, 16.20, 4.40),\n}\n\n\ndef build(reference):\n    import cadquery as cq\n    import numpy as np\n\n    dim = DIMENSIONS[reference]\n    bottom_of_opening = dim.height - dim.key_height\n    rim_bevel = .20\n    shroud = cq.Workplane('XY').box(dim.length, dim.depth, dim.height, centered=(True, True, False))\n    cavity = cq.Workplane('XY').box(dim.cavity_length, dim.cavity_depth, dim.key_height,\n                                    centered=(True, True, False)).translate((0, 0, bottom_of_opening))\n    bevel = (cq.Workplane('XY', origin=(0, 0, dim.height - rim_bevel))\n             .rect(dim.cavity_length, dim.cavity_depth).workplane(offset=rim_bevel + .02)\n             .rect(dim.cavity_length + 2 * rim_bevel, dim.cavity_depth + 2 * rim_bevel).loft())\n    opening = (cq.Workplane('XY').box(dim.key_width, dim.depth / 2, dim.key_height + .1,\n                                      centered=(True, True, False))\n               .translate((0, -dim.depth / 2, bottom_of_opening)))\n    shroud = shroud.cut(cavity).cut(bevel).cut(opening)\n\n    first = -(dim.columns - 1) * dim.pitch / 2\n    triangle_top = dim.height - .62\n    triangle = (cq.Workplane('XZ', origin=(0, -dim.depth / 2 + .13, 0))\n                .polyline([(first - .44, triangle_top), (first + .44, triangle_top),\n                           (first, triangle_top - .73)]).close().extrude(.16))\n    shroud = shroud.cut(triangle)\n    if dim.standoff:\n        for x in (first, -first):\n            for y in (-dim.depth / 2 + .48, dim.depth / 2 - .48):\n                foot = cq.Workplane('XY').box(.75, .50, dim.standoff + .01,\n                                              centered=(True, True, False))\n                shroud = shroud.union(foot.translate((x, y, -dim.standoff)))\n\n    groups = defaultdict(lambda: {'vertices': [], 'normals': [], 'triangles': []})\n\n    def add(role, solid):\n        if not solid.isValid():\n            raise ValueError(f'Invalid IDC display geometry for {reference}')\n        group = groups[role]\n        for face in solid.Faces():\n            vertices, triangles = face.tessellate(.015, .09)\n            offset = len(group['vertices'])\n            group['vertices'].extend(vertex.toTuple() for vertex in vertices)\n            group['normals'].extend(face.normalAt(vertex).toTuple() for vertex in vertices)\n            group['triangles'].extend(tuple(offset + index for index in triangle) for triangle in triangles)\n\n    add('coating', shroud.val())\n    contact_height = dim.height - .32 + dim.lead\n    pin = (cq.Workplane('XY').box(dim.contact, dim.contact, contact_height, centered=(True, True, False))\n           .edges('#Z').chamfer(.09).val())\n    for index in range(dim.columns):\n        for y in (-dim.pitch / 2, dim.pitch / 2):\n            add('termination', pin.translate((first + index * dim.pitch, y, -dim.lead)))\n\n    vertices = np.concatenate([group['vertices'] for group in groups.values()])\n    return groups, vertices.min(axis=0), vertices.max(axis=0), {}\n",
+    "generator_sha256": "4a6d6ce695cfda6a6515a4579b51bbf9d59789d6a8c88ff4cd1f9b76981c653b",
+    "adapter_sha256": "c42730141975e3f09e4f56a02482277b8a782e1498dc2bfb28e1fb90434721ee",
+    "queue_sha256": "b1cd6bc214cb97a243f174560ecc329c3d96353a529c139bbf193918e11aa00e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b215f332c2b59057942a270997ec435b26a72d2db89f18c2ef31429b93756d67"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "llvm_ad_rgb",
+    "seconds": 444.29,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.58,
+            0.37,
+            0.115
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 17.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "d7dab3e97bf09662361542e41411337ee90ac594a921b37ab37c42ebc903ea62",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a7f20ea5ae4693b1257c51a2db1bedd2e6713f78d9efe6463d6b3462c544dc47",
+      "bytes": 251802
+    },
+    "preview.webp": {
+      "sha256": "c4616249d3d99d067b8c5e4e13439e2d5bec1785f9bc32717758ce3454c46bad",
+      "bytes": 6972
+    }
+  }
+}

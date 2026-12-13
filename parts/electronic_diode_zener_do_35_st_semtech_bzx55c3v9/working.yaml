@@ -32,16 +32,34 @@ category: diode
 category_name: Diode
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887196354940928-C2509.pdf
 dimension_reference:
-  document: ST BZX55C3V9 series specification (C2504 provenance)
-  notes: DO-35 axial glass body ~3.0 mm dia x 4.0 mm, 0.5 mm leads, 7.62 mm pitch
-    horizontal mount.
+  document: Semtech Electronics BZX55C, revision 01, 2013-09-02
+  notes: Illustrative 3.6 mm body length and 1.8 mm diameter within the 3.9 mm and
+    1.9 mm maxima; not measured or specified nominal dimensions. Straight leads extend
+    at least 27.5 mm each side.
   pages:
   - 1
+  - 2
 dimensions_mm:
-  height: 4.0
-  length: 3.0
+  height: 1.8
+  length: 3.6
   width: 1.8
 directory: parts/electronic_diode_zener_do_35_st_semtech_bzx55c3v9
+display_render:
+  description: Illustrative 3.6 x 1.8 mm glass body with 27.5 mm straight leads, within
+    drawing limits. Amber finish and internal appearance are illustrative; dimensions
+    are not measured values. Black part number, ST brand and cathode band follow the
+    drawing; typography and placement are illustrative.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: 'BZX55C3V9
+
+    ST'
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C2509.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2509
@@ -77,10 +95,10 @@ jlcpcb_selection:
     document: ST BZX55C3V9 series specification
     ratings:
     - 1
-  footprint_checked: true
+  footprint_checked: false
   official_url: https://jlcpcb.com/partdetail/ST_Semtech-BZX55C3V9/C2509
   pcba_min_qty_observed: null
-  pinout_checked: true
+  pinout_checked: false
   purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
@@ -105,9 +123,8 @@ jlcpcb_selection:
   tier: preferred_extended
   tier_label_observed: Extended
   verified_on: '2026-09-29'
-  visual_review: 'Family-inherited review 2026-10-05: DO-35 (SOD-27) THT axial template;
-    THT renders follow the package master like the completed axial/bridge exemplars;
-    differs only in value text.'
+  visual_review: Drawing specifies glass DO-35 and a black cathode band. Prior inherited
+    footprint review was not specific to this exact device.
 kicad:
   allow_project_fallback: false
   hand_solder: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
@@ -142,6 +159,15 @@ name_upper: ELECTRONIC DIODE ZENER DO 35 ST SEMTECH BZX55C3V9
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -150,7 +176,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -240,7 +266,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -254,7 +280,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: data/kicad/contact_sheet.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -264,16 +290,34 @@ oomlout_ai_roboclick_4:
       category_name: Diode
       datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887196354940928-C2509.pdf
       dimension_reference:
-        document: ST BZX55C3V9 series specification (C2504 provenance)
-        notes: DO-35 axial glass body ~3.0 mm dia x 4.0 mm, 0.5 mm leads, 7.62 mm
-          pitch horizontal mount.
+        document: Semtech Electronics BZX55C, revision 01, 2013-09-02
+        notes: Illustrative 3.6 mm body length and 1.8 mm diameter within the 3.9
+          mm and 1.9 mm maxima; not measured or specified nominal dimensions. Straight
+          leads extend at least 27.5 mm each side.
         pages:
         - 1
+        - 2
       dimensions_mm:
-        height: 4.0
-        length: 3.0
+        height: 1.8
+        length: 3.6
         width: 1.8
       directory: parts\electronic_diode_zener_do_35_st_semtech_bzx55c3v9
+      display_render:
+        description: Illustrative 3.6 x 1.8 mm glass body with 27.5 mm straight leads,
+          within drawing limits. Amber finish and internal appearance are illustrative;
+          dimensions are not measured values. Black part number, ST brand and cathode
+          band follow the drawing; typography and placement are illustrative.
+        image: data/display_render/render.png
+        license: Project source; display only
+        marking: 'BZX55C3V9
+
+          ST'
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
+        model_credit: OOMP drawing-based display illustration
+        model_source: https://www.lcsc.com/product-detail/C2509.html
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2509
@@ -306,10 +350,10 @@ oomlout_ai_roboclick_4:
           document: ST BZX55C3V9 series specification
           ratings:
           - 1
-        footprint_checked: true
+        footprint_checked: false
         official_url: https://jlcpcb.com/partdetail/ST_Semtech-BZX55C3V9/C2509
         pcba_min_qty_observed: null
-        pinout_checked: true
+        pinout_checked: false
         purchase_moq_observed: null
         ratings:
           Assembly Type: Wave Soldering
@@ -334,9 +378,8 @@ oomlout_ai_roboclick_4:
         tier: preferred_extended
         tier_label_observed: Extended
         verified_on: '2026-09-29'
-        visual_review: 'Family-inherited review 2026-10-05: DO-35 (SOD-27) THT axial
-          template; THT renders follow the package master like the completed axial/bridge
-          exemplars; differs only in value text.'
+        visual_review: Drawing specifies glass DO-35 and a black cathode band. Prior
+          inherited footprint review was not specific to this exact device.
       kicad:
         allow_project_fallback: false
         hand_solder: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
@@ -356,6 +399,15 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -364,7 +416,7 @@ oomlout_ai_roboclick_4:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -455,7 +507,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -581,12 +633,12 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: do 35
         - title: Nominal size
-          value: 3.0 × 1.8 mm
+          value: 3.6 × 1.8 mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_zener_do_35_st_semtech_bzx55c3v9
         summary: Diode BZX55C3V9 DO-35 is an OOMP electronic diode definition. It
-          uses the do 35 package or form factor. Its nominal drawing size is 3.0 ×
+          uses the do 35 package or form factor. Its nominal drawing size is 3.6 ×
           1.8 mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
@@ -796,7 +848,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -822,7 +874,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -948,12 +1000,12 @@ part_page:
   - title: Package / style
     value: do 35
   - title: Nominal size
-    value: 3.0 × 1.8 mm
+    value: 3.6 × 1.8 mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_zener_do_35_st_semtech_bzx55c3v9
   summary: Diode BZX55C3V9 DO-35 is an OOMP electronic diode definition. It uses the
-    do 35 package or form factor. Its nominal drawing size is 3.0 × 1.8 mm. The definition
+    do 35 package or form factor. Its nominal drawing size is 3.6 × 1.8 mm. The definition
     includes 2 documented pins.
   taxonomy:
   - level: 1

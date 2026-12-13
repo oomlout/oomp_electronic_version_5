@@ -6,7 +6,12 @@ skills: control-browser
 
 Add only rank $ARGUMENTS from `queue/recommended_parts_ranked.md` in this repository. If the rank is missing, ask for it.
 
-Use the distributor sites in the order below. Google search is disabled for this task, including WebFetch and shell requests. Search through the distributor sites' own search fields.
+For a generic two-terminal indicator LED, follow the package convention in
+`kicad_agents/ASTRA_PART_INTAKE.md#generic-two-terminal-indicator-leds` in place
+of the distributor, datasheet and marking steps below. Check the library pin and
+pad mapping, then use the same create-only command and exact validation.
+
+For parts that use distributor research, use the distributor sites in the order below. Google search is disabled for this task, including WebFetch and shell requests. Search through the distributor sites' own search fields.
 
 For each assigned item, create a folder under config/zcode_part_details for that part. Give it the canonical OOMP ID derived from your planned taxonomy and create a research subfolder inside it. If an existing research-only folder matches this assigned item, reuse it and its taxonomy-derived folder name. Before downloading, change the shell working directory to that research folder so relative filenames stay there. Save PDFs, HTML and notes in that research subfolder. Change back to the repository root for the intake command. The research directory is ignored by Git. Do not change other part folders.
 
