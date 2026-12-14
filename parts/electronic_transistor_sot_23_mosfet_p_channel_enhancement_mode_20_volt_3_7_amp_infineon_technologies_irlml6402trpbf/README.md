@@ -1,20 +1,32 @@
 # Transistor IRLML6402TRPBF SOT 23
 
-`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/sot_23/mosfet/p_channel/enhancement_mode/20_volt/3_7_amp/infineon_technologies/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Transistor IRLML6402TRPBF SOT 23 is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`5EOB9`** or the three words **melody royal lawn**.
 
 
-![Transistor IRLML6402TRPBF SOT 23 studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Transistor IRLML6402TRPBF SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRLML6402TRPBF SOT 23 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall display model is scaled vertically to 1.1 mm; generic source body dimensions differ from overall bounds. The local International Rectifier manufacturer sheet identifies IRLML6402 and fixed code E; variable production fields are omitted. Appearance is illustrative, not a verified mechanical model or footprint. Infineon identifies E as the fixed part-number code for IRLML6402; variable year, week and lot codes and process indicators are omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,28 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Infineon Technologies |
 | OOMP ID | `electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf` |
 | Type | Transistor |
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 1.3 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transistor` |
-| 3 | `sot_23` |
-| 4 | `mosfet` |
-| 5 | `p_channel` |
-| 6 | `enhancement_mode` |
-| 7 | `20_volt` |
-| 8 | `3_7_amp` |
-| 14 | `infineon_technologies` |
-| 15 | `irlml6402trpbf` |
 
 
 
@@ -105,12 +102,33 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `sot_23` |
+| 4 | `mosfet` |
+| 5 | `p_channel` |
+| 6 | `enhancement_mode` |
+| 7 | `20_volt` |
+| 8 | `3_7_amp` |
+| 14 | `infineon_technologies` |
+| 15 | `irlml6402trpbf` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -150,6 +168,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
@@ -170,4 +189,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

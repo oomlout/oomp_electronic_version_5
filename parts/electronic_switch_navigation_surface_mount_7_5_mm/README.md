@@ -1,8 +1,9 @@
 # Switch Surface Mount 7 5 Mm NAVIGATION
 
-`electronic_switch_navigation_surface_mount_7_5_mm`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/navigation/surface_mount/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Switch Surface Mount 7 5 Mm NAVIGATION is an OOMP electronic switch definition. It uses the navigation package or form factor. Its nominal drawing size is 7.5 &#x00D7; 7.5 mm. The definition includes 5 documented pins.
+Find this part by its short code **`5KXZ7`** or the three words **monitor hybrid tissue**.
+
 
 
 ![Switch Surface Mount 7 5 Mm NAVIGATION pinout](data/working_svg_square_pins.svg)
@@ -21,17 +22,6 @@ Switch Surface Mount 7 5 Mm NAVIGATION is an OOMP electronic switch definition. 
 | Nominal size | 7.5 &#x00D7; 7.5 mm |
 | Documented pins | 5 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `navigation` |
-| 4 | `surface_mount` |
-| 5 | `7_5_mm` |
 
 
 
@@ -75,6 +65,21 @@ Switch Surface Mount 7 5 Mm NAVIGATION is an OOMP electronic switch definition. 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_navigation_surface_mount_7_5_mm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `navigation` |
+| 4 | `surface_mount` |
+| 5 | `7_5_mm` |
+
+</details>
 
 
 ## Files
@@ -123,4 +128,6 @@ Switch Surface Mount 7 5 Mm NAVIGATION is an OOMP electronic switch definition. 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

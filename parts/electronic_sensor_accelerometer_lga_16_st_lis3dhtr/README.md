@@ -1,8 +1,9 @@
 # Sensor Lga 16 St LIS3DHTR ACCELEROMETER
 
-`electronic_sensor_accelerometer_lga_16_st_lis3dhtr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/accelerometer/lga_16/st/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition. It uses the accelerometer package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 16 documented pins.
+Find this part by its short code **`5XJMT`** or the three words **object cry fiscal**.
+
 
 
 ![Sensor Lga 16 St LIS3DHTR ACCELEROMETER pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition.
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `accelerometer` |
-| 4 | `lga_16` |
-| 14 | `st` |
-| 15 | `lis3dhtr` |
 
 
 
@@ -86,9 +75,9 @@ Sensor Lga 16 St LIS3DHTR ACCELEROMETER is an OOMP electronic sensor definition.
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.st.com/resource/en/datasheet/lis3dh.pdf)
+[Online datasheet or drawing](https://www.st.com/resource/en/datasheet/lis3dh.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -96,6 +85,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_accelerometer_lga_16_st_lis3dhtr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `accelerometer` |
+| 4 | `lga_16` |
+| 14 | `st` |
+| 15 | `lis3dhtr` |
+
+</details>
 
 
 ## Files
@@ -146,4 +151,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

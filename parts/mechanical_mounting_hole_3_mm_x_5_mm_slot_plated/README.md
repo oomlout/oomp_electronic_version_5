@@ -1,8 +1,9 @@
 # Mounting Hole 3 mm x 5 mm Slot Plated
 
-`mechanical_mounting_hole_3_mm_x_5_mm_slot_plated`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/3_mm_x_5_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Mounting Hole 3 mm x 5 mm Slot Plated is an OOMP mechanical mounting hole definition. It uses the 3 mm x 5 mm package or form factor. Its nominal drawing size is 3.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`JQGP`** or the three words **asthma grape episode**.
+
 
 
 ![Mounting Hole 3 mm x 5 mm Slot Plated mounting hole](data/working_svg_outline.svg)
@@ -20,17 +21,6 @@ Mounting Hole 3 mm x 5 mm Slot Plated is an OOMP mechanical mounting hole defini
 | Package / style | 3 mm x 5 mm |
 | Nominal size | 3.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `mechanical` |
-| 2 | `mounting_hole` |
-| 3 | `3_mm_x_5_mm` |
-| 4 | `slot` |
-| 5 | `plated` |
 
 
 
@@ -63,6 +53,21 @@ Mounting Hole 3 mm x 5 mm Slot Plated is an OOMP mechanical mounting hole defini
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#mechanical_mounting_hole_3_mm_x_5_mm_slot_plated)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `mechanical` |
+| 2 | `mounting_hole` |
+| 3 | `3_mm_x_5_mm` |
+| 4 | `slot` |
+| 5 | `plated` |
+
+</details>
 
 
 ## Files
@@ -108,4 +113,6 @@ Mounting Hole 3 mm x 5 mm Slot Plated is an OOMP mechanical mounting hole defini
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT
 
-`electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transformer/surface_mount/usb/coilcraft/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT is an OOMP electronic transformer definition. It uses the surface mount package or form factor. Its nominal drawing size is 12.0 &#x00D7; 10.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`2URSZ`** or the three words **empty faith shop**.
+
 
 
 ![Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT is an OOMP electronic tr
 | Nominal size | 12.0 &#x00D7; 10.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transformer` |
-| 3 | `surface_mount` |
-| 4 | `usb` |
-| 14 | `coilcraft` |
-| 15 | `rfcmf1220100m4t` |
 
 
 
@@ -75,6 +64,22 @@ Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT is an OOMP electronic tr
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transformer` |
+| 3 | `surface_mount` |
+| 4 | `usb` |
+| 14 | `coilcraft` |
+| 15 | `rfcmf1220100m4t` |
+
+</details>
 
 
 ## Files
@@ -123,4 +128,6 @@ Transformer Usb Coilcraft RFCMF1220100M4T SURFACE MOUNT is an OOMP electronic tr
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

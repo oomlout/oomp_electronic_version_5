@@ -1,8 +1,9 @@
 # Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 
-`electronic_wire_prototyping_jumper_aligator_clip_to_aligator_clip_300_mm_length_bundle_of_7`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/wire/prototyping/jumper/aligator_clip/to_aligator_clip/300_mm_length/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING is an OOMP electronic wire definition. It uses the prototyping package or form factor. Its nominal drawing size is 300 &#x00D7; 2.0 mm.
+Find this part by its short code **`6NPT0`** or the three words **primary drip atom**.
+
 
 
 ![Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING pinout](data/working_svg_square_pins.svg)
@@ -20,20 +21,6 @@ Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 | Package / style | prototyping |
 | Nominal size | 300 &#x00D7; 2.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `wire` |
-| 3 | `prototyping` |
-| 4 | `jumper` |
-| 5 | `aligator_clip` |
-| 6 | `to_aligator_clip` |
-| 7 | `300_mm_length` |
-| 8 | `bundle_of_7` |
 
 
 
@@ -66,6 +53,24 @@ Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_wire_prototyping_jumper_aligator_clip_to_aligator_clip_300_mm_length_bundle_of_7)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `wire` |
+| 3 | `prototyping` |
+| 4 | `jumper` |
+| 5 | `aligator_clip` |
+| 6 | `to_aligator_clip` |
+| 7 | `300_mm_length` |
+| 8 | `bundle_of_7` |
+
+</details>
 
 
 ## Files
@@ -114,4 +119,6 @@ Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

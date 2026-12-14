@@ -1,8 +1,9 @@
 # Switch Surface Mount PTS810 TACTILE
 
-`electronic_switch_tactile_surface_mount_pts810`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Switch Surface Mount PTS810 TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 6.0 &#x00D7; 6.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`7YBBH`** or the three words **slim please jelly**.
+
 
 
 ![Switch Surface Mount PTS810 TACTILE pinout](data/working_svg_square_pins.svg)
@@ -21,17 +22,6 @@ Switch Surface Mount PTS810 TACTILE is an OOMP electronic switch definition. It 
 | Nominal size | 6.0 &#x00D7; 6.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `tactile` |
-| 4 | `surface_mount` |
-| 15 | `pts810` |
 
 
 
@@ -74,6 +64,21 @@ Switch Surface Mount PTS810 TACTILE is an OOMP electronic switch definition. It 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_pts810)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `surface_mount` |
+| 15 | `pts810` |
+
+</details>
 
 
 ## Files
@@ -124,4 +129,6 @@ Switch Surface Mount PTS810 TACTILE is an OOMP electronic switch definition. It 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

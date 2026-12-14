@@ -1,20 +1,32 @@
 # Transistor BCM857BS-7-F SOT 363 6
 
-`electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/sot_363_6/bipolar/pnp/dual_matched_pair/45_volt/100_milliamp/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Transistor BCM857BS-7-F SOT 363 6 is an OOMP electronic transistor definition. It uses the sot 363 6 package or form factor. Its nominal drawing size is 2.15 &#x00D7; 2.1 mm. The definition includes 6 documented pins.
-
-
+Find this part by its short code **`85C63`** or the three words **speak plug victory**.
 
 
-![Transistor BCM857BS-7-F SOT 363 6 studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Transistor BCM857BS-7-F SOT 363 6 on the millimetre mat](data/display_render/mat.png) | ![Transistor BCM857BS-7-F SOT 363 6 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-363 2.1 x 2.0 x 1.1 mm model is vertically scaled to 1.0 mm to match the manufacturer drawing. Finish and fine details are illustrative; not a manufacturing model or footprint. The manufacturer specifies M3W; typeface, placement and omitted variable production markings are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,28 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Diodes Incorporated |
 | OOMP ID | `electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f` |
 | Type | Transistor |
 | Package / style | sot 363 6 |
 | Nominal size | 2.15 &#x00D7; 2.1 mm |
 | Documented pins | 6 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transistor` |
-| 3 | `sot_363_6` |
-| 4 | `bipolar` |
-| 5 | `pnp` |
-| 6 | `dual_matched_pair` |
-| 7 | `45_volt` |
-| 8 | `100_milliamp` |
-| 14 | `diodes_incorporated` |
-| 15 | `bcm857bs_7_f` |
 
 
 
@@ -106,12 +103,33 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `sot_363_6` |
+| 4 | `bipolar` |
+| 5 | `pnp` |
+| 6 | `dual_matched_pair` |
+| 7 | `45_volt` |
+| 8 | `100_milliamp` |
+| 14 | `diodes_incorporated` |
+| 15 | `bcm857bs_7_f` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -136,6 +154,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
@@ -156,4 +175,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

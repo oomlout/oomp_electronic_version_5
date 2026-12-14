@@ -1,8 +1,9 @@
 # Sensor Module Quectel L86 M33 GNSS
 
-`electronic_sensor_gnss_module_quectel_l86_m33`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/quectel/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Sensor Module Quectel L86 M33 GNSS is an OOMP electronic sensor definition. It uses the gnss package or form factor. Its nominal drawing size is 18.4 &#x00D7; 18.4 mm. The definition includes 18 documented pins.
+Find this part by its short code **`69LYX`** or the three words **party type enrich**.
+
 
 
 ![Sensor Module Quectel L86 M33 GNSS pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Module Quectel L86 M33 GNSS is an OOMP electronic sensor definition. It u
 | Nominal size | 18.4 &#x00D7; 18.4 mm |
 | Documented pins | 18 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `gnss` |
-| 4 | `module` |
-| 14 | `quectel` |
-| 15 | `l86_m33` |
 
 
 
@@ -91,6 +80,22 @@ Sensor Module Quectel L86 M33 GNSS is an OOMP electronic sensor definition. It u
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_gnss_module_quectel_l86_m33)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `gnss` |
+| 4 | `module` |
+| 14 | `quectel` |
+| 15 | `l86_m33` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -137,4 +142,6 @@ Sensor Module Quectel L86 M33 GNSS is an OOMP electronic sensor definition. It u
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

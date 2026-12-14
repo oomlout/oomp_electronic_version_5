@@ -1,8 +1,9 @@
 # Switch HAM-05HWA-R DIP SWITCH
 
-`electronic_switch_dip_switch_through_hole_spst_5_position_raised_actuator_cixi_tonver_ham_05hwa_r`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/dip_switch/through_hole/spst_5_position/raised_actuator/cixi_tonver/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses the dip switch package or form factor. Its nominal drawing size is 9.78 &#x00D7; 14.88 mm. The definition includes 10 documented pins.
+Find this part by its short code **`7CO1S`** or the three words **round fun damp**.
+
 
 
 ![Switch HAM-05HWA-R DIP SWITCH pinout](data/working_svg_square_pins.svg)
@@ -15,26 +16,13 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Cixi Tonver Elec |
 | OOMP ID | `electronic_switch_dip_switch_through_hole_spst_5_position_raised_actuator_cixi_tonver_ham_05hwa_r` |
 | Type | Switch |
 | Package / style | dip switch |
 | Nominal size | 9.78 &#x00D7; 14.88 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `dip_switch` |
-| 4 | `through_hole` |
-| 5 | `spst_5_position` |
-| 6 | `raised_actuator` |
-| 14 | `cixi_tonver` |
-| 15 | `ham_05hwa_r` |
 
 
 
@@ -101,6 +89,24 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_dip_switch_through_hole_spst_5_position_raised_actuator_cixi_tonver_ham_05hwa_r)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `dip_switch` |
+| 4 | `through_hole` |
+| 5 | `spst_5_position` |
+| 6 | `raised_actuator` |
+| 14 | `cixi_tonver` |
+| 15 | `ham_05hwa_r` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -159,4 +165,6 @@ Switch HAM-05HWA-R DIP SWITCH is an OOMP electronic switch definition. It uses t
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

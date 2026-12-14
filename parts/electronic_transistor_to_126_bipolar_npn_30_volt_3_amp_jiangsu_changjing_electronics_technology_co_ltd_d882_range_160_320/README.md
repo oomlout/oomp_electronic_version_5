@@ -1,20 +1,32 @@
 # Transistor D882(RANGE:160-320) TO 126
 
-`electronic_transistor_to_126_bipolar_npn_30_volt_3_amp_jiangsu_changjing_electronics_technology_co_ltd_d882_range_160_320`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/to_126/bipolar/npn/30_volt/3_amp/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Transistor D882(RANGE:160-320) TO 126 is an OOMP electronic transistor definition. It uses the to 126 package or form factor. Its nominal drawing size is 9.0 &#x00D7; 4.5 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`2VNVD`** or the three words **endorse gospel empower**.
 
 
-![Transistor D882(RANGE:160-320) TO 126 studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Transistor D882(RANGE:160-320) TO 126 on the millimetre mat](data/display_render/mat.png) | ![Transistor D882(RANGE:160-320) TO 126 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad TO-126 model has geometry-checked material regions and leads extended to 15.50 mm. Body is approximately 0.2 mm wider and 0.35 mm thicker than the drawing maxima; finish and details are approximate. Coating surface bump is omitted for renderer stability. Not verified manufacturing CAD or a footprint. D882 is the manufacturer device code; typeface and placement are illustrative. Optional green dot and variable code are omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-126-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,27 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Changjing Electronics Technology Co., Ltd. |
 | OOMP ID | `electronic_transistor_to_126_bipolar_npn_30_volt_3_amp_jiangsu_changjing_electronics_technology_co_ltd_d882_range_160_320` |
 | Type | Transistor |
 | Package / style | to 126 |
 | Nominal size | 9.0 &#x00D7; 4.5 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transistor` |
-| 3 | `to_126` |
-| 4 | `bipolar` |
-| 5 | `npn` |
-| 6 | `30_volt` |
-| 7 | `3_amp` |
-| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
-| 15 | `d882_range_160_320` |
 
 
 
@@ -104,12 +102,32 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_to_126_bipolar_npn_30_volt_3_amp_jiangsu_changjing_electronics_technology_co_ltd_d882_range_160_320)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `to_126` |
+| 4 | `bipolar` |
+| 5 | `npn` |
+| 6 | `30_volt` |
+| 7 | `3_amp` |
+| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
+| 15 | `d882_range_160_320` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -144,6 +162,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_to_126_bipolar_npn_30_volt_3_amp_jiangsu_changjing_electronics_technology_co_ltd_d882_range_160_320.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
@@ -164,4 +183,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Switch Through Hole Gt TC026X Hxxx Lx TACTILE
 
-`electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 6.0 &#x00D7; 6.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`7HJCN`** or the three words **say boost split**.
+
 
 
 ![Switch Through Hole Gt TC026X Hxxx Lx TACTILE pinout](data/working_svg_square_pins.svg)
@@ -21,17 +22,6 @@ Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch defin
 | Nominal size | 6.0 &#x00D7; 6.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `tactile` |
-| 4 | `through_hole` |
-| 15 | `gt_tc026x_hxxx_lx` |
 
 
 
@@ -74,6 +64,21 @@ Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch defin
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `through_hole` |
+| 15 | `gt_tc026x_hxxx_lx` |
+
+</details>
 
 
 ## Files
@@ -122,4 +127,6 @@ Switch Through Hole Gt TC026X Hxxx Lx TACTILE is an OOMP electronic switch defin
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

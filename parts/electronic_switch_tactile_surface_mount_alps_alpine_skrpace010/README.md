@@ -1,8 +1,9 @@
 # Switch Surface Mount Alps Alpine SKRPACE010 TACTILE
 
-`electronic_switch_tactile_surface_mount_alps_alpine_skrpace010`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/alps_alpine/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 4.2 &#x00D7; 3.2 mm. The definition includes 4 documented pins.
+Find this part by its short code **`95N1V`** or the three words **turkey guide upgrade**.
+
 
 
 ![Switch Surface Mount Alps Alpine SKRPACE010 TACTILE pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch
 | Nominal size | 4.2 &#x00D7; 3.2 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `tactile` |
-| 4 | `surface_mount` |
-| 14 | `alps_alpine` |
-| 15 | `skrpace010` |
 
 
 
@@ -75,6 +64,22 @@ Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_alps_alpine_skrpace010)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `surface_mount` |
+| 14 | `alps_alpine` |
+| 15 | `skrpace010` |
+
+</details>
 
 
 ## Files
@@ -123,4 +128,6 @@ Switch Surface Mount Alps Alpine SKRPACE010 TACTILE is an OOMP electronic switch
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

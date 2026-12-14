@@ -1,22 +1,32 @@
 # YAGEO YC164-JR-0747KL 4x 47 kOhm isolated convex resistor network
 
-`electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor_array/4_x_0603_convex/47000_ohm/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-YAGEO YC164-JR-0747KL 4x 47 kOhm isolated convex resistor network is an OOMP electronic resistor array definition. It uses the 4 x 0603 convex package or form factor. Its listed length and width are 3.2 &#x00D7; 1.6 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`1U0HC`** or the three words **confirm wasp amateur**.
 
 
-![YAGEO YC164-JR-0747KL 4x 47 kOhm isolated convex resistor network on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![YAGEO YC164-JR-0747KL 4x 47 kOhm isolated convex resistor network on the millimetre mat](data/display_render/mat.png) | ![YAGEO YC164-JR-0747KL 4x 47 kOhm isolated convex resistor network studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad array model scaled to the YC164 nominal 0.60 mm thickness; body colour, terminal finish and marking placement are illustrative. Marking text is documented; font, ink and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step)
 
 Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -60,17 +70,6 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 | Resistor count | 4 |
 | Temperature coefficient | &#x00B1;200 ppm/&#x00B0;C |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor_array` |
-| 3 | `4_x_0603_convex` |
-| 4 | `47000_ohm` |
-| 5 | `8_pin` |
 
 
 
@@ -137,6 +136,21 @@ YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025), same family data
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor_array` |
+| 3 | `4_x_0603_convex` |
+| 4 | `47000_ohm` |
+| 5 | `8_pin` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -201,4 +215,6 @@ YAGEO YC/TC Array Chip Resistors datasheet V.11 (Sep 25, 2025), same family data
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

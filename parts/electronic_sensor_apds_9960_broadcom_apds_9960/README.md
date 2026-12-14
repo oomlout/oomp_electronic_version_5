@@ -1,8 +1,9 @@
 # Sensor Broadcom Apds 9960 APDS 9960
 
-`electronic_sensor_apds_9960_broadcom_apds_9960`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/apds_9960/broadcom/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It uses the apds 9960 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`8KHW8`** or the three words **swear wolf civil**.
+
 
 
 ![Sensor Broadcom Apds 9960 APDS 9960 pinout](data/working_svg_square_pins.svg)
@@ -20,17 +21,6 @@ Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It 
 | Package / style | apds 9960 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `apds_9960` |
-| 14 | `broadcom` |
-| 15 | `apds_9960` |
 
 
 
@@ -63,6 +53,21 @@ Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_apds_9960_broadcom_apds_9960)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `apds_9960` |
+| 14 | `broadcom` |
+| 15 | `apds_9960` |
+
+</details>
 
 
 ## Files
@@ -111,4 +116,6 @@ Sensor Broadcom Apds 9960 APDS 9960 is an OOMP electronic sensor definition. It 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

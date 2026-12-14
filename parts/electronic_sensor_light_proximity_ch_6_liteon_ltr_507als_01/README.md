@@ -1,8 +1,9 @@
 # Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY
 
-`electronic_sensor_light_proximity_ch_6_liteon_ltr_507als_01`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/light_proximity/ch_6/liteon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY is an OOMP electronic sensor definition. It uses the light proximity package or form factor. Its nominal drawing size is 2.65 &#x00D7; 2.0 mm. The definition includes 8 documented pins.
+Find this part by its short code **`3AQUC`** or the three words **fee enroll course**.
+
 
 
 ![Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY is an OOMP electronic sensor de
 | Nominal size | 2.65 &#x00D7; 2.0 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `light_proximity` |
-| 4 | `ch_6` |
-| 14 | `liteon` |
-| 15 | `ltr_507als_01` |
 
 
 
@@ -81,6 +70,22 @@ Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY is an OOMP electronic sensor de
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_light_proximity_ch_6_liteon_ltr_507als_01)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `light_proximity` |
+| 4 | `ch_6` |
+| 14 | `liteon` |
+| 15 | `ltr_507als_01` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -127,4 +132,6 @@ Sensor Ch 6 Liteon Ltr 507ALS 01 LIGHT PROXIMITY is an OOMP electronic sensor de
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

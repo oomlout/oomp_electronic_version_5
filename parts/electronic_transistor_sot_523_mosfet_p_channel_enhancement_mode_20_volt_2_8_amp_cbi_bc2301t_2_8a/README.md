@@ -1,20 +1,32 @@
 # Transistor BC2301T-2.8A SOT 523
 
-`electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/sot_523/mosfet/p_channel/enhancement_mode/20_volt/2_8_amp/cbi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Transistor BC2301T-2.8A SOT 523 is an OOMP electronic transistor definition. It uses the sot 523 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 1.6 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`6H6O2`** or the three words **plastic avoid ride**.
 
 
-![Transistor BC2301T-2.8A SOT 523 studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Transistor BC2301T-2.8A SOT 523 on the millimetre mat](data/display_render/mat.png) | ![Transistor BC2301T-2.8A SOT 523 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Procedural SOT-523 display geometry follows nominal dimensions from the manufacturer drawing: 1.6 mm body length, 1.6 mm overall width and 0.7 mm height. Lead bends, bevels and finish are illustrative; not manufacturing CAD or a PCB footprint. CBI specifies 2301; exact typeface, size, position and additional production markings are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_cbi_sot523.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,28 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | CBI |
 | OOMP ID | `electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a` |
 | Type | Transistor |
 | Package / style | sot 523 |
 | Nominal size | 1.6 &#x00D7; 1.6 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transistor` |
-| 3 | `sot_523` |
-| 4 | `mosfet` |
-| 5 | `p_channel` |
-| 6 | `enhancement_mode` |
-| 7 | `20_volt` |
-| 8 | `2_8_amp` |
-| 14 | `cbi` |
-| 15 | `bc2301t_2_8a` |
 
 
 
@@ -107,12 +104,33 @@ Supplier research part_number_manufacturer does not match the established compon
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `sot_523` |
+| 4 | `mosfet` |
+| 5 | `p_channel` |
+| 6 | `enhancement_mode` |
+| 7 | `20_volt` |
+| 8 | `2_8_amp` |
+| 14 | `cbi` |
+| 15 | `bc2301t_2_8a` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -138,6 +156,7 @@ Supplier research part_number_manufacturer does not match the established compon
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
@@ -158,4 +177,6 @@ Supplier research part_number_manufacturer does not match the established compon
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

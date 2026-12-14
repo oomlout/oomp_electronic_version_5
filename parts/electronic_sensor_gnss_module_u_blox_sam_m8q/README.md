@@ -1,8 +1,9 @@
 # Sensor Module U Blox Sam M8Q GNSS
 
-`electronic_sensor_gnss_module_u_blox_sam_m8q`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It uses the gnss package or form factor. Its nominal drawing size is 15.5 &#x00D7; 15.5 mm. The definition includes 20 documented pins.
+Find this part by its short code **`2Y7B8`** or the three words **entire switch correct**.
+
 
 
 ![Sensor Module U Blox Sam M8Q GNSS pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It us
 | Nominal size | 15.5 &#x00D7; 15.5 mm |
 | Documented pins | 20 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `gnss` |
-| 4 | `module` |
-| 14 | `u_blox` |
-| 15 | `sam_m8q` |
 
 
 
@@ -93,6 +82,22 @@ Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It us
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_gnss_module_u_blox_sam_m8q)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `gnss` |
+| 4 | `module` |
+| 14 | `u_blox` |
+| 15 | `sam_m8q` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -139,4 +144,6 @@ Sensor Module U Blox Sam M8Q GNSS is an OOMP electronic sensor definition. It us
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

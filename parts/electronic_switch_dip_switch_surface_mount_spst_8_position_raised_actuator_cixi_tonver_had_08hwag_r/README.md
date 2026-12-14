@@ -1,8 +1,9 @@
 # Switch HAD-08HWAG-R DIP SWITCH
 
-`electronic_switch_dip_switch_surface_mount_spst_8_position_raised_actuator_cixi_tonver_had_08hwag_r`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/dip_switch/surface_mount/spst_8_position/raised_actuator/cixi_tonver/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses the dip switch package or form factor. Its nominal drawing size is 9.78 &#x00D7; 22.5 mm. The definition includes 16 documented pins.
+Find this part by its short code **`57Q4U`** or the three words **mad chronic rocket**.
+
 
 
 ![Switch HAD-08HWAG-R DIP SWITCH pinout](data/working_svg_square_pins.svg)
@@ -15,26 +16,13 @@ Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Cixi Tonver Elec |
 | OOMP ID | `electronic_switch_dip_switch_surface_mount_spst_8_position_raised_actuator_cixi_tonver_had_08hwag_r` |
 | Type | Switch |
 | Package / style | dip switch |
 | Nominal size | 9.78 &#x00D7; 22.5 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `dip_switch` |
-| 4 | `surface_mount` |
-| 5 | `spst_8_position` |
-| 6 | `raised_actuator` |
-| 14 | `cixi_tonver` |
-| 15 | `had_08hwag_r` |
 
 
 
@@ -107,6 +95,24 @@ Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_dip_switch_surface_mount_spst_8_position_raised_actuator_cixi_tonver_had_08hwag_r)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `dip_switch` |
+| 4 | `surface_mount` |
+| 5 | `spst_8_position` |
+| 6 | `raised_actuator` |
+| 14 | `cixi_tonver` |
+| 15 | `had_08hwag_r` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -165,4 +171,6 @@ Switch HAD-08HWAG-R DIP SWITCH is an OOMP electronic switch definition. It uses 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

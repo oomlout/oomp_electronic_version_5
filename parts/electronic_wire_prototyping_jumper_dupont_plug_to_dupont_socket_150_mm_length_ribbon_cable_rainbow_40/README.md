@@ -1,8 +1,9 @@
 # Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 PROTOTYPING
 
-`electronic_wire_prototyping_jumper_dupont_plug_to_dupont_socket_150_mm_length_ribbon_cable_rainbow_40`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/wire/prototyping/jumper/dupont_plug/to_dupont_socket/150_mm_length/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 PROTOTYPING is an OOMP electronic wire definition. It uses the prototyping package or form factor. Its nominal drawing size is 150 &#x00D7; 2.0 mm.
+Find this part by its short code **`62K34`** or the three words **oppose screen arrive**.
+
 
 
 ![Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 PROTOTYPING pinout](data/working_svg_square_pins.svg)
@@ -20,20 +21,6 @@ Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 P
 | Package / style | prototyping |
 | Nominal size | 150 &#x00D7; 2.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `wire` |
-| 3 | `prototyping` |
-| 4 | `jumper` |
-| 5 | `dupont_plug` |
-| 6 | `to_dupont_socket` |
-| 7 | `150_mm_length` |
-| 8 | `ribbon_cable_rainbow_40` |
 
 
 
@@ -66,6 +53,24 @@ Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 P
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_wire_prototyping_jumper_dupont_plug_to_dupont_socket_150_mm_length_ribbon_cable_rainbow_40)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `wire` |
+| 3 | `prototyping` |
+| 4 | `jumper` |
+| 5 | `dupont_plug` |
+| 6 | `to_dupont_socket` |
+| 7 | `150_mm_length` |
+| 8 | `ribbon_cable_rainbow_40` |
+
+</details>
 
 
 ## Files
@@ -114,4 +119,6 @@ Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 P
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

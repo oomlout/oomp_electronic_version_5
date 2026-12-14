@@ -1,8 +1,9 @@
 # Mounting Hole 0.8 mm x 1.6 mm Slot Unplated
 
-`mechanical_mounting_hole_0_8_mm_x_1_6_mm_slot_unplated`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/0_8_mm_x_1_6_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Mounting Hole 0.8 mm x 1.6 mm Slot Unplated is an OOMP mechanical mounting hole definition. It uses the 0 8 mm x 1 6 mm package or form factor. Its nominal drawing size is 0.8 &#x00D7; 1.6 mm.
+Find this part by its short code **`8SGHP`** or the three words **throw fault empower**.
+
 
 
 ![Mounting Hole 0.8 mm x 1.6 mm Slot Unplated mounting hole](data/working_svg_outline.svg)
@@ -20,17 +21,6 @@ Mounting Hole 0.8 mm x 1.6 mm Slot Unplated is an OOMP mechanical mounting hole 
 | Package / style | 0 8 mm x 1 6 mm |
 | Nominal size | 0.8 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `mechanical` |
-| 2 | `mounting_hole` |
-| 3 | `0_8_mm_x_1_6_mm` |
-| 4 | `slot` |
-| 5 | `unplated` |
 
 
 
@@ -63,6 +53,21 @@ Mounting Hole 0.8 mm x 1.6 mm Slot Unplated is an OOMP mechanical mounting hole 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#mechanical_mounting_hole_0_8_mm_x_1_6_mm_slot_unplated)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `mechanical` |
+| 2 | `mounting_hole` |
+| 3 | `0_8_mm_x_1_6_mm` |
+| 4 | `slot` |
+| 5 | `unplated` |
+
+</details>
 
 
 ## Files
@@ -108,4 +113,6 @@ Mounting Hole 0.8 mm x 1.6 mm Slot Unplated is an OOMP mechanical mounting hole 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

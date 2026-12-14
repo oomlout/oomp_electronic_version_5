@@ -1,8 +1,9 @@
 # Mounting Hole 1.78 mm Round Plated
 
-`mechanical_mounting_hole_1_78_mm_round_plated`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/1_78_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Mounting Hole 1.78 mm Round Plated is an OOMP mechanical mounting hole definition. It uses the 1 78 mm package or form factor. Its nominal drawing size is 1.78 &#x00D7; 1.78 mm.
+Find this part by its short code **`NQJ5`** or the three words **axis correct join**.
+
 
 
 ![Mounting Hole 1.78 mm Round Plated mounting hole](data/working_svg_outline.svg)
@@ -20,17 +21,6 @@ Mounting Hole 1.78 mm Round Plated is an OOMP mechanical mounting hole definitio
 | Package / style | 1 78 mm |
 | Nominal size | 1.78 &#x00D7; 1.78 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `mechanical` |
-| 2 | `mounting_hole` |
-| 3 | `1_78_mm` |
-| 4 | `round` |
-| 5 | `plated` |
 
 
 
@@ -63,6 +53,21 @@ Mounting Hole 1.78 mm Round Plated is an OOMP mechanical mounting hole definitio
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#mechanical_mounting_hole_1_78_mm_round_plated)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `mechanical` |
+| 2 | `mounting_hole` |
+| 3 | `1_78_mm` |
+| 4 | `round` |
+| 5 | `plated` |
+
+</details>
 
 
 ## Files
@@ -108,4 +113,6 @@ Mounting Hole 1.78 mm Round Plated is an OOMP mechanical mounting hole definitio
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

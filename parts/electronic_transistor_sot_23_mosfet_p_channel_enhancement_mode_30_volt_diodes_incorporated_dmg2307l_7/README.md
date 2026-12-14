@@ -1,22 +1,32 @@
 # Diodes Incorporated DMG2307L-7 P-channel enhancement-mode MOSFET
 
-`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/sot_23/mosfet/p_channel/enhancement_mode/30_volt/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diodes Incorporated DMG2307L-7 P-channel enhancement-mode MOSFET is an OOMP electronic transistor definition. It uses the sot 23 package or form factor. Its listed length and width are 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`6EE8X`** or the three words **piano code kick**.
 
 
-![Diodes Incorporated DMG2307L-7 P-channel enhancement-mode MOSFET on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diodes Incorporated DMG2307L-7 P-channel enhancement-mode MOSFET on the millimetre mat](data/display_render/mat.png) | ![Diodes Incorporated DMG2307L-7 P-channel enhancement-mode MOSFET studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-23 model scaled to the documented maximum package height; body colour, finish and marking placement are illustrative. Fixed product code is documented; the variable YM date code is omitted. Font, ink and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -57,21 +67,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | On resistance | 90 m&#x03A9; maximum at VGS -10 V and ID -2.5 A |
 | Operating junction temperature | -55 to +150 &#x00B0;C |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transistor` |
-| 3 | `sot_23` |
-| 4 | `mosfet` |
-| 5 | `p_channel` |
-| 6 | `enhancement_mode` |
-| 7 | `30_volt` |
-| 14 | `diodes_incorporated` |
-| 15 | `dmg2307l_7` |
 
 
 
@@ -135,6 +130,25 @@ Diodes DS35415 Rev 6-3, pages 1, 2 and 6. -7: 3000 per reel. Not recommended for
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `sot_23` |
+| 4 | `mosfet` |
+| 5 | `p_channel` |
+| 6 | `enhancement_mode` |
+| 7 | `30_volt` |
+| 14 | `diodes_incorporated` |
+| 15 | `dmg2307l_7` |
+
+</details>
 
 
 ## Files
@@ -206,4 +220,6 @@ Diodes DS35415 Rev 6-3, pages 1, 2 and 6. -7: 3000 per reel. Not recommended for
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

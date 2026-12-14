@@ -1,20 +1,32 @@
 # Resistor array 20 Ohm 4 X 0402 Convex
 
-`electronic_resistor_array_4_x_0402_convex_20_ohm_8_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor_array/4_x_0402_convex/20_ohm/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Resistor array 20 Ohm 4 X 0402 Convex is an OOMP electronic resistor array definition. It uses the 4 x 0402 convex package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.0 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`6QTFI`** or the three words **proud typical pistol**.
 
 
-![Resistor array 20 Ohm 4 X 0402 Convex studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Resistor array 20 Ohm 4 X 0402 Convex on the millimetre mat](data/display_render/mat.png) | ![Resistor array 20 Ohm 4 X 0402 Convex studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad four-resistor array with illustrative ceramic, coating and metal terminations. Model height is at the manufacturer tolerance limit. Manufacturer shows a top value code; font, ink and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_Array_Convex_4x0402.step)
 
 Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,23 +36,13 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | FH (Guangdong Fenghua Advanced Tech) |
 | OOMP ID | `electronic_resistor_array_4_x_0402_convex_20_ohm_8_pin` |
 | Type | Resistor Array |
 | Package / style | 4 x 0402 convex |
 | Nominal size | 2.0 &#x00D7; 1.0 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor_array` |
-| 3 | `4_x_0402_convex` |
-| 4 | `20_ohm` |
-| 5 | `8_pin` |
 
 
 
@@ -105,12 +107,28 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_array_4_x_0402_convex_20_ohm_8_pin)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor_array` |
+| 3 | `4_x_0402_convex` |
+| 4 | `20_ohm` |
+| 5 | `8_pin` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -145,6 +163,7 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_resistor_array_4_x_0402_convex_20_ohm_8_pin.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
@@ -165,4 +184,6 @@ Model credit: 2017 kicad StepUp. GPL-3.0-or-later with exception in source STEP 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

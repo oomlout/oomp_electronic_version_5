@@ -1,8 +1,9 @@
 # Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY
 
-`electronic_sensor_air_quality_lga_20_ams_ccs811b_jopr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/air_quality/lga_20/ams/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY is an OOMP electronic sensor definition. It uses the air quality package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 20 documented pins.
+Find this part by its short code **`5F6D6`** or the three words **memory oak manual**.
+
 
 
 ![Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY is an OOMP electronic sensor definiti
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 20 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `air_quality` |
-| 4 | `lga_20` |
-| 14 | `ams` |
-| 15 | `ccs811b_jopr` |
 
 
 
@@ -93,6 +82,22 @@ Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY is an OOMP electronic sensor definiti
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_air_quality_lga_20_ams_ccs811b_jopr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `air_quality` |
+| 4 | `lga_20` |
+| 14 | `ams` |
+| 15 | `ccs811b_jopr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -139,4 +144,6 @@ Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY is an OOMP electronic sensor definiti
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

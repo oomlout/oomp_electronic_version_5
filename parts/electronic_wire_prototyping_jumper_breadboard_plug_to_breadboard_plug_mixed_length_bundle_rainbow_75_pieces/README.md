@@ -1,8 +1,9 @@
 # Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pieces PROTOTYPING
 
-`electronic_wire_prototyping_jumper_breadboard_plug_to_breadboard_plug_mixed_length_bundle_rainbow_75_pieces`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/wire/prototyping/jumper/breadboard_plug/to_breadboard_plug/mixed_length/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pieces PROTOTYPING is an OOMP electronic wire definition. It uses the prototyping package or form factor. Its nominal drawing size is 150 &#x00D7; 2.0 mm.
+Find this part by its short code **`7A5NI`** or the three words **rival axis matter**.
+
 
 
 ![Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pieces PROTOTYPING pinout](data/working_svg_square_pins.svg)
@@ -20,20 +21,6 @@ Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pi
 | Package / style | prototyping |
 | Nominal size | 150 &#x00D7; 2.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `wire` |
-| 3 | `prototyping` |
-| 4 | `jumper` |
-| 5 | `breadboard_plug` |
-| 6 | `to_breadboard_plug` |
-| 7 | `mixed_length` |
-| 8 | `bundle_rainbow_75_pieces` |
 
 
 
@@ -66,6 +53,24 @@ Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pi
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_wire_prototyping_jumper_breadboard_plug_to_breadboard_plug_mixed_length_bundle_rainbow_75_pieces)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `wire` |
+| 3 | `prototyping` |
+| 4 | `jumper` |
+| 5 | `breadboard_plug` |
+| 6 | `to_breadboard_plug` |
+| 7 | `mixed_length` |
+| 8 | `bundle_rainbow_75_pieces` |
+
+</details>
 
 
 ## Files
@@ -114,4 +119,6 @@ Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pi
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

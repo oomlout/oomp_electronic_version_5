@@ -1,8 +1,9 @@
 # Switch Through Hole Roller Encoder Switch ROLLER ENCODER
 
-`electronic_switch_roller_encoder_through_hole_roller_encoder_switch`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/roller_encoder/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic switch definition. It uses the roller encoder package or form factor. Its nominal drawing size is 16.8 &#x00D7; 14.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`7USXY`** or the three words **sing popular oil**.
+
 
 
 ![Switch Through Hole Roller Encoder Switch ROLLER ENCODER pinout](data/working_svg_square_pins.svg)
@@ -21,17 +22,6 @@ Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic s
 | Nominal size | 16.8 &#x00D7; 14.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `roller_encoder` |
-| 4 | `through_hole` |
-| 15 | `roller_encoder_switch` |
 
 
 
@@ -74,6 +64,21 @@ Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic s
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_roller_encoder_through_hole_roller_encoder_switch)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `roller_encoder` |
+| 4 | `through_hole` |
+| 15 | `roller_encoder_switch` |
+
+</details>
 
 
 ## Files
@@ -122,4 +127,6 @@ Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic s
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Sensor 4 Pin Vishay TCRT5000L TCRT5000
 
-`electronic_sensor_tcrt5000_4_pin_vishay_tcrt5000l`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/tcrt5000/4_pin/vishay/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. It uses the tcrt5000 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`LRJG`** or the three words **author voice absurd**.
+
 
 
 ![Sensor 4 Pin Vishay TCRT5000L TCRT5000 pinout](data/working_svg_square_pins.svg)
@@ -20,18 +21,6 @@ Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. 
 | Package / style | tcrt5000 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `tcrt5000` |
-| 4 | `4_pin` |
-| 14 | `vishay` |
-| 15 | `tcrt5000l` |
 
 
 
@@ -64,6 +53,22 @@ Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_tcrt5000_4_pin_vishay_tcrt5000l)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `tcrt5000` |
+| 4 | `4_pin` |
+| 14 | `vishay` |
+| 15 | `tcrt5000l` |
+
+</details>
 
 
 ## Files
@@ -112,4 +117,6 @@ Sensor 4 Pin Vishay TCRT5000L TCRT5000 is an OOMP electronic sensor definition. 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

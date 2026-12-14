@@ -1,8 +1,9 @@
 # Sensor 3 Pin AM312 PIR
 
-`electronic_sensor_pir_3_pin_am312`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/pir/3_pin/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`7V0ZV`** or the three words **siren unusual speak**.
+
 
 
 ![Sensor 3 Pin AM312 PIR pinout](data/working_svg_square_pins.svg)
@@ -20,17 +21,6 @@ Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir 
 | Package / style | pir |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `pir` |
-| 4 | `3_pin` |
-| 15 | `am312` |
 
 
 
@@ -63,6 +53,21 @@ Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_pir_3_pin_am312)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `pir` |
+| 4 | `3_pin` |
+| 15 | `am312` |
+
+</details>
 
 
 ## Files
@@ -111,4 +116,6 @@ Sensor 3 Pin AM312 PIR is an OOMP electronic sensor definition. It uses the pir 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

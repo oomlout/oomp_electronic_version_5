@@ -1,8 +1,9 @@
 # Switch TS-1187A-B-A-B TACTILE
 
-`electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/xkb_connection/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Switch TS-1187A-B-A-B TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 6.0 &#x00D7; 5.1 mm. The definition includes 2 documented pins.
+Find this part by its short code **`942IA`** or the three words **trumpet intact sauce**.
+
 
 
 ![Switch TS-1187A-B-A-B TACTILE pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Switch TS-1187A-B-A-B TACTILE is an OOMP electronic switch definition. It uses t
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | XKB Connection |
 | OOMP ID | `electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b` |
 | Type | Switch |
 | Package / style | tactile |
 | Nominal size | 6.0 &#x00D7; 5.1 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `tactile` |
-| 4 | `surface_mount` |
-| 14 | `xkb_connection` |
-| 15 | `ts_1187a_b_a_b` |
 
 
 
@@ -89,6 +79,22 @@ Switch TS-1187A-B-A-B TACTILE is an OOMP electronic switch definition. It uses t
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `surface_mount` |
+| 14 | `xkb_connection` |
+| 15 | `ts_1187a_b_a_b` |
+
+</details>
 
 
 ## Files
@@ -149,4 +155,6 @@ Switch TS-1187A-B-A-B TACTILE is an OOMP electronic switch definition. It uses t
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

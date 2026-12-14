@@ -1,8 +1,9 @@
 # Switch Surface Mount Alps Alpine Skr K TACTILE
 
-`electronic_switch_tactile_surface_mount_alps_alpine_skr_k`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/alps_alpine/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 3.9 &#x00D7; 2.9 mm. The definition includes 4 documented pins.
+Find this part by its short code **`6KCRR`** or the three words **portion brush unable**.
+
 
 
 ![Switch Surface Mount Alps Alpine Skr K TACTILE pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch defi
 | Nominal size | 3.9 &#x00D7; 2.9 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `tactile` |
-| 4 | `surface_mount` |
-| 14 | `alps_alpine` |
-| 15 | `skr_k` |
 
 
 
@@ -75,6 +64,22 @@ Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch defi
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_alps_alpine_skr_k)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `surface_mount` |
+| 14 | `alps_alpine` |
+| 15 | `skr_k` |
+
+</details>
 
 
 ## Files
@@ -123,4 +128,6 @@ Switch Surface Mount Alps Alpine Skr K TACTILE is an OOMP electronic switch defi
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

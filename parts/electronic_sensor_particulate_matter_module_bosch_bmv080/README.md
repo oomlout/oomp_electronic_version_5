@@ -1,8 +1,9 @@
 # Sensor Module Bosch BMV080 PARTICULATE MATTER
 
-`electronic_sensor_particulate_matter_module_bosch_bmv080`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/particulate_matter/module/bosch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor definition. It uses the particulate matter package or form factor. Its nominal drawing size is 20.0 &#x00D7; 5.5 mm. The definition includes 13 documented pins.
+Find this part by its short code **`9Q402`** or the three words **weird wrap open**.
+
 
 
 ![Sensor Module Bosch BMV080 PARTICULATE MATTER pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor defin
 | Nominal size | 20.0 &#x00D7; 5.5 mm |
 | Documented pins | 13 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `particulate_matter` |
-| 4 | `module` |
-| 14 | `bosch` |
-| 15 | `bmv080` |
 
 
 
@@ -83,9 +72,9 @@ Sensor Module Bosch BMV080 PARTICULATE MATTER is an OOMP electronic sensor defin
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmv080-ds000.pdf)
+[Online datasheet or drawing](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmv080-ds000.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -93,6 +82,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_particulate_matter_module_bosch_bmv080)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `particulate_matter` |
+| 4 | `module` |
+| 14 | `bosch` |
+| 15 | `bmv080` |
+
+</details>
 
 
 ## Files
@@ -141,4 +146,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

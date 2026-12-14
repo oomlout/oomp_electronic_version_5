@@ -1,8 +1,9 @@
 # Switch IT-1109S TACTILE
 
-`electronic_switch_tactile_surface_mount_switronic_it_1109s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/switronic/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tactile package or form factor. Its nominal drawing size is 6.0 &#x00D7; 6.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`6NM1`** or the three words **again tribe fly**.
+
 
 
 ![Switch IT-1109S TACTILE pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tac
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Switronic |
 | OOMP ID | `electronic_switch_tactile_surface_mount_switronic_it_1109s` |
 | Type | Switch |
 | Package / style | tactile |
 | Nominal size | 6.0 &#x00D7; 6.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `switch` |
-| 3 | `tactile` |
-| 4 | `surface_mount` |
-| 14 | `switronic` |
-| 15 | `it_1109s` |
 
 
 
@@ -81,9 +71,9 @@ Switch IT-1109S TACTILE is an OOMP electronic switch definition. It uses the tac
 ## Datasheet
 
 
-[Manufacturer drawing](https://cdn.promelec.ru/upload/items/2022/08/10/IT-1102W--IT1109_.pdf)
+[Online datasheet or drawing](https://cdn.promelec.ru/upload/items/2022/08/10/IT-1102W--IT1109_.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -91,6 +81,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_switronic_it_1109s)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `surface_mount` |
+| 14 | `switronic` |
+| 15 | `it_1109s` |
+
+</details>
 
 
 ## Files
@@ -139,4 +145,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

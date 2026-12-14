@@ -1,20 +1,32 @@
 # Transistor MJ11032G TO 204
 
-`electronic_transistor_to_204_bipolar_npn_darlington_120_volt_50_amp_onsemi_mj11032g`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/to_204/bipolar/npn/darlington/120_volt/50_amp/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Transistor MJ11032G TO 204 is an OOMP electronic transistor definition. It uses the to 204 package or form factor. Its nominal drawing size is 26.0 &#x00D7; 20.0 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`7C7SO`** or the three words **rose slim damage**.
 
 
-![Transistor MJ11032G TO 204 studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Transistor MJ11032G TO 204 on the millimetre mat](data/display_render/mat.png) | ![Transistor MJ11032G TO 204 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad TO-3 metal can has a 40.2 x 27.2 mm flange and 9.0 mm height above the seating plane, slightly oversized compared with the manufacturer drawing. The catalogue 26 x 20 x 10.5 mm dimensions use a different envelope. Finish and fine details are illustrative; not a manufacturing model or footprint. The fixed device code and G suffix follow the manufacturer marking diagram; variable production details are omitted. Typeface, ink and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-3.step)
 
 Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,28 +36,13 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_transistor_to_204_bipolar_npn_darlington_120_volt_50_amp_onsemi_mj11032g` |
 | Type | Transistor |
 | Package / style | to 204 |
 | Nominal size | 26.0 &#x00D7; 20.0 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `transistor` |
-| 3 | `to_204` |
-| 4 | `bipolar` |
-| 5 | `npn` |
-| 6 | `darlington` |
-| 7 | `120_volt` |
-| 8 | `50_amp` |
-| 14 | `onsemi` |
-| 15 | `mj11032g` |
 
 
 
@@ -105,12 +102,33 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_to_204_bipolar_npn_darlington_120_volt_50_amp_onsemi_mj11032g)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `to_204` |
+| 4 | `bipolar` |
+| 5 | `npn` |
+| 6 | `darlington` |
+| 7 | `120_volt` |
+| 8 | `50_amp` |
+| 14 | `onsemi` |
+| 15 | `mj11032g` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -145,6 +163,7 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_to_204_bipolar_npn_darlington_120_volt_50_amp_onsemi_mj11032g.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
@@ -165,4 +184,6 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

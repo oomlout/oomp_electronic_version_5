@@ -1,8 +1,9 @@
 # Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE
 
-`electronic_sensor_pressure_temperature_lga_10_bosch_bmp388`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/pressure_temperature/lga_10/bosch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor definition. It uses the pressure temperature package or form factor. Its nominal drawing size is 2.0 &#x00D7; 2.0 mm. The definition includes 10 documented pins.
+Find this part by its short code **`4I2AV`** or the three words **inflict abuse trouble**.
+
 
 
 ![Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor def
 | Nominal size | 2.0 &#x00D7; 2.0 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `pressure_temperature` |
-| 4 | `lga_10` |
-| 14 | `bosch` |
-| 15 | `bmp388` |
 
 
 
@@ -80,9 +69,9 @@ Sensor Lga 10 Bosch BMP388 PRESSURE TEMPERATURE is an OOMP electronic sensor def
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp388-ds001.pdf)
+[Online datasheet or drawing](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp388-ds001.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -90,6 +79,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_pressure_temperature_lga_10_bosch_bmp388)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `pressure_temperature` |
+| 4 | `lga_10` |
+| 14 | `bosch` |
+| 15 | `bmp388` |
+
+</details>
 
 
 ## Files
@@ -138,4 +143,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

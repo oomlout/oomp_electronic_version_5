@@ -1,20 +1,32 @@
 # Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER
 
-`electronic_sensor_accelerometer_lga_14_analog_devices_adxl345`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/accelerometer/lga_14/analog_devices/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER is an OOMP electronic sensor definition. It uses the accelerometer package or form factor. Its nominal drawing size is 5.0 &#x00D7; 3.0 mm. The definition includes 14 documented pins.
-
-
+Find this part by its short code **`1V018`** or the three words **cook number assist**.
 
 
-![Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER studio render](data/display_render/render.png)
 
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER on the millimetre mat](data/display_render/mat.png) | ![Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad 14-pad LGA with a pin-one recess. Its 0.78 mm height is scaled to the nominal 0.95 mm. Pad thickness, recess depth and finishes are approximate. ADXL345 is illustrative lettering. Production text, typography and lot code are unverified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_LGA.3dshapes/LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -30,18 +42,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 | Nominal size | 5.0 &#x00D7; 3.0 mm |
 | Documented pins | 14 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `sensor` |
-| 3 | `accelerometer` |
-| 4 | `lga_14` |
-| 14 | `analog_devices` |
-| 15 | `adxl345` |
 
 
 
@@ -93,9 +93,9 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf)
+[Online datasheet or drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -105,12 +105,29 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_accelerometer_lga_14_analog_devices_adxl345)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `sensor` |
+| 3 | `accelerometer` |
+| 4 | `lga_14` |
+| 14 | `analog_devices` |
+| 15 | `adxl345` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
@@ -134,6 +151,7 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -153,4 +171,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).
