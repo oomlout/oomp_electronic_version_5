@@ -1,10 +1,12 @@
 # {{ p.name_short | default(p.name_proper, true) }}
 
-{% if p.display_render is defined and p.display_render %}
-Display render and reference-model instructions. Geometry limitations are described below.
-{% else %}
-AI-generated CAD reference and instructions. Errors possible.
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
+
+{% if p.md5_6_alpha_upper and p.bip_39_3_word_space %}
+Find this part by its short code **`{{ p.md5_6_alpha_upper }}`** or the three words **{{ p.bip_39_3_word_space }}**.
+
 {% endif %}
+Check the source drawing before using this illustrative model for mechanical design.
 
 ## Summary
 
@@ -19,7 +21,9 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 {% if p.display_render is defined and p.display_render %}
 {% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
 {% if mat %}
-![{{ p.name_short }} on the millimetre mat]({{ mat }})
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![{{ p.name_short }} on the millimetre mat]({{ mat }}) | ![{{ p.name_short }} studio render]({{ p.display_render.image }}) |
 
 [Plain studio close-up]({{ p.display_render.image }}) · [Mat render settings](data/display_render/mat_manifest.json)
 {% else %}
@@ -112,4 +116,6 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 
 <!-- /oomp-part-file-table -->
 
-Regenerate with `python -m kicad_agents.header_oobb_3d`. Renders are produced by `render_wire_catalogue.py` in the sibling OOBB electronic project. This page is generated from the header reference template.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to details](#details)
+
+Make All uses the [header reference template](../../source_file/template_jinja/header_reference/working.md.j2). See the [header model generator](../../kicad_agents/header_oobb_3d.py) for the reference geometry.

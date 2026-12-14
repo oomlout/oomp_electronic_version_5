@@ -1,24 +1,37 @@
 # {{ p.name_short | default(p.name_proper, true) }}
 
-`{{ p.part_page.oomp_id }}`
+[Catalogue](../../navigation/README.md){% if p.part_page.navigation_link %} · [Browse this category]({{ p.part_page.navigation_link }}){% endif %} · [At a glance](#at-a-glance){% if p.part_page.pins %} · [Pins](#pins){% endif %}{% if p.part_page.has_datasheet or p.datasheet_url %} · [Datasheet](#datasheet){% endif %}{% if p.related_parts %} · [Compatible components](#compatible-components){% endif %} · [Files](#files)
 
+{% if p.md5_6_alpha_upper and p.bip_39_3_word_space -%}
+Find this part by its short code **`{{ p.md5_6_alpha_upper }}`** or the three words **{{ p.bip_39_3_word_space }}**.
+{% else -%}
 {{ p.part_page.summary }}
+{% endif %}
 
 {% if p.display_render is defined and p.display_render %}
 {% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
 {% if mat %}
-![{{ p.name_short }} on the millimetre mat]({{ mat }})
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![{{ p.name_short }} on the millimetre mat]({{ mat }}) | ![{{ p.name_short }} studio render]({{ p.display_render.image }}) |
 
 [Plain studio close-up]({{ p.display_render.image }}) · [Mat render settings](data/display_render/mat_manifest.json)
 {% else %}
 ![{{ p.name_short }} studio render]({{ p.display_render.image }})
 {% endif %}
 
+<details>
+<summary>Model sources, markings and limitations</summary>
+
 {{ p.display_render.description }}
 
 [Render recipe and provenance]({{ p.display_render.provenance }}) · [Model source]({{ p.display_render.model_source }})
 
 Model credit: {{ p.display_render.model_credit }}. {{ p.display_render.license }}.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 {% elif p.model_3d is defined and p.model_3d %}
 {# The detailed reference model is shown in its own section below. #}
 {% elif p.intake_render is defined and p.intake_render.status == 'placeholder' and p.intake_render_file %}
@@ -29,6 +42,10 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 ![{{ p.name_short | default(p.name_proper, true) }} {{ p.part_page.main_image.title | lower }}]({{ p.part_page.main_image.svg }})
 {% endif %}
 
+{% if p.pcb_mountable is sameas false %}
+**This part has no PCB footprint.**{% if p.component_role == 'cable_housing' %} Empty housing, contacts supplied separately.{% if p.related_parts %} See [compatible components](#compatible-components) for quantities.{% endif %}{% endif %}
+
+{% endif -%}
 {% if p.drawing_note is defined and p.drawing_note %}
 {{ p.drawing_note }}
 
@@ -48,11 +65,11 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 | Detail | Value |
 | --- | --- |
-{% if p.zcode_part_source is defined and p.manufacturer -%}
+{% if p.manufacturer and p.manufacturer != '--' -%}
 | Manufacturer | {{ p.manufacturer }} |
 {% endif -%}
 {% for fact in p.part_page.quick_facts -%}
-| {{ fact.title }} | {% if fact.title == 'OOMP ID' %}`{{ fact.value }}`{% else %}{{ fact.value }}{% endif %} |
+| {{ fact.title }} | {% if fact.title == 'OOMP ID' %}`{{ fact.value }}`{% elif fact.title == 'Type' and fact.value in ['Ic', 'Led'] %}{{ fact.value | upper }}{% else %}{{ fact.value }}{% endif %} |
 {% endfor %}
 {% if p.zcode_part_source is defined and p.electrical is mapping and p.electrical %}
 ## Electrical specifications
@@ -63,14 +80,6 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | {{ key | replace('_', ' ') | capitalize }} | {{ 'Yes' if value is sameas true else 'No' if value is sameas false else value }} |
 {% endfor %}
 {% endif %}
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-{% for taxonomy in p.part_page.taxonomy -%}
-| {{ taxonomy.level }} | `{{ taxonomy.value }}` |
-{% endfor %}
 
 {% if p.model_3d is defined and p.model_3d %}
 ## 3D reference model
@@ -186,9 +195,9 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 
 {{ p.datasheet_note | default('') }}
 {% else %}
-[Manufacturer drawing]({{ p.datasheet_url }}){% if p.product_url is defined and p.product_url %} · [Manufacturer product page]({{ p.product_url }}){% endif %}
+[Online datasheet or drawing]({{ p.datasheet_url }}){% if p.product_url is defined and p.product_url %} · [Product listing]({{ p.product_url }}){% endif %}
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 {% endif %}
 
 {% endif %}
@@ -196,6 +205,18 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage]({{ p.project_usage_url }})
+
+{% endif %}
+{% if p.part_page.taxonomy %}
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+{% for taxonomy in p.part_page.taxonomy -%}
+| {{ taxonomy.level }} | `{{ taxonomy.value }}` |
+{% endfor %}
+</details>
 
 {% endif %}
 ## Files
@@ -216,4 +237,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,117 +1,111 @@
 # OOMP Electronics
 
-**A component catalogue that connects the part in your drawer to the part in your design.**
+[![OOMP Electronics on a dark blue circuit board with an ATmega328P, a yellow 10 µF capacitor and a 10 kΩ resistor](docs/catalogue/electronics.png)](docs/catalogue/README.md)
 
-OOMP brings component identities, datasheets, pinouts, dimensions, drawer labels,
-and KiCad assets together in one place. Browse a part, check its details, and use
-the same identity across purchasing records, physical storage, and electronic projects.
+**[Browse 3,000+ parts](navigation/README.md)** · **[Install the KiCad libraries](kicad_libraries/README.md)** · **[Search locally](webserver/README.md)** · **[Explore projects](https://github.com/oomlout/oomp_electronic_project_version_5)**
 
-**[Browse components](navigation/README.md)** · **[KiCad libraries](kicad_libraries/README.md)** · **[Add a component](ADDING_COMPONENTS.md)** · **[Electronic projects](https://github.com/oomlout/oomp_electronic_project_version_5)**
+Pick a part for a schematic, find its footprint and print a label for the drawer it lives in. OOMP gives each component one catalogue ID that connects its drawings, supplier references, KiCad files and project history. A short code and three memorable words fit where the full ID won’t.
 
-| Identify the pins | Check the dimensions |
-| :---: | :---: |
-| [![LMV321-TR pinout with its short code and three-word label][pinout]][example] | [![LMV321-TR package dimensions][dimensions]][example] |
+> **This is an AI repo.** Some of the code is practically unreadable to humans, but it’s useful to your AI. Give your assistant a part ID and the [component guide](ADDING_COMPONENTS.md) to get started. AI can make mistakes. Check pinouts, ratings and footprints against the manufacturer’s datasheet before ordering parts or boards.
 
-*An example from the catalogue: [Gainsil LMV321-TR in SOT-23-5][example]. Its page
-connects these drawings to the datasheet, component record, labels, and KiCad assets.*
+## Three parts on the cover
 
-## Find what you need
+| [ATmega328P-AU][mcu] | [10 µF · 16 V tantalum][cap] | [10 kΩ resistor][res] |
+| :---: | :---: | :---: |
+| [![ATmega328P in a 32-lead package][mcu-photo]][mcu] | [![AVX B case with the positive end marked][cap-photo]][cap] | [![1206 chip resistor marked 1002][res-photo]][res] |
+| TQFP-32 · `2LLNC` | 3528 · `4KKQY` | 1206 · `2O27T` |
+| [Pin list][pins] · [KiCad files][cad] | [Polarity][polarity] · [Datasheet][sheet] | [Dimensions][size] · [Drawer label][label] |
 
-| I want to… | Start here |
-| --- | --- |
-| Find a component by family or package | [Component catalogue](navigation/README.md) |
-| Search locally by name, supplier code, or short name | [Parts Explorer](webserver/README.md) |
-| Use OOMP symbols and footprints in KiCad | [Installable libraries](kicad_libraries/README.md) and [library guide](kicad_agents/KICAD_LIBRARY_GUIDE.md) |
-| Add a part or improve its data | [Adding components](ADDING_COMPONENTS.md) |
-| Make studio renders with package markings | [Display-render pipeline and agent guide](kicad_agents/DISPLAY_RENDER_AGENT.md) · [GPT-6.1 Terra launch prompt](kicad_agents/DISPLAY_RENDER_TERRA_PROMPT.md) |
-| Research and integrate supplier parts | [Intake guide](kicad_agents/JLC_PART_INTAKE_AGENT.md) → [integration guide](kicad_agents/JLC_PART_INTEGRATION_AGENT.md) |
-| Explore boards that use these components | [OOMP Electronic Projects](https://github.com/oomlout/oomp_electronic_project_version_5) |
+The cover is an illustration. [Open the Blender scene and see the model credits](docs/catalogue/README.md).
 
-## What is in a component record?
+## Follow one part from screen to drawer
 
-- **Identity and purchasing:** a canonical OOMP ID, manufacturer and part number,
-  supplier references, and recorded research evidence.
-- **Electrical and mechanical details:** documented pins, ratings, dimensions,
-  and datasheets where available.
-- **Drawings and labels:** SVG diagrams, PNG previews, short codes, and drawer labels.
-- **KiCad assets:** symbols and footprints with source provenance and explicit
-  reports for assets that still need review.
+Search for **`2LLNC`**, **dress bitter caught** or **C14877** in [Parts Explorer](webserver/README.md). All three lead to the [Microchip ATmega328P-AU][mcu]. Its 7 × 7 mm body spans 9 × 9 mm including the leads. The distinction matters when you’re checking clearance.
 
-Each component lives in `parts/<oomp-id>/`. Its `README.md`, `working.yaml`, and
-`web.yaml` are at the root; drawings, datasheets, and KiCad files live under `data/`.
-Available detail varies by component: check the record and its supporting evidence.
+| Check the pins | Place the footprint | Label the drawer |
+| :---: | :---: | :---: |
+| [![ATmega328P pin names and positions][pin-image]][pin-vector] | [![32 numbered pads and the OOMP silkscreen code][pad-image]][pad-vector] | [![Drawer label for C14877 with the three-word identifier][drawer]][drawer] |
+| [Pinout drawing][pin-vector] | [Machine-solder footprint][cad] | [Printable SVG][drawer] |
 
-## Browse locally
+## Browse by family
 
-The checked-in pages and assets can be browsed directly on GitHub. For local
-search and image galleries, run the Flask-based Parts Explorer from the repository root
-using the project's Python environment:
+[Resistors](navigation/electronic/resistor/README.md) · [Capacitors](navigation/electronic/capacitor/README.md) · [ICs](navigation/electronic/ic/README.md) · [Connectors](navigation/electronic/connector/README.md) · [LEDs](navigation/electronic/led/README.md) · [Switches](navigation/electronic/switch/README.md) · [All electronics](navigation/electronic/README.md) · [Mechanical parts](navigation/mechanical/README.md)
+
+You can browse directly on GitHub. For local search, filters and galleries, run this from the repository root in the project’s Python environment.
 
 ```powershell
 python -X utf8 -m webserver.app
 ```
 
-Open the `/explore` address for the configured port. Host, port, component sources,
-and display options are explained in the [Parts Explorer guide](webserver/README.md).
+Open [Parts Explorer on port 5703](http://127.0.0.1:5703/explore) or use the port in [your configuration](config_port.yaml). The [Explorer guide](webserver/README.md) covers setup and search.
 
-## Update a component
+## Design with OOMP
 
-Edit the appropriate `working_oomp_populate_<family>.py` definition and its
-`_extra.py` metadata, then generate the selected part. For example:
+- **KiCad** — [Install the libraries](kicad_libraries/README.md) and check the [review list](kicad_libraries/NEEDS_REVIEW.md) for missing assets. The [library guide](kicad_agents/KICAD_LIBRARY_GUIDE.md) explains how symbols and footprints are selected.
+- **Component records** — Each `parts/<oomp-id>/` directory has a README, a `working.yaml` build record and a `web.yaml` index. Look in `data/` for available drawings, PDFs, renders and KiCad files. Coverage varies by part.
+- **Boards** — [OOMP Electronic Projects](https://github.com/oomlout/oomp_electronic_project_version_5) maintains board designs, manufacturing outputs and a component snapshot. The repositories run independently and share IDs. [Repository settings](repository_config.json) control cross-links.
+
+## Add or improve a component
+
+Start with [Adding components](ADDING_COMPONENTS.md). Update the source definition and supporting evidence. Generated part pages pick up the shared templates on the next Make All.
+
+<details>
+<summary><strong>Build one part or refresh its README</strong></summary>
+
+Use the repository’s Python environment with the Oomlout framework and Roboclick available. A full part build also uses Inkscape, KiCad and Arial Narrow Bold for drawer labels. See the [component workflow](kicad_agents/AGENT_GUIDE.md) for setup and validation.
 
 ```powershell
 $partId = 'electronic_resistor_0603_10000_ohm'
-python action_generate.py --filter $partId
+python action_generate.py --exact --filter $partId
 ```
 
-Normal generation retains existing PNGs. To deliberately refresh them for the
-same selection:
+Normal generation retains existing PNGs. For a deliberate redraw, see [the regeneration script](action_regenerate_all.py). To refresh just the Markdown from an existing part record, use the exact ID with the README action.
 
 ```powershell
-python action_regenerate_all.py --filter $partId
+python -c "from kicad_agents.readme_action import regenerate_readmes; regenerate_readmes(part_ids={'$partId'}, output_names={'README.md'})"
 ```
 
-Component generation uses Python, the Oomlout component-generation framework,
-Roboclick, Inkscape, and KiCad. Drawer-label rendering also needs **Arial Narrow
-Bold**; both system and per-user Windows font installations are supported.
-Use an environment where the framework modules are importable before running
-generation. See the [component workflow](kicad_agents/AGENT_GUIDE.md) for the
-research, validation, and generation steps.
+The [component template](source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2) and [header template](source_file/template_jinja/header_reference/working.md.j2) control the layout. The cover is built separately.
 
-### IC naming
+</details>
 
-ICs use **function → subtype → package → manufacturer → part number**:
+<details>
+<summary><strong>IC naming and migration</strong></summary>
+
+ICs use **function → subtype → package → manufacturer → part number**.
 
 ```text
 electronic_ic_<function>_<subtype>_<package>_<manufacturer>_<mpn>
 ```
 
-These occupy taxonomy levels **3, 4, 5, 14, and 15**. Levels 6–13 are empty, so
-the package is the final regular taxonomy field. Short codes and BIP39 labels
-are computed from the current canonical ID. See the [naming migration](migrations/README.md)
-and [old-to-new ID map](migrations/ic_package_last_ids.json).
+These occupy taxonomy levels 3, 4, 5, 14 and 15. Levels 6–13 stay empty. The package is the final regular taxonomy field. Short codes and BIP39 labels derive from the current canonical ID. See the [migration notes](migrations/README.md) and [ID map](migrations/ic_package_last_ids.json).
 
-## Two repositories, connected by component IDs
+</details>
 
-| Repository | Owns |
-| --- | --- |
-| **OOMP Electronics — this repository** | Component definitions, datasheets, drawings, labels, mounting-hole definitions, and installable KiCad libraries. |
-| **[OOMP Electronic Projects](https://github.com/oomlout/oomp_electronic_project_version_5)** | Board definitions, source imports, component matching, board explorers, and manufacturing outputs. |
+<details>
+<summary><strong>Research, rendering and agent guides</strong></summary>
 
-Both run independently. Projects use a committed component snapshot and update
-it explicitly. Public project and usage links are configured in
-[`repository_config.json`](repository_config.json); component generation does
-not need a project checkout.
+- [Component tooling](kicad_agents/README.md) · [Expansion ledger](kicad_agents/COMPONENT_EXPANSION_LEDGER.md) · [Evidence records](kicad_agents/component_records/README.md)
+- [Supplier research](kicad_agents/JLC_PART_INTAKE_AGENT.md) · [Part integration](kicad_agents/JLC_PART_INTEGRATION_AGENT.md)
+- [Studio renders and package markings](kicad_agents/DISPLAY_RENDER_AGENT.md) · [Terra instructions](kicad_agents/DISPLAY_RENDER_TERRA_PROMPT.md)
+- [KiCad fallback evidence](source_file/kicad_library/project_fallback_candidates.json) preserves past choices and ambiguity checks. Record new verified selections in the component population data.
 
-## Maintainer reference
+</details>
 
-- [Component tooling](kicad_agents/README.md) and [workflow](kicad_agents/AGENT_GUIDE.md)
-- [Component expansion ledger](kicad_agents/COMPONENT_EXPANSION_LEDGER.md)
-- [Research record format](kicad_agents/component_records/README.md)
-- [KiCad fallback evidence](source_file/kicad_library/project_fallback_candidates.json)
-  retains previous candidate choices and ambiguity checks. New verified selections
-  belong in component population data.
-
-[example]: parts/electronic_ic_amplifier_operational_single_rail_to_rail_input_output_sot_23_5_gainsil_lmv321_tr/README.md
-[pinout]: parts/electronic_ic_amplifier_operational_single_rail_to_rail_input_output_sot_23_5_gainsil_lmv321_tr/data/working_svg_square_pins_300.png
-[dimensions]: parts/electronic_ic_amplifier_operational_single_rail_to_rail_input_output_sot_23_5_gainsil_lmv321_tr/data/working_svg_dimensioned_300.png
+[mcu]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/README.md
+[cap]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/README.md
+[res]: parts/electronic_resistor_1206_10000_ohm/README.md
+[mcu-photo]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/display_render/preview.webp
+[cap-photo]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/data/display_render/preview.webp
+[res-photo]: parts/electronic_resistor_1206_10000_ohm/data/display_render/preview.webp
+[pins]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/README.md#pins
+[cad]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/kicad/README.md
+[polarity]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/README.md#pins
+[sheet]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/data/datasheet.pdf
+[size]: parts/electronic_resistor_1206_10000_ohm/data/working_svg_dimensioned.svg
+[label]: parts/electronic_resistor_1206_10000_ohm/label_drawer_3x2.svg
+[pin-image]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/working_svg_square_pins_300.png
+[pin-vector]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/working_svg_square_pins.svg
+[pad-image]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/kicad/kicad_footprint_machine_solder_square.png
+[pad-vector]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/kicad/kicad_footprint_machine_solder_square.svg
+[drawer]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/label_drawer_3x2.svg
