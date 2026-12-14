@@ -1,22 +1,32 @@
 # IC CP2102-GMR QFN 28 5 MM X 5 MM
 
-`electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102_gmr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_28_5_mm_x_5_mm/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC CP2102-GMR QFN 28 5 MM X 5 MM is an OOMP electronic ic definition. It uses the qfn 28 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 29 documented pins.
-
-
+Find this part by its short code **`3RP15`** or the three words **gauge stable face**.
 
 
-![IC CP2102-GMR QFN 28 5 MM X 5 MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC CP2102-GMR QFN 28 5 MM X 5 MM on the millimetre mat](data/display_render/mat.png) | ![IC CP2102-GMR QFN 28 5 MM X 5 MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad QFN-28 model has 5.0 x 5.0 mm body and 0.92 mm overall height; Silicon Labs specifies 0.80 to 1.00 mm overall height and 0.5 mm pitch. Catalogue omits height. Surface and marking remain illustrative; not a verified mechanical model or footprint. CP2102 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Silicon Labs |
 | OOMP ID | `electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102_gmr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | qfn 28 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 29 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `converter` |
-| 4 | `usb_to_serial_converter` |
-| 5 | `qfn_28_5_mm_x_5_mm` |
-| 14 | `silicon_labs` |
-| 15 | `cp2102_gmr` |
 
 
 
@@ -129,6 +127,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102_gmr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `usb_to_serial_converter` |
+| 5 | `qfn_28_5_mm_x_5_mm` |
+| 14 | `silicon_labs` |
+| 15 | `cp2102_gmr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -187,4 +202,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

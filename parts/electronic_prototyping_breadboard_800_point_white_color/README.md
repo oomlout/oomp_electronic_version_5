@@ -1,8 +1,9 @@
 # Prototyping 800 Point White Color BREADBOARD
 
-`electronic_prototyping_breadboard_800_point_white_color`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/prototyping/breadboard/800_point/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Prototyping 800 Point White Color BREADBOARD is an OOMP electronic prototyping definition. It uses the breadboard package or form factor. Its nominal drawing size is 165.0 &#x00D7; 55.0 mm.
+Find this part by its short code **`8WXOA`** or the three words **tongue stable mutual**.
+
 
 
 ![Prototyping 800 Point White Color BREADBOARD pinout](data/working_svg_square_pins.svg)
@@ -20,17 +21,6 @@ Prototyping 800 Point White Color BREADBOARD is an OOMP electronic prototyping d
 | Package / style | breadboard |
 | Nominal size | 165.0 &#x00D7; 55.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `prototyping` |
-| 3 | `breadboard` |
-| 4 | `800_point` |
-| 5 | `white_color` |
 
 
 
@@ -63,6 +53,21 @@ Prototyping 800 Point White Color BREADBOARD is an OOMP electronic prototyping d
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_prototyping_breadboard_800_point_white_color)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `prototyping` |
+| 3 | `breadboard` |
+| 4 | `800_point` |
+| 5 | `white_color` |
+
+</details>
 
 
 ## Files
@@ -111,4 +116,6 @@ Prototyping 800 Point White Color BREADBOARD is an OOMP electronic prototyping d
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

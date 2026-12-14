@@ -1,22 +1,32 @@
 # LED NCD0805R1 0805
 
-`electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0805/red/clear/foshan_nationstar_optoelectronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-LED NCD0805R1 0805 is an OOMP electronic led definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.2 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`3LNTG`** or the three words **fox issue cloth**.
 
 
-![LED NCD0805R1 0805 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED NCD0805R1 0805 on the millimetre mat](data/display_render/mat.png) | ![LED NCD0805R1 0805 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based 2.0 x 1.2 x 1.1 mm red-emitting LED, unpowered with clear raised lens and paired green cathode marks. Internal details and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code shown; the paired green corners mark the cathode.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C84256.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Foshan NationStar Optoelectronics |
 | OOMP ID | `electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.2 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0805` |
-| 4 | `red` |
-| 5 | `clear` |
-| 6 | `foshan_nationstar_optoelectronics` |
-| 7 | `ncd0805r1` |
 
 
 
@@ -101,6 +99,23 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0805` |
+| 4 | `red` |
+| 5 | `clear` |
+| 6 | `foshan_nationstar_optoelectronics` |
+| 7 | `ncd0805r1` |
+
+</details>
 
 
 ## Files
@@ -170,4 +185,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

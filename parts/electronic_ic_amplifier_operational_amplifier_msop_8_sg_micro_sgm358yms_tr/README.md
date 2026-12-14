@@ -1,22 +1,32 @@
 # IC Amplifier Operational Amplifier MSOP_8
 
-`electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/amplifier/operational_amplifier/msop_8/sg_micro/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Amplifier Operational Amplifier MSOP_8 is an OOMP electronic ic definition. It uses the msop 8 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`78IMD`** or the three words **ride riot input**.
 
 
-![IC Amplifier Operational Amplifier MSOP_8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Amplifier Operational Amplifier MSOP_8 on the millimetre mat](data/display_render/mat.png) | ![IC Amplifier Operational Amplifier MSOP_8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad MSOP-8 model is 0.95 mm high; manufacturer drawing allows 0.82&#x2013;1.10 mm and catalogue specifies 1.1 mm. Manufacturer and MPN are inferred from the catalogue ID; this is not a verified mechanical model or footprint. SGM358 / YMS are fixed manufacturer marking lines; date/vendor characters are omitted, so this marking is incomplete. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | msop 8 |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `amplifier` |
-| 4 | `operational_amplifier` |
-| 5 | `msop_8` |
-| 14 | `sg_micro` |
-| 15 | `sgm358yms_tr` |
 
 
 
@@ -92,6 +89,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `amplifier` |
+| 4 | `operational_amplifier` |
+| 5 | `msop_8` |
+| 14 | `sg_micro` |
+| 15 | `sgm358yms_tr` |
+
+</details>
 
 
 ## Files
@@ -152,4 +166,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

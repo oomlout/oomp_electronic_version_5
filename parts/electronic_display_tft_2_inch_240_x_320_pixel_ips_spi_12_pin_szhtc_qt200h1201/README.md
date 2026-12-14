@@ -1,8 +1,9 @@
 # Display QT200H1201 TFT
 
-`electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/display/tft/2_inch/240_x_320_pixel/ips/spi/12_pin/szhtc/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft package or form factor. Its nominal drawing size is 34.6 &#x00D7; 47.8 mm. The definition includes 12 documented pins.
+Find this part by its short code **`82T8S`** or the three words **someone dutch chalk**.
+
 
 
 ![Display QT200H1201 TFT pinout](data/working_svg_square_pins.svg)
@@ -15,28 +16,13 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | SZHTC |
 | OOMP ID | `electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201` |
 | Type | Display |
 | Package / style | tft |
 | Nominal size | 34.6 &#x00D7; 47.8 mm |
 | Documented pins | 12 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `display` |
-| 3 | `tft` |
-| 4 | `2_inch` |
-| 5 | `240_x_320_pixel` |
-| 6 | `ips` |
-| 7 | `spi` |
-| 8 | `12_pin` |
-| 14 | `szhtc` |
-| 15 | `qt200h1201` |
 
 
 
@@ -102,6 +88,26 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `display` |
+| 3 | `tft` |
+| 4 | `2_inch` |
+| 5 | `240_x_320_pixel` |
+| 6 | `ips` |
+| 7 | `spi` |
+| 8 | `12_pin` |
+| 14 | `szhtc` |
+| 15 | `qt200h1201` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -149,4 +155,6 @@ Display QT200H1201 TFT is an OOMP electronic display definition. It uses the tft
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

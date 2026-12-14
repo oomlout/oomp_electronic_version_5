@@ -1,22 +1,32 @@
 # Diode MMSZ5235B SOD-123
 
-`electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5235b`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/zener/sod_123/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode MMSZ5235B SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`93AR0`** or the three words **trouble badge benefit**.
 
 
-![Diode MMSZ5235B SOD-123 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode MMSZ5235B SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode MMSZ5235B SOD-123 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall; cathode band is on the pin-1 side. No local dimensioned drawing is available. The source dimensions 10 x 5 mm appear to be placeholders and no footprint is selected. Fine details are approximate; not manufacturing CAD or a footprint. E5 is an illustrative different-manufacturer JCST example; the JSCJ factory marking is not confirmed. Typeface, placement and finish are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Changjing Electronics Technology Co., Ltd. |
 | OOMP ID | `electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5235b` |
 | Type | Diode |
 | Package / style | sod 123 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `zener` |
-| 4 | `sod_123` |
-| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
-| 15 | `mmsz5235b` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5235b)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `zener` |
+| 4 | `sod_123` |
+| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
+| 15 | `mmsz5235b` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

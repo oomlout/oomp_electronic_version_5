@@ -1,22 +1,32 @@
 # Diode DB4 DO-35
 
-`electronic_diode_diac_do_35_stmicroelectronics_db4`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/diac/do_35/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode DB4 DO-35 is an OOMP electronic diode definition. It uses the do 35 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`3YGJY`** or the three words **grace foil rice**.
 
 
-![Diode DB4 DO-35 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode DB4 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode DB4 DO-35 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based DB4 DIAC: blue body 3.8 x 1.75 mm; 0.5 mm diameter leads trimmed to 6 mm, versus at least 28 mm as supplied. Bidirectional device; no cathode band. Shape and ink are illustrative, not manufacturer CAD. DB4 marking and blue body coat are specified; shade and typography are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.st.com/resource/en/datasheet/db3.pdf)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | STMicroelectronics |
 | OOMP ID | `electronic_diode_diac_do_35_stmicroelectronics_db4` |
 | Type | Diode |
 | Package / style | do 35 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `diac` |
-| 4 | `do_35` |
-| 14 | `stmicroelectronics` |
-| 15 | `db4` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_diac_do_35_stmicroelectronics_db4)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `diac` |
+| 4 | `do_35` |
+| 14 | `stmicroelectronics` |
+| 15 | `db4` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

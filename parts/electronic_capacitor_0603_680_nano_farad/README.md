@@ -1,22 +1,32 @@
 # Capacitor 680 nF 0603
 
-`electronic_capacitor_0603_680_nano_farad`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 680 nF 0603 is an OOMP electronic capacitor definition. It uses the 0603 package or form factor. Its listed length and width are 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`3EVDA`** or the three words **first skill pole**.
 
 
-![Capacitor 680 nF 0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 680 nF 0603 on the millimetre mat](data/display_render/mat.png) | ![Capacitor 680 nF 0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad 0603 package scaled to the nominal component height of 0.8 mm. Body colour and terminal finish are illustrative. KEMET C1006_X5R p. 2 explicitly states TU packaging contains unmarked parts.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -57,16 +67,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Rated voltage | 6.3 V DC |
 | Tolerance | &#x00B1;10% |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `0603` |
-| 4 | `680_nano_farad` |
 
 
 
@@ -130,6 +130,20 @@ KEMET C1006_X5R (2026-09-07): p. 1 decodes 684 (680 nF), K &#x00B1;10%, 9 6.3 V,
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_0603_680_nano_farad)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `0603` |
+| 4 | `680_nano_farad` |
+
+</details>
 
 
 ## Files
@@ -201,4 +215,6 @@ KEMET C1006_X5R (2026-09-07): p. 1 decodes 684 (680 nF), K &#x00B1;10%, 9 6.3 V,
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

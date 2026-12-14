@@ -1,8 +1,9 @@
 # Buzzer Mu Rata Mlt 8530 SURFACE MOUNT
 
-`electronic_buzzer_surface_mount_mu_rata_mlt_8530`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/buzzer/surface_mount/mu_rata/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Buzzer Mu Rata Mlt 8530 SURFACE MOUNT is an OOMP electronic buzzer definition. It uses the surface mount package or form factor. Its nominal drawing size is 8.5 &#x00D7; 8.5 mm. The definition includes 2 documented pins.
+Find this part by its short code **`44K1U`** or the three words **hawk beef produce**.
+
 
 
 ![Buzzer Mu Rata Mlt 8530 SURFACE MOUNT pinout](data/working_svg_square_pins.svg)
@@ -21,17 +22,6 @@ Buzzer Mu Rata Mlt 8530 SURFACE MOUNT is an OOMP electronic buzzer definition. I
 | Nominal size | 8.5 &#x00D7; 8.5 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `buzzer` |
-| 3 | `surface_mount` |
-| 14 | `mu_rata` |
-| 15 | `mlt_8530` |
 
 
 
@@ -72,6 +62,21 @@ Buzzer Mu Rata Mlt 8530 SURFACE MOUNT is an OOMP electronic buzzer definition. I
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_buzzer_surface_mount_mu_rata_mlt_8530)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `buzzer` |
+| 3 | `surface_mount` |
+| 14 | `mu_rata` |
+| 15 | `mlt_8530` |
+
+</details>
 
 
 ## Files
@@ -153,4 +158,6 @@ Buzzer Mu Rata Mlt 8530 SURFACE MOUNT is an OOMP electronic buzzer definition. I
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

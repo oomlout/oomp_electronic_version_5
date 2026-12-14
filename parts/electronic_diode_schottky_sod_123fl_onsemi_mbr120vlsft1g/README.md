@@ -1,8 +1,9 @@
 # onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier
 
-`electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sod_123fl/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier is an OOMP electronic diode definition. It uses the sod 123fl package or form factor. Its listed length and width are 2.7 &#x00D7; 1.65 mm. The definition includes 2 documented pins.
+Find this part by its short code **`6ILNJ`** or the three words **poem can shallow**.
+
 
 
 
@@ -42,18 +43,6 @@ onsemi MBR120VLSFT1G 1 A 20 V Schottky rectifier is an OOMP electronic diode def
 | Operating junction temperature | -65 to +125 &#x00B0;C |
 | Peak repetitive reverse voltage | 20 V |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `sod_123fl` |
-| 14 | `onsemi` |
-| 15 | `mbr120vlsft1g` |
 
 
 
@@ -119,6 +108,22 @@ onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies the exact order cod
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `sod_123fl` |
+| 14 | `onsemi` |
+| 15 | `mbr120vlsft1g` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -147,4 +152,6 @@ onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies the exact order cod
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

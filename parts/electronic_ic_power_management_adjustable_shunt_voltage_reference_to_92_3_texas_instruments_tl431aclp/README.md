@@ -1,22 +1,32 @@
 # IC TL431ACLP TO 92 3
 
-`electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/adjustable_shunt_voltage_reference/to_92_3/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC TL431ACLP TO 92 3 is an OOMP electronic ic definition. It uses the to 92 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`8T7J8`** or the three words **tide open claw**.
 
 
-![IC TL431ACLP TO 92 3 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC TL431ACLP TO 92 3 on the millimetre mat](data/display_render/mat.png) | ![IC TL431ACLP TO 92 3 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 The generic KiCad TO-92 model is laid flat-face-up for display. Its 5.0 mm straight leads are shorter than TI minimum 12.7 mm. Source lists 10 x 5 mm without a defined reference. Not a verified mechanical model or footprint. TI specifies TL431AC as the fixed marking; its font, placement, logo and variable production details are illustrative. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-92_Inline.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp` |
-| Type | Ic |
+| Type | IC |
 | Package / style | to 92 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `adjustable_shunt_voltage_reference` |
-| 5 | `to_92_3` |
-| 14 | `texas_instruments` |
-| 15 | `tl431aclp` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `adjustable_shunt_voltage_reference` |
+| 5 | `to_92_3` |
+| 14 | `texas_instruments` |
+| 15 | `tl431aclp` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

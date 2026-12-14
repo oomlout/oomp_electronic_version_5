@@ -1,22 +1,32 @@
 # Capacitor 10 uF 16 V 1206
 
-`electronic_capacitor_1206_10_micro_farad_16_volt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/10_micro_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 10 uF 16 V 1206 is an OOMP electronic capacitor definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`7BW04`** or the three words **rookie until ball**.
 
 
-![Capacitor 10 uF 16 V 1206 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 10 uF 16 V 1206 on the millimetre mat](data/display_render/mat.png) | ![Capacitor 10 uF 16 V 1206 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad nominal 1206 MLCC geometry matches the selected Samsung part dimensions; ceramic colour and metallic terminations are illustrative. Unmarked body is illustrative; the selected part&#x2019;s no-marking policy has not been verified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1206_3216Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,22 +36,12 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Samsung Electro-Mechanics |
 | OOMP ID | `electronic_capacitor_1206_10_micro_farad_16_volt` |
 | Type | Capacitor |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `1206` |
-| 4 | `10_micro_farad` |
-| 5 | `16_volt` |
 
 
 
@@ -89,6 +89,21 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_1206_10_micro_farad_16_volt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `1206` |
+| 4 | `10_micro_farad` |
+| 5 | `16_volt` |
+
+</details>
 
 
 ## Files
@@ -158,4 +173,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

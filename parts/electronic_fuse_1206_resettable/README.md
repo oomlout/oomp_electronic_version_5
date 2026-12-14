@@ -1,22 +1,32 @@
 # Fuse Resettable 1206
 
-`electronic_fuse_1206_resettable`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/1206/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Fuse Resettable 1206 is an OOMP electronic fuse definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`8YX7K`** or the three words **tourist celery desk**.
 
 
-![Fuse Resettable 1206 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse Resettable 1206 on the millimetre mat](data/display_render/mat.png) | ![Fuse Resettable 1206 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad 1206 fuse model with 3.20 x 1.60 x 0.55 mm bounds; the exact device height is not established. The source has no manufacturer, MPN, rating or datasheet; Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Fuse.3dshapes/Fuse_1206_3216Metric.step)
 
 Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -32,16 +42,6 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `1206` |
-| 4 | `resettable` |
 
 
 
@@ -82,6 +82,20 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_1206_resettable)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `1206` |
+| 4 | `resettable` |
+
+</details>
 
 
 ## Files
@@ -149,4 +163,6 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

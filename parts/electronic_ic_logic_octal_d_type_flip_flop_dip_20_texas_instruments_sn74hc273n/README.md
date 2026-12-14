@@ -1,22 +1,32 @@
 # IC SN74HC273N DIP 20
 
-`electronic_ic_logic_octal_d_type_flip_flop_dip_20_texas_instruments_sn74hc273n`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/octal_d_type_flip_flop/dip_20/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74HC273N DIP 20 is an OOMP electronic ic definition. It uses the dip 20 package or form factor. Its nominal drawing size is 25.7 &#x00D7; 6.35 mm. The definition includes 20 documented pins.
-
-
+Find this part by its short code **`8E7TY`** or the three words **strong decrease reduce**.
 
 
-![IC SN74HC273N DIP 20 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74HC273N DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC273N DIP 20 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP-20 model: catalogue 25.7 mm length, KiCad 26.162 mm overall length and TI 24.33 mm package summary use potentially different measurement references; exact comparison is unresolved. Overall model height 6.98 mm includes projecting pins; source lists 3.3 mm. Not a verified mechanical model. Texas Instruments lists SN74HC273N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-20_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_octal_d_type_flip_flop_dip_20_texas_instruments_sn74hc273n` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 20 |
 | Nominal size | 25.7 &#x00D7; 6.35 mm |
 | Documented pins | 20 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `octal_d_type_flip_flop` |
-| 5 | `dip_20` |
-| 14 | `texas_instruments` |
-| 15 | `sn74hc273n` |
 
 
 
@@ -121,6 +119,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_d_type_flip_flop_dip_20_texas_instruments_sn74hc273n)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `octal_d_type_flip_flop` |
+| 5 | `dip_20` |
+| 14 | `texas_instruments` |
+| 15 | `sn74hc273n` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -183,4 +198,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

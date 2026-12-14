@@ -1,22 +1,32 @@
 # Capacitor 470 uF 50 V Electrolytic 10 mm diameter x 20 mm tall
 
-`electronic_capacitor_10_mm_diameter_20_mm_tall_electrolytic_470_micro_farad_50_volt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/10_mm_diameter_20_mm_tall/electrolytic/470_micro_farad/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 470 uF 50 V Electrolytic 10 mm diameter x 20 mm tall is an OOMP electronic capacitor definition. It uses the 10 mm diameter 20 mm tall package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`8D7AP`** or the three words **stool immense gesture**.
 
 
-![Capacitor 470 uF 50 V Electrolytic 10 mm diameter x 20 mm tall on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 470 uF 50 V Electrolytic 10 mm diameter x 20 mm tall on the millimetre mat](data/display_render/mat.png) | ![Capacitor 470 uF 50 V Electrolytic 10 mm diameter x 20 mm tall studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad radial model with its straight sleeve extended to 20 mm; ends and leads remain unchanged. Sleeve and ink colours follow the manufacturer part-number key; shades, negative stripe, proportions and finish are illustrative. Value, voltage and GR series marking are illustrative; actual printing, logo and production code are unverified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step)
 
 Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | CX(Dongguan Chengxing Elec) |
 | OOMP ID | `electronic_capacitor_10_mm_diameter_20_mm_tall_electrolytic_470_micro_farad_50_volt` |
 | Type | Capacitor |
 | Package / style | 10 mm diameter 20 mm tall |
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `10_mm_diameter_20_mm_tall` |
-| 4 | `electrolytic` |
-| 5 | `470_micro_farad` |
-| 6 | `50_volt` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_10_mm_diameter_20_mm_tall_electrolytic_470_micro_farad_50_volt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `10_mm_diameter_20_mm_tall` |
+| 4 | `electrolytic` |
+| 5 | `470_micro_farad` |
+| 6 | `50_volt` |
+
+</details>
 
 
 ## Files
@@ -164,4 +179,6 @@ Model credit: KiCad library contributors; see STEP header. CC-BY-SA-4.0 with KiC
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

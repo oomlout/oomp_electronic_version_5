@@ -1,8 +1,9 @@
 # Connector Coin Cell Holder through-hole CR1220
 
-`electronic_connector_coin_cell_holder_through_hole_cr1220`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/coin_cell_holder/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector definition. It uses the coin cell holder package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`475VR`** or the three words **high umbrella wash**.
+
 
 
 ![Connector Coin Cell Holder through-hole CR1220 top view](data/working_svg_top.svg)
@@ -20,17 +21,6 @@ Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector d
 | Package / style | coin cell holder |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `coin_cell_holder` |
-| 4 | `through_hole` |
-| 5 | `cr1220` |
 
 
 
@@ -63,6 +53,21 @@ Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector d
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_coin_cell_holder_through_hole_cr1220)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `coin_cell_holder` |
+| 4 | `through_hole` |
+| 5 | `cr1220` |
+
+</details>
 
 
 ## Files
@@ -114,4 +119,6 @@ Connector Coin Cell Holder through-hole CR1220 is an OOMP electronic connector d
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

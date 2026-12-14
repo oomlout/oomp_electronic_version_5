@@ -1,22 +1,32 @@
 # IC SJA1000T/N1,118 SOIC 28
 
-`electronic_ic_interface_can_controller_soic_28_nxp_semiconductors_sja1000t_n1_118`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/can_controller/soic_28/nxp_semiconductors/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SJA1000T/N1,118 SOIC 28 is an OOMP electronic ic definition. It uses the soic 28 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`8Q22E`** or the three words **test police mix**.
 
 
-![IC SJA1000T/N1,118 SOIC 28 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SJA1000T/N1,118 SOIC 28 on the millimetre mat](data/display_render/mat.png) | ![IC SJA1000T/N1,118 SOIC 28 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-28W model scaled from 2.75 to 2.65 mm overall; NXP reports 17.9 x 7.5 x 2.65 mm body. Catalogue lists 10 x 5 mm, conflicting with manufacturer body size, and omits height and footprint. Scaling is an approximation, not a verified mechanical model or footprint. SJA1000T is an illustrative partial identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-28W_7.5x17.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | NXP Semicon |
 | OOMP ID | `electronic_ic_interface_can_controller_soic_28_nxp_semiconductors_sja1000t_n1_118` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 28 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `interface` |
-| 4 | `can_controller` |
-| 5 | `soic_28` |
-| 14 | `nxp_semiconductors` |
-| 15 | `sja1000t_n1_118` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_can_controller_soic_28_nxp_semiconductors_sja1000t_n1_118)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `interface` |
+| 4 | `can_controller` |
+| 5 | `soic_28` |
+| 14 | `nxp_semiconductors` |
+| 15 | `sja1000t_n1_118` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

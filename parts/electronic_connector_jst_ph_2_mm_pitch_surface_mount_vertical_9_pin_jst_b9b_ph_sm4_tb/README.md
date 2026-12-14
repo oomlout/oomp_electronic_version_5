@@ -1,22 +1,32 @@
 # Connector JST Ph B9B-PH-SM4-TB
 
-`electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_9_pin_jst_b9b_ph_sm4_tb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/surface_mount_vertical/9_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector JST Ph B9B-PH-SM4-TB is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 21.95 &#x00D7; 5.0 mm. The definition includes 9 documented pins.
-
-
+Find this part by its short code **`8CBVF`** or the three words **still juice victory**.
 
 
-![Connector JST Ph B9B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector JST Ph B9B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Ph B9B-PH-SM4-TB studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Procedural JST PH 9-position SMT illustration with ivory housing and tin-coloured contacts. Overall size, pitch, mounting locations and circuit-one indication follow the drawing and KiCad footprint. Cavity, wall thickness, terminal bends and reinforcement detail are illustrative. Moulded recess at circuit one. No printed ink shown.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_ph_sm4_top.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,26 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_9_pin_jst_b9b_ph_sm4_tb` |
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 21.95 &#x00D7; 5.0 mm |
 | Documented pins | 9 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_ph` |
-| 4 | `2_mm_pitch` |
-| 5 | `surface_mount_vertical` |
-| 6 | `9_pin` |
-| 14 | `jst` |
-| 15 | `b9b_ph_sm4_tb` |
 
 
 
@@ -113,6 +110,24 @@ Rejected 2026-11-16. C2875161 identifies a TECH PUBLIC ESD9X5V diode, not this J
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_9_pin_jst_b9b_ph_sm4_tb)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_ph` |
+| 4 | `2_mm_pitch` |
+| 5 | `surface_mount_vertical` |
+| 6 | `9_pin` |
+| 14 | `jst` |
+| 15 | `b9b_ph_sm4_tb` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -177,4 +192,6 @@ Rejected 2026-11-16. C2875161 identifies a TECH PUBLIC ESD9X5V diode, not this J
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

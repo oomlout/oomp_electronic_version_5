@@ -1,8 +1,9 @@
 # Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trrs
 
-`electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/audio_jack/surface_mount_right_angle/trrs/3_5_mm/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trrs is an OOMP electronic connector definition. It uses the audio jack package or form factor. Its nominal drawing size is 13.5 &#x00D7; 6.5 mm. The definition includes 5 documented pins.
+Find this part by its short code **`TZL4`** or the three words **best slender beach**.
+
 
 
 ![Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trrs top view](data/working_svg_top.svg)
@@ -21,19 +22,6 @@ Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trr
 | Nominal size | 13.5 &#x00D7; 6.5 mm |
 | Documented pins | 5 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `audio_jack` |
-| 5 | `surface_mount_right_angle` |
-| 7 | `trrs` |
-| 8 | `3_5_mm` |
-| 15 | `audio_jack_3_5_mm_trrs` |
 
 
 
@@ -77,6 +65,23 @@ Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trr
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `audio_jack` |
+| 5 | `surface_mount_right_angle` |
+| 7 | `trrs` |
+| 8 | `3_5_mm` |
+| 15 | `audio_jack_3_5_mm_trrs` |
+
+</details>
 
 
 ## Files
@@ -128,4 +133,6 @@ Connector Audio Jack Surface Mount Right Angle Trrs 3 5 Mm Audio Jack 3 5 Mm Trr
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

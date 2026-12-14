@@ -1,8 +1,9 @@
 # Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
 
-`electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/analog_to_digital_converter/wqfn_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC is an OOMP electronic ic definition. It uses the wqfn 16 package or form factor. Its listed length and width are 3.0 &#x00D7; 3.0 mm. The definition includes 17 documented pins.
+Find this part by its short code **`3RBEW`** or the three words **gate proof attend**.
+
 
 
 
@@ -27,7 +28,7 @@ Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC is an OOMP electronic ic
 | --- | --- |
 | Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter` |
-| Type | Ic |
+| Type | IC |
 | Package / style | wqfn 16 |
 | Length &#x00D7; width | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 17 |
@@ -44,19 +45,6 @@ Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC is an OOMP electronic ic
 | Operating temperature | -40 to +85 &#x00B0;C |
 | Resolution | 12 bits |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `converter` |
-| 4 | `analog_to_digital_converter` |
-| 5 | `wqfn_16` |
-| 14 | `texas_instruments` |
-| 15 | `ads7128irter` |
 
 
 
@@ -137,6 +125,23 @@ TI SBAS868A, revised May 2020: pp. 1, 4&#x2013;6 give features, pin functions an
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `analog_to_digital_converter` |
+| 5 | `wqfn_16` |
+| 14 | `texas_instruments` |
+| 15 | `ads7128irter` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -165,4 +170,6 @@ TI SBAS868A, revised May 2020: pp. 1, 4&#x2013;6 give features, pin functions an
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC SN74CB3Q3257DBQR SSOP 16 4 4MM
 
-`electronic_ic_logic_quad_2_channel_fet_multiplexer_ssop_16_4_4mm_texas_instruments_sn74cb3q3257dbqr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_2_channel_fet_multiplexer/ssop_16_4_4mm/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SN74CB3Q3257DBQR SSOP 16 4 4MM is an OOMP electronic ic definition. It uses the ssop 16 4 4mm package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4DRP7`** or the three words **icon mesh tag**.
 
 
-![IC SN74CB3Q3257DBQR SSOP 16 4 4MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74CB3Q3257DBQR SSOP 16 4 4MM on the millimetre mat](data/display_render/mat.png) | ![IC SN74CB3Q3257DBQR SSOP 16 4 4MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 TI identifies DBQ16 with 3.9 x 4.9 mm nominal body and 0.635 mm pitch. KiCad 6.0 x 4.9 x 1.85 mm model is scaled to 1.65 mm height because TI specifies 1.75 mm maximum. Catalogue name says 4.4 mm and its source dimensions 10 x 5 mm conflict with TI. Not a verified mechanical model or footprint. TI lists BU257 as the device marking for SN74CB3Q3257DBQR. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-16_3.9x4.9mm_P0.635mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_quad_2_channel_fet_multiplexer_ssop_16_4_4mm_texas_instruments_sn74cb3q3257dbqr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | ssop 16 4 4mm |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `quad_2_channel_fet_multiplexer` |
-| 5 | `ssop_16_4_4mm` |
-| 14 | `texas_instruments` |
-| 15 | `sn74cb3q3257dbqr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_quad_2_channel_fet_multiplexer_ssop_16_4_4mm_texas_instruments_sn74cb3q3257dbqr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `quad_2_channel_fet_multiplexer` |
+| 5 | `ssop_16_4_4mm` |
+| 14 | `texas_instruments` |
+| 15 | `sn74cb3q3257dbqr` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

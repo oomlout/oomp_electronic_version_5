@@ -1,8 +1,9 @@
 # Crystal 32.768 kHz 12.5 pF DT_26 2-pin
 
-`electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_50000_ohm_esr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/dt_26/through_hole/2_pin/32_768_khz/12_5_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition. It uses the dt 26 package or form factor. Its nominal drawing size is 6.0 &#x00D7; 2.1 mm. The definition includes 2 documented pins.
+Find this part by its short code **`9U5PL`** or the three words **wire area hour**.
+
 
 
 ![Crystal 32.768 kHz 12.5 pF DT_26 2-pin pinout](data/working_svg_square_pins.svg)
@@ -15,26 +16,13 @@ Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition.
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_50000_ohm_esr` |
 | Type | Crystal |
 | Package / style | dt 26 |
 | Nominal size | 6.0 &#x00D7; 2.1 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `dt_26` |
-| 4 | `through_hole` |
-| 5 | `2_pin` |
-| 6 | `32_768_khz` |
-| 7 | `12_5_pf` |
-| 8 | `50000_ohm_esr` |
 
 
 
@@ -91,6 +79,24 @@ Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition.
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_50000_ohm_esr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `dt_26` |
+| 4 | `through_hole` |
+| 5 | `2_pin` |
+| 6 | `32_768_khz` |
+| 7 | `12_5_pf` |
+| 8 | `50000_ohm_esr` |
+
+</details>
 
 
 ## Files
@@ -151,4 +157,6 @@ Crystal 32.768 kHz 12.5 pF DT_26 2-pin is an OOMP electronic crystal definition.
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

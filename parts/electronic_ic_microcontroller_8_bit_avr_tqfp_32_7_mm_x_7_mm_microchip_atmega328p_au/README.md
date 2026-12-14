@@ -1,22 +1,32 @@
 # MCU ATmega328P-AU 8-bit AVR TQFP-32
 
-`electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/8_bit_avr/tqfp_32_7_mm_x_7_mm/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-MCU ATmega328P-AU 8-bit AVR TQFP-32 is an OOMP electronic ic definition. It uses the tqfp 32 7 mm x 7 mm package or form factor. Its nominal drawing size is 9.0 &#x00D7; 9.0 mm. The definition includes 32 documented pins.
-
-
+Find this part by its short code **`2LLNC`** or the three words **dress bitter caught**.
 
 
-![MCU ATmega328P-AU 8-bit AVR TQFP-32 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![MCU ATmega328P-AU 8-bit AVR TQFP-32 on the millimetre mat](data/display_render/mat.png) | ![MCU ATmega328P-AU 8-bit AVR TQFP-32 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad TQFP-32 model has 7 x 7 mm body, 9 x 9 mm nominal lead span, 1.1 mm overall height and 0.8 mm pitch. Microchip identifies ATmega328P-AU in TQFP32. Not a verified mechanical model or footprint. MEGA328P is an illustrative identifier based on a related automotive variant; the exact marking of ATmega328P-AU is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/TQFP-32_7x7mm_P0.8mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Microchip |
 | OOMP ID | `electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tqfp 32 7 mm x 7 mm |
 | Nominal size | 9.0 &#x00D7; 9.0 mm |
 | Documented pins | 32 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `8_bit_avr` |
-| 5 | `tqfp_32_7_mm_x_7_mm` |
-| 14 | `microchip` |
-| 15 | `atmega328p_au` |
 
 
 
@@ -123,9 +121,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS40002061B.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C14877.html)
+[Online datasheet or drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS40002061B.pdf) · [Product listing](https://www.lcsc.com/product-detail/C14877.html)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -133,6 +131,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `8_bit_avr` |
+| 5 | `tqfp_32_7_mm_x_7_mm` |
+| 14 | `microchip` |
+| 15 | `atmega328p_au` |
+
+</details>
 
 
 ## Files
@@ -195,4 +210,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # Capacitor 470 uF 6.3 V Tantalum 7343 AVX D
 
-`electronic_capacitor_7343_avx_d_tantalum_470_micro_farad_6_3_volt_avx_tajd477k006rnej`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/7343_avx_d/tantalum/470_micro_farad/6_3_volt/avx/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 470 uF 6.3 V Tantalum 7343 AVX D is an OOMP electronic capacitor definition. It uses the 7343 avx d package or form factor. Its nominal drawing size is 7.3 &#x00D7; 4.3 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`8R23K`** or the three words **theory force cube**.
 
 
-![Capacitor 470 uF 6.3 V Tantalum 7343 AVX D on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 470 uF 6.3 V Tantalum 7343 AVX D on the millimetre mat](data/display_render/mat.png) | ![Capacitor 470 uF 6.3 V Tantalum 7343 AVX D studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad Kemet D-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Marking is composited from shared material passes; indirect reflections are approximate. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -32,20 +42,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Nominal size | 7.3 &#x00D7; 4.3 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `7343_avx_d` |
-| 4 | `tantalum` |
-| 5 | `470_micro_farad` |
-| 6 | `6_3_volt` |
-| 14 | `avx` |
-| 15 | `tajd477k006rnej` |
 
 
 
@@ -102,6 +98,24 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_7343_avx_d_tantalum_470_micro_farad_6_3_volt_avx_tajd477k006rnej)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `7343_avx_d` |
+| 4 | `tantalum` |
+| 5 | `470_micro_farad` |
+| 6 | `6_3_volt` |
+| 14 | `avx` |
+| 15 | `tajd477k006rnej` |
+
+</details>
 
 
 ## Files
@@ -171,4 +185,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

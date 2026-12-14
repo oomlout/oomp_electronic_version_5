@@ -1,8 +1,9 @@
 # Connector Housing Contact XH-T
 
-`electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/housing_contact/xh_series/phosphor_bronze/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Housing Contact XH-T is an OOMP electronic connector definition. It uses the housing contact package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`7F9KM`** or the three words **salad claim pepper**.
+
 
 
 ![Connector Housing Contact XH-T top view](data/working_svg_top.svg)
@@ -15,24 +16,12 @@ Connector Housing Contact XH-T is an OOMP electronic connector definition. It us
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t` |
 | Type | Connector |
 | Package / style | housing contact |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `housing_contact` |
-| 4 | `xh_series` |
-| 5 | `phosphor_bronze` |
-| 14 | `boomele_boom_precision_elec` |
-| 15 | `xh_t` |
 
 
 
@@ -74,6 +63,23 @@ Connector Housing Contact XH-T is an OOMP electronic connector definition. It us
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `housing_contact` |
+| 4 | `xh_series` |
+| 5 | `phosphor_bronze` |
+| 14 | `boomele_boom_precision_elec` |
+| 15 | `xh_t` |
+
+</details>
 
 
 ## Files
@@ -125,4 +131,6 @@ Connector Housing Contact XH-T is an OOMP electronic connector definition. It us
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # Capacitor 10 uF 1210
 
-`electronic_capacitor_1210_10_micro_farad`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1210/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 10 uF 1210 is an OOMP electronic capacitor definition. It uses the 1210 package or form factor. Its listed length and width are 3.2 &#x00D7; 2.5 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`27BP4`** or the three words **debris sick autumn**.
 
 
-![Capacitor 10 uF 1210 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 10 uF 1210 on the millimetre mat](data/display_render/mat.png) | ![Capacitor 10 uF 1210 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad 1210 package scaled to the nominal component height of 2.5 mm. Body colour and terminal finish are illustrative. Page 2 explicitly identifies TU as 7-inch reel, unmarked. Page 20 describes optional laser marking. Page 3 supplies the package drawing. Surface colours and finish in an illustration are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_1210_3225Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -56,16 +66,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Rated voltage | 50 V DC |
 | Tolerance | &#x00B1;10% |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `1210` |
-| 4 | `10_micro_farad` |
 
 
 
@@ -129,6 +129,20 @@ KEMET C1002_X7R, 2026-09-01. Page 2 decodes the standard commercial ordering cod
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_1210_10_micro_farad)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `1210` |
+| 4 | `10_micro_farad` |
+
+</details>
 
 
 ## Files
@@ -195,4 +209,6 @@ KEMET C1002_X7R, 2026-09-01. Page 2 decodes the standard commercial ordering cod
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

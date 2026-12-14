@@ -1,22 +1,32 @@
 # IC Converter Usb To Serial Converter MSOP_10
 
-`electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/msop_10/wch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Converter Usb To Serial Converter MSOP_10 is an OOMP electronic ic definition. It uses the msop 10 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 10 documented pins.
-
-
+Find this part by its short code **`36G25`** or the three words **fabric solar fish**.
 
 
-![IC Converter Usb To Serial Converter MSOP_10 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Converter Usb To Serial Converter MSOP_10 on the millimetre mat](data/display_render/mat.png) | ![IC Converter Usb To Serial Converter MSOP_10 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad MSOP-10 model has 3.0 x 3.0 mm body, 1.1 mm overall height and 0.5 mm pitch. WCH confirms CH340E MSOP-10 width and pitch; source manufacturer and part number are missing and identity is inferred from the catalogue ID. The source package drawing lists inconsistent 0.6 mm pin spacing. Not a verified mechanical model or footprint. CH340E is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e` |
-| Type | Ic |
+| Type | IC |
 | Package / style | msop 10 |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `converter` |
-| 4 | `usb_to_serial_converter` |
-| 5 | `msop_10` |
-| 14 | `wch` |
-| 15 | `ch340e` |
 
 
 
@@ -94,6 +91,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `usb_to_serial_converter` |
+| 5 | `msop_10` |
+| 14 | `wch` |
+| 15 | `ch340e` |
+
+</details>
 
 
 ## Files
@@ -154,4 +168,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

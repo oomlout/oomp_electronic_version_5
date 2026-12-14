@@ -1,8 +1,9 @@
 # Diode VS-MBR6045WT-N3 TO-247S
 
-`electronic_diode_schottky_dual_common_cathode_to_247s_vishay_intertech_vs_mbr6045wt_n3`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky_dual_common_cathode/to_247s/vishay_intertech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode VS-MBR6045WT-N3 TO-247S is an OOMP electronic diode definition. It uses the to 247s package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`5CI2C`** or the three words **math forum asset**.
+
 
 
 ![Diode VS-MBR6045WT-N3 TO-247S pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Diode VS-MBR6045WT-N3 TO-247S is an OOMP electronic diode definition. It uses th
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Vishay Intertech |
 | OOMP ID | `electronic_diode_schottky_dual_common_cathode_to_247s_vishay_intertech_vs_mbr6045wt_n3` |
 | Type | Diode |
 | Package / style | to 247s |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky_dual_common_cathode` |
-| 4 | `to_247s` |
-| 14 | `vishay_intertech` |
-| 15 | `vs_mbr6045wt_n3` |
 
 
 
@@ -73,6 +63,22 @@ Diode VS-MBR6045WT-N3 TO-247S is an OOMP electronic diode definition. It uses th
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_dual_common_cathode_to_247s_vishay_intertech_vs_mbr6045wt_n3)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky_dual_common_cathode` |
+| 4 | `to_247s` |
+| 14 | `vishay_intertech` |
+| 15 | `vs_mbr6045wt_n3` |
+
+</details>
 
 
 ## Files
@@ -121,4 +127,6 @@ Diode VS-MBR6045WT-N3 TO-247S is an OOMP electronic diode definition. It uses th
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

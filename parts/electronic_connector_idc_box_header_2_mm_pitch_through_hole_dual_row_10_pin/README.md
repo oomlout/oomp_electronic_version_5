@@ -1,22 +1,32 @@
 # Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector
 
-`electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/idc_box_header/2_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector is an OOMP electronic connector definition. It uses the idc box header package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`95KPF`** or the three words **turkey ancient syrup**.
 
 
-![Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector on the millimetre mat](data/display_render/mat.png) | ![Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based illustration of the keyed black shroud, circuit-one triangle and square gold-coloured contacts. The mould texture and exact material finishes are illustrative. The drawing shows a moulded circuit-one triangle and provides no printed case text.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_idc_box_header.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin` |
 | Type | Connector |
 | Package / style | idc box header |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `idc_box_header` |
-| 4 | `2_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `dual_row_10_pin` |
 
 
 
@@ -84,6 +83,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `idc_box_header` |
+| 4 | `2_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `dual_row_10_pin` |
+
+</details>
 
 
 ## Files
@@ -139,4 +154,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

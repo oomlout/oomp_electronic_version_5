@@ -1,22 +1,32 @@
 # IC ATF16V8B-15PU DIP 20
 
-`electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/pld/eepld_16v8b/dip_20/microchip/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC ATF16V8B-15PU DIP 20 is an OOMP electronic ic definition. It uses the dip 20 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`325EM`** or the three words **example finger quit**.
 
 
-![IC ATF16V8B-15PU DIP 20 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC ATF16V8B-15PU DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC ATF16V8B-15PU DIP 20 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP-20 model; source lists 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint, conflicting with the approximately 25 mm model body length. Model total height includes projecting pins; this is not a verified mechanical model or PCB footprint. ATF16V8B is an illustrative family identifier; the exact complete physical marking is unconfirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-20_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Microchip Tech |
 | OOMP ID | `electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 20 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `pld` |
-| 4 | `eepld_16v8b` |
-| 5 | `dip_20` |
-| 14 | `microchip` |
-| 15 | `atf16v8b_15pu` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `pld` |
+| 4 | `eepld_16v8b` |
+| 5 | `dip_20` |
+| 14 | `microchip` |
+| 15 | `atf16v8b_15pu` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

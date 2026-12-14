@@ -1,22 +1,32 @@
 # LED Green Clear 0805
 
-`electronic_led_0805_green_clear`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0805/green/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Green Clear 0805 is an OOMP electronic led definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
-
-
+Find this part by its short code **`4FFKT`** or the three words **immense agent job**.
 
 
-![LED Green Clear 0805 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Green Clear 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Green Clear 0805 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based 2.0 x 1.25 x 0.85 mm green-emitting LED, unpowered with clear planar lens and green cathode corner. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code shown; the green corner marks the cathode.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8639582106218377216-C2297.pdf)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,21 +37,10 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_0805_green_clear` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0805` |
-| 4 | `green` |
-| 5 | `clear` |
 
 
 
@@ -74,6 +73,21 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0805_green_clear)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0805` |
+| 4 | `green` |
+| 5 | `clear` |
+
+</details>
 
 
 ## Files
@@ -141,4 +155,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

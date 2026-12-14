@@ -1,8 +1,9 @@
 # Ir Receiver TSOP4836 SIP 3
 
-`electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition. It uses the sip 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`7ZALW`** or the three words **smart desert awake**.
+
 
 
 ![Ir Receiver TSOP4836 SIP 3 pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition. It uses
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Vishay Intertech |
 | OOMP ID | `electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836` |
 | Type | Ir Receiver |
 | Package / style | sip 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ir_receiver` |
-| 3 | `sip_3` |
-| 4 | `36_khz` |
-| 14 | `vishay_intertech` |
-| 15 | `tsop4836` |
 
 
 
@@ -73,6 +63,22 @@ Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition. It uses
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ir_receiver` |
+| 3 | `sip_3` |
+| 4 | `36_khz` |
+| 14 | `vishay_intertech` |
+| 15 | `tsop4836` |
+
+</details>
 
 
 ## Files
@@ -121,4 +127,6 @@ Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition. It uses
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

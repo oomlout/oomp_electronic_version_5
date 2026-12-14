@@ -1,22 +1,32 @@
 # IC AiP74HC595TA16.TR TSSOP 16
 
-`electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/serial_in_parallel_out_shift_register/tssop_16/wuxi_i_core_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC AiP74HC595TA16.TR TSSOP 16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 16 documented pins.
-
-
+Find this part by its short code **`6XNLU`** or the three words **random task orchard**.
 
 
-![IC AiP74HC595TA16.TR TSSOP 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC AiP74HC595TA16.TR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC AiP74HC595TA16.TR TSSOP 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad TSSOP-16 model is 1.1 mm high; Catalogue omits height and manufacturer field; Wuxi I-CORE identity is inferred from the ID and matching manufacturer orderable. Not a verified mechanical model. Wuxi lists 74HC595 as the marking for this orderable. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `serial_in_parallel_out_shift_register` |
-| 5 | `tssop_16` |
-| 14 | `wuxi_i_core_elec` |
-| 15 | `aip74hc595ta16_tr` |
 
 
 
@@ -115,6 +112,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `serial_in_parallel_out_shift_register` |
+| 5 | `tssop_16` |
+| 14 | `wuxi_i_core_elec` |
+| 15 | `aip74hc595ta16_tr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -177,4 +191,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

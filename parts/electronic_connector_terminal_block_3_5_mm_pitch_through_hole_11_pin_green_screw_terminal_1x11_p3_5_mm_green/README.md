@@ -1,8 +1,9 @@
 # Generic 3.5 mm 11-position green terminal block
 
-`electronic_connector_terminal_block_3_5_mm_pitch_through_hole_11_pin_green_screw_terminal_1x11_p3_5_mm_green`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_5_mm_pitch/through_hole/11_pin/green/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Generic 3.5 mm 11-position green terminal block is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm. The definition includes 11 documented pins.
+Find this part by its short code **`4G3P8`** or the three words **impose sting canvas**.
+
 
 
 ![Generic 3.5 mm 11-position green terminal block top view](data/working_svg_top.svg)
@@ -21,20 +22,6 @@ Generic 3.5 mm 11-position green terminal block is an OOMP electronic connector 
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 | Documented pins | 11 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `terminal_block` |
-| 4 | `3_5_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `11_pin` |
-| 7 | `green` |
-| 15 | `screw_terminal_1x11_p3_5_mm_green` |
 
 
 
@@ -98,6 +85,24 @@ Generic catalogue definition. No exact manufacturer order code is assigned. Revi
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_3_5_mm_pitch_through_hole_11_pin_green_screw_terminal_1x11_p3_5_mm_green)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `terminal_block` |
+| 4 | `3_5_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `11_pin` |
+| 7 | `green` |
+| 15 | `screw_terminal_1x11_p3_5_mm_green` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -159,4 +164,6 @@ Generic catalogue definition. No exact manufacturer order code is assigned. Revi
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

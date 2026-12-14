@@ -1,22 +1,32 @@
 # Diode 1N4148WS SOD-323
 
-`electronic_diode_switching_sod_323_onsemi_1n4148ws`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/switching/sod_323/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode 1N4148WS SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 1.7 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`3R5PA`** or the three words **gasp shaft risk**.
 
 
-![Diode 1N4148WS SOD-323 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode 1N4148WS SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4148WS SOD-323 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOD-323F flat-lead display model approximates the different-manufacturer onsemi SOD-323FL drawing, with a cathode stripe on the pin-1 side. The source record instead selects a SOD-323 footprint; this difference is unverified. The local PDF is a JCST example. Not manufacturing CAD or a footprint. S1 is an illustrative different-manufacturer onsemi example; the JSCJ factory marking and exact package variant are unconfirmed. Production codes are omitted; typeface and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323F.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Changjing Electronics Technology Co., Ltd. |
 | OOMP ID | `electronic_diode_switching_sod_323_onsemi_1n4148ws` |
 | Type | Diode |
 | Package / style | sod 323 |
 | Nominal size | 1.7 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `switching` |
-| 4 | `sod_323` |
-| 14 | `onsemi` |
-| 15 | `1n4148ws` |
 
 
 
@@ -99,6 +98,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_switching_sod_323_onsemi_1n4148ws)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `switching` |
+| 4 | `sod_323` |
+| 14 | `onsemi` |
+| 15 | `1n4148ws` |
+
+</details>
 
 
 ## Files
@@ -162,4 +177,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

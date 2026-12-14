@@ -1,8 +1,9 @@
 # Crystal 26 MHz 20 pF 2016 4-pin
 
-`electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/2016/surface_mount/4_pin/26_mhz/20_pf/txc/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Crystal 26 MHz 20 pF 2016 4-pin is an OOMP electronic crystal definition. It uses the 2016 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.6 mm. The definition includes 4 documented pins.
+Find this part by its short code **`6MRJM`** or the three words **prepare stuff project**.
+
 
 
 ![Crystal 26 MHz 20 pF 2016 4-pin pinout](data/working_svg_square_pins.svg)
@@ -21,21 +22,6 @@ Crystal 26 MHz 20 pF 2016 4-pin is an OOMP electronic crystal definition. It use
 | Nominal size | 2.0 &#x00D7; 1.6 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `2016` |
-| 4 | `surface_mount` |
-| 5 | `4_pin` |
-| 6 | `26_mhz` |
-| 7 | `20_pf` |
-| 14 | `txc` |
-| 15 | `nx3225gd` |
 
 
 
@@ -79,6 +65,25 @@ Crystal 26 MHz 20 pF 2016 4-pin is an OOMP electronic crystal definition. It use
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `2016` |
+| 4 | `surface_mount` |
+| 5 | `4_pin` |
+| 6 | `26_mhz` |
+| 7 | `20_pf` |
+| 14 | `txc` |
+| 15 | `nx3225gd` |
+
+</details>
 
 
 ## Files
@@ -127,4 +132,6 @@ Crystal 26 MHz 20 pF 2016 4-pin is an OOMP electronic crystal definition. It use
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

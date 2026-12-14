@@ -1,22 +1,32 @@
 # Capacitor 220 uF 10 V Electrolytic 6.3 mm diameter x 7.7 mm tall
 
-`electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_220_micro_farad_10_volt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/6_3_mm_diameter_7_7_mm_tall/electrolytic/220_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Capacitor 220 uF 10 V Electrolytic 6.3 mm diameter x 7.7 mm tall is an OOMP electronic capacitor definition. It uses the 6 3 mm diameter 7 7 mm tall package or form factor. Its nominal drawing size is 6.3 &#x00D7; 6.3 mm.
-
-
+Find this part by its short code **`9W0CG`** or the three words **word noodle cactus**.
 
 
-![Capacitor 220 uF 10 V Electrolytic 6.3 mm diameter x 7.7 mm tall on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 220 uF 10 V Electrolytic 6.3 mm diameter x 7.7 mm tall on the millimetre mat](data/display_render/mat.png) | ![Capacitor 220 uF 10 V Electrolytic 6.3 mm diameter x 7.7 mm tall studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative Honor example for a generic record without a selected supplier; this does not alter procurement status. KiCad polarized can, negative sector, finish and marking layout are illustrative. Marking is composited from shared material passes; indirect reflections are approximate. Value and voltage layout are illustrative; exact ink, maker mark and production code are not verified. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -31,18 +41,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Package / style | 6 3 mm diameter 7 7 mm tall |
 | Nominal size | 6.3 &#x00D7; 6.3 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `6_3_mm_diameter_7_7_mm_tall` |
-| 4 | `electrolytic` |
-| 5 | `220_micro_farad` |
-| 6 | `10_volt` |
 
 
 
@@ -80,6 +78,22 @@ Rejected 2026-11-16. The KNSCHA RVT220UF10V67RV0037 manufacturer specification i
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_220_micro_farad_10_volt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `6_3_mm_diameter_7_7_mm_tall` |
+| 4 | `electrolytic` |
+| 5 | `220_micro_farad` |
+| 6 | `10_volt` |
+
+</details>
 
 
 ## Files
@@ -132,4 +146,6 @@ Rejected 2026-11-16. The KNSCHA RVT220UF10V67RV0037 manufacturer specification i
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

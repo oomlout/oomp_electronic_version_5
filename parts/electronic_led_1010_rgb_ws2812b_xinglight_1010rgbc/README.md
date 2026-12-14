@@ -1,22 +1,32 @@
 # LED XL-1010RGBC-2812B 1010
 
-`electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1010/rgb/ws2812b/xinglight/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-LED XL-1010RGBC-2812B 1010 is an OOMP electronic led definition. It uses the 1010 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 1.0 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`7UG67`** or the three words **simple pepper whip**.
 
 
-![LED XL-1010RGBC-2812B 1010 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED XL-1010RGBC-2812B 1010 on the millimetre mat](data/display_render/mat.png) | ![LED XL-1010RGBC-2812B 1010 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Photo-informed 1 x 1 x 0.8 mm unpowered clear LED. The internal features, underside mark orientation relative to the top, terminal functions and finish are illustrative or unverified; not a footprint or manufacturing model. A green underside triangle is visible in the distributor photograph; its electrical meaning is unverified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C5349953.html)
 
 Model credit: OOMP photo-informed display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: OOMP photo-informed display illustration. Project source; display 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | XINGLIGHT |
 | OOMP ID | `electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc` |
-| Type | Led |
+| Type | LED |
 | Package / style | 1010 |
 | Nominal size | 1.0 &#x00D7; 1.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `1010` |
-| 4 | `rgb` |
-| 5 | `ws2812b` |
-| 6 | `xinglight` |
-| 7 | `1010rgbc` |
 
 
 
@@ -97,6 +95,23 @@ Model credit: OOMP photo-informed display illustration. Project source; display 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `1010` |
+| 4 | `rgb` |
+| 5 | `ws2812b` |
+| 6 | `xinglight` |
+| 7 | `1010rgbc` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -147,4 +162,6 @@ Model credit: OOMP photo-informed display illustration. Project source; display 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

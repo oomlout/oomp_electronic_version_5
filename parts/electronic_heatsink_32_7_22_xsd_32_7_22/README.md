@@ -1,8 +1,9 @@
 # Heatsink 32*7*22 32 7 22
 
-`electronic_heatsink_32_7_22_xsd_32_7_22`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/heatsink/32_7_22/xsd/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Heatsink 32*7*22 32 7 22 is an OOMP electronic heatsink definition. It uses the 32 7 22 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`1OCL2`** or the three words **cliff remember question**.
+
 
 
 ![Heatsink 32*7*22 32 7 22 pinout](data/working_svg_square_pins.svg)
@@ -15,22 +16,12 @@ Heatsink 32*7*22 32 7 22 is an OOMP electronic heatsink definition. It uses the 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | XSD |
 | OOMP ID | `electronic_heatsink_32_7_22_xsd_32_7_22` |
 | Type | Heatsink |
 | Package / style | 32 7 22 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `heatsink` |
-| 3 | `32_7_22` |
-| 14 | `xsd` |
-| 15 | `32_7_22` |
 
 
 
@@ -72,6 +63,21 @@ Heatsink 32*7*22 32 7 22 is an OOMP electronic heatsink definition. It uses the 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_heatsink_32_7_22_xsd_32_7_22)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `heatsink` |
+| 3 | `32_7_22` |
+| 14 | `xsd` |
+| 15 | `32_7_22` |
+
+</details>
 
 
 ## Files
@@ -120,4 +126,6 @@ Heatsink 32*7*22 32 7 22 is an OOMP electronic heatsink definition. It uses the 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

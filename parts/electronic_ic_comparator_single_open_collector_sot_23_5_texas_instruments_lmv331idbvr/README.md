@@ -1,22 +1,32 @@
 # IC LMV331IDBVR SOT 23 5
 
-`electronic_ic_comparator_single_open_collector_sot_23_5_texas_instruments_lmv331idbvr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/comparator/single_open_collector/sot_23_5/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC LMV331IDBVR SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.8 mm. The definition includes 5 documented pins.
-
-
+Find this part by its short code **`9NYAI`** or the three words **waste ready once**.
 
 
-![IC LMV331IDBVR SOT 23 5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC LMV331IDBVR SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC LMV331IDBVR SOT 23 5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative display-only KiCad SOT-23-5; original 1.55 mm model vertically scaled to the TI DBV0005A 1.45 mm maximum. Catalogue source omits height. Model is not a verified PCB or mechanical footprint. Catalogue width 2.8 mm has an unspecified reference; it lies within TI lead-span range, not confirmed body width. TI lists R1IF as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. TI also lists R1IK as an alternative marking. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_comparator_single_open_collector_sot_23_5_texas_instruments_lmv331idbvr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 2.8 mm |
 | Documented pins | 5 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `comparator` |
-| 4 | `single_open_collector` |
-| 5 | `sot_23_5` |
-| 14 | `texas_instruments` |
-| 15 | `lmv331idbvr` |
 
 
 
@@ -102,6 +100,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_comparator_single_open_collector_sot_23_5_texas_instruments_lmv331idbvr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `comparator` |
+| 4 | `single_open_collector` |
+| 5 | `sot_23_5` |
+| 14 | `texas_instruments` |
+| 15 | `lmv331idbvr` |
+
+</details>
 
 
 ## Files
@@ -166,4 +181,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

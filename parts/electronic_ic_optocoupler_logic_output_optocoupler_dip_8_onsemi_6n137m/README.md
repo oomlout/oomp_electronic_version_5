@@ -1,22 +1,32 @@
 # IC 6N137M DIP 8
 
-`electronic_ic_optocoupler_logic_output_optocoupler_dip_8_onsemi_6n137m`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/logic_output_optocoupler/dip_8/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC 6N137M DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`8KEP6`** or the three words **swear kitten record**.
 
 
-![IC 6N137M DIP 8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 6N137M DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC 6N137M DIP 8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative generic KiCad DIP-8 model. Source lists 10 x 5 mm without width reference, height or footprint; onsemi case 646CQ nominal body is 9.655 x 6.6 mm. Model overall bounds 7.874 x 9.270 x 6.980 mm include projecting pins. Molded notch is an illustrative pin-one indicator and is not confirmed for this part. Not a verified mechanical model or footprint. onsemi depicts 6N137 as the package marking. Typeface, placement and orientation are illustrative; manufacturer logo and variable lot/date details are omitted. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-8_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_optocoupler_logic_output_optocoupler_dip_8_onsemi_6n137m` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `logic_output_optocoupler` |
-| 5 | `dip_8` |
-| 14 | `onsemi` |
-| 15 | `6n137m` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_logic_output_optocoupler_dip_8_onsemi_6n137m)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `logic_output_optocoupler` |
+| 5 | `dip_8` |
+| 14 | `onsemi` |
+| 15 | `6n137m` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

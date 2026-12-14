@@ -1,22 +1,32 @@
 # LED Red Clear 0603
 
-`electronic_led_0603_red_clear`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0603/red/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Red Clear 0603 is an OOMP electronic led definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
-
-
+Find this part by its short code **`2N2ZM`** or the three words **dry mandate rival**.
 
 
-![LED Red Clear 0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Red Clear 0603 on the millimetre mat](data/display_render/mat.png) | ![LED Red Clear 0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based 1.6 x 0.8 x 0.6 mm red-emitting LED, unpowered with clear planar lens and green cathode corner. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code shown; the green corner marks the cathode.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C2286.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,21 +37,10 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_0603_red_clear` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0603` |
-| 4 | `red` |
-| 5 | `clear` |
 
 
 
@@ -74,6 +73,21 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0603_red_clear)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0603` |
+| 4 | `red` |
+| 5 | `clear` |
+
+</details>
 
 
 ## Files
@@ -141,4 +155,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

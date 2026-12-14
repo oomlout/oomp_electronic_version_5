@@ -1,8 +1,9 @@
 # Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic
 
-`electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/12_pin/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic connector definition. It uses the usb c package or form factor. Its nominal drawing size is 8.94 &#x00D7; 7.35 mm.
+Find this part by its short code **`1GONC`** or the three words **cereal atom cook**.
+
 
 
 ![Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic top view](data/working_svg_top.svg)
@@ -20,18 +21,6 @@ Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic 
 | Package / style | usb c |
 | Nominal size | 8.94 &#x00D7; 7.35 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `usb_c` |
-| 4 | `surface_mount` |
-| 5 | `12_pin` |
-| 15 | `usb_c_12_pin_generic` |
 
 
 
@@ -64,6 +53,22 @@ Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `usb_c` |
+| 4 | `surface_mount` |
+| 5 | `12_pin` |
+| 15 | `usb_c_12_pin_generic` |
+
+</details>
 
 
 ## Files
@@ -115,4 +120,6 @@ Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

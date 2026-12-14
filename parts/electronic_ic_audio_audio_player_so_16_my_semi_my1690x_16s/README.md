@@ -1,22 +1,32 @@
 # IC Audio Audio Player SO_16
 
-`electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/audio/audio_player/so_16/my_semi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Audio Audio Player SO_16 is an OOMP electronic ic definition. It uses the so 16 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 4.0 mm. The definition includes 16 documented pins.
-
-
+Find this part by its short code **`4QH6P`** or the three words **junk ugly hood**.
 
 
-![IC Audio Audio Player SO_16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Audio Audio Player SO_16 on the millimetre mat](data/display_render/mat.png) | ![IC Audio Audio Player SO_16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-16 model scaled from 1.75 mm to 1.65 mm height, within manual 1.30&#x2013;1.70 mm range. Catalogue height 1.75 mm exceeds this maximum; manufacturer and MPN fields absent. Shenzhen Maiyou identity is inferred, and relation to MY Semi in catalogue ID is unconfirmed. Not a verified mechanical model or footprint. MY1690X is an illustrative family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s` |
-| Type | Ic |
+| Type | IC |
 | Package / style | so 16 |
 | Nominal size | 10.0 &#x00D7; 4.0 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `audio` |
-| 4 | `audio_player` |
-| 5 | `so_16` |
-| 14 | `my_semi` |
-| 15 | `my1690x_16s` |
 
 
 
@@ -100,6 +97,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `audio` |
+| 4 | `audio_player` |
+| 5 | `so_16` |
+| 14 | `my_semi` |
+| 15 | `my1690x_16s` |
+
+</details>
 
 
 ## Files
@@ -160,4 +174,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

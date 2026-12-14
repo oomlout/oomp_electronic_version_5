@@ -1,22 +1,32 @@
 # IC MT29F1G01ABAFDWB UPDFN 8
 
-`electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/spi_nand_flash_1_gbit/updfn_8/micron/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC MT29F1G01ABAFDWB UPDFN 8 is an OOMP electronic ic definition. It uses the updfn 8 package or form factor. Its nominal drawing size is 6.0 &#x00D7; 5.0 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`3KHEE`** or the three words **fork scheme refuse**.
 
 
-![IC MT29F1G01ABAFDWB UPDFN 8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC MT29F1G01ABAFDWB UPDFN 8 on the millimetre mat](data/display_render/mat.png) | ![IC MT29F1G01ABAFDWB UPDFN 8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Procedural eight-terminal model has 8 x 6 x 0.65 mm body and 1.27 mm pitch, based on the reviewed Micron WB drawing. Catalogue 6 x 5 mm dimensions conflict; manufacturer Micron is inferred, complete orderable and footprint are missing. Terminal form, marking and pin-one indicator appearance are approximate; not a verified mechanical model or footprint. MT29F1G01 is an illustrative partial family identifier; exact physical marking and complete orderable are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_micron_mt29f1g01_udfn8.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb` |
-| Type | Ic |
+| Type | IC |
 | Package / style | updfn 8 |
 | Nominal size | 6.0 &#x00D7; 5.0 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `memory` |
-| 4 | `spi_nand_flash_1_gbit` |
-| 5 | `updfn_8` |
-| 14 | `micron` |
-| 15 | `mt29f1g01abafdwb` |
 
 
 
@@ -107,6 +104,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `memory` |
+| 4 | `spi_nand_flash_1_gbit` |
+| 5 | `updfn_8` |
+| 14 | `micron` |
+| 15 | `mt29f1g01abafdwb` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -158,4 +172,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

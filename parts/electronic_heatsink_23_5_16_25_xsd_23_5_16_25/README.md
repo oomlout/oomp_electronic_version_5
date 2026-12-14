@@ -1,8 +1,9 @@
 # Heatsink 23.5*16*25 23 5 16 25
 
-`electronic_heatsink_23_5_16_25_xsd_23_5_16_25`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/heatsink/23_5_16_25/xsd/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Heatsink 23.5*16*25 23 5 16 25 is an OOMP electronic heatsink definition. It uses the 23 5 16 25 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`6G25`** or the three words **afraid reopen into**.
+
 
 
 ![Heatsink 23.5*16*25 23 5 16 25 pinout](data/working_svg_square_pins.svg)
@@ -15,22 +16,12 @@ Heatsink 23.5*16*25 23 5 16 25 is an OOMP electronic heatsink definition. It use
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | XSD |
 | OOMP ID | `electronic_heatsink_23_5_16_25_xsd_23_5_16_25` |
 | Type | Heatsink |
 | Package / style | 23 5 16 25 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `heatsink` |
-| 3 | `23_5_16_25` |
-| 14 | `xsd` |
-| 15 | `23_5_16_25` |
 
 
 
@@ -72,6 +63,21 @@ Heatsink 23.5*16*25 23 5 16 25 is an OOMP electronic heatsink definition. It use
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_heatsink_23_5_16_25_xsd_23_5_16_25)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `heatsink` |
+| 3 | `23_5_16_25` |
+| 14 | `xsd` |
+| 15 | `23_5_16_25` |
+
+</details>
 
 
 ## Files
@@ -120,4 +126,6 @@ Heatsink 23.5*16*25 23 5 16 25 is an OOMP electronic heatsink definition. It use
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

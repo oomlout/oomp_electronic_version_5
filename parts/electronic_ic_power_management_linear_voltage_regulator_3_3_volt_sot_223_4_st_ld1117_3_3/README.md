@@ -1,22 +1,32 @@
 # IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4
 
-`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_223_4/st/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 is an OOMP electronic ic definition. It uses the sot 223 4 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 7.0 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`6W3WQ`** or the three words **radar atom love**.
 
 
-![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Manufacturer ST is inferred from the ID; exact orderable is unspecified. The source package drawing incorrectly shows two small leads on each side, unlike the ST drawing with three leads and a tab. Pin marker and appearance are illustrative. Not a verified mechanical model or footprint. LD1117 and 3.3 are illustrative family and voltage identifiers; exact physical marking and production characters are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-223.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 223 4 |
 | Nominal size | 6.5 &#x00D7; 7.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_3_3_volt` |
-| 5 | `sot_223_4` |
-| 14 | `st` |
-| 15 | `ld1117_3_3` |
 
 
 
@@ -87,9 +84,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.st.com/resource/en/datasheet/ld1117.pdf)
+[Online datasheet or drawing](https://www.st.com/resource/en/datasheet/ld1117.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -97,6 +94,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_3_3_volt` |
+| 5 | `sot_223_4` |
+| 14 | `st` |
+| 15 | `ld1117_3_3` |
+
+</details>
 
 
 ## Files
@@ -149,4 +163,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

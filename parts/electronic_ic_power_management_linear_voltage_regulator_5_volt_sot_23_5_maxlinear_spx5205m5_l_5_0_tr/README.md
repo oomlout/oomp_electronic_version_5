@@ -1,22 +1,32 @@
 # IC SPX5205M5-L-5-0/TR SOT 23 5
 
-`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_maxlinear_spx5205m5_l_5_0_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_23_5/maxlinear/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SPX5205M5-L-5-0/TR SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`5P10W`** or the three words **music receive choose**.
 
 
-![IC SPX5205M5-L-5-0/TR SOT 23 5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SPX5205M5-L-5-0/TR SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC SPX5205M5-L-5-0/TR SOT 23 5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOT-23-5 model vertically scaled from 1.55 mm to MaxLinear listed 1.45 mm package thickness. Catalogue source omits height; not a verified mechanical or PCB model. R50 is a historical MaxLinear marking; the 2014 change notification lists replacement SCWW with production-dependent fields. Typeface, orientation, placement and date/lot details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MaxLinear |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_maxlinear_spx5205m5_l_5_0_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_5_volt` |
-| 5 | `sot_23_5` |
-| 14 | `maxlinear` |
-| 15 | `spx5205m5_l_5_0_tr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_maxlinear_spx5205m5_l_5_0_tr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_5_volt` |
+| 5 | `sot_23_5` |
+| 14 | `maxlinear` |
+| 15 | `spx5205m5_l_5_0_tr` |
+
+</details>
 
 
 ## Files
@@ -145,4 +160,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

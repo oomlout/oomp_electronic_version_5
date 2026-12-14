@@ -1,8 +1,9 @@
 # Ferrite Bead GZ2012D101TF 0805
 
-`electronic_ferrite_bead_0805_100_ohm_800_milliamp_sunlord_gz2012d101tf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ferrite_bead/0805/100_ohm/800_milliamp/sunlord/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Ferrite Bead GZ2012D101TF 0805 is an OOMP electronic ferrite bead definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
+Find this part by its short code **`1YIN6`** or the three words **cram pair pride**.
+
 
 
 ![Ferrite Bead GZ2012D101TF 0805 pinout](data/working_svg_square_pins.svg)
@@ -15,25 +16,13 @@ Ferrite Bead GZ2012D101TF 0805 is an OOMP electronic ferrite bead definition. It
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Sunlord |
 | OOMP ID | `electronic_ferrite_bead_0805_100_ohm_800_milliamp_sunlord_gz2012d101tf` |
 | Type | Ferrite Bead |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ferrite_bead` |
-| 3 | `0805` |
-| 4 | `100_ohm` |
-| 5 | `800_milliamp` |
-| 14 | `sunlord` |
-| 15 | `gz2012d101tf` |
 
 
 
@@ -90,6 +79,23 @@ Ferrite Bead GZ2012D101TF 0805 is an OOMP electronic ferrite bead definition. It
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ferrite_bead_0805_100_ohm_800_milliamp_sunlord_gz2012d101tf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ferrite_bead` |
+| 3 | `0805` |
+| 4 | `100_ohm` |
+| 5 | `800_milliamp` |
+| 14 | `sunlord` |
+| 15 | `gz2012d101tf` |
+
+</details>
 
 
 ## Files
@@ -155,4 +161,6 @@ Ferrite Bead GZ2012D101TF 0805 is an OOMP electronic ferrite bead definition. It
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC TL064CDT SOIC 14
 
-`electronic_ic_amplifier_operational_amplifier_quad_jfet_low_power_soic_14_stmicroelectronics_tl064cdt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/amplifier/operational_amplifier_quad_jfet_low_power/soic_14/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC TL064CDT SOIC 14 is an OOMP electronic ic definition. It uses the soic 14 package or form factor. Its nominal drawing size is 8.69 &#x00D7; 3.9 mm.
-
-
+Find this part by its short code **`3H0U0`** or the three words **flip armed battle**.
 
 
-![IC TL064CDT SOIC 14 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC TL064CDT SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC TL064CDT SOIC 14 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-14 model with 1.75 mm overall height. Catalogue height is unspecified; ST SO14 drawings specify 1.75 mm maximum. Not a verified mechanical model. ST lists 064C as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | STMicroelectronics |
 | OOMP ID | `electronic_ic_amplifier_operational_amplifier_quad_jfet_low_power_soic_14_stmicroelectronics_tl064cdt` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 14 |
 | Nominal size | 8.69 &#x00D7; 3.9 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `amplifier` |
-| 4 | `operational_amplifier_quad_jfet_low_power` |
-| 5 | `soic_14` |
-| 14 | `stmicroelectronics` |
-| 15 | `tl064cdt` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_amplifier_operational_amplifier_quad_jfet_low_power_soic_14_stmicroelectronics_tl064cdt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `amplifier` |
+| 4 | `operational_amplifier_quad_jfet_low_power` |
+| 5 | `soic_14` |
+| 14 | `stmicroelectronics` |
+| 15 | `tl064cdt` |
+
+</details>
 
 
 ## Files
@@ -145,4 +160,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

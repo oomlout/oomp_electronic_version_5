@@ -1,8 +1,9 @@
 # Connector Micro Usb MICRO-USB
 
-`electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/micro_usb/surface_mount/9_pin/rocketscream/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It uses the micro usb package or form factor. Its nominal drawing size is 9.15 &#x00D7; 6.3 mm. The definition includes 9 documented pins.
+Find this part by its short code **`5GLP5`** or the three words **message replace evil**.
+
 
 
 ![Connector Micro Usb MICRO-USB top view](data/working_svg_top.svg)
@@ -15,25 +16,13 @@ Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It use
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | RocketScream Electronics |
 | OOMP ID | `electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb` |
 | Type | Connector |
 | Package / style | micro usb |
 | Nominal size | 9.15 &#x00D7; 6.3 mm |
 | Documented pins | 9 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `micro_usb` |
-| 4 | `surface_mount` |
-| 5 | `9_pin` |
-| 14 | `rocketscream` |
-| 15 | `micro_usb` |
 
 
 
@@ -87,9 +76,9 @@ Connector Micro Usb MICRO-USB is an OOMP electronic connector definition. It use
 ## Datasheet
 
 
-[Manufacturer drawing](https://github.com/rocketscream/RocketScreamKicadLibrary/blob/master/RocketScreamKicadLibrary.pretty/MICRO-USB.kicad_mod)
+[Online datasheet or drawing](https://github.com/rocketscream/RocketScreamKicadLibrary/blob/master/RocketScreamKicadLibrary.pretty/MICRO-USB.kicad_mod)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -97,6 +86,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `micro_usb` |
+| 4 | `surface_mount` |
+| 5 | `9_pin` |
+| 14 | `rocketscream` |
+| 15 | `micro_usb` |
+
+</details>
 
 
 ## Files
@@ -152,4 +158,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

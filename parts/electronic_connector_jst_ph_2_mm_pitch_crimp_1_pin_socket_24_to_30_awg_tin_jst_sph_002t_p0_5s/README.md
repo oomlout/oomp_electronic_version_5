@@ -1,12 +1,16 @@
 # JST PH crimp socket 30&#x2013;24 AWG, tin (SPH-002T-P0.5S)
 
-`electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/crimp/1_pin/socket/24_to_30_awg/tin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-JST PH crimp socket 30&#x2013;24 AWG, tin (SPH-002T-P0.5S) is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 5.7 &#x00D7; 1.5 mm. The definition includes 1 documented pin.
-
-
+Find this part by its short code **`5LF8Y`** or the three words **month clog next**.
 
 
+
+
+
+
+
+**This part has no PCB footprint.**
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
@@ -18,29 +22,13 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s` |
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 5.7 &#x00D7; 1.5 mm |
 | Documented pins | 1 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_ph` |
-| 4 | `2_mm_pitch` |
-| 5 | `crimp` |
-| 6 | `1_pin` |
-| 7 | `socket` |
-| 8 | `24_to_30_awg` |
-| 9 | `tin` |
-| 14 | `jst` |
-| 15 | `sph_002t_p0_5s` |
 
 
 
@@ -175,6 +163,27 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_ph` |
+| 4 | `2_mm_pitch` |
+| 5 | `crimp` |
+| 6 | `1_pin` |
+| 7 | `socket` |
+| 8 | `24_to_30_awg` |
+| 9 | `tin` |
+| 14 | `jst` |
+| 15 | `sph_002t_p0_5s` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -219,4 +228,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

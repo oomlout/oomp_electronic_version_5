@@ -1,8 +1,9 @@
 # BOOMELE PH 2 mm 4-position vertical header (PH-4A)
 
-`electronic_connector_jst_ph_2_mm_pitch_through_hole_4_pin_boomele_boom_precision_elec_ph_4a`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/through_hole/4_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-BOOMELE PH 2 mm 4-position vertical header (PH-4A) is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 10.0 &#x00D7; 4.7 mm. The definition includes 4 documented pins.
+Find this part by its short code **`1OXJI`** or the three words **clock all mouse**.
+
 
 
 ![BOOMELE PH 2 mm 4-position vertical header (PH-4A) top view](data/working_svg_top.svg)
@@ -18,26 +19,13 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_through_hole_4_pin_boomele_boom_precision_elec_ph_4a` |
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 10.0 &#x00D7; 4.7 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_ph` |
-| 4 | `2_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `4_pin` |
-| 14 | `boomele_boom_precision_elec` |
-| 15 | `ph_4a` |
 
 
 
@@ -98,6 +86,24 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_ph_2_mm_pitch_through_hole_4_pin_boomele_boom_precision_elec_ph_4a)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_ph` |
+| 4 | `2_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `4_pin` |
+| 14 | `boomele_boom_precision_elec` |
+| 15 | `ph_4a` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -148,4 +154,6 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

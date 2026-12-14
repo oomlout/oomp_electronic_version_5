@@ -1,22 +1,32 @@
 # IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5
 
-`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_23_5/richtek/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`4Y3N1`** or the three words **learn first either**.
 
 
-![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad TSOT-23-5 model has 2.8 x 2.9 x 0.95 mm overall bounds. Richtek and RT9080 are inferred from the ID; exact orderable is unspecified. Source selects a SOT-23-5 footprint and omits height; Richtek specifies the thinner TSOT-23-5 package. Not a verified mechanical model or footprint. RT9080 is an illustrative family identifier; Richtek does not publish its physical marking in the data sheet. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,23 +37,10 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_3_3_volt` |
-| 5 | `sot_23_5` |
-| 14 | `richtek` |
-| 15 | `rt9080_33` |
 
 
 
@@ -76,6 +73,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_3_3_volt` |
+| 5 | `sot_23_5` |
+| 14 | `richtek` |
+| 15 | `rt9080_33` |
+
+</details>
 
 
 ## Files
@@ -136,4 +150,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

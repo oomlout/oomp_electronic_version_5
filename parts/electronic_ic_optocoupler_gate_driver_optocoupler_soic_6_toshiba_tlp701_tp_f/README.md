@@ -1,22 +1,32 @@
 # IC TLP701(TP,F) SOIC 6
 
-`electronic_ic_optocoupler_gate_driver_optocoupler_soic_6_toshiba_tlp701_tp_f`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/gate_driver_optocoupler/soic_6/toshiba/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC TLP701(TP,F) SOIC 6 is an OOMP electronic ic definition. It uses the soic 6 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`35N1A`** or the three words **extend dad salad**.
 
 
-![IC TLP701(TP,F) SOIC 6 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC TLP701(TP,F) SOIC 6 on the millimetre mat](data/display_render/mat.png) | ![IC TLP701(TP,F) SOIC 6 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative procedural 6-pin surface-mount SDIP model uses 6.8 x 4.58 mm nominal body, 4.0 mm height and 1.27 mm pitch from Toshiba 11-5J1S. Catalogue lists 10 x 5 mm without height or footprint. Lead shape, placement and pin-one indicator are approximate; not a verified mechanical model or footprint. TLP701 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_toshiba_tlp701_sdip6_smd.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | TOSHIBA |
 | OOMP ID | `electronic_ic_optocoupler_gate_driver_optocoupler_soic_6_toshiba_tlp701_tp_f` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 6 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `gate_driver_optocoupler` |
-| 5 | `soic_6` |
-| 14 | `toshiba` |
-| 15 | `tlp701_tp_f` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_gate_driver_optocoupler_soic_6_toshiba_tlp701_tp_f)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `gate_driver_optocoupler` |
+| 5 | `soic_6` |
+| 14 | `toshiba` |
+| 15 | `tlp701_tp_f` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC Power Meter Energy Metering QFN_28
 
-`electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_meter/energy_metering/qfn_28/analog_devices/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Power Meter Energy Metering QFN_28 is an OOMP electronic ic definition. It uses the qfn 28 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 28 documented pins.
-
-
+Find this part by its short code **`5L746`** or the three words **monkey timber pottery**.
 
 
-![IC Power Meter Energy Metering QFN_28 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Meter Energy Metering QFN_28 on the millimetre mat](data/display_render/mat.png) | ![IC Power Meter Energy Metering QFN_28 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Analog Devices ADE7953ACPZ identity is inferred from the catalogue ID. KiCad model height 0.92 mm is vertically scaled to 0.75 mm; its measured 3.15 mm pad fits the maker 3.04-3.24 mm range. Source height is 0.9 mm, drawing uses about 0.714 mm pitch and 2.1 mm centre box, and selected footprint names a 3.35 mm land. Manufacturer drawing was not visually confirmed. Display is not a verified footprint or mechanical model. ADE7953 is an illustrative family identifier; physical package text is not verified. Typeface, placement, orientation and omitted logo and production codes are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz` |
-| Type | Ic |
+| Type | IC |
 | Package / style | qfn 28 |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 28 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_meter` |
-| 4 | `energy_metering` |
-| 5 | `qfn_28` |
-| 14 | `analog_devices` |
-| 15 | `ade7953acpz` |
 
 
 
@@ -114,6 +111,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_meter` |
+| 4 | `energy_metering` |
+| 5 | `qfn_28` |
+| 14 | `analog_devices` |
+| 15 | `ade7953acpz` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -172,4 +186,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

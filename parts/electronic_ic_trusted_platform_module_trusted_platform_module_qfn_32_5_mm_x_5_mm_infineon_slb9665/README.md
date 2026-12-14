@@ -1,22 +1,32 @@
 # IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM
 
-`electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/trusted_platform_module/trusted_platform_module/qfn_32_5_mm_x_5_mm/infineon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM is an OOMP electronic ic definition. It uses the qfn 32 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 32 documented pins.
-
-
+Find this part by its short code **`7V60N`** or the three words **sister rifle usage**.
 
 
-![IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM on the millimetre mat](data/display_render/mat.png) | ![IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Infineon SLB9665 family identity is inferred from the catalogue ID; exact variant is unspecified. KiCad display has 5 x 5 mm body, 0.85 mm height, 0.5 mm pitch and 3.7 mm exposed pad. The source drawing uses 0.625 mm pitch and a 2.1 mm centre box; the manufacturer recommends a 3.6 mm PCB land. Manufacturer drawing was not visually confirmed. Display is not a verified footprint or mechanical model. SLB9665 is an illustrative family marking. Exact variant, firmware, production codes and logo are omitted; typeface, layout and orientation are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665` |
-| Type | Ic |
+| Type | IC |
 | Package / style | qfn 32 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 32 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `trusted_platform_module` |
-| 4 | `trusted_platform_module` |
-| 5 | `qfn_32_5_mm_x_5_mm` |
-| 14 | `infineon` |
-| 15 | `slb9665` |
 
 
 
@@ -118,6 +115,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `trusted_platform_module` |
+| 4 | `trusted_platform_module` |
+| 5 | `qfn_32_5_mm_x_5_mm` |
+| 14 | `infineon` |
+| 15 | `slb9665` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -169,4 +183,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

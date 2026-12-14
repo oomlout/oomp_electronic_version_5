@@ -1,22 +1,32 @@
 # IC ME6211A33PG-N SOT 89 3
 
-`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_89_3/microne/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC ME6211A33PG-N SOT 89 3 is an OOMP electronic ic definition. It uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.5 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`720G6`** or the three words **regular purchase priority**.
 
 
-![IC ME6211A33PG-N SOT 89 3 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC ME6211A33PG-N SOT 89 3 on the millimetre mat](data/display_render/mat.png) | ![IC ME6211A33PG-N SOT 89 3 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry; catalogue 4.5 x 2.5 mm dimensions do not specify their reference; manufacturer is inferred and the maker marking diagram was not visually confirmed; linked source datasheet is for ME6118, a different part. Not a verified mechanical model or footprint. MicrOne identifies 6211A for the P package; voltage and production markings are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_3_3_volt` |
-| 5 | `sot_89_3` |
-| 14 | `microne` |
-| 15 | `me6211a33pg_n` |
 
 
 
@@ -102,6 +99,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_3_3_volt` |
+| 5 | `sot_89_3` |
+| 14 | `microne` |
+| 15 | `me6211a33pg_n` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -156,4 +170,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

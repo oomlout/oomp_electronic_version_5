@@ -1,8 +1,9 @@
 # Crystal 8 MHz 20 pF 5032 2-pin
 
-`electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/5032/surface_mount/2_pin/8_mhz/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 8 MHz 20 pF 5032 2-pin is an OOMP electronic crystal definition. It uses the 5032 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 3.2 mm. The definition includes 2 documented pins.
+Find this part by its short code **`86K7P`** or the three words **spider pact erase**.
+
 
 
 ![Crystal 8 MHz 20 pF 5032 2-pin pinout](data/working_svg_square_pins.svg)
@@ -15,25 +16,13 @@ Crystal 8 MHz 20 pF 5032 2-pin is an OOMP electronic crystal definition. It uses
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf` |
 | Type | Crystal |
 | Package / style | 5032 |
 | Nominal size | 5.0 &#x00D7; 3.2 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `5032` |
-| 4 | `surface_mount` |
-| 5 | `2_pin` |
-| 6 | `8_mhz` |
-| 7 | `20_pf` |
 
 
 
@@ -89,6 +78,23 @@ Crystal 8 MHz 20 pF 5032 2-pin is an OOMP electronic crystal definition. It uses
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `5032` |
+| 4 | `surface_mount` |
+| 5 | `2_pin` |
+| 6 | `8_mhz` |
+| 7 | `20_pf` |
+
+</details>
 
 
 ## Files
@@ -154,4 +160,6 @@ Crystal 8 MHz 20 pF 5032 2-pin is an OOMP electronic crystal definition. It uses
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

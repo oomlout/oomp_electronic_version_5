@@ -1,8 +1,9 @@
 # Connector Header 1.27 mm pitch surface-mount 10 pin Socket
 
-`electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/surface_mount/10_pin/socket/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Header 1.27 mm pitch surface-mount 10 pin Socket is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 7.0 &#x00D7; 5.5 mm. The definition includes 10 documented pins.
+Find this part by its short code **`5AN0H`** or the three words **marble scale lake**.
+
 
 
 ![Connector Header 1.27 mm pitch surface-mount 10 pin Socket top view](data/working_svg_top.svg)
@@ -21,20 +22,6 @@ Connector Header 1.27 mm pitch surface-mount 10 pin Socket is an OOMP electronic
 | Nominal size | 7.0 &#x00D7; 5.5 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `1_27_mm_pitch` |
-| 5 | `surface_mount` |
-| 6 | `10_pin` |
-| 7 | `socket` |
-| 15 | `header_female_5x2_1_27_mm_smd` |
 
 
 
@@ -83,6 +70,24 @@ Connector Header 1.27 mm pitch surface-mount 10 pin Socket is an OOMP electronic
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `1_27_mm_pitch` |
+| 5 | `surface_mount` |
+| 6 | `10_pin` |
+| 7 | `socket` |
+| 15 | `header_female_5x2_1_27_mm_smd` |
+
+</details>
 
 
 ## Files
@@ -134,4 +139,6 @@ Connector Header 1.27 mm pitch surface-mount 10 pin Socket is an OOMP electronic
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

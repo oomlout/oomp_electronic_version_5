@@ -1,22 +1,32 @@
 # Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN
 
-`electronic_fuse_5_2_x_20_mm_glass_plugin_disposable_xucheng_elec_5f_2000210000r1`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/5_2_x_20_mm_glass_plugin/disposable/xucheng_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN is an OOMP electronic fuse definition. It uses the 5 2 x 20 mm glass plugin package or form factor. Its nominal drawing size is 20.0 &#x00D7; 5.2 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`1E8CG`** or the three words **cat bid click**.
 
 
-![Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Transparent hollow glass fuse with visible alloy element and nickel-coloured caps, nominal 20 x 5.2 mm drawing dimensions. Source height 6.5 mm exceeds drawing diameter maximum 5.4 mm. Cap lengths, glass wall, wire size, finish and cap-mark placement are illustrative; logo and approval marks omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Manufacturer cap marking F2L250V; typeface and placement illustrative; logo and approval marks omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_xucheng_5f_2a.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Xucheng Elec |
 | OOMP ID | `electronic_fuse_5_2_x_20_mm_glass_plugin_disposable_xucheng_elec_5f_2000210000r1` |
 | Type | Fuse |
 | Package / style | 5 2 x 20 mm glass plugin |
 | Nominal size | 20.0 &#x00D7; 5.2 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `5_2_x_20_mm_glass_plugin` |
-| 4 | `disposable` |
-| 14 | `xucheng_elec` |
-| 15 | `5f_2000210000r1` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_5_2_x_20_mm_glass_plugin_disposable_xucheng_elec_5f_2000210000r1)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `5_2_x_20_mm_glass_plugin` |
+| 4 | `disposable` |
+| 14 | `xucheng_elec` |
+| 15 | `5f_2000210000r1` |
+
+</details>
 
 
 ## Files
@@ -164,4 +179,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # LED SK6812MINI-E 3535
 
-`electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3535/rgb/sk6812/opsco_optoelectronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-LED SK6812MINI-E 3535 is an OOMP electronic led definition. It uses the 3535 package or form factor. Its nominal drawing size is 3.5 &#x00D7; 3.5 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`V0UI`** or the three words **bid raccoon rookie**.
 
 
-![LED SK6812MINI-E 3535 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED SK6812MINI-E 3535 on the millimetre mat](data/display_render/mat.png) | ![LED SK6812MINI-E 3535 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Photo-informed and drawing-based LED: body 3.2 x 2.8 x 1.78 mm and 5.88 mm lead span. The catalogue 3535 name and 3.5 mm source dimensions conflict with the listing. The -012 drawing is an approximate listed variant and its pin numbering conflicts with the catalogue; optical details and lead profiles are simplified; not manufacturing CAD. Chamfer at ground corner follows the linked manufacturer drawing.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C5149201.html)
 
 Model credit: OOMP photo-informed display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: OOMP photo-informed display illustration. Project source; display 
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e` |
-| Type | Led |
+| Type | LED |
 | Package / style | 3535 |
 | Nominal size | 3.5 &#x00D7; 3.5 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `3535` |
-| 4 | `rgb` |
-| 5 | `sk6812` |
-| 6 | `opsco_optoelectronics` |
-| 7 | `sk6812mini_e` |
 
 
 
@@ -95,6 +92,23 @@ Model credit: OOMP photo-informed display illustration. Project source; display 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `3535` |
+| 4 | `rgb` |
+| 5 | `sk6812` |
+| 6 | `opsco_optoelectronics` |
+| 7 | `sk6812mini_e` |
+
+</details>
 
 
 ## Files
@@ -148,4 +162,6 @@ Model credit: OOMP photo-informed display illustration. Project source; display 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

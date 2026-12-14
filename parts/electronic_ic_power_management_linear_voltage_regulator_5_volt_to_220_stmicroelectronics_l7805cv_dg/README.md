@@ -1,22 +1,32 @@
 # IC L7805CV-DG TO 220
 
-`electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_stmicroelectronics_l7805cv_dg`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/to_220/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC L7805CV-DG TO 220 is an OOMP electronic ic definition. It uses the to 220 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4B4PA`** or the three words **hover love rather**.
 
 
-![IC L7805CV-DG TO 220 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC L7805CV-DG TO 220 on the millimetre mat](data/display_render/mat.png) | ![IC L7805CV-DG TO 220 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 The generic KiCad TO-220-3 model is laid face-up for display. ST lists L7805CV-DG as dual-gauge TO-220; the model does not establish matching lead gauge. Overall bounds include straight leads. Not a verified mechanical model or footprint. L7805CV is an illustrative family identifier; the physical marking of L7805CV-DG is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | STMicroelectronics |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_stmicroelectronics_l7805cv_dg` |
-| Type | Ic |
+| Type | IC |
 | Package / style | to 220 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_5_volt` |
-| 5 | `to_220` |
-| 14 | `stmicroelectronics` |
-| 15 | `l7805cv_dg` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_stmicroelectronics_l7805cv_dg)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_5_volt` |
+| 5 | `to_220` |
+| 14 | `stmicroelectronics` |
+| 15 | `l7805cv_dg` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

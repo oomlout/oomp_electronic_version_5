@@ -1,22 +1,32 @@
 # Connector Terminal Block 19935
 
-`electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_blue_4ucon_technology_19935`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/5_pin/blue/4ucon_technology/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Terminal Block 19935 is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm. The definition includes 5 documented pins.
-
-
+Find this part by its short code **`9M6IV`** or the three words **wait order water**.
 
 
-![Connector Terminal Block 19935 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector Terminal Block 19935 on the millimetre mat](data/display_render/mat.png) | ![Connector Terminal Block 19935 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based display illustration of the blue 4UCON 1406 screw terminal. Housing width, depth, height, wire openings, pin pitch and lead projection follow the drawing. Internal parts, mould details, screw finish and blue shade are illustrative. The reviewed manufacturer drawing provides no case text or logo.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_4ucon_1406.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,27 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | 4UCON Technology |
 | OOMP ID | `electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_blue_4ucon_technology_19935` |
 | Type | Connector |
 | Package / style | terminal block |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 | Documented pins | 5 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `terminal_block` |
-| 4 | `5_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `5_pin` |
-| 7 | `blue` |
-| 14 | `4ucon_technology` |
-| 15 | `19935` |
 
 
 
@@ -97,6 +93,25 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_blue_4ucon_technology_19935)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `terminal_block` |
+| 4 | `5_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `5_pin` |
+| 7 | `blue` |
+| 14 | `4ucon_technology` |
+| 15 | `19935` |
+
+</details>
 
 
 ## Files
@@ -164,4 +179,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

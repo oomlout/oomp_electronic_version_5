@@ -1,22 +1,32 @@
 # Diode 1A7G R-1
 
-`electronic_diode_rectifier_r_1_mdd_microdiode_semiconductor_1a7g`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/rectifier/r_1/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode 1A7G R-1 is an OOMP electronic diode definition. It uses the r 1 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`8SYNG`** or the three words **ticket cricket arrange**.
 
 
-![Diode 1A7G R-1 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode 1A7G R-1 on the millimetre mat](data/display_render/mat.png) | ![Diode 1A7G R-1 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based R-1 body 3.20 x 2.45 mm, leads 0.60 mm diameter trimmed to 6 mm; supplied leads are at least 25.4 mm. Band width and edge geometry are illustrative; this is not manufacturer CAD. Device code and cathode stripe follow MDD; typography and stripe width are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlcpcb.com/partdetail/C3057)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_rectifier_r_1_mdd_microdiode_semiconductor_1a7g` |
 | Type | Diode |
 | Package / style | r 1 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `rectifier` |
-| 4 | `r_1` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `1a7g` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_rectifier_r_1_mdd_microdiode_semiconductor_1a7g)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `rectifier` |
+| 4 | `r_1` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `1a7g` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

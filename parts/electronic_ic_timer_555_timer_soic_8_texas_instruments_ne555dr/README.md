@@ -1,22 +1,32 @@
 # IC Timer 555 Timer SOIC_8
 
-`electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/timer/555_timer/soic_8/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Timer 555 Timer SOIC_8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`8ZVWW`** or the three words **track penalty clip**.
 
 
-![IC Timer 555 Timer SOIC_8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Timer 555 Timer SOIC_8 on the millimetre mat](data/display_render/mat.png) | ![IC Timer 555 Timer SOIC_8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad nominal SOIC-8 geometry with illustrative moulded body and plated leads. TI documents NE555 as the device marking; typeface, placement and pin-one feature are illustrative, not an exact production-lot image.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `timer` |
-| 4 | `555_timer` |
-| 5 | `soic_8` |
-| 14 | `texas_instruments` |
-| 15 | `ne555dr` |
 
 
 
@@ -92,6 +89,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `timer` |
+| 4 | `555_timer` |
+| 5 | `soic_8` |
+| 14 | `texas_instruments` |
+| 15 | `ne555dr` |
+
+</details>
 
 
 ## Files
@@ -152,4 +166,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

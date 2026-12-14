@@ -1,22 +1,32 @@
 # Capacitor 22 uF 10 V Tantalum 3216 AVX A
 
-`electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/22_micro_farad/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Capacitor 22 uF 10 V Tantalum 3216 AVX A is an OOMP electronic capacitor definition. It uses the 3216 avx a package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`2YICJ`** or the three words **envelope only token**.
 
 
-![Capacitor 22 uF 10 V Tantalum 3216 AVX A on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 22 uF 10 V Tantalum 3216 AVX A on the millimetre mat](data/display_render/mat.png) | ![Capacitor 22 uF 10 V Tantalum 3216 AVX A studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad Kemet A-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. The source omits height and explicit polarity; the selected supplier and polarized footprint support the A case and polarity. The supplier lists K tolerance, while the manufacturer catalogue table lists this A-case rating as M only. Marking is composited from shared material passes; indirect reflections are approximate. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Kyocera AVX |
 | OOMP ID | `electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt` |
 | Type | Capacitor |
 | Package / style | 3216 avx a |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `3216_avx_a` |
-| 4 | `tantalum` |
-| 5 | `22_micro_farad` |
-| 6 | `10_volt` |
 
 
 
@@ -92,6 +91,22 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `3216_avx_a` |
+| 4 | `tantalum` |
+| 5 | `22_micro_farad` |
+| 6 | `10_volt` |
+
+</details>
 
 
 ## Files
@@ -159,4 +174,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

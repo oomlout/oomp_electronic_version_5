@@ -1,22 +1,32 @@
 # Capacitor 4.7 uF 16 V Tantalum 3216 AVX A
 
-`electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/4_7_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Capacitor 4.7 uF 16 V Tantalum 3216 AVX A is an OOMP electronic capacitor definition. It uses the 3216 avx a package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`5TGQ3`** or the three words **never warrior turn**.
 
 
-![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A on the millimetre mat](data/display_render/mat.png) | ![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative AVX TAJA475K016RNJ 4.7 uF / 16 V A-case example. The currently linked Xiangyee CA45-B016K476T / C6387914 is listed as 47 uF, 16 V, 3528 B-case, conflicting with this item; do not treat it as interchangeable. The source procurement record is unresolved. Shape, marking, stripe and finish are illustrative. AVX example marking is illustrative; it does not depict the incompatible selected Xiangyee supplier part. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Xiangyee |
 | OOMP ID | `electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt` |
 | Type | Capacitor |
 | Package / style | 3216 avx a |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `3216_avx_a` |
-| 4 | `tantalum` |
-| 5 | `4_7_micro_farad` |
-| 6 | `16_volt` |
 
 
 
@@ -83,6 +82,22 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `3216_avx_a` |
+| 4 | `tantalum` |
+| 5 | `4_7_micro_farad` |
+| 6 | `16_volt` |
+
+</details>
 
 
 ## Files
@@ -135,4 +150,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

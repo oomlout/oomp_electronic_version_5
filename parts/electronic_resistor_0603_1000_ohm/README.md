@@ -1,22 +1,32 @@
 # Resistor 1000 Ohm 0603
 
-`electronic_resistor_0603_1000_ohm`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Resistor 1000 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
-
-
+Find this part by its short code **`2D9N`** or the three words **accuse later wise**.
 
 
-![Resistor 1000 Ohm 0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Resistor 1000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1000 Ohm 0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and tin-plated terminations. Represents one supplier choice for this generic catalogue part. Documented code; approximate ink, typeface and placement, not a photograph or exact production-lot reproduction.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0603_1608Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,21 +36,12 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | UNI-ROYAL(Uniroyal Elec) |
 | OOMP ID | `electronic_resistor_0603_1000_ohm` |
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor` |
-| 3 | `0603` |
-| 4 | `1000_ohm` |
 
 
 
@@ -90,6 +91,20 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0603_1000_ohm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor` |
+| 3 | `0603` |
+| 4 | `1000_ohm` |
+
+</details>
 
 
 ## Files
@@ -159,4 +174,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

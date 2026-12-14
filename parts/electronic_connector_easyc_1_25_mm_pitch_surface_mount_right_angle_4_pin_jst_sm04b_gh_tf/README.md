@@ -1,8 +1,9 @@
 # Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST
 
-`electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/easyc/1_25_mm_pitch/surface_mount_right_angle/4_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST is an OOMP electronic connector definition. It uses the easyc package or form factor. Its nominal drawing size is 5.4 &#x00D7; 4.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`69JO9`** or the three words **party mom federal**.
+
 
 
 ![Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST top view](data/working_svg_top.svg)
@@ -21,20 +22,6 @@ Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST is an OOMP ele
 | Nominal size | 5.4 &#x00D7; 4.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `easyc` |
-| 4 | `1_25_mm_pitch` |
-| 5 | `surface_mount_right_angle` |
-| 6 | `4_pin` |
-| 14 | `jst` |
-| 15 | `sm04b_gh_tf` |
 
 
 
@@ -77,9 +64,9 @@ Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST is an OOMP ele
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf)
+[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -87,6 +74,24 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `easyc` |
+| 4 | `1_25_mm_pitch` |
+| 5 | `surface_mount_right_angle` |
+| 6 | `4_pin` |
+| 14 | `jst` |
+| 15 | `sm04b_gh_tf` |
+
+</details>
 
 
 ## Files
@@ -138,4 +143,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

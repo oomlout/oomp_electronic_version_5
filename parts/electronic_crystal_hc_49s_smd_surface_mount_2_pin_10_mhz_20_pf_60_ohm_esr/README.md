@@ -1,22 +1,32 @@
 # Crystal 10 MHz 20 pF HC_49S_SMD 2-pin
 
-`electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/hc_49s_smd/surface_mount/2_pin/10_mhz/20_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 10 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. It uses the hc 49s smd package or form factor. Its nominal drawing size is 11.4 &#x00D7; 4.8 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`2FYX`** or the three words **accuse turn garment**.
 
 
-![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin on the millimetre mat](data/display_render/mat.png) | ![Crystal 10 MHz 20 pF HC_49S_SMD 2-pin studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Low-profile oval metal HC-49SMD can with two underside terminals based on the YXC family drawing. Can curvature, carrier and finish are illustrative; frequency marking is illustrative and logo omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Frequency inscription, ink and placement are illustrative; exact production marking is unknown.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_yxc_hc49smd.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,26 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr` |
 | Type | Crystal |
 | Package / style | hc 49s smd |
 | Nominal size | 11.4 &#x00D7; 4.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `hc_49s_smd` |
-| 4 | `surface_mount` |
-| 5 | `2_pin` |
-| 6 | `10_mhz` |
-| 7 | `20_pf` |
-| 8 | `60_ohm_esr` |
 
 
 
@@ -102,6 +99,24 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `hc_49s_smd` |
+| 4 | `surface_mount` |
+| 5 | `2_pin` |
+| 6 | `10_mhz` |
+| 7 | `20_pf` |
+| 8 | `60_ohm_esr` |
+
+</details>
 
 
 ## Files
@@ -171,4 +186,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

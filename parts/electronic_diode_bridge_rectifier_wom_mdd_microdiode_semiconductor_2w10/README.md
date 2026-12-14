@@ -1,8 +1,9 @@
 # Diode 2W10 WOM
 
-`electronic_diode_bridge_rectifier_wom_mdd_microdiode_semiconductor_2w10`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/wom/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode 2W10 WOM is an OOMP electronic diode definition. It uses the wom package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`8BRR6`** or the three words **step energy maximum**.
+
 
 
 ![Diode 2W10 WOM pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Diode 2W10 WOM is an OOMP electronic diode definition. It uses the wom package o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_wom_mdd_microdiode_semiconductor_2w10` |
 | Type | Diode |
 | Package / style | wom |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `wom` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `2w10` |
 
 
 
@@ -73,6 +63,22 @@ Diode 2W10 WOM is an OOMP electronic diode definition. It uses the wom package o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_wom_mdd_microdiode_semiconductor_2w10)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `wom` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `2w10` |
+
+</details>
 
 
 ## Files
@@ -121,4 +127,6 @@ Diode 2W10 WOM is an OOMP electronic diode definition. It uses the wom package o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

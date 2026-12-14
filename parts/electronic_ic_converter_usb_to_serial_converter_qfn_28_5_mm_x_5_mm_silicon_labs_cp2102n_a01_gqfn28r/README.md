@@ -1,22 +1,32 @@
 # USB-Serial CP2102N-A01-GQFN28R
 
-`electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_28_5_mm_x_5_mm/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-USB-Serial CP2102N-A01-GQFN28R is an OOMP electronic ic definition. It uses the qfn 28 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`6GM4V`** or the three words **pitch spare viable**.
 
 
-![USB-Serial CP2102N-A01-GQFN28R on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![USB-Serial CP2102N-A01-GQFN28R on the millimetre mat](data/display_render/mat.png) | ![USB-Serial CP2102N-A01-GQFN28R studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad QFN-28 model has 5.0 x 5.0 mm body and 0.92 mm original height, scaled for display to 0.75 mm; Silicon Labs specifies 0.70 to 0.80 mm overall height and 0.5 mm pitch. Catalogue omits height. Scaling affects all vertical features and is an approximation; not a verified mechanical model or footprint. CP2102N is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Silicon Labs |
 | OOMP ID | `electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r` |
-| Type | Ic |
+| Type | IC |
 | Package / style | qfn 28 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `converter` |
-| 4 | `usb_to_serial_converter` |
-| 5 | `qfn_28_5_mm_x_5_mm` |
-| 14 | `silicon_labs` |
-| 15 | `cp2102n_a01_gqfn28r` |
 
 
 
@@ -83,9 +81,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.lcsc.com/datasheet/C105167.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C105167.html)
+[Online datasheet or drawing](https://www.lcsc.com/datasheet/C105167.pdf) · [Product listing](https://www.lcsc.com/product-detail/C105167.html)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -93,6 +91,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `usb_to_serial_converter` |
+| 5 | `qfn_28_5_mm_x_5_mm` |
+| 14 | `silicon_labs` |
+| 15 | `cp2102n_a01_gqfn28r` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

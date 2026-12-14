@@ -1,22 +1,32 @@
 # Fuse 0466002.NRHF 1206
 
-`electronic_fuse_1206_disposable_littelfuse_0466002_nrhf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/1206/disposable/littelfuse/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Fuse 0466002.NRHF 1206 is an OOMP electronic fuse definition. It uses the 1206 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`4S6M5`** or the three words **kind physical industry**.
 
 
-![Fuse 0466002.NRHF 1206 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse 0466002.NRHF 1206 on the millimetre mat](data/display_render/mat.png) | ![Fuse 0466002.NRHF 1206 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad 1206 fuse model measures 3.2 x 1.6 x 0.55 mm within drawing tolerances; the source 1.1 mm height exceeds the drawing 0.66 mm maximum. The model omits the drawing end notches. Green coating and light ink follow the drawing artwork but exact finish is illustrative; not manufacturer CAD or a footprint. Manufacturer 2 A marking N; approximate ink, typeface and placement.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Fuse.3dshapes/Fuse_1206_3216Metric.step)
 
 Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Littelfuse |
 | OOMP ID | `electronic_fuse_1206_disposable_littelfuse_0466002_nrhf` |
 | Type | Fuse |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `1206` |
-| 4 | `disposable` |
-| 14 | `littelfuse` |
-| 15 | `0466002_nrhf` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_1206_disposable_littelfuse_0466002_nrhf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `1206` |
+| 4 | `disposable` |
+| 14 | `littelfuse` |
+| 15 | `0466002_nrhf` |
+
+</details>
 
 
 ## Files
@@ -169,4 +184,6 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger
 
-`electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/battery_charger_ic/sot_23_5/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its listed length and width are 2.9 &#x00D7; 1.6 mm. The definition includes 5 documented pins.
-
-
+Find this part by its short code **`8AVC1`** or the three words **state cinnamon fabric**.
 
 
-![Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger on the millimetre mat](data/display_render/mat.png) | ![Microchip MCP73831T-2ACI/OT single-cell Li-ion/Li-polymer charger studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-23-5 model is scaled to the 1.45 mm maximum height; body colour, finish and marking placement are illustrative. Fixed KD product code is documented; the variable two-character traceability code is omitted. Font, ink and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -42,7 +52,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | --- | --- |
 | Manufacturer | Microchip Technology |
 | OOMP ID | `electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Length &#x00D7; width | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 5 |
@@ -57,19 +67,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Operating temperature | -40 to +85 &#x00B0;C |
 | Status output | Three-state |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `battery_charger_ic` |
-| 5 | `sot_23_5` |
-| 14 | `microchip` |
-| 15 | `mcp73831t_2aci_ot` |
 
 
 
@@ -140,6 +137,23 @@ Microchip DS20001984H. Table 3-1 (p. 11) gives the SOT-23-5 pinout. Pages 22&#x2
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `battery_charger_ic` |
+| 5 | `sot_23_5` |
+| 14 | `microchip` |
+| 15 | `mcp73831t_2aci_ot` |
+
+</details>
 
 
 ## Files
@@ -215,4 +229,6 @@ Microchip DS20001984H. Table 3-1 (p. 11) gives the SOT-23-5 pinout. Pages 22&#x2
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

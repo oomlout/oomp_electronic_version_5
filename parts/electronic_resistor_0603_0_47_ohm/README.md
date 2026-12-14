@@ -1,22 +1,32 @@
 # YAGEO RL0603FR-070R47L 0.47 ohm current-sense resistor
 
-`electronic_resistor_0603_0_47_ohm`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-YAGEO RL0603FR-070R47L 0.47 ohm current-sense resistor is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its listed length and width are 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`7LVKQ`** or the three words **seed speak risk**.
 
 
-![YAGEO RL0603FR-070R47L 0.47 ohm current-sense resistor on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![YAGEO RL0603FR-070R47L 0.47 ohm current-sense resistor on the millimetre mat](data/display_render/mat.png) | ![YAGEO RL0603FR-070R47L 0.47 ohm current-sense resistor studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad nominal package geometry with illustrative ceramic, protective coating and plated terminations; represents one supplier choice. Marking text is documented; font, ink and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0603_1608Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -56,16 +66,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Resistance tolerance | &#x00B1;1% |
 | Temperature coefficient | &#x00B1;800 ppm/&#x00B0;C |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor` |
-| 3 | `0603` |
-| 4 | `0_47_ohm` |
 
 
 
@@ -124,6 +124,20 @@ YAGEO exact-part specification, page 1: RL0603FR-070R47L, 470 milliohms, &#x00B1
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0603_0_47_ohm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor` |
+| 3 | `0603` |
+| 4 | `0_47_ohm` |
+
+</details>
 
 
 ## Files
@@ -194,4 +208,6 @@ YAGEO exact-part specification, page 1: RL0603FR-070R47L, 470 milliohms, &#x00B1
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

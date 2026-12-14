@@ -1,22 +1,32 @@
 # IC LTV-817S-TA1-C SMD 4P
 
-`electronic_ic_optocoupler_phototransistor_output_smd_4p_lite_on_ltv_817s_ta1_c`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output/smd_4p/lite_on/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC LTV-817S-TA1-C SMD 4P is an OOMP electronic ic definition. It uses the smd 4p package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4AJEJ`** or the three words **host chair short**.
 
 
-![IC LTV-817S-TA1-C SMD 4P on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC LTV-817S-TA1-C SMD 4P on the millimetre mat](data/display_render/mat.png) | ![IC LTV-817S-TA1-C SMD 4P studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative four-lead model is adapted from onsemi FOD817, with 6.5 x 4.6 mm body, 3.85 mm overall height, 10.16 mm lead span and 2.54 mm pitch. Lite-On drawing text suggests corresponding dimensions but has not been visually confirmed. Catalogue lists generic 10 x 5 mm without height or footprint. Lead profile, body height, surface and anode indicator are approximate; not a verified mechanical model or footprint. A Lite-On manufacturer drawing shows 817; rank may be omitted and variable production codes are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_onsemi_fod817_smd4.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Lite-On |
 | OOMP ID | `electronic_ic_optocoupler_phototransistor_output_smd_4p_lite_on_ltv_817s_ta1_c` |
-| Type | Ic |
+| Type | IC |
 | Package / style | smd 4p |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `phototransistor_output` |
-| 5 | `smd_4p` |
-| 14 | `lite_on` |
-| 15 | `ltv_817s_ta1_c` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_smd_4p_lite_on_ltv_817s_ta1_c)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `phototransistor_output` |
+| 5 | `smd_4p` |
+| 14 | `lite_on` |
+| 15 | `ltv_817s_ta1_c` |
+
+</details>
 
 
 ## Files
@@ -138,4 +153,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # Connector JST Xh S11B-XH-A
 
-`electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_11_pin_jst_s11b_xh_a`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_xh/2_5_mm_pitch/through_hole_right_angle/11_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector JST Xh S11B-XH-A is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 2.54 &#x00D7; 27.94 mm. The definition includes 11 documented pins.
-
-
+Find this part by its short code **`1IO7Y`** or the three words **cheap genius payment**.
 
 
-![Connector JST Xh S11B-XH-A on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector JST Xh S11B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S11B-XH-A studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad generic side-entry JST XH 11-position model with natural-white housing and tin-coloured contacts. Drawing datum and body profile need visual review; source dimensions reference an unrelated generic pin header. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_XH_S11B-XH-A_1x11_P2.50mm_Horizontal.step)
 
 Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,26 +36,13 @@ Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_11_pin_jst_s11b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
 | Nominal size | 2.54 &#x00D7; 27.94 mm |
 | Documented pins | 11 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_xh` |
-| 4 | `2_5_mm_pitch` |
-| 5 | `through_hole_right_angle` |
-| 6 | `11_pin` |
-| 14 | `jst` |
-| 15 | `s11b_xh_a` |
 
 
 
@@ -108,6 +105,24 @@ Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_11_pin_jst_s11b_xh_a)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_xh` |
+| 4 | `2_5_mm_pitch` |
+| 5 | `through_hole_right_angle` |
+| 6 | `11_pin` |
+| 14 | `jst` |
+| 15 | `s11b_xh_a` |
+
+</details>
 
 
 ## Files
@@ -174,4 +189,6 @@ Model credit: 2019 Rene Poeschl. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

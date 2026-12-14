@@ -1,22 +1,32 @@
 # Fuse Resettable 6 Volt 2 Amp 4 Amp 1210
 
-`electronic_fuse_1210_resettable_6_volt_2_amp_4_amp`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/1210/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 is an OOMP electronic fuse definition. It uses the 1210 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 2.5 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`AOBJ`** or the three words **always smooth truth**.
 
 
-![Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 on the millimetre mat](data/display_render/mat.png) | ![Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad 1210 fuse model with 3.20 x 2.50 x 1.60 mm bounds; the exact device height is not established. The source has no manufacturer, MPN or datasheet; the source name lists 6 V, 2 A and 4 A without further detail; Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Fuse.3dshapes/Fuse_1210_3225Metric.step)
 
 Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -32,16 +42,6 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `1210` |
-| 4 | `resettable_6_volt_2_amp_4_amp` |
 
 
 
@@ -82,6 +82,20 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_1210_resettable_6_volt_2_amp_4_amp)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `1210` |
+| 4 | `resettable_6_volt_2_amp_4_amp` |
+
+</details>
 
 
 ## Files
@@ -138,4 +152,6 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

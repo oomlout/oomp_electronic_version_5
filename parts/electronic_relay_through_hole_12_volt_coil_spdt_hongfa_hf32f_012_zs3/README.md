@@ -1,8 +1,9 @@
 # Relay HF32F/012-ZS3 THROUGH HOLE
 
-`electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hf32f_012_zs3`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spdt/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Relay HF32F/012-ZS3 THROUGH HOLE is an OOMP electronic relay definition. It uses the through hole package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`1DBEZ`** or the three words **cart theory season**.
+
 
 
 ![Relay HF32F/012-ZS3 THROUGH HOLE pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,12 @@ Relay HF32F/012-ZS3 THROUGH HOLE is an OOMP electronic relay definition. It uses
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | HF(Xiamen Hongfa Electroacoustic) |
 | OOMP ID | `electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hf32f_012_zs3` |
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `relay` |
-| 3 | `through_hole` |
-| 4 | `12_volt_coil` |
-| 5 | `spdt` |
-| 14 | `hongfa` |
-| 15 | `hf32f_012_zs3` |
 
 
 
@@ -74,6 +63,23 @@ Relay HF32F/012-ZS3 THROUGH HOLE is an OOMP electronic relay definition. It uses
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hf32f_012_zs3)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `relay` |
+| 3 | `through_hole` |
+| 4 | `12_volt_coil` |
+| 5 | `spdt` |
+| 14 | `hongfa` |
+| 15 | `hf32f_012_zs3` |
+
+</details>
 
 
 ## Files
@@ -122,4 +128,6 @@ Relay HF32F/012-ZS3 THROUGH HOLE is an OOMP electronic relay definition. It uses
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

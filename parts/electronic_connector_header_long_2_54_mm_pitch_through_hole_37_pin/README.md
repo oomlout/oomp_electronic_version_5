@@ -1,8 +1,12 @@
 # Long equal-pin header, 37 positions, 2.54 mm pitch
 
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
 
-AI-generated CAD reference and instructions. Errors possible.
 
+Find this part by its short code **`5XH9Q`** or the three words **obey step maximum**.
+
+
+Check the source drawing before using this illustrative model for mechanical design.
 
 ## Summary
 
@@ -102,4 +106,6 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 
 <!-- /oomp-part-file-table -->
 
-Regenerate with `python -m kicad_agents.header_oobb_3d`. Renders are produced by `render_wire_catalogue.py` in the sibling OOBB electronic project. This page is generated from the header reference template.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to details](#details)
+
+Make All uses the [header reference template](../../source_file/template_jinja/header_reference/working.md.j2). See the [header model generator](../../kicad_agents/header_oobb_3d.py) for the reference geometry.

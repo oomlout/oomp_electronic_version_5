@@ -1,22 +1,32 @@
 # Diode P6SMB6.8CA/TR13 SMB
 
-`electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs/smb/brightking/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode P6SMB6.8CA/TR13 SMB is an OOMP electronic diode definition. It uses the smb package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`318EW`** or the three words **evidence burst about**.
 
 
-![Diode P6SMB6.8CA/TR13 SMB on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode P6SMB6.8CA/TR13 SMB on the millimetre mat](data/display_render/mat.png) | ![Diode P6SMB6.8CA/TR13 SMB studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Display-only KiCad SMB body shortened to 4.47 mm and terminals reshaped to meet it, retaining 5.30 mm terminal span. Bidirectional device has no cathode band; text placement illustrative. Device code from manufacturer table; typography and position illustrative; variable logo and lot codes omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMB.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Brightking |
 | OOMP ID | `electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13` |
 | Type | Diode |
 | Package / style | smb |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `tvs` |
-| 4 | `smb` |
-| 14 | `brightking` |
-| 15 | `p6smb6_8ca_tr13` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `tvs` |
+| 4 | `smb` |
+| 14 | `brightking` |
+| 15 | `p6smb6_8ca_tr13` |
+
+</details>
 
 
 ## Files
@@ -147,4 +162,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

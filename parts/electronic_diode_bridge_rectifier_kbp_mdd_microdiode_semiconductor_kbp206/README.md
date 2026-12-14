@@ -1,22 +1,32 @@
 # Diode KBP206 KBP
 
-`electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp206`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbp/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode KBP206 KBP is an OOMP electronic diode definition. It uses the kbp package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`9MMNC`** or the three words **walnut citizen celery**.
 
 
-![Diode KBP206 KBP on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode KBP206 KBP on the millimetre mat](data/display_render/mat.png) | ![Diode KBP206 KBP studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Procedural KBP body is 14.0 x 10.6 x 3.2 mm with 3.81 mm lead pitch and 13.2 mm projection. The bevel and lead details are illustrative. Source 10 x 5 mm dimensions appear to be placeholders and no footprint is selected. Display illustration only; not manufacturing CAD or a PCB footprint. Part identifier and +, ~, ~, - polarity labels follow the family drawing; typeface, exact placement, finish and production details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_mdd_kbp.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp206` |
 | Type | Diode |
 | Package / style | kbp |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `kbp` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `kbp206` |
 
 
 
@@ -84,6 +83,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp206)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `kbp` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `kbp206` |
+
+</details>
 
 
 ## Files
@@ -136,4 +151,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

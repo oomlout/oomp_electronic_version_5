@@ -1,22 +1,32 @@
 # IC 74ACT244MTCX TSSOP 20
 
-`electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74act244mtcx`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/octal_bus_buffer_tri_state/tssop_20/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC 74ACT244MTCX TSSOP 20 is an OOMP electronic ic definition. It uses the tssop 20 package or form factor. Its nominal drawing size is 6.5 &#x00D7; 4.4 mm. The definition includes 20 documented pins.
-
-
+Find this part by its short code **`325GN`** or the three words **example float stage**.
 
 
-![IC 74ACT244MTCX TSSOP 20 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 74ACT244MTCX TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74ACT244MTCX TSSOP 20 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad narrow TSSOP-20 model is 1.2 mm high; catalogue specifies 6.5 x 4.4 x 1.1 mm. Distributor lists 4.4 mm body width, but onsemi shows narrow and wide drawings without assigning a case to this exact orderable. Exact case remains unconfirmed; this is not a verified mechanical model. onsemi lists ACT / 244 as a two-line package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74act244mtcx` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tssop 20 |
 | Nominal size | 6.5 &#x00D7; 4.4 mm |
 | Documented pins | 20 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `octal_bus_buffer_tri_state` |
-| 5 | `tssop_20` |
-| 14 | `onsemi` |
-| 15 | `74act244mtcx` |
 
 
 
@@ -121,6 +119,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74act244mtcx)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `octal_bus_buffer_tri_state` |
+| 5 | `tssop_20` |
+| 14 | `onsemi` |
+| 15 | `74act244mtcx` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -183,4 +198,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

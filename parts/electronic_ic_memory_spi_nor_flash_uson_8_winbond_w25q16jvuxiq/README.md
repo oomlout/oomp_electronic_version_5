@@ -1,22 +1,32 @@
 # IC Memory SPI Nor Flash USON_8
 
-`electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/spi_nor_flash/uson_8/winbond/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC Memory SPI Nor Flash USON_8 is an OOMP electronic ic definition. It uses the uson 8 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 2.0 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`7VKGX`** or the three words **size adapt kiwi**.
 
 
-![IC Memory SPI Nor Flash USON_8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Memory SPI Nor Flash USON_8 on the millimetre mat](data/display_render/mat.png) | ![IC Memory SPI Nor Flash USON_8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Inferred Winbond identity; KiCad 2 x 2.98 x 0.77 mm model is vertically scaled to 0.55 mm. Its 0.61 x 2.2 mm exposed pad is illustrative and not established in the extracted maker UX drawing. Source selects a 2 x 2 mm footprint and draws terminals on four sides, conflicting with the maker 3 x 2 mm two-row package. Not a verified mechanical model or footprint. Winbond specifies 1P as the fixed prefix for W25Q16JVUXIQ; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq` |
-| Type | Ic |
+| Type | IC |
 | Package / style | uson 8 |
 | Nominal size | 3.0 &#x00D7; 2.0 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `memory` |
-| 4 | `spi_nor_flash` |
-| 5 | `uson_8` |
-| 14 | `winbond` |
-| 15 | `w25q16jvuxiq` |
 
 
 
@@ -91,9 +88,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2025-Product-Selection-Guide-Winbond-Code-Storage-Flash-Memory.pdf)
+[Online datasheet or drawing](https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2025-Product-Selection-Guide-Winbond-Code-Storage-Flash-Memory.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -101,6 +98,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `memory` |
+| 4 | `spi_nor_flash` |
+| 5 | `uson_8` |
+| 14 | `winbond` |
+| 15 | `w25q16jvuxiq` |
+
+</details>
 
 
 ## Files
@@ -157,4 +171,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

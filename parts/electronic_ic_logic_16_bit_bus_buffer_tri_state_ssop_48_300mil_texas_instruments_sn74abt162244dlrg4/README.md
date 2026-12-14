@@ -1,22 +1,32 @@
 # IC SN74ABT162244DLRG4 SSOP 48 300MIL
 
-`electronic_ic_logic_16_bit_bus_buffer_tri_state_ssop_48_300mil_texas_instruments_sn74abt162244dlrg4`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_buffer_tri_state/ssop_48_300mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SN74ABT162244DLRG4 SSOP 48 300MIL is an OOMP electronic ic definition. It uses the ssop 48 300mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`2OCII`** or the three words **duty river rotate**.
 
 
-![IC SN74ABT162244DLRG4 SSOP 48 300MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74ABT162244DLRG4 SSOP 48 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74ABT162244DLRG4 SSOP 48 300MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 TI identifies the orderable in the DL SSOP-48 package, approximately 15.88 x 10.35 mm overall. The KiCad model has 15.9 x 10.35 x 2.99 mm source bounds and 0.635 mm pitch. Its height is scaled to 2.70 mm for display because TI lists a 2.79 mm maximum. The catalogue lists 10 x 5 mm without specifying the measurement; that differs from TI overall package dimensions. Not a verified mechanical model or footprint. TI lists ABT162244 as the device marking for SN74ABT162244DLRG4; typeface, placement, logo and variable manufacturing details are illustrative or omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-48_7.5x15.9mm_P0.635mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_16_bit_bus_buffer_tri_state_ssop_48_300mil_texas_instruments_sn74abt162244dlrg4` |
-| Type | Ic |
+| Type | IC |
 | Package / style | ssop 48 300mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `16_bit_bus_buffer_tri_state` |
-| 5 | `ssop_48_300mil` |
-| 14 | `texas_instruments` |
-| 15 | `sn74abt162244dlrg4` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_bit_bus_buffer_tri_state_ssop_48_300mil_texas_instruments_sn74abt162244dlrg4)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `16_bit_bus_buffer_tri_state` |
+| 5 | `ssop_48_300mil` |
+| 14 | `texas_instruments` |
+| 15 | `sn74abt162244dlrg4` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

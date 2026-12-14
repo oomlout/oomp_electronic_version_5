@@ -1,22 +1,32 @@
 # IC HEF4014BT SOIC 16
 
-`electronic_ic_logic_parallel_in_serial_out_shift_register_soic_16_nexperia_hef4014bt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/parallel_in_serial_out_shift_register/soic_16/nexperia/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC HEF4014BT SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
-
-
+Find this part by its short code **`59PGF`** or the three words **mandate ill wage**.
 
 
-![IC HEF4014BT SOIC 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC HEF4014BT SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4014BT SOIC 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative example of Nexperia HEF4014BT,653; the catalogue specifies HEF4014BT without an ordering suffix. KiCad SOIC-16 model selected from Nexperia SOT109-1 package evidence. The catalogue omits package height and machine-solder footprint; Nexperia specifies 1.75 mm maximum height. This image is not a verified PCB footprint. Nexperia lists HEF4014BT as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Nexperia |
 | OOMP ID | `electronic_ic_logic_parallel_in_serial_out_shift_register_soic_16_nexperia_hef4014bt` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `parallel_in_serial_out_shift_register` |
-| 5 | `soic_16` |
-| 14 | `nexperia` |
-| 15 | `hef4014bt` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_parallel_in_serial_out_shift_register_soic_16_nexperia_hef4014bt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `parallel_in_serial_out_shift_register` |
+| 5 | `soic_16` |
+| 14 | `nexperia` |
+| 15 | `hef4014bt` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

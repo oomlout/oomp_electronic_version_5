@@ -1,22 +1,32 @@
 # IC Power Management Linear Voltage Regulator SOT_23_5
 
-`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator/sot_23_5/diodes/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Power Management Linear Voltage Regulator SOT_23_5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 5 documented pins.
-
-
+Find this part by its short code **`688C6`** or the three words **panic balance riot**.
 
 
-![IC Power Management Linear Voltage Regulator SOT_23_5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Management Linear Voltage Regulator SOT_23_5 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator SOT_23_5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 The KiCad SOT-23-5 model has 2.8 x 2.9 x 1.55 mm source bounds; it is scaled vertically to 1.1 mm for display. Diodes and AP2112K are inferred from the ID; exact orderable is unspecified. Source package drawing lists 4.2 x 3.2 mm overall, while its dimensions record specifies 2.65 to 2.95 mm overall width. Not a verified mechanical model or footprint. Diodes specifies G3P for AP2112K-3.3TRG1; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 5 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator` |
-| 5 | `sot_23_5` |
-| 14 | `diodes` |
-| 15 | `ap2112k_3_3` |
 
 
 
@@ -89,6 +86,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator` |
+| 5 | `sot_23_5` |
+| 14 | `diodes` |
+| 15 | `ap2112k_3_3` |
+
+</details>
 
 
 ## Files
@@ -149,4 +163,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

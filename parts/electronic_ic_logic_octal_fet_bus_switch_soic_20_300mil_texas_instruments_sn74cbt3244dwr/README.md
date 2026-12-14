@@ -1,22 +1,32 @@
 # IC SN74CBT3244DWR SOIC 20 300MIL
 
-`electronic_ic_logic_octal_fet_bus_switch_soic_20_300mil_texas_instruments_sn74cbt3244dwr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/octal_fet_bus_switch/soic_20_300mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SN74CBT3244DWR SOIC 20 300MIL is an OOMP electronic ic definition. It uses the soic 20 300mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`7Z5DG`** or the three words **small guilt clown**.
 
 
-![IC SN74CBT3244DWR SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74CBT3244DWR SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74CBT3244DWR SOIC 20 300MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-20W model; the 2.75 mm source model is scaled vertically to the Texas Instruments 2.65 mm maximum height as a display-only approximation. Catalogue lists 10 x 5 mm without width reference, height or footprint, inconsistent with TI nominal 12.8 x 7.5 mm body. Not a verified mechanical model. Typeface and placement are illustrative. Texas Instruments lists CBT3244 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_octal_fet_bus_switch_soic_20_300mil_texas_instruments_sn74cbt3244dwr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 20 300mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `octal_fet_bus_switch` |
-| 5 | `soic_20_300mil` |
-| 14 | `texas_instruments` |
-| 15 | `sn74cbt3244dwr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_fet_bus_switch_soic_20_300mil_texas_instruments_sn74cbt3244dwr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `octal_fet_bus_switch` |
+| 5 | `soic_20_300mil` |
+| 14 | `texas_instruments` |
+| 15 | `sn74cbt3244dwr` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

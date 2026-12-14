@@ -1,22 +1,32 @@
 # IC CJ78L05 SOT 89 3
 
-`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_jiangsu_changjing_electronics_technology_co_ltd_cj78l05`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_89_3/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC CJ78L05 SOT 89 3 is an OOMP electronic ic definition. It uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.5 mm.
-
-
+Find this part by its short code **`8LVSU`** or the three words **symptom tiger midnight**.
 
 
-![IC CJ78L05 SOT 89 3 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC CJ78L05 SOT 89 3 on the millimetre mat](data/display_render/mat.png) | ![IC CJ78L05 SOT 89 3 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-89 model has 4 x 4.5 x 1.52 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry; catalogue 4.5 x 2.5 mm dimensions do not specify their reference; the maker marking diagram was not visually confirmed. Not a verified mechanical model or footprint. JSCJ specifies CJ and 78L05 on separate lines; the optional green-material dot is omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-89-3.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Changjing Electronics Technology Co., Ltd. |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_jiangsu_changjing_electronics_technology_co_ltd_cj78l05` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_5_volt` |
-| 5 | `sot_89_3` |
-| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
-| 15 | `cj78l05` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_jiangsu_changjing_electronics_technology_co_ltd_cj78l05)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_5_volt` |
+| 5 | `sot_89_3` |
+| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
+| 15 | `cj78l05` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

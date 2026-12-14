@@ -1,8 +1,9 @@
 # Ferrite Bead BLM18PG121SN1D 0603
 
-`electronic_ferrite_bead_0603_120_ohm_2_amp_murata_blm18pg121sn1d`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ferrite_bead/0603/120_ohm/2_amp/murata/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
+Find this part by its short code **`1EECS`** or the three words **catalog annual aware**.
+
 
 
 ![Ferrite Bead BLM18PG121SN1D 0603 pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,12 @@ Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Murata Electronics |
 | OOMP ID | `electronic_ferrite_bead_0603_120_ohm_2_amp_murata_blm18pg121sn1d` |
 | Type | Ferrite Bead |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ferrite_bead` |
-| 3 | `0603` |
-| 4 | `120_ohm` |
-| 5 | `2_amp` |
-| 14 | `murata` |
-| 15 | `blm18pg121sn1d` |
 
 
 
@@ -74,6 +63,23 @@ Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ferrite_bead_0603_120_ohm_2_amp_murata_blm18pg121sn1d)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ferrite_bead` |
+| 3 | `0603` |
+| 4 | `120_ohm` |
+| 5 | `2_amp` |
+| 14 | `murata` |
+| 15 | `blm18pg121sn1d` |
+
+</details>
 
 
 ## Files
@@ -138,4 +144,6 @@ Ferrite Bead BLM18PG121SN1D 0603 is an OOMP electronic ferrite bead definition. 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

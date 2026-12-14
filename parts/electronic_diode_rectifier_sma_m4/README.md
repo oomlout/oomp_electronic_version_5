@@ -1,8 +1,9 @@
 # Diode Rectifier SMA
 
-`electronic_diode_rectifier_sma_m4`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/rectifier/sma/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode Rectifier SMA is an OOMP electronic diode definition. It uses the sma package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`52RFH`** or the three words **link title ill**.
+
 
 
 ![Diode Rectifier SMA pinout](data/working_svg_square_pins.svg)
@@ -20,17 +21,6 @@ Diode Rectifier SMA is an OOMP electronic diode definition. It uses the sma pack
 | Package / style | sma |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `rectifier` |
-| 4 | `sma` |
-| 15 | `m4` |
 
 
 
@@ -63,6 +53,21 @@ Diode Rectifier SMA is an OOMP electronic diode definition. It uses the sma pack
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_rectifier_sma_m4)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `rectifier` |
+| 4 | `sma` |
+| 15 | `m4` |
+
+</details>
 
 
 ## Files
@@ -111,4 +116,6 @@ Diode Rectifier SMA is an OOMP electronic diode definition. It uses the sma pack
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

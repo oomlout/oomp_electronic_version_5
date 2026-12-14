@@ -1,22 +1,32 @@
 # Diode SR160 DO-41
 
-`electronic_diode_schottky_do_41_mdd_microdiode_semiconductor_sr160`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/do_41/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode SR160 DO-41 is an OOMP electronic diode definition. It uses the do 41 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`7KSN`** or the three words **air choice tumble**.
 
 
-![Diode SR160 DO-41 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode SR160 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode SR160 DO-41 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based DO-41 body 4.6 x 2.4 mm and 0.80 mm leads within manufacturer ranges. Leads are shortened and bent at 10.16 mm pitch for display; the drawing shows straight leads at least 25.4 mm long. Cathode band and logo are illustrative; not manufacturer CAD. MDD, SR and 160 appear in the marking-code table; typography and band colour are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](http://www.microdiode.com/)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_schottky_do_41_mdd_microdiode_semiconductor_sr160` |
 | Type | Diode |
 | Package / style | do 41 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `do_41` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `sr160` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_do_41_mdd_microdiode_semiconductor_sr160)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `do_41` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `sr160` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

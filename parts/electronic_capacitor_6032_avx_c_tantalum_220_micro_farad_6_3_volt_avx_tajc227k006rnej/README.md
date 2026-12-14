@@ -1,22 +1,32 @@
 # Capacitor 220 uF 6.3 V Tantalum 6032 AVX C
 
-`electronic_capacitor_6032_avx_c_tantalum_220_micro_farad_6_3_volt_avx_tajc227k006rnej`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/6032_avx_c/tantalum/220_micro_farad/6_3_volt/avx/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 220 uF 6.3 V Tantalum 6032 AVX C is an OOMP electronic capacitor definition. It uses the 6032 avx c package or form factor. Its nominal drawing size is 6.0 &#x00D7; 3.2 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`6QBK2`** or the three words **prosper blossom maximum**.
 
 
-![Capacitor 220 uF 6.3 V Tantalum 6032 AVX C on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 220 uF 6.3 V Tantalum 6032 AVX C on the millimetre mat](data/display_render/mat.png) | ![Capacitor 220 uF 6.3 V Tantalum 6032 AVX C studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad Kemet C-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. Marking is composited from shared material passes; indirect reflections are approximate. Capacitance and voltage marking are illustrative; actual ink, manufacturer logo, lot code and any higher-rated substitute may differ. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-6032-28_Kemet-C.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -32,20 +42,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Nominal size | 6.0 &#x00D7; 3.2 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `6032_avx_c` |
-| 4 | `tantalum` |
-| 5 | `220_micro_farad` |
-| 6 | `6_3_volt` |
-| 14 | `avx` |
-| 15 | `tajc227k006rnej` |
 
 
 
@@ -102,6 +98,24 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_6032_avx_c_tantalum_220_micro_farad_6_3_volt_avx_tajc227k006rnej)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `6032_avx_c` |
+| 4 | `tantalum` |
+| 5 | `220_micro_farad` |
+| 6 | `6_3_volt` |
+| 14 | `avx` |
+| 15 | `tajc227k006rnej` |
+
+</details>
 
 
 ## Files
@@ -171,4 +185,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

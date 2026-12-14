@@ -1,8 +1,9 @@
 # Connector Micro Sd Push Push micro sd external pin
 
-`electronic_connector_micro_sd_push_push_micro_sd_external_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/micro_sd/push_push/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connector definition. It uses the micro sd package or form factor. Its nominal drawing size is 15.0 &#x00D7; 11.0 mm. The definition includes 10 documented pins.
+Find this part by its short code **`3PVKW`** or the three words **gap jungle design**.
+
 
 
 ![Connector Micro Sd Push Push micro sd external pin top view](data/working_svg_top.svg)
@@ -21,17 +22,6 @@ Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connect
 | Nominal size | 15.0 &#x00D7; 11.0 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `micro_sd` |
-| 7 | `push_push` |
-| 15 | `micro_sd_external_pin` |
 
 
 
@@ -80,6 +70,21 @@ Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connect
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_micro_sd_push_push_micro_sd_external_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `micro_sd` |
+| 7 | `push_push` |
+| 15 | `micro_sd_external_pin` |
+
+</details>
 
 
 ## Files
@@ -135,4 +140,6 @@ Connector Micro Sd Push Push micro sd external pin is an OOMP electronic connect
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC LTV-217-B-G SOP 4 175MIL
 
-`electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output/sop_4_175mil/lite_on/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC LTV-217-B-G SOP 4 175MIL is an OOMP electronic ic definition. It uses the sop 4 175mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`B4CJ`** or the three words **among figure zoo**.
 
 
-![IC LTV-217-B-G SOP 4 175MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC LTV-217-B-G SOP 4 175MIL on the millimetre mat](data/display_render/mat.png) | ![IC LTV-217-B-G SOP 4 175MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOP-4 display uses a 4.4 x 2.6 mm nominal body, 7.0 mm lead span and 2.1 mm overall height. Source 10 x 5 mm dimensions are generic. Manufacturer drawing dimensions have only been text-extracted, not visually confirmed; geometry and indicator are approximate and not a verified mechanical model or footprint. L217 is shown in the manufacturer drawing. Typeface, orientation and placement are illustrative; optional rank, date and other production markings are omitted. The KiCad indicator is illustrative and should not be interpreted as the manufacturer halogen-option mark.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOP-4_4.4x2.6mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Lite-On |
 | OOMP ID | `electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sop 4 175mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `phototransistor_output` |
-| 5 | `sop_4_175mil` |
-| 14 | `lite_on` |
-| 15 | `ltv_217_b_g` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `phototransistor_output` |
+| 5 | `sop_4_175mil` |
+| 14 | `lite_on` |
+| 15 | `ltv_217_b_g` |
+
+</details>
 
 
 ## Files
@@ -138,4 +153,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

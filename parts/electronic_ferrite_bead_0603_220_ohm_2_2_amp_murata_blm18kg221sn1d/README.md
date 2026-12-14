@@ -1,8 +1,9 @@
 # Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603
 
-`electronic_ferrite_bead_0603_220_ohm_2_2_amp_murata_blm18kg221sn1d`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ferrite_bead/0603/220_ohm/2_2_amp/murata/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 is an OOMP electronic ferrite bead definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
+Find this part by its short code **`8JO0J`** or the three words **swallow dream shaft**.
+
 
 
 ![Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 pinout](data/working_svg_square_pins.svg)
@@ -21,19 +22,6 @@ Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 is an OOMP electronic fe
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ferrite_bead` |
-| 3 | `0603` |
-| 4 | `220_ohm` |
-| 5 | `2_2_amp` |
-| 14 | `murata` |
-| 15 | `blm18kg221sn1d` |
 
 
 
@@ -74,6 +62,23 @@ Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 is an OOMP electronic fe
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ferrite_bead_0603_220_ohm_2_2_amp_murata_blm18kg221sn1d)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ferrite_bead` |
+| 3 | `0603` |
+| 4 | `220_ohm` |
+| 5 | `2_2_amp` |
+| 14 | `murata` |
+| 15 | `blm18kg221sn1d` |
+
+</details>
 
 
 ## Files
@@ -137,4 +142,6 @@ Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 is an OOMP electronic fe
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

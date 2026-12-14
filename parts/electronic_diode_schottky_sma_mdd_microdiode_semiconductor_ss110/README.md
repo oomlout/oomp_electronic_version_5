@@ -1,22 +1,32 @@
 # Diode SS110 SMA
 
-`electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sma/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode SS110 SMA is an OOMP electronic diode definition. It uses the sma package or form factor. Its nominal drawing size is 4.5 &#x00D7; 2.8 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`LWJ`** or the three words **about jacket task**.
 
 
-![Diode SS110 SMA on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode SS110 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS110 SMA studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SMA model is 5.0 x 2.7 x 2.22 mm overall, with the cathode band on the pin-1 side. Its body is approximately 0.06 mm longer than the drawing maximum. Fine details are illustrative; not manufacturing CAD or a footprint. SS110 is the family table identifier with the MDD logo omitted; actual typeface, placement and production details are illustrative. The family PDF is stored with SS14.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110` |
 | Type | Diode |
 | Package / style | sma |
 | Nominal size | 4.5 &#x00D7; 2.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `sma` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `ss110` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `sma` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `ss110` |
+
+</details>
 
 
 ## Files
@@ -169,4 +184,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # LED  0603
 
-`electronic_led_0603`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED  0603 is an OOMP electronic led definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
-
-
+Find this part by its short code **`2JDYH`** or the three words **donate kitten fog**.
 
 
-![LED  0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED  0603 on the millimetre mat](data/display_render/mat.png) | ![LED  0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Unlit generic KiCad 0603 LED package; the emitted colour is unspecified. No exact manufacturer, lens appearance or local datasheet is specified. Model bounds are 1.6 x 0.8 x 1.1 mm; its height is a generic model property, not an exact-part specification. The green orientation region is underneath. Material finish is illustrative; not manufacturing CAD or a footprint. Deliberately unmarked illustration: no manufacturer or exact part number is specified, so actual markings are unknown.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_0603_1608Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,19 +37,10 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_0603` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0603` |
 
 
 
@@ -72,6 +73,19 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0603)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0603` |
+
+</details>
 
 
 ## Files
@@ -139,4 +153,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

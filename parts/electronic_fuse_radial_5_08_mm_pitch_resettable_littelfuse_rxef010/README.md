@@ -1,22 +1,32 @@
 # Fuse RXEF010 RADIAL 5 08 MM PITCH
 
-`electronic_fuse_radial_5_08_mm_pitch_resettable_littelfuse_rxef010`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/radial_5_08_mm_pitch/resettable/littelfuse/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Fuse RXEF010 RADIAL 5 08 MM PITCH is an OOMP electronic fuse definition. It uses the radial 5 08 mm pitch package or form factor. Its nominal drawing size is 7.4 &#x00D7; 6.6 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`5HELN`** or the three words **milk enable trend**.
 
 
-![Fuse RXEF010 RADIAL 5 08 MM PITCH on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse RXEF010 RADIAL 5 08 MM PITCH on the millimetre mat](data/display_render/mat.png) | ![Fuse RXEF010 RADIAL 5 08 MM PITCH studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-inspired RXEF010 radial fuse displayed lying face-up, with 5.08 mm lead pitch. Manufacturer drawing provides maximum dimensions, not the exact nominal body size. Body curvature, yellow finish, lead shape and marking layout are illustrative; manufacturer logo and lot code omitted. The drawing gives 0.10 A hold while one source note says 1 A. Display illustration only; not manufacturing CAD or a footprint. Manufacturer code X10; omitted logo and lot code, ink, typeface and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_rxef010.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Littelfuse |
 | OOMP ID | `electronic_fuse_radial_5_08_mm_pitch_resettable_littelfuse_rxef010` |
 | Type | Fuse |
 | Package / style | radial 5 08 mm pitch |
 | Nominal size | 7.4 &#x00D7; 6.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `radial_5_08_mm_pitch` |
-| 4 | `resettable` |
-| 14 | `littelfuse` |
-| 15 | `rxef010` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_radial_5_08_mm_pitch_resettable_littelfuse_rxef010)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `radial_5_08_mm_pitch` |
+| 4 | `resettable` |
+| 14 | `littelfuse` |
+| 15 | `rxef010` |
+
+</details>
 
 
 ## Files
@@ -164,4 +179,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

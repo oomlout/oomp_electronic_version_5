@@ -1,22 +1,32 @@
 # IC Power Monitor Current Monitor SOT_23_8
 
-`electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_monitor/current_monitor/sot_23_8/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Power Monitor Current Monitor SOT_23_8 is an OOMP electronic ic definition. It uses the sot 23 8 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`20CHN`** or the three words **crime antenna wish**.
 
 
-![IC Power Monitor Current Monitor SOT_23_8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Monitor Current Monitor SOT_23_8 on the millimetre mat](data/display_render/mat.png) | ![IC Power Monitor Current Monitor SOT_23_8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 The KiCad SOT-23-8 model has 2.8 x 2.9 x 1.2 mm source bounds; it is scaled vertically to 1.1 mm for display. Texas Instruments and INA219 are inferred from the ID; exact orderable is unspecified. Source selects a VSSOP-8 0.5 mm pitch footprint and separately depicts 0.4 mm pitch, while TI DCN uses SOT-23-8 at 0.65 mm pitch. Not a verified mechanical model or footprint. TI specifies A219 for INA219AIDCNR; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-8.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 8 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_monitor` |
-| 4 | `current_monitor` |
-| 5 | `sot_23_8` |
-| 14 | `texas_instruments` |
-| 15 | `ina219` |
 
 
 
@@ -92,6 +89,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_monitor` |
+| 4 | `current_monitor` |
+| 5 | `sot_23_8` |
+| 14 | `texas_instruments` |
+| 15 | `ina219` |
+
+</details>
 
 
 ## Files
@@ -152,4 +166,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

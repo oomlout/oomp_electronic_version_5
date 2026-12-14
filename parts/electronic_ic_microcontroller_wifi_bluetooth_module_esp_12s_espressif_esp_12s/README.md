@@ -1,22 +1,32 @@
 # IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
 
-`electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth/module_esp_12s/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Microcontroller Wifi Bluetooth MODULE_ESP_12S is an OOMP electronic ic definition. It uses the module esp 12s package or form factor. Its nominal drawing size is 24.0 &#x00D7; 16.0 mm. The definition includes 16 documented pins.
-
-
+Find this part by its short code **`336PT`** or the three words **execute dignity jewel**.
 
 
-![IC Microcontroller Wifi Bluetooth MODULE_ESP_12S on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Microcontroller Wifi Bluetooth MODULE_ESP_12S on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller Wifi Bluetooth MODULE_ESP_12S studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative ESP-12S family appearance using a KiCad ESP-12E source model, with its six extra end contacts recoloured as PCB and height scaled from 3.2 to 3.0 mm. End notches, PCB antenna and component details remain approximate. Source identity does not establish module manufacturer; its pin drawing conflicts with its two-row description. Not a verified footprint or mechanical model. ESP-12S is an illustrative family label; exact shield printing, logo, certifications, placement and production details are unverified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP-12E.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s` |
-| Type | Ic |
+| Type | IC |
 | Package / style | module esp 12s |
 | Nominal size | 24.0 &#x00D7; 16.0 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `wifi_bluetooth` |
-| 5 | `module_esp_12s` |
-| 14 | `espressif` |
-| 15 | `esp_12s` |
 
 
 
@@ -102,6 +99,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `wifi_bluetooth` |
+| 5 | `module_esp_12s` |
+| 14 | `espressif` |
+| 15 | `esp_12s` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -152,4 +166,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

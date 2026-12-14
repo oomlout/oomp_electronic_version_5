@@ -1,22 +1,32 @@
 # IC SN74CBTD3384DBR SSOP 24 208MIL
 
-`electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/10_bit_fet_bus_switch/ssop_24_208mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SN74CBTD3384DBR SSOP 24 208MIL is an OOMP electronic ic definition. It uses the ssop 24 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`18ZI1`** or the three words **cactus cupboard duck**.
 
 
-![IC SN74CBTD3384DBR SSOP 24 208MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74CBTD3384DBR SSOP 24 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74CBTD3384DBR SSOP 24 208MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SSOP-24 model scaled vertically from 2.1 mm to TI nominal 1.95 mm. Catalogue lists 10 x 5 mm without width reference, height or footprint; TI body nominal is 8.2 x 5.3 mm. This is not a verified mechanical model or footprint. TI lists CC384 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-24_5.3x8.2mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | ssop 24 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `10_bit_fet_bus_switch` |
-| 5 | `ssop_24_208mil` |
-| 14 | `texas_instruments` |
-| 15 | `sn74cbtd3384dbr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `10_bit_fet_bus_switch` |
+| 5 | `ssop_24_208mil` |
+| 14 | `texas_instruments` |
+| 15 | `sn74cbtd3384dbr` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC 74VHC123AMX SOIC 16
 
-`electronic_ic_logic_dual_retriggerable_monostable_multivibrator_soic_16_onsemi_74vhc123amx`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/dual_retriggerable_monostable_multivibrator/soic_16/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC 74VHC123AMX SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
-
-
+Find this part by its short code **`ZHUB`** or the three words **bone chuckle scorpion**.
 
 
-![IC 74VHC123AMX SOIC 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 74VHC123AMX SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74VHC123AMX SOIC 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-16 model depicts onsemi case 751BG, 1.75 mm maximum height. Catalogue body dimensions are 9.9 x 3.9 mm but height and footprint are missing. This is not a verified PCB footprint. onsemi lists 74VHC123A as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_logic_dual_retriggerable_monostable_multivibrator_soic_16_onsemi_74vhc123amx` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `dual_retriggerable_monostable_multivibrator` |
-| 5 | `soic_16` |
-| 14 | `onsemi` |
-| 15 | `74vhc123amx` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_dual_retriggerable_monostable_multivibrator_soic_16_onsemi_74vhc123amx)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `dual_retriggerable_monostable_multivibrator` |
+| 5 | `soic_16` |
+| 14 | `onsemi` |
+| 15 | `74vhc123amx` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Connector Idc Box Header 2.54-2*10P2.54 mm pitch 2&#x00D7;5 pin IDC box header
 
-`electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_20_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/idc_box_header/2_54_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Idc Box Header 2.54-2*10P2.54 mm pitch 2&#x00D7;5 pin IDC box header is an OOMP electronic connector definition. It uses the idc box header package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`9K11Y`** or the three words **visual follow movie**.
+
 
 
 ![Connector Idc Box Header 2.54-2*10P2.54 mm pitch 2&#x00D7;5 pin IDC box header top view](data/working_svg_top.svg)
@@ -15,23 +16,12 @@ Connector Idc Box Header 2.54-2*10P2.54 mm pitch 2&#x00D7;5 pin IDC box header i
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_20_pin` |
 | Type | Connector |
 | Package / style | idc box header |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `idc_box_header` |
-| 4 | `2_54_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `dual_row_20_pin` |
 
 
 
@@ -73,6 +63,22 @@ Connector Idc Box Header 2.54-2*10P2.54 mm pitch 2&#x00D7;5 pin IDC box header i
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_20_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `idc_box_header` |
+| 4 | `2_54_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `dual_row_20_pin` |
+
+</details>
 
 
 ## Files
@@ -124,4 +130,6 @@ Connector Idc Box Header 2.54-2*10P2.54 mm pitch 2&#x00D7;5 pin IDC box header i
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

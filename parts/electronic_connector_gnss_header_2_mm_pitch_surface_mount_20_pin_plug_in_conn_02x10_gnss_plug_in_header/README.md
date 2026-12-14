@@ -1,8 +1,9 @@
 # Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In
 
-`electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/gnss_header/2_mm_pitch/surface_mount/20_pin/plug_in/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In is an OOMP electronic connector definition. It uses the gnss header package or form factor. Its nominal drawing size is 20.0 &#x00D7; 5.0 mm. The definition includes 20 documented pins.
+Find this part by its short code **`2DSTE`** or the three words **dial poverty recipe**.
+
 
 
 ![Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In top view](data/working_svg_top.svg)
@@ -21,20 +22,6 @@ Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In is an OOMP electro
 | Nominal size | 20.0 &#x00D7; 5.0 mm |
 | Documented pins | 20 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `gnss_header` |
-| 4 | `2_mm_pitch` |
-| 5 | `surface_mount` |
-| 6 | `20_pin` |
-| 7 | `plug_in` |
-| 15 | `conn_02x10_gnss_plug_in_header` |
 
 
 
@@ -95,6 +82,24 @@ Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In is an OOMP electro
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `gnss_header` |
+| 4 | `2_mm_pitch` |
+| 5 | `surface_mount` |
+| 6 | `20_pin` |
+| 7 | `plug_in` |
+| 15 | `conn_02x10_gnss_plug_in_header` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -144,4 +149,6 @@ Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In is an OOMP electro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

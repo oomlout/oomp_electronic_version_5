@@ -1,8 +1,9 @@
 # Crystal SMD_5050_8P
 
-`electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/smd_5050_8p/surface_mount/saw_resonator/made_in_china/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Crystal SMD_5050_8P is an OOMP electronic crystal definition. It uses the smd 5050 8p package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`7TDWY`** or the three words **sign night rug**.
+
 
 
 ![Crystal SMD_5050_8P pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,12 @@ Crystal SMD_5050_8P is an OOMP electronic crystal definition. It uses the smd 50
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Made in China |
 | OOMP ID | `electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p` |
 | Type | Crystal |
 | Package / style | smd 5050 8p |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `smd_5050_8p` |
-| 4 | `surface_mount` |
-| 5 | `saw_resonator` |
-| 14 | `made_in_china` |
-| 15 | `ndr_420_315_8p` |
 
 
 
@@ -74,6 +63,23 @@ Crystal SMD_5050_8P is an OOMP electronic crystal definition. It uses the smd 50
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `smd_5050_8p` |
+| 4 | `surface_mount` |
+| 5 | `saw_resonator` |
+| 14 | `made_in_china` |
+| 15 | `ndr_420_315_8p` |
+
+</details>
 
 
 ## Files
@@ -122,4 +128,6 @@ Crystal SMD_5050_8P is an OOMP electronic crystal definition. It uses the smd 50
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

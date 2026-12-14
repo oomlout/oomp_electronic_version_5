@@ -1,8 +1,9 @@
 # Ferrite Bead BLM21PG221SN1D 0805
 
-`electronic_ferrite_bead_0805_220_ohm_2_amp_murata_blm21pg221sn1d`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ferrite_bead/0805/220_ohm/2_amp/murata/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Ferrite Bead BLM21PG221SN1D 0805 is an OOMP electronic ferrite bead definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm.
+Find this part by its short code **`8SDOX`** or the three words **thrive tip finish**.
+
 
 
 ![Ferrite Bead BLM21PG221SN1D 0805 pinout](data/working_svg_square_pins.svg)
@@ -20,19 +21,6 @@ Ferrite Bead BLM21PG221SN1D 0805 is an OOMP electronic ferrite bead definition. 
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ferrite_bead` |
-| 3 | `0805` |
-| 4 | `220_ohm` |
-| 5 | `2_amp` |
-| 14 | `murata` |
-| 15 | `blm21pg221sn1d` |
 
 
 
@@ -73,6 +61,23 @@ Ferrite Bead BLM21PG221SN1D 0805 is an OOMP electronic ferrite bead definition. 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ferrite_bead_0805_220_ohm_2_amp_murata_blm21pg221sn1d)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ferrite_bead` |
+| 3 | `0805` |
+| 4 | `220_ohm` |
+| 5 | `2_amp` |
+| 14 | `murata` |
+| 15 | `blm21pg221sn1d` |
+
+</details>
 
 
 ## Files
@@ -136,4 +141,6 @@ Ferrite Bead BLM21PG221SN1D 0805 is an OOMP electronic ferrite bead definition. 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # Diode ES2JB SMB
 
-`electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/fast_recovery/smb/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode ES2JB SMB is an OOMP electronic diode definition. It uses the smb package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`494YE`** or the three words **home click route**.
 
 
-![Diode ES2JB SMB on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode ES2JB SMB on the millimetre mat](data/display_render/mat.png) | ![Diode ES2JB SMB studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SMB model has 5.30 x 3.55 x 2.15 mm bounds and cathode band; Source 10 x 5 mm dimensions conflict with the drawing. ES2JB lettering is illustrative because the manufacturer marking code is not established. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative ES2JB identifier; the manufacturer drawing does not establish a physical text marking.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMB.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb` |
 | Type | Diode |
 | Package / style | smb |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `fast_recovery` |
-| 4 | `smb` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `es2jb` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `fast_recovery` |
+| 4 | `smb` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `es2jb` |
+
+</details>
 
 
 ## Files
@@ -159,4 +174,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC Power Management Linear Voltage Regulator DFN_8
 
-`electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator/dfn_8/diodes/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC Power Management Linear Voltage Regulator DFN_8 is an OOMP electronic ic definition. It uses the dfn 8 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`24OX1`** or the three words **custom since fat**.
 
 
-![IC Power Management Linear Voltage Regulator DFN_8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Management Linear Voltage Regulator DFN_8 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator DFN_8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad DFN model has 3.0 x 2.98 x 0.6 mm overall bounds. The source 0.8 mm height, 2 x 2 mm footprint and four-sided contact drawing conflict with the manufacturer 3 x 3 mm, two-row package. Diodes and AP7361C-33 are inferred; exact orderable is unspecified. Not a verified mechanical model or footprint. Diodes lists SZ as the 3.3 V U-DFN identification code; variable production characters are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.5x2.25mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dfn 8 |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator` |
-| 5 | `dfn_8` |
-| 14 | `diodes` |
-| 15 | `ap7361c_3_3v` |
 
 
 
@@ -91,9 +88,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.diodes.com/datasheet/download/AP7361C.pdf)
+[Online datasheet or drawing](https://www.diodes.com/datasheet/download/AP7361C.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -101,6 +98,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator` |
+| 5 | `dfn_8` |
+| 14 | `diodes` |
+| 15 | `ap7361c_3_3v` |
+
+</details>
 
 
 ## Files
@@ -161,4 +175,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

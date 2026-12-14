@@ -1,22 +1,32 @@
 # IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E
 
-`electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth_8_mb_flash/esp32_wroom_32e/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E is an OOMP electronic ic definition. It uses the esp32 wroom 32e package or form factor. Its nominal drawing size is 18.0 &#x00D7; 25.5 mm. The definition includes 39 documented pins.
-
-
+Find this part by its short code **`68BUC`** or the three words **panic panic car**.
 
 
-![IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E on the millimetre mat](data/display_render/mat.png) | ![IC ESP32-WROOM-32E-N8 ESP32 WROOM 32E studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Display-only KiCad RF module with assigned dark PCB, gold contacts and metallic shield; antenna trace detail and shield printing are illustrative. Model and text are not a verified production image or mechanical model. Illustrative family label on shield; actual typography, placement, production marks, logos and certifications are not verified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP32-WROOM-32E.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Espressif |
 | OOMP ID | `electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8` |
-| Type | Ic |
+| Type | IC |
 | Package / style | esp32 wroom 32e |
 | Nominal size | 18.0 &#x00D7; 25.5 mm |
 | Documented pins | 39 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `wifi_bluetooth_8_mb_flash` |
-| 5 | `esp32_wroom_32e` |
-| 14 | `espressif` |
-| 15 | `esp32_wroom_32e_n8` |
 
 
 
@@ -139,6 +137,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `wifi_bluetooth_8_mb_flash` |
+| 5 | `esp32_wroom_32e` |
+| 14 | `espressif` |
+| 15 | `esp32_wroom_32e_n8` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -200,4 +215,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

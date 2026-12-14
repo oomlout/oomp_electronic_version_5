@@ -1,8 +1,9 @@
 # Diode KBPC5010 KBPC-25
 
-`electronic_diode_bridge_rectifier_kbpc_25_mdd_microdiode_semiconductor_kbpc5010`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbpc_25/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 25 package or form factor. Its nominal drawing size is 28.6 &#x00D7; 28.6 mm. The definition includes 4 documented pins.
+Find this part by its short code **`94XMA`** or the three words **tuition ghost problem**.
+
 
 
 ![Diode KBPC5010 KBPC-25 pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_kbpc_25_mdd_microdiode_semiconductor_kbpc5010` |
 | Type | Diode |
 | Package / style | kbpc 25 |
 | Nominal size | 28.6 &#x00D7; 28.6 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `kbpc_25` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `kbpc5010` |
 
 
 
@@ -91,6 +81,22 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_kbpc_25_mdd_microdiode_semiconductor_kbpc5010)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `kbpc_25` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `kbpc5010` |
+
+</details>
 
 
 ## Files
@@ -152,4 +158,6 @@ Diode KBPC5010 KBPC-25 is an OOMP electronic diode definition. It uses the kbpc 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

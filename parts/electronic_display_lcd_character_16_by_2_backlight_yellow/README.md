@@ -1,8 +1,9 @@
 # Display XL-1608UYC-06 LCD
 
-`electronic_display_lcd_character_16_by_2_backlight_yellow`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/display/lcd/character/16_by_2/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the lcd package or form factor. Its nominal drawing size is 80.0 &#x00D7; 36.0 mm. The definition includes 16 documented pins.
+Find this part by its short code **`98SRT`** or the three words **undo grab harbor**.
+
 
 
 ![Display XL-1608UYC-06 LCD pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | XINGLIGHT |
 | OOMP ID | `electronic_display_lcd_character_16_by_2_backlight_yellow` |
 | Type | Display |
 | Package / style | lcd |
 | Nominal size | 80.0 &#x00D7; 36.0 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `display` |
-| 3 | `lcd` |
-| 4 | `character` |
-| 5 | `16_by_2` |
-| 6 | `backlight_yellow` |
 
 
 
@@ -97,6 +87,22 @@ Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_lcd_character_16_by_2_backlight_yellow)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `display` |
+| 3 | `lcd` |
+| 4 | `character` |
+| 5 | `16_by_2` |
+| 6 | `backlight_yellow` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -147,4 +153,6 @@ Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Diode Schottky SOD-323
 
-`electronic_diode_schottky_sod_323_bat54w`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sod_323/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Diode Schottky SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 2.1 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
+Find this part by its short code **`634ZP`** or the three words **orchard awake hamster**.
+
 
 
 ![Diode Schottky SOD-323 pinout](data/working_svg_square_pins.svg)
@@ -21,17 +22,6 @@ Diode Schottky SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 | Nominal size | 2.1 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `sod_323` |
-| 15 | `bat54w` |
 
 
 
@@ -72,6 +62,21 @@ Diode Schottky SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_323_bat54w)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `sod_323` |
+| 15 | `bat54w` |
+
+</details>
 
 
 ## Files
@@ -135,4 +140,6 @@ Diode Schottky SOD-323 is an OOMP electronic diode definition. It uses the sod 3
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

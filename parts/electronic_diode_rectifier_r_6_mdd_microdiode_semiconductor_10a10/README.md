@@ -1,22 +1,32 @@
 # Diode 10A10 R-6
 
-`electronic_diode_rectifier_r_6_mdd_microdiode_semiconductor_10a10`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/rectifier/r_6/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode 10A10 R-6 is an OOMP electronic diode definition. It uses the r 6 package or form factor. Its nominal drawing size is 9.5 &#x00D7; 6.5 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`3GQUS`** or the three words **flee jeans blanket**.
 
 
-![Diode 10A10 R-6 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode 10A10 R-6 on the millimetre mat](data/display_render/mat.png) | ![Diode 10A10 R-6 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad R-6 model body diameter 9.12 mm is 0.02 mm above the MDD drawing maximum, body length is 9.10 mm, and lead diameter is 1.30 mm. Its leads are bent at 12.70 mm pitch rather than straight and at least 25.4 mm long as supplied. Display illustration, not manufacturer CAD or a PCB footprint. MDD and 10A10 appear in the manufacturer marking-code table; typography and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_P600_R-6_P12.70mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_rectifier_r_6_mdd_microdiode_semiconductor_10a10` |
 | Type | Diode |
 | Package / style | r 6 |
 | Nominal size | 9.5 &#x00D7; 6.5 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `rectifier` |
-| 4 | `r_6` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `10a10` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_rectifier_r_6_mdd_microdiode_semiconductor_10a10)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `rectifier` |
+| 4 | `r_6` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `10a10` |
+
+</details>
 
 
 ## Files
@@ -165,4 +180,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

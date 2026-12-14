@@ -1,22 +1,32 @@
 # Diode BAT60A SOD-323
 
-`electronic_diode_schottky_sod_323_infineon_bat60a`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sod_323/infineon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode BAT60A SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 1.7 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`9PRL4`** or the three words **weekend also captain**.
 
 
-![Diode BAT60A SOD-323 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode BAT60A SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode BAT60A SOD-323 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOD-323 illustration scaled to nominal 2.5 x 1.25 x 0.9 mm overall, with cathode stripe and white 3 code. The drawing gives a 1.7 x 1.25 mm nominal body. Scaled terminal proportions, moulding details, colours and finish are illustrative; not manufacturing CAD. Infineon specifies white/3 and a cathode stripe; typeface, placement and finish are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Infineon |
 | OOMP ID | `electronic_diode_schottky_sod_323_infineon_bat60a` |
 | Type | Diode |
 | Package / style | sod 323 |
 | Nominal size | 1.7 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `sod_323` |
-| 14 | `infineon` |
-| 15 | `bat60a` |
 
 
 
@@ -92,9 +91,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C520634.html)
+[Online datasheet or drawing](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bat60a-datasheet-en.pdf) · [Product listing](https://www.lcsc.com/product-detail/C520634.html)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -102,6 +101,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_323_infineon_bat60a)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `sod_323` |
+| 14 | `infineon` |
+| 15 | `bat60a` |
+
+</details>
 
 
 ## Files
@@ -169,4 +184,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

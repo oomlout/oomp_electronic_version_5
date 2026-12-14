@@ -1,22 +1,32 @@
 # IC BL1117-33CX SOT 223 3
 
-`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_223_3/shanghai_belling/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC BL1117-33CX SOT 223 3 is an OOMP electronic ic definition. It uses the sot 223 3 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4TOCM`** or the three words **knife category model**.
 
 
-![IC BL1117-33CX SOT 223 3 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC BL1117-33CX SOT 223 3 on the millimetre mat](data/display_render/mat.png) | ![IC BL1117-33CX SOT 223 3 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Source lists 10 x 5 mm without a defined reference, differing from the model. Shanghai Belling identifies the exact part in SOT-223. Pin marker and appearance are illustrative. Not a verified mechanical model or footprint. BL1117 and 33 are illustrative product and voltage identifiers; exact physical marking and production characters are unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-223.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BL(Shanghai Belling) |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 223 3 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_3_3_volt` |
-| 5 | `sot_223_3` |
-| 14 | `shanghai_belling` |
-| 15 | `bl1117_33cx` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_3_3_volt` |
+| 5 | `sot_223_3` |
+| 14 | `shanghai_belling` |
+| 15 | `bl1117_33cx` |
+
+</details>
 
 
 ## Files
@@ -145,4 +160,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # LED IR204-A-L 3 MM
 
-`electronic_led_3_mm_infrared_940nm_clear_everlight_ir204_a_l`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3_mm/infrared_940nm/clear/everlight/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED IR204-A-L 3 MM is an OOMP electronic led definition. It uses the 3 mm package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm.
+Find this part by its short code **`9RW7M`** or the three words **whisper charge main**.
+
 
 
 ![LED IR204-A-L 3 MM pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,12 @@ LED IR204-A-L 3 MM is an OOMP electronic led definition. It uses the 3 mm packag
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Everlight Elec |
 | OOMP ID | `electronic_led_3_mm_infrared_940nm_clear_everlight_ir204_a_l` |
-| Type | Led |
+| Type | LED |
 | Package / style | 3 mm |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `3_mm` |
-| 4 | `infrared_940nm` |
-| 5 | `clear` |
-| 14 | `everlight` |
-| 15 | `ir204_a_l` |
 
 
 
@@ -74,6 +63,23 @@ LED IR204-A-L 3 MM is an OOMP electronic led definition. It uses the 3 mm packag
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_3_mm_infrared_940nm_clear_everlight_ir204_a_l)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `3_mm` |
+| 4 | `infrared_940nm` |
+| 5 | `clear` |
+| 14 | `everlight` |
+| 15 | `ir204_a_l` |
+
+</details>
 
 
 ## Files
@@ -133,4 +139,6 @@ LED IR204-A-L 3 MM is an OOMP electronic led definition. It uses the 3 mm packag
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

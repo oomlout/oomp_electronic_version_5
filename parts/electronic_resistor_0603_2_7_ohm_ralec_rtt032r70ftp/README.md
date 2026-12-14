@@ -1,22 +1,32 @@
 # Resistor 2.7 Ohm 0603
 
-`electronic_resistor_0603_2_7_ohm_ralec_rtt032r70ftp`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/2_7_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Resistor 2.7 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
-
-
+Find this part by its short code **`2K5NW`** or the three words **dose talent bless**.
 
 
-![Resistor 2.7 Ohm 0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Resistor 2.7 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.7 Ohm 0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad package with illustrative ceramic, coating and terminations; represents one supplier choice. Underlined 2R7 inferred from RALEC rules; exact 2.7-ohm marking not pictured. Ink, typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0603_1608Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | RALEC |
 | OOMP ID | `electronic_resistor_0603_2_7_ohm_ralec_rtt032r70ftp` |
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor` |
-| 3 | `0603` |
-| 4 | `2_7_ohm` |
-| 14 | `ralec` |
-| 15 | `rtt032r70ftp` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0603_2_7_ohm_ralec_rtt032r70ftp)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor` |
+| 3 | `0603` |
+| 4 | `2_7_ohm` |
+| 14 | `ralec` |
+| 15 | `rtt032r70ftp` |
+
+</details>
 
 
 ## Files
@@ -158,4 +173,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

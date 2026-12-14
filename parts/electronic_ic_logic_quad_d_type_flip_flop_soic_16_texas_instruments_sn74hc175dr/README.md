@@ -1,22 +1,32 @@
 # IC SN74HC175DR SOIC 16
 
-`electronic_ic_logic_quad_d_type_flip_flop_soic_16_texas_instruments_sn74hc175dr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_d_type_flip_flop/soic_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74HC175DR SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm. The definition includes 16 documented pins.
-
-
+Find this part by its short code **`7RO30`** or the three words **shove sniff disease**.
 
 
-![IC SN74HC175DR SOIC 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74HC175DR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC175DR SOIC 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-16 model with nominal moulded body and plated leads; Texas Instruments specifies 1.75 mm maximum height. Typeface and placement are illustrative. Texas Instruments lists HC175 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_quad_d_type_flip_flop_soic_16_texas_instruments_sn74hc175dr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `quad_d_type_flip_flop` |
-| 5 | `soic_16` |
-| 14 | `texas_instruments` |
-| 15 | `sn74hc175dr` |
 
 
 
@@ -117,6 +115,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_quad_d_type_flip_flop_soic_16_texas_instruments_sn74hc175dr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `quad_d_type_flip_flop` |
+| 5 | `soic_16` |
+| 14 | `texas_instruments` |
+| 15 | `sn74hc175dr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -179,4 +194,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

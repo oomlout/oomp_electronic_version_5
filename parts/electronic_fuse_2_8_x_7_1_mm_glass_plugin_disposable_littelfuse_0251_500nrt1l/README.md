@@ -1,22 +1,32 @@
 # Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN
 
-`electronic_fuse_2_8_x_7_1_mm_glass_plugin_disposable_littelfuse_0251_500nrt1l`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/2_8_x_7_1_mm_glass_plugin/disposable/littelfuse/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN is an OOMP electronic fuse definition. It uses the 2 8 x 7 1 mm glass plugin package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`2BZUA`** or the three words **design ghost rule**.
 
 
-![Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Molded axial PICO II body, 7.11 x 2.8 mm with 0.64 mm leads shortened for display. The source 10 x 5 mm dimensions and glass-plugin taxonomy differ from the manufacturer axial drawing. Green body, yellow ink, inscription, lead length and fine contours are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative LF 0.5A inscription; exact production marking and placement are not verified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_251_500.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Littelfuse |
 | OOMP ID | `electronic_fuse_2_8_x_7_1_mm_glass_plugin_disposable_littelfuse_0251_500nrt1l` |
 | Type | Fuse |
 | Package / style | 2 8 x 7 1 mm glass plugin |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `2_8_x_7_1_mm_glass_plugin` |
-| 4 | `disposable` |
-| 14 | `littelfuse` |
-| 15 | `0251_500nrt1l` |
 
 
 
@@ -84,6 +83,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_2_8_x_7_1_mm_glass_plugin_disposable_littelfuse_0251_500nrt1l)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `2_8_x_7_1_mm_glass_plugin` |
+| 4 | `disposable` |
+| 14 | `littelfuse` |
+| 15 | `0251_500nrt1l` |
+
+</details>
 
 
 ## Files
@@ -136,4 +151,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

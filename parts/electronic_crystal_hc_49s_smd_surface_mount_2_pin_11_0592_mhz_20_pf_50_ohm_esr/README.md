@@ -1,8 +1,9 @@
 # Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin
 
-`electronic_crystal_hc_49s_smd_surface_mount_2_pin_11_0592_mhz_20_pf_50_ohm_esr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/hc_49s_smd/surface_mount/2_pin/11_0592_mhz/20_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definition. It uses the hc 49s smd package or form factor. Its nominal drawing size is 11.4 &#x00D7; 4.8 mm. The definition includes 2 documented pins.
+Find this part by its short code **`2Z5AI`** or the three words **era detail melody**.
+
 
 
 ![Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin pinout](data/working_svg_square_pins.svg)
@@ -15,26 +16,13 @@ Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_hc_49s_smd_surface_mount_2_pin_11_0592_mhz_20_pf_50_ohm_esr` |
 | Type | Crystal |
 | Package / style | hc 49s smd |
 | Nominal size | 11.4 &#x00D7; 4.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `hc_49s_smd` |
-| 4 | `surface_mount` |
-| 5 | `2_pin` |
-| 6 | `11_0592_mhz` |
-| 7 | `20_pf` |
-| 8 | `50_ohm_esr` |
 
 
 
@@ -91,6 +79,24 @@ Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_hc_49s_smd_surface_mount_2_pin_11_0592_mhz_20_pf_50_ohm_esr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `hc_49s_smd` |
+| 4 | `surface_mount` |
+| 5 | `2_pin` |
+| 6 | `11_0592_mhz` |
+| 7 | `20_pf` |
+| 8 | `50_ohm_esr` |
+
+</details>
 
 
 ## Files
@@ -156,4 +162,6 @@ Crystal 11.0592 MHz 20 pF HC_49S_SMD 2-pin is an OOMP electronic crystal definit
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

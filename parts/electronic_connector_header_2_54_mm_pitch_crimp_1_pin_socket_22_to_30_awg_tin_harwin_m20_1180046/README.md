@@ -1,12 +1,16 @@
 # Header crimp contact 2.54 mm socket 22-30 AWG tin (Harwin M20-1180046)
 
-`electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/crimp/1_pin/socket/22_to_30_awg/tin/harwin/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-Header crimp contact 2.54 mm socket 22-30 AWG tin (Harwin M20-1180046) is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 11.7 &#x00D7; 2.3 mm. The definition includes 1 documented pin.
-
-
+Find this part by its short code **`YYFU`** or the three words **body bitter radar**.
 
 
+
+
+
+
+
+**This part has no PCB footprint.**
 
 
 Dimensioned envelope only: contact spring, crimp wings and housing cavities are not detailed. Not a PCB footprint or crimp-tool drawing.
@@ -18,29 +22,13 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Harwin |
 | OOMP ID | `electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046` |
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 11.7 &#x00D7; 2.3 mm |
 | Documented pins | 1 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `2_54_mm_pitch` |
-| 5 | `crimp` |
-| 6 | `1_pin` |
-| 7 | `socket` |
-| 8 | `22_to_30_awg` |
-| 9 | `tin` |
-| 14 | `harwin` |
-| 15 | `m20_1180046` |
 
 
 
@@ -155,6 +143,27 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_54_mm_pitch` |
+| 5 | `crimp` |
+| 6 | `1_pin` |
+| 7 | `socket` |
+| 8 | `22_to_30_awg` |
+| 9 | `tin` |
+| 14 | `harwin` |
+| 15 | `m20_1180046` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -199,4 +208,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

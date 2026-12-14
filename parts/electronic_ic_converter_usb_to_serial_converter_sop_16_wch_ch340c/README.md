@@ -1,22 +1,32 @@
 # USB-Serial CH340C SOP-16
 
-`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/sop_16/wch/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-USB-Serial CH340C SOP-16 is an OOMP electronic ic definition. It uses the sop 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
-
-
+Find this part by its short code **`6XYFI`** or the three words **rapid nerve mammal**.
 
 
-![USB-Serial CH340C SOP-16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![USB-Serial CH340C SOP-16 on the millimetre mat](data/display_render/mat.png) | ![USB-Serial CH340C SOP-16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-16 model is 1.75 mm high. Catalogue lists 9.9 x 3.9 mm without height or footprint; this is not a verified PCB footprint. CH340C is an illustrative family identifier; the exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | WCH |
 | OOMP ID | `electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sop 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `converter` |
-| 4 | `usb_to_serial_converter` |
-| 5 | `sop_16` |
-| 14 | `wch` |
-| 15 | `ch340c` |
 
 
 
@@ -90,6 +88,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `usb_to_serial_converter` |
+| 5 | `sop_16` |
+| 14 | `wch` |
+| 15 | `ch340c` |
+
+</details>
 
 
 ## Files
@@ -153,4 +168,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC SP3232EEY-L/TR TSSOP 16
 
-`electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/rs_232_transceiver/tssop_16/maxlinear/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SP3232EEY-L/TR TSSOP 16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm.
-
-
+Find this part by its short code **`8YV3V`** or the three words **total sound sunset**.
 
 
-![IC SP3232EEY-L/TR TSSOP 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SP3232EEY-L/TR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SP3232EEY-L/TR TSSOP 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad TSSOP-16 model is 1.1 mm high; MaxLinear TSSOP16 drawing permits up to 1.2 mm. Catalogue source omits height. SP3232E is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MaxLinear |
 | OOMP ID | `electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `interface` |
-| 4 | `rs_232_transceiver` |
-| 5 | `tssop_16` |
-| 14 | `maxlinear` |
-| 15 | `sp3232eey_l_tr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `interface` |
+| 4 | `rs_232_transceiver` |
+| 5 | `tssop_16` |
+| 14 | `maxlinear` |
+| 15 | `sp3232eey_l_tr` |
+
+</details>
 
 
 ## Files
@@ -146,4 +161,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

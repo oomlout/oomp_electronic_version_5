@@ -1,22 +1,32 @@
 # IC 24FC512T-I/SM SOIC 8 208MIL
 
-`electronic_ic_memory_i2c_eeprom_512_kbit_soic_8_208mil_microchip_24fc512t_i_sm`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/i2c_eeprom_512_kbit/soic_8_208mil/microchip/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC 24FC512T-I/SM SOIC 8 208MIL is an OOMP electronic ic definition. It uses the soic 8 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`9R5UK`** or the three words **wheat wife cherry**.
 
 
-![IC 24FC512T-I/SM SOIC 8 208MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 24FC512T-I/SM SOIC 8 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC 24FC512T-I/SM SOIC 8 208MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad 5.3 mm SOIJ model scaled vertically from 2.16 mm to Microchip 2.03 mm maximum. Catalogue lists 10 x 5 mm without width reference, height or footprint; Microchip body is 5.26 x 5.25 mm. This is not a verified mechanical model or footprint. 24FC512 is an inferred partial device identifier; the manufacturer example depicts a related 24LC512, not this exact part. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Microchip Tech |
 | OOMP ID | `electronic_ic_memory_i2c_eeprom_512_kbit_soic_8_208mil_microchip_24fc512t_i_sm` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 8 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `memory` |
-| 4 | `i2c_eeprom_512_kbit` |
-| 5 | `soic_8_208mil` |
-| 14 | `microchip` |
-| 15 | `24fc512t_i_sm` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_i2c_eeprom_512_kbit_soic_8_208mil_microchip_24fc512t_i_sm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `memory` |
+| 4 | `i2c_eeprom_512_kbit` |
+| 5 | `soic_8_208mil` |
+| 14 | `microchip` |
+| 15 | `24fc512t_i_sm` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

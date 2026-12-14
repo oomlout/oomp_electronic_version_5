@@ -1,22 +1,32 @@
 # IC EPM1270T144C5N TQFP 144
 
-`electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/cpld/cpld_1270_macrocells/tqfp_144/intel_altera/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC EPM1270T144C5N TQFP 144 is an OOMP electronic ic definition. It uses the tqfp 144 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`3BDEV`** or the three words **female tag wealth**.
 
 
-![IC EPM1270T144C5N TQFP 144 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC EPM1270T144C5N TQFP 144 on the millimetre mat](data/display_render/mat.png) | ![IC EPM1270T144C5N TQFP 144 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad TQFP-144 display has 22 x 22 mm overall span. Its 1.10 mm source height is vertically scaled to 1.54 mm, giving 1.40 mm body thickness and 0.14 mm clearance; the catalogue 10 x 5 mm dimensions are generic. Altera drawing was not visually confirmed. Display is not a verified footprint or mechanical model. EPM1270T144C5N is an illustrative identifier; exact physical marking is unverified. Typeface, orientation, placement and omitted logo and production codes are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/TQFP-144_20x20mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Intel/Altera |
 | OOMP ID | `electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tqfp 144 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `cpld` |
-| 4 | `cpld_1270_macrocells` |
-| 5 | `tqfp_144` |
-| 14 | `intel_altera` |
-| 15 | `epm1270t144c5n` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `cpld` |
+| 4 | `cpld_1270_macrocells` |
+| 5 | `tqfp_144` |
+| 14 | `intel_altera` |
+| 15 | `epm1270t144c5n` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

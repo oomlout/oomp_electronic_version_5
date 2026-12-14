@@ -1,22 +1,32 @@
 # Diode PSM712-LF-T7 SOT-23
 
-`electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_23/protek/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode PSM712-LF-T7 SOT-23 is an OOMP electronic diode definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.6 mm.
-
-
+Find this part by its short code **`4BIZY`** or the three words **huge shuffle measure**.
 
 
-![Diode PSM712-LF-T7 SOT-23 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode PSM712-LF-T7 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode PSM712-LF-T7 SOT-23 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm for display; the ProTek drawing permits 0.89&#x2013;1.11 mm height. Finish and fine details are illustrative; not a manufacturing model or footprint. ProTek specifies 712 and a variable date code, which is omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | ProTek Devices |
 | OOMP ID | `electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7` |
 | Type | Diode |
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `tvs_array` |
-| 4 | `sot_23` |
-| 14 | `protek` |
-| 15 | `psm712_lf_t7` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `tvs_array` |
+| 4 | `sot_23` |
+| 14 | `protek` |
+| 15 | `psm712_lf_t7` |
+
+</details>
 
 
 ## Files
@@ -153,4 +168,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # LED SK6812SIDE-A 4020 SIDE VIEW
 
-`electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/4020_side_view/rgb/sk6812/opsco_optoelectronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-LED SK6812SIDE-A 4020 SIDE VIEW is an OOMP electronic led definition. It uses the 4020 side view package or form factor. Its nominal drawing size is 4.0 &#x00D7; 2.0 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`7NO3J`** or the three words **session album wisdom**.
 
 
-![LED SK6812SIDE-A 4020 SIDE VIEW on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED SK6812SIDE-A 4020 SIDE VIEW on the millimetre mat](data/display_render/mat.png) | ![LED SK6812SIDE-A 4020 SIDE VIEW studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based 4.0 x 2.0 x 1.6 mm side-emitting RGB LED with a translucent lens and four simplified terminals. Internal components and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code or ink marking is shown; four terminals indicate orientation.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C5378721.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a` |
-| Type | Led |
+| Type | LED |
 | Package / style | 4020 side view |
 | Nominal size | 4.0 &#x00D7; 2.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `4020_side_view` |
-| 4 | `rgb` |
-| 5 | `sk6812` |
-| 6 | `opsco_optoelectronics` |
-| 7 | `sk6812side_a` |
 
 
 
@@ -97,6 +94,23 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `4020_side_view` |
+| 4 | `rgb` |
+| 5 | `sk6812` |
+| 6 | `opsco_optoelectronics` |
+| 7 | `sk6812side_a` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -147,4 +161,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

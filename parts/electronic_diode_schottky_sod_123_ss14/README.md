@@ -1,8 +1,9 @@
 # Diode SS14L SOD-123
 
-`electronic_diode_schottky_sod_123_ss14`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sod_123/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Diode SS14L SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 3.5 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
+Find this part by its short code **`508UA`** or the three words **leopard mix meadow**.
+
 
 
 ![Diode SS14L SOD-123 pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,13 @@ Diode SS14L SOD-123 is an OOMP electronic diode definition. It uses the sod 123 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Guangdong Hottech |
 | OOMP ID | `electronic_diode_schottky_sod_123_ss14` |
 | Type | Diode |
 | Package / style | sod 123 |
 | Nominal size | 3.5 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `sod_123` |
-| 15 | `ss14` |
 
 
 
@@ -80,6 +71,21 @@ Diode SS14L SOD-123 is an OOMP electronic diode definition. It uses the sod 123 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_123_ss14)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `sod_123` |
+| 15 | `ss14` |
+
+</details>
 
 
 ## Files
@@ -138,4 +144,6 @@ Diode SS14L SOD-123 is an OOMP electronic diode definition. It uses the sod 123 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

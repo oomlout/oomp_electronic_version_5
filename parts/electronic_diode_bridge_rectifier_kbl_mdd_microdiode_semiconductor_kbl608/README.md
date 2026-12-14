@@ -1,8 +1,9 @@
 # Diode KBL608 KBL
 
-`electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl608`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbl/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode KBL608 KBL is an OOMP electronic diode definition. It uses the kbl package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`6PEE9`** or the three words **profit suit hood**.
+
 
 
 ![Diode KBL608 KBL pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Diode KBL608 KBL is an OOMP electronic diode definition. It uses the kbl package
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl608` |
 | Type | Diode |
 | Package / style | kbl |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `kbl` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `kbl608` |
 
 
 
@@ -79,6 +69,22 @@ Diode KBL608 KBL is an OOMP electronic diode definition. It uses the kbl package
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl608)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `kbl` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `kbl608` |
+
+</details>
 
 
 ## Files
@@ -140,4 +146,6 @@ Diode KBL608 KBL is an OOMP electronic diode definition. It uses the kbl package
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # Fuse SMD1812P110TF 1812
 
-`electronic_fuse_1812_resettable_pttc_polytronics_tech_smd1812p110tf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/1812/resettable/pttc_polytronics_tech/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Fuse SMD1812P110TF 1812 is an OOMP electronic fuse definition. It uses the 1812 package or form factor. Its nominal drawing size is 4.5 &#x00D7; 3.2 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`354NJ`** or the three words **explain example sunset**.
 
 
-![Fuse SMD1812P110TF 1812 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse SMD1812P110TF 1812 on the millimetre mat](data/display_render/mat.png) | ![Fuse SMD1812P110TF 1812 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based concave-end display geometry adjusted from 0.76 to 0.50 mm high, with 4.55 x 3.24 x 0.50 mm bounds within manufacturer limits. The source height 2.4 mm exceeds the drawing maximum 0.71 mm. The code 110 is documented; body colour, ink, omitted logo, exact notch shape and finish are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Manufacturer code 110; omitted logo, ink, typeface and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_minismdc.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | PTTC(Polytronics Tech) |
 | OOMP ID | `electronic_fuse_1812_resettable_pttc_polytronics_tech_smd1812p110tf` |
 | Type | Fuse |
 | Package / style | 1812 |
 | Nominal size | 4.5 &#x00D7; 3.2 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `1812` |
-| 4 | `resettable` |
-| 14 | `pttc_polytronics_tech` |
-| 15 | `smd1812p110tf` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_1812_resettable_pttc_polytronics_tech_smd1812p110tf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `1812` |
+| 4 | `resettable` |
+| 14 | `pttc_polytronics_tech` |
+| 15 | `smd1812p110tf` |
+
+</details>
 
 
 ## Files
@@ -169,4 +184,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

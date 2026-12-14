@@ -1,8 +1,9 @@
 # Buzzer HYG-9605B 5V SURFACE MOUNT
 
-`electronic_buzzer_surface_mount_hydz_hyg9605b`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/buzzer/surface_mount/hydz/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Buzzer HYG-9605B 5V SURFACE MOUNT is an OOMP electronic buzzer definition. It uses the surface mount package or form factor. Its nominal drawing size is 9.6 &#x00D7; 9.6 mm. The definition includes 2 documented pins.
+Find this part by its short code **`1Q809`** or the three words **clump gate garment**.
+
 
 
 ![Buzzer HYG-9605B 5V SURFACE MOUNT pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,13 @@ Buzzer HYG-9605B 5V SURFACE MOUNT is an OOMP electronic buzzer definition. It us
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | HYDZ |
 | OOMP ID | `electronic_buzzer_surface_mount_hydz_hyg9605b` |
 | Type | Buzzer |
 | Package / style | surface mount |
 | Nominal size | 9.6 &#x00D7; 9.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `buzzer` |
-| 3 | `surface_mount` |
-| 14 | `hydz` |
-| 15 | `hyg9605b` |
 
 
 
@@ -78,9 +69,9 @@ Buzzer HYG-9605B 5V SURFACE MOUNT is an OOMP electronic buzzer definition. It us
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.lcsc.com/product-detail/C7544819.html)
+[Online datasheet or drawing](https://www.lcsc.com/product-detail/C7544819.html)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -88,6 +79,21 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_buzzer_surface_mount_hydz_hyg9605b)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `buzzer` |
+| 3 | `surface_mount` |
+| 14 | `hydz` |
+| 15 | `hyg9605b` |
+
+</details>
 
 
 ## Files
@@ -169,4 +175,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

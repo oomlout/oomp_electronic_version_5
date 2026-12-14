@@ -1,12 +1,16 @@
 # 2.1 &#x00D7; 5.5 mm Panel Mount DC Power Socket DC-022B
 
-`electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/dc_power_jack/2_1_mm_x_5_5_mm/panel_mount/solder_lug/switch_electronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-2.1 &#x00D7; 5.5 mm Panel Mount DC Power Socket DC-022B is an OOMP electronic connector definition. It uses the dc power jack package or form factor. Its nominal drawing size is 17.8 &#x00D7; 10.0 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`NNDT`** or the three words **awkward rain feel**.
 
 
+
+
+
+
+
+**This part has no PCB footprint.**
 
 
 Panel opening &#x00D8;8 mm, maximum panel thickness 4 mm, M8 &#x00D7; 1 thread. For anti-rotation, use a double-D opening based on &#x00D8;8 mm arcs and 6.8 mm across flats. These are nominal shaft dimensions. Check the actual socket and allow clearance before cutting. Rated 30 V DC / 0.5 A. The supplier lists 18.2 &#x00D7; &#x00D8;10.2 mm (length &#x00D7; body diameter). The mechanical drawing and model use the datasheet nominal 17.8 &#x00D7; &#x00D8;10.0 mm, excluding nut. Lug 4 is centre and lug 5 is sleeve. Circuit polarity is set by the wiring.
@@ -18,26 +22,13 @@ Panel opening &#x00D8;8 mm, maximum panel thickness 4 mm, M8 &#x00D7; 1 thread. 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Switch Electronics |
 | OOMP ID | `electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b` |
 | Type | Connector |
 | Package / style | dc power jack |
 | Nominal size | 17.8 &#x00D7; 10.0 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `dc_power_jack` |
-| 4 | `2_1_mm_x_5_5_mm` |
-| 5 | `panel_mount` |
-| 6 | `solder_lug` |
-| 14 | `switch_electronics` |
-| 15 | `dc_022b` |
 
 
 
@@ -131,6 +122,24 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `dc_power_jack` |
+| 4 | `2_1_mm_x_5_5_mm` |
+| 5 | `panel_mount` |
+| 6 | `solder_lug` |
+| 14 | `switch_electronics` |
+| 15 | `dc_022b` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -178,4 +187,6 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

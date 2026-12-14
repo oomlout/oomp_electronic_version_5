@@ -1,22 +1,32 @@
 # IC SFH6106-1X001T SOP 4
 
-`electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/vishay_intertech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SFH6106-1X001T SOP 4 is an OOMP electronic ic definition. It uses the sop 4 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`40JCB`** or the three words **group consider scale**.
 
 
-![IC SFH6106-1X001T SOP 4 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SFH6106-1X001T SOP 4 on the millimetre mat](data/display_render/mat.png) | ![IC SFH6106-1X001T SOP 4 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative procedural four-lead SMD model uses midpoint body 6.645 x 4.69 mm, 3.555 mm body height, 9.78 mm lead span and 2.54 mm pitch from Vishay. Catalogue lists 10 x 5 mm without height or footprint. Lead profile, surface and pin-one indicator are approximate; not a verified mechanical model or footprint. SFH6106 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_vishay_sfh6106_smd4.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Vishay Intertech |
 | OOMP ID | `electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sop 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `phototransistor_output_optocoupler` |
-| 5 | `sop_4` |
-| 14 | `vishay_intertech` |
-| 15 | `sfh6106_1x001t` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `phototransistor_output_optocoupler` |
+| 5 | `sop_4` |
+| 14 | `vishay_intertech` |
+| 15 | `sfh6106_1x001t` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

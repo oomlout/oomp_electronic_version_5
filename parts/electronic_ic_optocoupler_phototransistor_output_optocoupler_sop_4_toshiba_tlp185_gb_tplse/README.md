@@ -1,22 +1,32 @@
 # IC TLP185(GB-TPL,SE SOP 4
 
-`electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_toshiba_tlp185_gb_tplse`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/toshiba/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC TLP185(GB-TPL,SE SOP 4 is an OOMP electronic ic definition. It uses the sop 4 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`506BS`** or the three words **leopard choose civil**.
 
 
-![IC TLP185(GB-TPL,SE SOP 4 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC TLP185(GB-TPL,SE SOP 4 on the millimetre mat](data/display_render/mat.png) | ![IC TLP185(GB-TPL,SE SOP 4 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative procedural four-lead SO6 model uses nominal 4.55 x 3.7 mm body, 2.1 mm height and 2.54 mm pitch from Toshiba. Catalogue lists 10 x 5 mm without height or footprint; its orderable text is incomplete. Lead shape, placement and pin-one indicator are approximate; not a verified mechanical model or footprint. TLP185 is an illustrative family identifier; exact physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_toshiba_so6_4pin.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | TOSHIBA |
 | OOMP ID | `electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_toshiba_tlp185_gb_tplse` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sop 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `phototransistor_output_optocoupler` |
-| 5 | `sop_4` |
-| 14 | `toshiba` |
-| 15 | `tlp185_gb_tplse` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_toshiba_tlp185_gb_tplse)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `phototransistor_output_optocoupler` |
+| 5 | `sop_4` |
+| 14 | `toshiba` |
+| 15 | `tlp185_gb_tplse` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

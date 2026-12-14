@@ -1,22 +1,32 @@
 # IC SN74HCT244DBR SSOP 20 208MIL
 
-`electronic_ic_logic_octal_bus_buffer_tri_state_ssop_20_208mil_texas_instruments_sn74hct244dbr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/octal_bus_buffer_tri_state/ssop_20_208mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74HCT244DBR SSOP 20 208MIL is an OOMP electronic ic definition. It uses the ssop 20 208mil package or form factor. Its nominal drawing size is 7.2 &#x00D7; 5.3 mm. The definition includes 20 documented pins.
-
-
+Find this part by its short code **`42XE1`** or the three words **hammer slush electric**.
 
 
-![IC SN74HCT244DBR SSOP 20 208MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74HCT244DBR SSOP 20 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74HCT244DBR SSOP 20 208MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SSOP-20 model scaled vertically from 2.1 mm to catalogue 1.98 mm because TI DB0020A specifies 2.0 mm maximum overall height. Display-only approximation, not a verified mechanical model. TI lists HT244 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-20_5.3x7.2mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_octal_bus_buffer_tri_state_ssop_20_208mil_texas_instruments_sn74hct244dbr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | ssop 20 208mil |
 | Nominal size | 7.2 &#x00D7; 5.3 mm |
 | Documented pins | 20 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `octal_bus_buffer_tri_state` |
-| 5 | `ssop_20_208mil` |
-| 14 | `texas_instruments` |
-| 15 | `sn74hct244dbr` |
 
 
 
@@ -121,6 +119,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_bus_buffer_tri_state_ssop_20_208mil_texas_instruments_sn74hct244dbr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `octal_bus_buffer_tri_state` |
+| 5 | `ssop_20_208mil` |
+| 14 | `texas_instruments` |
+| 15 | `sn74hct244dbr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -183,4 +198,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # LED Yellow Tint 10_MM
 
-`electronic_led_10_mm_yellow_tint`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/10_mm/yellow/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Yellow Tint 10_MM is an OOMP electronic led definition. It uses the 10 mm package or form factor. Its nominal drawing size is 10.0 &#x00D7; 10.0 mm.
-
-
+Find this part by its short code **`7MS5I`** or the three words **seminar wealth ripple**.
 
 
-![LED Yellow Tint 10_MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Yellow Tint 10_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Tint 10_MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Unpowered, yellow-tinted 10 mm radial LED. The KiCad model includes the flange and two leads. Dye, transmission and lead finish are illustrative. Internal die and bond wire are omitted. Leads are clipped to equal 5 mm lengths; the flat identifies polarity. Shown unmarked. No product inscription is established for this illustration.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_THT.3dshapes/LED_D10.0mm.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,21 +37,10 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_10_mm_yellow_tint` |
-| Type | Led |
+| Type | LED |
 | Package / style | 10 mm |
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `10_mm` |
-| 4 | `yellow` |
-| 5 | `tint` |
 
 
 
@@ -74,6 +73,21 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_10_mm_yellow_tint)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `10_mm` |
+| 4 | `yellow` |
+| 5 | `tint` |
+
+</details>
 
 
 ## Files
@@ -137,4 +151,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception.
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

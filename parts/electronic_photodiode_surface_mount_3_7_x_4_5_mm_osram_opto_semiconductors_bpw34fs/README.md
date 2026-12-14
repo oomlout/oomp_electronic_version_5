@@ -1,8 +1,9 @@
 # Photodiode BPW34FS SURFACE MOUNT
 
-`electronic_photodiode_surface_mount_3_7_x_4_5_mm_osram_opto_semiconductors_bpw34fs`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/photodiode/surface_mount/3_7_x_4_5_mm/osram_opto_semiconductors/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Photodiode BPW34FS SURFACE MOUNT is an OOMP electronic photodiode definition. It uses the surface mount package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`1DFEZ`** or the three words **case liquid van**.
+
 
 
 ![Photodiode BPW34FS SURFACE MOUNT pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Photodiode BPW34FS SURFACE MOUNT is an OOMP electronic photodiode definition. It
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | OSRAM Opto Semicon |
 | OOMP ID | `electronic_photodiode_surface_mount_3_7_x_4_5_mm_osram_opto_semiconductors_bpw34fs` |
 | Type | Photodiode |
 | Package / style | surface mount |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `photodiode` |
-| 3 | `surface_mount` |
-| 4 | `3_7_x_4_5_mm` |
-| 14 | `osram_opto_semiconductors` |
-| 15 | `bpw34fs` |
 
 
 
@@ -73,6 +63,22 @@ Photodiode BPW34FS SURFACE MOUNT is an OOMP electronic photodiode definition. It
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_photodiode_surface_mount_3_7_x_4_5_mm_osram_opto_semiconductors_bpw34fs)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `photodiode` |
+| 3 | `surface_mount` |
+| 4 | `3_7_x_4_5_mm` |
+| 14 | `osram_opto_semiconductors` |
+| 15 | `bpw34fs` |
+
+</details>
 
 
 ## Files
@@ -121,4 +127,6 @@ Photodiode BPW34FS SURFACE MOUNT is an OOMP electronic photodiode definition. It
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

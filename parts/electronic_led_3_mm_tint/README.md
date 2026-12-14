@@ -1,22 +1,32 @@
 # LED Tint 3_MM
 
-`electronic_led_3_mm_tint`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3_mm/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Tint 3_MM is an OOMP electronic led definition. It uses the 3 mm package or form factor. Its nominal drawing size is 3.0 &#x00D7; 3.0 mm.
-
-
+Find this part by its short code **`5QECV`** or the three words **napkin lift sudden**.
 
 
-![LED Tint 3_MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Tint 3_MM on the millimetre mat](data/display_render/mat.png) | ![LED Tint 3_MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative 3.0 mm diameter LED with unspecified emission colour, unpowered with a tinted domed lens. The neutral grey tint is illustrative; its actual hue and darkness are unspecified. The package has a flat and shorter cathode lead. Internal metal features are illustrative; materials and simplified base are illustrative, not manufacturer CAD. Cathode is identified by the shorter lead and flange flat.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C2895462.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,20 +37,10 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_3_mm_tint` |
-| Type | Led |
+| Type | LED |
 | Package / style | 3 mm |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `3_mm` |
-| 5 | `tint` |
 
 
 
@@ -73,6 +73,20 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_3_mm_tint)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `3_mm` |
+| 5 | `tint` |
+
+</details>
 
 
 ## Files
@@ -136,4 +150,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

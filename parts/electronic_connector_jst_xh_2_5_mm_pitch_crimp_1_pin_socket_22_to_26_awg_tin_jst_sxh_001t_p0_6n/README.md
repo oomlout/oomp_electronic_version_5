@@ -1,12 +1,16 @@
 # JST XH crimp socket 26&#x2013;22 AWG, tin (SXH-001T-P0.6N)
 
-`electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_26_awg_tin_jst_sxh_001t_p0_6n`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_xh/2_5_mm_pitch/crimp/1_pin/socket/22_to_26_awg/tin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-JST XH crimp socket 26&#x2013;22 AWG, tin (SXH-001T-P0.6N) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 5.6 &#x00D7; 1.9 mm. The definition includes 1 documented pin.
-
-
+Find this part by its short code **`3DJD1`** or the three words **final cram grocery**.
 
 
+
+
+
+
+
+**This part has no PCB footprint.**
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
@@ -18,29 +22,13 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_26_awg_tin_jst_sxh_001t_p0_6n` |
 | Type | Connector |
 | Package / style | jst xh |
 | Nominal size | 5.6 &#x00D7; 1.9 mm |
 | Documented pins | 1 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_xh` |
-| 4 | `2_5_mm_pitch` |
-| 5 | `crimp` |
-| 6 | `1_pin` |
-| 7 | `socket` |
-| 8 | `22_to_26_awg` |
-| 9 | `tin` |
-| 14 | `jst` |
-| 15 | `sxh_001t_p0_6n` |
 
 
 
@@ -187,6 +175,27 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_26_awg_tin_jst_sxh_001t_p0_6n)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_xh` |
+| 4 | `2_5_mm_pitch` |
+| 5 | `crimp` |
+| 6 | `1_pin` |
+| 7 | `socket` |
+| 8 | `22_to_26_awg` |
+| 9 | `tin` |
+| 14 | `jst` |
+| 15 | `sxh_001t_p0_6n` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -231,4 +240,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

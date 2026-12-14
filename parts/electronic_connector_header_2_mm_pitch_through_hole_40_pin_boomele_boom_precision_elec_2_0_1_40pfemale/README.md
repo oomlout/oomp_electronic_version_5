@@ -1,8 +1,9 @@
 # Connector Header 2.0-1*40PFemale
 
-`electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/40_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Header 2.0-1*40PFemale is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 101.6 &#x00D7; 2.48 mm.
+Find this part by its short code **`6LM7P`** or the three words **powder ethics leave**.
+
 
 
 ![Connector Header 2.0-1*40PFemale top view](data/working_svg_top.svg)
@@ -15,25 +16,12 @@ Connector Header 2.0-1*40PFemale is an OOMP electronic connector definition. It 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale` |
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 101.6 &#x00D7; 2.48 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `2_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `40_pin` |
-| 14 | `boomele_boom_precision_elec` |
-| 15 | `2_0_1_40pfemale` |
 
 
 
@@ -75,6 +63,24 @@ Connector Header 2.0-1*40PFemale is an OOMP electronic connector definition. It 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `40_pin` |
+| 14 | `boomele_boom_precision_elec` |
+| 15 | `2_0_1_40pfemale` |
+
+</details>
 
 
 ## Files
@@ -126,4 +132,6 @@ Connector Header 2.0-1*40PFemale is an OOMP electronic connector definition. It 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Connector USB-A 912-121A2023S10100
 
-`electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_a/surface_mount/4_pin/shenzhen_jing_tuo_jin_electronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. It uses the usb a package or form factor. Its nominal drawing size is 14.3 &#x00D7; 10.6 mm. The definition includes 6 documented pins.
+Find this part by its short code **`4IGW`** or the three words **add reduce bridge**.
+
 
 
 ![Connector USB-A 912-121A2023S10100 top view](data/working_svg_top.svg)
@@ -21,19 +22,6 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 | Nominal size | 14.3 &#x00D7; 10.6 mm |
 | Documented pins | 6 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `usb_a` |
-| 4 | `surface_mount` |
-| 5 | `4_pin` |
-| 14 | `shenzhen_jing_tuo_jin_electronics` |
-| 15 | `912121a2023s10100` |
 
 
 
@@ -94,6 +82,23 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `usb_a` |
+| 4 | `surface_mount` |
+| 5 | `4_pin` |
+| 14 | `shenzhen_jing_tuo_jin_electronics` |
+| 15 | `912121a2023s10100` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -144,4 +149,6 @@ Connector USB-A 912-121A2023S10100 is an OOMP electronic connector definition. I
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # LED RGB WS2812B Worldsemi 5050
 
-`electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/5050/rgb/ws2812b/worldsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-LED RGB WS2812B Worldsemi 5050 is an OOMP electronic led definition. It uses the 5050 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 4 documented pins.
+Find this part by its short code **`9EBB2`** or the three words **valid social lock**.
+
 
 
 ![LED RGB WS2812B Worldsemi 5050 pinout](data/working_svg_square_pins.svg)
@@ -16,24 +17,11 @@ LED RGB WS2812B Worldsemi 5050 is an OOMP electronic led definition. It uses the
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w` |
-| Type | Led |
+| Type | LED |
 | Package / style | 5050 |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `5050` |
-| 4 | `rgb` |
-| 5 | `ws2812b` |
-| 6 | `worldsemi` |
-| 7 | `ws2812b_b_w` |
 
 
 
@@ -76,6 +64,23 @@ LED RGB WS2812B Worldsemi 5050 is an OOMP electronic led definition. It uses the
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `5050` |
+| 4 | `rgb` |
+| 5 | `ws2812b` |
+| 6 | `worldsemi` |
+| 7 | `ws2812b_b_w` |
+
+</details>
 
 
 ## Files
@@ -124,4 +129,6 @@ LED RGB WS2812B Worldsemi 5050 is an OOMP electronic led definition. It uses the
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

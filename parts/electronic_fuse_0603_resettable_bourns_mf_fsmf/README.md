@@ -1,22 +1,32 @@
 # Fuse MF-FSMF 0603
 
-`electronic_fuse_0603_resettable_bourns_mf_fsmf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/0603/resettable/bourns/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Fuse MF-FSMF 0603 is an OOMP electronic fuse definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`4Y2R4`** or the three words **learn crime cart**.
 
 
-![Fuse MF-FSMF 0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse MF-FSMF 0603 on the millimetre mat](data/display_render/mat.png) | ![Fuse MF-FSMF 0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Family-level 1.6 x 0.8 x 0.65 mm concave-end illustration; actual current variant and marking are unspecified. The real device is marked according to its variant; this illustration deliberately omits the mark. Body shade, exact notch shape and gold-coloured terminal finish are illustrative. Display only; not manufacturer CAD or a PCB footprint. Unmarked illustration: the unspecified current variant determines the actual marking.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_minismdc.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Bourns |
 | OOMP ID | `electronic_fuse_0603_resettable_bourns_mf_fsmf` |
 | Type | Fuse |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `0603` |
-| 4 | `resettable` |
-| 14 | `bourns` |
-| 15 | `mf_fsmf` |
 
 
 
@@ -90,9 +89,9 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.bourns.com/docs/product-datasheets/mffsmf.pdf)
+[Online datasheet or drawing](https://www.bourns.com/docs/product-datasheets/mffsmf.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -100,6 +99,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_0603_resettable_bourns_mf_fsmf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `0603` |
+| 4 | `resettable` |
+| 14 | `bourns` |
+| 15 | `mf_fsmf` |
+
+</details>
 
 
 ## Files
@@ -167,4 +182,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

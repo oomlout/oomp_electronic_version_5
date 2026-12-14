@@ -1,8 +1,9 @@
 # Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A
 
-`electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/right_angle/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`4GYZ7`** or the three words **income silk venue**.
+
 
 
 ![Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A top view](data/working_svg_top.svg)
@@ -15,23 +16,12 @@ Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic connect
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Ningbo Kangnex Elec |
 | OOMP ID | `electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin` |
 | Type | Connector |
 | Package / style | terminal block |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `terminal_block` |
-| 4 | `3_81_mm_pitch` |
-| 5 | `right_angle` |
-| 6 | `4_pin` |
 
 
 
@@ -73,6 +63,22 @@ Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic connect
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `terminal_block` |
+| 4 | `3_81_mm_pitch` |
+| 5 | `right_angle` |
+| 6 | `4_pin` |
+
+</details>
 
 
 ## Files
@@ -124,4 +130,6 @@ Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic connect
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

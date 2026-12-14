@@ -1,22 +1,32 @@
 # Diode KBL406 KBL
 
-`electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl406`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbl/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode KBL406 KBL is an OOMP electronic diode definition. It uses the kbl package or form factor. Its nominal drawing size is 28.6 &#x00D7; 7.3 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`9N617`** or the three words **warm demise tennis**.
 
 
-![Diode KBL406 KBL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode KBL406 KBL on the millimetre mat](data/display_render/mat.png) | ![Diode KBL406 KBL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad KBL model shown with its broad face up; its 19.5 mm body width is at the MDD drawing maximum. Model leads project about 14 mm rather than the drawing minimum 16.4 mm. Source 28.6 x 7.3 x 4.0 mm dimensions differ from the drawing body envelope. Display illustration only; not manufacturer CAD or a PCB footprint. KBL406 is a partial MDD family identifier; the logo is omitted. The +, ~, ~, - layout follows the manufacturer drawing and selected KiCad pad numbering. Typeface, placement and finish are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/Diode_Bridge_Vishay_KBL.step)
 
 Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA 4.0 with KiCad library exception.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA 4.0 with KiCad lib
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl406` |
 | Type | Diode |
 | Package / style | kbl |
 | Nominal size | 28.6 &#x00D7; 7.3 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `kbl` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `kbl406` |
 
 
 
@@ -102,6 +101,22 @@ Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA 4.0 with KiCad lib
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl406)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `kbl` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `kbl406` |
+
+</details>
 
 
 ## Files
@@ -167,4 +182,6 @@ Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA 4.0 with KiCad lib
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

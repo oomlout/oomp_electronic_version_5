@@ -1,22 +1,32 @@
 # IC 4N33M DIP 6
 
-`electronic_ic_optocoupler_darlington_output_optocoupler_dip_6_onsemi_4n33m`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/darlington_output_optocoupler/dip_6/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC 4N33M DIP 6 is an OOMP electronic ic definition. It uses the dip 6 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`7WKNR`** or the three words **skin royal twelve**.
 
 
-![IC 4N33M DIP 6 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 4N33M DIP 6 on the millimetre mat](data/display_render/mat.png) | ![IC 4N33M DIP 6 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative procedural DIP-6 model with 2.54 mm pitch and 8.51 x 6.35 mm nominal body from onsemi. Catalogue lists 10 x 5 mm without width reference, height or footprint. Body height, lead profile and pin-one dot are approximate; not a verified mechanical model or footprint. 4N33 is an illustrative device identifier; the exact physical top marking is not confirmed by the manufacturer example. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_onsemi_dip6.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_optocoupler_darlington_output_optocoupler_dip_6_onsemi_4n33m` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 6 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `darlington_output_optocoupler` |
-| 5 | `dip_6` |
-| 14 | `onsemi` |
-| 15 | `4n33m` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_darlington_output_optocoupler_dip_6_onsemi_4n33m)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `darlington_output_optocoupler` |
+| 5 | `dip_6` |
+| 14 | `onsemi` |
+| 15 | `4n33m` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

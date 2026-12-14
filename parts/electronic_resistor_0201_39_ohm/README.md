@@ -1,22 +1,32 @@
 # Resistor 39 Ohm 0201
 
-`electronic_resistor_0201_39_ohm`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Resistor 39 Ohm 0201 is an OOMP electronic resistor definition. It uses the 0201 package or form factor. Its nominal drawing size is 0.6 &#x00D7; 0.3 mm.
-
-
+Find this part by its short code **`3MHJZ`** or the three words **friend cliff teach**.
 
 
-![Resistor 39 Ohm 0201 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Resistor 39 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 39 Ohm 0201 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrates Yageo RC0201FR-0739RL; the selected HWA CHN HRC0201F39R0CNTO appearance is unverified. Same nominal value and tolerance do not establish full interchangeability. Generic KiCad geometry and materials are illustrative. Yageo RC0201 bodies are unmarked. Image reused from an identical unmarked package and material setup.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0201_0603Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,21 +36,12 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | HWA CHN |
 | OOMP ID | `electronic_resistor_0201_39_ohm` |
 | Type | Resistor |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor` |
-| 3 | `0201` |
-| 4 | `39_ohm` |
 
 
 
@@ -81,6 +82,20 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0201_39_ohm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor` |
+| 3 | `0201` |
+| 4 | `39_ohm` |
+
+</details>
 
 
 ## Files
@@ -148,4 +163,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

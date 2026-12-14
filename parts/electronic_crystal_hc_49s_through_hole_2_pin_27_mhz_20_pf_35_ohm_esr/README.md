@@ -1,8 +1,9 @@
 # Crystal 27 MHz 20 pF HC_49S 2-pin
 
-`electronic_crystal_hc_49s_through_hole_2_pin_27_mhz_20_pf_35_ohm_esr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/hc_49s/through_hole/2_pin/27_mhz/20_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It uses the hc 49s package or form factor. Its nominal drawing size is 11.5 &#x00D7; 4.5 mm. The definition includes 2 documented pins.
+Find this part by its short code **`76131`** or the three words **response morning either**.
+
 
 
 ![Crystal 27 MHz 20 pF HC_49S 2-pin pinout](data/working_svg_square_pins.svg)
@@ -15,26 +16,13 @@ Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It u
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_hc_49s_through_hole_2_pin_27_mhz_20_pf_35_ohm_esr` |
 | Type | Crystal |
 | Package / style | hc 49s |
 | Nominal size | 11.5 &#x00D7; 4.5 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `hc_49s` |
-| 4 | `through_hole` |
-| 5 | `2_pin` |
-| 6 | `27_mhz` |
-| 7 | `20_pf` |
-| 8 | `35_ohm_esr` |
 
 
 
@@ -91,6 +79,24 @@ Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It u
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_hc_49s_through_hole_2_pin_27_mhz_20_pf_35_ohm_esr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `hc_49s` |
+| 4 | `through_hole` |
+| 5 | `2_pin` |
+| 6 | `27_mhz` |
+| 7 | `20_pf` |
+| 8 | `35_ohm_esr` |
+
+</details>
 
 
 ## Files
@@ -151,4 +157,6 @@ Crystal 27 MHz 20 pF HC_49S 2-pin is an OOMP electronic crystal definition. It u
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC CD4067BM96 SOIC 24 300MIL
 
-`electronic_ic_logic_16_channel_analog_multiplexer_soic_24_300mil_texas_instruments_cd4067bm96`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_channel_analog_multiplexer/soic_24_300mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC CD4067BM96 SOIC 24 300MIL is an OOMP electronic ic definition. It uses the soic 24 300mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`6A1DX`** or the three words **path found knock**.
 
 
-![IC CD4067BM96 SOIC 24 300MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC CD4067BM96 SOIC 24 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC CD4067BM96 SOIC 24 300MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-24W model scaled vertically from 2.75 mm to TI nominal 2.35 mm. Catalogue lists 10 x 5 mm without width reference, height or footprint; TI body nominal is 15.4 x 7.5 mm. This is not a verified mechanical model or footprint. TI lists CD4067BM as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-24W_7.5x15.4mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_16_channel_analog_multiplexer_soic_24_300mil_texas_instruments_cd4067bm96` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 24 300mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `16_channel_analog_multiplexer` |
-| 5 | `soic_24_300mil` |
-| 14 | `texas_instruments` |
-| 15 | `cd4067bm96` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_channel_analog_multiplexer_soic_24_300mil_texas_instruments_cd4067bm96)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `16_channel_analog_multiplexer` |
+| 5 | `soic_24_300mil` |
+| 14 | `texas_instruments` |
+| 15 | `cd4067bm96` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

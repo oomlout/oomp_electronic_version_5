@@ -1,16 +1,22 @@
 # JST GH 1.25 mm 4-position white housing (GHR-04V-S)
 
-`electronic_connector_jst_gh_1_25_mm_pitch_housing_4_pin_white_jst_ghr_04v_s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_gh/1_25_mm_pitch/housing/4_pin/white/jst/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-JST GH 1.25 mm 4-position white housing (GHR-04V-S) is an OOMP electronic connector definition. It uses the jst gh package or form factor. Its nominal drawing size is 6.25 &#x00D7; 5.7 mm.
-
-
+Find this part by its short code **`CWL6`** or the three words **ankle lemon panel**.
 
 
-![JST GH 1.25 mm 4-position white housing (GHR-04V-S) on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![JST GH 1.25 mm 4-position white housing (GHR-04V-S) on the millimetre mat](data/display_render/mat.png) | ![JST GH 1.25 mm 4-position white housing (GHR-04V-S) studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based GHR-04V-S housing reference with illustrative natural-white PBT. Cavities, taper and the positive latch are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -18,6 +24,13 @@ Drawing-based GHR-04V-S housing reference with illustrative natural-white PBT. C
 
 Model credit: Existing drawing-based OOMP reference and display adapter. Project source; display-only geometry.
 
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+
+
+
+**This part has no PCB footprint.** Empty housing, contacts supplied separately. See [compatible components](#compatible-components) for quantities.
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
@@ -29,26 +42,12 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_gh_1_25_mm_pitch_housing_4_pin_white_jst_ghr_04v_s` |
 | Type | Connector |
 | Package / style | jst gh |
 | Nominal size | 6.25 &#x00D7; 5.7 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_gh` |
-| 4 | `1_25_mm_pitch` |
-| 5 | `housing` |
-| 6 | `4_pin` |
-| 7 | `white` |
-| 14 | `jst` |
-| 15 | `ghr_04v_s` |
 
 
 
@@ -133,6 +132,25 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_gh_1_25_mm_pitch_housing_4_pin_white_jst_ghr_04v_s)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_gh` |
+| 4 | `1_25_mm_pitch` |
+| 5 | `housing` |
+| 6 | `4_pin` |
+| 7 | `white` |
+| 14 | `jst` |
+| 15 | `ghr_04v_s` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -183,4 +201,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

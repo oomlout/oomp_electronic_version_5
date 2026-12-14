@@ -1,8 +1,9 @@
 # LED RGB 1205
 
-`electronic_led_1205_rgb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1205/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-LED RGB 1205 is an OOMP electronic led definition. It uses the 1205 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 4 documented pins.
+Find this part by its short code **`1A4R6`** or the three words **camp route mass**.
+
 
 
 ![LED RGB 1205 pinout](data/working_svg_square_pins.svg)
@@ -16,21 +17,11 @@ LED RGB 1205 is an OOMP electronic led definition. It uses the 1205 package or f
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_1205_rgb` |
-| Type | Led |
+| Type | LED |
 | Package / style | 1205 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `1205` |
-| 4 | `rgb` |
 
 
 
@@ -73,6 +64,20 @@ LED RGB 1205 is an OOMP electronic led definition. It uses the 1205 package or f
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_1205_rgb)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `1205` |
+| 4 | `rgb` |
+
+</details>
 
 
 ## Files
@@ -121,4 +126,6 @@ LED RGB 1205 is an OOMP electronic led definition. It uses the 1205 package or f
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

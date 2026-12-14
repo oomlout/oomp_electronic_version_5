@@ -1,8 +1,9 @@
 # Crystal 4 MHz 15 pF SIP_3_2_5MM
 
-`electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/sip_3_2_5mm/through_hole/ceramic_resonator/4_mhz/15_pf/30_ohm_esr/murata_electronics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition. It uses the sip 3 2 5mm package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`QPY1`** or the three words **basic conduct fog**.
+
 
 
 ![Crystal 4 MHz 15 pF SIP_3_2_5MM pinout](data/working_svg_square_pins.svg)
@@ -15,27 +16,12 @@ Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition. It use
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Murata Electronics |
 | OOMP ID | `electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0` |
 | Type | Crystal |
 | Package / style | sip 3 2 5mm |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `sip_3_2_5mm` |
-| 4 | `through_hole` |
-| 5 | `ceramic_resonator` |
-| 6 | `4_mhz` |
-| 7 | `15_pf` |
-| 8 | `30_ohm_esr` |
-| 14 | `murata_electronics` |
-| 15 | `cstls4m00g53_b0` |
 
 
 
@@ -77,6 +63,26 @@ Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition. It use
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `sip_3_2_5mm` |
+| 4 | `through_hole` |
+| 5 | `ceramic_resonator` |
+| 6 | `4_mhz` |
+| 7 | `15_pf` |
+| 8 | `30_ohm_esr` |
+| 14 | `murata_electronics` |
+| 15 | `cstls4m00g53_b0` |
+
+</details>
 
 
 ## Files
@@ -125,4 +131,6 @@ Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition. It use
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

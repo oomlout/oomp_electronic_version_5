@@ -1,22 +1,32 @@
 # IC Sensor Hall Effect SOT_23_5
 
-`electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/sensor/hall_effect/sot_23_5/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC Sensor Hall Effect SOT_23_5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`2QBRT`** or the three words **ecology absorb leader**.
 
 
-![IC Sensor Hall Effect SOT_23_5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Sensor Hall Effect SOT_23_5 on the millimetre mat](data/display_render/mat.png) | ![IC Sensor Hall Effect SOT_23_5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm bounds; its 2.5 mm lead span differs from the Silicon Labs 2.75 mm nominal drawing. Identity is inferred from the catalogue ID. The source specifies a five-pin footprint, while the specific Silicon Labs data sheet and current product selector specify three pins; a separate Silicon Labs selector guide contradicts them with five pins. Not a verified mechanical model or footprint. 7211 is an illustrative family identifier, not an established production marking; the manufacturer specifies a manufacturing code. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,23 +37,10 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `sensor` |
-| 4 | `hall_effect` |
-| 5 | `sot_23_5` |
-| 14 | `silicon_labs` |
-| 15 | `si7211_b_00_iv` |
 
 
 
@@ -76,6 +73,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `sensor` |
+| 4 | `hall_effect` |
+| 5 | `sot_23_5` |
+| 14 | `silicon_labs` |
+| 15 | `si7211_b_00_iv` |
+
+</details>
 
 
 ## Files
@@ -136,4 +150,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

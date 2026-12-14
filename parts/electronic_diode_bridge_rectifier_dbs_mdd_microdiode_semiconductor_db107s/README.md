@@ -1,22 +1,32 @@
 # Diode DB107S DBS
 
-`electronic_diode_bridge_rectifier_dbs_mdd_microdiode_semiconductor_db107s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/dbs/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode DB107S DBS is an OOMP electronic diode definition. It uses the dbs package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`JOX0`** or the three words **asthma cheese detect**.
 
 
-![Diode DB107S DBS on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode DB107S DBS on the millimetre mat](data/display_render/mat.png) | ![Diode DB107S DBS studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based DBS body 8.15 x 6.35 x 2.6 mm, 9.95 mm terminal span and 5.1 mm pin pitch, chosen at drawing midpoints. Lead profiles, colour, markings and finish are illustrative; not manufacturing CAD. The catalogue 10 x 5 mm dimensions are placeholders and the footprint is unverified. MDD specifies the marking and depicts +, &#x2212; and AC symbols; print style and layout are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C5377.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_dbs_mdd_microdiode_semiconductor_db107s` |
 | Type | Diode |
 | Package / style | dbs |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `dbs` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `db107s` |
 
 
 
@@ -84,6 +83,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_dbs_mdd_microdiode_semiconductor_db107s)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `dbs` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `db107s` |
+
+</details>
 
 
 ## Files
@@ -136,4 +151,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

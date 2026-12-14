@@ -1,22 +1,32 @@
 # IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM
 
-`electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth/qfn_33_5_mm_x_5_mm/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM is an OOMP electronic ic definition. It uses the qfn 33 5 mm x 5 mm package or form factor. Its nominal drawing size is 5.0 &#x00D7; 5.0 mm. The definition includes 33 documented pins.
-
-
+Find this part by its short code **`6WQNQ`** or the three words **rain police post**.
 
 
-![IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Espressif ESP8285H16 identity is inferred from the catalogue ID. KiCad display has 32 perimeter contacts plus an exposed pad, 5 x 5 mm body and 0.85 mm height. Source drawing instead shows 33 perimeter contacts and a 2.1 mm centre box, and source height is 1.0 mm. Manufacturer package table gives 3.7 mm pad and 0.85 mm nominal height; its drawing image was not visually confirmed. Display is not a verified footprint or mechanical model. ESP8285 and H16 are fixed portions from Espressif change notice; variable week/year and lot codes are omitted. Typeface, layout, orientation and omitted logo are illustrative; notice illustration was not visually confirmed.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16` |
-| Type | Ic |
+| Type | IC |
 | Package / style | qfn 33 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 33 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `wifi_bluetooth` |
-| 5 | `qfn_33_5_mm_x_5_mm` |
-| 14 | `espressif` |
-| 15 | `esp8285h16` |
 
 
 
@@ -116,9 +113,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf)
+[Online datasheet or drawing](https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -126,6 +123,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `wifi_bluetooth` |
+| 5 | `qfn_33_5_mm_x_5_mm` |
+| 14 | `espressif` |
+| 15 | `esp8285h16` |
+
+</details>
 
 
 ## Files
@@ -178,4 +192,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

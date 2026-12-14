@@ -1,22 +1,32 @@
 # IC L78M05ABDT-TR TO 252 2 DPAK
 
-`electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/to_252_2_dpak/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC L78M05ABDT-TR TO 252 2 DPAK is an OOMP electronic ic definition. It uses the to 252 2 dpak package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`3UNAQ`** or the three words **glance phone produce**.
 
 
-![IC L78M05ABDT-TR TO 252 2 DPAK on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC L78M05ABDT-TR TO 252 2 DPAK on the millimetre mat](data/display_render/mat.png) | ![IC L78M05ABDT-TR TO 252 2 DPAK studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad TO-252-2 model has 9.9 x 6.5 x 2.32 mm overall bounds. The colourless source is assigned coating and metal roles by checked solid geometry, including a short central stub. Catalogue 10 x 5 mm dimensions are generic; manufacturer drawing variant and exact marking layout remain unverified. Not a verified mechanical model or footprint. L78M05AB is an illustrative partial identifier; exact package-top marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-252-2.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | STMicroelectronics |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | to 252 2 dpak |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_5_volt` |
-| 5 | `to_252_2_dpak` |
-| 14 | `stmicroelectronics` |
-| 15 | `l78m05abdt_tr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_5_volt` |
+| 5 | `to_252_2_dpak` |
+| 14 | `stmicroelectronics` |
+| 15 | `l78m05abdt_tr` |
+
+</details>
 
 
 ## Files
@@ -138,4 +153,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

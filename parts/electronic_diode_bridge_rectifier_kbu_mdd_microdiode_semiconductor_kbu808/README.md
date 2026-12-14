@@ -1,22 +1,32 @@
 # Diode KBU808 KBU
 
-`electronic_diode_bridge_rectifier_kbu_mdd_microdiode_semiconductor_kbu808`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbu/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode KBU808 KBU is an OOMP electronic diode definition. It uses the kbu package or form factor. Its nominal drawing size is 28.6 &#x00D7; 7.3 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`1I6FN`** or the three words **charge mountain spread**.
 
 
-![Diode KBU808 KBU on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode KBU808 KBU on the millimetre mat](data/display_render/mat.png) | ![Diode KBU808 KBU studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based KBU body 23.2 x 19.3 x 6.55 mm with 5.1 mm lead pitch and round leads. The slot, body feet, marking layout and finish are illustrative; not manufacturing CAD. Source catalogue dimensions differ from the drawing, and the selected Vishay footprint has not been verified for this part. MDD specifies the marking and depicts plus, minus and AC symbols; print style and layout are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C3087.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_kbu_mdd_microdiode_semiconductor_kbu808` |
 | Type | Diode |
 | Package / style | kbu |
 | Nominal size | 28.6 &#x00D7; 7.3 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `kbu` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `kbu808` |
 
 
 
@@ -102,6 +101,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_kbu_mdd_microdiode_semiconductor_kbu808)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `kbu` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `kbu808` |
+
+</details>
 
 
 ## Files
@@ -167,4 +182,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

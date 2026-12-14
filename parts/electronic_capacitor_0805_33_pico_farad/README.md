@@ -1,22 +1,32 @@
 # Capacitor 33 pF 0805
 
-`electronic_capacitor_0805_33_pico_farad`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Capacitor 33 pF 0805 is an OOMP electronic capacitor definition. It uses the 0805 package or form factor. Its listed length and width are 2.0 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`2VUKH`** or the three words **enemy inject elder**.
 
 
-![Capacitor 33 pF 0805 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 33 pF 0805 on the millimetre mat](data/display_render/mat.png) | ![Capacitor 33 pF 0805 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad 0805 package scaled to the nominal component height of 0.78 mm. Body colour and terminal finish are illustrative. KEMET C1003_C0G p. 2 explicitly specifies that TU packaging contains unmarked parts.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -58,16 +68,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Temperature coefficient | 0 &#x00B1;30 ppm/&#x00B0;C |
 | Tolerance | &#x00B1;5% |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `capacitor` |
-| 3 | `0805` |
-| 4 | `33_pico_farad` |
 
 
 
@@ -131,6 +131,20 @@ KEMET C1003_C0G, 2025-02-20. Pages 1&#x2013;2 define 0805, 330 = 33 pF, J &#x00B
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_0805_33_pico_farad)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `capacitor` |
+| 3 | `0805` |
+| 4 | `33_pico_farad` |
+
+</details>
 
 
 ## Files
@@ -202,4 +216,6 @@ KEMET C1003_C0G, 2025-02-20. Pages 1&#x2013;2 define 0805, 330 = 33 pF, J &#x00B
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

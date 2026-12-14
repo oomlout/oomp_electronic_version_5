@@ -1,8 +1,9 @@
 # Nexperia PRTR5V0U2F,115 dual-line ESD protection (XSON-6)
 
-`electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_886/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Nexperia PRTR5V0U2F,115 dual-line ESD protection (XSON-6) is an OOMP electronic diode definition. It uses the sot 886 package or form factor. Its listed length and width are 1.45 &#x00D7; 1.0 mm. The definition includes 6 documented pins.
+Find this part by its short code **`6YF4B`** or the three words **rather debate sell**.
+
 
 
 
@@ -33,18 +34,6 @@ Nexperia PRTR5V0U2F,115 dual-line ESD protection (XSON-6) is an OOMP electronic 
 | Length &#x00D7; width | 1.45 &#x00D7; 1.0 mm |
 | Documented pins | 6 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `tvs_array` |
-| 4 | `sot_886` |
-| 14 | `nexperia` |
-| 15 | `prtr5v0u2f_115` |
 
 
 
@@ -117,6 +106,22 @@ Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, 19 February 2009, 12 pages. Table 3 (p
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `tvs_array` |
+| 4 | `sot_886` |
+| 14 | `nexperia` |
+| 15 | `prtr5v0u2f_115` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -144,4 +149,6 @@ Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, 19 February 2009, 12 pages. Table 3 (p
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

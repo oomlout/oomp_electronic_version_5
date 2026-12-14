@@ -1,22 +1,32 @@
 # onsemi NCP1117ST50T3G fixed 5 V linear regulator
 
-`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_223_3/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-onsemi NCP1117ST50T3G fixed 5 V linear regulator is an OOMP electronic ic definition. It uses the sot 223 3 package or form factor. Its listed length and width are 6.5 &#x00D7; 3.5 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`4ICUN`** or the three words **inform property trophy**.
 
 
-![onsemi NCP1117ST50T3G fixed 5 V linear regulator on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![onsemi NCP1117ST50T3G fixed 5 V linear regulator on the millimetre mat](data/display_render/mat.png) | ![onsemi NCP1117ST50T3G fixed 5 V linear regulator studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Pin marker and appearance are illustrative; not a verified mechanical model or footprint. Marking text is documented; font, ink and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-223.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -42,7 +52,7 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | --- | --- |
 | Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 223 3 |
 | Length &#x00D7; width | 6.5 &#x00D7; 3.5 mm |
 | Documented pins | 3 |
@@ -59,19 +69,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Output voltage | 5.0 V nominal; 4.90 to 5.10 V under datasheet full-range test conditions |
 | Quiescent current | 6 mA typical, 10 mA maximum at 15 V input |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `linear_voltage_regulator_5_volt` |
-| 5 | `sot_223_3` |
-| 14 | `onsemi` |
-| 15 | `ncp1117st50t3g` |
 
 
 
@@ -132,6 +129,23 @@ NCP1117/D Rev. 31. Pages 1&#x2013;2 show the fixed-output pinout, the electrical
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_onsemi_ncp1117st50t3g)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `linear_voltage_regulator_5_volt` |
+| 5 | `sot_223_3` |
+| 14 | `onsemi` |
+| 15 | `ncp1117st50t3g` |
+
+</details>
 
 
 ## Files
@@ -198,4 +212,6 @@ NCP1117/D Rev. 31. Pages 1&#x2013;2 show the fixed-output pinout, the electrical
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

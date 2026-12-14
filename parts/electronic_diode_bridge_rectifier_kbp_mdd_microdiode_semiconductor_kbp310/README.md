@@ -1,8 +1,9 @@
 # Diode KBP310 KBP
 
-`electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbp/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode KBP310 KBP is an OOMP electronic diode definition. It uses the kbp package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`3ONRW`** or the three words **fury memory buddy**.
+
 
 
 ![Diode KBP310 KBP pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Diode KBP310 KBP is an OOMP electronic diode definition. It uses the kbp package
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310` |
 | Type | Diode |
 | Package / style | kbp |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `kbp` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `kbp310` |
 
 
 
@@ -73,6 +63,22 @@ Diode KBP310 KBP is an OOMP electronic diode definition. It uses the kbp package
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `kbp` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `kbp310` |
+
+</details>
 
 
 ## Files
@@ -121,4 +127,6 @@ Diode KBP310 KBP is an OOMP electronic diode definition. It uses the kbp package
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

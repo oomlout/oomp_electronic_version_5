@@ -1,12 +1,16 @@
 # Header housing 2.54 mm 2-position black (Harwin M20-1060200)
 
-`electronic_connector_header_2_54_mm_pitch_housing_2_pin_black_harwin_m20_1060200`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/housing/2_pin/black/harwin/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-Header housing 2.54 mm 2-position black (Harwin M20-1060200) is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 5.28 &#x00D7; 14.0 mm.
-
-
+Find this part by its short code **`4PYH4`** or the three words **jump wagon advance**.
 
 
+
+
+
+
+
+**This part has no PCB footprint.** Empty housing, contacts supplied separately. See [compatible components](#compatible-components) for quantities.
 
 
 Dimensioned envelope only: contact spring, crimp wings and housing cavities are not detailed. Not a PCB footprint or crimp-tool drawing.
@@ -18,26 +22,12 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Harwin |
 | OOMP ID | `electronic_connector_header_2_54_mm_pitch_housing_2_pin_black_harwin_m20_1060200` |
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 5.28 &#x00D7; 14.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `2_54_mm_pitch` |
-| 5 | `housing` |
-| 6 | `2_pin` |
-| 7 | `black` |
-| 14 | `harwin` |
-| 15 | `m20_1060200` |
 
 
 
@@ -128,6 +118,25 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_54_mm_pitch_housing_2_pin_black_harwin_m20_1060200)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_54_mm_pitch` |
+| 5 | `housing` |
+| 6 | `2_pin` |
+| 7 | `black` |
+| 14 | `harwin` |
+| 15 | `m20_1060200` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -172,4 +181,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

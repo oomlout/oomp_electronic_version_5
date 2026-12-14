@@ -1,8 +1,9 @@
 # Diode Tvs Array SOT-143
 
-`electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_143/nxp/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Diode Tvs Array SOT-143 is an OOMP electronic diode definition. It uses the sot 143 package or form factor. Its nominal drawing size is 3.0 &#x00D7; 1.3 mm. The definition includes 4 documented pins.
+Find this part by its short code **`6I9FS`** or the three words **plug crane disagree**.
+
 
 
 ![Diode Tvs Array SOT-143 pinout](data/working_svg_square_pins.svg)
@@ -21,18 +22,6 @@ Diode Tvs Array SOT-143 is an OOMP electronic diode definition. It uses the sot 
 | Nominal size | 3.0 &#x00D7; 1.3 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `tvs_array` |
-| 4 | `sot_143` |
-| 14 | `nxp` |
-| 15 | `prtr5v0u2x` |
 
 
 
@@ -75,6 +64,22 @@ Diode Tvs Array SOT-143 is an OOMP electronic diode definition. It uses the sot 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `tvs_array` |
+| 4 | `sot_143` |
+| 14 | `nxp` |
+| 15 | `prtr5v0u2x` |
+
+</details>
 
 
 ## Files
@@ -134,4 +139,6 @@ Diode Tvs Array SOT-143 is an OOMP electronic diode definition. It uses the sot 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC CD4052BM96 SOIC 16
 
-`electronic_ic_logic_dual_4_channel_analog_multiplexer_demultiplexer_soic_16_texas_instruments_cd4052bm96`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/dual_4_channel_analog_multiplexer_demultiplexer/soic_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC CD4052BM96 SOIC 16 is an OOMP electronic ic definition. It uses the soic 16 package or form factor. Its nominal drawing size is 9.9 &#x00D7; 3.9 mm.
-
-
+Find this part by its short code **`1XNRO`** or the three words **cover royal club**.
 
 
-![IC CD4052BM96 SOIC 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC CD4052BM96 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4052BM96 SOIC 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC-16 model selected from Texas Instruments D0016A package evidence. The catalogue omits package height and machine-solder footprint; Texas Instruments specifies 1.75 mm maximum height. This image is not a verified PCB footprint. Texas Instruments lists CD4052BM as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_dual_4_channel_analog_multiplexer_demultiplexer_soic_16_texas_instruments_cd4052bm96` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `dual_4_channel_analog_multiplexer_demultiplexer` |
-| 5 | `soic_16` |
-| 14 | `texas_instruments` |
-| 15 | `cd4052bm96` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_dual_4_channel_analog_multiplexer_demultiplexer_soic_16_texas_instruments_cd4052bm96)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `dual_4_channel_analog_multiplexer_demultiplexer` |
+| 5 | `soic_16` |
+| 14 | `texas_instruments` |
+| 15 | `cd4052bm96` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

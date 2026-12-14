@@ -1,22 +1,32 @@
 # Diode BAT54C SOT-23
 
-`electronic_diode_schottky_dual_common_cathode_sot_23_jiangsu_changjing_electronics_technology_co_ltd_bat54c`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky_dual_common_cathode/sot_23/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode BAT54C SOT-23 is an OOMP electronic diode definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 2.6 mm.
-
-
+Find this part by its short code **`2PNFQ`** or the three words **easily cheese pelican**.
 
 
-![Diode BAT54C SOT-23 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode BAT54C SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode BAT54C SOT-23 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm for display; the JSCJ family drawing permits 0.90&#x2013;1.15 mm height. The local JCST PDF is from a different manufacturer and does not verify JSCJ markings. Finish and fine details are illustrative; not a manufacturing model or footprint. KL3 is an illustrative JCST family code from a different manufacturer; the exact JSCJ marking is unverified. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Changjing Electronics Technology Co., Ltd. |
 | OOMP ID | `electronic_diode_schottky_dual_common_cathode_sot_23_jiangsu_changjing_electronics_technology_co_ltd_bat54c` |
 | Type | Diode |
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 2.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky_dual_common_cathode` |
-| 4 | `sot_23` |
-| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
-| 15 | `bat54c` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_dual_common_cathode_sot_23_jiangsu_changjing_electronics_technology_co_ltd_bat54c)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky_dual_common_cathode` |
+| 4 | `sot_23` |
+| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
+| 15 | `bat54c` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

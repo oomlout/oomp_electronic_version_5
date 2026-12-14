@@ -1,8 +1,9 @@
 # Buzzer HND-2319 THROUGH HOLE
 
-`electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2319`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/buzzer/through_hole/jiangsu_huaneng_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Buzzer HND-2319 THROUGH HOLE is an OOMP electronic buzzer definition. It uses the through hole package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`6T1D`** or the three words **age series genre**.
+
 
 
 ![Buzzer HND-2319 THROUGH HOLE pinout](data/working_svg_square_pins.svg)
@@ -15,22 +16,12 @@ Buzzer HND-2319 THROUGH HOLE is an OOMP electronic buzzer definition. It uses th
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Huaneng Elec |
 | OOMP ID | `electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2319` |
 | Type | Buzzer |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `buzzer` |
-| 3 | `through_hole` |
-| 14 | `jiangsu_huaneng_elec` |
-| 15 | `hnd_2319` |
 
 
 
@@ -72,6 +63,21 @@ Buzzer HND-2319 THROUGH HOLE is an OOMP electronic buzzer definition. It uses th
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2319)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `buzzer` |
+| 3 | `through_hole` |
+| 14 | `jiangsu_huaneng_elec` |
+| 15 | `hnd_2319` |
+
+</details>
 
 
 ## Files
@@ -153,4 +159,6 @@ Buzzer HND-2319 THROUGH HOLE is an OOMP electronic buzzer definition. It uses th
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

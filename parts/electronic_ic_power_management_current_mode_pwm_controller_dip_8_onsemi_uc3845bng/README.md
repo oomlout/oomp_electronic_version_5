@@ -1,22 +1,32 @@
 # IC UC3845BNG DIP 8
 
-`electronic_ic_power_management_current_mode_pwm_controller_dip_8_onsemi_uc3845bng`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/current_mode_pwm_controller/dip_8/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC UC3845BNG DIP 8 is an OOMP electronic ic definition. It uses the dip 8 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`30UGY`** or the three words **estate tube parrot**.
 
 
-![IC UC3845BNG DIP 8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC UC3845BNG DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC UC3845BNG DIP 8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP-8 model. Source lists 10 x 5 mm without width reference, height or footprint; onsemi case 626 lists body length 9.02&#x2013;10.16 mm. Total model height 6.98 mm includes projecting pins. Not a verified mechanical model or footprint. onsemi depicts UC3845BN as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-8_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_power_management_current_mode_pwm_controller_dip_8_onsemi_uc3845bng` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 8 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `current_mode_pwm_controller` |
-| 5 | `dip_8` |
-| 14 | `onsemi` |
-| 15 | `uc3845bng` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_current_mode_pwm_controller_dip_8_onsemi_uc3845bng)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `current_mode_pwm_controller` |
+| 5 | `dip_8` |
+| 14 | `onsemi` |
+| 15 | `uc3845bng` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

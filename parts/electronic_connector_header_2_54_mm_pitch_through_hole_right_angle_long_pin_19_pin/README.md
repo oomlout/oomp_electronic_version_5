@@ -1,22 +1,32 @@
 # Connector Header 2.54 mm pitch through hole right angle long pin 19 pin
 
-`electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_19_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/through_hole_right_angle_long_pin/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector Header 2.54 mm pitch through hole right angle long pin 19 pin is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 2.54 &#x00D7; 48.26 mm. The definition includes 19 documented pins.
-
-
+Find this part by its short code **`7SCAO`** or the three words **shy pear decorate**.
 
 
-![Connector Header 2.54 mm pitch through hole right angle long pin 19 pin on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector Header 2.54 mm pitch through hole right angle long pin 19 pin on the millimetre mat](data/display_render/mat.png) | ![Connector Header 2.54 mm pitch through hole right angle long pin 19 pin studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic 19-position right-angle header, 6 mm board tails and 3 mm mating posts. Black housing and silver-coloured contacts are illustrative; exact manufacturer and finish are unspecified. Display only. Unmarked generic illustration; production markings are unknown.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x19_P2.54mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -32,18 +42,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Nominal size | 2.54 &#x00D7; 48.26 mm |
 | Documented pins | 19 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `2_54_mm_pitch` |
-| 5 | `through_hole_right_angle_long_pin` |
-| 6 | `19_pin` |
 
 
 
@@ -107,6 +105,22 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_19_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_54_mm_pitch` |
+| 5 | `through_hole_right_angle_long_pin` |
+| 6 | `19_pin` |
+
+</details>
 
 
 ## Files
@@ -173,4 +187,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

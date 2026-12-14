@@ -1,22 +1,32 @@
 # Diode SF18 DO-41
 
-`electronic_diode_fast_recovery_do_41_mdd_microdiode_semiconductor_sf18`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/fast_recovery/do_41/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode SF18 DO-41 is an OOMP electronic diode definition. It uses the do 41 package or form factor. Its nominal drawing size is 5.2 &#x00D7; 2.7 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`67BNS`** or the three words **page town conduct**.
 
 
-![Diode SF18 DO-41 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode SF18 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode SF18 DO-41 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad DO-41 model has bent leads at 10.16 mm pitch; the manufacturer drawing shows straight leads at least 25.4 mm long. Display illustration only; not manufacturing CAD or a PCB footprint. The approximately 0.80 mm lead diameter exceeds the 0.64 mm drawing maximum by 0.16 mm. SF18 is an illustrative partial identifier from the MDD family marking; the MDD logo is omitted. Typeface, placement and stripe width are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_fast_recovery_do_41_mdd_microdiode_semiconductor_sf18` |
 | Type | Diode |
 | Package / style | do 41 |
 | Nominal size | 5.2 &#x00D7; 2.7 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `fast_recovery` |
-| 4 | `do_41` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `sf18` |
 
 
 
@@ -100,6 +99,22 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_fast_recovery_do_41_mdd_microdiode_semiconductor_sf18)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `fast_recovery` |
+| 4 | `do_41` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `sf18` |
+
+</details>
 
 
 ## Files
@@ -165,4 +180,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

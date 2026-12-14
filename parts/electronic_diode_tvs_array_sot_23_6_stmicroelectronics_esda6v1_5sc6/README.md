@@ -1,22 +1,32 @@
 # Diode ESDA6V1-5SC6 SOT-23-6
 
-`electronic_diode_tvs_array_sot_23_6_stmicroelectronics_esda6v1_5sc6`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_23_6/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode ESDA6V1-5SC6 SOT-23-6 is an OOMP electronic diode definition. It uses the sot 23 6 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`7Y9H7`** or the three words **slim forward time**.
 
 
-![Diode ESDA6V1-5SC6 SOT-23-6 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode ESDA6V1-5SC6 SOT-23-6 on the millimetre mat](data/display_render/mat.png) | ![Diode ESDA6V1-5SC6 SOT-23-6 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Display-only KiCad six-lead SOT-23-6 STEP, height scaled from 1.55 to 1.39 mm (body height 1.30 mm) to fit the ST SOT23-6L drawing. Body length 2.90, width 1.60, lead span 2.80 and pitch 0.95 mm match the drawing. Pin-1 dot and typography are illustrative. Existing catalogue KiCad footprint is incorrectly three-pad SOT-23 and needs separate correction; this model is not a PCB footprint. EC62 code is specified by ST; typeface, placement and pin-1 dot are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | STMicroelectronics |
 | OOMP ID | `electronic_diode_tvs_array_sot_23_6_stmicroelectronics_esda6v1_5sc6` |
 | Type | Diode |
 | Package / style | sot 23 6 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `tvs_array` |
-| 4 | `sot_23_6` |
-| 14 | `stmicroelectronics` |
-| 15 | `esda6v1_5sc6` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_array_sot_23_6_stmicroelectronics_esda6v1_5sc6)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `tvs_array` |
+| 4 | `sot_23_6` |
+| 14 | `stmicroelectronics` |
+| 15 | `esda6v1_5sc6` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

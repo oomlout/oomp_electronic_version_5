@@ -1,22 +1,32 @@
 # IC SN74ALVC164245DGGR TSSOP 48
 
-`electronic_ic_logic_16_bit_bus_transceiver_tri_state_tssop_48_texas_instruments_sn74alvc164245dggr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/tssop_48/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74ALVC164245DGGR TSSOP 48 is an OOMP electronic ic definition. It uses the tssop 48 package or form factor. Its nominal drawing size is 12.5 &#x00D7; 6.2 mm. The definition includes 48 documented pins.
-
-
+Find this part by its short code **`6914U`** or the three words **parent paper quantum**.
 
 
-![IC SN74ALVC164245DGGR TSSOP 48 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74ALVC164245DGGR TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC SN74ALVC164245DGGR TSSOP 48 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad TSSOP-48 model is 1.0 mm high; catalogue lists 1.1 mm and TI DGG0048A maximum is 1.2 mm. This is not a verified mechanical model. TI lists ALVC164245 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-48_6.1x12.5mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_16_bit_bus_transceiver_tri_state_tssop_48_texas_instruments_sn74alvc164245dggr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tssop 48 |
 | Nominal size | 12.5 &#x00D7; 6.2 mm |
 | Documented pins | 48 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `16_bit_bus_transceiver_tri_state` |
-| 5 | `tssop_48` |
-| 14 | `texas_instruments` |
-| 15 | `sn74alvc164245dggr` |
 
 
 
@@ -149,6 +147,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_bit_bus_transceiver_tri_state_tssop_48_texas_instruments_sn74alvc164245dggr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `16_bit_bus_transceiver_tri_state` |
+| 5 | `tssop_48` |
+| 14 | `texas_instruments` |
+| 15 | `sn74alvc164245dggr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -211,4 +226,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

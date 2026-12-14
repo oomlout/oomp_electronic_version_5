@@ -1,22 +1,32 @@
 # IC TC7S14FU,LF SOT 353 5
 
-`electronic_ic_logic_single_schmitt_trigger_inverter_sot_353_5_toshiba_tc7s14fu_lf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/single_schmitt_trigger_inverter/sot_353_5/toshiba/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC TC7S14FU,LF SOT 353 5 is an OOMP electronic ic definition. It uses the sot 353 5 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`8JL9T`** or the three words **sustain squeeze domain**.
 
 
-![IC TC7S14FU,LF SOT 353 5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC TC7S14FU,LF SOT 353 5 on the millimetre mat](data/display_render/mat.png) | ![IC TC7S14FU,LF SOT 353 5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOT-353 model vertically scaled from 1.1 to 0.9 mm, matching Toshiba listed height. Catalogue 10 x 5 mm conflicts with Toshiba 2.0 x 2.1 mm and omits height and footprint. Not a verified mechanical model or PCB footprint. Toshiba depicts EA in its marking illustration; exact production marking and variation are not established. Typeface, orientation and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | TOSHIBA |
 | OOMP ID | `electronic_ic_logic_single_schmitt_trigger_inverter_sot_353_5_toshiba_tc7s14fu_lf` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 353 5 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `single_schmitt_trigger_inverter` |
-| 5 | `sot_353_5` |
-| 14 | `toshiba` |
-| 15 | `tc7s14fu_lf` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_single_schmitt_trigger_inverter_sot_353_5_toshiba_tc7s14fu_lf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `single_schmitt_trigger_inverter` |
+| 5 | `sot_353_5` |
+| 14 | `toshiba` |
+| 15 | `tc7s14fu_lf` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

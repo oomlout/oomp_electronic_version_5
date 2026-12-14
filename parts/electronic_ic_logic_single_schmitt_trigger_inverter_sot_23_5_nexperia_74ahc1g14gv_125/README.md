@@ -1,22 +1,32 @@
 # IC 74AHC1G14GV,125 SOT 23 5
 
-`electronic_ic_logic_single_schmitt_trigger_inverter_sot_23_5_nexperia_74ahc1g14gv_125`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/single_schmitt_trigger_inverter/sot_23_5/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC 74AHC1G14GV,125 SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 5 documented pins.
-
-
+Find this part by its short code **`754E1`** or the three words **require glow document**.
 
 
-![IC 74AHC1G14GV,125 SOT 23 5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 74AHC1G14GV,125 SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC 74AHC1G14GV,125 SOT 23 5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad TSOT-23-5 model measures 0.95 mm high, within Nexperia SOT753 0.9&#x2013;1.1 mm range; catalogue lists 1.1 mm. Not a verified mechanical model. Nexperia lists A14 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Nexperia |
 | OOMP ID | `electronic_ic_logic_single_schmitt_trigger_inverter_sot_23_5_nexperia_74ahc1g14gv_125` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 5 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `single_schmitt_trigger_inverter` |
-| 5 | `sot_23_5` |
-| 14 | `nexperia` |
-| 15 | `74ahc1g14gv_125` |
 
 
 
@@ -104,6 +102,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_single_schmitt_trigger_inverter_sot_23_5_nexperia_74ahc1g14gv_125)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `single_schmitt_trigger_inverter` |
+| 5 | `sot_23_5` |
+| 14 | `nexperia` |
+| 15 | `74ahc1g14gv_125` |
+
+</details>
 
 
 ## Files
@@ -173,4 +188,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

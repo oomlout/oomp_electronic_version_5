@@ -1,8 +1,9 @@
 # Ferrite Bead 600 Ohm 500 Milliamp 0603
 
-`electronic_ferrite_bead_0603_600_ohm_500_milliamp`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ferrite_bead/0603/600_ohm/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
+Find this part by its short code **`DY15`** or the three words **antique hobby into**.
+
 
 
 ![Ferrite Bead 600 Ohm 500 Milliamp 0603 pinout](data/working_svg_square_pins.svg)
@@ -20,17 +21,6 @@ Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead defini
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ferrite_bead` |
-| 3 | `0603` |
-| 4 | `600_ohm` |
-| 5 | `500_milliamp` |
 
 
 
@@ -63,6 +53,21 @@ Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead defini
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ferrite_bead_0603_600_ohm_500_milliamp)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ferrite_bead` |
+| 3 | `0603` |
+| 4 | `600_ohm` |
+| 5 | `500_milliamp` |
+
+</details>
 
 
 ## Files
@@ -126,4 +131,6 @@ Ferrite Bead 600 Ohm 500 Milliamp 0603 is an OOMP electronic ferrite bead defini
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

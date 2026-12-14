@@ -1,8 +1,9 @@
 # Module ESP32-S2-WROVER WIFI
 
-`electronic_module_wifi_espressif_esp32_s2_wrover`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/module/wifi/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Module ESP32-S2-WROVER WIFI is an OOMP electronic module definition. It uses the wifi package or form factor. Its listed length and width are 31.0 &#x00D7; 18.0 mm. The definition includes 43 documented pins.
+Find this part by its short code **`19F7O`** or the three words **cake rate dignity**.
+
 
 
 
@@ -46,17 +47,6 @@ Module ESP32-S2-WROVER WIFI is an OOMP electronic module definition. It uses the
 | Supply voltage | 3.0&#x2013;3.6 V, 3.3 V typical |
 | Wireless | 2.4 GHz Wi-Fi |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `module` |
-| 3 | `wifi` |
-| 4 | `espressif` |
-| 5 | `esp32_s2_wrover` |
 
 
 
@@ -162,6 +152,21 @@ Espressif ESP32-S2-WROVER & WROVER-I datasheet v1.4: p. 3 identifies the PCB-ant
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_wifi_espressif_esp32_s2_wrover)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `module` |
+| 3 | `wifi` |
+| 4 | `espressif` |
+| 5 | `esp32_s2_wrover` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -203,4 +208,6 @@ Espressif ESP32-S2-WROVER & WROVER-I datasheet v1.4: p. 3 identifies the PCB-ant
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

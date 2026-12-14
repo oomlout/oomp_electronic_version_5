@@ -1,16 +1,22 @@
 # JST XH 2.5 mm 8-position white housing (XHP-8)
 
-`electronic_connector_jst_xh_2_5_mm_pitch_housing_8_pin_white_jst_xhp_8`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_xh/2_5_mm_pitch/housing/8_pin/white/jst/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-JST XH 2.5 mm 8-position white housing (XHP-8) is an OOMP electronic connector definition. It uses the jst xh package or form factor. Its nominal drawing size is 22.3 &#x00D7; 7.75 mm.
-
-
+Find this part by its short code **`9M2P`** or the three words **almost scale dizzy**.
 
 
-![JST XH 2.5 mm 8-position white housing (XHP-8) on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![JST XH 2.5 mm 8-position white housing (XHP-8) on the millimetre mat](data/display_render/mat.png) | ![JST XH 2.5 mm 8-position white housing (XHP-8) studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based XHP-8 housing reference with illustrative natural-white PA 6. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -18,6 +24,13 @@ Drawing-based XHP-8 housing reference with illustrative natural-white PA 6. Cavi
 
 Model credit: Existing drawing-based OOMP reference and display adapter. Project source; display-only geometry.
 
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+
+
+
+**This part has no PCB footprint.** Empty housing, contacts supplied separately. See [compatible components](#compatible-components) for quantities.
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
@@ -29,26 +42,12 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_housing_8_pin_white_jst_xhp_8` |
 | Type | Connector |
 | Package / style | jst xh |
 | Nominal size | 22.3 &#x00D7; 7.75 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_xh` |
-| 4 | `2_5_mm_pitch` |
-| 5 | `housing` |
-| 6 | `8_pin` |
-| 7 | `white` |
-| 14 | `jst` |
-| 15 | `xhp_8` |
 
 
 
@@ -138,6 +137,25 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_xh_2_5_mm_pitch_housing_8_pin_white_jst_xhp_8)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_xh` |
+| 4 | `2_5_mm_pitch` |
+| 5 | `housing` |
+| 6 | `8_pin` |
+| 7 | `white` |
+| 14 | `jst` |
+| 15 | `xhp_8` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -188,4 +206,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

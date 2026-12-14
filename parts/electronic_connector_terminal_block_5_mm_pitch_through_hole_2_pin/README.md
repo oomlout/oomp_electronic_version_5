@@ -1,22 +1,32 @@
 # Connector Terminal Block WJ127-5.0-02P-14-00A
 
-`electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Terminal Block WJ127-5.0-02P-14-00A is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`7O963`** or the three words **seven forget yellow**.
 
 
-![Connector Terminal Block WJ127-5.0-02P-14-00A on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector Terminal Block WJ127-5.0-02P-14-00A on the millimetre mat](data/display_render/mat.png) | ![Connector Terminal Block WJ127-5.0-02P-14-00A studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based green WJ127 terminal illustration: nominal 10 x 8.12 x 10.14 mm body, 5 mm pitch and 4.2 mm pin projection. Recesses, wire openings, screw slots, cages, green shade and finish are illustrative. Source width 5 mm differs from the drawing depth 8.12 mm; the selected KiCad Phoenix model is a different manufacturer and size. Display illustration only; not manufacturing CAD or a PCB footprint. Deliberately unmarked illustration; no logo or contact numbering is established by the drawing.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_kangnex_wj127_2p.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Ningbo Kangnex Elec |
 | OOMP ID | `electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin` |
 | Type | Connector |
 | Package / style | terminal block |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `terminal_block` |
-| 4 | `5_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `2_pin` |
 
 
 
@@ -93,6 +92,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `terminal_block` |
+| 4 | `5_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `2_pin` |
+
+</details>
 
 
 ## Files
@@ -159,4 +174,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

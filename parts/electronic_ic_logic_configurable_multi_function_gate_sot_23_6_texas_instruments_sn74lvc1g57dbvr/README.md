@@ -1,22 +1,32 @@
 # IC SN74LVC1G57DBVR SOT 23 6
 
-`electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/configurable_multi_function_gate/sot_23_6/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74LVC1G57DBVR SOT 23 6 is an OOMP electronic ic definition. It uses the sot 23 6 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm. The definition includes 6 documented pins.
-
-
+Find this part by its short code **`76SPF`** or the three words **return update tray**.
 
 
-![IC SN74LVC1G57DBVR SOT 23 6 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74LVC1G57DBVR SOT 23 6 on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVC1G57DBVR SOT 23 6 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative display-only KiCad SOT-23-6; original 1.55 mm model vertically scaled to the TI DBV0006A 1.45 mm maximum. Catalogue source omits manufacturer, footprint and height; TI is inferred from the exact orderable. Model is not a verified PCB or mechanical footprint. TI lists CA7R and CA7O as alternative package markings; CA7R is shown. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 6 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 | Documented pins | 6 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `configurable_multi_function_gate` |
-| 5 | `sot_23_6` |
-| 14 | `texas_instruments` |
-| 15 | `sn74lvc1g57dbvr` |
 
 
 
@@ -105,6 +102,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `configurable_multi_function_gate` |
+| 5 | `sot_23_6` |
+| 14 | `texas_instruments` |
+| 15 | `sn74lvc1g57dbvr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -156,4 +170,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

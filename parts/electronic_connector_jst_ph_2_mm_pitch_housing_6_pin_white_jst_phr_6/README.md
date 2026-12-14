@@ -1,16 +1,22 @@
 # JST PH 2 mm 6-position white housing (PHR-6)
 
-`electronic_connector_jst_ph_2_mm_pitch_housing_6_pin_white_jst_phr_6`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/housing/6_pin/white/jst/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
 
-JST PH 2 mm 6-position white housing (PHR-6) is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 13.8 &#x00D7; 6.85 mm.
-
-
+Find this part by its short code **`20US0`** or the three words **critic update area**.
 
 
-![JST PH 2 mm 6-position white housing (PHR-6) on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![JST PH 2 mm 6-position white housing (PHR-6) on the millimetre mat](data/display_render/mat.png) | ![JST PH 2 mm 6-position white housing (PHR-6) studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based PHR-6 housing reference with illustrative natural-white PA. Cavities, taper and retention geometry are simplified; not manufacturer CAD. Display only. Unmarked illustration; mould marks are not reproduced.
 
@@ -18,6 +24,13 @@ Drawing-based PHR-6 housing reference with illustrative natural-white PA. Caviti
 
 Model credit: Existing drawing-based OOMP reference and display adapter. Project source; display-only geometry.
 
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+
+
+
+**This part has no PCB footprint.** Empty housing, contacts supplied separately. See [compatible components](#compatible-components) for quantities.
 
 
 Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
@@ -29,26 +42,12 @@ Nominal drawing spans. See the manufacturer's drawing for feature dimensions and
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_housing_6_pin_white_jst_phr_6` |
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 13.8 &#x00D7; 6.85 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_ph` |
-| 4 | `2_mm_pitch` |
-| 5 | `housing` |
-| 6 | `6_pin` |
-| 7 | `white` |
-| 14 | `jst` |
-| 15 | `phr_6` |
 
 
 
@@ -138,6 +137,25 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_ph_2_mm_pitch_housing_6_pin_white_jst_phr_6)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_ph` |
+| 4 | `2_mm_pitch` |
+| 5 | `housing` |
+| 6 | `6_pin` |
+| 7 | `white` |
+| 14 | `jst` |
+| 15 | `phr_6` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -188,4 +206,6 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

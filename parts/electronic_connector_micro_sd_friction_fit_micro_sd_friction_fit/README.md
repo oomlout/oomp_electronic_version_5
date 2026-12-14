@@ -1,8 +1,9 @@
 # Connector Micro Sd Friction Fit Micro Sd Friction Fit
 
-`electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/micro_sd/friction_fit/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic connector definition. It uses the micro sd package or form factor. Its nominal drawing size is 15.0 &#x00D7; 11.0 mm. The definition includes 10 documented pins.
+Find this part by its short code **`1SX0W`** or the three words **comfort ridge blur**.
+
 
 
 ![Connector Micro Sd Friction Fit Micro Sd Friction Fit top view](data/working_svg_top.svg)
@@ -21,17 +22,6 @@ Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic conn
 | Nominal size | 15.0 &#x00D7; 11.0 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `micro_sd` |
-| 7 | `friction_fit` |
-| 15 | `micro_sd_friction_fit` |
 
 
 
@@ -80,6 +70,21 @@ Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic conn
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `micro_sd` |
+| 7 | `friction_fit` |
+| 15 | `micro_sd_friction_fit` |
+
+</details>
 
 
 ## Files
@@ -135,4 +140,6 @@ Connector Micro Sd Friction Fit Micro Sd Friction Fit is an OOMP electronic conn
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

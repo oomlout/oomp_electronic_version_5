@@ -1,22 +1,32 @@
 # Crystal 12 MHz 20 pF 3225 4-pin
 
-`electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf_80_ohm_esr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/3225/surface_mount/4_pin/12_mhz/20_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 12 MHz 20 pF 3225 4-pin is an OOMP electronic crystal definition. It uses the 3225 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 2.5 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`7I95P`** or the three words **scatter confirm knee**.
 
 
-![Crystal 12 MHz 20 pF 3225 4-pin on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Crystal 12 MHz 20 pF 3225 4-pin on the millimetre mat](data/display_render/mat.png) | ![Crystal 12 MHz 20 pF 3225 4-pin studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad 3225 metal-capped crystal is within family drawing tolerances; the KiCad underside omits the four separate pads. Gold-coloured perimeter, dark base and marking are illustrative; manufacturer logo and date code omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Frequency inscription, typography and placement are illustrative; exact marking unknown.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step)
 
 Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,26 +36,13 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf_80_ohm_esr` |
 | Type | Crystal |
 | Package / style | 3225 |
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `3225` |
-| 4 | `surface_mount` |
-| 5 | `4_pin` |
-| 6 | `12_mhz` |
-| 7 | `20_pf` |
-| 8 | `80_ohm_esr` |
 
 
 
@@ -104,6 +101,24 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf_80_ohm_esr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `3225` |
+| 4 | `surface_mount` |
+| 5 | `4_pin` |
+| 6 | `12_mhz` |
+| 7 | `20_pf` |
+| 8 | `80_ohm_esr` |
+
+</details>
 
 
 ## Files
@@ -173,4 +188,6 @@ Model credit: KiCad library contributors. CC-BY-SA-4.0 with KiCad library except
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Connector Terminal Block 17597
 
-`electronic_connector_terminal_block_5_mm_pitch_through_hole_22_pin_blue_4ucon_technology_17597`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/22_pin/blue/4ucon_technology/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Connector Terminal Block 17597 is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm. The definition includes 22 documented pins.
+Find this part by its short code **`3WVTU`** or the three words **gold genre media**.
+
 
 
 ![Connector Terminal Block 17597 top view](data/working_svg_top.svg)
@@ -15,27 +16,13 @@ Connector Terminal Block 17597 is an OOMP electronic connector definition. It us
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | 4UCON Technology |
 | OOMP ID | `electronic_connector_terminal_block_5_mm_pitch_through_hole_22_pin_blue_4ucon_technology_17597` |
 | Type | Connector |
 | Package / style | terminal block |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 | Documented pins | 22 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `terminal_block` |
-| 4 | `5_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `22_pin` |
-| 7 | `blue` |
-| 14 | `4ucon_technology` |
-| 15 | `17597` |
 
 
 
@@ -105,6 +92,25 @@ Connector Terminal Block 17597 is an OOMP electronic connector definition. It us
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_5_mm_pitch_through_hole_22_pin_blue_4ucon_technology_17597)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `terminal_block` |
+| 4 | `5_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `22_pin` |
+| 7 | `blue` |
+| 14 | `4ucon_technology` |
+| 15 | `17597` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -155,4 +161,6 @@ Connector Terminal Block 17597 is an OOMP electronic connector definition. It us
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

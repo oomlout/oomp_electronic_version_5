@@ -1,22 +1,32 @@
 # IC SP3223EEA-L/TR SSOP 20 208MIL
 
-`electronic_ic_interface_rs_232_transceiver_ssop_20_208mil_maxlinear_sp3223eea_l_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/rs_232_transceiver/ssop_20_208mil/maxlinear/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SP3223EEA-L/TR SSOP 20 208MIL is an OOMP electronic ic definition. It uses the ssop 20 208mil package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`70867`** or the three words **receive load turkey**.
 
 
-![IC SP3223EEA-L/TR SSOP 20 208MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SP3223EEA-L/TR SSOP 20 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SP3223EEA-L/TR SSOP 20 208MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 The KiCad SSOP-20 model has 7.8 x 7.2 x 2.1 mm source bounds; it is scaled vertically to 1.9 mm for display because MaxLinear specifies a 2.0 mm maximum. Source lists generic 10 x 5 mm without a dimension reference. Not a verified mechanical model or footprint. SP3223E is an illustrative family identifier; exact physical top marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-20_5.3x7.2mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MaxLinear |
 | OOMP ID | `electronic_ic_interface_rs_232_transceiver_ssop_20_208mil_maxlinear_sp3223eea_l_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | ssop 20 208mil |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `interface` |
-| 4 | `rs_232_transceiver` |
-| 5 | `ssop_20_208mil` |
-| 14 | `maxlinear` |
-| 15 | `sp3223eea_l_tr` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_ssop_20_208mil_maxlinear_sp3223eea_l_tr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `interface` |
+| 4 | `rs_232_transceiver` |
+| 5 | `ssop_20_208mil` |
+| 14 | `maxlinear` |
+| 15 | `sp3223eea_l_tr` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

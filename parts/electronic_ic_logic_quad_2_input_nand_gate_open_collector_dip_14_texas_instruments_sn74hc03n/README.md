@@ -1,22 +1,32 @@
 # IC SN74HC03N DIP 14
 
-`electronic_ic_logic_quad_2_input_nand_gate_open_collector_dip_14_texas_instruments_sn74hc03n`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_2_input_nand_gate_open_collector/dip_14/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74HC03N DIP 14 is an OOMP electronic ic definition. It uses the dip 14 package or form factor. Its nominal drawing size is 19.2 &#x00D7; 6.35 mm. The definition includes 14 documented pins.
-
-
+Find this part by its short code **`24V02`** or the three words **cute sauce quit**.
 
 
-![IC SN74HC03N DIP 14 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74HC03N DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC03N DIP 14 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP-14 model with moulded pin-one notch; total model height 6.98 mm includes projecting leads, while catalogue body height is 3.3 mm. Not a verified mechanical model. Texas Instruments lists SN74HC03N as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-14_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_quad_2_input_nand_gate_open_collector_dip_14_texas_instruments_sn74hc03n` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 14 |
 | Nominal size | 19.2 &#x00D7; 6.35 mm |
 | Documented pins | 14 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `quad_2_input_nand_gate_open_collector` |
-| 5 | `dip_14` |
-| 14 | `texas_instruments` |
-| 15 | `sn74hc03n` |
 
 
 
@@ -113,6 +111,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_quad_2_input_nand_gate_open_collector_dip_14_texas_instruments_sn74hc03n)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `quad_2_input_nand_gate_open_collector` |
+| 5 | `dip_14` |
+| 14 | `texas_instruments` |
+| 15 | `sn74hc03n` |
+
+</details>
 
 
 ## Files
@@ -195,4 +210,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

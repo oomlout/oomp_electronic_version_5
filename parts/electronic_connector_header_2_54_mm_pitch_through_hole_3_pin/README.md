@@ -1,8 +1,12 @@
 # Connector Header 2.54-1*3P&#x9488;
 
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
 
-Display render and reference-model instructions. Geometry limitations are described below.
 
+Find this part by its short code **`9QV05`** or the three words **what dry immense**.
+
+
+Check the source drawing before using this illustrative model for mechanical design.
 
 ## Summary
 
@@ -13,7 +17,9 @@ Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 m
 
 
 
-![Connector Header 2.54-1*3P&#x9488; on the millimetre mat](data/display_render/mat.png)
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector Header 2.54-1*3P&#x9488; on the millimetre mat](data/display_render/mat.png) | ![Connector Header 2.54-1*3P&#x9488; studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
@@ -119,4 +125,6 @@ Select the required strip length. For OOBB connectors, use the matching prepared
 
 <!-- /oomp-part-file-table -->
 
-Regenerate with `python -m kicad_agents.header_oobb_3d`. Renders are produced by `render_wire_catalogue.py` in the sibling OOBB electronic project. This page is generated from the header reference template.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to details](#details)
+
+Make All uses the [header reference template](../../source_file/template_jinja/header_reference/working.md.j2). See the [header model generator](../../kicad_agents/header_oobb_3d.py) for the reference geometry.

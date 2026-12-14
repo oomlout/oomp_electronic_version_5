@@ -1,22 +1,32 @@
 # Inductor SDFL2012Q1R0KTF 0805
 
-`electronic_inductor_0805_1_micro_henry`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/inductor/0805/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Inductor SDFL2012Q1R0KTF 0805 is an OOMP electronic inductor definition. It uses the 0805 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`6LH5N`** or the three words **poverty liar sight**.
 
 
-![Inductor SDFL2012Q1R0KTF 0805 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Inductor SDFL2012Q1R0KTF 0805 on the millimetre mat](data/display_render/mat.png) | ![Inductor SDFL2012Q1R0KTF 0805 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad 0805 inductor model is scaled vertically from 1.25 to 0.85 mm to match nominal drawing height; length and width are unchanged. Dark body and metal ends follow the family illustration; exact finish and any omitted marking are illustrative. This is a display model, not manufacturing CAD or a footprint. Deliberately unmarked illustration; the manufacturer drawing does not establish the production marking.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Inductor_SMD.3dshapes/L_0805_2012Metric.step)
 
 Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,22 +36,13 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Sunlord |
 | OOMP ID | `electronic_inductor_0805_1_micro_henry` |
 | Type | Inductor |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `inductor` |
-| 3 | `0805` |
-| 4 | `1_micro_henry` |
 
 
 
@@ -98,6 +99,20 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_inductor_0805_1_micro_henry)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `inductor` |
+| 3 | `0805` |
+| 4 | `1_micro_henry` |
+
+</details>
 
 
 ## Files
@@ -167,4 +182,6 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

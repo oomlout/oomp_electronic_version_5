@@ -1,22 +1,32 @@
 # Diode 1N4148W SOD-123
 
-`electronic_diode_switching_sod_123_st_semtech_1n4148w`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/switching/sod_123/st_semtech/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode 1N4148W SOD-123 is an OOMP electronic diode definition. It uses the sod 123 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4QMR4`** or the three words **just snow body**.
 
 
-![Diode 1N4148W SOD-123 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode 1N4148W SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4148W SOD-123 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall, with a cathode stripe on the pin-1 side. Its height exceeds the Semtech drawing maximum by 0.11 mm. The source 10 x 5 mm dimensions appear to be placeholders and no footprint is selected. Fine details are approximate; not manufacturing CAD. W1 is the code shown in the Semtech datasheet; typeface, placement and finish are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | ST(Semtech) |
 | OOMP ID | `electronic_diode_switching_sod_123_st_semtech_1n4148w` |
 | Type | Diode |
 | Package / style | sod 123 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `switching` |
-| 4 | `sod_123` |
-| 14 | `st_semtech` |
-| 15 | `1n4148w` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_switching_sod_123_st_semtech_1n4148w)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `switching` |
+| 4 | `sod_123` |
+| 14 | `st_semtech` |
+| 15 | `1n4148w` |
+
+</details>
 
 
 ## Files
@@ -147,4 +162,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

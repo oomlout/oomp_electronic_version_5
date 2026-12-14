@@ -1,22 +1,32 @@
 # LED Red Tint 0402
 
-`electronic_led_0402_red_tint`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0402/red/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Red Tint 0402 is an OOMP electronic led definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm.
-
-
+Find this part by its short code **`4M06F`** or the three words **involve industry win**.
 
 
-![LED Red Tint 0402 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Red Tint 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Red Tint 0402 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic 0402 red-emitting LED, unpowered with a tint lens. The neutral grey tint is illustrative; the actual tint hue and darkness are unspecified. The package shape and height are KiCad display geometry, not a measured manufacturer part. Internal die and bond wire are omitted. Pin 1 is the cathode, shown by the illustrative green bar on the underside. A green underside bar at pad 1 indicates the generic cathode. Image reused from an identical unmarked package and material setup.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_0402_1005Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,21 +37,10 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_0402_red_tint` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0402` |
-| 4 | `red` |
-| 5 | `tint` |
 
 
 
@@ -74,6 +73,21 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0402_red_tint)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0402` |
+| 4 | `red` |
+| 5 | `tint` |
+
+</details>
 
 
 ## Files
@@ -141,4 +155,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

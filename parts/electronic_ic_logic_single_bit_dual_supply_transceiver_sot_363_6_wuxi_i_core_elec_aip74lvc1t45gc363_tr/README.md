@@ -1,22 +1,32 @@
 # IC AiP74LVC1T45GC363.TR SOT 363 6
 
-`electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/single_bit_dual_supply_transceiver/sot_363_6/wuxi_i_core_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC AiP74LVC1T45GC363.TR SOT 363 6 is an OOMP electronic ic definition. It uses the sot 363 6 package or form factor. Its nominal drawing size is 2.0 &#x00D7; 1.25 mm. The definition includes 6 documented pins.
-
-
+Find this part by its short code **`7L6OY`** or the three words **second three olive**.
 
 
-![IC AiP74LVC1T45GC363.TR SOT 363 6 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC AiP74LVC1T45GC363.TR SOT 363 6 on the millimetre mat](data/display_render/mat.png) | ![IC AiP74LVC1T45GC363.TR SOT 363 6 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOT-363 model, 1.1 mm high; catalogue omits height and footprint. Manufacturer field absent; Wuxi I-CORE identity is inferred from ID and manufacturer ordering table. Not a verified mechanical model or PCB footprint. Wuxi lists CXXX for this orderable; C is an illustrative partial marking with variable characters omitted. Typeface, orientation and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 363 6 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 6 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `single_bit_dual_supply_transceiver` |
-| 5 | `sot_363_6` |
-| 14 | `wuxi_i_core_elec` |
-| 15 | `aip74lvc1t45gc363_tr` |
 
 
 
@@ -105,6 +102,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `single_bit_dual_supply_transceiver` |
+| 5 | `sot_363_6` |
+| 14 | `wuxi_i_core_elec` |
+| 15 | `aip74lvc1t45gc363_tr` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -158,4 +172,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

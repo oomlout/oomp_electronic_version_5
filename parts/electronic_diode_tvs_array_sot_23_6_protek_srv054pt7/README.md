@@ -1,8 +1,9 @@
 # Diode SRV05-4-P-T7 SOT-23-6
 
-`electronic_diode_tvs_array_sot_23_6_protek_srv054pt7`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_23_6/protek/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode SRV05-4-P-T7 SOT-23-6 is an OOMP electronic diode definition. It uses the sot 23 6 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
+Find this part by its short code **`9J12W`** or the three words **vintage prefer clay**.
+
 
 
 ![Diode SRV05-4-P-T7 SOT-23-6 pinout](data/working_svg_square_pins.svg)
@@ -20,18 +21,6 @@ Diode SRV05-4-P-T7 SOT-23-6 is an OOMP electronic diode definition. It uses the 
 | Package / style | sot 23 6 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `tvs_array` |
-| 4 | `sot_23_6` |
-| 14 | `protek` |
-| 15 | `srv054pt7` |
 
 
 
@@ -72,6 +61,22 @@ Diode SRV05-4-P-T7 SOT-23-6 is an OOMP electronic diode definition. It uses the 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_array_sot_23_6_protek_srv054pt7)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `tvs_array` |
+| 4 | `sot_23_6` |
+| 14 | `protek` |
+| 15 | `srv054pt7` |
+
+</details>
 
 
 ## Files
@@ -120,4 +125,6 @@ Diode SRV05-4-P-T7 SOT-23-6 is an OOMP electronic diode definition. It uses the 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,22 +1,32 @@
 # IC CD4518BE DIP 16
 
-`electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/dual_bcd_up_counter/dip_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC CD4518BE DIP 16 is an OOMP electronic ic definition. It uses the dip 16 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`47TFA`** or the three words **hire pizza satoshi**.
 
 
-![IC CD4518BE DIP 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC CD4518BE DIP 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4518BE DIP 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP-16 model; TI N0016E body is about 19.32 x 6.35 mm. Catalogue lists 10 x 5 mm with no width reference, height or footprint. Model bounds 7.874 x 19.177 x 6.98 mm include projecting pins. This is not a verified mechanical model. Texas Instruments lists CD4518BE as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-16_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 16 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `dual_bcd_up_counter` |
-| 5 | `dip_16` |
-| 14 | `texas_instruments` |
-| 15 | `cd4518be` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `dual_bcd_up_counter` |
+| 5 | `dip_16` |
+| 14 | `texas_instruments` |
+| 15 | `cd4518be` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

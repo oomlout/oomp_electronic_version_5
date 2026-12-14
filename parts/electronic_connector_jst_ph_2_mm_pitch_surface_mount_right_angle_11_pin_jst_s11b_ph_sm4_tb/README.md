@@ -1,8 +1,9 @@
 # Connector JST Ph S11B-PH-SM4-TB
 
-`electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_11_pin_jst_s11b_ph_sm4_tb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/surface_mount_right_angle/11_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector JST Ph S11B-PH-SM4-TB is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 2.54 &#x00D7; 27.94 mm. The definition includes 11 documented pins.
+Find this part by its short code **`17833`** or the three words **burst coin want**.
+
 
 
 ![Connector JST Ph S11B-PH-SM4-TB top view](data/working_svg_top.svg)
@@ -15,26 +16,13 @@ Connector JST Ph S11B-PH-SM4-TB is an OOMP electronic connector definition. It u
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_11_pin_jst_s11b_ph_sm4_tb` |
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 2.54 &#x00D7; 27.94 mm |
 | Documented pins | 11 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_ph` |
-| 4 | `2_mm_pitch` |
-| 5 | `surface_mount_right_angle` |
-| 6 | `11_pin` |
-| 14 | `jst` |
-| 15 | `s11b_ph_sm4_tb` |
 
 
 
@@ -99,6 +87,24 @@ Connector JST Ph S11B-PH-SM4-TB is an OOMP electronic connector definition. It u
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_11_pin_jst_s11b_ph_sm4_tb)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_ph` |
+| 4 | `2_mm_pitch` |
+| 5 | `surface_mount_right_angle` |
+| 6 | `11_pin` |
+| 14 | `jst` |
+| 15 | `s11b_ph_sm4_tb` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -159,4 +165,6 @@ Connector JST Ph S11B-PH-SM4-TB is an OOMP electronic connector definition. It u
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Resistor 1.4e+06 Ohm 0603
 
-`electronic_resistor_0603_1400000_ohm`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Resistor 1.4e+06 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its listed length and width are 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
+Find this part by its short code **`HKXN`** or the three words **arrive canyon web**.
+
 
 
 ![Resistor 1.4e+06 Ohm 0603 provisional KiCad model](data/intake_render/mat.png)
@@ -49,16 +50,6 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | Resistance tolerance | &#x00B1;1% |
 | Temperature coefficient | &#x00B1;100 ppm/&#x00B0;C |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `resistor` |
-| 3 | `0603` |
-| 4 | `1400000_ohm` |
 
 
 
@@ -117,6 +108,20 @@ YAGEO RC_L V.12 pp. 2&#x2013;5 and 7: order code, 0603 dimensions, 0.1 W, 1.4 M&
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0603_1400000_ohm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `resistor` |
+| 3 | `0603` |
+| 4 | `1400000_ohm` |
+
+</details>
 
 
 ## Files
@@ -190,4 +195,6 @@ YAGEO RC_L V.12 pp. 2&#x2013;5 and 7: order code, 0603 dimensions, 0.1 W, 1.4 M&
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

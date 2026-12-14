@@ -1,8 +1,9 @@
 # Connector Xh XH-6A
 
-`electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/xh/2_5_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Xh XH-6A is an OOMP electronic connector definition. It uses the xh package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`1Q1MV`** or the three words **club funny utility**.
+
 
 
 ![Connector Xh XH-6A top view](data/working_svg_top.svg)
@@ -15,23 +16,12 @@ Connector Xh XH-6A is an OOMP electronic connector definition. It uses the xh pa
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin` |
 | Type | Connector |
 | Package / style | xh |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `xh` |
-| 4 | `2_5_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `6_pin` |
 
 
 
@@ -73,6 +63,22 @@ Connector Xh XH-6A is an OOMP electronic connector definition. It uses the xh pa
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `xh` |
+| 4 | `2_5_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `6_pin` |
+
+</details>
 
 
 ## Files
@@ -124,4 +130,6 @@ Connector Xh XH-6A is an OOMP electronic connector definition. It uses the xh pa
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

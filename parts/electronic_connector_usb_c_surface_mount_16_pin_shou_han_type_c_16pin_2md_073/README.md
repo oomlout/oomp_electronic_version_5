@@ -1,8 +1,9 @@
 # Connector USB-C TYPE-C 16PIN 2MD(073)
 
-`electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/16_pin/shou_han/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition. It uses the usb c package or form factor. Its nominal drawing size is 8.94 &#x00D7; 7.35 mm. The definition includes 17 documented pins.
+Find this part by its short code **`5IAAJ`** or the three words **minor error total**.
+
 
 
 ![Connector USB-C TYPE-C 16PIN 2MD(073) top view](data/working_svg_top.svg)
@@ -15,25 +16,13 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | SHOU HAN |
 | OOMP ID | `electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073` |
 | Type | Connector |
 | Package / style | usb c |
 | Nominal size | 8.94 &#x00D7; 7.35 mm |
 | Documented pins | 17 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `usb_c` |
-| 4 | `surface_mount` |
-| 5 | `16_pin` |
-| 14 | `shou_han` |
-| 15 | `type_c_16pin_2md_073` |
 
 
 
@@ -106,6 +95,23 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `usb_c` |
+| 4 | `surface_mount` |
+| 5 | `16_pin` |
+| 14 | `shou_han` |
+| 15 | `type_c_16pin_2md_073` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -160,4 +166,6 @@ Connector USB-C TYPE-C 16PIN 2MD(073) is an OOMP electronic connector definition
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

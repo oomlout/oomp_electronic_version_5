@@ -1,22 +1,32 @@
 # Fuse SMD0402-004-12 0402
 
-`electronic_fuse_0402_resettable`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/0402/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Fuse SMD0402-004-12 0402 is an OOMP electronic fuse definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm. The definition includes 2 documented pins.
-
-
+Find this part by its short code **`66OML`** or the three words **ozone door kidney**.
 
 
-![Fuse SMD0402-004-12 0402 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse SMD0402-004-12 0402 on the millimetre mat](data/display_render/mat.png) | ![Fuse SMD0402-004-12 0402 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad 0402 fuse model with 1.00 x 0.52 x 0.35 mm bounds; the exact device height is not established. R+O source identity differs from another listing naming Hongjiacheng; their relationship is unverified. Dark body and metal ends are illustrative, and any marking is omitted. Display illustration only; not manufacturer CAD or a PCB footprint. Deliberately unmarked: exact production marking, material and colour are not established.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Fuse.3dshapes/Fuse_0402_1005Metric.step)
 
 Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,22 +36,13 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | R+O |
 | OOMP ID | `electronic_fuse_0402_resettable` |
 | Type | Fuse |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `0402` |
-| 4 | `resettable` |
 
 
 
@@ -90,6 +91,20 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_0402_resettable)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `0402` |
+| 4 | `resettable` |
+
+</details>
 
 
 ## Files
@@ -157,4 +172,6 @@ Model credit: 2020 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

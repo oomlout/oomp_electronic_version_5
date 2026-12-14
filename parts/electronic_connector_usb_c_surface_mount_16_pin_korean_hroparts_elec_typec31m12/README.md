@@ -1,22 +1,32 @@
 # Connector USB-C TYPE-C-31-M-12
 
-`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/16_pin/korean_hroparts_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector USB-C TYPE-C-31-M-12 is an OOMP electronic connector definition. It uses the usb c package or form factor. Its nominal drawing size is 8.94 &#x00D7; 7.35 mm. The definition includes 16 documented pins.
-
-
+Find this part by its short code **`1P1AF`** or the three words **clock owner wash**.
 
 
-![Connector USB-C TYPE-C-31-M-12 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector USB-C TYPE-C-31-M-12 on the millimetre mat](data/display_render/mat.png) | ![Connector USB-C TYPE-C-31-M-12 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based HRO USB-C receptacle with illustrative dark tongue and gold contact appearance. Shell apertures, stakes and internal details are simplified; not manufacturer CAD. Display only. Unmarked illustration; small shell marks are not reproduced.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_usb_c_hro.py)
 
 Model credit: OOMP drawing-based procedural reconstruction. Project source; display-only geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -32,19 +42,6 @@ Model credit: OOMP drawing-based procedural reconstruction. Project source; disp
 | Nominal size | 8.94 &#x00D7; 7.35 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `usb_c` |
-| 4 | `surface_mount` |
-| 5 | `16_pin` |
-| 14 | `korean_hroparts_elec` |
-| 15 | `typec31m12` |
 
 
 
@@ -115,6 +112,23 @@ Model credit: OOMP drawing-based procedural reconstruction. Project source; disp
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `usb_c` |
+| 4 | `surface_mount` |
+| 5 | `16_pin` |
+| 14 | `korean_hroparts_elec` |
+| 15 | `typec31m12` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -169,4 +183,6 @@ Model credit: OOMP drawing-based procedural reconstruction. Project source; disp
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

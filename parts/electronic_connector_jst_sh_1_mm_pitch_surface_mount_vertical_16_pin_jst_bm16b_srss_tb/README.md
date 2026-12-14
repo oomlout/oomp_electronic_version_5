@@ -1,8 +1,9 @@
 # Connector JST Sh BM16B-SRSS-TB
 
-`electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_sh/1_mm_pitch/surface_mount_vertical/16_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector JST Sh BM16B-SRSS-TB is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 18.0 &#x00D7; 2.9 mm. The definition includes 16 documented pins.
+Find this part by its short code **`5S29R`** or the three words **neglect winner spoon**.
+
 
 
 ![Connector JST Sh BM16B-SRSS-TB top view](data/working_svg_top.svg)
@@ -15,26 +16,13 @@ Connector JST Sh BM16B-SRSS-TB is an OOMP electronic connector definition. It us
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb` |
 | Type | Connector |
 | Package / style | jst sh |
 | Nominal size | 18.0 &#x00D7; 2.9 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_sh` |
-| 4 | `1_mm_pitch` |
-| 5 | `surface_mount_vertical` |
-| 6 | `16_pin` |
-| 14 | `jst` |
-| 15 | `bm16b_srss_tb` |
 
 
 
@@ -109,6 +97,24 @@ Supplier research part_number_manufacturer does not match the established compon
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_sh` |
+| 4 | `1_mm_pitch` |
+| 5 | `surface_mount_vertical` |
+| 6 | `16_pin` |
+| 14 | `jst` |
+| 15 | `bm16b_srss_tb` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -163,4 +169,6 @@ Supplier research part_number_manufacturer does not match the established compon
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

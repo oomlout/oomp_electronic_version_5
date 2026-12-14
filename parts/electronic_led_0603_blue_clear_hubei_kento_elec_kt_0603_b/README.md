@@ -1,8 +1,9 @@
 # LED KT-0603B 0603
 
-`electronic_led_0603_blue_clear_hubei_kento_elec_kt_0603_b`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0603/blue/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-LED KT-0603B 0603 is an OOMP electronic led definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
+Find this part by its short code **`8LEI1`** or the three words **sword census laptop**.
+
 
 
 ![LED KT-0603B 0603 pinout](data/working_svg_square_pins.svg)
@@ -15,25 +16,13 @@ LED KT-0603B 0603 is an OOMP electronic led definition. It uses the 0603 package
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Hubei KENTO Elec |
 | OOMP ID | `electronic_led_0603_blue_clear_hubei_kento_elec_kt_0603_b` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0603` |
-| 4 | `blue` |
-| 5 | `clear` |
-| 6 | `hubei_kento_elec` |
-| 7 | `kt_0603_b` |
 
 
 
@@ -90,6 +79,23 @@ LED KT-0603B 0603 is an OOMP electronic led definition. It uses the 0603 package
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0603_blue_clear_hubei_kento_elec_kt_0603_b)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0603` |
+| 4 | `blue` |
+| 5 | `clear` |
+| 6 | `hubei_kento_elec` |
+| 7 | `kt_0603_b` |
+
+</details>
 
 
 ## Files
@@ -155,4 +161,6 @@ LED KT-0603B 0603 is an OOMP electronic led definition. It uses the 0603 package
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

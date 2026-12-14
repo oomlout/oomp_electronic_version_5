@@ -1,22 +1,32 @@
 # LED Clear 0603
 
-`electronic_led_0603_clear`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Clear 0603 is an OOMP electronic led definition. It uses the 0603 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm.
-
-
+Find this part by its short code **`8SEWB`** or the three words **throw battle strategy**.
 
 
-![LED Clear 0603 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Clear 0603 on the millimetre mat](data/display_render/mat.png) | ![LED Clear 0603 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic 0603 emission colour unspecified LED, unpowered with a clear lens. The clear unpowered lens material is illustrative. The package shape and height are KiCad display geometry, not a measured manufacturer part. Internal die and bond wire are omitted. Pin 1 is the cathode, shown by the illustrative green bar on the underside. A green underside bar at pad 1 indicates the generic cathode. [LCSC example with a clear lens](https://www.lcsc.com/product-detail/C2286.html) (red-emitting example from a stock-ranked search recorded 2026-12-09; generic emission colours and construction vary).
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LED_SMD.3dshapes/LED_0603_1608Metric.step)
 
 Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,20 +37,10 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_0603_clear` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0603` |
-| 5 | `clear` |
 
 
 
@@ -73,6 +73,20 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0603_clear)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0603` |
+| 5 | `clear` |
+
+</details>
 
 
 ## Files
@@ -140,4 +154,6 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

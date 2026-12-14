@@ -1,22 +1,32 @@
 # Connector JST Sh BM13B-SRSS-TB
 
-`electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_13_pin_jst_bm13b_srss_tb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_sh/1_mm_pitch/surface_mount_vertical/13_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector JST Sh BM13B-SRSS-TB is an OOMP electronic connector definition. It uses the jst sh package or form factor. Its nominal drawing size is 15.0 &#x00D7; 2.9 mm. The definition includes 13 documented pins.
-
-
+Find this part by its short code **`3YVKX`** or the three words **grant roast evoke**.
 
 
-![Connector JST Sh BM13B-SRSS-TB on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector JST Sh BM13B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM13B-SRSS-TB studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad generic top-entry JST SH 13-position model with natural-ivory housing and tin-coloured contacts. Housing height and depth match the drawing; stand-off differs by 0.02 mm. Colours and fine mould details are illustrative. Unmarked illustration; production mould marks are not reproduced.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_BM13B-SRSS-TB_1x13-1MP_P1.00mm_Vertical.step)
 
 Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,26 +36,13 @@ Model credit: 2025 KiCad. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_13_pin_jst_bm13b_srss_tb` |
 | Type | Connector |
 | Package / style | jst sh |
 | Nominal size | 15.0 &#x00D7; 2.9 mm |
 | Documented pins | 13 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_sh` |
-| 4 | `1_mm_pitch` |
-| 5 | `surface_mount_vertical` |
-| 6 | `13_pin` |
-| 14 | `jst` |
-| 15 | `bm13b_srss_tb` |
 
 
 
@@ -117,6 +114,24 @@ Supplier research part_number_manufacturer does not match the established compon
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_13_pin_jst_bm13b_srss_tb)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_sh` |
+| 4 | `1_mm_pitch` |
+| 5 | `surface_mount_vertical` |
+| 6 | `13_pin` |
+| 14 | `jst` |
+| 15 | `bm13b_srss_tb` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -181,4 +196,6 @@ Supplier research part_number_manufacturer does not match the established compon
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

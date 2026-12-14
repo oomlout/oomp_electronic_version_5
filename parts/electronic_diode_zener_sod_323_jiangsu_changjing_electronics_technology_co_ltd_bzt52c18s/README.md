@@ -1,22 +1,32 @@
 # Diode BZT52C18S SOD-323
 
-`electronic_diode_zener_sod_323_jiangsu_changjing_electronics_technology_co_ltd_bzt52c18s`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/zener/sod_323/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode BZT52C18S SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4LF74`** or the three words **into canoe desk**.
 
 
-![Diode BZT52C18S SOD-323 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode BZT52C18S SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C18S SOD-323 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOD-323 display model is 2.5 x 1.25 x 1.11 mm overall with cathode stripe on the pin-1 side. Its dimensions have not been verified against the manufacturer drawing. Source 10 x 5 mm dimensions appear to be placeholders. Fine details are illustrative; not manufacturing CAD or a footprint. JSCJ family table specifies WL; typeface, placement and finish are illustrative. The local PDF is a different-manufacturer JCST example; the second entry has no local PDF.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Jiangsu Changjing Electronics Technology Co., Ltd. |
 | OOMP ID | `electronic_diode_zener_sod_323_jiangsu_changjing_electronics_technology_co_ltd_bzt52c18s` |
 | Type | Diode |
 | Package / style | sod 323 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `zener` |
-| 4 | `sod_323` |
-| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
-| 15 | `bzt52c18s` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_zener_sod_323_jiangsu_changjing_electronics_technology_co_ltd_bzt52c18s)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `zener` |
+| 4 | `sod_323` |
+| 14 | `jiangsu_changjing_electronics_technology_co_ltd` |
+| 15 | `bzt52c18s` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

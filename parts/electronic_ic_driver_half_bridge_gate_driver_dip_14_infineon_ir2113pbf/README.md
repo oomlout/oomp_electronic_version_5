@@ -1,22 +1,32 @@
 # IC IR2113PBF DIP 14
 
-`electronic_ic_driver_half_bridge_gate_driver_dip_14_infineon_ir2113pbf`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/half_bridge_gate_driver/dip_14/infineon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC IR2113PBF DIP 14 is an OOMP electronic ic definition. It uses the dip 14 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`9L432`** or the three words **volcano manual meat**.
 
 
-![IC IR2113PBF DIP 14 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC IR2113PBF DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC IR2113PBF DIP 14 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP-14 model; catalogue records 10 &#x00D7; 5 mm, with unspecified reference, no height or footprint, conflicting with approximately 19 mm length of this representative DIP-14 body. Model total 6.98 mm height includes projecting pins; this is not a verified mechanical model or PCB footprint. IR2113 is an illustrative family identifier; the manufacturer uses a generic placeholder and exact complete marking is unconfirmed. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-14_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Infineon Technologies |
 | OOMP ID | `electronic_ic_driver_half_bridge_gate_driver_dip_14_infineon_ir2113pbf` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 14 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `driver` |
-| 4 | `half_bridge_gate_driver` |
-| 5 | `dip_14` |
-| 14 | `infineon` |
-| 15 | `ir2113pbf` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_half_bridge_gate_driver_dip_14_infineon_ir2113pbf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `driver` |
+| 4 | `half_bridge_gate_driver` |
+| 5 | `dip_14` |
+| 14 | `infineon` |
+| 15 | `ir2113pbf` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

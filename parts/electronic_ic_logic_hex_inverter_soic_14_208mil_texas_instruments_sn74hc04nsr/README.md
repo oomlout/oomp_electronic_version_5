@@ -1,22 +1,32 @@
 # IC SN74HC04NSR SOIC 14 208MIL
 
-`electronic_ic_logic_hex_inverter_soic_14_208mil_texas_instruments_sn74hc04nsr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_inverter/soic_14_208mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC SN74HC04NSR SOIC 14 208MIL is an OOMP electronic ic definition. It uses the soic 14 208mil package or form factor. Its nominal drawing size is 6.2 &#x00D7; 5.3 mm. The definition includes 14 documented pins.
-
-
+Find this part by its short code **`8SLTQ`** or the three words **thumb cloud public**.
 
 
-![IC SN74HC04NSR SOIC 14 208MIL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74HC04NSR SOIC 14 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC04NSR SOIC 14 208MIL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative procedural SOP-14 model with 1.27 mm pitch and 10.3 x 5.3 mm nominal body from TI. Catalogue incorrectly specifies 6.2 x 5.3 mm SSOP and 0.65 mm pitch footprint. Lead profile and pin-one dot are approximate; not a verified mechanical model or footprint. TI lists HC04 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_ti_sop14.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Texas Instruments |
 | OOMP ID | `electronic_ic_logic_hex_inverter_soic_14_208mil_texas_instruments_sn74hc04nsr` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 14 208mil |
 | Nominal size | 6.2 &#x00D7; 5.3 mm |
 | Documented pins | 14 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `hex_inverter` |
-| 5 | `soic_14_208mil` |
-| 14 | `texas_instruments` |
-| 15 | `sn74hc04nsr` |
 
 
 
@@ -113,6 +111,23 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_hex_inverter_soic_14_208mil_texas_instruments_sn74hc04nsr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `hex_inverter` |
+| 5 | `soic_14_208mil` |
+| 14 | `texas_instruments` |
+| 15 | `sn74hc04nsr` |
+
+</details>
 
 
 ## Files
@@ -189,4 +204,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

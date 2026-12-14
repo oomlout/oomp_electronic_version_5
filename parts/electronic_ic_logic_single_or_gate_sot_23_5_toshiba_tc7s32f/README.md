@@ -1,22 +1,32 @@
 # IC TC7S32F SOT 23 5
 
-`electronic_ic_logic_single_or_gate_sot_23_5_toshiba_tc7s32f`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/single_or_gate/sot_23_5/toshiba/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC TC7S32F SOT 23 5 is an OOMP electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.6 mm.
-
-
+Find this part by its short code **`O0DK`** or the three words **baby satisfy balcony**.
 
 
-![IC TC7S32F SOT 23 5 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC TC7S32F SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC TC7S32F SOT 23 5 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative display-only KiCad SOT-23-5; original 1.55 mm model vertically scaled to the Toshiba listed 1.1 mm SOT-25 height. Catalogue source omits height. Model is not a verified PCB or mechanical footprint. Toshiba depicts E4 in its marking example and identifies 4 as the product name; the other character may vary. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | TOSHIBA |
 | OOMP ID | `electronic_ic_logic_single_or_gate_sot_23_5_toshiba_tc7s32f` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sot 23 5 |
 | Nominal size | 2.9 &#x00D7; 1.6 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `single_or_gate` |
-| 5 | `sot_23_5` |
-| 14 | `toshiba` |
-| 15 | `tc7s32f` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_single_or_gate_sot_23_5_toshiba_tc7s32f)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `single_or_gate` |
+| 5 | `sot_23_5` |
+| 14 | `toshiba` |
+| 15 | `tc7s32f` |
+
+</details>
 
 
 ## Files
@@ -145,4 +160,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

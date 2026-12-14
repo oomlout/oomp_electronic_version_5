@@ -1,22 +1,32 @@
 # Fuse 0451001.MRL 2410
 
-`electronic_fuse_2410_disposable_littelfuse_0451001_mrl`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/2410/disposable/littelfuse/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Fuse 0451001.MRL 2410 is an OOMP electronic fuse definition. It uses the 2410 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`9HLNW`** or the three words **veteran manual ankle**.
 
 
-![Fuse 0451001.MRL 2410 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Fuse 0451001.MRL 2410 on the millimetre mat](data/display_render/mat.png) | ![Fuse 0451001.MRL 2410 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based 451-series nominal 6.10 x 2.69 x 2.69 mm ceramic body with 1.45 mm end caps. The source dimensions 10 x 5 mm conflict with the drawing and the source has no KiCad footprint. LF 1A marking, layout, colour, cap finish and small edge rounding are illustrative. Display illustration only; not manufacturer CAD or a PCB footprint. Illustrative brand and 1 A marking; exact layout, ink and typeface are not established.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_littelfuse_451.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Littelfuse |
 | OOMP ID | `electronic_fuse_2410_disposable_littelfuse_0451001_mrl` |
 | Type | Fuse |
 | Package / style | 2410 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `fuse` |
-| 3 | `2410` |
-| 4 | `disposable` |
-| 14 | `littelfuse` |
-| 15 | `0451001_mrl` |
 
 
 
@@ -84,6 +83,22 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_2410_disposable_littelfuse_0451001_mrl)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `fuse` |
+| 3 | `2410` |
+| 4 | `disposable` |
+| 14 | `littelfuse` |
+| 15 | `0451001_mrl` |
+
+</details>
 
 
 ## Files
@@ -136,4 +151,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

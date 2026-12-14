@@ -1,22 +1,32 @@
 # IC SG3525ANG DIP 16
 
-`electronic_ic_power_management_pwm_controller_dip_16_onsemi_sg3525ang`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/pwm_controller/dip_16/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC SG3525ANG DIP 16 is an OOMP electronic ic definition. It uses the dip 16 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`1Q4LB`** or the three words **club sting shield**.
 
 
-![IC SG3525ANG DIP 16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SG3525ANG DIP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SG3525ANG DIP 16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Generic KiCad DIP-16 model has 19.177 mm overall length and 6.98 mm overall height including projecting pins. Source 10 x 5 mm dimensions are generic and conflict with onsemi body range 18.80-19.55 x 6.35-6.85 mm. The manufacturer drawing was text-extracted but not visually confirmed. Display only, not a verified footprint or mechanical model. SG3525AN is the fixed marking shown in the manufacturer diagram. Typeface, orientation and placement are illustrative; variable assembly, lot and date codes are omitted. The diagram has not been visually confirmed.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-16_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_ic_power_management_pwm_controller_dip_16_onsemi_sg3525ang` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 16 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_management` |
-| 4 | `pwm_controller` |
-| 5 | `dip_16` |
-| 14 | `onsemi` |
-| 15 | `sg3525ang` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_pwm_controller_dip_16_onsemi_sg3525ang)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_management` |
+| 4 | `pwm_controller` |
+| 5 | `dip_16` |
+| 14 | `onsemi` |
+| 15 | `sg3525ang` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

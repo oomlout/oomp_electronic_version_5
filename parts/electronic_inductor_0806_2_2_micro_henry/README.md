@@ -1,8 +1,9 @@
 # Inductor 2 2 Micro Henry 0806
 
-`electronic_inductor_0806_2_2_micro_henry`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/inductor/0806/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses the 0806 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`QRGS`** or the three words **basic hockey deposit**.
+
 
 
 ![Inductor 2 2 Micro Henry 0806 pinout](data/working_svg_square_pins.svg)
@@ -20,16 +21,6 @@ Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses
 | Package / style | 0806 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `inductor` |
-| 3 | `0806` |
-| 4 | `2_2_micro_henry` |
 
 
 
@@ -62,6 +53,20 @@ Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_inductor_0806_2_2_micro_henry)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `inductor` |
+| 3 | `0806` |
+| 4 | `2_2_micro_henry` |
+
+</details>
 
 
 ## Files
@@ -110,4 +115,6 @@ Inductor 2 2 Micro Henry 0806 is an OOMP electronic inductor definition. It uses
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

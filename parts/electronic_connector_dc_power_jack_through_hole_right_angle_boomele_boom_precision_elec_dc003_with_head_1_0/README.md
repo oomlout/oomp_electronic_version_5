@@ -1,8 +1,9 @@
 # Connector Dc Power Jack DC003With head 1.0
 
-`electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/dc_power_jack/through_hole/right_angle/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic connector definition. It uses the dc power jack package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`2YYDT`** or the three words **equip cause key**.
+
 
 
 ![Connector Dc Power Jack DC003With head 1.0 top view](data/working_svg_top.svg)
@@ -15,24 +16,12 @@ Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic connector defin
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0` |
 | Type | Connector |
 | Package / style | dc power jack |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `dc_power_jack` |
-| 4 | `through_hole` |
-| 5 | `right_angle` |
-| 14 | `boomele_boom_precision_elec` |
-| 15 | `dc003_with_head_1_0` |
 
 
 
@@ -74,6 +63,23 @@ Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic connector defin
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `dc_power_jack` |
+| 4 | `through_hole` |
+| 5 | `right_angle` |
+| 14 | `boomele_boom_precision_elec` |
+| 15 | `dc003_with_head_1_0` |
+
+</details>
 
 
 ## Files
@@ -125,4 +131,6 @@ Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic connector defin
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

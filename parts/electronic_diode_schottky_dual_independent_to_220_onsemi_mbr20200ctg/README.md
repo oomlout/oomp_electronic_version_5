@@ -1,8 +1,9 @@
 # Diode MBR20200CTG TO-220
 
-`electronic_diode_schottky_dual_independent_to_220_onsemi_mbr20200ctg`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky_dual_independent/to_220/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode MBR20200CTG TO-220 is an OOMP electronic diode definition. It uses the to 220 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`41JKQ`** or the three words **guide turn oven**.
+
 
 
 ![Diode MBR20200CTG TO-220 pinout](data/working_svg_square_pins.svg)
@@ -15,23 +16,12 @@ Diode MBR20200CTG TO-220 is an OOMP electronic diode definition. It uses the to 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_diode_schottky_dual_independent_to_220_onsemi_mbr20200ctg` |
 | Type | Diode |
 | Package / style | to 220 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky_dual_independent` |
-| 4 | `to_220` |
-| 14 | `onsemi` |
-| 15 | `mbr20200ctg` |
 
 
 
@@ -73,6 +63,22 @@ Diode MBR20200CTG TO-220 is an OOMP electronic diode definition. It uses the to 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_dual_independent_to_220_onsemi_mbr20200ctg)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky_dual_independent` |
+| 4 | `to_220` |
+| 14 | `onsemi` |
+| 15 | `mbr20200ctg` |
+
+</details>
 
 
 ## Files
@@ -121,4 +127,6 @@ Diode MBR20200CTG TO-220 is an OOMP electronic diode definition. It uses the to 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

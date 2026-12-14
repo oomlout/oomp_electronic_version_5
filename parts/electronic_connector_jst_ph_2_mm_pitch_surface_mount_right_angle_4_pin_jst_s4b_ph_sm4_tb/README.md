@@ -1,22 +1,32 @@
 # Connector JST Ph S4B-PH-SM4-TB
 
-`electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_4_pin_jst_s4b_ph_sm4_tb`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/surface_mount_right_angle/4_pin/jst/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector JST Ph S4B-PH-SM4-TB is an OOMP electronic connector definition. It uses the jst ph package or form factor. Its nominal drawing size is 2.54 &#x00D7; 10.16 mm. The definition includes 4 documented pins.
-
-
+Find this part by its short code **`8CIWC`** or the three words **sting nice best**.
 
 
-![Connector JST Ph S4B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Connector JST Ph S4B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Ph S4B-PH-SM4-TB studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Procedural JST PH 4-position side-entry SMT illustration with ivory housing and tin-coloured contacts. Overall size, pitch, reinforcement locations and circuit-one indication follow the drawing and KiCad footprint. Internal, terminal and latch details are illustrative. Moulded recess above circuit one on the mating face.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_jst_ph_sm4_side.py)
 
 Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,26 +36,13 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | JST |
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_4_pin_jst_s4b_ph_sm4_tb` |
 | Type | Connector |
 | Package / style | jst ph |
 | Nominal size | 2.54 &#x00D7; 10.16 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jst_ph` |
-| 4 | `2_mm_pitch` |
-| 5 | `surface_mount_right_angle` |
-| 6 | `4_pin` |
-| 14 | `jst` |
-| 15 | `s4b_ph_sm4_tb` |
 
 
 
@@ -101,6 +98,24 @@ Model credit: Procedural model generated in this repository. Project source; pro
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_4_pin_jst_s4b_ph_sm4_tb)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_ph` |
+| 4 | `2_mm_pitch` |
+| 5 | `surface_mount_right_angle` |
+| 6 | `4_pin` |
+| 14 | `jst` |
+| 15 | `s4b_ph_sm4_tb` |
+
+</details>
 
 
 ## Files
@@ -167,4 +182,6 @@ Model credit: Procedural model generated in this repository. Project source; pro
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

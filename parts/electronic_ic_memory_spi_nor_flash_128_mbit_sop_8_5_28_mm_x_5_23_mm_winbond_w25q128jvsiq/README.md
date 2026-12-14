@@ -1,22 +1,32 @@
 # IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM
 
-`electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/spi_nor_flash_128_mbit/sop_8_5_28_mm_x_5_23_mm/winbond/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM is an OOMP electronic ic definition. It uses the sop 8 5 28 mm x 5 23 mm package or form factor. Its nominal drawing size is 5.28 &#x00D7; 5.23 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`4D4N8`** or the three words **hurt tower carpet**.
 
 
-![IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM on the millimetre mat](data/display_render/mat.png) | ![IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOIC-8 model uses 5.3 x 5.3 mm body and 2.16 mm overall height; manufacturer specifies 5.28 mm nominal body and 1.75 to 2.16 mm overall height. Catalogue gives 5.28 x 5.23 mm without height or footprint. Package details remain illustrative; not a verified mechanical model or PCB footprint. Winbond lists 25Q128JVSQ as the package type marking. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Winbond Elec |
 | OOMP ID | `electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq` |
-| Type | Ic |
+| Type | IC |
 | Package / style | sop 8 5 28 mm x 5 23 mm |
 | Nominal size | 5.28 &#x00D7; 5.23 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `memory` |
-| 4 | `spi_nor_flash_128_mbit` |
-| 5 | `sop_8_5_28_mm_x_5_23_mm` |
-| 14 | `winbond` |
-| 15 | `w25q128jvsiq` |
 
 
 
@@ -108,6 +106,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `memory` |
+| 4 | `spi_nor_flash_128_mbit` |
+| 5 | `sop_8_5_28_mm_x_5_23_mm` |
+| 14 | `winbond` |
+| 15 | `w25q128jvsiq` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -159,4 +174,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

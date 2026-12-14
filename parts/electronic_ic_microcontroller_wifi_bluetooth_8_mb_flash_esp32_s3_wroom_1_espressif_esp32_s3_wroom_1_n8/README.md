@@ -1,22 +1,32 @@
 # WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB
 
-`electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth_8_mb_flash/esp32_s3_wroom_1/espressif/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB is an OOMP electronic ic definition. It uses the esp32 s3 wroom 1 package or form factor. Its nominal drawing size is 18.0 &#x00D7; 25.5 mm.
-
-
+Find this part by its short code **`IX6M`** or the three words **aspect sentence mystery**.
 
 
-![WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB on the millimetre mat](data/display_render/mat.png) | ![WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Display-only KiCad RF module with assigned dark PCB, gold contacts and metallic shield; antenna trace detail and shield printing are illustrative. Model and text are not a verified production image or mechanical model. Illustrative family label on shield; actual typography, placement, production marks, logos and certifications are not verified.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/RF_Module.3dshapes/ESP32-S3-WROOM-1.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Espressif |
 | OOMP ID | `electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8` |
-| Type | Ic |
+| Type | IC |
 | Package / style | esp32 s3 wroom 1 |
 | Nominal size | 18.0 &#x00D7; 25.5 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `wifi_bluetooth_8_mb_flash` |
-| 5 | `esp32_s3_wroom_1` |
-| 14 | `espressif` |
-| 15 | `esp32_s3_wroom_1_n8` |
 
 
 
@@ -84,9 +82,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.lcsc.com/datasheet/C2913198.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C2913198.html)
+[Online datasheet or drawing](https://www.lcsc.com/datasheet/C2913198.pdf) · [Product listing](https://www.lcsc.com/product-detail/C2913198.html)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -94,6 +92,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `wifi_bluetooth_8_mb_flash` |
+| 5 | `esp32_s3_wroom_1` |
+| 14 | `espressif` |
+| 15 | `esp32_s3_wroom_1_n8` |
+
+</details>
 
 
 ## Files
@@ -156,4 +171,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

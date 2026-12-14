@@ -1,8 +1,9 @@
 # Worldsemi WS2812B-Mini-V6 intelligent control RGB LED
 
-`electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3535/rgb/ws2812b/worldsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Worldsemi WS2812B-Mini-V6 intelligent control RGB LED is an OOMP electronic led definition. It uses the 3535 package or form factor. The definition includes 4 documented pins.
+Find this part by its short code **`3EXTR`** or the three words **fiscal combine trash**.
+
 
 
 ![Worldsemi WS2812B-Mini-V6 intelligent control RGB LED provisional KiCad model](data/intake_render/mat.png)
@@ -34,7 +35,7 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | --- | --- |
 | Manufacturer | Worldsemi |
 | OOMP ID | `electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6` |
-| Type | Led |
+| Type | LED |
 | Package / style | 3535 |
 | Documented pins | 4 |
 
@@ -48,19 +49,6 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | Quiescent current | 1 &#x00B5;A maximum at VDD = 5 V, RGB off |
 | Supply voltage absolute maximum table | +3.3 to +5.3 V |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `3535` |
-| 4 | `rgb` |
-| 5 | `ws2812b` |
-| 6 | `worldsemi` |
-| 7 | `ws2812b_mini_v6` |
 
 
 
@@ -123,6 +111,23 @@ Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3, 8 pages. Page 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `3535` |
+| 4 | `rgb` |
+| 5 | `ws2812b` |
+| 6 | `worldsemi` |
+| 7 | `ws2812b_mini_v6` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -173,4 +178,6 @@ Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3, 8 pages. Page 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

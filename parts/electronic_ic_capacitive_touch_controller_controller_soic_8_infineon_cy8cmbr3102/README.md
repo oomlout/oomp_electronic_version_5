@@ -1,22 +1,32 @@
 # IC Capacitive Touch Controller Controller SOIC_8
 
-`electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/capacitive_touch_controller/controller/soic_8/infineon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Capacitive Touch Controller Controller SOIC_8 is an OOMP electronic ic definition. It uses the soic 8 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.9 mm. The definition includes 8 documented pins.
-
-
+Find this part by its short code **`9066V`** or the three words **traffic dress whisper**.
 
 
-![IC Capacitive Touch Controller Controller SOIC_8 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Capacitive Touch Controller Controller SOIC_8 on the millimetre mat](data/display_render/mat.png) | ![IC Capacitive Touch Controller Controller SOIC_8 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad SOIC8 model scaled from 1.75 to 1.70 mm, within Infineon 1.549&#x2013;1.727 mm height range. Catalogue 1.75 mm exceeds that maximum. Manufacturer and MPN fields are absent; Infineon and CY8CMBR3102-SX1I are inferred representative identity, and the exact orderable is not established. Not a verified mechanical model or footprint. 3102 is an illustrative partial family identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102` |
-| Type | Ic |
+| Type | IC |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
 | Documented pins | 8 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `capacitive_touch_controller` |
-| 4 | `controller` |
-| 5 | `soic_8` |
-| 14 | `infineon` |
-| 15 | `cy8cmbr3102` |
 
 
 
@@ -92,6 +89,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `capacitive_touch_controller` |
+| 4 | `controller` |
+| 5 | `soic_8` |
+| 14 | `infineon` |
+| 15 | `cy8cmbr3102` |
+
+</details>
 
 
 ## Files
@@ -152,4 +166,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

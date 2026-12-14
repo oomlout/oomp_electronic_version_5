@@ -1,22 +1,32 @@
 # IC Logic Io Expander TSSOP_16
 
-`electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/io_expander/tssop_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Logic Io Expander TSSOP_16 is an OOMP electronic ic definition. It uses the tssop 16 package or form factor. Its nominal drawing size is 5.0 &#x00D7; 4.4 mm. The definition includes 16 documented pins.
-
-
+Find this part by its short code **`6WHAM`** or the three words **rail cluster pyramid**.
 
 
-![IC Logic Io Expander TSSOP_16 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Logic Io Expander TSSOP_16 on the millimetre mat](data/display_render/mat.png) | ![IC Logic Io Expander TSSOP_16 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 TI PCA9554PWR manufacturer example: the source ID names the part but source manufacturer and manufacturer part number fields are absent. Generic KiCad TSSOP-16 model measures 1.1 mm high; source lists 1.2 mm and TI PW0016A allows up to 1.2 mm. Texas Instruments lists PD554 as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw` |
-| Type | Ic |
+| Type | IC |
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `logic` |
-| 4 | `io_expander` |
-| 5 | `tssop_16` |
-| 14 | `texas_instruments` |
-| 15 | `pca9554pw` |
 
 
 
@@ -100,6 +97,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `logic` |
+| 4 | `io_expander` |
+| 5 | `tssop_16` |
+| 14 | `texas_instruments` |
+| 15 | `pca9554pw` |
+
+</details>
 
 
 ## Files
@@ -160,4 +174,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

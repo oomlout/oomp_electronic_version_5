@@ -1,8 +1,9 @@
 # Connector Header KH-2.54FH-1X3P-H8.5
 
-`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/through_hole/3_pin/socket/kinghelm/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 7.62 &#x00D7; 2.48 mm. The definition includes 3 documented pins.
+Find this part by its short code **`8C4O3`** or the three words **stick fence task**.
+
 
 
 ![Connector Header KH-2.54FH-1X3P-H8.5 top view](data/working_svg_top.svg)
@@ -15,27 +16,13 @@ Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition.
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Kinghelm |
 | OOMP ID | `electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5` |
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 7.62 &#x00D7; 2.48 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `2_54_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `3_pin` |
-| 7 | `socket` |
-| 14 | `kinghelm` |
-| 15 | `kh_2_54fh_1x3p_h8_5` |
 
 
 
@@ -91,6 +78,25 @@ Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition.
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_54_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `3_pin` |
+| 7 | `socket` |
+| 14 | `kinghelm` |
+| 15 | `kh_2_54fh_1x3p_h8_5` |
+
+</details>
 
 
 ## Files
@@ -154,4 +160,6 @@ Connector Header KH-2.54FH-1X3P-H8.5 is an OOMP electronic connector definition.
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

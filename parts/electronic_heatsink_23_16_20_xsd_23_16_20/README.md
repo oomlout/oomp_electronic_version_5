@@ -1,8 +1,9 @@
 # Heatsink 23X16X20mm 23 16 20
 
-`electronic_heatsink_23_16_20_xsd_23_16_20`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/heatsink/23_16_20/xsd/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Heatsink 23X16X20mm 23 16 20 is an OOMP electronic heatsink definition. It uses the 23 16 20 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`38JWK`** or the three words **fancy soda clap**.
+
 
 
 ![Heatsink 23X16X20mm 23 16 20 pinout](data/working_svg_square_pins.svg)
@@ -15,22 +16,12 @@ Heatsink 23X16X20mm 23 16 20 is an OOMP electronic heatsink definition. It uses 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | XSD |
 | OOMP ID | `electronic_heatsink_23_16_20_xsd_23_16_20` |
 | Type | Heatsink |
 | Package / style | 23 16 20 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `heatsink` |
-| 3 | `23_16_20` |
-| 14 | `xsd` |
-| 15 | `23_16_20` |
 
 
 
@@ -72,6 +63,21 @@ Heatsink 23X16X20mm 23 16 20 is an OOMP electronic heatsink definition. It uses 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_heatsink_23_16_20_xsd_23_16_20)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `heatsink` |
+| 3 | `23_16_20` |
+| 14 | `xsd` |
+| 15 | `23_16_20` |
+
+</details>
 
 
 ## Files
@@ -120,4 +126,6 @@ Heatsink 23X16X20mm 23 16 20 is an OOMP electronic heatsink definition. It uses 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

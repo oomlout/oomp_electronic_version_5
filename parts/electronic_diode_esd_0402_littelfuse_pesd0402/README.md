@@ -1,8 +1,9 @@
 # Diode PESD0402 0402
 
-`electronic_diode_esd_0402_littelfuse_pesd0402`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/esd/0402/littelfuse/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Diode PESD0402 0402 is an OOMP electronic diode definition. It uses the 0402 package or form factor. Its nominal drawing size is 1.0 &#x00D7; 0.5 mm. The definition includes 2 documented pins.
+Find this part by its short code **`8EBK6`** or the three words **strong south local**.
+
 
 
 ![Diode PESD0402 0402 pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Diode PESD0402 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Littelfuse |
 | OOMP ID | `electronic_diode_esd_0402_littelfuse_pesd0402` |
 | Type | Diode |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `esd` |
-| 4 | `0402` |
-| 14 | `littelfuse` |
-| 15 | `pesd0402` |
 
 
 
@@ -85,6 +75,22 @@ Supplier research manufacturer does not match the established component identity
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_esd_0402_littelfuse_pesd0402)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `esd` |
+| 4 | `0402` |
+| 14 | `littelfuse` |
+| 15 | `pesd0402` |
+
+</details>
 
 
 ## Files
@@ -145,4 +151,6 @@ Supplier research manufacturer does not match the established component identity
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

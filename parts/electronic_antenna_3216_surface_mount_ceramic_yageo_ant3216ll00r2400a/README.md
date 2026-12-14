@@ -1,8 +1,9 @@
 # Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216
 
-`electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/antenna/3216/surface_mount/ceramic/yageo/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216 is an OOMP electronic antenna definition. It uses the 3216 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 1.6 mm. The definition includes 2 documented pins.
+Find this part by its short code **`34DQE`** or the three words **exotic around network**.
+
 
 
 ![Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216 pinout](data/working_svg_square_pins.svg)
@@ -21,19 +22,6 @@ Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216 is an OOMP electronic
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `antenna` |
-| 3 | `3216` |
-| 4 | `surface_mount` |
-| 5 | `ceramic` |
-| 14 | `yageo` |
-| 15 | `ant3216ll00r2400a` |
 
 
 
@@ -74,6 +62,23 @@ Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216 is an OOMP electronic
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `antenna` |
+| 3 | `3216` |
+| 4 | `surface_mount` |
+| 5 | `ceramic` |
+| 14 | `yageo` |
+| 15 | `ant3216ll00r2400a` |
+
+</details>
 
 
 ## Files
@@ -155,4 +160,6 @@ Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216 is an OOMP electronic
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

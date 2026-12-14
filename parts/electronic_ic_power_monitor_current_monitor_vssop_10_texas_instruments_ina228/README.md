@@ -1,22 +1,32 @@
 # IC Power Monitor Current Monitor VSSOP_10
 
-`electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_monitor/current_monitor/vssop_10/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-IC Power Monitor Current Monitor VSSOP_10 is an OOMP electronic ic definition. It uses the vssop 10 package or form factor. Its nominal drawing size is 4.9 &#x00D7; 3.0 mm. The definition includes 10 documented pins.
-
-
+Find this part by its short code **`2MQDA`** or the three words **drop margin position**.
 
 
-![IC Power Monitor Current Monitor VSSOP_10 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Power Monitor Current Monitor VSSOP_10 on the millimetre mat](data/display_render/mat.png) | ![IC Power Monitor Current Monitor VSSOP_10 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad VSSOP-10 display has 3 x 3 mm body, 4.9 mm lead span, 1.1 mm overall height and 0.5 mm pitch. TI and INA228 are inferred from the catalogue ID and the exact orderable is unspecified. Source package drawing instead lists 4.9 mm body length, 6.2 mm span and 0.6 mm pitch. Not a verified mechanical model or footprint. TI specifies 228I for INA228AIDGSR; this is representative because the exact orderable is unspecified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228` |
-| Type | Ic |
+| Type | IC |
 | Package / style | vssop 10 |
 | Nominal size | 4.9 &#x00D7; 3.0 mm |
 | Documented pins | 10 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `power_monitor` |
-| 4 | `current_monitor` |
-| 5 | `vssop_10` |
-| 14 | `texas_instruments` |
-| 15 | `ina228` |
 
 
 
@@ -94,6 +91,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `power_monitor` |
+| 4 | `current_monitor` |
+| 5 | `vssop_10` |
+| 14 | `texas_instruments` |
+| 15 | `ina228` |
+
+</details>
 
 
 ## Files
@@ -146,4 +160,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

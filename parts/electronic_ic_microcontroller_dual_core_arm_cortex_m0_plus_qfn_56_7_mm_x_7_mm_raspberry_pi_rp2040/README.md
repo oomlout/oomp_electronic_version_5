@@ -1,22 +1,32 @@
 # IC RP2040 QFN 56 7 MM X 7 MM
 
-`electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/dual_core_arm_cortex_m0_plus/qfn_56_7_mm_x_7_mm/raspberry_pi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC RP2040 QFN 56 7 MM X 7 MM is an OOMP electronic ic definition. It uses the qfn 56 7 mm x 7 mm package or form factor. Its nominal drawing size is 7.0 &#x00D7; 7.0 mm. The definition includes 57 documented pins.
-
-
+Find this part by its short code **`7NG7J`** or the three words **series shoe trade**.
 
 
-![IC RP2040 QFN 56 7 MM X 7 MM on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC RP2040 QFN 56 7 MM X 7 MM on the millimetre mat](data/display_render/mat.png) | ![IC RP2040 QFN 56 7 MM X 7 MM studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad QFN-56 model has 7 x 7 x 0.9 mm overall bounds and 0.4 mm pitch. Raspberry Pi specifies a 7 x 7 mm reduced-pad QFN-56 with 0.9 mm maximum height and 3.0 to 3.2 mm exposed pad. Source does not select a footprint or specify height. Not a verified mechanical model or footprint. RP2040 is an illustrative identifier; actual package markings include a logo and production-specific details. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,25 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Raspberry Pi |
 | OOMP ID | `electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040` |
-| Type | Ic |
+| Type | IC |
 | Package / style | qfn 56 7 mm x 7 mm |
 | Nominal size | 7.0 &#x00D7; 7.0 mm |
 | Documented pins | 57 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `dual_core_arm_cortex_m0_plus` |
-| 5 | `qfn_56_7_mm_x_7_mm` |
-| 14 | `raspberry_pi` |
-| 15 | `rp2040` |
 
 
 
@@ -157,6 +155,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `dual_core_arm_cortex_m0_plus` |
+| 5 | `qfn_56_7_mm_x_7_mm` |
+| 14 | `raspberry_pi` |
+| 15 | `rp2040` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -210,4 +225,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

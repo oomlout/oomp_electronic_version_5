@@ -1,22 +1,32 @@
 # IC PC817X2NSZW DIP 4
 
-`electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/dip_4/sharp_microelectronics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-IC PC817X2NSZW DIP 4 is an OOMP electronic ic definition. It uses the dip 4 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`1G9W`** or the three words **absurd early case**.
 
 
-![IC PC817X2NSZW DIP 4 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC PC817X2NSZW DIP 4 on the millimetre mat](data/display_render/mat.png) | ![IC PC817X2NSZW DIP 4 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Illustrative KiCad DIP4 model has 6.98 mm total height including projecting pins and a generic end notch; actual PC817X2NSZW pin-one mark and geometry are unverified. Catalogue lists 10 x 5 mm with unspecified reference and no height or footprint; Sharp PC817 series body is approximately 6.5 x 4.58 x 3.5 mm. Not a verified mechanical model or PCB footprint. PC817 is an illustrative family identifier; the rank, manufacturer name and variable production codes are omitted. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-4_W7.62mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Sharp Microelectronics |
 | OOMP ID | `electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw` |
-| Type | Ic |
+| Type | IC |
 | Package / style | dip 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `optocoupler` |
-| 4 | `phototransistor_output_optocoupler` |
-| 5 | `dip_4` |
-| 14 | `sharp_microelectronics` |
-| 15 | `pc817x2nszw` |
 
 
 
@@ -85,6 +83,23 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `optocoupler` |
+| 4 | `phototransistor_output_optocoupler` |
+| 5 | `dip_4` |
+| 14 | `sharp_microelectronics` |
+| 15 | `pc817x2nszw` |
+
+</details>
 
 
 ## Files
@@ -137,4 +152,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

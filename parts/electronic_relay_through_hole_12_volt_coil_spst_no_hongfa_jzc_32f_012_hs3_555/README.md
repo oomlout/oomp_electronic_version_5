@@ -1,8 +1,9 @@
 # Relay JZC-32F/012-HS3(555) THROUGH HOLE
 
-`electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_32f_012_hs3_555`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Relay JZC-32F/012-HS3(555) THROUGH HOLE is an OOMP electronic relay definition. It uses the through hole package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`4MR5P`** or the three words **issue retire jacket**.
+
 
 
 ![Relay JZC-32F/012-HS3(555) THROUGH HOLE pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,12 @@ Relay JZC-32F/012-HS3(555) THROUGH HOLE is an OOMP electronic relay definition. 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | HF(Xiamen Hongfa Electroacoustic) |
 | OOMP ID | `electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_32f_012_hs3_555` |
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `relay` |
-| 3 | `through_hole` |
-| 4 | `12_volt_coil` |
-| 5 | `spst_no` |
-| 14 | `hongfa` |
-| 15 | `jzc_32f_012_hs3_555` |
 
 
 
@@ -74,6 +63,23 @@ Relay JZC-32F/012-HS3(555) THROUGH HOLE is an OOMP electronic relay definition. 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_32f_012_hs3_555)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `relay` |
+| 3 | `through_hole` |
+| 4 | `12_volt_coil` |
+| 5 | `spst_no` |
+| 14 | `hongfa` |
+| 15 | `jzc_32f_012_hs3_555` |
+
+</details>
 
 
 ## Files
@@ -122,4 +128,6 @@ Relay JZC-32F/012-HS3(555) THROUGH HOLE is an OOMP electronic relay definition. 
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

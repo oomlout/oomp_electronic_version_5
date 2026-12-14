@@ -1,22 +1,32 @@
 # IC Microcontroller STM32 LQFP_48
 
-`electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/stm32/lqfp_48/st/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-IC Microcontroller STM32 LQFP_48 is an OOMP electronic ic definition. It uses the lqfp 48 package or form factor. Its nominal drawing size is 9.7 &#x00D7; 9.7 mm. The definition includes 48 documented pins.
-
-
+Find this part by its short code **`25KMP`** or the three words **damp snow kitchen**.
 
 
-![IC Microcontroller STM32 LQFP_48 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Microcontroller STM32 LQFP_48 on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller STM32 LQFP_48 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad LQFP-48 model has a 7 x 7 mm body, 9 x 9 mm nominal lead span, 1.5 mm overall height and 0.5 mm pitch. ST and the family are inferred from the catalogue ID; Tx is a wildcard, not a confirmed exact orderable. The source lists 9.7 x 9.7 mm dimensions without a clear reference, which differs from the nominal lead span. Not a verified mechanical model or footprint. STM32F103C8 is an illustrative family identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,24 +37,11 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx` |
-| Type | Ic |
+| Type | IC |
 | Package / style | lqfp 48 |
 | Nominal size | 9.7 &#x00D7; 9.7 mm |
 | Documented pins | 48 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `ic` |
-| 3 | `microcontroller` |
-| 4 | `stm32` |
-| 5 | `lqfp_48` |
-| 14 | `st` |
-| 15 | `stm32f103c8tx` |
 
 
 
@@ -131,9 +128,9 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
+[Online datasheet or drawing](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -141,6 +138,23 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `stm32` |
+| 5 | `lqfp_48` |
+| 14 | `st` |
+| 15 | `stm32f103c8tx` |
+
+</details>
 
 
 ## Files
@@ -204,4 +218,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

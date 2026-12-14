@@ -1,22 +1,32 @@
 # Diode GBU808 GBU
 
-`electronic_diode_bridge_rectifier_gbu_mdd_microdiode_semiconductor_gbu808`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/gbu/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode GBU808 GBU is an OOMP electronic diode definition. It uses the gbu package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`4IBJN`** or the three words **inform jealous type**.
 
 
-![Diode GBU808 GBU on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode GBU808 GBU on the millimetre mat](data/display_render/mat.png) | ![Diode GBU808 GBU studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based GBU body 22 x 18.7 x 3.45 mm, 5.05 mm lead pitch and 17.8 mm lead length. Slot, lead shoulders, marking layout and finish are illustrative; not manufacturing CAD. Source 10 x 5 mm dimensions are placeholders and no machine footprint is selected. MDD specifies the marking and depicts plus, minus and AC symbols; print style and layout are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C3072.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_bridge_rectifier_gbu_mdd_microdiode_semiconductor_gbu808` |
 | Type | Diode |
 | Package / style | gbu |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `bridge_rectifier` |
-| 4 | `gbu` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `gbu808` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_bridge_rectifier_gbu_mdd_microdiode_semiconductor_gbu808)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `bridge_rectifier` |
+| 4 | `gbu` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `gbu808` |
+
+</details>
 
 
 ## Files
@@ -155,4 +170,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

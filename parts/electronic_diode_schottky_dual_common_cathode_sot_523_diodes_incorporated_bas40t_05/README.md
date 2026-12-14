@@ -1,8 +1,9 @@
 # Diode BAS40T-05 SOT-523
 
-`electronic_diode_schottky_dual_common_cathode_sot_523_diodes_incorporated_bas40t_05`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky_dual_common_cathode/sot_523/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
-Diode BAS40T-05 SOT-523 is an OOMP electronic diode definition. It uses the sot 523 package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 3 documented pins.
+Find this part by its short code **`54CZ6`** or the three words **lobster work quality**.
+
 
 
 ![Diode BAS40T-05 SOT-523 pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Diode BAS40T-05 SOT-523 is an OOMP electronic diode definition. It uses the sot 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Diodes Incorporated |
 | OOMP ID | `electronic_diode_schottky_dual_common_cathode_sot_523_diodes_incorporated_bas40t_05` |
 | Type | Diode |
 | Package / style | sot 523 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky_dual_common_cathode` |
-| 4 | `sot_523` |
-| 14 | `diodes_incorporated` |
-| 15 | `bas40t_05` |
 
 
 
@@ -88,6 +78,22 @@ Supplier research manufacturer does not match the established component identity
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_dual_common_cathode_sot_523_diodes_incorporated_bas40t_05)
 
 
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky_dual_common_cathode` |
+| 4 | `sot_523` |
+| 14 | `diodes_incorporated` |
+| 15 | `bas40t_05` |
+
+</details>
+
+
 ## Files
 
 <!-- oomp-part-file-table -->
@@ -136,4 +142,6 @@ Supplier research manufacturer does not match the established component identity
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

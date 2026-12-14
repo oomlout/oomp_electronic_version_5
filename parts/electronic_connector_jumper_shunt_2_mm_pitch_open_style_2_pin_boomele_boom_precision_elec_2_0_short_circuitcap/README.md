@@ -1,8 +1,9 @@
 # Connector Jumper Shunt 2.0 Short circuit cap
 
-`electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jumper_shunt/2_mm_pitch/open_style/2_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Jumper Shunt 2.0 Short circuit cap is an OOMP electronic connector definition. It uses the jumper shunt package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`27KMN`** or the three words **december cousin width**.
+
 
 
 ![Connector Jumper Shunt 2.0 Short circuit cap top view](data/working_svg_top.svg)
@@ -15,25 +16,12 @@ Connector Jumper Shunt 2.0 Short circuit cap is an OOMP electronic connector def
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap` |
 | Type | Connector |
 | Package / style | jumper shunt |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `jumper_shunt` |
-| 4 | `2_mm_pitch` |
-| 5 | `open_style` |
-| 6 | `2_pin` |
-| 14 | `boomele_boom_precision_elec` |
-| 15 | `2_0_short_circuitcap` |
 
 
 
@@ -75,6 +63,24 @@ Connector Jumper Shunt 2.0 Short circuit cap is an OOMP electronic connector def
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jumper_shunt` |
+| 4 | `2_mm_pitch` |
+| 5 | `open_style` |
+| 6 | `2_pin` |
+| 14 | `boomele_boom_precision_elec` |
+| 15 | `2_0_short_circuitcap` |
+
+</details>
 
 
 ## Files
@@ -126,4 +132,6 @@ Connector Jumper Shunt 2.0 Short circuit cap is an OOMP electronic connector def
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

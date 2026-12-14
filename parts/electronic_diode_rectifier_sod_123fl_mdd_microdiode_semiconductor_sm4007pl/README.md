@@ -1,22 +1,32 @@
 # Diode SM4007PL SOD-123FL
 
-`electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/rectifier/sod_123fl/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode SM4007PL SOD-123FL is an OOMP electronic diode definition. It uses the sod 123fl package or form factor. Its nominal drawing size is 2.75 &#x00D7; 1.8 mm.
-
-
+Find this part by its short code **`9UKV3`** or the three words **wise ill snake**.
 
 
-![Diode SM4007PL SOD-123FL on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode SM4007PL SOD-123FL on the millimetre mat](data/display_render/mat.png) | ![Diode SM4007PL SOD-123FL studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based SOD-123FL model using midpoint body 2.75 x 1.8 x 1.125 mm, overall lead span 3.725 mm and terminal width 1.0 mm. Marking layout, edge details and finish are illustrative; not manufacturing CAD. MDD specifies A7 and illustrates a cathode stripe; typeface and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C64898.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | MDD(Microdiode Semiconductor) |
 | OOMP ID | `electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl` |
 | Type | Diode |
 | Package / style | sod 123fl |
 | Nominal size | 2.75 &#x00D7; 1.8 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `rectifier` |
-| 4 | `sod_123fl` |
-| 14 | `mdd_microdiode_semiconductor` |
-| 15 | `sm4007pl` |
 
 
 
@@ -91,6 +90,22 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `rectifier` |
+| 4 | `sod_123fl` |
+| 14 | `mdd_microdiode_semiconductor` |
+| 15 | `sm4007pl` |
+
+</details>
 
 
 ## Files
@@ -148,4 +163,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

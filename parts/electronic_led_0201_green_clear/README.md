@@ -1,22 +1,32 @@
 # LED Green Clear 0201
 
-`electronic_led_0201_green_clear`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0201/green/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-LED Green Clear 0201 is an OOMP electronic led definition. It uses the 0201 package or form factor. Its nominal drawing size is 0.6 &#x00D7; 0.3 mm.
-
-
+Find this part by its short code **`2H76F`** or the three words **display again shuffle**.
 
 
-![LED Green Clear 0201 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED Green Clear 0201 on the millimetre mat](data/display_render/mat.png) | ![LED Green Clear 0201 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 Drawing-based 0.57 x 0.32 x 0.39 mm green-emitting LED, unpowered with clear planar lens with no top polarity marking, and a chamfered underside anode contact. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed top marking is shown; the underside anode terminal is chamfered.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C55613447.html)
 
 Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -27,21 +37,10 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 | Detail | Value |
 | --- | --- |
 | OOMP ID | `electronic_led_0201_green_clear` |
-| Type | Led |
+| Type | LED |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `led` |
-| 3 | `0201` |
-| 4 | `green` |
-| 5 | `clear` |
 
 
 
@@ -74,6 +73,21 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0201_green_clear)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `0201` |
+| 4 | `green` |
+| 5 | `clear` |
+
+</details>
 
 
 ## Files
@@ -141,4 +155,6 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

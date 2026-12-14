@@ -1,22 +1,32 @@
 # Diode BAV99,215 SOT-23
 
-`electronic_diode_switching_dual_series_sot_23_nexperia_bav99_215`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/switching_dual_series/sot_23/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode BAV99,215 SOT-23 is an OOMP electronic diode definition. It uses the sot 23 package or form factor. Its nominal drawing size is 2.9 &#x00D7; 1.3 mm. The definition includes 3 documented pins.
-
-
+Find this part by its short code **`75GL5`** or the three words **resemble fade exact**.
 
 
-![Diode BAV99,215 SOT-23 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode BAV99,215 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode BAV99,215 SOT-23 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOT-23 2.5 x 3.0 x 1.2 mm overall model is vertically scaled to 1.1 mm for display; the Nexperia sheet lists a nominal 1.0 mm body height. Finish and fine details are illustrative; not a manufacturing model or footprint. Nexperia specifies A7 followed by a variable manufacturing-site code, which is omitted. Typeface and placement are illustrative. Marking composited in linear light from shared path-traced material passes; indirect reflections are approximate.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,24 +36,13 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Nexperia |
 | OOMP ID | `electronic_diode_switching_dual_series_sot_23_nexperia_bav99_215` |
 | Type | Diode |
 | Package / style | sot 23 |
 | Nominal size | 2.9 &#x00D7; 1.3 mm |
 | Documented pins | 3 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `switching_dual_series` |
-| 4 | `sot_23` |
-| 14 | `nexperia` |
-| 15 | `bav99_215` |
 
 
 
@@ -101,6 +100,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_switching_dual_series_sot_23_nexperia_bav99_215)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `switching_dual_series` |
+| 4 | `sot_23` |
+| 14 | `nexperia` |
+| 15 | `bav99_215` |
+
+</details>
 
 
 ## Files
@@ -164,4 +179,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

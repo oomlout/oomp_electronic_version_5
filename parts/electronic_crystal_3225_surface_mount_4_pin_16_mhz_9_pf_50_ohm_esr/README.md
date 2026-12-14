@@ -1,8 +1,9 @@
 # Crystal 16 MHz 9 pF 3225 4-pin
 
-`electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/3225/surface_mount/4_pin/16_mhz/9_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Crystal 16 MHz 9 pF 3225 4-pin is an OOMP electronic crystal definition. It uses the 3225 package or form factor. Its nominal drawing size is 3.2 &#x00D7; 2.5 mm. The definition includes 4 documented pins.
+Find this part by its short code **`92IZV`** or the three words **trick pull usage**.
+
 
 
 ![Crystal 16 MHz 9 pF 3225 4-pin pinout](data/working_svg_square_pins.svg)
@@ -15,26 +16,13 @@ Crystal 16 MHz 9 pF 3225 4-pin is an OOMP electronic crystal definition. It uses
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | YXC Crystal Oscillators |
 | OOMP ID | `electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr` |
 | Type | Crystal |
 | Package / style | 3225 |
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 | Documented pins | 4 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `crystal` |
-| 3 | `3225` |
-| 4 | `surface_mount` |
-| 5 | `4_pin` |
-| 6 | `16_mhz` |
-| 7 | `9_pf` |
-| 8 | `50_ohm_esr` |
 
 
 
@@ -93,6 +81,24 @@ Crystal 16 MHz 9 pF 3225 4-pin is an OOMP electronic crystal definition. It uses
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `crystal` |
+| 3 | `3225` |
+| 4 | `surface_mount` |
+| 5 | `4_pin` |
+| 6 | `16_mhz` |
+| 7 | `9_pf` |
+| 8 | `50_ohm_esr` |
+
+</details>
 
 
 ## Files
@@ -158,4 +164,6 @@ Crystal 16 MHz 9 pF 3225 4-pin is an OOMP electronic crystal definition. It uses
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,9 @@
 # Connector Header 2.0-2*40PBend
 
-`electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Connector Header 2.0-2*40PBend is an OOMP electronic connector definition. It uses the header package or form factor. Its nominal drawing size is 203.2 &#x00D7; 2.48 mm.
+Find this part by its short code **`3IUQY`** or the three words **fog junk penalty**.
+
 
 
 ![Connector Header 2.0-2*40PBend top view](data/working_svg_top.svg)
@@ -15,23 +16,12 @@ Connector Header 2.0-2*40PBend is an OOMP electronic connector definition. It us
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | BOOMELE(Boom Precision Elec) |
 | OOMP ID | `electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin` |
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 203.2 &#x00D7; 2.48 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `header` |
-| 4 | `2_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `right_angle_dual_row_80_pin` |
 
 
 
@@ -73,6 +63,22 @@ Connector Header 2.0-2*40PBend is an OOMP electronic connector definition. It us
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `right_angle_dual_row_80_pin` |
+
+</details>
 
 
 ## Files
@@ -124,4 +130,6 @@ Connector Header 2.0-2*40PBend is an OOMP electronic connector definition. It us
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

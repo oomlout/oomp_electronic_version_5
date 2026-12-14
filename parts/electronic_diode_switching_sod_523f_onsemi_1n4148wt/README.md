@@ -1,8 +1,9 @@
 # Diode 1N4148WT SOD-523F
 
-`electronic_diode_switching_sod_523f_onsemi_1n4148wt`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/switching/sod_523f/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 523f package or form factor. Its nominal drawing size is 1.6 &#x00D7; 0.8 mm. The definition includes 2 documented pins.
+Find this part by its short code **`5LQ21`** or the three words **moon throw kangaroo**.
+
 
 
 ![Diode 1N4148WT SOD-523F pinout](data/working_svg_square_pins.svg)
@@ -15,24 +16,13 @@ Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | onsemi |
 | OOMP ID | `electronic_diode_switching_sod_523f_onsemi_1n4148wt` |
 | Type | Diode |
 | Package / style | sod 523f |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `switching` |
-| 4 | `sod_523f` |
-| 14 | `onsemi` |
-| 15 | `1n4148wt` |
 
 
 
@@ -80,9 +70,9 @@ Diode 1N4148WT SOD-523F is an OOMP electronic diode definition. It uses the sod 
 ## Datasheet
 
 
-[Manufacturer drawing](https://www.lcsc.com/datasheet/C232841.pdf) · [Manufacturer product page](https://www.lcsc.com/product-detail/C232841.html)
+[Online datasheet or drawing](https://www.lcsc.com/datasheet/C232841.pdf) · [Product listing](https://www.lcsc.com/product-detail/C232841.html)
 
-A local PDF has not been captured. The linked source is not an offline datasheet.
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -90,6 +80,22 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_switching_sod_523f_onsemi_1n4148wt)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `switching` |
+| 4 | `sod_523f` |
+| 14 | `onsemi` |
+| 15 | `1n4148wt` |
+
+</details>
 
 
 ## Files
@@ -140,4 +146,6 @@ A local PDF has not been captured. The linked source is not an offline datasheet
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

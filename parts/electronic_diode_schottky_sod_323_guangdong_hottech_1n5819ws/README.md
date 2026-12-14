@@ -1,22 +1,32 @@
 # Diode 1N5819WS SOD-323
 
-`electronic_diode_schottky_sod_323_guangdong_hottech_1n5819ws`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sod_323/guangdong_hottech/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
-Diode 1N5819WS SOD-323 is an OOMP electronic diode definition. It uses the sod 323 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
-
-
+Find this part by its short code **`38YU4`** or the three words **fashion cliff catalog**.
 
 
-![Diode 1N5819WS SOD-323 on the millimetre mat](data/display_render/mat.png)
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode 1N5819WS SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N5819WS SOD-323 studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
+
+<details>
+<summary>Model sources, markings and limitations</summary>
 
 KiCad SOD-323 display scaled to 2.5 x 1.25 x 0.9 mm overall; manufacturer drawing specifies 1.6&#x2013;1.8 x 1.2&#x2013;1.4 mm body and 2.25&#x2013;2.75 mm terminal span. Cathode stripe shown; unknown product text omitted. The catalogue 10 x 5 mm dimensions are placeholders. Terminal proportions, moulding and colour are illustrative; not manufacturing CAD. Cathode stripe follows the drawing; product text is unknown and omitted, not asserted absent.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step)
 
 Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -26,23 +36,12 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Guangdong Hottech |
 | OOMP ID | `electronic_diode_schottky_sod_323_guangdong_hottech_1n5819ws` |
 | Type | Diode |
 | Package / style | sod 323 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `sod_323` |
-| 14 | `guangdong_hottech` |
-| 15 | `1n5819ws` |
 
 
 
@@ -90,6 +89,22 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_sod_323_guangdong_hottech_1n5819ws)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `sod_323` |
+| 14 | `guangdong_hottech` |
+| 15 | `1n5819ws` |
+
+</details>
 
 
 ## Files
@@ -153,4 +168,6 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

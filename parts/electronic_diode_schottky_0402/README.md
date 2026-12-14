@@ -1,8 +1,9 @@
 # Diode Schottky 0402
 
-`electronic_diode_schottky_0402`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
-Diode Schottky 0402 is an OOMP electronic diode definition. It uses the 0402 package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm.
+Find this part by its short code **`45L11`** or the three words **heavy unit execute**.
+
 
 
 ![Diode Schottky 0402 pinout](data/working_svg_square_pins.svg)
@@ -20,16 +21,6 @@ Diode Schottky 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 | Package / style | 0402 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 
-
-
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `diode` |
-| 3 | `schottky` |
-| 4 | `0402` |
 
 
 
@@ -62,6 +53,20 @@ Diode Schottky 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_schottky_0402)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `diode` |
+| 3 | `schottky` |
+| 4 | `0402` |
+
+</details>
 
 
 ## Files
@@ -113,4 +118,6 @@ Diode Schottky 0402 is an OOMP electronic diode definition. It uses the 0402 pac
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).
