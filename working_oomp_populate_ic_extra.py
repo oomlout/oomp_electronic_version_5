@@ -1,6 +1,114 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    # Nexperia 74HC/HCT4066 Rev. 11 figs. 6 and 21: optional exposed
+    # land floats or connects to VCC; it is not an internally connected pin.
+    current = "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://assets.nexperia.com/documents/data-sheet/74HC_HCT4066.pdf"
+        part["oomp_datasheet_common_with"] = "electronic_ic_logic_quad_bilateral_analog_switch_soic_14_nexperia_74hc4066d_653"
+        part["dimensions_mm"] = {"length": 3.0, "width": 2.5, "height": 0.85}
+        part["dimension_reference"] = {"document": "Nexperia 74HC/HCT4066 Rev. 11", "pages": [3, 18], "notes": "SOT762-1 nominal dimensions; the exposed land may float or connect to VCC."}
+        part["package_drawing"] = {
+            "body": [2.5, 3.0], "overall": [2.5, 3.0], "pin_one": [-0.75, 1.2],
+            "pins": [["1", "top", -0.25, 1.3, 0.25, 0.4],
+                     *[[str(i + 2), "left", -1.05, 1 - i * 0.5, 0.4, 0.25] for i in range(5)],
+                     ["7", "bottom", -0.25, -1.3, 0.25, 0.4],
+                     ["8", "bottom", 0.25, -1.3, 0.25, 0.4],
+                     *[[str(i + 9), "right", 1.05, -1 + i * 0.5, 0.4, 0.25] for i in range(5)],
+                     ["14", "top", 0.25, 1.3, 0.25, 0.4]],
+        }
+        part["pins"] = {"pin_" + str(number): {"number": str(number), "name": name, "type": kind}
+                        for number, name, kind in [
+                            (1, "1Y", "signal"), (2, "1Z", "signal"), (3, "2Z", "signal"),
+                            (4, "2Y", "signal"), (5, "2E", "signal"), (6, "3E", "signal"),
+                            (7, "GND", "gnd"), (8, "3Y", "signal"), (9, "3Z", "signal"),
+                            (10, "4Z", "signal"), (11, "4Y", "signal"), (12, "4E", "signal"),
+                            (13, "1E", "signal"), (14, "VCC", "power")]}
+        part["kicad"] = {"symbol": "Analog_Switch:CD4066BE",
+                         "machine_solder": "Package_DFN_QFN:DHVQFN-14-1EP_2.5x3mm_P0.5mm_EP1x1.5mm",
+                         "hand_solder": "", "allow_project_fallback": False}
+        part["kicad_symbol_variant"] = "nexperia_74hc4066bq_optional_exposed_land"
+        part["kicad_symbol_metadata"] = {"Datasheet": part["datasheet_url"],
+            "Description": "Nexperia 74HC4066BQ quad analog switch, exposed land floats or connects to VCC"}
+
+    # MAX31856 Rev. 0 pp. 10, 27, 29: pin 2 is a bias *output*,
+    # despite its electrical type in the official KiCad master.
+    current = "electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://www.analog.com/media/en/technical-documentation/data-sheets/max31856.pdf"
+        part["kicad"] = {
+            "symbol": "Sensor_Temperature:MAX31856",
+            "machine_solder": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+            "hand_solder": "",
+            "allow_project_fallback": False,
+        }
+        part["kicad_pin_electrical_types"] = {"2": "output"}
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": part["datasheet_url"],
+            "Description": "Maxim MAX31856 thermocouple-to-digital converter, TSSOP-14",
+        }
+
+    # AD8691/AD8692/AD8694 Rev. F: fig. 4 pinout, fig. 36 RU-14
+    # outline and p. 14 exact AD8694ARUZ-REEL ordering row.
+    current = "electronic_ic_amplifier_operational_amplifier_quad_rail_to_rail_tssop_14_analog_devices_ad8694aruz_reel"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8691_8692_8694.pdf"
+        part["kicad"] = {
+            "symbol": "Amplifier_Operational:LM324",
+            "machine_solder": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+            "hand_solder": "",
+            "allow_project_fallback": False,
+        }
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": part["datasheet_url"],
+            "Description": "Analog Devices AD8694 quad rail-to-rail output operational amplifier, TSSOP-14",
+        }
+
+    # onsemi 74VHC04/D, pp. 1, 4-5: the device is pin/function compatible
+    # with 74HC04; its 948G TSSOP has a 4.4 x 5 mm body and 0.65 mm pitch.
+    current = "electronic_ic_logic_hex_inverter_tssop_14_onsemi_74vhc04mtcx"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://www.onsemi.com/download/data-sheet/pdf/74vhc04-d.pdf"
+        part["kicad"] = {
+            "symbol": "74xx:74HC04",
+            "machine_solder": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+            "hand_solder": "",
+            "allow_project_fallback": False,
+        }
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": part["datasheet_url"],
+            "Description": "onsemi 74VHC04 hex inverter, TSSOP-14",
+        }
+
+    # onsemi 948G TSSOP-14, with the individual connection diagrams checked
+    # against the selected symbol units; see MAKE_ALL_TERRA_CAD_EVIDENCE.md.
+    onsemi_tssop = {
+        "electronic_ic_logic_hex_schmitt_trigger_inverter_tssop_14_onsemi_74lcx14mtcx": ("74lcx14", "74xx:74HC14", "hex Schmitt-trigger inverter"),
+        "electronic_ic_logic_hex_schmitt_trigger_inverter_tssop_14_onsemi_74vhc14mtcx": ("74vhc14", "74xx:74HC14", "hex Schmitt-trigger inverter"),
+        "electronic_ic_logic_quad_2_input_or_gate_tssop_14_onsemi_74vhc32mtcx": ("74vhc32", "74xx:74LS32", "quad two-input OR gate"),
+        "electronic_ic_logic_quad_bus_buffer_tri_state_tssop_14_onsemi_74vhc125mtcx": ("74vhc125", "74xx:74LS125", "quad tri-state buffer with active-low enables"),
+    }
+    for current, (family, symbol, description) in onsemi_tssop.items():
+        if current not in extras_dict:
+            continue
+        part = extras_dict[current]
+        part["datasheet_url"] = f"https://www.onsemi.com/download/data-sheet/pdf/{family}-d.pdf"
+        part["kicad"] = {
+            "symbol": symbol,
+            "machine_solder": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+            "hand_solder": "",
+            "allow_project_fallback": False,
+        }
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": part["datasheet_url"],
+            "Description": f"onsemi {family.upper()} {description}, TSSOP-14",
+        }
+
     current = "electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8"
     if current in extras_dict:
         part = extras_dict[current]

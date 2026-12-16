@@ -134,8 +134,13 @@ def main(**kwargs):
     working_oomp_metadata.add_readable_metadata(extras)
 
 
+    import action_dedupe_datasheets
     if exact_part_id:
+        snapshots = action_dedupe_datasheets.pointer_snapshots([exact_part_id])
+        action_dedupe_datasheets.validate_pointer_snapshots(snapshots)
         write_extras(extras)
+        action_dedupe_datasheets.clear_local_owner_pointers([exact_part_id])
+        action_dedupe_datasheets.restore_pointer_snapshots(snapshots)
         return
 
     # write_extras rewrites each working.yaml from scratch, which drops the
@@ -144,10 +149,12 @@ def main(**kwargs):
     # were wiped and re-derive all of them from the PDFs on disk so newly
     # populated parts are folded in too.  This keeps the shared datasheet
     # location persistent between generations.
-    import action_dedupe_datasheets
-    common_with_snapshot = action_dedupe_datasheets.collect_common_with_keys()
+    common_with_snapshot = action_dedupe_datasheets.pointer_snapshots(
+        action_dedupe_datasheets.collect_common_with_keys())
     write_extras(extras)
-    action_dedupe_datasheets.restore_common_with_keys(common_with_snapshot, verbose=False)
+    action_dedupe_datasheets.clear_local_owner_pointers(
+        set(common_with_snapshot) | {owner for owner, _ in common_with_snapshot.values()})
+    action_dedupe_datasheets.restore_pointer_snapshots(common_with_snapshot, strict=False)
     action_dedupe_datasheets.deduplicate(dry_run=False, verbose=False)
 
 

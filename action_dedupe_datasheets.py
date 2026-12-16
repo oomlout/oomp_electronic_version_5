@@ -25,11 +25,87 @@ pointer; the next populate run folds them in.
 import argparse
 import hashlib
 import os
+import re
+
+import yaml
 
 
 PARTS_SOURCE_DIRECTORY = "parts_source"
 DATASHEET_FILENAME = "datasheet.pdf"
 COMMON_WITH_KEY = "oomp_datasheet_common_with"
+
+
+def valid_common_owner(folder, canonical):
+    """Accept only a direct, local owner with a real PDF and no indirection."""
+    if not all(re.fullmatch(r'electronic_[a-z0-9_]+', str(x)) for x in (folder, canonical)) or folder == canonical:
+        return False
+    root = os.path.realpath(PARTS_SOURCE_DIRECTORY)
+    owner = os.path.realpath(os.path.join(root, canonical))
+    if os.path.commonpath((root, owner)) != root:
+        return False
+    pdf = os.path.realpath(os.path.join(owner, DATASHEET_FILENAME))
+    if os.path.commonpath((root, pdf)) != root or not os.path.isfile(pdf):
+        return False
+    text = read_working_text(owner)
+    if text is None:
+        return False
+    record = yaml.safe_load(text) or {}
+    return isinstance(record, dict) and not record.get(COMMON_WITH_KEY)
+
+
+def pointer_snapshots(folders):
+    """Remember identity as well as pointer so changed parts do not inherit it."""
+    snapshots = {}
+    for folder in folders:
+        text = read_working_text(os.path.join(PARTS_SOURCE_DIRECTORY, folder))
+        if text is None:
+            continue
+        record = yaml.safe_load(text) or {}
+        if isinstance(record, dict) and record.get(COMMON_WITH_KEY):
+            identity = {key: record.get(key) for key in
+                        [*(f'taxonomy_{n}' for n in range(1, 16)), 'manufacturer', 'part_number_manufacturer']}
+            snapshots[folder] = (record[COMMON_WITH_KEY], identity)
+    return snapshots
+
+
+def restore_pointer_snapshots(snapshots, strict=True):
+    for folder, (owner, identity) in snapshots.items():
+        directory = os.path.join(PARTS_SOURCE_DIRECTORY, folder)
+        text = read_working_text(directory)
+        if text is None or os.path.isfile(os.path.join(directory, DATASHEET_FILENAME)):
+            continue
+        record = yaml.safe_load(text) or {}
+        if not isinstance(record, dict) or any(record.get(k) != v for k, v in identity.items()):
+            continue
+        existing = record.get(COMMON_WITH_KEY)
+        if existing and valid_common_owner(folder, existing):
+            continue
+        if not valid_common_owner(folder, owner):
+            if strict:
+                raise ValueError(f'Invalid datasheet owner for {folder}: {owner}')
+            # Retain the original evidence for unrelated broken records; the
+            # copy resolver rejects it and it remains visible for repair.
+            print(f'WARNING: Invalid datasheet owner for {folder}: {owner}')
+        write_working_text(directory, set_common_with_line(text, owner))
+
+
+def validate_pointer_snapshots(snapshots):
+    for folder, (owner, _) in snapshots.items():
+        directory = os.path.join(PARTS_SOURCE_DIRECTORY, folder)
+        if not os.path.isfile(os.path.join(directory, DATASHEET_FILENAME)) and not valid_common_owner(folder, owner):
+            raise ValueError(f'Invalid datasheet owner for {folder}: {owner}')
+
+
+def clear_local_owner_pointers(folders):
+    for folder in folders:
+        directory = os.path.join(PARTS_SOURCE_DIRECTORY, folder)
+        if not os.path.isfile(os.path.join(directory, DATASHEET_FILENAME)):
+            continue
+        text = read_working_text(directory)
+        if text is not None:
+            updated = set_common_with_line(text, None)
+            if updated != text:
+                write_working_text(directory, updated)
 
 
 def sha256_of_file(path):
@@ -153,6 +229,7 @@ def restore_common_with_keys(snapshot, verbose=True):
 
 def deduplicate(dry_run=False, verbose=True):
     duplicate_groups = find_duplicate_groups()
+    existing_references = collect_common_with_keys()
     member_count = sum(len(members) for members in duplicate_groups.values())
     if verbose or dry_run:
         print(
@@ -183,6 +260,8 @@ def deduplicate(dry_run=False, verbose=True):
         if canonical is None:
             continue
         canonical_directory = os.path.join(PARTS_SOURCE_DIRECTORY, canonical)
+        # Existing members without a local PDF must follow a retiring owner.
+        # Snapshot the direct references before removing any duplicate file.
         canonical_text = has_working[canonical]
         if canonical_text is not None and COMMON_WITH_KEY in canonical_text:
             # The keeper cannot point at another folder.
@@ -210,6 +289,14 @@ def deduplicate(dry_run=False, verbose=True):
                     annotated += 1
             if has_pdf[member]:
                 if not dry_run:
+                    for dependent, previous in existing_references.items():
+                        if previous != member or dependent == canonical:
+                            continue
+                        dependent_dir = os.path.join(PARTS_SOURCE_DIRECTORY, dependent)
+                        dependent_text = read_working_text(dependent_dir)
+                        if dependent_text is not None and not os.path.isfile(os.path.join(dependent_dir, DATASHEET_FILENAME)):
+                            write_working_text(dependent_dir, set_common_with_line(dependent_text, canonical))
+                            existing_references[dependent] = canonical
                     os.remove(datasheet_path)
                 removed += 1
                 bytes_saved += datasheet_size

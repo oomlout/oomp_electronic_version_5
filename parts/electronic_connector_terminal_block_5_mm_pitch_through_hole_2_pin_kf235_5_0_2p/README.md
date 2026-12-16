@@ -1,11 +1,13 @@
-# Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P
+# Connector Terminal Block KF235-5.0-2P
 
-`electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p`
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/2_pin/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP electronic connector definition. It uses the terminal block package or form factor. Its nominal drawing size is 10.0 &#x00D7; 5.0 mm. The definition includes 2 documented pins.
+Find this part by its short code **`3CS4O`** or the three words **field today brother**.
 
 
-![Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P top view](data/working_svg_top.svg)
+
+![Connector Terminal Block KF235-5.0-2P top view](data/working_svg_top.svg)
+
 
 
 
@@ -14,24 +16,14 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP e
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Cixi Kefa Electronic Co., Ltd |
 | OOMP ID | `electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p` |
 | Type | Connector |
 | Package / style | terminal block |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 11.5 &#x00D7; 12.7 mm |
 | Documented pins | 2 |
 
 
-## Classification
-
-| Level | Value |
-| --- | --- |
-| 1 | `electronic` |
-| 2 | `connector` |
-| 3 | `terminal_block` |
-| 4 | `5_mm_pitch` |
-| 5 | `through_hole` |
-| 6 | `2_pin` |
-| 15 | `kf235_5_0_2p` |
 
 
 
@@ -47,10 +39,18 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP e
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 15.6 mm |
+| Length | 11.5 mm |
+| Width | 12.7 mm |
 
 
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `KF235-5.0-2P` |
 
 
 
@@ -65,12 +65,35 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP e
 
 
 
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
 
 
 
 ## Used in projects
 
 [Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `terminal_block` |
+| 4 | `5_mm_pitch` |
+| 5 | `through_hole` |
+| 6 | `2_pin` |
+| 15 | `kf235_5_0_2p` |
+
+</details>
 
 
 ## Files
@@ -83,7 +106,7 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP e
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
 | **Top view**<br>Package seen from above. | <img src="data/working_svg_top_300.png" alt="Top view" width="160"> | [SVG](data/working_svg_top.svg) · [PNG](data/working_svg_top.png) · [Preview](data/working_svg_top_300.png) |
-| **Bottom view**<br>Package seen from below. | <img src="data/working_svg_bottom.svg" alt="Bottom view" width="160"> | [SVG](data/working_svg_bottom.svg) |
+| **Bottom view**<br>Package seen from below. | <img src="data/working_svg_bottom_300.png" alt="Bottom view" width="160"> | [SVG](data/working_svg_bottom.svg) · [PNG](data/working_svg_bottom.png) · [Preview](data/working_svg_bottom_300.png) |
 | **Side view**<br>Package profile. | <img src="data/working_svg_side_300.png" alt="Side view" width="160"> | [SVG](data/working_svg_side.svg) · [PNG](data/working_svg_side.png) · [Preview](data/working_svg_side_300.png) |
 | **Outline**<br>External shape of the part. | <img src="data/working_svg_outline_300.png" alt="Outline" width="160"> | [SVG](data/working_svg_outline.svg) · [PNG](data/working_svg_outline.png) · [Preview](data/working_svg_outline_300.png) |
 | **Dimensions**<br>Package outline with dimension arrows. | <img src="data/working_svg_dimensioned_300.png" alt="Dimensions" width="160"> | [SVG](data/working_svg_dimensioned.svg) · [PNG](data/working_svg_dimensioned.png) · [Preview](data/working_svg_dimensioned_300.png) |
@@ -98,11 +121,24 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP e
 | **Schematic with part ID**<br>Symbol labelled with the OOMP catalogue ID. | <img src="data/working_svg_schematic_part_id.png" alt="Schematic with part ID" width="160"> | [SVG](data/working_svg_schematic_part_id.svg) · [PNG](data/working_svg_schematic_part_id.png) |
 | **Schematic with MD5 alpha**<br>Symbol labelled with the short OOMP code. | <img src="data/working_svg_schematic_md5_6_alpha.png" alt="Schematic with MD5 alpha" width="160"> | [SVG](data/working_svg_schematic_md5_6_alpha.svg) · [PNG](data/working_svg_schematic_md5_6_alpha.png) |
 | **Schematic with BIP 39 words**<br>Symbol labelled with the three-word identifier. | <img src="data/working_svg_schematic_bip_39_3_word.png" alt="Schematic with BIP 39 words" width="160"> | [SVG](data/working_svg_schematic_bip_39_3_word.svg) · [PNG](data/working_svg_schematic_bip_39_3_word.png) |
+| **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p.kicad_mod) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -122,4 +158,6 @@ Connector Terminal Block 5 mm pitch through-hole 2 pin KF235 5 0 2P is an OOMP e
 
 ---
 
-This page is generated from the OOMP part definition by a Roboclick Jinja template. Edit the source taxonomy or template rather than this generated file.
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,8 +1,11 @@
 # Electronic / Switch / Tactile / Through Hole
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 2 parts in total.
 
+## Categories
+
+- [Omron](omron/README.md)
 
 ## Parts
 

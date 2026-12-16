@@ -93,6 +93,21 @@ def add_kicad_details(part):
             selections['machine_solder'] = package_footprints[diode_package]
             selections['hand_solder'] = package_footprints[diode_package]
 
+    if (part.get('taxonomy_14'), part.get('taxonomy_15')) == ('nexperia', 'pesd3v3l4ug'):
+        # PESDxL4UF/G/W Rev. 04, UG row of table 3 and figure 11.
+        explicit = part.get('kicad') or {}
+        if (explicit.get('symbol') == 'Power_Protection:PESD3V3L4UG'
+                and explicit.get('machine_solder') == 'Package_TO_SOT_SMD:SOT-353_SC-70-5'):
+            part.pop('kicad_review_blocked', None)
+        else:
+            part['kicad_review_blocked'] = 'PESD3V3L4UG requires the verified common-anode symbol and SOT353 pad order.'
+    elif (part.get('taxonomy_14'), part.get('taxonomy_15')) == ('nexperia', '74hc4066bq'):
+        if part.get('kicad_symbol_variant') == 'nexperia_74hc4066bq_optional_exposed_land':
+            part.pop('kicad_review_blocked', None)
+        else:
+            part['kicad_review_blocked'] = 'SOT762-1 is 2.5 x 3 mm with an exposed pad; verify all channel pins and pad connection against the manufacturer outline and datasheet.'
+    elif (part.get('taxonomy_14'), part.get('taxonomy_15')) == ('toshiba', 'df5a5_6lfu'):
+        part.pop('kicad_review_blocked', None)
     # Existing explicit family/populate-extra choices take precedence.
     selections.update(part.get('kicad', {}))
     part['kicad'] = selections

@@ -224,12 +224,64 @@ def cad_python():
             return str(candidate)
     return sys.executable
 
+_REVIEWED_LED_RENDERERS = {
+    'electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15': 'display_render_sk6805_ec15',
+    'electronic_led_2020_rgb_apa102_led_color_apa102_2020': 'display_render_apa102_2020',
+}
+
+
+def _reviewed_led_bundle(part_id, folder, adapter):
+    from kicad_agents.publish_reviewed_display import validate
+    queue = adapter + '_queue'
+    try:
+        validate(part_id, folder, queue)
+        return
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    folder.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='reviewed-led-', dir=folder.parent) as temporary:
+        staging = Path(temporary) / 'output'
+        staging.mkdir()
+        subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON', cad_python()), '-m',
+                        'kicad_agents.' + adapter, '--output', str(staging)],
+                       cwd=ROOT, check=True, timeout=1800)
+        validate(part_id, staging, queue)
+        # Keep the prior bundle available for rollback if any replacement fails.
+        folder.mkdir(parents=True, exist_ok=True)
+        names = ('render.png', 'preview.webp', 'manifest.json')
+        backup = Path(temporary) / 'backup'
+        backup.mkdir()
+        for name in names:
+            if (folder / name).exists():
+                shutil.copy2(folder / name, backup / name)
+        installed = []
+        try:
+            for name in names:
+                os.replace(staging / name, folder / name)
+                installed.append(name)
+            validate(part_id, folder, queue)
+        except Exception:
+            for name in reversed(installed):
+                if (backup / name).exists():
+                    os.replace(backup / name, folder / name)
+                else:
+                    (folder / name).unlink(missing_ok=True)
+            raise
+
+
 def run(part, report, directory):
     directory=Path(directory).resolve(); data=directory/'data'
     detailed_recipe=ROOT/'source_file/display_render/recipes.json'
     recipes=json.loads(detailed_recipe.read_text(encoding='utf-8')) if detailed_recipe.is_file() else {}
     if directory.name in recipes:
         recipe=recipes[directory.name]
+        if directory.name in _REVIEWED_LED_RENDERERS:
+            _reviewed_led_bundle(directory.name, data/'display_render', _REVIEWED_LED_RENDERERS[directory.name])
+            from working_oomp_populate_display_render import apply_extras
+            apply_extras({directory.name: part})
+            if not part.get('display_render'):
+                raise ValueError('Detailed render did not pass provenance verification')
+            return {'status':'detailed','image':'data/display_render/render.png'}
         module='kicad_agents.display_render_radial' if recipe.get('family')=='radial_aluminum_capacitor' else 'kicad_agents.display_render'
         subprocess.run([os.environ.get('OOMP_DETAILED_RENDER_PYTHON',cad_python()),'-m',module,directory.name],cwd=ROOT,check=True,timeout=1800)
         from working_oomp_populate_display_render import apply_extras

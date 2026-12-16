@@ -493,12 +493,81 @@ def main(**kwargs):
         part["manufacturer"] = "TE Connectivity"
         part["part_number_manufacturer"] = "1776275-2"
         part["datasheet_url"] = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=CustomerDrawing%7F1776275%7Fpdf%7FEnglish%7FENG_CD_1776275-2.pdf%7F1776275-2"
-        part["connector_dimensions_mm"] = {"pitch": 3.5, "positions": 2, "mounting": "through_hole", "entry": "right_angle"}
-        part["package_drawing"] = {
-            "overall": [8.0, 7.0], "body": [7.0, 6.0],
-            "pins": [["1", "bottom", -1.75, -3.3, 1.0, 1.4], ["2", "bottom", 1.75, -3.3, 1.0, 1.4]],
-            "pin_one": [-1.75, -3.3],
+        part["connector_dimensions_mm"] = {"pitch": 3.5, "positions": 2, "mounting": "through_hole",
+                                           "entry": "right_angle", "wire_protector": True}
+        part["dimensions_mm"] = {"length": 7.0, "width": 7.0, "height": 8.3}
+        part["dimension_reference"] = {
+            "document": "Tyco Electronics BUCHANAN catalogue 1308389, revised 6-07, 1776275-2",
+            "pages": [96],
+            "notes": "7 mm body plus 0.50 mm interlock. Row 3.40 mm from rear. Round leads 0.90 mm.",
         }
+        part["research_notes"] = [
+            "Side wire entry, blue, 250 V, 7 A, 18-26 AWG. Pin 1 is left when facing the wire ports.",
+            "The horizontal master supplies the two 1.20 mm holes for 0.90 mm leads. "
+            "The TE-specific outline replaces the 4Ucon housing and excludes its model.",
+        ]
+        part["package_drawing"] = {
+            "overall": [8.0, 8.0], "body": [7.0, 7.0],
+            "pins": [["1", "bottom", -1.75, 0.1, 0.9, 0.9], ["2", "bottom", 1.75, 0.1, 0.9, 0.9]],
+            "pin_one": [-1.75, 0.1],
+        }
+        master = "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
+        part["kicad"] = {"symbol": "Connector:Screw_Terminal_01x02", "machine_solder": master,
+                         "hand_solder": master, "allow_project_fallback": False}
+        part["kicad_land_pattern"] = "te_1776275_2"
+        part.pop("kicad_review_blocked", None)
+
+    current = "electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["manufacturer"] = "Cixi Kefa Electronic Co., Ltd"
+        part["part_number_manufacturer"] = "KF235-5.0-2P"
+        part["product_url"] = "https://www.cnkefa.com/products/7138.html"
+        part["datasheet_url"] = (
+            "https://web-static.partgenie.ai/component/docs/"
+            "6e35226b184eacfec580d39c958743e3_2303170930_Cixi-Kefa-Elec-KF235-5-0-8P_C475178.pdf"
+        )
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf",
+                              "file_destination": "datasheet.pdf"}]
+        part["connector_dimensions_mm"] = {
+            "positions": 2, "pitch": 5.0, "lead_rows": 2, "row_pitch": 5.0,
+            "termination": "through_hole", "entry": "side", "contact_style": "spring",
+            "hole_diameter": 1.2, "lead_length": 3.3,
+        }
+        part["dimensions_mm"] = {"length": 11.5, "width": 12.7, "height": 15.6}
+        part["dimension_reference"] = {
+            "document": "Cixi KEFA KF235-5.0 Rev A, 21.10.13", "pages": [1],
+            "notes": "Family drawing P=01-XX. For P=2, P x 5 + 1.50 = 11.50 mm. "
+                     "Rear and right hole offsets 3.05 and 3.00 mm. Height 15.60 mm REF.",
+        }
+        part["research_notes"] = [
+            "Two 0.40 x 0.80 mm leads per pole. PCB holes 1.20 mm (+0.10/-0.00).",
+            "Top view with ports towards +Y in KiCad. Soldered board convention assigns "
+            "pole 1 on the right and 2 on the left. KEFA does not number the poles.",
+            "Right elevation shows the two leads of pole 1. The actuator outline is schematic.",
+            "The Phoenix master supplies fields only. All geometry follows KEFA with "
+            "2 mm round copper pads from the three Soldered boards.",
+        ]
+        # Body-centred Cartesian coordinates, rear edge at +6.35 mm.
+        part["package_drawing"] = {
+            "overall": [11.5, 12.7], "body": [11.5, 12.7],
+            "pins": [[number, "bottom", x, y, 0.4, 0.8]
+                     for number, x in (("1", 2.75), ("2", -2.25)) for y in (3.30, -1.70)],
+            "pin_one": [3.55, 3.30],
+            # Elevation origin midway between lead tips and the actuator top.
+            "side": {
+                "overall": [12.7, 18.9], "body": [12.7, 9.3], "body_offset": [0, -1.5],
+                "boxes": [[0, 6.3, 5.0, 6.3]],
+                "pins": [["1", "bottom", x, -7.8, 0.8, 3.3] for x in (-1.7, 3.3)],
+            },
+        }
+        master = "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal"
+        part["kicad"] = {"symbol": "Connector_Generic:Conn_01x02", "machine_solder": master,
+                         "hand_solder": master, "allow_project_fallback": False}
+        part["kicad_symbol_metadata"] = {"Datasheet": part["datasheet_url"],
+                                         "Description": "KEFA KF235-5.0-2P side-entry spring terminal block"}
+        part["kicad_land_pattern"] = "kefa_kf235_5_0_2p"
+        part.pop("kicad_review_blocked", None)
 
     # JST GH-compatible easyC side-entry socket.  Keep this as a populate
     # rule, rather than a generated-file edit, so a full regeneration retains

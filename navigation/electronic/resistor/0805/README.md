@@ -1,7 +1,7 @@
 # Electronic / Resistor / 0805
 
 [Up one level](../README.md)
-This category contains 120 parts in total.
+This category contains 129 parts in total.
 
 ## Categories
 
@@ -19,6 +19,7 @@ This category contains 120 parts in total.
 - [Resistor 1.5e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_1500000_ohm) — `electronic_resistor_0805_1500000_ohm`
 - [Resistor 1.6e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_1600000_ohm) — `electronic_resistor_0805_1600000_ohm`
 - [Resistor 1.8 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_1_8_ohm) — `electronic_resistor_0805_1_8_ohm`
+- [Resistor 1.87e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_1870000_ohm) — `electronic_resistor_0805_1870000_ohm`
 - [Resistor 1.8e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_1800000_ohm) — `electronic_resistor_0805_1800000_ohm`
 - [Resistor 10 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_10_ohm) — `electronic_resistor_0805_10_ohm`
 - [Resistor 100 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_100_ohm) — `electronic_resistor_0805_100_ohm`
@@ -26,6 +27,7 @@ This category contains 120 parts in total.
 - [Resistor 10000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_10000_ohm) — `electronic_resistor_0805_10000_ohm`
 - [Resistor 100000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_100000_ohm) — `electronic_resistor_0805_100000_ohm`
 - [Resistor 102000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_102000_ohm) — `electronic_resistor_0805_102000_ohm`
+- [Resistor 105000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_105000_ohm) — `electronic_resistor_0805_105000_ohm`
 - [Resistor 110 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_110_ohm) — `electronic_resistor_0805_110_ohm`
 - [Resistor 12 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_12_ohm) — `electronic_resistor_0805_12_ohm`
 - [Resistor 120 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_120_ohm) — `electronic_resistor_0805_120_ohm`
@@ -59,6 +61,7 @@ This category contains 120 parts in total.
 - [Resistor 2200 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_2200_ohm) — `electronic_resistor_0805_2200_ohm`
 - [Resistor 22000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_22000_ohm) — `electronic_resistor_0805_22000_ohm`
 - [Resistor 220000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_220000_ohm) — `electronic_resistor_0805_220000_ohm`
+- [Resistor 24 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_24_ohm) — `electronic_resistor_0805_24_ohm`
 - [Resistor 2400 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_2400_ohm) — `electronic_resistor_0805_2400_ohm`
 - [Resistor 24000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_24000_ohm) — `electronic_resistor_0805_24000_ohm`
 - [Resistor 27 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_27_ohm) — `electronic_resistor_0805_27_ohm`
@@ -66,6 +69,7 @@ This category contains 120 parts in total.
 - [Resistor 2700 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_2700_ohm) — `electronic_resistor_0805_2700_ohm`
 - [Resistor 27000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_27000_ohm) — `electronic_resistor_0805_27000_ohm`
 - [Resistor 270000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_270000_ohm) — `electronic_resistor_0805_270000_ohm`
+- [Resistor 3 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_3_ohm) — `electronic_resistor_0805_3_ohm`
 - [Resistor 3.3e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_3300000_ohm) — `electronic_resistor_0805_3300000_ohm`
 - [Resistor 3.9 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_3_9_ohm) — `electronic_resistor_0805_3_9_ohm`
 - [Resistor 3.9e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_3900000_ohm) — `electronic_resistor_0805_3900000_ohm`
@@ -77,6 +81,7 @@ This category contains 120 parts in total.
 - [Resistor 3300 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_3300_ohm) — `electronic_resistor_0805_3300_ohm`
 - [Resistor 33000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_33000_ohm) — `electronic_resistor_0805_33000_ohm`
 - [Resistor 330000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_330000_ohm) — `electronic_resistor_0805_330000_ohm`
+- [Resistor 340000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_340000_ohm) — `electronic_resistor_0805_340000_ohm`
 - [Resistor 3600 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_3600_ohm) — `electronic_resistor_0805_3600_ohm`
 - [Resistor 36000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_36000_ohm) — `electronic_resistor_0805_36000_ohm`
 - [Resistor 39 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_39_ohm) — `electronic_resistor_0805_39_ohm`
@@ -88,12 +93,14 @@ This category contains 120 parts in total.
 - [Resistor 4.7e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_4700000_ohm) — `electronic_resistor_0805_4700000_ohm`
 - [Resistor 4.99 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_4_99_ohm) — `electronic_resistor_0805_4_99_ohm`
 - [Resistor 43 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_43_ohm) — `electronic_resistor_0805_43_ohm`
+- [Resistor 43000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_43000_ohm) — `electronic_resistor_0805_43000_ohm`
 - [Resistor 47 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_47_ohm) — `electronic_resistor_0805_47_ohm`
 - [Resistor 470 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_470_ohm) — `electronic_resistor_0805_470_ohm`
 - [Resistor 4700 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_4700_ohm) — `electronic_resistor_0805_4700_ohm`
 - [Resistor 47000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_47000_ohm) — `electronic_resistor_0805_47000_ohm`
 - [Resistor 470000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_470000_ohm) — `electronic_resistor_0805_470000_ohm`
 - [Resistor 49.9 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_49_9_ohm) — `electronic_resistor_0805_49_9_ohm`
+- [Resistor 49900 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_49900_ohm) — `electronic_resistor_0805_49900_ohm`
 - [Resistor 5.1 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_5_1_ohm) — `electronic_resistor_0805_5_1_ohm`
 - [Resistor 5.6e+06 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_5600000_ohm) — `electronic_resistor_0805_5600000_ohm`
 - [Resistor 51 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_51_ohm) — `electronic_resistor_0805_51_ohm`
@@ -128,6 +135,8 @@ This category contains 120 parts in total.
 - [Resistor 82000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_82000_ohm) — `electronic_resistor_0805_82000_ohm`
 - [Resistor 820000 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_820000_ohm) — `electronic_resistor_0805_820000_ohm`
 - [Resistor 91 Ohm 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_91_ohm) — `electronic_resistor_0805_91_ohm`
+- [YAGEO RL0805FR-070R22L 0.22 ohm current-sense resistor](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_0_22_ohm) — `electronic_resistor_0805_0_22_ohm`
+- [YAGEO RL0805FR-070R47L 0.47 ohm current-sense resistor](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_0_47_ohm) — `electronic_resistor_0805_0_47_ohm`
 
 ---
 

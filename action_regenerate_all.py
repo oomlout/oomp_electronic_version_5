@@ -10,7 +10,7 @@ import oomlout_roboclick
 import working_oomp
 import working_oomp_populate
 from kicad_agents.migrate_part_data_layout import migrate_parts
-from kicad_agents.run_error_report import log_run_error
+from kicad_agents.run_error_report import append_run_summary, cad_review, log_run_error
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent
@@ -97,16 +97,30 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
     parts_directory = REPOSITORY_ROOT / "parts"
     action_count = 0
     skipped_browser_count = 0
+    failures, completed, reviews, aliases, skipped = [], [], [], [], []
     directories = ([parts_directory / exact_part_id] if exact_part_id
                    else sorted(parts_directory.iterdir(), key=lambda path: path.name.lower()))
     for part_directory in directories:
         if not part_directory.is_dir() or not _matches_filter(part_directory.name, filter_text):
+            if exact_part_id:
+                failures.append({'id': exact_part_id, 'mode': '', 'reason': 'Part directory missing'})
             continue
         working_file = part_directory / "working.yaml"
         if not working_file.is_file():
+            from working_action import _verified_redirect
+            if _verified_redirect(part_directory):
+                aliases.append(part_directory.name)
+            else:
+                failures.append({'id': part_directory.name, 'mode': '', 'reason': 'Missing working definition or verified redirect'})
             continue
-        workings = yaml.safe_load(working_file.read_text(encoding="utf-8")) or {}
+        try:
+            workings = yaml.safe_load(working_file.read_text(encoding="utf-8")) or {}
+        except Exception as error:
+            log_run_error('action_regenerate_all', error)
+            failures.append({'id': part_directory.name, 'mode': '', 'reason': str(error)})
+            continue
         part_failed = False
+        expected_stop = False
         for mode_name, mode_details in workings.items():
             if not str(mode_name).startswith("oomlout_") or not isinstance(mode_details, dict):
                 continue
@@ -121,9 +135,11 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
             if not isinstance(actions, list):
                 continue
             ran_non_browser_action = False
+            last_action = {}
             for action in actions:
                 if not isinstance(action, dict):
                     continue
+                last_action = action
                 if _is_browser_action(action):
                     skipped_browser_count += 1
                     print(f"skipping browser action for {part_directory.name}: {action.get('command', '')}")
@@ -131,14 +147,24 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
                 action_to_run = copy.deepcopy(action)
                 action_to_run["regenerate_pngs"] = regenerate_pngs
                 ran_non_browser_action = True
-                result = oomlout_roboclick.run_single_action(
-                    action=action_to_run,
-                    directory=str(part_directory.resolve()),
-                    directory_absolute=str(part_directory.resolve()),
-                    file_action=str(working_file.resolve()),
-                    _discovered_actions=discovered_actions,
-                )
+                try:
+                    result = oomlout_roboclick.run_single_action(
+                        action=action_to_run,
+                        directory=str(part_directory.resolve()),
+                        directory_absolute=str(part_directory.resolve()),
+                        file_action=str(working_file.resolve()),
+                        _discovered_actions=discovered_actions,
+                    )
+                except Exception as error:
+                    log_run_error('action_regenerate_all', error, command=[str(action.get('command', '')), str(action.get('file_python', ''))])
+                    message = f"{type(error).__name__}: {error}"
+                    part_failed = True
+                    break
                 if result in ["exit", "exit_no_tab"]:
+                    if action.get('command') in ('exit', 'exit_no_tab'):
+                        skipped.append({'id': part_directory.name, 'mode': mode_name, 'reason': 'Explicit stop action'})
+                        expected_stop = True
+                        break
                     message = (
                         f"Regeneration stopped for {part_directory.name}: "
                         f"{action.get('command', '')} returned {result}"
@@ -151,6 +177,8 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
                     part_failed = True
                     break
                 action_count += 1
+            if expected_stop:
+                break
             file_test = mode_details.get("file_test", "")
             if (
                 not part_failed
@@ -163,9 +191,25 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
                 print(f"Logged failure; skipping remaining modes for this part: {message}")
                 part_failed = True
             if part_failed:
-                if exact_part_id:
-                    raise RuntimeError(message)
+                failures.append({'id': part_directory.name, 'mode': mode_name,
+                                 'action': last_action.get('command', ''), 'script': last_action.get('file_python', ''),
+                                 'reason': message})
                 break
+        if not part_failed and not expected_stop:
+            try:
+                review = cad_review(part_directory)
+            except Exception as error:
+                log_run_error('action_regenerate_all', error)
+                failures.append({'id': part_directory.name, 'mode': '', 'reason': f'Invalid CAD manifest: {error}'})
+            else:
+                if review:
+                    reviews.append(review)
+                else:
+                    completed.append(part_directory.name)
+    append_run_summary('action_regenerate_all', completed, failures, aliases, reviews, skipped,
+                       [{'reason': f'{skipped_browser_count} browser actions skipped'}] if skipped_browser_count else [])
+    if failures:
+        raise RuntimeError(f"{len(failures)} part folders failed; see run summary")
     return action_count, skipped_browser_count
 
 

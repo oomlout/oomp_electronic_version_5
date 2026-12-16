@@ -1,7 +1,7 @@
 # Electronic
 
 [Up one level](../README.md)
-This category contains 3089 parts in total.
+This category contains 3158 parts in total.
 
 ## Categories
 
@@ -20,6 +20,7 @@ This category contains 3089 parts in total.
 - [Inductor](inductor/README.md)
 - [Ir Receiver](ir_receiver/README.md)
 - [LED](led/README.md)
+- [Module](module/README.md)
 - [Ntc Thermistor](ntc_thermistor/README.md)
 - [Photodiode](photodiode/README.md)
 - [Photointerrupter](photointerrupter/README.md)

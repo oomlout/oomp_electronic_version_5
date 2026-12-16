@@ -15,6 +15,7 @@ masters fail loudly when rendering breaks.
 import argparse
 from contextlib import contextmanager
 import errno
+import hashlib
 import json
 import math
 import os
@@ -189,9 +190,10 @@ def render_symbol(kicad_cli, kicad_directory, symbol_file, part_id, regenerate):
                 write_changed(destination, normalize_svg(unit_svg.read_text(encoding="utf-8")))
             exported.append(destination)
         # Drop stale unit renders when a regeneration produced fewer units.
+        from kicad_agents.kicad_library_agent import retire_obsolete
         unit_number = len(unit_svgs) + 1
         while (kicad_directory / f"kicad_symbol_unit_{unit_number}.svg").is_file():
-            (kicad_directory / f"kicad_symbol_unit_{unit_number}.svg").unlink()
+            retire_obsolete(kicad_directory, [f"kicad_symbol_unit_{unit_number}.svg"], [])
             unit_number += 1
         return exported
 
@@ -605,7 +607,8 @@ def render_square_variant(svg_path, inkscape, regenerate):
 
 
 def retire_inactive_footprint_previews(kicad_directory, active_variants):
-    """Remove generated previews for variants no longer selected for this part."""
+    """Archive generated previews for variants no longer selected for this part."""
+    from kicad_agents.kicad_library_agent import retire_obsolete
     removed = False
     for variant in FOOTPRINT_VARIANTS:
         if variant in active_variants:
@@ -616,9 +619,21 @@ def retire_inactive_footprint_previews(kicad_directory, active_variants):
                        ".step", "_3d.png"):
             path = kicad_directory / f"{stem}{suffix}"
             if path.is_file():
-                path.unlink()
+                retire_obsolete(kicad_directory, [path.name], [])
                 removed = True
     return removed
+
+
+def unavailable_intake_models(part_directory):
+    """Skip board-only exports when intake explicitly found no package model."""
+    report = part_directory / 'data/intake_assets.yaml'
+    if not report.is_file():
+        return set()
+    import yaml
+    intake = yaml.safe_load(report.read_bytes())
+    if intake.get('part_id') != part_directory.name or intake.get('model_status') != 'unavailable':
+        return set()
+    return {m['reference'] for m in intake.get('models', []) if m.get('reference') and not m.get('file')}
 
 
 def build(details):
@@ -632,11 +647,54 @@ def build(details):
             f"No KiCad data to render for {part_id}: {kicad_directory} is missing."
         )
     regenerate = details.get("regenerate_pngs", False) in [True, "true", "True", "1", "yes"]
-
+    manifest_path = kicad_directory / 'manifest.json'
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+    if manifest.get('oomp_id') != part_id:
+        raise ValueError('KiCad manifest belongs to a different part')
+    assets = {}
+    for asset in manifest.get('assets', []):
+        kind = asset['kind']
+        if kind not in ('symbol', *FOOTPRINT_VARIANTS) or kind in assets:
+            raise ValueError('Unexpected or duplicate KiCad asset')
+        path = (kicad_directory / asset['file']).resolve()
+        if not path.is_relative_to(kicad_directory.resolve()) or not path.is_file():
+            raise FileNotFoundError(f'Promised KiCad asset missing: {path}')
+        if hashlib.sha256(path.read_bytes()).hexdigest() != asset.get('sha256'):
+            raise ValueError(f'KiCad asset digest differs: {path}')
+        assets[kind] = path
+    if not assets:
+        if manifest.get('status') not in ('needs_review', 'not_applicable') or not (manifest.get('issues') or manifest.get('reason')):
+            raise ValueError('Zero KiCad assets require an explicit review or applicability reason')
+        from kicad_agents.kicad_library_agent import retire_obsolete
+        old = [p.name for p in kicad_directory.glob('kicad_symbol_unit_*') if p.is_file()]
+        old += [p.name for p in kicad_directory.glob('kicad_footprint_*') if p.is_file()]
+        old += ['contact_sheet.png']
+        retire_obsolete(kicad_directory, old, [])
+        print(f'No verified KiCad assets to render for {part_id}; {manifest["status"]}')
+        return
+    if manifest.get('status') not in ('complete', 'needs_review'):
+        raise ValueError('Unexpected KiCad manifest status')
+    if manifest['status'] == 'complete' and not {'symbol', 'machine_solder'} <= set(assets):
+        raise ValueError('Complete KiCad manifest is missing a required asset')
+    if 'symbol' not in assets:
+        from kicad_agents.kicad_library_agent import retire_obsolete
+        retire_obsolete(kicad_directory, [p.name for p in kicad_directory.glob('kicad_symbol_unit_*') if p.is_file()], [])
+    stamp_path = kicad_directory / 'render_inputs.json'
+    unavailable = unavailable_intake_models(part_directory)
+    source_hash = hashlib.sha256(manifest_path.read_bytes() + Path(__file__).read_bytes()
+                                 + '\n'.join(sorted(unavailable)).encode()).hexdigest()
+    if not regenerate and stamp_path.is_file():
+        stamp = json.loads(stamp_path.read_text(encoding='utf-8'))
+        if (stamp.get('source_sha256') == source_hash and stamp.get('outputs') and
+            all((kicad_directory / name).resolve().is_relative_to(kicad_directory.resolve()) and (kicad_directory / name).is_file() and hashlib.sha256((kicad_directory / name).read_bytes()).hexdigest() == digest
+                for name, digest in stamp['outputs'].items()) and 'contact_sheet.png' in stamp['outputs']):
+            print(f'Reused verified KiCad contact sheet for {part_id}')
+            return
+    regenerate = True
     kicad_cli = find_kicad_cli()
     inkscape = find_inkscape()
 
-    symbol_files = sorted(kicad_directory.glob(f"*{SYMBOL_FILE_SUFFIX}"))
+    symbol_files = [assets['symbol']] if 'symbol' in assets else []
     cells = []
     if symbol_files:
         symbol_svg_paths = render_symbol(
@@ -647,14 +705,7 @@ def build(details):
             render_square_variant(symbol_svg, inkscape, regenerate)
             cells.append((f"Symbol unit {unit_number}", png_path))
 
-    footprint_files = {}
-    for variant in FOOTPRINT_VARIANTS:
-        variant_directory = kicad_directory / variant
-        if not variant_directory.is_dir():
-            continue
-        variant_files = sorted(variant_directory.glob("*.kicad_mod"))
-        if variant_files:
-            footprint_files[variant] = variant_files[0]
+    footprint_files = {variant: assets[variant] for variant in FOOTPRINT_VARIANTS if variant in assets}
 
     if "machine_solder" in footprint_files and "hand_solder" in footprint_files:
         if footprint_files["machine_solder"].read_bytes() == footprint_files["hand_solder"].read_bytes():
@@ -693,6 +744,12 @@ def build(details):
         # The 3D model belongs to the package, not the pad set, so variants
         # sharing one model reference share one STEP and render.
         model_reference = footprint_model_reference(footprint_file)
+        if model_reference in unavailable:
+            from kicad_agents.kicad_library_agent import retire_obsolete
+            stem = f'kicad_footprint_{variant}'
+            retire_obsolete(kicad_directory, [stem + '.step', stem + '_3d.png'], [])
+            print(f'No package preview for unavailable intake model {model_reference}')
+            continue
         if model_reference is None or model_reference in rendered_models:
             continue
         rendered_models.add(model_reference)
@@ -709,6 +766,9 @@ def build(details):
         build_contact_sheet(part_id, cells, contact_sheet)
     if not contact_sheet.is_file():
         raise RuntimeError(f"Contact sheet was not created: {contact_sheet}.")
+    outputs = [p for p in kicad_directory.glob('kicad_*') if p.is_file()] + [contact_sheet]
+    write_changed(stamp_path, json.dumps({'source_sha256': source_hash, 'outputs': {
+        p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in outputs}}, indent=2) + '\n')
     print(
         f"rendered {len(symbol_files)} symbol library with {len(cells)} views "
         f"and contact sheet for {part_id}"

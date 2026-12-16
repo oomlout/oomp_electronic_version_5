@@ -1,7 +1,7 @@
 # Electronic / Capacitor / 0805
 
 [Up one level](../README.md)
-This category contains 135 parts in total.
+This category contains 137 parts in total.
 
 ## Categories
 
@@ -54,6 +54,7 @@ This category contains 135 parts in total.
 - [Capacitor 120 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_120_nano_farad) — `electronic_capacitor_0805_120_nano_farad`
 - [Capacitor 120 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_120_pico_farad) — `electronic_capacitor_0805_120_pico_farad`
 - [Capacitor 15 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_15_nano_farad) — `electronic_capacitor_0805_15_nano_farad`
+- [Capacitor 15 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_15_pico_farad) — `electronic_capacitor_0805_15_pico_farad`
 - [Capacitor 150 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_150_nano_farad) — `electronic_capacitor_0805_150_nano_farad`
 - [Capacitor 150 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_150_pico_farad) — `electronic_capacitor_0805_150_pico_farad`
 - [Capacitor 16 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_16_pico_farad) — `electronic_capacitor_0805_16_pico_farad`
@@ -91,6 +92,7 @@ This category contains 135 parts in total.
 - [Capacitor 3.9 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_3_9_pico_farad) — `electronic_capacitor_0805_3_9_pico_farad`
 - [Capacitor 300 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_300_pico_farad) — `electronic_capacitor_0805_300_pico_farad`
 - [Capacitor 33 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_33_nano_farad) — `electronic_capacitor_0805_33_nano_farad`
+- [Capacitor 33 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_33_pico_farad) — `electronic_capacitor_0805_33_pico_farad`
 - [Capacitor 330 nF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_330_nano_farad) — `electronic_capacitor_0805_330_nano_farad`
 - [Capacitor 330 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_330_pico_farad) — `electronic_capacitor_0805_330_pico_farad`
 - [Capacitor 36 pF 0805](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_36_pico_farad) — `electronic_capacitor_0805_36_pico_farad`

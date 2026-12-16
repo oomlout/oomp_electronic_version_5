@@ -1,7 +1,7 @@
 # Electronic / Diode
 
 [Up one level](../README.md)
-This category contains 146 parts in total.
+This category contains 147 parts in total.
 
 ## Categories
 

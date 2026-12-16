@@ -91,7 +91,8 @@ def read_definition(path):
         kemet = (part["kicad_land_pattern"] == "kemet_c1006_x5r_1210_ge_22uf"
                  and part.get("part_number_manufacturer") == "C1210C107M9PACTU"
                  and selections.get("machine_solder") == "Capacitor_SMD:C_1210_3225Metric"
-                 and not selections.get("hand_solder"))
+                 and selections.get("hand_solder", "") in (
+                     "", "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"))
         kemet_0603 = (part["kicad_land_pattern"] == "kemet_c1006_x5r_0603_density_b"
                       and part.get("part_number_manufacturer") in {"C0603C394K9PACTU", "C0603C684K9PACTU"}
                       and selections.get("machine_solder") == "Capacitor_SMD:C_0603_1608Metric")
@@ -109,8 +110,25 @@ def read_definition(path):
                      and part.get("part_number_manufacturer") == "WS2812B-Mini-V6"
                      and selections.get("machine_solder") == "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm"
                      and not selections.get("hand_solder"))
-        if not (kemet or kemet_0603 or diodes or worldsemi):
+        ec15 = (part["kicad_land_pattern"] == "opsco_sk6805_ec15"
+                and path.parent.name == "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15"
+                and part.get("part_number_manufacturer") == "SK6805-EC15"
+                and selections.get("symbol") == "LED:SK6805"
+                and selections.get("machine_solder") == "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+                and not selections.get("hand_solder") and not part.get("kicad_step")
+                and (remap or {}).get("numbers") == {"1": "3", "2": "4", "3": "1", "4": "2"}
+                and [pins[f"pin_{i}"]["name"] for i in range(1, 5)] == ["DIN", "VDD", "DOUT", "GND"])
+        if not (kemet or kemet_0603 or diodes or worldsemi or ec15):
             raise ValueError("unsupported or inconsistent manufacturer land pattern")
+        if ec15:
+            part["kicad_symbol_metadata"] = {
+                "Datasheet": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/"
+                             + path.parent.name + "/data/datasheet.pdf",
+                "Description": "OPSCO SK6805-EC15 RGB LED with integrated controller, 1.5 x 1.5 mm",
+            }
+    if part.get("part_number_manufacturer") == "SK6805-EC15" and selections.get("machine_solder") and (
+            part.get("kicad_land_pattern") != "opsco_sk6805_ec15"):
+        raise ValueError("SK6805-EC15 requires its reviewed land pattern")
     # Only explicitly verified masters may be selected for a YAML part.
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")
     part["kicad"].update(selections, allow_project_fallback=False)

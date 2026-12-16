@@ -31,6 +31,29 @@ def as_boolean(value):
     return str(value).strip().lower() in ["1", "true", "yes", "on"]
 
 
+@lru_cache(maxsize=1)
+def _library_check_context():
+    from kicad_agents.kicad_library_agent import Masters, project_candidates
+    return Masters(), project_candidates('parts')
+
+
+def _library_gate_current(part):
+    from kicad_agents.kicad_library_agent import library_current
+    directory = part.get('directory', '')
+    manifest = os.path.join(directory, DATA_DIRECTORY, 'kicad', 'manifest.json')
+    if not os.path.isfile(manifest):
+        return False
+    # Non-PCB declarations need no installed KiCad libraries.
+    selection = part.get('kicad') or {}
+    if isinstance(selection, dict) and selection.get('applicability') == 'not_applicable':
+        return library_current(part, directory)
+    try:
+        masters, candidates = _library_check_context()
+    except (OSError, ValueError):
+        return False
+    return library_current(part, directory, masters, candidates)
+
+
 def resolve_datasheet_copy_source(part, file_source):
     """Point a part's datasheet copy at the shared PDF when deduplicated.
 
@@ -45,6 +68,9 @@ def resolve_datasheet_copy_source(part, file_source):
     common_with = str(part.get("oomp_datasheet_common_with", "")).strip()
     if common_with == "":
         return file_source
+    import action_dedupe_datasheets
+    if not action_dedupe_datasheets.valid_common_owner(str(part.get('name', '')), common_with):
+        raise ValueError(f"Invalid datasheet owner for {part.get('name', '')}: {common_with}")
     shared_source = f"parts_source/{common_with}/datasheet.pdf"
     if os.path.isfile(os.path.join(os.path.dirname(__file__), shared_source)):
         return shared_source
@@ -288,7 +314,7 @@ def add_part_build_actions(part, count):
                 "actions": [{
                     "command": "run_python",
                     "file_python": "kicad_agents/kicad_render_action.py",
-                    "file_output": f"{DATA_DIRECTORY}/kicad/contact_sheet.png",
+                    "file_output": f"{DATA_DIRECTORY}/kicad/manifest.yaml",
                     "description": "Render the intake part's verified KiCad assets.",
                     "part_id": part.get("name", ""),
                     "regenerate_pngs": as_boolean(part.get("regenerate_pngs", False)),
@@ -321,7 +347,7 @@ def add_part_build_actions(part, count):
     part[f"oomlout_ai_roboclick_{count}"] = {
         "actions": library_actions,
         "description": "Install KiCad master data for this part.",
-        "file_test": f"{DATA_DIRECTORY}/kicad/manifest.yaml",
+        "file_test": f"{DATA_DIRECTORY}/kicad/manifest.yaml" if _library_gate_current(part) else "",
         "retries_until_complete": 0,
     }
     file_copies = part.get("file_copy", [])
@@ -429,15 +455,12 @@ def add_part_build_actions(part, count):
             "retries_until_complete": 0,
         }
 
-    # KiCad renders run after the library install step has laid down the
-    # masters; parts without KiCad selections have nothing to plot.
+    # The library action may select a fallback at execution time. Inspect the
+    # resulting manifest there, even if no selection existed at planning time.
     kicad_selections = part.get("kicad", {})
     if not isinstance(kicad_selections, dict):
         kicad_selections = {}
-    has_kicad_data = any(
-        str(kicad_selections.get(kicad_field, "")).strip() != ""
-        for kicad_field in ["symbol", "machine_solder", "hand_solder"]
-    )
+    has_kicad_data = kicad_selections.get("applicability") != "not_applicable"
     if has_kicad_data:
         count += 1
         part[f"oomlout_ai_roboclick_{count}"] = {
@@ -445,7 +468,7 @@ def add_part_build_actions(part, count):
                 {
                     "command": "run_python",
                     "file_python": "kicad_agents/kicad_render_action.py",
-                    "file_output": f"{DATA_DIRECTORY}/kicad/contact_sheet.png",
+                    "file_output": f"{DATA_DIRECTORY}/kicad/manifest.yaml",
                     "description": "Render this part's KiCad symbol and footprints to SVG and PNG, and build a labelled contact sheet.",
                     "part_id": part.get("name", ""),
                     "regenerate_pngs": regenerate_pngs,
@@ -453,7 +476,7 @@ def add_part_build_actions(part, count):
                 }
             ],
             "description": "Render KiCad symbol and footprint SVG and PNG views with a review contact sheet.",
-            "file_test": f"{DATA_DIRECTORY}/kicad/contact_sheet.png",
+            "file_test": "",
             "retries_until_complete": 0,
         }
     return count

@@ -1,11 +1,10 @@
 # KiCad assets: electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
 
-
+- [Symbol](electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu.kicad_sym) — `Power_Protection:PESD3V3L4UG`
+- [Machine Solder](machine_solder/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu.kicad_mod) — `Package_TO_SOT_SMD:SOT-353_SC-70-5`
 
 ## Review
 
-- Official symbol master unavailable: Power_Protection:DF5A5.6LFU
-- Official machine_solder footprint unavailable: Package_TO_SOT_SMD:SOT-353
 - Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `5XSXH`. Source provenance: [manifest](manifest.yaml).

@@ -1,7 +1,7 @@
 # Electronic / Diode / Schottky
 
 [Up one level](../README.md)
-This category contains 22 parts in total.
+This category contains 23 parts in total.
 
 ## Categories
 
@@ -9,6 +9,7 @@ This category contains 22 parts in total.
 - [Do 41](do_41/README.md)
 - [Sma](sma/README.md)
 - [Sod 123](sod_123/README.md)
+- [Sod 123FL](sod_123fl/README.md)
 - [Sod 323](sod_323/README.md)
 - [Sod 523](sod_523/README.md)
 

@@ -1,7 +1,7 @@
 # Electronic / Capacitor / 0402
 
 [Up one level](../README.md)
-This category contains 71 parts in total.
+This category contains 75 parts in total.
 
 ## Categories
 
@@ -26,11 +26,13 @@ This category contains 71 parts in total.
 - [Capacitor 10 uF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_10_micro_farad) — `electronic_capacitor_0402_10_micro_farad`
 - [Capacitor 100 nF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad) — `electronic_capacitor_0402_100_nano_farad`
 - [Capacitor 100 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_pico_farad) — `electronic_capacitor_0402_100_pico_farad`
+- [Capacitor 11 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_11_pico_farad) — `electronic_capacitor_0402_11_pico_farad`
 - [Capacitor 12 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_12_pico_farad) — `electronic_capacitor_0402_12_pico_farad`
 - [Capacitor 120 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_120_pico_farad) — `electronic_capacitor_0402_120_pico_farad`
 - [Capacitor 15 nF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_15_nano_farad) — `electronic_capacitor_0402_15_nano_farad`
 - [Capacitor 15 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_15_pico_farad) — `electronic_capacitor_0402_15_pico_farad`
 - [Capacitor 150 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_150_pico_farad) — `electronic_capacitor_0402_150_pico_farad`
+- [Capacitor 16 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_16_pico_farad) — `electronic_capacitor_0402_16_pico_farad`
 - [Capacitor 160 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_160_pico_farad) — `electronic_capacitor_0402_160_pico_farad`
 - [Capacitor 18 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_18_pico_farad) — `electronic_capacitor_0402_18_pico_farad`
 - [Capacitor 2 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_2_pico_farad) — `electronic_capacitor_0402_2_pico_farad`
@@ -61,7 +63,9 @@ This category contains 71 parts in total.
 - [Capacitor 4.7 nF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_4_7_nano_farad) — `electronic_capacitor_0402_4_7_nano_farad`
 - [Capacitor 4.7 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_4_7_pico_farad) — `electronic_capacitor_0402_4_7_pico_farad`
 - [Capacitor 4.7 uF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_4_7_micro_farad) — `electronic_capacitor_0402_4_7_micro_farad`
+- [Capacitor 47 nF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_47_nano_farad) — `electronic_capacitor_0402_47_nano_farad`
 - [Capacitor 47 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_47_pico_farad) — `electronic_capacitor_0402_47_pico_farad`
+- [Capacitor 470 nF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_470_nano_farad) — `electronic_capacitor_0402_470_nano_farad`
 - [Capacitor 470 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_470_pico_farad) — `electronic_capacitor_0402_470_pico_farad`
 - [Capacitor 5 pF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_5_pico_farad) — `electronic_capacitor_0402_5_pico_farad`
 - [Capacitor 5.6 nF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_5_6_nano_farad) — `electronic_capacitor_0402_5_6_nano_farad`

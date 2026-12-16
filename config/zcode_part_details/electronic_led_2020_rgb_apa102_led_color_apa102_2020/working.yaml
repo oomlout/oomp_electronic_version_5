@@ -26,6 +26,13 @@ electrical:
   absolute_maximum_supply_voltage: "-0.3 to 6.0 V"
   operating_temperature: "-40 to +70 °C"
   viewing_angle: "160°"
+pins:
+  pin_1: {number: "1", name: "VDD", type: "power_in"}
+  pin_2: {number: "2", name: "CKO", type: "output"}
+  pin_3: {number: "3", name: "SDO", type: "output"}
+  pin_4: {number: "4", name: "SDI", type: "input"}
+  pin_5: {number: "5", name: "CKI", type: "input"}
+  pin_6: {number: "6", name: "GND", type: "power_in"}
 dimensions_mm:
   length: 2.0
   width: 2.0
@@ -39,22 +46,22 @@ drawing_handoff:
     inspect the manufacturer drawing for pad details.
     Viewing angle 160 degrees. Operating voltage 5V typical, maximum 5.5V. Operating temperature -40 to +70 C.
   terminals: >-
-    The manufacturer page 2 identifies SDI, CKI, SDO, CKO, GND and VCC, but the reproduced
-    drawing is too small to verify numerical assignments against the KiCad symbol.
+    Page 2 lens view shows SDI, CKI, GND down the left and SDO, CKO, VCC down the right.
+    KiCad assigns the numbers. Its left column is 1 VDD, 2 CKO, 3 SDO and its right is 6 GND, 5 CKI, 4 SDI.
   orientation: >-
-    The datasheet shows data/clock signals and supply contacts but does not clearly provide numerical terminal labels.
+    Rotate the lens view by 180 degrees to align the IC below the RGB dies as in the second drawing.
     No pin-1 polarity marking documented on the package itself; the lens face is top-side.
   model_reference: >-
     KiCad 10.99 installed libraries. Footprint LED_SMD:LED-APA102-2020 has six numbered pads
-    plus two wider center-edge pads sharing numbers 1 and 6. Symbol LED:APA102-2020 has
-    six pins, but numerical mapping to the selected manufacturer's drawing needs verification.
+    plus two wider center-edge pads sharing numbers 1 and 6. Symbol LED:APA102-2020
+    matches all six functions after rotation.
     No 3D model found locally or on GitLab.
   board_evidence: >-
     The audit identifies 60 references on SparkFun's LuMini ring project (queue rank 12). Individual board
     footprints were not inspected here; the SparkFun hookup guide confirms APA102 in 2020 package.
   open_questions: >-
-    Obtain a legible exact-part terminal drawing or other evidence mapping KiCad numbers to physical functions.
     LCSC C22439302 is currently out of stock. Package marking could not be verified at this scale (2x2mm).
     Whether all LuMini ring revisions use this exact Led-Color variant or a compatible APA102-2020 replacement.
 kicad:
+  symbol: "LED:APA102-2020"
   machine_solder: "LED_SMD:LED-APA102-2020"

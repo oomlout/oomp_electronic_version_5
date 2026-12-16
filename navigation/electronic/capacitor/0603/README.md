@@ -1,7 +1,7 @@
 # Electronic / Capacitor / 0603
 
 [Up one level](../README.md)
-This category contains 127 parts in total.
+This category contains 130 parts in total.
 
 ## Categories
 
@@ -47,6 +47,7 @@ This category contains 127 parts in total.
 - [Capacitor 100 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad) — `electronic_capacitor_0603_100_nano_farad`
 - [Capacitor 100 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_pico_farad) — `electronic_capacitor_0603_100_pico_farad`
 - [Capacitor 11 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_11_pico_farad) — `electronic_capacitor_0603_11_pico_farad`
+- [Capacitor 110 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_110_pico_farad) — `electronic_capacitor_0603_110_pico_farad`
 - [Capacitor 12 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_12_nano_farad) — `electronic_capacitor_0603_12_nano_farad`
 - [Capacitor 12 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_12_pico_farad) — `electronic_capacitor_0603_12_pico_farad`
 - [Capacitor 120 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_120_pico_farad) — `electronic_capacitor_0603_120_pico_farad`
@@ -94,6 +95,7 @@ This category contains 127 parts in total.
 - [Capacitor 360 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_360_pico_farad) — `electronic_capacitor_0603_360_pico_farad`
 - [Capacitor 39 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_39_nano_farad) — `electronic_capacitor_0603_39_nano_farad`
 - [Capacitor 39 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_39_pico_farad) — `electronic_capacitor_0603_39_pico_farad`
+- [Capacitor 390 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_390_nano_farad) — `electronic_capacitor_0603_390_nano_farad`
 - [Capacitor 390 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_390_pico_farad) — `electronic_capacitor_0603_390_pico_farad`
 - [Capacitor 4 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_4_pico_farad) — `electronic_capacitor_0603_4_pico_farad`
 - [Capacitor 4.7 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_4_7_nano_farad) — `electronic_capacitor_0603_4_7_nano_farad`
@@ -120,6 +122,7 @@ This category contains 127 parts in total.
 - [Capacitor 6.8 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_6_8_nano_farad) — `electronic_capacitor_0603_6_8_nano_farad`
 - [Capacitor 6.8 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_6_8_pico_farad) — `electronic_capacitor_0603_6_8_pico_farad`
 - [Capacitor 68 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_68_pico_farad) — `electronic_capacitor_0603_68_pico_farad`
+- [Capacitor 680 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_680_nano_farad) — `electronic_capacitor_0603_680_nano_farad`
 - [Capacitor 680 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_680_pico_farad) — `electronic_capacitor_0603_680_pico_farad`
 - [Capacitor 7 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_7_pico_farad) — `electronic_capacitor_0603_7_pico_farad`
 - [Capacitor 75 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_75_pico_farad) — `electronic_capacitor_0603_75_pico_farad`

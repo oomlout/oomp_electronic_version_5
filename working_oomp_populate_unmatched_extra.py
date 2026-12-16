@@ -509,7 +509,7 @@ def main(**kwargs):
             "reference": {"document": "Diodes AP7361C datasheet, U-DFN3030-8 Type E", "notes": "Eight top-view contacts and centre GND pad; package body 3 x 3 mm."},
             "url": "https://www.diodes.com/datasheet/download/AP7361C.pdf",
         },
-        "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq": {"dimensions": {"length": 3.0, "width": 3.0, "height": 0.9}, "pins": [str(index) for index in range(1, 15)], "drawing": _qfn([str(index) for index in range(1, 15)], body=(3.0, 3.0), overall=(4.2, 4.2), exposed_pad=False)},
+        # 74HC4066BQ moved to the manufacturer-verified IC family definition.
         "electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f": {"dimensions": {"length": 4.0, "width": 4.0, "height": 0.8}, "pins": [str(index) for index in range(1, 25)], "drawing": _qfn24([str(index) for index in range(1, 25)]), "reference": {"document": "WCH CH342F datasheet, QFN24 package", "notes": "4 x 4 mm body, six contacts per side on a 0.5 mm pitch; no exposed centre pad."}, "url": "https://www.wch-ic.com/downloads/CH342DS1_PDF.html"},
         "electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz": {"dimensions": {"length": 5.0, "width": 5.0, "height": 0.9}, "pins": [str(index) for index in range(1, 29)], "drawing": _qfn([str(index) for index in range(1, 29)], body=(5.0, 5.0), overall=(6.2, 6.2), exposed_pad=True)},
         "electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr": {"dimensions": {"length": 8.69, "width": 3.9, "height": 1.75}, "pins": ["VDD", "PA4", "PA5", "PA6", "PA7", "PB5", "PB4", "PB3", "PB2", "PB1", "PB0", "PA3", "PA2", "GND"], "drawing": _soic([str(index) for index in range(1, 15)], 8.69, 3.9, 5.99)},

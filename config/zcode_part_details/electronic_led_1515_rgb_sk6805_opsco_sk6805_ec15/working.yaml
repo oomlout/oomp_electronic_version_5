@@ -6,6 +6,14 @@ taxonomy_6: "opsco"
 taxonomy_7: "sk6805_ec15"
 name_readable_override: "OPSCO SK6805-EC15 intelligent control RGB LED"
 part_number_manufacturer: "SK6805-EC15"
+manufacturer: "Guangdong OPSCO Technology"
+kicad:
+  symbol: "LED:SK6805"
+  machine_solder: "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+kicad_pin_remap:
+  numbers: {"1": "3", "2": "4", "3": "1", "4": "2"}
+  evidence: "SK6805-EC15-001 A/1 pp. 4-5. DIN 1, VDD 2, DOUT 3, GND (VSS) 4. Replace the larger master's geometry with the EC15 top-view lands."
+kicad_land_pattern: opsco_sk6805_ec15
 part_number_lcsc: "C2890035"
 part_number_jlcpcb: "C2890035"
 product_url: "https://www.lcsc.com/product-detail/C2890035.html"
@@ -42,9 +50,8 @@ drawing_handoff:
     Top face has translucent lens with IC block on left and
     RGB LED dies arranged vertically on right side.
   model_reference: >-
-    No suitable KiCad footprint for 1515 package found in installed libraries (version 10.99). The existing
-    LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm is for a larger variant. Symbol LED:SK6805 has incompatible
-    pin mapping (1=DOUT, 2=VSS, 3=DIN, 4=VDD vs datasheet 1=DIN, 2=VDD, 3=DOUT, 4=GND).
+    The KiCad SK6805 master supplies the four pad identities only. The EC15 generator uses the
+    1515 drawing for all geometry, remaps the symbol and excludes the larger variant's STEP.
   board_evidence: >-
     The audit identifies 17 references on 17 projects (queue rank 14). Individual board footprints were not inspected here.
     Some boards carry a mixed WS2812B/SK6805 label requiring per-board verification of pin order and data direction.

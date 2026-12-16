@@ -59,6 +59,7 @@ def run_with_log():
             log_path = log_dir / f'{stamp}_{suffix}.log'
     env = os.environ.copy()
     env['_OOMP_MAKE_ALL_LOG_CHILD'] = '1'
+    env['_OOMP_MAKE_ALL_LOG_PATH'] = str(log_path)
     with log:
         header = f'Started: {started.isoformat()}\nLog: {log_path}\n\n'.encode('utf-8')
         log.write(header)

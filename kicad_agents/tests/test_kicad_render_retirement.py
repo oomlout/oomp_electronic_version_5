@@ -21,7 +21,9 @@ class FootprintPreviewRetirementTests(unittest.TestCase):
             for name in names:
                 (root / name).write_text('fixture', encoding='utf-8')
             self.assertTrue(retire_inactive_footprint_previews(root, {'machine_solder'}))
-            self.assertEqual({p.name for p in root.iterdir()}, set(names[-2:]))
+            self.assertEqual({p.name for p in root.iterdir()}, set(names[-2:]) | {'previous_generated'})
+            for name in names[:-2]:
+                self.assertEqual(len(list((root / 'previous_generated').rglob(name))), 1)
             self.assertFalse(retire_inactive_footprint_previews(root, {'machine_solder'}))
 
 

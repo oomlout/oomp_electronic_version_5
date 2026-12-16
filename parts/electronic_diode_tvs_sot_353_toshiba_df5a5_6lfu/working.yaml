@@ -46,8 +46,12 @@ id_no_size: electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
 id_no_type: electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
 kicad:
   hand_solder: ''
-  machine_solder: Package_TO_SOT_SMD:SOT-353
-  symbol: Power_Protection:DF5A5.6LFU
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+  symbol: Power_Protection:PESD3V3L4UG
+kicad_symbol_metadata:
+  Datasheet: https://www.toshiba.semicon-storage.com/info/docget.jsp?did=22260&prodname=df5a5.6lfu
+  Description: Toshiba DF5A5.6LFU four-line common-anode ESD protection diode array,
+    USV
 lcsc_search: DF5A5.6LFU
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
@@ -83,7 +87,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -180,14 +184,14 @@ oomlout_ai_roboclick_3:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
       build a labelled contact sheet.
-    file_output: data/kicad/contact_sheet.png
+    file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_render_action.py
     part_id: electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
     regenerate_pngs: false
     timeout: '600'
   description: Render KiCad symbol and footprint SVG and PNG views with a review contact
     sheet.
-  file_test: data/kicad/contact_sheet.png
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
@@ -209,8 +213,12 @@ oomlout_ai_roboclick_4:
         url: https://www.lcsc.com/product-detail/C5445.html
       kicad:
         hand_solder: ''
-        machine_solder: Package_TO_SOT_SMD:SOT-353
-        symbol: Power_Protection:DF5A5.6LFU
+        machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+        symbol: Power_Protection:PESD3V3L4UG
+      kicad_symbol_metadata:
+        Datasheet: https://www.toshiba.semicon-storage.com/info/docget.jsp?did=22260&prodname=df5a5.6lfu
+        Description: Toshiba DF5A5.6LFU four-line common-anode ESD protection diode
+          array, USV
       lcsc_search: DF5A5.6LFU
       manufacturer: Toshiba
       manufacturers:
@@ -231,7 +239,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -329,14 +337,14 @@ oomlout_ai_roboclick_4:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
             and build a labelled contact sheet.
-          file_output: data/kicad/contact_sheet.png
+          file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_render_action.py
           part_id: electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
           regenerate_pngs: false
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
-        file_test: data/kicad/contact_sheet.png
+        file_test: ''
         retries_until_complete: 0
       part_id: D1
       part_number_lcsc: C5445

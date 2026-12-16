@@ -594,6 +594,7 @@ def main(**kwargs):
         "taxonomy_5": "through_hole", "taxonomy_6": "2_pin",
         "taxonomy_15": "kf235_5_0_2p",
         "name_short": "Terminal Block KF235-5.0-2P",
+        "kicad_review_blocked": "KF235-5.0-2P requires the reviewed KEFA four-hole pattern.",
     })
     options.append({
         "taxonomy_2": "connector", "taxonomy_3": "coin_cell_holder", "taxonomy_4": "through_hole",
@@ -621,6 +622,7 @@ def main(**kwargs):
         "taxonomy_5": "through_hole", "taxonomy_6": "2_pin",
         "taxonomy_14": "te_connectivity", "taxonomy_15": "1776275_2",
         "name_short": "Buchanan 3.5 mm 2-Pin Terminal Block",
+        "kicad_review_blocked": "TE 1776275-2 requires the reviewed side-entry outline and interlock.",
     })
 
     connector_types = ["usb_a"]

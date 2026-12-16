@@ -79,6 +79,23 @@ def rename_symbol(symbol, name):
     return result
 
 
+def add_nexperia_4066_exposed_land(symbol):
+    """Expose the optional SOT762-1 land as passive pin 15 (datasheet fig. 6)."""
+    units = sx.children(symbol, 'symbol')
+    pins = [pin for unit in units for pin in sx.children(unit, 'pin')]
+    numbers = [str(sx.child(pin, 'number')[1]) for pin in pins]
+    if len(numbers) != 14 or set(numbers) != {str(i) for i in range(1, 15)}:
+        raise ValueError('74HC4066 exposed-land symbol requires the 14-pin switch master')
+    power_units = [unit for unit in units if {str(sx.child(pin, 'number')[1])
+                   for pin in sx.children(unit, 'pin')} == {'7', '14'}]
+    if len(power_units) != 1:
+        raise ValueError('74HC4066 exposed-land symbol requires a unique power unit')
+    power_units[0].append(sx.parse('(pin passive line (at 5.08 0 180) (length 2.54) '
+                                    '(name "EP_float_or_VCC" (effects (font (size 1.27 1.27)))) '
+                                    '(number "15" (effects (font (size 1.27 1.27)))))'))
+    return symbol
+
+
 def remap_pin_numbers(symbol, footprints, remap):
     """Apply a documented permutation to both symbol pins and footprint pads."""
     mapping = remap['numbers']
@@ -188,6 +205,110 @@ def worldsemi_ws2812b_mini_v6_land_pattern(master):
     # Allow at least 0.25 mm around the lands and the stated body-axis maximum.
     result.append(sx.parse('(fp_rect (start -2.72 -2.23) (end 2.72 2.23) '
                            '(stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))'))
+    return result
+
+
+def opsco_ec15_land_pattern(master):
+    """Replace the larger SK6805 package with SK6805-EC15-001 A/1 pp. 4-5."""
+    pads = sx.children(master, 'pad')
+    # After remapping, check the original topology before replacing the geometry.
+    positions = {str(p[1]): tuple(map(float, sx.child(p, 'at')[1:])) for p in pads}
+    if (len(pads) != 4 or any(p[2] != 'smd' for p in pads) or positions != {
+            '3': (-1, -.65), '4': (-1, .65), '1': (1, .65), '2': (1, -.65)}):
+        raise ValueError('EC15 requires the reviewed remapped SK6805 pads')
+    # Keep only library metadata and fields. No PLCC outline, marks or model apply.
+    result = copy.deepcopy(master[:2] + [node for node in master[2:] if sx.tag(node) in
+                           ('version', 'generator', 'generator_version', 'layer', 'property', 'attr')])
+    result.append(sx.parse('(descr "OPSCO SK6805-EC15 1.5x1.5mm, SK6805-EC15-001 A/1 pp. 4-5")'))
+    for layer, edge, width in [('F.CrtYd', '1.05', '0.05'), ('F.Fab', '0.75', '0.1')]:
+        result.append(sx.parse(f'(fp_rect (start -{edge} -{edge}) (end {edge} {edge}) '
+                               f'(stroke (width {width}) (type solid)) (fill none) (layer "{layer}"))'))
+    # Pin 1 at bottom left in the manufacturer's top view.
+    result.append(sx.parse('(fp_poly (pts (xy -1.05 0.475) (xy -1.35 0.275) (xy -1.35 0.675)) '
+                           '(stroke (width 0.1) (type solid)) (fill solid) (layer "F.SilkS"))'))
+    for number, x, y in [('1', '-0.475', '0.475'), ('2', '0.475', '0.475'),
+                         ('3', '0.475', '-0.475'), ('4', '-0.475', '-0.475')]:
+        result.append(sx.parse(f'(pad "{number}" smd rect (at {x} {y}) (size 0.55 0.55) '
+                               '(layers "F.Cu" "F.Paste" "F.Mask"))'))
+    return result
+
+
+def te_1776275_2_land_pattern(master):
+    """BUCHANAN 1308389 p. 96. Reuse only the verified horizontal THT pads and fields."""
+    pads = sx.children(master, 'pad')
+    if (len(pads) != 2 or {str(p[1]): tuple(map(float, sx.child(p, 'at')[1:])) for p in pads}
+            != {'1': (0, 0), '2': (3.5, 0)}
+            or any(p[2] != 'thru_hole' or float(sx.value(p, 'drill')) != 1.2
+                   or list(map(float, sx.child(p, 'size')[1:])) != [2.4, 2.4] for p in pads)):
+        raise ValueError('TE 1776275-2 requires the reviewed 3.5 mm horizontal through-hole master')
+    result = copy.deepcopy(master[:2] + [node for node in master[2:] if sx.tag(node) in
+                           ('version', 'generator', 'generator_version', 'layer', 'property', 'attr', 'pad')])
+    result.append(sx.parse('(descr "TE 1776275-2, 3.5 mm pitch, side entry, BUCHANAN 1308389 p. 96")'))
+    # Viewed from above with the wire ports towards +Y. Allow the 0.5 mm
+    # interlock at the left and a further 0.5 mm clearance around the envelope.
+    for layer, start, end, width in [('F.Fab', '-1.75 -3.4', '5.25 3.6', '0.1'),
+                                    ('F.SilkS', '-2.37 -3.52', '5.37 3.72', '0.12'),
+                                    ('F.CrtYd', '-2.75 -3.9', '5.75 4.1', '0.05')]:
+        result.append(sx.parse(f'(fp_rect (start {start}) (end {end}) '
+                               f'(stroke (width {width}) (type solid)) (fill none) (layer "{layer}"))'))
+    for x in (0, 3.5):
+        result.append(sx.parse(f'(fp_line (start {x-1} 3.38) (end {x+1} 3.38) '
+                               '(stroke (width 0.3) (type solid)) (layer "F.SilkS"))'))
+    result.append(sx.parse('(fp_poly (pts (xy -1.65 0) (xy -2 -0.3) (xy -2 0.3)) '
+                           '(stroke (width 0.1) (type solid)) (fill solid) (layer "F.SilkS"))'))
+    return result
+
+
+KF235_ID = 'electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p'
+KF235_PATTERN = 'kefa_kf235_5_0_2p'
+DUAL_VARIANT_PATTERNS = ('te_1776275_2', KF235_PATTERN)
+
+
+def check_kf235_selection(part_id, part, selections):
+    pattern = part.get('kicad_land_pattern')
+    if part_id != KF235_ID and pattern != KF235_PATTERN:
+        return
+    if part_id == KF235_ID and part.get('kicad_review_blocked'):
+        return
+    template = 'TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal'
+    if (part_id != KF235_ID or pattern != KF235_PATTERN
+            or part.get('part_number_manufacturer') != 'KF235-5.0-2P'
+            or selections.get('symbol') != 'Connector_Generic:Conn_01x02'
+            or any(selections.get(k) != template for k in ('machine_solder', 'hand_solder'))
+            or part.get('kicad_pin_remap')):
+        raise ValueError('KF235-5.0-2P requires the reviewed four-hole pattern for both variants')
+
+
+def kf235_land_pattern(master):
+    """KEFA KF235-5.0 Rev A p. 1. Only the header and text fields come from KiCad."""
+    pads = sx.children(master, 'pad')
+    if (len(pads) != 2 or any(p[2] != 'thru_hole' for p in pads)
+            or {str(p[1]): tuple(map(float, sx.child(p, 'at')[1:])) for p in pads}
+            != {'1': (0, 0), '2': (5, 0)}):
+        raise ValueError('Unexpected KF235 field template')
+    result = copy.deepcopy(master[:2] + [n for n in master[2:] if sx.tag(n) in
+                           ('version', 'generator', 'generator_version', 'layer', 'attr')])
+    result.append(sx.parse('(descr "KEFA KF235-5.0-2P, spring terminal, side entry, Rev A p. 1")'))
+    for field in sx.children(master, 'property'):
+        if field[1] in ('Reference', 'Value'):
+            prop = copy.deepcopy(field)
+            sx.child(prop, 'at')[1:3] = ['0', '-7' if prop[1] == 'Reference' else '8.65']
+            result.append(prop)
+    # Top view, ports towards +Y. The Soldered boards number the right pair 1.
+    # Right wall 3.00 beyond the right pair, rear wall 3.05 behind the rear row.
+    for layer, start, end, width in [('F.Fab', '-6 -5.55', '5.5 7.15', '0.1'),
+                                    ('F.SilkS', '-6.12 -5.67', '5.62 7.27', '0.12'),
+                                    ('F.CrtYd', '-6.5 -6.05', '6 7.65', '0.05')]:
+        result.append(sx.parse(f'(fp_rect (start {start}) (end {end}) '
+                               f'(stroke (width {width}) (type solid)) (fill none) (layer "{layer}"))'))
+    for number, x in ((1, 2.5), (2, -2.5)):
+        for y in (-2.5, 2.5):
+            result.append(sx.parse(f'(pad "{number}" thru_hole circle (at {x} {y}) '
+                                   '(size 2 2) (drill 1.2) (layers "*.Cu" "*.Mask"))'))
+        result.append(sx.parse(f'(fp_line (start {x-1} 6.9) (end {x+1} 6.9) '
+                               '(stroke (width 0.3) (type solid)) (layer "F.SilkS"))'))
+    result.append(sx.parse('(fp_poly (pts (xy 4.4 0) (xy 5 0.5) (xy 5 -0.5)) '
+                           '(stroke (width 0.1) (type solid)) (fill solid) (layer "F.SilkS"))'))
     return result
 
 
@@ -314,6 +435,8 @@ def select_sources(part, masters, candidates):
     add_kicad_details(part)
     selections = copy.deepcopy(part['kicad'])
     issues = []
+    if part.get('kicad_review_blocked'):
+        return {'symbol': '', 'machine_solder': '', 'hand_solder': '', 'allow_project_fallback': False}, [str(part['kicad_review_blocked'])]
     for field, candidate_key in [['symbol', 'symbols'], ['machine_solder', 'footprints']]:
         if selections.get(field):
             continue
@@ -382,6 +505,68 @@ def footprint_with_identity(source, part_id, mark, display_name):
     return root, mark_y
 
 
+def library_current(part, directory, masters=None, candidates=None):
+    """Check selections, resolved masters and every promised generated asset."""
+    output = Path(directory) / 'data/kicad'
+    try:
+        manifest = json.loads((output / 'manifest.json').read_text(encoding='utf-8'))
+        if yaml.safe_load((output / 'manifest.yaml').read_text(encoding='utf-8')) != manifest:
+            return False
+        if manifest.get('oomp_id') != Path(directory).name:
+            return False
+        selection = part.get('kicad') or {}
+        if not isinstance(selection, dict):
+            return False
+        if selection.get('applicability') == 'not_applicable':
+            family = (part.get('taxonomy_5') in ('crimp', 'housing') or
+                      (part.get('taxonomy_5') == 'panel_mount' and part.get('component_role') == 'panel_mount_socket') or
+                      part.get('taxonomy_3') == 'header_oobb')
+            return (part.get('taxonomy_2') == 'connector' and family and
+                    isinstance(selection.get('reason'), str) and bool(selection['reason'].strip()) and
+                    not any(selection.get(k) for k in ('symbol', 'machine_solder', 'hand_solder')) and
+                    manifest.get('status') == 'not_applicable' and not manifest.get('assets')
+                    and manifest.get('reason') == selection.get('reason')
+                    and part.get('pcb_mountable') is False
+                    and not any(output.rglob('*.kicad_sym')) and not any(output.rglob('*.kicad_mod')))
+        if manifest.get('status') != 'complete':
+            return False
+        masters = masters or Masters()
+        candidates = candidates if candidates is not None else project_candidates(Path(directory).parent)
+        selections, _ = select_sources(copy.deepcopy(part), masters, candidates.get(Path(directory).name, {}))
+        check_kf235_selection(Path(directory).name, part, selections)
+        assets = {a['kind']: a for a in manifest['assets']}
+        expected = ['symbol', 'machine_solder'] + (['hand_solder'] if selections.get('hand_solder') else [])
+        if set(assets) != set(expected):
+            return False
+        for kind, asset in assets.items():
+            if asset.get('source') != selections.get(kind, '') or asset.get('pin_remap') != part.get('kicad_pin_remap'):
+                return False
+            path = (output / asset['file']).resolve()
+            if not path.is_relative_to(output.resolve()) or not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != asset.get('sha256'):
+                return False
+            if kind == 'symbol':
+                if asset.get('symbol_metadata', {}) != (part.get('kicad_symbol_metadata') or {}):
+                    return False
+                if asset.get('pin_electrical_types', {}) != (part.get('kicad_pin_electrical_types') or {}):
+                    return False
+                if asset.get('symbol_variant') != part.get('kicad_symbol_variant'):
+                    return False
+                source = hashlib.sha256(sx.dumps(masters.symbol(asset['source'])).encode()).hexdigest()
+            else:
+                source_path = masters.footprint_path(asset['source'])
+                if source_path is None:
+                    return False
+                source = hashlib.sha256(source_path.read_bytes()).hexdigest()
+                if ((kind == 'machine_solder' or part.get('kicad_land_pattern') in DUAL_VARIANT_PATTERNS)
+                        and asset.get('land_pattern') != part.get('kicad_land_pattern')):
+                    return False
+            if source != asset.get('source_sha256'):
+                return False
+        return True
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
 def build_part(part_directory, masters=None, candidates=None):
     directory = Path(part_directory).resolve()
     part_id = directory.name
@@ -393,14 +578,18 @@ def build_part(part_directory, masters=None, candidates=None):
         cable_item = part.get('taxonomy_5') in ('crimp', 'housing')
         panel_socket = (part.get('taxonomy_5') == 'panel_mount'
                         and part.get('component_role') == 'panel_mount_socket')
-        if (part.get('taxonomy_2') != 'connector' or not (cable_item or panel_socket)
-                or part.get('pcb_mountable') is not False or not selection.get('reason')):
+        prepared_header = part.get('taxonomy_3') == 'header_oobb'
+        reason = selection.get('reason')
+        if (part.get('taxonomy_2') != 'connector' or not (cable_item or panel_socket or prepared_header)
+                or part.get('pcb_mountable') is not False or not isinstance(reason, str) or not reason.strip()):
             raise ValueError('KiCad not_applicable requires an explicitly non-PCB cable item or panel socket and a reason.')
         if any(selection.get(key) for key in ('symbol', 'machine_solder', 'hand_solder')):
             raise ValueError('A non-PCB connector cannot also select PCB library assets.')
         output = directory / 'data/kicad'
         previous = output / 'manifest.json'
         if previous.is_file() and json.loads(previous.read_text(encoding='utf-8')).get('assets'):
+            raise ValueError('Existing KiCad assets require review before changing applicability.')
+        if output.exists() and (any(output.rglob('*.kicad_sym')) or any(output.rglob('*.kicad_mod'))):
             raise ValueError('Existing KiCad assets require review before changing applicability.')
         manifest = {'format_version': 1, 'oomp_id': part_id, 'status': 'not_applicable',
                     'assets': [], 'issues': [], 'reason': selection['reason']}
@@ -413,6 +602,7 @@ def build_part(part_directory, masters=None, candidates=None):
     if candidates is None:
         candidates = project_candidates(directory.parent)
     selections, issues = select_sources(part, masters, candidates.get(part_id, {}))
+    check_kf235_selection(part_id, part, selections)
     output = directory / 'data/kicad'
     old_manifest_path = output / 'manifest.json'
     old_manifest = json.loads(old_manifest_path.read_text()) if old_manifest_path.is_file() else {'assets': []}
@@ -440,7 +630,42 @@ def build_part(part_directory, masters=None, candidates=None):
     try:
         symbol = masters.symbol(symbol_id)
         renamed = rename_symbol(remapped_symbol if remap else symbol, part_id)
+        symbol_variant = part.get('kicad_symbol_variant')
+        if symbol_variant:
+            if symbol_variant != 'nexperia_74hc4066bq_optional_exposed_land' or symbol_id != 'Analog_Switch:CD4066BE':
+                raise ValueError('Unsupported KiCad symbol variant or master')
+            footprint_path = masters.footprint_path(selections.get('machine_solder', ''))
+            if footprint_path is None or selections['machine_solder'] != 'Package_DFN_QFN:DHVQFN-14-1EP_2.5x3mm_P0.5mm_EP1x1.5mm':
+                raise ValueError('74HC4066 exposed-land symbol requires the reviewed footprint')
+            footprint = sx.parse(footprint_path.read_text(encoding='utf-8'))
+            if {str(p[1]) for p in sx.children(footprint, 'pad') if str(p[1])} != {str(i) for i in range(1, 16)}:
+                raise ValueError('74HC4066 exposed-land footprint must have pads 1 through 15')
+            add_nexperia_4066_exposed_land(renamed)
+        pin_types = part.get('kicad_pin_electrical_types') or {}
+        valid_pin_types = {'input', 'output', 'bidirectional', 'tri_state', 'passive',
+                           'free', 'unspecified', 'power_in', 'power_out', 'open_collector',
+                           'open_emitter', 'no_connect'}
+        if (not isinstance(pin_types, dict) or any(not isinstance(number, str) or not number
+                or not isinstance(pin_type, str) or pin_type not in valid_pin_types
+                for number, pin_type in pin_types.items())):
+            raise ValueError('Invalid KiCad pin electrical type overrides')
+        matched = {number: 0 for number in pin_types}
+        for unit in sx.children(renamed, 'symbol'):
+            for pin in sx.children(unit, 'pin'):
+                number = str(sx.child(pin, 'number')[1])
+                if number in pin_types:
+                    pin[1] = pin_types[number]
+                    matched[number] += 1
+        if any(count != 1 for count in matched.values()):
+            raise ValueError('Each KiCad electrical type override must match exactly one symbol pin')
+        symbol_metadata = part.get('kicad_symbol_metadata') or {}
+        if (not isinstance(symbol_metadata, dict)
+                or set(symbol_metadata) - {'Datasheet', 'Description'}
+                or any(not isinstance(value, str) or not value.strip() for value in symbol_metadata.values())):
+            raise ValueError('KiCad symbol metadata must contain nonempty Datasheet or Description strings')
         for prop in sx.children(renamed, 'property'):
+            if str(prop[1]) in symbol_metadata:
+                prop[2] = sx.q(symbol_metadata[str(prop[1])])
             if prop[1] == 'Value':
                 prop[2] = sx.q(part.get('name_readable', part_id))
             if prop[1] == 'Footprint':
@@ -458,6 +683,12 @@ def build_part(part_directory, masters=None, candidates=None):
         write_changed(output / filename, sx.document(symbol_root))
         assets.append({'kind': 'symbol', 'source': symbol_id, 'file': filename,
                        'source_sha256': hashlib.sha256(sx.dumps(symbol).encode()).hexdigest()})
+        if symbol_metadata:
+            assets[-1]['symbol_metadata'] = symbol_metadata.copy()
+        if pin_types:
+            assets[-1]['pin_electrical_types'] = pin_types.copy()
+        if symbol_variant:
+            assets[-1]['symbol_variant'] = symbol_variant
         if remap:
             assets[-1]['pin_remap'] = remap
     except KeyError:
@@ -479,16 +710,27 @@ def build_part(part_directory, masters=None, candidates=None):
             source = diodes_sot23_ds36196_land_pattern(source)
         if variant == 'machine_solder' and part.get('kicad_land_pattern') == 'worldsemi_ws2812b_mini_v6':
             source = worldsemi_ws2812b_mini_v6_land_pattern(source)
+        if variant == 'machine_solder' and part.get('kicad_land_pattern') == 'opsco_sk6805_ec15':
+            source = opsco_ec15_land_pattern(source)
+        if part.get('kicad_land_pattern') == 'te_1776275_2':
+            if (source_id != 'TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal'
+                    or part.get('part_number_manufacturer') != '1776275-2'):
+                raise ValueError('Unexpected master or part for TE 1776275-2')
+            source = te_1776275_2_land_pattern(source)
+        if part.get('kicad_land_pattern') == KF235_PATTERN:
+            source = kf235_land_pattern(source)
         footprint, mark_y = footprint_with_identity(source, part_id, mark, part.get('name_readable', part_id))
         filename = f'{variant}/{part_id}.kicad_mod'
         write_changed(output / filename, sx.document(footprint))
-        write_changed(output / variant / 'README.md', f'# {variant.replace("_", " ").title()}\n\n[{part_id}]({part_id}.kicad_mod)\n\nSource: `{source_id}`. [License](../LICENSE.md).\n')
+        provenance = (f'KEFA KF235-5.0 Rev A p. 1, P=2. KiCad fields only from `{source_id}`.'
+                      if part.get('kicad_land_pattern') == KF235_PATTERN else f'Source: `{source_id}`.')
+        write_changed(output / variant / 'README.md', f'# {variant.replace("_", " ").title()}\n\n[{part_id}]({part_id}.kicad_mod)\n\n{provenance} [License](../LICENSE.md).\n')
         assets.append({'kind': variant, 'source': source_id, 'file': filename,
                        'source_sha256': hashlib.sha256(source_path.read_bytes()).hexdigest(),
                        'mark': mark, 'mark_y_mm': mark_y})
         if remap:
             assets[-1]['pin_remap'] = remap
-        if variant == 'machine_solder' and part.get('kicad_land_pattern'):
+        if part.get('kicad_land_pattern') and (variant == 'machine_solder' or part['kicad_land_pattern'] in DUAL_VARIANT_PATTERNS):
             assets[-1]['land_pattern'] = part['kicad_land_pattern']
             assets[-1]['land_pattern_evidence'] = {
                 'kemet_c1006_x5r_1210_ge_22uf': 'KEMET C1006_X5R p. 9, 1210 >=22 uF',
@@ -498,6 +740,9 @@ def build_part(part_directory, masters=None, candidates=None):
                 'diodes_ds35415_sot23': 'Diodes DS35415 Rev 6-3 p. 6, suggested SOT-23 layout',
                 'diodes_ds31735_sot23': 'Diodes DS31735 Rev 14-3 p. 6, suggested SOT-23 layout',
                 'worldsemi_ws2812b_mini_v6': 'Worldsemi WS2812B-Mini-V6 V1.3 p. 2, recommended pad size and centres',
+                'opsco_sk6805_ec15': 'OPSCO SK6805-EC15-001 A/1 pp. 4-5, top view and recommended PCB pads',
+                'te_1776275_2': 'Tyco BUCHANAN catalogue 1308389 p. 96, side entry and 0.90 mm round leads',
+                KF235_PATTERN: 'KEFA KF235-5.0 Rev A p. 1, P=2. Soldered board numbering and 2 mm copper pads.',
             }.get(part['kicad_land_pattern'], 'Unknown land pattern; review required')
     # A part may legitimately declare no hand-solder master (e.g. the array
     # footprints ship machine-only); two assets then already mean complete.
@@ -609,7 +854,7 @@ def main():
     except Exception as error:
         log_run_error("kicad_library_agent", error)
         print(error)
-        return
+        raise
 
 
 if __name__ == '__main__':

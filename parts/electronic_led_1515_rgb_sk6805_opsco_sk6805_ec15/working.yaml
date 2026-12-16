@@ -62,10 +62,9 @@ drawing_handoff:
     WS2812B/SK6805 label requiring per-board verification of pin order and data direction.
   dimensions: Body 1.5 x 1.5 mm nominal with ±0.1 mm tolerance. Height 0.65 mm nominal,
     ±0.1 mm. Four corner leads for bottom-side PCB mounting.
-  model_reference: No suitable KiCad footprint for 1515 package found in installed
-    libraries (version 10.99). The existing LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm
-    is for a larger variant. Symbol LED:SK6805 has incompatible pin mapping (1=DOUT,
-    2=VSS, 3=DIN, 4=VDD vs datasheet 1=DIN, 2=VDD, 3=DOUT, 4=GND).
+  model_reference: The KiCad SK6805 master supplies the four pad identities only.
+    The EC15 generator uses the 1515 drawing for all geometry, remaps the symbol and
+    excludes the larger variant's STEP.
   open_questions: Whether all queued boards use this exact OPSCO EC15 variant or a
     compatible SK6805 replacement in 1515 package. Quiescent current value not found
     in extractable text from datasheet.
@@ -84,14 +83,27 @@ id_no_type: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm
+  symbol: LED:SK6805
+kicad_land_pattern: opsco_sk6805_ec15
+kicad_pin_remap:
+  evidence: SK6805-EC15-001 A/1 pp. 4-5. DIN 1, VDD 2, DOUT 3, GND (VSS) 4. Replace
+    the larger master's geometry with the EC15 top-view lands.
+  numbers:
+    '1': '3'
+    '2': '4'
+    '3': '1'
+    '4': '2'
+kicad_symbol_metadata:
+  Datasheet: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/data/datasheet.pdf
+  Description: OPSCO SK6805-EC15 RGB LED with integrated controller, 1.5 x 1.5 mm
 lcsc_search: 1515 led
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+manufacturer: Guangdong OPSCO Technology
 manufacturers:
-- manufacturer: ''
+- manufacturer: Guangdong OPSCO Technology
   part_number: SK6805-EC15
 md5: 6255d5c11be38f278eaa487ad2801478
 md5_10: 6255d5c11b
@@ -123,6 +135,18 @@ oomlout_ai_roboclick_1:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -164,10 +188,9 @@ oomlout_ai_roboclick_2:
           and data direction.
         dimensions: Body 1.5 x 1.5 mm nominal with ±0.1 mm tolerance. Height 0.65
           mm nominal, ±0.1 mm. Four corner leads for bottom-side PCB mounting.
-        model_reference: No suitable KiCad footprint for 1515 package found in installed
-          libraries (version 10.99). The existing LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm
-          is for a larger variant. Symbol LED:SK6805 has incompatible pin mapping
-          (1=DOUT, 2=VSS, 3=DIN, 4=VDD vs datasheet 1=DIN, 2=VDD, 3=DOUT, 4=GND).
+        model_reference: The KiCad SK6805 master supplies the four pad identities
+          only. The EC15 generator uses the 1515 drawing for all geometry, remaps
+          the symbol and excludes the larger variant's STEP.
         open_questions: Whether all queued boards use this exact OPSCO EC15 variant
           or a compatible SK6805 replacement in 1515 package. Quiescent current value
           not found in extractable text from datasheet.
@@ -183,11 +206,25 @@ oomlout_ai_roboclick_2:
       kicad:
         allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm
+        symbol: LED:SK6805
+      kicad_land_pattern: opsco_sk6805_ec15
+      kicad_pin_remap:
+        evidence: SK6805-EC15-001 A/1 pp. 4-5. DIN 1, VDD 2, DOUT 3, GND (VSS) 4.
+          Replace the larger master's geometry with the EC15 top-view lands.
+        numbers:
+          '1': '3'
+          '2': '4'
+          '3': '1'
+          '4': '2'
+      kicad_symbol_metadata:
+        Datasheet: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/data/datasheet.pdf
+        Description: OPSCO SK6805-EC15 RGB LED with integrated controller, 1.5 x 1.5
+          mm
       lcsc_search: 1515 led
+      manufacturer: Guangdong OPSCO Technology
       manufacturers:
-      - manufacturer: ''
+      - manufacturer: Guangdong OPSCO Technology
         part_number: SK6805-EC15
       name: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
       name_proper: OPSCO SK6805-EC15 intelligent control RGB LED
@@ -206,6 +243,18 @@ oomlout_ai_roboclick_2:
         description: Publish the YAML part's verified library assets.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C2890035
       part_number_lcsc: C2890035
       part_number_manufacturer: SK6805-EC15
@@ -213,7 +262,7 @@ oomlout_ai_roboclick_2:
         datasheet_path: data/datasheet.pdf
         diagrams: []
         file_previews: []
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -316,7 +365,7 @@ oomlout_ai_roboclick_2:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -342,7 +391,7 @@ oomlout_ai_roboclick_3:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -363,7 +412,7 @@ part_page:
   datasheet_path: data/datasheet.pdf
   diagrams: []
   file_previews: []
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -555,3 +604,18 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/working.yaml
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: ''
+  description: Drawing-based 1.5 x 1.5 x 0.65 mm unpowered RGB LED with translucent
+    cover, four corner terminals and visible chip. Internal shapes, pad materials
+    and wire bonds are simplified; illustration, not manufacturer CAD. No printed
+    code shown; four corner terminals, underside orientation mark and internal chip
+    indicated.
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.opscoled.com/
+  license: Project source; display only
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp

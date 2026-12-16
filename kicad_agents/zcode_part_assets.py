@@ -127,8 +127,11 @@ def publish(directory, root=ROOT):
         write_changed(output / "README.md", "# KiCad assets\n\nSee the [availability report](manifest.yaml).\n")
     else:
         build_part(directory, masters=masters, candidates={})
-        for footprint in footprints:
-            collect_models(footprint, masters, data, report)
+        if definition.get("kicad_land_pattern") == "opsco_sk6805_ec15":
+            report["issues"].append("No verified EC15 STEP. The larger SK6805 model is incompatible.")
+        else:
+            for footprint in footprints:
+                collect_models(footprint, masters, data, report)
     collect_pinned_step(definition, data, report)
     active = {row["file"] for row in report["models"] if "file" in row}
     for old in previous.get("models", []):

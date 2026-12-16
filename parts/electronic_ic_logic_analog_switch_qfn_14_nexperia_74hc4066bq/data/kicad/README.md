@@ -1,12 +1,11 @@
 # KiCad assets: electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
 
-
+- [Symbol](electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq.kicad_sym) — `Analog_Switch:CD4066BE`
+- [Machine Solder](machine_solder/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq.kicad_mod) — `Package_DFN_QFN:DHVQFN-14-1EP_2.5x3mm_P0.5mm_EP1x1.5mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: Package_DFN_QFN:QFN-14-1EP_3x3mm_P0.5mm_EP1.65x1.65mm
-- Official hand_solder footprint unavailable: Package_DFN_QFN:QFN-14-1EP_3x3mm_P0.5mm_EP1.65x1.65mm
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `4GXL0`. Source provenance: [manifest](manifest.yaml).
 

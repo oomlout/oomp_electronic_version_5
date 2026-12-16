@@ -248,9 +248,13 @@ def main(**kwargs):
             "pin_5": {"number": "5", "name": "cathode_4", "type": "passive"},
         }
         part["kicad"] = {
-            "symbol": "Power_Protection:DF5A5.6LFU",
-            "machine_solder": "Package_TO_SOT_SMD:SOT-353",
+            "symbol": "Power_Protection:PESD3V3L4UG",
+            "machine_solder": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
             "hand_solder": "",
+        }
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": part["datasheet_url"],
+            "Description": "Toshiba DF5A5.6LFU four-line common-anode ESD protection diode array, USV",
         }
 
     current = "electronic_diode_esd_0402_littelfuse_pesd0402"
@@ -276,6 +280,8 @@ def main(**kwargs):
         part["part_number_manufacturer"] = "PESD3V3L4UG"
         part["part_number_lcsc"] = "C70500"
         part["product_url"] = "https://www.lcsc.com/product-detail/C70500.html"
+        part["datasheet_url"] = "https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf"
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
         part["dimensions_mm"] = {"length": 2.0, "width": 1.25}
         part["pins"] = {
             "pin_1": {"number": "1", "name": "cathode_1", "type": "passive"},
@@ -285,8 +291,8 @@ def main(**kwargs):
             "pin_5": {"number": "5", "name": "cathode_4", "type": "passive"},
         }
         part["kicad"] = {
-            "symbol": "Power_Protection:PESDxL4UF",
-            "machine_solder": "Package_TO_SOT_SMD:SOT-353",
+            "symbol": "Power_Protection:PESD3V3L4UG",
+            "machine_solder": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
             "hand_solder": "",
         }
 

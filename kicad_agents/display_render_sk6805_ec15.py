@@ -19,7 +19,8 @@ EVIDENCE = 'parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/data/datsheet
 def recipe():
     source = renderer.ROOT / 'parts_source' / PART
     record = yaml.safe_load((source / 'working.yaml').read_bytes())
-    if record.get('dimensions_mm') != {'length': 1.5, 'width': 1.5, 'maximum_height': .65}:
+    # Manufacturer drawing p. 4 gives 0.65 nominal, tolerance +/- 0.1 mm.
+    if record.get('dimensions_mm') != {'length': 1.5, 'width': 1.5, 'maximum_height': .75}:
         raise ValueError('The checked package dimensions changed')
     return {
         'schema_version': 1, 'family': 'led', 'package': 'sk6805_ec15',

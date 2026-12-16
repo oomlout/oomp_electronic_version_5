@@ -94,6 +94,11 @@ def validate(part_id, folder, queue=None):
             elif (re.fullmatch(r'display_render_idc_box_header_(?:c340[56]|c566[15])_queue', queue)
                   and family == 'kicad_agents.display_render_idc_box_header_family'):
                 adapter = Path(module.__file__).with_name('display_render_idc_box_header_family.py')
+        # This reviewed SK6805 bundle predates correction of the nominal vs.
+        # maximum-height source check; retain its exact reviewed adapter bytes.
+        legacy_sk = '9bb5bb1a9ec345fa2b76e4ef4f45945fb6d68206af31d69832e134faf42c6de8'
+        if queue == 'display_render_sk6805_ec15_queue' and geometry.get('adapter_sha256') == legacy_sk:
+            adapter = ROOT / 'source_file/display_render/renderer_versions' / (legacy_sk + '.py')
         if adapter.is_file() or 'adapter_sha256' in geometry:
             check(adapter.is_file() and geometry.get('adapter_sha256') == digest(adapter), 'Missing or changed model adapter')
         if 'queue_sha256' in geometry:
