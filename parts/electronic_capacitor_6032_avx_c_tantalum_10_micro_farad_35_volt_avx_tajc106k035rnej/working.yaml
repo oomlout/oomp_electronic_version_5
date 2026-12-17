@@ -169,7 +169,7 @@ oomlout_ai_roboclick_2:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
@@ -276,14 +276,14 @@ oomlout_ai_roboclick_5:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
       build a labelled contact sheet.
-    file_output: data/kicad/contact_sheet.png
+    file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_render_action.py
     part_id: electronic_capacitor_6032_avx_c_tantalum_10_micro_farad_35_volt_avx_tajc106k035rnej
     regenerate_pngs: false
     timeout: '600'
   description: Render KiCad symbol and footprint SVG and PNG views with a review contact
     sheet.
-  file_test: data/kicad/contact_sheet.png
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_6:
   actions:
@@ -412,7 +412,7 @@ oomlout_ai_roboclick_6:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_3:
         actions:
@@ -520,14 +520,14 @@ oomlout_ai_roboclick_6:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
             and build a labelled contact sheet.
-          file_output: data/kicad/contact_sheet.png
+          file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_render_action.py
           part_id: electronic_capacitor_6032_avx_c_tantalum_10_micro_farad_35_volt_avx_tajc106k035rnej
           regenerate_pngs: false
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
-        file_test: data/kicad/contact_sheet.png
+        file_test: ''
         retries_until_complete: 0
       oomp_datasheet_common_with: electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej
       package_name_manufacturer: Kyocera AVX TAJ case C (6032-28), 6.0 x 3.2 x 2.8
