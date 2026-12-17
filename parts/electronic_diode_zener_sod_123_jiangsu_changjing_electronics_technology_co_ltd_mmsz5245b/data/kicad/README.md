@@ -1,12 +1,12 @@
 # KiCad assets: electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b
 
-- [Symbol](electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b.kicad_sym) — `Device:D_Zener`
-- [Machine Solder](machine_solder/electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b.kicad_mod) — `Diode_SMD:D_SOD-123`
-- [Hand Solder](hand_solder/electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b.kicad_mod) — `Diode_SMD:D_SOD-123`
+
 
 ## Review
 
-All three assets are available.
+- Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `7GWX8`. Source provenance: [manifest](manifest.yaml).
 
