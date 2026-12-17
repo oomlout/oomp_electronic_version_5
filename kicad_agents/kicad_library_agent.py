@@ -261,7 +261,53 @@ def te_1776275_2_land_pattern(master):
 
 KF235_ID = 'electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p'
 KF235_PATTERN = 'kefa_kf235_5_0_2p'
-DUAL_VARIANT_PATTERNS = ('te_1776275_2', KF235_PATTERN)
+KENTO_ID = 'electronic_led_3528_red_clear_hubei_kento_elec_3528_r'
+KENTO_PATTERN = 'kento_3528r'
+KENTO_TEMPLATE = 'LED_SMD:LED_PLCC-2_3.4x3.0mm_AK'
+DUAL_VARIANT_PATTERNS = ('te_1776275_2', KF235_PATTERN, KENTO_PATTERN)
+
+
+def check_kento_selection(part_id, part, selections):
+    pattern = part.get('kicad_land_pattern')
+    if part_id != KENTO_ID and pattern != KENTO_PATTERN:
+        return
+    if (part_id != KENTO_ID or pattern != KENTO_PATTERN
+            or part.get('part_number_manufacturer') != '3528R'
+            or selections.get('symbol') != 'Device:LED'
+            or any(selections.get(k) != KENTO_TEMPLATE for k in ('machine_solder', 'hand_solder'))
+            or (part.get('kicad_pin_remap') or {}).get('numbers') != {'1': '2', '2': '1'}):
+        raise ValueError('KENTO 3528R requires the reviewed pads and anode 1, cathode 2 pin map')
+
+
+def kento_land_pattern(master, symbol):
+    """KT-3528 pp. 2 and 7. Keep only the KiCad header and text fields."""
+    pins = {sx.value(pin, 'number'): sx.value(pin, 'name')
+            for unit in sx.children(symbol, 'symbol') for pin in sx.children(unit, 'pin')}
+    pads = sx.children(master, 'pad')
+    if (pins != {'1': 'A', '2': 'K'} or len(pads) != 2 or any(p[2] != 'smd' for p in pads)
+            or {str(p[1]): tuple(map(float, sx.child(p, 'at')[1:3])) for p in pads}
+            != {'1': (-1.5, 0), '2': (1.5, 0)}):
+        raise ValueError('Unexpected KENTO 3528R pin or pad orientation after remapping')
+    result = copy.deepcopy(master[:2] + [n for n in master[2:] if sx.tag(n) in
+                           ('version', 'generator', 'generator_version', 'layer', 'attr')])
+    result.append(sx.parse('(descr "KENTO 3528R, 3.5 x 2.8 mm, anode 1, marked cathode 2")'))
+    result.extend(copy.deepcopy([p for p in sx.children(master, 'property') if p[1] in ('Reference', 'Value')]))
+    # Pad centres are half of the 1.50 mm gap plus half of a 1.40 mm pad.
+    for pad in pads:
+        x = '-1.45' if pad[1] == '1' else '1.45'
+        result.append(sx.parse(f'(pad "{pad[1]}" smd rect (at {x} 0) (size 1.4 2.6) '
+                               '(layers "F.Cu" "F.Paste" "F.Mask"))'))
+    result.append(sx.parse('(fp_rect (start -2.4 -1.65) (end 2.4 1.65) '
+                           '(stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))'))
+    # Top view, chamfer at bottom right. The silk bar marks the cathode.
+    for layer, width, points in (
+        ('F.Fab', 0.1, ['-1.75 -1.4', '1.75 -1.4', '1.75 0.8', '1.15 1.4', '-1.75 1.4', '-1.75 -1.4']),
+        ('F.SilkS', 0.12, ['-1.75 -1.6', '2.45 -1.6', '2.45 1.6', '-1.75 1.6']),
+    ):
+        for start, end in zip(points, points[1:]):
+            result.append(sx.parse(f'(fp_line (start {start}) (end {end}) '
+                                   f'(stroke (width {width}) (type solid)) (layer "{layer}"))'))
+    return result
 
 
 def check_kf235_selection(part_id, part, selections):
@@ -364,7 +410,7 @@ class Masters:
         return self.symbol_signatures[hashlib.sha256(sx.dumps(symbol).encode()).hexdigest()]
 
     def footprint_path(self, library_id):
-        if ':' not in library_id:
+        if not isinstance(library_id, str) or ':' not in library_id:
             return None
         library, entry = library_id.split(':', 1)
         if any(char in library + entry for char in ['/','\\']) or '..' in library + entry:
@@ -373,7 +419,7 @@ class Masters:
         return path if path.is_file() else None
 
     def symbol(self, library_id, trail=None):
-        if ':' not in library_id:
+        if not isinstance(library_id, str) or ':' not in library_id:
             raise KeyError(library_id)
         library, entry = library_id.split(':', 1)
         if any(char in library + entry for char in ['/','\\']) or '..' in library + entry:
@@ -434,6 +480,10 @@ def project_candidates(parts_directory):
 def select_sources(part, masters, candidates):
     add_kicad_details(part)
     selections = copy.deepcopy(part['kicad'])
+    # YAML null is an explicit empty selection and overrides family defaults.
+    for field in ('symbol', 'machine_solder', 'hand_solder'):
+        if selections.get(field) is None:
+            selections[field] = ''
     issues = []
     if part.get('kicad_review_blocked'):
         return {'symbol': '', 'machine_solder': '', 'hand_solder': '', 'allow_project_fallback': False}, [str(part['kicad_review_blocked'])]
@@ -460,7 +510,7 @@ def select_sources(part, masters, candidates):
         selections['hand_solder'] = selections.get('hand_solder') or machine
         selections['machine_solder'] = ''
         issues.append('Only a hand-solder source is known; no machine-solder geometry guessed.')
-    if not selections.get('hand_solder') and not part.get('zcode_part_source'):
+    if selections.get('machine_solder') and not selections.get('hand_solder') and not part.get('zcode_part_source'):
         selections['hand_solder'] = masters.hand_solder(selections.get('machine_solder', ''))
     return selections, issues
 
@@ -534,6 +584,7 @@ def library_current(part, directory, masters=None, candidates=None):
         candidates = candidates if candidates is not None else project_candidates(Path(directory).parent)
         selections, _ = select_sources(copy.deepcopy(part), masters, candidates.get(Path(directory).name, {}))
         check_kf235_selection(Path(directory).name, part, selections)
+        check_kento_selection(Path(directory).name, part, selections)
         assets = {a['kind']: a for a in manifest['assets']}
         expected = ['symbol', 'machine_solder'] + (['hand_solder'] if selections.get('hand_solder') else [])
         if set(assets) != set(expected):
@@ -603,6 +654,7 @@ def build_part(part_directory, masters=None, candidates=None):
         candidates = project_candidates(directory.parent)
     selections, issues = select_sources(part, masters, candidates.get(part_id, {}))
     check_kf235_selection(part_id, part, selections)
+    check_kento_selection(part_id, part, selections)
     output = directory / 'data/kicad'
     old_manifest_path = output / 'manifest.json'
     old_manifest = json.loads(old_manifest_path.read_text()) if old_manifest_path.is_file() else {'assets': []}
@@ -719,11 +771,20 @@ def build_part(part_directory, masters=None, candidates=None):
             source = te_1776275_2_land_pattern(source)
         if part.get('kicad_land_pattern') == KF235_PATTERN:
             source = kf235_land_pattern(source)
+        if part.get('kicad_land_pattern') == KENTO_PATTERN:
+            source = kento_land_pattern(source, remapped_symbol)
         footprint, mark_y = footprint_with_identity(source, part_id, mark, part.get('name_readable', part_id))
         filename = f'{variant}/{part_id}.kicad_mod'
         write_changed(output / filename, sx.document(footprint))
-        provenance = (f'KEFA KF235-5.0 Rev A p. 1, P=2. KiCad fields only from `{source_id}`.'
-                      if part.get('kicad_land_pattern') == KF235_PATTERN else f'Source: `{source_id}`.')
+        # A replacement may keep the same filename but have no package model.
+        if not sx.children(footprint, 'model'):
+            retire_obsolete(output, [f'kicad_footprint_{variant}{ext}' for ext in ('.step', '_3d.png')], [])
+        provenance = f'Source: `{source_id}`.'
+        if part.get('kicad_land_pattern') == KF235_PATTERN:
+            provenance = f'KEFA KF235-5.0 Rev A p. 1, P=2. KiCad fields only from `{source_id}`.'
+        elif part.get('kicad_land_pattern') == KENTO_PATTERN:
+            provenance = (f'[KENTO KT-3528](../../datasheet.pdf), printed pp. 2 and 7. Anode 1, marked cathode 2. '
+                          f'Both variants use 1.4 × 2.6 mm pads with a 1.5 mm gap. KiCad fields only from `{source_id}`.')
         write_changed(output / variant / 'README.md', f'# {variant.replace("_", " ").title()}\n\n[{part_id}]({part_id}.kicad_mod)\n\n{provenance} [License](../LICENSE.md).\n')
         assets.append({'kind': variant, 'source': source_id, 'file': filename,
                        'source_sha256': hashlib.sha256(source_path.read_bytes()).hexdigest(),
@@ -743,6 +804,7 @@ def build_part(part_directory, masters=None, candidates=None):
                 'opsco_sk6805_ec15': 'OPSCO SK6805-EC15-001 A/1 pp. 4-5, top view and recommended PCB pads',
                 'te_1776275_2': 'Tyco BUCHANAN catalogue 1308389 p. 96, side entry and 0.90 mm round leads',
                 KF235_PATTERN: 'KEFA KF235-5.0 Rev A p. 1, P=2. Soldered board numbering and 2 mm copper pads.',
+                KENTO_PATTERN: 'KENTO KT-3528 printed pp. 2 and 7 (PDF pp. 2 and 6), 1.4 x 2.6 mm pads, 1.5 mm gap.',
             }.get(part['kicad_land_pattern'], 'Unknown land pattern; review required')
     # A part may legitimately declare no hand-solder master (e.g. the array
     # footprints ship machine-only); two assets then already mean complete.
@@ -758,7 +820,10 @@ def build_part(part_directory, masters=None, candidates=None):
     write_changed(output / 'LICENSE.md', (ROOT / 'source_file/kicad_library/LICENSE.md').read_bytes())
     links = []
     for asset in assets:
-        links.append(f"- [{asset['kind'].replace('_', ' ').title()}]({asset['file']}) — `{asset['source']}`")
+        source = f"`{asset['source']}`"
+        if asset.get('land_pattern') == KENTO_PATTERN:
+            source = '[KENTO 3528R](../datasheet.pdf), printed pp. 2 and 7 (KiCad fields only from ' + source + ')'
+        links.append(f"- [{asset['kind'].replace('_', ' ').title()}]({asset['file']}) — {source}")
     review = '\n'.join('- ' + issue for issue in issues) or 'All three assets are available.'
     write_changed(output / 'README.md', f'# KiCad assets: {part_id}\n\n' + '\n'.join(links)
                   + f'\n\n## Review\n\n{review}\n\nSilkscreen code: `{mark}`. Source provenance: [manifest](manifest.yaml).\n'

@@ -24,7 +24,7 @@ def run_checked_folders(directory, **kwargs):
     """Retain Roboclick's ordered modes and report each folder's outcome."""
     import oomlout_roboclick as robo
     root = Path(directory)
-    from kicad_agents.run_error_report import append_run_summary, cad_review
+    from kicad_agents.run_error_report import PartBuildFailures, append_run_summary, cad_review
     failures, aliases, completed, reviews, skipped = [], [], [], [], []
     if kwargs.get('recursive_threaded'):
         print('Checked execution uses the serial runner to preserve failure reporting.')
@@ -80,7 +80,7 @@ def run_checked_folders(directory, **kwargs):
                              'reason': str(error)})
     summary = append_run_summary('working_action', completed, failures, aliases, reviews, skipped)
     if failures:
-        raise RuntimeError(f"{len(failures)} part folders failed; see run summary")
+        raise PartBuildFailures(summary['totals']['failed'])
     return summary
 #process
 #  locations set in working_parts.odsis 

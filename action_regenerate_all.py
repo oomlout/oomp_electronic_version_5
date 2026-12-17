@@ -10,7 +10,7 @@ import oomlout_roboclick
 import working_oomp
 import working_oomp_populate
 from kicad_agents.migrate_part_data_layout import migrate_parts
-from kicad_agents.run_error_report import append_run_summary, cad_review, log_run_error
+from kicad_agents.run_error_report import PartBuildFailures, append_run_summary, cad_review, log_run_error
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent
@@ -209,7 +209,7 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
     append_run_summary('action_regenerate_all', completed, failures, aliases, reviews, skipped,
                        [{'reason': f'{skipped_browser_count} browser actions skipped'}] if skipped_browser_count else [])
     if failures:
-        raise RuntimeError(f"{len(failures)} part folders failed; see run summary")
+        raise PartBuildFailures(len(failures))
     return action_count, skipped_browser_count
 
 

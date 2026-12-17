@@ -10,11 +10,30 @@ import pytest
 import yaml
 
 
+def test_summary_keeps_full_reviews_off_console(tmp_path, monkeypatch, capsys):
+    from kicad_agents import run_error_report as report
+    log = tmp_path / 'run.log'
+    errors = tmp_path / 'errors.txt'
+    monkeypatch.setenv('_OOMP_MAKE_ALL_LOG_PATH', str(log))
+    monkeypatch.setattr(report, 'run_error_log_path', lambda: errors)
+    reviews = [{'id': f'led_{i}', 'reason': 'missing footprint'} for i in range(678)]
+    failure = {'id': 'bad_led', 'reason': 'long exception\n' + 'x' * 3000}
+    summary = report.append_run_summary('full', ['ok'], [failure], reviews=reviews)
+    console = capsys.readouterr().out
+    assert len(console) < 1000 and '678' in console and 'bad_led' in console
+    assert 'led_677' not in console and 'Run summary: {' not in console
+    assert json.loads(log.with_suffix('.summary.json').read_text()) == summary
+    assert json.loads(errors.read_text().split('Run summary: ')[1]) == summary
+    assert summary['reviews'] == reviews and summary['failed'] == [failure]
+
+
 @pytest.mark.parametrize('branch', ['full', 'exact'])
 def test_outer_logging_wrapper_preserves_failure_and_traceback(tmp_path, branch):
     """Run the real parent and child processes without touching the catalogue."""
     source = Path(__file__).resolve().parents[2] / 'action_make_all.py'
     shutil.copy2(source, tmp_path / 'action_make_all.py')
+    (tmp_path / 'kicad_agents').mkdir()
+    shutil.copy2(source.parent / 'kicad_agents/run_error_report.py', tmp_path / 'kicad_agents')
     (tmp_path / 'working.py').write_text(
         "def run(**kwargs):\n    raise RuntimeError('isolated full failure')\n",
         encoding='utf-8',
@@ -94,6 +113,10 @@ runpy.run_path('action_make_all.py', run_name='__main__')
                             cwd=Path(__file__).resolve().parents[2], capture_output=True, text=True,
                             env=os.environ.copy())
     assert result.returncode != 0, result.stdout + result.stderr
+    assert 'Part build summary' in result.stdout
+    assert 'Retry with python action_make_all.py --part b_bad' in result.stdout
+    assert 'Run summary: {' not in result.stdout
+    assert 'PartBuildFailures' not in result.stderr
     summary = json.loads((root / 'errors.txt').read_text().split('Run summary: ')[-1])
     assert summary['retry_ids'] == ['b_bad']
     assert not (parts / 'b_bad' / 'web.yaml').exists()

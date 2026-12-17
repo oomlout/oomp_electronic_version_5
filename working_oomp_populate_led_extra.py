@@ -645,21 +645,28 @@ def main(**kwargs):
         part["dimension_reference"] = {
             "document": "3528R specification (own copy, C2305 provenance)",
             "pages": [2],
-            "notes": "The KT-3528 family drawing shows a nominal 3.5 x 2.8 x 1.88 mm package. Its corner mark indicates the cathode, numbered 2 in the manufacturer drawing; anode is 1. KiCad Device:LED uses the opposite pin numbering and requires a compatible remapped footprint.",
+            "notes": "KT-3528 top view. The corner mark identifies cathode 2 on the right. Anode 1 is on the left. The KiCad symbol and both footprints follow this numbering.",
         }
         part["pins"] = {
             "pin_1": {"number": "1", "name": "A", "type": "passive"},
             "pin_2": {"number": "2", "name": "K", "type": "passive"},
         }
+        # Both processes use the single soldering pattern specified by KENTO.
+        template = "LED_SMD:LED_PLCC-2_3.4x3.0mm_AK"
         part["kicad"] = {
             "symbol": "Device:LED",
-            "machine_solder": None,
-            "hand_solder": None,
+            "machine_solder": template,
+            "hand_solder": template,
             "allow_project_fallback": False,
+        }
+        part["kicad_land_pattern"] = "kento_3528r"
+        part["kicad_pin_remap"] = {
+            "numbers": {"1": "2", "2": "1"},
+            "evidence": "KENTO KT-3528 p. 2, anode 1 and cathode 2 at the marked corner.",
         }
         part["research_notes"] = [
             "The official JLC page lists Extended Hubei KENTO Elec 3528R (C2305): red (624nm) LED; identity and ratings observed live at intake 2026-09-29.",
-            "KT-3528 family specification page 2 checked: package dimensions and manufacturer pin numbers replace the incorrect 0805 data. Footprint selection remains unverified; KiCad symbol numbering differs from the manufacturer drawing.",
+            "KT-3528 p. 2 confirms anode 1 and cathode 2. Both KiCad footprints use the recommended 1.4 × 2.6 mm pads with a 1.5 mm gap on printed p. 7 (PDF page 6).",
         ]
         part["file_copy"] = [
             {

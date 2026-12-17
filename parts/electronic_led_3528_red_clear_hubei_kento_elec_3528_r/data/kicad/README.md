@@ -1,8 +1,8 @@
 # KiCad assets: electronic_led_3528_red_clear_hubei_kento_elec_3528_r
 
 - [Symbol](electronic_led_3528_red_clear_hubei_kento_elec_3528_r.kicad_sym) — `Device:LED`
-- [Machine Solder](machine_solder/electronic_led_3528_red_clear_hubei_kento_elec_3528_r.kicad_mod) — `LED_SMD:LED_0805_2012Metric`
-- [Hand Solder](hand_solder/electronic_led_3528_red_clear_hubei_kento_elec_3528_r.kicad_mod) — `LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder`
+- [Machine Solder](machine_solder/electronic_led_3528_red_clear_hubei_kento_elec_3528_r.kicad_mod) — [KENTO 3528R](../datasheet.pdf), printed pp. 2 and 7 (KiCad fields only from `LED_SMD:LED_PLCC-2_3.4x3.0mm_AK`)
+- [Hand Solder](hand_solder/electronic_led_3528_red_clear_hubei_kento_elec_3528_r.kicad_mod) — [KENTO 3528R](../datasheet.pdf), printed pp. 2 and 7 (KiCad fields only from `LED_SMD:LED_PLCC-2_3.4x3.0mm_AK`)
 
 ## Review
 

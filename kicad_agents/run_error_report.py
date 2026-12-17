@@ -8,6 +8,13 @@ from pathlib import Path
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 
 
+class PartBuildFailures(RuntimeError):
+    """Folder processing finished and the individual failures were reported."""
+
+    def __init__(self, count):
+        super().__init__(f"{count} part folder{'s' if count != 1 else ''} failed")
+
+
 def run_error_log_path():
     return REPOSITORY_ROOT / "report" / "errors_during_run.txt"
 
@@ -44,11 +51,29 @@ def append_run_summary(stage, completed, failures, aliases=(), reviews=(), skipp
         'skipped': list(skipped), 'warnings': list(warnings),
     }
     line = 'Run summary: ' + json.dumps(summary, ensure_ascii=False)
-    print(line, flush=True)
     path = run_error_log_path()
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('a', encoding='utf-8') as handle:
         handle.write('\n' + line + '\n')
+    report_path = path
+    if summary['log']:
+        report_path = Path(summary['log']).with_suffix('.summary.json')
+        report_path.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    totals = summary['totals']
+    print(f"\nPart build summary ({stage})")
+    for label, key in [('Completed', 'completed'), ('Completed with CAD review', 'reviews'),
+                       ('Verified redirects', 'aliases'), ('Skipped', 'skipped'),
+                       ('Warnings', 'warnings'), ('Failed', 'failed')]:
+        print(f"  {label:<26} {totals[key]:>6,}")
+    for entry in failures[:10]:
+        action = entry.get('script') or entry.get('action') or entry.get('mode')
+        reason = ' '.join(entry['reason'].split())[:180]
+        print(f"  {entry['id']}  {action or ''}  {reason}")
+    if len(failures) > 10:
+        print(f"  See the full report for {len(failures) - 10} more failures.")
+    if len(failures) == 1:
+        print(f"  Retry with python action_make_all.py --part {failures[0]['id']} --defer-kicad-package")
+    print(f"  Full report  {report_path}", flush=True)
     return summary
 
 

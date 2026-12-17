@@ -93,9 +93,12 @@ def run(**kwargs):
 
 
     if kwargs.get("run_action", False):
+        from kicad_agents.run_error_report import PartBuildFailures
         try:
             import working_action
             working_action.main(**kwargs_2)
+        except PartBuildFailures:
+            raise  # A summary with the failed IDs has already been written.
         except Exception as error:
             _log_run_error("working_action", error)
             raise

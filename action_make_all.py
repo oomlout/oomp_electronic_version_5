@@ -89,11 +89,17 @@ def run_with_log():
 
 
 def cli():
+    from kicad_agents.run_error_report import PartBuildFailures
     parser = argparse.ArgumentParser(description='Run the full OOMP build, or one exact part through its build pipeline.')
     parser.add_argument('--part', dest='part_id', help='Build only this exact OOMP part ID')
     parser.add_argument('--defer-kicad-package', action='store_true', help='For a batch, defer shared KiCad library packaging; follow the final packaging and verification instructions in kicad_agents/ASTRA_PART_INTAKE.md')
     parser.add_argument('--defer-navigation', action='store_true', help='For a batch, defer navigation generation; follow the final verification instructions in kicad_agents/ASTRA_PART_INTAKE.md')
-    main(**vars(parser.parse_args()))
+    try:
+        main(**vars(parser.parse_args()))
+    except PartBuildFailures:
+        # The folder runner printed the retry list. Preserve the failure exit
+        # status without a second traceback for the summary itself.
+        raise SystemExit(1) from None
 
 
 if __name__ == '__main__':

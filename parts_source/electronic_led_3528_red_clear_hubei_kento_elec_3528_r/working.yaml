@@ -3,10 +3,8 @@ category_name: LED
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579710693219749888-C2305.pdf
 dimension_reference:
   document: 3528R specification (own copy, C2305 provenance)
-  notes: The KT-3528 family drawing shows a nominal 3.5 x 2.8 x 1.88 mm package. Its
-    corner mark indicates the cathode, numbered 2 in the manufacturer drawing; anode
-    is 1. KiCad Device:LED uses the opposite pin numbering and requires a compatible
-    remapped footprint.
+  notes: KT-3528 top view. The corner mark identifies cathode 2 on the right. Anode
+    1 is on the left. The KiCad symbol and both footprints follow this numbering.
   pages:
   - 2
 dimensions_mm:
@@ -62,7 +60,8 @@ jlcpcb_selection:
     document: 3528R specification
     outline_polarity:
     - 2
-    - 3
+    soldering_pattern:
+    - 6
   footprint_checked: true
   official_url: https://jlcpcb.com/partdetail/Hubei_KENTOElec-3528R/C2305
   pcba_min_qty_observed: null
@@ -79,14 +78,20 @@ jlcpcb_selection:
   tier: preferred_extended
   tier_label_observed: Extended
   verified_on: '2026-09-29'
-  visual_review: 'Family-inherited review 2026-10-04: LED template identical to the
-    completed C2296 KENTO exemplar renders (Device:LED, LED_SMD assets) inspected
-    post-build; batch members differ only in value/color text.'
+  visual_review: 2026-12-17 inspected the C2305 KiCad contact sheet. The right cathode
+    bar and lower-right chamfer identify pad 2. Both variants use the same KENTO soldering
+    pattern.
 kicad:
   allow_project_fallback: false
-  hand_solder: null
-  machine_solder: null
+  hand_solder: LED_SMD:LED_PLCC-2_3.4x3.0mm_AK
+  machine_solder: LED_SMD:LED_PLCC-2_3.4x3.0mm_AK
   symbol: Device:LED
+kicad_land_pattern: kento_3528r
+kicad_pin_remap:
+  evidence: KENTO KT-3528 p. 2, anode 1 and cathode 2 at the marked corner.
+  numbers:
+    '1': '2'
+    '2': '1'
 lcsc_search: 3528 led
 manufacturer: Hubei KENTO Elec
 manufacturers:
@@ -120,9 +125,8 @@ product_url: https://jlcpcb.com/partdetail/Hubei_KENTOElec-3528R/C2305
 research_notes:
 - 'The official JLC page lists Extended Hubei KENTO Elec 3528R (C2305): red (624nm)
   LED; identity and ratings observed live at intake 2026-09-29.'
-- 'KT-3528 family specification page 2 checked: package dimensions and manufacturer
-  pin numbers replace the incorrect 0805 data. Footprint selection remains unverified;
-  KiCad symbol numbering differs from the manufacturer drawing.'
+- KT-3528 p. 2 confirms anode 1 and cathode 2. Both KiCad footprints use the recommended
+  1.4 × 2.6 mm pads with a 1.5 mm gap on printed p. 7 (PDF page 6).
 svg_details:
 - filename_extra: assembly
   make_a4: false

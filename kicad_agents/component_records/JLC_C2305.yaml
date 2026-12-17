@@ -36,6 +36,12 @@ research:
   - 'Family batch 2026-10-04: downloaded the 3528R specification (own copy, signed
     JLC OSS link) and verified the package outline and polarity drawing; electrical
     values transcribed from the intake-observed listing (verified_on 2026-09-29).'
+  - 'Reviewed 2026-12-17 against the local KT-3528 PDF, SHA-256
+    a4539cb2d92fd7d4aa26dbe827c39759e851a10801ec63bc17d6ef73b357a125.
+    Page 2 shows the 3.5 x 2.8 x 1.88 mm body with anode 1 on the left and
+    cathode 2 at the marked right corner. Printed page 7 (PDF page 6) gives
+    two 1.4 x 2.6 mm pads separated by 1.5 mm. Both assembly variants use this
+    layout. The KiCad template supplies fields only. Its model is excluded.'
 jlc_selection:
   verified_on: '2026-09-29'
   official_url: https://jlcpcb.com/partdetail/Hubei_KENTOElec-3528R/C2305
@@ -63,9 +69,10 @@ jlc_selection:
     document: 3528R specification
     outline_polarity:
     - 2
-    - 3
+    soldering_pattern:
+    - 6
   pinout_checked: true
   footprint_checked: true
-  visual_review: 'Family-inherited review 2026-10-04: LED template identical to the
-    completed C2296 KENTO exemplar renders (Device:LED, LED_SMD assets) inspected
-    post-build; batch members differ only in value/color text.'
+  visual_review: '2026-12-17 inspected the C2305 KiCad contact sheet. The right
+    cathode bar and lower-right chamfer identify pad 2. Both variants use the
+    same KENTO soldering pattern.'
