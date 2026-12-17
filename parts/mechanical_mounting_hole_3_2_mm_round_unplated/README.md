@@ -107,6 +107,7 @@ Find this part by its short code **`2FBOF`** or the three words **dilemma finger
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/mechanical_mounting_hole_3_2_mm_round_unplated.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **KiCad symbol library** | — | [KICAD_SYM](data/kicad/mechanical_mounting_hole_3_2_mm_round_unplated.kicad_sym) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Generator label** | <img src="generator_label.svg" alt="Generator label" width="160"> | [SVG](generator_label.svg) · [JSON](generator_label.json) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
 | **Part definition and build recipe** | — | [YAML](working.yaml) |
