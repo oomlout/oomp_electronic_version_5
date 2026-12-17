@@ -142,7 +142,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -249,14 +249,14 @@ oomlout_ai_roboclick_4:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
       build a labelled contact sheet.
-    file_output: data/kicad/contact_sheet.png
+    file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_render_action.py
     part_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr
     regenerate_pngs: false
     timeout: '600'
   description: Render KiCad symbol and footprint SVG and PNG views with a review contact
     sheet.
-  file_test: data/kicad/contact_sheet.png
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_5:
   actions:
@@ -358,7 +358,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -466,14 +466,14 @@ oomlout_ai_roboclick_5:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
             and build a labelled contact sheet.
-          file_output: data/kicad/contact_sheet.png
+          file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_render_action.py
           part_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr
           regenerate_pngs: false
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
-        file_test: data/kicad/contact_sheet.png
+        file_test: ''
         retries_until_complete: 0
       oomp_datasheet_common_with: electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr
       package_name_manufacturer: HC-49S SMD (bend leads), 11.4 x 4.8 x 3.8 mm

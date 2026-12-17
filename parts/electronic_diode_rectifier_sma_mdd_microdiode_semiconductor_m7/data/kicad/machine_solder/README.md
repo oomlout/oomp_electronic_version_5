@@ -1,5 +1,3 @@
 # Machine Solder
 
-[electronic_diode_rectifier_sma_mdd_microdiode_semiconductor_m7](electronic_diode_rectifier_sma_mdd_microdiode_semiconductor_m7.kicad_mod)
-
-Source: `Diode_SMD:D_SMA`. [License](../LICENSE.md).
+No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.

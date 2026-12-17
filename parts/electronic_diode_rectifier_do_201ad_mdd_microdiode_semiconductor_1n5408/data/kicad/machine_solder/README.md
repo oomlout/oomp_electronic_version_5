@@ -1,5 +1,3 @@
 # Machine Solder
 
-[electronic_diode_rectifier_do_201ad_mdd_microdiode_semiconductor_1n5408](electronic_diode_rectifier_do_201ad_mdd_microdiode_semiconductor_1n5408.kicad_mod)
-
-Source: `Diode_THT:D_DO-201AD_P12.70mm_Horizontal`. [License](../LICENSE.md).
+No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.

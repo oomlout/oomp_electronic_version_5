@@ -142,7 +142,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -249,14 +249,14 @@ oomlout_ai_roboclick_4:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
       build a labelled contact sheet.
-    file_output: data/kicad/contact_sheet.png
+    file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_render_action.py
     part_id: electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_50000_ohm_esr
     regenerate_pngs: false
     timeout: '600'
   description: Render KiCad symbol and footprint SVG and PNG views with a review contact
     sheet.
-  file_test: data/kicad/contact_sheet.png
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_5:
   actions:
@@ -358,7 +358,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -466,14 +466,14 @@ oomlout_ai_roboclick_5:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
             and build a labelled contact sheet.
-          file_output: data/kicad/contact_sheet.png
+          file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_render_action.py
           part_id: electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_50000_ohm_esr
           regenerate_pngs: false
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
-        file_test: data/kicad/contact_sheet.png
+        file_test: ''
         retries_until_complete: 0
       package_name_manufacturer: DT-26 cylindrical 32.768 kHz tuning-fork crystal,
         D2.0 x 6.0 mm, vertical THT

@@ -135,11 +135,8 @@ Model credit: OOMP drawing-based display illustration. Project source; display o
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
-| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl.kicad_mod) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
-| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_rectifier_sod_123fl_mdd_microdiode_semiconductor_sm4007pl.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |

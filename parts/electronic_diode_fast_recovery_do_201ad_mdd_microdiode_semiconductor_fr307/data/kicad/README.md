@@ -1,12 +1,12 @@
 # KiCad assets: electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307
 
-- [Symbol](electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307.kicad_sym) — `Device:D`
-- [Machine Solder](machine_solder/electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307.kicad_mod) — `Diode_THT:D_DO-201AD_P12.70mm_Horizontal`
-- [Hand Solder](hand_solder/electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307.kicad_mod) — `Diode_THT:D_DO-201AD_P12.70mm_Horizontal`
+
 
 ## Review
 
-All three assets are available.
+- Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `9OVNR`. Source provenance: [manifest](manifest.yaml).
 

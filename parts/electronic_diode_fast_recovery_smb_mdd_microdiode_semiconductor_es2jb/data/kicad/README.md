@@ -1,12 +1,12 @@
 # KiCad assets: electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb
 
-- [Symbol](electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb.kicad_sym) — `Device:D`
-- [Machine Solder](machine_solder/electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb.kicad_mod) — `Diode_SMD:D_SMB`
-- [Hand Solder](hand_solder/electronic_diode_fast_recovery_smb_mdd_microdiode_semiconductor_es2jb.kicad_mod) — `Diode_SMD:D_SMB_Handsoldering`
+
 
 ## Review
 
-All three assets are available.
+- Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `494YE`. Source provenance: [manifest](manifest.yaml).
 

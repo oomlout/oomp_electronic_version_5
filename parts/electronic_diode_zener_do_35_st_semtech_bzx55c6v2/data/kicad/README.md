@@ -1,12 +1,12 @@
 # KiCad assets: electronic_diode_zener_do_35_st_semtech_bzx55c6v2
 
-- [Symbol](electronic_diode_zener_do_35_st_semtech_bzx55c6v2.kicad_sym) — `Device:D_Zener`
-- [Machine Solder](machine_solder/electronic_diode_zener_do_35_st_semtech_bzx55c6v2.kicad_mod) — `Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal`
-- [Hand Solder](hand_solder/electronic_diode_zener_do_35_st_semtech_bzx55c6v2.kicad_mod) — `Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal`
+
 
 ## Review
 
-All three assets are available.
+- Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `7ZI2S`. Source provenance: [manifest](manifest.yaml).
 
