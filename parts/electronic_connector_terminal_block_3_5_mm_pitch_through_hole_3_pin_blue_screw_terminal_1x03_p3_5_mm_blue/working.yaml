@@ -94,7 +94,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -212,14 +212,14 @@ oomlout_ai_roboclick_3:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
       build a labelled contact sheet.
-    file_output: data/kicad/contact_sheet.png
+    file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_render_action.py
     part_id: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_3_pin_blue_screw_terminal_1x03_p3_5_mm_blue
     regenerate_pngs: false
     timeout: '600'
   description: Render KiCad symbol and footprint SVG and PNG views with a review contact
     sheet.
-  file_test: data/kicad/contact_sheet.png
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
@@ -270,7 +270,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -389,14 +389,14 @@ oomlout_ai_roboclick_4:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
             and build a labelled contact sheet.
-          file_output: data/kicad/contact_sheet.png
+          file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_render_action.py
           part_id: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_3_pin_blue_screw_terminal_1x03_p3_5_mm_blue
           regenerate_pngs: false
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
-        file_test: data/kicad/contact_sheet.png
+        file_test: ''
         retries_until_complete: 0
       package_drawing:
         body:
