@@ -135,7 +135,7 @@ oomlout_ai_roboclick_2:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
@@ -239,6 +239,20 @@ oomlout_ai_roboclick_4:
   retries_until_complete: 0
 oomlout_ai_roboclick_5:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_6:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -328,7 +342,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_3:
         actions:
@@ -430,6 +444,20 @@ oomlout_ai_roboclick_5:
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
+        retries_until_complete: 0
+      oomlout_ai_roboclick_5:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: ''
         retries_until_complete: 0
       package_dimensions_manufacturer_mm:
         A_maximum: 0.3
@@ -844,7 +872,7 @@ oomlout_ai_roboclick_5:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -870,7 +898,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

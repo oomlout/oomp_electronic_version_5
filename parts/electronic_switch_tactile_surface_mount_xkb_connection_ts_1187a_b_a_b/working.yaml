@@ -145,7 +145,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: data/kicad/manifest.yaml
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -252,14 +252,14 @@ oomlout_ai_roboclick_4:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
       build a labelled contact sheet.
-    file_output: data/kicad/contact_sheet.png
+    file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_render_action.py
     part_id: electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b
     regenerate_pngs: false
     timeout: '600'
   description: Render KiCad symbol and footprint SVG and PNG views with a review contact
     sheet.
-  file_test: data/kicad/contact_sheet.png
+  file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_5:
   actions:
@@ -365,7 +365,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: data/kicad/manifest.yaml
+        file_test: ''
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -473,14 +473,14 @@ oomlout_ai_roboclick_5:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
             and build a labelled contact sheet.
-          file_output: data/kicad/contact_sheet.png
+          file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_render_action.py
           part_id: electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b
           regenerate_pngs: false
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
-        file_test: data/kicad/contact_sheet.png
+        file_test: ''
         retries_until_complete: 0
       package_name_manufacturer: TS-1187A-B-A-B SMD tactile switch, 5.1 x 5.1 x 1.5
         mm, 4 bridged pads (1-1 / 2-2)
