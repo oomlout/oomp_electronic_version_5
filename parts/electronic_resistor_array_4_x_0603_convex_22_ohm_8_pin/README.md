@@ -189,6 +189,7 @@ YAGEO YC/TC array chip resistors datasheet V.11 (25 Sep 2025), local datsheet.pd
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_resistor_array_4_x_0603_convex_22_ohm_8_pin.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
