@@ -107,6 +107,7 @@ generate.generate = lambda part_id, **kw: exact.run_actions(exact_part_id=part_i
 sys.modules['action_generate'] = generate
 sys.argv = ['action_make_all.py'] + (['--part', 'b_bad', '--defer-kicad-package', '--defer-navigation'] if branch == 'exact' else [])
 os.environ['_OOMP_MAKE_ALL_LOG_CHILD'] = '1'
+os.environ['_OOMP_MAKE_ALL_LOG_PATH'] = str(root / 'run.log')
 runpy.run_path('action_make_all.py', run_name='__main__')
 '''
     result = subprocess.run([sys.executable, '-c', script, str(root), branch],
@@ -122,6 +123,10 @@ runpy.run_path('action_make_all.py', run_name='__main__')
     assert not (parts / 'b_bad' / 'web.yaml').exists()
     if branch == 'full':
         assert (parts / 'c_later' / 'web.yaml').is_file()
+        final = json.loads((root / 'run.summary.json').read_text())
+        assert final['retry_ids'] == ['b_bad']
+        assert final['build']['failed_stage'] == 'components'
+        assert final['build']['completed'] == {}
 
 
 def test_kicad_library_cli_exits_nonzero_with_stale_output(tmp_path):

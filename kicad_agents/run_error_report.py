@@ -11,7 +11,8 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 class PartBuildFailures(RuntimeError):
     """Folder processing finished and the individual failures were reported."""
 
-    def __init__(self, count):
+    def __init__(self, count, summary=None):
+        self.summary = summary
         super().__init__(f"{count} part folder{'s' if count != 1 else ''} failed")
 
 
@@ -38,6 +39,42 @@ def log_run_error(stage, error, command=None):
         output_file.write("\n".join(lines))
 
 
+def _write_summary_json(summary):
+    path = Path(summary['log']).with_suffix('.summary.json')
+    temporary = path.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    temporary.replace(path)
+    return path
+
+
+def finish_make_all(part_summary, completed, failed_stage=None, error=None):
+    """Keep the part retry list and add the outcome of the full build."""
+    summary = dict(part_summary or {})
+    summary.setdefault('log', os.environ.get('_OOMP_MAKE_ALL_LOG_PATH', ''))
+    build = {'status': 'failed' if failed_stage else 'complete', 'completed': completed}
+    if failed_stage:
+        build.update(failed_stage=failed_stage, error=str(error))
+    summary['build'] = build
+    print(f"\nMake All {build['status']}" + (f" at {failed_stage}" if failed_stage else ""))
+    if 'totals' in summary:
+        totals = summary['totals']
+        print(f"  Parts completed: {totals['completed']:,}  CAD review: {totals['reviews']:,}  "
+              f"Skipped: {totals['skipped']:,}  Failed: {totals['failed']:,}")
+    if 'kicad_package' in completed:
+        library = completed['kicad_package']
+        print(f"  KiCad: {library['assets']:,} assets across {library['parts']:,} parts, "
+              f"{library['needs_review']:,} requiring review")
+    if 'navigation' in completed:
+        print("  Navigation: navigation/README.md")
+    if 'helper_documentation' in completed:
+        print(f"  Helper documentation: {completed['helper_documentation']['files_changed']:,} files updated")
+    if failed_stage:
+        print(f"  Error: {error}")
+    if summary['log']:
+        print(f"  Build report: {_write_summary_json(summary)}", flush=True)
+    return summary
+
+
 def append_run_summary(stage, completed, failures, aliases=(), reviews=(), skipped=(), warnings=()):
     """Append this invocation's outcomes without reading historical errors."""
     failures = list({entry['id']: entry for entry in failures}.values())
@@ -57,8 +94,7 @@ def append_run_summary(stage, completed, failures, aliases=(), reviews=(), skipp
         handle.write('\n' + line + '\n')
     report_path = path
     if summary['log']:
-        report_path = Path(summary['log']).with_suffix('.summary.json')
-        report_path.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        report_path = _write_summary_json(summary)
     totals = summary['totals']
     print(f"\nPart build summary ({stage})")
     for label, key in [('Completed', 'completed'), ('Completed with CAD review', 'reviews'),

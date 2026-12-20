@@ -1,5 +1,9 @@
 # Astra catalogue intake
 
+For `--requests`, follow [the request inbox workflow](../REQUEST_PART.md#electronics-maintainer-only).
+Use each JSON request as the assignment and progress record. Apply the component
+checks below. Skip ranked selection, family expansion and the historical ledger.
+
 For each newly added part, deliver the OOMP millimetre mat as the main image
 alongside the reviewed studio close-up. Lay radial LEDs on their sides on the
 mat and inspect framing and scale. The detailed intake path builds the mat via

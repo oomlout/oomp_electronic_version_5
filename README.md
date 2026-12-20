@@ -49,7 +49,15 @@ Open [Parts Explorer on port 5703](http://127.0.0.1:5703/explore) or use the por
 
 ## Add or improve a component
 
+**Missing a part in another project?** Give your agent [Request a part](REQUEST_PART.md). It checks for existing matches and saves the project references, required variant and available evidence in the [request inbox](queue/requests/).
+
 Start with [Adding components](ADDING_COMPONENTS.md). Update the source definition and supporting evidence. Generated part pages pick up the shared templates on the next Make All.
+
+### Rebuild the catalogue
+
+Run `python action_make_all.py` in the repository’s Python environment. It builds the components, packages the combined KiCad libraries once, refreshes catalogue navigation and regenerates the helper documentation. Dedicated [studio renders](kicad_agents/DISPLAY_RENDER_AGENT.md) remain a separate workflow.
+
+Look in `logs/action_make_all/` for the console log and matching `.summary.json` with stage results, CAD reviews and failed IDs. A component failure stops the shared updates. A later failure identifies the affected stage and leaves earlier completed work in place. See `report/errors_during_run.txt` for diagnostics.
 
 <details>
 <summary><strong>Build one part or refresh its README</strong></summary>

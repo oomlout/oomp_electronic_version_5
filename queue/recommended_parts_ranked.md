@@ -1,5 +1,7 @@
 # Recommended OOMP catalogue additions
 
+For new requests from other repositories use the [component request inbox](requests/). The ranks below belong to the original matching audit.
+
 This is the remaining intake queue; completed entries have been removed while their original rank numbers are retained. See [the intake ledger](terra_intake_progress.md) and [starting snapshot](terra_intake_starting_queue.md) for completed work, evidence and the original audit. Audit counts below describe the historical snapshot, not remaining work.
 
 The [4 December 2026 matching audit](catalog_additions.csv) identified **124 catalogue candidates covering 654 unmatched component references**. A reference is one component position on a board. The counts show potential matching coverage in that audit.

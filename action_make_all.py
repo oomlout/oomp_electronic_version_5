@@ -1,11 +1,11 @@
 import argparse
-import copy
 from datetime import datetime
 import os
 from pathlib import Path
 import subprocess
 import sys
-#import working_scad
+
+ROOT = Path(__file__).resolve().parent
 
 def main(**kwargs):
 
@@ -22,33 +22,50 @@ def main(**kwargs):
                  update_navigation=not defer_navigation)
         return
 
-    if False:
-        import action_delete_generated_files
-        action_delete_generated_files.main(**kwargs)
+    from kicad_agents.run_error_report import PartBuildFailures, finish_make_all, log_run_error
 
-    kwargs["run_oomp_populate"] = True
+    kwargs.update(run_oomp_populate=True, run_oomp=True, run_action=True,
+                  run_scad=True, run_svg=True, generate_stl=True)
+    summary = None
+    completed = {}
+    stage = "components"
+    try:
+        import working
+        summary = working.run(**kwargs)
+        completed[stage] = "complete"
 
-    kwargs["run_oomp"] = True
+        # The part actions have already built the individual KiCad assets.
+        stage = "kicad_package"
+        print("Packaging shared KiCad libraries...", flush=True)
+        from kicad_agents.kicad_library_agent import package_libraries
+        completed[stage] = package_libraries(ROOT / "parts", ROOT / "kicad_libraries")
 
-    kwargs["run_action"] = True
-    #kwargs["run_action"] = False
+        stage = "navigation"
+        print("Refreshing catalogue navigation...", flush=True)
+        import action_generate_navigation
+        action_generate_navigation.generate()
+        completed[stage] = "complete"
 
-    kwargs["run_scad"] = True
-
-    kwargs["run_svg"] = True
-
-    kwargs["generate_stl"] = True
-
-    import working
-    working.run(**kwargs)
-    from helper._framework.discovery import ROOT
-    from helper._framework.documentation import generate_documentation
-    generate_documentation(ROOT)
+        stage = "helper_documentation"
+        print("Refreshing helper documentation...", flush=True)
+        from helper._framework.documentation import generate_documentation
+        changes = generate_documentation(ROOT)
+        completed[stage] = {"files_changed": len(changes)}
+    except PartBuildFailures as error:
+        finish_make_all(error.summary, completed, stage, error)
+        raise
+    except Exception as error:
+        # working.run already records the failing component substage.
+        if stage != "components":
+            log_run_error(f"action_make_all.{stage}", error)
+        finish_make_all(summary, completed, stage, error)
+        raise
+    return finish_make_all(summary, completed)
 
 def run_with_log():
     """Run the CLI in a child so native tools' output is captured too."""
     started = datetime.now().astimezone()
-    log_dir = Path(__file__).resolve().parent / 'logs' / 'action_make_all'
+    log_dir = ROOT / 'logs' / 'action_make_all'
     log_dir.mkdir(parents=True, exist_ok=True)
     stamp = started.strftime('%Y-%m-%d_%H-%M-%S_%f')
     log_path = log_dir / f'{stamp}.log'
@@ -70,7 +87,7 @@ def run_with_log():
         print(f'Logging to: {log_path}', flush=True)
         process = subprocess.Popen(
             [sys.executable, '-u', str(Path(__file__).resolve()), *sys.argv[1:]],
-            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, cwd=ROOT,
         )
         try:
             while True:

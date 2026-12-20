@@ -1,5 +1,7 @@
 # Adding components
 
+To queue a part from another project, follow [Request a part](REQUEST_PART.md). The [inbox](queue/requests/) holds requests awaiting separate review.
+
 For ranked project intakes with Astra, start with the [Astra intake guide](kicad_agents/ASTRA_PART_INTAKE.md).
 
 For **new components**, follow the [single-file part intake guide](config/zcode_part_details/README.md).

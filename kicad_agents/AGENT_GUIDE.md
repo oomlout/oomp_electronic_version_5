@@ -9,8 +9,13 @@ This repository owns component definitions, diagrams, datasheets and KiCad libra
 [Project processing](https://github.com/oomlout/oomp_electronic_project_version_5)
 is independently maintained. See [Adding components](../ADDING_COMPONENTS.md).
 
-Population data -> parts_source -> working_oomp -> component Roboclick actions
--> diagrams, previews, README, web manifest and navigation.
+For requests from another repository, read [Request a part](../REQUEST_PART.md).
+
+For a full build, `python action_make_all.py` populates and enriches parts,
+runs the component actions, then packages the existing KiCad assets once,
+refreshes navigation and builds helper documentation. Check the exit code
+and the matching `logs/action_make_all/*.summary.json` for stage outcomes,
+review items and retry IDs. Use `--part <id>` for one exact component.
 
 ### JLC research instruction agents
 

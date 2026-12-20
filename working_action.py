@@ -80,7 +80,7 @@ def run_checked_folders(directory, **kwargs):
                              'reason': str(error)})
     summary = append_run_summary('working_action', completed, failures, aliases, reviews, skipped)
     if failures:
-        raise PartBuildFailures(summary['totals']['failed'])
+        raise PartBuildFailures(summary['totals']['failed'], summary)
     return summary
 #process
 #  locations set in working_parts.odsis 
@@ -131,7 +131,7 @@ def main(**kwargs):
         run_kwargs.setdefault("recursive_threaded", False)
         run_kwargs.setdefault("threaded_subprocess_actions", False)
         directory = run_kwargs.pop('directory')
-        run_checked_folders(directory, **run_kwargs)
+        return run_checked_folders(directory, **run_kwargs)
 
     
 
