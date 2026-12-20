@@ -1,0 +1,43 @@
+taxonomy_2: "capacitor"
+taxonomy_3: "0402"
+taxonomy_4: "47_nano_farad"
+manufacturer: "KEMET"
+part_number_manufacturer: "C0402C473K3RACTU"
+product_url: "https://www.findchips.com/search/C0402C473K3RACTU"
+datasheet_url: "https://search.kemet.com/component-documentation/download/datasheet/C0402C473K3RACTU.pdf"
+datasheet_note: >-
+  KEMET C1002_X7R, 2026-09-01, downloaded from manufacturer URL for the full MPN. Page 2 defines
+  C0402C, 473 (47 nF), K ±10%, 3 25 V DC, R X7R, A standard design, C matte tin and TU unmarked
+  7-inch reel. Page 5 Table 1A lists 47,000 pF 0402 at 25 V with BB thickness. Pages 3 and 9
+  give dimensions and BB thickness 0.50 ±0.05 mm; page 1 specifies -55 to +125 °C.
+electrical:
+  capacitance: "47 nF"
+  tolerance: "±10%"
+  rated_voltage: "25 V DC"
+  dielectric: "X7R"
+  operating_temperature: "-55 to +125 °C"
+  polarized: false
+procurement_notes: "TU denotes unmarked parts on a seven-inch reel. KEMET C1002_X7R page 3 specifies reflow soldering only for 0402."
+dimensions_mm:
+  length: 1.0
+  width: 0.5
+  height: 0.5
+  maximum_height: 0.55
+pins:
+  pin_1: {number: "1", name: "Terminal 1", type: "passive"}
+  pin_2: {number: "2", name: "Terminal 2", type: "passive"}
+kicad:
+  symbol: "Device:C"
+  machine_solder: "Capacitor_SMD:C_0402_1005Metric"
+diagram_evidence: "KEMET C1002_X7R pp. 3, 5 and 9 provide package dimensions, thickness and two nonpolar terminals. The inspected Device:C symbol and reflow footprint have matching passive contacts. Page 3 specifies reflow only."
+package_marking:
+  text: ""
+  datasheet_page: 2
+  evidence_note: "KEMET C1002_X7R p. 2 defines TU as a seven-inch reel containing unmarked parts. Body colour and finish are illustrative."
+  template_part_id: electronic_capacitor_0402_100_pico_farad
+drawing_handoff:
+  package_reference: "KEMET C1002_X7R pp. 3, 5 and 9: 0402 dimensions, 47 nF selection and BB thickness."
+  dimensions: "Length 1.00 ±0.05 mm, width 0.50 ±0.05 mm, thickness 0.50 ±0.05 mm, end bandwidth 0.30 ±0.10 mm, minimum separation 0.30 mm."
+  terminals: "Two interchangeable nonpolar surface-mount end terminations, matte tin."
+  model_reference: "Installed KiCad Capacitor_SMD:C_0402_1005Metric references Capacitor_SMD.3dshapes/C_0402_1005Metric.step."
+

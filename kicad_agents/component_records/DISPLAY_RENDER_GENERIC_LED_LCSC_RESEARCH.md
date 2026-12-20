@@ -1,0 +1,48 @@
+# Generic LED LCSC evidence, 2026-12-09
+
+LCSC category 412 search for each `<size> red led` was sorted by descending stock using its product-query API on 2026-12-09. The first result matched each listed size and red emission; matching its lens and suitability for each generic ID still requires verification. Stock is a snapshot and changes; search relevance can omit products. The C2286 link was supplied by the user. PDFs were downloaded only under `tmp/display_render/terra_backfill`, never into part folders.
+
+| Size | Highest-stock search result | Stock shown | Manufacturer part | Drawing |
+| --- | --- | ---: | --- | --- |
+| 0201 | [C55613443](https://www.lcsc.com/product-detail/C55613443.html) | 47,740 | MEIHUA MHT126CRCT | [PDF](https://datasheet.lcsc.com/datasheet/pdf/a3f8141d0320728e17f5b120e089b267.pdf?productCode=C55613443) |
+| 0402 | [C25503345](https://www.lcsc.com/product-detail/C25503345.html) | 989,700 | XINGLIGHT XL-1005SURC | [PDF](https://datasheet.lcsc.com/datasheet/pdf/e0b145fc4cdc213570afd0254f6ce79d.pdf?productCode=C25503345) |
+| 0603 | [C2286](https://www.lcsc.com/product-detail/C2286.html) | 7,376,400 | KENTO KT-0603R | [PDF](https://datasheet.lcsc.com/datasheet/pdf/011ec3e8cb1e825f6961d29bc4db4c7a.pdf?productCode=C2286) |
+| 0805 | [C965812](https://www.lcsc.com/product-detail/C965812.html) | 1,945,300 | XINGLIGHT XL-2012SURC | [PDF](https://datasheet.lcsc.com/datasheet/pdf/a53868eb823b402081abf1cdef120a6f.pdf?productCode=C965812) |
+| 1206 | [C2827254](https://www.lcsc.com/product-detail/C2827254.html) | 700,100 | TUOZHAN P2-1206RTCS2-0.9T-F | [PDF](https://datasheet.lcsc.com/datasheet/pdf/b5d09fa0f509890b936ba197b915c6f4.pdf?productCode=C2827254) |
+| 3 mm | [C779429](https://www.lcsc.com/product-detail/C779429.html) | 288,420 | TUOZHAN TZ-L2-03YYBR2RDJ30-003 | [PDF](https://datasheet.lcsc.com/datasheet/pdf/2a6abb500ef76cb3594cef93217d8f75.pdf?productCode=C779429) |
+| 5 mm | [C779438](https://www.lcsc.com/product-detail/C779438.html) | 97,320 | TUOZHAN TZ-L2-05YYBR2TDJ30-001 | [PDF](https://datasheet.lcsc.com/datasheet/pdf/c4981e60e4f1c1a673e1cfc439d5275f.pdf?productCode=C779438) |
+| 10 mm | First page yielded no in-stock red examples | 0 | Wider search needed | — |
+
+Preliminary drawing review: C2286 drawing p2 specifies 1.6 x 0.8 x 0.6 mm, transparent planar lens and a green cathode-side indicator; C2827254 p2 shows a green cathode-side bar and underside T; the leaded 3 mm and 5 mm drawings show unequal lead lengths and a flange flat. C55613443 p2 shows terminal polarity but no visible top polarity ink. Do not infer the mark for one package from a different candidate. Review each drawing and exact visible surfaces before using it in a render; lens colour must match the specific generic ID.
+
+A broader `10mm led` search returned [C55613442](https://www.lcsc.com/product-detail/C55613442.html), MEIHUA MHL1003UBTC, with 250 shown in stock. This appears to be a single 10 mm through-hole LED; its lens and drawing still require verification. Higher-stock C33962453 is a multicolour part and must not be treated as a match for a single-colour generic LED.
+
+Drawing review: XINGLIGHT C25503345 p7 shows a 1.0 x 0.5 x 0.4 mm body, green line at cathode and green Y on underside. C965812 p7 shows a 2.0 x 1.25 x 0.8 mm body, green paired corners at the cathode and green underside triangle. Terminal and colour details must be preserved; the installed generic STEP is taller than the 0805 drawing. The subsequent stock-sorted searches confirmed these candidates lead their respective red-size search results.
+
+C55613442 [manufacturer PDF](https://datasheet.lcsc.com/datasheet/pdf/78b6cccc2846c1932a74b044dc0c2979.pdf?productCode=C55613442), pp2–3, confirms a blue-emitting 10 mm water-clear LED, 10 mm dome, 11 mm flange, 13.5 mm above flange bottom, 2.54 mm lead spacing, and unequal lead lengths. It is a possible 10 mm blue-clear example; 250 were shown in stock. It is tied with three other single-colour 10mm results at the highest displayed stock in the stock-sorted broad 10mm search.
+
+Additional first-page 0603 colour searches (stock snapshot; lens and package drawing not yet verified): green [C52675989](https://www.lcsc.com/product-detail/C52675989.html) 247,500; yellow [C965802](https://www.lcsc.com/product-detail/C965802.html) 989,700; white [C965808](https://www.lcsc.com/product-detail/C965808.html) 6,416,700. Blue search did not return parseable results. These first-page examples are not established catalogue-wide maxima and must not be assigned to unlike lens variants without review.
+
+Stock-sort verification: `https://wmsc.lcsc.com/ftps/wm/product/query/list`, JSON fields `wmCatalogId: 412`, `scene: FULL_MATCH`, `sortField: stock`, `sortType: desc`, and `globalKeyword` equal to the search term. Snapshot saved at `tmp/display_render/terra_backfill/lcsc_stock_sorted.json`. Result counts for 0201/0402/0603/0805/1206/3mm/5mm red searches: 8/92/436/215/268/457/705. The seven tabulated red products led their respective searches. For 10mm, a multi-colour part led; the next four matching single-colour 10mm entries were tied at 250 stock, including C55613442. The separate green 0603 sorted search found C7496818 at 3,329,300, replacing the first-page-only green candidate. Yellow and white require matching their precise colour and lens; blue search returned no result.
+
+Further lens review: C779429 manufacturer PDF p1 identifies red-coloured resin (red-tinted 3 mm), whereas C779438 p1 identifies transparent resin (red-clear 5 mm). Match each to the appropriate generic lens variant; do not use the 3 mm result for a clear-lens entry. C55613443 p3 identifies a water-clear lens and red emission.
+
+Additional drawing retrieval: [C55613439](https://www.lcsc.com/product-detail/C55613439.html) is yellow with a water-clear lens and matches the 10 mm blue example's external drawing; [C55613440](https://www.lcsc.com/product-detail/C55613440.html) is yellow-green and [C55613438](https://www.lcsc.com/product-detail/C55613438.html) orange, both water-clear. All three were tied at 250 in the broad 10 mm snapshot. The [C7496818](https://www.lcsc.com/product-detail/C7496818.html) drawing page 4 shows the stock-leading green 0603 example is 1.6 x 0.8 x 0.6 mm, with two green cathode-side corner patches; its page 3 photograph shows a clear lens. The white C965808 specification calls its colloid yellow mist, so do not assume it is a clear-lens match. Research PDFs remain under temporary storage, not part folders.
+
+3 mm red-clear follow-up: among the five highest stock-ranked `3mm red led` results saved in the 2026-12-09 snapshot, C779429 is red-tinted, C779416 is a red/green bicolour LED, C2895470 has red colloid (manufacturer PDF p1), and C84774 and C99771 have frosted red lenses according to their LCSC listings. None is suitable for the single-colour clear-lens generic entry; search deeper before choosing its example.
+
+The 0603 yellow search led with C2986030 and C965805, both yellow-green; C965802 is the next result and is yellow with water-clear lens according to its manufacturer PDF. Its visible cathode features are described in `DISPLAY_RENDER_GENERIC_0603_YELLOW_CLEAR_RESEARCH.md`.
+
+3 mm red-clear stock order follow-up: saved LCSC search attributes identify the sixth result C779420 as bicolour, and the seventh C52034637 and eighth C2895471 as red-lens parts. The ninth result C2895462 lists a water-clear lens, so it is the first matching single-colour clear-lens result in the saved stock order. Direct PDF retries for C52034637 and C2895471 returned HTTP 403; the lens classification comes from their saved LCSC paramVOList entries.
+
+
+Green surface-mount follow-up from the saved stock-sorted `green led` searches (2026-12-09 snapshot): the following are the first exact-size emerald-green examples, with water-clear lens according to saved LCSC attributes. They are candidate links, not drawing-reviewed render evidence; polarity and physical dimensions still need verification. Search results are not a guarantee of catalogue-wide maxima.
+
+- 0201: [C55613447](https://www.lcsc.com/product-detail/C55613447.html), MHT126UGCT, 54,780 units shown. [Drawing link](https://datasheet.lcsc.com/datasheet/pdf/8e3674dcb7c749eddb7ff7f89bc7b94d.pdf?productCode=C55613447).
+- 0402: [C965793](https://www.lcsc.com/product-detail/C965793.html), XL-1005UGC, 1,453,950 units shown. [Drawing link](https://datasheet.lcsc.com/datasheet/pdf/96b6fda6ff8a59c056f9124a5f0121bc.pdf?productCode=C965793).
+- 0805: [C2297](https://www.lcsc.com/product-detail/C2297.html), KT-0805G, 2,792,700 units shown. [Drawing link](https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297).
+- 1206: [C3646937](https://www.lcsc.com/product-detail/C3646937.html), XL-3216UGC-FB, 265,650 units shown. [Drawing link](https://datasheet.lcsc.com/datasheet/pdf/459f7f342d2c6cbbca2d883b3fdd43ca.pdf?productCode=C3646937).
+
+Direct requests for the four green candidates' linked LCSC PDFs returned HTTP 403 on 2026-12-10; no drawing was obtained or stored in a part folder. Review a manufacturer drawing before using these candidates for polarity or dimensions.
+
+The saved broad 0603 LED stock-sorted top 100 includes [C7371905](https://www.lcsc.com/product-detail/C7371905.html), XINGLIGHT XL-1608PGC-06, 604,250 stock, with emerald-green emission and green lens in its LCSC attributes. This is a possible candidate for `electronic_led_0603_green_tint`; its [manufacturer drawing](https://datasheet.lcsc.com/datasheet/pdf/f0053fb73501b9b191307b41af4746b6.pdf?productCode=C7371905) and polarity require review, and a targeted search is needed to establish whether a higher-stock matching green-lens result exists.

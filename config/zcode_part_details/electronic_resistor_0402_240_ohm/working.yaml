@@ -1,0 +1,52 @@
+datasheet_note: YAGEO RC_L V.12, 2022-08-02. Page 2 decodes the global part number
+  as 0402, ±5%, paper tape, standard power 7-inch reel, 240 Ω and default suffix L.
+  Findchips lists the exact code from Farnell. Page 3 states that RC0402 is unmarked.
+  Pages 4–5 specify dimensions, 1/16 W at 70 °C, 50 V maximum working voltage ceiling,
+  ±100 ppm/°C and -55 to +155 °C. Page 7 limits continuous rated voltage to the lower
+  of the ceiling or sqrt(power × resistance), approximately 3.87 V for this value.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+diagram_evidence: YAGEO RC_L V.12 p. 4 depicts two interchangeable passive end terminations;
+  Device:R_Small and the selected KiCad 0402 footprints have corresponding contacts.
+dimensions_mm:
+  height: 0.35
+  length: 1.0
+  maximum_height: 0.4
+  width: 0.5
+drawing_handoff:
+  dimensions: Body 1.00 ±0.05 mm × 0.50 ±0.05 mm, height 0.35 ±0.05 mm; I1 0.20 ±0.10
+    mm and I2 0.25 ±0.10 mm.
+  model_reference: KiCad Resistor_SMD:R_0402_1005Metric references Resistor_SMD.3dshapes/R_0402_1005Metric.step.
+  package_reference: YAGEO RC_L V.12 page 4, Table 1 and Fig. 9.
+  terminals: Two nonpolar surface-mount end terminations, matte tin over nickel.
+electrical:
+  continuous_rated_voltage: approximately 3.87 V at rated power
+  maximum_working_voltage_ceiling: 50 V
+  operating_temperature: -55 to +155 °C
+  power_rating: 0.0625 W at 70 °C
+  resistance: 240 Ω
+  resistance_tolerance: ±5%
+  temperature_coefficient: ±100 ppm/°C
+kicad:
+  hand_solder: Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+  machine_solder: Resistor_SMD:R_0402_1005Metric
+  symbol: Device:R_Small
+manufacturer: YAGEO
+package_marking:
+  datasheet_page: 3
+  evidence_note: YAGEO RC_L V.12 p. 3 specifies no marking for RC0402 packages.
+  template_part_id: electronic_resistor_0402_0_ohm
+  text: ''
+part_number_manufacturer: RC0402JR-07240RL
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.findchips.com/search/RC0402JR-07240RL
+taxonomy_2: resistor
+taxonomy_3: '0402'
+taxonomy_4: 240_ohm

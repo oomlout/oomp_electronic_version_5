@@ -1,0 +1,54 @@
+taxonomy_2: resistor
+taxonomy_3: '1206'
+taxonomy_4: 49_9_ohm
+manufacturer: YAGEO
+part_number_manufacturer: RC1206FR-7W49R9L
+product_url: https://www.findchips.com/search/RC1206FR-7W49R9L
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+datasheet_note: 'YAGEO RC_L V.12 pages 2, 3, 4, 6, 7: 1206, 1%, 7W = seven-inch reel
+  and twice standard power, 49R9 = 49.9 ohms; 0.5 W at 70 °C and ±200 ppm/°C. Distributor
+  listing confirms the exact order code and all queue requirements. Page 7 limits
+  voltage to the lower of 200 V and sqrt(P×R), approximately 5.0 V at 0.5 W.
+  YAGEO chip resistor marking specification V.0 p. 2 specifies three significant
+  figures at 1% and R as the decimal point for 0.001–97.6 Ω, yielding 49R9.'
+electrical:
+  resistance: 49.9 Ω
+  resistance_tolerance: ±1%
+  power_rating: 0.5 W at 70 °C
+  maximum_working_voltage_ceiling: 200 V
+  continuous_rated_voltage: approximately 5.0 V at rated power
+  temperature_coefficient: ±200 ppm/°C
+  operating_temperature: −55 to +155 °C
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 3.1
+  width: 1.6
+  height: 0.55
+  maximum_height: 0.65
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_1206_3216Metric
+  hand_solder: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+diagram_evidence: YAGEO RC_L V.12 p. 4 depicts two interchangeable end terminations; the KiCad symbol and two footprints must have matching passive contacts.
+package_marking:
+  text: 49R9
+  datasheet_page: 2
+  evidence_pdf: marking_specification.pdf
+  evidence_note: YAGEO chip resistor marking specification V.0 p. 2 specifies three significant figures at 1% and R as the decimal point for 0.001–97.6 Ω. Font, ink and placement are illustrative. https://datasheet.octopart.com/232273091002-Yageo-datasheet-640789.pdf
+  template_part_id: electronic_resistor_1206_1000_ohm
+drawing_handoff:
+  package_reference: YAGEO RC_L V.12 p. 4 Table 1 and Fig. 9.
+  dimensions: Body 3.10 ±0.10 × 1.60 ±0.10 mm; height 0.55 ±0.10 mm; termination dimensions
+    I1 and I2 0.45 ±0.20 mm.
+  terminals: Two nonpolar surface-mount end terminations, matte tin over nickel.
+  model_reference: KiCad Resistor_SMD:R_1206_3216Metric references Resistor_SMD.3dshapes/R_1206_3216Metric.step;
+    inspect model and pads before accepting.
+  marking: RC_L V.12 p. 3 specifies a four-character rule for 1% RC1206. The YAGEO marking specification V.0 p. 2 specifies R for the decimal point, giving 49R9.

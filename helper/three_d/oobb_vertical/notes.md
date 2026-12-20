@@ -1,0 +1,1 @@
+The active shape is in geometry.py. Inspect it with the intake CAD Python. The recipe pins the historical file kicad_agents/display_model_oobb_vertical.py. Both sources must match the reviewed hash. Use parameters.json for the reviewed variant values. The saved preview illustrates the example.

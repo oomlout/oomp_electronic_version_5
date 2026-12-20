@@ -1,0 +1,22 @@
+title: Build a transient display mesh from an existing XH housing reference STEP
+use: Inspect the xh housing display model.
+avoid: the model, evidence or variant differs from the recipe.
+result: Material triangle counts and raw geometry bounds in millimetres.
+inputs:
+  part_id:
+    type: string
+    description: Exact part ID from the reviewed recipe list.
+match:
+  fields:
+    model_source:
+    - kicad_agents/display_model_xh_housing.py
+dependencies:
+- kicad_agents/__init__.py
+- helper/three_d/reviewed.py
+- helper/three_d/common.py
+- helper/catalogue.py
+- kicad_agents/intake_render.py
+- source_file/display_render/recipes.json
+- kicad_agents/display_model_xh_housing.py
+- helper/three_d/xh_housing/parameters.json
+- parts_source/electronic_connector_jst_xh_2_5_mm_pitch_housing_2_pin_white_jst_xhp_2/model_3d.step

@@ -1,0 +1,57 @@
+taxonomy_2: capacitor
+taxonomy_3: '0603'
+taxonomy_4: 390_nano_farad
+manufacturer: KEMET
+part_number_manufacturer: C0603C394K9PACTU
+product_url: https://www.findchips.com/search/C0603C394K9PACTU
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C1210C107M9PACTU.pdf
+datasheet_note: 'KEMET C1006_X5R (2026-09-07): p. 1 decodes 394 (390 nF), K ±10%,
+  9 6.3 V, P X5R and matte tin. Page 2 documents 0603 dimensions and unmarked TU reel;
+  p. 5 table 1A confirms the 0603 6.3 V option and CG thickness, p. 7 gives CG 0.80
+  ±0.10 mm, and p. 3 specifies operating temperature −55 to +85 °C.'
+electrical:
+  capacitance: 390 nF
+  tolerance: ±10%
+  rated_voltage: 6.3 V DC
+  dielectric: X5R
+  operating_temperature: −55 to +85 °C
+  polarized: false
+procurement_notes: TU specifies unmarked components on a seven-inch reel.
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.8
+  maximum_height: 0.9
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:C
+  machine_solder: Capacitor_SMD:C_0603_1608Metric
+  hand_solder: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+diagram_evidence: 'KEMET C1006_X5R pp. 2, 5 and 7 provide dimensions and two nonpolar
+  terminals. Inspect actual Device:C symbol, both footprint pads and STEP model before
+  acceptance. Reflow lands follow KEMET C1006_X5R p. 9 density B: 0.95 × 1.00 mm at
+  x ±0.80 mm. Hand-solder variant is a KiCad standard extended land, not a manufacturer-specific
+  recommendation.'
+package_marking:
+  text: ''
+  datasheet_page: 2
+  evidence_note: KEMET C1006_X5R p. 2 explicitly states TU packaging contains unmarked
+    parts.
+  template_part_id: electronic_capacitor_0603_100_nano_farad_samsung_electro_mechanics_cl10b104kb8nnnc
+drawing_handoff:
+  package_reference: KEMET C1006_X5R pp. 2, 5 and 7.
+  dimensions: Body 1.60 ±0.15 × 0.80 ±0.15 mm; CG thickness 0.80 ±0.10 mm; end band
+    0.35 ±0.15 mm; separation 0.50 mm minimum.
+  terminals: Two interchangeable nonpolar wraparound terminations, matte tin.
+  marking: Datasheet p. 2 states TU parts are unmarked.
+  model_reference: KiCad Capacitor_SMD:C_0603_1608Metric references C_0603_1608Metric.step.
+    Inspect STEP and both pad geometries before acceptance.
+kicad_land_pattern: kemet_c1006_x5r_0603_density_b

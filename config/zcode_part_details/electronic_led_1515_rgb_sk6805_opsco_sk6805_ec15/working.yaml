@@ -1,0 +1,60 @@
+taxonomy_2: "led"
+taxonomy_3: "1515"
+taxonomy_4: "rgb"
+taxonomy_5: "sk6805"
+taxonomy_6: "opsco"
+taxonomy_7: "sk6805_ec15"
+name_readable_override: "OPSCO SK6805-EC15 intelligent control RGB LED"
+part_number_manufacturer: "SK6805-EC15"
+manufacturer: "Guangdong OPSCO Technology"
+kicad:
+  symbol: "LED:SK6805"
+  machine_solder: "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+kicad_pin_remap:
+  numbers: {"1": "3", "2": "4", "3": "1", "4": "2"}
+  evidence: "SK6805-EC15-001 A/1 pp. 4-5. DIN 1, VDD 2, DOUT 3, GND (VSS) 4. Replace the larger master's geometry with the EC15 top-view lands."
+kicad_land_pattern: opsco_sk6805_ec15
+part_number_lcsc: "C2890035"
+part_number_jlcpcb: "C2890035"
+product_url: "https://www.lcsc.com/product-detail/C2890035.html"
+datasheet_url: "https://www.opscoled.com/"
+datasheet_note: >-
+  Guangdong OPSO Technology SK6805-EC15 datasheet SK6805-EC15-001, Rev A/1, 13 pages. Page 3 covers the
+  product overview (5V @ 5mA per channel output, 160 deg viewing angle, translucent lens, built-in reset circuit,
+  256-level grayscale, single-line zero code protocol, 800 Kbps data rate). Page 4 gives mechanical dimensions
+  (1.5 x 1.5 mm body, height 0.65 mm, ±0.1 mm tolerance), pin configuration (1=DIN, 2=VDD, 3=DOUT, 4=GND) and
+  recommended pad size reference on page 5 (0.55 x 0.55 mm pads with 0.40 mm gaps). Page 5 has operating voltage VDD
+  3.7 to 5.5 V, operation temperature -40 to +80 C, ESD 2 kV human mode. Page 6 gives IC electrical parameters
+  (VDD typ 5.0 V, B/G/R output drive current typ 5 mA range 4.7-6.3 mA at VDS=1V, PWM frequency 1 kHz).
+  Page 7 shows suggested data transmission timing. The downloaded PDF is image-based with bilingual Chinese/English text.
+pins:
+  pin_1: {number: "1", name: "DIN", type: "input"}
+  pin_2: {number: "2", name: "VDD", type: "power_in"}
+  pin_3: {number: "3", name: "DOUT", type: "output"}
+  pin_4: {number: "4", name: "GND", type: "power_in"}
+dimensions_mm:
+  length: 1.5
+  width: 1.5
+  maximum_height: 0.75
+drawing_handoff:
+  package_reference: >-
+    OPSO SK6805-EC15 datasheet SK6805-EC15-001 Rev A/1, page 4 mechanical dimensions and pin configuration views.
+  dimensions: >-
+    Body 1.5 x 1.5 mm nominal with ±0.1 mm tolerance. Height 0.65 mm nominal, ±0.1 mm. Four corner leads for bottom-side PCB mounting.
+  terminals: >-
+    Four SMD pads at package corners. Recommended PCB pads are 0.55 x 0.55 mm with 0.40 mm gaps.
+    In the bottom view pin 1 is bottom-right and pin 2 is bottom-left.
+  orientation: >-
+    In the top view DIN is pin 1 (bottom-left), VDD is pin 2 (bottom-right), GND is pin 4 (top-left),
+    and DOUT is pin 3 (top-right). The bottom view is mirrored, with a V-notch near pin 3.
+    Top face has translucent lens with IC block on left and
+    RGB LED dies arranged vertically on right side.
+  model_reference: >-
+    The KiCad SK6805 master supplies the four pad identities only. The EC15 generator uses the
+    1515 drawing for all geometry, remaps the symbol and excludes the larger variant's STEP.
+  board_evidence: >-
+    The audit identifies 17 references on 17 projects (queue rank 14). Individual board footprints were not inspected here.
+    Some boards carry a mixed WS2812B/SK6805 label requiring per-board verification of pin order and data direction.
+  open_questions: >-
+    Whether all queued boards use this exact OPSCO EC15 variant or a compatible SK6805 replacement in 1515 package.
+    Quiescent current value not found in extractable text from datasheet.

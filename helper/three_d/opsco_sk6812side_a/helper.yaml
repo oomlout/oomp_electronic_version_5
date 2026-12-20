@@ -1,0 +1,20 @@
+title: Simplified OPSCO SK6812SIDE-A-012 side-emitting LED display geometry
+use: Inspect the opsco sk6812side a display model.
+avoid: the model, evidence or variant differs from the recipe.
+result: Material triangle counts and raw geometry bounds in millimetres.
+inputs:
+  part_id:
+    type: string
+    description: Exact part ID from the reviewed recipe list.
+match:
+  fields:
+    model_source:
+    - kicad_agents/display_model_opsco_sk6812side_a.py
+dependencies:
+- kicad_agents/__init__.py
+- helper/three_d/reviewed.py
+- helper/three_d/common.py
+- helper/catalogue.py
+- kicad_agents/intake_render.py
+- source_file/display_render/recipes.json
+- kicad_agents/display_model_opsco_sk6812side_a.py

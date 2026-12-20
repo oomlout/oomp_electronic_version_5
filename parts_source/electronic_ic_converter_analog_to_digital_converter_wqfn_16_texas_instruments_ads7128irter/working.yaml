@@ -1,0 +1,131 @@
+category: interface
+category_name: Interface
+datasheet_note: 'TI SBAS868A, revised May 2020: pp. 1, 4–6 give features, pin functions
+  and ratings; PDF p. 83 ordering and marking, pp. 86–88 package RTE0016C and example
+  land pattern.'
+datasheet_url: https://www.ti.com/lit/ds/symlink/ads7128.pdf
+dimensions_mm:
+  lead_pitch: 0.5
+  length: 3.0
+  maximum_height: 0.8
+  width: 3.0
+distributors: []
+drawing_handoff:
+  dimensions: Body 2.9–3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed
+    pad 1.68 ±0.07 mm square.
+  marking: TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable
+    trace fields require further evidence.
+  open_questions: Exact KiCad symbol is unavailable; candidate generic QFN footprint
+    must be compared to TI example land pattern. No marking recipe yet.
+  package_reference: TI RTE0016C, PDF pp. 87–88.
+  terminals: 16 peripheral terminals plus exposed thermal pad 17, connected to ground.
+electrical:
+  analog_supply: 2.35 to 5.5 V
+  digital_supply: 1.65 to 5.5 V
+  input_channels: 8 configurable analog inputs or GPIOs
+  interface: I2C up to 3.4 MHz
+  operating_temperature: -40 to +85 °C
+  resolution: 12 bits
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: ADS7128IRTER
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: ADS7128IRTER
+name_proper: Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
+name_readable: Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
+name_readable_override: Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
+name_short: Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
+part_number_manufacturer: ADS7128IRTER
+pins:
+  pin_1:
+    name: AIN2/GPIO2
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: DVDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: ADDR
+    number: '11'
+    type: input
+  pin_12:
+    name: ALERT
+    number: '12'
+    type: output
+  pin_13:
+    name: SCL
+    number: '13'
+    type: input
+  pin_14:
+    name: SDA
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: AIN0/GPIO0
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: AIN1/GPIO1
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: Thermal pad
+    number: '17'
+    type: power_in
+  pin_2:
+    name: AIN3/GPIO3
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: AIN4/GPIO4
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: AIN5/GPIO5
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: AIN6/GPIO6
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: AIN7/GPIO7
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: AVDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: DECAP
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+procurement_notes: 'IRTER: 16-pin WQFN RTE, 3000-piece large tape and reel; TI ordering
+  addendum p. 83.'
+product_url: https://www.ti.com/product/ADS7128
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: ads7128irter
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_converter
+taxonomy_5: wqfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter/working.yaml

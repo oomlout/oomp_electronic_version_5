@@ -1,0 +1,56 @@
+taxonomy_2: capacitor
+taxonomy_3: '0402'
+taxonomy_4: 11_pico_farad
+manufacturer: KEMET
+part_number_manufacturer: C0402C110J5GACTU
+product_url: https://www.findchips.com/search/C0402C110J5GACTU
+datasheet_url: https://search.kemet.com/component-documentation/download/datasheet/C0402C110J5GACTU.pdf
+datasheet_note: KEMET C1003_C0G dated 2025-02-20 pp. 1–2 decode C0402C, 110 = 11 pF,
+  J ±5%, 5 = 50 V, G C0G, A standard, C matte tin and TU seven-inch reel with unmarked
+  parts. Page 5 Table 1A lists 11 pF 0402 50 V with BB thickness; pages 3 and 10 give
+  geometry and BB 0.50 ±0.05 mm. Pages 1 and 4 cover operating temperature and temperature
+  coefficient. Farnell and Mouser via Findchips list the exact part.
+electrical:
+  capacitance: 11 pF
+  tolerance: ±5%
+  rated_voltage: 50 V DC
+  dielectric: C0G/NP0
+  temperature_coefficient: 0 ±30 ppm/°C
+  operating_temperature: −55 to +125 °C
+  polarized: false
+procurement_notes: TU specifies unmarked components on a seven-inch reel; KEMET C1003_C0G
+  page 3 specifies reflow soldering only for the 0402 case.
+dimensions_mm:
+  length: 1.0
+  width: 0.5
+  height: 0.5
+  maximum_height: 0.55
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:C
+  machine_solder: Capacitor_SMD:C_0402_1005Metric
+diagram_evidence: KEMET C1003_C0G pp. 2, 3, 5 and 10; Device:C has two passive pins
+  and the KiCad 0402 reflow footprint has corresponding nonpolar pads. Page 3 specifies
+  reflow only.
+package_marking:
+  text: ''
+  datasheet_page: 2
+  evidence_note: KEMET C1003_C0G p. 2 explicitly specifies that TU packaging contains
+    unmarked parts.
+  template_part_id: electronic_capacitor_0402_10_pico_farad
+drawing_handoff:
+  package_reference: KEMET C1003_C0G pp. 3, 5 and 10.
+  dimensions: Body 1.00 ±0.05 × 0.50 ±0.05 mm; BB thickness 0.50 ±0.05 mm; end band
+    0.30 ±0.10 mm; separation 0.30 mm minimum.
+  terminals: Two interchangeable nonpolar wraparound terminations, matte tin.
+  marking: Datasheet p. 2 states TU parts are unmarked.
+  model_reference: KiCad Capacitor_SMD:C_0402_1005Metric references C_0402_1005Metric.step.
+    Inspect STEP and reflow pads before acceptance.

@@ -1,0 +1,86 @@
+category: resistor
+category_name: Resistor
+datasheet_note: '
+
+  YAGEO RC_L V.12, August 2 2022, pages 2–5 and 7. Exact MPN and ratings listed by
+  Farnell via
+
+  Findchips. Standard power 0.1 W, 1% tolerance, 75 V maximum working voltage ceiling.
+  Actual
+
+  continuous rating is the lower of the ceiling and sqrt(power × resistance), approximately
+  23.7 V.
+
+  Page 3 specifies EIA-96 marking for 0603 1% E96 values; 73B is confirmed by the
+  EIA-96 value and multiplier tables.'
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+diagram_evidence: YAGEO RC_L V.12 p. 4 depicts interchangeable passive end terminations;
+  Device:R_Small and inspected KiCad 0603 reflow and hand-solder footprints have corresponding
+  contacts.
+dimensions_mm:
+  height: 0.45
+  length: 1.6
+  maximum_height: 0.55
+  width: 0.8
+distributors: []
+drawing_handoff:
+  dimensions: Body 1.60 ±0.10 mm × 0.80 ±0.10 mm, height 0.45 ±0.10 mm; I1 and I2
+    0.25 ±0.15 mm.
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric references Resistor_SMD.3dshapes/R_0603_1608Metric.step.
+  package_reference: YAGEO RC_L V.12 page 4, Table 1 and Fig. 9.
+  terminals: Two nonpolar surface-mount end terminations, matte tin over nickel.
+electrical:
+  continuous_rated_voltage: approximately 23.7 V at rated power
+  maximum_working_voltage_ceiling: 75 V
+  operating_temperature: -55 to +155 °C
+  power_rating: 0.1 W at 70 °C
+  resistance: 5.62 kΩ
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±100 ppm/°C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  symbol: Device:R_Small
+lcsc_search: 0603 5.62kΩ
+manufacturer: YAGEO
+manufacturers:
+- manufacturer: YAGEO
+  part_number: RC0603FR-075K62L
+name_proper: Resistor 5620 Ohm 0603
+name_readable: Resistor 5620 Ohm 0603
+name_short: Resistor 5620 Ohm 0603
+package_marking:
+  datasheet_page: 3
+  evidence_note: 'YAGEO RC_L V.12 p. 3 specifies EIA-96 for this 0603 1% E96 value.
+    EEPower EIA-96 value and multiplier tables: 73 = 562, B = ×10; https://eepower.com/resistor-guide/resistor-standards-and-codes/resistor-smd-code/.
+    Font, colour and placement are illustrative.'
+  template_part_id: electronic_resistor_0603_102000_ohm
+  text: 73B
+part_number_manufacturer: RC0603FR-075K62L
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.findchips.com/search/RC0603FR-075K62L
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 5620_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0603_5620_ohm/working.yaml

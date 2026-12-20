@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_converter
+taxonomy_5: wqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: ads7128irter
+name_readable_override: Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
+manufacturer: Texas Instruments
+part_number_manufacturer: ADS7128IRTER
+product_url: https://www.ti.com/product/ADS7128
+datasheet_url: https://www.ti.com/lit/ds/symlink/ads7128.pdf
+datasheet_note: 'TI SBAS868A, revised May 2020: pp. 1, 4–6 give features, pin functions
+  and ratings; PDF p. 83 ordering and marking, pp. 86–88 package RTE0016C and example
+  land pattern.'
+procurement_notes: 'IRTER: 16-pin WQFN RTE, 3000-piece large tape and reel; TI ordering
+  addendum p. 83.'
+electrical:
+  resolution: 12 bits
+  input_channels: 8 configurable analog inputs or GPIOs
+  analog_supply: 2.35 to 5.5 V
+  digital_supply: 1.65 to 5.5 V
+  interface: I2C up to 3.4 MHz
+  operating_temperature: -40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: AIN2/GPIO2
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: AIN3/GPIO3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: AIN4/GPIO4
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: AIN5/GPIO5
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: AIN6/GPIO6
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: AIN7/GPIO7
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: AVDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: DECAP
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: DVDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: ADDR
+    type: input
+  pin_12:
+    number: '12'
+    name: ALERT
+    type: output
+  pin_13:
+    number: '13'
+    name: SCL
+    type: input
+  pin_14:
+    number: '14'
+    name: SDA
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: AIN0/GPIO0
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: AIN1/GPIO1
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: Thermal pad
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  maximum_height: 0.8
+  lead_pitch: 0.5
+drawing_handoff:
+  package_reference: TI RTE0016C, PDF pp. 87–88.
+  dimensions: Body 2.9–3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed
+    pad 1.68 ±0.07 mm square.
+  terminals: 16 peripheral terminals plus exposed thermal pad 17, connected to ground.
+  marking: TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable
+    trace fields require further evidence.
+  open_questions: Exact KiCad symbol is unavailable; candidate generic QFN footprint
+    must be compared to TI example land pattern. No marking recipe yet.

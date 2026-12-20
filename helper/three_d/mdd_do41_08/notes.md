@@ -1,0 +1,1 @@
+The active shape is in geometry.py. Inspect it with the intake CAD Python. The recipe pins the historical file kicad_agents/display_model_mdd_do41_08.py. Both sources must match the reviewed hash. The saved preview illustrates the example.

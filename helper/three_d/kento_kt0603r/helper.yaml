@@ -1,0 +1,20 @@
+title: Approximate display geometry from KENTO 0603-0.6 red specification p. 2
+use: Inspect the kento kt0603r display model.
+avoid: the model, evidence or variant differs from the recipe.
+result: Material triangle counts and raw geometry bounds in millimetres.
+inputs:
+  part_id:
+    type: string
+    description: Exact part ID from the reviewed recipe list.
+match:
+  fields:
+    model_source:
+    - kicad_agents/display_model_kento_kt0603r.py
+dependencies:
+- kicad_agents/__init__.py
+- helper/three_d/reviewed.py
+- helper/three_d/common.py
+- helper/catalogue.py
+- kicad_agents/intake_render.py
+- source_file/display_render/recipes.json
+- kicad_agents/display_model_kento_kt0603r.py

@@ -1,0 +1,1 @@
+The active shape is in geometry.py. Inspect it with the intake CAD Python. The recipe pins the historical file kicad_agents/display_model_toshiba_so6_4pin.py. Both sources must match the reviewed hash. The saved preview illustrates the example.

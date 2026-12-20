@@ -1,0 +1,17 @@
+title: KiCad STEP geometry
+use: Read a pinned KiCad model with its original colour regions.
+avoid: the source digest differs or a special adapter is needed.
+result: Material triangle counts and raw geometry bounds in millimetres.
+inputs:
+  part_id:
+    type: string
+    description: Exact catalogue ID with a reviewed recipe.
+match:
+  fields:
+    model_type:
+    - step
+dependencies:
+- helper/three_d/common.py
+- kicad_agents/intake_render.py
+- kicad_agents/display_render.py
+- source_file/display_render/recipes.json

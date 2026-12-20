@@ -1,0 +1,112 @@
+category: led
+category_name: LED
+datasheet_note: Worldsemi WS2812B-Mini-V6 Intelligent control LED datasheet V1.3,
+  8 pages. Page 1 covers the feature set and package overview. Page 2 gives mechanical
+  dimensions (3.46 ±0.5 mm in the labelled direction, height 1.9 mm maximum), pin
+  configuration (1=VDD, 2=DOUT, 3=VSS, 4=DIN), recommended pad size (1.80 x 1.00 mm
+  on 3.13 by 1.78 mm centres) and the pin function table. Page 3 has absolute maximum
+  ratings (VDD +3.3 to +5.3 V, operating -40 to +85 C), electrical characteristics
+  at 5 V, and switching timing. Page 4 gives LED brightness at 12 mA/5 V and wavelength
+  ranges. The downloaded PDF is image-based with no extractable text. LCSC C52941386
+  confirms the orderable MPN matches Worldsemi WS2812B-MINI-V6, SMD3535-4P package,
+  in stock.
+datasheet_url: https://www.world-semi.com/downloads/datasheets/en/ws2812b-mini-v6-1.0.pdf
+dimensions_mm:
+  maximum_height: 1.9
+  width: 3.46
+distributors:
+- key: lcsc
+  part_number: C52941386
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C52941386.html
+- key: jlcpcb
+  part_number: C52941386
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C52941386
+drawing_handoff:
+  appearance: The exact-SKU LCSC reference photo shows a colourless optical window
+    and no legible top code. The blue aperture in the studio and mat images comes
+    from the provisional KiCad model.
+  board_evidence: The audit identifies 83 references on 17 projects. Individual board
+    footprints were not inspected here; some boards may use SK6812MINI variants with
+    different pin mapping - see queue entry for Feather RP2040 comparison.
+  dimensions: The drawing labels one body direction 3.46 ±0.5 mm and lens diameter
+    2.85 ±0.03 mm. Height is 1.9 mm with +0/-0.1 mm tolerance. The other body direction
+    is not dimensioned in the pictured view.
+  model_reference: The reflow footprint adapts KiCad LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm
+    to the V1.3 drawing, retaining its pin positions by quadrant and its pin-3 orientation
+    cue. Symbol LED:WS2812B matches all four pin functions. The KiCad STEP and fabrication
+    outline remain provisional package illustrations.
+  open_questions: The second body axis is unspecified in the mechanical drawing. The
+    exact package marking and geometry still need verification. Each target board
+    needs a variant check. The Feather RP2040's identified OPSCO SK6812MINI-B-012
+    uses a different pin map.
+  orientation: Pin configuration on page 2 shows VDD at pin 1 (left-top), DIN at pin
+    4 (right-top), VSS at pin 3 (right-bottom), DOUT at pin 2 (left-bottom). The recommended
+    pad diagram numbers the same positions. The triangular cut corner is at the pin-3
+    position in the manufacturer view.
+  package_reference: Worldsemi WS2812B-Mini-V6 datasheet V1.3, page 2 mechanical dimensions
+    and pin configuration views.
+  terminals: Four SMD pads at package corners. The reflow footprint uses the recommended
+    oval 1.80 x 1.00 mm lands on 3.13 mm horizontal and 1.78 mm vertical centres.
+    The 3.50 x 3.50 mm nominal outline in that diagram is a board layout reference.
+electrical:
+  operating_temperature: -40 to +85 °C
+  oscillator_frequency: 800 kHz typical
+  quiescent_current: 1 µA maximum at VDD = 5 V, RGB off
+  supply_voltage_absolute_maximum_table: +3.3 to +5.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm
+  symbol: LED:WS2812B
+kicad_land_pattern: worldsemi_ws2812b_mini_v6
+kicad_step:
+  sha256: b505c9b42f73800ae91f3df52a55895ce806f028c3f33a0b99f4bdd420336f72
+  url: https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/9.0.0/LED_SMD.3dshapes/LED_WS2812B-Mini_PLCC4_3.5x3.5mm.step
+lcsc_search: 3535 led
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2812B-Mini-V6
+name_proper: Worldsemi WS2812B-Mini-V6 intelligent control RGB LED
+name_readable: Worldsemi WS2812B-Mini-V6 intelligent control RGB LED
+name_readable_override: Worldsemi WS2812B-Mini-V6 intelligent control RGB LED
+name_short: Worldsemi WS2812B-Mini-V6 intelligent control RGB LED
+part_number_jlcpcb: C52941386
+part_number_lcsc: C52941386
+part_number_manufacturer: WS2812B-Mini-V6
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: DOUT
+    number: '2'
+    type: output
+  pin_3:
+    name: VSS
+    number: '3'
+    type: power_in
+  pin_4:
+    name: DIN
+    number: '4'
+    type: input
+product_url: https://www.lcsc.com/product-detail/C52941386.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: led
+taxonomy_3: '3535'
+taxonomy_4: rgb
+taxonomy_5: ws2812b
+taxonomy_6: worldsemi
+taxonomy_7: ws2812b_mini_v6
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6/working.yaml

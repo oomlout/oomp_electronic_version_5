@@ -1,0 +1,3 @@
+# KENTO KT-0805Y exact LED
+
+This entry and the generic 0805 yellow-clear entry both represent the same [LCSC C2296](https://www.lcsc.com/product-detail/C2296.html), Hubei KENTO KT-0805Y. The manufacturer specification page 2, previously examined for the generic entry, shows water-clear resin, a green cathode corner, underside polarity marking, and nominal drawing dimensions 2.0 x 1.25 x 0.85 mm. Its package text and this exact source record round the width and height to 1.2 x 0.8 mm; the differences are 0.05 mm and fall within the drawing tolerance of +/- 0.1 mm. The drawing-based display model retains the labelled outline dimensions; the die and terminal edges are simplified.

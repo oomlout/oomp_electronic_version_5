@@ -1,0 +1,1 @@
+Reference only. No active catalogue selection. Retained to reproduce the original geometry for comparison. The geometry preview uses neutral studio materials for comparison. It does not establish the production finish.

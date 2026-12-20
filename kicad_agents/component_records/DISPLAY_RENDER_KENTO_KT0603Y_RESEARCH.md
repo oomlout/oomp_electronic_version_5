@@ -1,0 +1,3 @@
+# KENTO KT-0603Y display evidence
+
+The exact [LCSC C2287 listing](https://www.lcsc.com/product-detail/C2287.html) identifies KT-0603Y as a yellow LED with water-clear lens and links the [KENTO yellow 0603-0.6 specification](https://datasheet.lcsc.com/datasheet/pdf/ba7b73648918210433b88ee1f2fd7ebf.pdf?productCode=C2287). Page 2 specifies a clear planar lens, 1.6 x 0.8 x 0.6 mm body, green corner on cathode and green underside polarity symbol. The linked document identifies the yellow family rather than explicitly spelling KT-0603Y. The visible top geometry matches the reviewed KENTO KT-0603R geometry; the underside mark is not visible in this view. Internal die appearance is illustrative. Downloaded evidence is in temporary research storage, not the part folder.

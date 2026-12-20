@@ -1,0 +1,1 @@
+The active shape is in geometry.py. Inspect it with the intake CAD Python. The recipe pins the historical file kicad_agents/display_model_harwin_housing_detail.py. Both sources must match the reviewed hash. Use parameters.json for the reviewed variant values. The geometry preview uses neutral studio materials for comparison. It does not establish the production finish.

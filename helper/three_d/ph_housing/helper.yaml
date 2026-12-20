@@ -1,0 +1,22 @@
+title: Build a transient display mesh from a drawing-based JST PH housing STEP
+use: Inspect the ph housing display model.
+avoid: the model, evidence or variant differs from the recipe.
+result: Material triangle counts and raw geometry bounds in millimetres.
+inputs:
+  part_id:
+    type: string
+    description: Exact part ID from the reviewed recipe list.
+match:
+  fields:
+    model_source:
+    - kicad_agents/display_model_ph_housing.py
+dependencies:
+- kicad_agents/__init__.py
+- helper/three_d/reviewed.py
+- helper/three_d/common.py
+- helper/catalogue.py
+- kicad_agents/intake_render.py
+- source_file/display_render/recipes.json
+- kicad_agents/display_model_ph_housing.py
+- helper/three_d/ph_housing/parameters.json
+- parts_source/electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2/model_3d.step

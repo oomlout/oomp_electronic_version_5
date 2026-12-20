@@ -1,0 +1,3 @@
+# Generic 1206 green-clear LED evidence
+
+On 2026-12-09 the stock-sorted LCSC `1206 green led` search identified [C3646937](https://www.lcsc.com/product-detail/C3646937.html), XINGLIGHT XL-3216UGC-FB, as the highest stocked matching clear green example, with 265,650 in stock. Stock and results change. Its [manufacturer specification](https://datasheet.lcsc.com/datasheet/pdf/459f7f342d2c6cbbca2d883b3fdd43ca.pdf?productCode=C3646937), pages 1 and 7, shows a water-clear lens, 3.2 x 1.6 x 0.8 mm body, notched end contacts, two green cathode corner marks and an underside cathode-pointing triangle. The drawing-based model simplifies the marks, notch edges and internal die; it is not manufacturer CAD. No datasheet is copied into the generic part folder.

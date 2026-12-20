@@ -1,0 +1,41 @@
+title: Crystal outline
+use: Draw crystal outlines in component views.
+avoid: a reviewed package drawing has priority.
+result: Width, height and SVG primitives appended to the drawing.
+inputs:
+  thing:
+    type: mapping
+    description: Populated taxonomy and geometry. The helper appends to svg_components.
+  width:
+    type: number
+    description: Drawing width.
+    min: 0.001
+    unit: SVG units
+    default: 22
+  height:
+    type: number
+    description: Drawing height.
+    min: 0.001
+    unit: SVG units
+    default: 10
+  pos:
+    type: array
+    description: Optional drawing origin [x, y, z].
+    required: false
+match:
+  fields:
+    taxonomy_2:
+    - crystal
+    drawing:
+    - standard
+dependencies:
+- helper/catalogue.py
+- helper/dimension/annotations.py
+- helper/dimension/drawing.py
+- helper/dimension/preview.py
+- helper/dimension/primitives.py
+- helper/dimension/schematic.py
+- helper/dimension/sheets.py
+- helper/dimension/texts.py
+- helper/dimension/views.py
+- working_svg.py

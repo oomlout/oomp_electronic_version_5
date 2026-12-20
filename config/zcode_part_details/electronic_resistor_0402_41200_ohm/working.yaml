@@ -1,0 +1,49 @@
+datasheet_note: YAGEO RC_L V.12 pp. 2–5 and 7. Farnell lists exact RC0402FR-0741K2L
+  as 41.2 kΩ, ±1%, 62.5 mW, 0402. RC0402 is unmarked (p. 3); the maximum continuous
+  voltage is the lower of 50 V and sqrt(0.0625 W × resistance).
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+diagram_evidence: YAGEO RC_L V.12 p. 4 depicts two interchangeable passive end terminations;
+  Device:R_Small and the selected KiCad 0402 footprints have corresponding contacts.
+dimensions_mm:
+  height: 0.35
+  length: 1.0
+  maximum_height: 0.4
+  width: 0.5
+drawing_handoff:
+  dimensions: Body 1.00 ±0.05 mm × 0.50 ±0.05 mm, height 0.35 ±0.05 mm; I1 0.20 ±0.10
+    mm and I2 0.25 ±0.10 mm.
+  model_reference: KiCad Resistor_SMD:R_0402_1005Metric references Resistor_SMD.3dshapes/R_0402_1005Metric.step.
+  package_reference: YAGEO RC_L V.12 page 4, Table 1 and Fig. 9.
+  terminals: Two nonpolar surface-mount end terminations, matte tin over nickel.
+electrical:
+  continuous_rated_voltage: 50.00 V maximum at rated power
+  maximum_working_voltage_ceiling: 50 V
+  operating_temperature: -55 to +155 °C
+  power_rating: 0.0625 W at 70 °C
+  resistance: 41.2 kΩ
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±100 ppm/°C
+kicad:
+  hand_solder: Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+  machine_solder: Resistor_SMD:R_0402_1005Metric
+  symbol: Device:R_Small
+manufacturer: YAGEO
+package_marking:
+  datasheet_page: 3
+  evidence_note: YAGEO RC_L V.12 p. 3 specifies no marking for RC0402 packages.
+  template_part_id: electronic_resistor_0402_0_ohm
+  text: ''
+part_number_manufacturer: RC0402FR-0741K2L
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.findchips.com/search/RC0402FR-0741K2L
+taxonomy_2: resistor
+taxonomy_3: '0402'
+taxonomy_4: 41200_ohm

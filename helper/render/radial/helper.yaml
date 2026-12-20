@@ -1,0 +1,23 @@
+title: Radial capacitor studio
+use: Select sleeve, ink and polarity stripe colours for the radial capacitor scene.
+avoid: the part uses the flat package studio.
+result: Linear RGB values for the body, text, stripe and marks.
+inputs:
+  palette:
+    type: string
+    description: Reviewed radial palette.
+    choices:
+    - black_white
+    - black_gold
+    - green_gold
+match:
+  fields:
+    studio_type:
+    - radial
+dependencies:
+- helper/render/studio/textures.py
+- helper/render/studio/scene.py
+- helper/render/studio/markings.py
+- helper/three_d/kicad_step/step.py
+- source_file/display_render/studio.json
+- kicad_agents/display_render_radial.py

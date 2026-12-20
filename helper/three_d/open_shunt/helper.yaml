@@ -1,0 +1,18 @@
+title: Open jumper shunt
+use: Check the open shunt envelope at either reviewed pitch.
+avoid: choosing a new catalogue model or manufacturing a part.
+result: Mesh extent and triangle counts for the reference model.
+inputs:
+  pitch:
+    type: number
+    unit: mm
+    choices:
+    - 2.0
+    - 2.54
+    description: Contact spacing.
+match: {}
+dependencies:
+- kicad_agents/__init__.py
+- helper/three_d/common.py
+- kicad_agents/intake_render.py
+- kicad_agents/display_model_open_shunt.py

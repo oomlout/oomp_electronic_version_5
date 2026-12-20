@@ -1,0 +1,32 @@
+# USB-C 16-contact receptacle display research
+
+Reviewed locally on 2026-12-03. These are two distinct exact IDs; do not reuse a final image until physical equivalence has been demonstrated, including the shell and mounting details.
+
+## `electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`
+
+The local HRO drawing `parts_source/<id>/datasheet.pdf` is one page, SHA-256 `6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e`. Its front, side, bottom and perspective views show a horizontal USB-C receptacle, metal shell with four board-mounting stakes, central insulating tongue, 16 internal contact positions and rear solder tails. It gives an 8.94 × 7.35 mm shell, an 8.34 mm front width, 2.56 mm front height and 3.26 mm overall height; those front dimensions should not be treated as the internal opening dimensions. The recommended PCB layout merges some contact pairs into 12 pads; this is not evidence of only 12 internal contacts. The drawing describes a stainless mid-plate, copper-alloy contacts and nickel-plated shell; precise plastic colour is not stated in the reviewed note.
+
+The installed KiCad 10 footprint `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12` names the exact part, but its referenced `USB_C_Receptacle_HRO_TYPE-C-31-M-12.step` is absent in the installed 3D library. The [KiCad missing-model issue](https://gitlab.com/kicad/code/kicad/-/issues/22139) independently describes that same missing reference. An installed `USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step` is a **comparison candidate**, not the HRO model. The [GCT USB4105 drawing](https://gct.co/files/drawings/usb4105.pdf) specifies the same nominal shell width/depth and opening and a 16-contact top-mount connector, but reports a 3.31 mm overall height and offers several stake lengths. Compare the STEP's shell seam, stakes, internal tongue and actual bounds to the HRO drawing before selecting or adapting it; disclose any deviations and illustrative material choices. If the comparison cannot represent the exact exterior faithfully, build a drawing-based display model with explicitly identified approximations. Do not claim KiCad supplied exact HRO CAD.
+
+The installed GCT STEP SHA-256 is `6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0`. A CadQuery import is valid, with 36 solids and overall bounds approximately 8.94 × 7.78 × 4.26 mm. Those bounds include contacts and mounting projections and are not the same measurement as the drawing's body height. The 646 source faces carry three authored colours (322 light-metal, 192 gold-toned and 132 dark faces). A **scratch, low-sample comparison only** at `tmp/display_render/usb4105_comparison_preview/render.png` shows a metal shell and dark central tongue, but its top openings and rear details have not been established as matching the HRO drawing. Review a rear/underside view and compare the shell apertures and stake lengths before approving any adaptation. This scratch image is not attached to a catalogue entry, and the solid count alone does not prove the 16 contacts or make the model an exact HRO substitute.
+
+A second scratch view at `tmp/display_render/usb4105_comparison_rear_preview/render.png` shows the GCT rear and top. The HRO drawing depicts two rectangular openings and a central three-part detail on the shell; the preview's visible apertures and rear catches are not established as the same features. Its stake length and the drawing's height also differ. Treat the GCT STEP as a visual reference, not an exact substitute. A separate drawing-based display model needs the HRO shell openings, four stakes, tongue and contact/tail counts; explicitly disclose any dimensions or fine details that are illustrative.
+
+The initial custom model in `kicad_agents/display_model_usb_c_hro.py` is a preliminary display-only reconstruction. The source's rear contact view gives symmetric centre spans of 0.50, 1.50, 2.50, 3.50, 4.55, 5.05, 6.15 and 6.65 mm; the model now places all sixteen 0.20 mm wide tails accordingly. The first scratch preview has a plausible overall shell but its tongue contacts are not clearly visible; review a lower-angle preview and refine visibility and shape before making a pinned recipe. The internal opening height, contact depth, stakes, aperture profiles and plastic colour are not all dimensioned and must remain disclosed as approximations. Scratch previews are not approved catalogue renders.
+
+## `electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073`
+
+The local SHOU HAN PDF has six pages, SHA-256 `d7402f97ab4b2e810374dce52f701fe336d5cdb34d390339ce33046613ad941c`; page 6 shows the exact part's mechanical drawing. It specifies an 8.94 × 7.35 mm shell, 8.34 × 2.56 mm opening and 3.16 mm overall height, four shell stakes, 16 contacts and a 12-pad recommended board layout. Its top, underside and side drawings show shell openings and interlocks; verify the actual orientation and visible construction against a candidate model. The notes specify stainless steel shell and mid-plate and copper-alloy contacts; the plastic colour is not established by this drawing. Poppler warned that some PDF fonts were unavailable during rendering; the reviewed page's visible dimensions and views remained legible, but do not infer unreadable text.
+
+No exact SHOU HAN STEP or selected board footprint was established in this check. The HRO and GCT dimensions are useful comparisons, not proof of identical shells, stake geometry or height. Check candidates face-by-face and use a separately disclosed drawing-based model if needed. A 16-contact count alone is insufficient for image reuse.
+
+The exact source record contained a conflict: `dimensions_mm.height` was
+3.16 mm, consistent with the side view of page 6, while
+`connector_dimensions_mm.overall_height` incorrectly said 3.26 mm. The latter
+matches the different HRO part; it has been corrected in the source record to
+3.16 mm. Other fields should still be independently checked against the SHOU
+HAN drawing, and the affected catalogue page refreshed when this exact part is
+published. The SHOU HAN top view also shows two groups of small slots, rather
+than the HRO model's single central group. Keep this exact ID on hold until the
+visible shell/stake/tail geometry is reconciled against the SHOU HAN page; do
+not reuse the HRO render as if it were the same part.

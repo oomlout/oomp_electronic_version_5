@@ -1,0 +1,1 @@
+Requires CadQuery in the intake environment. For STEP set OOMP_KICAD_3DMODEL_DIR if needed. Preview from the saved render. Matching source types indicate candidates. Only the examples have been checked here.

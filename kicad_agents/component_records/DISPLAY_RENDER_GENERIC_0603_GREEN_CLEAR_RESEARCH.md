@@ -1,0 +1,3 @@
+# Generic 0603 green-clear LED evidence
+
+On 2026-12-09 LCSC's stock-sorted `0603 green led` search returned [C7496818](https://www.lcsc.com/product-detail/C7496818.html), TUOZHAN F.0603.00025/P2-0603G1TS2-06T-002, first with 3,329,300 in stock. Stock and search results change. Its [manufacturer specification](https://www.lcsc.com/product-detail/C7496818.html) page 3 shows a clear unpowered package and identifies 517 nm green emission. Page 4 depicts 1.6 x 0.8 x 0.6 mm external dimensions, a 1.1 mm lens length, a 0.28 mm lower body, two green patches at the cathode end and an underside green bar with semicircular protrusion. The body and markings follow the drawing; exact substrate and terminal edge contours, interior die and material finishes are illustrative.

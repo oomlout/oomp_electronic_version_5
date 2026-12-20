@@ -1,0 +1,3 @@
+# KENTO KT-1206Y display evidence
+
+The exact [LCSC C2298 listing](https://www.lcsc.com/product-detail/C2298.html) identifies KT-1206Y as a yellow LED with water-clear lens and links the [KENTO yellow 1206 specification](https://datasheet.lcsc.com/datasheet/pdf/7a06d4f85e5345a9f001bf81f64f3dd2.pdf?productCode=C2298). Page 2 specifies a clear planar lens, 3.2 x 1.6 x 0.9 mm package, exposed end terminals, green cathode corner and underside polarity symbol. The linked document identifies the yellow family rather than explicitly spelling KT-1206Y. Internal die and precise contours are illustrative; the underside marking is not visible in this view. Downloaded evidence is in temporary research storage, not the part folder.

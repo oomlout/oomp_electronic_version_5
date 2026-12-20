@@ -1,0 +1,20 @@
+title: Studio lighting and camera
+use: Resolve camera settings for the standard material and lighting scene.
+avoid: the part requires a radial sleeve.
+result: Studio settings with the validated direction, or None if invalid.
+inputs:
+  studio:
+    type: mapping
+    description: Existing studio settings.
+  recipe:
+    type: mapping
+    description: Reviewed recipe with optional camera_direction.
+match:
+  fields:
+    studio_type:
+    - standard
+dependencies:
+- helper/three_d/kicad_step/orientation.py
+- helper/three_d/kicad_step/step.py
+- kicad_agents/display_render.py
+- source_file/display_render/studio.json

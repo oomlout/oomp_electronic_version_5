@@ -1,0 +1,47 @@
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 14000_ohm
+manufacturer: YAGEO
+part_number_manufacturer: RC0603FR-0714KL
+product_url: https://www.findchips.com/search/RC0603FR-0714KL
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137645
+datasheet_note: YAGEO RC_L V.12 pp. 2–5 and 7; Findchips lists exact RC0603FR-0714KL
+  from Farnell as 14 kΩ ±1%, 0.1 W, 0603. The continuous voltage is limited to approximately
+  37.4 V by sqrt(0.1 W × 14,000 Ω). The special 0603 1% E24 marking must be verified.
+electrical:
+  resistance: 14 kΩ
+  resistance_tolerance: ±1%
+  power_rating: 0.1 W at 70 °C
+  maximum_working_voltage_ceiling: 75 V
+  continuous_rated_voltage: approximately 37.4 V at rated power
+  temperature_coefficient: ±100 ppm/°C
+  operating_temperature: -55 to +155 °C
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.45
+  maximum_height: 0.55
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+drawing_handoff:
+  package_reference: YAGEO RC_L V.12 page 4, Table 1 and Fig. 9.
+  dimensions: Body 1.60 ±0.10 mm × 0.80 ±0.10 mm, height 0.45 ±0.10 mm; I1 and I2
+    0.25 ±0.15 mm.
+  terminals: Two nonpolar surface-mount end terminations, matte tin over nickel.
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric references Resistor_SMD.3dshapes/R_0603_1608Metric.step.
+  marking: Special 1% E24 marking has not yet been verified; drawing
+    must not infer a marking.
+diagram_evidence: YAGEO RC_L V.12 page 4 depicts two interchangeable passive end terminations;
+  Device:R_Small and the inspected KiCad 0603 reflow and hand-solder footprints have
+  two corresponding passive contacts.

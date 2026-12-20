@@ -1,0 +1,16 @@
+title: Generic drawer label
+use: Format remaining families using identity and available ratings.
+avoid: a family has its own more specific label rule.
+result: Text fields for the two existing drawer sizes.
+inputs:
+  part:
+    type: mapping
+    description: Populated part with taxonomy, identity and electrical data.
+match:
+  default: true
+dependencies:
+- helper/label/common.py
+- helper/label/layout.py
+- source_file/template_jinja/label_drawer/1_5x1.svg.j2
+- source_file/template_jinja/label_drawer/3x2.svg.j2
+- working_drawer_labels.py

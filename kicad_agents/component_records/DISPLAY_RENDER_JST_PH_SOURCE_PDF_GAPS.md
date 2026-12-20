@@ -1,0 +1,42 @@
+# JST PH source PDF gaps
+
+## Resolution on 2026-12-03
+
+The 30 source PDFs listed below were restored in batches of five from the already browser-captured PHR-2 JST family drawing. Every destination's generated catalogue copy matched SHA-256 `447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96`. Each `datasheet_source.yaml` records the local copy and points to the original browser acquisition; no new download or catalogue generation was performed.
+
+The vertical records name the JST drawing URL. The right-angle records instead name an LCSC URL, which was not fetched or verified in this restoration. Their provenance records both that existing catalogue URL and the actual JST source of the restored bytes; the original LCSC URL has not been represented as the origin of this copy. Assess that URL separately if the supplier-specific document is needed.
+
+## Original audit
+
+Each listed record referred to an absent `parts_source/<id>/datasheet.pdf`; its matching generated catalogue copy existed at the time of the audit.
+
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_2_pin_jst_b2b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_4_pin_jst_b4b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_5_pin_jst_b5b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_6_pin_jst_b6b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_7_pin_jst_b7b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_8_pin_jst_b8b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_9_pin_jst_b9b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_10_pin_jst_b10b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_11_pin_jst_b11b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_12_pin_jst_b12b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_13_pin_jst_b13b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_14_pin_jst_b14b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_15_pin_jst_b15b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_16_pin_jst_b16b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_2_pin_jst_s2b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_3_pin_jst_s3b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_4_pin_jst_s4b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_5_pin_jst_s5b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_6_pin_jst_s6b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_7_pin_jst_s7b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_8_pin_jst_s8b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_9_pin_jst_s9b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_10_pin_jst_s10b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_11_pin_jst_s11b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_12_pin_jst_s12b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_13_pin_jst_s13b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_14_pin_jst_s14b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_15_pin_jst_s15b_ph_k_s`
+- `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_16_pin_jst_s16b_ph_k_s`

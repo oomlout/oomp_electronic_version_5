@@ -1,0 +1,1 @@
+Camera selection runs in working.py. Scene lighting, materials, meshing and image finishing live in scene.py. See markings.py for the value codes and textures.py for lettering and colour bands. The helper test checks camera selection. The saved image is a preview.

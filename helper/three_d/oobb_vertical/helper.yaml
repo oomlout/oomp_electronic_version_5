@@ -1,0 +1,22 @@
+title: Transient display mesh from a vertical OOBB header's existing STEP solids
+use: Inspect the oobb vertical display model.
+avoid: the model, evidence or variant differs from the recipe.
+result: Material triangle counts and raw geometry bounds in millimetres.
+inputs:
+  part_id:
+    type: string
+    description: Exact part ID from the reviewed recipe list.
+match:
+  fields:
+    model_source:
+    - kicad_agents/display_model_oobb_vertical.py
+dependencies:
+- kicad_agents/__init__.py
+- helper/three_d/reviewed.py
+- helper/three_d/common.py
+- helper/catalogue.py
+- kicad_agents/intake_render.py
+- source_file/display_render/recipes.json
+- kicad_agents/display_model_oobb_vertical.py
+- helper/three_d/oobb_vertical/parameters.json
+- parts_source/electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact/model_3d.step

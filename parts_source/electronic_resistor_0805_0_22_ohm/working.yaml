@@ -1,0 +1,86 @@
+category: resistor
+category_name: Resistor
+datasheet_note: 'YAGEO exact-part specification p. 1: RL0805FR-070R22L, 0.22 Ω, ±1%,
+  0.125 W at 70 °C, ±600 ppm/°C, −55 to +155 °C, tin terminations, dimensions and
+  178 mm tape-and-reel packaging. Maximum continuous voltage at full rated power is
+  listed as 0.2 V. YAGEO chip-resistor marking specification V.0 p. 6 Table 4 specifies
+  R220; see marking_specification.pdf and https://datasheet.octopart.com/232273091002-Yageo-datasheet-640789.pdf.'
+datasheet_url: https://yageogroup.com/component-documentation/download/specsheet/RL0805FR-070R22L
+diagram_evidence: YAGEO exact-part specification p. 1 depicts two interchangeable
+  end terminations; the inspected symbol and reflow and hand-solder footprints have
+  corresponding passive contacts.
+dimensions_mm:
+  height: 0.5
+  length: 2.0
+  maximum_height: 0.6
+  width: 1.25
+distributors: []
+drawing_handoff:
+  cad_inspection: YAGEO exact-part specification p. 1 depicts two interchangeable
+    end terminations. Installed KiCad Device:R_Small has passive pins 1 and 2; the
+    0805 reflow and hand-solder masters each have pads 1 and 2 and reference the same
+    STEP.
+  dimensions: Body 2.00 ±0.10 mm × 1.25 ±0.10 mm × 0.50 ±0.10 mm; B1 and B2 each 0.35
+    ±0.20 mm.
+  marking: YAGEO chip-resistor marking specification V.0 p. 6 Table 4 identifies R220;
+    inspect the detailed illustration after building.
+  model_reference: KiCad Resistor_SMD:R_0805_2012Metric references Resistor_SMD.3dshapes/R_0805_2012Metric.step;
+    inspect actual model and pads.
+  package_reference: YAGEO RL0805FR-070R22L exact-part specification p. 1.
+  terminals: Two nonpolar surface-mount tin end terminations.
+electrical:
+  maximum_continuous_voltage_at_rated_power: 0.2 V (manufacturer specification)
+  operating_temperature: −55 to +155 °C
+  power_rating: 0.125 W at 70 °C
+  resistance: 0.22 Ω
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±600 ppm/°C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  machine_solder: Resistor_SMD:R_0805_2012Metric
+  symbol: Device:R_Small
+lcsc_search: 0805 0.22Ω
+manufacturer: YAGEO
+manufacturers:
+- manufacturer: YAGEO
+  part_number: RL0805FR-070R22L
+name_proper: YAGEO RL0805FR-070R22L 0.22 ohm current-sense resistor
+name_readable: YAGEO RL0805FR-070R22L 0.22 ohm current-sense resistor
+name_readable_override: YAGEO RL0805FR-070R22L 0.22 ohm current-sense resistor
+name_short: YAGEO RL0805FR-070R22L 0.22 ohm current-sense resistor
+package_marking:
+  datasheet_page: 6
+  evidence_note: YAGEO chip-resistor marking specification V.0 p. 6 Table 4 gives
+    R220 for this resistance and tolerance. Font, ink and placement are illustrative.
+    https://datasheet.octopart.com/232273091002-Yageo-datasheet-640789.pdf
+  evidence_pdf: marking_specification.pdf
+  template_part_id: electronic_resistor_0805_1000_ohm
+  text: R220
+part_number_manufacturer: RL0805FR-070R22L
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.findchips.com/search/RL0805FR-070R22L
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: 0805
+taxonomy_4: 0_22_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0805_0_22_ohm/working.yaml
