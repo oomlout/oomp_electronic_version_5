@@ -1,0 +1,187 @@
+# JST XH 2.5 mm 6-position white housing (XHP-6)
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_xh/2_5_mm_pitch/housing/6_pin/white/jst/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Compatible components](#compatible-components) · [Files](#files)
+
+Find this part by its short code **`6LUPBO`** or the three words **power pistol vessel**.
+
+
+
+
+
+
+
+**This part has no PCB footprint.** Empty housing, contacts supplied separately. See [compatible components](#compatible-components) for quantities.
+
+
+Nominal drawing spans. See the manufacturer's drawing for feature dimensions and crimp tooling.
+
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | JST |
+| OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_housing_6_pin_white_jst_xhp_6` |
+| Type | Connector |
+| Package / style | jst xh |
+| Nominal size | 17.3 &#x00D7; 7.75 mm |
+
+
+
+
+## 3D reference model
+
+
+![JST XH 2.5 mm 6-position white housing (XHP-6) 3D reference render](data/model_3d_render.png)
+
+
+[Download STEP](data/model_3d.step) · [Model source and limitations](data/model_3d_source.yaml)
+
+
+
+OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
+
+
+
+
+
+
+## Connector details
+
+| Detail | Value |
+| --- | --- |
+| Component Role | Empty insulating housing with contacts supplied separately |
+| Contacts Required | 6, sold separately |
+| Housing Color | Natural (white) |
+| Housing Material | PA 6 |
+| Pitch | 2.5 mm |
+| Positions | 6, single row |
+| Series | JST XH |
+
+
+
+
+
+
+
+## Compatible components
+
+
+- **Contact option:** [JST XH crimp socket 26&#x2013;22 AWG, tin (SXH-001T-P0.6N)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_26_awg_tin_jst_sxh_001t_p0_6n/README.md) — quantity 6.
+  Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf).
+
+- **Contact option:** [JST XH crimp socket 30&#x2013;26 AWG, tin (SXH-002T-P0.6)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_26_to_30_awg_tin_jst_sxh_002t_p0_6/README.md) — quantity 6.
+  Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf).
+
+- **Contact option:** [JST XH crimp socket 28&#x2013;22 AWG, tin (SXH-001T-P0.6)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_28_awg_tin_jst_sxh_001t_p0_6/README.md) — quantity 6.
+  Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf).
+
+
+
+
+## Nominal dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 5.7 mm |
+| Length | 17.3 mm |
+| Width | 7.75 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `XHP-6` |
+
+
+
+
+
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
+
+This record has no local PDF. The link opens the external source.
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_jst_xh_2_5_mm_pitch_housing_6_pin_white_jst_xhp_6)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `jst_xh` |
+| 4 | `2_5_mm_pitch` |
+| 5 | `housing` |
+| 6 | `6_pin` |
+| 7 | `white` |
+| 14 | `jst` |
+| 15 | `xhp_6` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
+| **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
+| **Top view**<br>Package seen from above. | <img src="data/working_svg_top_300.png" alt="Top view" width="160"> | [SVG](data/working_svg_top.svg) · [PNG](data/working_svg_top.png) · [Preview](data/working_svg_top_300.png) |
+| **Bottom view**<br>Package seen from below. | <img src="data/working_svg_bottom_300.png" alt="Bottom view" width="160"> | [SVG](data/working_svg_bottom.svg) · [PNG](data/working_svg_bottom.png) · [Preview](data/working_svg_bottom_300.png) |
+| **Side view**<br>Package profile. | <img src="data/working_svg_side_300.png" alt="Side view" width="160"> | [SVG](data/working_svg_side.svg) · [PNG](data/working_svg_side.png) · [Preview](data/working_svg_side_300.png) |
+| **Outline**<br>External shape of the part. | <img src="data/working_svg_outline_300.png" alt="Outline" width="160"> | [SVG](data/working_svg_outline.svg) · [PNG](data/working_svg_outline.png) · [Preview](data/working_svg_outline_300.png) |
+| **Dimensions**<br>Package outline with dimension arrows. | <img src="data/working_svg_dimensioned_300.png" alt="Dimensions" width="160"> | [SVG](data/working_svg_dimensioned.svg) · [PNG](data/working_svg_dimensioned.png) · [Preview](data/working_svg_dimensioned_300.png) |
+| **Dimensions with labels**<br>Labelled package measurements. | <img src="data/working_svg_dimensioned_titles_300.png" alt="Dimensions with labels" width="160"> | [SVG](data/working_svg_dimensioned_titles.svg) · [PNG](data/working_svg_dimensioned_titles.png) · [Preview](data/working_svg_dimensioned_titles_300.png) |
+| **Square summary**<br>Component identification card. | <img src="data/working_svg_square_300.png" alt="Square summary" width="160"> | [SVG](data/working_svg_square.svg) · [PNG](data/working_svg_square.png) · [Preview](data/working_svg_square_300.png) |
+| **Part ID**<br>Drawing labelled with the OOMP catalogue ID. | <img src="data/working_svg_part_id_300.png" alt="Part ID" width="160"> | [SVG](data/working_svg_part_id.svg) · [PNG](data/working_svg_part_id.png) · [Preview](data/working_svg_part_id_300.png) |
+| **MD5 alpha**<br>Drawing labelled with the short OOMP code. | <img src="data/working_svg_md5_6_alpha_300.png" alt="MD5 alpha" width="160"> | [SVG](data/working_svg_md5_6_alpha.svg) · [PNG](data/working_svg_md5_6_alpha.png) · [Preview](data/working_svg_md5_6_alpha_300.png) |
+| **BIP 39 words**<br>Drawing labelled with the three-word identifier. | <img src="data/working_svg_bip_39_3_word_300.png" alt="BIP 39 words" width="160"> | [SVG](data/working_svg_bip_39_3_word.svg) · [PNG](data/working_svg_bip_39_3_word.png) · [Preview](data/working_svg_bip_39_3_word_300.png) |
+| **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Reference CAD model** | — | [STEP](data/model_3d.step) |
+| **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
+| **Reference model sources** | — | [YAML](data/model_3d_source.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_xh_2_5_mm_pitch_housing_6_pin_white_jst_xhp_6)
+
+
+
+[Browse this category](../../navigation/electronic/connector/jst_xh/2_5_mm_pitch/housing/6_pin/white/jst/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).
