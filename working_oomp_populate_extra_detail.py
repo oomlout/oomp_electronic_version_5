@@ -53,5 +53,7 @@ def main(**kwargs):
         extras_dict[current]["content_id"] = "three_d_print_filament_empty_spool"
     import working_oomp_populate_lcsc_extra
     working_oomp_populate_lcsc_extra.main(extras_dict=extras_dict)
+    from working_oomp_populate_kicad_reviewed import apply_reviewed_masters
+    apply_reviewed_masters(extras_dict)
     from working_oomp_populate_display_render import apply_extras as apply_display_renders
     apply_display_renders(extras_dict)

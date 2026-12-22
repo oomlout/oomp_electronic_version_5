@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_memory_spi_eeprom_16_kbit_soic_8_microchip_at25160b_sshl_t
 
+- [Symbol](electronic_ic_memory_spi_eeprom_16_kbit_soic_8_microchip_at25160b_sshl_t.kicad_sym) — `Memory_EEPROM:25LCxxx`
 - [Machine Solder](machine_solder/electronic_ic_memory_spi_eeprom_16_kbit_soic_8_microchip_at25160b_sshl_t.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_memory_spi_eeprom_16_kbit_soic_8_microchip_at25160b_sshl_t.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `3642X`. Source provenance: [manifest](manifest.yaml).
 

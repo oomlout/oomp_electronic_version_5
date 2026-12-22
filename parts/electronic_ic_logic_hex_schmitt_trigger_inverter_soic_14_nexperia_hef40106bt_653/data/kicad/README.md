@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_hef40106bt_653
 
+- [Symbol](electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_hef40106bt_653.kicad_sym) — `4xxx:40106`
 - [Machine Solder](machine_solder/electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_hef40106bt_653.kicad_mod) — `Package_SO:SOIC-14_3.9x8.7mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_logic_hex_schmitt_trigger_inverter_soic_14_nexperia_hef40106bt_653.kicad_mod) — `Package_SO:SOIC-14_3.9x8.7mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `FPUT`. Source provenance: [manifest](manifest.yaml).
 

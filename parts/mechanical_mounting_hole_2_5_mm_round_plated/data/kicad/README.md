@@ -1,12 +1,12 @@
 # KiCad assets: mechanical_mounting_hole_2_5_mm_round_plated
 
-
+- [Symbol](mechanical_mounting_hole_2_5_mm_round_plated.kicad_sym) — `Mechanical:MountingHole_Pad`
+- [Machine Solder](machine_solder/mechanical_mounting_hole_2_5_mm_round_plated.kicad_mod) — `MountingHole:MountingHole_2.5mm_Pad`
+- [Hand Solder](hand_solder/mechanical_mounting_hole_2_5_mm_round_plated.kicad_mod) — `MountingHole:MountingHole_2.5mm_Pad`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `7JNKHI`. Source provenance: [manifest](manifest.yaml).
 

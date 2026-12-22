@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307](electronic_diode_fast_recovery_do_201ad_mdd_microdiode_semiconductor_fr307.kicad_mod)
+
+Source: `Diode_THT:D_DO-201AD_P15.24mm_Horizontal`. [License](../LICENSE.md).

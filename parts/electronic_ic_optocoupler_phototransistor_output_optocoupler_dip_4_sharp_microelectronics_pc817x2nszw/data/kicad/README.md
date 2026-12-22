@@ -1,12 +1,12 @@
 # KiCad assets: electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw
 
-
+- [Symbol](electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw.kicad_sym) — `Isolator:PC817`
+- [Machine Solder](machine_solder/electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw.kicad_mod) — `Package_DIP:DIP-4_W7.62mm`
+- [Hand Solder](hand_solder/electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_sharp_microelectronics_pc817x2nszw.kicad_mod) — `Package_DIP:DIP-4_W7.62mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `1G9W`. Source provenance: [manifest](manifest.yaml).
 

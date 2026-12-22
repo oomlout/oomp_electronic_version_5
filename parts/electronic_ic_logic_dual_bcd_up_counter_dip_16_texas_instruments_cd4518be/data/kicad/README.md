@@ -1,12 +1,12 @@
 # KiCad assets: electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be
 
-
+- [Symbol](electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be.kicad_sym) — `4xxx:4518`
+- [Machine Solder](machine_solder/electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be.kicad_mod) — `Package_DIP:DIP-16_W7.62mm`
+- [Hand Solder](hand_solder/electronic_ic_logic_dual_bcd_up_counter_dip_16_texas_instruments_cd4518be.kicad_mod) — `Package_DIP:DIP-16_W7.62mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `47TFA`. Source provenance: [manifest](manifest.yaml).
 

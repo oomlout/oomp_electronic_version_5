@@ -1,6 +1,19 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    # Generic two-terminal PPTCs. Keep package defaults local to these ratings.
+    for current, package, hand_pads in (
+        ("electronic_fuse_0805_resettable_6_volt_0_5_amp_1_amp", "0805_2012Metric", "1.15x1.40"),
+        ("electronic_fuse_1210_resettable_6_volt_2_amp_4_amp", "1210_3225Metric", "1.42x2.65"),
+    ):
+        if current in extras_dict:
+            master = f"Fuse:Fuse_{package}"
+            extras_dict[current]["kicad"] = {
+                "symbol": "Device:Polyfuse",
+                "machine_solder": master,
+                "hand_solder": f"{master}_Pad{hand_pads}mm_HandSolder",
+            }
+
     current = "electronic_fuse_0402_resettable"
     if current in extras_dict:
         part = extras_dict[current]

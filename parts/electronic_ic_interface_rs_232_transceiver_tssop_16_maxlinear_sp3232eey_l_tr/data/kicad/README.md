@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr
 
+- [Symbol](electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr.kicad_sym) — `Interface_UART:MAX3232`
 - [Machine Solder](machine_solder/electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr.kicad_mod) — `Package_SO:TSSOP-16_4.4x5mm_P0.65mm`
-- [Hand Solder](hand_solder/electronic_ic_interface_rs_232_transceiver_tssop_16_maxlinear_sp3232eey_l_tr.kicad_mod) — `Package_SO:TSSOP-16_4.4x5mm_P0.65mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `8YV3V`. Source provenance: [manifest](manifest.yaml).
 

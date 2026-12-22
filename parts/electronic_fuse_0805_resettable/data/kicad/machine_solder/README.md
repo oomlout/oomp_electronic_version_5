@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_fuse_0805_resettable](electronic_fuse_0805_resettable.kicad_mod)
+
+Source: `Fuse:Fuse_0805_2012Metric`. [License](../LICENSE.md).

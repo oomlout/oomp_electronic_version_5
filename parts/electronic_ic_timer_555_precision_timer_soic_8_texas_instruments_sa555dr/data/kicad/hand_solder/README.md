@@ -1,5 +1,3 @@
 # Hand Solder
 
-[electronic_ic_timer_555_precision_timer_soic_8_texas_instruments_sa555dr](electronic_ic_timer_555_precision_timer_soic_8_texas_instruments_sa555dr.kicad_mod)
-
-Source: `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`. [License](../LICENSE.md).
+No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.

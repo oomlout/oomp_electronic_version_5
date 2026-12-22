@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_memory_i2c_eeprom_2_kbit_soic_8_microchip_24lc02bt_i_sn
 
+- [Symbol](electronic_ic_memory_i2c_eeprom_2_kbit_soic_8_microchip_24lc02bt_i_sn.kicad_sym) — `Memory_EEPROM:AT24CS16-SSHM`
 - [Machine Solder](machine_solder/electronic_ic_memory_i2c_eeprom_2_kbit_soic_8_microchip_24lc02bt_i_sn.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_memory_i2c_eeprom_2_kbit_soic_8_microchip_24lc02bt_i_sn.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `6BOLB`. Source provenance: [manifest](manifest.yaml).
 

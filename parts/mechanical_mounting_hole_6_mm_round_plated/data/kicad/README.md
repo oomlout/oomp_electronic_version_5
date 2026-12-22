@@ -1,12 +1,12 @@
 # KiCad assets: mechanical_mounting_hole_6_mm_round_plated
 
-
+- [Symbol](mechanical_mounting_hole_6_mm_round_plated.kicad_sym) — `Mechanical:MountingHole_Pad`
+- [Machine Solder](machine_solder/mechanical_mounting_hole_6_mm_round_plated.kicad_mod) — `MountingHole:MountingHole_6mm_Pad`
+- [Hand Solder](hand_solder/mechanical_mounting_hole_6_mm_round_plated.kicad_mod) — `MountingHole:MountingHole_6mm_Pad`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `6P64AD`. Source provenance: [manifest](manifest.yaml).
 

@@ -1,11 +1,10 @@
 # KiCad assets: electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr
 
-
+- [Symbol](electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr.kicad_sym) — `Regulator_Linear:L7805`
+- [Machine Solder](machine_solder/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr.kicad_mod) — `Package_TO_SOT_SMD:TO-252-2`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `3UNAQ`. Source provenance: [manifest](manifest.yaml).

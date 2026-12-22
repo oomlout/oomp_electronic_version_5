@@ -717,6 +717,9 @@ def main(**kwargs):
     # OOMP renderer remains the deterministic fallback for previews, while
     # library generation and native KiCad views can use these real symbols.
     kicad_symbols = {
+        # D package, pins 1-8 as in the two explicit timer records above.
+        "electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr": "Timer:NE555D",
+        "electronic_ic_timer_555_timer_soic_8_texas_instruments_tlc555cd": "Timer:TLC555xD",
         "electronic_sensor_accelerometer_lga_14_analog_devices_adxl343": "Sensor_Motion:ADXL343",
         "electronic_battery_coin_cell_6_8_mm_maxell_ml414h": "Device:Battery_Cell",
         "electronic_fuse_0805_resettable_6_volt_0_5_amp_1_amp": "Device:Polyfuse",

@@ -101,6 +101,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: LM224N
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_quad_operational_amplifier_dip_14_texas_instruments_lm224n
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_quad_operational_amplifier_dip_14_texas_instruments_lm224n
@@ -314,9 +315,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: Package_DIP:DIP-14_W7.62mm
+        machine_solder: Package_DIP:DIP-14_W7.62mm
+        symbol: Amplifier_Operational:LM324
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/lm224.pdf
+        Description: LM224N IC LM224N DIP 14
       lcsc_search: LM224N
       manufacturer: Texas Instruments
       manufacturers:

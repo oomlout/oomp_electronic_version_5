@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_amplifier_operational_amplifier_dual_jfet_low_power_soic_8_texas_instruments_tl062idr
 
+- [Symbol](electronic_ic_amplifier_operational_amplifier_dual_jfet_low_power_soic_8_texas_instruments_tl062idr.kicad_sym) — `Amplifier_Operational:TL062`
 - [Machine Solder](machine_solder/electronic_ic_amplifier_operational_amplifier_dual_jfet_low_power_soic_8_texas_instruments_tl062idr.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_amplifier_operational_amplifier_dual_jfet_low_power_soic_8_texas_instruments_tl062idr.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `IZ15`. Source provenance: [manifest](manifest.yaml).
 

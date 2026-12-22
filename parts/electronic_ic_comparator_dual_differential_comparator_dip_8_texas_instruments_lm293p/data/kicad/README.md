@@ -1,12 +1,12 @@
 # KiCad assets: electronic_ic_comparator_dual_differential_comparator_dip_8_texas_instruments_lm293p
 
-
+- [Symbol](electronic_ic_comparator_dual_differential_comparator_dip_8_texas_instruments_lm293p.kicad_sym) — `Comparator:LM393`
+- [Machine Solder](machine_solder/electronic_ic_comparator_dual_differential_comparator_dip_8_texas_instruments_lm293p.kicad_mod) — `Package_DIP:DIP-8_W7.62mm`
+- [Hand Solder](hand_solder/electronic_ic_comparator_dual_differential_comparator_dip_8_texas_instruments_lm293p.kicad_mod) — `Package_DIP:DIP-8_W7.62mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `2GC6Z`. Source provenance: [manifest](manifest.yaml).
 

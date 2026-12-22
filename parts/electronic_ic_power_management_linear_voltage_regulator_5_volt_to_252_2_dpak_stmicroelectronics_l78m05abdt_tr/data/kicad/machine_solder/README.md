@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr](electronic_ic_power_management_linear_voltage_regulator_5_volt_to_252_2_dpak_stmicroelectronics_l78m05abdt_tr.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:TO-252-2`. [License](../LICENSE.md).

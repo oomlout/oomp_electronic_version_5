@@ -4,6 +4,8 @@
 
 ## Review
 
+- symbol: project footprint/symbol fallback disabled by populate; exact master verification is pending.
+- machine_solder: project footprint/symbol fallback disabled by populate; exact master verification is pending.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

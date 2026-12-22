@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp206](electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp206.kicad_mod)
+
+Source: `Diode_THT:Diode_Bridge_Vishay_KBPM`. [License](../LICENSE.md).

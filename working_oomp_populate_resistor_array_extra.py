@@ -1,6 +1,24 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    # Generic isolated networks, same pin order as the 47 kOhm 4x0402 record.
+    # KiCad has no separate hand-solder master for this convex footprint.
+    for value in (330, 510):
+        current = f"electronic_resistor_array_4_x_0402_convex_{value}_ohm_8_pin"
+        if current in extras_dict:
+            part = extras_dict[current]
+            part["pins"] = {
+                f"pin_{n}": {"number": str(n), "name": name, "type": "passive"}
+                for n, name in enumerate(("R1.1", "R2.1", "R3.1", "R4.1",
+                                          "R4.2", "R3.2", "R2.2", "R1.2"), 1)
+            }
+            part["kicad"] = {
+                "symbol": "Device:R_Pack04",
+                "machine_solder": "Resistor_SMD:R_Array_Convex_4x0402",
+                "hand_solder": "",
+                "allow_project_fallback": False,
+            }
+
     # JLC C1980 / UNI-ROYAL 4D03WGJ0472T5E full-stage technical data, verified
     # against the Uniroyal Chip Resistor Array Series specification
     # (2017/06/12, browser-downloaded to this part; the family anchor for the

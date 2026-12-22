@@ -1,5 +1,3 @@
 # Hand Solder
 
-[electronic_ic_amplifier_operational_amplifier_quad_soic_14_stmicroelectronics_lm324dt](electronic_ic_amplifier_operational_amplifier_quad_soic_14_stmicroelectronics_lm324dt.kicad_mod)
-
-Source: `Package_SO:SOIC-14_3.9x8.7mm_P1.27mm`. [License](../LICENSE.md).
+No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.

@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_connector_header_long_2_54_mm_pitch_through_hole_15_pin](electronic_connector_header_long_2_54_mm_pitch_through_hole_15_pin.kicad_mod)
+
+Source: `Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical`. [License](../LICENSE.md).

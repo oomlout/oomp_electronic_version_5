@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_logic_differential_4_channel_analog_multiplexer_demultiplexer_dip_16_texas_instruments_cd4052be](electronic_ic_logic_differential_4_channel_analog_multiplexer_demultiplexer_dip_16_texas_instruments_cd4052be.kicad_mod)
+
+Source: `Package_DIP:DIP-16_W7.62mm`. [License](../LICENSE.md).

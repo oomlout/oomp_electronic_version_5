@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2108strpbf
 
+- [Symbol](electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2108strpbf.kicad_sym) — `Driver_FET:IR2108`
 - [Machine Solder](machine_solder/electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2108strpbf.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2108strpbf.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `14NHH`. Source provenance: [manifest](manifest.yaml).
 

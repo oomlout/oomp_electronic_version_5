@@ -52,6 +52,13 @@ def add_kicad_details(part):
             selections['machine_solder'] = f'Connector_{package}_2.54mm:{package}_1x{count:02d}_P2.54mm_Vertical'
             selections['hand_solder'] = selections['machine_solder']
     if kind == 'mounting_hole' and part.get('hole_style') == 'round':
+        # Generic plated holes with a single connected copper pad, no vias.
+        plated = {3.0: '3mm_Pad', 3.2: '3.2mm_M3_Pad'}
+        entry = plated.get(part.get('hole_diameter_mm'))
+        if entry and part.get('hole_plating') == 'plated':
+            selections['symbol'] = 'Mechanical:MountingHole_Pad'
+            selections['machine_solder'] = f'MountingHole:MountingHole_{entry}'
+            selections['hand_solder'] = selections['machine_solder']
         # Only sizes with an exact official nominal diameter are selected.
         sizes = [[2, '2mm'], [2.5, '2.5mm'], [3, '3mm'], [3.2, '3.2mm_M3'], [4, '4mm'], [5, '5mm'], [6, '6mm']]
         for diameter, entry in sizes:

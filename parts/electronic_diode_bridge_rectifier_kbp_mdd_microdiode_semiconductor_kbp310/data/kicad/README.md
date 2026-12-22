@@ -1,12 +1,12 @@
 # KiCad assets: electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310
 
-
+- [Symbol](electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310.kicad_sym) — `Device:D_Bridge_+AA-`
+- [Machine Solder](machine_solder/electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310.kicad_mod) — `Diode_THT:Diode_Bridge_Vishay_KBPM`
+- [Hand Solder](hand_solder/electronic_diode_bridge_rectifier_kbp_mdd_microdiode_semiconductor_kbp310.kicad_mod) — `Diode_THT:Diode_Bridge_Vishay_KBPM`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `3ONRWC`. Source provenance: [manifest](manifest.yaml).
 

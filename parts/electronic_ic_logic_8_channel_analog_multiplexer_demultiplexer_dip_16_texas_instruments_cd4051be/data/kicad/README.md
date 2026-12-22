@@ -1,12 +1,12 @@
 # KiCad assets: electronic_ic_logic_8_channel_analog_multiplexer_demultiplexer_dip_16_texas_instruments_cd4051be
 
-
+- [Symbol](electronic_ic_logic_8_channel_analog_multiplexer_demultiplexer_dip_16_texas_instruments_cd4051be.kicad_sym) — `4xxx:4051`
+- [Machine Solder](machine_solder/electronic_ic_logic_8_channel_analog_multiplexer_demultiplexer_dip_16_texas_instruments_cd4051be.kicad_mod) — `Package_DIP:DIP-16_W7.62mm`
+- [Hand Solder](hand_solder/electronic_ic_logic_8_channel_analog_multiplexer_demultiplexer_dip_16_texas_instruments_cd4051be.kicad_mod) — `Package_DIP:DIP-16_W7.62mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
 
 Silkscreen code: `8T41W`. Source provenance: [manifest](manifest.yaml).
 
