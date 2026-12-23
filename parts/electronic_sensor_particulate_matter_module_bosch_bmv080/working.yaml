@@ -39,12 +39,13 @@ category: other
 category_name: Other
 datasheet_url: https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmv080-ds000.pdf
 dimension_reference:
-  document: Bosch BMV080 datasheet, Figures 6/7 and integration guideline Figure 30
-  notes: 4.4 mm sensor end on a 20.0 mm flex PCB, 5.5 mm wide at the ZIF ears, with
-    13 electrical contacts.
+  document: Bosch BMV080 BST-BMV080-DS000-12, Table 7 and Tables 10-11
+  notes: Nominal 20.0 mm flex length, 4.4 mm width (5.5 mm at ZIF ears), and 3.005
+    mm total height. Thirteen sensor flex contacts; PCB connector numbering may differ.
 dimensions_mm:
   length: 20.0
   width: 5.5
+  height: 3.005
 directory: parts/electronic_sensor_particulate_matter_module_bosch_bmv080
 distributors: []
 id: electronic_sensor_particulate_matter_module_bosch_bmv080
@@ -55,6 +56,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: particulate matter module bosch bmv080 sensor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_particulate_matter_module_bosch_bmv080
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_particulate_matter_module_bosch_bmv080
@@ -860,108 +862,6 @@ oomlout_ai_roboclick_6:
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_sensor_particulate_matter_module_bosch_bmv080
-package_drawing:
-  body:
-  - 20.0
-  - 4.4
-  boxes:
-  - - -7.8
-    - 0.0
-    - 4.4
-    - 3.0
-  - - 6.3
-    - 0.0
-    - 6.1
-    - 4.4
-  circles:
-  - - -7.8
-    - 0.0
-    - 1.0
-  overall:
-  - 20.0
-  - 5.5
-  pin_one:
-  - 9.55
-  - -1.8
-  pins:
-  - - '1'
-    - right
-    - 9.55
-    - -1.8
-    - 0.45
-    - 0.2
-  - - '2'
-    - right
-    - 9.55
-    - -1.5
-    - 0.45
-    - 0.2
-  - - '3'
-    - right
-    - 9.55
-    - -1.2000000000000002
-    - 0.45
-    - 0.2
-  - - '4'
-    - right
-    - 9.55
-    - -0.9000000000000001
-    - 0.45
-    - 0.2
-  - - '5'
-    - right
-    - 9.55
-    - -0.6000000000000001
-    - 0.45
-    - 0.2
-  - - '6'
-    - right
-    - 9.55
-    - -0.30000000000000004
-    - 0.45
-    - 0.2
-  - - '7'
-    - right
-    - 9.55
-    - -2.220446049250313e-16
-    - 0.45
-    - 0.2
-  - - '8'
-    - right
-    - 9.55
-    - 0.30000000000000004
-    - 0.45
-    - 0.2
-  - - '9'
-    - right
-    - 9.55
-    - 0.5999999999999999
-    - 0.45
-    - 0.2
-  - - '10'
-    - right
-    - 9.55
-    - 0.8999999999999997
-    - 0.45
-    - 0.2
-  - - '11'
-    - right
-    - 9.55
-    - 1.2
-    - 0.45
-    - 0.2
-  - - '12'
-    - right
-    - 9.55
-    - 1.4999999999999998
-    - 0.45
-    - 0.2
-  - - '13'
-    - right
-    - 9.55
-    - 1.7999999999999996
-    - 0.45
-    - 0.2
 part_id: P1
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -1108,57 +1008,57 @@ part_page:
     value: bmv080
 pins:
   pin_1:
-    name: VDDL
     number: '1'
+    name: VDDL
     type: power
-  pin_10:
-    name: VDDD
-    number: '10'
-    type: power
-  pin_11:
-    name: MISO
-    number: '11'
-    type: signal
-  pin_12:
-    name: IRQ
-    number: '12'
-    type: signal
-  pin_13:
-    name: NC
-    number: '13'
-    type: no_connect
   pin_2:
-    name: VSSA
     number: '2'
+    name: VSSA
     type: gnd
   pin_3:
-    name: VDDA
     number: '3'
+    name: VDDA
     type: power
   pin_4:
-    name: CSB
     number: '4'
+    name: CSB
     type: signal
   pin_5:
-    name: MOSI
     number: '5'
+    name: MOSI
     type: signal
   pin_6:
-    name: SCK
     number: '6'
+    name: SCK
     type: signal
   pin_7:
-    name: PS
     number: '7'
+    name: PS
     type: signal
   pin_8:
-    name: VDDIO
     number: '8'
-    type: signal
+    name: VDDIO
+    type: power
   pin_9:
-    name: VSSD
     number: '9'
+    name: VSSD
     type: gnd
+  pin_10:
+    number: '10'
+    name: VDDD
+    type: power
+  pin_11:
+    number: '11'
+    name: MISO
+    type: signal
+  pin_12:
+    number: '12'
+    name: IRQ
+    type: signal
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_particulate_matter_module_bosch_bmv080
 regenerate_pngs: false
 svg_details:
@@ -1414,3 +1314,13 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: Bosch BST-BMV080-DS000-12 pp14,16-17,27 verifies nominal 20.0
+  x 5.5 x 3.005 mm flex assembly and 13 sensor contacts; 4.4 mm width excludes connector
+  ears. Pin 13 must remain floating. The sensor mates through a separately purchased
+  13-way 0.30 mm FPC connector; Bosch lists Molex 503566-1302, KYOCERA AVX 046844713002846+
+  and Greenconn CFTD104-1302A001C2AD as compatible examples. Bosch warns sensor and
+  connector numbering can differ. Select an exact compatible connector, verify its
+  contact orientation and sensor-to-PCB pin mapping, mounting lands, mating and sensor
+  clearance, and official symbol and footprint. No exact installed master was found.
+  Removed unverified illustrative package drawing; fallback disabled. Datasheet cached
+  at tmp/terra_cad/sheets/bmv080.pdf.

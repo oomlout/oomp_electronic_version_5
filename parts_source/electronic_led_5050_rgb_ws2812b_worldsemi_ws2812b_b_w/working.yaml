@@ -3,11 +3,13 @@ category_name: LED
 dimensions_mm:
   length: 5.0
   width: 5.0
+  height: 1.57
 distributors: []
 kicad:
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm
+  symbol: LED:WS2812B
+  allow_project_fallback: false
 lcsc_search: 5050 led
 manufacturers: []
 name_proper: LED RGB WS2812B Worldsemi 5050
@@ -16,20 +18,20 @@ name_short: LED RGB WS2812B Worldsemi 5050
 part_id: D1
 pins:
   pin_1:
-    name: vdd
     number: '1'
+    name: vdd
     type: signal
   pin_2:
-    name: data_out
     number: '2'
+    name: data_out
     type: signal
   pin_3:
-    name: gnd
     number: '3'
+    name: gnd
     type: signal
   pin_4:
-    name: data_in
     number: '4'
+    name: data_in
     type: signal
 svg_details:
 - filename_extra: assembly
@@ -199,3 +201,18 @@ taxonomy_6: worldsemi
 taxonomy_7: ws2812b_b_w
 taxonomy_8: ''
 taxonomy_9: ''
+manufacturer: Worldsemi
+part_number_manufacturer: WS2812B-B/W
+part_number_lcsc: C114586
+product_url: https://www.lcsc.com/product-detail/C114586.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/95ca05106318d8fd6b20d563f32a928f.pdf?productCode=C114586
+file_copy:
+- file_source: parts_source/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w/datasheet.pdf
+  file_destination: datasheet.pdf
+dimension_reference:
+  document: Worldsemi WS2812B V5, p2, linked from C114586
+  notes: 5.0 x 5.0 mm body, 5.4 mm overall across terminals, 1.57 mm height; default
+    tolerance +/-0.05 mm.
+kicad_symbol_metadata:
+  Datasheet: https://datasheet.lcsc.com/datasheet/pdf/95ca05106318d8fd6b20d563f32a928f.pdf?productCode=C114586
+  Description: Worldsemi WS2812B-B/W RGB LED

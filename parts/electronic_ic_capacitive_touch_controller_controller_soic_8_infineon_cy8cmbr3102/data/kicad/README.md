@@ -1,11 +1,13 @@
 # KiCad assets: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
 
-- [Machine Solder](machine_solder/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
+
 
 ## Review
 
+- CY8CMBR3102 needs the exact SOIC order code, multifunction symbol review and verified package clearance.
 - Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `9066V`. Source provenance: [manifest](manifest.yaml).
 

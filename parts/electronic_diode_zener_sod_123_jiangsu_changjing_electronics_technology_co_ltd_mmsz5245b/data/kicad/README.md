@@ -1,12 +1,13 @@
 # KiCad assets: electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b
 
-
+- [Symbol](electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b.kicad_sym) — `Device:D_Zener`
+- [Machine Solder](machine_solder/electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_mmsz5245b.kicad_mod) — `Diode_SMD:D_SOD-123`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
+
+JCST MMSZ5245B SOD-123, local series sheet p1 and p2. Pin 1 banded cathode, 2 anode. Standard KiCad lands, verify actual terminations before fabrication.
 
 Silkscreen code: `7GWX8A`. Source provenance: [manifest](manifest.yaml).
 

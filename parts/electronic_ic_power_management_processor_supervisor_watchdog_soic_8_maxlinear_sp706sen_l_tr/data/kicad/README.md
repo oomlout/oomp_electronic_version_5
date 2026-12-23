@@ -1,11 +1,10 @@
 # KiCad assets: electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
 
-- [Machine Solder](machine_solder/electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
+- [Symbol](electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr.kicad_sym) — `Power_Supervisor:DIO705`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `65SHW`. Source provenance: [manifest](manifest.yaml).
 

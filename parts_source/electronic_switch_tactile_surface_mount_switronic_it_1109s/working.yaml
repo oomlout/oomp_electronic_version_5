@@ -2,16 +2,26 @@ category: switch
 category_name: Switch
 datasheet_url: https://cdn.promelec.ru/upload/items/2022/08/10/IT-1102W--IT1109_.pdf
 dimension_reference:
-  document: Switronic IT-1102W through IT-1109S datasheet
-  notes: 6 mm tactile switch family; IT-1109S uses the 3.8 mm stem and four terminals.
+  document: Switronic IT-1102W through IT-1109S datasheet, IT-1109S drawing
+  notes: 4.5 x 4.5 mm body; 3.8 mm overall stem height. Four terminals; 1 and 2 are
+    joined, as are 3 and 4.
 dimensions_mm:
-  length: 6.0
-  width: 6.0
+  height: 3.8
+  length: 4.5
+  width: 4.5
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_switch_tactile_surface_mount_switronic_it_1109s/datasheet.pdf
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Switch:SW_Push
+kicad_symbol_metadata:
+  Datasheet: https://cdn.promelec.ru/upload/items/2022/08/10/IT-1102W--IT1109_.pdf
+  Description: Switronic IT-1109S four-terminal normally open tactile switch
+kicad_symbol_variant: switronic_it1109s_partial
 lcsc_search: IT-1109S
 manufacturer: Switronic
 manufacturers:
@@ -20,64 +30,25 @@ manufacturers:
 name_proper: Switch IT-1109S TACTILE
 name_readable: Switch IT-1109S TACTILE
 name_short: Switch IT-1109S TACTILE
-package_drawing:
-  body:
-  - 4.32
-  - 4.32
-  circles:
-  - - 0
-    - 0
-    - 0.96
-  overall:
-  - 6.0
-  - 6.0
-  pin_one:
-  - -2.65
-  - -1.6800000000000002
-  pins:
-  - - '1'
-    - left
-    - -2.65
-    - -1.6800000000000002
-    - 0.7
-    - 0.7
-  - - '2'
-    - left
-    - -2.65
-    - 1.6800000000000002
-    - 0.7
-    - 0.7
-  - - '3'
-    - right
-    - 2.65
-    - 1.6800000000000002
-    - 0.7
-    - 0.7
-  - - '4'
-    - right
-    - 2.65
-    - -1.6800000000000002
-    - 0.7
-    - 0.7
 part_id: P1
 part_number_manufacturer: IT-1109S
 pins:
   pin_1:
-    name: '1'
+    name: contact_A
     number: '1'
-    type: signal
+    type: passive
   pin_2:
-    name: '2'
+    name: contact_A
     number: '2'
-    type: signal
+    type: passive
   pin_3:
-    name: '3'
+    name: contact_B
     number: '3'
-    type: signal
+    type: passive
   pin_4:
-    name: '4'
+    name: contact_B
     number: '4'
-    type: signal
+    type: passive
 svg_details:
 - filename_extra: assembly
   make_a4: false

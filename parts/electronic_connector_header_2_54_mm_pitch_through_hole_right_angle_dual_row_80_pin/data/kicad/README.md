@@ -4,6 +4,7 @@
 
 ## Review
 
+- BOOMELE 2x40 right-angle header needs exact order drawing, numbering, finished-hole fit and body and mating clearance verification.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

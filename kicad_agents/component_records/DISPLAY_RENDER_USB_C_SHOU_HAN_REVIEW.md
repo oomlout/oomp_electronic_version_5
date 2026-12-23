@@ -25,9 +25,10 @@ as a centre spacing in this display draft and should be verified against an
 authoritative model before any use beyond illustration. The drawing is the
 authority for production; this is neither a footprint nor manufacturing CAD.
 
-The source record's previously inconsistent `connector_dimensions_mm` height
-was corrected to 3.16 mm in line with `dimensions_mm.height` and page 6. Review
-any remaining copied dimensions independently. Do not use a preview as a final:
+The source and working records now use the page 6 height of 3.16 mm in both
+dimension fields. Other inherited HRO-specific connector dimensions were
+removed. The drawing's twelve PCB lands pair four sets of named contacts; the
+preview remains illustrative and is not a verified land pattern. Do not use a preview as a final:
 review a model-specific preview, inspect the full render, run the guarded
 publisher and inspect the exact generated catalogue page before declaring it
 complete. `DISPLAY_RENDER_USB_C_16P_RESEARCH.md` documents the separate HRO

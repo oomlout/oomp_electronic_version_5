@@ -1,8 +1,14 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: Lite-On LTV-217-G series 2012-07-16 drawing
+  notes: Nominal body dimensions and lead span.
+  pages:
+  - 3
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.0
+  length: 4.4
+  width: 2.6
 distributors:
 - key: lcsc
   part_number: C115450
@@ -12,6 +18,17 @@ distributors:
   part_number: C115450
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/LiteOn-LTV_217_BG/C115450
+ic_dimensions_mm:
+  body_length: 4.4
+  body_length_max: 4.6
+  body_length_min: 4.2
+  body_width: 2.6
+  body_width_max: 2.9
+  body_width_min: 2.3
+  overall_width: 7.0
+  overall_width_max: 7.2
+  overall_width_min: 6.3
+  pin_pitch: 1.27
 jlcpcb_selection:
   compatibility_notes: 'Exact optocoupler identity with no prior OOMP entry: added
     one explicit IC family row electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
@@ -48,9 +65,15 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOP-4_4.4x2.6mm_P1.27mm
+  symbol: Isolator:PC817
+kicad_land_pattern: liteon_ltv217
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://file.thegioiic.com/upload/documents/1734592019_LTV-217-B-G_.pdf
+  Description: Lite-On LTV-217-B-G half-pitch phototransistor optocoupler
 lcsc_search: LTV-217-B-G
 manufacturer: Lite-On
 manufacturers:
@@ -70,6 +93,23 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Lite-On
   part_number: LTV-217-B-G
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: EMITTER
+    number: '3'
+    type: signal
+  pin_4:
+    name: COLLECTOR
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/LiteOn-LTV_217_BG/C115450
 svg_details:
 - filename_extra: assembly

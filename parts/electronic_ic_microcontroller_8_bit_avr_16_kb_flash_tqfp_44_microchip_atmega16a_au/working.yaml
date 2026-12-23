@@ -40,7 +40,7 @@ category: mcu
 category_name: MCU
 dimensions_mm:
   length: 10.0
-  width: 5.0
+  width: 10.0
 directory: parts/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
 distributors:
 - key: lcsc
@@ -91,9 +91,12 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_QFP:TQFP-44_10x10mm_P0.8mm
+  symbol: MCU_Microchip_ATmega:ATmega16A-A
+kicad_land_pattern: atmel_tqfp_courtyard
+kicad_no_auto_hand_solder: true
 lcsc_search: ATMEGA16A-AU
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
@@ -252,7 +255,7 @@ oomlout_ai_roboclick_4:
       category_name: MCU
       dimensions_mm:
         length: 10.0
-        width: 5.0
+        width: 10.0
       directory: parts\electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
       distributors:
       - key: lcsc
@@ -300,9 +303,12 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_QFP:TQFP-44_10x10mm_P0.8mm
+        symbol: MCU_Microchip_ATmega:ATmega16A-A
+      kicad_land_pattern: atmel_tqfp_courtyard
+      kicad_no_auto_hand_solder: true
       lcsc_search: ATMEGA16A-AU
       manufacturer: Microchip Tech
       manufacturers:
@@ -527,7 +533,139 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/microcontroller/8_bit_avr_16_kb_flash/tqfp_44/microchip/README.md
         oomp_id: electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
-        pins: []
+        pins:
+        - name: PB5
+          number: '1'
+          type: signal
+        - name: PB6
+          number: '2'
+          type: signal
+        - name: PB7
+          number: '3'
+          type: signal
+        - name: RESET_N
+          number: '4'
+          type: signal
+        - name: VCC
+          number: '5'
+          type: power
+        - name: GND
+          number: '6'
+          type: gnd
+        - name: XTAL2
+          number: '7'
+          type: signal
+        - name: XTAL1
+          number: '8'
+          type: signal
+        - name: PD0
+          number: '9'
+          type: signal
+        - name: PD1
+          number: '10'
+          type: signal
+        - name: PD2
+          number: '11'
+          type: signal
+        - name: PD3
+          number: '12'
+          type: signal
+        - name: PD4
+          number: '13'
+          type: signal
+        - name: PD5
+          number: '14'
+          type: signal
+        - name: PD6
+          number: '15'
+          type: signal
+        - name: PD7
+          number: '16'
+          type: signal
+        - name: VCC
+          number: '17'
+          type: power
+        - name: GND
+          number: '18'
+          type: gnd
+        - name: PC0
+          number: '19'
+          type: signal
+        - name: PC1
+          number: '20'
+          type: signal
+        - name: PC2
+          number: '21'
+          type: signal
+        - name: PC3
+          number: '22'
+          type: signal
+        - name: PC4
+          number: '23'
+          type: signal
+        - name: PC5
+          number: '24'
+          type: signal
+        - name: PC6
+          number: '25'
+          type: signal
+        - name: PC7
+          number: '26'
+          type: signal
+        - name: AVCC
+          number: '27'
+          type: signal
+        - name: GND
+          number: '28'
+          type: gnd
+        - name: AREF
+          number: '29'
+          type: signal
+        - name: PA7
+          number: '30'
+          type: signal
+        - name: PA6
+          number: '31'
+          type: signal
+        - name: PA5
+          number: '32'
+          type: signal
+        - name: PA4
+          number: '33'
+          type: signal
+        - name: PA3
+          number: '34'
+          type: signal
+        - name: PA2
+          number: '35'
+          type: signal
+        - name: PA1
+          number: '36'
+          type: signal
+        - name: PA0
+          number: '37'
+          type: signal
+        - name: VCC
+          number: '38'
+          type: power
+        - name: GND
+          number: '39'
+          type: gnd
+        - name: PB0
+          number: '40'
+          type: signal
+        - name: PB1
+          number: '41'
+          type: signal
+        - name: PB2
+          number: '42'
+          type: signal
+        - name: PB3
+          number: '43'
+          type: signal
+        - name: PB4
+          number: '44'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
@@ -536,11 +674,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: tqfp 44
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 10.0 × 10.0 mm
+        - title: Documented pins
+          value: 44
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
         summary: IC ATMEGA16A-AU TQFP 44 is an OOMP electronic ic definition. It uses
-          the tqfp 44 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the tqfp 44 package or form factor. Its nominal drawing size is 10.0 × 10.0
+          mm. The definition includes 44 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -556,6 +696,183 @@ oomlout_ai_roboclick_4:
           value: microchip
         - level: 15
           value: atmega16a_au
+      pins:
+        pin_1:
+          name: PB5
+          number: '1'
+          type: signal
+        pin_10:
+          name: PD1
+          number: '10'
+          type: signal
+        pin_11:
+          name: PD2
+          number: '11'
+          type: signal
+        pin_12:
+          name: PD3
+          number: '12'
+          type: signal
+        pin_13:
+          name: PD4
+          number: '13'
+          type: signal
+        pin_14:
+          name: PD5
+          number: '14'
+          type: signal
+        pin_15:
+          name: PD6
+          number: '15'
+          type: signal
+        pin_16:
+          name: PD7
+          number: '16'
+          type: signal
+        pin_17:
+          name: VCC
+          number: '17'
+          type: power
+        pin_18:
+          name: GND
+          number: '18'
+          type: gnd
+        pin_19:
+          name: PC0
+          number: '19'
+          type: signal
+        pin_2:
+          name: PB6
+          number: '2'
+          type: signal
+        pin_20:
+          name: PC1
+          number: '20'
+          type: signal
+        pin_21:
+          name: PC2
+          number: '21'
+          type: signal
+        pin_22:
+          name: PC3
+          number: '22'
+          type: signal
+        pin_23:
+          name: PC4
+          number: '23'
+          type: signal
+        pin_24:
+          name: PC5
+          number: '24'
+          type: signal
+        pin_25:
+          name: PC6
+          number: '25'
+          type: signal
+        pin_26:
+          name: PC7
+          number: '26'
+          type: signal
+        pin_27:
+          name: AVCC
+          number: '27'
+          type: signal
+        pin_28:
+          name: GND
+          number: '28'
+          type: gnd
+        pin_29:
+          name: AREF
+          number: '29'
+          type: signal
+        pin_3:
+          name: PB7
+          number: '3'
+          type: signal
+        pin_30:
+          name: PA7
+          number: '30'
+          type: signal
+        pin_31:
+          name: PA6
+          number: '31'
+          type: signal
+        pin_32:
+          name: PA5
+          number: '32'
+          type: signal
+        pin_33:
+          name: PA4
+          number: '33'
+          type: signal
+        pin_34:
+          name: PA3
+          number: '34'
+          type: signal
+        pin_35:
+          name: PA2
+          number: '35'
+          type: signal
+        pin_36:
+          name: PA1
+          number: '36'
+          type: signal
+        pin_37:
+          name: PA0
+          number: '37'
+          type: signal
+        pin_38:
+          name: VCC
+          number: '38'
+          type: power
+        pin_39:
+          name: GND
+          number: '39'
+          type: gnd
+        pin_4:
+          name: RESET_N
+          number: '4'
+          type: signal
+        pin_40:
+          name: PB0
+          number: '40'
+          type: signal
+        pin_41:
+          name: PB1
+          number: '41'
+          type: signal
+        pin_42:
+          name: PB2
+          number: '42'
+          type: signal
+        pin_43:
+          name: PB3
+          number: '43'
+          type: signal
+        pin_44:
+          name: PB4
+          number: '44'
+          type: signal
+        pin_5:
+          name: VCC
+          number: '5'
+          type: power
+        pin_6:
+          name: GND
+          number: '6'
+          type: gnd
+        pin_7:
+          name: XTAL2
+          number: '7'
+          type: signal
+        pin_8:
+          name: XTAL1
+          number: '8'
+          type: signal
+        pin_9:
+          name: PD0
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATMEGA16AAU/C5658
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
       regenerate_pngs: false
@@ -871,7 +1188,139 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/microcontroller/8_bit_avr_16_kb_flash/tqfp_44/microchip/README.md
   oomp_id: electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
-  pins: []
+  pins:
+  - name: PB5
+    number: '1'
+    type: signal
+  - name: PB6
+    number: '2'
+    type: signal
+  - name: PB7
+    number: '3'
+    type: signal
+  - name: RESET_N
+    number: '4'
+    type: signal
+  - name: VCC
+    number: '5'
+    type: power
+  - name: GND
+    number: '6'
+    type: gnd
+  - name: XTAL2
+    number: '7'
+    type: signal
+  - name: XTAL1
+    number: '8'
+    type: signal
+  - name: PD0
+    number: '9'
+    type: signal
+  - name: PD1
+    number: '10'
+    type: signal
+  - name: PD2
+    number: '11'
+    type: signal
+  - name: PD3
+    number: '12'
+    type: signal
+  - name: PD4
+    number: '13'
+    type: signal
+  - name: PD5
+    number: '14'
+    type: signal
+  - name: PD6
+    number: '15'
+    type: signal
+  - name: PD7
+    number: '16'
+    type: signal
+  - name: VCC
+    number: '17'
+    type: power
+  - name: GND
+    number: '18'
+    type: gnd
+  - name: PC0
+    number: '19'
+    type: signal
+  - name: PC1
+    number: '20'
+    type: signal
+  - name: PC2
+    number: '21'
+    type: signal
+  - name: PC3
+    number: '22'
+    type: signal
+  - name: PC4
+    number: '23'
+    type: signal
+  - name: PC5
+    number: '24'
+    type: signal
+  - name: PC6
+    number: '25'
+    type: signal
+  - name: PC7
+    number: '26'
+    type: signal
+  - name: AVCC
+    number: '27'
+    type: signal
+  - name: GND
+    number: '28'
+    type: gnd
+  - name: AREF
+    number: '29'
+    type: signal
+  - name: PA7
+    number: '30'
+    type: signal
+  - name: PA6
+    number: '31'
+    type: signal
+  - name: PA5
+    number: '32'
+    type: signal
+  - name: PA4
+    number: '33'
+    type: signal
+  - name: PA3
+    number: '34'
+    type: signal
+  - name: PA2
+    number: '35'
+    type: signal
+  - name: PA1
+    number: '36'
+    type: signal
+  - name: PA0
+    number: '37'
+    type: signal
+  - name: VCC
+    number: '38'
+    type: power
+  - name: GND
+    number: '39'
+    type: gnd
+  - name: PB0
+    number: '40'
+    type: signal
+  - name: PB1
+    number: '41'
+    type: signal
+  - name: PB2
+    number: '42'
+    type: signal
+  - name: PB3
+    number: '43'
+    type: signal
+  - name: PB4
+    number: '44'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
@@ -880,10 +1329,13 @@ part_page:
   - title: Package / style
     value: tqfp 44
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 10.0 × 10.0 mm
+  - title: Documented pins
+    value: 44
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
   summary: IC ATMEGA16A-AU TQFP 44 is an OOMP electronic ic definition. It uses the
-    tqfp 44 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    tqfp 44 package or form factor. Its nominal drawing size is 10.0 × 10.0 mm. The
+    definition includes 44 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -899,6 +1351,183 @@ part_page:
     value: microchip
   - level: 15
     value: atmega16a_au
+pins:
+  pin_1:
+    name: PB5
+    number: '1'
+    type: signal
+  pin_10:
+    name: PD1
+    number: '10'
+    type: signal
+  pin_11:
+    name: PD2
+    number: '11'
+    type: signal
+  pin_12:
+    name: PD3
+    number: '12'
+    type: signal
+  pin_13:
+    name: PD4
+    number: '13'
+    type: signal
+  pin_14:
+    name: PD5
+    number: '14'
+    type: signal
+  pin_15:
+    name: PD6
+    number: '15'
+    type: signal
+  pin_16:
+    name: PD7
+    number: '16'
+    type: signal
+  pin_17:
+    name: VCC
+    number: '17'
+    type: power
+  pin_18:
+    name: GND
+    number: '18'
+    type: gnd
+  pin_19:
+    name: PC0
+    number: '19'
+    type: signal
+  pin_2:
+    name: PB6
+    number: '2'
+    type: signal
+  pin_20:
+    name: PC1
+    number: '20'
+    type: signal
+  pin_21:
+    name: PC2
+    number: '21'
+    type: signal
+  pin_22:
+    name: PC3
+    number: '22'
+    type: signal
+  pin_23:
+    name: PC4
+    number: '23'
+    type: signal
+  pin_24:
+    name: PC5
+    number: '24'
+    type: signal
+  pin_25:
+    name: PC6
+    number: '25'
+    type: signal
+  pin_26:
+    name: PC7
+    number: '26'
+    type: signal
+  pin_27:
+    name: AVCC
+    number: '27'
+    type: signal
+  pin_28:
+    name: GND
+    number: '28'
+    type: gnd
+  pin_29:
+    name: AREF
+    number: '29'
+    type: signal
+  pin_3:
+    name: PB7
+    number: '3'
+    type: signal
+  pin_30:
+    name: PA7
+    number: '30'
+    type: signal
+  pin_31:
+    name: PA6
+    number: '31'
+    type: signal
+  pin_32:
+    name: PA5
+    number: '32'
+    type: signal
+  pin_33:
+    name: PA4
+    number: '33'
+    type: signal
+  pin_34:
+    name: PA3
+    number: '34'
+    type: signal
+  pin_35:
+    name: PA2
+    number: '35'
+    type: signal
+  pin_36:
+    name: PA1
+    number: '36'
+    type: signal
+  pin_37:
+    name: PA0
+    number: '37'
+    type: signal
+  pin_38:
+    name: VCC
+    number: '38'
+    type: power
+  pin_39:
+    name: GND
+    number: '39'
+    type: gnd
+  pin_4:
+    name: RESET_N
+    number: '4'
+    type: signal
+  pin_40:
+    name: PB0
+    number: '40'
+    type: signal
+  pin_41:
+    name: PB1
+    number: '41'
+    type: signal
+  pin_42:
+    name: PB2
+    number: '42'
+    type: signal
+  pin_43:
+    name: PB3
+    number: '43'
+    type: signal
+  pin_44:
+    name: PB4
+    number: '44'
+    type: signal
+  pin_5:
+    name: VCC
+    number: '5'
+    type: power
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: XTAL2
+    number: '7'
+    type: signal
+  pin_8:
+    name: XTAL1
+    number: '8'
+    type: signal
+  pin_9:
+    name: PD0
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATMEGA16AAU/C5658
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au
 regenerate_pngs: false

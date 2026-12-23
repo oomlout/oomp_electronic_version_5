@@ -40,7 +40,8 @@ category: connector
 category_name: Connector
 dimensions_mm:
   length: 10.0
-  width: 5.0
+  width: 6.3
+  height: 5.0
 directory: parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 distributors:
 - key: lcsc
@@ -56,6 +57,13 @@ id_no_class: electronic_connector_dc_power_jack_through_hole_right_angle_boomele
 id_no_size: electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 id_no_type: electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 jlcpcb_selection:
+  verified_on: '2026-09-30'
+  official_url: https://jlcpcb.com/partdetail/4193-DC003With_head_10/C3791
+  tier: preferred_extended
+  tier_label_observed: Extended
+  stock_observed: 588
+  purchase_moq_observed: null
+  pcba_min_qty_observed: null
   compatibility_notes: 'Exact row added under the connector family lock in the same
     edit as the C3697/C3703/C3791 batch; new tokens are disclosed per row. New dc_power_jack
     sub-type with the BOOMELE maker token following the existing exact-row convention.
@@ -64,12 +72,6 @@ jlcpcb_selection:
     off the page. Rating comparison from the staged capture: package below, stock
     below recorded as observed. Stock 588 recorded as observed. Edits made under the
     connector family lock.'
-  datasheet_pages: []
-  footprint_checked: false
-  official_url: https://jlcpcb.com/partdetail/4193-DC003With_head_10/C3791
-  pcba_min_qty_observed: null
-  pinout_checked: false
-  purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
     Attributes: Value
@@ -89,15 +91,15 @@ jlcpcb_selection:
     Source: JLCPCB
     Voltage Rating (Max): 30V
     Width: 6.3mm
-  stock_observed: 588
-  tier: preferred_extended
-  tier_label_observed: Extended
-  verified_on: '2026-09-30'
+  datasheet_pages: []
+  pinout_checked: false
+  footprint_checked: false
   visual_review: pending
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: DC003With head 1.0
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
@@ -1309,3 +1311,17 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+dimension_reference:
+  document: JLCPCB C3791 listing; cached DC-003A drawing needs variant confirmation
+  datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887093989163008-C3791.pdf
+  notes: Nominal listing dimensions only; verify DC-003A is the ordered variant and
+    confirm the numbered PCB layout.
+kicad_review_blocked: JLCPCB C3791 lists BOOMELE DC003With head 1.0, 1 mm inside contact
+  diameter and nominal 10 x 6.3 x 5 mm body; corrected the old 10 x 5 mm dimensions.
+  The cached PDF is titled DC-003A and depicts three terminals and two mechanical
+  posts, but its exact equivalence to the ordered code is unconfirmed. The JLC linked
+  PDF returned HTTP 403 in this review. Confirm the exact purchased variant against
+  an order-specific manufacturer drawing, numbered switched contact functions, post
+  and terminal layout, finished holes and mating clearance. Then identify and verify
+  official masters and hand-solder applicability. Fallback disabled; original records
+  and assets archived.

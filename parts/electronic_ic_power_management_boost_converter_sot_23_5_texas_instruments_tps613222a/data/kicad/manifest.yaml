@@ -1,22 +1,28 @@
 format_version: 1
 oomp_id: electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: complete
 assets:
+- kind: symbol
+  source: Regulator_Switching:TPS613222ADBV
+  file: electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a.kicad_sym
+  source_sha256: 0794f6830189c92ea1f97e93957cf4bfb056d4cdae62bb186aaa95e43fe20186
+  symbol_metadata:
+    Datasheet: https://www.ti.com/lit/ds/symlink/tps61322.pdf
+    Description: Texas Instruments TPS613222A 5 V boost converter, SOT-23-5 (DBV)
+  pin_electrical_types:
+    '1': passive
+  sha256: b206ebebf6e703fd0c40d8038412fbb85fef985526bce2ab709433ade65de052
 - kind: machine_solder
   source: Package_TO_SOT_SMD:SOT-23-5
   file: machine_solder/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a.kicad_mod
   source_sha256: 684a94089f59798a46492dac8dd0242edfa4d915e76a210abdca369e4faa4f9b
   mark: 29ILB
   mark_y_mm: -4.4
-  sha256: b944e962c801df01b4160673373f9237c205a827f69ed06fdba15a1e44262ece
-- kind: hand_solder
-  source: Package_TO_SOT_SMD:SOT-23-5
-  file: hand_solder/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a.kicad_mod
-  source_sha256: 684a94089f59798a46492dac8dd0242edfa4d915e76a210abdca369e4faa4f9b
-  mark: 29ILB
-  mark_y_mm: -4.4
-  sha256: b944e962c801df01b4160673373f9237c205a827f69ed06fdba15a1e44262ece
+  land_pattern: ti_dbv0005a_tps613222a
+  land_pattern_evidence: 'TI TPS61322 SLVSDY5E pp. 31-33: DBV0005A example lands and
+    maximum body courtyard'
+  sha256: 9f0b68bd56eb6e196dda6219527642225a178be429b14bcdb88fcca225ed38a7
 issues:
-- 'Official symbol master unavailable: not selected'
+- 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

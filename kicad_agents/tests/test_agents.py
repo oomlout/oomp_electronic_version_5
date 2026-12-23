@@ -630,7 +630,8 @@ class UsbConnectorDiagramTests(unittest.TestCase):
         self.assertEqual(dimensions['pcb_pad_count'], 12)
         self.assertEqual(dimensions['pcb_power_pad_width'], 0.6)
         self.assertEqual(dimensions['pcb_signal_pad_width'], 0.3)
-        self.assertEqual(dimensions['pcb_pad_length'], 1.5)
+        # The old 1.5 mm value is not established as the PCB land length.
+        self.assertNotIn('pcb_pad_length', dimensions)
         self.assertEqual(len(working['pins']), 16)
         self.assertEqual(working['pins']['pin_1'], {'name': 'gnd', 'number': 'A1', 'type': 'power'})
         self.assertEqual(working['pins']['pin_16'], {'name': 'gnd', 'number': 'B1', 'type': 'power'})

@@ -2,13 +2,12 @@ category: interface
 category_name: Interface
 datasheet_url: https://www.wch-ic.com/downloads/CH343DS1_PDF.html
 dimension_reference:
-  document: WCH CH343G datasheet, SOP-16 package
-  notes: 16-lead narrow-body SOP/SSOP-style package; pin 1 is at the upper-left in
-    the top view.
+  document: WCH CH343 datasheet and generic package guide
+  notes: Pin names from CH343G table; 10.0 x 3.9 mm nominal SOP16 body from generic
+    WCH guide. Drawing is illustrative and requires order-specific verification.
 dimensions_mm:
-  height: 1.75
   length: 10.0
-  width: 4.0
+  width: 3.9
 distributors: []
 ic_dimensions_mm:
   body_length: 9.9
@@ -24,9 +23,14 @@ ic_dimensions_mm:
   pin_pitch: 1.27
   pin_width: 0.406
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Interface_USB:CH343G
+kicad_symbol_metadata:
+  Datasheet: https://www.wch-ic.com/downloads/CH343DS1_PDF.html
+  Description: WCH CH343G USB to UART, SOP-16; confirm purchased order code
+kicad_symbol_variant: wch_ch343g_partial
 lcsc_search: converter usb to serial converter sop 16 wch ch343g ic
 manufacturers: []
 name_proper: IC Converter Usb To Serial Converter SOP_16
@@ -142,67 +146,67 @@ package_drawing:
 part_id: U1
 pins:
   pin_1:
-    name: '1'
+    name: GND
     number: '1'
-    type: signal
+    type: gnd
   pin_10:
-    name: '10'
+    name: DTR#/TNOW
     number: '10'
     type: signal
   pin_11:
-    name: '11'
+    name: RTS#
     number: '11'
     type: signal
   pin_12:
-    name: '12'
+    name: DSR#
     number: '12'
     type: signal
   pin_13:
-    name: '13'
+    name: CTS#
     number: '13'
     type: signal
   pin_14:
-    name: '14'
+    name: RI#
     number: '14'
     type: signal
   pin_15:
-    name: '15'
+    name: VIO
     number: '15'
     type: signal
   pin_16:
-    name: '16'
+    name: VDD5
     number: '16'
     type: signal
   pin_2:
-    name: '2'
+    name: TXD
     number: '2'
     type: signal
   pin_3:
-    name: '3'
+    name: RXD
     number: '3'
     type: signal
   pin_4:
-    name: '4'
+    name: V3
     number: '4'
     type: signal
   pin_5:
-    name: '5'
+    name: UD+
     number: '5'
     type: signal
   pin_6:
-    name: '6'
+    name: UD-
     number: '6'
     type: signal
   pin_7:
-    name: '7'
+    name: VBUS
     number: '7'
     type: signal
   pin_8:
-    name: '8'
+    name: ACT#
     number: '8'
     type: signal
   pin_9:
-    name: '9'
+    name: DCD#
     number: '9'
     type: signal
 svg_details:

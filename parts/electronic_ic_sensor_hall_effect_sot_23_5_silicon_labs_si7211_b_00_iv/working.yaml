@@ -64,6 +64,7 @@ kicad:
   hand_solder: Package_TO_SOT_SMD:SOT-23-5
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: sensor hall effect sot 23 5 silicon labs si7211 b 00 iv ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
@@ -1058,3 +1059,11 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: Catalogue ID implies Si7211-B-00-IV but selects a five-pin SOT-23-5
+  footprint without populated manufacturer/orderable fields. Existing research in
+  kicad_agents/component_records/DISPLAY_RENDER_SILABS_SI7211_PACKAGE_RESEARCH.md
+  cites Si721x datasheet Rev 1.4 and current product selector identifying this orderable
+  as SOT-23-3, while the manufacturer magnetic sensor selection guide says SOT-23-5.
+  Confirm actual purchased device and resolve this manufacturer conflict before determining
+  numbered pins, symbol and package. The online datasheet request returned HTTP 403
+  during this review; obtain an accessible exact datasheet and full package/land drawing.

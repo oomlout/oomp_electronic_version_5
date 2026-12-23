@@ -39,8 +39,8 @@ bip_39_full_underscore: gas_heart_question_glad_topic_radar_refuse_notice_enforc
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 4.5
+  width: 3.5
 directory: parts/electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr
 distributors:
 - key: lcsc
@@ -104,6 +104,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: BQ24070RHLR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr
@@ -1189,3 +1190,93 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VREF
+    type: signal
+  pin_2:
+    number: '2'
+    name: STAT1
+    type: signal
+  pin_3:
+    number: '3'
+    name: STAT2
+    type: signal
+  pin_4:
+    number: '4'
+    name: IN
+    type: signal
+  pin_5:
+    number: '5'
+    name: BAT
+    type: signal
+  pin_6:
+    number: '6'
+    name: BAT
+    type: signal
+  pin_7:
+    number: '7'
+    name: ISET2
+    type: signal
+  pin_8:
+    number: '8'
+    name: MODE
+    type: signal
+  pin_9:
+    number: '9'
+    name: CE
+    type: signal
+  pin_10:
+    number: '10'
+    name: ISET1
+    type: signal
+  pin_11:
+    number: '11'
+    name: VSS
+    type: gnd
+  pin_12:
+    number: '12'
+    name: TS
+    type: signal
+  pin_13:
+    number: '13'
+    name: DPPM
+    type: signal
+  pin_14:
+    number: '14'
+    name: TMR
+    type: signal
+  pin_15:
+    number: '15'
+    name: OUT
+    type: signal
+  pin_16:
+    number: '16'
+    name: OUT
+    type: signal
+  pin_17:
+    number: '17'
+    name: OUT
+    type: signal
+  pin_18:
+    number: '18'
+    name: PG
+    type: signal
+  pin_19:
+    number: '19'
+    name: GND
+    type: gnd
+  pin_20:
+    number: '20'
+    name: GND
+    type: gnd
+kicad_review_blocked: TI bq24070 SLUS694G pp3-4,31-33 (tmp/terra_cad/sheets/ti_bq24070.pdf)
+  establishes the 20 perimeter pin names now added to the generator and records. Thermal
+  pad must be soldered and connected to the same potential as VSS pin 11; do not use
+  it as the primary ground input. RHL0020A body 3.4-3.6 x 4.4-4.6 mm, 0.5 mm pitch,
+  thermal pad 2.05 x 3.05 mm nominal; corrected nominal body to 4.5 x 3.5 mm. Package
+  drawing labels exposed pad 21 while device table describes VSS pin 11; verify explicit
+  thermal-pad mapping, signal pin electrical types and an official compatible 20-pin
+  land and paste pattern. No exact official symbol was found. Guard in place; fallback
+  disabled.

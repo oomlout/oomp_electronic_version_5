@@ -1,12 +1,10 @@
 # KiCad assets: electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2110strpbf
 
-
+- [Symbol](electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2110strpbf.kicad_sym) — `Driver_FET:IR2110S`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `1KOMH`. Source provenance: [manifest](manifest.yaml).
 

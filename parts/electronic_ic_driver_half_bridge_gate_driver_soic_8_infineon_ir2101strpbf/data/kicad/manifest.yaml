@@ -8,16 +8,20 @@ assets:
   file: electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2101strpbf.kicad_sym
   source_sha256: 7e64b7315a12653641c45976c3d62299128e972d96c2fb7e975c79b0f0bf82d7
   symbol_metadata:
-    Datasheet: https://www.infineon.com/dgdl/ir2101.pdf?fileId=5546d462533600a4015355c7a755166c
-    Description: IR2101STRPBF IC IR2101STRPBF SOIC 8
-  sha256: 1c1cf40485764c0a99d25c3651eb3bc22f9b81ebd1b150559ab845360bbd6390
+    Datasheet: https://www.infineon.com/part/IR2101S
+    Description: Infineon IR2101 high- and low-side gate driver, SOIC-8
+  symbol_variant: infineon_ir2103_family_partial
+  sha256: 772e9b98240263bd5356246b1a5b16f6266ac8a6a0a0cbaedd6a6c650e4057d4
 - kind: machine_solder
   source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
   file: machine_solder/electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2101strpbf.kicad_mod
   source_sha256: 3c9b63198dd4dbf5e6c28c84702c29fad46a35103b821a19306c4ac888ad8e76
   mark: 7WHB8
   mark_y_mm: -5.4
-  sha256: 095c6cca6d04b97410901356ec839a11d549b903e3c0f1da9df09c699cd52caa
+  land_pattern: infineon_ms012aa_recommended_lands
+  land_pattern_evidence: 'International Rectifier IRS2103 datasheet p. 12 MS-012AA:
+    1.78 x 0.72 mm lands, 6.46 mm outer span, maximum body and protrusion courtyard'
+  sha256: 51920de507a954840a66d22c092ee5cfb14edff388bc2b920db044965d20ede7
 issues:
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

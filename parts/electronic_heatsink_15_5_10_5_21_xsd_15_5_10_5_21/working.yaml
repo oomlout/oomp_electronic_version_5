@@ -96,8 +96,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
+  applicability: not_applicable
   hand_solder: ''
   machine_solder: ''
+  reason: 'Optional heatsink CAD by owner decision. PCB fixation may be present. Verify
+    mounting holes, isolation and component offsets for the actual assembly. PCB fixation
+    present. C4649 XSD drawing p1 XSD1226-005 single 1.4 pin, 15.5 x 10.5 x 21 mm. '
   symbol: ''
 lcsc_search: 15.5*10.5*21
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_heatsink_15_5_10_5_21_xsd_15_5_10_5_21
@@ -229,20 +234,6 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
-  - command: run_python
-    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
-      build a labelled contact sheet.
-    file_output: data/kicad/manifest.yaml
-    file_python: kicad_agents/kicad_render_action.py
-    part_id: electronic_heatsink_15_5_10_5_21_xsd_15_5_10_5_21
-    regenerate_pngs: false
-    timeout: '600'
-  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
-    sheet.
-  file_test: ''
-  retries_until_complete: 0
-oomlout_ai_roboclick_4:
-  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -304,8 +295,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
+        applicability: not_applicable
         hand_solder: ''
         machine_solder: ''
+        reason: 'Optional heatsink CAD by owner decision. PCB fixation may be present.
+          Verify mounting holes, isolation and component offsets for the actual assembly.
+          PCB fixation present. C4649 XSD drawing p1 XSD1226-005 single 1.4 pin, 15.5
+          x 10.5 x 21 mm. '
         symbol: ''
       lcsc_search: 15.5*10.5*21
       manufacturer: XSD
@@ -419,20 +416,6 @@ oomlout_ai_roboclick_4:
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
-        retries_until_complete: 0
-      oomlout_ai_roboclick_3:
-        actions:
-        - command: run_python
-          description: Render this part's KiCad symbol and footprints to SVG and PNG,
-            and build a labelled contact sheet.
-          file_output: data/kicad/manifest.yaml
-          file_python: kicad_agents/kicad_render_action.py
-          part_id: electronic_heatsink_15_5_10_5_21_xsd_15_5_10_5_21
-          regenerate_pngs: false
-          timeout: '600'
-        description: Render KiCad symbol and footprint SVG and PNG views with a review
-          contact sheet.
-        file_test: ''
         retries_until_complete: 0
       part_id: P1
       part_number_jlcpcb: C4649
@@ -554,6 +537,7 @@ oomlout_ai_roboclick_4:
           value: xsd
         - level: 15
           value: '15_5_10_5_21'
+      pcb_mountable: true
       product_url: https://jlcpcb.com/partdetail/XSD-15_5_10_521/C4649
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_heatsink_15_5_10_5_21_xsd_15_5_10_5_21
       regenerate_pngs: false
@@ -734,7 +718,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -760,7 +744,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -894,6 +878,7 @@ part_page:
     value: xsd
   - level: 15
     value: '15_5_10_5_21'
+pcb_mountable: true
 product_url: https://jlcpcb.com/partdetail/XSD-15_5_10_521/C4649
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_heatsink_15_5_10_5_21_xsd_15_5_10_5_21
 regenerate_pngs: false

@@ -1,6 +1,6 @@
 # Connector Rf Cable Assembly Ipx To Sma Ipx Connector With Sma
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/rf_cable_assembly/ipx_to_sma/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3EFHRI`** or the three words **fire electric virus**.
 
@@ -8,6 +8,9 @@ Find this part by its short code **`3EFHRI`** or the three words **fire electric
 
 ![Connector Rf Cable Assembly Ipx To Sma Ipx Connector With Sma top view](data/working_svg_top.svg)
 
+
+
+**This part has no PCB footprint.**
 
 
 
@@ -107,8 +110,6 @@ Find this part by its short code **`3EFHRI`** or the three words **fire electric
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
-| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -122,8 +123,6 @@ Find this part by its short code **`3EFHRI`** or the three words **fire electric
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma)
 
 
-
-[Browse this category](../../navigation/electronic/connector/rf_cable_assembly/ipx_to_sma/README.md)
 
 
 ---

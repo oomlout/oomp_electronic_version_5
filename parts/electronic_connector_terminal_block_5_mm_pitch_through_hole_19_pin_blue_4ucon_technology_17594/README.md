@@ -1,6 +1,6 @@
 # Connector Terminal Block 17594
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/19_pin/blue/4ucon_technology/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/19_pin/blue/4ucon_technology/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7Y0BNG`** or the three words **slide trouble warfare**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`7Y0BNG`** or the three words **slide trouble
 | OOMP ID | `electronic_connector_terminal_block_5_mm_pitch_through_hole_19_pin_blue_4ucon_technology_17594` |
 | Type | Connector |
 | Package / style | terminal block |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 96 &#x00D7; 7.6 mm |
 | Documented pins | 19 |
 
 
@@ -39,8 +39,9 @@ Find this part by its short code **`7Y0BNG`** or the three words **slide trouble
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 10 mm |
+| Length | 96 mm |
+| Width | 7.6 mm |
 
 
 
@@ -78,6 +79,12 @@ Find this part by its short code **`7Y0BNG`** or the three words **slide trouble
 | 18 | 18 | passive |
 | 19 | 19 | passive |
 
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -139,11 +146,18 @@ Find this part by its short code **`7Y0BNG`** or the three words **slide trouble
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
 | **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_terminal_block_5_mm_pitch_through_hole_19_pin_blue_4ucon_technology_17594.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_connector_terminal_block_5_mm_pitch_through_hole_19_pin_blue_4ucon_technology_17594.kicad_mod) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
 | **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
 | **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_terminal_block_5_mm_pitch_through_hole_19_pin_blue_4ucon_technology_17594.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

@@ -4,6 +4,7 @@
 
 ## Review
 
+- Unspecified 1.27 mm 2x5 socket requires its manufacturer, order code, numbering and land pattern before master selection.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

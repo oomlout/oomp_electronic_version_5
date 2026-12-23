@@ -1,12 +1,12 @@
-# Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector
+# IDC box header 2&#x00D7;5, 2 mm pitch
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/idc_box_header/2_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`95KPFE`** or the three words **turkey ancient syrup**.
 
 
 
-![Connector Idc Box Header 2.0-2*5PStraight IDC Header, No Ejector top view](data/working_svg_top.svg)
+![IDC box header 2&#x00D7;5, 2 mm pitch top view](data/working_svg_top.svg)
 
 
 
@@ -20,7 +20,7 @@ Find this part by its short code **`95KPFE`** or the three words **turkey ancien
 | OOMP ID | `electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin` |
 | Type | Connector |
 | Package / style | idc box header |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 17.3 &#x00D7; 5.5 mm |
 
 
 
@@ -38,8 +38,8 @@ Find this part by its short code **`95KPFE`** or the three words **turkey ancien
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 17.3 mm |
+| Width | 5.5 mm |
 
 
 
@@ -124,8 +124,6 @@ Find this part by its short code **`95KPFE`** or the three words **turkey ancien
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin)
 
 
-
-[Browse this category](../../navigation/electronic/connector/idc_box_header/2_mm_pitch/through_hole/README.md)
 
 
 ---

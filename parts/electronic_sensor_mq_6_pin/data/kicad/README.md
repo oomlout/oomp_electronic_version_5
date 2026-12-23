@@ -4,6 +4,7 @@
 
 ## Review
 
+- Sensor requires exact manufacturer and physical module identity, verified numbered pinout and mechanical drawing.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

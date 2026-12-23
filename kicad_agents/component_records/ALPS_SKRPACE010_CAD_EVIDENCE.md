@@ -1,0 +1,7 @@
+# Alps Alpine SKRPACE010 switch CAD review
+
+The exact SKRPACE010 order code appears in the [Alps Alpine SKRP catalog](https://tech.alpsalpine.com/cms.media/product_catalog_ta_02_skrp_en_2cd80f610b.pdf), update 2510 pp. 1–2, cached at `parts_source/electronic_switch_tactile_surface_mount_alps_alpine_skrpace010/datasheet.pdf`. It is a top-actuated normally open SPST switch with a nominal 4.2 x 3.2 x 2.5 mm body. Confirm the purchased device and obtain the formal supply specification requested by the catalog.
+
+The circuit diagram identifies physical terminals 1 and 2 as permanently connected and terminals 3 and 4 as permanently connected; the switch joins the two sides when actuated. The approved `Switch:SW_Push` transformation checks the original pin signature, then stacks pins 1/2 at one connection point and 3/4 at the other. KiCad CLI netlist export of the generated symbol verifies both physical pins on each side. The symbol is approved alone and has no footprint association; project fallback is disabled.
+
+The official `Button_Switch_SMD:SW_SPST_PTS810` footprint matches the catalog nominal land sizes and centers but numbers its repeated pads as 1/1 and 2/2, not as the manufacturer's physical contacts 1, 2, 3 and 4. Do not bind it directly to this four-pin symbol. Obtain formal body and mounting tolerances, then verify an appropriate physical-numbered pad mapping, maximum-body courtyard and assembly fit before approving a footprint. Default official silkscreen is accepted. No hand-solder variant is assumed.

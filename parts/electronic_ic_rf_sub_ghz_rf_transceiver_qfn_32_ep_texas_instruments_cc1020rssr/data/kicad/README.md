@@ -1,12 +1,10 @@
 # KiCad assets: electronic_ic_rf_sub_ghz_rf_transceiver_qfn_32_ep_texas_instruments_cc1020rssr
 
-
+- [Symbol](electronic_ic_rf_sub_ghz_rf_transceiver_qfn_32_ep_texas_instruments_cc1020rssr.kicad_sym) — `74xx:74HC595`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `9L272`. Source provenance: [manifest](manifest.yaml).
 

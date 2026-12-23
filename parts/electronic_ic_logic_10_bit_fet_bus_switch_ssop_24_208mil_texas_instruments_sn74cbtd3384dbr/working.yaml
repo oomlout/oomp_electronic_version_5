@@ -96,9 +96,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SSOP-24_5.3x8.2mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74cbtd3384.pdf
+  Description: TI SCDS025R pp1-2 and DB drawing p19. Passive bus switches, active-low
+    enables and integrated diode for level shifting. Check package flash and board
+    placement. No separate hand option.
 lcsc_search: SN74CBTD3384DBR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr
@@ -140,7 +146,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -308,9 +314,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SSOP-24_5.3x8.2mm_P0.65mm
+        symbol: OOMP_Custom:electronic_ic_logic_10_bit_fet_bus_switch_ssop_24_208mil_texas_instruments_sn74cbtd3384dbr
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/sn74cbtd3384.pdf
+        Description: TI SCDS025R pp1-2 and DB drawing p19. Passive bus switches, active-low
+          enables and integrated diode for level shifting. Check package flash and
+          board placement. No separate hand option.
       lcsc_search: SN74CBTD3384DBR
       manufacturer: Texas Instruments
       manufacturers:
@@ -333,7 +345,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

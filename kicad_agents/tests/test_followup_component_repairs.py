@@ -15,6 +15,24 @@ class FollowupComponentRepairTests(unittest.TestCase):
     def load_part(self, part_id):
         return yaml.safe_load((ROOT / "parts" / part_id / "working.yaml").read_text(encoding="utf-8"))
 
+    def test_xinglight_1010_uses_distributor_linked_pin_table(self):
+        key = 'electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc'
+        neighbor = 'electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w'
+        extras = {key: {}, neighbor: {}}
+        working_oomp_populate_led_extra.main(extras_dict=extras)
+        pins = lambda part: [part['pins'][f'pin_{i}']['name'] for i in range(1, 5)]
+        self.assertEqual(pins(extras[key]), ['data_out', 'vdd', 'gnd', 'data_in'])
+        self.assertEqual(pins(self.load_part(key)), pins(extras[key]))
+        self.assertEqual(pins(extras[neighbor]), ['vdd', 'data_out', 'gnd', 'data_in'])
+
+    def test_sk6812minie_uses_opsco_pin_numbers(self):
+        part_id = "electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e"
+        extras = {part_id: {}}
+        working_oomp_populate_led_extra.main(extras_dict=extras)
+        expected = ["gnd", "data_in", "vdd", "data_out"]
+        self.assertEqual([extras[part_id]["pins"][f"pin_{i}"]["name"] for i in range(1, 5)], expected)
+        self.assertEqual([self.load_part(part_id)["pins"][f"pin_{i}"]["name"] for i in range(1, 5)], expected)
+
     def test_lsm9ds1_pinout_matches_st_table(self):
         part = self.load_part("electronic_sensor_imu_lga_24_st_lsm9ds1tr")
         expected = {
@@ -31,18 +49,16 @@ class FollowupComponentRepairTests(unittest.TestCase):
         part = self.load_part("electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw")
         self.assertEqual(
             [part["pins"][f"pin_{i}"]["name"] for i in range(8, 17)],
-            ["VSS", "P4", "P5", "P6", "P7", "INT", "SCL", "SDA", "VDD"],
+            ["GND", "P4", "P5", "P6", "P7", "INT", "SCL", "SDA", "VCC"],
         )
 
-    def test_easyc_has_four_contacts_and_all_mechanical_views(self):
+    def test_easyc_unconfirmed_order_code_has_no_guessed_geometry(self):
         part_id = "electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf"
         part = self.load_part(part_id)
-        self.assertEqual(part["connector_dimensions_mm"]["pitch"], 1.25)
-        self.assertEqual(len(part["pins"]), 4)
-        data = ROOT / "parts" / part_id / "data"
-        for view in ("working_svg_top", "working_svg_bottom", "working_svg_side"):
-            self.assertTrue((data / f"{view}.svg").is_file())
-            self.assertGreater((data / f"{view}.svg").stat().st_size, 0)
+        self.assertNotIn("connector_dimensions_mm", part)
+        self.assertNotIn("pins", part)
+        self.assertNotIn("package_drawing", part)
+        self.assertIn("order code", part["kicad_review_blocked"])
 
 
 
@@ -74,7 +90,7 @@ class FollowupComponentRepairTests(unittest.TestCase):
         self.assertEqual(len(extras[ids[6]]["pins"]), 2)
         self.assertEqual(extras[ids[6]]["dimensions_mm"]["length"], 5.0)
         self.assertEqual(extras[ids[7]]["dimensions_mm"]["length"], 3.2)
-        self.assertEqual(len(extras[ids[8]]["pins"]), 3)
+        self.assertNotIn("pins", extras[ids[8]])  # U.FL identity is unresolved.
         self.assertEqual(len(extras[ids[9]]["pins"]), 4)
 
     def test_tc33x_family_has_one_surface_mount_drawing(self):

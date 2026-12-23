@@ -1,12 +1,12 @@
-# Connector Idc Box Header 2.54-2*5P2.54 mm pitch 2&#x00D7;5 pin IDC box header
+# IDC box header 2&#x00D7;5, 2.54 mm pitch
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/idc_box_header/2_54_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`9XFIYV`** or the three words **wrist put pause**.
 
 
 
-![Connector Idc Box Header 2.54-2*5P2.54 mm pitch 2&#x00D7;5 pin IDC box header top view](data/working_svg_top.svg)
+![IDC box header 2&#x00D7;5, 2.54 mm pitch top view](data/working_svg_top.svg)
 
 
 
@@ -20,7 +20,7 @@ Find this part by its short code **`9XFIYV`** or the three words **wrist put pau
 | OOMP ID | `electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin` |
 | Type | Connector |
 | Package / style | idc box header |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 20.3 &#x00D7; 9.0 mm |
 
 
 
@@ -38,8 +38,8 @@ Find this part by its short code **`9XFIYV`** or the three words **wrist put pau
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 20.3 mm |
+| Width | 9.0 mm |
 
 
 
@@ -124,8 +124,6 @@ Find this part by its short code **`9XFIYV`** or the three words **wrist put pau
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin)
 
 
-
-[Browse this category](../../navigation/electronic/connector/idc_box_header/2_54_mm_pitch/through_hole/README.md)
 
 
 ---

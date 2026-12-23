@@ -1,10 +1,32 @@
 format_version: 1
 oomp_id: electronic_phototransistor_through_hole_5_mm_everlight_pt333_3b
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: Device:Q_Photo_NPN
+  file: electronic_phototransistor_through_hole_5_mm_everlight_pt333_3b.kicad_sym
+  source_sha256: 192b4d4c97db2d260d66ec392f8816c0a713da16201e627ef788c8881487330a
+  symbol_metadata:
+    Datasheet: https://www.everlight.com.cn/wp-content/plugins/ItemRelationship/product_files/pdf/PT333-3B.pdf
+    Description: Everlight PT333-3B 5 mm NPN phototransistor
+  pin_remap: &id001
+    numbers:
+      '1': '2'
+      '2': '1'
+    reason: Everlight emitter 1, collector 2; flat side at collector 2
+  sha256: 6590c7ea92da79c0ac2c16aa7119f8600d235907e6f4913a4e5c0c1391eba3f5
+- kind: machine_solder
+  source: LED_THT:LED_D5.0mm
+  file: machine_solder/electronic_phototransistor_through_hole_5_mm_everlight_pt333_3b.kicad_mod
+  source_sha256: d80146b8f18b09afdd0f25858f2881b2215f8e1b0ad87a09570e918ff463cad0
+  mark: 8O7VWW
+  mark_y_mm: -5.96
+  pin_remap: *id001
+  land_pattern: everlight_pt333_tht
+  land_pattern_evidence: 'Everlight PT333-3B DPT-0000468 Rev 2 p. 6: max flange and
+    lead tolerances; 1.5 mm finished holes'
+  sha256: 588d54b9c3cf925d7b5ae047c22da268f4719a7732ecba0d26827acb331901d1
 issues:
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

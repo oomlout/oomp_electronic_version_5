@@ -4,6 +4,7 @@
 
 ## Review
 
+- DC003 jack requires confirmed DC-003A variant, numbered contact and mounting layout, finished holes and mating clearance.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

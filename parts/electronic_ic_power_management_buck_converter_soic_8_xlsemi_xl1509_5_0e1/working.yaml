@@ -93,9 +93,15 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  allow_project_fallback: false
+  hand_solder: ''
   machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
+  symbol: Regulator_Switching:XL1509-5.0
+kicad_land_pattern: xlsemi_xl1509_so8_courtyard
+kicad_power_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/XLSEMI-XL1509_50E1/C61063
+  Description: XLSEMI XL1509-5.0E1 5 V buck converter, SOIC-8
 lcsc_search: XL1509-5.0E1
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
@@ -300,9 +306,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-25'
         visual_review: pending
       kicad:
-        hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+        allow_project_fallback: false
+        hand_solder: ''
         machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        symbol: ''
+        symbol: Regulator_Switching:XL1509-5.0
+      kicad_land_pattern: xlsemi_xl1509_so8_courtyard
+      kicad_power_review_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://jlcpcb.com/partdetail/XLSEMI-XL1509_50E1/C61063
+        Description: XLSEMI XL1509-5.0E1 5 V buck converter, SOIC-8
       lcsc_search: XL1509-5.0E1
       manufacturer: XLSEMI
       manufacturers:
@@ -527,7 +539,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/soic_8/xlsemi/README.md
         oomp_id: electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
-        pins: []
+        pins:
+        - name: VIN
+          number: '1'
+          type: power
+        - name: OUTPUT
+          number: '2'
+          type: signal
+        - name: FEEDBACK
+          number: '3'
+          type: signal
+        - name: ON_OFF_N
+          number: '4'
+          type: signal
+        - name: GND
+          number: '5'
+          type: gnd
+        - name: GND
+          number: '6'
+          type: gnd
+        - name: GND
+          number: '7'
+          type: gnd
+        - name: GND
+          number: '8'
+          type: gnd
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
@@ -537,10 +573,12 @@ oomlout_ai_roboclick_4:
           value: soic 8
         - title: Nominal size
           value: 4.9 × 3.9 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
         summary: IC XL1509-5.0E1 SOIC 8 is an OOMP electronic ic definition. It uses
           the soic 8 package or form factor. Its nominal drawing size is 4.9 × 3.9
-          mm.
+          mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -556,6 +594,39 @@ oomlout_ai_roboclick_4:
           value: xlsemi
         - level: 15
           value: xl1509_5_0e1
+      pins:
+        pin_1:
+          name: VIN
+          number: '1'
+          type: power
+        pin_2:
+          name: OUTPUT
+          number: '2'
+          type: signal
+        pin_3:
+          name: FEEDBACK
+          number: '3'
+          type: signal
+        pin_4:
+          name: ON_OFF_N
+          number: '4'
+          type: signal
+        pin_5:
+          name: GND
+          number: '5'
+          type: gnd
+        pin_6:
+          name: GND
+          number: '6'
+          type: gnd
+        pin_7:
+          name: GND
+          number: '7'
+          type: gnd
+        pin_8:
+          name: GND
+          number: '8'
+          type: gnd
       product_url: https://jlcpcb.com/partdetail/XLSEMI-XL1509_50E1/C61063
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
       regenerate_pngs: false
@@ -871,7 +942,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/soic_8/xlsemi/README.md
   oomp_id: electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
-  pins: []
+  pins:
+  - name: VIN
+    number: '1'
+    type: power
+  - name: OUTPUT
+    number: '2'
+    type: signal
+  - name: FEEDBACK
+    number: '3'
+    type: signal
+  - name: ON_OFF_N
+    number: '4'
+    type: signal
+  - name: GND
+    number: '5'
+    type: gnd
+  - name: GND
+    number: '6'
+    type: gnd
+  - name: GND
+    number: '7'
+    type: gnd
+  - name: GND
+    number: '8'
+    type: gnd
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
@@ -881,9 +976,12 @@ part_page:
     value: soic 8
   - title: Nominal size
     value: 4.9 × 3.9 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
   summary: IC XL1509-5.0E1 SOIC 8 is an OOMP electronic ic definition. It uses the
-    soic 8 package or form factor. Its nominal drawing size is 4.9 × 3.9 mm.
+    soic 8 package or form factor. Its nominal drawing size is 4.9 × 3.9 mm. The definition
+    includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -899,6 +997,39 @@ part_page:
     value: xlsemi
   - level: 15
     value: xl1509_5_0e1
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power
+  pin_2:
+    name: OUTPUT
+    number: '2'
+    type: signal
+  pin_3:
+    name: FEEDBACK
+    number: '3'
+    type: signal
+  pin_4:
+    name: ON_OFF_N
+    number: '4'
+    type: signal
+  pin_5:
+    name: GND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: GND
+    number: '7'
+    type: gnd
+  pin_8:
+    name: GND
+    number: '8'
+    type: gnd
 product_url: https://jlcpcb.com/partdetail/XLSEMI-XL1509_50E1/C61063
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_soic_8_xlsemi_xl1509_5_0e1
 regenerate_pngs: false

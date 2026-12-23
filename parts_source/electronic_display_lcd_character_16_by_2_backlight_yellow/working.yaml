@@ -1,104 +1,21 @@
 category: display
 category_name: Display
-dimensions_mm:
-  length: 80.0
-  width: 36.0
-distributors:
-- key: lcsc
-  part_number: C965802
-  product_name: Yellow 590nm LED Indication - Discrete 2.4V 0603
-  title: LCSC
-  url: https://www.lcsc.com/product-detail/C965802.html
+distributors: []
 kicad:
   hand_solder: ''
   machine_solder: ''
-  symbol: Display_Character:LCD-016N002L
-lcsc_search: XL-1608UYC-06
-manufacturer: XINGLIGHT
-manufacturers:
-- manufacturer: XINGLIGHT
-  part_number: XL-1608UYC-06
-name_proper: Display XL-1608UYC-06 LCD
-name_readable: Display XL-1608UYC-06 LCD
-name_short: Display XL-1608UYC-06 LCD
+  allow_project_fallback: false
+manufacturers: []
+name_proper: 16x2 character LCD, yellow backlight
+name_readable: 16x2 character LCD, yellow backlight
+name_short: 16x2 character LCD, yellow backlight
 part_id: DS1
-part_number_lcsc: C965802
-part_number_manufacturer: XL-1608UYC-06
-part_numbers_lcsc:
-- part_number: C965802
-  product_name: Yellow 590nm LED Indication - Discrete 2.4V 0603
-part_numbers_manufacturer:
-- manufacturer: XINGLIGHT
-  part_number: XL-1608UYC-06
-pins:
-  pin_1:
-    name: VSS
-    number: '1'
-    type: power_in
-  pin_10:
-    name: DB3
-    number: '10'
-    type: bidirectional
-  pin_11:
-    name: DB4
-    number: '11'
-    type: bidirectional
-  pin_12:
-    name: DB5
-    number: '12'
-    type: bidirectional
-  pin_13:
-    name: DB6
-    number: '13'
-    type: bidirectional
-  pin_14:
-    name: DB7
-    number: '14'
-    type: bidirectional
-  pin_15:
-    name: A/VEE
-    number: '15'
-    type: power_in
-  pin_16:
-    name: K
-    number: '16'
-    type: power_in
-  pin_2:
-    name: VDD
-    number: '2'
-    type: power_in
-  pin_3:
-    name: VO
-    number: '3'
-    type: passive
-  pin_4:
-    name: RS
-    number: '4'
-    type: input
-  pin_5:
-    name: R/W
-    number: '5'
-    type: input
-  pin_6:
-    name: E
-    number: '6'
-    type: input
-  pin_7:
-    name: DB0
-    number: '7'
-    type: bidirectional
-  pin_8:
-    name: DB1
-    number: '8'
-    type: bidirectional
-  pin_9:
-    name: DB2
-    number: '9'
-    type: bidirectional
-product_url: https://www.lcsc.com/product-detail/C965802.html
+part_numbers_lcsc: []
+part_numbers_manufacturer: []
 research_notes:
-- 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "16x2
-  LCD yellow backlight" (1,096,700 in stock at capture).'
+- C965802 / XL-1608UYC-06 is a discrete yellow LED and was rejected as an LCD identity.
+- Select an exact 16x2 LCD module and verify its pinout, body, mounting and backlight
+  before CAD selection.
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -267,3 +184,12 @@ taxonomy_6: backlight_yellow
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+kicad_review_blocked: The cached LCSC research entry explicitly describes XINGLIGHT
+  XL-1608UYC-06 / C965802 as a discrete 0603 yellow LED, not a 16x2 character LCD.
+  Rejected that purchasing association and removed it from active source and working
+  records. No actual LCD module identity is established; the previous 80 x 36 mm dimensions
+  and 16-pin map are generic assumptions and were removed, as was the unverified LCD-016N002L
+  symbol selection. Choose the actual yellow-backlit 16x2 module, obtain its manufacturer
+  drawing and numbered electrical and backlight connections, verify body and mounting,
+  board connection, and official symbol and footprint, then assess hand-solder applicability.
+  Fallback disabled; originals archived.

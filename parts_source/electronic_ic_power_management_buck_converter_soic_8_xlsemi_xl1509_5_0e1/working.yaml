@@ -50,9 +50,15 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  allow_project_fallback: false
+  hand_solder: ''
   machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
+  symbol: Regulator_Switching:XL1509-5.0
+kicad_land_pattern: xlsemi_xl1509_so8_courtyard
+kicad_power_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/XLSEMI-XL1509_50E1/C61063
+  Description: XLSEMI XL1509-5.0E1 5 V buck converter, SOIC-8
 lcsc_search: XL1509-5.0E1
 manufacturer: XLSEMI
 manufacturers:
@@ -72,6 +78,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: XLSEMI
   part_number: XL1509-5.0E1
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power
+  pin_2:
+    name: OUTPUT
+    number: '2'
+    type: signal
+  pin_3:
+    name: FEEDBACK
+    number: '3'
+    type: signal
+  pin_4:
+    name: ON_OFF_N
+    number: '4'
+    type: signal
+  pin_5:
+    name: GND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: GND
+    number: '7'
+    type: gnd
+  pin_8:
+    name: GND
+    number: '8'
+    type: gnd
 product_url: https://jlcpcb.com/partdetail/XLSEMI-XL1509_50E1/C61063
 svg_details:
 - filename_extra: assembly

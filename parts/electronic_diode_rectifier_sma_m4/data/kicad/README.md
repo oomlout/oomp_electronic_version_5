@@ -1,12 +1,14 @@
 # KiCad assets: electronic_diode_rectifier_sma_m4
 
-
+- [Symbol](electronic_diode_rectifier_sma_m4.kicad_sym) — `Device:D`
+- [Machine Solder](machine_solder/electronic_diode_rectifier_sma_m4.kicad_mod) — `Diode_SMD:D_SMA`
+- [Hand Solder](hand_solder/electronic_diode_rectifier_sma_m4.kicad_mod) — `Diode_SMD:D_SMA_Handsoldering`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
+
+Generic SMA M4 family. Pin 1 banded cathode, 2 anode. Standard KiCad lands, verify actual terminations before fabrication.
 
 Silkscreen code: `52RFHC`. Source provenance: [manifest](manifest.yaml).
 

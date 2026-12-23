@@ -1,12 +1,10 @@
 # KiCad assets: electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
 
-
+- [Symbol](electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr.kicad_sym) — `Interface_UART:MAX232`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `31DFY`. Source provenance: [manifest](manifest.yaml).
 

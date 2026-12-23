@@ -38,6 +38,12 @@ bip_39_full_space: axis rug taxi song witness finger army note shrug robust beac
 bip_39_full_underscore: axis_rug_taxi_song_witness_finger_army_note_shrug_robust_beach_marriage
 category: transistor
 category_name: Transistor
+dimension_reference:
+  document: parts_source/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf/datasheet.pdf
+  notes: Vishay IRFL9014 Rev F; SOT-223 tab is drain and shares electrical pin 2.
+  pages:
+  - 1
+  - 7
 dimensions_mm:
   length: 10.0
   width: 5.0
@@ -101,9 +107,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Transistor_FET:IRF9540N
+kicad_symbol_metadata:
+  Datasheet: https://www.vishay.com/docs/91195/irfl9014.pdf
+  Description: Vishay IRFL9014 P-channel MOSFET, SOT-223
 lcsc_search: IRFL9014TRPBF
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
@@ -260,6 +270,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: transistor
       category_name: Transistor
+      dimension_reference:
+        document: parts_source/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf/datasheet.pdf
+        notes: Vishay IRFL9014 Rev F; SOT-223 tab is drain and shares electrical pin
+          2.
+        pages:
+        - 1
+        - 7
       dimensions_mm:
         length: 10.0
         width: 5.0
@@ -320,9 +337,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Transistor_FET:IRF9540N
+      kicad_symbol_metadata:
+        Datasheet: https://www.vishay.com/docs/91195/irfl9014.pdf
+        Description: Vishay IRFL9014 P-channel MOSFET, SOT-223
       lcsc_search: IRFL9014TRPBF
       manufacturer: Vishay Intertech
       manufacturers:
@@ -547,7 +568,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/transistor/sot_223/mosfet/p_channel/enhancement_mode/60_volt/1_8_amp/vishay_intertech/README.md
         oomp_id: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
-        pins: []
+        pins:
+        - name: G
+          number: '1'
+          type: input
+        - name: D
+          number: '2'
+          type: passive
+        - name: S
+          number: '3'
+          type: passive
         quick_facts:
         - title: OOMP ID
           value: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
@@ -557,10 +587,12 @@ oomlout_ai_roboclick_4:
           value: sot 223
         - title: Nominal size
           value: 10.0 × 5.0 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
         summary: Transistor IRFL9014TRPBF SOT 223 is an OOMP electronic transistor
           definition. It uses the sot 223 package or form factor. Its nominal drawing
-          size is 10.0 × 5.0 mm.
+          size is 10.0 × 5.0 mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -582,6 +614,19 @@ oomlout_ai_roboclick_4:
           value: vishay_intertech
         - level: 15
           value: irfl9014trpbf
+      pins:
+        pin_1:
+          name: G
+          number: '1'
+          type: input
+        pin_2:
+          name: D
+          number: '2'
+          type: passive
+        pin_3:
+          name: S
+          number: '3'
+          type: passive
       product_url: https://jlcpcb.com/partdetail/VishayIntertech-IRFL9014TRPBF/C3054
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
       regenerate_pngs: false
@@ -753,6 +798,16 @@ oomlout_ai_roboclick_4:
       taxonomy_7: 60_volt
       taxonomy_8: 1_8_amp
       taxonomy_9: ''
+      transistor_dimensions_mm:
+        body_height_maximum: 1.8
+        body_height_minimum: 1.55
+        body_length_maximum: 6.7
+        body_length_minimum: 6.3
+        body_width_maximum: 3.7
+        body_width_minimum: 3.3
+        lead_pitch: 2.3
+        overall_width_maximum: 7.29
+        overall_width_minimum: 6.71
       url_chat: ''
     dict_data_files: {}
     dict_data_files_exists:
@@ -897,7 +952,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/transistor/sot_223/mosfet/p_channel/enhancement_mode/60_volt/1_8_amp/vishay_intertech/README.md
   oomp_id: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
-  pins: []
+  pins:
+  - name: G
+    number: '1'
+    type: input
+  - name: D
+    number: '2'
+    type: passive
+  - name: S
+    number: '3'
+    type: passive
   quick_facts:
   - title: OOMP ID
     value: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
@@ -907,10 +971,12 @@ part_page:
     value: sot 223
   - title: Nominal size
     value: 10.0 × 5.0 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
   summary: Transistor IRFL9014TRPBF SOT 223 is an OOMP electronic transistor definition.
     It uses the sot 223 package or form factor. Its nominal drawing size is 10.0 ×
-    5.0 mm.
+    5.0 mm. The definition includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -932,6 +998,19 @@ part_page:
     value: vishay_intertech
   - level: 15
     value: irfl9014trpbf
+pins:
+  pin_1:
+    name: G
+    number: '1'
+    type: input
+  pin_2:
+    name: D
+    number: '2'
+    type: passive
+  pin_3:
+    name: S
+    number: '3'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-IRFL9014TRPBF/C3054
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
 regenerate_pngs: false
@@ -1243,4 +1322,14 @@ taxonomy_8_upper_length_3: '1_8'
 taxonomy_8_upper_length_4: '1_8_'
 taxonomy_8_upper_length_5: 1_8_A
 taxonomy_9: ''
+transistor_dimensions_mm:
+  body_height_maximum: 1.8
+  body_height_minimum: 1.55
+  body_length_maximum: 6.7
+  body_length_minimum: 6.3
+  body_width_maximum: 3.7
+  body_width_minimum: 3.3
+  lead_pitch: 2.3
+  overall_width_maximum: 7.29
+  overall_width_minimum: 6.71
 url_chat: ''

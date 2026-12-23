@@ -56,6 +56,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: microcontroller wifi bluetooth module esp 12s espressif esp 12s ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
@@ -1501,3 +1502,19 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: 'The Ai-Thinker ESP-12S User Manual hosted by Elecrow (https://www.elecrow.com/download/ESP-12S_User_Manual.pdf;
+  cached tmp/terra_cad/sheets/esp12s_elecrow.pdf) p4 identifies an Ai-Thinker Wi-Fi
+  module using an ESP8266, whereas the legacy ID says Espressif and Wi-Fi/Bluetooth;
+  confirm the exact ordered module and catalogue identity. Manual pp7-8 list 16 numbered
+  pins: 1 RST, 2 ADC, 3 EN, 4 GPIO16, 5 GPIO14, 6 GPIO12, 7 GPIO13, 8 VCC, 9 GND,
+  10 GPIO15, 11 GPIO2, 12 GPIO0, 13 GPIO4, 14 GPIO5, 15 RXD0 and 16 TXD0. These apply
+  to the documented Ai-Thinker module, not necessarily the unidentified catalogue
+  item. Its p11 illustration depicts 24 x 16 mm but the surrounding text and table
+  say 16 x 17 mm, while p6 says 18 x 20 mm; p12 depicts two rows of eight 2 mm-pitch
+  lands, 2.6 x 1.1 mm, with 18.6 mm outside span, and advises keeping components and
+  layout away from the antenna underside. Resolve these conflicting dimensions with
+  the exact order-specific manufacturer drawing, verify antenna keepout and numbered
+  pad orientation, and find a compatible official symbol and footprint. Installed
+  RF_Module:ESP-12E has six extra end pads; it is not established as an ESP-12S footprint.
+  Existing source contact drawing conflicts with the manual and must not be used as
+  verified geometry. Guard in place; fallback disabled.'

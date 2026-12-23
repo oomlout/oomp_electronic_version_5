@@ -39,8 +39,8 @@ bip_39_full_underscore: reject_casino_nice_boost_lab_luxury_donate_wolf_essay_ge
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 9.9
-  width: 3.9
+  length: 10.3
+  width: 7.5
 directory: parts/electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
 distributors:
 - key: lcsc
@@ -92,9 +92,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+  symbol: Regulator_Controller:UC3854
+kicad_land_pattern: ti_dw16_max_body_courtyard
+kicad_power_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/uc3854.pdf
+  Description: Texas Instruments UC3854DWTR power-factor correction controller, SOIC-16
 lcsc_search: UC3854DWTR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
@@ -252,8 +258,8 @@ oomlout_ai_roboclick_4:
       category: power_management
       category_name: Power management
       dimensions_mm:
-        length: 9.9
-        width: 3.9
+        length: 10.3
+        width: 7.5
       directory: parts\electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
       distributors:
       - key: lcsc
@@ -301,9 +307,16 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+        symbol: Regulator_Controller:UC3854
+      kicad_land_pattern: ti_dw16_max_body_courtyard
+      kicad_power_review_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/uc3854.pdf
+        Description: Texas Instruments UC3854DWTR power-factor correction controller,
+          SOIC-16
       lcsc_search: UC3854DWTR
       manufacturer: Texas Instruments
       manufacturers:
@@ -528,7 +541,55 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/power_factor_correction_controller/soic_16/texas_instruments/README.md
         oomp_id: electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
-        pins: []
+        pins:
+        - name: GND
+          number: '1'
+          type: gnd
+        - name: PKLMT
+          number: '2'
+          type: signal
+        - name: CAOUT
+          number: '3'
+          type: signal
+        - name: ISENSE
+          number: '4'
+          type: signal
+        - name: MULTOUT
+          number: '5'
+          type: signal
+        - name: IAC
+          number: '6'
+          type: signal
+        - name: VAOUT
+          number: '7'
+          type: signal
+        - name: VRMS
+          number: '8'
+          type: signal
+        - name: VREF
+          number: '9'
+          type: signal
+        - name: ENA
+          number: '10'
+          type: signal
+        - name: VSENSE
+          number: '11'
+          type: signal
+        - name: RSET
+          number: '12'
+          type: signal
+        - name: SS
+          number: '13'
+          type: signal
+        - name: CT
+          number: '14'
+          type: signal
+        - name: VCC
+          number: '15'
+          type: power
+        - name: GTDRV
+          number: '16'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
@@ -537,11 +598,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: soic 16
         - title: Nominal size
-          value: 9.9 × 3.9 mm
+          value: 10.3 × 7.5 mm
+        - title: Documented pins
+          value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
         summary: IC UC3854DWTR SOIC 16 is an OOMP electronic ic definition. It uses
-          the soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9
-          mm.
+          the soic 16 package or form factor. Its nominal drawing size is 10.3 × 7.5
+          mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -557,6 +620,71 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: uc3854dwtr
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: gnd
+        pin_10:
+          name: ENA
+          number: '10'
+          type: signal
+        pin_11:
+          name: VSENSE
+          number: '11'
+          type: signal
+        pin_12:
+          name: RSET
+          number: '12'
+          type: signal
+        pin_13:
+          name: SS
+          number: '13'
+          type: signal
+        pin_14:
+          name: CT
+          number: '14'
+          type: signal
+        pin_15:
+          name: VCC
+          number: '15'
+          type: power
+        pin_16:
+          name: GTDRV
+          number: '16'
+          type: signal
+        pin_2:
+          name: PKLMT
+          number: '2'
+          type: signal
+        pin_3:
+          name: CAOUT
+          number: '3'
+          type: signal
+        pin_4:
+          name: ISENSE
+          number: '4'
+          type: signal
+        pin_5:
+          name: MULTOUT
+          number: '5'
+          type: signal
+        pin_6:
+          name: IAC
+          number: '6'
+          type: signal
+        pin_7:
+          name: VAOUT
+          number: '7'
+          type: signal
+        pin_8:
+          name: VRMS
+          number: '8'
+          type: signal
+        pin_9:
+          name: VREF
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-UC3854DWTR/C7120
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
       regenerate_pngs: false
@@ -872,7 +1000,55 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/power_factor_correction_controller/soic_16/texas_instruments/README.md
   oomp_id: electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
-  pins: []
+  pins:
+  - name: GND
+    number: '1'
+    type: gnd
+  - name: PKLMT
+    number: '2'
+    type: signal
+  - name: CAOUT
+    number: '3'
+    type: signal
+  - name: ISENSE
+    number: '4'
+    type: signal
+  - name: MULTOUT
+    number: '5'
+    type: signal
+  - name: IAC
+    number: '6'
+    type: signal
+  - name: VAOUT
+    number: '7'
+    type: signal
+  - name: VRMS
+    number: '8'
+    type: signal
+  - name: VREF
+    number: '9'
+    type: signal
+  - name: ENA
+    number: '10'
+    type: signal
+  - name: VSENSE
+    number: '11'
+    type: signal
+  - name: RSET
+    number: '12'
+    type: signal
+  - name: SS
+    number: '13'
+    type: signal
+  - name: CT
+    number: '14'
+    type: signal
+  - name: VCC
+    number: '15'
+    type: power
+  - name: GTDRV
+    number: '16'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
@@ -881,10 +1057,13 @@ part_page:
   - title: Package / style
     value: soic 16
   - title: Nominal size
-    value: 9.9 × 3.9 mm
+    value: 10.3 × 7.5 mm
+  - title: Documented pins
+    value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
   summary: IC UC3854DWTR SOIC 16 is an OOMP electronic ic definition. It uses the
-    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm.
+    soic 16 package or form factor. Its nominal drawing size is 10.3 × 7.5 mm. The
+    definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -900,6 +1079,71 @@ part_page:
     value: texas_instruments
   - level: 15
     value: uc3854dwtr
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_10:
+    name: ENA
+    number: '10'
+    type: signal
+  pin_11:
+    name: VSENSE
+    number: '11'
+    type: signal
+  pin_12:
+    name: RSET
+    number: '12'
+    type: signal
+  pin_13:
+    name: SS
+    number: '13'
+    type: signal
+  pin_14:
+    name: CT
+    number: '14'
+    type: signal
+  pin_15:
+    name: VCC
+    number: '15'
+    type: power
+  pin_16:
+    name: GTDRV
+    number: '16'
+    type: signal
+  pin_2:
+    name: PKLMT
+    number: '2'
+    type: signal
+  pin_3:
+    name: CAOUT
+    number: '3'
+    type: signal
+  pin_4:
+    name: ISENSE
+    number: '4'
+    type: signal
+  pin_5:
+    name: MULTOUT
+    number: '5'
+    type: signal
+  pin_6:
+    name: IAC
+    number: '6'
+    type: signal
+  pin_7:
+    name: VAOUT
+    number: '7'
+    type: signal
+  pin_8:
+    name: VRMS
+    number: '8'
+    type: signal
+  pin_9:
+    name: VREF
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-UC3854DWTR/C7120
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
 regenerate_pngs: false

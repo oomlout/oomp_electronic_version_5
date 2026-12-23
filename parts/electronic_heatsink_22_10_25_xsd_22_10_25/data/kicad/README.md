@@ -1,13 +1,5 @@
-# KiCad assets: electronic_heatsink_22_10_25_xsd_22_10_25
+# KiCad applicability
 
+Optional heatsink CAD by owner decision. PCB fixation may be present. Verify mounting holes, isolation and component offsets for the actual assembly. PCB fixation present. C4656 XSD drawing p1 XSD-D-1975 twin tabs 14 apart, 22 x 10 x 25 mm. 
 
-
-## Review
-
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
-
-Silkscreen code: `3XYPLD`. Source provenance: [manifest](manifest.yaml).
-
-Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).
+No CAD assets are supplied. See the [component record](../../README.md) for details.

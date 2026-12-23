@@ -421,8 +421,122 @@ def main(**kwargs):
     # KiCad footprint pad arrangement before source YAML is written.
     _fix_254_header_package_drawings(extras_dict)
     _apply_254_straight_header_references(extras_dict)
+    current = 'electronic_connector_header_1_27_mm_pitch_through_hole_50_pin'
+    if current in extras_dict:
+        part = extras_dict[current]
+        # C3408 identifies the 1x50 position in the linked PZ1.27 table.
+        # Nominal dimensions for display only. Hole fit is still unresolved.
+        part['dimensions_mm'] = {'length': 63.50, 'width': 2.35}
+        part['header_dimensions_mm'] = {
+            'plastic_length': 63.50, 'plastic_width': 2.35, 'plastic_height': 1.50,
+            'pin_pitch': 1.27, 'pin_square': 0.40, 'pin_length_total': 7.20,
+            'pin_length_post': 3.70, 'pin_length_tail': 2.00,
+        }
+        part['dimension_reference'] = {
+            'document': 'JLCPCB C3408, linked PZ1.27-1xNA-1.5MM drawing, row 50',
+            'notes': 'Nominal display dimensions only. Length 63.50 ±0.30 mm, contact span 62.23 ±0.10 mm. Verify tail tolerances and finished holes before layout.',
+        }
+    # These candidate family drawings have not been tied to the ordered
+    # variants. In particular, the 2 mm records must not inherit Samtec 2.54
+    # mm single-row dimensions, nor may an 80-contact dual row be treated
+    # as 80 positions in one row.
+    for current in (
+        'electronic_connector_header_2_mm_pitch_through_hole_40_pin',
+        'electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale',
+        'electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin',
+        'electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin',
+    ):
+        if current not in extras_dict:
+            continue
+        part = extras_dict[current]
+        for field in ('dimensions_mm', 'header_dimensions_mm', 'connector_dimensions_mm',
+                      'pins', 'package_drawing'):
+            part.pop(field, None)
+        part['diagram_geometry_unverified'] = True
+        part['dimension_reference'] = {
+            'document': 'Cached header family drawing; exact order-code match unverified',
+            'notes': 'Confirm the ordered variant and its mechanical drawing before assigning geometry or a package illustration.',
+        }
+    # These legacy records were given an 80-position *single-row* length and
+    # a 2.54 mm vertical drawing, including for the 2 mm-pitch part.  The
+    # cached family sheets do not establish the exact order-code variants.
+    for pitch in ('2_54', '2'):
+        current = f'electronic_connector_header_{pitch}_mm_pitch_through_hole_right_angle_dual_row_80_pin'
+        if current not in extras_dict:
+            continue
+        part = extras_dict[current]
+        for field in ('dimensions_mm', 'connector_dimensions_mm', 'pins', 'package_drawing'):
+            part.pop(field, None)
+        nominal_length = '101.6' if pitch == '2_54' else '80'
+        part['dimension_reference'] = {
+            'document': 'Cached BOOMELE Du Pont family drawing; exact order-code match unverified',
+            'notes': (f'The family right-angle 2x40 drawing shows {nominal_length} mm '
+                      'nominal length; obtain the exact order drawing and verify '
+                      'numbering, lead fit and mating envelope before applying it.'),
+        }
+    current = 'electronic_connector_header_2_mm_pitch_through_hole_right_angle_40_pin'
+    if current in extras_dict:
+        part = extras_dict[current]
+        # The prior Samtec TSW reference and 2.54 mm dimensions describe a
+        # different product and must not survive on this BOOMELE 2 mm part.
+        for field in ('dimensions_mm', 'header_dimensions_mm', 'connector_dimensions_mm',
+                      'pins', 'package_drawing'):
+            part.pop(field, None)
+        part['dimension_reference'] = {
+            'document': 'JLCPCB C3413 listing, BOOMELE 2.0-1*40PReverse bent pin',
+            'notes': 'Listing identifies 1x40 and 2 mm pitch; exact mechanical drawing and board layout remain unverified.',
+        }
+    current = 'electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0'
+    if current in extras_dict:
+        part = extras_dict[current]
+        for field in ('connector_dimensions_mm', 'pins', 'package_drawing'):
+            part.pop(field, None)
+        # JLCPCB's C3791 listing states these nominal envelope dimensions.
+        # The cached drawing is titled DC-003A, so pin and land geometry still
+        # require confirmation against the actual ordered variant.
+        part['dimensions_mm'] = {'length': 10.0, 'width': 6.3, 'height': 5.0}
+        part['dimension_reference'] = {
+            'document': 'JLCPCB C3791 listing; cached DC-003A drawing needs variant confirmation',
+            'datasheet_url': 'https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887093989163008-C3791.pdf',
+            'notes': 'Nominal listing dimensions only; verify DC-003A is the ordered variant and confirm the numbered PCB layout.',
+        }
     _apply_254_triple_header_references(extras_dict)
     _wire_screw_terminal_blocks(extras_dict)
+
+    # Kangnex customer drawings use the number of poles to define body length.
+    # The old 10 x 5 mm dimensions were generic display placeholders.
+    for part_id, dimensions in {
+        'electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin':
+            {'length': 16.12, 'width': 7.25, 'height': 9.20},
+        'electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin':
+            {'length': 12.06, 'width': 8.30, 'height': 12.20},
+    }.items():
+        if part_id in extras_dict:
+            extras_dict[part_id]['dimensions_mm'] = dimensions.copy()
+
+    # The Jing through-hole sockets have their own drawings; the SMT 912
+    # dimensions are not a USB-A family standard.  Only record dimensions
+    # established by the respective part drawing.
+    jing_usb_a = {
+        '902_131a1011d10100': (14.40, 14.10, 4),
+        '901_211a1021d10100': (14.40, 14.10, 4),
+        '902_131a1021d10100': (14.40, 14.10, 4),
+        '903_232a1011d10100': (14.40, 13.60, 4),
+        '907_111a1012d10200': (14.60, 17.30, 8),
+    }
+    prefix = 'electronic_connector_usb_a_through_hole_'
+    for suffix, (width, depth, count) in jing_usb_a.items():
+        ids = [key for key in extras_dict if key.startswith(prefix) and key.endswith('_' + suffix)]
+        for part_id in ids:
+            part = extras_dict[part_id]
+            part['dimensions_mm'] = {'length': width, 'width': depth}
+            part['connector_dimensions_mm'] = {
+                'overall_width': width, 'body_depth': depth, 'contact_count': count,
+            }
+            part['dimension_reference'] = {
+                'document': f'parts_source/{part_id}/datasheet.pdf',
+                'notes': 'Nominal plan-view dimensions from this exact Jing drawing; verify full package and PCB layout before CAD release.',
+            }
 
     current = "electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121"
     if current in extras_dict:
@@ -430,62 +544,34 @@ def main(**kwargs):
         part["manufacturer"] = "Würth Elektronik"
         part["part_number_manufacturer"] = "61030621121"
         part["datasheet_url"] = "https://www.we-online.com/components/products/datasheet/61030621121.pdf"
-        part["connector_dimensions_mm"] = {"pitch": 2.54, "positions": 6, "rows": 2, "termination": "surface_mount", "insulation_height": 2.54}
-        part["package_drawing"] = {
-            "overall": [7.62, 5.08], "body": [7.62, 5.08],
-            "pins": [[str(number), "top", -1.27 + 2.54 * ((number + 1) % 2), -2.54 + 2.54 * ((number - 1) // 2), 1.0, 1.0] for number in range(1, 7)],
-            "pin_one": [-1.27, -2.54],
+        # The previous 7.62 x 5.08 drawing conflicts with the separately
+        # recorded 15.24 x 2.48 dimensions; neither has verified provenance.
+        for field in ("dimensions_mm", "connector_dimensions_mm", "pins", "package_drawing"):
+            part.pop(field, None)
+        part["dimension_reference"] = {
+            "document": part["datasheet_url"],
+            "notes": "Exact manufacturer drawing required; previous dimensions and pin layout are unverified and conflict.",
         }
 
-    current = "electronic_connector_usb_c_surface_mount_12_pin_generic_usb_c_12_pin_generic"
+    current = "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic"
     if current in extras_dict:
         part = extras_dict[current]
-        part["dimensions_mm"] = {"length": 8.9, "width": 7.3, "height": 3.2}
-        part["package_drawing"] = {
-            "overall": [8.9, 7.6], "body": [8.9, 7.3],
-            "pins": [[str(index + 1), "top", -2.75 + index * 0.5, 3.75, 0.25, 0.7] for index in range(12)],
-            "boxes": [[-3.8, -1.0, 0.8, 5.2], [3.8, -1.0, 0.8, 5.2]],
-            "pin_one": [-2.75, 3.75],
-        }
-        part["kicad"] = {"symbol": "Connector:USB_C_Receptacle_USB2.0_16P", "machine_solder": "", "hand_solder": ""}
+        # A connector count alone does not identify its shell or land pattern.
+        part["dimensions_mm"] = {}
+        part.pop("connector_dimensions_mm", None)
+        part.pop("package_drawing", None)
+        part["kicad"] = {"symbol": "", "machine_solder": "", "hand_solder": "", "allow_project_fallback": False}
 
     current = "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb"
     if current in extras_dict:
         part = extras_dict[current]
-        part["manufacturer"] = "RocketScream Electronics"
-        part["part_number_manufacturer"] = "MICRO-USB"
-        part["dimensions_mm"] = {"length": 9.15, "width": 6.30, "height": 3.0}
-        part["datasheet_url"] = "https://github.com/rocketscream/RocketScreamKicadLibrary/blob/master/RocketScreamKicadLibrary.pretty/MICRO-USB.kicad_mod"
-        part["connector_dimensions_mm"] = {
-            "positions": 5, "shield_pads": 4, "contact_pitch": 0.65,
-            "mounting": "surface_mount_receptacle",
-        }
-        part["pins"] = {
-            "pin_1": {"number": "1", "name": "VBUS", "type": "power_in"},
-            "pin_2": {"number": "2", "name": "D-", "type": "bidirectional"},
-            "pin_3": {"number": "3", "name": "D+", "type": "bidirectional"},
-            "pin_4": {"number": "4", "name": "ID", "type": "passive"},
-            "pin_5": {"number": "5", "name": "GND", "type": "power_in"},
-            "pin_6": {"number": "6", "name": "SHIELD", "type": "passive"},
-            "pin_7": {"number": "7", "name": "SHIELD", "type": "passive"},
-            "pin_8": {"number": "8", "name": "SHIELD", "type": "passive"},
-            "pin_9": {"number": "9", "name": "SHIELD", "type": "passive"},
-        }
-        part["package_drawing"] = {
-            "overall": [9.15, 6.30], "body": [7.75, 5.0],
-            "pins": [
-                [str(index), "bottom", -1.3 + (index - 1) * 0.65, -2.1, 0.4, 1.35]
-                for index in range(1, 6)
-            ] + [
-                [str(index), "side", x, 1.1, 1.3, 1.2]
-                for index, x in ((6, -3.6), (7, 3.6))
-            ] + [
-                ["8", "top", -3.6, 1.1, 1.3, 1.7],
-                ["9", "top", 3.6, 1.1, 1.3, 1.7],
-            ],
-            "pin_one": [-1.3, -2.1],
-        }
-        part["kicad"] = {"symbol": "Connector:USB_B_Micro", "machine_solder": "", "hand_solder": ""}
+        # RocketScream is the project library author, not an identified
+        # connector manufacturer. Its four shield pads are plated holes.
+        for field in ('manufacturer', 'part_number_manufacturer', 'datasheet_url',
+                      'dimensions_mm', 'connector_dimensions_mm', 'pins', 'package_drawing'):
+            part.pop(field, None)
+        part['kicad'] = {'symbol': '', 'machine_solder': '', 'hand_solder': '',
+                         'allow_project_fallback': False}
 
     current = "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_2_pin_te_connectivity_1776275_2"
     if current in extras_dict:
@@ -569,39 +655,17 @@ def main(**kwargs):
         part["kicad_land_pattern"] = "kefa_kf235_5_0_2p"
         part.pop("kicad_review_blocked", None)
 
-    # JST GH-compatible easyC side-entry socket.  Keep this as a populate
-    # rule, rather than a generated-file edit, so a full regeneration retains
-    # the pitch, four contacts, and the connector-specific mechanical views.
+    # The legacy order code is not in the cited JST GH family sheet. Do not
+    # transfer dimensions or pad geometry from a similarly named connector.
     current = "electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf"
     if current in extras_dict:
         part = extras_dict[current]
-        part["dimensions_mm"] = {"length": 5.4, "width": 4.0, "height": 3.0}
-        part["connector_dimensions_mm"] = {
-            "pitch": 1.25,
-            "positions": 4,
-            "body_length": 5.4,
-            "body_width": 4.0,
-            "height": 3.0,
-            "contact_style": "surface_mount_right_angle",
-        }
-        part["pins"] = {
-            f"pin_{index}": {"number": str(index), "name": f"pin_{index}", "type": "signal"}
-            for index in range(1, 5)
-        }
-        part["package_drawing"] = {
-            "overall": [5.4, 4.0],
-            "body": [5.4, 3.0],
-            "body_offset": [0.0, 0.45],
-            "pins": [
-                [str(index), "top", -1.875 + (index - 1) * 1.25, -1.55, 0.65, 0.6]
-                for index in range(1, 5)
-            ],
-            "pin_one": [-1.875, -1.55],
-        }
+        for field in ("dimensions_mm", "connector_dimensions_mm", "pins", "package_drawing"):
+            part.pop(field, None)
         part["dimension_reference"] = {
-            "document": "JST GH series SM04B-GH-TF mechanical outline",
+            "document": "JST GH series family catalogue p3",
             "datasheet_url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
-            "notes": "Four-position, 1.25 mm pitch, right-angle surface-mount GH-compatible connector; dimensions are nominal body and contact-row dimensions used for the OOMP drawing.",
+            "notes": "Legacy SM04B-GH-TF is not listed; SM04B-GHS-TB is a different stated order code, not an established substitution. Confirm purchasing identity and exact drawing.",
         }
         part["datasheet_url"] = "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf"
 
@@ -615,6 +679,11 @@ def main(**kwargs):
         part["product_url"] = "https://www.lcsc.com/product-detail/C2765186.html"
         part["datasheet_url"] = "https://www.lcsc.com/datasheet/C2765186.pdf"
         part["dimensions_mm"] = {"length": 8.94, "width": 7.35, "height": 3.16}
+        # Use this manufacturer's drawing, not the similarly sized HRO shell.
+        part["connector_dimensions_mm"] = {
+            "shell_width": 8.94, "body_depth": 7.35, "overall_height": 3.16,
+            "contact_count": 16, "pcb_pad_count": 12, "shell_mount_count": 4,
+        }
         part["dimension_reference"] = {"document": "SHOU HAN TYPE-C 16PIN 2MD(073)", "pages": [6], "notes": "Top view with solder tails visible; shell 8.94x7.35mm, rear tails extend 0.3mm. Not a fabrication land pattern."}
         contacts = [
             ["A1", "gnd", -3.325], ["B12", "gnd", -3.075],
@@ -708,6 +777,10 @@ def main(**kwargs):
     if current in extras_dict:
         extras_dict[current]["part_number_manufacturer"] = "TYPE-C-31-M-12"
         extras_dict[current]["part_number_lcsc"] = "C165948"
+        extras_dict[current]["kicad_symbol_metadata"] = {
+            "Datasheet": "https://www.lcsc.com/product-detail/C165948.html",
+            "Description": "HRO TYPE-C-31-M-12 USB-C receptacle, 16 contacts; verify shared lands and shield",
+        }
         extras_dict[current]["pins"] = {}
         usb_c_pins = [
             ["A1", "gnd", "power"],
@@ -1701,6 +1774,23 @@ def main(**kwargs):
 
     from working_oomp_populate_jlc import apply_reviewed_jlc_choices
     apply_reviewed_jlc_choices(extras_dict, family="connector")
+    # JLC's captured MFR field also includes "2×5" on C3406 and C3405.
+    # Keep that raw field for purchasing. Use the listed row counts for display.
+    for pitch, columns, code, length, width in (
+        ('2_54', 5, 'C5665', 20.30, 9.00),
+        ('2_54', 8, 'C3406', 27.92, 9.00),
+        ('2_54', 10, 'C3405', 33.02, 8.90),
+        ('2', 5, 'C5661', 17.30, 5.50),
+    ):
+        key = f'electronic_connector_idc_box_header_{pitch}_mm_pitch_through_hole_dual_row_{columns * 2}_pin'
+        part = extras_dict.get(key)
+        if part and part.get('part_number_jlcpcb') == code:
+            part['name_readable_override'] = f"IDC box header 2×{columns}, {pitch.replace('_', '.')} mm pitch"
+            part['dimensions_mm'] = {'length': length, 'width': width}
+            part['dimension_reference'] = {
+                'document': f'JLCPCB {code} description and linked family drawing p1, 2×{columns}',
+                'notes': 'Nominal display dimensions only. Verify the ordered keyed orientation and tail fit before layout.',
+            }
     from working_oomp_populate_connector_ph_data import apply_extras as apply_boomele_ph_extras
     apply_boomele_ph_extras(extras_dict)
 

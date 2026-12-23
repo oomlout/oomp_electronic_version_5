@@ -1,8 +1,8 @@
 category: logic
 category_name: Logic
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 12.8
+  width: 7.5
 distributors:
 - key: lcsc
   part_number: C7094
@@ -59,9 +59,17 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+  symbol: 74xx:74HC595
+kicad_land_pattern: ti_dw20_max_body_courtyard
+kicad_remaining_logic_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tpic6b595.pdf
+  Description: Texas Instruments TPIC6B595DWR octal open-drain power shift register,
+    SOIC-20
+kicad_symbol_variant: ti_tpic6b595_open_drain
 lcsc_search: TPIC6B595DWR
 manufacturer: Texas Instruments
 manufacturers:
@@ -81,6 +89,87 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: TPIC6B595DWR
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: GND
+    number: '11'
+    type: gnd
+  pin_12:
+    name: RCK
+    number: '12'
+    type: signal
+  pin_13:
+    name: SRCK
+    number: '13'
+    type: signal
+  pin_14:
+    name: DRAIN4
+    number: '14'
+    type: signal
+  pin_15:
+    name: DRAIN5
+    number: '15'
+    type: signal
+  pin_16:
+    name: DRAIN6
+    number: '16'
+    type: signal
+  pin_17:
+    name: DRAIN7
+    number: '17'
+    type: signal
+  pin_18:
+    name: SER_OUT
+    number: '18'
+    type: signal
+  pin_19:
+    name: GND
+    number: '19'
+    type: gnd
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power
+  pin_20:
+    name: NC
+    number: '20'
+    type: no_connect
+  pin_3:
+    name: SER_IN
+    number: '3'
+    type: signal
+  pin_4:
+    name: DRAIN0
+    number: '4'
+    type: signal
+  pin_5:
+    name: DRAIN1
+    number: '5'
+    type: signal
+  pin_6:
+    name: DRAIN2
+    number: '6'
+    type: signal
+  pin_7:
+    name: DRAIN3
+    number: '7'
+    type: signal
+  pin_8:
+    name: SRCLR_N
+    number: '8'
+    type: signal
+  pin_9:
+    name: G_N
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPIC6B595DWR/C7094
 svg_details:
 - filename_extra: assembly

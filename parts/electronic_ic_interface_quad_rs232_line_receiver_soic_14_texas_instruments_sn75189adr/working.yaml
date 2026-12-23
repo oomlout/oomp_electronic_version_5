@@ -91,9 +91,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+  allow_project_fallback: false
+  hand_solder: ''
   machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
-  symbol: ''
+  symbol: OOMP_Custom:electronic_ic_interface_quad_rs232_line_receiver_soic_14_texas_instruments_sn75189adr
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn75189a.pdf
+  Description: TI SLLS095D pp1-2 and D0014A pp16-17. Quad inverting receivers; response
+    controls permit threshold and filter adjustment. Check SOIC lead flash and board
+    placement. No separate hand option.
 lcsc_search: SN75189ADR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_quad_rs232_line_receiver_soic_14_texas_instruments_sn75189adr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_quad_rs232_line_receiver_soic_14_texas_instruments_sn75189adr
@@ -135,7 +141,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -299,9 +305,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+        allow_project_fallback: false
+        hand_solder: ''
         machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
-        symbol: ''
+        symbol: OOMP_Custom:electronic_ic_interface_quad_rs232_line_receiver_soic_14_texas_instruments_sn75189adr
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/sn75189a.pdf
+        Description: TI SLLS095D pp1-2 and D0014A pp16-17. Quad inverting receivers;
+          response controls permit threshold and filter adjustment. Check SOIC lead
+          flash and board placement. No separate hand option.
       lcsc_search: SN75189ADR
       manufacturer: Texas Instruments
       manufacturers:
@@ -324,7 +336,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

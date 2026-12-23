@@ -290,9 +290,13 @@ def get_dimensions_mm(option):
     if component_type == "connector" and size == "header":
         pin_count = _get_number(option.get("taxonomy_6", ""), "pin")
         return {"length": max(pin_count, 1) * 2.54, "width": 2.48}
-    if component_type == "connector" and size == "usb_c":
+    if (component_type == "connector" and size == "usb_c" and
+            (option.get("taxonomy_14"), option.get("taxonomy_15")) ==
+            ("korean_hroparts_elec", "typec31m12")):
         return {"length": 8.94, "width": 7.35}
-    if component_type == "connector" and size == "usb_a":
+    if (component_type == "connector" and size == "usb_a" and
+            (option.get("taxonomy_14"), option.get("taxonomy_15")) ==
+            ("shenzhen_jing_tuo_jin_electronics", "912121a2023s10100")):
         return {"length": 14.3, "width": 10.6}
 
     package_dimensions = {
@@ -356,6 +360,10 @@ def get_dimensions_mm(option):
 def add_svg_details(option):
     if option.get("zcode_part_source") and not option.get("diagram_evidence"):
         return
+    if option.get("diagram_geometry_unverified"):
+        # Do not replace intentionally withheld dimensions with unrelated
+        # generic header defaults on later population passes.
+        return
     # Family defaults may be applied twice (populate and working_oomp). Keep
     # explicit datasheet dimensions from the populate-extra definition.
     explicit_geometry = {}
@@ -381,7 +389,11 @@ def add_svg_details(option):
             and option.get("taxonomy_5") not in ("crimp", "housing")):
         pin_count = _get_number(option.get("taxonomy_6", ""), "pin")
         taxonomy_6_text = str(option.get("taxonomy_6", ""))
-        if "dual_row" in taxonomy_6_text or "triple_row" in taxonomy_6_text:
+        if (option.get("taxonomy_4"), option.get("taxonomy_5"), taxonomy_6_text) == (
+                "1_27_mm_pitch", "through_hole", "50_pin"):
+            # C3408 uses the 1.27 mm dimensions from connector extras.
+            pass
+        elif "dual_row" in taxonomy_6_text or "triple_row" in taxonomy_6_text:
             # Multi-row bodies do not follow the Samtec 1xP single-row
             # insulator: their width spans 2.54 mm rows and their length is
             # positions-per-row, not total contacts.  The connector extras
@@ -430,7 +442,9 @@ def add_svg_details(option):
                 "pin_length_tail": 2.54,
             }
 
-    if component_type == "connector" and package_token(option) == "usb_a":
+    if (component_type == "connector" and package_token(option) == "usb_a" and
+            (option.get("taxonomy_14"), option.get("taxonomy_15")) ==
+            ("shenzhen_jing_tuo_jin_electronics", "912121a2023s10100")):
         option["connector_dimensions_mm"] = {
             # Shenzhen Jing Tuo Jin 912-121A2023S10100 mechanical drawing.
             "overall_width": 14.3,
@@ -448,7 +462,9 @@ def add_svg_details(option):
             "mounting_tail_length": 1.0,
         }
 
-    if component_type == "connector" and package_token(option) == "usb_c":
+    if (component_type == "connector" and package_token(option) == "usb_c" and
+            (option.get("taxonomy_14"), option.get("taxonomy_15")) ==
+            ("korean_hroparts_elec", "typec31m12")):
         option["connector_dimensions_mm"] = {
             # Korean Hroparts TYPE-C-31-M-12 mechanical drawing.
             "shell_width": 8.94,
@@ -463,7 +479,6 @@ def add_svg_details(option):
             "pcb_signal_pad_width": 0.3,
             "pcb_power_pad_count": 4,
             "pcb_power_pad_width": 0.6,
-            "pcb_pad_length": 1.5,
             "shell_mount_count": 4,
             "shell_mount_width": 0.6,
             "overall_height": 3.26,
@@ -607,6 +622,42 @@ def add_svg_details(option):
             )
     for key, details in explicit_geometry.items():
         option.setdefault(key, {}).update(details)
+    if (option.get('taxonomy_2') == 'connector'
+            and option.get('taxonomy_15') == 'header_female_5x2_1_27_mm_smd'):
+        # Do not apply the unrelated Kinghelm 1x3 through-hole example to
+        # this unspecified 1.27 mm surface-mount 2x5 socket.
+        for key in ('dimensions_mm', 'header_dimensions_mm', 'dimension_reference', 'pins', 'package_drawing'):
+            option.pop(key, None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('buzzer', 'hydz', 'hyg9605b'):
+        # The supplier drawing identifies polarity but no numbered land pattern.
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('buzzer', 'mu_rata', 'mlt_8530'):
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_15')) == ('switch', 'gt_tc026x_hxxx_lx'):
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('switch', 'alps_alpine', 'skr_k'):
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('switch', 'ck', 'pts636'):
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('antenna', 'yageo', 'ant3216ll00r2400a'):
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14')) == ('ic', 'infineon') and option.get('taxonomy_15') in ('slb9665', 'slb9670'):
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('transformer', 'coilcraft', 'rfcmf1220100m4t'):
+        option.pop('pins', None)
+        option.pop('package_drawing', None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('battery', 'maxell', 'ml414h'):
+        for key in ('dimensions_mm', 'pins', 'package_drawing'):
+            option.pop(key, None)
+    if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('connector', 'rocketscream', 'micro_usb'):
+        for key in ('dimensions_mm', 'connector_dimensions_mm', 'dimension_reference', 'pins', 'package_drawing'):
+            option.pop(key, None)
     if option.get('pcb_mountable') is False:
         svg_details = [detail for detail in svg_details if 'schematic' not in detail['svg_name']]
     option["svg_details"] = svg_details

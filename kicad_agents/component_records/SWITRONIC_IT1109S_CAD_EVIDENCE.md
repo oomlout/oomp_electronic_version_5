@@ -1,0 +1,7 @@
+# Switronic IT-1109S switch CAD review
+
+The exact IT-1109S model is identified by the Switronic catalog drawing, cached at `parts_source/electronic_switch_tactile_surface_mount_switronic_it_1109s/datasheet.pdf` ([datasheet](https://cdn.promelec.ru/upload/items/2022/08/10/IT-1102W--IT1109_.pdf)). The part has a nominal 4.5 x 4.5 mm body and 3.8 mm overall stem height. The separate IT-1102W and IT-1109 variants on the same page are different models. Confirm the purchased device matches IT-1109S.
+
+The circuit diagram identifies physical terminals 1 and 2 as permanently connected and terminals 3 and 4 as permanently connected; the normally open switch joins the two sides when actuated. The approved `Switch:SW_Push` transformation checks the original pin signature, then stacks pins 1/2 at one connection point and 3/4 at the other. KiCad CLI netlist export of the generated symbol verifies both physical pins on each side. The symbol is approved alone, has no footprint association and project fallback is disabled.
+
+The catalog PCB drawing shows a four-land pattern with 9 mm outer and 5 mm inner horizontal edges, 4.5 mm outer vertical span and 1.5 mm land width. Find and verify compatible lands, physical terminal numbering, tolerances and a maximum-body courtyard before footprint approval. The available catalog does not establish a maximum body envelope. Default official silkscreen is accepted. No hand-solder footprint is assumed.

@@ -1,0 +1,9 @@
+# APEC AP4435GM SO-8 CAD review
+
+Identity: APEC AP4435GM, JLC C6192; distributor capture `kicad_agents/jlc_house_parts/browser_staging/C6192.json`. Manufacturer-authored [datasheet](https://xonstorage.blob.core.windows.net/pdf/apec_ap4435gm_apr22_xonlink.pdf), locally cached as `tmp/terra_cad/sheets/j625.pdf`.
+
+The page 1 package image labels the three source leads beside the pin-one dot, gate at the opposite end of that side, and the four opposite leads drain. The page 5 numbered package drawing identifies that side as pins 1 through 4: S=1,2,3; G=4; D=5,6,7,8. Page 1 identifies the P-channel enhancement-mode device and body diode. `Transistor_FET:FDS9435A` has the same P-channel graphic and eight individually numbered pins, with source and drain pins stacked. It is approved as a symbol only; its device-specific description and datasheet are replaced.
+
+Page 5 nominal body is 4.90 x 3.90 mm (limits 4.80–5.00 x 3.80–4.00 mm), with 1.27 mm typical pitch, 5.80–6.50 mm lead span and 0.33–0.51 mm lead width. The drawing excludes mould protrusions without their maximum, and does not specify lead-position tolerance sufficiently to establish compatibility with the existing 0.60 mm wide lands. Obtain those limits or an exact recommended land pattern and provide a courtyard enclosing the maximum body with appropriate margin before footprint release. Default KiCad silk is accepted; no block is based solely on silk overlap. Fallback is disabled. Physical assembly signoff is separate.
+
+KiCad CLI netlist export of the generated symbol confirms that pins 1–3 appear on the source net, pin 4 on gate, and pins 5–8 on drain. The checked contact sheet is `parts/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm/data/kicad/contact_sheet.png`. Exact regeneration, library_current and the full review verifier passed.

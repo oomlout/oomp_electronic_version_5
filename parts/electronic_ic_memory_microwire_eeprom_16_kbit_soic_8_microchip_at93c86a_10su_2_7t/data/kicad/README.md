@@ -7,6 +7,8 @@
 
 - Official hand_solder footprint unavailable: not selected
 
+AT93C86A-10SU-2.7-T SN SOIC. Leave pin 7 unconnected. Strap ORG high for x16 or low for x8. Check 2.7 to 5.5 V supply, 1.75 mm height and SN land pattern before assembly.
+
 Silkscreen code: `746YW`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

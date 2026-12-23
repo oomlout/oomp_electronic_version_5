@@ -52,9 +52,19 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: OOMP_Custom:electronic_ic_interface_rs485_rs422_transceiver_dip_8_texas_instruments_sn75176bp
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. TI SN75176BP SLLS101I pp3,20. A 6, B 7, active-low receiver
+  enable 2, active-high driver enable 3.
+kicad_interface_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn75176b.pdf
+  Description: TI SN75176BP SLLS101I pp3,20. A 6, B 7, active-low receiver enable
+    2, active-high driver enable 3.
 lcsc_search: SN75176BP
 manufacturer: Texas Instruments
 manufacturers:
@@ -74,6 +84,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: SN75176BP
+pins:
+  pin_1:
+    name: R
+    number: '1'
+    type: signal
+  pin_2:
+    name: RE_N
+    number: '2'
+    type: signal
+  pin_3:
+    name: DE
+    number: '3'
+    type: signal
+  pin_4:
+    name: D
+    number: '4'
+    type: signal
+  pin_5:
+    name: GND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: A
+    number: '6'
+    type: signal
+  pin_7:
+    name: B
+    number: '7'
+    type: signal
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN75176BP/C5215
 svg_details:
 - filename_extra: assembly

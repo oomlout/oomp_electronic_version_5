@@ -4,8 +4,7 @@
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The symbol is unavailable. Verify compatibility before board use.
 
 Silkscreen code: `5O9QGH`. Source provenance: [manifest](manifest.yaml).
 

@@ -1,8 +1,15 @@
 category: ic
 category_name: IC
+datasheet_url: https://www.ti.com/lit/ds/symlink/cc1020.pdf
+dimension_reference:
+  document: TI CC1020 SWRS046I pp5-6 and TI RSS package table
+  notes: RSS QFN has 7 x 7 mm nominal body, 0.65 mm pitch, 0.9 mm nominal height.
+    The exposed analog ground pad is represented as pad 33; verify PCB land pattern
+    separately.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 0.9
+  length: 7.0
+  width: 7.0
 distributors:
 - key: lcsc
   part_number: C6517
@@ -61,9 +68,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: 74xx:74HC595
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/cc1020.pdf
+  Description: TI CC1020RSSR sub-GHz RF transceiver, 32-pin RSS QFN
+kicad_symbol_variant: ti_cc1020_partial
 lcsc_search: CC1020RSSR
 manufacturer: Texas Instruments
 manufacturers:
@@ -83,6 +95,139 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: CC1020RSSR
+pins:
+  pin_1:
+    name: PCLK
+    number: '1'
+    type: signal
+  pin_10:
+    name: XOSC_Q1
+    number: '10'
+    type: signal
+  pin_11:
+    name: XOSC_Q2
+    number: '11'
+    type: signal
+  pin_12:
+    name: AVDD
+    number: '12'
+    type: power
+  pin_13:
+    name: AVDD
+    number: '13'
+    type: power
+  pin_14:
+    name: LNA_EN
+    number: '14'
+    type: signal
+  pin_15:
+    name: PA_EN
+    number: '15'
+    type: signal
+  pin_16:
+    name: AVDD
+    number: '16'
+    type: power
+  pin_17:
+    name: R_BIAS
+    number: '17'
+    type: signal
+  pin_18:
+    name: AVDD
+    number: '18'
+    type: power
+  pin_19:
+    name: RF_IN
+    number: '19'
+    type: signal
+  pin_2:
+    name: PDI
+    number: '2'
+    type: signal
+  pin_20:
+    name: AVDD
+    number: '20'
+    type: power
+  pin_21:
+    name: RF_OUT
+    number: '21'
+    type: signal
+  pin_22:
+    name: AVDD
+    number: '22'
+    type: power
+  pin_23:
+    name: AVDD
+    number: '23'
+    type: power
+  pin_24:
+    name: VC
+    number: '24'
+    type: signal
+  pin_25:
+    name: AGND
+    number: '25'
+    type: gnd
+  pin_26:
+    name: AD_REF
+    number: '26'
+    type: power
+  pin_27:
+    name: AVDD
+    number: '27'
+    type: power
+  pin_28:
+    name: CHP_OUT
+    number: '28'
+    type: signal
+  pin_29:
+    name: AVDD
+    number: '29'
+    type: power
+  pin_3:
+    name: PDO
+    number: '3'
+    type: signal
+  pin_30:
+    name: DGND
+    number: '30'
+    type: gnd
+  pin_31:
+    name: DVDD
+    number: '31'
+    type: power
+  pin_32:
+    name: PSEL
+    number: '32'
+    type: signal
+  pin_33:
+    name: AGND
+    number: '33'
+    type: gnd
+  pin_4:
+    name: DGND
+    number: '4'
+    type: gnd
+  pin_5:
+    name: DVDD
+    number: '5'
+    type: power
+  pin_6:
+    name: DGND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: DCLK
+    number: '7'
+    type: signal
+  pin_8:
+    name: DIO
+    number: '8'
+    type: signal
+  pin_9:
+    name: LOCK
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-CC1020RSSR/C6517
 svg_details:
 - filename_extra: assembly

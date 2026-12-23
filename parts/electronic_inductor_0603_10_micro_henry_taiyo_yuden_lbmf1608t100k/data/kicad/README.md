@@ -4,6 +4,7 @@
 
 ## Review
 
+- LBMF1608T100K requires a verified land pattern and maximum body clearance.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

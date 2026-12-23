@@ -1,0 +1,128 @@
+# Terra guide for the December CAD retry
+
+Work in the electronics repository only. This guide supersedes older instructions for the [178 retry tasks](../queue/terra_cad_retry.csv) and the DIP IC footprint policy. The [main queue](../queue/terra_cad_review.csv) owns status. The retry file gives the order, primary reason and next check. Prior evidence and initial missing fields can describe an earlier build. Check current sources and the manifest. An open row gives permission to investigate. It cannot release CAD into the library.
+
+## Pick work and resume
+
+Run these from the repository root with a single writer. Never copy an old queue over newer progress.
+
+For a continuous retry, use the following loop until the unfiltered retry list has zero open IDs.
+
+1. At start, on resume and after context compaction, check for unfinished commands and reread the live counts and next ID below. Reconcile any unfinished edits before repeating a build or save. Earlier pause reports describe past runs. Follow the user's current scope and any new stop request.
+2. Investigate the next ID, verify it and save its outcome as described below. A specific blocker on one ID leaves the rest of the queue available. Leave uninvestigated rows open.
+3. After each save, read the remaining count and fetch the next open ID immediately. Every five results, update the checkpoint and give a brief progress update. Continue in the same turn. The five-part trial applies only to an explicit trial request.
+4. When the unfiltered list is empty, run the final checks. If a user request or a run-wide obstacle requires stopping early, record the last saved ID, unfinished edits and next command. Report the reason.
+
+Keep the chat small. Inspect selected fields and short log excerpts, retain evidence in the repository and avoid pasting entire manifests or test logs into the conversation.
+
+```powershell
+python -B -X utf8 -m kicad_agents.cad_review --retry
+python -B -X utf8 -m kicad_agents.cad_review --next 1
+python -B -X utf8 -m kicad_agents.cad_review --route pinout --status open --list
+$id = 'electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s'
+python -B -X utf8 -m kicad_agents.cad_review --retry --part $id
+```
+
+Replace the example ID with a live open one. Check `edit_start`, `result_evidence`, current decisions, catalogue pins and package, any local PDF, installed masters and actual files. Search by exact ID and MPN in definitions, extras, guards and records. Confirm every critical claim against the source. Check a near-miss before extending a rule. Keep independent blockers visible even after resolving the primary one.
+
+## Owner decisions
+
+- For confirmed DIP and PDIP ICs use the installed KiCad Package_DIP master for the correct count, pitch, row width and lead form. Use the same THT footprint for machine and hand. Keep stock pads, drills, courtyard and silk. Document known overhangs, drill fit and isolation requirements. Do not require another mechanical sheet just to replace a standard DIP courtyard. Preserve verified symbol variants and electrical guards. The term DIP in an ambiguous optocoupler order code or a slotted photointerrupter description alone cannot establish a standard DIP footprint. Socket connectors have their own drawings.
+- Accept default KiCad silkscreen. Keep the [earlier decisions](component_records/CAD_EIGHT_GROUPS.md) for other packages, approved subsets, optional heatsinks, mounting holes, slots and accessories. No blanket exceptions for similar parts. No project fallback. An assembly warning must remain visible in generated review notes where pertinent.
+- [Completed examples and evidence](component_records/CAD_RETRY_PILOTS.md) show the accepted level of detail. A green build or matching pin count alone cannot verify electrical behavior, identity or physical fit.
+
+## Eight routes
+
+| Route | Work to perform | When evidence is insufficient |
+|---|---|---|
+| variant | Match the exact ordering table, suffix, revision, lead form, direction and package. Share CAD across documented tape, reel or finish changes only when contact geometry, polarity, pin functions and numbering agree. Keep the original purchasing MPN. | Identify the exact suffix or variant distinction still needed. A similar stem is insufficient. |
+| generic | For a genuinely generic standard part select stock masters where package, pin count, mounting, polarity and function are unambiguous. Record the assumption and verify actual purchase before fabrication. A reference supplier drawing illustrates a convention without proving the supplier. | Leave an ambiguous socket, locking mechanism, capacitor mounting style, RGB order or transistor pinout unresolved. Name the missing feature. |
+| drawing | Look for shared PDF owners and existing downloads first. Follow the browser workflow below. Check the ordering and electrical pages as well as mechanical views. A recognized stock package with confirmed pinout can use the accepted defaults despite missing toleranced detail. | Record any exact drawing or page still needed for a nonstandard feature. Keep prior verified assets available. |
+| conflict | Compare catalogue ID, source fields, supplier code, MPN, package and manufacturer order table. Fix proven mistakes in the owning source before CAD. Search for duplicates and references. | If two different products remain plausible, record both identities and the one fact that decides between them. Avoid speculative purchasing edits, renames or merges. Plan a separate migration for an ID change with aliases, both queues and incoming references. |
+| pinout | Compare pin 1, latch, key, cable direction and mating versus component view. For a documented generic header use the KiCad numbering convention with the mating orientation stated. Check pitch and row order. Reflect a relay bottom view once and label the coil, common, normally open and normally closed contacts in the unpowered state. | Prove every repeated terminal is electrically common and count every physical pad. If view or rest state is unknown, state which view or continuity test is missing. |
+| fit | Measure actual KiCad copper, mask, drill, slots, body overhang, height and courtyard against the drawing. Check maximum rectangular lead diagonal, positional tolerance and finished hole. Check the land contact at min/max lead reach. Apply the DIP decision above. | Use an exact reviewed local footprint when a proven nonstandard layout needs one. Leave uncertain orientation or lead geometry on hold. |
+| symbol | Compare every numbered pin, alternate function, inversion, type, supply, NC and hidden unit. Prefer a matching installed symbol. Correct a verified difference with an exact variant or the YAML helper below. | Record the specific mismatch, for example bus direction, power output or exposed base. Retain an existing independent hold until resolved. |
+| thermal | Record drawing EP number, KiCad pin, ground or supply net and electrical type. Map drawing 0 to 17 or 25 only with evidence. Check copper, mask, window size, count, paste ratio, web spacing, thermal vias and board assembly requirements. Compare with the recommended stencil. | Record exact numerical discrepancies and unresolved process limits. Never accept an EP solely because the perimeter matches. |
+
+## Evidence and generation
+
+1. Follow [ADDING_COMPONENTS.md](../ADDING_COMPONENTS.md) and [AGENT_GUIDE.md](AGENT_GUIDE.md). Search Downloads, parts_source, shared PDFs and local research first. Use the in-app browser for missing sheets. Verify the actual downloaded PDF, part identity and relevant pages. Import with `python -B -m kicad_agents.browser_research_agent import-datasheet $id $pdf --source-url $url`. Keep provenance. No direct HTTP substitutions. If access fails, record the attempted URL and exact failure and continue other rows.
+2. Check [decisions](../config/kicad_review_decisions.csv), [reviewed masters](../config/kicad_reviewed_masters.csv), [population](../working_oomp_populate_kicad_reviewed.py) and [guards](../working_oomp_populate_kicad.py). For verified legacy promotion add one exact reviewed selection and remove only its superseded decision. Carry forward approved pin transformations. Set fallback false. Keep separate facts in the part record. For definition rows use the intake path and `python action_generate.py --check --exact --filter $id`.
+3. Follow [Rebuild and sign off one ID](TERRA_CAD_REVIEW.md#rebuild-and-sign-off-one-id) for legacy IDs. Run a fresh Python process after registry edits. Inspect the source diff. Compare generated KiCad symbols and both pad sets to the actual pin table and coordinates. Keep hand blank if no distinct SMD option exists. Verify a repeat build and library_current. For changed assets run the exact preview and local file table below. Inspect the contact sheet, units and footprints. Check labels, clipping, pad marks and orientation.
+
+```powershell
+python -B -X utf8 -c "import sys; from kicad_agents.kicad_render_action import build; build(dict(directory=sys.argv[1]))" "parts/$id"
+python -B -X utf8 -c "import sys; from kicad_agents.web_manifest_action import build_web_manifest; build_web_manifest(dict(directory=sys.argv[1]))" "parts/$id"
+```
+
+4. A failed candidate must leave the previous restricted state and any verified subset intact. Revert only your attempted changes to that ID. Rebuild it if necessary. Record a precise blocker and move on. For partial_approved or not_applicable the existing evidence, decision and hash rules still apply. Avoid shared packaging, unrelated generation, commits and pushes.
+5. Use the recorder first as a dry run. It checks the actual manifest, generated IDs and links, numbered contacts, render hashes and registry. It cannot judge manufacturer equivalence. Replace the example evidence with specific findings. Use blocked for an unresolved item. The recorder accepts open retry IDs only and keeps their prior evidence.
+
+```powershell
+$outcome = 'complete'
+$evidence = 'Document revision and page, exact package, pin map, measured fit, hand option, preview, repeat build and limitations'
+python -B -X utf8 -m kicad_agents.cad_retry $id $outcome $evidence
+if ($LASTEXITCODE -eq 0) { python -B -X utf8 -m kicad_agents.cad_retry $id $outcome $evidence --save }
+python -B -X utf8 -m kicad_agents.cad_review --retry --part $id --verify
+```
+
+6. After each group check the changed IDs, run focused tests, report any new guard and its negative case, and update [the checkpoint](TERRA_CAD_CHECKPOINT.md). At the end run the following, then report all routes and exact blockers. A nonzero result needs investigation.
+
+```powershell
+python -B tools/run_component_tests.py -q -rs kicad_agents/tests/test_cad_retry.py kicad_agents/tests/test_reviewed_masters.py kicad_agents/tests/test_cad_review.py kicad_agents/tests/test_cad_decisions.py kicad_agents/tests/test_cad_review_pilots.py kicad_agents/tests/test_kicad_libraries.py kicad_agents/tests/test_terra_kicad_gates.py kicad_agents/tests/test_kicad_pin_remap.py kicad_agents/tests/test_terra_repair.py kicad_agents/tests/test_infineon_ms001ab_pdip8.py kicad_agents/tests/test_infineon_ms001ac_pdip14.py
+python -B -X utf8 -m kicad_agents.cad_review --verify
+python -B -X utf8 -m kicad_agents.cad_review --retry
+python -B -X utf8 -m kicad_agents.cad_review --retry --status blocked --list
+```
+
+## Local custom masters
+
+Copy a [real pin list](../config/kicad_custom/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_onsemi_74lcx245mtcx.yaml) to `config/kicad_custom/<exact-id>.yaml` only when needed. Set id and evidence. Provide symbol, footprint or both. Register `OOMP_Custom:<exact-id>` in just the matching fields of the exact reviewed row, keeping matching stock assets elsewhere. Custom files are internal templates. The published symbol must still link to OOMP_MachineSolder. Run `python -B -X utf8 -m kicad_agents.cad_custom $id --write` to materialize an optional footprint in `source_file/kicad_library/OOMP_Custom.pretty`. A symbol is built from YAML in memory. Omit --write to verify the footprint against the source. Avoid editing generated masters by hand.
+
+Symbols are one rectangular unit. Each pin is [number, label, electrical type] in top-to-bottom order on its side. Quote YAML-sensitive labels such as "NO" or "ON". Use explicit types from [cad_custom.py](cad_custom.py). Keep package-specific electrical corrections out of unrelated variants.
+
+Footprint coordinates in mm use positive X right and Y down. Specify body as [centre X, centre Y, width, height], a positive courtyard margin, and pads [number, X, Y, width, height]. Add drill X and Y for a through hole. An empty number marks a non-plated hole whose size equals the drill. Specify absolute paste window centres in the same view. The helper covers axis-aligned geometry, one exposed pad with explicit paste windows, and simple rectangular outlines. For rotated lands, special mask expansion, vias or more complex shapes use a separately reviewed implementation and regression test. Check native KiCad export and PCB design rules before relying on a custom footprint.
+
+## Two synthetic footprint examples
+
+These are parser and geometry tests only. Never register these invented dimensions against an actual part. Each block is a separate YAML file. A bottom view reverses X exactly once, including the body. For this example pad 1 lands at (+4, -2). Two physical contacts share terminal 3. The last row is an unnumbered routed hole. Keep a separate drawing-to-schematic map for coil and rest-state contacts.
+
+```yaml
+id: relay_example
+evidence: Synthetic bottom view for testing
+footprint:
+  view: bottom
+  body: [1, 0, 14, 9]
+  margin: 0.5
+  common: {3: 2}
+  pads:
+    - [1, -4, -2, 2, 2, 1, 1]
+    - [2, -4, 2, 2, 2, 1, 1]
+    - [3, 0, -2, 2, 2.5, 1, 1.5]
+    - [3, 0, 2, 2, 2.5, 1, 1.5]
+    - [4, 4, -2, 2, 2, 1, 1]
+    - [5, 4, 2, 2, 2, 1, 1]
+    - ["", 6, 0, 1, 2, 1, 2]
+```
+
+A schematic pin and the exposed copper both use number 3 here. The source drawing calls it 0. The two paste openings cover 2 × 0.8 × 1.5 / (2 × 2) = 60%. Replace every value using the actual land and stencil recommendations.
+
+```yaml
+id: thermal_example
+evidence: Synthetic exposed pad for testing
+symbol:
+  reference: U
+  left: [[1, IN, input], [3, GND, power_in]]
+  right: [[2, OUT, output]]
+footprint:
+  view: top
+  body: [0, 0, 4, 4]
+  margin: 0.25
+  pads: [[1, -2, 0, 1, 0.5], [2, 2, 0, 1, 0.5], [3, 0, 0, 2, 2]]
+  thermal:
+    drawing_pin: 0
+    number: 3
+    net: GND
+    windows: [[-0.5, 0, 0.8, 1.5], [0.5, 0, 0.8, 1.5]]
+    coverage_percent: 60
+```

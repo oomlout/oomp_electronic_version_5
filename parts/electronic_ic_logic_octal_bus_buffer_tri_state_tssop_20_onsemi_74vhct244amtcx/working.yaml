@@ -101,9 +101,16 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+  symbol: 74xx:74HCT244
+kicad_land_pattern: onsemi_948aq_compatible_lands
+kicad_no_auto_hand_solder: true
+kicad_remaining_logic_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.onsemi.com/download/data-sheet/pdf/74vhct244a-d.pdf
+  Description: onsemi 74VHCT244AMTCX noninverting octal tri-state buffer
 lcsc_search: 74VHCT244AMTCX
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
@@ -314,9 +321,16 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+        symbol: 74xx:74HCT244
+      kicad_land_pattern: onsemi_948aq_compatible_lands
+      kicad_no_auto_hand_solder: true
+      kicad_remaining_logic_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.onsemi.com/download/data-sheet/pdf/74vhct244a-d.pdf
+        Description: onsemi 74VHCT244AMTCX noninverting octal tri-state buffer
       lcsc_search: 74VHCT244AMTCX
       manufacturer: onsemi
       manufacturers:
@@ -539,7 +553,67 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/logic/octal_bus_buffer_tri_state/tssop_20/onsemi/README.md
         oomp_id: electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
-        pins: []
+        pins:
+        - name: OE1_N
+          number: '1'
+          type: signal
+        - name: I0
+          number: '2'
+          type: signal
+        - name: O4
+          number: '3'
+          type: signal
+        - name: I1
+          number: '4'
+          type: signal
+        - name: O5
+          number: '5'
+          type: signal
+        - name: I2
+          number: '6'
+          type: signal
+        - name: O6
+          number: '7'
+          type: signal
+        - name: I3
+          number: '8'
+          type: signal
+        - name: O7
+          number: '9'
+          type: signal
+        - name: GND
+          number: '10'
+          type: gnd
+        - name: I7
+          number: '11'
+          type: signal
+        - name: O3
+          number: '12'
+          type: signal
+        - name: I6
+          number: '13'
+          type: signal
+        - name: O2
+          number: '14'
+          type: signal
+        - name: I5
+          number: '15'
+          type: signal
+        - name: O1
+          number: '16'
+          type: signal
+        - name: I4
+          number: '17'
+          type: signal
+        - name: O0
+          number: '18'
+          type: signal
+        - name: OE2_N
+          number: '19'
+          type: signal
+        - name: VCC
+          number: '20'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
@@ -549,10 +623,12 @@ oomlout_ai_roboclick_4:
           value: tssop 20
         - title: Nominal size
           value: 6.5 × 4.4 mm
+        - title: Documented pins
+          value: 20
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
         summary: IC 74VHCT244AMTCX TSSOP 20 is an OOMP electronic ic definition. It
           uses the tssop 20 package or form factor. Its nominal drawing size is 6.5
-          × 4.4 mm.
+          × 4.4 mm. The definition includes 20 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -568,6 +644,87 @@ oomlout_ai_roboclick_4:
           value: onsemi
         - level: 15
           value: 74vhct244amtcx
+      pins:
+        pin_1:
+          name: OE1_N
+          number: '1'
+          type: signal
+        pin_10:
+          name: GND
+          number: '10'
+          type: gnd
+        pin_11:
+          name: I7
+          number: '11'
+          type: signal
+        pin_12:
+          name: O3
+          number: '12'
+          type: signal
+        pin_13:
+          name: I6
+          number: '13'
+          type: signal
+        pin_14:
+          name: O2
+          number: '14'
+          type: signal
+        pin_15:
+          name: I5
+          number: '15'
+          type: signal
+        pin_16:
+          name: O1
+          number: '16'
+          type: signal
+        pin_17:
+          name: I4
+          number: '17'
+          type: signal
+        pin_18:
+          name: O0
+          number: '18'
+          type: signal
+        pin_19:
+          name: OE2_N
+          number: '19'
+          type: signal
+        pin_2:
+          name: I0
+          number: '2'
+          type: signal
+        pin_20:
+          name: VCC
+          number: '20'
+          type: power
+        pin_3:
+          name: O4
+          number: '3'
+          type: signal
+        pin_4:
+          name: I1
+          number: '4'
+          type: signal
+        pin_5:
+          name: O5
+          number: '5'
+          type: signal
+        pin_6:
+          name: I2
+          number: '6'
+          type: signal
+        pin_7:
+          name: O6
+          number: '7'
+          type: signal
+        pin_8:
+          name: I3
+          number: '8'
+          type: signal
+        pin_9:
+          name: O7
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/onsemi-74VHCT244AMTCX/C6154
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
       regenerate_pngs: false
@@ -883,7 +1040,67 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/logic/octal_bus_buffer_tri_state/tssop_20/onsemi/README.md
   oomp_id: electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
-  pins: []
+  pins:
+  - name: OE1_N
+    number: '1'
+    type: signal
+  - name: I0
+    number: '2'
+    type: signal
+  - name: O4
+    number: '3'
+    type: signal
+  - name: I1
+    number: '4'
+    type: signal
+  - name: O5
+    number: '5'
+    type: signal
+  - name: I2
+    number: '6'
+    type: signal
+  - name: O6
+    number: '7'
+    type: signal
+  - name: I3
+    number: '8'
+    type: signal
+  - name: O7
+    number: '9'
+    type: signal
+  - name: GND
+    number: '10'
+    type: gnd
+  - name: I7
+    number: '11'
+    type: signal
+  - name: O3
+    number: '12'
+    type: signal
+  - name: I6
+    number: '13'
+    type: signal
+  - name: O2
+    number: '14'
+    type: signal
+  - name: I5
+    number: '15'
+    type: signal
+  - name: O1
+    number: '16'
+    type: signal
+  - name: I4
+    number: '17'
+    type: signal
+  - name: O0
+    number: '18'
+    type: signal
+  - name: OE2_N
+    number: '19'
+    type: signal
+  - name: VCC
+    number: '20'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
@@ -893,9 +1110,12 @@ part_page:
     value: tssop 20
   - title: Nominal size
     value: 6.5 × 4.4 mm
+  - title: Documented pins
+    value: 20
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
   summary: IC 74VHCT244AMTCX TSSOP 20 is an OOMP electronic ic definition. It uses
     the tssop 20 package or form factor. Its nominal drawing size is 6.5 × 4.4 mm.
+    The definition includes 20 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -911,6 +1131,87 @@ part_page:
     value: onsemi
   - level: 15
     value: 74vhct244amtcx
+pins:
+  pin_1:
+    name: OE1_N
+    number: '1'
+    type: signal
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: I7
+    number: '11'
+    type: signal
+  pin_12:
+    name: O3
+    number: '12'
+    type: signal
+  pin_13:
+    name: I6
+    number: '13'
+    type: signal
+  pin_14:
+    name: O2
+    number: '14'
+    type: signal
+  pin_15:
+    name: I5
+    number: '15'
+    type: signal
+  pin_16:
+    name: O1
+    number: '16'
+    type: signal
+  pin_17:
+    name: I4
+    number: '17'
+    type: signal
+  pin_18:
+    name: O0
+    number: '18'
+    type: signal
+  pin_19:
+    name: OE2_N
+    number: '19'
+    type: signal
+  pin_2:
+    name: I0
+    number: '2'
+    type: signal
+  pin_20:
+    name: VCC
+    number: '20'
+    type: power
+  pin_3:
+    name: O4
+    number: '3'
+    type: signal
+  pin_4:
+    name: I1
+    number: '4'
+    type: signal
+  pin_5:
+    name: O5
+    number: '5'
+    type: signal
+  pin_6:
+    name: I2
+    number: '6'
+    type: signal
+  pin_7:
+    name: O6
+    number: '7'
+    type: signal
+  pin_8:
+    name: I3
+    number: '8'
+    type: signal
+  pin_9:
+    name: O7
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/onsemi-74VHCT244AMTCX/C6154
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_bus_buffer_tri_state_tssop_20_onsemi_74vhct244amtcx
 regenerate_pngs: false

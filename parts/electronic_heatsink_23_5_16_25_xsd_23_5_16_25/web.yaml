@@ -65,14 +65,14 @@ primary_assets:
   raw_url: https://raw.githubusercontent.com/oomlout/oomp_electronic_version_5/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/README.md
   web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/README.md
 file_stats:
-  file_count: 55
+  file_count: 53
   by_category:
     documentation:
       count: 1
     image:
       count: 28
     kicad:
-      count: 6
+      count: 4
     metadata:
       count: 2
     vector:
@@ -81,7 +81,7 @@ file_stats:
     .json:
       count: 1
     .md:
-      count: 5
+      count: 3
     .png:
       count: 28
     .svg:
@@ -89,16 +89,6 @@ file_stats:
     .yaml:
       count: 3
 files:
-- name: README.md
-  path: data/kicad/hand_solder/README.md
-  directory: data/kicad/hand_solder
-  extension: .md
-  media_type: text/markdown
-  category: kicad
-  description: KiCad library asset optimized for hand soldering.
-  github_url: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/hand_solder/README.md
-  raw_url: https://raw.githubusercontent.com/oomlout/oomp_electronic_version_5/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/hand_solder/README.md
-  web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/hand_solder/README.md
 - name: LICENSE.md
   path: data/kicad/LICENSE.md
   directory: data/kicad
@@ -109,16 +99,6 @@ files:
   github_url: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/LICENSE.md
   raw_url: https://raw.githubusercontent.com/oomlout/oomp_electronic_version_5/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/LICENSE.md
   web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/LICENSE.md
-- name: README.md
-  path: data/kicad/machine_solder/README.md
-  directory: data/kicad/machine_solder
-  extension: .md
-  media_type: text/markdown
-  category: kicad
-  description: KiCad library asset optimized for machine assembly.
-  github_url: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/machine_solder/README.md
-  raw_url: https://raw.githubusercontent.com/oomlout/oomp_electronic_version_5/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/machine_solder/README.md
-  web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/data/kicad/machine_solder/README.md
 - name: manifest.json
   path: data/kicad/manifest.json
   directory: data/kicad
@@ -641,8 +621,8 @@ files:
   web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25/working.yaml
 generation:
   source: working.yaml
-  roboclick_mode_count: 6
-  roboclick_action_count: 19
+  roboclick_mode_count: 5
+  roboclick_action_count: 18
   declared_outputs:
   - path: README.md
     available: true
@@ -827,8 +807,13 @@ metadata:
     verified_on: '2026-09-30'
     visual_review: pending
   kicad:
+    allow_project_fallback: false
+    applicability: not_applicable
     hand_solder: ''
     machine_solder: ''
+    reason: 'Optional heatsink CAD by owner decision. PCB fixation may be present. Verify mounting holes, isolation and component
+      offsets for the actual assembly. PCB fixation present. C4661 XSD drawing p1 XSD2156-067 twin 1.4 pins on 18, 23.5 x
+      16 x 25 mm. '
     symbol: ''
   lcsc_search: 23.5*16*25
   link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_heatsink_23_5_16_25_xsd_23_5_16_25
@@ -977,6 +962,7 @@ metadata:
       value: xsd
     - level: 15
       value: '23_5_16_25'
+  pcb_mountable: true
   product_url: https://jlcpcb.com/partdetail/XSD-23_5_1625/C4661
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_heatsink_23_5_16_25_xsd_23_5_16_25
   regenerate_pngs: false

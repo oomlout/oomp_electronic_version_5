@@ -9,15 +9,20 @@ assets:
   source_sha256: 0cddbf108d0c904589e9d0bb00d7b2138bd77b6f381fa88c4540e789471d01a2
   symbol_metadata:
     Datasheet: https://www.onsemi.com/pdf/datasheet/uc3842b-d.pdf
-    Description: UC2842BD1R2G IC UC2842BD1R2G SOIC 8
-  sha256: 2e9dedfdd215141c73504744e0db9c5483632ad028f197cb5519acbd57fe3125
+    Description: onsemi UC2842BD1R2G current-mode PWM controller, SOIC-8
+  pin_electrical_types:
+    '1': output
+  sha256: daf6eff10f4f5bf5f3f9852606ae3c7815424524c88a67c8bf83785f15b9f84c
 - kind: machine_solder
   source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
   file: machine_solder/electronic_ic_power_management_current_mode_pwm_controller_soic_8_onsemi_uc2842bd1r2g.kicad_mod
   source_sha256: 3c9b63198dd4dbf5e6c28c84702c29fad46a35103b821a19306c4ac888ad8e76
   mark: 6VUCJ
   mark_y_mm: -5.4
-  sha256: 3e7c3eccce16eec756a15292ae14e3b32cc9f27e44790dba15f8dbb49ca68533
+  land_pattern: onsemi_case751_max_body_courtyard
+  land_pattern_evidence: onsemi SOIC-8 case 751-07 issue AK; KiCad pads retained;
+    0.25 mm courtyard margin around maximum body and protrusions
+  sha256: 69db690d5101faf68053fe784f88f62fd4bc39c34eb041c47a3a3df215899ac6
 issues:
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

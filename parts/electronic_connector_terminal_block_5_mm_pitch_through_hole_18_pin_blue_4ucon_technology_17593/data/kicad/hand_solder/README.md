@@ -1,3 +1,5 @@
 # Hand Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_connector_terminal_block_5_mm_pitch_through_hole_18_pin_blue_4ucon_technology_17593](electronic_connector_terminal_block_5_mm_pitch_through_hole_18_pin_blue_4ucon_technology_17593.kicad_mod)
+
+4UCON order drawing, recommended PCB layout. 5 mm pitch, 1.3 mm finished holes. KiCad template `TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal`. [License](../LICENSE.md).

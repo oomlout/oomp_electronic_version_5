@@ -10,9 +10,8 @@ def main(**kwargs):
         part["product_url"] = "https://www.lcsc.com/product-detail/C434447.html"
         part["datasheet_url"] = "https://www.lcsc.com/datasheet/C434447.pdf"
 
-    # WS2812B parts carry four functional pins on their PLCC4-style bodies
-    # (Worldsemi datasheet: 1 VDD, 2 DOUT, 3 VSS, 4 DIN); the 5050 body's
-    # sixth-pad corners are not connected.
+    # Pin numbers differ between the Worldsemi and Xinglight devices even
+    # though both names contain WS2812B. Check each manufacturer's drawing.
     ws2812b_parts = [
         "electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w",
         "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
@@ -21,17 +20,33 @@ def main(**kwargs):
         if current not in extras_dict:
             continue
         extras_dict[current]["pins"] = {}
-        if current == "electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a":
-            # SK6812SIDE-A datasheet: 1 DIN, 2 VDD, 3 DOUT, 4 GND.
-            pins = [["1", "data_in"], ["2", "vdd"], ["3", "data_out"], ["4", "gnd"]]
+        if current == "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc":
+            # Xinglight XL-1010RGBC-WS2812B, linked from C5349953, p11.
+            # Confirm the catalogue suffix before releasing CAD assets.
+            pins = [["1", "data_out"], ["2", "vdd"], ["3", "gnd"], ["4", "data_in"]]
         else:
-            # SK6812MINI-E datasheet: 1 VDD, 2 DOUT, 3 GND, 4 DIN.
+            # Worldsemi WS2812B 5050: 1 VDD, 2 DOUT, 3 VSS, 4 DIN.
             pins = [["1", "vdd"], ["2", "data_out"], ["3", "gnd"], ["4", "data_in"]]
         for pin_index in range(len(pins)):
             pin = pins[pin_index]
             extras_dict[current]["pins"][f"pin_{pin_index + 1}"] = {
                 "number": pin[0], "name": pin[1], "type": "signal"
             }
+
+    current = 'electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w'
+    if current in extras_dict:
+        part = extras_dict[current]
+        part['manufacturer'] = 'Worldsemi'
+        part['part_number_manufacturer'] = 'WS2812B-B/W'
+        part['part_number_lcsc'] = 'C114586'
+        part['product_url'] = 'https://www.lcsc.com/product-detail/C114586.html'
+        part['datasheet_url'] = 'https://datasheet.lcsc.com/datasheet/pdf/95ca05106318d8fd6b20d563f32a928f.pdf?productCode=C114586'
+        part['file_copy'] = [{'file_source': f'parts_source/{current}/datasheet.pdf', 'file_destination': 'datasheet.pdf'}]
+        part['dimensions_mm'] = {'length': 5.0, 'width': 5.0, 'height': 1.57}
+        part['dimension_reference'] = {
+            'document': 'Worldsemi WS2812B V5, p2, linked from C114586',
+            'notes': '5.0 x 5.0 mm body, 5.4 mm overall across terminals, 1.57 mm height; default tolerance +/-0.05 mm.',
+        }
 
     led_parts = [
         [
@@ -56,8 +71,9 @@ def main(**kwargs):
             # SK6812SIDE-A datasheet: 1 DIN, 2 VDD, 3 DOUT, 4 GND.
             pins = [["1", "data_in"], ["2", "vdd"], ["3", "data_out"], ["4", "gnd"]]
         else:
-            # SK6812MINI-E datasheet: 1 VDD, 2 DOUT, 3 GND, 4 DIN.
-            pins = [["1", "vdd"], ["2", "data_out"], ["3", "gnd"], ["4", "data_in"]]
+            # OPSCO SK6812MINI-E-012 Rev B/1 pp4-5: 1 GND, 2 DIN,
+            # 3 VDD, 4 DOUT. It is not pin-compatible with WS2812B.
+            pins = [["1", "gnd"], ["2", "data_in"], ["3", "vdd"], ["4", "data_out"]]
         for pin_index in range(len(pins)):
             pin = pins[pin_index]
             extras_dict[current]["pins"][f"pin_{pin_index + 1}"] = {
@@ -89,10 +105,8 @@ def main(**kwargs):
             "pin_one": [-1.05, -0.7],
         }
 
-    # SparkFun LED_1206_Bottom_Green is the board-facing version of the
-    # standard 1206 green LED footprint.  It is a two-terminal device; the
-    # bottom-facing footprint name must not turn it into the unrelated four
-    # pad 1205 RGB entry above.
+    # IN-S126ATG is top-emitting, according to Inolux IN-S126AT v1.0 pp1,8-9.
+    # The legacy ID says bottom; keep the conflict blocked pending identity review.
     current = "electronic_led_1206_bottom_green"
     if current in extras_dict:
         part = extras_dict[current]
@@ -101,8 +115,8 @@ def main(**kwargs):
         part["product_url"] = "https://www.sparkfun.com/bright-green-led-surface-mount-1206.html"
         part["dimensions_mm"] = {"length": 3.2, "width": 1.5, "height": 1.1}
         part["dimension_reference"] = {
-            "document": "SparkFun Bright Green LED Surface Mount 1206 / IN-S126ATG",
-            "notes": "3.20 x 1.50 x 1.10 mm LED; bottom-view Eagle footprint with two contacts.",
+            "document": "Inolux IN-S126AT series v1.0 pp1,8-9 / IN-S126ATG",
+            "notes": "3.20 x 1.50 x 1.10 mm top-emitting LED; legacy ID says bottom. Display illustration is not verified for PCB use.",
         }
         part["pins"] = {
             "pin_1": {"number": "1", "name": "K", "type": "signal"},

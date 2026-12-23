@@ -1,8 +1,11 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: International Rectifier IR2520D PD60212 rev C, PDIP drawing p. 16
+  notes: Midpoints of body limits 8.84–10.92 by 6.10–7.11 mm; mold protrusions excluded.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 9.88
+  width: 6.605
 distributors:
 - key: lcsc
   part_number: C2981
@@ -48,9 +51,20 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: Driver_FET:IR2153
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. Infineon IR2520D adaptive ballast controller and half-bridge
+  driver, PDIP-8
+kicad_driver_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/assets/row/public/documents/24/49/ir2520d.pdf
+  Description: Infineon IR2520D adaptive ballast controller and half-bridge driver,
+    PDIP-8
+kicad_symbol_variant: infineon_ir2520d_partial
 lcsc_search: IR2520DPBF
 manufacturer: Infineon Technologies
 manufacturers:
@@ -70,6 +84,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Infineon Technologies
   part_number: IR2520DPBF
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power
+  pin_2:
+    name: COM
+    number: '2'
+    type: signal
+  pin_3:
+    name: FMIN
+    number: '3'
+    type: signal
+  pin_4:
+    name: VCO
+    number: '4'
+    type: signal
+  pin_5:
+    name: LO
+    number: '5'
+    type: signal
+  pin_6:
+    name: VS
+    number: '6'
+    type: signal
+  pin_7:
+    name: HO
+    number: '7'
+    type: signal
+  pin_8:
+    name: VB
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2520DPBF/C2981
 svg_details:
 - filename_extra: assembly

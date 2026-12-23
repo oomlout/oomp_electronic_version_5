@@ -62,6 +62,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: Connector_Generic:Conn_01x16
+  allow_project_fallback: false
 lcsc_research_status: rejected
 lcsc_search: BM16B-SRSS-TB
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb
@@ -1731,3 +1732,13 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: JST SH series eSH.pdf pp1,3 (cached with SSH-003T-P0.2-H) identifies
+  BM16B-SRSS-TB as a 16-circuit 1.0 mm pitch top-entry connector with 15.0 mm contact
+  span and 18.0 mm nominal body length; p1 gives a reference PCB layout, pin-one indication
+  and non-accumulating pitch tolerance. Installed official KiCad Connector_JST has
+  BM15B but no BM16B master. The 15-contact footprint cannot represent all 16 pins.
+  Find a verified 16-contact official footprint or resolve master policy, then check
+  contact and mounting-pad placement, numbering, body, mating and assembly clearances
+  and symbol pin-to-pad agreement. The cached LCSC C594409 search result is GHDS 1.25
+  mm, a different part, and is explicitly rejected. Guard in place; fallback disabled.
+  https://www.jst-mfg.com/product/pdf/eng/eSH.pdf

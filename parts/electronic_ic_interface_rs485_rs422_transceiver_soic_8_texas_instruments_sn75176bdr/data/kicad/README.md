@@ -1,11 +1,11 @@
 # KiCad assets: electronic_ic_interface_rs485_rs422_transceiver_soic_8_texas_instruments_sn75176bdr
 
+- [Symbol](electronic_ic_interface_rs485_rs422_transceiver_soic_8_texas_instruments_sn75176bdr.kicad_sym) — `Interface_UART:MAX485E`
 - [Machine Solder](machine_solder/electronic_ic_interface_rs485_rs422_transceiver_soic_8_texas_instruments_sn75176bdr.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_interface_rs485_rs422_transceiver_soic_8_texas_instruments_sn75176bdr.kicad_mod) — `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `7SH95`. Source provenance: [manifest](manifest.yaml).
 

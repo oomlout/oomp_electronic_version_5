@@ -1,12 +1,10 @@
 # KiCad assets: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
 
-
+- [Symbol](electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12.kicad_sym) — `Connector:USB_C_Receptacle_USB2.0_16P`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `1P1AFA`. Source provenance: [manifest](manifest.yaml).
 

@@ -1,6 +1,17 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    current = "electronic_fuse_2410_disposable_littelfuse_0451001_mrl"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["dimensions_mm"] = {"length": 6.10, "width": 2.69, "height": 2.69}
+        part["pins"] = {f"pin_{n}": {"number": str(n), "name": "~", "type": "passive"}
+                        for n in (1, 2)}
+        part["dimension_reference"] = {
+            "document": "Littelfuse 451/453 Series datasheet, p4",
+            "notes": "451 NANO2 body 6.10 +/- 0.20 x 2.69 +/- 0.25 x 2.69 +/- 0.25 mm; recommended pads 1.96 x 3.15 mm.",
+        }
+
     # Generic two-terminal PPTCs. Keep package defaults local to these ratings.
     for current, package, hand_pads in (
         ("electronic_fuse_0805_resettable_6_volt_0_5_amp_1_amp", "0805_2012Metric", "1.15x1.40"),

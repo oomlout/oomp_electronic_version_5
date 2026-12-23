@@ -1,0 +1,5 @@
+# onsemi MBR120VLSFT1G partial CAD review
+
+The local [MBR120VLSFT1/D datasheet](../../config/zcode_part_details/electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g/datsheet.pdf), revision 5, identifies exact orderable MBR120VLSFT1G as a single Schottky in SOD-123FL, case 498. Page 1 identifies the cathode band; page 6 locates pin 1 on the banded side and pin 2 on the opposite side. The approved `Device:D_Schottky` symbol has passive K1 and A2. No footprint is approved or bound, and project fallback is disabled.
+
+Case 498 issue E on page 6 recommends two rectangular 1.25 × 1.22 mm lands over 4.20 mm total span, and gives a maximum lead span of 3.80 mm. The drawing excludes mould flash, protrusions and gate burrs from its body dimensions without specifying their maximum. Obtain the applicable protrusion limit or an assembly envelope before determining a reliable maximum-body courtyard. The recommended land geometry is a possible starting point for a guarded adaptation of the official SOD-123F master, but a complete footprint has not been approved.

@@ -1,10 +1,12 @@
 # KiCad assets: electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9670
 
-- [Machine Solder](machine_solder/electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9670.kicad_mod) — `Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm`
+
 
 ## Review
 
+- SLB9670 requires verified official symbol and PG-VQFN-32-13 footprint: Infineon recommends a 3.6 mm exposed land.
 - Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `78F54`. Source provenance: [manifest](manifest.yaml).

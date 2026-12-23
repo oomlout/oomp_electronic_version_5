@@ -1,11 +1,10 @@
 # KiCad assets: electronic_ic_logic_octal_fet_bus_switch_soic_20_300mil_texas_instruments_sn74cbt3244dwr
 
-
+- [Symbol](electronic_ic_logic_octal_fet_bus_switch_soic_20_300mil_texas_instruments_sn74cbt3244dwr.kicad_sym) — `74xx:74CBTLV3861`
+- [Machine Solder](machine_solder/electronic_ic_logic_octal_fet_bus_switch_soic_20_300mil_texas_instruments_sn74cbt3244dwr.kicad_mod) — `Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `7Z5DG`. Source provenance: [manifest](manifest.yaml).

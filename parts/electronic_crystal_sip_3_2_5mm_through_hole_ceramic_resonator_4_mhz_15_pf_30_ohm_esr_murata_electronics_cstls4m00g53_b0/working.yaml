@@ -38,9 +38,13 @@ bip_39_full_space: basic conduct fog woman spot goddess miracle drum peasant cit
 bip_39_full_underscore: basic_conduct_fog_woman_spot_goddess_miracle_drum_peasant_citizen_sport_solid
 category: crystal
 category_name: Crystal
+dimension_reference:
+  document: Murata CERALOCK catalogue P16E, CSTLS_G drawing, p. 30 (PDF p. 32)
+  notes: Nominal family body, 8.0 ± 1.0 by 3.0 ± 1.0 mm; catalogue says typical specifications,
+    obtain exact approval sheet for footprint.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 8.0
+  width: 3.0
 directory: parts/electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
 distributors:
 - key: lcsc
@@ -80,9 +84,10 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:Resonator
 lcsc_search: sip_3_2_5mm 4MHz
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
@@ -125,7 +130,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -239,9 +244,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: crystal
       category_name: Crystal
+      dimension_reference:
+        document: Murata CERALOCK catalogue P16E, CSTLS_G drawing, p. 30 (PDF p. 32)
+        notes: Nominal family body, 8.0 ± 1.0 by 3.0 ± 1.0 mm; catalogue says typical
+          specifications, obtain exact approval sheet for footprint.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 8.0
+        width: 3.0
       directory: parts\electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
       distributors:
       - key: lcsc
@@ -278,9 +287,10 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:Resonator
       lcsc_search: sip_3_2_5mm 4MHz
       manufacturer: Murata Electronics
       manufacturers:
@@ -303,7 +313,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -505,7 +515,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/crystal/sip_3_2_5mm/through_hole/ceramic_resonator/4_mhz/15_pf/30_ohm_esr/murata_electronics/README.md
         oomp_id: electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
-        pins: []
+        pins:
+        - name: RESONATOR
+          number: '1'
+          type: signal
+        - name: COMMON
+          number: '2'
+          type: signal
+        - name: RESONATOR
+          number: '3'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
@@ -514,11 +533,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sip 3 2 5mm
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 8.0 × 3.0 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
         summary: Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition.
           It uses the sip 3 2 5mm package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 8.0 × 3.0 mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -540,6 +561,19 @@ oomlout_ai_roboclick_4:
           value: murata_electronics
         - level: 15
           value: cstls4m00g53_b0
+      pins:
+        pin_1:
+          name: RESONATOR
+          number: '1'
+          type: signal
+        pin_2:
+          name: COMMON
+          number: '2'
+          type: signal
+        pin_3:
+          name: RESONATOR
+          number: '3'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/MurataElectronics-CSTLS4M00G53B0/C2284
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
       regenerate_pngs: false
@@ -855,7 +889,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/crystal/sip_3_2_5mm/through_hole/ceramic_resonator/4_mhz/15_pf/30_ohm_esr/murata_electronics/README.md
   oomp_id: electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
-  pins: []
+  pins:
+  - name: RESONATOR
+    number: '1'
+    type: signal
+  - name: COMMON
+    number: '2'
+    type: signal
+  - name: RESONATOR
+    number: '3'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
@@ -864,11 +907,13 @@ part_page:
   - title: Package / style
     value: sip 3 2 5mm
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 8.0 × 3.0 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
   summary: Crystal 4 MHz 15 pF SIP_3_2_5MM is an OOMP electronic crystal definition.
-    It uses the sip 3 2 5mm package or form factor. Its nominal drawing size is 10.0
-    × 5.0 mm.
+    It uses the sip 3 2 5mm package or form factor. Its nominal drawing size is 8.0
+    × 3.0 mm. The definition includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -890,6 +935,19 @@ part_page:
     value: murata_electronics
   - level: 15
     value: cstls4m00g53_b0
+pins:
+  pin_1:
+    name: RESONATOR
+    number: '1'
+    type: signal
+  pin_2:
+    name: COMMON
+    number: '2'
+    type: signal
+  pin_3:
+    name: RESONATOR
+    number: '3'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MurataElectronics-CSTLS4M00G53B0/C2284
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_crystal_sip_3_2_5mm_through_hole_ceramic_resonator_4_mhz_15_pf_30_ohm_esr_murata_electronics_cstls4m00g53_b0
 regenerate_pngs: false

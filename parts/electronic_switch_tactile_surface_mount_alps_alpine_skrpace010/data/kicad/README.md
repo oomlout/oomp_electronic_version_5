@@ -1,12 +1,10 @@
 # KiCad assets: electronic_switch_tactile_surface_mount_alps_alpine_skrpace010
 
-
+- [Symbol](electronic_switch_tactile_surface_mount_alps_alpine_skrpace010.kicad_sym) — `Switch:SW_Push`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `95N1VR`. Source provenance: [manifest](manifest.yaml).
 

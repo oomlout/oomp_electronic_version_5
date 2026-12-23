@@ -49,9 +49,17 @@ id_no_class: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_
 id_no_size: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
 id_no_type: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
 kicad:
-  hand_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  allow_project_fallback: false
+  hand_solder: ''
   machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
-  symbol: ''
+  symbol: Analog_ADC:ADS1220xPW
+kicad_ads1219_review_verified: true
+kicad_land_pattern: ti_pw16_example_lands
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/ads1219.pdf
+  Description: TI ADS1219IPW 24-bit I2C analog-to-digital converter
+kicad_symbol_variant: ti_ads1219_pw
 lcsc_search: converter analog to digital converter tssop 16 texas instruments ads1219ipw
   ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
@@ -213,9 +221,17 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
       distributors: []
       kicad:
-        hand_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+        allow_project_fallback: false
+        hand_solder: ''
         machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
-        symbol: ''
+        symbol: Analog_ADC:ADS1220xPW
+      kicad_ads1219_review_verified: true
+      kicad_land_pattern: ti_pw16_example_lands
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/ads1219.pdf
+        Description: TI ADS1219IPW 24-bit I2C analog-to-digital converter
+      kicad_symbol_variant: ti_ads1219_pw
       lcsc_search: converter analog to digital converter tssop 16 texas instruments
         ads1219ipw ic
       manufacturers: []
@@ -527,52 +543,52 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/ic/converter/analog_to_digital_converter/tssop_16/texas_instruments/README.md
         oomp_id: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
         pins:
-        - name: AIN0
+        - name: A0
           number: '1'
           type: signal
-        - name: AIN1
+        - name: A1
           number: '2'
           type: signal
-        - name: AIN2
+        - name: RESET
           number: '3'
           type: signal
-        - name: AIN3
-          number: '4'
-          type: signal
-        - name: AVDD
-          number: '5'
-          type: power
-        - name: DVDD
-          number: '6'
-          type: power
         - name: DGND
-          number: '7'
+          number: '4'
           type: gnd
         - name: AGND
-          number: '8'
+          number: '5'
           type: gnd
-        - name: SDA
+        - name: AIN3
+          number: '6'
+          type: signal
+        - name: AIN2
+          number: '7'
+          type: signal
+        - name: REFN
+          number: '8'
+          type: signal
+        - name: REFP
           number: '9'
           type: signal
-        - name: SCL
+        - name: AIN1
           number: '10'
           type: signal
-        - name: ADDR0
+        - name: AIN0
           number: '11'
           type: signal
-        - name: ADDR1
+        - name: AVDD
           number: '12'
-          type: signal
-        - name: DRDY
+          type: power
+        - name: DVDD
           number: '13'
-          type: signal
-        - name: START
+          type: power
+        - name: DRDY
           number: '14'
           type: signal
-        - name: REFOUT
+        - name: SDA
           number: '15'
           type: signal
-        - name: REFIN
+        - name: SCL
           number: '16'
           type: signal
         quick_facts:
@@ -607,67 +623,67 @@ oomlout_ai_roboclick_4:
           value: ads1219ipw
       pins:
         pin_1:
-          name: AIN0
+          name: A0
           number: '1'
           type: signal
         pin_10:
-          name: SCL
+          name: AIN1
           number: '10'
           type: signal
         pin_11:
-          name: ADDR0
+          name: AIN0
           number: '11'
           type: signal
         pin_12:
-          name: ADDR1
+          name: AVDD
           number: '12'
-          type: signal
+          type: power
         pin_13:
-          name: DRDY
+          name: DVDD
           number: '13'
-          type: signal
+          type: power
         pin_14:
-          name: START
+          name: DRDY
           number: '14'
           type: signal
         pin_15:
-          name: REFOUT
+          name: SDA
           number: '15'
           type: signal
         pin_16:
-          name: REFIN
+          name: SCL
           number: '16'
           type: signal
         pin_2:
-          name: AIN1
+          name: A1
           number: '2'
           type: signal
         pin_3:
-          name: AIN2
+          name: RESET
           number: '3'
           type: signal
         pin_4:
-          name: AIN3
-          number: '4'
-          type: signal
-        pin_5:
-          name: AVDD
-          number: '5'
-          type: power
-        pin_6:
-          name: DVDD
-          number: '6'
-          type: power
-        pin_7:
           name: DGND
-          number: '7'
+          number: '4'
           type: gnd
-        pin_8:
+        pin_5:
           name: AGND
-          number: '8'
+          number: '5'
           type: gnd
+        pin_6:
+          name: AIN3
+          number: '6'
+          type: signal
+        pin_7:
+          name: AIN2
+          number: '7'
+          type: signal
+        pin_8:
+          name: REFN
+          number: '8'
+          type: signal
         pin_9:
-          name: SDA
+          name: REFP
           number: '9'
           type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
@@ -1073,52 +1089,52 @@ part_page:
   navigation_link: ../../navigation/electronic/ic/converter/analog_to_digital_converter/tssop_16/texas_instruments/README.md
   oomp_id: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
   pins:
-  - name: AIN0
+  - name: A0
     number: '1'
     type: signal
-  - name: AIN1
+  - name: A1
     number: '2'
     type: signal
-  - name: AIN2
+  - name: RESET
     number: '3'
     type: signal
-  - name: AIN3
-    number: '4'
-    type: signal
-  - name: AVDD
-    number: '5'
-    type: power
-  - name: DVDD
-    number: '6'
-    type: power
   - name: DGND
-    number: '7'
+    number: '4'
     type: gnd
   - name: AGND
-    number: '8'
+    number: '5'
     type: gnd
-  - name: SDA
+  - name: AIN3
+    number: '6'
+    type: signal
+  - name: AIN2
+    number: '7'
+    type: signal
+  - name: REFN
+    number: '8'
+    type: signal
+  - name: REFP
     number: '9'
     type: signal
-  - name: SCL
+  - name: AIN1
     number: '10'
     type: signal
-  - name: ADDR0
+  - name: AIN0
     number: '11'
     type: signal
-  - name: ADDR1
+  - name: AVDD
     number: '12'
-    type: signal
-  - name: DRDY
+    type: power
+  - name: DVDD
     number: '13'
-    type: signal
-  - name: START
+    type: power
+  - name: DRDY
     number: '14'
     type: signal
-  - name: REFOUT
+  - name: SDA
     number: '15'
     type: signal
-  - name: REFIN
+  - name: SCL
     number: '16'
     type: signal
   quick_facts:
@@ -1153,67 +1169,67 @@ part_page:
     value: ads1219ipw
 pins:
   pin_1:
-    name: AIN0
+    name: A0
     number: '1'
     type: signal
   pin_10:
-    name: SCL
+    name: AIN1
     number: '10'
     type: signal
   pin_11:
-    name: ADDR0
+    name: AIN0
     number: '11'
     type: signal
   pin_12:
-    name: ADDR1
+    name: AVDD
     number: '12'
-    type: signal
+    type: power
   pin_13:
-    name: DRDY
+    name: DVDD
     number: '13'
-    type: signal
+    type: power
   pin_14:
-    name: START
+    name: DRDY
     number: '14'
     type: signal
   pin_15:
-    name: REFOUT
+    name: SDA
     number: '15'
     type: signal
   pin_16:
-    name: REFIN
+    name: SCL
     number: '16'
     type: signal
   pin_2:
-    name: AIN1
+    name: A1
     number: '2'
     type: signal
   pin_3:
-    name: AIN2
+    name: RESET
     number: '3'
     type: signal
   pin_4:
-    name: AIN3
-    number: '4'
-    type: signal
-  pin_5:
-    name: AVDD
-    number: '5'
-    type: power
-  pin_6:
-    name: DVDD
-    number: '6'
-    type: power
-  pin_7:
     name: DGND
-    number: '7'
+    number: '4'
     type: gnd
-  pin_8:
+  pin_5:
     name: AGND
-    number: '8'
+    number: '5'
     type: gnd
+  pin_6:
+    name: AIN3
+    number: '6'
+    type: signal
+  pin_7:
+    name: AIN2
+    number: '7'
+    type: signal
+  pin_8:
+    name: REFN
+    number: '8'
+    type: signal
   pin_9:
-    name: SDA
+    name: REFP
     number: '9'
     type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw

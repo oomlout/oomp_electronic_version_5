@@ -38,9 +38,15 @@ bip_39_full_space: example finger quit resemble sister enforce south alien foam 
 bip_39_full_underscore: example_finger_quit_resemble_sister_enforce_south_alien_foam_put_scheme_stand
 category: ic
 category_name: IC
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-0364-PLD-ATF16V8B-8BQ-8BQL-Datasheet.pdf
+dimension_reference:
+  document: Atmel ATF16V8B datasheet 0364K pp2,20,23, package 20P3
+  notes: Nominal body 26.162 x 6.350 mm; total height 5.334 mm maximum; nominal lead
+    row pitch 7.62 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 5.334
+  length: 26.162
+  width: 6.35
 directory: parts/electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
 distributors:
 - key: lcsc
@@ -91,9 +97,19 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-20_W7.62mm
+  machine_solder: Package_DIP:DIP-20_W7.62mm
+  symbol: Logic_Programmable:ATF16V8Bxx-xxPU
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. Atmel ATF16V8B-15PU 0364K pp2,20,23. Pin 1 I/CLK and 11 I9/OE.
+  Maximum body 26.924 mm exceeds stock 25.90 mm courtyard.
+kicad_clock_pld_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-0364-PLD-ATF16V8B-8BQ-8BQL-Datasheet.pdf
+  Description: Atmel ATF16V8B-15PU 0364K pp2,20,23. Pin 1 I/CLK and 11 I9/OE. Maximum
+    body 26.924 mm exceeds stock 25.90 mm courtyard.
 lcsc_search: ATF16V8B-15PU
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
@@ -244,9 +260,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-0364-PLD-ATF16V8B-8BQ-8BQL-Datasheet.pdf
+      dimension_reference:
+        document: Atmel ATF16V8B datasheet 0364K pp2,20,23, package 20P3
+        notes: Nominal body 26.162 x 6.350 mm; total height 5.334 mm maximum; nominal
+          lead row pitch 7.62 mm.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 5.334
+        length: 26.162
+        width: 6.35
       directory: parts\electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
       distributors:
       - key: lcsc
@@ -293,9 +315,19 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: Package_DIP:DIP-20_W7.62mm
+        machine_solder: Package_DIP:DIP-20_W7.62mm
+        symbol: Logic_Programmable:ATF16V8Bxx-xxPU
+      kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the
+        courtyard. Check lead fit in 0.80 mm finished holes, placement clearance and
+        application isolation before fabrication. Atmel ATF16V8B-15PU 0364K pp2,20,23.
+        Pin 1 I/CLK and 11 I9/OE. Maximum body 26.924 mm exceeds stock 25.90 mm courtyard.
+      kicad_clock_pld_review_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-0364-PLD-ATF16V8B-8BQ-8BQL-Datasheet.pdf
+        Description: Atmel ATF16V8B-15PU 0364K pp2,20,23. Pin 1 I/CLK and 11 I9/OE.
+          Maximum body 26.924 mm exceeds stock 25.90 mm courtyard.
       lcsc_search: ATF16V8B-15PU
       manufacturer: Microchip Tech
       manufacturers:
@@ -518,7 +550,67 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/pld/eepld_16v8b/dip_20/microchip/README.md
         oomp_id: electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
-        pins: []
+        pins:
+        - name: I/CLK
+          number: '1'
+          type: signal
+        - name: I1
+          number: '2'
+          type: signal
+        - name: I2
+          number: '3'
+          type: signal
+        - name: I3
+          number: '4'
+          type: signal
+        - name: I4
+          number: '5'
+          type: signal
+        - name: I5
+          number: '6'
+          type: signal
+        - name: I6
+          number: '7'
+          type: signal
+        - name: I7
+          number: '8'
+          type: signal
+        - name: I8
+          number: '9'
+          type: signal
+        - name: GND
+          number: '10'
+          type: gnd
+        - name: I9/OE
+          number: '11'
+          type: signal
+        - name: I/O
+          number: '12'
+          type: signal
+        - name: I/O
+          number: '13'
+          type: signal
+        - name: I/O
+          number: '14'
+          type: signal
+        - name: I/O
+          number: '15'
+          type: signal
+        - name: I/O
+          number: '16'
+          type: signal
+        - name: I/O
+          number: '17'
+          type: signal
+        - name: I/O
+          number: '18'
+          type: signal
+        - name: I/O
+          number: '19'
+          type: signal
+        - name: VCC
+          number: '20'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
@@ -527,11 +619,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: dip 20
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 26.162 × 6.35 mm
+        - title: Documented pins
+          value: 20
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
         summary: IC ATF16V8B-15PU DIP 20 is an OOMP electronic ic definition. It uses
-          the dip 20 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the dip 20 package or form factor. Its nominal drawing size is 26.162 ×
+          6.35 mm. The definition includes 20 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -547,6 +641,87 @@ oomlout_ai_roboclick_4:
           value: microchip
         - level: 15
           value: atf16v8b_15pu
+      pins:
+        pin_1:
+          name: I/CLK
+          number: '1'
+          type: signal
+        pin_10:
+          name: GND
+          number: '10'
+          type: gnd
+        pin_11:
+          name: I9/OE
+          number: '11'
+          type: signal
+        pin_12:
+          name: I/O
+          number: '12'
+          type: signal
+        pin_13:
+          name: I/O
+          number: '13'
+          type: signal
+        pin_14:
+          name: I/O
+          number: '14'
+          type: signal
+        pin_15:
+          name: I/O
+          number: '15'
+          type: signal
+        pin_16:
+          name: I/O
+          number: '16'
+          type: signal
+        pin_17:
+          name: I/O
+          number: '17'
+          type: signal
+        pin_18:
+          name: I/O
+          number: '18'
+          type: signal
+        pin_19:
+          name: I/O
+          number: '19'
+          type: signal
+        pin_2:
+          name: I1
+          number: '2'
+          type: signal
+        pin_20:
+          name: VCC
+          number: '20'
+          type: power
+        pin_3:
+          name: I2
+          number: '3'
+          type: signal
+        pin_4:
+          name: I3
+          number: '4'
+          type: signal
+        pin_5:
+          name: I4
+          number: '5'
+          type: signal
+        pin_6:
+          name: I5
+          number: '6'
+          type: signal
+        pin_7:
+          name: I6
+          number: '7'
+          type: signal
+        pin_8:
+          name: I7
+          number: '8'
+          type: signal
+        pin_9:
+          name: I8
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATF16V8B15PU/C6509
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
       regenerate_pngs: false
@@ -862,7 +1037,67 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/pld/eepld_16v8b/dip_20/microchip/README.md
   oomp_id: electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
-  pins: []
+  pins:
+  - name: I/CLK
+    number: '1'
+    type: signal
+  - name: I1
+    number: '2'
+    type: signal
+  - name: I2
+    number: '3'
+    type: signal
+  - name: I3
+    number: '4'
+    type: signal
+  - name: I4
+    number: '5'
+    type: signal
+  - name: I5
+    number: '6'
+    type: signal
+  - name: I6
+    number: '7'
+    type: signal
+  - name: I7
+    number: '8'
+    type: signal
+  - name: I8
+    number: '9'
+    type: signal
+  - name: GND
+    number: '10'
+    type: gnd
+  - name: I9/OE
+    number: '11'
+    type: signal
+  - name: I/O
+    number: '12'
+    type: signal
+  - name: I/O
+    number: '13'
+    type: signal
+  - name: I/O
+    number: '14'
+    type: signal
+  - name: I/O
+    number: '15'
+    type: signal
+  - name: I/O
+    number: '16'
+    type: signal
+  - name: I/O
+    number: '17'
+    type: signal
+  - name: I/O
+    number: '18'
+    type: signal
+  - name: I/O
+    number: '19'
+    type: signal
+  - name: VCC
+    number: '20'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
@@ -871,10 +1106,13 @@ part_page:
   - title: Package / style
     value: dip 20
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 26.162 × 6.35 mm
+  - title: Documented pins
+    value: 20
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
   summary: IC ATF16V8B-15PU DIP 20 is an OOMP electronic ic definition. It uses the
-    dip 20 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    dip 20 package or form factor. Its nominal drawing size is 26.162 × 6.35 mm. The
+    definition includes 20 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -890,6 +1128,87 @@ part_page:
     value: microchip
   - level: 15
     value: atf16v8b_15pu
+pins:
+  pin_1:
+    name: I/CLK
+    number: '1'
+    type: signal
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: I9/OE
+    number: '11'
+    type: signal
+  pin_12:
+    name: I/O
+    number: '12'
+    type: signal
+  pin_13:
+    name: I/O
+    number: '13'
+    type: signal
+  pin_14:
+    name: I/O
+    number: '14'
+    type: signal
+  pin_15:
+    name: I/O
+    number: '15'
+    type: signal
+  pin_16:
+    name: I/O
+    number: '16'
+    type: signal
+  pin_17:
+    name: I/O
+    number: '17'
+    type: signal
+  pin_18:
+    name: I/O
+    number: '18'
+    type: signal
+  pin_19:
+    name: I/O
+    number: '19'
+    type: signal
+  pin_2:
+    name: I1
+    number: '2'
+    type: signal
+  pin_20:
+    name: VCC
+    number: '20'
+    type: power
+  pin_3:
+    name: I2
+    number: '3'
+    type: signal
+  pin_4:
+    name: I3
+    number: '4'
+    type: signal
+  pin_5:
+    name: I4
+    number: '5'
+    type: signal
+  pin_6:
+    name: I5
+    number: '6'
+    type: signal
+  pin_7:
+    name: I6
+    number: '7'
+    type: signal
+  pin_8:
+    name: I7
+    number: '8'
+    type: signal
+  pin_9:
+    name: I8
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATF16V8B15PU/C6509
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu
 regenerate_pngs: false

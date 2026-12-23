@@ -1,0 +1,12 @@
+# BOOMELE straight header candidate drawings
+
+The four open records below have cached, unbranded family drawings. The purchasing descriptions identify pitch and row count, but the cached drawings do not establish a traceable match to each exact order code. Confirm the ordered versions, mating geometry and applicable manufacturer drawings before approving these candidates. Pin 1 and numbering must be established for each applicable physical connector; the drawings do not identify them.
+
+| Record | Cached drawing evidence | Installed KiCad candidate |
+| --- | --- | --- |
+| `electronic_connector_header_2_mm_pitch_through_hole_40_pin` | PZ2.0-1xNA-L8.7MM, 1x40 at 2.0 mm pitch; 78.0 mm contact span, 80.0 ±0.3 mm body length, 0.50 mm square tails and 0.8 mm PCB holes. | `Connector_PinHeader_2.00mm:PinHeader_1x40_P2.00mm_Vertical`: 40 contacts, 2.0 mm pitch, 0.8 mm nominal drill. |
+| `electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale` | PY2.0-1xNA-4.3MM, 1x40 at 2.0 mm; 80.0 ±0.5 mm body length, 2.4 mm nominal body width, 0.50 x 0.20 mm tails and 0.8 mm PCB holes. | `Connector_PinSocket_2.00mm:PinSocket_1x40_P2.00mm_Vertical`: 40 contacts, 2.0 mm pitch, 0.8 mm nominal drill. |
+| `electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin` | PZ2.0-2xNA-L8.7MM, 2x40 at 2.0 mm; 80.0 ±0.3 mm length, 4.0 ±0.1 mm width, 0.50 mm square tails and 0.8 mm PCB holes. | `Connector_PinHeader_2.00mm:PinHeader_2x40_P2.00mm_Vertical`: 80 contacts, 2.0 mm pitch and row spacing, 0.8 mm nominal drill. |
+| `electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin` | PZ2.54-2xNA-11.4MM, 2x40 at 2.54 mm; 101.60 ±0.50 mm length, 5.0 ±0.1 mm width, 0.64 mm square tails and 1.0 mm PCB holes. | `Connector_PinHeader_2.54mm:PinHeader_2x40_P2.54mm_Vertical`: 80 contacts, 2.54 mm pitch and row spacing, 1.0 mm nominal drill. |
+
+The candidate hole diameters are nominal; establish finished-hole tolerances and mating fit. Compare each verified maximum envelope to the actual KiCad courtyard and verify the physical pin-to-symbol mapping. Default official silkscreen is accepted, including body overlap. None of these candidates is approved solely by matching nominal pitch and drill. The inherited Samtec 2.54 mm single-row dimensions on the 2 mm entries and the 203.2 mm single-row-style lengths on dual-row entries are not supported by these drawings and have been withheld pending exact-variant evidence. Project fallback remains disabled.

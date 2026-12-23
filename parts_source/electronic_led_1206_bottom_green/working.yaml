@@ -1,17 +1,19 @@
 category: led
 category_name: LED
 dimension_reference:
-  document: SparkFun Bright Green LED Surface Mount 1206 / IN-S126ATG
-  notes: 3.20 x 1.50 x 1.10 mm LED; bottom-view Eagle footprint with two contacts.
+  document: Inolux IN-S126AT series v1.0 pp1,8-9 / IN-S126ATG
+  notes: 3.20 x 1.50 x 1.10 mm top-emitting LED; legacy ID says bottom. Display illustration
+    is not verified for PCB use.
 dimensions_mm:
-  height: 1.1
   length: 3.2
   width: 1.5
+  height: 1.1
 distributors: []
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: 1206_bottom led
 manufacturer: Inolux
 manufacturers:
@@ -21,15 +23,12 @@ name_proper: LED IN-S126ATG 1206 BOTTOM
 name_readable: LED IN-S126ATG 1206 BOTTOM
 name_short: LED IN-S126ATG 1206 BOTTOM
 package_drawing:
-  body:
-  - 2.35
-  - 1.1
   overall:
   - 3.2
   - 1.5
-  pin_one:
-  - -1.35
-  - 0.0
+  body:
+  - 2.35
+  - 1.1
   pins:
   - - '1'
     - left
@@ -43,16 +42,19 @@ package_drawing:
     - 0.0
     - 0.5
     - 1.05
+  pin_one:
+  - -1.35
+  - 0.0
 part_id: D1
 part_number_manufacturer: IN-S126ATG
 pins:
   pin_1:
-    name: K
     number: '1'
+    name: K
     type: signal
   pin_2:
-    name: A
     number: '2'
+    name: A
     type: signal
 product_url: https://www.sparkfun.com/bright-green-led-surface-mount-1206.html
 svg_details:
@@ -223,3 +225,13 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+kicad_review_blocked: 'Identity conflict: SparkFun product page https://www.sparkfun.com/bright-green-led-surface-mount-1206.html
+  identifies Inolux IN-S126ATG, but Inolux IN-S126AT series v1.0 pp1,8-9 (tmp/terra_cad/sheets/inolux_in_s126at.pdf;
+  https://cdn.sparkfun.com/assets/c/7/a/4/1/IN-S126AT_Series_V1.0_COM-27914.pdf) explicitly
+  identifies this as a top-emitting part, while legacy ID says bottom. Decide whether
+  the actual intended item is this top-emitting LED or identify an exact bottom-emitting
+  replacement. For IN-S126ATG, p1 shows pin 1 cathode, pin 2 anode, 3.2 x 1.5 x 1.1
+  mm body and 1.5 x 1.5 mm recommended lands at 3.2 mm centres. Official Device:LED
+  has corresponding K/A numbering, but LED_1206_3216Metric uses 1.25 x 1.75 mm lands
+  at 2.8 mm centres; verify land compatibility, package and polarity against the chosen
+  part. Existing display illustration is unverified. Guard in place; fallback disabled.'

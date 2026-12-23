@@ -9,7 +9,7 @@ def main(**kwargs):
         "taxonomy_4": "6_8_mm",
         "taxonomy_14": "maxell",
         "taxonomy_15": "ml414h",
-        "name_short": "ML414H 6.8 mm Rechargeable Coin Cell",
+        "name_short": "ML414H rechargeable coin cell (identity under review)",
     })
 
 

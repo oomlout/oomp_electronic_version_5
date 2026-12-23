@@ -5,7 +5,7 @@
 
 ## Review
 
-- Official symbol master unavailable: Power_Protection:TVS
+- Approved partial CAD. The symbol is unavailable. Verify compatibility before board use.
 
 Silkscreen code: `8EBK6N`. Source provenance: [manifest](manifest.yaml).
 

@@ -58,9 +58,19 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-14_W7.62mm
+  machine_solder: Package_DIP:DIP-14_W7.62mm
+  symbol: 4xxx_IEEE:4082
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. CD4082BE IC CD4082BE DIP 14 TI PDIP N. TI 4040049/E, max length
+  19.69 mm. Stock KiCad courtyard is shorter than the maximum body.
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/cd4082b.pdf
+  Description: CD4082BE IC CD4082BE DIP 14 TI PDIP N. TI 4040049/E, max length 19.69
+    mm. Stock KiCad courtyard is shorter than the maximum body.
+kicad_symbol_variant: ti_dual_four_input_nc
 lcsc_search: CD4082BE
 manufacturer: Texas Instruments
 manufacturers:

@@ -1,26 +1,33 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
-    # KiCad's LCD-016N002L is the correct 16x2 character-display symbol for
-    # the generic LCD entry.  Preserve its electrical pin names instead of
-    # leaving the display as a pin-less rectangle.
+    # A search incorrectly assigned a discrete yellow LED to this generic LCD.
+    # Remove only that identity; no actual module or numbered pinout is known.
     current = "electronic_display_lcd_character_16_by_2_backlight_yellow"
     if current in extras_dict:
         part = extras_dict[current]
-        part.setdefault("kicad", {})["symbol"] = "Display_Character:LCD-016N002L"
-        lcd_pins = [
-            ("VSS", "power_in"), ("VDD", "power_in"), ("VO", "passive"),
-            ("RS", "input"), ("R/W", "input"), ("E", "input"),
-            ("DB0", "bidirectional"), ("DB1", "bidirectional"),
-            ("DB2", "bidirectional"), ("DB3", "bidirectional"),
-            ("DB4", "bidirectional"), ("DB5", "bidirectional"),
-            ("DB6", "bidirectional"), ("DB7", "bidirectional"),
-            ("A/VEE", "power_in"), ("K", "power_in"),
+        for field in ('dimensions_mm', 'pins', 'package_drawing'):
+            part.pop(field, None)
+        for field in ('manufacturer', 'part_number_manufacturer', 'part_number_lcsc', 'lcsc_search', 'product_url'):
+            if any(token in str(part.get(field, '')).lower() for token in ('xinglight', 'xl-1608uyc-06', 'c965802')):
+                part.pop(field, None)
+        for field in ('manufacturers', 'distributors', 'part_numbers_lcsc', 'part_numbers_manufacturer'):
+            if isinstance(part.get(field), list):
+                part[field] = [item for item in part[field] if not any(
+                    token in str(item).lower() for token in ('xl-1608uyc-06', 'c965802'))]
+        for field in ('name_proper', 'name_readable', 'name_short'):
+            if 'xl-1608uyc-06' in str(part.get(field, '')).lower():
+                part[field] = '16x2 character LCD, yellow backlight'
+        # Cached page and templating payload embed the old purchasing identity,
+        # dimensions and pins. Invalidate them so a later render rebuilds them.
+        for field in ('part_page', 'oomlout_ai_roboclick_4'):
+            if 'xl-1608uyc-06' in str(part.get(field, '')).lower():
+                part.pop(field, None)
+        part['research_notes'] = [
+            'C965802 / XL-1608UYC-06 is a discrete yellow LED and was rejected as an LCD identity.',
+            'Select an exact 16x2 LCD module and verify its pinout, body, mounting and backlight before CAD selection.',
         ]
-        part["pins"] = {
-            f"pin_{index + 1}": {"number": str(index + 1), "name": name, "type": pin_type}
-            for index, (name, pin_type) in enumerate(lcd_pins)
-        }
+        part.setdefault('kicad', {}).pop('symbol', None)
 
     current = "electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201"
     if current in extras_dict:
@@ -41,8 +48,6 @@ def main(**kwargs):
             "pixel_pitch_x": 0.1275,
             "pixel_pitch_y": 0.1275,
             "fpc_pin_pitch": 0.8,
-            "fpc_pad_width": 0.6,
-            "fpc_pad_length": 2.55,
         }
         extras_dict[current]["electrical"] = {
             "logic_supply_typical": "2.8 V",
@@ -86,6 +91,8 @@ def main(**kwargs):
             "The browser-downloaded Surenoo manual explicitly labels its mechanical drawing PRODUCT NO: QT200H1201.",
             "LCSC search returned zero exact QT200H1201 results, so no LCSC number is recorded.",
             "The product is a 2.0 inch module with 12 flex contacts; TFT_20 means 2.0 inch, not 20 pins.",
+            "The drawing labels pins 2 K and 3 A, but the manual's function table describes their backlight polarities in the opposite order; obtain clarification before using them.",
+            "The FPC connection method and compatible board-side land or connector are not yet verified.",
         ]
         extras_dict[current]["file_copy"] = [
             {

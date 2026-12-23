@@ -8,6 +8,7 @@ kicad:
   hand_solder: Package_TO_SOT_SMD:SOT-23
   machine_solder: Package_TO_SOT_SMD:SOT-23
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: sensor hall effect sot 23 silicon labs si7201 b 06 iv ic
 manufacturers: []
 name_proper: IC Sensor Hall Effect SOT_23
@@ -182,3 +183,10 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+kicad_review_blocked: Catalogue ID implies Si7201-B-06-IV but manufacturer and orderable
+  fields are empty. Existing kicad_agents/component_records/DISPLAY_RENDER_SILABS_SI7201_SOT23_RESEARCH.md
+  cites manufacturer Si720x datasheet for this three-pin SOT-23 orderable; listed
+  2.9 x 2.6 mm source dimensions do not distinguish body from lead span. Confirm purchased
+  identity, obtain an accessible manufacturer pin table and complete toleranced package/land
+  drawing, then verify matching symbol, pins, lands and clearances. Direct manufacturer
+  datasheet request returned HTTP 403 during this review.

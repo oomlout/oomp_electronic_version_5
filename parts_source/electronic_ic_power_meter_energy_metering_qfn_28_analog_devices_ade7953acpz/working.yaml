@@ -1,315 +1,142 @@
 category: ic
 category_name: IC
+datasheet_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Current_Sensor_ADE7953/main/docs/static/ref/ADE7953.pdf
+dimension_reference:
+  document: Analog Devices ADE7953 datasheet Rev C Figures 4 and 79
+  notes: CP-28-10, nominal 5 x 5 mm, 0.8 mm maximum height; 28 leads plus exposed
+    pad, represented as pad 29 and connected to AGND and DGND.
 dimensions_mm:
-  height: 0.9
+  height: 0.8
   length: 5.0
   width: 5.0
 distributors: []
 kicad:
-  hand_solder: Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm
-  machine_solder: Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Sensor:ADE7953xCP
+kicad_symbol_variant: adi_ade7953_partial
 lcsc_search: power meter energy metering qfn 28 analog devices ade7953acpz ic
 manufacturers: []
 name_proper: IC Power Meter Energy Metering QFN_28
 name_readable: IC Power Meter Energy Metering QFN_28
 name_short: IC Power Meter Energy Metering QFN_28
-package_drawing:
-  body:
-  - 5.0
-  - 5.0
-  boxes:
-  - - 0
-    - 0
-    - 2.1
-    - 2.1
-  overall:
-  - 6.2
-  - 6.2
-  pin_one:
-  - -2.05
-  - -2.05
-  pins:
-  - - '1'
-    - bottom
-    - -2.142857142857143
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '2'
-    - bottom
-    - -1.4285714285714286
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '3'
-    - bottom
-    - -0.7142857142857142
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '4'
-    - bottom
-    - 0.0
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '5'
-    - bottom
-    - 0.7142857142857144
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '6'
-    - bottom
-    - 1.4285714285714284
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '7'
-    - bottom
-    - 2.1428571428571432
-    - -2.75
-    - 0.42
-    - 0.7
-  - - '8'
-    - right
-    - 2.75
-    - -2.142857142857143
-    - 0.7
-    - 0.42
-  - - '9'
-    - right
-    - 2.75
-    - -1.4285714285714286
-    - 0.7
-    - 0.42
-  - - '10'
-    - right
-    - 2.75
-    - -0.7142857142857142
-    - 0.7
-    - 0.42
-  - - '11'
-    - right
-    - 2.75
-    - 0.0
-    - 0.7
-    - 0.42
-  - - '12'
-    - right
-    - 2.75
-    - 0.7142857142857144
-    - 0.7
-    - 0.42
-  - - '13'
-    - right
-    - 2.75
-    - 1.4285714285714284
-    - 0.7
-    - 0.42
-  - - '14'
-    - right
-    - 2.75
-    - 2.1428571428571432
-    - 0.7
-    - 0.42
-  - - '15'
-    - top
-    - -2.142857142857143
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '16'
-    - top
-    - -1.4285714285714286
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '17'
-    - top
-    - -0.7142857142857142
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '18'
-    - top
-    - 0.0
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '19'
-    - top
-    - 0.7142857142857144
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '20'
-    - top
-    - 1.4285714285714284
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '21'
-    - top
-    - 2.1428571428571432
-    - 2.75
-    - 0.42
-    - 0.7
-  - - '22'
-    - left
-    - -2.75
-    - -2.142857142857143
-    - 0.7
-    - 0.42
-  - - '23'
-    - left
-    - -2.75
-    - -1.4285714285714286
-    - 0.7
-    - 0.42
-  - - '24'
-    - left
-    - -2.75
-    - -0.7142857142857142
-    - 0.7
-    - 0.42
-  - - '25'
-    - left
-    - -2.75
-    - 0.0
-    - 0.7
-    - 0.42
-  - - '26'
-    - left
-    - -2.75
-    - 0.7142857142857144
-    - 0.7
-    - 0.42
-  - - '27'
-    - left
-    - -2.75
-    - 1.4285714285714284
-    - 0.7
-    - 0.42
-  - - '28'
-    - left
-    - -2.75
-    - 2.1428571428571432
-    - 0.7
-    - 0.42
 part_id: U1
 pins:
   pin_1:
-    name: '1'
+    name: ZX
     number: '1'
     type: signal
   pin_10:
-    name: '10'
+    name: IBN
     number: '10'
     type: signal
   pin_11:
-    name: '11'
+    name: VN
     number: '11'
     type: signal
   pin_12:
-    name: '12'
+    name: VP
     number: '12'
     type: signal
   pin_13:
-    name: '13'
+    name: REF
     number: '13'
     type: signal
   pin_14:
-    name: '14'
+    name: PULL_LOW
     number: '14'
     type: signal
   pin_15:
-    name: '15'
+    name: VINTA
     number: '15'
     type: signal
   pin_16:
-    name: '16'
+    name: AGND
     number: '16'
-    type: signal
+    type: gnd
   pin_17:
-    name: '17'
+    name: VDD
     number: '17'
-    type: signal
+    type: power
   pin_18:
-    name: '18'
+    name: CLKIN
     number: '18'
     type: signal
   pin_19:
-    name: '19'
+    name: CLKOUT
     number: '19'
     type: signal
   pin_2:
-    name: '2'
+    name: nRESET
     number: '2'
     type: signal
   pin_20:
-    name: '20'
+    name: nREVP
     number: '20'
     type: signal
   pin_21:
-    name: '21'
+    name: ZX_I
     number: '21'
     type: signal
   pin_22:
-    name: '22'
+    name: nIRQ
     number: '22'
     type: signal
   pin_23:
-    name: '23'
+    name: CF1
     number: '23'
     type: signal
   pin_24:
-    name: '24'
+    name: CF2
     number: '24'
     type: signal
   pin_25:
-    name: '25'
+    name: SCLK
     number: '25'
     type: signal
   pin_26:
-    name: '26'
+    name: MISO/SDA/TX
     number: '26'
     type: signal
   pin_27:
-    name: '27'
+    name: MOSI/SCL/RX
     number: '27'
     type: signal
   pin_28:
-    name: '28'
+    name: nCS
     number: '28'
     type: signal
+  pin_29:
+    name: GND
+    number: '29'
+    type: gnd
   pin_3:
-    name: '3'
+    name: VINTD
     number: '3'
     type: signal
   pin_4:
-    name: '4'
+    name: DGND
     number: '4'
-    type: signal
+    type: gnd
   pin_5:
-    name: '5'
+    name: IAP
     number: '5'
     type: signal
   pin_6:
-    name: '6'
+    name: IAN
     number: '6'
     type: signal
   pin_7:
-    name: '7'
+    name: PULL_HIGH
     number: '7'
     type: signal
   pin_8:
-    name: '8'
+    name: PULL_HIGH
     number: '8'
     type: signal
   pin_9:
-    name: '9'
+    name: IBP
     number: '9'
     type: signal
 svg_details:

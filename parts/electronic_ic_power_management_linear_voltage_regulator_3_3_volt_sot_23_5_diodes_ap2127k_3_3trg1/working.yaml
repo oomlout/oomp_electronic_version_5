@@ -38,6 +38,7 @@ bip_39_full_space: this toward faint funny shell shaft have walnut report cave n
 bip_39_full_underscore: this_toward_faint_funny_shell_shaft_have_walnut_report_cave_napkin_cinnamon
 category: power_management
 category_name: Power management
+datasheet_url: https://www.diodes.com/assets/Datasheets/AP2127.pdf
 dimensions_mm:
   length: 2.9
   width: 1.6
@@ -68,9 +69,15 @@ id_no_class: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_so
 id_no_size: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1
 id_no_type: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1
 kicad:
-  hand_solder: Package_TO_SOT_SMD:SOT-23-5
+  allow_project_fallback: false
+  hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
-  symbol: ''
+  symbol: Regulator_Linear:AP2127K-3.3
+kicad_ap2127_review_verified: true
+kicad_land_pattern: diodes_ap2127_sot23_5
+kicad_symbol_metadata:
+  Datasheet: https://www.diodes.com/assets/Datasheets/AP2127.pdf
+  Description: Diodes Incorporated AP2127K-3.3TRG1 fixed 3.3 V regulator
 lcsc_search: AP2127K-3.3TRG1
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1
@@ -112,7 +119,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -236,6 +243,7 @@ oomlout_ai_roboclick_5:
     dict_data:
       category: power_management
       category_name: Power management
+      datasheet_url: https://www.diodes.com/assets/Datasheets/AP2127.pdf
       dimensions_mm:
         length: 2.9
         width: 1.6
@@ -262,9 +270,15 @@ oomlout_ai_roboclick_5:
         pin_pitch: 0.95
         pin_width: 0.4
       kicad:
-        hand_solder: Package_TO_SOT_SMD:SOT-23-5
+        allow_project_fallback: false
+        hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
         machine_solder: Package_TO_SOT_SMD:SOT-23-5
-        symbol: ''
+        symbol: Regulator_Linear:AP2127K-3.3
+      kicad_ap2127_review_verified: true
+      kicad_land_pattern: diodes_ap2127_sot23_5
+      kicad_symbol_metadata:
+        Datasheet: https://www.diodes.com/assets/Datasheets/AP2127.pdf
+        Description: Diodes Incorporated AP2127K-3.3TRG1 fixed 3.3 V regulator
       lcsc_search: AP2127K-3.3TRG1
       manufacturers:
       - manufacturer: ''
@@ -286,7 +300,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -497,9 +511,9 @@ oomlout_ai_roboclick_5:
         - name: enable
           number: '3'
           type: signal
-        - name: adjust
+        - name: nc
           number: '4'
-          type: signal
+          type: no_connect
         - name: vout
           number: '5'
           type: signal
@@ -547,9 +561,9 @@ oomlout_ai_roboclick_5:
           number: '3'
           type: signal
         pin_4:
-          name: adjust
+          name: nc
           number: '4'
-          type: signal
+          type: no_connect
         pin_5:
           name: vout
           number: '5'
@@ -867,9 +881,9 @@ part_page:
   - name: enable
     number: '3'
     type: signal
-  - name: adjust
+  - name: nc
     number: '4'
-    type: signal
+    type: no_connect
   - name: vout
     number: '5'
     type: signal
@@ -917,9 +931,9 @@ pins:
     number: '3'
     type: signal
   pin_4:
-    name: adjust
+    name: nc
     number: '4'
-    type: signal
+    type: no_connect
   pin_5:
     name: vout
     number: '5'

@@ -38,9 +38,14 @@ bip_39_full_space: veteran manual ankle various quality question decade trigger 
 bip_39_full_underscore: veteran_manual_ankle_various_quality_question_decade_trigger_script_spin_rail_chimney
 category: other
 category_name: Other
+dimension_reference:
+  document: Littelfuse 451/453 Series datasheet, p4
+  notes: 451 NANO2 body 6.10 +/- 0.20 x 2.69 +/- 0.25 x 2.69 +/- 0.25 mm; recommended
+    pads 1.96 x 3.15 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.69
+  length: 6.1
+  width: 2.69
 directory: parts/electronic_fuse_2410_disposable_littelfuse_0451001_mrl
 distributors:
 - key: lcsc
@@ -98,9 +103,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Fuse:Fuse_Littelfuse-NANO2-451_453
+  symbol: Device:Fuse
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/Littelfuse-0451001MRL/C3099
+  Description: Littelfuse 0451001.MRL 1 A very fast-acting NANO2 fuse
 lcsc_search: 2410 disposable littelfuse 0451001 mrl fuse
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_2410_disposable_littelfuse_0451001_mrl
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_2410_disposable_littelfuse_0451001_mrl
@@ -251,9 +260,14 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: other
       category_name: Other
+      dimension_reference:
+        document: Littelfuse 451/453 Series datasheet, p4
+        notes: 451 NANO2 body 6.10 +/- 0.20 x 2.69 +/- 0.25 x 2.69 +/- 0.25 mm; recommended
+          pads 1.96 x 3.15 mm.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 2.69
+        length: 6.1
+        width: 2.69
       directory: parts\electronic_fuse_2410_disposable_littelfuse_0451001_mrl
       distributors:
       - key: lcsc
@@ -307,9 +321,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Fuse:Fuse_Littelfuse-NANO2-451_453
+        symbol: Device:Fuse
+      kicad_symbol_metadata:
+        Datasheet: https://jlcpcb.com/partdetail/Littelfuse-0451001MRL/C3099
+        Description: Littelfuse 0451001.MRL 1 A very fast-acting NANO2 fuse
       lcsc_search: 2410 disposable littelfuse 0451001 mrl fuse
       manufacturer: Littelfuse
       manufacturers:
@@ -532,7 +550,13 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/fuse/2410/disposable/littelfuse/README.md
         oomp_id: electronic_fuse_2410_disposable_littelfuse_0451001_mrl
-        pins: []
+        pins:
+        - name: '~'
+          number: '1'
+          type: passive
+        - name: '~'
+          number: '2'
+          type: passive
         quick_facts:
         - title: OOMP ID
           value: electronic_fuse_2410_disposable_littelfuse_0451001_mrl
@@ -541,11 +565,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: '2410'
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 6.1 × 2.69 mm
+        - title: Documented pins
+          value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_2410_disposable_littelfuse_0451001_mrl
         summary: Fuse 0451001.MRL 2410 is an OOMP electronic fuse definition. It uses
-          the 2410 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the 2410 package or form factor. Its nominal drawing size is 6.1 × 2.69
+          mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -559,6 +585,15 @@ oomlout_ai_roboclick_4:
           value: littelfuse
         - level: 15
           value: 0451001_mrl
+      pins:
+        pin_1:
+          name: '~'
+          number: '1'
+          type: passive
+        pin_2:
+          name: '~'
+          number: '2'
+          type: passive
       product_url: https://jlcpcb.com/partdetail/Littelfuse-0451001MRL/C3099
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_2410_disposable_littelfuse_0451001_mrl
       regenerate_pngs: false
@@ -874,7 +909,13 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/fuse/2410/disposable/littelfuse/README.md
   oomp_id: electronic_fuse_2410_disposable_littelfuse_0451001_mrl
-  pins: []
+  pins:
+  - name: '~'
+    number: '1'
+    type: passive
+  - name: '~'
+    number: '2'
+    type: passive
   quick_facts:
   - title: OOMP ID
     value: electronic_fuse_2410_disposable_littelfuse_0451001_mrl
@@ -883,10 +924,13 @@ part_page:
   - title: Package / style
     value: '2410'
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 6.1 × 2.69 mm
+  - title: Documented pins
+    value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_2410_disposable_littelfuse_0451001_mrl
   summary: Fuse 0451001.MRL 2410 is an OOMP electronic fuse definition. It uses the
-    2410 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    2410 package or form factor. Its nominal drawing size is 6.1 × 2.69 mm. The definition
+    includes 2 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -900,6 +944,15 @@ part_page:
     value: littelfuse
   - level: 15
     value: 0451001_mrl
+pins:
+  pin_1:
+    name: '~'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '~'
+    number: '2'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/Littelfuse-0451001MRL/C3099
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_2410_disposable_littelfuse_0451001_mrl
 regenerate_pngs: false

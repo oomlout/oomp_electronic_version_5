@@ -50,6 +50,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: FDS4935BZ
 manufacturer: onsemi
 manufacturers:
@@ -238,3 +239,10 @@ taxonomy_6: enhancement_mode
 taxonomy_7: dual
 taxonomy_8: 30_volt
 taxonomy_9: 6_9_amp
+kicad_review_blocked: Fairchild FDS4935BZ datasheet Rev B1 cached tmp/terra_cad/sheets/j627.pdf
+  p1 identifies a dual P-channel MOSFET with pins 1 S2, 2 G2, 3 S1, 4 G1, 5-6 D1,
+  7-8 D2 and gate-source ESD protection. It cannot use a single-transistor symbol.
+  The cached five-page datasheet contains no package dimension drawing. Obtain the
+  manufacturer SO-8 drawing and recommended lands, then verify numbered dual-device
+  symbol, gate protection representation and package clearance. Guard in place; fallback
+  disabled. https://jlcpcb.com/partdetail/onsemi-FDS4935BZ/C6651

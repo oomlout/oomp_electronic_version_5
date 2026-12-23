@@ -4,6 +4,7 @@
 
 ## Review
 
+- ESP-12S exact module identity, dimensional conflict, numbered contacts, compatible masters and antenna clearance require review.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

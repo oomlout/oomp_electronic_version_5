@@ -38,9 +38,13 @@ bip_39_full_space: maximum thunder laptop belt loyal illegal picnic future ball 
 bip_39_full_underscore: maximum_thunder_laptop_belt_loyal_illegal_picnic_future_ball_during_unaware_process
 category: power_management
 category_name: Power management
+dimension_reference:
+  document: ST VIPer12A-E / VIPer22A-E DIP-8 mechanical data
+  notes: Nominal 9.27 x 6.35 mm molded body; verify tolerances and lead geometry before
+    PCB use.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 9.27
+  width: 6.35
 directory: parts/electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
 distributors:
 - key: lcsc
@@ -101,9 +105,17 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: Regulator_Switching:VIPer22ADIP-E
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. ST VIPer offline switching converter, DIP-8
+kicad_symbol_metadata:
+  Datasheet: https://www.st.com/en/power-management/viper22adip-e.html
+  Description: ST VIPer offline switching converter, DIP-8
+kicad_viper_dip_review_verified: true
 lcsc_search: VIPER22ADIP-E
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
@@ -260,9 +272,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: power_management
       category_name: Power management
+      dimension_reference:
+        document: ST VIPer12A-E / VIPer22A-E DIP-8 mechanical data
+        notes: Nominal 9.27 x 6.35 mm molded body; verify tolerances and lead geometry
+          before PCB use.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 9.27
+        width: 6.35
       directory: parts\electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
       distributors:
       - key: lcsc
@@ -321,9 +337,18 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: Package_DIP:DIP-8_W7.62mm
+        machine_solder: Package_DIP:DIP-8_W7.62mm
+        symbol: Regulator_Switching:VIPer22ADIP-E
+      kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the
+        courtyard. Check lead fit in 0.80 mm finished holes, placement clearance and
+        application isolation before fabrication. ST VIPer offline switching converter,
+        DIP-8
+      kicad_symbol_metadata:
+        Datasheet: https://www.st.com/en/power-management/viper22adip-e.html
+        Description: ST VIPer offline switching converter, DIP-8
+      kicad_viper_dip_review_verified: true
       lcsc_search: VIPER22ADIP-E
       manufacturer: STMicroelectronics
       manufacturers:
@@ -548,7 +573,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/offline_switching_converter/dip_8/stmicroelectronics/README.md
         oomp_id: electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
-        pins: []
+        pins:
+        - name: SOURCE
+          number: '1'
+          type: signal
+        - name: SOURCE
+          number: '2'
+          type: signal
+        - name: FB
+          number: '3'
+          type: signal
+        - name: VDD
+          number: '4'
+          type: power
+        - name: DRAIN
+          number: '5'
+          type: signal
+        - name: DRAIN
+          number: '6'
+          type: signal
+        - name: DRAIN
+          number: '7'
+          type: signal
+        - name: DRAIN
+          number: '8'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
@@ -557,11 +606,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: dip 8
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 9.27 × 6.35 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
         summary: IC VIPER22ADIP-E DIP 8 is an OOMP electronic ic definition. It uses
-          the dip 8 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the dip 8 package or form factor. Its nominal drawing size is 9.27 × 6.35
+          mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -577,6 +628,39 @@ oomlout_ai_roboclick_4:
           value: stmicroelectronics
         - level: 15
           value: viper22adipe
+      pins:
+        pin_1:
+          name: SOURCE
+          number: '1'
+          type: signal
+        pin_2:
+          name: SOURCE
+          number: '2'
+          type: signal
+        pin_3:
+          name: FB
+          number: '3'
+          type: signal
+        pin_4:
+          name: VDD
+          number: '4'
+          type: power
+        pin_5:
+          name: DRAIN
+          number: '5'
+          type: signal
+        pin_6:
+          name: DRAIN
+          number: '6'
+          type: signal
+        pin_7:
+          name: DRAIN
+          number: '7'
+          type: signal
+        pin_8:
+          name: DRAIN
+          number: '8'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/STMicroelectronics-VIPER22ADIPE/C5318
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
       regenerate_pngs: false
@@ -892,7 +976,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/offline_switching_converter/dip_8/stmicroelectronics/README.md
   oomp_id: electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
-  pins: []
+  pins:
+  - name: SOURCE
+    number: '1'
+    type: signal
+  - name: SOURCE
+    number: '2'
+    type: signal
+  - name: FB
+    number: '3'
+    type: signal
+  - name: VDD
+    number: '4'
+    type: power
+  - name: DRAIN
+    number: '5'
+    type: signal
+  - name: DRAIN
+    number: '6'
+    type: signal
+  - name: DRAIN
+    number: '7'
+    type: signal
+  - name: DRAIN
+    number: '8'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
@@ -901,10 +1009,13 @@ part_page:
   - title: Package / style
     value: dip 8
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 9.27 × 6.35 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
   summary: IC VIPER22ADIP-E DIP 8 is an OOMP electronic ic definition. It uses the
-    dip 8 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    dip 8 package or form factor. Its nominal drawing size is 9.27 × 6.35 mm. The
+    definition includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -920,6 +1031,39 @@ part_page:
     value: stmicroelectronics
   - level: 15
     value: viper22adipe
+pins:
+  pin_1:
+    name: SOURCE
+    number: '1'
+    type: signal
+  pin_2:
+    name: SOURCE
+    number: '2'
+    type: signal
+  pin_3:
+    name: FB
+    number: '3'
+    type: signal
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power
+  pin_5:
+    name: DRAIN
+    number: '5'
+    type: signal
+  pin_6:
+    name: DRAIN
+    number: '6'
+    type: signal
+  pin_7:
+    name: DRAIN
+    number: '7'
+    type: signal
+  pin_8:
+    name: DRAIN
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/STMicroelectronics-VIPER22ADIPE/C5318
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe
 regenerate_pngs: false

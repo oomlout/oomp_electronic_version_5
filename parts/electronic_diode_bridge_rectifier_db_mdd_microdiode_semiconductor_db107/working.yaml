@@ -97,9 +97,10 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:D_Bridge_+-AA
 lcsc_search: DB107
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_bridge_rectifier_db_mdd_microdiode_semiconductor_db107
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_bridge_rectifier_db_mdd_microdiode_semiconductor_db107
@@ -136,7 +137,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -306,9 +307,10 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:D_Bridge_+-AA
       lcsc_search: DB107
       manufacturer: MDD(Microdiode Semiconductor)
       manufacturers:
@@ -331,7 +333,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

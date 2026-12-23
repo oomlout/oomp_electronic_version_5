@@ -1,0 +1,13 @@
+# BOOMELE PH connector review
+
+The PH-2A, PH-3A, PH-4A, PH-5A and PH-6AW rows are blocked pending the numbered orientation and fit evidence described below. The per-part blockers are recorded in the review queue.
+
+The PH-2A local drawing shows 6.00 +/- 0.20 mm body length, 4.8 mm width, 2.00 +/- 0.05 mm pitch, nominal 0.5 mm square tails and 0.8 +0.10/-0 mm PCB holes. The installed JST candidate's nominal 0.75 mm drills are smaller than that hole recommendation. Its title block names another supplier; establish applicability to the exact purchased BOOMELE listing rather than treating the shared part name as proof.
+
+The shared document at `parts_source/electronic_connector_jst_ph_2_mm_pitch_through_hole_3_pin_boomele_boom_precision_elec_ph_3a/datasheet.pdf` is a PH series drawing, not a PH-3A-only drawing. Its table explicitly includes PH-5A and PH-6AW, so the common-document references for those two parts are intentional. It shows 2.00 mm nominal pitch, 12 mm and 14 mm respective body lengths, 5 mm body width, and 6 mm body height for its vertical and right-angle illustrations. It does not identify pin 1, specify a complete toleranced board-hole pattern, or clearly establish all mounting and tail tolerances. Do not infer numbering or mechanical fit from the series name alone.
+
+The PH-4A local drawing (`parts_source/electronic_connector_jst_ph_2_mm_pitch_through_hole_4_pin_boomele_boom_precision_elec_ph_4a/datasheet.pdf`) lists PH-4A in its table and depicts a vertical wafer with 2.00 +/- 0.10 mm pitch, 0.50 +/- 0.02 mm square tails, 10.00 +/- 0.20 mm body length, 4.70 +/- 0.10 mm body width and an example 0.70 +/- 0.10 mm PCB hole. It does not explicitly identify pin 1. Its figures must be reconciled with the other series drawing before extrapolation to another purchased part.
+
+Installed official `Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical` through `JST_PH_B5B-PH-K_1x05_P2.00mm_Vertical` have 2 mm nominal pad pitch and 0.75 mm nominal drills. These are candidates for genuine JST parts; neither the shared name nor nominal pitch establishes BOOMELE compatibility. Verify the manufacturer's contact orientation, maximum tails and pitch, finished-hole tolerance, full housing envelope, silk, courtyard and mating clearance before selection. The six-position horizontal connector needs its own correct orientation and footprint review.
+
+On this review, requests for the individual C2322 and C5662 document URLs recorded in the queue returned HTTP 403; the existing shared PH series document remains available locally. An exact order-specific manufacturer or distributor drawing that establishes orientation and tolerances would resolve the remaining evidence gaps. No new CAD master was selected.

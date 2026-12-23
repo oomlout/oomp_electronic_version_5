@@ -1,6 +1,80 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    current = "electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_texas_instruments_sn74alvc16244adggrg4"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["dimensions_mm"] = {"length": 12.5, "width": 6.1}
+        part["dimension_reference"] = {
+            "document": "TI SN74ALVC16244A DGG0048A drawing 4214859/B, PDF p. 13",
+            "url": "https://www.ti.com/lit/ds/symlink/sn74alvc16244a.pdf",
+            "notes": "TSSOP-48 per C7127. Both listed DGG alternatives have 12.4 to 12.6 x 6.0 to 6.2 mm bodies. Exact SN plus G4 order code unconfirmed.",
+        }
+
+    for current, (url, reference, notes) in {
+        "electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp3232eben_l_tr": (
+            "https://www.maxlinear.com/ds/sp3222eb_sp3232eb.pdf",
+            "MaxLinear SP3222EB/SP3232EB Rev 1.0.9, Figure 23",
+            "NSOIC16 body 9.90 x 3.90 mm basic, 6.00 mm span and 1.75 mm maximum height."),
+        "electronic_ic_logic_16_bit_bus_buffer_tri_state_ssop_48_300mil_texas_instruments_sn74abt162244dlrg4": (
+            "https://www.ti.com/lit/ds/symlink/sn74abt162244.pdf",
+            "TI SCBS238E PDF p. 18, 4040048-3/F",
+            "SSOP DL body 15.75 to 16.00 x 7.39 to 7.59 mm. Maximum height 2.79 mm."),
+        "electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr": (
+            "https://www.ti.com/lit/ds/symlink/sn74lvth16245a.pdf",
+            "TI SCBS143R PDF p. 14, 4040048-3/F",
+            "SSOP DL body 15.75 to 16.00 x 7.39 to 7.59 mm. Maximum height 2.79 mm."),
+    }.items():
+        if current in extras_dict:
+            part = extras_dict[current]
+            part["datasheet_url"] = url
+            part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
+            part["dimension_reference"] = {"document": reference, "notes": notes}
+
+    current = "electronic_ic_memory_microwire_eeprom_16_kbit_soic_8_microchip_at93c86a_10su_2_7t"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/20006261A.pdf"
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
+        part["dimension_reference"] = {
+            "document": "Microchip DS20006261A pp. 18-20, SN SOIC",
+            "notes": "4.90 x 3.90 mm basic body, 1.75 mm maximum height, 0.15 mm protrusions per side.",
+        }
+
+    current = "electronic_ic_logic_single_schmitt_trigger_inverter_sot_353_5_toshiba_tc7s14fu_lf"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://toshiba.semicon-storage.com/info/TC7S14F_datasheet_en_20140301.pdf?did=20193&prodName=TC7S14F"
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": part["datasheet_url"],
+            "Description": "Toshiba TC7S14FU single Schmitt-trigger inverter, SOT-353",
+        }
+
+    current = "electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://www.ti.com/lit/ds/symlink/tl431.pdf"
+        # The TI package drawing supplies limits, not a nominal body size.
+        part["dimensions_mm"] = {"length": 5.21, "width": 4.19, "height": 5.34}
+        part["dimension_reference"] = {"document": "TI TL431 SLVS543S LP0003A, p72",
+            "notes": "Maximum TO-92 body dimensions, not nominal; bulk has straight leads."}
+        part["pins"] = {"pin_1": {"number": "1", "name": "K", "type": "passive"},
+                        "pin_2": {"number": "2", "name": "A", "type": "passive"},
+                        "pin_3": {"number": "3", "name": "REF", "type": "passive"}}
+
+    current = 'electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n'
+    if current in extras_dict:
+        part = extras_dict[current]
+        # JLC C5358 identifies TQFP-144 with a nominal 20 x 20 mm body.
+        # The 10 x 5 mm fallback was not an order-specific dimension.
+        part['dimensions_mm'] = {'length': 20.0, 'width': 20.0}
+        part.pop('ic_dimensions_mm', None)
+        part.pop('package_drawing', None)
+        part['dimension_reference'] = {
+            'document': 'JLCPCB C5358 listing, Intel/Altera EPM1270T144C5N',
+            'notes': 'Nominal 20 x 20 mm TQFP-144 body only; obtain order-specific mechanical and land drawings.',
+        }
+
     # Nexperia 74HC/HCT4066 Rev. 11 figs. 6 and 21: optional exposed
     # land floats or connects to VCC; it is not an internally connected pin.
     current = "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq"
@@ -535,7 +609,7 @@ def main(**kwargs):
             "id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1",
             "mpn": "AP2127K-3.3TRG1",
             "lcsc": "C156285",
-            "pins": [["1", "vin"], ["2", "gnd"], ["3", "enable"], ["4", "adjust"], ["5", "vout"]],
+            "pins": [["1", "vin"], ["2", "gnd"], ["3", "enable"], ["4", "nc"], ["5", "vout"]],
         },
         {
             "id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n",
@@ -589,6 +663,11 @@ def main(**kwargs):
                 "file_destination": "datasheet.pdf",
             }
         ]
+
+    ap2127 = extras_dict.get("electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1")
+    if ap2127 is not None:
+        ap2127["pins"]["pin_4"]["type"] = "no_connect"
+        ap2127["datasheet_url"] = "https://www.diodes.com/assets/Datasheets/AP2127.pdf"
 
     current = "electronic_ic_amplifier_operational_single_rail_to_rail_input_output_sot_23_5_gainsil_lmv321_tr"
     if current in extras_dict:

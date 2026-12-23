@@ -1,6 +1,6 @@
 # IC SN74ALVC16244ADGGRG4 TSSOP 48
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_buffer_tri_state/tssop_48/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`46P4C`** or the three words **hero earth bubble**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`46P4C`** or the three words **hero earth bub
 | OOMP ID | `electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_texas_instruments_sn74alvc16244adggrg4` |
 | Type | IC |
 | Package / style | tssop 48 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 12.5 &#x00D7; 6.1 mm |
 
 
 
@@ -38,8 +38,8 @@ Find this part by its short code **`46P4C`** or the three words **hero earth bub
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 12.5 mm |
+| Width | 6.1 mm |
 
 
 
@@ -122,8 +122,6 @@ Find this part by its short code **`46P4C`** or the three words **hero earth bub
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_texas_instruments_sn74alvc16244adggrg4)
 
 
-
-[Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_buffer_tri_state/tssop_48/texas_instruments/README.md)
 
 
 ---

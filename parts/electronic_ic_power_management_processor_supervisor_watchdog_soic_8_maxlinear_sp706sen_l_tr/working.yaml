@@ -106,9 +106,11 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Power_Supervisor:DIO705
+kicad_symbol_variant: exar_sp706_partial
 lcsc_search: SP706SEN-L/TR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
@@ -330,9 +332,11 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: Power_Supervisor:DIO705
+      kicad_symbol_variant: exar_sp706_partial
       lcsc_search: SP706SEN-L/TR
       manufacturer: MaxLinear
       manufacturers:
@@ -557,7 +561,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/processor_supervisor_watchdog/soic_8/maxlinear/README.md
         oomp_id: electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
-        pins: []
+        pins:
+        - name: MR_N
+          number: '1'
+          type: signal
+        - name: VCC
+          number: '2'
+          type: power
+        - name: GND
+          number: '3'
+          type: gnd
+        - name: PFI
+          number: '4'
+          type: signal
+        - name: PFO_N
+          number: '5'
+          type: signal
+        - name: WDI
+          number: '6'
+          type: signal
+        - name: RESET_N
+          number: '7'
+          type: signal
+        - name: WDO_N
+          number: '8'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
@@ -567,10 +595,12 @@ oomlout_ai_roboclick_4:
           value: soic 8
         - title: Nominal size
           value: 4.9 × 3.9 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
         summary: IC SP706SEN-L/TR SOIC 8 is an OOMP electronic ic definition. It uses
           the soic 8 package or form factor. Its nominal drawing size is 4.9 × 3.9
-          mm.
+          mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -586,6 +616,39 @@ oomlout_ai_roboclick_4:
           value: maxlinear
         - level: 15
           value: sp706sen_l_tr
+      pins:
+        pin_1:
+          name: MR_N
+          number: '1'
+          type: signal
+        pin_2:
+          name: VCC
+          number: '2'
+          type: power
+        pin_3:
+          name: GND
+          number: '3'
+          type: gnd
+        pin_4:
+          name: PFI
+          number: '4'
+          type: signal
+        pin_5:
+          name: PFO_N
+          number: '5'
+          type: signal
+        pin_6:
+          name: WDI
+          number: '6'
+          type: signal
+        pin_7:
+          name: RESET_N
+          number: '7'
+          type: signal
+        pin_8:
+          name: WDO_N
+          number: '8'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/MaxLinear-SP706SEN_LTR/C6860
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
       regenerate_pngs: false
@@ -901,7 +964,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/processor_supervisor_watchdog/soic_8/maxlinear/README.md
   oomp_id: electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
-  pins: []
+  pins:
+  - name: MR_N
+    number: '1'
+    type: signal
+  - name: VCC
+    number: '2'
+    type: power
+  - name: GND
+    number: '3'
+    type: gnd
+  - name: PFI
+    number: '4'
+    type: signal
+  - name: PFO_N
+    number: '5'
+    type: signal
+  - name: WDI
+    number: '6'
+    type: signal
+  - name: RESET_N
+    number: '7'
+    type: signal
+  - name: WDO_N
+    number: '8'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
@@ -911,9 +998,12 @@ part_page:
     value: soic 8
   - title: Nominal size
     value: 4.9 × 3.9 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
   summary: IC SP706SEN-L/TR SOIC 8 is an OOMP electronic ic definition. It uses the
-    soic 8 package or form factor. Its nominal drawing size is 4.9 × 3.9 mm.
+    soic 8 package or form factor. Its nominal drawing size is 4.9 × 3.9 mm. The definition
+    includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -929,6 +1019,39 @@ part_page:
     value: maxlinear
   - level: 15
     value: sp706sen_l_tr
+pins:
+  pin_1:
+    name: MR_N
+    number: '1'
+    type: signal
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power
+  pin_3:
+    name: GND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: PFI
+    number: '4'
+    type: signal
+  pin_5:
+    name: PFO_N
+    number: '5'
+    type: signal
+  pin_6:
+    name: WDI
+    number: '6'
+    type: signal
+  pin_7:
+    name: RESET_N
+    number: '7'
+    type: signal
+  pin_8:
+    name: WDO_N
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MaxLinear-SP706SEN_LTR/C6860
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_processor_supervisor_watchdog_soic_8_maxlinear_sp706sen_l_tr
 regenerate_pngs: false

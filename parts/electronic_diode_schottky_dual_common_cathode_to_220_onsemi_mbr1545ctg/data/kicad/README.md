@@ -1,12 +1,14 @@
 # KiCad assets: electronic_diode_schottky_dual_common_cathode_to_220_onsemi_mbr1545ctg
 
-
+- [Symbol](electronic_diode_schottky_dual_common_cathode_to_220_onsemi_mbr1545ctg.kicad_sym) — `Device:D_Schottky_Dual_CommonCathode_AKA`
+- [Machine Solder](machine_solder/electronic_diode_schottky_dual_common_cathode_to_220_onsemi_mbr1545ctg.kicad_mod) — `Package_TO_SOT_THT:TO-220-3_Vertical`
+- [Hand Solder](hand_solder/electronic_diode_schottky_dual_common_cathode_to_220_onsemi_mbr1545ctg.kicad_mod) — `Package_TO_SOT_THT:TO-220-3_Vertical`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
+
+Owner-selected stock KiCad TO-220-3 vertical, 1.10 mm drill. Maximum lead diagonals reach 1.124 mm. Verify actual leads and finished holes before fabrication. MBR1545CTG Dual common cathode, 1 and 3 anodes, 2 and tab cathode.
 
 Silkscreen code: `6TMGMW`. Source provenance: [manifest](manifest.yaml).
 

@@ -103,9 +103,10 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Interface_UART:MAX232
 lcsc_search: SP232EEN-L/TR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
@@ -323,9 +324,10 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Interface_UART:MAX232
       lcsc_search: SP232EEN-L/TR
       manufacturer: MaxLinear
       manufacturers:
@@ -550,7 +552,55 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/interface/rs_232_transceiver/soic_16/maxlinear/README.md
         oomp_id: electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
-        pins: []
+        pins:
+        - name: C1_PLUS
+          number: '1'
+          type: signal
+        - name: V_PLUS
+          number: '2'
+          type: signal
+        - name: C1_MINUS
+          number: '3'
+          type: signal
+        - name: C2_PLUS
+          number: '4'
+          type: signal
+        - name: C2_MINUS
+          number: '5'
+          type: signal
+        - name: V_MINUS
+          number: '6'
+          type: signal
+        - name: T2OUT
+          number: '7'
+          type: signal
+        - name: R2IN
+          number: '8'
+          type: signal
+        - name: R2OUT
+          number: '9'
+          type: signal
+        - name: T2IN
+          number: '10'
+          type: signal
+        - name: T1IN
+          number: '11'
+          type: signal
+        - name: R1OUT
+          number: '12'
+          type: signal
+        - name: R1IN
+          number: '13'
+          type: signal
+        - name: T1OUT
+          number: '14'
+          type: signal
+        - name: GND
+          number: '15'
+          type: gnd
+        - name: VCC
+          number: '16'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
@@ -560,10 +610,12 @@ oomlout_ai_roboclick_4:
           value: soic 16
         - title: Nominal size
           value: 9.9 × 3.9 mm
+        - title: Documented pins
+          value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
         summary: IC SP232EEN-L/TR SOIC 16 is an OOMP electronic ic definition. It
           uses the soic 16 package or form factor. Its nominal drawing size is 9.9
-          × 3.9 mm.
+          × 3.9 mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -579,6 +631,71 @@ oomlout_ai_roboclick_4:
           value: maxlinear
         - level: 15
           value: sp232een_l_tr
+      pins:
+        pin_1:
+          name: C1_PLUS
+          number: '1'
+          type: signal
+        pin_10:
+          name: T2IN
+          number: '10'
+          type: signal
+        pin_11:
+          name: T1IN
+          number: '11'
+          type: signal
+        pin_12:
+          name: R1OUT
+          number: '12'
+          type: signal
+        pin_13:
+          name: R1IN
+          number: '13'
+          type: signal
+        pin_14:
+          name: T1OUT
+          number: '14'
+          type: signal
+        pin_15:
+          name: GND
+          number: '15'
+          type: gnd
+        pin_16:
+          name: VCC
+          number: '16'
+          type: power
+        pin_2:
+          name: V_PLUS
+          number: '2'
+          type: signal
+        pin_3:
+          name: C1_MINUS
+          number: '3'
+          type: signal
+        pin_4:
+          name: C2_PLUS
+          number: '4'
+          type: signal
+        pin_5:
+          name: C2_MINUS
+          number: '5'
+          type: signal
+        pin_6:
+          name: V_MINUS
+          number: '6'
+          type: signal
+        pin_7:
+          name: T2OUT
+          number: '7'
+          type: signal
+        pin_8:
+          name: R2IN
+          number: '8'
+          type: signal
+        pin_9:
+          name: R2OUT
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/MaxLinear-SP232EEN_LTR/C7078
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
       regenerate_pngs: false
@@ -894,7 +1011,55 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/interface/rs_232_transceiver/soic_16/maxlinear/README.md
   oomp_id: electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
-  pins: []
+  pins:
+  - name: C1_PLUS
+    number: '1'
+    type: signal
+  - name: V_PLUS
+    number: '2'
+    type: signal
+  - name: C1_MINUS
+    number: '3'
+    type: signal
+  - name: C2_PLUS
+    number: '4'
+    type: signal
+  - name: C2_MINUS
+    number: '5'
+    type: signal
+  - name: V_MINUS
+    number: '6'
+    type: signal
+  - name: T2OUT
+    number: '7'
+    type: signal
+  - name: R2IN
+    number: '8'
+    type: signal
+  - name: R2OUT
+    number: '9'
+    type: signal
+  - name: T2IN
+    number: '10'
+    type: signal
+  - name: T1IN
+    number: '11'
+    type: signal
+  - name: R1OUT
+    number: '12'
+    type: signal
+  - name: R1IN
+    number: '13'
+    type: signal
+  - name: T1OUT
+    number: '14'
+    type: signal
+  - name: GND
+    number: '15'
+    type: gnd
+  - name: VCC
+    number: '16'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
@@ -904,9 +1069,12 @@ part_page:
     value: soic 16
   - title: Nominal size
     value: 9.9 × 3.9 mm
+  - title: Documented pins
+    value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
   summary: IC SP232EEN-L/TR SOIC 16 is an OOMP electronic ic definition. It uses the
-    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm.
+    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm. The
+    definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -922,6 +1090,71 @@ part_page:
     value: maxlinear
   - level: 15
     value: sp232een_l_tr
+pins:
+  pin_1:
+    name: C1_PLUS
+    number: '1'
+    type: signal
+  pin_10:
+    name: T2IN
+    number: '10'
+    type: signal
+  pin_11:
+    name: T1IN
+    number: '11'
+    type: signal
+  pin_12:
+    name: R1OUT
+    number: '12'
+    type: signal
+  pin_13:
+    name: R1IN
+    number: '13'
+    type: signal
+  pin_14:
+    name: T1OUT
+    number: '14'
+    type: signal
+  pin_15:
+    name: GND
+    number: '15'
+    type: gnd
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power
+  pin_2:
+    name: V_PLUS
+    number: '2'
+    type: signal
+  pin_3:
+    name: C1_MINUS
+    number: '3'
+    type: signal
+  pin_4:
+    name: C2_PLUS
+    number: '4'
+    type: signal
+  pin_5:
+    name: C2_MINUS
+    number: '5'
+    type: signal
+  pin_6:
+    name: V_MINUS
+    number: '6'
+    type: signal
+  pin_7:
+    name: T2OUT
+    number: '7'
+    type: signal
+  pin_8:
+    name: R2IN
+    number: '8'
+    type: signal
+  pin_9:
+    name: R2OUT
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MaxLinear-SP232EEN_LTR/C7078
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr
 regenerate_pngs: false

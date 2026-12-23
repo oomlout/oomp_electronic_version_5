@@ -1,27 +1,42 @@
 category: connector
 category_name: Connector
 connector_dimensions_mm:
+  height: 8.6
+  pcb_hole_diameter: 1.4
   pitch: 3.5
   positions: 18
   rows: 1
   termination: through_hole
   wire_protector: false
 dimension_reference:
-  document: 4UCON series 1443/1406 drawings and the built 3-pin exemplar (LCSC C695629
-    style)
-  notes: 'Top view follows the built 3-pin exemplar style: body length positions x
-    pitch with chamfered screw circles at every position and the pin row on the board
-    side. Nominal drawing dimensions.'
-  pages: []
+  datasheet_url: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19712&seriesno_a=14
+  document: 4UCON drawing 19712
+  notes: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4 mm finished
+    holes. Pin 1 left viewed from wire entry, entry towards +Y. Check mating and tool
+    clearance.
+  pages:
+  - 1
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 8.6
+  length: 63.4
+  width: 7.4
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712/datasheet.pdf
 kicad:
   allow_project_fallback: false
-  hand_solder: ''
-  machine_solder: ''
+  hand_solder: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
+  machine_solder: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
   symbol: Connector:Screw_Terminal_01x18
+kicad_assembly_note: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4
+  mm finished holes. Pin 1 left viewed from wire entry, entry towards +Y. Check mating
+  and tool clearance.
+kicad_land_pattern: 4ucon_1443
+kicad_symbol_metadata:
+  Datasheet: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19712&seriesno_a=14
+  Description: 4UCON 19712, 18 poles. 4UCON order drawing, recommended PCB layout.
+    3.5 mm pitch, 1.4 mm finished holes.
 lcsc_search: '19712'
 manufacturer: 4UCON Technology
 manufacturers:
@@ -32,178 +47,120 @@ name_readable: Connector Terminal Block 19712
 name_short: Connector Terminal Block 19712
 package_drawing:
   body:
-  - 62.9
+  - 63.4
   - 7.4
-  circles:
-  - - -29.75
-    - 0.0
-    - 1.0
-  - - -26.25
-    - 0.0
-    - 1.0
-  - - -22.75
-    - 0.0
-    - 1.0
-  - - -19.25
-    - 0.0
-    - 1.0
-  - - -15.75
-    - 0.0
-    - 1.0
-  - - -12.25
-    - 0.0
-    - 1.0
-  - - -8.75
-    - 0.0
-    - 1.0
-  - - -5.25
-    - 0.0
-    - 1.0
-  - - -1.75
-    - 0.0
-    - 1.0
-  - - 1.75
-    - 0.0
-    - 1.0
-  - - 5.25
-    - 0.0
-    - 1.0
-  - - 8.75
-    - 0.0
-    - 1.0
-  - - 12.25
-    - 0.0
-    - 1.0
-  - - 15.75
-    - 0.0
-    - 1.0
-  - - 19.25
-    - 0.0
-    - 1.0
-  - - 22.75
-    - 0.0
-    - 1.0
-  - - 26.25
-    - 0.0
-    - 1.0
-  - - 29.75
-    - 0.0
-    - 1.0
   overall:
-  - 63.5
-  - 8.0
-  pin_one:
-  - -29.75
-  - -3.55
+  - 63.4
+  - 7.4
   pins:
   - - '1'
-    - bottom
-    - -29.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -29.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '2'
-    - bottom
-    - -26.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -26.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '3'
-    - bottom
-    - -22.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -22.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '4'
-    - bottom
-    - -19.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -19.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '5'
-    - bottom
-    - -15.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -15.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '6'
-    - bottom
-    - -12.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -12.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '7'
-    - bottom
-    - -8.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -8.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '8'
-    - bottom
-    - -5.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -5.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '9'
-    - bottom
-    - -1.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -1.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '10'
-    - bottom
-    - 1.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 1.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '11'
-    - bottom
-    - 5.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 5.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '12'
-    - bottom
-    - 8.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 8.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '13'
-    - bottom
-    - 12.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 12.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '14'
-    - bottom
-    - 15.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 15.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '15'
-    - bottom
-    - 19.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 19.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '16'
-    - bottom
-    - 22.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 22.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '17'
-    - bottom
-    - 26.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 26.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '18'
-    - bottom
-    - 29.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 29.95
+    - 0.2
+    - 1.4
+    - 1.4
 part_id: J1
 part_number_manufacturer: '19712'
 pins:
@@ -281,17 +238,8 @@ pins:
     type: passive
 product_url: http://www.4uconnector.com/online/itemagrid.asp
 research_notes:
-- 3.5 mm screw-terminal style anchored on LCSC C695629 (DORABO DB301V-3.5-2P-GN-S,
-  2-position green); the generic family covers the stock lengths in this style.
-- 'Insulator color variant: green.'
-- 4UCON series 1443 item 19712 = 18P (green insulator; 4uconnector.com listing checked
-  2026-10-01).
-- No official KiCad footprint master exists for this position count (TerminalBlock_4Ucon
-  covers 2-15 at 3.5 mm; TerminalBlock_Phoenix PT-1,5 covers 2-16 at 5.0 mm), so no
-  footprint is claimed; the schematic symbol is retained where available.
-- 'Top view follows the built 3-pin exemplar style: body length positions x pitch
-  with chamfered screw circles at every position and the pin row on the board side.
-  Nominal drawing dimensions.'
+- 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4 mm finished holes.
+  Pin 1 left viewed from wire entry, entry towards +Y. Check mating and tool clearance.
 svg_details:
 - filename_extra: assembly
   make_a4: false

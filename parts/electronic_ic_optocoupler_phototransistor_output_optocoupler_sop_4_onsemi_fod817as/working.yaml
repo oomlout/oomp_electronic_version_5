@@ -38,9 +38,15 @@ bip_39_full_space: reopen cattle transfer shrimp decrease body volcano nation ma
 bip_39_full_underscore: reopen_cattle_transfer_shrimp_decrease_body_volcano_nation_maple_federal_profit_chuckle
 category: ic
 category_name: IC
+dimension_reference:
+  document: Fairchild FOD817 datasheet surface-mount drawing
+  notes: Nominal body and lead-span midpoints; height is maximum.
+  pages:
+  - 5
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 4.0
+  length: 6.5
+  width: 4.6
 directory: parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
 distributors:
 - key: lcsc
@@ -51,6 +57,17 @@ distributors:
   part_number: C6658
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/onsemi-FOD817AS/C6658
+ic_dimensions_mm:
+  body_length: 6.5
+  body_length_max: 7.0
+  body_length_min: 6.0
+  body_width: 4.6
+  body_width_max: 5.1
+  body_width_min: 4.1
+  overall_width: 10.16
+  overall_width_max: 10.46
+  overall_width_min: 9.86
+  pin_pitch: 2.54
 id: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
 id_no_class: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
 id_no_size: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
@@ -93,9 +110,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_DIP:SMDIP-4_W9.53mm_Clearance8mm
+  symbol: Isolator:PC817
+kicad_land_pattern: fairchild_fod817_smd
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.onsemi.com/download/data-sheet/pdf/fod814-d.pdf
+  Description: onsemi FOD817AS surface-mount phototransistor optocoupler
 lcsc_search: FOD817AS
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
@@ -251,9 +274,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: Fairchild FOD817 datasheet surface-mount drawing
+        notes: Nominal body and lead-span midpoints; height is maximum.
+        pages:
+        - 5
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 4.0
+        length: 6.5
+        width: 4.6
       directory: parts\electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
       distributors:
       - key: lcsc
@@ -264,6 +293,17 @@ oomlout_ai_roboclick_4:
         part_number: C6658
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/onsemi-FOD817AS/C6658
+      ic_dimensions_mm:
+        body_length: 6.5
+        body_length_max: 7.0
+        body_length_min: 6.0
+        body_width: 4.6
+        body_width_max: 5.1
+        body_width_min: 4.1
+        overall_width: 10.16
+        overall_width_max: 10.46
+        overall_width_min: 9.86
+        pin_pitch: 2.54
       jlcpcb_selection:
         compatibility_notes: Exact or generic row appended to its family populate
           file under that family lock; new tokens disclosed per row (housing_contact
@@ -302,9 +342,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_DIP:SMDIP-4_W9.53mm_Clearance8mm
+        symbol: Isolator:PC817
+      kicad_land_pattern: fairchild_fod817_smd
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.onsemi.com/download/data-sheet/pdf/fod814-d.pdf
+        Description: onsemi FOD817AS surface-mount phototransistor optocoupler
       lcsc_search: FOD817AS
       manufacturer: onsemi
       manufacturers:
@@ -529,7 +575,19 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/onsemi/README.md
         oomp_id: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
-        pins: []
+        pins:
+        - name: ANODE
+          number: '1'
+          type: signal
+        - name: CATHODE
+          number: '2'
+          type: signal
+        - name: EMITTER
+          number: '3'
+          type: signal
+        - name: COLLECTOR
+          number: '4'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
@@ -538,10 +596,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sop 4
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 6.5 × 4.6 mm
+        - title: Documented pins
+          value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
         summary: IC FOD817AS SOP 4 is an OOMP electronic ic definition. It uses the
-          sop 4 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+          sop 4 package or form factor. Its nominal drawing size is 6.5 × 4.6 mm.
+          The definition includes 4 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -557,6 +618,23 @@ oomlout_ai_roboclick_4:
           value: onsemi
         - level: 15
           value: fod817as
+      pins:
+        pin_1:
+          name: ANODE
+          number: '1'
+          type: signal
+        pin_2:
+          name: CATHODE
+          number: '2'
+          type: signal
+        pin_3:
+          name: EMITTER
+          number: '3'
+          type: signal
+        pin_4:
+          name: COLLECTOR
+          number: '4'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/onsemi-FOD817AS/C6658
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
       regenerate_pngs: false
@@ -872,7 +950,19 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/onsemi/README.md
   oomp_id: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
-  pins: []
+  pins:
+  - name: ANODE
+    number: '1'
+    type: signal
+  - name: CATHODE
+    number: '2'
+    type: signal
+  - name: EMITTER
+    number: '3'
+    type: signal
+  - name: COLLECTOR
+    number: '4'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
@@ -881,10 +971,13 @@ part_page:
   - title: Package / style
     value: sop 4
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 6.5 × 4.6 mm
+  - title: Documented pins
+    value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
   summary: IC FOD817AS SOP 4 is an OOMP electronic ic definition. It uses the sop
-    4 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    4 package or form factor. Its nominal drawing size is 6.5 × 4.6 mm. The definition
+    includes 4 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -900,6 +993,23 @@ part_page:
     value: onsemi
   - level: 15
     value: fod817as
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: EMITTER
+    number: '3'
+    type: signal
+  pin_4:
+    name: COLLECTOR
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/onsemi-FOD817AS/C6658
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
 regenerate_pngs: false

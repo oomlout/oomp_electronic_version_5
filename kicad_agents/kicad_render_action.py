@@ -672,7 +672,7 @@ def build(details):
         retire_obsolete(kicad_directory, old, [])
         print(f'No verified KiCad assets to render for {part_id}; {manifest["status"]}')
         return
-    if manifest.get('status') not in ('complete', 'needs_review'):
+    if manifest.get('status') not in ('complete', 'needs_review', 'partial_approved'):
         raise ValueError('Unexpected KiCad manifest status')
     if manifest['status'] == 'complete' and not {'symbol', 'machine_solder'} <= set(assets):
         raise ValueError('Complete KiCad manifest is missing a required asset')

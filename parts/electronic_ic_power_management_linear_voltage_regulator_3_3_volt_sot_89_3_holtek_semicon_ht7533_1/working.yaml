@@ -83,9 +83,10 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Regulator_Linear:HT75xx-1-SOT89
 lcsc_search: HT7533-1
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
@@ -283,9 +284,10 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-25'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Regulator_Linear:HT75xx-1-SOT89
       lcsc_search: HT7533-1
       manufacturer: Holtek Semicon
       manufacturers:
@@ -510,7 +512,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_89_3/holtek_semicon/README.md
         oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
-        pins: []
+        pins:
+        - name: GND
+          number: '1'
+          type: gnd
+        - name: VIN
+          number: '2'
+          type: power
+        - name: VOUT
+          number: '3'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
@@ -520,10 +531,12 @@ oomlout_ai_roboclick_4:
           value: sot 89 3
         - title: Nominal size
           value: 4.5 × 2.5 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
         summary: IC HT7533-1 SOT 89 3 is an OOMP electronic ic definition. It uses
           the sot 89 3 package or form factor. Its nominal drawing size is 4.5 × 2.5
-          mm.
+          mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -539,6 +552,19 @@ oomlout_ai_roboclick_4:
           value: holtek_semicon
         - level: 15
           value: ht7533_1
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: gnd
+        pin_2:
+          name: VIN
+          number: '2'
+          type: power
+        pin_3:
+          name: VOUT
+          number: '3'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/HoltekSemicon-HT75331/C14289
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
       regenerate_pngs: false
@@ -854,7 +880,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_89_3/holtek_semicon/README.md
   oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
-  pins: []
+  pins:
+  - name: GND
+    number: '1'
+    type: gnd
+  - name: VIN
+    number: '2'
+    type: power
+  - name: VOUT
+    number: '3'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
@@ -864,9 +899,12 @@ part_page:
     value: sot 89 3
   - title: Nominal size
     value: 4.5 × 2.5 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
   summary: IC HT7533-1 SOT 89 3 is an OOMP electronic ic definition. It uses the sot
-    89 3 package or form factor. Its nominal drawing size is 4.5 × 2.5 mm.
+    89 3 package or form factor. Its nominal drawing size is 4.5 × 2.5 mm. The definition
+    includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -882,6 +920,19 @@ part_page:
     value: holtek_semicon
   - level: 15
     value: ht7533_1
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_2:
+    name: VIN
+    number: '2'
+    type: power
+  pin_3:
+    name: VOUT
+    number: '3'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/HoltekSemicon-HT75331/C14289
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_holtek_semicon_ht7533_1
 regenerate_pngs: false

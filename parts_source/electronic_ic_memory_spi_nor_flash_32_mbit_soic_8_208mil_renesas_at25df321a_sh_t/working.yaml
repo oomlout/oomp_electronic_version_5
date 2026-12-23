@@ -1,8 +1,11 @@
 category: memory
 category_name: Memory
+dimension_reference:
+  document: Atmel AT25DF321A datasheet 3686C, 8S2 drawing p. 56
+  notes: Midpoints of body limits 5.13–5.35 by 5.18–5.40 mm; resin burrs excluded.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 5.24
+  width: 5.29
 distributors:
 - key: lcsc
   part_number: C6490
@@ -44,9 +47,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Memory_Flash:AT25SF081-SSHD-X
+kicad_symbol_metadata:
+  Datasheet: https://www.renesas.com/en/document/dst/at25df321a-datasheet
+  Description: AT25DF321A 32-Mbit dual-I/O SPI flash, 8S2 SOIC-8
+kicad_symbol_variant: atmel_at25df321a_partial
 lcsc_search: AT25DF321A-SH-T
 manufacturer: RENESAS
 manufacturers:
@@ -66,6 +74,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: RENESAS
   part_number: AT25DF321A-SH-T
+pins:
+  pin_1:
+    name: CS
+    number: '1'
+    type: signal
+  pin_2:
+    name: SO/SOI
+    number: '2'
+    type: signal
+  pin_3:
+    name: WP
+    number: '3'
+    type: signal
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_5:
+    name: SI/SIO
+    number: '5'
+    type: signal
+  pin_6:
+    name: SCK
+    number: '6'
+    type: signal
+  pin_7:
+    name: HOLD
+    number: '7'
+    type: signal
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power
 product_url: https://jlcpcb.com/partdetail/RENESAS-AT25DF321A_SHT/C6490
 svg_details:
 - filename_extra: assembly

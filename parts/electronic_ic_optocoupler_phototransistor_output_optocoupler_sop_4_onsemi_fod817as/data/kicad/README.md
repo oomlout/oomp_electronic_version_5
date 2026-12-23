@@ -1,11 +1,10 @@
 # KiCad assets: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as
 
-
+- [Symbol](electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as.kicad_sym) — `Isolator:PC817`
+- [Machine Solder](machine_solder/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_onsemi_fod817as.kicad_mod) — `Package_DIP:SMDIP-4_W9.53mm_Clearance8mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `7477V`. Source provenance: [manifest](manifest.yaml).

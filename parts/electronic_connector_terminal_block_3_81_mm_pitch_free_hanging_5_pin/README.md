@@ -1,6 +1,6 @@
 # Connector Terminal Block WJ15EDGK-3.81-05P-14-00A
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/free_hanging/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`3GE99B`** or the three words **flat just fall**.
 
@@ -8,6 +8,9 @@ Find this part by its short code **`3GE99B`** or the three words **flat just fal
 
 ![Connector Terminal Block WJ15EDGK-3.81-05P-14-00A top view](data/working_svg_top.svg)
 
+
+
+**This part has no PCB footprint.**
 
 
 
@@ -109,8 +112,6 @@ Find this part by its short code **`3GE99B`** or the three words **flat just fal
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
-| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -124,8 +125,6 @@ Find this part by its short code **`3GE99B`** or the three words **flat just fal
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_5_pin)
 
 
-
-[Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/free_hanging/README.md)
 
 
 ---

@@ -1,0 +1,125 @@
+"""Validate and record one reviewed retry outcome. Dry run unless --save is supplied."""
+import argparse
+import csv
+import hashlib
+import io
+import json
+from pathlib import Path
+import tempfile
+
+from kicad_agents import cad_review as review, kicad_sexpr as sx
+
+
+def check_previews(directory):
+    from kicad_agents import kicad_render_action as renderer
+    output = directory / 'data/kicad'
+    stamp = json.loads((output / 'render_inputs.json').read_bytes())
+    inputs = ((output / 'manifest.json').read_bytes() + Path(renderer.__file__).read_bytes() +
+              '\n'.join(sorted(renderer.unavailable_intake_models(directory))).encode())
+    if stamp['source_sha256'] != hashlib.sha256(inputs).hexdigest() or 'contact_sheet.png' not in stamp['outputs']:
+        raise ValueError('Render and inspect the KiCad preview first')
+    for name, expected in stamp['outputs'].items():
+        path = (output / name).resolve()
+        if not path.is_relative_to(output.resolve()) or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+            raise ValueError('Stale KiCad preview')
+
+
+def capture(row, directory, status, evidence):
+    """Use generated files for selections and numbers, never a proposed mapping."""
+    if row['status'] != 'open' or not evidence.strip() or '\n' in evidence or '\r' in evidence:
+        raise ValueError('Expected an open retry row and one line of new review evidence')
+    output = directory / 'data/kicad'
+    manifest = json.loads((output / 'manifest.json').read_bytes())
+    result = {**row, 'status': status, 'result_evidence': evidence.strip() +
+              ' Previous review: ' + row['result_evidence'], 'generated_symbol_pins': '',
+              'machine_pad_numbers': '', **dict.fromkeys(review.KINDS, '')}
+    pins, variants = [], {}
+    for asset in manifest['assets']:
+        kind = asset['kind']
+        path = (output / asset['file']).resolve()
+        if kind not in review.KINDS or not path.is_relative_to(output.resolve()):
+            raise ValueError('Unexpected asset or path')
+        node = sx.parse(path.read_text(encoding='utf8'))
+        result[kind] = asset['source']
+        if kind == 'symbol':
+            sym, = sx.children(node, 'symbol')
+            if sym[1] != row['id']:
+                raise ValueError('Wrong symbol ID')
+            if status == 'complete' and sx.property_value(sym, 'Footprint') != 'OOMP_MachineSolder:' + row['id']:
+                raise ValueError('Wrong machine footprint link')
+            pins = [(sx.value(p, 'number'), sx.value(p, 'name') or p[1])
+                    for unit in sx.children(sym, 'symbol') for p in sx.children(unit, 'pin')]
+            result['generated_symbol_pins'] = ' '.join(f'{n}={label}' for n, label in pins)
+        else:
+            if node[1] != row['id']:
+                raise ValueError('Wrong footprint ID')
+            variants[kind] = [str(p[1]) for p in sx.children(node, 'pad') if p[1]]
+    result['machine_pad_numbers'] = ' '.join(variants.get('machine_solder', []))
+    if status == 'complete':
+        numbers = {n for n, _ in pins}
+        if not numbers or 'machine_solder' not in variants or any(set(v) != numbers for v in variants.values()):
+            raise ValueError('Incomplete or mismatched pin and pad numbers. Check all physical contacts.')
+    if status in ('partial_approved', 'complete'):
+        check_previews(directory)
+    if status == 'blocked' and any(result[k] != row[k] for k in review.KINDS):
+        raise ValueError('Cannot change retained selections when recording a blocker')
+    return result
+
+
+def save(path, snapshot, rows):
+    stream = io.StringIO(newline='')
+    writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+    writer.writeheader()
+    writer.writerows(rows)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as temp:
+        staged = Path(temp.name)
+        temp.write(stream.getvalue().encode('utf-8-sig'))
+    try:
+        if review.read_queue(staged) != rows or path.read_bytes() != snapshot:
+            raise ValueError('Queue changed during review. Reread and retry.')
+        staged.replace(path)
+    finally:
+        staged.unlink(missing_ok=True)
+
+
+def continuation(rows, retry_ids):
+    """Describe the saved queue in retry order, even at a checkpoint boundary."""
+    open_ids = {row['id'] for row in rows if row['status'] == 'open'}
+    remaining = [key for key in retry_ids if key in open_ids]
+    if not remaining:
+        return 'No open retries. Run python -B -X utf8 -m kicad_agents.cad_review --verify and then --retry.'
+    return (f'Open retries {len(remaining)} | Next ID {remaining[0]}\n'
+            'For a continuous retry, continue with python -B -X utf8 -m kicad_agents.cad_review --next 1')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('id')
+    parser.add_argument('status', choices=['complete', 'partial_approved', 'blocked', 'not_applicable'])
+    parser.add_argument('evidence', help='Citation, mapping, fit, tests and remaining issues')
+    parser.add_argument('--save', action='store_true')
+    args = parser.parse_args()
+    snapshot = review.QUEUE.read_bytes()
+    rows = review.read_queue(review.QUEUE)
+    retry_ids = [task['id'] for task in review.retry_rows(rows, review.RETRY)]
+    if args.id not in retry_ids:
+        parser.error('Outside the retry list')
+    idx = next(i for i, r in enumerate(rows) if r['id'] == args.id)
+    directory = review.ROOT / 'parts' / args.id
+    source = review.load_yaml(review.ROOT / 'parts_source' / args.id / 'working.yaml')
+    rows[idx] = capture(rows[idx], directory, args.status, args.evidence)
+    issues = review.verify(rows[idx], directory, source, review.cad.Masters(),
+                           review.cad.project_candidates(directory.parent), review.reviewed_masters())
+    if issues:
+        parser.error(' | '.join(issues))
+    if args.save:
+        save(review.QUEUE, snapshot, rows)
+    print('Saved' if args.save else 'Dry run', args.status, args.id,
+          rows[idx]['generated_symbol_pins'], rows[idx]['machine_pad_numbers'])
+    if args.save:
+        print(continuation(rows, retry_ids))
+
+
+if __name__ == '__main__':
+    main()
+

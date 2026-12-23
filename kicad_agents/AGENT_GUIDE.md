@@ -1,5 +1,7 @@
 # Component workflow
 
+**December CAD retry**. Start with the [retry guide](TERRA_CAD_RETRY.md) and the [live queue](../queue/terra_cad_review.csv). Use stock KiCad footprints for confirmed DIP ICs, including the original drills and courtyards. Preserve the electrical checks. Earlier mechanical overrides for DIP ICs are retired.
+
 ICs use `electronic_ic_<function>_<subtype>_<package>_<manufacturer>_<mpn>`:
 taxonomy levels 3, 4, 5, 14 and 15 respectively. Package is last among regular
 fields; IC levels 6–13 stay empty. The ingestion and integration guides use this
@@ -10,6 +12,11 @@ This repository owns component definitions, diagrams, datasheets and KiCad libra
 is independently maintained. See [Adding components](../ADDING_COMPONENTS.md).
 
 For requests from another repository, read [Request a part](../REQUEST_PART.md).
+
+For the December KiCad review, start with [Terra CAD review](TERRA_CAD_REVIEW.md)
+and run `python -X utf8 -m kicad_agents.cad_review` for live counts and pending IDs.
+For the [five-part CAD trial](TERRA_CAD_FIVE.md), use its temporary rebuild and
+five live checks. Stop there before starting a batch.
 
 For a full build, `python action_make_all.py` populates and enriches parts,
 runs the component actions, then packages the existing KiCad assets once,

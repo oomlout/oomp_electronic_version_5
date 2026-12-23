@@ -1,11 +1,10 @@
 # KiCad assets: electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz
 
-- [Machine Solder](machine_solder/electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz.kicad_mod) — `Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm`
-- [Hand Solder](hand_solder/electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz.kicad_mod) — `Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm`
+- [Symbol](electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz.kicad_sym) — `Sensor:ADE7953xCP`
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `5L746`. Source provenance: [manifest](manifest.yaml).
 

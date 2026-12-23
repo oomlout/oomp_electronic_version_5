@@ -46,33 +46,31 @@ dimensions_mm:
   width: 47.8
 directory: parts/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
 display:
-  color_depth: 262K
   diagonal_size: 2.0 inch
-  interface: 4-wire SPI
-  resolution: 240 x 320 RGB pixels
   technology: IPS TFT LCD
+  resolution: 240 x 320 RGB pixels
+  interface: 4-wire SPI
   viewing_direction: all
+  color_depth: 262K
 display_dimensions_mm:
-  active_height: 40.8
-  active_width: 30.6
+  body_width: 34.6
   body_height: 47.8
   body_thickness: 1.9
-  body_width: 34.6
-  fpc_pad_length: 2.55
-  fpc_pad_width: 0.6
-  fpc_pin_pitch: 0.8
+  active_width: 30.6
+  active_height: 40.8
   pixel_pitch_x: 0.1275
   pixel_pitch_y: 0.1275
+  fpc_pin_pitch: 0.8
 distributors: []
 electrical:
-  backlight_current_typical: 60 mA
-  backlight_forward_voltage: 3.0 to 3.3 V
-  io_supply_typical: 1.8 or 2.8 V
-  logic_supply_range: 2.5 to 3.3 V
   logic_supply_typical: 2.8 V
+  logic_supply_range: 2.5 to 3.3 V
+  io_supply_typical: 1.8 or 2.8 V
+  backlight_forward_voltage: 3.0 to 3.3 V
+  backlight_current_typical: 60 mA
 file_copy:
-- file_destination: datasheet.pdf
-  file_source: parts_source/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201/datasheet.pdf
+- file_source: parts_source/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201/datasheet.pdf
+  file_destination: datasheet.pdf
 id: electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
 id_no_class: electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
 id_no_size: electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
@@ -81,6 +79,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: QT200H1201
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
@@ -1007,53 +1006,53 @@ part_page:
     value: qt200h1201
 pins:
   pin_1:
-    name: gnd
     number: '1'
-    type: power_in
-  pin_10:
-    name: serial_data
-    number: '10'
-    type: input
-  pin_11:
-    name: reset
-    number: '11'
-    type: input
-  pin_12:
     name: gnd
-    number: '12'
     type: power_in
   pin_2:
-    name: led_k
     number: '2'
+    name: led_k
     type: power_in
   pin_3:
-    name: led_a
     number: '3'
+    name: led_a
     type: power_in
   pin_4:
-    name: vci
     number: '4'
+    name: vci
     type: power_in
   pin_5:
-    name: gnd
     number: '5'
+    name: gnd
     type: power_in
   pin_6:
-    name: gnd
     number: '6'
+    name: gnd
     type: power_in
   pin_7:
-    name: wr_a0
     number: '7'
+    name: wr_a0
     type: input
   pin_8:
-    name: chip_select
     number: '8'
+    name: chip_select
     type: input
   pin_9:
-    name: rs_scl
     number: '9'
+    name: rs_scl
     type: input
+  pin_10:
+    number: '10'
+    name: serial_data
+    type: input
+  pin_11:
+    number: '11'
+    name: reset
+    type: input
+  pin_12:
+    number: '12'
+    name: gnd
+    type: power_in
 project_bom_url: https://hardware.buspirate.com/bom
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
 regenerate_pngs: false
@@ -1064,6 +1063,10 @@ research_notes:
 - LCSC search returned zero exact QT200H1201 results, so no LCSC number is recorded.
 - The product is a 2.0 inch module with 12 flex contacts; TFT_20 means 2.0 inch, not
   20 pins.
+- The drawing labels pins 2 K and 3 A, but the manual's function table describes their
+  backlight polarities in the opposite order; obtain clarification before using them.
+- The FPC connection method and compatible board-side land or connector are not yet
+  verified.
 supplier_url: https://item.taobao.com/item.htm?id=581793017604
 svg_details:
 - filename_extra: assembly
@@ -1374,3 +1377,15 @@ taxonomy_8_upper_length_4: 12_P
 taxonomy_8_upper_length_5: 12_PI
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: Surenoo manual p5 drawing identifies PRODUCT NO QT200H1201,
+  34.6 x 47.8 x 1.9 mm display body excluding flex, 12 contacts on 0.8 mm pitch and
+  4-wire interface. Its pin table gives 1 GND, 2 K, 3 A, 4 VDD, 5-6 GND, 7 D/C, 8
+  CS, 9 SCL, 10 SDA, 11 RESET, 12 GND; the backlight schematic labels A and K. However
+  p7 describes LEDK as positive and LEDA as negative, the opposite of the labels and
+  diode schematic, so obtain manufacturer clarification or a verified electrical measurement
+  before relying on polarity. The manual and record do not establish whether the flex
+  uses a separate connector or direct bonding/soldering, or provide a verified board-side
+  land pattern. Removed unverified 0.6 x 2.55 mm board-pad values from source generation;
+  confirm the purchased connection method and a compatible official symbol and footprint
+  are needed, including orientation, retention and hand-solder applicability. No arbitrary
+  connector substitution. Fallback disabled; no CAD assets emitted.

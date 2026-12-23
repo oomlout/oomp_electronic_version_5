@@ -1,0 +1,7 @@
+# TI CC1020RSSR CAD evidence
+
+TI CC1020 SWRS046I pages 5–6 give all 32 numbered RSS package pins, plus an exposed analog ground pad which must be soldered to a solid ground plane as the main analog ground connection. The cached sheet is `tmp/terra_cad/sheets/ti_cc1020.pdf`; its package addendum and TI's order information identify CC1020RSSR in the 7 x 7 mm 32-lead RSS QFN. Package pitch is 0.65 mm.
+
+No installed exact symbol was found. The exact-part variant uses the rectangular graphic from `74xx:74HC595` but replaces every pin with the CC1020 datasheet functions. Every supply and ground is separately visible; exposed pad is conventionally numbered 33 and named AGND_PAD. DCLK and LOCK are tri-state when powered down, DIO is bidirectional, and PSEL is active low. Connect the separate analog and digital supplies and grounds, and follow TI's RF and ground-plane layout instructions. Symbol approval is independent of footprint approval.
+
+The installed 7 mm QFN candidates have exposed lands of 4.65, 4.7 or 5.4 mm, while a separately researched package drawing shows a 4.28 ± 0.10 mm device exposed pad. Do not infer PCB land size directly from package pad size. Obtain and check RSS recommended land and assembly drawings, exposed pad copper/paste, matching pin 33, orientation, RF grounding and maximum-body courtyard before selecting a footprint. Default official silkscreen is accepted. Fallback is disabled.

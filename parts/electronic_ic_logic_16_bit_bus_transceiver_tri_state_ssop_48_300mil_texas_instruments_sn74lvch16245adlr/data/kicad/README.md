@@ -4,6 +4,7 @@
 
 ## Review
 
+- 48-pin logic IC requires verified order-specific package and land geometry, numbered symbol mapping, electrical types and assembly clearances.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

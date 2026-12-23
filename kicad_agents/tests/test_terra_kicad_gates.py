@@ -3,9 +3,36 @@ import json
 from pathlib import Path
 
 import yaml
+import pytest
 
 from kicad_agents import kicad_library_agent as lib
 from kicad_agents import kicad_render_action as render
+
+
+@pytest.mark.parametrize('suffix', [
+    'spdt_hongfa_hf32f_012_zs3',
+    'spdt_hongfa_hfd23_012_1zs',
+    'spst_no_hongfa_hf49fd_012_1h11',
+    'spst_no_hongfa_jqx_105f_1_012d_1hs',
+    'spst_no_hongfa_jzc_32f_012_hs3_555',
+    'spst_no_hongfa_jzc_33f_012_hs3_555',
+])
+def test_unresolved_relay_cannot_emit_fallback_assets(tmp_path, suffix):
+    root = Path(__file__).resolve().parents[2]
+    part_id = 'electronic_relay_through_hole_12_volt_coil_' + suffix
+    source = yaml.safe_load((root / 'parts_source' / part_id / 'working.yaml').read_text(encoding='utf8'))
+    if not source.get('kicad_review_blocked') and lib.decision_for(source).get('decision') != 'recheck':
+        pytest.skip('Relay has since been resolved; verify its reviewed masters instead')
+    assert source['kicad']['allow_project_fallback'] is False
+    working = yaml.safe_load((root / 'parts' / part_id / 'working.yaml').read_text(encoding='utf8'))
+    assert working.get('kicad_review_blocked') == source.get('kicad_review_blocked')
+    assert working['kicad']['allow_project_fallback'] is False
+    folder = tmp_path / part_id
+    folder.mkdir()
+    (folder / 'working.yaml').write_text(yaml.safe_dump(working), encoding='utf8')
+    result = lib.build_part(folder, lib.Masters(), {})
+    assert result['status'] == 'needs_review'
+    assert result['assets'] == []
 
 
 def test_library_gate_rechecks_selection_and_promised_files(tmp_path):

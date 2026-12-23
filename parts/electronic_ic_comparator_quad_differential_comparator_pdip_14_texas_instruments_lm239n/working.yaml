@@ -103,10 +103,20 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-14_W7.62mm
+  machine_solder: Package_DIP:DIP-14_W7.62mm
+  symbol: Comparator:LM2901
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. TI LM239N SLCS006Z pp4,27. Open collector outputs 1,2,13,14.
+  V+ 3, V- 12. TI 4040049/E max body 19.69 mm, stock 18.30 mm courtyard is shorter
+  than the maximum body. Shared THT.
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/lm239.pdf
+  Description: TI LM239N SLCS006Z pp4,27. Open collector outputs 1,2,13,14. V+ 3,
+    V- 12. TI 4040049/E max body 19.69 mm, stock 18.30 mm courtyard is shorter than
+    the maximum body. Shared THT.
 lcsc_search: LM239N
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_comparator_quad_differential_comparator_pdip_14_texas_instruments_lm239n
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_comparator_quad_differential_comparator_pdip_14_texas_instruments_lm239n
@@ -329,9 +339,16 @@ oomlout_ai_roboclick_4:
         hand_solder: Package_DIP:DIP-14_W7.62mm
         machine_solder: Package_DIP:DIP-14_W7.62mm
         symbol: Comparator:LM2901
+      kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the
+        courtyard. Check lead fit in 0.80 mm finished holes, placement clearance and
+        application isolation before fabrication. TI LM239N SLCS006Z pp4,27. Open
+        collector outputs 1,2,13,14. V+ 3, V- 12. TI 4040049/E max body 19.69 mm,
+        stock 18.30 mm courtyard is shorter than the maximum body. Shared THT.
       kicad_symbol_metadata:
         Datasheet: https://www.ti.com/lit/ds/symlink/lm239.pdf
-        Description: LM239N IC LM239N PDIP 14
+        Description: TI LM239N SLCS006Z pp4,27. Open collector outputs 1,2,13,14.
+          V+ 3, V- 12. TI 4040049/E max body 19.69 mm, stock 18.30 mm courtyard is
+          shorter than the maximum body. Shared THT.
       lcsc_search: LM239N
       manufacturer: Texas Instruments
       manufacturers:

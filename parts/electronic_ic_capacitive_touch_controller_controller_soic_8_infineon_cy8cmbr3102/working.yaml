@@ -58,6 +58,7 @@ kicad:
   hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
   machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: capacitive touch controller controller soic 8 infineon cy8cmbr3102 ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
@@ -985,35 +986,35 @@ part_page:
     value: cy8cmbr3102
 pins:
   pin_1:
-    name: '1'
+    name: I2C_SCL
     number: '1'
     type: signal
   pin_2:
-    name: '2'
+    name: CMOD
     number: '2'
     type: signal
   pin_3:
-    name: '3'
+    name: VCC
     number: '3'
     type: signal
   pin_4:
-    name: '4'
+    name: VDD
     number: '4'
     type: signal
   pin_5:
-    name: '5'
+    name: VSS
     number: '5'
     type: signal
   pin_6:
-    name: '6'
+    name: CS1/PS1/GPO0/SH
     number: '6'
     type: signal
   pin_7:
-    name: '7'
+    name: CS0/PS0
     number: '7'
     type: signal
   pin_8:
-    name: '8'
+    name: I2C_SDA
     number: '8'
     type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
@@ -1285,3 +1286,5 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: CY8CMBR3102 needs the exact SOIC order code, multifunction symbol
+  review and verified package clearance.

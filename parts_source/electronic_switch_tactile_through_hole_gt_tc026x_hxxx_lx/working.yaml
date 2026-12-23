@@ -1,75 +1,37 @@
 category: switch
 category_name: Switch
 dimensions_mm:
-  length: 6.0
-  width: 6.0
+  length: 3.35
+  width: 3.35
 distributors: []
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: tactile gt tc026x hxxx lx switch
 manufacturers: []
 name_proper: Switch Through Hole Gt TC026X Hxxx Lx TACTILE
 name_readable: Switch Through Hole Gt TC026X Hxxx Lx TACTILE
 name_short: Switch Through Hole Gt TC026X Hxxx Lx TACTILE
-package_drawing:
-  body:
-  - 4.32
-  - 4.32
-  circles:
-  - - 0
-    - 0
-    - 0.96
-  overall:
-  - 6.0
-  - 6.0
-  pin_one:
-  - -2.65
-  - -1.6800000000000002
-  pins:
-  - - '1'
-    - left
-    - -2.65
-    - -1.6800000000000002
-    - 0.7
-    - 0.7
-  - - '2'
-    - left
-    - -2.65
-    - 1.6800000000000002
-    - 0.7
-    - 0.7
-  - - '3'
-    - right
-    - 2.65
-    - 1.6800000000000002
-    - 0.7
-    - 0.7
-  - - '4'
-    - right
-    - 2.65
-    - -1.6800000000000002
-    - 0.7
-    - 0.7
 part_id: P1
 pins:
   pin_1:
-    name: '1'
     number: '1'
-    type: signal
+    name: contact_A
+    type: passive
   pin_2:
-    name: '2'
     number: '2'
-    type: signal
+    name: contact_A
+    type: passive
   pin_3:
-    name: '3'
     number: '3'
-    type: signal
+    name: contact_B
+    type: passive
   pin_4:
-    name: '4'
     number: '4'
-    type: signal
+    name: contact_B
+    type: passive
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -238,3 +200,14 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+manufacturer: G-Switch Electronic (HongKong) Co., Ltd.
+dimension_reference:
+  document: G-Switch GT-TC026X-HXXX-LX drawing, rev X1, 2019-05-29
+  notes: Surface-mount series; body 3.35 +/-0.1 mm square; height depends on suffix.
+file_copy:
+- file_source: parts_source/electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx/g_switch_gt_tc026x_drawing.pdf
+  file_destination: datasheet.pdf
+datasheet_url: https://github.com/DangerousPrototypes/BusPirate5-hardware/blob/main/bus_pirate_pcb/5-REV10A/library/dp-switch/C778162_3.3x3.3x1.5mm%20button%20250GF_2020-09-02.PDF
+kicad_review_blocked: GT-TC026X is surface-mount despite the legacy through-hole ID;
+  identify the exact force and height suffix, then verify compatible lands, physical
+  terminal numbering and paired contacts.

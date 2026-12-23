@@ -1,13 +1,5 @@
-# KiCad assets: electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma
+# KiCad applicability
 
+IPX to SMA cable assembly. The board receptacle is separate.
 
-
-## Review
-
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
-
-Silkscreen code: `3EFHRI`. Source provenance: [manifest](manifest.yaml).
-
-Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).
+This item has no PCB solder pads. See the [component record](../../README.md) for details.

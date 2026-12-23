@@ -1,14 +1,9 @@
 category: connector
 category_name: Connector
 dimension_reference:
-  datasheet_url: https://suddendocs.samtec.com/catalog_english/a-tsw-htsw.pdf
-  manufacturer: samtec
-  product_url: https://www.samtec.com/products/tsw-110-07-t-s
-  sample_part_number: tsw_110_07_t_s
-  series: tsw
-dimensions_mm:
-  length: 101.6
-  width: 2.48
+  document: JLCPCB C3413 listing, BOOMELE 2.0-1*40PReverse bent pin
+  notes: Listing identifies 1x40 and 2 mm pitch; exact mechanical drawing and board
+    layout remain unverified.
 distributors:
 - key: lcsc
   part_number: C3413
@@ -18,16 +13,14 @@ distributors:
   part_number: C3413
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/3814-2_0_1_40PReverse_bentpin/C3413
-header_dimensions_mm:
-  pin_length_post: 5.84
-  pin_length_tail: 2.54
-  pin_length_total: 10.92
-  pin_pitch: 2.54
-  pin_square: 0.64
-  plastic_height: 2.54
-  plastic_length: 101.6
-  plastic_width: 2.48
 jlcpcb_selection:
+  verified_on: '2026-09-30'
+  official_url: https://jlcpcb.com/partdetail/3814-2_0_1_40PReverse_bentpin/C3413
+  tier: preferred_extended
+  tier_label_observed: Extended
+  stock_observed: 1245
+  purchase_moq_observed: null
+  pcba_min_qty_observed: null
   compatibility_notes: 'Missing generic value: this header/IDC combination did not
     exist in working_oomp_populate_connector.py, reviewed_choices.json, or the built
     ID list (checked before adding); the row was added under the connector family
@@ -37,12 +30,6 @@ jlcpcb_selection:
     page. Rating comparison from the staged capture: package below, stock below recorded
     as observed. Stock 1245 recorded as observed. Edits made under the connector family
     lock.'
-  datasheet_pages: []
-  footprint_checked: false
-  official_url: https://jlcpcb.com/partdetail/3814-2_0_1_40PReverse_bentpin/C3413
-  pcba_min_qty_observed: null
-  pinout_checked: false
-  purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
     Attributes: Value
@@ -64,15 +51,15 @@ jlcpcb_selection:
     Pin Structure: 1x40P
     Pitch: 2mm
     Source: JLCPCB
-  stock_observed: 1245
-  tier: preferred_extended
-  tier_label_observed: Extended
-  verified_on: '2026-09-30'
+  datasheet_pages: []
+  pinout_checked: false
+  footprint_checked: false
   visual_review: pending
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: 2.0-1*40PReverse bent pin
 manufacturer: BOOMELE(Boom Precision Elec)
 manufacturers:
@@ -288,3 +275,12 @@ taxonomy_6: right_angle_40_pin
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+kicad_review_blocked: JLCPCB C3413 identifies BOOMELE 2.0-1*40PReverse bent pin as
+  a 1x40, 2 mm-pitch right-angle header but supplies no datasheet link in the cached
+  listing. LCSC C3413 was reachable during review but no product-specific PDF was
+  found. The former Samtec TSW reference and 2.54 mm pin pitch, 101.6 mm length and
+  other dimensions describe a different product and were removed from generator and
+  records. Obtain an order-specific drawing confirming reverse-bend direction, length,
+  carrier and leg geometry, pin numbering, finished-hole fit and mating clearance;
+  then select and verify official symbol and footprint and assess hand-solder applicability.
+  Fallback disabled; original records and generated assets archived.

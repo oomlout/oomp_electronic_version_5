@@ -101,9 +101,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: 4xxx:4053
+kicad_land_pattern: nexperia_sot109_max_body_courtyard
+kicad_nexperia_so16_logic_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://assets.nexperia.com/documents/data-sheet/HEF4053B.pdf
+  Description: Nexperia HEF4053BT,653 triple SPDT analog switch, SO16
 lcsc_search: HEF4053BT,653
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
@@ -320,9 +326,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+        symbol: 4xxx:4053
+      kicad_land_pattern: nexperia_sot109_max_body_courtyard
+      kicad_nexperia_so16_logic_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://assets.nexperia.com/documents/data-sheet/HEF4053B.pdf
+        Description: Nexperia HEF4053BT,653 triple SPDT analog switch, SO16
       lcsc_search: HEF4053BT,653
       manufacturer: Nexperia
       manufacturers:
@@ -547,7 +559,55 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/logic/triple_2_channel_analog_multiplexer_demultiplexer/soic_16/nexperia/README.md
         oomp_id: electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
-        pins: []
+        pins:
+        - name: 2Y1
+          number: '1'
+          type: signal
+        - name: 2Y0
+          number: '2'
+          type: signal
+        - name: 3Y1
+          number: '3'
+          type: signal
+        - name: 3Z
+          number: '4'
+          type: signal
+        - name: 3Y0
+          number: '5'
+          type: signal
+        - name: E
+          number: '6'
+          type: signal
+        - name: VEE
+          number: '7'
+          type: signal
+        - name: VSS
+          number: '8'
+          type: gnd
+        - name: S3
+          number: '9'
+          type: signal
+        - name: S2
+          number: '10'
+          type: signal
+        - name: S1
+          number: '11'
+          type: signal
+        - name: 1Y0
+          number: '12'
+          type: signal
+        - name: 1Y1
+          number: '13'
+          type: signal
+        - name: 1Z
+          number: '14'
+          type: signal
+        - name: 2Z
+          number: '15'
+          type: signal
+        - name: VDD
+          number: '16'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
@@ -557,10 +617,12 @@ oomlout_ai_roboclick_4:
           value: soic 16
         - title: Nominal size
           value: 9.9 × 3.9 mm
+        - title: Documented pins
+          value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
         summary: IC HEF4053BT,653 SOIC 16 is an OOMP electronic ic definition. It
           uses the soic 16 package or form factor. Its nominal drawing size is 9.9
-          × 3.9 mm.
+          × 3.9 mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -576,6 +638,71 @@ oomlout_ai_roboclick_4:
           value: nexperia
         - level: 15
           value: hef4053bt_653
+      pins:
+        pin_1:
+          name: 2Y1
+          number: '1'
+          type: signal
+        pin_10:
+          name: S2
+          number: '10'
+          type: signal
+        pin_11:
+          name: S1
+          number: '11'
+          type: signal
+        pin_12:
+          name: 1Y0
+          number: '12'
+          type: signal
+        pin_13:
+          name: 1Y1
+          number: '13'
+          type: signal
+        pin_14:
+          name: 1Z
+          number: '14'
+          type: signal
+        pin_15:
+          name: 2Z
+          number: '15'
+          type: signal
+        pin_16:
+          name: VDD
+          number: '16'
+          type: power
+        pin_2:
+          name: 2Y0
+          number: '2'
+          type: signal
+        pin_3:
+          name: 3Y1
+          number: '3'
+          type: signal
+        pin_4:
+          name: 3Z
+          number: '4'
+          type: signal
+        pin_5:
+          name: 3Y0
+          number: '5'
+          type: signal
+        pin_6:
+          name: E
+          number: '6'
+          type: signal
+        pin_7:
+          name: VEE
+          number: '7'
+          type: signal
+        pin_8:
+          name: VSS
+          number: '8'
+          type: gnd
+        pin_9:
+          name: S3
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/Nexperia-HEF4053BT653/C6736
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
       regenerate_pngs: false
@@ -891,7 +1018,55 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/logic/triple_2_channel_analog_multiplexer_demultiplexer/soic_16/nexperia/README.md
   oomp_id: electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
-  pins: []
+  pins:
+  - name: 2Y1
+    number: '1'
+    type: signal
+  - name: 2Y0
+    number: '2'
+    type: signal
+  - name: 3Y1
+    number: '3'
+    type: signal
+  - name: 3Z
+    number: '4'
+    type: signal
+  - name: 3Y0
+    number: '5'
+    type: signal
+  - name: E
+    number: '6'
+    type: signal
+  - name: VEE
+    number: '7'
+    type: signal
+  - name: VSS
+    number: '8'
+    type: gnd
+  - name: S3
+    number: '9'
+    type: signal
+  - name: S2
+    number: '10'
+    type: signal
+  - name: S1
+    number: '11'
+    type: signal
+  - name: 1Y0
+    number: '12'
+    type: signal
+  - name: 1Y1
+    number: '13'
+    type: signal
+  - name: 1Z
+    number: '14'
+    type: signal
+  - name: 2Z
+    number: '15'
+    type: signal
+  - name: VDD
+    number: '16'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
@@ -901,9 +1076,12 @@ part_page:
     value: soic 16
   - title: Nominal size
     value: 9.9 × 3.9 mm
+  - title: Documented pins
+    value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
   summary: IC HEF4053BT,653 SOIC 16 is an OOMP electronic ic definition. It uses the
-    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm.
+    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm. The
+    definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -919,6 +1097,71 @@ part_page:
     value: nexperia
   - level: 15
     value: hef4053bt_653
+pins:
+  pin_1:
+    name: 2Y1
+    number: '1'
+    type: signal
+  pin_10:
+    name: S2
+    number: '10'
+    type: signal
+  pin_11:
+    name: S1
+    number: '11'
+    type: signal
+  pin_12:
+    name: 1Y0
+    number: '12'
+    type: signal
+  pin_13:
+    name: 1Y1
+    number: '13'
+    type: signal
+  pin_14:
+    name: 1Z
+    number: '14'
+    type: signal
+  pin_15:
+    name: 2Z
+    number: '15'
+    type: signal
+  pin_16:
+    name: VDD
+    number: '16'
+    type: power
+  pin_2:
+    name: 2Y0
+    number: '2'
+    type: signal
+  pin_3:
+    name: 3Y1
+    number: '3'
+    type: signal
+  pin_4:
+    name: 3Z
+    number: '4'
+    type: signal
+  pin_5:
+    name: 3Y0
+    number: '5'
+    type: signal
+  pin_6:
+    name: E
+    number: '6'
+    type: signal
+  pin_7:
+    name: VEE
+    number: '7'
+    type: signal
+  pin_8:
+    name: VSS
+    number: '8'
+    type: gnd
+  pin_9:
+    name: S3
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/Nexperia-HEF4053BT653/C6736
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_triple_2_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_hef4053bt_653
 regenerate_pngs: false

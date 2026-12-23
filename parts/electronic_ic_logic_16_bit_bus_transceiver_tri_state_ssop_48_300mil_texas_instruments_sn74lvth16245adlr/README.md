@@ -1,6 +1,6 @@
 # IC SN74LVTH16245ADLR SSOP 48 300MIL
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`621DK`** or the three words **open slim autumn**.
 
@@ -20,7 +20,8 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 | OOMP ID | `electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr` |
 | Type | IC |
 | Package / style | ssop 48 300mil |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 15.88 &#x00D7; 7.49 mm |
+| Documented pins | 48 |
 
 
 
@@ -38,8 +39,8 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 15.88 mm |
+| Width | 7.49 mm |
 
 
 
@@ -54,6 +55,66 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 
 
 
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | 1DIR | signal |
+| 2 | 1B1 | signal |
+| 3 | 1B2 | signal |
+| 4 | GND | gnd |
+| 5 | 1B3 | signal |
+| 6 | 1B4 | signal |
+| 7 | VCC | power |
+| 8 | 1B5 | signal |
+| 9 | 1B6 | signal |
+| 10 | GND | gnd |
+| 11 | 1B7 | signal |
+| 12 | 1B8 | signal |
+| 13 | 2B1 | signal |
+| 14 | 2B2 | signal |
+| 15 | GND | gnd |
+| 16 | 2B3 | signal |
+| 17 | 2B4 | signal |
+| 18 | VCC | power |
+| 19 | 2B5 | signal |
+| 20 | 2B6 | signal |
+| 21 | GND | gnd |
+| 22 | 2B7 | signal |
+| 23 | 2B8 | signal |
+| 24 | 2DIR | signal |
+| 25 | 2OE | signal |
+| 26 | 2A8 | signal |
+| 27 | 2A7 | signal |
+| 28 | GND | gnd |
+| 29 | 2A6 | signal |
+| 30 | 2A5 | signal |
+| 31 | VCC | power |
+| 32 | 2A4 | signal |
+| 33 | 2A3 | signal |
+| 34 | GND | gnd |
+| 35 | 2A2 | signal |
+| 36 | 2A1 | signal |
+| 37 | 1A8 | signal |
+| 38 | 1A7 | signal |
+| 39 | GND | gnd |
+| 40 | 1A6 | signal |
+| 41 | 1A5 | signal |
+| 42 | VCC | power |
+| 43 | 1A4 | signal |
+| 44 | 1A3 | signal |
+| 45 | GND | gnd |
+| 46 | 1A2 | signal |
+| 47 | 1A1 | signal |
+| 48 | 1OE | signal |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -107,9 +168,21 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
+| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -122,8 +195,6 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr)
 
 
-
-[Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md)
 
 
 ---

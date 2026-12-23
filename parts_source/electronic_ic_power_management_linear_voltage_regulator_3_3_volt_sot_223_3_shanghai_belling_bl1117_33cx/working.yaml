@@ -55,9 +55,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
   machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
-  symbol: ''
+  symbol: Regulator_Linear:AMS1117-3.3
+kicad_symbol_metadata:
+  Datasheet: https://datasheet.lcsc.com/lcsc/2304140030_BL-Shanghai-Belling-BL1117-33CX_C5400.pdf
+  Description: Shanghai Belling BL1117-33CX 3.3 V regulator
 lcsc_search: BL1117-33CX
 manufacturer: BL(Shanghai Belling)
 manufacturers:
@@ -77,6 +81,19 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: BL(Shanghai Belling)
   part_number: BL1117-33CX
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_2:
+    name: VOUT
+    number: '2'
+    type: signal
+  pin_3:
+    name: VIN
+    number: '3'
+    type: power
 product_url: https://jlcpcb.com/partdetail/BL_Shanghai_Belling-BL111733CX/C5400
 svg_details:
 - filename_extra: assembly

@@ -86,9 +86,13 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Regulator_Linear:L78L05_SOT89
+kicad_symbol_metadata:
+  Datasheet: https://datasheet.lcsc.com/datasheet/pdf/24955d8a86386c685cabea257ea319d6.pdf?productCode=C380213
+  Description: UTC 78L05G-AB3-R fixed 5 V 100 mA regulator, SOT-89
 lcsc_search: 78L05G-AB3-R
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
@@ -131,7 +135,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -289,9 +293,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-25'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Regulator_Linear:L78L05_SOT89
+      kicad_symbol_metadata:
+        Datasheet: https://datasheet.lcsc.com/datasheet/pdf/24955d8a86386c685cabea257ea319d6.pdf?productCode=C380213
+        Description: UTC 78L05G-AB3-R fixed 5 V 100 mA regulator, SOT-89
       lcsc_search: 78L05G-AB3-R
       manufacturer: UTC(Unisonic Tech)
       manufacturers:
@@ -314,7 +322,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -516,7 +524,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_89_3/utc_unisonic_tech/README.md
         oomp_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
-        pins: []
+        pins:
+        - name: OUT
+          number: '1'
+          type: signal
+        - name: GND
+          number: '2'
+          type: gnd
+        - name: IN
+          number: '3'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
@@ -526,10 +543,12 @@ oomlout_ai_roboclick_4:
           value: sot 89 3
         - title: Nominal size
           value: 4.5 × 2.5 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
         summary: IC 78L05G-AB3-R SOT 89 3 is an OOMP electronic ic definition. It
           uses the sot 89 3 package or form factor. Its nominal drawing size is 4.5
-          × 2.5 mm.
+          × 2.5 mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -545,6 +564,19 @@ oomlout_ai_roboclick_4:
           value: utc_unisonic_tech
         - level: 15
           value: 78l05g_ab3_r
+      pins:
+        pin_1:
+          name: OUT
+          number: '1'
+          type: signal
+        pin_2:
+          name: GND
+          number: '2'
+          type: gnd
+        pin_3:
+          name: IN
+          number: '3'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/UTC_Unisonic_Tech-78L05G_AB3R/C71136
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
       regenerate_pngs: false
@@ -860,7 +892,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_5_volt/sot_89_3/utc_unisonic_tech/README.md
   oomp_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
-  pins: []
+  pins:
+  - name: OUT
+    number: '1'
+    type: signal
+  - name: GND
+    number: '2'
+    type: gnd
+  - name: IN
+    number: '3'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
@@ -870,9 +911,12 @@ part_page:
     value: sot 89 3
   - title: Nominal size
     value: 4.5 × 2.5 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
   summary: IC 78L05G-AB3-R SOT 89 3 is an OOMP electronic ic definition. It uses the
-    sot 89 3 package or form factor. Its nominal drawing size is 4.5 × 2.5 mm.
+    sot 89 3 package or form factor. Its nominal drawing size is 4.5 × 2.5 mm. The
+    definition includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -888,6 +932,19 @@ part_page:
     value: utc_unisonic_tech
   - level: 15
     value: 78l05g_ab3_r
+pins:
+  pin_1:
+    name: OUT
+    number: '1'
+    type: signal
+  pin_2:
+    name: GND
+    number: '2'
+    type: gnd
+  pin_3:
+    name: IN
+    number: '3'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/UTC_Unisonic_Tech-78L05G_AB3R/C71136
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_89_3_utc_unisonic_tech_78l05g_ab3_r
 regenerate_pngs: false

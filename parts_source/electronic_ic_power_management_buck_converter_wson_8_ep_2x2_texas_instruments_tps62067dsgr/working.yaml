@@ -1,8 +1,8 @@
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 2.0
+  width: 2.0
 distributors:
 - key: lcsc
   part_number: C7098
@@ -52,6 +52,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: TPS62067DSGR
 manufacturer: Texas Instruments
 manufacturers:
@@ -240,3 +241,44 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+pins:
+  pin_1:
+    number: '1'
+    name: PGND
+    type: signal
+  pin_2:
+    number: '2'
+    name: SW
+    type: signal
+  pin_3:
+    number: '3'
+    name: AGND
+    type: gnd
+  pin_4:
+    number: '4'
+    name: FB
+    type: signal
+  pin_5:
+    number: '5'
+    name: EN
+    type: signal
+  pin_6:
+    number: '6'
+    name: PG
+    type: signal
+  pin_7:
+    number: '7'
+    name: AVIN
+    type: signal
+  pin_8:
+    number: '8'
+    name: PVIN
+    type: signal
+kicad_review_blocked: TI TPS62065/67 SLVS833E pp3,26-28 (tmp/terra_cad/sheets/ti_tps62067.pdf)
+  specifies TPS62067 power-good option and pin names now added to generator and records;
+  pin 6 is PG for TPS62067 while TPS62065 uses MODE. Thermal PowerPAD should be device
+  ground and must be soldered. DSG0008A nominal 2 x 2 mm body and 0.9 x 1.6 mm exposed
+  pad; corrected nominal body to 2 x 2 mm. Official Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm
+  is a package-specific candidate; verify perimeter lands, paste, thermal pad 9 electrical
+  mapping and clearances. No exact installed TPS62067 symbol was found. Guard in place;
+  fallback disabled.

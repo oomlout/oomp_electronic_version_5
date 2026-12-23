@@ -1,6 +1,6 @@
 # Prototyping 170 Point White Color BREADBOARD
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/prototyping/breadboard/170_point/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7AJDSN`** or the three words **road dial alien**.
 
@@ -8,6 +8,9 @@ Find this part by its short code **`7AJDSN`** or the three words **road dial ali
 
 ![Prototyping 170 Point White Color BREADBOARD pinout](data/working_svg_square_pins.svg)
 
+
+
+**This part has no PCB footprint.**
 
 
 
@@ -95,8 +98,6 @@ Find this part by its short code **`7AJDSN`** or the three words **road dial ali
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
-| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -110,8 +111,6 @@ Find this part by its short code **`7AJDSN`** or the three words **road dial ali
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_prototyping_breadboard_170_point_white_color)
 
 
-
-[Browse this category](../../navigation/electronic/prototyping/breadboard/170_point/README.md)
 
 
 ---

@@ -4,9 +4,7 @@
 
 ## Review
 
-- symbol: project footprint/symbol fallback disabled by populate; exact master verification is pending.
-- Official symbol master unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The symbol is unavailable. Verify compatibility before board use.
 
 Silkscreen code: `3RP15`. Source provenance: [manifest](manifest.yaml).
 

@@ -89,9 +89,18 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+  symbol: 74xx:74HC245
+kicad_land_pattern: ti_pw24_example_lands
+kicad_no_auto_hand_solder: true
+kicad_remaining_logic_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvcc4245a.pdf
+  Description: Texas Instruments SN74LVCC4245APWR dual-supply octal bus transceiver,
+    TSSOP-24
+kicad_symbol_variant: ti_sn74lvcc4245a_dual_supply
 lcsc_search: SN74LVCC4245APWR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
@@ -296,9 +305,18 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+        symbol: 74xx:74HC245
+      kicad_land_pattern: ti_pw24_example_lands
+      kicad_no_auto_hand_solder: true
+      kicad_remaining_logic_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvcc4245a.pdf
+        Description: Texas Instruments SN74LVCC4245APWR dual-supply octal bus transceiver,
+          TSSOP-24
+      kicad_symbol_variant: ti_sn74lvcc4245a_dual_supply
       lcsc_search: SN74LVCC4245APWR
       manufacturer: Texas Instruments
       manufacturers:
@@ -523,7 +541,79 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/logic/octal_bus_transceiver_tri_state/tssop_24/texas_instruments/README.md
         oomp_id: electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
-        pins: []
+        pins:
+        - name: VCCA
+          number: '1'
+          type: signal
+        - name: DIR
+          number: '2'
+          type: signal
+        - name: A1
+          number: '3'
+          type: signal
+        - name: A2
+          number: '4'
+          type: signal
+        - name: A3
+          number: '5'
+          type: signal
+        - name: A4
+          number: '6'
+          type: signal
+        - name: A5
+          number: '7'
+          type: signal
+        - name: A6
+          number: '8'
+          type: signal
+        - name: A7
+          number: '9'
+          type: signal
+        - name: A8
+          number: '10'
+          type: signal
+        - name: GND
+          number: '11'
+          type: gnd
+        - name: GND
+          number: '12'
+          type: gnd
+        - name: GND
+          number: '13'
+          type: gnd
+        - name: B8
+          number: '14'
+          type: signal
+        - name: B7
+          number: '15'
+          type: signal
+        - name: B6
+          number: '16'
+          type: signal
+        - name: B5
+          number: '17'
+          type: signal
+        - name: B4
+          number: '18'
+          type: signal
+        - name: B3
+          number: '19'
+          type: signal
+        - name: B2
+          number: '20'
+          type: signal
+        - name: B1
+          number: '21'
+          type: signal
+        - name: OE_N
+          number: '22'
+          type: signal
+        - name: NC
+          number: '23'
+          type: no_connect
+        - name: VCCB
+          number: '24'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
@@ -533,10 +623,12 @@ oomlout_ai_roboclick_4:
           value: tssop 24
         - title: Nominal size
           value: 7.8 × 4.4 mm
+        - title: Documented pins
+          value: 24
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
         summary: IC SN74LVCC4245APWR TSSOP 24 is an OOMP electronic ic definition.
           It uses the tssop 24 package or form factor. Its nominal drawing size is
-          7.8 × 4.4 mm.
+          7.8 × 4.4 mm. The definition includes 24 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -552,6 +644,103 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: sn74lvcc4245apwr
+      pins:
+        pin_1:
+          name: VCCA
+          number: '1'
+          type: signal
+        pin_10:
+          name: A8
+          number: '10'
+          type: signal
+        pin_11:
+          name: GND
+          number: '11'
+          type: gnd
+        pin_12:
+          name: GND
+          number: '12'
+          type: gnd
+        pin_13:
+          name: GND
+          number: '13'
+          type: gnd
+        pin_14:
+          name: B8
+          number: '14'
+          type: signal
+        pin_15:
+          name: B7
+          number: '15'
+          type: signal
+        pin_16:
+          name: B6
+          number: '16'
+          type: signal
+        pin_17:
+          name: B5
+          number: '17'
+          type: signal
+        pin_18:
+          name: B4
+          number: '18'
+          type: signal
+        pin_19:
+          name: B3
+          number: '19'
+          type: signal
+        pin_2:
+          name: DIR
+          number: '2'
+          type: signal
+        pin_20:
+          name: B2
+          number: '20'
+          type: signal
+        pin_21:
+          name: B1
+          number: '21'
+          type: signal
+        pin_22:
+          name: OE_N
+          number: '22'
+          type: signal
+        pin_23:
+          name: NC
+          number: '23'
+          type: no_connect
+        pin_24:
+          name: VCCB
+          number: '24'
+          type: signal
+        pin_3:
+          name: A1
+          number: '3'
+          type: signal
+        pin_4:
+          name: A2
+          number: '4'
+          type: signal
+        pin_5:
+          name: A3
+          number: '5'
+          type: signal
+        pin_6:
+          name: A4
+          number: '6'
+          type: signal
+        pin_7:
+          name: A5
+          number: '7'
+          type: signal
+        pin_8:
+          name: A6
+          number: '8'
+          type: signal
+        pin_9:
+          name: A7
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCC4245APWR/C7035
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
       regenerate_pngs: false
@@ -867,7 +1056,79 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/logic/octal_bus_transceiver_tri_state/tssop_24/texas_instruments/README.md
   oomp_id: electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
-  pins: []
+  pins:
+  - name: VCCA
+    number: '1'
+    type: signal
+  - name: DIR
+    number: '2'
+    type: signal
+  - name: A1
+    number: '3'
+    type: signal
+  - name: A2
+    number: '4'
+    type: signal
+  - name: A3
+    number: '5'
+    type: signal
+  - name: A4
+    number: '6'
+    type: signal
+  - name: A5
+    number: '7'
+    type: signal
+  - name: A6
+    number: '8'
+    type: signal
+  - name: A7
+    number: '9'
+    type: signal
+  - name: A8
+    number: '10'
+    type: signal
+  - name: GND
+    number: '11'
+    type: gnd
+  - name: GND
+    number: '12'
+    type: gnd
+  - name: GND
+    number: '13'
+    type: gnd
+  - name: B8
+    number: '14'
+    type: signal
+  - name: B7
+    number: '15'
+    type: signal
+  - name: B6
+    number: '16'
+    type: signal
+  - name: B5
+    number: '17'
+    type: signal
+  - name: B4
+    number: '18'
+    type: signal
+  - name: B3
+    number: '19'
+    type: signal
+  - name: B2
+    number: '20'
+    type: signal
+  - name: B1
+    number: '21'
+    type: signal
+  - name: OE_N
+    number: '22'
+    type: signal
+  - name: NC
+    number: '23'
+    type: no_connect
+  - name: VCCB
+    number: '24'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
@@ -877,9 +1138,12 @@ part_page:
     value: tssop 24
   - title: Nominal size
     value: 7.8 × 4.4 mm
+  - title: Documented pins
+    value: 24
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
   summary: IC SN74LVCC4245APWR TSSOP 24 is an OOMP electronic ic definition. It uses
     the tssop 24 package or form factor. Its nominal drawing size is 7.8 × 4.4 mm.
+    The definition includes 24 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -895,6 +1159,103 @@ part_page:
     value: texas_instruments
   - level: 15
     value: sn74lvcc4245apwr
+pins:
+  pin_1:
+    name: VCCA
+    number: '1'
+    type: signal
+  pin_10:
+    name: A8
+    number: '10'
+    type: signal
+  pin_11:
+    name: GND
+    number: '11'
+    type: gnd
+  pin_12:
+    name: GND
+    number: '12'
+    type: gnd
+  pin_13:
+    name: GND
+    number: '13'
+    type: gnd
+  pin_14:
+    name: B8
+    number: '14'
+    type: signal
+  pin_15:
+    name: B7
+    number: '15'
+    type: signal
+  pin_16:
+    name: B6
+    number: '16'
+    type: signal
+  pin_17:
+    name: B5
+    number: '17'
+    type: signal
+  pin_18:
+    name: B4
+    number: '18'
+    type: signal
+  pin_19:
+    name: B3
+    number: '19'
+    type: signal
+  pin_2:
+    name: DIR
+    number: '2'
+    type: signal
+  pin_20:
+    name: B2
+    number: '20'
+    type: signal
+  pin_21:
+    name: B1
+    number: '21'
+    type: signal
+  pin_22:
+    name: OE_N
+    number: '22'
+    type: signal
+  pin_23:
+    name: NC
+    number: '23'
+    type: no_connect
+  pin_24:
+    name: VCCB
+    number: '24'
+    type: signal
+  pin_3:
+    name: A1
+    number: '3'
+    type: signal
+  pin_4:
+    name: A2
+    number: '4'
+    type: signal
+  pin_5:
+    name: A3
+    number: '5'
+    type: signal
+  pin_6:
+    name: A4
+    number: '6'
+    type: signal
+  pin_7:
+    name: A5
+    number: '7'
+    type: signal
+  pin_8:
+    name: A6
+    number: '8'
+    type: signal
+  pin_9:
+    name: A7
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCC4245APWR/C7035
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_texas_instruments_sn74lvcc4245apwr
 regenerate_pngs: false

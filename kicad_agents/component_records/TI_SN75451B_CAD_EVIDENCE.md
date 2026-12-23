@@ -1,0 +1,9 @@
+# TI SN75451BDR dual AND peripheral-driver CAD
+
+TI [SN75451B datasheet](https://www.ti.com/lit/ds/symlink/sn75451b.pdf), SLRS021E, p. 3 identifies this as two AND channels and specifies 1 1A, 2 1B, 3 1Y, 4 GND, 5 2Y, 6 2A, 7 2B, 8 VCC. The output stage is open collector; it needs a suitable external load or pull-up. The SN75453B is OR and is not equivalent. The orderable list p. 17 confirms SN75451BDR as SOIC D, and separately identifies the P PDIP variant. Cached manufacturer PDF: `tmp/terra_cad/sheets/ti_sn75451b.pdf`.
+
+The guarded symbol adapts the installed `74xx:74LS09` open-collector AND graphic. It retains two AND units, maps channel 2 to 7, 6, 5, and maps the separate power unit to 4 and 8. Alternate De Morgan graphics are removed so every exported representation retains the reviewed open-collector electrical type. This is a graphic and pin mapping, not a claim that the 74LS09 has the driver's current or voltage ratings. Use the SN75451B data sheet for operating and load limits.
+
+TI D0008A pp. 28–29 show 1.27 mm pitch and example 1.55 x 0.60 mm lands at x +/-2.70 mm (inner/outer edges 1.925/3.475 mm). The standard KiCad SOIC-8 lands are 1.95 x 0.60 mm at x +/-2.475 mm (inner/outer edges 1.50/3.45 mm): they fully cover the example heel and differ by only 0.025 mm at the toe. At TI's 6.19 mm maximum span, the copper extends 0.355 mm beyond the maximum lead tip. The guarded D0008A courtyard extends x +/-3.70 and y +/-2.90 mm, containing lands and maximum body plus end flash. Default official silkscreen is accepted. No separate hand-solder footprint is selected. Project fallback remains disabled.
+
+SN75451BP shares this electrical pinout and has a symbol-only partial approval using the same guarded graphic. Its footprint remains blocked pending exact TI P0008 package geometry and finished-hole/land fit. No footprint is selected and project fallback remains disabled. Do not transfer the SOIC footprint to the DIP part.

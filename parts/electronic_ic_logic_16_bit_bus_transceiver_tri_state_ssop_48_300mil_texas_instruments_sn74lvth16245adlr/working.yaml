@@ -38,9 +38,13 @@ bip_39_full_space: open slim autumn genius base embrace arrive frost brave narro
 bip_39_full_underscore: open_slim_autumn_genius_base_embrace_arrive_frost_brave_narrow_pupil_reopen
 category: logic
 category_name: Logic
+datasheet_url: https://www.ti.com/lit/ds/symlink/sn74lvth16245a.pdf
+dimension_reference:
+  document: TI SCBS143R PDF p. 14, 4040048-3/F
+  notes: SSOP DL body 15.75 to 16.00 x 7.39 to 7.59 mm. Maximum height 2.79 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 15.88
+  width: 7.49
 directory: parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
 distributors:
 - key: lcsc
@@ -51,6 +55,9 @@ distributors:
   part_number: C7048
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVTH16245ADLR/C7048
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr/datasheet.pdf
 id: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
 id_no_class: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
 id_no_size: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
@@ -100,9 +107,26 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SSOP-48_7.5x15.9mm_P0.635mm
+  symbol: 74xx:MC74LCX16245DT
+kicad_assembly_note: SN74LVTH16245ADLR. DIR high sends A to B. Pull OE high for high
+  impedance during power transitions. Avoid pull resistors on bus-hold data inputs.
+  TI DL drawing 4040048-3/F. Check assembly for up to 0.035 mm lead toe overhang per
+  side on stock lands at maximum centred span. Keep pin 1 at the index. No separate
+  hand master.
+kicad_land_pattern: ti_dl48_courtyard
+kicad_logic_48_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvth16245a.pdf
+  Description: SN74LVTH16245ADLR. DIR high sends A to B. Pull OE high for high impedance
+    during power transitions. Avoid pull resistors on bus-hold data inputs. TI DL
+    drawing 4040048-3/F. Check assembly for up to 0.035 mm lead toe overhang per side
+    on stock lands at maximum centred span. Keep pin 1 at the index. No separate hand
+    master.
+kicad_symbol_variant: ti_sn74lvch16245a
 lcsc_search: SN74LVTH16245ADLR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
@@ -145,9 +169,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -237,7 +271,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -251,7 +285,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -259,9 +293,14 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: logic
       category_name: Logic
+      datasheet_url: https://www.ti.com/lit/ds/symlink/sn74lvth16245a.pdf
+      dimension_reference:
+        document: TI SCBS143R PDF p. 14, 4040048-3/F
+        notes: SSOP DL body 15.75 to 16.00 x 7.39 to 7.59 mm. Maximum height 2.79
+          mm.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 15.88
+        width: 7.49
       directory: parts\electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
       distributors:
       - key: lcsc
@@ -272,6 +311,9 @@ oomlout_ai_roboclick_4:
         part_number: C7048
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVTH16245ADLR/C7048
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr/datasheet.pdf
       jlcpcb_selection:
         compatibility_notes: Exact device row appended to the unmatched_ics list in
           working_oomp_populate_ic.py under the ic family lock; new tokens disclosed
@@ -317,9 +359,26 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SSOP-48_7.5x15.9mm_P0.635mm
+        symbol: 74xx:MC74LCX16245DT
+      kicad_assembly_note: SN74LVTH16245ADLR. DIR high sends A to B. Pull OE high
+        for high impedance during power transitions. Avoid pull resistors on bus-hold
+        data inputs. TI DL drawing 4040048-3/F. Check assembly for up to 0.035 mm
+        lead toe overhang per side on stock lands at maximum centred span. Keep pin
+        1 at the index. No separate hand master.
+      kicad_land_pattern: ti_dl48_courtyard
+      kicad_logic_48_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvth16245a.pdf
+        Description: SN74LVTH16245ADLR. DIR high sends A to B. Pull OE high for high
+          impedance during power transitions. Avoid pull resistors on bus-hold data
+          inputs. TI DL drawing 4040048-3/F. Check assembly for up to 0.035 mm lead
+          toe overhang per side on stock lands at maximum centred span. Keep pin 1
+          at the index. No separate hand master.
+      kicad_symbol_variant: ti_sn74lvch16245a
       lcsc_search: SN74LVTH16245ADLR
       manufacturer: Texas Instruments
       manufacturers:
@@ -342,9 +401,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -435,7 +504,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -526,7 +595,7 @@ oomlout_ai_roboclick_4:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -544,7 +613,151 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md
         oomp_id: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
-        pins: []
+        pins:
+        - name: 1DIR
+          number: '1'
+          type: signal
+        - name: 1B1
+          number: '2'
+          type: signal
+        - name: 1B2
+          number: '3'
+          type: signal
+        - name: GND
+          number: '4'
+          type: gnd
+        - name: 1B3
+          number: '5'
+          type: signal
+        - name: 1B4
+          number: '6'
+          type: signal
+        - name: VCC
+          number: '7'
+          type: power
+        - name: 1B5
+          number: '8'
+          type: signal
+        - name: 1B6
+          number: '9'
+          type: signal
+        - name: GND
+          number: '10'
+          type: gnd
+        - name: 1B7
+          number: '11'
+          type: signal
+        - name: 1B8
+          number: '12'
+          type: signal
+        - name: 2B1
+          number: '13'
+          type: signal
+        - name: 2B2
+          number: '14'
+          type: signal
+        - name: GND
+          number: '15'
+          type: gnd
+        - name: 2B3
+          number: '16'
+          type: signal
+        - name: 2B4
+          number: '17'
+          type: signal
+        - name: VCC
+          number: '18'
+          type: power
+        - name: 2B5
+          number: '19'
+          type: signal
+        - name: 2B6
+          number: '20'
+          type: signal
+        - name: GND
+          number: '21'
+          type: gnd
+        - name: 2B7
+          number: '22'
+          type: signal
+        - name: 2B8
+          number: '23'
+          type: signal
+        - name: 2DIR
+          number: '24'
+          type: signal
+        - name: 2OE
+          number: '25'
+          type: signal
+        - name: 2A8
+          number: '26'
+          type: signal
+        - name: 2A7
+          number: '27'
+          type: signal
+        - name: GND
+          number: '28'
+          type: gnd
+        - name: 2A6
+          number: '29'
+          type: signal
+        - name: 2A5
+          number: '30'
+          type: signal
+        - name: VCC
+          number: '31'
+          type: power
+        - name: 2A4
+          number: '32'
+          type: signal
+        - name: 2A3
+          number: '33'
+          type: signal
+        - name: GND
+          number: '34'
+          type: gnd
+        - name: 2A2
+          number: '35'
+          type: signal
+        - name: 2A1
+          number: '36'
+          type: signal
+        - name: 1A8
+          number: '37'
+          type: signal
+        - name: 1A7
+          number: '38'
+          type: signal
+        - name: GND
+          number: '39'
+          type: gnd
+        - name: 1A6
+          number: '40'
+          type: signal
+        - name: 1A5
+          number: '41'
+          type: signal
+        - name: VCC
+          number: '42'
+          type: power
+        - name: 1A4
+          number: '43'
+          type: signal
+        - name: 1A3
+          number: '44'
+          type: signal
+        - name: GND
+          number: '45'
+          type: gnd
+        - name: 1A2
+          number: '46'
+          type: signal
+        - name: 1A1
+          number: '47'
+          type: signal
+        - name: 1OE
+          number: '48'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
@@ -553,11 +766,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: ssop 48 300mil
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 15.88 × 7.49 mm
+        - title: Documented pins
+          value: 48
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
         summary: IC SN74LVTH16245ADLR SSOP 48 300MIL is an OOMP electronic ic definition.
           It uses the ssop 48 300mil package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 15.88 × 7.49 mm. The definition includes 48 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -573,6 +788,199 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: sn74lvth16245adlr
+      pins:
+        pin_1:
+          name: 1DIR
+          number: '1'
+          type: signal
+        pin_10:
+          name: GND
+          number: '10'
+          type: gnd
+        pin_11:
+          name: 1B7
+          number: '11'
+          type: signal
+        pin_12:
+          name: 1B8
+          number: '12'
+          type: signal
+        pin_13:
+          name: 2B1
+          number: '13'
+          type: signal
+        pin_14:
+          name: 2B2
+          number: '14'
+          type: signal
+        pin_15:
+          name: GND
+          number: '15'
+          type: gnd
+        pin_16:
+          name: 2B3
+          number: '16'
+          type: signal
+        pin_17:
+          name: 2B4
+          number: '17'
+          type: signal
+        pin_18:
+          name: VCC
+          number: '18'
+          type: power
+        pin_19:
+          name: 2B5
+          number: '19'
+          type: signal
+        pin_2:
+          name: 1B1
+          number: '2'
+          type: signal
+        pin_20:
+          name: 2B6
+          number: '20'
+          type: signal
+        pin_21:
+          name: GND
+          number: '21'
+          type: gnd
+        pin_22:
+          name: 2B7
+          number: '22'
+          type: signal
+        pin_23:
+          name: 2B8
+          number: '23'
+          type: signal
+        pin_24:
+          name: 2DIR
+          number: '24'
+          type: signal
+        pin_25:
+          name: 2OE
+          number: '25'
+          type: signal
+        pin_26:
+          name: 2A8
+          number: '26'
+          type: signal
+        pin_27:
+          name: 2A7
+          number: '27'
+          type: signal
+        pin_28:
+          name: GND
+          number: '28'
+          type: gnd
+        pin_29:
+          name: 2A6
+          number: '29'
+          type: signal
+        pin_3:
+          name: 1B2
+          number: '3'
+          type: signal
+        pin_30:
+          name: 2A5
+          number: '30'
+          type: signal
+        pin_31:
+          name: VCC
+          number: '31'
+          type: power
+        pin_32:
+          name: 2A4
+          number: '32'
+          type: signal
+        pin_33:
+          name: 2A3
+          number: '33'
+          type: signal
+        pin_34:
+          name: GND
+          number: '34'
+          type: gnd
+        pin_35:
+          name: 2A2
+          number: '35'
+          type: signal
+        pin_36:
+          name: 2A1
+          number: '36'
+          type: signal
+        pin_37:
+          name: 1A8
+          number: '37'
+          type: signal
+        pin_38:
+          name: 1A7
+          number: '38'
+          type: signal
+        pin_39:
+          name: GND
+          number: '39'
+          type: gnd
+        pin_4:
+          name: GND
+          number: '4'
+          type: gnd
+        pin_40:
+          name: 1A6
+          number: '40'
+          type: signal
+        pin_41:
+          name: 1A5
+          number: '41'
+          type: signal
+        pin_42:
+          name: VCC
+          number: '42'
+          type: power
+        pin_43:
+          name: 1A4
+          number: '43'
+          type: signal
+        pin_44:
+          name: 1A3
+          number: '44'
+          type: signal
+        pin_45:
+          name: GND
+          number: '45'
+          type: gnd
+        pin_46:
+          name: 1A2
+          number: '46'
+          type: signal
+        pin_47:
+          name: 1A1
+          number: '47'
+          type: signal
+        pin_48:
+          name: 1OE
+          number: '48'
+          type: signal
+        pin_5:
+          name: 1B3
+          number: '5'
+          type: signal
+        pin_6:
+          name: 1B4
+          number: '6'
+          type: signal
+        pin_7:
+          name: VCC
+          number: '7'
+          type: power
+        pin_8:
+          name: 1B5
+          number: '8'
+          type: signal
+        pin_9:
+          name: 1B6
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVTH16245ADLR/C7048
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
       regenerate_pngs: false
@@ -753,7 +1161,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -779,7 +1187,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -870,7 +1278,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -888,7 +1296,151 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md
   oomp_id: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
-  pins: []
+  pins:
+  - name: 1DIR
+    number: '1'
+    type: signal
+  - name: 1B1
+    number: '2'
+    type: signal
+  - name: 1B2
+    number: '3'
+    type: signal
+  - name: GND
+    number: '4'
+    type: gnd
+  - name: 1B3
+    number: '5'
+    type: signal
+  - name: 1B4
+    number: '6'
+    type: signal
+  - name: VCC
+    number: '7'
+    type: power
+  - name: 1B5
+    number: '8'
+    type: signal
+  - name: 1B6
+    number: '9'
+    type: signal
+  - name: GND
+    number: '10'
+    type: gnd
+  - name: 1B7
+    number: '11'
+    type: signal
+  - name: 1B8
+    number: '12'
+    type: signal
+  - name: 2B1
+    number: '13'
+    type: signal
+  - name: 2B2
+    number: '14'
+    type: signal
+  - name: GND
+    number: '15'
+    type: gnd
+  - name: 2B3
+    number: '16'
+    type: signal
+  - name: 2B4
+    number: '17'
+    type: signal
+  - name: VCC
+    number: '18'
+    type: power
+  - name: 2B5
+    number: '19'
+    type: signal
+  - name: 2B6
+    number: '20'
+    type: signal
+  - name: GND
+    number: '21'
+    type: gnd
+  - name: 2B7
+    number: '22'
+    type: signal
+  - name: 2B8
+    number: '23'
+    type: signal
+  - name: 2DIR
+    number: '24'
+    type: signal
+  - name: 2OE
+    number: '25'
+    type: signal
+  - name: 2A8
+    number: '26'
+    type: signal
+  - name: 2A7
+    number: '27'
+    type: signal
+  - name: GND
+    number: '28'
+    type: gnd
+  - name: 2A6
+    number: '29'
+    type: signal
+  - name: 2A5
+    number: '30'
+    type: signal
+  - name: VCC
+    number: '31'
+    type: power
+  - name: 2A4
+    number: '32'
+    type: signal
+  - name: 2A3
+    number: '33'
+    type: signal
+  - name: GND
+    number: '34'
+    type: gnd
+  - name: 2A2
+    number: '35'
+    type: signal
+  - name: 2A1
+    number: '36'
+    type: signal
+  - name: 1A8
+    number: '37'
+    type: signal
+  - name: 1A7
+    number: '38'
+    type: signal
+  - name: GND
+    number: '39'
+    type: gnd
+  - name: 1A6
+    number: '40'
+    type: signal
+  - name: 1A5
+    number: '41'
+    type: signal
+  - name: VCC
+    number: '42'
+    type: power
+  - name: 1A4
+    number: '43'
+    type: signal
+  - name: 1A3
+    number: '44'
+    type: signal
+  - name: GND
+    number: '45'
+    type: gnd
+  - name: 1A2
+    number: '46'
+    type: signal
+  - name: 1A1
+    number: '47'
+    type: signal
+  - name: 1OE
+    number: '48'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
@@ -897,11 +1449,13 @@ part_page:
   - title: Package / style
     value: ssop 48 300mil
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 15.88 × 7.49 mm
+  - title: Documented pins
+    value: 48
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
   summary: IC SN74LVTH16245ADLR SSOP 48 300MIL is an OOMP electronic ic definition.
     It uses the ssop 48 300mil package or form factor. Its nominal drawing size is
-    10.0 × 5.0 mm.
+    15.88 × 7.49 mm. The definition includes 48 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -917,6 +1471,199 @@ part_page:
     value: texas_instruments
   - level: 15
     value: sn74lvth16245adlr
+pins:
+  pin_1:
+    name: 1DIR
+    number: '1'
+    type: signal
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: 1B7
+    number: '11'
+    type: signal
+  pin_12:
+    name: 1B8
+    number: '12'
+    type: signal
+  pin_13:
+    name: 2B1
+    number: '13'
+    type: signal
+  pin_14:
+    name: 2B2
+    number: '14'
+    type: signal
+  pin_15:
+    name: GND
+    number: '15'
+    type: gnd
+  pin_16:
+    name: 2B3
+    number: '16'
+    type: signal
+  pin_17:
+    name: 2B4
+    number: '17'
+    type: signal
+  pin_18:
+    name: VCC
+    number: '18'
+    type: power
+  pin_19:
+    name: 2B5
+    number: '19'
+    type: signal
+  pin_2:
+    name: 1B1
+    number: '2'
+    type: signal
+  pin_20:
+    name: 2B6
+    number: '20'
+    type: signal
+  pin_21:
+    name: GND
+    number: '21'
+    type: gnd
+  pin_22:
+    name: 2B7
+    number: '22'
+    type: signal
+  pin_23:
+    name: 2B8
+    number: '23'
+    type: signal
+  pin_24:
+    name: 2DIR
+    number: '24'
+    type: signal
+  pin_25:
+    name: 2OE
+    number: '25'
+    type: signal
+  pin_26:
+    name: 2A8
+    number: '26'
+    type: signal
+  pin_27:
+    name: 2A7
+    number: '27'
+    type: signal
+  pin_28:
+    name: GND
+    number: '28'
+    type: gnd
+  pin_29:
+    name: 2A6
+    number: '29'
+    type: signal
+  pin_3:
+    name: 1B2
+    number: '3'
+    type: signal
+  pin_30:
+    name: 2A5
+    number: '30'
+    type: signal
+  pin_31:
+    name: VCC
+    number: '31'
+    type: power
+  pin_32:
+    name: 2A4
+    number: '32'
+    type: signal
+  pin_33:
+    name: 2A3
+    number: '33'
+    type: signal
+  pin_34:
+    name: GND
+    number: '34'
+    type: gnd
+  pin_35:
+    name: 2A2
+    number: '35'
+    type: signal
+  pin_36:
+    name: 2A1
+    number: '36'
+    type: signal
+  pin_37:
+    name: 1A8
+    number: '37'
+    type: signal
+  pin_38:
+    name: 1A7
+    number: '38'
+    type: signal
+  pin_39:
+    name: GND
+    number: '39'
+    type: gnd
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_40:
+    name: 1A6
+    number: '40'
+    type: signal
+  pin_41:
+    name: 1A5
+    number: '41'
+    type: signal
+  pin_42:
+    name: VCC
+    number: '42'
+    type: power
+  pin_43:
+    name: 1A4
+    number: '43'
+    type: signal
+  pin_44:
+    name: 1A3
+    number: '44'
+    type: signal
+  pin_45:
+    name: GND
+    number: '45'
+    type: gnd
+  pin_46:
+    name: 1A2
+    number: '46'
+    type: signal
+  pin_47:
+    name: 1A1
+    number: '47'
+    type: signal
+  pin_48:
+    name: 1OE
+    number: '48'
+    type: signal
+  pin_5:
+    name: 1B3
+    number: '5'
+    type: signal
+  pin_6:
+    name: 1B4
+    number: '6'
+    type: signal
+  pin_7:
+    name: VCC
+    number: '7'
+    type: power
+  pin_8:
+    name: 1B5
+    number: '8'
+    type: signal
+  pin_9:
+    name: 1B6
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVTH16245ADLR/C7048
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr
 regenerate_pngs: false

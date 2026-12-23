@@ -4,6 +4,7 @@
 
 ## Review
 
+- USB IC needs verified package and land geometry, numbered pin mapping and compatible symbol and footprint.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

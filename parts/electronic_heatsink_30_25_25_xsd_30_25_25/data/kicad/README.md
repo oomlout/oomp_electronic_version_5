@@ -1,13 +1,5 @@
-# KiCad assets: electronic_heatsink_30_25_25_xsd_30_25_25
+# KiCad applicability
 
+Optional heatsink CAD by owner decision. PCB fixation may be present. Verify mounting holes, isolation and component offsets for the actual assembly. PCB fixation present. C4708 XSD drawing p1 XSD1226-039 twin 1.4 pins on 23, 30 x 25 x 25 mm. 
 
-
-## Review
-
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
-
-Silkscreen code: `8K13WW`. Source provenance: [manifest](manifest.yaml).
-
-Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).
+No CAD assets are supplied. See the [component record](../../README.md) for details.

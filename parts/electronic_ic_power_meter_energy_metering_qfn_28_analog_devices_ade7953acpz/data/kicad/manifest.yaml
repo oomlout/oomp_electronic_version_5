@@ -1,22 +1,15 @@
 format_version: 1
 oomp_id: electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: partial_approved
 assets:
-- kind: machine_solder
-  source: Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm
-  file: machine_solder/electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz.kicad_mod
-  source_sha256: 03482649edde8c5e97e376afabf3eb3b025a7296649ee3dee6c8e40ba2015fc1
-  mark: 5L746
-  mark_y_mm: -5.8
-  sha256: 503338bdb58e2f78059a2b6db862a043f08a594d3ebd6c9b4f06c38819be84bc
-- kind: hand_solder
-  source: Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm
-  file: hand_solder/electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz.kicad_mod
-  source_sha256: 03482649edde8c5e97e376afabf3eb3b025a7296649ee3dee6c8e40ba2015fc1
-  mark: 5L746
-  mark_y_mm: -5.8
-  sha256: 503338bdb58e2f78059a2b6db862a043f08a594d3ebd6c9b4f06c38819be84bc
+- kind: symbol
+  source: Sensor:ADE7953xCP
+  file: electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz.kicad_sym
+  source_sha256: adfff202891ae63faa37f42c4c1dd033da61ad5e36f8b27f98ce3bab4bd3d40a
+  symbol_variant: adi_ade7953_partial
+  sha256: d2d404e7e31fedbcfb904873166f54b14f13b81a89611d7ad90478e3a9dd63e6
 issues:
-- 'Official symbol master unavailable: not selected'
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before
+  board use.
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

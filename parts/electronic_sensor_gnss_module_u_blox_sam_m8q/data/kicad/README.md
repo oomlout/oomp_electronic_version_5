@@ -1,12 +1,10 @@
 # KiCad assets: electronic_sensor_gnss_module_u_blox_sam_m8q
 
-
+- [Symbol](electronic_sensor_gnss_module_u_blox_sam_m8q.kicad_sym) — `RF_GPS:SAM-M8Q`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `2Y7B8X`. Source provenance: [manifest](manifest.yaml).
 

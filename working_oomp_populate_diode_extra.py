@@ -1,6 +1,19 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    current = "electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["datasheet_url"] = "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf"
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
+        part["dimensions_mm"] = {"length": 4.65, "width": 2.45}
+        part["dimension_reference"] = {
+            "document": "MDD R2500 thru R5000 Rev 2024A2 p. 1, DO-41 per JLCPCB C2485",
+            "notes": "Body midpoints of 4.1 to 5.2 and diameter 2.2 to 2.7 mm. Lead diameter 0.70 to 0.86 mm.",
+        }
+        part["pins"] = {"pin_1": {"number": "1", "name": "K", "type": "passive"},
+                        "pin_2": {"number": "2", "name": "A", "type": "passive"}}
+
     current = "electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg"
     if current in extras_dict:
         part = extras_dict[current]

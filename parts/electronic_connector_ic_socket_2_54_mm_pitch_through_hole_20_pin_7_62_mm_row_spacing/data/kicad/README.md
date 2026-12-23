@@ -1,12 +1,14 @@
 # KiCad assets: electronic_connector_ic_socket_2_54_mm_pitch_through_hole_20_pin_7_62_mm_row_spacing
 
-
+- [Symbol](electronic_connector_ic_socket_2_54_mm_pitch_through_hole_20_pin_7_62_mm_row_spacing.kicad_sym) — `Connector_Generic:Conn_02x10_Counter_Clockwise`
+- [Machine Solder](machine_solder/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_20_pin_7_62_mm_row_spacing.kicad_mod) — JLCPCB-linked 10052485, sheet 1. Recommended 1.00 mm holes. Confirm supplied socket before manufacture. Template `Package_DIP:DIP-20_W7.62mm_Socket`
+- [Hand Solder](hand_solder/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_20_pin_7_62_mm_row_spacing.kicad_mod) — JLCPCB-linked 10052485, sheet 1. Recommended 1.00 mm holes. Confirm supplied socket before manufacture. Template `Package_DIP:DIP-20_W7.62mm_Socket`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
+
+JLCPCB-linked 10052485, sheet 1. Recommended 1.00 mm holes. Confirm supplied socket before manufacture. Counterclockwise top view. Supplier equivalence to the DILB drawing is unconfirmed.
 
 Silkscreen code: `5J166E`. Source provenance: [manifest](manifest.yaml).
 

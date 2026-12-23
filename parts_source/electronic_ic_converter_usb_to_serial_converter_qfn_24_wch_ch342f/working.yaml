@@ -1,10 +1,10 @@
 category: interface
 category_name: Interface
-datasheet_url: https://www.wch-ic.com/downloads/CH342DS1_PDF.html
+datasheet_url: https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf
 dimension_reference:
-  document: WCH CH342F datasheet, QFN24 package
-  notes: 4 x 4 mm body, six contacts per side on a 0.5 mm pitch; no exposed centre
-    pad.
+  document: WCH CH342 datasheet v1E, QFN24 package
+  notes: 4 x 4 mm body, 0.5 mm pitch; exposed backplane is pin 0 GND. Drawing is provisional
+    and omits this pad; obtain exact pad dimensions and orientation.
 dimensions_mm:
   height: 0.8
   length: 4.0
@@ -14,6 +14,7 @@ kicad:
   hand_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
   machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: converter usb to serial converter qfn 24 wch ch342f ic
 manufacturers: []
 name_proper: IC Converter Usb To Serial Converter QFN_24
@@ -177,101 +178,105 @@ package_drawing:
 part_id: U1
 pins:
   pin_1:
-    name: '1'
     number: '1'
-    type: signal
-  pin_10:
-    name: '10'
-    number: '10'
-    type: signal
-  pin_11:
-    name: '11'
-    number: '11'
-    type: signal
-  pin_12:
-    name: '12'
-    number: '12'
-    type: signal
-  pin_13:
-    name: '13'
-    number: '13'
-    type: signal
-  pin_14:
-    name: '14'
-    number: '14'
-    type: signal
-  pin_15:
-    name: '15'
-    number: '15'
-    type: signal
-  pin_16:
-    name: '16'
-    number: '16'
-    type: signal
-  pin_17:
-    name: '17'
-    number: '17'
-    type: signal
-  pin_18:
-    name: '18'
-    number: '18'
-    type: signal
-  pin_19:
-    name: '19'
-    number: '19'
+    name: RI0
     type: signal
   pin_2:
-    name: '2'
     number: '2'
-    type: signal
-  pin_20:
-    name: '20'
-    number: '20'
-    type: signal
-  pin_21:
-    name: '21'
-    number: '21'
-    type: signal
-  pin_22:
-    name: '22'
-    number: '22'
-    type: signal
-  pin_23:
-    name: '23'
-    number: '23'
-    type: signal
-  pin_24:
-    name: '24'
-    number: '24'
-    type: signal
+    name: GND
+    type: gnd
   pin_3:
-    name: '3'
     number: '3'
+    name: UD+
     type: signal
   pin_4:
-    name: '4'
     number: '4'
+    name: UD-
     type: signal
   pin_5:
-    name: '5'
     number: '5'
+    name: VIO
     type: signal
   pin_6:
-    name: '6'
     number: '6'
+    name: V3
     type: signal
   pin_7:
-    name: '7'
     number: '7'
+    name: VDD5
     type: signal
   pin_8:
-    name: '8'
     number: '8'
+    name: VBUS
     type: signal
   pin_9:
-    name: '9'
     number: '9'
+    name: RST
     type: signal
+  pin_10:
+    number: '10'
+    name: CTS1
+    type: signal
+  pin_11:
+    number: '11'
+    name: RTS1
+    type: signal
+  pin_12:
+    number: '12'
+    name: RXD1
+    type: signal
+  pin_13:
+    number: '13'
+    name: TXD1
+    type: signal
+  pin_14:
+    number: '14'
+    name: DSR1/TNOW1
+    type: signal
+  pin_15:
+    number: '15'
+    name: DTR1/TNOW1
+    type: signal
+  pin_16:
+    number: '16'
+    name: DCD1
+    type: signal
+  pin_17:
+    number: '17'
+    name: RI1
+    type: signal
+  pin_18:
+    number: '18'
+    name: CTS0
+    type: signal
+  pin_19:
+    number: '19'
+    name: RTS0
+    type: signal
+  pin_20:
+    number: '20'
+    name: RXD0
+    type: signal
+  pin_21:
+    number: '21'
+    name: TXD0
+    type: signal
+  pin_22:
+    number: '22'
+    name: DSR0
+    type: signal
+  pin_23:
+    number: '23'
+    name: DTR0/TNOW0
+    type: signal
+  pin_24:
+    number: '24'
+    name: DCD0
+    type: signal
+  pin_0:
+    number: '0'
+    name: GND
+    type: gnd
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -440,3 +445,16 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+kicad_review_blocked: WCH CH342 datasheet v1E (https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf;
+  cached tmp/terra_cad/sheets/ch342.pdf) pp2-3 specifies CH342F QFN-24 4 x 4 mm at
+  0.5 mm pitch and side pins 1 RI0, 2 GND, 3 UD+, 4 UD-, 5 VIO, 6 V3, 7 VDD5, 8 VBUS,
+  9 RST, 10 CTS1, 11 RTS1, 12 RXD1, 13 TXD1, 14 DSR1/TNOW1, 15 DTR1/TNOW1, 16 DCD1,
+  17 RI1, 18 CTS0, 19 RTS0, 20 RXD0, 21 TXD0, 22 DSR0, 23 DTR0/TNOW0, 24 DCD0. Its
+  exposed backplane is pin 0 GND, optional but recommended, while pin 2 is mandatory.
+  Generator and source/working pin records corrected; prior claim of no exposed pad
+  removed. The provisional display drawing omits the exposed pad and must not be used
+  as a verified footprint. Obtain an exact package and land drawing including exposed-pad
+  size and orientation; find and verify compatible symbol and footprint, including
+  pin-0 numbering and electrical types. The installed QFN-24-1EP candidate numbers
+  its center pad 25, not 0, and its dimensions have not been established as compatible.
+  Guard in place; fallback disabled.

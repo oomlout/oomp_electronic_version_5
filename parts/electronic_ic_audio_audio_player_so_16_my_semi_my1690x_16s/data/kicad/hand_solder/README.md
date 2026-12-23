@@ -1,5 +1,3 @@
 # Hand Solder
 
-[electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s](electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s.kicad_mod)
-
-Source: `Package_SO:SO-16_3.9x9.9mm_P1.27mm`. [License](../LICENSE.md).
+No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.

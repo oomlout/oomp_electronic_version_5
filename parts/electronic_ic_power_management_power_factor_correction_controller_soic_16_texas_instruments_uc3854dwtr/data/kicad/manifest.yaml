@@ -1,10 +1,27 @@
 format_version: 1
 oomp_id: electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: Regulator_Controller:UC3854
+  file: electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr.kicad_sym
+  source_sha256: bfd358cd59dda2d9a21edb685ece0776bd8b66f082dec95c36e8f0ee9fb27a1e
+  symbol_metadata:
+    Datasheet: https://www.ti.com/lit/ds/symlink/uc3854.pdf
+    Description: Texas Instruments UC3854DWTR power-factor correction controller,
+      SOIC-16
+  sha256: faf549d65de0ea28c95fc3a4e571a2f6417970578aa7ca6b723faeceac627f49
+- kind: machine_solder
+  source: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+  file: machine_solder/electronic_ic_power_management_power_factor_correction_controller_soic_16_texas_instruments_uc3854dwtr.kicad_mod
+  source_sha256: 79b58eec6e410d8b5af88b6687f2d1148d1e1605b9aaa57f5b707ab29b853e34
+  mark: 723CE
+  mark_y_mm: -8.1
+  land_pattern: ti_dw16_max_body_courtyard
+  land_pattern_evidence: TI UC3854 SLUS336A pp. 26-27 DW0016A; KiCad pads retained;
+    0.25 mm courtyard margin around maximum body and protrusions
+  sha256: 6064996c99508df68021e1bbb4ce082946186f416ae481f386b87490b58a0c2c
 issues:
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

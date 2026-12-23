@@ -9,6 +9,8 @@ import yaml
 import working_oomp_populate as populate
 import working_oomp_populate_extra_detail as extras
 from working_oomp_populate_kicad import add_kicad_details
+from working_oomp_populate_kicad_decisions import decisions
+from working_oomp_populate_kicad_reviewed import reviewed_masters
 from kicad_agents.kicad_library_agent import Masters, build_part, library_current, package_libraries, sx
 
 
@@ -48,6 +50,9 @@ class CadReviewPilots(unittest.TestCase):
         extras.main(extras=records)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
+            pending = TIMERS.keys() & decisions().keys()
+            released = TIMERS.keys() - pending
+            self.assertTrue(released <= reviewed_masters().keys())
             for key in sorted(PILOTS):
                 with self.subTest(part=key):
                     part = parts[key]
@@ -57,11 +62,18 @@ class CadReviewPilots(unittest.TestCase):
                     path.mkdir(parents=True)
                     (path / 'working.yaml').write_text(yaml.safe_dump(part), encoding='utf-8')
                     m = build_part(path, masters, {})
+                    if key in pending:
+                        self.assertEqual(m['status'], 'needs_review', m['issues'])
+                        self.assertFalse(m['assets'])
+                        self.assertNotIn('kicad_review_blocked', part)
+                        self.assertIn('re-ingestion', m['issues'][0])
+                        continue
                     self.assertEqual(m['status'], 'complete', m['issues'])
                     self.assertTrue(library_current(part, path, masters, {}))
                     self.check_assets(key, path / 'data/kicad', m, masters)
             result = package_libraries(root / 'parts', root / 'package')
-            self.assertEqual(result, {'parts': 8, 'assets': 22, 'needs_review': 0})
+            added = sum(2 + bool(reviewed_masters()[key]['hand_solder']) for key in released)
+            self.assertEqual(result, {'parts': 8, 'assets': 16 + added, 'needs_review': len(pending)})
 
     def check_assets(self, key, folder, manifest, masters):
         assets = {a['kind']: a for a in manifest['assets']}
@@ -72,7 +84,8 @@ class CadReviewPilots(unittest.TestCase):
         self.assertEqual(sx.property_value(symbol, 'Footprint'), 'OOMP_MachineSolder:' + key)
         pins = {int(sx.value(p, 'number')): sx.value(p, 'name')
                 for unit in sx.children(symbol, 'symbol') for p in sx.children(unit, 'pin')}
-        self.assertEqual('hand_solder' in assets, key not in ARRAYS)
+        expected_hand = bool(reviewed_masters()[key]['hand_solder']) if key in TIMERS else key not in ARRAYS
+        self.assertEqual('hand_solder' in assets, expected_hand)
         for variant in set(assets) - {'symbol'}:
             pads = sx.children(read(variant), 'pad')
             master = masters.footprint_path(assets[variant]['source'])

@@ -38,9 +38,15 @@ bip_39_full_space: among figure zoo burst kite miracle regret rude truth coach k
 bip_39_full_underscore: among_figure_zoo_burst_kite_miracle_regret_rude_truth_coach_kiwi_have
 category: ic
 category_name: IC
+dimension_reference:
+  document: Lite-On LTV-217-G series 2012-07-16 drawing
+  notes: Nominal body dimensions and lead span.
+  pages:
+  - 3
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.0
+  length: 4.4
+  width: 2.6
 directory: parts/electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
 distributors:
 - key: lcsc
@@ -51,6 +57,17 @@ distributors:
   part_number: C115450
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/LiteOn-LTV_217_BG/C115450
+ic_dimensions_mm:
+  body_length: 4.4
+  body_length_max: 4.6
+  body_length_min: 4.2
+  body_width: 2.6
+  body_width_max: 2.9
+  body_width_min: 2.3
+  overall_width: 7.0
+  overall_width_max: 7.2
+  overall_width_min: 6.3
+  pin_pitch: 1.27
 id: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
 id_no_class: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
 id_no_size: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
@@ -91,9 +108,15 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOP-4_4.4x2.6mm_P1.27mm
+  symbol: Isolator:PC817
+kicad_land_pattern: liteon_ltv217
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://file.thegioiic.com/upload/documents/1734592019_LTV-217-B-G_.pdf
+  Description: Lite-On LTV-217-B-G half-pitch phototransistor optocoupler
 lcsc_search: LTV-217-B-G
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
@@ -250,9 +273,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: Lite-On LTV-217-G series 2012-07-16 drawing
+        notes: Nominal body dimensions and lead span.
+        pages:
+        - 3
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 2.0
+        length: 4.4
+        width: 2.6
       directory: parts\electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
       distributors:
       - key: lcsc
@@ -263,6 +292,17 @@ oomlout_ai_roboclick_4:
         part_number: C115450
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/LiteOn-LTV_217_BG/C115450
+      ic_dimensions_mm:
+        body_length: 4.4
+        body_length_max: 4.6
+        body_length_min: 4.2
+        body_width: 2.6
+        body_width_max: 2.9
+        body_width_min: 2.3
+        overall_width: 7.0
+        overall_width_max: 7.2
+        overall_width_min: 6.3
+        pin_pitch: 1.27
       jlcpcb_selection:
         compatibility_notes: 'Exact optocoupler identity with no prior OOMP entry:
           added one explicit IC family row electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
@@ -299,9 +339,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-25'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SOP-4_4.4x2.6mm_P1.27mm
+        symbol: Isolator:PC817
+      kicad_land_pattern: liteon_ltv217
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://file.thegioiic.com/upload/documents/1734592019_LTV-217-B-G_.pdf
+        Description: Lite-On LTV-217-B-G half-pitch phototransistor optocoupler
       lcsc_search: LTV-217-B-G
       manufacturer: Lite-On
       manufacturers:
@@ -526,7 +572,19 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/optocoupler/phototransistor_output/sop_4_175mil/lite_on/README.md
         oomp_id: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
-        pins: []
+        pins:
+        - name: ANODE
+          number: '1'
+          type: signal
+        - name: CATHODE
+          number: '2'
+          type: signal
+        - name: EMITTER
+          number: '3'
+          type: signal
+        - name: COLLECTOR
+          number: '4'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
@@ -535,11 +593,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sop 4 175mil
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 4.4 × 2.6 mm
+        - title: Documented pins
+          value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
         summary: IC LTV-217-B-G SOP 4 175MIL is an OOMP electronic ic definition.
           It uses the sop 4 175mil package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 4.4 × 2.6 mm. The definition includes 4 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -555,6 +615,23 @@ oomlout_ai_roboclick_4:
           value: lite_on
         - level: 15
           value: ltv_217_b_g
+      pins:
+        pin_1:
+          name: ANODE
+          number: '1'
+          type: signal
+        pin_2:
+          name: CATHODE
+          number: '2'
+          type: signal
+        pin_3:
+          name: EMITTER
+          number: '3'
+          type: signal
+        pin_4:
+          name: COLLECTOR
+          number: '4'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/LiteOn-LTV_217_BG/C115450
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
       regenerate_pngs: false
@@ -870,7 +947,19 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/optocoupler/phototransistor_output/sop_4_175mil/lite_on/README.md
   oomp_id: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
-  pins: []
+  pins:
+  - name: ANODE
+    number: '1'
+    type: signal
+  - name: CATHODE
+    number: '2'
+    type: signal
+  - name: EMITTER
+    number: '3'
+    type: signal
+  - name: COLLECTOR
+    number: '4'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
@@ -879,11 +968,13 @@ part_page:
   - title: Package / style
     value: sop 4 175mil
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 4.4 × 2.6 mm
+  - title: Documented pins
+    value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
   summary: IC LTV-217-B-G SOP 4 175MIL is an OOMP electronic ic definition. It uses
-    the sop 4 175mil package or form factor. Its nominal drawing size is 10.0 × 5.0
-    mm.
+    the sop 4 175mil package or form factor. Its nominal drawing size is 4.4 × 2.6
+    mm. The definition includes 4 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -899,6 +990,23 @@ part_page:
     value: lite_on
   - level: 15
     value: ltv_217_b_g
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: EMITTER
+    number: '3'
+    type: signal
+  pin_4:
+    name: COLLECTOR
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/LiteOn-LTV_217_BG/C115450
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_sop_4_175mil_lite_on_ltv_217_b_g
 regenerate_pngs: false

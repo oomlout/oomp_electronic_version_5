@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe](electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper22adipe.kicad_mod)
+
+Source: `Package_DIP:DIP-8_W7.62mm`. [License](../LICENSE.md).

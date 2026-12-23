@@ -1,9 +1,11 @@
 # KiCad assets: electronic_display_lcd_character_16_by_2_backlight_yellow
 
-- [Symbol](electronic_display_lcd_character_16_by_2_backlight_yellow.kicad_sym) — `Display_Character:LCD-016N002L`
+
 
 ## Review
 
+- Yellow 16x2 LCD needs an exact module identity, numbered pins, backlight wiring, mechanical drawing and PCB connection layout.
+- Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 

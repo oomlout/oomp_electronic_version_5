@@ -1,12 +1,10 @@
 # KiCad assets: electronic_sensor_air_quality_lga_20_ams_ccs811b_jopr
 
-
+- [Symbol](electronic_sensor_air_quality_lga_20_ams_ccs811b_jopr.kicad_sym) — `Sensor_Gas:CCS811`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `5F6D6S`. Source provenance: [manifest](manifest.yaml).
 

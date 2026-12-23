@@ -90,6 +90,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: CJ431-TA
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta
@@ -1162,3 +1163,9 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: JCET CJ431-TA datasheet cached tmp/terra_cad/sheets/j524.pdf
+  pp1,4 gives TO-92 pins 1 REF, 2 A, 3 K and maximum rectangular leads 0.55 x 0.51
+  mm. Their maximum cross-section diagonal is about 0.7501 mm, so the candidate TO-92_Inline
+  0.75 mm finished hole does not establish positive fit clearance. Verify the actual
+  lead and finished-hole tolerances and a compatible footprint; wider pitch also requires
+  evidence for lead forming. The known footprint is guarded.

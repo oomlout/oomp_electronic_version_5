@@ -38,9 +38,15 @@ bip_39_full_space: toward jelly hire huge pact identify december roast salad whi
 bip_39_full_underscore: toward_jelly_hire_huge_pact_identify_december_roast_salad_whip_wonder_burst
 category: ic
 category_name: IC
+dimension_reference:
+  document: Toshiba TLP127 datasheet, 11-4C1 drawing
+  notes: Body height nominal; body length given without tolerance.
+  pages:
+  - 1
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.5
+  length: 4.4
+  width: 3.6
 directory: parts/electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
 distributors:
 - key: lcsc
@@ -51,6 +57,15 @@ distributors:
   part_number: C5001
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TOSHIBA-TLP127_TPL_U_F/C5001
+ic_dimensions_mm:
+  body_length: 4.4
+  body_width: 3.6
+  body_width_max: 3.8
+  body_width_min: 3.4
+  overall_width: 7.0
+  overall_width_max: 7.4
+  overall_width_min: 6.6
+  pin_pitch: 2.54
 id: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
 id_no_class: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
 id_no_size: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
@@ -102,9 +117,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:Toshiba_SOIC-4-6_4.4x3.6mm_P1.27mm
+  symbol: Isolator:TLP127
+kicad_land_pattern: toshiba_mfsop6_courtyard
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://toshiba.semicon-storage.com/info/TLP127_datasheet_ja_20190527.pdf?did=16901&prodName=TLP127
+  Description: Toshiba TLP127 11-4C1 four-lead optocoupler
 lcsc_search: TLP127(TPL,U,F)
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
@@ -261,9 +282,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: Toshiba TLP127 datasheet, 11-4C1 drawing
+        notes: Body height nominal; body length given without tolerance.
+        pages:
+        - 1
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 2.5
+        length: 4.4
+        width: 3.6
       directory: parts\electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
       distributors:
       - key: lcsc
@@ -274,6 +301,15 @@ oomlout_ai_roboclick_4:
         part_number: C5001
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/TOSHIBA-TLP127_TPL_U_F/C5001
+      ic_dimensions_mm:
+        body_length: 4.4
+        body_width: 3.6
+        body_width_max: 3.8
+        body_width_min: 3.4
+        overall_width: 7.0
+        overall_width_max: 7.4
+        overall_width_min: 6.6
+        pin_pitch: 2.54
       jlcpcb_selection:
         compatibility_notes: 'Exact Toshiba row appended to the unmatched_ics list
           in working_oomp_populate_ic.py under the ic family lock (first SMD optocoupler
@@ -322,9 +358,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:Toshiba_SOIC-4-6_4.4x3.6mm_P1.27mm
+        symbol: Isolator:TLP127
+      kicad_land_pattern: toshiba_mfsop6_courtyard
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://toshiba.semicon-storage.com/info/TLP127_datasheet_ja_20190527.pdf?did=16901&prodName=TLP127
+        Description: Toshiba TLP127 11-4C1 four-lead optocoupler
       lcsc_search: TLP127(TPL,U,F)
       manufacturer: TOSHIBA
       manufacturers:
@@ -549,7 +591,19 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/optocoupler/photodarlington_output_optocoupler/sop_4/toshiba/README.md
         oomp_id: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
-        pins: []
+        pins:
+        - name: ANODE
+          number: '1'
+          type: signal
+        - name: CATHODE
+          number: '2'
+          type: signal
+        - name: EMITTER
+          number: '3'
+          type: signal
+        - name: COLLECTOR
+          number: '4'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
@@ -558,11 +612,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sop 4
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 4.4 × 3.6 mm
+        - title: Documented pins
+          value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
         summary: IC TLP127(TPL,U,F) SOP 4 is an OOMP electronic ic definition. It
-          uses the sop 4 package or form factor. Its nominal drawing size is 10.0
-          × 5.0 mm.
+          uses the sop 4 package or form factor. Its nominal drawing size is 4.4 ×
+          3.6 mm. The definition includes 4 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -578,6 +634,23 @@ oomlout_ai_roboclick_4:
           value: toshiba
         - level: 15
           value: tlp127_tpl_u_f
+      pins:
+        pin_1:
+          name: ANODE
+          number: '1'
+          type: signal
+        pin_3:
+          name: CATHODE
+          number: '2'
+          type: signal
+        pin_4:
+          name: EMITTER
+          number: '3'
+          type: signal
+        pin_6:
+          name: COLLECTOR
+          number: '4'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TOSHIBA-TLP127_TPL_U_F/C5001
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
       regenerate_pngs: false
@@ -893,7 +966,19 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/optocoupler/photodarlington_output_optocoupler/sop_4/toshiba/README.md
   oomp_id: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
-  pins: []
+  pins:
+  - name: ANODE
+    number: '1'
+    type: signal
+  - name: CATHODE
+    number: '2'
+    type: signal
+  - name: EMITTER
+    number: '3'
+    type: signal
+  - name: COLLECTOR
+    number: '4'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
@@ -902,10 +987,13 @@ part_page:
   - title: Package / style
     value: sop 4
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 4.4 × 3.6 mm
+  - title: Documented pins
+    value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
   summary: IC TLP127(TPL,U,F) SOP 4 is an OOMP electronic ic definition. It uses the
-    sop 4 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    sop 4 package or form factor. Its nominal drawing size is 4.4 × 3.6 mm. The definition
+    includes 4 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -921,6 +1009,23 @@ part_page:
     value: toshiba
   - level: 15
     value: tlp127_tpl_u_f
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_3:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_4:
+    name: EMITTER
+    number: '3'
+    type: signal
+  pin_6:
+    name: COLLECTOR
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TOSHIBA-TLP127_TPL_U_F/C5001
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_photodarlington_output_optocoupler_sop_4_toshiba_tlp127_tpl_u_f
 regenerate_pngs: false

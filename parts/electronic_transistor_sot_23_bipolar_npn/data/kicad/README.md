@@ -5,7 +5,7 @@
 
 ## Review
 
-- Official symbol master unavailable: not selected
+- Approved partial CAD. The symbol is unavailable. Verify compatibility before board use.
 
 Silkscreen code: `29PTDO`. Source provenance: [manifest](manifest.yaml).
 

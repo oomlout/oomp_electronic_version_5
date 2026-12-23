@@ -1,5 +1,6 @@
 category: power_management
 category_name: Power management
+datasheet_url: https://www.diodes.com/assets/Datasheets/AP2127.pdf
 dimensions_mm:
   length: 2.9
   width: 1.6
@@ -25,9 +26,15 @@ ic_dimensions_mm:
   pin_pitch: 0.95
   pin_width: 0.4
 kicad:
-  hand_solder: Package_TO_SOT_SMD:SOT-23-5
+  allow_project_fallback: false
+  hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
-  symbol: ''
+  symbol: Regulator_Linear:AP2127K-3.3
+kicad_ap2127_review_verified: true
+kicad_land_pattern: diodes_ap2127_sot23_5
+kicad_symbol_metadata:
+  Datasheet: https://www.diodes.com/assets/Datasheets/AP2127.pdf
+  Description: Diodes Incorporated AP2127K-3.3TRG1 fixed 3.3 V regulator
 lcsc_search: AP2127K-3.3TRG1
 manufacturers:
 - manufacturer: ''
@@ -52,9 +59,9 @@ pins:
     number: '3'
     type: signal
   pin_4:
-    name: adjust
+    name: nc
     number: '4'
-    type: signal
+    type: no_connect
   pin_5:
     name: vout
     number: '5'

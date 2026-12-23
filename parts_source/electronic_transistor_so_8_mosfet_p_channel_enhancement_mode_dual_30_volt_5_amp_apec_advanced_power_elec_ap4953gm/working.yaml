@@ -49,6 +49,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: AP4953GM
 manufacturer: APEC(Advanced Power Elec)
 manufacturers:
@@ -237,3 +238,9 @@ taxonomy_6: enhancement_mode
 taxonomy_7: dual
 taxonomy_8: 30_volt
 taxonomy_9: 5_amp
+kicad_review_blocked: APEC AP4953GM datasheet cached tmp/terra_cad/sheets/j626.pdf
+  p1 identifies two independent P-channel MOSFETs with separate sources and gates
+  and paired drain contacts; it cannot use a single-transistor symbol. The cached
+  four-page datasheet contains no package dimension drawing or numbered pin table.
+  Obtain the order-specific drawing and numbered pinout, then select verified dual-MOSFET
+  symbol, lands and footprint clearance. Guard in place; fallback disabled. https://jlcpcb.com/partdetail/APEC_Advanced_Power_Elec-AP4953GM/C6193

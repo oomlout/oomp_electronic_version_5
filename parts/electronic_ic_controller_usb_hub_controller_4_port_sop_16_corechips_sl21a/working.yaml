@@ -68,9 +68,14 @@ id_no_class: electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips
 id_no_size: electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
 id_no_type: electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: 74xx:74HC595
+kicad_symbol_metadata:
+  Datasheet: https://datasheet.lcsc.com/lcsc/1811151645_CoreChips-SL2-1A_C192893.pdf
+  Description: CoreChips SL2.1A USB 2.0 four-port hub controller, SOP-16
+kicad_symbol_variant: corechips_sl21a_partial
 lcsc_search: SL2.1A
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
@@ -109,7 +114,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -259,9 +264,14 @@ oomlout_ai_roboclick_5:
         pin_pitch: 1.27
         pin_width: 0.406
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: 74xx:74HC595
+      kicad_symbol_metadata:
+        Datasheet: https://datasheet.lcsc.com/lcsc/1811151645_CoreChips-SL2-1A_C192893.pdf
+        Description: CoreChips SL2.1A USB 2.0 four-port hub controller, SOP-16
+      kicad_symbol_variant: corechips_sl21a_partial
       lcsc_search: SL2.1A
       manufacturers:
       - manufacturer: ''
@@ -283,7 +293,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -485,52 +495,52 @@ oomlout_ai_roboclick_5:
         navigation_link: ../../navigation/electronic/ic/controller/usb_hub_controller_4_port/sop_16/corechips/README.md
         oomp_id: electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
         pins:
-        - name: dm4
+        - name: DM4
           number: '1'
           type: signal
-        - name: dp4
+        - name: DP4
           number: '2'
           type: signal
-        - name: dm3
+        - name: DM3
           number: '3'
           type: signal
-        - name: dp3
+        - name: DP3
           number: '4'
           type: signal
-        - name: dm2
+        - name: DM2
           number: '5'
           type: signal
-        - name: dp2
+        - name: DP2
           number: '6'
           type: signal
-        - name: dm1
+        - name: DM1
           number: '7'
           type: signal
-        - name: dp1
+        - name: DP1
           number: '8'
           type: signal
-        - name: udm
+        - name: UDM
           number: '9'
           type: signal
-        - name: udp
+        - name: UDP
           number: '10'
           type: signal
-        - name: vcc5
+        - name: VCC5
           number: '11'
-          type: power
-        - name: vss
+          type: signal
+        - name: VSS
           number: '12'
           type: gnd
-        - name: vdd33
+        - name: VDD33
           number: '13'
-          type: power
-        - name: vdd18
+          type: signal
+        - name: VDD18
           number: '14'
-          type: power
-        - name: xout
+          type: signal
+        - name: XOUT
           number: '15'
           type: signal
-        - name: xin
+        - name: XIN
           number: '16'
           type: signal
         quick_facts:
@@ -565,67 +575,67 @@ oomlout_ai_roboclick_5:
           value: sl21a
       pins:
         pin_1:
-          name: dm4
+          name: DM4
           number: '1'
           type: signal
         pin_10:
-          name: udp
+          name: UDP
           number: '10'
           type: signal
         pin_11:
-          name: vcc5
+          name: VCC5
           number: '11'
-          type: power
+          type: signal
         pin_12:
-          name: vss
+          name: VSS
           number: '12'
           type: gnd
         pin_13:
-          name: vdd33
+          name: VDD33
           number: '13'
-          type: power
+          type: signal
         pin_14:
-          name: vdd18
+          name: VDD18
           number: '14'
-          type: power
+          type: signal
         pin_15:
-          name: xout
+          name: XOUT
           number: '15'
           type: signal
         pin_16:
-          name: xin
+          name: XIN
           number: '16'
           type: signal
         pin_2:
-          name: dp4
+          name: DP4
           number: '2'
           type: signal
         pin_3:
-          name: dm3
+          name: DM3
           number: '3'
           type: signal
         pin_4:
-          name: dp3
+          name: DP3
           number: '4'
           type: signal
         pin_5:
-          name: dm2
+          name: DM2
           number: '5'
           type: signal
         pin_6:
-          name: dp2
+          name: DP2
           number: '6'
           type: signal
         pin_7:
-          name: dm1
+          name: DM1
           number: '7'
           type: signal
         pin_8:
-          name: dp1
+          name: DP1
           number: '8'
           type: signal
         pin_9:
-          name: udm
+          name: UDM
           number: '9'
           type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
@@ -932,52 +942,52 @@ part_page:
   navigation_link: ../../navigation/electronic/ic/controller/usb_hub_controller_4_port/sop_16/corechips/README.md
   oomp_id: electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a
   pins:
-  - name: dm4
+  - name: DM4
     number: '1'
     type: signal
-  - name: dp4
+  - name: DP4
     number: '2'
     type: signal
-  - name: dm3
+  - name: DM3
     number: '3'
     type: signal
-  - name: dp3
+  - name: DP3
     number: '4'
     type: signal
-  - name: dm2
+  - name: DM2
     number: '5'
     type: signal
-  - name: dp2
+  - name: DP2
     number: '6'
     type: signal
-  - name: dm1
+  - name: DM1
     number: '7'
     type: signal
-  - name: dp1
+  - name: DP1
     number: '8'
     type: signal
-  - name: udm
+  - name: UDM
     number: '9'
     type: signal
-  - name: udp
+  - name: UDP
     number: '10'
     type: signal
-  - name: vcc5
+  - name: VCC5
     number: '11'
-    type: power
-  - name: vss
+    type: signal
+  - name: VSS
     number: '12'
     type: gnd
-  - name: vdd33
+  - name: VDD33
     number: '13'
-    type: power
-  - name: vdd18
+    type: signal
+  - name: VDD18
     number: '14'
-    type: power
-  - name: xout
+    type: signal
+  - name: XOUT
     number: '15'
     type: signal
-  - name: xin
+  - name: XIN
     number: '16'
     type: signal
   quick_facts:
@@ -1012,67 +1022,67 @@ part_page:
     value: sl21a
 pins:
   pin_1:
-    name: dm4
+    name: DM4
     number: '1'
     type: signal
   pin_10:
-    name: udp
+    name: UDP
     number: '10'
     type: signal
   pin_11:
-    name: vcc5
+    name: VCC5
     number: '11'
-    type: power
+    type: signal
   pin_12:
-    name: vss
+    name: VSS
     number: '12'
     type: gnd
   pin_13:
-    name: vdd33
+    name: VDD33
     number: '13'
-    type: power
+    type: signal
   pin_14:
-    name: vdd18
+    name: VDD18
     number: '14'
-    type: power
+    type: signal
   pin_15:
-    name: xout
+    name: XOUT
     number: '15'
     type: signal
   pin_16:
-    name: xin
+    name: XIN
     number: '16'
     type: signal
   pin_2:
-    name: dp4
+    name: DP4
     number: '2'
     type: signal
   pin_3:
-    name: dm3
+    name: DM3
     number: '3'
     type: signal
   pin_4:
-    name: dp3
+    name: DP3
     number: '4'
     type: signal
   pin_5:
-    name: dm2
+    name: DM2
     number: '5'
     type: signal
   pin_6:
-    name: dp2
+    name: DP2
     number: '6'
     type: signal
   pin_7:
-    name: dm1
+    name: DM1
     number: '7'
     type: signal
   pin_8:
-    name: dp1
+    name: DP1
     number: '8'
     type: signal
   pin_9:
-    name: udm
+    name: UDM
     number: '9'
     type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a

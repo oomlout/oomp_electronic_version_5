@@ -39,8 +39,8 @@ bip_39_full_underscore: wire_lesson_profit_basic_artefact_advance_knife_normal_v
 category: ic
 category_name: IC
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 10.2
+  width: 5.3
 directory: parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
 distributors:
 - key: lcsc
@@ -100,9 +100,11 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: 74xx:74HC595
+kicad_symbol_variant: exar_sp3243_partial
 lcsc_search: SP3243EEA-L/TR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
@@ -260,8 +262,8 @@ oomlout_ai_roboclick_4:
       category: ic
       category_name: IC
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 10.2
+        width: 5.3
       directory: parts\electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
       distributors:
       - key: lcsc
@@ -317,9 +319,11 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: 74xx:74HC595
+      kicad_symbol_variant: exar_sp3243_partial
       lcsc_search: SP3243EEA-L/TR
       manufacturer: MaxLinear
       manufacturers:
@@ -544,7 +548,91 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/interface/rs_232_transceiver/ssop_28_208mil/maxlinear/README.md
         oomp_id: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
-        pins: []
+        pins:
+        - name: C2_PLUS
+          number: '1'
+          type: signal
+        - name: C2_MINUS
+          number: '2'
+          type: signal
+        - name: V_MINUS
+          number: '3'
+          type: signal
+        - name: R1IN
+          number: '4'
+          type: signal
+        - name: R2IN
+          number: '5'
+          type: signal
+        - name: R3IN
+          number: '6'
+          type: signal
+        - name: R4IN
+          number: '7'
+          type: signal
+        - name: R5IN
+          number: '8'
+          type: signal
+        - name: T1OUT
+          number: '9'
+          type: signal
+        - name: T2OUT
+          number: '10'
+          type: signal
+        - name: T3OUT
+          number: '11'
+          type: signal
+        - name: T3IN
+          number: '12'
+          type: signal
+        - name: T2IN
+          number: '13'
+          type: signal
+        - name: T1IN
+          number: '14'
+          type: signal
+        - name: R5OUT
+          number: '15'
+          type: signal
+        - name: R4OUT
+          number: '16'
+          type: signal
+        - name: R3OUT
+          number: '17'
+          type: signal
+        - name: R2OUT
+          number: '18'
+          type: signal
+        - name: R1OUT
+          number: '19'
+          type: signal
+        - name: R2OUT_N
+          number: '20'
+          type: signal
+        - name: STATUS_N
+          number: '21'
+          type: signal
+        - name: SHUTDOWN_N
+          number: '22'
+          type: signal
+        - name: ONLINE_N
+          number: '23'
+          type: signal
+        - name: C1_MINUS
+          number: '24'
+          type: signal
+        - name: GND
+          number: '25'
+          type: gnd
+        - name: VCC
+          number: '26'
+          type: power
+        - name: V_PLUS
+          number: '27'
+          type: signal
+        - name: C1_PLUS
+          number: '28'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
@@ -553,11 +641,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: ssop 28 208mil
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 10.2 × 5.3 mm
+        - title: Documented pins
+          value: 28
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
         summary: IC SP3243EEA-L/TR SSOP 28 208MIL is an OOMP electronic ic definition.
           It uses the ssop 28 208mil package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 10.2 × 5.3 mm. The definition includes 28 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -573,6 +663,119 @@ oomlout_ai_roboclick_4:
           value: maxlinear
         - level: 15
           value: sp3243eea_l_tr
+      pins:
+        pin_1:
+          name: C2_PLUS
+          number: '1'
+          type: signal
+        pin_10:
+          name: T2OUT
+          number: '10'
+          type: signal
+        pin_11:
+          name: T3OUT
+          number: '11'
+          type: signal
+        pin_12:
+          name: T3IN
+          number: '12'
+          type: signal
+        pin_13:
+          name: T2IN
+          number: '13'
+          type: signal
+        pin_14:
+          name: T1IN
+          number: '14'
+          type: signal
+        pin_15:
+          name: R5OUT
+          number: '15'
+          type: signal
+        pin_16:
+          name: R4OUT
+          number: '16'
+          type: signal
+        pin_17:
+          name: R3OUT
+          number: '17'
+          type: signal
+        pin_18:
+          name: R2OUT
+          number: '18'
+          type: signal
+        pin_19:
+          name: R1OUT
+          number: '19'
+          type: signal
+        pin_2:
+          name: C2_MINUS
+          number: '2'
+          type: signal
+        pin_20:
+          name: R2OUT_N
+          number: '20'
+          type: signal
+        pin_21:
+          name: STATUS_N
+          number: '21'
+          type: signal
+        pin_22:
+          name: SHUTDOWN_N
+          number: '22'
+          type: signal
+        pin_23:
+          name: ONLINE_N
+          number: '23'
+          type: signal
+        pin_24:
+          name: C1_MINUS
+          number: '24'
+          type: signal
+        pin_25:
+          name: GND
+          number: '25'
+          type: gnd
+        pin_26:
+          name: VCC
+          number: '26'
+          type: power
+        pin_27:
+          name: V_PLUS
+          number: '27'
+          type: signal
+        pin_28:
+          name: C1_PLUS
+          number: '28'
+          type: signal
+        pin_3:
+          name: V_MINUS
+          number: '3'
+          type: signal
+        pin_4:
+          name: R1IN
+          number: '4'
+          type: signal
+        pin_5:
+          name: R2IN
+          number: '5'
+          type: signal
+        pin_6:
+          name: R3IN
+          number: '6'
+          type: signal
+        pin_7:
+          name: R4IN
+          number: '7'
+          type: signal
+        pin_8:
+          name: R5IN
+          number: '8'
+          type: signal
+        pin_9:
+          name: T1OUT
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/MaxLinear-SP3243EEA_LTR/C6853
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
       regenerate_pngs: false
@@ -888,7 +1091,91 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/interface/rs_232_transceiver/ssop_28_208mil/maxlinear/README.md
   oomp_id: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
-  pins: []
+  pins:
+  - name: C2_PLUS
+    number: '1'
+    type: signal
+  - name: C2_MINUS
+    number: '2'
+    type: signal
+  - name: V_MINUS
+    number: '3'
+    type: signal
+  - name: R1IN
+    number: '4'
+    type: signal
+  - name: R2IN
+    number: '5'
+    type: signal
+  - name: R3IN
+    number: '6'
+    type: signal
+  - name: R4IN
+    number: '7'
+    type: signal
+  - name: R5IN
+    number: '8'
+    type: signal
+  - name: T1OUT
+    number: '9'
+    type: signal
+  - name: T2OUT
+    number: '10'
+    type: signal
+  - name: T3OUT
+    number: '11'
+    type: signal
+  - name: T3IN
+    number: '12'
+    type: signal
+  - name: T2IN
+    number: '13'
+    type: signal
+  - name: T1IN
+    number: '14'
+    type: signal
+  - name: R5OUT
+    number: '15'
+    type: signal
+  - name: R4OUT
+    number: '16'
+    type: signal
+  - name: R3OUT
+    number: '17'
+    type: signal
+  - name: R2OUT
+    number: '18'
+    type: signal
+  - name: R1OUT
+    number: '19'
+    type: signal
+  - name: R2OUT_N
+    number: '20'
+    type: signal
+  - name: STATUS_N
+    number: '21'
+    type: signal
+  - name: SHUTDOWN_N
+    number: '22'
+    type: signal
+  - name: ONLINE_N
+    number: '23'
+    type: signal
+  - name: C1_MINUS
+    number: '24'
+    type: signal
+  - name: GND
+    number: '25'
+    type: gnd
+  - name: VCC
+    number: '26'
+    type: power
+  - name: V_PLUS
+    number: '27'
+    type: signal
+  - name: C1_PLUS
+    number: '28'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
@@ -897,11 +1184,13 @@ part_page:
   - title: Package / style
     value: ssop 28 208mil
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 10.2 × 5.3 mm
+  - title: Documented pins
+    value: 28
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
   summary: IC SP3243EEA-L/TR SSOP 28 208MIL is an OOMP electronic ic definition. It
-    uses the ssop 28 208mil package or form factor. Its nominal drawing size is 10.0
-    × 5.0 mm.
+    uses the ssop 28 208mil package or form factor. Its nominal drawing size is 10.2
+    × 5.3 mm. The definition includes 28 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -917,6 +1206,119 @@ part_page:
     value: maxlinear
   - level: 15
     value: sp3243eea_l_tr
+pins:
+  pin_1:
+    name: C2_PLUS
+    number: '1'
+    type: signal
+  pin_10:
+    name: T2OUT
+    number: '10'
+    type: signal
+  pin_11:
+    name: T3OUT
+    number: '11'
+    type: signal
+  pin_12:
+    name: T3IN
+    number: '12'
+    type: signal
+  pin_13:
+    name: T2IN
+    number: '13'
+    type: signal
+  pin_14:
+    name: T1IN
+    number: '14'
+    type: signal
+  pin_15:
+    name: R5OUT
+    number: '15'
+    type: signal
+  pin_16:
+    name: R4OUT
+    number: '16'
+    type: signal
+  pin_17:
+    name: R3OUT
+    number: '17'
+    type: signal
+  pin_18:
+    name: R2OUT
+    number: '18'
+    type: signal
+  pin_19:
+    name: R1OUT
+    number: '19'
+    type: signal
+  pin_2:
+    name: C2_MINUS
+    number: '2'
+    type: signal
+  pin_20:
+    name: R2OUT_N
+    number: '20'
+    type: signal
+  pin_21:
+    name: STATUS_N
+    number: '21'
+    type: signal
+  pin_22:
+    name: SHUTDOWN_N
+    number: '22'
+    type: signal
+  pin_23:
+    name: ONLINE_N
+    number: '23'
+    type: signal
+  pin_24:
+    name: C1_MINUS
+    number: '24'
+    type: signal
+  pin_25:
+    name: GND
+    number: '25'
+    type: gnd
+  pin_26:
+    name: VCC
+    number: '26'
+    type: power
+  pin_27:
+    name: V_PLUS
+    number: '27'
+    type: signal
+  pin_28:
+    name: C1_PLUS
+    number: '28'
+    type: signal
+  pin_3:
+    name: V_MINUS
+    number: '3'
+    type: signal
+  pin_4:
+    name: R1IN
+    number: '4'
+    type: signal
+  pin_5:
+    name: R2IN
+    number: '5'
+    type: signal
+  pin_6:
+    name: R3IN
+    number: '6'
+    type: signal
+  pin_7:
+    name: R4IN
+    number: '7'
+    type: signal
+  pin_8:
+    name: R5IN
+    number: '8'
+    type: signal
+  pin_9:
+    name: T1OUT
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MaxLinear-SP3243EEA_LTR/C6853
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_maxlinear_sp3243eea_l_tr
 regenerate_pngs: false

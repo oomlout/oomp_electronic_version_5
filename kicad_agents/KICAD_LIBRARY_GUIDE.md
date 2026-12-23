@@ -1,6 +1,15 @@
 # OOMP KiCad integration
 
+**December CAD retry**. Start with the [retry guide](TERRA_CAD_RETRY.md) and the [live queue](../queue/terra_cad_review.csv). Use stock KiCad footprints for confirmed DIP ICs, including the original drills and courtyards. Preserve the electrical checks. Earlier mechanical overrides for DIP ICs are retired.
+
 ## Normal workflow
+
+For the December backlog, follow [Terra CAD review](TERRA_CAD_REVIEW.md).
+The [decision registry](../config/kicad_review_decisions.csv) records exact accessory
+exceptions, local mounting geometry, approved partial assets and candidates awaiting
+re-ingestion. Default KiCad body silkscreen is acceptable. Verify pin orientation,
+lands, holes and courtyard independently. A `partial_approved` manifest covers only
+the listed files. Check the missing half before using the part in a PCB design.
 
 1. Run the normal `working_oomp_populate` and `working_oomp` steps. Master selections are defined in `working_oomp_populate_kicad.py`; exact family overrides belong in the corresponding populate-extra file.
 2. Each component's Roboclick actions run `kicad_library_agent.py`. Files go into `parts/<id>/data/kicad/`: a symbol library containing the full OOMP ID, `machine_solder/<id>.kicad_mod`, `hand_solder/<id>.kicad_mod`, and a JSON/YAML availability manifest. Missing masters or unavailable hand-solder variants are reported, never fabricated.

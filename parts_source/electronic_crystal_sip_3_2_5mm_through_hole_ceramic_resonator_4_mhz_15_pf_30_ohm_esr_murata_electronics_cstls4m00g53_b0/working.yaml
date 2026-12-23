@@ -1,8 +1,12 @@
 category: crystal
 category_name: Crystal
+dimension_reference:
+  document: Murata CERALOCK catalogue P16E, CSTLS_G drawing, p. 30 (PDF p. 32)
+  notes: Nominal family body, 8.0 ± 1.0 by 3.0 ± 1.0 mm; catalogue says typical specifications,
+    obtain exact approval sheet for footprint.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 8.0
+  width: 3.0
 distributors:
 - key: lcsc
   part_number: C2284
@@ -37,9 +41,10 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:Resonator
 lcsc_search: sip_3_2_5mm 4MHz
 manufacturer: Murata Electronics
 manufacturers:
@@ -59,6 +64,19 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Murata Electronics
   part_number: CSTLS4M00G53-B0
+pins:
+  pin_1:
+    name: RESONATOR
+    number: '1'
+    type: signal
+  pin_2:
+    name: COMMON
+    number: '2'
+    type: signal
+  pin_3:
+    name: RESONATOR
+    number: '3'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MurataElectronics-CSTLS4M00G53B0/C2284
 svg_details:
 - filename_extra: assembly

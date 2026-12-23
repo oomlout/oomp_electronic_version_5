@@ -4,6 +4,7 @@
 
 ## Review
 
+- L86-M33 requires verified GNSS masters and antenna placement requirements.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

@@ -1,22 +1,26 @@
 format_version: 1
 oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: complete
 assets:
+- kind: symbol
+  source: Regulator_Linear:MCP1700x-330xxTT
+  file: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt.kicad_sym
+  source_sha256: f9f329d8fca123e2eba48e585914b67ac1eded696b8c1d2c924ca39abb0218c6
+  symbol_metadata:
+    Datasheet: https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1700-Data-Sheet-20001826F.pdf
+    Description: Microchip MCP1700T-3302E/TT 3.3 V low-dropout regulator, SOT-23
+  sha256: 29f6b02a3db844d5070741051d1da45a7fbcda62e039d5f1ca4f45e5509595ce
 - kind: machine_solder
   source: Package_TO_SOT_SMD:SOT-23
   file: machine_solder/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt.kicad_mod
   source_sha256: 7fb2859c6463f3a37966a1a20c31d8bfe7d4e8459d00bb165d5a7488270816c5
   mark: JEUH
   mark_y_mm: -4.4
-  sha256: 8938b02dabc60bc6ff9804d92177a8c42e5e5d531e9c49664912236e6c6fd84b
-- kind: hand_solder
-  source: Package_TO_SOT_SMD:SOT-23
-  file: hand_solder/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt.kicad_mod
-  source_sha256: 7fb2859c6463f3a37966a1a20c31d8bfe7d4e8459d00bb165d5a7488270816c5
-  mark: JEUH
-  mark_y_mm: -4.4
-  sha256: 8938b02dabc60bc6ff9804d92177a8c42e5e5d531e9c49664912236e6c6fd84b
+  land_pattern: microchip_mcp1700_tt
+  land_pattern_evidence: 'Microchip MCP1700 DS20001826F pp. 18-19: TT suggested SOT-23
+    lands and maximum body courtyard'
+  sha256: fce288ac08ca8f88208c5d1e181382c05ce1034d723f062cce621f54a8a41a8a
 issues:
-- 'Official symbol master unavailable: not selected'
+- 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

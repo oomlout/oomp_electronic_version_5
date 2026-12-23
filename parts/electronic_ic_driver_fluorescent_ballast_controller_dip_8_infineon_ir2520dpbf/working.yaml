@@ -38,9 +38,12 @@ bip_39_full_space: flock panic fresh isolate random grit bone cause ivory brave 
 bip_39_full_underscore: flock_panic_fresh_isolate_random_grit_bone_cause_ivory_brave_detect_crop
 category: ic
 category_name: IC
+dimension_reference:
+  document: International Rectifier IR2520D PD60212 rev C, PDIP drawing p. 16
+  notes: Midpoints of body limits 8.84–10.92 by 6.10–7.11 mm; mold protrusions excluded.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 9.88
+  width: 6.605
 directory: parts/electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
 distributors:
 - key: lcsc
@@ -91,9 +94,20 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: Driver_FET:IR2153
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. Infineon IR2520D adaptive ballast controller and half-bridge
+  driver, PDIP-8
+kicad_driver_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/assets/row/public/documents/24/49/ir2520d.pdf
+  Description: Infineon IR2520D adaptive ballast controller and half-bridge driver,
+    PDIP-8
+kicad_symbol_variant: infineon_ir2520d_partial
 lcsc_search: IR2520DPBF
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
@@ -245,9 +259,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: International Rectifier IR2520D PD60212 rev C, PDIP drawing p. 16
+        notes: Midpoints of body limits 8.84–10.92 by 6.10–7.11 mm; mold protrusions
+          excluded.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 9.88
+        width: 6.605
       directory: parts\electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
       distributors:
       - key: lcsc
@@ -294,9 +312,20 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: Package_DIP:DIP-8_W7.62mm
+        machine_solder: Package_DIP:DIP-8_W7.62mm
+        symbol: Driver_FET:IR2153
+      kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the
+        courtyard. Check lead fit in 0.80 mm finished holes, placement clearance and
+        application isolation before fabrication. Infineon IR2520D adaptive ballast
+        controller and half-bridge driver, PDIP-8
+      kicad_driver_review_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.infineon.com/assets/row/public/documents/24/49/ir2520d.pdf
+        Description: Infineon IR2520D adaptive ballast controller and half-bridge
+          driver, PDIP-8
+      kicad_symbol_variant: infineon_ir2520d_partial
       lcsc_search: IR2520DPBF
       manufacturer: Infineon Technologies
       manufacturers:
@@ -521,7 +550,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/driver/fluorescent_ballast_controller/dip_8/infineon/README.md
         oomp_id: electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
-        pins: []
+        pins:
+        - name: VCC
+          number: '1'
+          type: power
+        - name: COM
+          number: '2'
+          type: signal
+        - name: FMIN
+          number: '3'
+          type: signal
+        - name: VCO
+          number: '4'
+          type: signal
+        - name: LO
+          number: '5'
+          type: signal
+        - name: VS
+          number: '6'
+          type: signal
+        - name: HO
+          number: '7'
+          type: signal
+        - name: VB
+          number: '8'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
@@ -530,11 +583,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: dip 8
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 9.88 × 6.605 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
         summary: IC IR2520DPBF DIP 8 is an OOMP electronic ic definition. It uses
-          the dip 8 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the dip 8 package or form factor. Its nominal drawing size is 9.88 × 6.605
+          mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -550,6 +605,39 @@ oomlout_ai_roboclick_4:
           value: infineon
         - level: 15
           value: ir2520dpbf
+      pins:
+        pin_1:
+          name: VCC
+          number: '1'
+          type: power
+        pin_2:
+          name: COM
+          number: '2'
+          type: signal
+        pin_3:
+          name: FMIN
+          number: '3'
+          type: signal
+        pin_4:
+          name: VCO
+          number: '4'
+          type: signal
+        pin_5:
+          name: LO
+          number: '5'
+          type: signal
+        pin_6:
+          name: VS
+          number: '6'
+          type: signal
+        pin_7:
+          name: HO
+          number: '7'
+          type: signal
+        pin_8:
+          name: VB
+          number: '8'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2520DPBF/C2981
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
       regenerate_pngs: false
@@ -865,7 +953,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/driver/fluorescent_ballast_controller/dip_8/infineon/README.md
   oomp_id: electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
-  pins: []
+  pins:
+  - name: VCC
+    number: '1'
+    type: power
+  - name: COM
+    number: '2'
+    type: signal
+  - name: FMIN
+    number: '3'
+    type: signal
+  - name: VCO
+    number: '4'
+    type: signal
+  - name: LO
+    number: '5'
+    type: signal
+  - name: VS
+    number: '6'
+    type: signal
+  - name: HO
+    number: '7'
+    type: signal
+  - name: VB
+    number: '8'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
@@ -874,10 +986,13 @@ part_page:
   - title: Package / style
     value: dip 8
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 9.88 × 6.605 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
   summary: IC IR2520DPBF DIP 8 is an OOMP electronic ic definition. It uses the dip
-    8 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    8 package or form factor. Its nominal drawing size is 9.88 × 6.605 mm. The definition
+    includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -893,6 +1008,39 @@ part_page:
     value: infineon
   - level: 15
     value: ir2520dpbf
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power
+  pin_2:
+    name: COM
+    number: '2'
+    type: signal
+  pin_3:
+    name: FMIN
+    number: '3'
+    type: signal
+  pin_4:
+    name: VCO
+    number: '4'
+    type: signal
+  pin_5:
+    name: LO
+    number: '5'
+    type: signal
+  pin_6:
+    name: VS
+    number: '6'
+    type: signal
+  pin_7:
+    name: HO
+    number: '7'
+    type: signal
+  pin_8:
+    name: VB
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2520DPBF/C2981
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_fluorescent_ballast_controller_dip_8_infineon_ir2520dpbf
 regenerate_pngs: false

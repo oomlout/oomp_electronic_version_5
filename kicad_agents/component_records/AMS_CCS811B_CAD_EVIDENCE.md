@@ -1,0 +1,7 @@
+# ams CCS811B-JOPR CAD review
+
+The exact ordering code CCS811B-JOPR is identified by ams CCS811 datasheet v1-00 Figure 27, cached at `tmp/terra_cad/sheets/ccs811.pdf` ([datasheet](https://cdn-shop.adafruit.com/product-files/3566/3566_datasheet.pdf)). The legacy ID says LGA-20, but Figure 4 identifies ten terminals and an exposed pad; confirm the purchased device against the named order code.
+
+The approved `Sensor_Gas:CCS811` symbol follows Figure 4: 1 ADDR, 2 nRESET, 3 nINT, 4 PWM, 5 Sense, 6 VDD, 7 nWAKE, 8 AUX, 9 SDA, 10 SCL and exposed ground pad represented by conventional pin 11. Pins 4 and 5 must be connected together, and pad 11 must connect to ground. Field placement is adjusted to avoid covering the power pins, with a checked original pin signature. The symbol has no footprint association and project fallback is disabled.
+
+The footprint is not approved. Figure 25 recommends perimeter lands 0.6 x 0.4 mm; the candidate official footprint matches those lands. Its exposed pad uses overlapping copper, mask and paste elements: establish paste coverage and aperture behaviour against a reliable assembly recommendation. Figure 24 provides 2.7 x 4.0 mm BSC dimensions without a maximum envelope, while the candidate courtyard extends only 0.15 mm beyond nominal. Obtain maximum body and courtyard evidence before footprint approval. Default official silkscreen is accepted. Sensor exposure, air flow and contamination controls require board-level design.

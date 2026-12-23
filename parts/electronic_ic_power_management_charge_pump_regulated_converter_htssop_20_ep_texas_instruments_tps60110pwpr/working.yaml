@@ -39,8 +39,8 @@ bip_39_full_underscore: science_present_obscure_panda_sorry_history_betray_garag
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 6.5
+  width: 4.4
 directory: parts/electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
 distributors:
 - key: lcsc
@@ -99,9 +99,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: 74xx:74HC595
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tps60110.pdf
+  Description: TI TPS60110 5 V regulated charge pump, PowerPAD connects to PGND
+kicad_symbol_variant: ti_tps60110_partial
 lcsc_search: TPS60110PWPR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
@@ -259,8 +264,8 @@ oomlout_ai_roboclick_4:
       category: power_management
       category_name: Power management
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 6.5
+        width: 4.4
       directory: parts\electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
       distributors:
       - key: lcsc
@@ -316,9 +321,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: 74xx:74HC595
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/tps60110.pdf
+        Description: TI TPS60110 5 V regulated charge pump, PowerPAD connects to PGND
+      kicad_symbol_variant: ti_tps60110_partial
       lcsc_search: TPS60110PWPR
       manufacturer: Texas Instruments
       manufacturers:
@@ -543,7 +553,67 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/charge_pump_regulated_converter/htssop_20_ep/texas_instruments/README.md
         oomp_id: electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
-        pins: []
+        pins:
+        - name: GND
+          number: '1'
+          type: gnd
+        - name: SYNC
+          number: '2'
+          type: signal
+        - name: ENABLE
+          number: '3'
+          type: signal
+        - name: FB
+          number: '4'
+          type: signal
+        - name: OUT
+          number: '5'
+          type: signal
+        - name: C1+
+          number: '6'
+          type: signal
+        - name: IN
+          number: '7'
+          type: signal
+        - name: C1-
+          number: '8'
+          type: signal
+        - name: PGND
+          number: '9'
+          type: signal
+        - name: PGND
+          number: '10'
+          type: signal
+        - name: PGND
+          number: '11'
+          type: signal
+        - name: PGND
+          number: '12'
+          type: signal
+        - name: C2-
+          number: '13'
+          type: signal
+        - name: IN
+          number: '14'
+          type: signal
+        - name: C2+
+          number: '15'
+          type: signal
+        - name: OUT
+          number: '16'
+          type: signal
+        - name: SKIP
+          number: '17'
+          type: signal
+        - name: COM
+          number: '18'
+          type: signal
+        - name: CLK
+          number: '19'
+          type: signal
+        - name: GND
+          number: '20'
+          type: gnd
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
@@ -552,11 +622,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: htssop 20 ep
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 6.5 × 4.4 mm
+        - title: Documented pins
+          value: 20
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
         summary: IC TPS60110PWPR HTSSOP 20 EP is an OOMP electronic ic definition.
           It uses the htssop 20 ep package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 6.5 × 4.4 mm. The definition includes 20 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -572,6 +644,87 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: tps60110pwpr
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: gnd
+        pin_10:
+          name: PGND
+          number: '10'
+          type: signal
+        pin_11:
+          name: PGND
+          number: '11'
+          type: signal
+        pin_12:
+          name: PGND
+          number: '12'
+          type: signal
+        pin_13:
+          name: C2-
+          number: '13'
+          type: signal
+        pin_14:
+          name: IN
+          number: '14'
+          type: signal
+        pin_15:
+          name: C2+
+          number: '15'
+          type: signal
+        pin_16:
+          name: OUT
+          number: '16'
+          type: signal
+        pin_17:
+          name: SKIP
+          number: '17'
+          type: signal
+        pin_18:
+          name: COM
+          number: '18'
+          type: signal
+        pin_19:
+          name: CLK
+          number: '19'
+          type: signal
+        pin_2:
+          name: SYNC
+          number: '2'
+          type: signal
+        pin_20:
+          name: GND
+          number: '20'
+          type: gnd
+        pin_3:
+          name: ENABLE
+          number: '3'
+          type: signal
+        pin_4:
+          name: FB
+          number: '4'
+          type: signal
+        pin_5:
+          name: OUT
+          number: '5'
+          type: signal
+        pin_6:
+          name: C1+
+          number: '6'
+          type: signal
+        pin_7:
+          name: IN
+          number: '7'
+          type: signal
+        pin_8:
+          name: C1-
+          number: '8'
+          type: signal
+        pin_9:
+          name: PGND
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS60110PWPR/C7096
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
       regenerate_pngs: false
@@ -887,7 +1040,67 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/charge_pump_regulated_converter/htssop_20_ep/texas_instruments/README.md
   oomp_id: electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
-  pins: []
+  pins:
+  - name: GND
+    number: '1'
+    type: gnd
+  - name: SYNC
+    number: '2'
+    type: signal
+  - name: ENABLE
+    number: '3'
+    type: signal
+  - name: FB
+    number: '4'
+    type: signal
+  - name: OUT
+    number: '5'
+    type: signal
+  - name: C1+
+    number: '6'
+    type: signal
+  - name: IN
+    number: '7'
+    type: signal
+  - name: C1-
+    number: '8'
+    type: signal
+  - name: PGND
+    number: '9'
+    type: signal
+  - name: PGND
+    number: '10'
+    type: signal
+  - name: PGND
+    number: '11'
+    type: signal
+  - name: PGND
+    number: '12'
+    type: signal
+  - name: C2-
+    number: '13'
+    type: signal
+  - name: IN
+    number: '14'
+    type: signal
+  - name: C2+
+    number: '15'
+    type: signal
+  - name: OUT
+    number: '16'
+    type: signal
+  - name: SKIP
+    number: '17'
+    type: signal
+  - name: COM
+    number: '18'
+    type: signal
+  - name: CLK
+    number: '19'
+    type: signal
+  - name: GND
+    number: '20'
+    type: gnd
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
@@ -896,11 +1109,13 @@ part_page:
   - title: Package / style
     value: htssop 20 ep
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 6.5 × 4.4 mm
+  - title: Documented pins
+    value: 20
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
   summary: IC TPS60110PWPR HTSSOP 20 EP is an OOMP electronic ic definition. It uses
-    the htssop 20 ep package or form factor. Its nominal drawing size is 10.0 × 5.0
-    mm.
+    the htssop 20 ep package or form factor. Its nominal drawing size is 6.5 × 4.4
+    mm. The definition includes 20 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -916,6 +1131,87 @@ part_page:
     value: texas_instruments
   - level: 15
     value: tps60110pwpr
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_10:
+    name: PGND
+    number: '10'
+    type: signal
+  pin_11:
+    name: PGND
+    number: '11'
+    type: signal
+  pin_12:
+    name: PGND
+    number: '12'
+    type: signal
+  pin_13:
+    name: C2-
+    number: '13'
+    type: signal
+  pin_14:
+    name: IN
+    number: '14'
+    type: signal
+  pin_15:
+    name: C2+
+    number: '15'
+    type: signal
+  pin_16:
+    name: OUT
+    number: '16'
+    type: signal
+  pin_17:
+    name: SKIP
+    number: '17'
+    type: signal
+  pin_18:
+    name: COM
+    number: '18'
+    type: signal
+  pin_19:
+    name: CLK
+    number: '19'
+    type: signal
+  pin_2:
+    name: SYNC
+    number: '2'
+    type: signal
+  pin_20:
+    name: GND
+    number: '20'
+    type: gnd
+  pin_3:
+    name: ENABLE
+    number: '3'
+    type: signal
+  pin_4:
+    name: FB
+    number: '4'
+    type: signal
+  pin_5:
+    name: OUT
+    number: '5'
+    type: signal
+  pin_6:
+    name: C1+
+    number: '6'
+    type: signal
+  pin_7:
+    name: IN
+    number: '7'
+    type: signal
+  pin_8:
+    name: C1-
+    number: '8'
+    type: signal
+  pin_9:
+    name: PGND
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS60110PWPR/C7096
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_charge_pump_regulated_converter_htssop_20_ep_texas_instruments_tps60110pwpr
 regenerate_pngs: false

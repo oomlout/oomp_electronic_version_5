@@ -1,8 +1,14 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: Lite-On LTV-817 series 2013-09-25 S package drawing
+  notes: Nominal body dimensions and lead span.
+  pages:
+  - 5
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 3.5
+  length: 6.5
+  width: 4.6
 distributors:
 - key: lcsc
   part_number: C109227
@@ -12,6 +18,17 @@ distributors:
   part_number: C109227
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/LiteOn-LTV_817S_TA1C/C109227
+ic_dimensions_mm:
+  body_length: 6.5
+  body_length_max: 7.0
+  body_length_min: 6.0
+  body_width: 4.6
+  body_width_max: 5.1
+  body_width_min: 4.1
+  overall_width: 10.16
+  overall_width_max: 10.46
+  overall_width_min: 9.86
+  pin_pitch: 2.54
 jlcpcb_selection:
   compatibility_notes: 'Exact optocoupler identity with no prior OOMP entry: added
     one explicit IC family row electronic_ic_optocoupler_phototransistor_output_smd_4p_lite_on_ltv_817s_ta1_c.
@@ -47,9 +64,15 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_DIP:SMDIP-4_W9.53mm_Clearance8mm
+  symbol: Isolator:PC817
+kicad_land_pattern: liteon_ltv817s
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://optoelectronics.liteon.com/upload/download/DS-70-96-0016/LTV-8X7%20series%20%20Rev.T.PDF
+  Description: Lite-On LTV-817S-TA1-C surface-mount phototransistor optocoupler
 lcsc_search: LTV-817S-TA1-C
 manufacturer: Lite-On
 manufacturers:
@@ -69,6 +92,23 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Lite-On
   part_number: LTV-817S-TA1-C
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: EMITTER
+    number: '3'
+    type: signal
+  pin_4:
+    name: COLLECTOR
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/LiteOn-LTV_817S_TA1C/C109227
 svg_details:
 - filename_extra: assembly

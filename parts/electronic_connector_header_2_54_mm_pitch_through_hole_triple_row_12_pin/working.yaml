@@ -44,21 +44,20 @@ connector_dimensions_mm:
   rows: 3
   termination: through_hole
 dimension_reference:
-  datasheet_url: https://www.lcsc.com/product-detail/C32713291.html
-  document: 'LCSC triple-row 2.54 mm header series: hanxia HX PZ2.54-3xNP ZZ (C32713289-C32713295)
-    and HCTL PZ254-3 (C7429377/C7429379/C53452629)'
-  notes: 'Series listings checked 2026-10-01: 2.54 mm pitch and row spacing, 2.5 mm
-    insulation height, 6 mm square mating pin, 3 mm PCB tail, 3 A, -40 to +105 C.
-    The HCTL C53452629 3x21P variant is a 5.0 mm double-moulded body; the generic
-    token keeps the common 2.5 mm insulator. plastic_width_across_rows is 2.5 mm +
-    2 x 2.54 mm.'
+  datasheet_url: https://jlcpcb.com/partdetail/C32713291
+  document: Hanxia HX PZ2.54-3xNP ZZ
+  notes: Generic header per Hanxia HX PZ2.54-3xNP ZZ, p.1. 1.02 mm nominal holes.
+    Generic OOMP numbering across three columns from top left. Verify mating orientation.
   pages:
   - 1
 dimensions_mm:
-  length: 30.48
-  width: 2.48
+  length: 10.14
+  width: 7.5
 directory: parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin/datasheet.pdf
 header_dimensions_mm:
   pcb_hole_diameter: 1.02
   pin_length_post: 6.0
@@ -67,8 +66,8 @@ header_dimensions_mm:
   pin_pitch: 2.54
   pin_square: 0.64
   plastic_height: 2.5
-  plastic_length: 10.16
-  plastic_width_across_rows: 7.58
+  plastic_length: 10.14
+  plastic_width_across_rows: 7.5
   positions_per_row: 4
   row_spacing: 2.54
   rows: 3
@@ -77,9 +76,18 @@ id_no_class: electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_1
 id_no_size: electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
 id_no_type: electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  machine_solder: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  symbol: Connector_Generic:Conn_01x12
+kicad_assembly_note: Generic header per Hanxia HX PZ2.54-3xNP ZZ, p.1. 1.02 mm nominal
+  holes. Generic OOMP numbering across three columns from top left. Verify mating
+  orientation.
+kicad_land_pattern: header_3row
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/C32713291
+  Description: Generic 3x4 header. Generic header per Hanxia HX PZ2.54-3xNP ZZ, p.1.
+    1.02 mm nominal holes.
 lcsc_search: 2.54mm header triple_row_12 pin through hole
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
@@ -116,9 +124,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -229,7 +247,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -243,7 +261,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -257,21 +275,21 @@ oomlout_ai_roboclick_4:
         rows: 3
         termination: through_hole
       dimension_reference:
-        datasheet_url: https://www.lcsc.com/product-detail/C32713291.html
-        document: 'LCSC triple-row 2.54 mm header series: hanxia HX PZ2.54-3xNP ZZ
-          (C32713289-C32713295) and HCTL PZ254-3 (C7429377/C7429379/C53452629)'
-        notes: 'Series listings checked 2026-10-01: 2.54 mm pitch and row spacing,
-          2.5 mm insulation height, 6 mm square mating pin, 3 mm PCB tail, 3 A, -40
-          to +105 C. The HCTL C53452629 3x21P variant is a 5.0 mm double-moulded body;
-          the generic token keeps the common 2.5 mm insulator. plastic_width_across_rows
-          is 2.5 mm + 2 x 2.54 mm.'
+        datasheet_url: https://jlcpcb.com/partdetail/C32713291
+        document: Hanxia HX PZ2.54-3xNP ZZ
+        notes: Generic header per Hanxia HX PZ2.54-3xNP ZZ, p.1. 1.02 mm nominal holes.
+          Generic OOMP numbering across three columns from top left. Verify mating
+          orientation.
         pages:
         - 1
       dimensions_mm:
-        length: 30.48
-        width: 2.48
+        length: 10.14
+        width: 7.5
       directory: parts\electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
       distributors: []
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin/datasheet.pdf
       header_dimensions_mm:
         pcb_hole_diameter: 1.02
         pin_length_post: 6.0
@@ -280,15 +298,24 @@ oomlout_ai_roboclick_4:
         pin_pitch: 2.54
         pin_square: 0.64
         plastic_height: 2.5
-        plastic_length: 10.16
-        plastic_width_across_rows: 7.58
+        plastic_length: 10.14
+        plastic_width_across_rows: 7.5
         positions_per_row: 4
         row_spacing: 2.54
         rows: 3
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+        machine_solder: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+        symbol: Connector_Generic:Conn_01x12
+      kicad_assembly_note: Generic header per Hanxia HX PZ2.54-3xNP ZZ, p.1. 1.02
+        mm nominal holes. Generic OOMP numbering across three columns from top left.
+        Verify mating orientation.
+      kicad_land_pattern: header_3row
+      kicad_symbol_metadata:
+        Datasheet: https://jlcpcb.com/partdetail/C32713291
+        Description: Generic 3x4 header. Generic header per Hanxia HX PZ2.54-3xNP
+          ZZ, p.1. 1.02 mm nominal holes.
       lcsc_search: 2.54mm header triple_row_12 pin through hole
       manufacturers: []
       name: electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
@@ -308,9 +335,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -422,7 +459,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -438,11 +475,11 @@ oomlout_ai_roboclick_4:
         retries_until_complete: 0
       package_drawing:
         body:
-        - 7.62
-        - 10.16
+        - 7.5
+        - 10.14
         overall:
-        - 7.62
-        - 10.16
+        - 7.5
+        - 10.14
         pins:
         - - '1'
           - top
@@ -601,7 +638,7 @@ oomlout_ai_roboclick_4:
           title: Bottom view
         - preview: data/working_svg_side_300.png
           title: Side view
-        has_datasheet: false
+        has_datasheet: true
         identifiers: []
         main_image:
           png: data/working_svg_top.png
@@ -619,11 +656,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: header
         - title: Nominal size
-          value: 30.48 × 2.48 mm
+          value: 10.14 × 7.5 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
         summary: Connector Header 2.54 mm pitch through-hole triple row 12 pin is
           an OOMP electronic connector definition. It uses the header package or form
-          factor. Its nominal drawing size is 30.48 × 2.48 mm.
+          factor. Its nominal drawing size is 10.14 × 7.5 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -852,7 +889,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -878,7 +915,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -894,11 +931,11 @@ oomlout_ai_roboclick_6:
 oomp_key: oomp_electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
 package_drawing:
   body:
-  - 7.62
-  - 10.16
+  - 7.5
+  - 10.14
   overall:
-  - 7.62
-  - 10.16
+  - 7.5
+  - 10.14
   pins:
   - - '1'
     - top
@@ -1057,7 +1094,7 @@ part_page:
     title: Bottom view
   - preview: data/working_svg_side_300.png
     title: Side view
-  has_datasheet: false
+  has_datasheet: true
   identifiers: []
   main_image:
     png: data/working_svg_top.png
@@ -1075,11 +1112,11 @@ part_page:
   - title: Package / style
     value: header
   - title: Nominal size
-    value: 30.48 × 2.48 mm
+    value: 10.14 × 7.5 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin
   summary: Connector Header 2.54 mm pitch through-hole triple row 12 pin is an OOMP
     electronic connector definition. It uses the header package or form factor. Its
-    nominal drawing size is 30.48 × 2.48 mm.
+    nominal drawing size is 10.14 × 7.5 mm.
   taxonomy:
   - level: 1
     value: electronic

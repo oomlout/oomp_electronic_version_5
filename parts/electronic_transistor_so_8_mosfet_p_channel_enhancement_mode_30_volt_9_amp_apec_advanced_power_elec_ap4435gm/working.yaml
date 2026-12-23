@@ -38,9 +38,12 @@ bip_39_full_space: appear congress material night leader actual dune unaware plu
 bip_39_full_underscore: appear_congress_material_night_leader_actual_dune_unaware_plunge_unique_siege_forest
 category: transistor
 category_name: Transistor
+dimension_reference:
+  document: Advanced Power Electronics AP4435GM datasheet, SO-8 drawing p. 5
+  notes: Nominal body dimensions; mould protrusions excluded.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 4.9
+  width: 3.9
 directory: parts/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
 distributors:
 - key: lcsc
@@ -91,9 +94,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Transistor_FET:FDS9435A
+kicad_symbol_metadata:
+  Datasheet: https://xonstorage.blob.core.windows.net/pdf/apec_ap4435gm_apr22_xonlink.pdf
+  Description: APEC AP4435GM P-channel MOSFET, SO-8
 lcsc_search: AP4435GM
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
@@ -136,7 +143,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -250,9 +257,12 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: transistor
       category_name: Transistor
+      dimension_reference:
+        document: Advanced Power Electronics AP4435GM datasheet, SO-8 drawing p. 5
+        notes: Nominal body dimensions; mould protrusions excluded.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 4.9
+        width: 3.9
       directory: parts\electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
       distributors:
       - key: lcsc
@@ -299,9 +309,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Transistor_FET:FDS9435A
+      kicad_symbol_metadata:
+        Datasheet: https://xonstorage.blob.core.windows.net/pdf/apec_ap4435gm_apr22_xonlink.pdf
+        Description: APEC AP4435GM P-channel MOSFET, SO-8
       lcsc_search: AP4435GM
       manufacturer: APEC(Advanced Power Elec)
       manufacturers:
@@ -324,7 +338,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -526,7 +540,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/transistor/so_8/mosfet/p_channel/enhancement_mode/30_volt/9_amp/apec_advanced_power_elec/README.md
         oomp_id: electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
-        pins: []
+        pins:
+        - name: S
+          number: '1'
+          type: signal
+        - name: S
+          number: '2'
+          type: signal
+        - name: S
+          number: '3'
+          type: signal
+        - name: G
+          number: '4'
+          type: signal
+        - name: D
+          number: '5'
+          type: signal
+        - name: D
+          number: '6'
+          type: signal
+        - name: D
+          number: '7'
+          type: signal
+        - name: D
+          number: '8'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
@@ -535,11 +573,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: so 8
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 4.9 × 3.9 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
         summary: Transistor AP4435GM SO 8 is an OOMP electronic transistor definition.
-          It uses the so 8 package or form factor. Its nominal drawing size is 10.0
-          × 5.0 mm.
+          It uses the so 8 package or form factor. Its nominal drawing size is 4.9
+          × 3.9 mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -561,6 +601,39 @@ oomlout_ai_roboclick_4:
           value: apec_advanced_power_elec
         - level: 15
           value: ap4435gm
+      pins:
+        pin_1:
+          name: S
+          number: '1'
+          type: signal
+        pin_2:
+          name: S
+          number: '2'
+          type: signal
+        pin_3:
+          name: S
+          number: '3'
+          type: signal
+        pin_4:
+          name: G
+          number: '4'
+          type: signal
+        pin_5:
+          name: D
+          number: '5'
+          type: signal
+        pin_6:
+          name: D
+          number: '6'
+          type: signal
+        pin_7:
+          name: D
+          number: '7'
+          type: signal
+        pin_8:
+          name: D
+          number: '8'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/APEC_Advanced_Power_Elec-AP4435GM/C6192
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
       regenerate_pngs: false
@@ -876,7 +949,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/transistor/so_8/mosfet/p_channel/enhancement_mode/30_volt/9_amp/apec_advanced_power_elec/README.md
   oomp_id: electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
-  pins: []
+  pins:
+  - name: S
+    number: '1'
+    type: signal
+  - name: S
+    number: '2'
+    type: signal
+  - name: S
+    number: '3'
+    type: signal
+  - name: G
+    number: '4'
+    type: signal
+  - name: D
+    number: '5'
+    type: signal
+  - name: D
+    number: '6'
+    type: signal
+  - name: D
+    number: '7'
+    type: signal
+  - name: D
+    number: '8'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
@@ -885,10 +982,13 @@ part_page:
   - title: Package / style
     value: so 8
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 4.9 × 3.9 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
   summary: Transistor AP4435GM SO 8 is an OOMP electronic transistor definition. It
-    uses the so 8 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    uses the so 8 package or form factor. Its nominal drawing size is 4.9 × 3.9 mm.
+    The definition includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -910,6 +1010,39 @@ part_page:
     value: apec_advanced_power_elec
   - level: 15
     value: ap4435gm
+pins:
+  pin_1:
+    name: S
+    number: '1'
+    type: signal
+  pin_2:
+    name: S
+    number: '2'
+    type: signal
+  pin_3:
+    name: S
+    number: '3'
+    type: signal
+  pin_4:
+    name: G
+    number: '4'
+    type: signal
+  pin_5:
+    name: D
+    number: '5'
+    type: signal
+  pin_6:
+    name: D
+    number: '6'
+    type: signal
+  pin_7:
+    name: D
+    number: '7'
+    type: signal
+  pin_8:
+    name: D
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/APEC_Advanced_Power_Elec-AP4435GM/C6192
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_9_amp_apec_advanced_power_elec_ap4435gm
 regenerate_pngs: false

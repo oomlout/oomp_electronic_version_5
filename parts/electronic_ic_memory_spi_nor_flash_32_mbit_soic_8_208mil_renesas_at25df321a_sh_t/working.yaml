@@ -38,9 +38,12 @@ bip_39_full_space: innocent flee toe hand valve script famous trial swap ring di
 bip_39_full_underscore: innocent_flee_toe_hand_valve_script_famous_trial_swap_ring_diet_eyebrow
 category: memory
 category_name: Memory
+dimension_reference:
+  document: Atmel AT25DF321A datasheet 3686C, 8S2 drawing p. 56
+  notes: Midpoints of body limits 5.13–5.35 by 5.18–5.40 mm; resin burrs excluded.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 5.24
+  width: 5.29
 directory: parts/electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
 distributors:
 - key: lcsc
@@ -87,9 +90,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Memory_Flash:AT25SF081-SSHD-X
+kicad_symbol_metadata:
+  Datasheet: https://www.renesas.com/en/document/dst/at25df321a-datasheet
+  Description: AT25DF321A 32-Mbit dual-I/O SPI flash, 8S2 SOIC-8
+kicad_symbol_variant: atmel_at25df321a_partial
 lcsc_search: AT25DF321A-SH-T
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
@@ -132,7 +140,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -246,9 +254,12 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: memory
       category_name: Memory
+      dimension_reference:
+        document: Atmel AT25DF321A datasheet 3686C, 8S2 drawing p. 56
+        notes: Midpoints of body limits 5.13–5.35 by 5.18–5.40 mm; resin burrs excluded.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 5.24
+        width: 5.29
       directory: parts\electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
       distributors:
       - key: lcsc
@@ -291,9 +302,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Memory_Flash:AT25SF081-SSHD-X
+      kicad_symbol_metadata:
+        Datasheet: https://www.renesas.com/en/document/dst/at25df321a-datasheet
+        Description: AT25DF321A 32-Mbit dual-I/O SPI flash, 8S2 SOIC-8
+      kicad_symbol_variant: atmel_at25df321a_partial
       lcsc_search: AT25DF321A-SH-T
       manufacturer: RENESAS
       manufacturers:
@@ -316,7 +332,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -518,7 +534,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/memory/spi_nor_flash_32_mbit/soic_8_208mil/renesas/README.md
         oomp_id: electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
-        pins: []
+        pins:
+        - name: CS
+          number: '1'
+          type: signal
+        - name: SO/SOI
+          number: '2'
+          type: signal
+        - name: WP
+          number: '3'
+          type: signal
+        - name: GND
+          number: '4'
+          type: gnd
+        - name: SI/SIO
+          number: '5'
+          type: signal
+        - name: SCK
+          number: '6'
+          type: signal
+        - name: HOLD
+          number: '7'
+          type: signal
+        - name: VCC
+          number: '8'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
@@ -527,11 +567,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: soic 8 208mil
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 5.24 × 5.29 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
         summary: IC AT25DF321A-SH-T SOIC 8 208MIL is an OOMP electronic ic definition.
           It uses the soic 8 208mil package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 5.24 × 5.29 mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -547,6 +589,39 @@ oomlout_ai_roboclick_4:
           value: renesas
         - level: 15
           value: at25df321a_sh_t
+      pins:
+        pin_1:
+          name: CS
+          number: '1'
+          type: signal
+        pin_2:
+          name: SO/SOI
+          number: '2'
+          type: signal
+        pin_3:
+          name: WP
+          number: '3'
+          type: signal
+        pin_4:
+          name: GND
+          number: '4'
+          type: gnd
+        pin_5:
+          name: SI/SIO
+          number: '5'
+          type: signal
+        pin_6:
+          name: SCK
+          number: '6'
+          type: signal
+        pin_7:
+          name: HOLD
+          number: '7'
+          type: signal
+        pin_8:
+          name: VCC
+          number: '8'
+          type: power
       product_url: https://jlcpcb.com/partdetail/RENESAS-AT25DF321A_SHT/C6490
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
       regenerate_pngs: false
@@ -862,7 +937,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/memory/spi_nor_flash_32_mbit/soic_8_208mil/renesas/README.md
   oomp_id: electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
-  pins: []
+  pins:
+  - name: CS
+    number: '1'
+    type: signal
+  - name: SO/SOI
+    number: '2'
+    type: signal
+  - name: WP
+    number: '3'
+    type: signal
+  - name: GND
+    number: '4'
+    type: gnd
+  - name: SI/SIO
+    number: '5'
+    type: signal
+  - name: SCK
+    number: '6'
+    type: signal
+  - name: HOLD
+    number: '7'
+    type: signal
+  - name: VCC
+    number: '8'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
@@ -871,11 +970,13 @@ part_page:
   - title: Package / style
     value: soic 8 208mil
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 5.24 × 5.29 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
   summary: IC AT25DF321A-SH-T SOIC 8 208MIL is an OOMP electronic ic definition. It
-    uses the soic 8 208mil package or form factor. Its nominal drawing size is 10.0
-    × 5.0 mm.
+    uses the soic 8 208mil package or form factor. Its nominal drawing size is 5.24
+    × 5.29 mm. The definition includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -891,6 +992,39 @@ part_page:
     value: renesas
   - level: 15
     value: at25df321a_sh_t
+pins:
+  pin_1:
+    name: CS
+    number: '1'
+    type: signal
+  pin_2:
+    name: SO/SOI
+    number: '2'
+    type: signal
+  pin_3:
+    name: WP
+    number: '3'
+    type: signal
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_5:
+    name: SI/SIO
+    number: '5'
+    type: signal
+  pin_6:
+    name: SCK
+    number: '6'
+    type: signal
+  pin_7:
+    name: HOLD
+    number: '7'
+    type: signal
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power
 product_url: https://jlcpcb.com/partdetail/RENESAS-AT25DF321A_SHT/C6490
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_spi_nor_flash_32_mbit_soic_8_208mil_renesas_at25df321a_sh_t
 regenerate_pngs: false

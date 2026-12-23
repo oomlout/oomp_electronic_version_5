@@ -13,6 +13,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: 4.7uF 16V tantalum
 manufacturer: Xiangyee
 manufacturers:
@@ -202,3 +203,10 @@ taxonomy_6: 16_volt
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+kicad_review_blocked: Catalogue identity specifies 4.7 uF, 16 V, 3216 A case, but
+  its linked Xiangyee CA45-B016K476T / LCSC C6387914 is listed as 47 uF, 16 V, 3528
+  B case (https://www.lcsc.com/product-detail/C6387914.html); see kicad_agents/component_records/DISPLAY_RENDER_TAJ_RESEARCH.md.
+  The existing AVX TAJA475K016RNJ display example is illustrative, not an approved
+  procurement substitution. Select and verify the intended 4.7 uF part and its polarity,
+  dimensions and land pattern, or resolve the catalogue identity explicitly. Fallback
+  disabled.

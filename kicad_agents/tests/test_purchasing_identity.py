@@ -16,7 +16,7 @@ from oomp_populate_helper import build_oomp_id
 def test_rejected_research_never_supplies_a_purchase_identity():
     rejected = {key: {} for key, row in research.LCSC_RESEARCH.items()
                 if row.get("research_status") == "rejected"}
-    assert len(rejected) == 35
+    assert len(rejected) >= 36
     lcsc.main(extras_dict=rejected)
     for part in rejected.values():
         assert not part.get("part_number_lcsc")

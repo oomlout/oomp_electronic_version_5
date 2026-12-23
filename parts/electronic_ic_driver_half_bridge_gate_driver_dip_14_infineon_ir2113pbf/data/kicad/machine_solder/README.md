@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_driver_half_bridge_gate_driver_dip_14_infineon_ir2113pbf](electronic_ic_driver_half_bridge_gate_driver_dip_14_infineon_ir2113pbf.kicad_mod)
+
+Source: `Package_DIP:DIP-14_W7.62mm`. [License](../LICENSE.md).

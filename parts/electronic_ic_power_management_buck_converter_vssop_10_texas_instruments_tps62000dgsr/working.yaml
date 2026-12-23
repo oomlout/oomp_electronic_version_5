@@ -39,8 +39,8 @@ bip_39_full_underscore: cruel_surge_hire_area_flash_since_pepper_link_cluster_as
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 3.0
+  width: 3.0
 directory: parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
 distributors:
 - key: lcsc
@@ -95,6 +95,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: TPS62000DGSR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
@@ -1169,3 +1170,52 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power
+  pin_2:
+    number: '2'
+    name: FC
+    type: signal
+  pin_3:
+    number: '3'
+    name: GND
+    type: gnd
+  pin_4:
+    number: '4'
+    name: PG
+    type: signal
+  pin_5:
+    number: '5'
+    name: FB
+    type: signal
+  pin_6:
+    number: '6'
+    name: ILIM
+    type: signal
+  pin_7:
+    number: '7'
+    name: SYNC
+    type: signal
+  pin_8:
+    number: '8'
+    name: EN
+    type: signal
+  pin_9:
+    number: '9'
+    name: L
+    type: signal
+  pin_10:
+    number: '10'
+    name: PGND
+    type: signal
+kicad_review_blocked: TI TPS62000 SLVS294F pp3,29-30 (tmp/terra_cad/sheets/ti_tps62000.pdf)
+  identifies adjustable TPS62000 DGS and numbered pins, now added to generator and
+  records. DGS0010A body is 2.9-3.1 mm square, excluding up to 0.15 mm length protrusions
+  per side; nominal body corrected to 3 x 3 mm. TI example lands are 1.45 x 0.30 mm
+  on 4.40 mm row centres; official MSOP-10_3x3mm_P0.5mm uses 1.50 x 0.35 mm on 4.20
+  mm centres. No exact installed TPS62000 symbol was found. Find verified symbol and
+  evaluate land, solder, body and protrusion clearance compatibility. Guard in place;
+  fallback disabled.

@@ -1,8 +1,8 @@
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 9.9
-  width: 3.9
+  length: 10.3
+  width: 7.5
 distributors:
 - key: lcsc
   part_number: C7120
@@ -49,9 +49,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+  symbol: Regulator_Controller:UC3854
+kicad_land_pattern: ti_dw16_max_body_courtyard
+kicad_power_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/uc3854.pdf
+  Description: Texas Instruments UC3854DWTR power-factor correction controller, SOIC-16
 lcsc_search: UC3854DWTR
 manufacturer: Texas Instruments
 manufacturers:
@@ -71,6 +77,71 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: UC3854DWTR
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_10:
+    name: ENA
+    number: '10'
+    type: signal
+  pin_11:
+    name: VSENSE
+    number: '11'
+    type: signal
+  pin_12:
+    name: RSET
+    number: '12'
+    type: signal
+  pin_13:
+    name: SS
+    number: '13'
+    type: signal
+  pin_14:
+    name: CT
+    number: '14'
+    type: signal
+  pin_15:
+    name: VCC
+    number: '15'
+    type: power
+  pin_16:
+    name: GTDRV
+    number: '16'
+    type: signal
+  pin_2:
+    name: PKLMT
+    number: '2'
+    type: signal
+  pin_3:
+    name: CAOUT
+    number: '3'
+    type: signal
+  pin_4:
+    name: ISENSE
+    number: '4'
+    type: signal
+  pin_5:
+    name: MULTOUT
+    number: '5'
+    type: signal
+  pin_6:
+    name: IAC
+    number: '6'
+    type: signal
+  pin_7:
+    name: VAOUT
+    number: '7'
+    type: signal
+  pin_8:
+    name: VRMS
+    number: '8'
+    type: signal
+  pin_9:
+    name: VREF
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-UC3854DWTR/C7120
 svg_details:
 - filename_extra: assembly

@@ -4,6 +4,7 @@
 
 ## Review
 
+- SM04B-GH-TF needs a confirmed manufacturer identity and exact mechanical drawing.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

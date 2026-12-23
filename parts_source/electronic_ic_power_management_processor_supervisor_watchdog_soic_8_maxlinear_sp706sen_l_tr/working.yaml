@@ -63,9 +63,11 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Power_Supervisor:DIO705
+kicad_symbol_variant: exar_sp706_partial
 lcsc_search: SP706SEN-L/TR
 manufacturer: MaxLinear
 manufacturers:
@@ -85,6 +87,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: MaxLinear
   part_number: SP706SEN-L/TR
+pins:
+  pin_1:
+    name: MR_N
+    number: '1'
+    type: signal
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power
+  pin_3:
+    name: GND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: PFI
+    number: '4'
+    type: signal
+  pin_5:
+    name: PFO_N
+    number: '5'
+    type: signal
+  pin_6:
+    name: WDI
+    number: '6'
+    type: signal
+  pin_7:
+    name: RESET_N
+    number: '7'
+    type: signal
+  pin_8:
+    name: WDO_N
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/MaxLinear-SP706SEN_LTR/C6860
 svg_details:
 - filename_extra: assembly

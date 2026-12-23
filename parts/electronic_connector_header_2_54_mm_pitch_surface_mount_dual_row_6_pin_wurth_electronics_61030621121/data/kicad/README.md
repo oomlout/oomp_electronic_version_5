@@ -4,6 +4,7 @@
 
 ## Review
 
+- Wurth 61030621121 requires its exact mechanical and PCB drawing; recorded dimensions conflict.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

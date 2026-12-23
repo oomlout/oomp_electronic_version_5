@@ -8,16 +8,20 @@ assets:
   file: electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2109strpbf.kicad_sym
   source_sha256: 140a216ca0c580302f80a48d4e7e0c25d3ad58a084455a84ba9d5193feb8936b
   symbol_metadata:
-    Datasheet: https://www.infineon.com/dgdl/ir2109.pdf?fileId=5546d462533600a4015355c7e85b1679
-    Description: IR2109STRPBF IC IR2109STRPBF SOIC 8
-  sha256: d77af4d58c358a70b4a3ce305a56614d5530603e29797f76684e56b27cefa69a
+    Datasheet: https://www.infineon.com/part/IR2109S
+    Description: Infineon IR2109 high- and low-side gate driver, SOIC-8
+  symbol_variant: infineon_ir2103_family_partial
+  sha256: 4b8096400d8d8a2f829f8ed533fafe64b227c98aef90d2fc130e5bca393d08b9
 - kind: machine_solder
   source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
   file: machine_solder/electronic_ic_driver_half_bridge_gate_driver_soic_8_infineon_ir2109strpbf.kicad_mod
   source_sha256: 3c9b63198dd4dbf5e6c28c84702c29fad46a35103b821a19306c4ac888ad8e76
   mark: KX04
   mark_y_mm: -5.4
-  sha256: 90bc2cf84c45ad2ea9b509bfaa326525076555321e5f50d34f26ba6e1f6367d5
+  land_pattern: infineon_ms012aa_recommended_lands
+  land_pattern_evidence: 'International Rectifier IRS2103 datasheet p. 12 MS-012AA:
+    1.78 x 0.72 mm lands, 6.46 mm outer span, maximum body and protrusion courtyard'
+  sha256: ae261e43248bb5a0dea76917166900c9d1dc0c07cbaa8fd97c54da80cf8c8269
 issues:
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

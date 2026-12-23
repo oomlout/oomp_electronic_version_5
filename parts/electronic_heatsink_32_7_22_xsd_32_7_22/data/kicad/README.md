@@ -1,13 +1,5 @@
-# KiCad assets: electronic_heatsink_32_7_22_xsd_32_7_22
+# KiCad applicability
 
+Optional heatsink CAD by owner decision. PCB fixation may be present. Verify mounting holes, isolation and component offsets for the actual assembly. PCB fixation present. C4657 XSD drawing p1 32 x 7 x 22 twin 1.4 pins on 29.4 mm. 
 
-
-## Review
-
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
-
-Silkscreen code: `1OCL2M`. Source provenance: [manifest](manifest.yaml).
-
-Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).
+No CAD assets are supplied. See the [component record](../../README.md) for details.

@@ -1,0 +1,7 @@
+# Vishay TCRT5000L optical sensor CAD review
+
+The source ID identifies Vishay TCRT5000L; the exact [Vishay datasheet](https://www.vishay.com/docs/83760/tcrt5000.pdf), document 83760 rev 1.7, is cached at `tmp/terra_cad/sheets/tcrt5000.pdf`. Page 1 identifies the -L order code as the long-lead reflective phototransistor sensor. Confirm the actual purchased order code; there is no purchasing record in the source.
+
+Vishay's page 5 drawing names collector, emitter, anode and cathode by physical position but does not number them. The symbol uses the numbering convention of KiCad's `OptoDevice:Vishay_TCRT5000` footprint: 1 collector, 2 emitter, 3 cathode and 4 anode. The guarded `Sensor_Proximity:CNY70` graphic represents the same isolated infrared emitter and phototransistor, but its original pin numbers differ; the transformation changes all four numbers and checks the original functions and electrical types first. This convention is an OOMP/KiCad mapping, not a claim that Vishay assigned those terminal numbers. The drawing's nominal 10.2 x 5.8 mm body replaces the generic placeholder.
+
+Only the symbol is approved. The footprint's electrical holes and the three locating holes match the nominal drawing, but the lead position at the board and locating-hole finished-size tolerances require manufacturer or fabrication evidence before approval. The default KiCad silk is accepted. The footprint is not bound to the symbol and project fallback is disabled. Physical assembly and optical clearances remain design-specific.

@@ -1,6 +1,12 @@
 category: interface
 category_name: Interface
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf
+dimension_reference:
+  document: Avia Semiconductor HX711 datasheet pp2,9
+  notes: SOP-16L nominal 9.90 x 3.90 mm, 1.60 mm maximum height; body tolerances 9.70-10.10
+    x 3.70-4.10 mm.
 dimensions_mm:
+  height: 1.6
   length: 9.9
   width: 3.9
 distributors: []
@@ -18,15 +24,87 @@ ic_dimensions_mm:
   pin_pitch: 1.27
   pin_width: 0.406
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: Analog_ADC:HX711
+kicad_hx711_review_verified: true
+kicad_land_pattern: avia_hx711_so16_courtyard
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf
+  Description: AVIA HX711 load-cell ADC
 lcsc_search: converter load cell amplifier sop 16 avia semiconductor hx711 ic
 manufacturers: []
 name_proper: IC Converter Load Cell Amplifier SOP_16
 name_readable: IC Converter Load Cell Amplifier SOP_16
 name_short: IC Converter Load Cell Amplifier SOP_16
 part_id: U1
+pins:
+  pin_1:
+    name: VSUP
+    number: '1'
+    type: power
+  pin_10:
+    name: INB+
+    number: '10'
+    type: signal
+  pin_11:
+    name: PD_SCK
+    number: '11'
+    type: signal
+  pin_12:
+    name: DOUT
+    number: '12'
+    type: signal
+  pin_13:
+    name: XO
+    number: '13'
+    type: signal
+  pin_14:
+    name: XI
+    number: '14'
+    type: signal
+  pin_15:
+    name: RATE
+    number: '15'
+    type: signal
+  pin_16:
+    name: DVDD
+    number: '16'
+    type: power
+  pin_2:
+    name: BASE
+    number: '2'
+    type: signal
+  pin_3:
+    name: AVDD
+    number: '3'
+    type: power
+  pin_4:
+    name: VFB
+    number: '4'
+    type: signal
+  pin_5:
+    name: AGND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: VBG
+    number: '6'
+    type: signal
+  pin_7:
+    name: INA-
+    number: '7'
+    type: signal
+  pin_8:
+    name: INA+
+    number: '8'
+    type: signal
+  pin_9:
+    name: INB-
+    number: '9'
+    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false

@@ -3,49 +3,19 @@ category_name: Other
 dimensions_mm:
   length: 3.2
   width: 1.6
+  height: 1.2
 distributors: []
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: 3216 ceramic yageo ant3216ll00r2400a antenna
 manufacturers: []
 name_proper: Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216
 name_readable: Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216
 name_short: Antenna Surface Mount Ceramic Yageo ANT3216LL00R2400A 3216
-package_drawing:
-  body:
-  - 2.265
-  - 1.088
-  overall:
-  - 3.2
-  - 1.6
-  pin_one:
-  - -1.3250000000000002
-  - 0.0
-  pins:
-  - - '1'
-    - left
-    - -1.3250000000000002
-    - 0.0
-    - 0.55
-    - 1.152
-  - - '2'
-    - right
-    - 1.3250000000000002
-    - 0.0
-    - 0.55
-    - 1.152
 part_id: P1
-pins:
-  pin_1:
-    name: '1'
-    number: '1'
-    type: signal
-  pin_2:
-    name: '2'
-    number: '2'
-    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -214,3 +184,19 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+manufacturer: Yageo
+part_number_manufacturer: ANT3216LL00R2400A
+datasheet_url: https://www.datasheetarchive.com/datasheet/ANT3216LL00R2400A/Yageo?term=ant3216ll00r2400a&version=1
+dimension_reference:
+  document: Yageo ANT3216LL00R2400A product specification V0, pp3–4
+  notes: 3.20 x 1.60 x 1.20 mm, each +/-0.15 mm. S1 is the feed; S2 is a soldering
+    point. Review evaluation-board layout and RF keepout.
+kicad_review_blocked: Yageo ANT3216LL00R2400A product specification V0 pp3-4 gives
+  3.20 x 1.60 x 1.20 mm +/-0.15 mm, S1 marked feed and S2 soldering point, plus a
+  40 x 18 mm evaluation-board layout and matching circuit. Do not equate the soldering
+  point to an electrical ground without evidence. The generic chip preview does not
+  establish RF function, pad mapping or antenna keepout. The installed official KiCad
+  library search found no exact Yageo master. Verify an official footprint and antenna
+  symbol against Yageo land pattern and S1/S2 mapping, RF matching, board-edge placement
+  and copper clearance; determine hand-solder applicability. Fallback disabled, originals
+  archived and legacy preview unverified.

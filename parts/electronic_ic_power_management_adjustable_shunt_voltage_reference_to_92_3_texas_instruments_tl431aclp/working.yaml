@@ -38,9 +38,14 @@ bip_39_full_space: tide open claw expand canal around income print know belt uni
 bip_39_full_underscore: tide_open_claw_expand_canal_around_income_print_know_belt_unit_fold
 category: power_management
 category_name: Power management
+datasheet_url: https://www.ti.com/lit/ds/symlink/tl431.pdf
+dimension_reference:
+  document: TI TL431 SLVS543S LP0003A, p72
+  notes: Maximum TO-92 body dimensions, not nominal; bulk has straight leads.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 5.34
+  length: 5.21
+  width: 4.19
 directory: parts/electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
 distributors:
 - key: lcsc
@@ -98,9 +103,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_TO_SOT_THT:TO-92_Inline
+  symbol: Reference_Voltage:TL432PK
+kicad_land_pattern: ti_lp0003a_straight
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tl431.pdf
+  Description: TI TL431ACLP adjustable shunt reference, LP straight-lead TO-92
+kicad_tl431aclp_review_verified: true
 lcsc_search: TL431ACLP
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
@@ -257,9 +268,14 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: power_management
       category_name: Power management
+      datasheet_url: https://www.ti.com/lit/ds/symlink/tl431.pdf
+      dimension_reference:
+        document: TI TL431 SLVS543S LP0003A, p72
+        notes: Maximum TO-92 body dimensions, not nominal; bulk has straight leads.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 5.34
+        length: 5.21
+        width: 4.19
       directory: parts\electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
       distributors:
       - key: lcsc
@@ -314,9 +330,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_TO_SOT_THT:TO-92_Inline
+        symbol: Reference_Voltage:TL432PK
+      kicad_land_pattern: ti_lp0003a_straight
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/tl431.pdf
+        Description: TI TL431ACLP adjustable shunt reference, LP straight-lead TO-92
+      kicad_tl431aclp_review_verified: true
       lcsc_search: TL431ACLP
       manufacturer: Texas Instruments
       manufacturers:
@@ -541,7 +563,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/adjustable_shunt_voltage_reference/to_92_3/texas_instruments/README.md
         oomp_id: electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
-        pins: []
+        pins:
+        - name: K
+          number: '1'
+          type: passive
+        - name: A
+          number: '2'
+          type: passive
+        - name: REF
+          number: '3'
+          type: passive
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
@@ -550,11 +581,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: to 92 3
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 5.21 × 4.19 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
         summary: IC TL431ACLP TO 92 3 is an OOMP electronic ic definition. It uses
-          the to 92 3 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the to 92 3 package or form factor. Its nominal drawing size is 5.21 × 4.19
+          mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -570,6 +603,19 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: tl431aclp
+      pins:
+        pin_1:
+          name: K
+          number: '1'
+          type: passive
+        pin_2:
+          name: A
+          number: '2'
+          type: passive
+        pin_3:
+          name: REF
+          number: '3'
+          type: passive
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-TL431ACLP/C5234
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
       regenerate_pngs: false
@@ -885,7 +931,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/adjustable_shunt_voltage_reference/to_92_3/texas_instruments/README.md
   oomp_id: electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
-  pins: []
+  pins:
+  - name: K
+    number: '1'
+    type: passive
+  - name: A
+    number: '2'
+    type: passive
+  - name: REF
+    number: '3'
+    type: passive
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
@@ -894,10 +949,13 @@ part_page:
   - title: Package / style
     value: to 92 3
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 5.21 × 4.19 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
   summary: IC TL431ACLP TO 92 3 is an OOMP electronic ic definition. It uses the to
-    92 3 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    92 3 package or form factor. Its nominal drawing size is 5.21 × 4.19 mm. The definition
+    includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -913,6 +971,19 @@ part_page:
     value: texas_instruments
   - level: 15
     value: tl431aclp
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+  pin_3:
+    name: REF
+    number: '3'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TL431ACLP/C5234
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_adjustable_shunt_voltage_reference_to_92_3_texas_instruments_tl431aclp
 regenerate_pngs: false

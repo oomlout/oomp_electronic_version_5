@@ -1,16 +1,27 @@
 format_version: 1
 oomp_id: electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: complete
 assets:
+- kind: symbol
+  source: Transistor_BJT:MMDT3906
+  file: electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f.kicad_sym
+  source_sha256: ce963a00d71b4df231c25ce2144e6d0254417fede7db51f44f4ea1b9a783f759
+  symbol_metadata:
+    Datasheet: https://www.mouser.com/datasheet/2/115/BCM857BS-959446.pdf
+    Description: Diodes Incorporated BCM857BS-7-F 45V matched dual PNP transistor,
+      SOT363
+  sha256: 426adc63200ad28f68359a5ebf8dfed55230876c42e0e7d8ac6c76f00fd772ed
 - kind: machine_solder
   source: Package_TO_SOT_SMD:SOT-363_SC-70-6
   file: machine_solder/electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f.kicad_mod
   source_sha256: e4ba9e7e19d7a571765839006e1c5276f3c487760918f26f6cabf64f6ae752f0
   mark: 85C63X
   mark_y_mm: -3.8
-  sha256: 451fa0bdbfd313682f229538d6f8438c8d6f79c41a188e842eec4ff15e59368b
+  land_pattern: diodes_bcm857bs_sot363
+  land_pattern_evidence: Diodes BCM857BS DS37299 p. 4, suggested 0.60 x 0.42 mm pads
+    and 1.90 mm row pitch; 0.25 mm courtyard margin
+  sha256: 49395fa95707a48d24aae724b7ca711587123ab7e0d684a449831fe5c65060ac
 issues:
-- 'Official symbol master unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

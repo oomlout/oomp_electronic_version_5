@@ -101,9 +101,19 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  allow_project_fallback: false
+  hand_solder: ''
   machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
+  symbol: OOMP_Custom:electronic_ic_interface_can_transceiver_soic_8_nxp_semiconductors_tja1040t_cm_118
+kicad_assembly_note: TJA1040T/CM,118 CAN transceiver. Common-mode stabilizer SPLIT
+  floats in standby. STB high selects standby. Allow 1.75 mm seated height and 5.30
+  x 4.50 mm including protrusions.
+kicad_land_pattern: nxp_sot96_1_courtyard
+kicad_symbol_metadata:
+  Datasheet: https://www.nxp.com/docs/en/data-sheet/TJA1040.pdf
+  Description: TJA1040T/CM,118 CAN transceiver. Common-mode stabilizer SPLIT floats
+    in standby. STB high selects standby. Allow 1.75 mm seated height and 5.30 x 4.50
+    mm including protrusions.
 lcsc_search: TJA1040T/CM,118
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_can_transceiver_soic_8_nxp_semiconductors_tja1040t_cm_118
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_can_transceiver_soic_8_nxp_semiconductors_tja1040t_cm_118
@@ -146,7 +156,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -320,9 +330,19 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+        allow_project_fallback: false
+        hand_solder: ''
         machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        symbol: ''
+        symbol: OOMP_Custom:electronic_ic_interface_can_transceiver_soic_8_nxp_semiconductors_tja1040t_cm_118
+      kicad_assembly_note: TJA1040T/CM,118 CAN transceiver. Common-mode stabilizer
+        SPLIT floats in standby. STB high selects standby. Allow 1.75 mm seated height
+        and 5.30 x 4.50 mm including protrusions.
+      kicad_land_pattern: nxp_sot96_1_courtyard
+      kicad_symbol_metadata:
+        Datasheet: https://www.nxp.com/docs/en/data-sheet/TJA1040.pdf
+        Description: TJA1040T/CM,118 CAN transceiver. Common-mode stabilizer SPLIT
+          floats in standby. STB high selects standby. Allow 1.75 mm seated height
+          and 5.30 x 4.50 mm including protrusions.
       lcsc_search: TJA1040T/CM,118
       manufacturer: NXP Semicon
       manufacturers:
@@ -345,7 +365,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

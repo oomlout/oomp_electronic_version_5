@@ -1,0 +1,9 @@
+# TI SN74ALVCH16374DGGR and SN74LVTH16373DGGR CAD review
+
+TI [SN74ALVCH16374](https://www.ti.com/lit/ds/symlink/sn74alvch16374.pdf), SCES021L PDF pp. 1–2, lists the exact SN74ALVCH16374DGGR DGG orderable and shows its 48-pin top view. It is two independently clocked eight-bit positive-edge D flip-flop banks. Pins 48 and 25 are 1CLK and 2CLK; pins 1 and 24 are active-low enables 1OE and 2OE. Data inputs have bus hold.
+
+TI [SN74LVTH16373](https://www.ti.com/lit/ds/symlink/sn74lvth16373.pdf), SCBS144P pp. 1–2, lists the exact SN74LVTH16373DGGR DGG orderable and shows its 48-pin top view. It is two independently controlled eight-bit transparent D latch banks: LE high makes Q follow D, LE low holds the prior state. Pins 48 and 25 are 1LE and 2LE; pins 1 and 24 are active-low enables 1OE and 2OE. Data inputs have bus hold. It must not be represented as an edge-triggered flip-flop. In both parts, OE controls the tri-state output only and does not inhibit internal storage.
+
+Each guarded symbol starts with the KiCad MC74LCX16245DT graphic after verifying its complete numbered pinout. Data and output pins are renamed to the manufacturer's D and Q bank names and set to input and tri-state respectively. The ALVCH clocks use positive-edge clock triangles, while the LVTH latch enables are plain inputs. The official master's common supply stack is retained. Descriptions and datasheets explicitly identify each storage behavior and bus hold.
+
+TI DGG0048A mechanical and example land drawings appear on ALVCH PDF pp. 14–15 and LVTH pp. 15–16. The reviewed footprint follows the example 1.50 × 0.30 mm lands, 0.50 mm pitch and 7.50 mm row spacing. The ±4.75 × ±6.70 mm courtyard encloses the pads and maximum 12.60 mm body plus 0.15 mm end flash with 0.25 mm clearance. The default KiCad silk is owner-approved; optional hand-solder footprints are omitted. Project fallback is disabled.

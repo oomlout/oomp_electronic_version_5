@@ -1,6 +1,6 @@
 # Crystal SMD_5050_8P
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/smd_5050_8p/surface_mount/saw_resonator/made_in_china/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7TDWYT`** or the three words **sign night rug**.
 
@@ -122,8 +122,6 @@ Find this part by its short code **`7TDWYT`** or the three words **sign night ru
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p)
 
 
-
-[Browse this category](../../navigation/electronic/crystal/smd_5050_8p/surface_mount/saw_resonator/made_in_china/README.md)
 
 
 ---

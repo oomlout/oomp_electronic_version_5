@@ -1,8 +1,14 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: Vishay SFH6106 document 83666 Rev. 1.9, SMD drawing
+  notes: Nominal body dimensions are drawing range midpoints.
+  pages:
+  - 7
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 3.555
+  length: 6.645
+  width: 4.69
 distributors:
 - key: lcsc
   part_number: C6901
@@ -12,6 +18,16 @@ distributors:
   part_number: C6901
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/VishayIntertech-SFH61061X001T/C6901
+ic_dimensions_mm:
+  body_length: 6.645
+  body_length_max: 6.81
+  body_length_min: 6.48
+  body_width: 4.69
+  body_width_max: 4.83
+  body_width_min: 4.55
+  overall_width_max: 10.03
+  overall_width_min: 9.52
+  pin_pitch: 2.54
 jlcpcb_selection:
   compatibility_notes: Exact or generic row appended to its family populate file under
     that family lock; new tokens disclosed per row (housing_contact category, 2_mm_pitch
@@ -63,9 +79,16 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_DIP:SMDIP-4_W9.53mm_Clearance8mm
+  symbol: Isolator:PC817
+kicad_land_pattern: vishay_sfh6106
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.vishay.com/docs/83666/sfh610a.pdf
+  Description: Vishay SFH6106-1X001T surface-mount phototransistor optocoupler
+kicad_symbol_variant: vishay_sfh6106
 lcsc_search: SFH6106-1X001T
 manufacturer: Vishay Intertech
 manufacturers:
@@ -85,6 +108,23 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Vishay Intertech
   part_number: SFH6106-1X001T
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: COLLECTOR
+    number: '3'
+    type: signal
+  pin_4:
+    name: EMITTER
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-SFH61061X001T/C6901
 svg_details:
 - filename_extra: assembly

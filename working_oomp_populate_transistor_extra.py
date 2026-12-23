@@ -7294,3 +7294,26 @@ def main(**kwargs):
             }
         ]
     # === END generated transistor batch (tmp/transistor_batch.py) ===
+
+    current = 'electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf'
+    if current in extras_dict:
+        part = extras_dict[current]
+        part.pop('dimensions_mm', None)  # Former 10 x 5 mm conflicts with the datasheet.
+        part.pop('package_drawing', None)
+        part['transistor_dimensions_mm'] = {
+            'body_length_minimum': 6.30, 'body_length_maximum': 6.70,
+            'body_width_minimum': 3.30, 'body_width_maximum': 3.70,
+            'overall_width_minimum': 6.71, 'overall_width_maximum': 7.29,
+            'body_height_minimum': 1.55, 'body_height_maximum': 1.80,
+            'lead_pitch': 2.30,
+        }
+        part['pins'] = {
+            'pin_1': {'number': '1', 'name': 'G', 'type': 'input'},
+            'pin_2': {'number': '2', 'name': 'D', 'type': 'passive'},
+            'pin_3': {'number': '3', 'name': 'S', 'type': 'passive'},
+        }
+        part['dimension_reference'] = {
+            'document': f'parts_source/{current}/datasheet.pdf',
+            'pages': [1, 7],
+            'notes': 'Vishay IRFL9014 Rev F; SOT-223 tab is drain and shares electrical pin 2.',
+        }

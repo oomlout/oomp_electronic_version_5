@@ -9,7 +9,8 @@ def main(**kwargs):
         "taxonomy_4": "usb",
         "taxonomy_14": "coilcraft",
         "taxonomy_15": "rfcmf1220100m4t",
-        "name_short": "Coilcraft RFCMF1220100M4T USB Transformer",
+        # Preserve the legacy taxonomy ID; the cited manufacturer is Walsin.
+        "name_short": "Walsin RFCMF1220100M4T USB common-mode filter",
     })
 
 

@@ -1,8 +1,11 @@
 category: transistor
 category_name: Transistor
-dimensions_mm:
-  length: 10.0
-  width: 5.0
+dimension_reference:
+  document: parts_source/electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf/datasheet.pdf
+  notes: Vishay IRFL9014 Rev F; SOT-223 tab is drain and shares electrical pin 2.
+  pages:
+  - 1
+  - 7
 distributors:
 - key: lcsc
   part_number: C3054
@@ -58,9 +61,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Transistor_FET:IRF9540N
+kicad_symbol_metadata:
+  Datasheet: https://www.vishay.com/docs/91195/irfl9014.pdf
+  Description: Vishay IRFL9014 P-channel MOSFET, SOT-223
 lcsc_search: IRFL9014TRPBF
 manufacturer: Vishay Intertech
 manufacturers:
@@ -80,6 +87,19 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Vishay Intertech
   part_number: IRFL9014TRPBF
+pins:
+  pin_1:
+    name: G
+    number: '1'
+    type: input
+  pin_2:
+    name: D
+    number: '2'
+    type: passive
+  pin_3:
+    name: S
+    number: '3'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-IRFL9014TRPBF/C3054
 svg_details:
 - filename_extra: assembly
@@ -249,3 +269,13 @@ taxonomy_6: enhancement_mode
 taxonomy_7: 60_volt
 taxonomy_8: 1_8_amp
 taxonomy_9: ''
+transistor_dimensions_mm:
+  body_height_maximum: 1.8
+  body_height_minimum: 1.55
+  body_length_maximum: 6.7
+  body_length_minimum: 6.3
+  body_width_maximum: 3.7
+  body_width_minimum: 3.3
+  lead_pitch: 2.3
+  overall_width_maximum: 7.29
+  overall_width_minimum: 6.71

@@ -1,9 +1,11 @@
 # KiCad assets: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
 
-- [Symbol](electronic_battery_coin_cell_6_8_mm_maxell_ml414h.kicad_sym) — `Device:Battery_Cell`
+
 
 ## Review
 
+- Resolve the 6.8 mm Maxell identity against the 4.8 mm Seiko ML414H project candidate, terminal variant and PCB land pattern.
+- Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 

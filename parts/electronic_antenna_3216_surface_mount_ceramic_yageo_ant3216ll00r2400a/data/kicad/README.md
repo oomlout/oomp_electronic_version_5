@@ -4,6 +4,7 @@
 
 ## Review
 
+- Yageo ANT3216LL00R2400A requires a verified antenna footprint, feed and solder terminal mapping, RF layout and official masters.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

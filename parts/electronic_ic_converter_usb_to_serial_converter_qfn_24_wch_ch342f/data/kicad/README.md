@@ -1,11 +1,13 @@
 # KiCad assets: electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f
 
-- [Machine Solder](machine_solder/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f.kicad_mod) — `Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm`
-- [Hand Solder](hand_solder/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f.kicad_mod) — `Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm`
+
 
 ## Review
 
+- WCH USB converter requires verified pinout, exact package drawing, lands and compatible symbol and footprint.
 - Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `8OJ20`. Source provenance: [manifest](manifest.yaml).
 

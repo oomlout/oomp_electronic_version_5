@@ -61,9 +61,18 @@ id_no_class: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_so
 id_no_size: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
 id_no_type: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
 kicad:
-  hand_solder: Package_TO_SOT_SMD:SOT-23-5
+  allow_project_fallback: false
+  hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
-  symbol: ''
+  symbol: Regulator_Linear:AP2112K-3.3
+kicad_assembly_note: Owner-selected KiCad SOT-23-5 defaults. Verify body protrusions
+  and assembly clearances for the supplied revision. Richtek RT9080-33 fixed non-N
+  variant only. Exclude SNS. IN GND EN NC OUT.
+kicad_sot_regulator_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.richtek.com/assets/product_file/RT9080/DS9080-09.pdf
+  Description: Richtek RT9080-33 fixed non-N variant only. Exclude SNS. IN GND EN
+    NC OUT.
 lcsc_search: power management linear voltage regulator 3 3 volt sot 23 5 richtek rt9080
   33 ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
@@ -237,9 +246,18 @@ oomlout_ai_roboclick_4:
         pin_pitch: 0.95
         pin_width: 0.4
       kicad:
-        hand_solder: Package_TO_SOT_SMD:SOT-23-5
+        allow_project_fallback: false
+        hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
         machine_solder: Package_TO_SOT_SMD:SOT-23-5
-        symbol: ''
+        symbol: Regulator_Linear:AP2112K-3.3
+      kicad_assembly_note: Owner-selected KiCad SOT-23-5 defaults. Verify body protrusions
+        and assembly clearances for the supplied revision. Richtek RT9080-33 fixed
+        non-N variant only. Exclude SNS. IN GND EN NC OUT.
+      kicad_sot_regulator_review_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.richtek.com/assets/product_file/RT9080/DS9080-09.pdf
+        Description: Richtek RT9080-33 fixed non-N variant only. Exclude SNS. IN GND
+          EN NC OUT.
       lcsc_search: power management linear voltage regulator 3 3 volt sot 23 5 richtek
         rt9080 33 ic
       manufacturers: []
@@ -443,7 +461,22 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_23_5/richtek/README.md
         oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
-        pins: []
+        pins:
+        - name: VIN
+          number: '1'
+          type: power
+        - name: GND
+          number: '2'
+          type: gnd
+        - name: EN
+          number: '3'
+          type: signal
+        - name: NC
+          number: '4'
+          type: no_connect
+        - name: VOUT
+          number: '5'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
@@ -453,10 +486,13 @@ oomlout_ai_roboclick_4:
           value: sot 23 5
         - title: Nominal size
           value: 2.9 × 1.6 mm
+        - title: Documented pins
+          value: 5
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
         summary: IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 is
           an OOMP electronic ic definition. It uses the sot 23 5 package or form factor.
-          Its nominal drawing size is 2.9 × 1.6 mm.
+          Its nominal drawing size is 2.9 × 1.6 mm. The definition includes 5 documented
+          pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -472,6 +508,27 @@ oomlout_ai_roboclick_4:
           value: richtek
         - level: 15
           value: rt9080_33
+      pins:
+        pin_1:
+          name: VIN
+          number: '1'
+          type: power
+        pin_2:
+          name: GND
+          number: '2'
+          type: gnd
+        pin_3:
+          name: EN
+          number: '3'
+          type: signal
+        pin_4:
+          name: NC
+          number: '4'
+          type: no_connect
+        pin_5:
+          name: VOUT
+          number: '5'
+          type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
       regenerate_pngs: false
       svg_details:
@@ -767,7 +824,22 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_23_5/richtek/README.md
   oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
-  pins: []
+  pins:
+  - name: VIN
+    number: '1'
+    type: power
+  - name: GND
+    number: '2'
+    type: gnd
+  - name: EN
+    number: '3'
+    type: signal
+  - name: NC
+    number: '4'
+    type: no_connect
+  - name: VOUT
+    number: '5'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
@@ -777,10 +849,12 @@ part_page:
     value: sot 23 5
   - title: Nominal size
     value: 2.9 × 1.6 mm
+  - title: Documented pins
+    value: 5
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
   summary: IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5 is an OOMP
     electronic ic definition. It uses the sot 23 5 package or form factor. Its nominal
-    drawing size is 2.9 × 1.6 mm.
+    drawing size is 2.9 × 1.6 mm. The definition includes 5 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -796,6 +870,27 @@ part_page:
     value: richtek
   - level: 15
     value: rt9080_33
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power
+  pin_2:
+    name: GND
+    number: '2'
+    type: gnd
+  pin_3:
+    name: EN
+    number: '3'
+    type: signal
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33
 regenerate_pngs: false
 svg_details:

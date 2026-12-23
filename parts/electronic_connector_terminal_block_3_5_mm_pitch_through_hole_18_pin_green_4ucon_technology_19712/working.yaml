@@ -39,32 +39,47 @@ bip_39_full_underscore: time_thrive_step_final_top_child_random_harvest_endorse_
 category: connector
 category_name: Connector
 connector_dimensions_mm:
+  height: 8.6
+  pcb_hole_diameter: 1.4
   pitch: 3.5
   positions: 18
   rows: 1
   termination: through_hole
   wire_protector: false
 dimension_reference:
-  document: 4UCON series 1443/1406 drawings and the built 3-pin exemplar (LCSC C695629
-    style)
-  notes: 'Top view follows the built 3-pin exemplar style: body length positions x
-    pitch with chamfered screw circles at every position and the pin row on the board
-    side. Nominal drawing dimensions.'
-  pages: []
+  datasheet_url: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19712&seriesno_a=14
+  document: 4UCON drawing 19712
+  notes: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4 mm finished
+    holes. Pin 1 left viewed from wire entry, entry towards +Y. Check mating and tool
+    clearance.
+  pages:
+  - 1
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 8.6
+  length: 63.4
+  width: 7.4
 directory: parts/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712/datasheet.pdf
 id: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 id_no_class: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 id_no_size: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 id_no_type: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 kicad:
   allow_project_fallback: false
-  hand_solder: ''
-  machine_solder: ''
+  hand_solder: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
+  machine_solder: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
   symbol: Connector:Screw_Terminal_01x18
+kicad_assembly_note: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4
+  mm finished holes. Pin 1 left viewed from wire entry, entry towards +Y. Check mating
+  and tool clearance.
+kicad_land_pattern: 4ucon_1443
+kicad_symbol_metadata:
+  Datasheet: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19712&seriesno_a=14
+  Description: 4UCON 19712, 18 poles. 4UCON order drawing, recommended PCB layout.
+    3.5 mm pitch, 1.4 mm finished holes.
 lcsc_search: '19712'
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
@@ -107,9 +122,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -220,7 +245,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -234,7 +259,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -243,28 +268,43 @@ oomlout_ai_roboclick_4:
       category: connector
       category_name: Connector
       connector_dimensions_mm:
+        height: 8.6
+        pcb_hole_diameter: 1.4
         pitch: 3.5
         positions: 18
         rows: 1
         termination: through_hole
         wire_protector: false
       dimension_reference:
-        document: 4UCON series 1443/1406 drawings and the built 3-pin exemplar (LCSC
-          C695629 style)
-        notes: 'Top view follows the built 3-pin exemplar style: body length positions
-          x pitch with chamfered screw circles at every position and the pin row on
-          the board side. Nominal drawing dimensions.'
-        pages: []
+        datasheet_url: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19712&seriesno_a=14
+        document: 4UCON drawing 19712
+        notes: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4 mm finished
+          holes. Pin 1 left viewed from wire entry, entry towards +Y. Check mating
+          and tool clearance.
+        pages:
+        - 1
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 8.6
+        length: 63.4
+        width: 7.4
       directory: parts\electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
       distributors: []
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712/datasheet.pdf
       kicad:
         allow_project_fallback: false
-        hand_solder: ''
-        machine_solder: ''
+        hand_solder: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
+        machine_solder: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
         symbol: Connector:Screw_Terminal_01x18
+      kicad_assembly_note: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch,
+        1.4 mm finished holes. Pin 1 left viewed from wire entry, entry towards +Y.
+        Check mating and tool clearance.
+      kicad_land_pattern: 4ucon_1443
+      kicad_symbol_metadata:
+        Datasheet: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19712&seriesno_a=14
+        Description: 4UCON 19712, 18 poles. 4UCON order drawing, recommended PCB layout.
+          3.5 mm pitch, 1.4 mm finished holes.
       lcsc_search: '19712'
       manufacturer: 4UCON Technology
       manufacturers:
@@ -287,9 +327,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -401,7 +451,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -417,178 +467,120 @@ oomlout_ai_roboclick_4:
         retries_until_complete: 0
       package_drawing:
         body:
-        - 62.9
+        - 63.4
         - 7.4
-        circles:
-        - - -29.75
-          - 0.0
-          - 1.0
-        - - -26.25
-          - 0.0
-          - 1.0
-        - - -22.75
-          - 0.0
-          - 1.0
-        - - -19.25
-          - 0.0
-          - 1.0
-        - - -15.75
-          - 0.0
-          - 1.0
-        - - -12.25
-          - 0.0
-          - 1.0
-        - - -8.75
-          - 0.0
-          - 1.0
-        - - -5.25
-          - 0.0
-          - 1.0
-        - - -1.75
-          - 0.0
-          - 1.0
-        - - 1.75
-          - 0.0
-          - 1.0
-        - - 5.25
-          - 0.0
-          - 1.0
-        - - 8.75
-          - 0.0
-          - 1.0
-        - - 12.25
-          - 0.0
-          - 1.0
-        - - 15.75
-          - 0.0
-          - 1.0
-        - - 19.25
-          - 0.0
-          - 1.0
-        - - 22.75
-          - 0.0
-          - 1.0
-        - - 26.25
-          - 0.0
-          - 1.0
-        - - 29.75
-          - 0.0
-          - 1.0
         overall:
-        - 63.5
-        - 8.0
-        pin_one:
-        - -29.75
-        - -3.55
+        - 63.4
+        - 7.4
         pins:
         - - '1'
-          - bottom
-          - -29.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -29.55
+          - 0.2
+          - 1.4
+          - 1.4
         - - '2'
-          - bottom
-          - -26.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -26.05
+          - 0.2
+          - 1.4
+          - 1.4
         - - '3'
-          - bottom
-          - -22.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -22.55
+          - 0.2
+          - 1.4
+          - 1.4
         - - '4'
-          - bottom
-          - -19.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -19.05
+          - 0.2
+          - 1.4
+          - 1.4
         - - '5'
-          - bottom
-          - -15.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -15.55
+          - 0.2
+          - 1.4
+          - 1.4
         - - '6'
-          - bottom
-          - -12.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -12.05
+          - 0.2
+          - 1.4
+          - 1.4
         - - '7'
-          - bottom
-          - -8.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -8.55
+          - 0.2
+          - 1.4
+          - 1.4
         - - '8'
-          - bottom
-          - -5.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -5.05
+          - 0.2
+          - 1.4
+          - 1.4
         - - '9'
-          - bottom
-          - -1.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - -1.55
+          - 0.2
+          - 1.4
+          - 1.4
         - - '10'
-          - bottom
-          - 1.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 1.95
+          - 0.2
+          - 1.4
+          - 1.4
         - - '11'
-          - bottom
-          - 5.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 5.45
+          - 0.2
+          - 1.4
+          - 1.4
         - - '12'
-          - bottom
-          - 8.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 8.95
+          - 0.2
+          - 1.4
+          - 1.4
         - - '13'
-          - bottom
-          - 12.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 12.45
+          - 0.2
+          - 1.4
+          - 1.4
         - - '14'
-          - bottom
-          - 15.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 15.95
+          - 0.2
+          - 1.4
+          - 1.4
         - - '15'
-          - bottom
-          - 19.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 19.45
+          - 0.2
+          - 1.4
+          - 1.4
         - - '16'
-          - bottom
-          - 22.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 22.95
+          - 0.2
+          - 1.4
+          - 1.4
         - - '17'
-          - bottom
-          - 26.25
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 26.45
+          - 0.2
+          - 1.4
+          - 1.4
         - - '18'
-          - bottom
-          - 29.75
-          - -3.55
-          - 1.2
-          - 0.8
+          - top
+          - 29.95
+          - 0.2
+          - 1.4
+          - 1.4
       part_id: J1
       part_number_manufacturer: '19712'
       part_page:
@@ -675,7 +667,7 @@ oomlout_ai_roboclick_4:
           title: Bottom view
         - preview: data/working_svg_side_300.png
           title: Side view
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -750,13 +742,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: terminal block
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 63.4 × 7.4 mm
         - title: Documented pins
           value: 18
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
         summary: Connector Terminal Block 19712 is an OOMP electronic connector definition.
           It uses the terminal block package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm. The definition includes 18 documented pins.
+          is 63.4 × 7.4 mm. The definition includes 18 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -853,17 +845,9 @@ oomlout_ai_roboclick_4:
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
       regenerate_pngs: false
       research_notes:
-      - 3.5 mm screw-terminal style anchored on LCSC C695629 (DORABO DB301V-3.5-2P-GN-S,
-        2-position green); the generic family covers the stock lengths in this style.
-      - 'Insulator color variant: green.'
-      - 4UCON series 1443 item 19712 = 18P (green insulator; 4uconnector.com listing
-        checked 2026-10-01).
-      - No official KiCad footprint master exists for this position count (TerminalBlock_4Ucon
-        covers 2-15 at 3.5 mm; TerminalBlock_Phoenix PT-1,5 covers 2-16 at 5.0 mm),
-        so no footprint is claimed; the schematic symbol is retained where available.
-      - 'Top view follows the built 3-pin exemplar style: body length positions x
-        pitch with chamfered screw circles at every position and the pin row on the
-        board side. Nominal drawing dimensions.'
+      - 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4 mm finished
+        holes. Pin 1 left viewed from wire entry, entry towards +Y. Check mating and
+        tool clearance.
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -1068,7 +1052,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -1094,7 +1078,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -1110,178 +1094,120 @@ oomlout_ai_roboclick_6:
 oomp_key: oomp_electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 package_drawing:
   body:
-  - 62.9
+  - 63.4
   - 7.4
-  circles:
-  - - -29.75
-    - 0.0
-    - 1.0
-  - - -26.25
-    - 0.0
-    - 1.0
-  - - -22.75
-    - 0.0
-    - 1.0
-  - - -19.25
-    - 0.0
-    - 1.0
-  - - -15.75
-    - 0.0
-    - 1.0
-  - - -12.25
-    - 0.0
-    - 1.0
-  - - -8.75
-    - 0.0
-    - 1.0
-  - - -5.25
-    - 0.0
-    - 1.0
-  - - -1.75
-    - 0.0
-    - 1.0
-  - - 1.75
-    - 0.0
-    - 1.0
-  - - 5.25
-    - 0.0
-    - 1.0
-  - - 8.75
-    - 0.0
-    - 1.0
-  - - 12.25
-    - 0.0
-    - 1.0
-  - - 15.75
-    - 0.0
-    - 1.0
-  - - 19.25
-    - 0.0
-    - 1.0
-  - - 22.75
-    - 0.0
-    - 1.0
-  - - 26.25
-    - 0.0
-    - 1.0
-  - - 29.75
-    - 0.0
-    - 1.0
   overall:
-  - 63.5
-  - 8.0
-  pin_one:
-  - -29.75
-  - -3.55
+  - 63.4
+  - 7.4
   pins:
   - - '1'
-    - bottom
-    - -29.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -29.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '2'
-    - bottom
-    - -26.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -26.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '3'
-    - bottom
-    - -22.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -22.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '4'
-    - bottom
-    - -19.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -19.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '5'
-    - bottom
-    - -15.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -15.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '6'
-    - bottom
-    - -12.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -12.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '7'
-    - bottom
-    - -8.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -8.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '8'
-    - bottom
-    - -5.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -5.05
+    - 0.2
+    - 1.4
+    - 1.4
   - - '9'
-    - bottom
-    - -1.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - -1.55
+    - 0.2
+    - 1.4
+    - 1.4
   - - '10'
-    - bottom
-    - 1.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 1.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '11'
-    - bottom
-    - 5.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 5.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '12'
-    - bottom
-    - 8.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 8.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '13'
-    - bottom
-    - 12.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 12.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '14'
-    - bottom
-    - 15.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 15.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '15'
-    - bottom
-    - 19.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 19.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '16'
-    - bottom
-    - 22.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 22.95
+    - 0.2
+    - 1.4
+    - 1.4
   - - '17'
-    - bottom
-    - 26.25
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 26.45
+    - 0.2
+    - 1.4
+    - 1.4
   - - '18'
-    - bottom
-    - 29.75
-    - -3.55
-    - 1.2
-    - 0.8
+    - top
+    - 29.95
+    - 0.2
+    - 1.4
+    - 1.4
 part_id: J1
 part_number_manufacturer: '19712'
 part_page:
@@ -1368,7 +1294,7 @@ part_page:
     title: Bottom view
   - preview: data/working_svg_side_300.png
     title: Side view
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -1443,13 +1369,13 @@ part_page:
   - title: Package / style
     value: terminal block
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 63.4 × 7.4 mm
   - title: Documented pins
     value: 18
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
   summary: Connector Terminal Block 19712 is an OOMP electronic connector definition.
     It uses the terminal block package or form factor. Its nominal drawing size is
-    10.0 × 5.0 mm. The definition includes 18 documented pins.
+    63.4 × 7.4 mm. The definition includes 18 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -1546,17 +1472,8 @@ product_url: http://www.4uconnector.com/online/itemagrid.asp
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_terminal_block_3_5_mm_pitch_through_hole_18_pin_green_4ucon_technology_19712
 regenerate_pngs: false
 research_notes:
-- 3.5 mm screw-terminal style anchored on LCSC C695629 (DORABO DB301V-3.5-2P-GN-S,
-  2-position green); the generic family covers the stock lengths in this style.
-- 'Insulator color variant: green.'
-- 4UCON series 1443 item 19712 = 18P (green insulator; 4uconnector.com listing checked
-  2026-10-01).
-- No official KiCad footprint master exists for this position count (TerminalBlock_4Ucon
-  covers 2-15 at 3.5 mm; TerminalBlock_Phoenix PT-1,5 covers 2-16 at 5.0 mm), so no
-  footprint is claimed; the schematic symbol is retained where available.
-- 'Top view follows the built 3-pin exemplar style: body length positions x pitch
-  with chamfered screw circles at every position and the pin row on the board side.
-  Nominal drawing dimensions.'
+- 4UCON order drawing, recommended PCB layout. 3.5 mm pitch, 1.4 mm finished holes.
+  Pin 1 left viewed from wire entry, entry towards +Y. Check mating and tool clearance.
 svg_details:
 - filename_extra: assembly
   make_a4: false

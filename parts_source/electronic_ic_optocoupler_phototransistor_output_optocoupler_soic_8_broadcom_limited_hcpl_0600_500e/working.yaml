@@ -1,8 +1,15 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: Broadcom HCPL-0600 datasheet, SO-8 package drawing
+  notes: Nominal dimensions and manufacturer tolerances; total length including flash
+    reaches 5.461 mm.
+  pages:
+  - 6
 dimensions_mm:
-  length: 4.9
-  width: 3.9
+  height: 3.175
+  length: 5.08
+  width: 3.937
 distributors:
 - key: lcsc
   part_number: C6674
@@ -13,11 +20,17 @@ distributors:
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/BroadcomLimited-HCPL_0600500E/C6674
 ic_dimensions_mm:
-  body_length: 4.9
-  body_width: 3.9
-  overall_width: 6.0
+  body_length: 5.08
+  body_length_max: 5.207
+  body_length_min: 4.953
+  body_width: 3.937
+  body_width_max: 4.064
+  body_width_min: 3.81
+  overall_width: 5.994
+  overall_width_max: 6.197
+  overall_width_min: 5.791
   pin_pitch: 1.27
-  pin_width: 0.42
+  pin_width: 0.406
 jlcpcb_selection:
   compatibility_notes: Exact or generic row appended to its family populate file under
     that family lock; new tokens disclosed per row (housing_contact category, 2_mm_pitch
@@ -73,9 +86,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
   machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
+  symbol: Isolator:HCPL-0600
+kicad_land_pattern: broadcom_hcpl_so8
+kicad_symbol_metadata:
+  Datasheet: https://docs.rs-online.com/2e1c/0900766b8163d613.pdf
+  Description: Broadcom HCPL-0600-500E SO-8 optocoupler
+kicad_symbol_variant: broadcom_hcpl_so8
 lcsc_search: HCPL-0600-500E
 manufacturer: Broadcom Limited
 manufacturers:
@@ -95,6 +114,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Broadcom Limited
   part_number: HCPL-0600-500E
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_2:
+    name: ANODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: CATHODE
+    number: '3'
+    type: signal
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: GND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: VO
+    number: '6'
+    type: signal
+  pin_7:
+    name: VE
+    number: '7'
+    type: signal
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power
 product_url: https://jlcpcb.com/partdetail/BroadcomLimited-HCPL_0600500E/C6674
 svg_details:
 - filename_extra: assembly

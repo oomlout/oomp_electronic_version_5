@@ -1,11 +1,13 @@
 # KiCad assets: electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq
 
-- [Symbol](electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq.kicad_sym) — `Memory_Flash:W25Q32JVZP`
+
 
 ## Review
 
-- Official machine_solder footprint unavailable: Package_DFN_QFN:USON-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm
-- Official hand_solder footprint unavailable: Package_DFN_QFN:USON-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm
+- W25Q16JV UX requires a verified eight-terminal footprint without an exposed pad and a reviewed land pattern.
+- Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `7VKGX`. Source provenance: [manifest](manifest.yaml).
 

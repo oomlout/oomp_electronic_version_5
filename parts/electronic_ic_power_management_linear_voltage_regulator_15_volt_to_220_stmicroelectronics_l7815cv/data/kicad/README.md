@@ -1,12 +1,14 @@
 # KiCad assets: electronic_ic_power_management_linear_voltage_regulator_15_volt_to_220_stmicroelectronics_l7815cv
 
-
+- [Symbol](electronic_ic_power_management_linear_voltage_regulator_15_volt_to_220_stmicroelectronics_l7815cv.kicad_sym) — `Regulator_Linear:L7815`
+- [Machine Solder](machine_solder/electronic_ic_power_management_linear_voltage_regulator_15_volt_to_220_stmicroelectronics_l7815cv.kicad_mod) — `Package_TO_SOT_THT:TO-220-3_Vertical`
+- [Hand Solder](hand_solder/electronic_ic_power_management_linear_voltage_regulator_15_volt_to_220_stmicroelectronics_l7815cv.kicad_mod) — `Package_TO_SOT_THT:TO-220-3_Vertical`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
+
+Owner-selected stock KiCad TO-220-3 vertical, 1.10 mm drill. Maximum lead diagonals reach 1.124 mm. Verify actual leads and finished holes before fabrication. L7815CV IN GND OUT, tab GND.
 
 Silkscreen code: `KKSY`. Source provenance: [manifest](manifest.yaml).
 

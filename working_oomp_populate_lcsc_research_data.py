@@ -442,6 +442,8 @@ LCSC_RESEARCH = {
     "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb": {
         "manufacturer": "JST",
         "part_number_manufacturer": "BM16B-GHDS-TF(LF)(SN)",
+        "research_status": "rejected",
+        "rejection_reason": "The GHDS 1.25 mm connector is not the BM16B-SRSS-TB SH 1.0 mm connector.",
         "part_number_lcsc": "C594409",
         "lcsc_description": "Connector Header 16 position 1.25mm Pitch 1.25A Surface Mount,Vertical -25℃~+85℃",
         "lcsc_stock": 1284,
@@ -755,6 +757,8 @@ LCSC_RESEARCH = {
         "lcsc_query": "1SS400",
     },
     "electronic_display_lcd_character_16_by_2_backlight_yellow": {
+        "research_status": "rejected",
+        "rejection_reason": "The C965802 listing is a discrete 0603 yellow LED, not a 16x2 LCD module.",
         "manufacturer": "XINGLIGHT",
         "part_number_manufacturer": "XL-1608UYC-06",
         "part_number_lcsc": "C965802",

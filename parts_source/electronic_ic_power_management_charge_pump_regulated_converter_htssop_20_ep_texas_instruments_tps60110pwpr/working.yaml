@@ -1,8 +1,8 @@
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 6.5
+  width: 4.4
 distributors:
 - key: lcsc
   part_number: C7096
@@ -56,9 +56,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: 74xx:74HC595
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tps60110.pdf
+  Description: TI TPS60110 5 V regulated charge pump, PowerPAD connects to PGND
+kicad_symbol_variant: ti_tps60110_partial
 lcsc_search: TPS60110PWPR
 manufacturer: Texas Instruments
 manufacturers:
@@ -78,6 +83,87 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: TPS60110PWPR
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_10:
+    name: PGND
+    number: '10'
+    type: signal
+  pin_11:
+    name: PGND
+    number: '11'
+    type: signal
+  pin_12:
+    name: PGND
+    number: '12'
+    type: signal
+  pin_13:
+    name: C2-
+    number: '13'
+    type: signal
+  pin_14:
+    name: IN
+    number: '14'
+    type: signal
+  pin_15:
+    name: C2+
+    number: '15'
+    type: signal
+  pin_16:
+    name: OUT
+    number: '16'
+    type: signal
+  pin_17:
+    name: SKIP
+    number: '17'
+    type: signal
+  pin_18:
+    name: COM
+    number: '18'
+    type: signal
+  pin_19:
+    name: CLK
+    number: '19'
+    type: signal
+  pin_2:
+    name: SYNC
+    number: '2'
+    type: signal
+  pin_20:
+    name: GND
+    number: '20'
+    type: gnd
+  pin_3:
+    name: ENABLE
+    number: '3'
+    type: signal
+  pin_4:
+    name: FB
+    number: '4'
+    type: signal
+  pin_5:
+    name: OUT
+    number: '5'
+    type: signal
+  pin_6:
+    name: C1+
+    number: '6'
+    type: signal
+  pin_7:
+    name: IN
+    number: '7'
+    type: signal
+  pin_8:
+    name: C1-
+    number: '8'
+    type: signal
+  pin_9:
+    name: PGND
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS60110PWPR/C7096
 svg_details:
 - filename_extra: assembly

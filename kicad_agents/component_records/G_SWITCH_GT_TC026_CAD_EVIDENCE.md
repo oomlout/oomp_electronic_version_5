@@ -1,0 +1,7 @@
+# G-Switch GT-TC026X-HXXX-LX family CAD review
+
+The [G-Switch drawing, rev X1](../../parts_source/electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx/g_switch_gt_tc026x_drawing.pdf), is a family drawing, not an exact order code. Its suffixes select 90, 180 or 250 gf actuation and 1.5, 2.0, 2.5 or 3.0 mm height. Confirm the purchased order code and intended actuator clearance. The legacy identifier says through-hole, but the drawing shows surface-mount leads; retain that identifier for compatibility without treating it as a through-hole package.
+
+The drawing shows a normally open contact: physical terminals 1 and 2 are joined, as are 3 and 4. Its recommended four PCB lands are 1.25 by 0.7 mm, centred at x = ±1.875 and y = ±1.0 mm in the drawing's orientation. The body is 3.35 ±0.1 mm square and the lead span is 3.95 ±0.05 mm. The installed KiCad Button_Switch_SMD library contains no exact match to those four nominal lands in that orientation. A different land pattern may be used if its assembly compatibility is demonstrated; equal dimensions are not required.
+
+Identify the exact purchased suffix, then verify a compatible footprint against the manufacturer's terminals, physical pad numbering and maximum body/lead envelope, and map the four terminals to a reviewed normally open symbol. The project footprint is a useful comparison, but its numbering and fit still require review before selection. Default official KiCad silkscreen is accepted. Project fallback stays disabled and no unverified assets are approved.

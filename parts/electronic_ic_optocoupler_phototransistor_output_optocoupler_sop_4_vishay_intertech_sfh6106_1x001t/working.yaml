@@ -38,9 +38,15 @@ bip_39_full_space: group consider scale aware vibrant purse index oxygen shadow 
 bip_39_full_underscore: group_consider_scale_aware_vibrant_purse_index_oxygen_shadow_desert_click_kitchen
 category: ic
 category_name: IC
+dimension_reference:
+  document: Vishay SFH6106 document 83666 Rev. 1.9, SMD drawing
+  notes: Nominal body dimensions are drawing range midpoints.
+  pages:
+  - 7
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 3.555
+  length: 6.645
+  width: 4.69
 directory: parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
 distributors:
 - key: lcsc
@@ -51,6 +57,16 @@ distributors:
   part_number: C6901
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/VishayIntertech-SFH61061X001T/C6901
+ic_dimensions_mm:
+  body_length: 6.645
+  body_length_max: 6.81
+  body_length_min: 6.48
+  body_width: 4.69
+  body_width_max: 4.83
+  body_width_min: 4.55
+  overall_width_max: 10.03
+  overall_width_min: 9.52
+  pin_pitch: 2.54
 id: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
 id_no_class: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
 id_no_size: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
@@ -106,9 +122,16 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_DIP:SMDIP-4_W9.53mm_Clearance8mm
+  symbol: Isolator:PC817
+kicad_land_pattern: vishay_sfh6106
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.vishay.com/docs/83666/sfh610a.pdf
+  Description: Vishay SFH6106-1X001T surface-mount phototransistor optocoupler
+kicad_symbol_variant: vishay_sfh6106
 lcsc_search: SFH6106-1X001T
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
@@ -265,9 +288,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: Vishay SFH6106 document 83666 Rev. 1.9, SMD drawing
+        notes: Nominal body dimensions are drawing range midpoints.
+        pages:
+        - 7
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 3.555
+        length: 6.645
+        width: 4.69
       directory: parts\electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
       distributors:
       - key: lcsc
@@ -278,6 +307,16 @@ oomlout_ai_roboclick_4:
         part_number: C6901
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/VishayIntertech-SFH61061X001T/C6901
+      ic_dimensions_mm:
+        body_length: 6.645
+        body_length_max: 6.81
+        body_length_min: 6.48
+        body_width: 4.69
+        body_width_max: 4.83
+        body_width_min: 4.55
+        overall_width_max: 10.03
+        overall_width_min: 9.52
+        pin_pitch: 2.54
       jlcpcb_selection:
         compatibility_notes: Exact or generic row appended to its family populate
           file under that family lock; new tokens disclosed per row (housing_contact
@@ -329,9 +368,16 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_DIP:SMDIP-4_W9.53mm_Clearance8mm
+        symbol: Isolator:PC817
+      kicad_land_pattern: vishay_sfh6106
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.vishay.com/docs/83666/sfh610a.pdf
+        Description: Vishay SFH6106-1X001T surface-mount phototransistor optocoupler
+      kicad_symbol_variant: vishay_sfh6106
       lcsc_search: SFH6106-1X001T
       manufacturer: Vishay Intertech
       manufacturers:
@@ -556,7 +602,19 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/vishay_intertech/README.md
         oomp_id: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
-        pins: []
+        pins:
+        - name: ANODE
+          number: '1'
+          type: signal
+        - name: CATHODE
+          number: '2'
+          type: signal
+        - name: COLLECTOR
+          number: '3'
+          type: signal
+        - name: EMITTER
+          number: '4'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
@@ -565,11 +623,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sop 4
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 6.645 × 4.69 mm
+        - title: Documented pins
+          value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
         summary: IC SFH6106-1X001T SOP 4 is an OOMP electronic ic definition. It uses
-          the sop 4 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the sop 4 package or form factor. Its nominal drawing size is 6.645 × 4.69
+          mm. The definition includes 4 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -585,6 +645,23 @@ oomlout_ai_roboclick_4:
           value: vishay_intertech
         - level: 15
           value: sfh6106_1x001t
+      pins:
+        pin_1:
+          name: ANODE
+          number: '1'
+          type: signal
+        pin_2:
+          name: CATHODE
+          number: '2'
+          type: signal
+        pin_3:
+          name: COLLECTOR
+          number: '3'
+          type: signal
+        pin_4:
+          name: EMITTER
+          number: '4'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/VishayIntertech-SFH61061X001T/C6901
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
       regenerate_pngs: false
@@ -900,7 +977,19 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/vishay_intertech/README.md
   oomp_id: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
-  pins: []
+  pins:
+  - name: ANODE
+    number: '1'
+    type: signal
+  - name: CATHODE
+    number: '2'
+    type: signal
+  - name: COLLECTOR
+    number: '3'
+    type: signal
+  - name: EMITTER
+    number: '4'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
@@ -909,10 +998,13 @@ part_page:
   - title: Package / style
     value: sop 4
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 6.645 × 4.69 mm
+  - title: Documented pins
+    value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
   summary: IC SFH6106-1X001T SOP 4 is an OOMP electronic ic definition. It uses the
-    sop 4 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    sop 4 package or form factor. Its nominal drawing size is 6.645 × 4.69 mm. The
+    definition includes 4 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -928,6 +1020,23 @@ part_page:
     value: vishay_intertech
   - level: 15
     value: sfh6106_1x001t
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: signal
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: signal
+  pin_3:
+    name: COLLECTOR
+    number: '3'
+    type: signal
+  pin_4:
+    name: EMITTER
+    number: '4'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-SFH61061X001T/C6901
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_vishay_intertech_sfh6106_1x001t
 regenerate_pngs: false

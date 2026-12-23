@@ -1,11 +1,13 @@
 # KiCad assets: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
 
-- [Machine Solder](machine_solder/electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s.kicad_mod) — `Package_SO:SO-16_3.9x9.9mm_P1.27mm`
-- [Hand Solder](hand_solder/electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s.kicad_mod) — `Package_SO:SO-16_3.9x9.9mm_P1.27mm`
+
 
 ## Review
 
+- MY1690X-16S requires confirmed manufacturer identity, a verified pin-compatible symbol and package clearance and land-pattern review.
 - Official symbol master unavailable: not selected
+- Official machine_solder footprint unavailable: not selected
+- Official hand_solder footprint unavailable: not selected
 
 Silkscreen code: `4QH6P`. Source provenance: [manifest](manifest.yaml).
 

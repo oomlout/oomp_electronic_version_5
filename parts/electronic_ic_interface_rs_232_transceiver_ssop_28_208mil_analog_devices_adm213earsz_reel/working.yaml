@@ -39,8 +39,8 @@ bip_39_full_underscore: hurt_portion_undo_squeeze_cloud_usage_prefer_world_loop_
 category: ic
 category_name: IC
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 10.2
+  width: 5.3
 directory: parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
 distributors:
 - key: lcsc
@@ -87,9 +87,17 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SSOP-28_5.3x10.2mm_P0.65mm
+  symbol: 74xx:74HC595
+kicad_adm213_review_verified: true
+kicad_land_pattern: adi_rs28_compatible_lands
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/adm206e_207e_208e_211e_213e.pdf
+  Description: Analog Devices ADM213EARSZ-REEL RS-232 transceiver
+kicad_symbol_variant: adi_adm213
 lcsc_search: ADM213EARSZ-REEL
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
@@ -247,8 +255,8 @@ oomlout_ai_roboclick_4:
       category: ic
       category_name: IC
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 10.2
+        width: 5.3
       directory: parts\electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
       distributors:
       - key: lcsc
@@ -292,9 +300,17 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SSOP-28_5.3x10.2mm_P0.65mm
+        symbol: 74xx:74HC595
+      kicad_adm213_review_verified: true
+      kicad_land_pattern: adi_rs28_compatible_lands
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/adm206e_207e_208e_211e_213e.pdf
+        Description: Analog Devices ADM213EARSZ-REEL RS-232 transceiver
+      kicad_symbol_variant: adi_adm213
       lcsc_search: ADM213EARSZ-REEL
       manufacturer: Analog Devices
       manufacturers:
@@ -519,7 +535,91 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/interface/rs_232_transceiver/ssop_28_208mil/analog_devices/README.md
         oomp_id: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
-        pins: []
+        pins:
+        - name: T3OUT
+          number: '1'
+          type: signal
+        - name: T1OUT
+          number: '2'
+          type: signal
+        - name: T2OUT
+          number: '3'
+          type: signal
+        - name: R2IN
+          number: '4'
+          type: signal
+        - name: R2OUT
+          number: '5'
+          type: signal
+        - name: T2IN
+          number: '6'
+          type: signal
+        - name: T1IN
+          number: '7'
+          type: signal
+        - name: R1OUT
+          number: '8'
+          type: signal
+        - name: R1IN
+          number: '9'
+          type: signal
+        - name: GND
+          number: '10'
+          type: gnd
+        - name: VCC
+          number: '11'
+          type: power
+        - name: C1_PLUS
+          number: '12'
+          type: signal
+        - name: V_PLUS
+          number: '13'
+          type: signal
+        - name: C1_MINUS
+          number: '14'
+          type: signal
+        - name: C2_PLUS
+          number: '15'
+          type: signal
+        - name: C2_MINUS
+          number: '16'
+          type: signal
+        - name: V_MINUS
+          number: '17'
+          type: signal
+        - name: R5IN
+          number: '18'
+          type: signal
+        - name: R5OUT
+          number: '19'
+          type: signal
+        - name: T3IN
+          number: '20'
+          type: signal
+        - name: T4IN
+          number: '21'
+          type: signal
+        - name: R4OUT
+          number: '22'
+          type: signal
+        - name: R4IN
+          number: '23'
+          type: signal
+        - name: EN
+          number: '24'
+          type: signal
+        - name: SHDN_N
+          number: '25'
+          type: signal
+        - name: R3OUT
+          number: '26'
+          type: signal
+        - name: R3IN
+          number: '27'
+          type: signal
+        - name: T4OUT
+          number: '28'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
@@ -528,11 +628,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: ssop 28 208mil
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 10.2 × 5.3 mm
+        - title: Documented pins
+          value: 28
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
         summary: IC ADM213EARSZ-REEL SSOP 28 208MIL is an OOMP electronic ic definition.
           It uses the ssop 28 208mil package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 10.2 × 5.3 mm. The definition includes 28 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -548,6 +650,119 @@ oomlout_ai_roboclick_4:
           value: analog_devices
         - level: 15
           value: adm213earsz_reel
+      pins:
+        pin_1:
+          name: T3OUT
+          number: '1'
+          type: signal
+        pin_10:
+          name: GND
+          number: '10'
+          type: gnd
+        pin_11:
+          name: VCC
+          number: '11'
+          type: power
+        pin_12:
+          name: C1_PLUS
+          number: '12'
+          type: signal
+        pin_13:
+          name: V_PLUS
+          number: '13'
+          type: signal
+        pin_14:
+          name: C1_MINUS
+          number: '14'
+          type: signal
+        pin_15:
+          name: C2_PLUS
+          number: '15'
+          type: signal
+        pin_16:
+          name: C2_MINUS
+          number: '16'
+          type: signal
+        pin_17:
+          name: V_MINUS
+          number: '17'
+          type: signal
+        pin_18:
+          name: R5IN
+          number: '18'
+          type: signal
+        pin_19:
+          name: R5OUT
+          number: '19'
+          type: signal
+        pin_2:
+          name: T1OUT
+          number: '2'
+          type: signal
+        pin_20:
+          name: T3IN
+          number: '20'
+          type: signal
+        pin_21:
+          name: T4IN
+          number: '21'
+          type: signal
+        pin_22:
+          name: R4OUT
+          number: '22'
+          type: signal
+        pin_23:
+          name: R4IN
+          number: '23'
+          type: signal
+        pin_24:
+          name: EN
+          number: '24'
+          type: signal
+        pin_25:
+          name: SHDN_N
+          number: '25'
+          type: signal
+        pin_26:
+          name: R3OUT
+          number: '26'
+          type: signal
+        pin_27:
+          name: R3IN
+          number: '27'
+          type: signal
+        pin_28:
+          name: T4OUT
+          number: '28'
+          type: signal
+        pin_3:
+          name: T2OUT
+          number: '3'
+          type: signal
+        pin_4:
+          name: R2IN
+          number: '4'
+          type: signal
+        pin_5:
+          name: R2OUT
+          number: '5'
+          type: signal
+        pin_6:
+          name: T2IN
+          number: '6'
+          type: signal
+        pin_7:
+          name: T1IN
+          number: '7'
+          type: signal
+        pin_8:
+          name: R1OUT
+          number: '8'
+          type: signal
+        pin_9:
+          name: R1IN
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADM213EARSZREEL/C6168
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
       regenerate_pngs: false
@@ -863,7 +1078,91 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/interface/rs_232_transceiver/ssop_28_208mil/analog_devices/README.md
   oomp_id: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
-  pins: []
+  pins:
+  - name: T3OUT
+    number: '1'
+    type: signal
+  - name: T1OUT
+    number: '2'
+    type: signal
+  - name: T2OUT
+    number: '3'
+    type: signal
+  - name: R2IN
+    number: '4'
+    type: signal
+  - name: R2OUT
+    number: '5'
+    type: signal
+  - name: T2IN
+    number: '6'
+    type: signal
+  - name: T1IN
+    number: '7'
+    type: signal
+  - name: R1OUT
+    number: '8'
+    type: signal
+  - name: R1IN
+    number: '9'
+    type: signal
+  - name: GND
+    number: '10'
+    type: gnd
+  - name: VCC
+    number: '11'
+    type: power
+  - name: C1_PLUS
+    number: '12'
+    type: signal
+  - name: V_PLUS
+    number: '13'
+    type: signal
+  - name: C1_MINUS
+    number: '14'
+    type: signal
+  - name: C2_PLUS
+    number: '15'
+    type: signal
+  - name: C2_MINUS
+    number: '16'
+    type: signal
+  - name: V_MINUS
+    number: '17'
+    type: signal
+  - name: R5IN
+    number: '18'
+    type: signal
+  - name: R5OUT
+    number: '19'
+    type: signal
+  - name: T3IN
+    number: '20'
+    type: signal
+  - name: T4IN
+    number: '21'
+    type: signal
+  - name: R4OUT
+    number: '22'
+    type: signal
+  - name: R4IN
+    number: '23'
+    type: signal
+  - name: EN
+    number: '24'
+    type: signal
+  - name: SHDN_N
+    number: '25'
+    type: signal
+  - name: R3OUT
+    number: '26'
+    type: signal
+  - name: R3IN
+    number: '27'
+    type: signal
+  - name: T4OUT
+    number: '28'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
@@ -872,11 +1171,13 @@ part_page:
   - title: Package / style
     value: ssop 28 208mil
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 10.2 × 5.3 mm
+  - title: Documented pins
+    value: 28
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
   summary: IC ADM213EARSZ-REEL SSOP 28 208MIL is an OOMP electronic ic definition.
     It uses the ssop 28 208mil package or form factor. Its nominal drawing size is
-    10.0 × 5.0 mm.
+    10.2 × 5.3 mm. The definition includes 28 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -892,6 +1193,119 @@ part_page:
     value: analog_devices
   - level: 15
     value: adm213earsz_reel
+pins:
+  pin_1:
+    name: T3OUT
+    number: '1'
+    type: signal
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: VCC
+    number: '11'
+    type: power
+  pin_12:
+    name: C1_PLUS
+    number: '12'
+    type: signal
+  pin_13:
+    name: V_PLUS
+    number: '13'
+    type: signal
+  pin_14:
+    name: C1_MINUS
+    number: '14'
+    type: signal
+  pin_15:
+    name: C2_PLUS
+    number: '15'
+    type: signal
+  pin_16:
+    name: C2_MINUS
+    number: '16'
+    type: signal
+  pin_17:
+    name: V_MINUS
+    number: '17'
+    type: signal
+  pin_18:
+    name: R5IN
+    number: '18'
+    type: signal
+  pin_19:
+    name: R5OUT
+    number: '19'
+    type: signal
+  pin_2:
+    name: T1OUT
+    number: '2'
+    type: signal
+  pin_20:
+    name: T3IN
+    number: '20'
+    type: signal
+  pin_21:
+    name: T4IN
+    number: '21'
+    type: signal
+  pin_22:
+    name: R4OUT
+    number: '22'
+    type: signal
+  pin_23:
+    name: R4IN
+    number: '23'
+    type: signal
+  pin_24:
+    name: EN
+    number: '24'
+    type: signal
+  pin_25:
+    name: SHDN_N
+    number: '25'
+    type: signal
+  pin_26:
+    name: R3OUT
+    number: '26'
+    type: signal
+  pin_27:
+    name: R3IN
+    number: '27'
+    type: signal
+  pin_28:
+    name: T4OUT
+    number: '28'
+    type: signal
+  pin_3:
+    name: T2OUT
+    number: '3'
+    type: signal
+  pin_4:
+    name: R2IN
+    number: '4'
+    type: signal
+  pin_5:
+    name: R2OUT
+    number: '5'
+    type: signal
+  pin_6:
+    name: T2IN
+    number: '6'
+    type: signal
+  pin_7:
+    name: T1IN
+    number: '7'
+    type: signal
+  pin_8:
+    name: R1OUT
+    number: '8'
+    type: signal
+  pin_9:
+    name: R1IN
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADM213EARSZREEL/C6168
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_rs_232_transceiver_ssop_28_208mil_analog_devices_adm213earsz_reel
 regenerate_pngs: false

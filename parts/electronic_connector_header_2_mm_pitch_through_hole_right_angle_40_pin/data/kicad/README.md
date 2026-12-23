@@ -4,6 +4,7 @@
 
 ## Review
 
+- BOOMELE 2 mm reverse-bent header requires its exact drawing, leg orientation, pin numbering, finished-hole fit and mating clearance.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

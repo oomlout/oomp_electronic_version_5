@@ -1,16 +1,36 @@
 format_version: 1
 oomp_id: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_20_pin_green_4ucon_technology_19714
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: complete
 assets:
 - kind: symbol
   source: Connector:Screw_Terminal_01x20
   file: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_20_pin_green_4ucon_technology_19714.kicad_sym
   source_sha256: b08ad448055f7970974926d8309d08e782ce107bfe58430a8cd3ff4aff3f0e0d
-  sha256: 263648229ea06cc201b26205b772db23551de3048a235bbcffcb52c583a59b24
-issues:
-- 'machine_solder: project footprint/symbol fallback disabled by populate; exact master
-  verification is pending.'
-- 'Official machine_solder footprint unavailable: not selected'
-- 'Official hand_solder footprint unavailable: not selected'
+  symbol_metadata:
+    Datasheet: http://www.4uconnector.com/online/Itemadrawing.asp?fldseries=19714&seriesno_a=14
+    Description: 4UCON 19714, 20 poles. 4UCON order drawing, recommended PCB layout.
+      3.5 mm pitch, 1.4 mm finished holes.
+  sha256: 9a3cb19cf5237976fc167ab2fc9deaff75ff935e6fd03a44eb3fc9dc2a428434
+- kind: machine_solder
+  source: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
+  file: machine_solder/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_20_pin_green_4ucon_technology_19714.kicad_mod
+  source_sha256: b9d98d9544238a60bcf97a2b4fd88e27643e30902e2a639745c8274f1d7ba763
+  mark: 17UF3U
+  mark_y_mm: -7.15
+  land_pattern: 4ucon_1443
+  land_pattern_evidence: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch,
+    1.4 mm finished holes.
+  sha256: 56f6507722c56a5d5d229c8ea5274cb5e9bab55bb9425fe9d17ef57b84e756d8
+- kind: hand_solder
+  source: TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal
+  file: hand_solder/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_20_pin_green_4ucon_technology_19714.kicad_mod
+  source_sha256: b9d98d9544238a60bcf97a2b4fd88e27643e30902e2a639745c8274f1d7ba763
+  mark: 17UF3U
+  mark_y_mm: -7.15
+  land_pattern: 4ucon_1443
+  land_pattern_evidence: 4UCON order drawing, recommended PCB layout. 3.5 mm pitch,
+    1.4 mm finished holes.
+  sha256: 56f6507722c56a5d5d229c8ea5274cb5e9bab55bb9425fe9d17ef57b84e756d8
+issues: []
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

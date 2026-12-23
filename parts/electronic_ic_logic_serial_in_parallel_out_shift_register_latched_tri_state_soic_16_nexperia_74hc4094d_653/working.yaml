@@ -112,9 +112,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: 4xxx:HEF4094B
+kicad_land_pattern: nexperia_sot109_max_body_courtyard
+kicad_nexperia_so16_logic_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://assets.nexperia.com/documents/data-sheet/74HC_HCT4094.pdf
+  Description: Nexperia 74HC4094D,653 8-stage shift-and-store register, SO16
 lcsc_search: 74HC4094D,653
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
@@ -341,9 +347,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+        symbol: 4xxx:HEF4094B
+      kicad_land_pattern: nexperia_sot109_max_body_courtyard
+      kicad_nexperia_so16_logic_verified: true
+      kicad_symbol_metadata:
+        Datasheet: https://assets.nexperia.com/documents/data-sheet/74HC_HCT4094.pdf
+        Description: Nexperia 74HC4094D,653 8-stage shift-and-store register, SO16
       lcsc_search: 74HC4094D,653
       manufacturer: Nexperia
       manufacturers:
@@ -568,7 +580,55 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/logic/serial_in_parallel_out_shift_register_latched_tri_state/soic_16/nexperia/README.md
         oomp_id: electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
-        pins: []
+        pins:
+        - name: STR
+          number: '1'
+          type: signal
+        - name: D
+          number: '2'
+          type: signal
+        - name: CP
+          number: '3'
+          type: signal
+        - name: QP0
+          number: '4'
+          type: signal
+        - name: QP1
+          number: '5'
+          type: signal
+        - name: QP2
+          number: '6'
+          type: signal
+        - name: QP3
+          number: '7'
+          type: signal
+        - name: GND
+          number: '8'
+          type: gnd
+        - name: QS1
+          number: '9'
+          type: signal
+        - name: QS2
+          number: '10'
+          type: signal
+        - name: QP7
+          number: '11'
+          type: signal
+        - name: QP6
+          number: '12'
+          type: signal
+        - name: QP5
+          number: '13'
+          type: signal
+        - name: QP4
+          number: '14'
+          type: signal
+        - name: OE
+          number: '15'
+          type: signal
+        - name: VCC
+          number: '16'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
@@ -578,10 +638,12 @@ oomlout_ai_roboclick_4:
           value: soic 16
         - title: Nominal size
           value: 9.9 × 3.9 mm
+        - title: Documented pins
+          value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
         summary: IC 74HC4094D,653 SOIC 16 is an OOMP electronic ic definition. It
           uses the soic 16 package or form factor. Its nominal drawing size is 9.9
-          × 3.9 mm.
+          × 3.9 mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -597,6 +659,71 @@ oomlout_ai_roboclick_4:
           value: nexperia
         - level: 15
           value: 74hc4094d_653
+      pins:
+        pin_1:
+          name: STR
+          number: '1'
+          type: signal
+        pin_10:
+          name: QS2
+          number: '10'
+          type: signal
+        pin_11:
+          name: QP7
+          number: '11'
+          type: signal
+        pin_12:
+          name: QP6
+          number: '12'
+          type: signal
+        pin_13:
+          name: QP5
+          number: '13'
+          type: signal
+        pin_14:
+          name: QP4
+          number: '14'
+          type: signal
+        pin_15:
+          name: OE
+          number: '15'
+          type: signal
+        pin_16:
+          name: VCC
+          number: '16'
+          type: power
+        pin_2:
+          name: D
+          number: '2'
+          type: signal
+        pin_3:
+          name: CP
+          number: '3'
+          type: signal
+        pin_4:
+          name: QP0
+          number: '4'
+          type: signal
+        pin_5:
+          name: QP1
+          number: '5'
+          type: signal
+        pin_6:
+          name: QP2
+          number: '6'
+          type: signal
+        pin_7:
+          name: QP3
+          number: '7'
+          type: signal
+        pin_8:
+          name: GND
+          number: '8'
+          type: gnd
+        pin_9:
+          name: QS1
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/Nexperia-74HC4094D653/C5651
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
       regenerate_pngs: false
@@ -912,7 +1039,55 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/logic/serial_in_parallel_out_shift_register_latched_tri_state/soic_16/nexperia/README.md
   oomp_id: electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
-  pins: []
+  pins:
+  - name: STR
+    number: '1'
+    type: signal
+  - name: D
+    number: '2'
+    type: signal
+  - name: CP
+    number: '3'
+    type: signal
+  - name: QP0
+    number: '4'
+    type: signal
+  - name: QP1
+    number: '5'
+    type: signal
+  - name: QP2
+    number: '6'
+    type: signal
+  - name: QP3
+    number: '7'
+    type: signal
+  - name: GND
+    number: '8'
+    type: gnd
+  - name: QS1
+    number: '9'
+    type: signal
+  - name: QS2
+    number: '10'
+    type: signal
+  - name: QP7
+    number: '11'
+    type: signal
+  - name: QP6
+    number: '12'
+    type: signal
+  - name: QP5
+    number: '13'
+    type: signal
+  - name: QP4
+    number: '14'
+    type: signal
+  - name: OE
+    number: '15'
+    type: signal
+  - name: VCC
+    number: '16'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
@@ -922,9 +1097,12 @@ part_page:
     value: soic 16
   - title: Nominal size
     value: 9.9 × 3.9 mm
+  - title: Documented pins
+    value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
   summary: IC 74HC4094D,653 SOIC 16 is an OOMP electronic ic definition. It uses the
-    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm.
+    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm. The
+    definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -940,6 +1118,71 @@ part_page:
     value: nexperia
   - level: 15
     value: 74hc4094d_653
+pins:
+  pin_1:
+    name: STR
+    number: '1'
+    type: signal
+  pin_10:
+    name: QS2
+    number: '10'
+    type: signal
+  pin_11:
+    name: QP7
+    number: '11'
+    type: signal
+  pin_12:
+    name: QP6
+    number: '12'
+    type: signal
+  pin_13:
+    name: QP5
+    number: '13'
+    type: signal
+  pin_14:
+    name: QP4
+    number: '14'
+    type: signal
+  pin_15:
+    name: OE
+    number: '15'
+    type: signal
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power
+  pin_2:
+    name: D
+    number: '2'
+    type: signal
+  pin_3:
+    name: CP
+    number: '3'
+    type: signal
+  pin_4:
+    name: QP0
+    number: '4'
+    type: signal
+  pin_5:
+    name: QP1
+    number: '5'
+    type: signal
+  pin_6:
+    name: QP2
+    number: '6'
+    type: signal
+  pin_7:
+    name: QP3
+    number: '7'
+    type: signal
+  pin_8:
+    name: GND
+    number: '8'
+    type: gnd
+  pin_9:
+    name: QS1
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/Nexperia-74HC4094D653/C5651
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_serial_in_parallel_out_shift_register_latched_tri_state_soic_16_nexperia_74hc4094d_653
 regenerate_pngs: false

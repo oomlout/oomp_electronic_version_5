@@ -1,3 +1,5 @@
 # Hand Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[mechanical_mounting_hole_0_7_mm_round_unplated](mechanical_mounting_hole_0_7_mm_round_unplated.kicad_mod)
+
+Source: `OOMP_MountingHole:0_7_mm_round_unplated`. [License](../LICENSE.md).

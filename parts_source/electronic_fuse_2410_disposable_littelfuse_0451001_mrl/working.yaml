@@ -1,8 +1,13 @@
 category: other
 category_name: Other
+dimension_reference:
+  document: Littelfuse 451/453 Series datasheet, p4
+  notes: 451 NANO2 body 6.10 +/- 0.20 x 2.69 +/- 0.25 x 2.69 +/- 0.25 mm; recommended
+    pads 1.96 x 3.15 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.69
+  length: 6.1
+  width: 2.69
 distributors:
 - key: lcsc
   part_number: C3099
@@ -55,9 +60,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Fuse:Fuse_Littelfuse-NANO2-451_453
+  symbol: Device:Fuse
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/Littelfuse-0451001MRL/C3099
+  Description: Littelfuse 0451001.MRL 1 A very fast-acting NANO2 fuse
 lcsc_search: 2410 disposable littelfuse 0451001 mrl fuse
 manufacturer: Littelfuse
 manufacturers:
@@ -77,6 +86,15 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Littelfuse
   part_number: 0451001.MRL
+pins:
+  pin_1:
+    name: '~'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '~'
+    number: '2'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/Littelfuse-0451001MRL/C3099
 svg_details:
 - filename_extra: assembly

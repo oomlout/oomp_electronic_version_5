@@ -1,0 +1,5 @@
+# Holtek HT7533-1 SOT-89 CAD evidence
+
+Holtek HT75xx-1 Rev. 2.81, cached as `tmp/terra_cad/sheets/j507.pdf`, pages 3–5 and 19 identifies HT7533-1 as a 3.3 V, 100 mA regulator in SOT-89 and gives the pin assignments 1 GND, 2 VIN and 3 VOUT. Installed KiCad `Regulator_Linear:HT75xx-1-SOT89` matches those numbered functions and uses power-input types for GND and VIN and power-output for VOUT. The symbol alone is approved; the default footprint property is cleared in the generated symbol.
+
+The manufacturer drawing gives a 4.40–4.70 mm body length, 2.29–2.70 mm body width and 1.50 mm lead pitch. Its drawing shows an exposed metal tab but the reviewed pin table and package drawing do not identify the tab's electrical connection. The official SOT-89 footprint joins the tab land to pad 2; obtain authoritative confirmation of the HT7533-1 tab connection and verify compatible lands, body and assembly clearances before approving it. Default KiCad silkscreen is acceptable per owner instruction. No footprint is approved or guessed; separate hand solder is optional and project fallback remains disabled.

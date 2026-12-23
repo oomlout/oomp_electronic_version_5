@@ -4,6 +4,7 @@
 
 ## Review
 
+- F10N GNSS module requires verified masters and module placement requirements.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

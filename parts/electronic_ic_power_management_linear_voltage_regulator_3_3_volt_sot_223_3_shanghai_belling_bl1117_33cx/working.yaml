@@ -98,9 +98,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
   machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
-  symbol: ''
+  symbol: Regulator_Linear:AMS1117-3.3
+kicad_symbol_metadata:
+  Datasheet: https://datasheet.lcsc.com/lcsc/2304140030_BL-Shanghai-Belling-BL1117-33CX_C5400.pdf
+  Description: Shanghai Belling BL1117-33CX 3.3 V regulator
 lcsc_search: BL1117-33CX
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
@@ -143,7 +147,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -314,9 +318,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
         machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
-        symbol: ''
+        symbol: Regulator_Linear:AMS1117-3.3
+      kicad_symbol_metadata:
+        Datasheet: https://datasheet.lcsc.com/lcsc/2304140030_BL-Shanghai-Belling-BL1117-33CX_C5400.pdf
+        Description: Shanghai Belling BL1117-33CX 3.3 V regulator
       lcsc_search: BL1117-33CX
       manufacturer: BL(Shanghai Belling)
       manufacturers:
@@ -339,7 +347,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -541,7 +549,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_223_3/shanghai_belling/README.md
         oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
-        pins: []
+        pins:
+        - name: GND
+          number: '1'
+          type: gnd
+        - name: VOUT
+          number: '2'
+          type: signal
+        - name: VIN
+          number: '3'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
@@ -551,10 +568,12 @@ oomlout_ai_roboclick_4:
           value: sot 223 3
         - title: Nominal size
           value: 10.0 × 5.0 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
         summary: IC BL1117-33CX SOT 223 3 is an OOMP electronic ic definition. It
           uses the sot 223 3 package or form factor. Its nominal drawing size is 10.0
-          × 5.0 mm.
+          × 5.0 mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -570,6 +589,19 @@ oomlout_ai_roboclick_4:
           value: shanghai_belling
         - level: 15
           value: bl1117_33cx
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: gnd
+        pin_2:
+          name: VOUT
+          number: '2'
+          type: signal
+        pin_3:
+          name: VIN
+          number: '3'
+          type: power
       product_url: https://jlcpcb.com/partdetail/BL_Shanghai_Belling-BL111733CX/C5400
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
       regenerate_pngs: false
@@ -885,7 +917,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_223_3/shanghai_belling/README.md
   oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
-  pins: []
+  pins:
+  - name: GND
+    number: '1'
+    type: gnd
+  - name: VOUT
+    number: '2'
+    type: signal
+  - name: VIN
+    number: '3'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
@@ -895,9 +936,12 @@ part_page:
     value: sot 223 3
   - title: Nominal size
     value: 10.0 × 5.0 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
   summary: IC BL1117-33CX SOT 223 3 is an OOMP electronic ic definition. It uses the
-    sot 223 3 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    sot 223 3 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm. The
+    definition includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -913,6 +957,19 @@ part_page:
     value: shanghai_belling
   - level: 15
     value: bl1117_33cx
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: gnd
+  pin_2:
+    name: VOUT
+    number: '2'
+    type: signal
+  pin_3:
+    name: VIN
+    number: '3'
+    type: power
 product_url: https://jlcpcb.com/partdetail/BL_Shanghai_Belling-BL111733CX/C5400
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_shanghai_belling_bl1117_33cx
 regenerate_pngs: false

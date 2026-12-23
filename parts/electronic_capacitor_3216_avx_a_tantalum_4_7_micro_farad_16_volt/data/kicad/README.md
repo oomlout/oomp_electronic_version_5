@@ -4,6 +4,7 @@
 
 ## Review
 
+- Linked 47 uF 3528 B-case part conflicts with the 4.7 uF 3216 A-case identity; resolve procurement and verify the selected part before CAD.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

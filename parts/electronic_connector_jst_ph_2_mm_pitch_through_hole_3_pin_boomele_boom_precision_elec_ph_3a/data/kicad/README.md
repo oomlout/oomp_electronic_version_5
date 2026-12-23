@@ -4,6 +4,7 @@
 
 ## Review
 
+- BOOMELE PH connector requires verified pin-one orientation, manufacturer-specific dimensions and finished-hole and mating fit.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

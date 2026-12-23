@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOMP · Component tools</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23096760' width='32' height='32' rx='6'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f4;color:#142a31;font:16px/1.5 system-ui,sans-serif}
+main,header{max-width:1100px;margin:auto;padding:1.5rem}
+header,nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #cbd6d4}
+strong{letter-spacing:.12em}
+a{color:#08655f;text-underline-offset:4px}
+h1{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.04em;margin:.4em 0}
+h2{font-size:1rem;margin:0 0 1rem}
+section{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,2fr);gap:1rem}
+form,article{padding:1.4rem;border-radius:12px;background:white;border:1px solid #d9e1de}
+label,select,input,textarea,button{font:inherit;display:block;width:100%}
+label{font-weight:600;font-size:.9rem}
+select,input,textarea,button{border:1px solid #92aaa9;border-radius:6px;padding:.55rem;margin:.3rem 0 1rem}
+textarea{font:14px/1.5 ui-monospace,monospace;resize:vertical}
+button{background:#096760;color:white;border:0;cursor:pointer;font-weight:600}
+p,small{color:#486166}
+pre{overflow-wrap:anywhere;white-space:pre-wrap;font:14px/1.6 ui-monospace,Consolas,monospace;max-height:65vh;overflow:auto}
+@media(max-width:740px){section{grid-template-columns:1fr}}
+</style>
+<header><strong>OOMP / MCP</strong><nav><a href="/docs/human">Human guide</a><a href="/docs/ai">AI guide</a><a href="/api/tools">Schemas</a><a href="/health">Health</a></nav></header>
+<main>
+<small>{{ "{:,}".format(count) }} components · Local read-only catalogue</small>
+<h1>Component tools</h1>
+<section>
+<form id="request">
+<label for="tool">Tool</label><select id="tool"></select>
+<p id="description"></p>
+<div id="fields"></div>
+<button>Run lookup</button>
+<small>Example identifiers include 2LLNC, C14877 and ATmega328P-AU.</small>
+</form>
+<article><h2>Result</h2><nav id="files"></nav><pre id="result" aria-live="polite">Choose a tool and run a lookup to see the JSON response.</pre></article>
+</section>
+<p>Connect an MCP client at <code>{{ request.host_url }}mcp</code></p>
+</main>
+<script>
+const tools = {{ tools|tojson }};
+const choose = document.querySelector('#tool'), fields = document.querySelector('#fields');
+const result = document.querySelector('#result');
+const files = document.querySelector('#files');
+let download;
+function link(label, url) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = label;
+  files.append(a);
+  return a;
+}
+for (const tool of tools) choose.add(new Option(tool.name,tool.name));
+function render() {
+  const tool = tools[choose.selectedIndex], schema = tool.inputSchema;
+  document.querySelector('#description').textContent = tool.description;
+  fields.replaceChildren();
+  for (const [name, spec] of Object.entries(schema.properties)) {
+    const label = document.createElement('label');
+    label.textContent = name.replaceAll('_',' ');
+    const input = document.createElement(spec.enum ? 'select' : spec.type === 'array' ? 'textarea' : 'input');
+    if (spec.enum) for (const option of spec.enum) input.add(new Option(option,option));
+    else if (spec.type === 'array') {
+      label.textContent += ' (JSON array)';
+      input.rows = 6;
+      input.placeholder = spec.items.type === 'string' ? '["2LLNC", "C17902"]' :
+        '[{"identifier":"C17902","reference":"R1, R2","quantity":2}]';
+    }
+    else input.type = spec.type === 'integer' ? 'number' : 'text';
+    input.name = name;
+    input.required = schema.required?.includes(name) ?? false;
+    input.value = spec.default ?? '';
+    if (spec.minimum !== undefined) input.min = spec.minimum;
+    if (spec.maximum !== undefined) input.max = spec.maximum;
+    if (spec.maxLength) input.maxLength = spec.maxLength;
+    label.append(input);
+    fields.append(label);
+  }
+}
+if (tools.some(t => t.name === 'search_components')) choose.value = 'search_components';
+choose.onchange = render;
+render();
+document.querySelector('form').onsubmit = async event => {
+  event.preventDefault();
+  if (download) URL.revokeObjectURL(download);
+  files.replaceChildren();
+  result.textContent = 'Looking up…';
+  try {
+    const args = {};
+    for (const field of fields.querySelectorAll('input,select,textarea')) {
+      if (field.value !== '') args[field.name] = field.type === 'number' ? Number(field.value) :
+        field.tagName === 'TEXTAREA' ? JSON.parse(field.value) : field.value;
+    }
+    const response = await fetch('/api/tools/' + choose.value, {
+      method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(args)
+    });
+    const data = await response.json();
+    if (typeof data.csv === 'string') {
+      download = URL.createObjectURL(new Blob([data.csv], {type:'text/csv;charset=utf-8'}));
+      link('Download CSV', download).download = 'oomp-bom.csv';
+    }
+    for (const [kind, file] of Object.entries(data.files ?? {})) {
+      if (file.uri) link(kind, '/api/resource?uri=' + encodeURIComponent(file.uri)).target = '_blank';
+    }
+    result.textContent = JSON.stringify(data, null, 2);
+  } catch (error) {
+    result.textContent = error.message;
+  }
+};
+</script>
+</html>

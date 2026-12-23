@@ -21,18 +21,16 @@ distributors:
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/65968-SM4007PL/C64898
 jlcpcb_selection:
-  compatibility_notes: Created an exact MDD SM4007PL rectifier identity because no
-    existing OOMP diode entry matches its maker, MPN and SOD-123FL package. Live JLC
-    Basic ratings are 1 A rectified current, 1 kV reverse voltage, 25 A surge, 1.1
-    V at 1 A and 10 uA at 1 kV leakage. Pin geometry remains for the full pass.
+  compatibility_notes: Exact MDD SM4007PL, SOD-123FL, 1 A and 1 kV. Symbol and manufacturer
+    reference land pattern reviewed; pin numbers follow the KiCad cathode/anode convention.
   datasheet_pages:
     document: MDD SM4007PL specification
     ratings_package:
     - 1
-  footprint_checked: false
+  footprint_checked: true
   official_url: https://jlcpcb.com/partdetail/65968-SM4007PL/C64898
   pcba_min_qty_observed: null
-  pinout_checked: false
+  pinout_checked: true
   purchase_moq_observed: 1
   ratings:
     Current - Rectified: 1A
@@ -46,12 +44,15 @@ jlcpcb_selection:
   tier: basic
   tier_label_observed: Basic
   verified_on: '2026-09-24'
-  visual_review: Prior inherited package review was not specific to this part; display
-    geometry reviewed from manufacturer drawing. No footprint assigned.
+  visual_review: 'MDD rev 2025A4 pp. 1, 3: polarity, package envelope and suggested
+    lands reviewed; footprint uses the manufacturer reference lands.'
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Diode_SMD:D_SOD-123F
+  symbol: Device:D
+kicad_land_pattern: mdd_sm4007pl_sod123fl
+kicad_no_auto_hand_solder: true
 lcsc_search: SM4007PL
 manufacturer: MDD(Microdiode Semiconductor)
 manufacturers:

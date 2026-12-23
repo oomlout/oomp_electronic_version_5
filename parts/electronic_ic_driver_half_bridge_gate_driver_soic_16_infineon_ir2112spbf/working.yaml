@@ -38,9 +38,13 @@ bip_39_full_space: latin music amused name reject wave absent essay bubble pet b
 bip_39_full_underscore: latin_music_amused_name_reject_wave_absent_essay_bubble_pet_beach_crash
 category: ic
 category_name: IC
+dimension_reference:
+  document: International Rectifier SOIC-16W MS-013AA drawing
+  notes: Body midpoint dimensions from 10.10–10.50 by 7.40–7.60 mm limits; mold protrusions
+    excluded.
 dimensions_mm:
-  length: 9.9
-  width: 3.9
+  length: 10.3
+  width: 7.5
 directory: parts/electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
 distributors:
 - key: lcsc
@@ -107,9 +111,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Driver_FET:IR2112S
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/assets/row/public/documents/24/49/infineon-ir2112-ds-en.pdf
+  Description: Infineon IR2112S high and low side gate driver, SOIC-16W
 lcsc_search: IR2112SPBF
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
@@ -146,7 +154,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -260,9 +268,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: International Rectifier SOIC-16W MS-013AA drawing
+        notes: Body midpoint dimensions from 10.10–10.50 by 7.40–7.60 mm limits; mold
+          protrusions excluded.
       dimensions_mm:
-        length: 9.9
-        width: 3.9
+        length: 10.3
+        width: 7.5
       directory: parts\electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
       distributors:
       - key: lcsc
@@ -328,9 +340,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Driver_FET:IR2112S
+      kicad_symbol_metadata:
+        Datasheet: https://www.infineon.com/assets/row/public/documents/24/49/infineon-ir2112-ds-en.pdf
+        Description: Infineon IR2112S high and low side gate driver, SOIC-16W
       lcsc_search: IR2112SPBF
       manufacturer: Infineon Technologies
       manufacturers:
@@ -351,7 +367,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -553,7 +569,55 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/driver/half_bridge_gate_driver/soic_16/infineon/README.md
         oomp_id: electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
-        pins: []
+        pins:
+        - name: LO
+          number: '1'
+          type: signal
+        - name: COM
+          number: '2'
+          type: signal
+        - name: VCC
+          number: '3'
+          type: power
+        - name: NC
+          number: '4'
+          type: no_connect
+        - name: NC
+          number: '5'
+          type: no_connect
+        - name: VS
+          number: '6'
+          type: signal
+        - name: VB
+          number: '7'
+          type: signal
+        - name: HO
+          number: '8'
+          type: signal
+        - name: NC
+          number: '9'
+          type: no_connect
+        - name: NC
+          number: '10'
+          type: no_connect
+        - name: VDD
+          number: '11'
+          type: power
+        - name: HIN
+          number: '12'
+          type: signal
+        - name: SD
+          number: '13'
+          type: signal
+        - name: LIN
+          number: '14'
+          type: signal
+        - name: VSS
+          number: '15'
+          type: gnd
+        - name: NC
+          number: '16'
+          type: no_connect
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
@@ -562,11 +626,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: soic 16
         - title: Nominal size
-          value: 9.9 × 3.9 mm
+          value: 10.3 × 7.5 mm
+        - title: Documented pins
+          value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
         summary: IC IR2112SPBF SOIC 16 is an OOMP electronic ic definition. It uses
-          the soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9
-          mm.
+          the soic 16 package or form factor. Its nominal drawing size is 10.3 × 7.5
+          mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -582,6 +648,71 @@ oomlout_ai_roboclick_4:
           value: infineon
         - level: 15
           value: ir2112spbf
+      pins:
+        pin_1:
+          name: LO
+          number: '1'
+          type: signal
+        pin_10:
+          name: NC
+          number: '10'
+          type: no_connect
+        pin_11:
+          name: VDD
+          number: '11'
+          type: power
+        pin_12:
+          name: HIN
+          number: '12'
+          type: signal
+        pin_13:
+          name: SD
+          number: '13'
+          type: signal
+        pin_14:
+          name: LIN
+          number: '14'
+          type: signal
+        pin_15:
+          name: VSS
+          number: '15'
+          type: gnd
+        pin_16:
+          name: NC
+          number: '16'
+          type: no_connect
+        pin_2:
+          name: COM
+          number: '2'
+          type: signal
+        pin_3:
+          name: VCC
+          number: '3'
+          type: power
+        pin_4:
+          name: NC
+          number: '4'
+          type: no_connect
+        pin_5:
+          name: NC
+          number: '5'
+          type: no_connect
+        pin_6:
+          name: VS
+          number: '6'
+          type: signal
+        pin_7:
+          name: VB
+          number: '7'
+          type: signal
+        pin_8:
+          name: HO
+          number: '8'
+          type: signal
+        pin_9:
+          name: NC
+          number: '9'
+          type: no_connect
       product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2112SPBF/C2972
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
       regenerate_pngs: false
@@ -897,7 +1028,55 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/driver/half_bridge_gate_driver/soic_16/infineon/README.md
   oomp_id: electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
-  pins: []
+  pins:
+  - name: LO
+    number: '1'
+    type: signal
+  - name: COM
+    number: '2'
+    type: signal
+  - name: VCC
+    number: '3'
+    type: power
+  - name: NC
+    number: '4'
+    type: no_connect
+  - name: NC
+    number: '5'
+    type: no_connect
+  - name: VS
+    number: '6'
+    type: signal
+  - name: VB
+    number: '7'
+    type: signal
+  - name: HO
+    number: '8'
+    type: signal
+  - name: NC
+    number: '9'
+    type: no_connect
+  - name: NC
+    number: '10'
+    type: no_connect
+  - name: VDD
+    number: '11'
+    type: power
+  - name: HIN
+    number: '12'
+    type: signal
+  - name: SD
+    number: '13'
+    type: signal
+  - name: LIN
+    number: '14'
+    type: signal
+  - name: VSS
+    number: '15'
+    type: gnd
+  - name: NC
+    number: '16'
+    type: no_connect
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
@@ -906,10 +1085,13 @@ part_page:
   - title: Package / style
     value: soic 16
   - title: Nominal size
-    value: 9.9 × 3.9 mm
+    value: 10.3 × 7.5 mm
+  - title: Documented pins
+    value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
   summary: IC IR2112SPBF SOIC 16 is an OOMP electronic ic definition. It uses the
-    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm.
+    soic 16 package or form factor. Its nominal drawing size is 10.3 × 7.5 mm. The
+    definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -925,6 +1107,71 @@ part_page:
     value: infineon
   - level: 15
     value: ir2112spbf
+pins:
+  pin_1:
+    name: LO
+    number: '1'
+    type: signal
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: VDD
+    number: '11'
+    type: power
+  pin_12:
+    name: HIN
+    number: '12'
+    type: signal
+  pin_13:
+    name: SD
+    number: '13'
+    type: signal
+  pin_14:
+    name: LIN
+    number: '14'
+    type: signal
+  pin_15:
+    name: VSS
+    number: '15'
+    type: gnd
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_2:
+    name: COM
+    number: '2'
+    type: signal
+  pin_3:
+    name: VCC
+    number: '3'
+    type: power
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: VS
+    number: '6'
+    type: signal
+  pin_7:
+    name: VB
+    number: '7'
+    type: signal
+  pin_8:
+    name: HO
+    number: '8'
+    type: signal
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
 product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2112SPBF/C2972
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2112spbf
 regenerate_pngs: false

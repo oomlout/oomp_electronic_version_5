@@ -1,8 +1,13 @@
 category: power_management
 category_name: Power management
+datasheet_url: https://www.ti.com/lit/ds/symlink/tl431.pdf
+dimension_reference:
+  document: TI TL431 SLVS543S LP0003A, p72
+  notes: Maximum TO-92 body dimensions, not nominal; bulk has straight leads.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 5.34
+  length: 5.21
+  width: 4.19
 distributors:
 - key: lcsc
   part_number: C5234
@@ -55,9 +60,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_TO_SOT_THT:TO-92_Inline
+  symbol: Reference_Voltage:TL432PK
+kicad_land_pattern: ti_lp0003a_straight
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tl431.pdf
+  Description: TI TL431ACLP adjustable shunt reference, LP straight-lead TO-92
+kicad_tl431aclp_review_verified: true
 lcsc_search: TL431ACLP
 manufacturer: Texas Instruments
 manufacturers:
@@ -77,6 +88,19 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: TL431ACLP
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+  pin_3:
+    name: REF
+    number: '3'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TL431ACLP/C5234
 svg_details:
 - filename_extra: assembly

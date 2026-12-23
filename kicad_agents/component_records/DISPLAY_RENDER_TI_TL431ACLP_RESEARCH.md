@@ -1,5 +1,7 @@
 # TI TL431ACLP TO-92 research
 
+CAD review update: the earlier generic 10 × 5 mm source dimensions have been replaced with the TI drawing's **maximum** body dimensions 5.21 × 4.19 × 5.34 mm, labelled as maxima in the dimension reference. Earlier statements below describe the source at the time of the display review. The existing display remains illustrative, including its separately disclosed shortened leads.
+
 The [TI product page](https://www.ti.com/product/TL431/part-details/TL431ACLP) identifies the exact orderable as a three-pin TO-92 (LP) part supplied in bulk. TI's [datasheet package option addendum](https://www.ti.com/lit/ds/symlink/tl431.pdf) specifies device marking `TL431AC`; logo, lot and date details and their layout are not established here. The same datasheet distinguishes the bulk straight-lead option from the formed-lead tape options.
 
 The [TI package drawing](https://e2echina.ti.com/cfs-file/__key/telligent-evolution-components-attachments/00-24-01-00-00-03-31-11/TL431.pdf) gives a 4.44–5.21 mm body diameter and 4.32–5.34 mm body height, with 12.70 mm minimum straight-lead length. The source record currently gives generic 10 × 5 mm dimensions, without a dimension reference, which is not a confirmed TO-92 body size. Preserve that source data and explicitly disclose the discrepancy if a display is produced.

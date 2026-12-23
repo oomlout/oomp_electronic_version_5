@@ -1,12 +1,14 @@
 # KiCad assets: electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be
 
-
+- [Symbol](electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be.kicad_sym) — `4xxx:4071`
+- [Machine Solder](machine_solder/electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be.kicad_mod) — `Package_DIP:DIP-14_W7.62mm`
+- [Hand Solder](hand_solder/electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be.kicad_mod) — `Package_DIP:DIP-14_W7.62mm`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+All three assets are available.
+
+Stock KiCad DIP geometry. The body can extend beyond the courtyard. Check lead fit in 0.80 mm finished holes, placement clearance and application isolation before fabrication. CD4071BE IC CD4071BE DIP 14 TI PDIP N. TI 4040049/E, max length 19.69 mm. Stock KiCad courtyard is shorter than the maximum body.
 
 Silkscreen code: `1QN9G`. Source provenance: [manifest](manifest.yaml).
 

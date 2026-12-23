@@ -38,9 +38,15 @@ bip_39_full_space: unique ball layer apple slush enlist peasant keen impulse ver
 bip_39_full_underscore: unique_ball_layer_apple_slush_enlist_peasant_keen_impulse_version_educate_copy
 category: ic
 category_name: IC
+datasheet_url: https://www.infineon.com/dgdl/Infineon-CY2308_3.3_V_Zero_Delay_Buffer-DataSheet-v21_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebcea4d2ec4
+dimension_reference:
+  document: Cypress CY2308 Rev C pp1-2,12-13, package 51-85068
+  notes: SOIC body length and width are midpoints of datasheet min/max; height 1.727
+    mm is maximum.
 dimensions_mm:
-  length: 9.9
-  width: 3.9
+  height: 1.727
+  length: 9.893
+  width: 3.8985
 directory: parts/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
 distributors:
 - key: lcsc
@@ -98,9 +104,17 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: 74xx:74HC595
+kicad_clock_pld_review_verified: true
+kicad_land_pattern: cypress_cy2308_courtyard
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/dgdl/Infineon-CY2308_3.3_V_Zero_Delay_Buffer-DataSheet-v21_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebcea4d2ec4
+  Description: Cypress CY2308SXI-1 zero-delay clock buffer
+kicad_symbol_variant: cypress_cy2308
 lcsc_search: CY2308SXI-1
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
@@ -143,7 +157,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -257,9 +271,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      datasheet_url: https://www.infineon.com/dgdl/Infineon-CY2308_3.3_V_Zero_Delay_Buffer-DataSheet-v21_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebcea4d2ec4
+      dimension_reference:
+        document: Cypress CY2308 Rev C pp1-2,12-13, package 51-85068
+        notes: SOIC body length and width are midpoints of datasheet min/max; height
+          1.727 mm is maximum.
       dimensions_mm:
-        length: 9.9
-        width: 3.9
+        height: 1.727
+        length: 9.893
+        width: 3.8985
       directory: parts\electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
       distributors:
       - key: lcsc
@@ -313,9 +333,17 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+        symbol: 74xx:74HC595
+      kicad_clock_pld_review_verified: true
+      kicad_land_pattern: cypress_cy2308_courtyard
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.infineon.com/dgdl/Infineon-CY2308_3.3_V_Zero_Delay_Buffer-DataSheet-v21_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebcea4d2ec4
+        Description: Cypress CY2308SXI-1 zero-delay clock buffer
+      kicad_symbol_variant: cypress_cy2308
       lcsc_search: CY2308SXI-1
       manufacturer: Infineon/Cypress Semicon
       manufacturers:
@@ -338,7 +366,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -540,7 +568,55 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/clock_management/zero_delay_clock_buffer/soic_16/infineon_cypress_semicon/README.md
         oomp_id: electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
-        pins: []
+        pins:
+        - name: REF
+          number: '1'
+          type: signal
+        - name: CLKA1
+          number: '2'
+          type: signal
+        - name: CLKA2
+          number: '3'
+          type: signal
+        - name: VDD
+          number: '4'
+          type: power
+        - name: GND
+          number: '5'
+          type: gnd
+        - name: CLKB1
+          number: '6'
+          type: signal
+        - name: CLKB2
+          number: '7'
+          type: signal
+        - name: S2
+          number: '8'
+          type: signal
+        - name: S1
+          number: '9'
+          type: signal
+        - name: CLKB3
+          number: '10'
+          type: signal
+        - name: CLKB4
+          number: '11'
+          type: signal
+        - name: GND
+          number: '12'
+          type: gnd
+        - name: VDD
+          number: '13'
+          type: power
+        - name: CLKA3
+          number: '14'
+          type: signal
+        - name: CLKA4
+          number: '15'
+          type: signal
+        - name: FBK
+          number: '16'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
@@ -549,11 +625,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: soic 16
         - title: Nominal size
-          value: 9.9 × 3.9 mm
+          value: 9.893 × 3.8985 mm
+        - title: Documented pins
+          value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
         summary: IC CY2308SXI-1 SOIC 16 is an OOMP electronic ic definition. It uses
-          the soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9
-          mm.
+          the soic 16 package or form factor. Its nominal drawing size is 9.893 ×
+          3.8985 mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -569,6 +647,71 @@ oomlout_ai_roboclick_4:
           value: infineon_cypress_semicon
         - level: 15
           value: cy2308sxi_1
+      pins:
+        pin_1:
+          name: REF
+          number: '1'
+          type: signal
+        pin_10:
+          name: CLKB3
+          number: '10'
+          type: signal
+        pin_11:
+          name: CLKB4
+          number: '11'
+          type: signal
+        pin_12:
+          name: GND
+          number: '12'
+          type: gnd
+        pin_13:
+          name: VDD
+          number: '13'
+          type: power
+        pin_14:
+          name: CLKA3
+          number: '14'
+          type: signal
+        pin_15:
+          name: CLKA4
+          number: '15'
+          type: signal
+        pin_16:
+          name: FBK
+          number: '16'
+          type: signal
+        pin_2:
+          name: CLKA1
+          number: '2'
+          type: signal
+        pin_3:
+          name: CLKA2
+          number: '3'
+          type: signal
+        pin_4:
+          name: VDD
+          number: '4'
+          type: power
+        pin_5:
+          name: GND
+          number: '5'
+          type: gnd
+        pin_6:
+          name: CLKB1
+          number: '6'
+          type: signal
+        pin_7:
+          name: CLKB2
+          number: '7'
+          type: signal
+        pin_8:
+          name: S2
+          number: '8'
+          type: signal
+        pin_9:
+          name: S1
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/Infineon_CypressSemicon-CY2308SXI1/C6572
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
       regenerate_pngs: false
@@ -884,7 +1027,55 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/clock_management/zero_delay_clock_buffer/soic_16/infineon_cypress_semicon/README.md
   oomp_id: electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
-  pins: []
+  pins:
+  - name: REF
+    number: '1'
+    type: signal
+  - name: CLKA1
+    number: '2'
+    type: signal
+  - name: CLKA2
+    number: '3'
+    type: signal
+  - name: VDD
+    number: '4'
+    type: power
+  - name: GND
+    number: '5'
+    type: gnd
+  - name: CLKB1
+    number: '6'
+    type: signal
+  - name: CLKB2
+    number: '7'
+    type: signal
+  - name: S2
+    number: '8'
+    type: signal
+  - name: S1
+    number: '9'
+    type: signal
+  - name: CLKB3
+    number: '10'
+    type: signal
+  - name: CLKB4
+    number: '11'
+    type: signal
+  - name: GND
+    number: '12'
+    type: gnd
+  - name: VDD
+    number: '13'
+    type: power
+  - name: CLKA3
+    number: '14'
+    type: signal
+  - name: CLKA4
+    number: '15'
+    type: signal
+  - name: FBK
+    number: '16'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
@@ -893,10 +1084,13 @@ part_page:
   - title: Package / style
     value: soic 16
   - title: Nominal size
-    value: 9.9 × 3.9 mm
+    value: 9.893 × 3.8985 mm
+  - title: Documented pins
+    value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
   summary: IC CY2308SXI-1 SOIC 16 is an OOMP electronic ic definition. It uses the
-    soic 16 package or form factor. Its nominal drawing size is 9.9 × 3.9 mm.
+    soic 16 package or form factor. Its nominal drawing size is 9.893 × 3.8985 mm.
+    The definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -912,6 +1106,71 @@ part_page:
     value: infineon_cypress_semicon
   - level: 15
     value: cy2308sxi_1
+pins:
+  pin_1:
+    name: REF
+    number: '1'
+    type: signal
+  pin_10:
+    name: CLKB3
+    number: '10'
+    type: signal
+  pin_11:
+    name: CLKB4
+    number: '11'
+    type: signal
+  pin_12:
+    name: GND
+    number: '12'
+    type: gnd
+  pin_13:
+    name: VDD
+    number: '13'
+    type: power
+  pin_14:
+    name: CLKA3
+    number: '14'
+    type: signal
+  pin_15:
+    name: CLKA4
+    number: '15'
+    type: signal
+  pin_16:
+    name: FBK
+    number: '16'
+    type: signal
+  pin_2:
+    name: CLKA1
+    number: '2'
+    type: signal
+  pin_3:
+    name: CLKA2
+    number: '3'
+    type: signal
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power
+  pin_5:
+    name: GND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: CLKB1
+    number: '6'
+    type: signal
+  pin_7:
+    name: CLKB2
+    number: '7'
+    type: signal
+  pin_8:
+    name: S2
+    number: '8'
+    type: signal
+  pin_9:
+    name: S1
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/Infineon_CypressSemicon-CY2308SXI1/C6572
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1
 regenerate_pngs: false

@@ -1,22 +1,26 @@
 format_version: 1
 oomp_id: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: complete
 assets:
+- kind: symbol
+  source: Analog_ADC:ADS1220xPW
+  file: electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw.kicad_sym
+  source_sha256: 9653b6ee6c543cdc53c2d40612746e7d5a545427749ad0c1902b53795c227eb0
+  symbol_metadata:
+    Datasheet: https://www.ti.com/lit/ds/symlink/ads1219.pdf
+    Description: TI ADS1219IPW 24-bit I2C analog-to-digital converter
+  symbol_variant: ti_ads1219_pw
+  sha256: 1f29fad834b080a36efd04a7082a8d28d01474e1de5c641a0f4235924606af30
 - kind: machine_solder
   source: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
   file: machine_solder/electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw.kicad_mod
   source_sha256: 639c5bfa7d9f028326a201ce1507171d1a2093361a4b16c0db055b2bf858ab9f
   mark: 1L3QW
   mark_y_mm: -5.45
-  sha256: 92ec9ef5d49532550aea36f1dd4d0a7eab4e5bd1ae67756b0fac25231f936133
-- kind: hand_solder
-  source: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
-  file: hand_solder/electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw.kicad_mod
-  source_sha256: 639c5bfa7d9f028326a201ce1507171d1a2093361a4b16c0db055b2bf858ab9f
-  mark: 1L3QW
-  mark_y_mm: -5.45
-  sha256: 92ec9ef5d49532550aea36f1dd4d0a7eab4e5bd1ae67756b0fac25231f936133
+  land_pattern: ti_pw16_example_lands
+  land_pattern_evidence: Unknown land pattern; review required
+  sha256: 612c08c7466c1f14cfd6341bc1647cbaf7d53d15c16f682cd5c67ecfa0eae9c5
 issues:
-- 'Official symbol master unavailable: not selected'
+- 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

@@ -1,22 +1,26 @@
 format_version: 1
 oomp_id: electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
+status: complete
 assets:
+- kind: symbol
+  source: MCU_Microchip_ATtiny:ATtiny1604-SS
+  file: electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr.kicad_sym
+  source_sha256: bdb9d2f64df34cbb8b01e2af70e4f6fda871143240f9d37a700d0f67a4aa28f0
+  symbol_metadata:
+    Datasheet: https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny804_1604-Data-Sheet-40002028A.pdf
+    Description: Microchip ATtiny1604-SSNR 8-bit AVR microcontroller
+  symbol_variant: microchip_attiny_soic14_vdd
+  sha256: bdf19b2f80908b4756bf2956f21c46613dd886df2fef3f5df9dd2b46ca49ded2
 - kind: machine_solder
   source: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
   file: machine_solder/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr.kicad_mod
   source_sha256: 26e119bbf40b9b7043210d97c89de9294b820b8e6e155d8c52bedfd5078508e0
   mark: 5SUTS
   mark_y_mm: -7.28
-  sha256: d108d915d889f43cd31ac2d5894bd1a421e8da152dc7c4aa4ae0f8ea0060768d
-- kind: hand_solder
-  source: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
-  file: hand_solder/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr.kicad_mod
-  source_sha256: 26e119bbf40b9b7043210d97c89de9294b820b8e6e155d8c52bedfd5078508e0
-  mark: 5SUTS
-  mark_y_mm: -7.28
-  sha256: d108d915d889f43cd31ac2d5894bd1a421e8da152dc7c4aa4ae0f8ea0060768d
+  land_pattern: microchip_soic14_sl_lands
+  land_pattern_evidence: Unknown land pattern; review required
+  sha256: 05735517d43511ef34926ebecbc90ef3fb62391875a3f7e9d90d120d535972e2
 issues:
-- 'Official symbol master unavailable: not selected'
+- 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

@@ -18,9 +18,18 @@ ic_dimensions_mm:
   pin_pitch: 0.95
   pin_width: 0.4
 kicad:
-  hand_solder: Package_TO_SOT_SMD:SOT-23-5
+  allow_project_fallback: false
+  hand_solder: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
   machine_solder: Package_TO_SOT_SMD:SOT-23-5
-  symbol: ''
+  symbol: Regulator_Linear:AP2112K-3.3
+kicad_assembly_note: Owner-selected KiCad SOT-23-5 defaults. Verify body protrusions
+  and assembly clearances for the supplied revision. Richtek RT9080-33 fixed non-N
+  variant only. Exclude SNS. IN GND EN NC OUT.
+kicad_sot_regulator_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.richtek.com/assets/product_file/RT9080/DS9080-09.pdf
+  Description: Richtek RT9080-33 fixed non-N variant only. Exclude SNS. IN GND EN
+    NC OUT.
 lcsc_search: power management linear voltage regulator 3 3 volt sot 23 5 richtek rt9080
   33 ic
 manufacturers: []
@@ -28,6 +37,27 @@ name_proper: IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5
 name_readable: IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5
 name_short: IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_5
 part_id: U1
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power
+  pin_2:
+    name: GND
+    number: '2'
+    type: gnd
+  pin_3:
+    name: EN
+    number: '3'
+    type: signal
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false

@@ -43,9 +43,9 @@ dimension_reference:
   document: Diodes AP7361C datasheet, U-DFN3030-8 Type E
   notes: Eight top-view contacts and centre GND pad; package body 3 x 3 mm.
 dimensions_mm:
-  height: 0.8
   length: 3.0
   width: 3.0
+  height: 0.6
 directory: parts/electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
 distributors: []
 id: electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
@@ -56,6 +56,7 @@ kicad:
   hand_solder: Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm
   machine_solder: Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: power management linear voltage regulator dfn 8 diodes ap7361c 3 3v ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
@@ -797,70 +798,6 @@ oomlout_ai_roboclick_6:
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
-package_drawing:
-  body:
-  - 3.0
-  - 3.0
-  boxes:
-  - - 0
-    - 0
-    - 1.26
-    - 1.26
-  overall:
-  - 4.2
-  - 4.2
-  pin_one:
-  - -1.05
-  - -1.05
-  pins:
-  - - '1'
-    - bottom
-    - -0.75
-    - -1.75
-    - 0.42
-    - 0.7
-  - - '2'
-    - bottom
-    - 0.75
-    - -1.75
-    - 0.42
-    - 0.7
-  - - '3'
-    - right
-    - 1.75
-    - -0.75
-    - 0.7
-    - 0.42
-  - - '4'
-    - right
-    - 1.75
-    - 0.75
-    - 0.7
-    - 0.42
-  - - '5'
-    - top
-    - -0.75
-    - 1.75
-    - 0.42
-    - 0.7
-  - - '6'
-    - top
-    - 0.75
-    - 1.75
-    - 0.42
-    - 0.7
-  - - '7'
-    - left
-    - -1.75
-    - -0.75
-    - 0.7
-    - 0.42
-  - - '8'
-    - left
-    - -1.75
-    - 0.75
-    - 0.7
-    - 0.42
 part_id: U1
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -994,36 +931,36 @@ part_page:
     value: ap7361c_3_3v
 pins:
   pin_1:
-    name: OUT
     number: '1'
+    name: OUT
     type: signal
   pin_2:
-    name: NC
     number: '2'
+    name: NC
     type: no_connect
   pin_3:
-    name: ADJ_NC
     number: '3'
-    type: signal
+    name: NC
+    type: no_connect
   pin_4:
-    name: GND
     number: '4'
+    name: GND
     type: gnd
   pin_5:
-    name: EN
     number: '5'
+    name: EN
     type: signal
   pin_6:
-    name: NC
     number: '6'
+    name: NC
     type: no_connect
   pin_7:
-    name: NC
     number: '7'
+    name: NC
     type: no_connect
   pin_8:
-    name: IN
     number: '8'
+    name: IN
     type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
 regenerate_pngs: false
@@ -1294,3 +1231,10 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: 'Diodes AP7361C DS37274 Rev 5-2 pp1-2,13,17,20 (tmp/terra_cad/sheets/a135.pdf)
+  defines fixed 3.3 V U-DFN3030-8 Type E: pin 3 NC, pins 2/6/7 NC, pin 4 and centre
+  pad GND, pin 5 EN, pin 8 IN, pin 1 OUT. Pin 3 corrected; centre pad remains unnumbered
+  by the datasheet. Removed the misleading four-sided display drawing and corrected
+  nominal height to 0.6 mm. Confirm full purchasable order code (e.g. AP7361C-33FGE-7),
+  map the unnumbered ground pad explicitly in symbol/footprint, and verify 0.65 mm
+  pitch, 2.25 x 1.50 mm nominal exposed pad and datasheet-recommended lands.'

@@ -62,6 +62,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: CH343P
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p
@@ -1342,3 +1343,12 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+kicad_review_blocked: WCH CH343 datasheet p2 identifies CH343P QFN16 3 x 3 mm at 0.5
+  mm pitch and pin 0 exposed GND as optional but recommended; perimeter pin 2 GND
+  is required. WCH generic package guide p44 (tmp/terra_cad/sheets/wch_package_guide.pdf)
+  shows a nominal 1.8 mm exposed-pad dimension, 0.25 mm terminal width and 0.4 mm
+  terminal length, but does not establish order-specific tolerances or a complete
+  PCB land and paste pattern. Official Interface_USB:CH343P and Package_DFN_QFN:WCH_QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm
+  use exposed pad 17 where WCH uses 0. Verify an explicit 0-to-17 mapping, all signal
+  pins and electrical types, exact pad geometry, paste and clearances before selection.
+  Guard in place; fallback disabled.

@@ -39,8 +39,8 @@ bip_39_full_underscore: vacant_illegal_combine_winter_arch_over_enough_never_lef
 category: power_management
 category_name: Power management
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 4.9
+  width: 3.9
 directory: parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
 distributors:
 - key: lcsc
@@ -92,6 +92,7 @@ kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
+  allow_project_fallback: false
 lcsc_search: TPS5430DDAR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -1164,3 +1165,45 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
+pins:
+  pin_1:
+    number: '1'
+    name: BOOT
+    type: signal
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: VSENSE
+    type: signal
+  pin_5:
+    number: '5'
+    name: ENA
+    type: signal
+  pin_6:
+    number: '6'
+    name: GND
+    type: gnd
+  pin_7:
+    number: '7'
+    name: VIN
+    type: power
+  pin_8:
+    number: '8'
+    name: PH
+    type: signal
+kicad_review_blocked: TI TPS5430 SLVS632L pp3,35-37 (tmp/terra_cad/sheets/ti_tps5430.pdf)
+  establishes pins 1 BOOT, 2-3 NC, 4 VSENSE, 5 ENA, 6 GND, 7 VIN, 8 PH; source generator
+  and records updated. GND must connect to exposed DAP. Official Regulator_Switching:TPS5430DDA
+  labels pin 5 EN and exposed pad 9 GNDPAD; verify electrical types and mapping. DDA0008J
+  nominal body 4.9 x 3.9 mm replaces 10 x 5 mm; maximum length 5.0 mm excludes up
+  to 0.15 mm protrusions each side. TI_SO-PowerPAD-8_ThermalVias has 1.55 x 0.6 mm
+  peripheral lands on 5.4 mm row centres matching example nominal lands; verify exposed
+  pad and stencil, via and fabrication choices, maximum body and protrusion clearances.
+  Guard in place; fallback disabled.

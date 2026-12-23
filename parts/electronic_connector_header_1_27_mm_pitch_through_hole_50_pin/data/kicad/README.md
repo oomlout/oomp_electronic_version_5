@@ -4,6 +4,7 @@
 
 ## Review
 
+- C3408 needs verified square-tail tolerances, finished hole fit and a numbered 1x50 1.27 mm pattern. Nominal drawing dimensions are for display only.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

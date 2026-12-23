@@ -38,9 +38,14 @@ bip_39_full_space: tomato weather fossil present similar rebel recipe gain bridg
 bip_39_full_underscore: tomato_weather_fossil_present_similar_rebel_recipe_gain_bridge_hockey_parrot_trick
 category: diode
 category_name: Diode
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf
+dimension_reference:
+  document: MDD R2500 thru R5000 Rev 2024A2 p. 1, DO-41 per JLCPCB C2485
+  notes: Body midpoints of 4.1 to 5.2 and diameter 2.2 to 2.7 mm. Lead diameter 0.70
+    to 0.86 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 4.65
+  width: 2.45
 directory: parts/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
 distributors:
 - key: lcsc
@@ -51,6 +56,9 @@ distributors:
   part_number: C2485
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-R3000/C2485
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/datasheet.pdf
 id: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
 id_no_class: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
 id_no_size: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
@@ -102,9 +110,20 @@ jlcpcb_selection:
     THT renders follow the package master like the completed axial/bridge exemplars;
     differs only in value text.'
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+  machine_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+  symbol: Device:D
+kicad_assembly_note: MDD R3000 C2485 DO-41. Band to pin 1 K. Form leads horizontally
+  at 10.16 mm and verify finished holes for 0.86 mm leads. Check high voltage clearance,
+  creepage and thermal derating at board level. This footprint alone does not establish
+  a 3 kV rating.
+kicad_symbol_metadata:
+  Datasheet: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf
+  Description: MDD R3000 C2485 DO-41. Band to pin 1 K. Form leads horizontally at
+    10.16 mm and verify finished holes for 0.86 mm leads. Check high voltage clearance,
+    creepage and thermal derating at board level. This footprint alone does not establish
+    a 3 kV rating.
 lcsc_search: R3000
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
@@ -141,9 +160,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -233,7 +262,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -247,7 +276,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -255,9 +284,14 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: diode
       category_name: Diode
+      datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf
+      dimension_reference:
+        document: MDD R2500 thru R5000 Rev 2024A2 p. 1, DO-41 per JLCPCB C2485
+        notes: Body midpoints of 4.1 to 5.2 and diameter 2.2 to 2.7 mm. Lead diameter
+          0.70 to 0.86 mm.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 4.65
+        width: 2.45
       directory: parts\electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
       distributors:
       - key: lcsc
@@ -268,6 +302,9 @@ oomlout_ai_roboclick_4:
         part_number: C2485
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-R3000/C2485
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/datasheet.pdf
       jlcpcb_selection:
         compatibility_notes: 'Exact MDD (Microdiode Semiconductor) device row: the
           do_41/do_201ad through-hole rectifier and fast_recovery tokens were introduced
@@ -315,9 +352,20 @@ oomlout_ai_roboclick_4:
           template; THT renders follow the package master like the completed axial/bridge
           exemplars; differs only in value text.'
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+        machine_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+        symbol: Device:D
+      kicad_assembly_note: MDD R3000 C2485 DO-41. Band to pin 1 K. Form leads horizontally
+        at 10.16 mm and verify finished holes for 0.86 mm leads. Check high voltage
+        clearance, creepage and thermal derating at board level. This footprint alone
+        does not establish a 3 kV rating.
+      kicad_symbol_metadata:
+        Datasheet: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf
+        Description: MDD R3000 C2485 DO-41. Band to pin 1 K. Form leads horizontally
+          at 10.16 mm and verify finished holes for 0.86 mm leads. Check high voltage
+          clearance, creepage and thermal derating at board level. This footprint
+          alone does not establish a 3 kV rating.
       lcsc_search: R3000
       manufacturer: MDD(Microdiode Semiconductor)
       manufacturers:
@@ -338,9 +386,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -431,7 +489,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -522,7 +580,7 @@ oomlout_ai_roboclick_4:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -540,7 +598,13 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/diode/rectifier/do_41/mdd_microdiode_semiconductor/README.md
         oomp_id: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
-        pins: []
+        pins:
+        - name: K
+          number: '1'
+          type: passive
+        - name: A
+          number: '2'
+          type: passive
         quick_facts:
         - title: OOMP ID
           value: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
@@ -549,11 +613,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: do 41
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 4.65 × 2.45 mm
+        - title: Documented pins
+          value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
         summary: Diode R3000 DO-41 is an OOMP electronic diode definition. It uses
-          the do 41 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the do 41 package or form factor. Its nominal drawing size is 4.65 × 2.45
+          mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -567,6 +633,15 @@ oomlout_ai_roboclick_4:
           value: mdd_microdiode_semiconductor
         - level: 15
           value: r3000
+      pins:
+        pin_1:
+          name: K
+          number: '1'
+          type: passive
+        pin_2:
+          name: A
+          number: '2'
+          type: passive
       product_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-R3000/C2485
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
       regenerate_pngs: false
@@ -747,7 +822,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -773,7 +848,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -864,7 +939,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -882,7 +957,13 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/diode/rectifier/do_41/mdd_microdiode_semiconductor/README.md
   oomp_id: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
-  pins: []
+  pins:
+  - name: K
+    number: '1'
+    type: passive
+  - name: A
+    number: '2'
+    type: passive
   quick_facts:
   - title: OOMP ID
     value: electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
@@ -891,10 +972,13 @@ part_page:
   - title: Package / style
     value: do 41
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 4.65 × 2.45 mm
+  - title: Documented pins
+    value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
   summary: Diode R3000 DO-41 is an OOMP electronic diode definition. It uses the do
-    41 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    41 package or form factor. Its nominal drawing size is 4.65 × 2.45 mm. The definition
+    includes 2 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -908,6 +992,15 @@ part_page:
     value: mdd_microdiode_semiconductor
   - level: 15
     value: r3000
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-R3000/C2485
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000
 regenerate_pngs: false

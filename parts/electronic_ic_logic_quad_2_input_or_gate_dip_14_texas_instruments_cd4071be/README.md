@@ -107,9 +107,39 @@ Find this part by its short code **`1QN9G`** or the three words **clutch sketch 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be.kicad_mod) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
+| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 10** | <img src="data/kicad/kicad_symbol_unit_10.png" alt="KiCad symbol, unit 10" width="160"> | [SVG](data/kicad/kicad_symbol_unit_10.svg) · [PNG](data/kicad/kicad_symbol_unit_10.png) |
+| **KiCad symbol, unit 10 (square view)** | <img src="data/kicad/kicad_symbol_unit_10_square.png" alt="KiCad symbol, unit 10 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_10_square.svg) · [PNG](data/kicad/kicad_symbol_unit_10_square.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **KiCad symbol, unit 2** | <img src="data/kicad/kicad_symbol_unit_2.png" alt="KiCad symbol, unit 2" width="160"> | [SVG](data/kicad/kicad_symbol_unit_2.svg) · [PNG](data/kicad/kicad_symbol_unit_2.png) |
+| **KiCad symbol, unit 2 (square view)** | <img src="data/kicad/kicad_symbol_unit_2_square.png" alt="KiCad symbol, unit 2 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_2_square.svg) · [PNG](data/kicad/kicad_symbol_unit_2_square.png) |
+| **KiCad symbol, unit 3** | <img src="data/kicad/kicad_symbol_unit_3.png" alt="KiCad symbol, unit 3" width="160"> | [SVG](data/kicad/kicad_symbol_unit_3.svg) · [PNG](data/kicad/kicad_symbol_unit_3.png) |
+| **KiCad symbol, unit 3 (square view)** | <img src="data/kicad/kicad_symbol_unit_3_square.png" alt="KiCad symbol, unit 3 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_3_square.svg) · [PNG](data/kicad/kicad_symbol_unit_3_square.png) |
+| **KiCad symbol, unit 4** | <img src="data/kicad/kicad_symbol_unit_4.png" alt="KiCad symbol, unit 4" width="160"> | [SVG](data/kicad/kicad_symbol_unit_4.svg) · [PNG](data/kicad/kicad_symbol_unit_4.png) |
+| **KiCad symbol, unit 4 (square view)** | <img src="data/kicad/kicad_symbol_unit_4_square.png" alt="KiCad symbol, unit 4 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_4_square.svg) · [PNG](data/kicad/kicad_symbol_unit_4_square.png) |
+| **KiCad symbol, unit 5** | <img src="data/kicad/kicad_symbol_unit_5.png" alt="KiCad symbol, unit 5" width="160"> | [SVG](data/kicad/kicad_symbol_unit_5.svg) · [PNG](data/kicad/kicad_symbol_unit_5.png) |
+| **KiCad symbol, unit 5 (square view)** | <img src="data/kicad/kicad_symbol_unit_5_square.png" alt="KiCad symbol, unit 5 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_5_square.svg) · [PNG](data/kicad/kicad_symbol_unit_5_square.png) |
+| **KiCad symbol, unit 6** | <img src="data/kicad/kicad_symbol_unit_6.png" alt="KiCad symbol, unit 6" width="160"> | [SVG](data/kicad/kicad_symbol_unit_6.svg) · [PNG](data/kicad/kicad_symbol_unit_6.png) |
+| **KiCad symbol, unit 6 (square view)** | <img src="data/kicad/kicad_symbol_unit_6_square.png" alt="KiCad symbol, unit 6 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_6_square.svg) · [PNG](data/kicad/kicad_symbol_unit_6_square.png) |
+| **KiCad symbol, unit 7** | <img src="data/kicad/kicad_symbol_unit_7.png" alt="KiCad symbol, unit 7" width="160"> | [SVG](data/kicad/kicad_symbol_unit_7.svg) · [PNG](data/kicad/kicad_symbol_unit_7.png) |
+| **KiCad symbol, unit 7 (square view)** | <img src="data/kicad/kicad_symbol_unit_7_square.png" alt="KiCad symbol, unit 7 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_7_square.svg) · [PNG](data/kicad/kicad_symbol_unit_7_square.png) |
+| **KiCad symbol, unit 8** | <img src="data/kicad/kicad_symbol_unit_8.png" alt="KiCad symbol, unit 8" width="160"> | [SVG](data/kicad/kicad_symbol_unit_8.svg) · [PNG](data/kicad/kicad_symbol_unit_8.png) |
+| **KiCad symbol, unit 8 (square view)** | <img src="data/kicad/kicad_symbol_unit_8_square.png" alt="KiCad symbol, unit 8 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_8_square.svg) · [PNG](data/kicad/kicad_symbol_unit_8_square.png) |
+| **KiCad symbol, unit 9** | <img src="data/kicad/kicad_symbol_unit_9.png" alt="KiCad symbol, unit 9" width="160"> | [SVG](data/kicad/kicad_symbol_unit_9.svg) · [PNG](data/kicad/kicad_symbol_unit_9.png) |
+| **KiCad symbol, unit 9 (square view)** | <img src="data/kicad/kicad_symbol_unit_9_square.png" alt="KiCad symbol, unit 9 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_9_square.svg) · [PNG](data/kicad/kicad_symbol_unit_9_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_quad_2_input_or_gate_dip_14_texas_instruments_cd4071be.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

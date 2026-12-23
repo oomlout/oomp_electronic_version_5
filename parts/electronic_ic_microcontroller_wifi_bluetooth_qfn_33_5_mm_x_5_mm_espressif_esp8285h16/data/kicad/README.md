@@ -4,6 +4,7 @@
 
 ## Review
 
+- ESP8285H16 requires verified order identity, symbol and exposed-pad QFN footprint.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected

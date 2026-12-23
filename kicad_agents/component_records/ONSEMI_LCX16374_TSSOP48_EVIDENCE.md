@@ -1,0 +1,9 @@
+# onsemi 74LCX16374MTDX TSSOP-48
+
+[onsemi 74LCX16374 Rev. 3](https://www.onsemi.com/download/data-sheet/pdf/74lcx16374-d.pdf), local `tmp/terra_cad/sheets/on_74lcx16374.pdf`, identifies the exact 74LCX16374MTDX orderable as TSSOP-48 on p. 8 and marks it discontinued; this is a procurement limitation, not an alternative identity. Page 2 identifies the 48 numbered pins, global I0–I15 and O0–O15 labels, active-low OE1 and OE2, and CP1/CP2 clocks. Each of the two independent banks clocks on the rising edge; outputs are three-state. The generated symbol preserves all individual supply pins.
+
+The case 1201-01 issue C drawing on p. 10 gives 0.50 mm pitch, 12.50 × 6.10 mm basic body dimensions, 8.10 mm basic span and up to 0.15 mm mould flash per side. Its recommended 48 lands are 1.00 × 0.32 mm, with 8.45 mm outer span and therefore 7.45 mm row centres. The guarded footprint uses those lands and a ±4.50 × ±6.80 mm courtyard; this includes conservative additional allowance for the drawing's geometric tolerances, protrusions and clearance. Official silk is retained under the owner's approval, no separate hand footprint is claimed, and fallback is disabled.
+
+## Related 74LCX16244MTDX symbol-only approval
+
+onsemi's current 74LCX16244 Rev. 2 (`tmp/terra_cad/sheets/on_74lcx16244.pdf`) names the exact TSSOP-48 orderable on p. 7 and gives the case 948BQ issue A drawing on p. 9. The drawing recommends 2.30 × 0.30 mm lands with 9.20 mm outer span, but its note excludes mould flash without specifying an upper bound. Do not infer the case 1201-01 flash limit for this distinct case. Page 2 gives all 48 numbered functions: inputs I0–I15, tri-state outputs O0–O15, and active-low enables OE1–OE4. The guarded symbol now has these functions and electrical types and is approved alone. Obtain a case 948BQ flash limit or other authoritative maximum-envelope evidence before approving a courtyard; fallback remains disabled.

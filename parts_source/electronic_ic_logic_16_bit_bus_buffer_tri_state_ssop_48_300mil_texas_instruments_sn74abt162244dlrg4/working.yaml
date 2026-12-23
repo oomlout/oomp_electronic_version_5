@@ -1,8 +1,12 @@
 category: logic
 category_name: Logic
+datasheet_url: https://www.ti.com/lit/ds/symlink/sn74abt162244.pdf
+dimension_reference:
+  document: TI SCBS238E PDF p. 18, 4040048-3/F
+  notes: SSOP DL body 15.75 to 16.00 x 7.39 to 7.59 mm. Maximum height 2.79 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 15.88
+  width: 7.49
 distributors:
 - key: lcsc
   part_number: C6916
@@ -12,6 +16,9 @@ distributors:
   part_number: C6916
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-SN74ABT162244DLRG4/C6916
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_logic_16_bit_bus_buffer_tri_state_ssop_48_300mil_texas_instruments_sn74abt162244dlrg4/datasheet.pdf
 jlcpcb_selection:
   compatibility_notes: Exact device row appended to the unmatched_ics list in working_oomp_populate_ic.py
     under the ic family lock; new tokens disclosed per row (hex_inverter_open_collector,
@@ -46,9 +53,24 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:SSOP-48_7.5x15.9mm_P0.635mm
+  symbol: 74xx:MC74LCX16245DT
+kicad_assembly_note: SN74ABT162244DLRG4. Four active-low enables. Pull OE high for
+  high impedance during power transitions. TI DL drawing 4040048-3/F. Check assembly
+  for up to 0.035 mm lead toe overhang per side on stock lands at maximum centred
+  span. Keep pin 1 at the index. No separate hand master.
+kicad_land_pattern: ti_dl48_courtyard
+kicad_logic_48_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74abt162244.pdf
+  Description: SN74ABT162244DLRG4. Four active-low enables. Pull OE high for high
+    impedance during power transitions. TI DL drawing 4040048-3/F. Check assembly
+    for up to 0.035 mm lead toe overhang per side on stock lands at maximum centred
+    span. Keep pin 1 at the index. No separate hand master.
+kicad_symbol_variant: ti_sn74x162244
 lcsc_search: SN74ABT162244DLRG4
 manufacturer: Texas Instruments
 manufacturers:
@@ -68,6 +90,199 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: SN74ABT162244DLRG4
+pins:
+  pin_1:
+    name: 1OE
+    number: '1'
+    type: signal
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: 2Y3
+    number: '11'
+    type: signal
+  pin_12:
+    name: 2Y4
+    number: '12'
+    type: signal
+  pin_13:
+    name: 3Y1
+    number: '13'
+    type: signal
+  pin_14:
+    name: 3Y2
+    number: '14'
+    type: signal
+  pin_15:
+    name: GND
+    number: '15'
+    type: gnd
+  pin_16:
+    name: 3Y3
+    number: '16'
+    type: signal
+  pin_17:
+    name: 3Y4
+    number: '17'
+    type: signal
+  pin_18:
+    name: VCC
+    number: '18'
+    type: power
+  pin_19:
+    name: 4Y1
+    number: '19'
+    type: signal
+  pin_2:
+    name: 1Y1
+    number: '2'
+    type: signal
+  pin_20:
+    name: 4Y2
+    number: '20'
+    type: signal
+  pin_21:
+    name: GND
+    number: '21'
+    type: gnd
+  pin_22:
+    name: 4Y3
+    number: '22'
+    type: signal
+  pin_23:
+    name: 4Y4
+    number: '23'
+    type: signal
+  pin_24:
+    name: 4OE
+    number: '24'
+    type: signal
+  pin_25:
+    name: 3OE
+    number: '25'
+    type: signal
+  pin_26:
+    name: 4A4
+    number: '26'
+    type: signal
+  pin_27:
+    name: 4A3
+    number: '27'
+    type: signal
+  pin_28:
+    name: GND
+    number: '28'
+    type: gnd
+  pin_29:
+    name: 4A2
+    number: '29'
+    type: signal
+  pin_3:
+    name: 1Y2
+    number: '3'
+    type: signal
+  pin_30:
+    name: 4A1
+    number: '30'
+    type: signal
+  pin_31:
+    name: VCC
+    number: '31'
+    type: power
+  pin_32:
+    name: 3A4
+    number: '32'
+    type: signal
+  pin_33:
+    name: 3A3
+    number: '33'
+    type: signal
+  pin_34:
+    name: GND
+    number: '34'
+    type: gnd
+  pin_35:
+    name: 3A2
+    number: '35'
+    type: signal
+  pin_36:
+    name: 3A1
+    number: '36'
+    type: signal
+  pin_37:
+    name: 2A4
+    number: '37'
+    type: signal
+  pin_38:
+    name: 2A3
+    number: '38'
+    type: signal
+  pin_39:
+    name: GND
+    number: '39'
+    type: gnd
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_40:
+    name: 2A2
+    number: '40'
+    type: signal
+  pin_41:
+    name: 2A1
+    number: '41'
+    type: signal
+  pin_42:
+    name: VCC
+    number: '42'
+    type: power
+  pin_43:
+    name: 1A4
+    number: '43'
+    type: signal
+  pin_44:
+    name: 1A3
+    number: '44'
+    type: signal
+  pin_45:
+    name: GND
+    number: '45'
+    type: gnd
+  pin_46:
+    name: 1A2
+    number: '46'
+    type: signal
+  pin_47:
+    name: 1A1
+    number: '47'
+    type: signal
+  pin_48:
+    name: 2OE
+    number: '48'
+    type: signal
+  pin_5:
+    name: 1Y3
+    number: '5'
+    type: signal
+  pin_6:
+    name: 1Y4
+    number: '6'
+    type: signal
+  pin_7:
+    name: VCC
+    number: '7'
+    type: power
+  pin_8:
+    name: 2Y1
+    number: '8'
+    type: signal
+  pin_9:
+    name: 2Y2
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74ABT162244DLRG4/C6916
 svg_details:
 - filename_extra: assembly

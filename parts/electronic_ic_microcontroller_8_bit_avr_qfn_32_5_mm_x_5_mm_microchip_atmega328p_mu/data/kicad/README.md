@@ -1,12 +1,10 @@
 # KiCad assets: electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu
 
-
+- [Symbol](electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu.kicad_sym) — `MCU_Microchip_ATmega:ATmega328P-M`
 
 ## Review
 
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
 
 Silkscreen code: `1J3KA`. Source provenance: [manifest](manifest.yaml).
 

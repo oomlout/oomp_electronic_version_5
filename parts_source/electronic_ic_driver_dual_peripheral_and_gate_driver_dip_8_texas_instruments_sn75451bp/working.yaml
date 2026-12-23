@@ -52,9 +52,18 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: 74xx:74LS09
+kicad_assembly_note: Stock KiCad DIP geometry. The body can extend beyond the courtyard.
+  Check lead fit in 0.80 mm finished holes, placement clearance and application isolation
+  before fabrication. TI SN75451B dual AND peripheral driver, open collector, PDIP-8
+kicad_driver_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn75451b.pdf
+  Description: TI SN75451B dual AND peripheral driver, open collector, PDIP-8
+kicad_symbol_variant: ti_sn75451b
 lcsc_search: SN75451BP
 manufacturer: Texas Instruments
 manufacturers:
@@ -74,6 +83,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: SN75451BP
+pins:
+  pin_1:
+    name: 1A
+    number: '1'
+    type: signal
+  pin_2:
+    name: 1B
+    number: '2'
+    type: signal
+  pin_3:
+    name: 1Y
+    number: '3'
+    type: signal
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_5:
+    name: 2Y
+    number: '5'
+    type: signal
+  pin_6:
+    name: 2A
+    number: '6'
+    type: signal
+  pin_7:
+    name: 2B
+    number: '7'
+    type: signal
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN75451BP/C5206
 svg_details:
 - filename_extra: assembly

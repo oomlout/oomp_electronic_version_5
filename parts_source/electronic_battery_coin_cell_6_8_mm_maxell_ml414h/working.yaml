@@ -1,55 +1,17 @@
 category: other
 category_name: Other
-dimensions_mm:
-  length: 6.8
-  width: 6.8
 distributors: []
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: Device:Battery_Cell
+  allow_project_fallback: false
 lcsc_search: coin cell 6 8 mm maxell ml414h battery
 manufacturers: []
 name_proper: Battery 6 8 Mm Maxell ML414H COIN CELL
 name_readable: Battery 6 8 Mm Maxell ML414H COIN CELL
-name_short: Battery 6 8 Mm Maxell ML414H COIN CELL
-package_drawing:
-  body:
-  - 6.8
-  - 6.8
-  circles:
-  - - 0
-    - 0
-    - 2.6
-  overall:
-  - 6.8
-  - 6.8
-  pin_one:
-  - -2.5
-  - 0
-  pins:
-  - - +
-    - left
-    - -2.5
-    - 0
-    - 1.2
-    - 1.2
-  - - '-'
-    - right
-    - 2.5
-    - 0
-    - 1.2
-    - 1.2
+name_short: ML414H rechargeable coin cell (identity under review)
 part_id: P1
-pins:
-  pin_1:
-    name: +
-    number: '1'
-    type: signal
-  pin_2:
-    name: '-'
-    number: '2'
-    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -218,3 +180,17 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+dimension_reference:
+  document: https://media.digikey.com/PDF/Data%20Sheets/Seiko%20Instruments%20PDFs/ML414H_E.pdf
+  notes: Seiko ML414H candidate is 4.8 mm diameter by 1.4 mm height, conflicting with
+    legacy 6.8 mm Maxell identity. Verify actual order and terminal variant.
+kicad_review_blocked: Legacy OOMP identity says Maxell 6.8 mm ML414H, but the SparkFun
+  ML414H_IV01E project footprint explicitly describes Seiko ML414H-IV01E and links
+  Seiko Instruments ML414H datasheet PFB0802EJM414-10A, which specifies 4.8 mm diameter,
+  1.4 mm height, 3 V and 1 mAh. This is evidence of an identity conflict, not proof
+  that every mapped project or purchase used the Seiko order. Removed unsubstantiated
+  6.8 mm body and fabricated opposed rectangular contacts from active records and
+  preview generator. Confirm actual manufacturer, part and terminal suffix for each
+  intended use; obtain the order-specific terminal drawing and verify contact polarity,
+  land pattern, clearance and official masters. The Seiko one-page sheet gives no
+  IV01E land pattern. Fallback disabled; originals archived and legacy previews unverified.

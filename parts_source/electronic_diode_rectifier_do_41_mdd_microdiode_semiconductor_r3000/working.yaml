@@ -1,8 +1,13 @@
 category: diode
 category_name: Diode
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf
+dimension_reference:
+  document: MDD R2500 thru R5000 Rev 2024A2 p. 1, DO-41 per JLCPCB C2485
+  notes: Body midpoints of 4.1 to 5.2 and diameter 2.2 to 2.7 mm. Lead diameter 0.70
+    to 0.86 mm.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 4.65
+  width: 2.45
 distributors:
 - key: lcsc
   part_number: C2485
@@ -12,6 +17,9 @@ distributors:
   part_number: C2485
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-R3000/C2485
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000/datasheet.pdf
 jlcpcb_selection:
   compatibility_notes: 'Exact MDD (Microdiode Semiconductor) device row: the do_41/do_201ad
     through-hole rectifier and fast_recovery tokens were introduced at C2456-C2469,
@@ -59,9 +67,20 @@ jlcpcb_selection:
     THT renders follow the package master like the completed axial/bridge exemplars;
     differs only in value text.'
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+  machine_solder: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+  symbol: Device:D
+kicad_assembly_note: MDD R3000 C2485 DO-41. Band to pin 1 K. Form leads horizontally
+  at 10.16 mm and verify finished holes for 0.86 mm leads. Check high voltage clearance,
+  creepage and thermal derating at board level. This footprint alone does not establish
+  a 3 kV rating.
+kicad_symbol_metadata:
+  Datasheet: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887582775762944-C2485.pdf
+  Description: MDD R3000 C2485 DO-41. Band to pin 1 K. Form leads horizontally at
+    10.16 mm and verify finished holes for 0.86 mm leads. Check high voltage clearance,
+    creepage and thermal derating at board level. This footprint alone does not establish
+    a 3 kV rating.
 lcsc_search: R3000
 manufacturer: MDD(Microdiode Semiconductor)
 manufacturers:
@@ -81,6 +100,15 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: MDD(Microdiode Semiconductor)
   part_number: R3000
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
 product_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-R3000/C2485
 svg_details:
 - filename_extra: assembly

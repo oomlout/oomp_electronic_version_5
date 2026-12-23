@@ -4,6 +4,7 @@
 
 ## Review
 
+- QT200H1201 requires backlight polarity clarification and a verified FPC connection.
 - Official symbol master unavailable: not selected
 - Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
