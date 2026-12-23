@@ -49,10 +49,18 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
+kicad_assembly_note: 'TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no more than
+  0.05 mm; verify fabrication process. No distinct hand-solder pattern.'
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tps62000.pdf
+  Description: 'TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no more than 0.05
+    mm; verify fabrication process. No distinct hand-solder pattern.'
+kicad_ti_power_review_verified: true
 lcsc_search: TPS62000DGSR
 manufacturer: Texas Instruments
 manufacturers:
@@ -72,6 +80,47 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: TPS62000DGSR
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power
+  pin_10:
+    name: PGND
+    number: '10'
+    type: signal
+  pin_2:
+    name: FC
+    number: '2'
+    type: signal
+  pin_3:
+    name: GND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: PG
+    number: '4'
+    type: signal
+  pin_5:
+    name: FB
+    number: '5'
+    type: signal
+  pin_6:
+    name: ILIM
+    number: '6'
+    type: signal
+  pin_7:
+    name: SYNC
+    number: '7'
+    type: signal
+  pin_8:
+    name: EN
+    number: '8'
+    type: signal
+  pin_9:
+    name: L
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62000DGSR/C7097
 svg_details:
 - filename_extra: assembly
@@ -241,52 +290,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-pins:
-  pin_1:
-    number: '1'
-    name: VIN
-    type: power
-  pin_2:
-    number: '2'
-    name: FC
-    type: signal
-  pin_3:
-    number: '3'
-    name: GND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: PG
-    type: signal
-  pin_5:
-    number: '5'
-    name: FB
-    type: signal
-  pin_6:
-    number: '6'
-    name: ILIM
-    type: signal
-  pin_7:
-    number: '7'
-    name: SYNC
-    type: signal
-  pin_8:
-    number: '8'
-    name: EN
-    type: signal
-  pin_9:
-    number: '9'
-    name: L
-    type: signal
-  pin_10:
-    number: '10'
-    name: PGND
-    type: signal
-kicad_review_blocked: TI TPS62000 SLVS294F pp3,29-30 (tmp/terra_cad/sheets/ti_tps62000.pdf)
-  identifies adjustable TPS62000 DGS and numbered pins, now added to generator and
-  records. DGS0010A body is 2.9-3.1 mm square, excluding up to 0.15 mm length protrusions
-  per side; nominal body corrected to 3 x 3 mm. TI example lands are 1.45 x 0.30 mm
-  on 4.40 mm row centres; official MSOP-10_3x3mm_P0.5mm uses 1.50 x 0.35 mm on 4.20
-  mm centres. No exact installed TPS62000 symbol was found. Find verified symbol and
-  evaluate land, solder, body and protrusion clearance compatibility. Guard in place;
-  fallback disabled.

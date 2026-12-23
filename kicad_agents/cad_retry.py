@@ -7,7 +7,23 @@ import json
 from pathlib import Path
 import tempfile
 
-from kicad_agents import cad_review as review, kicad_sexpr as sx
+from kicad_agents import cad_batches, cad_review as review, kicad_sexpr as sx
+
+B1_RECHECK_IDS = frozenset({
+    'electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr',
+    'electronic_sensor_accelerometer_lga_14_analog_devices_adxl345',
+    'electronic_sensor_pressure_temperature_lga_10_bosch_bmp388',
+    'electronic_sensor_gnss_module_quectel_l86_m33',
+    'electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb',
+})
+
+
+def check_recheck_scope(row, recheck_b1):
+    if recheck_b1:
+        if row['id'] not in B1_RECHECK_IDS or row['status'] != 'blocked':
+            raise ValueError('--recheck-b1 requires one of the five blocked B1 IDs')
+    elif row['status'] != 'open':
+        raise ValueError('Expected an open retry row')
 
 
 def check_previews(directory):
@@ -24,10 +40,22 @@ def check_previews(directory):
             raise ValueError('Stale KiCad preview')
 
 
-def capture(row, directory, status, evidence):
+def capture(row, directory, status, evidence, *, recheck_b1=False, recheck_batch=None):
     """Use generated files for selections and numbers, never a proposed mapping."""
-    if row['status'] != 'open' or not evidence.strip() or '\n' in evidence or '\r' in evidence:
-        raise ValueError('Expected an open retry row and one line of new review evidence')
+    if recheck_batch is not None:
+        if recheck_b1:
+            raise ValueError('Choose one review scope')
+        cad_batches.check_scope(row, recheck_batch)
+    else:
+        check_recheck_scope(row, recheck_b1)
+    if not evidence.strip() or '\n' in evidence or '\r' in evidence:
+        raise ValueError('Expected one line of new review evidence')
+    if cad_batches.PASS in evidence or 'Previous review:' in evidence:
+        raise ValueError('Supply only new evidence. The recorder adds review history.')
+    if recheck_batch is not None:
+        if evidence.strip() == cad_batches.latest(row).strip():
+            raise ValueError('Record fresh findings for this pass')
+        evidence = cad_batches.marker(recheck_batch) + evidence.strip()
     output = directory / 'data/kicad'
     manifest = json.loads((output / 'manifest.json').read_bytes())
     result = {**row, 'status': status, 'result_evidence': evidence.strip() +
@@ -98,6 +126,9 @@ def main():
     parser.add_argument('status', choices=['complete', 'partial_approved', 'blocked', 'not_applicable'])
     parser.add_argument('evidence', help='Citation, mapping, fit, tests and remaining issues')
     parser.add_argument('--save', action='store_true')
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument('--recheck-b1', action='store_true', help='Review one of the five explicitly authorised blocked B1 IDs')
+    scope.add_argument('--recheck-batch', choices=cad_batches.ORDER, help='Record one blocked ID in the post-B1 pass')
     args = parser.parse_args()
     snapshot = review.QUEUE.read_bytes()
     rows = review.read_queue(review.QUEUE)
@@ -107,7 +138,13 @@ def main():
     idx = next(i for i, r in enumerate(rows) if r['id'] == args.id)
     directory = review.ROOT / 'parts' / args.id
     source = review.load_yaml(review.ROOT / 'parts_source' / args.id / 'working.yaml')
-    rows[idx] = capture(rows[idx], directory, args.status, args.evidence)
+    try:
+        rows[idx] = capture(rows[idx], directory, args.status, args.evidence,
+                            recheck_b1=args.recheck_b1, recheck_batch=args.recheck_batch)
+        if args.recheck_batch:
+            remaining = [r for r in cad_batches.work(rows) if r['state'] == 'pending']
+    except ValueError as error:
+        parser.error(str(error))
     issues = review.verify(rows[idx], directory, source, review.cad.Masters(),
                            review.cad.project_candidates(directory.parent), review.reviewed_masters())
     if issues:
@@ -116,7 +153,10 @@ def main():
         save(review.QUEUE, snapshot, rows)
     print('Saved' if args.save else 'Dry run', args.status, args.id,
           rows[idx]['generated_symbol_pins'], rows[idx]['machine_pad_numbers'])
-    if args.save:
+    if args.save and args.recheck_batch:
+        print(f'Pending post-B1: {len(remaining)} | Next: ' +
+              (remaining[0]['id'] if remaining else 'run cad_review --verify'))
+    elif args.save:
         print(continuation(rows, retry_ids))
 
 

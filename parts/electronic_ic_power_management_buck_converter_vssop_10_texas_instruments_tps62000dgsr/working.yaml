@@ -92,10 +92,18 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
+kicad_assembly_note: 'TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no more than
+  0.05 mm; verify fabrication process. No distinct hand-solder pattern.'
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/tps62000.pdf
+  Description: 'TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no more than 0.05
+    mm; verify fabrication process. No distinct hand-solder pattern.'
+kicad_ti_power_review_verified: true
 lcsc_search: TPS62000DGSR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
@@ -137,7 +145,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -252,8 +260,8 @@ oomlout_ai_roboclick_4:
       category: power_management
       category_name: Power management
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 3.0
+        width: 3.0
       directory: parts\electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
       distributors:
       - key: lcsc
@@ -301,9 +309,18 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
+        symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
+      kicad_assembly_note: 'TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no
+        more than 0.05 mm; verify fabrication process. No distinct hand-solder pattern.'
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/tps62000.pdf
+        Description: 'TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no more than
+          0.05 mm; verify fabrication process. No distinct hand-solder pattern.'
+      kicad_ti_power_review_verified: true
       lcsc_search: TPS62000DGSR
       manufacturer: Texas Instruments
       manufacturers:
@@ -326,7 +343,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -528,7 +545,37 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/vssop_10/texas_instruments/README.md
         oomp_id: electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
-        pins: []
+        pins:
+        - name: VIN
+          number: '1'
+          type: power
+        - name: FC
+          number: '2'
+          type: signal
+        - name: GND
+          number: '3'
+          type: gnd
+        - name: PG
+          number: '4'
+          type: signal
+        - name: FB
+          number: '5'
+          type: signal
+        - name: ILIM
+          number: '6'
+          type: signal
+        - name: SYNC
+          number: '7'
+          type: signal
+        - name: EN
+          number: '8'
+          type: signal
+        - name: L
+          number: '9'
+          type: signal
+        - name: PGND
+          number: '10'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
@@ -537,11 +584,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: vssop 10
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 3.0 × 3.0 mm
+        - title: Documented pins
+          value: 10
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
         summary: IC TPS62000DGSR VSSOP 10 is an OOMP electronic ic definition. It
-          uses the vssop 10 package or form factor. Its nominal drawing size is 10.0
-          × 5.0 mm.
+          uses the vssop 10 package or form factor. Its nominal drawing size is 3.0
+          × 3.0 mm. The definition includes 10 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -557,6 +606,47 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: tps62000dgsr
+      pins:
+        pin_1:
+          name: VIN
+          number: '1'
+          type: power
+        pin_10:
+          name: PGND
+          number: '10'
+          type: signal
+        pin_2:
+          name: FC
+          number: '2'
+          type: signal
+        pin_3:
+          name: GND
+          number: '3'
+          type: gnd
+        pin_4:
+          name: PG
+          number: '4'
+          type: signal
+        pin_5:
+          name: FB
+          number: '5'
+          type: signal
+        pin_6:
+          name: ILIM
+          number: '6'
+          type: signal
+        pin_7:
+          name: SYNC
+          number: '7'
+          type: signal
+        pin_8:
+          name: EN
+          number: '8'
+          type: signal
+        pin_9:
+          name: L
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62000DGSR/C7097
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
       regenerate_pngs: false
@@ -872,7 +962,37 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/vssop_10/texas_instruments/README.md
   oomp_id: electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
-  pins: []
+  pins:
+  - name: VIN
+    number: '1'
+    type: power
+  - name: FC
+    number: '2'
+    type: signal
+  - name: GND
+    number: '3'
+    type: gnd
+  - name: PG
+    number: '4'
+    type: signal
+  - name: FB
+    number: '5'
+    type: signal
+  - name: ILIM
+    number: '6'
+    type: signal
+  - name: SYNC
+    number: '7'
+    type: signal
+  - name: EN
+    number: '8'
+    type: signal
+  - name: L
+    number: '9'
+    type: signal
+  - name: PGND
+    number: '10'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
@@ -881,10 +1001,13 @@ part_page:
   - title: Package / style
     value: vssop 10
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 3.0 × 3.0 mm
+  - title: Documented pins
+    value: 10
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
   summary: IC TPS62000DGSR VSSOP 10 is an OOMP electronic ic definition. It uses the
-    vssop 10 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    vssop 10 package or form factor. Its nominal drawing size is 3.0 × 3.0 mm. The
+    definition includes 10 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -900,6 +1023,47 @@ part_page:
     value: texas_instruments
   - level: 15
     value: tps62000dgsr
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power
+  pin_10:
+    name: PGND
+    number: '10'
+    type: signal
+  pin_2:
+    name: FC
+    number: '2'
+    type: signal
+  pin_3:
+    name: GND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: PG
+    number: '4'
+    type: signal
+  pin_5:
+    name: FB
+    number: '5'
+    type: signal
+  pin_6:
+    name: ILIM
+    number: '6'
+    type: signal
+  pin_7:
+    name: SYNC
+    number: '7'
+    type: signal
+  pin_8:
+    name: EN
+    number: '8'
+    type: signal
+  pin_9:
+    name: L
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62000DGSR/C7097
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
 regenerate_pngs: false
@@ -1170,52 +1334,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-pins:
-  pin_1:
-    number: '1'
-    name: VIN
-    type: power
-  pin_2:
-    number: '2'
-    name: FC
-    type: signal
-  pin_3:
-    number: '3'
-    name: GND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: PG
-    type: signal
-  pin_5:
-    number: '5'
-    name: FB
-    type: signal
-  pin_6:
-    number: '6'
-    name: ILIM
-    type: signal
-  pin_7:
-    number: '7'
-    name: SYNC
-    type: signal
-  pin_8:
-    number: '8'
-    name: EN
-    type: signal
-  pin_9:
-    number: '9'
-    name: L
-    type: signal
-  pin_10:
-    number: '10'
-    name: PGND
-    type: signal
-kicad_review_blocked: TI TPS62000 SLVS294F pp3,29-30 (tmp/terra_cad/sheets/ti_tps62000.pdf)
-  identifies adjustable TPS62000 DGS and numbered pins, now added to generator and
-  records. DGS0010A body is 2.9-3.1 mm square, excluding up to 0.15 mm length protrusions
-  per side; nominal body corrected to 3 x 3 mm. TI example lands are 1.45 x 0.30 mm
-  on 4.40 mm row centres; official MSOP-10_3x3mm_P0.5mm uses 1.50 x 0.35 mm on 4.20
-  mm centres. No exact installed TPS62000 symbol was found. Find verified symbol and
-  evaluate land, solder, body and protrusion clearance compatibility. Guard in place;
-  fallback disabled.

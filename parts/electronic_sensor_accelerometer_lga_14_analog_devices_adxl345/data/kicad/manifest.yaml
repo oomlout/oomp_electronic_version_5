@@ -1,22 +1,25 @@
 format_version: 1
 oomp_id: electronic_sensor_accelerometer_lga_14_analog_devices_adxl345
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_sensor_accelerometer_lga_14_analog_devices_adxl345
+  file: electronic_sensor_accelerometer_lga_14_analog_devices_adxl345.kicad_sym
+  source_sha256: e010048fbbcbcda8595f2bca3f8d6e363012dd7e0ec2830cc0b6dae8672bdc6a
+  symbol_metadata:
+    Datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf
+    Description: 'CC-14-1: pin 3 connect to VS or leave open; pin 11 connect to GND
+      or leave open. Figure 60 body dimensions are basic; confirm package envelope
+      and PCB mask/paste process.'
+  sha256: 6b484e89ef929b3cb0b275cfd6d5860e7ec5e54eaa51966485c8fa16850b9537
+- kind: machine_solder
+  source: OOMP_Custom:electronic_sensor_accelerometer_lga_14_analog_devices_adxl345
+  file: machine_solder/electronic_sensor_accelerometer_lga_14_analog_devices_adxl345.kicad_mod
+  source_sha256: c56c3647805c622b3427991522f1129e0d033f190e5e986a27c952a821f48e38
+  mark: 1V018V
+  mark_y_mm: -4.52
+  sha256: e5a31f20a807c02501f50f9e8fcfcf4c264c7739ba6019b745f76bbc1717ec8d
 issues:
-- Analog Devices ADXL345 Rev. G datasheet pp6,35-36, cached tmp/terra_cad/sheets/ad_adxl345.pdf
-  (https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf),
-  identifies the 14-terminal CC-14-1 3 x 5 mm LGA, gives the pin functions and recommends
-  a PCB land pattern. The installed Sensor_Motion:ADXL343 symbol pin numbers and functions
-  match the ADXL345, including passive reserved pins 3 and 11 and no-connect 10; the
-  distinct device description and datasheet must be retained. However the candidate
-  LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y footprint uses 0.95 x 0.60 mm side pads centred
-  at x +/-1.00 mm, while figure 59 specifies 1.145 x 0.55 mm side lands with outer
-  span 3.34 mm and inner gap 1.05 mm. Obtain a verified compatible footprint or document
-  approval of the land differences; also establish the maximum package envelope because
-  the outline gives 3.00 and 5.00 mm basic dimensions. The known footprint is guarded;
-  fallback is disabled.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

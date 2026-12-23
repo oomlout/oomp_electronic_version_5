@@ -208,6 +208,9 @@ verified KiCad masters. Keep the datasheet identity and page numbers in
 - Leave unknown fields out; do not invent MPNs or LCSC numbers. Research and
   PDF downloads use the available browser, never direct Python HTTP requests.
 
+For local evidence searches, a real Chrome download test, staged PDF inspection
+and checksum-verified import, follow [CAD research](kicad_agents/CAD_RESEARCH.md).
+
 A datasheet PDF is a source asset, not metadata that Python can create. If you
 already downloaded one, store it in `source_file/datasheets/<id>.pdf` and declare
 the copy in the same populate-extra block:

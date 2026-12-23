@@ -1,4 +1,5 @@
 """The Terra examples are executable, with no production library writes."""
+import csv
 import re
 
 import pytest
@@ -93,6 +94,29 @@ def test_retry_index_and_preserved_evidence():
     assert task['result_evidence'] in cad_retry.capture(row, directory, 'complete', 'checked')['result_evidence']
     with pytest.raises(ValueError):
         cad_retry.capture(task, directory, 'complete', 'checked')
+
+
+def test_b1_recheck_scope_and_previous_evidence():
+    tasks = list(review.retry_rows(review.read_queue(review.QUEUE), review.RETRY))
+    batch_ids = {r['id'] for r in csv.DictReader(
+        (review.ROOT / 'queue/terra_cad_blocker_batches.csv').open(encoding='utf-8-sig', newline=''))
+        if r['batch'] == 'B1'}
+    assert batch_ids == cad_retry.B1_RECHECK_IDS and len(batch_ids) == 5
+    for key in batch_ids:
+        cad_retry.check_recheck_scope({'id': key, 'status': 'blocked'}, True)
+        with pytest.raises(ValueError):
+            cad_retry.check_recheck_scope({'id': key, 'status': 'blocked'}, False)
+        for status in ('open', 'complete', 'partial_approved'):
+            with pytest.raises(ValueError):
+                cad_retry.check_recheck_scope({'id': key, 'status': status}, True)
+    with pytest.raises(ValueError):
+        cad_retry.check_recheck_scope({'id': 'unrelated', 'status': 'blocked'}, True)
+    task = dict(next(r for r in tasks if r['id'] in batch_ids), status='blocked')
+    directory = review.ROOT / 'parts' / task['id']
+    result = cad_retry.capture(task, directory, 'blocked', 'New B1 evidence', recheck_b1=True)
+    assert result['result_evidence'] == 'New B1 evidence Previous review: ' + task['result_evidence']
+    with pytest.raises(ValueError):
+        cad_retry.capture(task, directory, 'blocked', 'invalid\nevidence', recheck_b1=True)
 
 
 @pytest.mark.parametrize('records', [

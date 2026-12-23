@@ -58,10 +58,20 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_VQFN-RHL-20
+  symbol: OOMP_Custom:electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr
+kicad_assembly_note: TI SLUS694G pp3-4 and RHL0020A 4219071/A pp31-33. EP 21 must
+  be soldered at VSS potential; pin 11 is mandatory primary ground. Vias are application-dependent
+  and must be filled plugged or tented under paste. No distinct hand option.
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/bq24070.pdf
+  Description: TI SLUS694G pp3-4 and RHL0020A 4219071/A pp31-33. EP 21 must be soldered
+    at VSS potential; pin 11 is mandatory primary ground. Vias are application-dependent
+    and must be filled plugged or tented under paste. No distinct hand option.
+kicad_ti_power_review_verified: true
 lcsc_search: BQ24070RHLR
 manufacturer: Texas Instruments
 manufacturers:
@@ -81,6 +91,87 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: BQ24070RHLR
+pins:
+  pin_1:
+    name: VREF
+    number: '1'
+    type: signal
+  pin_10:
+    name: ISET1
+    number: '10'
+    type: signal
+  pin_11:
+    name: VSS
+    number: '11'
+    type: gnd
+  pin_12:
+    name: TS
+    number: '12'
+    type: signal
+  pin_13:
+    name: DPPM
+    number: '13'
+    type: signal
+  pin_14:
+    name: TMR
+    number: '14'
+    type: signal
+  pin_15:
+    name: OUT
+    number: '15'
+    type: signal
+  pin_16:
+    name: OUT
+    number: '16'
+    type: signal
+  pin_17:
+    name: OUT
+    number: '17'
+    type: signal
+  pin_18:
+    name: PG
+    number: '18'
+    type: signal
+  pin_19:
+    name: GND
+    number: '19'
+    type: gnd
+  pin_2:
+    name: STAT1
+    number: '2'
+    type: signal
+  pin_20:
+    name: GND
+    number: '20'
+    type: gnd
+  pin_3:
+    name: STAT2
+    number: '3'
+    type: signal
+  pin_4:
+    name: IN
+    number: '4'
+    type: signal
+  pin_5:
+    name: BAT
+    number: '5'
+    type: signal
+  pin_6:
+    name: BAT
+    number: '6'
+    type: signal
+  pin_7:
+    name: ISET2
+    number: '7'
+    type: signal
+  pin_8:
+    name: MODE
+    number: '8'
+    type: signal
+  pin_9:
+    name: CE
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-BQ24070RHLR/C6514
 svg_details:
 - filename_extra: assembly
@@ -250,93 +341,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-pins:
-  pin_1:
-    number: '1'
-    name: VREF
-    type: signal
-  pin_2:
-    number: '2'
-    name: STAT1
-    type: signal
-  pin_3:
-    number: '3'
-    name: STAT2
-    type: signal
-  pin_4:
-    number: '4'
-    name: IN
-    type: signal
-  pin_5:
-    number: '5'
-    name: BAT
-    type: signal
-  pin_6:
-    number: '6'
-    name: BAT
-    type: signal
-  pin_7:
-    number: '7'
-    name: ISET2
-    type: signal
-  pin_8:
-    number: '8'
-    name: MODE
-    type: signal
-  pin_9:
-    number: '9'
-    name: CE
-    type: signal
-  pin_10:
-    number: '10'
-    name: ISET1
-    type: signal
-  pin_11:
-    number: '11'
-    name: VSS
-    type: gnd
-  pin_12:
-    number: '12'
-    name: TS
-    type: signal
-  pin_13:
-    number: '13'
-    name: DPPM
-    type: signal
-  pin_14:
-    number: '14'
-    name: TMR
-    type: signal
-  pin_15:
-    number: '15'
-    name: OUT
-    type: signal
-  pin_16:
-    number: '16'
-    name: OUT
-    type: signal
-  pin_17:
-    number: '17'
-    name: OUT
-    type: signal
-  pin_18:
-    number: '18'
-    name: PG
-    type: signal
-  pin_19:
-    number: '19'
-    name: GND
-    type: gnd
-  pin_20:
-    number: '20'
-    name: GND
-    type: gnd
-kicad_review_blocked: TI bq24070 SLUS694G pp3-4,31-33 (tmp/terra_cad/sheets/ti_bq24070.pdf)
-  establishes the 20 perimeter pin names now added to the generator and records. Thermal
-  pad must be soldered and connected to the same potential as VSS pin 11; do not use
-  it as the primary ground input. RHL0020A body 3.4-3.6 x 4.4-4.6 mm, 0.5 mm pitch,
-  thermal pad 2.05 x 3.05 mm nominal; corrected nominal body to 4.5 x 3.5 mm. Package
-  drawing labels exposed pad 21 while device table describes VSS pin 11; verify explicit
-  thermal-pad mapping, signal pin electrical types and an official compatible 20-pin
-  land and paste pattern. No exact official symbol was found. Guard in place; fallback
-  disabled.

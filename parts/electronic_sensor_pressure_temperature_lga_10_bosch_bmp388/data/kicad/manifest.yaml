@@ -1,21 +1,24 @@
 format_version: 1
 oomp_id: electronic_sensor_pressure_temperature_lga_10_bosch_bmp388
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_sensor_pressure_temperature_lga_10_bosch_bmp388
+  file: electronic_sensor_pressure_temperature_lga_10_bosch_bmp388.kicad_sym
+  source_sha256: ac53053e97eaebb01a8882cc8a38292cb0198dafb8ac4544fd98416cc86fd99b
+  symbol_metadata:
+    Datasheet: https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp388-ds001.pdf
+    Description: Keep pressure port unobstructed and protect it during assembly; pin
+      5 is DNC in three-wire SPI. Confirm mask and stencil with assembler.
+  sha256: c826977943f4b22ef196e507e173a90410f608743f14a1e9091eac022f3edfd4
+- kind: machine_solder
+  source: OOMP_Custom:electronic_sensor_pressure_temperature_lga_10_bosch_bmp388
+  file: machine_solder/electronic_sensor_pressure_temperature_lga_10_bosch_bmp388.kicad_mod
+  source_sha256: 8cda5fa884477bf8fdc7d25748ad98f42a82a3ceb9c13c8d109893b50f33eb04
+  mark: 4I2AVN
+  mark_y_mm: -2.775
+  sha256: ab0faffc43d379fd74deb2491a3e6628139f1510a91b906da5c80e314c708ca5
 issues:
-- 'Bosch BMP388 datasheet rev. 1.7 pp46,49, cached tmp/terra_cad/sheets/b_bmp388.pdf
-  (https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp388-ds001.pdf),
-  gives pins 1 VDDIO, 2 SCK, 3 VSS, 4 SDI, 5 SDO, 6 CSB, 7 INT, 8 VSS, 9 VSS, 10 VDD,
-  and a 2.00 +/- 0.05 mm square 10-pin LGA. Bosch suggests its bottom-view package
-  pattern for lands: six 0.275 x 0.250 mm and four 0.250 x 0.275 mm, with 0.5 mm pitch
-  and 1.525 mm opposite-row centre spacing. The installed ST HLGA-10 candidate has
-  0.425 x 0.35 mm lands; the Rohm MLGA-10 candidate has 0.45 mm pitch and 0.58 x 0.25
-  mm lands. Neither is established as equivalent to Bosch recommendation. Find a verified
-  footprint and confirm a symbol covers both SPI and I2C functions; installed LPS22HH
-  symbol uses the matching physical pin functions but its SDA/SA0 labels omit their
-  SPI roles. Both candidate footprints are guarded; fallback is disabled.'
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

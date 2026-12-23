@@ -1,0 +1,27 @@
+id: electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr
+evidence: TI bq24070 SLUS694G pages 3-4 and RHL0020A package drawing 4219071/A. EP 21 must be at VSS potential but is not the primary ground input.
+symbol:
+  reference: U
+  left:
+  - [4, IN, power_in]
+  - [5, BAT, bidirectional]
+  - [6, BAT, bidirectional]
+  - [7, ISET2, input]
+  - [8, MODE, input]
+  - [9, CE, input]
+  - [10, ISET1, bidirectional]
+  - [11, VSS, power_in]
+  - [19, GND, power_in]
+  - [20, GND, power_in]
+  - [21, EP_VSS, passive]
+  right:
+  - [1, VREF, output]
+  - [2, STAT1, open_collector]
+  - [3, STAT2, open_collector]
+  - [12, TS, bidirectional]
+  - [13, DPPM, input]
+  - [14, TMR, bidirectional]
+  - [15, OUT, power_out]
+  - [16, OUT, power_out]
+  - [17, OUT, power_out]
+  - [18, PG, open_collector]

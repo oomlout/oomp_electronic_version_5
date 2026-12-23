@@ -1,15 +1,31 @@
 category: other
 category_name: Other
+datasheet_url: https://www.quectel.com/content/uploads/2021/03/Quectel_L86_Hardware_Design_V1.3.pdf
+dimension_reference:
+  document: Quectel L86 Hardware Design V1.3, sections 2.1, 3.1 and 7.4
+  notes: L86-M33 is a 12-pin module, nominally 18.4 x 18.4 x 6.95 mm.
 dimensions_mm:
+  height: 6.95
   length: 18.4
   width: 18.4
-  height: 6.95
 distributors: []
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_gnss_module_quectel_l86_m33
+  symbol: OOMP_Custom:electronic_sensor_gnss_module_quectel_l86_m33
+kicad_assembly_note: Maintain at least 3 mm clearance to other components and follow
+  antenna ground-plane and placement guidance. VCC requires at least 100 mA; logic
+  is 2.8 V nominal. Leave EX_ANT open if unused. Confirm stencil and mask process
+  with assembler.
+kicad_gnss_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.quectel.com/content/uploads/2021/03/Quectel_L86_Hardware_Design_V1.3.pdf
+  Description: Maintain at least 3 mm clearance to other components and follow antenna
+    ground-plane and placement guidance. VCC requires at least 100 mA; logic is 2.8
+    V nominal. Leave EX_ANT open if unused. Confirm stencil and mask process with
+    assembler.
 lcsc_search: gnss module quectel l86 m33 sensor
 manufacturers: []
 name_proper: Sensor Module Quectel L86 M33 GNSS
@@ -18,53 +34,53 @@ name_short: Sensor Module Quectel L86 M33 GNSS
 part_id: P1
 pins:
   pin_1:
-    number: '1'
     name: RXD1
+    number: '1'
     type: signal
-  pin_2:
-    number: '2'
-    name: TXD1
-    type: signal
-  pin_3:
-    number: '3'
-    name: GND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: VCC
-    type: power
-  pin_5:
-    number: '5'
-    name: V_BCKP
-    type: power
-  pin_6:
-    number: '6'
-    name: 1PPS
-    type: signal
-  pin_7:
-    number: '7'
-    name: FORCE_ON
-    type: signal
-  pin_8:
-    number: '8'
-    name: AADET_N
-    type: signal
-  pin_9:
-    number: '9'
-    name: NC
-    type: no_connect
   pin_10:
-    number: '10'
     name: RESET
+    number: '10'
     type: signal
   pin_11:
-    number: '11'
     name: EX_ANT
+    number: '11'
     type: signal
   pin_12:
-    number: '12'
     name: GND
+    number: '12'
     type: gnd
+  pin_2:
+    name: TXD1
+    number: '2'
+    type: signal
+  pin_3:
+    name: GND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: VCC
+    number: '4'
+    type: power
+  pin_5:
+    name: V_BCKP
+    number: '5'
+    type: power
+  pin_6:
+    name: 1PPS
+    number: '6'
+    type: signal
+  pin_7:
+    name: FORCE_ON
+    number: '7'
+    type: signal
+  pin_8:
+    name: AADET_N
+    number: '8'
+    type: signal
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -233,17 +249,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-datasheet_url: https://www.quectel.com/content/uploads/2021/03/Quectel_L86_Hardware_Design_V1.3.pdf
-dimension_reference:
-  document: Quectel L86 Hardware Design V1.3, sections 2.1, 3.1 and 7.4
-  notes: L86-M33 is a 12-pin module, nominally 18.4 x 18.4 x 6.95 mm.
-kicad_review_blocked: Quectel L86 Hardware Design V1.3 PDF pp9,13-14,42-44,49 identifies
-  ordering code L86-M33, a 12-pin module at 2.54 mm pitch, nominal 18.4 x 18.4 x 6.95
-  mm. The prior 18-pin catalogue placeholder was incorrect; all 12 numbered functions
-  now follow Figure 2, including NC pin 9 and GND pins 3 and 12. The generic four-sided
-  package drawing was removed. No matching official KiCad symbol or footprint was
-  found in the installed masters. Obtain or approve suitable masters and compare their
-  pad positions, orientations and dimensions against manufacturer Figures 25-27; evaluate
-  hand solder separately. Apply manufacturer antenna ground-plane and placement guidance,
-  including the 3 mm component separation noted on PDF p44, at board level. Project-library
-  fallback is disabled pending verified masters.

@@ -103,9 +103,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_onsemi_74lvx3245mtcx
+kicad_symbol_metadata:
+  Datasheet: https://www.onsemi.com/pdf/datasheet/74lvx3245-d.pdf
+  Description: Fairchild 74LVX3245 Rev 1.6 pp2-3,11. Dual supply translator with A-port
+    3 V and B-port 5 V. Pin 23 NC. Check mold flash and assembly tolerances. No separate
+    hand option.
 lcsc_search: 74LVX3245MTCX
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_onsemi_74lvx3245mtcx
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_onsemi_74lvx3245mtcx
@@ -145,7 +151,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -320,9 +326,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+        symbol: OOMP_Custom:electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_24_onsemi_74lvx3245mtcx
+      kicad_symbol_metadata:
+        Datasheet: https://www.onsemi.com/pdf/datasheet/74lvx3245-d.pdf
+        Description: Fairchild 74LVX3245 Rev 1.6 pp2-3,11. Dual supply translator
+          with A-port 3 V and B-port 5 V. Pin 23 NC. Check mold flash and assembly
+          tolerances. No separate hand option.
       lcsc_search: 74LVX3245MTCX
       manufacturer: onsemi
       manufacturers:
@@ -345,7 +357,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

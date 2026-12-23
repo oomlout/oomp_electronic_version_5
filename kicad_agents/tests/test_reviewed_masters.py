@@ -10,6 +10,21 @@ from working_oomp_populate_kicad_reviewed import apply_reviewed_masters, reviewe
 
 
 class ReviewedMasters(unittest.TestCase):
+    def test_bq24070_review_is_exact_and_other_power_parts_stay_guarded(self):
+        from unittest.mock import patch
+        key = 'electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr'
+        parts = {key: {}}
+        apply_reviewed_masters(parts)
+        self.assertTrue(parts[key]['kicad_ti_power_review_verified'])
+        row = dict(reviewed_masters()[key], machine_solder='Package_DFN_QFN:unverified')
+        with patch('working_oomp_populate_kicad_reviewed.reviewed_masters', return_value={key: row}):
+            with self.assertRaises(ValueError):
+                apply_reviewed_masters({key: {}})
+        part = {'taxonomy_1': 'electronic', 'taxonomy_2': 'ic',
+                'taxonomy_14': 'texas_instruments', 'taxonomy_15': 'tps5430ddar'}
+        add_kicad_details(part)
+        self.assertIn('TI power IC requires', part['kicad_review_blocked'])
+
     def test_so8_mosfet_review_guards_are_part_specific(self):
         for manufacturer, suffix in [
             ('infineon_technologies', 'irf7413trpbf'),

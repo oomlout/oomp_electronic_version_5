@@ -10,10 +10,19 @@ dimensions_mm:
   width: 3.0
 distributors: []
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_accelerometer_lga_14_analog_devices_adxl345
+  symbol: OOMP_Custom:electronic_sensor_accelerometer_lga_14_analog_devices_adxl345
+kicad_assembly_note: 'CC-14-1: pin 3 connect to VS or leave open; pin 11 connect to
+  GND or leave open. Figure 60 body dimensions are basic; confirm package envelope
+  and PCB mask/paste process.'
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf
+  Description: 'CC-14-1: pin 3 connect to VS or leave open; pin 11 connect to GND
+    or leave open. Figure 60 body dimensions are basic; confirm package envelope and
+    PCB mask/paste process.'
 lcsc_search: accelerometer lga 14 analog devices adxl345 sensor
 manufacturers: []
 name_proper: Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER
@@ -340,15 +349,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: Analog Devices ADXL345 Rev. G datasheet pp6,35-36, cached tmp/terra_cad/sheets/ad_adxl345.pdf
-  (https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf),
-  identifies the 14-terminal CC-14-1 3 x 5 mm LGA, gives the pin functions and recommends
-  a PCB land pattern. The installed Sensor_Motion:ADXL343 symbol pin numbers and functions
-  match the ADXL345, including passive reserved pins 3 and 11 and no-connect 10; the
-  distinct device description and datasheet must be retained. However the candidate
-  LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y footprint uses 0.95 x 0.60 mm side pads centred
-  at x +/-1.00 mm, while figure 59 specifies 1.145 x 0.55 mm side lands with outer
-  span 3.34 mm and inner gap 1.05 mm. Obtain a verified compatible footprint or document
-  approval of the land differences; also establish the maximum package envelope because
-  the outline gives 3.00 and 5.00 mm basic dimensions. The known footprint is guarded;
-  fallback is disabled.

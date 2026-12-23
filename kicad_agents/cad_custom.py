@@ -1,6 +1,7 @@
 """Exact-ID custom CAD. YAML uses mm and component-side PCB coordinates by default."""
 import argparse
 from collections import Counter
+import hashlib
 import math
 from pathlib import Path
 import re
@@ -21,9 +22,10 @@ def require(ok, message):
         raise ValueError(message)
 
 
-def recipe(key):
+def recipe(key, path=None):
     require(re.fullmatch('[a-z0-9_]+', key), 'Invalid CAD ID')
-    spec = yaml.safe_load((ROOT / 'config/kicad_custom' / (key + '.yaml')).read_bytes())
+    path = path or ROOT / 'config/kicad_custom' / (key + '.yaml')
+    spec = yaml.safe_load(path.read_bytes())
     require(spec['id'] == key and spec['evidence'].strip(), 'Wrong ID or missing evidence')
     require(not set(spec) - {'id', 'evidence', 'symbol', 'footprint'}, 'Unknown custom CAD field')
     return spec
@@ -87,10 +89,36 @@ def separate(a, b):
     return a[2] < b[0] or b[2] < a[0] or a[3] < b[1] or b[3] < a[1]
 
 
+def pin_one_dot(mark, sign, body, contacts, boxes):
+    """Validate a filled dot in the drawing view, including its 0.10 mm stroke."""
+    require(isinstance(mark, dict) and set(mark) == {'layer', 'dot'}, 'Expected pin_one layer and dot')
+    layer = mark['layer']
+    require(layer in ('F.Fab', 'F.SilkS'), 'Use F.Fab or F.SilkS')
+    x, y, diameter = map(number, mark['dot'])
+    x *= sign
+    require(diameter > .10, 'Pin-one dot must be larger than its stroke')
+    box = bounds(x, y, diameter, diameter)
+    distances = [(math.hypot(x-u, y-v), n) for n, u, v in contacts]
+    first = [distance for distance, n in distances if n == '1']
+    require(len(first) == 1 and all(first[0] + 1e-6 < d for d, n in distances if n != '1'),
+            'Pin-one mark must identify a unique nearest pad 1')
+    if layer == 'F.SilkS':
+        keepout = bounds(x, y, diameter + .4, diameter + .4)
+        require(separate(box, body) and all(separate(keepout, b) for b in boxes),
+                'Keep silkscreen dot outside body and over 0.20 mm from pads and holes')
+    else:
+        require(body[0] <= box[0] and body[1] <= box[1] and box[2] <= body[2] and box[3] <= body[3],
+                'Place fabrication dot within body')
+    end = round(x + (diameter - .10)/2, 6)
+    return sx.parse(f'(fp_circle (center {x} {y}) (end {end} {y}) '
+                    f'(stroke (width 0.1) (type solid)) (fill yes) (layer "{layer}"))'), box
+
+
 def footprint(spec):
     """Explicit front copper, PTH, NPTH, oval slots, common terminals and EP paste windows."""
     data = spec['footprint']
-    require(not set(data) - {'view', 'body', 'margin', 'pads', 'common', 'thermal'}, 'Unknown footprint field')
+    require(not set(data) - {'view', 'body', 'margin', 'pads', 'common', 'thermal',
+                             'anchors', 'pin_one', 'smd_corner_radius', 'smd_mask_margin'}, 'Unknown footprint field')
     view = data['view']
     require(view in ('top', 'bottom'), 'Use top or bottom view')
     sign = -1 if view == 'bottom' else 1
@@ -100,16 +128,26 @@ def footprint(spec):
     require(margin > 0, 'Specify a positive courtyard margin')
     root = ['footprint', sx.q(spec['id']), ['version', '20241229'], ['generator', sx.q('oomp')],
             ['layer', sx.q('F.Cu')], ['descr', sx.q(spec['evidence'])]]
-    used, boxes, plated = Counter(), [], False
+    used, boxes, contacts, plated = Counter(), [], [], False
     thermal = data.get('thermal')
+    radius = number(data['smd_corner_radius']) if 'smd_corner_radius' in data else None
+    mask_margin = number(data['smd_mask_margin']) if 'smd_mask_margin' in data else None
+    require(radius is None or radius > 0, 'Corner radius must be positive')
+    require(mask_margin is None or mask_margin >= 0, 'Mask margin must be nonnegative')
     if thermal is not None:
-        require(set(thermal) == {'number', 'drawing_pin', 'net', 'windows', 'coverage_percent'}
+        require(set(thermal) - {'mask_margin'} == {'number', 'drawing_pin', 'net', 'windows', 'coverage_percent'}
                 and thermal['net'].strip() and thermal['windows'], 'Incomplete thermal mapping')
+        if 'mask_margin' in thermal:
+            require(number(thermal['mask_margin']) >= 0, 'EP mask margin must be nonnegative')
         ep = pin_id(thermal['number'])
         pin_id(thermal['drawing_pin'])
     for row in data['pads']:
-        # [number, x, y, width, height] plus finished hole X/Y for drilled pads.
+        # SMD may append "oval". Drilled pads append both finished hole dimensions.
+        require(isinstance(row, list) and len(row) in (5, 6, 7), 'Invalid pad row')
         n, *values = row
+        oval = len(row) == 6
+        if oval:
+            require(values.pop() == 'oval', 'Expected oval or two drill dimensions')
         x, y, w, h, *hole = map(number, values)
         x *= sign
         box = bounds(x, y, w, h)
@@ -118,6 +156,7 @@ def footprint(spec):
         n = '' if n == '' else pin_id(n)
         if n:
             used[n] += 1
+            contacts.append((n, x, y))
         if hole:
             dx, dy = hole
             require(min(hole) > 0 and ((w > dx and h > dy) if n else (w == dx and h == dy)),
@@ -129,7 +168,9 @@ def footprint(spec):
             layers = '"*.Cu" "*.Mask"'
         else:
             require(n, 'Unnumbered copper pad')
-            kind, shape, drill = 'smd', 'rect', ''
+            require(not oval or (w != h and not (thermal and n == ep)),
+                    'Oval needs unequal axes and cannot be an exposed pad')
+            kind, shape, drill = 'smd', 'oval' if oval else 'rect', ''
             layers = '"F.Cu" "F.Mask"'
             if not thermal or n != ep:
                 layers += ' "F.Paste"'
@@ -137,21 +178,49 @@ def footprint(spec):
                 windows = []
                 area = 0
                 for window in thermal['windows']:
-                    u, v, a, b = map(number, window)
+                    u, v, a, b, *corner = map(number, window)
+                    require(not corner or (len(corner) == 1 and 0 < corner[0] <= min(a, b)/2),
+                            'Invalid paste window corner radius')
                     u *= sign
                     rect = bounds(u, v, a, b)
                     require(box[0] <= rect[0] and box[1] <= rect[1] and rect[2] <= box[2] and rect[3] <= box[3]
                             and all(separate(rect, prior) for prior in windows), 'Invalid EP paste window')
                     windows.append(rect)
-                    area += a*b
-                    root.append(sx.parse(f'(pad "" smd rect (at {u} {v}) (size {a} {b}) (layers "F.Paste"))'))
+                    area += a*b - ((4-math.pi)*corner[0]**2 if corner else 0)
+                    shape_paste = 'roundrect' if corner else 'rect'
+                    ratio = f' (roundrect_rratio {corner[0]/min(a,b):.9g})' if corner else ''
+                    root.append(sx.parse(f'(pad "" smd {shape_paste} (at {u} {v}) (size {a} {b}) '
+                                         f'(layers "F.Paste"){ratio})'))
                 require(abs(100*area/(w*h) - number(thermal['coverage_percent'])) <= .1, 'Check EP paste coverage')
         require(not (thermal and n == ep and hole), 'EP must be an SMD pad')
-        root.append(sx.parse(f'(pad "{n}" {kind} {shape} (at {x} {y}) (size {w} {h}) {drill} (layers {layers}))'))
+        extra = ''
+        if not hole and radius is not None and not (thermal and n == ep):
+            require(not oval and radius <= min(w, h)/2,
+                    'Corner radius requires a compatible rectangular SMD pad')
+            shape = 'roundrect'
+            extra += f' (roundrect_rratio {radius/min(w, h):.9g})'
+        mask = thermal.get('mask_margin', mask_margin) if thermal and n == ep else mask_margin
+        if not hole and mask is not None:
+            extra += f' (solder_mask_margin {mask:g})'
+        root.append(sx.parse(f'(pad "{n}" {kind} {shape} (at {x} {y}) (size {w} {h}) {drill} (layers {layers}){extra})'))
     require(used and {n: c for n, c in used.items() if c > 1} ==
             {pin_id(k): v for k, v in data.get('common', {}).items()}, 'Declare exact shared pad counts')
     if thermal:
         require(used[ep] == 1, 'Expected exactly one exposed pad')
+    # Only this explicit field can create isolated, soldered mechanical lands.
+    for anchor in data.get('anchors', []):
+        require(isinstance(anchor, list) and len(anchor) == 4, 'Expected anchor [x, y, width, height]')
+        x, y, w, h = map(number, anchor)
+        x *= sign
+        box = bounds(x, y, w, h)
+        require(all(separate(box, b) for b in boxes), 'Touching or overlapping anchor')
+        boxes.append(box)
+        root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {w} {h}) '
+                             '(layers "F.Cu" "F.Mask" "F.Paste"))'))
+    if 'pin_one' in data:
+        dot, extent = pin_one_dot(data['pin_one'], sign, body, contacts, boxes)
+        root.append(dot)
+        boxes.append(extent)
     root.append(['attr', 'through_hole' if plated else 'smd'])
     all_boxes = [body] + boxes
     courtyard = [round(fn(b[i] for b in all_boxes) + delta, 6)
@@ -174,6 +243,26 @@ def footprint_path(key, write=False):
         path.write_bytes(content.encode())
     require(path.read_text(encoding='utf8') == content, f'{key}: stale custom master')
     return path
+
+
+def preview(spec):
+    """Plot a draft with native KiCad without registering or publishing a master."""
+    from kicad_agents.kicad_cli import find_kicad_cli
+    from kicad_agents.kicad_render_action import render_footprint
+    key = spec['id']
+    require(re.fullmatch('[a-z0-9_]+', key) and 'footprint' in spec, 'Expected a footprint draft')
+    fp = footprint(spec)
+    if 'symbol' in spec:
+        pins = {sx.value(p, 'number') for unit in sx.children(symbol(spec), 'symbol')
+                for p in sx.children(unit, 'pin')}
+        pads = {str(p[1]) for p in sx.children(fp, 'pad') if p[1]}
+        require(pads == pins, f'Unmatched numbers {pads ^ pins}')
+    content = sx.document(fp).encode()
+    dest = ROOT / 'tmp/cad_research/previews' / hashlib.sha256(content).hexdigest()[:16]
+    dest.mkdir(parents=True, exist_ok=True)
+    draft = dest / (key + '.kicad_mod')
+    draft.write_bytes(content)
+    return render_footprint(find_kicad_cli(), dest, draft, 'draft', key, True)
 
 
 def check(key, selections, masters):
@@ -205,11 +294,16 @@ def check(key, selections, masters):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('id')
-    parser.add_argument('--write', action='store_true', help='Materialize this exact footprint master')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--write', action='store_true', help='Materialize this exact footprint master')
+    mode.add_argument('--preview', type=Path, metavar='DRAFT.yaml', help='Plot a draft in tmp only')
     args = parser.parse_args()
-    spec = recipe(args.id)
-    if 'symbol' in spec:
-        print(sx.document(symbol(spec)))
-    if 'footprint' in spec:
-        print(footprint_path(args.id, args.write))
+    spec = recipe(args.id, args.preview)
+    if args.preview:
+        print(preview(spec))
+    else:
+        if 'symbol' in spec:
+            print(sx.document(symbol(spec)))
+        if 'footprint' in spec:
+            print(footprint_path(args.id, args.write))
 

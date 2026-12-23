@@ -1,13 +1,13 @@
 # KiCad assets: electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr
 
-
+- [Symbol](electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr.kicad_sym) — `OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr`
+- [Machine Solder](machine_solder/electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr.kicad_mod) — `OOMP_Custom:electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr`
 
 ## Review
 
-- TI power IC requires verified pin mapping, compatible land and package clearance, and exposed-pad electrical and assembly checks where applicable.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
+
+TI DGS0010A: 0.125 mm stencil; NSMD mask expansion no more than 0.05 mm; verify fabrication process. No distinct hand-solder pattern.
 
 Silkscreen code: `21W7D`. Source provenance: [manifest](manifest.yaml).
 

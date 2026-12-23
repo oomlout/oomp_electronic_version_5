@@ -4,6 +4,8 @@ Work in the electronics repository only. This guide supersedes older instruction
 
 ## Pick work and resume
 
+For the 143 remaining blocked IDs, use the [post-B1 goal and batch commands](TERRA_CAD_POST_B1.md). That pass uses pending assignments and the scoped recorder even with zero open rows. For research alone, use [local evidence search, browser capture and isolated draft previews](CAD_RESEARCH.md) and keep existing outcomes intact.
+
 Run these from the repository root with a single writer. Never copy an old queue over newer progress.
 
 For a continuous retry, use the following loop until the unfiltered retry list has zero open IDs.
@@ -46,7 +48,7 @@ Replace the example ID with a live open one. Check `edit_start`, `result_evidenc
 
 ## Evidence and generation
 
-1. Follow [ADDING_COMPONENTS.md](../ADDING_COMPONENTS.md) and [AGENT_GUIDE.md](AGENT_GUIDE.md). Search Downloads, parts_source, shared PDFs and local research first. Use the in-app browser for missing sheets. Verify the actual downloaded PDF, part identity and relevant pages. Import with `python -B -m kicad_agents.browser_research_agent import-datasheet $id $pdf --source-url $url`. Keep provenance. No direct HTTP substitutions. If access fails, record the attempted URL and exact failure and continue other rows.
+1. Follow [ADDING_COMPONENTS.md](../ADDING_COMPONENTS.md) and the [research procedure](CAD_RESEARCH.md). Run `python -B -X utf8 -m kicad_agents.cad_research find --id $id`. Inspect relevant pages and verify order identity. For missing sheets try the in-app browser, then the isolated Chrome download check and staging workflow. Import only verified evidence with the inspected hash. No direct HTTP substitutions. Record the URL and exact failure and continue other rows if access fails.
 2. Check [decisions](../config/kicad_review_decisions.csv), [reviewed masters](../config/kicad_reviewed_masters.csv), [population](../working_oomp_populate_kicad_reviewed.py) and [guards](../working_oomp_populate_kicad.py). For verified legacy promotion add one exact reviewed selection and remove only its superseded decision. Carry forward approved pin transformations. Set fallback false. Keep separate facts in the part record. For definition rows use the intake path and `python action_generate.py --check --exact --filter $id`.
 3. Follow [Rebuild and sign off one ID](TERRA_CAD_REVIEW.md#rebuild-and-sign-off-one-id) for legacy IDs. Run a fresh Python process after registry edits. Inspect the source diff. Compare generated KiCad symbols and both pad sets to the actual pin table and coordinates. Keep hand blank if no distinct SMD option exists. Verify a repeat build and library_current. For changed assets run the exact preview and local file table below. Inspect the contact sheet, units and footprints. Check labels, clipping, pad marks and orientation.
 
@@ -56,7 +58,7 @@ python -B -X utf8 -c "import sys; from kicad_agents.web_manifest_action import b
 ```
 
 4. A failed candidate must leave the previous restricted state and any verified subset intact. Revert only your attempted changes to that ID. Rebuild it if necessary. Record a precise blocker and move on. For partial_approved or not_applicable the existing evidence, decision and hash rules still apply. Avoid shared packaging, unrelated generation, commits and pushes.
-5. Use the recorder first as a dry run. It checks the actual manifest, generated IDs and links, numbered contacts, render hashes and registry. It cannot judge manufacturer equivalence. Replace the example evidence with specific findings. Use blocked for an unresolved item. The recorder accepts open retry IDs only and keeps their prior evidence.
+5. Use the recorder first as a dry run. It checks the actual manifest, generated IDs and links, numbered contacts, render hashes and registry. It cannot judge manufacturer equivalence. Replace the example evidence with specific findings. Use blocked for an unresolved item. The default commands below accept open retry IDs only and keep their prior evidence. For post-B1 use [the scoped recorder](TERRA_CAD_POST_B1.md#record-once-and-continue).
 
 ```powershell
 $outcome = 'complete'
@@ -76,6 +78,8 @@ python -B -X utf8 -m kicad_agents.cad_review --retry --status blocked --list
 ```
 
 ## Local custom masters
+
+Use the [draft preview and tested fields](CAD_RESEARCH.md#5-test-an-isolated-footprint) for pin-one marks, oblong SMD pads and isolated solder anchors before writing a master. For L86-M33 review Fig 27 against the old row-spacing claim.
 
 Copy a [real pin list](../config/kicad_custom/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_onsemi_74lcx245mtcx.yaml) to `config/kicad_custom/<exact-id>.yaml` only when needed. Set id and evidence. Provide symbol, footprint or both. Register `OOMP_Custom:<exact-id>` in just the matching fields of the exact reviewed row, keeping matching stock assets elsewhere. Custom files are internal templates. The published symbol must still link to OOMP_MachineSolder. Run `python -B -X utf8 -m kicad_agents.cad_custom $id --write` to materialize an optional footprint in `source_file/kicad_library/OOMP_Custom.pretty`. A symbol is built from YAML in memory. Omit --write to verify the footprint against the source. Avoid editing generated masters by hand.
 

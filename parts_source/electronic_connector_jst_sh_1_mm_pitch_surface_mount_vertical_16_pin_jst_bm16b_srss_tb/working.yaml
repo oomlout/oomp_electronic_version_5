@@ -16,10 +16,20 @@ file_copy:
 - file_destination: datasheet.pdf
   file_source: parts_source/electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb/datasheet.pdf
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: Connector_Generic:Conn_01x16
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb
+  symbol: Connector_Generic:Conn_01x16
+kicad_assembly_note: Top-entry JST SH connector; preserve both unnumbered mechanical
+  solder anchors, allow vertical mating clearance and confirm mask and stencil with
+  assembler. PCB layout dimensions are manufacturer reference values.
+kicad_jst_bm16b_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+  Description: Top-entry JST SH connector; preserve both unnumbered mechanical solder
+    anchors, allow vertical mating clearance and confirm mask and stencil with assembler.
+    PCB layout dimensions are manufacturer reference values.
 lcsc_research_status: rejected
 lcsc_search: BM16B-SRSS-TB
 manufacturer: JST
@@ -217,8 +227,8 @@ pins:
     name: pin_9
     number: '9'
     type: signal
-procurement_notes: Supplier research part_number_manufacturer does not match the established
-  component identity. No verified LCSC replacement is assigned.
+procurement_notes: The GHDS 1.25 mm connector is not the BM16B-SRSS-TB SH 1.0 mm connector.
+  No verified LCSC replacement is assigned.
 research_notes:
 - JST SH 1.0 mm 16-pin top entry (vertical) SMD header; white (natural) PA housing.
   No official KiCad master ships for BM16B yet (KiCad covers BM02B-BM15B); drawing
@@ -419,13 +429,3 @@ taxonomy_6: 16_pin
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: JST SH series eSH.pdf pp1,3 (cached with SSH-003T-P0.2-H) identifies
-  BM16B-SRSS-TB as a 16-circuit 1.0 mm pitch top-entry connector with 15.0 mm contact
-  span and 18.0 mm nominal body length; p1 gives a reference PCB layout, pin-one indication
-  and non-accumulating pitch tolerance. Installed official KiCad Connector_JST has
-  BM15B but no BM16B master. The 15-contact footprint cannot represent all 16 pins.
-  Find a verified 16-contact official footprint or resolve master policy, then check
-  contact and mounting-pad placement, numbering, body, mating and assembly clearances
-  and symbol pin-to-pad agreement. The cached LCSC C594409 search result is GHDS 1.25
-  mm, a different part, and is explicitly rejected. Guard in place; fallback disabled.
-  https://www.jst-mfg.com/product/pdf/eng/eSH.pdf

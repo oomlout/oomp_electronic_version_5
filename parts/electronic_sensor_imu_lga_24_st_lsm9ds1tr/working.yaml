@@ -48,10 +48,15 @@ id_no_class: electronic_sensor_imu_lga_24_st_lsm9ds1tr
 id_no_size: electronic_sensor_imu_lga_24_st_lsm9ds1tr
 id_no_type: electronic_sensor_imu_lga_24_st_lsm9ds1tr
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-24L_3x3.5mm_P0.43mm
+  symbol: OOMP_Custom:electronic_sensor_imu_lga_24_st_lsm9ds1tr
+kicad_symbol_metadata:
+  Datasheet: https://www.st.com/resource/en/datasheet/lsm9ds1.pdf
+  Description: ST DocID025715 Rev 3 pp11,69-70. Connect reserved pins 14-18 to GND;
+    pin 1 indicator unconnected. Address select pins 5 and 6 share SPI outputs. Follow
+    ST MEMS assembly guidance. No distinct hand option.
 lcsc_search: imu lga 24 st lsm9ds1tr sensor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_imu_lga_24_st_lsm9ds1tr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_imu_lga_24_st_lsm9ds1tr
@@ -205,9 +210,15 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_sensor_imu_lga_24_st_lsm9ds1tr
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_LGA:LGA-24L_3x3.5mm_P0.43mm
+        symbol: OOMP_Custom:electronic_sensor_imu_lga_24_st_lsm9ds1tr
+      kicad_symbol_metadata:
+        Datasheet: https://www.st.com/resource/en/datasheet/lsm9ds1.pdf
+        Description: ST DocID025715 Rev 3 pp11,69-70. Connect reserved pins 14-18
+          to GND; pin 1 indicator unconnected. Address select pins 5 and 6 share SPI
+          outputs. Follow ST MEMS assembly guidance. No distinct hand option.
       lcsc_search: imu lga 24 st lsm9ds1tr sensor
       manufacturers: []
       name: electronic_sensor_imu_lga_24_st_lsm9ds1tr
@@ -1664,13 +1675,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: ST LSM9DS1 DocID025715 Rev 3 pp1,11,69-70, cached tmp/terra_cad/sheets/st_lsm9ds1.pdf
-  (https://www.st.com/resource/en/datasheet/lsm9ds1.pdf), identifies LSM9DS1TR as
-  the tape-and-reel 24-lead LGA and specifies pins 5 and 6 as SPI data outputs or
-  I2C address-select inputs, and pins 14-18 as reserved connected to GND. The official
-  Sensor_Motion:LSM9DS1 symbol represents pins 5 and 6 as outputs, which misrepresents
-  their I2C use in ERC; verify a symbol with suitable electrical types and preserve
-  the reserved-ground requirement. The installed Package_LGA:LGA-24L_3x3.5mm_P0.43mm
-  has the matching package layout and numbered pads, but the datasheet refers to separate
-  land-pattern recommendations; obtain and verify them before release. The known symbol
-  is guarded and fallback is disabled.

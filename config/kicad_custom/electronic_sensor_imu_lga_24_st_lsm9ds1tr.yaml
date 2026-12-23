@@ -1,0 +1,30 @@
+id: electronic_sensor_imu_lga_24_st_lsm9ds1tr
+evidence: ST LSM9DS1 DocID025715 Rev 3 pages 10-11 and 69-70. Pins 5 and 6 are SPI outputs or I2C address inputs. Reserved pins 14-18 must connect to ground.
+symbol:
+  reference: U
+  left:
+  - [1, VDDIO, power_in]
+  - [3, VDDIO, power_in]
+  - [22, VDD, power_in]
+  - [23, VDD, power_in]
+  - [19, GND, power_in]
+  - [20, GND, power_in]
+  - [14, RES_GND, passive]
+  - [15, RES_GND, passive]
+  - [16, RES_GND, passive]
+  - [17, RES_GND, passive]
+  - [18, RES_GND, passive]
+  - [21, CAP, passive]
+  - [24, C1, passive]
+  right:
+  - [2, SCL_SPC, input]
+  - [4, SDA_SDI_SDO, bidirectional]
+  - [5, SDO_AG_SA0, bidirectional]
+  - [6, SDO_M_SA0, bidirectional]
+  - [7, CS_AG, input]
+  - [8, CS_M, input]
+  - [9, DRDY_M, output]
+  - [10, INT_M, output]
+  - [11, INT1_AG, output]
+  - [12, INT2_AG, output]
+  - [13, DEN_AG, input]

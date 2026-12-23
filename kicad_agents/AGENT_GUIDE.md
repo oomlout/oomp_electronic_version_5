@@ -1,5 +1,7 @@
 # Component workflow
 
+**Post-B1 CAD reviews** · Use the [current Terra goal and measurement tools](TERRA_CAD_POST_B1.md) for the 143 remaining assignments. Start with `python -B -X utf8 -m kicad_agents.cad_batches --next 1`.
+
 **December CAD retry**. Start with the [retry guide](TERRA_CAD_RETRY.md) and the [live queue](../queue/terra_cad_review.csv). Use stock KiCad footprints for confirmed DIP ICs, including the original drills and courtyards. Preserve the electrical checks. Earlier mechanical overrides for DIP ICs are retired.
 
 ICs use `electronic_ic_<function>_<subtype>_<package>_<manufacturer>_<mpn>`:
@@ -154,6 +156,8 @@ inside the OOMP part.
 
 
 ## Browser-only research and datasheet workflow
+
+Read [CAD research and draft previews](CAD_RESEARCH.md) for local search, page rendering, the Chrome download self-test, staging and hash-checked import. Check the local cache before downloading. Use staging for new or uncertain drawings. The combined command below is for an already verified sheet.
 
 Project research queues are generated in the project repository:
 

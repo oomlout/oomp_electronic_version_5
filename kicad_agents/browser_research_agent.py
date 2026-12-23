@@ -8,6 +8,8 @@ download can then be validated and imported into ``parts_source``.
 from __future__ import annotations
 
 import argparse
+from contextlib import contextmanager
+from datetime import datetime, timezone
 import hashlib
 import json
 import re
@@ -200,8 +202,34 @@ def _sha256(path):
     return digest.hexdigest()
 
 
+def _check_url(url):
+    source = urlsplit(url)
+    if source.scheme != "https" or not source.hostname or source.username or source.password:
+        raise ValueError("Use a verified public HTTPS drawing URL.")
+
+
+@contextmanager
+def open_drawing(path):
+    """Only complete, readable PDFs qualify for staging or import."""
+    import pymupdf
+    path = Path(path)
+    with path.open("rb") as stream:
+        if stream.read(5) != b"%PDF-":
+            raise ValueError("Missing PDF header. Check for an HTML error page.")
+        stream.seek(max(0, path.stat().st_size - 4096))
+        if b"%%EOF" not in stream.read():
+            raise ValueError("Incomplete PDF download. Missing end marker.")
+    with pymupdf.open(path) as doc:
+        if not doc.is_pdf or doc.needs_pass or doc.is_repaired or not doc.page_count:
+            raise ValueError("PDF is locked, damaged or empty. Obtain a complete drawing.")
+        doc.load_page(0)
+        doc.load_page(doc.page_count - 1)
+        yield doc
+
+
 def import_browser_datasheet(part_id, downloaded_file, source_url, parts_source_directory, replace=False,
-                             acquisition_method="interactive_browser"):
+                             acquisition_method="interactive_browser", expected_sha256=None):
+    _check_url(source_url)
     if re.fullmatch(r"[a-z0-9_]+", part_id) is None:
         raise ValueError("Expected a canonical OOMP part ID.")
     downloaded_file = Path(downloaded_file).resolve()
@@ -210,42 +238,52 @@ def import_browser_datasheet(part_id, downloaded_file, source_url, parts_source_
         raise FileNotFoundError(f"Browser download not found: {downloaded_file}")
     if downloaded_file.suffix.lower() != ".pdf":
         raise ValueError("Datasheet imports must be PDF files.")
-    with downloaded_file.open("rb") as input_file:
-        if input_file.read(5) != b"%PDF-":
-            raise ValueError("Downloaded file does not have a PDF header.")
+    with open_drawing(downloaded_file) as doc:
+        pages = doc.page_count
+    downloaded_sha256 = _sha256(downloaded_file)
+    if expected_sha256 and downloaded_sha256 != expected_sha256.lower():
+        raise ValueError("File changed since inspection. Check the SHA-256.")
+    staged = downloaded_file.with_suffix(".capture.yaml")
+    capture = {}
+    if staged.exists():
+        capture = yaml.safe_load(staged.read_bytes())
+        if capture["source_url"] != source_url or capture["sha256"] != downloaded_sha256:
+            raise ValueError("Capture URL or hash mismatch. Review the staged PDF.")
+        acquisition_method = capture["acquisition_method"]
 
     destination_directory = parts_source_directory / part_id
     destination_directory.mkdir(parents=True, exist_ok=True)
     destination = destination_directory / "datasheet.pdf"
-    downloaded_sha256 = _sha256(downloaded_file)
+    record = destination_directory / "datasheet_source.yaml"
     if destination.exists() and not replace:
         if _sha256(destination) != downloaded_sha256:
             raise FileExistsError(f"Datasheet already exists: {destination}; pass --replace to update it.")
-        # Re-importing the same browser download is safe and useful when an
-        # earlier manual copy omitted provenance.
-    else:
+        if record.exists():
+            saved = yaml.safe_load(record.read_bytes())
+            if saved.get("sha256") != downloaded_sha256 or saved.get("source_url") != source_url:
+                raise ValueError("Existing provenance differs. Review before replacing it.")
+            return destination
+    elif downloaded_file != destination.resolve():
         shutil.copyfile(downloaded_file, destination)
     provenance = {
         "source_url": source_url,
         "acquisition_method": acquisition_method,
         "file": "datasheet.pdf",
-        "original_filename": downloaded_file.name,
+        "original_filename": capture.get("original_filename", downloaded_file.name),
+        "page_count": pages,
         "file_size_bytes": destination.stat().st_size,
         "sha256": downloaded_sha256,
         "validated_pdf_header": True,
     }
-    _write_yaml(destination_directory / "datasheet_source.yaml", provenance)
+    if "captured_utc" in capture:
+        provenance["captured_utc"] = capture["captured_utc"]
+    _write_yaml(record, provenance)
     return destination
 
 
-def download_chrome_datasheet(part_ids, source_url, parts_source_directory):
-    """Download one manufacturer drawing through Chrome and import it for each listed part."""
-    source = urlsplit(source_url)
-    if source.scheme != "https" or not source.hostname or source.username or source.password:
-        raise ValueError("Use a verified public HTTPS drawing URL.")
-    if not part_ids or any(re.fullmatch(r"[a-z0-9_]+", part_id) is None for part_id in part_ids):
-        raise ValueError("Provide canonical OOMP part IDs.")
-
+@contextmanager
+def _chrome_pdf(source_url, timeout=35):
+    """Keep the isolated profile alive until the caller has copied the file."""
     from selenium import webdriver
     from selenium.common.exceptions import WebDriverException
 
@@ -272,17 +310,72 @@ def download_chrome_datasheet(part_ids, source_url, parts_source_directory):
                 if "net::ERR_ABORTED" not in str(error):
                     raise
 
-            deadline = time.monotonic() + 35
+            deadline = time.monotonic() + timeout
             while time.monotonic() < deadline:
-                files = list(download_directory.glob("*.pdf"))
-                if len(files) == 1 and not list(download_directory.glob("*.crdownload")):
-                    return [
-                        import_browser_datasheet(part_id, files[0], source_url, parts_source_directory,
-                                                 acquisition_method="chrome_browser_download")
-                        for part_id in part_ids
-                    ]
+                files = list(download_directory.iterdir())
+                if len(files) == 1 and files[0].suffix.lower() not in (".crdownload", ".tmp"):
+                    with open_drawing(files[0]):
+                        pass
+                    yield files[0]
+                    return
+                if not files and re.search(r"access denied|forbidden|captcha|404 not found", browser.title, re.I):
+                    raise RuntimeError(f"Chrome returned {browser.title!r} for {source_url}. Check the product page.")
                 time.sleep(0.25)
-            raise TimeoutError(f"Chrome did not finish downloading a PDF from {source_url}")
+            raise TimeoutError(f"No completed PDF after {timeout}s from {source_url}. "
+                               f"Chrome title {browser.title!r}. Inspect the product page or use Save As.")
+
+
+def stage_chrome_datasheet(source_url, output_directory):
+    """Save one review copy with provenance. Never change component sources."""
+    _check_url(source_url)
+    with _chrome_pdf(source_url) as downloaded:
+        digest = _sha256(downloaded)
+        directory = Path(output_directory) / digest
+        directory.mkdir(parents=True, exist_ok=True)
+        path = directory / "drawing.pdf"
+        if path.exists() and _sha256(path) != digest:
+            raise ValueError("Existing staged copy has changed.")
+        record = path.with_suffix(".capture.yaml")
+        if record.exists():
+            previous = yaml.safe_load(record.read_bytes())
+            if previous["source_url"] != source_url or previous["sha256"] != digest:
+                raise ValueError("Different provenance for this content. Choose another staging directory.")
+        if not path.exists():
+            shutil.copyfile(downloaded, path)
+        if not record.exists():
+            _write_yaml(record, dict(source_url=source_url, sha256=digest, original_filename=downloaded.name,
+                                     acquisition_method="chrome_browser_download",
+                                     captured_utc=datetime.now(timezone.utc).isoformat()))
+        return path
+
+
+def check_chrome_download():
+    """Exercise Chrome's actual downloader with an isolated, local one-page PDF."""
+    import pymupdf
+    with tempfile.TemporaryDirectory(prefix="oomp-download-check-") as temp:
+        page = Path(temp) / "check.html"
+        sample = page.with_name("test.pdf")
+        with pymupdf.open() as doc:
+            doc.new_page().insert_text((60, 60), "Local OOMP download check")
+            doc.save(sample)
+        page.write_text('<a download href="test.pdf">PDF</a><script>document.querySelector("a").click()</script>',
+                        encoding="utf-8")
+        with _chrome_pdf(page.as_uri(), timeout=15) as captured:
+            if _sha256(sample) != _sha256(captured):
+                raise ValueError("Downloaded PDF differs from the test document.")
+
+
+def download_chrome_datasheet(part_ids, source_url, parts_source_directory):
+    """Legacy shortcut for a previously verified drawing and its exact IDs."""
+    _check_url(source_url)
+    if not part_ids or any(re.fullmatch(r"[a-z0-9_]+", part_id) is None for part_id in part_ids):
+        raise ValueError("Provide canonical OOMP part IDs.")
+    with _chrome_pdf(source_url) as downloaded:
+        if downloaded.suffix.lower() != ".pdf":
+            downloaded = downloaded.rename(downloaded.with_name("drawing.pdf"))
+        return [import_browser_datasheet(part_id, downloaded, source_url, parts_source_directory,
+                                         acquisition_method="chrome_browser_download")
+                for part_id in part_ids]
 
 
 def main():
@@ -299,6 +392,11 @@ def main():
     import_parser.add_argument("--source-url", required=True)
     import_parser.add_argument("--parts-source-dir", default="parts_source")
     import_parser.add_argument("--replace", action="store_true")
+    import_parser.add_argument("--sha256", help="Require the hash printed during inspection.")
+    stage = subparsers.add_parser("stage-datasheet", help="Use Chrome to capture a drawing for inspection only.")
+    stage.add_argument("--source-url", required=True)
+    stage.add_argument("--output-dir", default="tmp/cad_research")
+    subparsers.add_parser("check-browser", help="Test a real local PDF download in isolated Chrome.")
 
     download_parser = subparsers.add_parser("download-datasheet", help="Download via a temporary Chrome session.")
     download_parser.add_argument("part_ids", nargs="+")
@@ -307,6 +405,11 @@ def main():
 
     arguments = parser.parse_args()
     try:
+        if arguments.command == "check-browser":
+            check_chrome_download()
+            print("Chrome local PDF download and SHA-256 check passed. Supplier access remains untested.")
+        if arguments.command == "stage-datasheet":
+            print(stage_chrome_datasheet(arguments.source_url, arguments.output_dir))
         if arguments.command == "queue":
             project_json = Path(arguments.project_json).resolve()
             project_data = json.loads(project_json.read_text(encoding="utf-8"))
@@ -320,6 +423,7 @@ def main():
                 arguments.source_url,
                 arguments.parts_source_dir,
                 replace=arguments.replace,
+                expected_sha256=arguments.sha256,
             )
             print(f"imported browser datasheet to {destination}")
         if arguments.command == "download-datasheet":

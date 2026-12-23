@@ -102,6 +102,46 @@ def apply_reviewed_masters(extras):
                 raise ValueError(f"{key}: conflicting {field} master")
             cad[field] = row[field]
         cad["allow_project_fallback"] = False
+        if key == 'electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb':
+            if (row['symbol'] != 'Connector_Generic:Conn_01x16' or row['machine_solder'] != 'OOMP_Custom:' + key
+                    or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected BM16B selection')
+            part['kicad_jst_bm16b_review_verified'] = True
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_sensor_gnss_module_quectel_l86_m33':
+            if (row['symbol'] != 'OOMP_Custom:' + key or row['machine_solder'] != 'OOMP_Custom:' + key
+                    or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected L86 selection')
+            part['kicad_gnss_review_verified'] = True
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_sensor_pressure_temperature_lga_10_bosch_bmp388':
+            if (row['symbol'] != 'OOMP_Custom:' + key or row['machine_solder'] != 'OOMP_Custom:' + key
+                    or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected BMP388 selection')
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_sensor_accelerometer_lga_14_analog_devices_adxl345':
+            if (row['symbol'] != 'OOMP_Custom:' + key or row['machine_solder'] != 'OOMP_Custom:' + key
+                    or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected CC-14-1 selection')
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_ic_power_management_buck_converter_vssop_10_texas_instruments_tps62000dgsr':
+            if (row['symbol'] != 'OOMP_Custom:' + key or row['machine_solder'] != 'OOMP_Custom:' + key
+                    or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected DGS0010A selection')
+            part['kicad_ti_power_review_verified'] = True
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr':
+            if (row['symbol'] != 'OOMP_Custom:' + key or row['hand_solder']
+                    or row['machine_solder'] != 'Package_DFN_QFN:Texas_VQFN-RHL-20'):
+                raise ValueError(f'{key}: unexpected RHL0020A selection')
+            part['kicad_ti_power_review_verified'] = True
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
         if key in TI_DL48 or key in (R3000_DO41, SP3232_NS):
             part['kicad_assembly_note'] = row['description']
             if key in TI_DL48:

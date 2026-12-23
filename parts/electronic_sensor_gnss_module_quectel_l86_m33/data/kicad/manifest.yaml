@@ -1,11 +1,26 @@
 format_version: 1
 oomp_id: electronic_sensor_gnss_module_quectel_l86_m33
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_sensor_gnss_module_quectel_l86_m33
+  file: electronic_sensor_gnss_module_quectel_l86_m33.kicad_sym
+  source_sha256: 5a98930dfbd930ad2341aeb1a89a89991e4a82e8dfbe82635d21c7fdefcd7756
+  symbol_metadata:
+    Datasheet: https://www.quectel.com/content/uploads/2021/03/Quectel_L86_Hardware_Design_V1.3.pdf
+    Description: Maintain at least 3 mm clearance to other components and follow antenna
+      ground-plane and placement guidance. VCC requires at least 100 mA; logic is
+      2.8 V nominal. Leave EX_ANT open if unused. Confirm stencil and mask process
+      with assembler.
+  sha256: 88604b33cc0eb385a3f7d820e0da33f4e51be96618374583c291a185bab88170
+- kind: machine_solder
+  source: OOMP_Custom:electronic_sensor_gnss_module_quectel_l86_m33
+  file: machine_solder/electronic_sensor_gnss_module_quectel_l86_m33.kicad_mod
+  source_sha256: 3d730b6095b4b511a3f79511b016b72414fb4f6a461b2671c39ef1c453ad137c
+  mark: 69LYXZ
+  mark_y_mm: -13.8
+  sha256: 8a7fbd46395a004b50c3534e0897548bd25ef0112564635e00b60c06137cffd2
 issues:
-- L86-M33 requires verified GNSS masters and antenna placement requirements.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/
