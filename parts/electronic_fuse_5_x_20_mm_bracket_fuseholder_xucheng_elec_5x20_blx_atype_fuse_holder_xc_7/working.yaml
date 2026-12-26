@@ -38,9 +38,13 @@ bip_39_full_space: car uphold arrive draft cushion quote history flame language 
 bip_39_full_underscore: car_uphold_arrive_draft_cushion_quote_history_flame_language_amazing_raven_oxygen
 category: other
 category_name: Other
+dimension_reference:
+  document: XC BLX-A p2, C3131
+  notes: Closed width 9.5 and height 13.5 mm, each +/-0.5 mm. Check lid clearance
+    and XC-7 variant.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 13.5
+  width: 9.5
 directory: parts/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
 distributors:
 - key: lcsc
@@ -51,6 +55,9 @@ distributors:
   part_number: C3131
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/3520-5x20_BLX_AType_Fuse_holder_XC7/C3131
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7/datasheet.pdf
 id: electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
 id_no_class: electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
 id_no_size: electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
@@ -93,9 +100,15 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: OOMP_Custom:electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
+kicad_assembly_note: Schematic only. JLCPCB C3131 lists one circuit. XC BLX-A p2 shows
+  the hinged bracket and two end terminals. Logical passive ends only. The holder
+  alone provides no overcurrent protection. Fit a rated cartridge. Confirm XC-7 body,
+  22 +/-0.5 dimension at the leads, terminal fit, lid swing and insulation before
+  layout.
 lcsc_search: 5_x_20_mm bracket fuseholder xucheng elec 5x20 blx atype fuse holder
   xc 7 fuse
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
@@ -123,9 +136,10 @@ name_no_size: Electronic Fuse 5 X 20 Mm Bracket Fuseholder Xucheng Elec 5X20 Blx
   Fuse Holder Xc 7
 name_no_type: Electronic Fuse 5 X 20 Mm Bracket Fuseholder Xucheng Elec 5X20 Blx Atype
   Fuse Holder Xc 7
-name_proper: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM
-name_readable: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM
-name_short: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM
+name_proper: XC BLX-A fuse holder for 5.2 x 20 mm fuse
+name_readable: XC BLX-A fuse holder for 5.2 x 20 mm fuse
+name_readable_override: XC BLX-A fuse holder for 5.2 x 20 mm fuse
+name_short: XC BLX-A fuse holder for 5.2 x 20 mm fuse
 name_space: electronic fuse 5 x 20 mm bracket fuseholder xucheng elec 5x20 blx atype
   fuse holder xc 7
 name_upper: ELECTRONIC FUSE 5 X 20 MM BRACKET FUSEHOLDER XUCHENG ELEC 5X20 BLX ATYPE
@@ -139,9 +153,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -231,7 +255,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -245,7 +269,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -253,9 +277,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: other
       category_name: Other
+      dimension_reference:
+        document: XC BLX-A p2, C3131
+        notes: Closed width 9.5 and height 13.5 mm, each +/-0.5 mm. Check lid clearance
+          and XC-7 variant.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 13.5
+        width: 9.5
       directory: parts\electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
       distributors:
       - key: lcsc
@@ -266,6 +294,9 @@ oomlout_ai_roboclick_4:
         part_number: C3131
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/3520-5x20_BLX_AType_Fuse_holder_XC7/C3131
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7/datasheet.pdf
       jlcpcb_selection:
         compatibility_notes: 'Second fuseholder in the family, bracket type (6.3A
           250V), added in the same fuse-family edit under the fuse family lock as
@@ -306,9 +337,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
+      kicad_assembly_note: Schematic only. JLCPCB C3131 lists one circuit. XC BLX-A
+        p2 shows the hinged bracket and two end terminals. Logical passive ends only.
+        The holder alone provides no overcurrent protection. Fit a rated cartridge.
+        Confirm XC-7 body, 22 +/-0.5 dimension at the leads, terminal fit, lid swing
+        and insulation before layout.
       lcsc_search: 5_x_20_mm bracket fuseholder xucheng elec 5x20 blx atype fuse holder
         xc 7 fuse
       manufacturer: Xucheng Elec
@@ -316,9 +353,10 @@ oomlout_ai_roboclick_4:
       - manufacturer: Xucheng Elec
         part_number: 5x20 BLX-AType Fuse holder XC-7
       name: electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
-      name_proper: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM
-      name_readable: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM
-      name_short: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM
+      name_proper: XC BLX-A fuse holder for 5.2 x 20 mm fuse
+      name_readable: XC BLX-A fuse holder for 5.2 x 20 mm fuse
+      name_readable_override: XC BLX-A fuse holder for 5.2 x 20 mm fuse
+      name_short: XC BLX-A fuse holder for 5.2 x 20 mm fuse
       name_space: electronic fuse 5 x 20 mm bracket fuseholder xucheng elec 5x20 blx
         atype fuse holder xc 7
       name_upper: ELECTRONIC FUSE 5 X 20 MM BRACKET FUSEHOLDER XUCHENG ELEC 5X20 BLX
@@ -332,9 +370,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -425,7 +473,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -516,7 +564,7 @@ oomlout_ai_roboclick_4:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -542,12 +590,9 @@ oomlout_ai_roboclick_4:
           value: Fuse
         - title: Package / style
           value: 5 x 20 mm
-        - title: Nominal size
-          value: 10.0 × 5.0 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
-        summary: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM is an OOMP electronic
-          fuse definition. It uses the 5 x 20 mm package or form factor. Its nominal
-          drawing size is 10.0 × 5.0 mm.
+        summary: XC BLX-A fuse holder for 5.2 x 20 mm fuse is an OOMP electronic fuse
+          definition. It uses the 5 x 20 mm package or form factor.
         taxonomy:
         - level: 1
           value: electronic
@@ -741,7 +786,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -767,7 +812,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -858,7 +903,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -884,12 +929,9 @@ part_page:
     value: Fuse
   - title: Package / style
     value: 5 x 20 mm
-  - title: Nominal size
-    value: 10.0 × 5.0 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7
-  summary: Fuse 5x20 BLX-AType Fuse holder XC-7 5 X 20 MM is an OOMP electronic fuse
-    definition. It uses the 5 x 20 mm package or form factor. Its nominal drawing
-    size is 10.0 × 5.0 mm.
+  summary: XC BLX-A fuse holder for 5.2 x 20 mm fuse is an OOMP electronic fuse definition.
+    It uses the 5 x 20 mm package or form factor.
   taxonomy:
   - level: 1
     value: electronic

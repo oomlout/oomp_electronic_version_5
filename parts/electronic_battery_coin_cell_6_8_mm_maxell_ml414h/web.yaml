@@ -2,8 +2,8 @@ schema_version: 1
 id: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
 kind: component
 name: Battery 6 8 Mm Maxell ML414H COIN CELL
-summary: 'CAD review blocked: the legacy 6.8 mm Maxell identity conflicts with the
-  Seiko 4.8 mm project candidate. Legacy previews are unverified.'
+summary: Battery 6 8 Mm Maxell ML414H COIN CELL is an OOMP electronic battery definition. It uses the coin cell package or
+  form factor.
 taxonomy:
   path:
   - electronic
@@ -41,10 +41,31 @@ links:
 highlights:
   category: other
   category_name: Other
-  pin_count: 2
+  dimensions_mm: {}
+  pin_count: 0
   manufacturer_count: 0
   distributor_count: 0
-primary_assets: []
+primary_assets:
+- name: working_svg_square_pins_300.png
+  path: data/working_svg_square_pins_300.png
+  directory: data
+  extension: .png
+  media_type: image/png
+  category: image
+  description: Web-sized preview image, constrained to 300 pixels.
+  github_url: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/data/working_svg_square_pins_300.png
+  raw_url: https://raw.githubusercontent.com/oomlout/oomp_electronic_version_5/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/data/working_svg_square_pins_300.png
+  web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/data/working_svg_square_pins_300.png
+- name: README.md
+  path: README.md
+  directory: .
+  extension: .md
+  media_type: text/markdown
+  category: documentation
+  description: Human-readable overview, specifications, diagrams, and useful links.
+  github_url: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/README.md
+  raw_url: https://raw.githubusercontent.com/oomlout/oomp_electronic_version_5/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/README.md
+  web_url: https://oomlout.github.io/oomp_electronic_version_5/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/README.md
 file_stats:
   file_count: 62
   by_category:
@@ -823,11 +844,14 @@ metadata:
   - strategy
   - salt
   bip_39_full_no_space: mentionbettersolvehealthneverfigurecarryrenderanyreadystrategysalt
-  bip_39_full_space: mention better solve health never figure carry render any ready
-    strategy salt
+  bip_39_full_space: mention better solve health never figure carry render any ready strategy salt
   bip_39_full_underscore: mention_better_solve_health_never_figure_carry_render_any_ready_strategy_salt
   category: other
   category_name: Other
+  dimension_reference:
+    document: https://media.digikey.com/PDF/Data%20Sheets/Seiko%20Instruments%20PDFs/ML414H_E.pdf
+    notes: Seiko ML414H candidate is 4.8 mm diameter by 1.4 mm height, conflicting with legacy 6.8 mm Maxell identity. Verify
+      actual order and terminal variant.
   directory: parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h
   distributors: []
   id: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
@@ -835,9 +859,13 @@ metadata:
   id_no_size: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
   id_no_type: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
   kicad:
+    allow_project_fallback: false
     hand_solder: ''
     machine_solder: ''
     symbol: Device:Battery_Cell
+  kicad_assembly_note: Schematic only. Single rechargeable cell function per Seiko ML414H candidate sheet PFB0802EJM414-10A.
+    Positive and negative are logical only. The 4.8 mm Seiko candidate conflicts with the Maxell 6.8 mm label. Verify maker,
+    charging limits, actual order, tab suffix, physical polarity and land drawing before use.
   lcsc_search: coin cell 6 8 mm maxell ml414h battery
   link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h
   link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h
@@ -864,6 +892,105 @@ metadata:
   name_upper: ELECTRONIC BATTERY COIN CELL 6 8 MM MAXELL ML414H
   oomp_key: oomp_electronic_battery_coin_cell_6_8_mm_maxell_ml414h
   part_id: P1
+  part_page:
+    datasheet_path: data/datasheet.pdf
+    diagrams:
+    - png: data/working_svg_assembly.png
+      preview: data/working_svg_assembly_300.png
+      svg: data/working_svg_assembly.svg
+      title: Assembly
+    - png: data/working_svg_assembly_pins.png
+      preview: data/working_svg_assembly_pins_300.png
+      svg: data/working_svg_assembly_pins.svg
+      title: Assembly pinout
+    - png: data/working_svg_outline.png
+      preview: data/working_svg_outline_300.png
+      svg: data/working_svg_outline.svg
+      title: Outline
+    - png: data/working_svg_part_id.png
+      preview: data/working_svg_part_id_300.png
+      svg: data/working_svg_part_id.svg
+      title: Part ID
+    - png: data/working_svg_md5_6_alpha.png
+      preview: data/working_svg_md5_6_alpha_300.png
+      svg: data/working_svg_md5_6_alpha.svg
+      title: MD5 alpha
+    - png: data/working_svg_bip_39_3_word.png
+      preview: data/working_svg_bip_39_3_word_300.png
+      svg: data/working_svg_bip_39_3_word.svg
+      title: BIP 39 words
+    - png: data/working_svg_square.png
+      preview: data/working_svg_square_300.png
+      svg: data/working_svg_square.svg
+      title: Square summary
+    - png: data/working_svg_square_schematic.png
+      preview: data/working_svg_square_schematic_300.png
+      svg: data/working_svg_square_schematic.svg
+      title: Square schematic
+    - png: data/working_svg_dimensioned.png
+      preview: data/working_svg_dimensioned_300.png
+      svg: data/working_svg_dimensioned.svg
+      title: Dimensions
+    - png: data/working_svg_dimensioned_titles.png
+      preview: data/working_svg_dimensioned_titles_300.png
+      svg: data/working_svg_dimensioned_titles.svg
+      title: Dimensions with labels
+    file_previews:
+    - preview: data/working_svg_square_pins_300.png
+      title: Pinout drawing
+    - preview: data/working_svg_assembly_300.png
+      title: Assembly
+    - preview: data/working_svg_assembly_pins_300.png
+      title: Assembly pinout
+    - preview: data/working_svg_outline_300.png
+      title: Outline
+    - preview: data/working_svg_part_id_300.png
+      title: Part ID
+    - preview: data/working_svg_md5_6_alpha_300.png
+      title: MD5 alpha
+    - preview: data/working_svg_bip_39_3_word_300.png
+      title: BIP 39 words
+    - preview: data/working_svg_square_300.png
+      title: Square summary
+    - preview: data/working_svg_square_schematic_300.png
+      title: Square schematic
+    - preview: data/working_svg_dimensioned_300.png
+      title: Dimensions
+    - preview: data/working_svg_dimensioned_titles_300.png
+      title: Dimensions with labels
+    has_datasheet: false
+    identifiers: []
+    main_image:
+      png: data/working_svg_square_pins.png
+      preview: data/working_svg_square_pins_300.png
+      svg: data/working_svg_square_pins.svg
+      title: Pinout
+    navigation_link: ../../navigation/electronic/battery/coin_cell/6_8_mm/maxell/README.md
+    oomp_id: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
+    pins: []
+    quick_facts:
+    - title: OOMP ID
+      value: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
+    - title: Type
+      value: Battery
+    - title: Package / style
+      value: coin cell
+    repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h
+    summary: Battery 6 8 Mm Maxell ML414H COIN CELL is an OOMP electronic battery definition. It uses the coin cell package
+      or form factor.
+    taxonomy:
+    - level: 1
+      value: electronic
+    - level: 2
+      value: battery
+    - level: 3
+      value: coin_cell
+    - level: 4
+      value: 6_8_mm
+    - level: 14
+      value: maxell
+    - level: 15
+      value: ml414h
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_battery_coin_cell_6_8_mm_maxell_ml414h
   regenerate_pngs: false
   svg_details:

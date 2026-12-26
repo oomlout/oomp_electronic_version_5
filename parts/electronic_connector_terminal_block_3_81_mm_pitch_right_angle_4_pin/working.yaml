@@ -39,9 +39,9 @@ bip_39_full_underscore: income_silk_venue_veteran_able_earn_tomato_merge_silk_ba
 category: connector
 category_name: Connector
 dimensions_mm:
+  height: 9.2
   length: 16.12
   width: 7.25
-  height: 9.2
 directory: parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin
 distributors:
 - key: lcsc
@@ -105,10 +105,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector_Generic:Conn_01x04
+kicad_assembly_note: C7245 WJ15EDGRC-3.81-04P-14-00A. Schematic convention only. Pin
+  1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail tolerances,
+  finished holes and clearance before layout or wiring. Logical contacts only.
 lcsc_search: WJ15EDGRC-3.81-04P-14-00A
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin
@@ -145,7 +148,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -281,8 +284,9 @@ oomlout_ai_roboclick_4:
       category: connector
       category_name: Connector
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 9.2
+        length: 16.12
+        width: 7.25
       directory: parts\electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin
       distributors:
       - key: lcsc
@@ -343,9 +347,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_01x04
+      kicad_assembly_note: C7245 WJ15EDGRC-3.81-04P-14-00A. Schematic convention only.
+        Pin 1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail
+        tolerances, finished holes and clearance before layout or wiring. Logical
+        contacts only.
       lcsc_search: WJ15EDGRC-3.81-04P-14-00A
       manufacturer: Ningbo Kangnex Elec
       manufacturers:
@@ -368,7 +377,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -618,11 +627,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: terminal block
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 16.12 × 7.25 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin
         summary: Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic
           connector definition. It uses the terminal block package or form factor.
-          Its nominal drawing size is 10.0 × 5.0 mm.
+          Its nominal drawing size is 16.12 × 7.25 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -1005,11 +1014,11 @@ part_page:
   - title: Package / style
     value: terminal block
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 16.12 × 7.25 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin
   summary: Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A is an OOMP electronic
     connector definition. It uses the terminal block package or form factor. Its nominal
-    drawing size is 10.0 × 5.0 mm.
+    drawing size is 16.12 × 7.25 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -1306,12 +1315,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: Kangnex customer drawing cached parts_source/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin/datasheet.pdf
-  specifies the WJ15EDGRC-3.81-04P-14-00A series and ordering-code scheme, 3.81 mm
-  pitch, nominal 0.80 mm square tails and 1.40 mm PCB holes. Drawing formula gives
-  16.12 mm nominal body length for this pole count; body depth 7.25 mm, height 9.20
-  mm. Source and working dimensions corrected from the 10 x 5 mm placeholder. Verify
-  the exact order code, applicable drawing tolerances, finished holes, contact numbering
-  relative to mating side, body and plug clearance, and find a compatible official
-  footprint; similarly pitched terminal blocks alone do not establish interchangeability.
-  Guard in place; fallback disabled. https://jlcpcb.com/partdetail/7720-WJ15EDGRC_3_81_04P_1400A/C7245

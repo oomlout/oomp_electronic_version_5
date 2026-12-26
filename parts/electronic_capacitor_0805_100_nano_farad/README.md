@@ -1,6 +1,6 @@
 # Capacitor 100 nF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1YTCFZ`** or the three words **crash expire secret**.
 
@@ -56,6 +56,17 @@ Find this part by its short code **`1YTCFZ`** or the three words **crash expire 
 
 
 
+
+
+
+## Datasheet
+
+
+[Samsung technical specifications](https://product.samsungsem.com/mlcc/CL21B104KCFNNN.do) · [Product listing](https://jlcpcb.com/partdetail/28983-CL21B104KCFNNNE/C28233)
+
+This record has no local PDF. The link opens the external source.
+
+Samsung specifies 100 nF, 100 V, X7R, &#x00B1;10% for CL21B104KCFNNNE. The specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0805_BATCH02_EVIDENCE.md). The November 2015 family catalogue omits this exact code.
 
 
 

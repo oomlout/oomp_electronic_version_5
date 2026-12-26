@@ -1,6 +1,6 @@
 # Capacitor 100 nF 100 V 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/100_nano_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/100_nano_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`GZKUYJ`** or the three words **army science movie**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`GZKUYJ`** or the three words **army science 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 45 for the preferred part `CL31B104KCFNNNE`. Check alternate parts separately.
 
 
 

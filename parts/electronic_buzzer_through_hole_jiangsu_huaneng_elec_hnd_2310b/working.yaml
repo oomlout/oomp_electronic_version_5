@@ -96,10 +96,14 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Device:Buzzer
+kicad_assembly_note: Schematic only. JLCPCB C2877 HND-2310B checked in Chrome on 26
+  Dec 2026. Active piezo buzzer with internal driver, nominal 12 V. Logical supply
+  polarity only. Verify physical polarity before wiring. Verify lead tolerances, pitch
+  and seating.
 lcsc_search: HND-2310B
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2310b
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2310b
@@ -136,7 +140,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -305,9 +309,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:Buzzer
+      kicad_assembly_note: Schematic only. JLCPCB C2877 HND-2310B checked in Chrome
+        on 26 Dec 2026. Active piezo buzzer with internal driver, nominal 12 V. Logical
+        supply polarity only. Verify physical polarity before wiring. Verify lead
+        tolerances, pitch and seating.
       lcsc_search: HND-2310B
       manufacturer: Jiangsu Huaneng Elec
       manufacturers:
@@ -328,7 +337,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -1137,9 +1146,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: Huaneng HND-2310B specification V1.0 cached tmp/terra_cad/sheets/j176.pdf
-  pp2,4 gives 23 mm nominal body diameter, 10 mm height, two 0.8 mm nominal leads
-  spaced 15 mm and general +/-0.3 mm drawing tolerance. Drawing does not unambiguously
-  assign positive and negative to the physical leads. Obtain polarity orientation
-  and verify the actual lead tolerance and finished-hole fit, body and assembly clearance,
-  and select compatible official masters. Generator guard in place; fallback disabled.

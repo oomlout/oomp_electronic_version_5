@@ -1,6 +1,6 @@
 # Diode Schottky 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`45L11M`** or the three words **heavy unit execute**.
 
@@ -20,12 +20,18 @@ Find this part by its short code **`45L11M`** or the three words **heavy unit ex
 | Type | Diode |
 | Package / style | 0402 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Documented pins | 2 |
 
 
 
 
 
 
+
+
+## Purchasing notes
+
+The board value D_Schottky and 0402 footprint do not identify a diode. Confirm reverse voltage, forward drop at load current and polarity before selecting a supplier.
 
 
 
@@ -43,6 +49,16 @@ Find this part by its short code **`45L11M`** or the three words **heavy unit ex
 
 
 
+
+
+## Pins
+
+In both unrotated KiCad footprints viewed from above, pad 1 on the left is the cathode (K) and pad 2 is the anode (A). Verify the selected diode marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

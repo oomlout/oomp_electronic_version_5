@@ -32,7 +32,7 @@ Find this part by its short code **`96YK2H`** or the three words **twist twist r
 
 ## Purchasing notes
 
-Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+JST SH drawing page 3 lists SM02B-SRSS-TB. LCSC C160402 uses the full label SM02B-SRSS-TB(LF)(SN). C145954 occurs in project records. Its equivalence is unverified.
 
 
 
@@ -55,6 +55,7 @@ Supplier research part_number_manufacturer does not match the established compon
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `SM02B-SRSS-TB` |
+| LCSC | [`C160402`](https://www.lcsc.com/product-detail/C160402.html) |
 
 
 

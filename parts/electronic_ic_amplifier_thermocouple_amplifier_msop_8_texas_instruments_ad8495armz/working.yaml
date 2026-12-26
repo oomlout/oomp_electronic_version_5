@@ -38,12 +38,20 @@ bip_39_full_space: orphan demand roast mercy renew census embrace bargain regula
 bip_39_full_underscore: orphan_demand_roast_mercy_renew_census_embrace_bargain_regular_mind_clog_rebuild
 category: amplifier
 category_name: Amplifier
+datasheet_note: Analog Devices AD8494/AD8495/AD8496/AD8497, pin descriptions and ordering
+  guide. AD8495ARMZ is MSOP-8 with marking Y33.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf
 dimensions_mm:
   height: 1.1
   length: 3.0
   width: 3.0
 directory: parts/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
 distributors: []
+electrical:
+  nominal_scale_factor: 5 mV/°C
+  thermocouple: Type K
+electrical_note: AD8495 has built-in cold junction compensation. The reference input
+  sets the output offset.
 id: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
 id_no_class: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
 id_no_size: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
@@ -57,7 +65,10 @@ lcsc_search: amplifier thermocouple amplifier msop 8 texas instruments ad8495arm
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
-manufacturers: []
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: AD8495ARMZ
 md5: 9cc746ec45ab624a922095b4d19cae59
 md5_10: 9cc746ec45
 md5_10_upper: 9CC746EC45
@@ -205,19 +216,30 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: amplifier
       category_name: Amplifier
+      datasheet_note: Analog Devices AD8494/AD8495/AD8496/AD8497, pin descriptions
+        and ordering guide. AD8495ARMZ is MSOP-8 with marking Y33.
+      datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf
       dimensions_mm:
         height: 1.1
         length: 3.0
         width: 3.0
       directory: parts\electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
       distributors: []
+      electrical:
+        nominal_scale_factor: 5 mV/°C
+        thermocouple: Type K
+      electrical_note: AD8495 has built-in cold junction compensation. The reference
+        input sets the output offset.
       kicad:
         hand_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
         machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
         symbol: Sensor_Temperature:AD8495
       lcsc_search: amplifier thermocouple amplifier msop 8 texas instruments ad8495armz
         ic
-      manufacturers: []
+      manufacturer: Analog Devices
+      manufacturers:
+      - manufacturer: Analog Devices
+        part_number: AD8495ARMZ
       name: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
       name_proper: IC Amplifier Thermocouple Amplifier MSOP_8
       name_readable: IC Amplifier Thermocouple Amplifier MSOP_8
@@ -402,6 +424,7 @@ oomlout_ai_roboclick_4:
           - 0.8999999999999999
           - 0.42
       part_id: U1
+      part_number_manufacturer: AD8495ARMZ
       part_page:
         datasheet_path: data/datasheet.pdf
         diagrams:
@@ -469,7 +492,10 @@ oomlout_ai_roboclick_4:
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
         has_datasheet: false
-        identifiers: []
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: AD8495ARMZ
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -478,30 +504,30 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/ic/amplifier/thermocouple_amplifier/msop_8/texas_instruments/README.md
         oomp_id: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
         pins:
-        - name: NC
-          number: '1'
-          type: no_connect
         - name: -IN
+          number: '1'
+          type: input
+        - name: REF
           number: '2'
-          type: signal
-        - name: +IN
+          type: input
+        - name: -Vs
           number: '3'
-          type: signal
-        - name: V-
+          type: power_in
+        - name: NC
           number: '4'
-          type: signal
-        - name: V+
+          type: no_connect
+        - name: SENSE
           number: '5'
-          type: signal
+          type: input
         - name: OUT
           number: '6'
-          type: signal
-        - name: NC
+          type: output
+        - name: +Vs
           number: '7'
-          type: no_connect
-        - name: REF
+          type: power_in
+        - name: +IN
           number: '8'
-          type: signal
+          type: input
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
@@ -532,39 +558,44 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: ad8495armz
+      pin_note: Pin 4 is NC. Pin 5 is SENSE and pin 6 is OUT. The library symbol leaves
+        the output name blank. Check the feedback connection and reference potential.
       pins:
         pin_1:
-          name: NC
-          number: '1'
-          type: no_connect
-        pin_2:
           name: -IN
+          number: '1'
+          type: input
+        pin_2:
+          name: REF
           number: '2'
-          type: signal
+          type: input
         pin_3:
-          name: +IN
+          name: -Vs
           number: '3'
-          type: signal
+          type: power_in
         pin_4:
-          name: V-
+          name: NC
           number: '4'
-          type: signal
+          type: no_connect
         pin_5:
-          name: V+
+          name: SENSE
           number: '5'
-          type: signal
+          type: input
         pin_6:
           name: OUT
           number: '6'
-          type: signal
+          type: output
         pin_7:
-          name: NC
+          name: +Vs
           number: '7'
-          type: no_connect
+          type: power_in
         pin_8:
-          name: REF
+          name: +IN
           number: '8'
-          type: signal
+          type: input
+      procurement_notes: Order AD8495ARMZ from Analog Devices. The Texas Instruments
+        name in the legacy catalogue ID is incorrect. The ID is retained for board
+        compatibility.
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
       regenerate_pngs: false
       svg_details:
@@ -844,6 +875,7 @@ package_drawing:
     - 0.8999999999999999
     - 0.42
 part_id: U1
+part_number_manufacturer: AD8495ARMZ
 part_page:
   datasheet_path: data/datasheet.pdf
   diagrams:
@@ -911,7 +943,10 @@ part_page:
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
   has_datasheet: false
-  identifiers: []
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: AD8495ARMZ
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -920,30 +955,30 @@ part_page:
   navigation_link: ../../navigation/electronic/ic/amplifier/thermocouple_amplifier/msop_8/texas_instruments/README.md
   oomp_id: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
   pins:
-  - name: NC
-    number: '1'
-    type: no_connect
   - name: -IN
+    number: '1'
+    type: input
+  - name: REF
     number: '2'
-    type: signal
-  - name: +IN
+    type: input
+  - name: -Vs
     number: '3'
-    type: signal
-  - name: V-
+    type: power_in
+  - name: NC
     number: '4'
-    type: signal
-  - name: V+
+    type: no_connect
+  - name: SENSE
     number: '5'
-    type: signal
+    type: input
   - name: OUT
     number: '6'
-    type: signal
-  - name: NC
+    type: output
+  - name: +Vs
     number: '7'
-    type: no_connect
-  - name: REF
+    type: power_in
+  - name: +IN
     number: '8'
-    type: signal
+    type: input
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
@@ -974,39 +1009,43 @@ part_page:
     value: texas_instruments
   - level: 15
     value: ad8495armz
+pin_note: Pin 4 is NC. Pin 5 is SENSE and pin 6 is OUT. The library symbol leaves
+  the output name blank. Check the feedback connection and reference potential.
 pins:
   pin_1:
-    name: NC
-    number: '1'
-    type: no_connect
-  pin_2:
     name: -IN
+    number: '1'
+    type: input
+  pin_2:
+    name: REF
     number: '2'
-    type: signal
+    type: input
   pin_3:
-    name: +IN
+    name: -Vs
     number: '3'
-    type: signal
+    type: power_in
   pin_4:
-    name: V-
+    name: NC
     number: '4'
-    type: signal
+    type: no_connect
   pin_5:
-    name: V+
+    name: SENSE
     number: '5'
-    type: signal
+    type: input
   pin_6:
     name: OUT
     number: '6'
-    type: signal
+    type: output
   pin_7:
-    name: NC
+    name: +Vs
     number: '7'
-    type: no_connect
+    type: power_in
   pin_8:
-    name: REF
+    name: +IN
     number: '8'
-    type: signal
+    type: input
+procurement_notes: Order AD8495ARMZ from Analog Devices. The Texas Instruments name
+  in the legacy catalogue ID is incorrect. The ID is retained for board compatibility.
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
 regenerate_pngs: false
 svg_details:

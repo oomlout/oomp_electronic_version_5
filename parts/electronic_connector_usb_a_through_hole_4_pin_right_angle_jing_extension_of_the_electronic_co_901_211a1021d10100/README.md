@@ -1,6 +1,6 @@
 # Connector USB-A 901-211A1021D10100
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_a/through_hole/4_pin/right_angle/jing_extension_of_the_electronic_co/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5QEJTZ`** or the three words **napkin matter icon**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`5QEJTZ`** or the three words **napkin matter
 | OOMP ID | `electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_901_211a1021d10100` |
 | Type | Connector |
 | Package / style | usb a |
-| Nominal size | 14.3 &#x00D7; 10.6 mm |
+| Nominal size | 14.4 &#x00D7; 14.1 mm |
 
 
 
@@ -38,8 +38,8 @@ Find this part by its short code **`5QEJTZ`** or the three words **napkin matter
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 14.3 mm |
-| Width | 10.6 mm |
+| Length | 14.4 mm |
+| Width | 14.1 mm |
 
 
 
@@ -111,9 +111,14 @@ Find this part by its short code **`5QEJTZ`** or the three words **napkin matter
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_901_211a1021d10100.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -126,8 +131,6 @@ Find this part by its short code **`5QEJTZ`** or the three words **napkin matter
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_901_211a1021d10100)
 
 
-
-[Browse this category](../../navigation/electronic/connector/usb_a/through_hole/4_pin/right_angle/jing_extension_of_the_electronic_co/README.md)
 
 
 ---

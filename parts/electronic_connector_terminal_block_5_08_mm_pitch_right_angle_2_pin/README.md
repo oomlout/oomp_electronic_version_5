@@ -1,6 +1,6 @@
 # Connector Terminal Block WJ2EDGRC-5.08-02P-14-00A
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_08_mm_pitch/right_angle/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`4TN5AS`** or the three words **knee vibrant rely**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`4TN5AS`** or the three words **knee vibrant 
 | OOMP ID | `electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin` |
 | Type | Connector |
 | Package / style | terminal block |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 12.06 &#x00D7; 8.3 mm |
 
 
 
@@ -38,8 +38,9 @@ Find this part by its short code **`4TN5AS`** or the three words **knee vibrant 
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 12.2 mm |
+| Length | 12.06 mm |
+| Width | 8.3 mm |
 
 
 
@@ -109,9 +110,14 @@ Find this part by its short code **`4TN5AS`** or the three words **knee vibrant 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -124,8 +130,6 @@ Find this part by its short code **`4TN5AS`** or the three words **knee vibrant 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin)
 
 
-
-[Browse this category](../../navigation/electronic/connector/terminal_block/5_08_mm_pitch/right_angle/README.md)
 
 
 ---

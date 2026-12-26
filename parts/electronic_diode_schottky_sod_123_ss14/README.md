@@ -24,10 +24,25 @@ Find this part by its short code **`508UAM`** or the three words **leopard mix m
 | Documented pins | 2 |
 
 
+## Electrical specifications
+
+LCSC C190475 lists SS14L in SOD-123FL. Verify the land pattern and thermal limits against the selected manufacturer drawing.
+
+| Property | Value |
+| --- | --- |
+| Listed reverse voltage | 40 V |
+| Listed current | 1 A |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+The listed SS14L uses SOD-123FL. Compare pad dimensions with the board's SOD-123 pattern before substitution.
 
 
 

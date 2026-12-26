@@ -1,6 +1,6 @@
 # Capacitor 47 uF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6FMIGT`** or the three words **pilot column citizen**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`6FMIGT`** or the three words **pilot column 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 21 for the preferred part `CL21A476MQYNNNE`. Check alternate parts separately.
 
 
 

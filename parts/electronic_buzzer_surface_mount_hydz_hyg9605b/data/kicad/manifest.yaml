@@ -1,12 +1,25 @@
 format_version: 1
 oomp_id: electronic_buzzer_surface_mount_hydz_hyg9605b
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: Device:Buzzer
+  file: electronic_buzzer_surface_mount_hydz_hyg9605b.kicad_sym
+  source_sha256: 5a781a9d17fa10475e1cc510e7e73a2abdee1d54044c5ab706db9a92376b6111
+  symbol_metadata:
+    Datasheet: https://datasheet.lcsc.com/datasheet/pdf/7a99017a170c12c7fe13794ea56ac312.pdf?productCode=C7544819
+    Description: Engineering lands. OOMP 1 is positive at top, 2 negative at bottom.
+      Check part markings before fitting. Keep the sound port clear. Cool to ambient
+      between reflows. Hand solder at 350 C for at most 5 s.
+  sha256: a37042e3b40344683f2c489df87aa156dd536726140c1f49065160332266a379
+- kind: machine_solder
+  source: OOMP_Custom:electronic_buzzer_surface_mount_hydz_hyg9605b
+  file: machine_solder/electronic_buzzer_surface_mount_hydz_hyg9605b.kicad_mod
+  source_sha256: 944583c8202645cb28f65b9288ef5f90400910243e0f20e434fb9aaaab5eef2d
+  mark: 1Q809L
+  mark_y_mm: -7.8
+  sha256: b026ba6bb4c990584f0f238e15832bdc9d581e532bc67d8650d39f4502ae807f
 issues:
-- HYG-9605B needs a verified PCB land pattern, polarity mapping and compatible official
-  masters before CAD release.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

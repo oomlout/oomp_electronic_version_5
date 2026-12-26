@@ -504,6 +504,9 @@ oomlout_ai_roboclick_5:
         file_test: ''
         retries_until_complete: 0
       package_name_manufacturer: KBPC THT bridge (8 A)
+      package_warning: MDD page 1 shows BR-8 with opposite DC corners and two AC corners.
+        The lead spacing differs from the selected 16.6 mm KiCad pad span. Verify
+        a BR-8 hole pattern before layout.
       part_id: D1
       part_number_jlcpcb: C3082
       part_number_jlcpcb_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBPC1010/C3082
@@ -640,6 +643,9 @@ oomlout_ai_roboclick_5:
           value: mdd_microdiode_semiconductor
         - level: 15
           value: kbpc1010
+      pin_note: This table describes the current KiCad symbol only. The tilde marks
+        each AC input. Do not wire from this table or the previews until the package
+        review is resolved.
       pins:
         pin_1:
           name: +
@@ -663,9 +669,9 @@ oomlout_ai_roboclick_5:
       research_notes:
       - The official JLC page lists MDD(Microdiode Semiconductor) KBPC1010 (C3082);
         identity and ratings observed live at intake 2026-09-29.
-      - 'THT family batch 2026-10-05: Own downloaded series specification; Package
-        outline and polarity follow the KBPC THT bridge (8 A) master; axial THT convention
-        pin 1 = cathode (banded end), pin 2 = anode.'
+      - MDD page 1 shows BR-8 with opposite DC corners and two AC corners. The lead
+        spacing differs from the selected 16.6 mm KiCad pad span. Verify a BR-8 hole
+        pattern before layout.
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -884,6 +890,9 @@ oomlout_ai_roboclick_7:
   retries_until_complete: 0
 oomp_key: oomp_electronic_diode_bridge_rectifier_kbpc_8_mdd_microdiode_semiconductor_kbpc1010
 package_name_manufacturer: KBPC THT bridge (8 A)
+package_warning: MDD page 1 shows BR-8 with opposite DC corners and two AC corners.
+  The lead spacing differs from the selected 16.6 mm KiCad pad span. Verify a BR-8
+  hole pattern before layout.
 part_id: D1
 part_number_jlcpcb: C3082
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBPC1010/C3082
@@ -1020,6 +1029,9 @@ part_page:
     value: mdd_microdiode_semiconductor
   - level: 15
     value: kbpc1010
+pin_note: This table describes the current KiCad symbol only. The tilde marks each
+  AC input. Do not wire from this table or the previews until the package review is
+  resolved.
 pins:
   pin_1:
     name: +
@@ -1043,9 +1055,9 @@ regenerate_pngs: false
 research_notes:
 - The official JLC page lists MDD(Microdiode Semiconductor) KBPC1010 (C3082); identity
   and ratings observed live at intake 2026-09-29.
-- 'THT family batch 2026-10-05: Own downloaded series specification; Package outline
-  and polarity follow the KBPC THT bridge (8 A) master; axial THT convention pin 1
-  = cathode (banded end), pin 2 = anode.'
+- MDD page 1 shows BR-8 with opposite DC corners and two AC corners. The lead spacing
+  differs from the selected 16.6 mm KiCad pad span. Verify a BR-8 hole pattern before
+  layout.
 svg_details:
 - filename_extra: assembly
   make_a4: false

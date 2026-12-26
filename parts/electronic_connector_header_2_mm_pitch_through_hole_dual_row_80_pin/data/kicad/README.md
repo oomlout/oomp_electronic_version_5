@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin
 
-
+- [Symbol](electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin.kicad_sym) — `Connector_Generic:Conn_02x40_Odd_Even`
 
 ## Review
 
-- Cached family drawing requires exact purchased variant confirmation. Verify physical numbering, finished-hole fit, maximum courtyard and mating geometry; default official silkscreen is accepted. Fallback remains disabled. See component_records/BOOMELE_STRAIGHT_HEADER_CAD_EVIDENCE.md.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+C3412 2.0-2*40PStraight pin. Schematic convention only. Odd left, even right from top in pairs. Verify pin 1, mating face, key or bend, tail tolerances, finished holes and clearance before layout or wiring. Logical contacts only.
 
 Silkscreen code: `1VSZMS`. Source provenance: [manifest](manifest.yaml).
 

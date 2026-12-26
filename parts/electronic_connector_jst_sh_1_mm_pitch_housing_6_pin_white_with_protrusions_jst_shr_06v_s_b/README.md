@@ -70,7 +70,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Compatible components
 
 
-- **Contact option:** [JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H)](../electronic_connector_jst_sh_1_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_ssh_003t_p0_2_h/README.md) — quantity 6.
+- **Contact option:** [JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H)](../electronic_connector_jst_sh_1_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_ssh_003t_p0_2_h/README.md) &#x2014; quantity 6.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eSH.pdf).
 
 
@@ -98,14 +98,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_sh_1_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_ssh_003t_p0_2_h/datasheet.pdf) · See PDF page 2 for the preferred part `SHR-06V-S-B`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/eSH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=231)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eSH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=231)
 
-This record has no local PDF. The link opens the external source.
 
 
 

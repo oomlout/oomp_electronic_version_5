@@ -74,6 +74,9 @@ Find this part by its short code **`9NYAI`** or the three words **waste ready on
 
 
 
+Texas Instruments LMV331, PDF page 14. The package addendum lists LMV331IDBVR in 5-pin SOT-23 (DBV).
+
+
 
 
 

@@ -100,9 +100,13 @@ jlcpcb_selection:
     renders follow the package master like the completed axial/bridge exemplars; differs
     only in value text.'
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:D_Bridge_+AA-
+kicad_assembly_note: Schematic only. C3072 MDD GBU808 p1 schematic. 1 positive, 2/3
+  AC, 4 negative. Positive is on the right in the case view. Check shoulders, pitch,
+  hole fit and heatsink.
 lcsc_search: GBU808
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_bridge_rectifier_gbu_mdd_microdiode_semiconductor_gbu808
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_bridge_rectifier_gbu_mdd_microdiode_semiconductor_gbu808
@@ -140,7 +144,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -312,9 +316,13 @@ oomlout_ai_roboclick_4:
           THT renders follow the package master like the completed axial/bridge exemplars;
           differs only in value text.'
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:D_Bridge_+AA-
+      kicad_assembly_note: Schematic only. C3072 MDD GBU808 p1 schematic. 1 positive,
+        2/3 AC, 4 negative. Positive is on the right in the case view. Check shoulders,
+        pitch, hole fit and heatsink.
       lcsc_search: GBU808
       manufacturer: MDD(Microdiode Semiconductor)
       manufacturers:
@@ -337,7 +345,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

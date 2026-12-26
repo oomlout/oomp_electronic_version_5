@@ -2,8 +2,8 @@ schema_version: 1
 id: electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl410
 kind: component
 name: Diode KBL410 KBL
-summary: Diode KBL410 KBL is an OOMP electronic diode definition. It uses the kbl package or form factor. Its nominal drawing
-  size is 28.6 × 7.3 mm. The definition includes 4 documented pins.
+summary: Package review required. MDD page 1 shows positive, AC, AC, negative from left to right on the marked face. The current
+  inline footprint puts negative on pad 3 and AC on pad 4. Check the lead stagger and replace the pairing before layout.
 taxonomy:
   path:
   - electronic
@@ -1105,6 +1105,8 @@ metadata:
   oomp_datasheet_common_with: electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl406
   oomp_key: oomp_electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl410
   package_name_manufacturer: KBL THT bridge
+  package_warning: MDD page 1 shows positive, AC, AC, negative from left to right on the marked face. The current inline footprint
+    puts negative on pad 3 and AC on pad 4. Check the lead stagger and replace the pairing before layout.
   part_id: D1
   part_number_jlcpcb: C2497
   part_number_jlcpcb_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBL410/C2497
@@ -1240,6 +1242,8 @@ metadata:
       value: mdd_microdiode_semiconductor
     - level: 15
       value: kbl410
+  pin_note: This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table
+    or the previews until the package review is resolved.
   pins:
     pin_1:
       name: +
@@ -1263,8 +1267,8 @@ metadata:
   research_notes:
   - The official JLC page lists MDD(Microdiode Semiconductor) KBL410 (C2497); identity and ratings observed live at intake
     2026-09-29.
-  - 'THT family batch 2026-10-05: Own downloaded series specification; Package outline and polarity follow the KBL THT bridge
-    master; axial THT convention pin 1 = cathode (banded end), pin 2 = anode.'
+  - MDD page 1 shows positive, AC, AC, negative from left to right on the marked face. The current inline footprint puts negative
+    on pad 3 and AC on pad 4. Check the lead stagger and replace the pairing before layout.
   svg_details:
   - filename_extra: assembly
     make_a4: false

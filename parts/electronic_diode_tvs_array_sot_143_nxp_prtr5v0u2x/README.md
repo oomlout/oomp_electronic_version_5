@@ -1,6 +1,6 @@
 # Diode Tvs Array SOT-143
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_143/nxp/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_143/nxp/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6I9FSK`** or the three words **plug crane disagree**.
 
@@ -16,6 +16,7 @@ Find this part by its short code **`6I9FSK`** or the three words **plug crane di
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | NXP |
 | OOMP ID | `electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x` |
 | Type | Diode |
 | Package / style | sot 143 |
@@ -23,10 +24,25 @@ Find this part by its short code **`6I9FSK`** or the three words **plug crane di
 | Documented pins | 4 |
 
 
+## Electrical specifications
+
+PRTR5V0U2X protects two signal lines. Connect pin 1 to ground and pin 4 to the supply.
+
+| Property | Value |
+| --- | --- |
+| Protected lines | 2 |
+| Reverse standoff voltage | 5 V |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+Board D1 lists C2827688. Check the supplier manufacturer and SOT-143 pinout before assigning the stock code.
 
 
 
@@ -44,6 +60,13 @@ Find this part by its short code **`6I9FSK`** or the three words **plug crane di
 
 
 
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `PRTR5V0U2X` |
+
+
 
 
 ## Pins
@@ -57,6 +80,17 @@ Find this part by its short code **`6I9FSK`** or the three words **plug crane di
 
 
 
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf)
+
+This record has no local PDF. The link opens the external source.
+
+Nexperia PRTR5V0U2X, pinning and package outline. Use the X variant in SOT-143.
 
 
 

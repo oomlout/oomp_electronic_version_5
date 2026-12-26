@@ -1,6 +1,6 @@
 # Capacitor 8.2 pF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6D7RBJ`** or the three words **permit injury tomato**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`6D7RBJ`** or the three words **permit injury
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 6 for the preferred part `0402CG8R2C500NT`. Check alternate parts separately.
 
 
 

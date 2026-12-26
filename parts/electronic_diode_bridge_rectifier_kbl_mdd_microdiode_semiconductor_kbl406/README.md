@@ -5,6 +5,8 @@
 Find this part by its short code **`9N617S`** or the three words **warm demise tennis**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows positive, AC, AC, negative from left to right on the marked face. The current inline footprint puts negative on pad 3 and AC on pad 4. Check the lead stagger and replace the pairing before layout.
+
 
 ![Diode KBL406 KBL pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`9N617S`** or the three words **warm demise t
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

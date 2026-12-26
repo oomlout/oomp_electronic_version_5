@@ -1,0 +1,193 @@
+# Texas Instruments ADC101C021CIMM/NOPB 10-bit I&#x00B2;C ADC with alert
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/analog_to_digital_converter/vssop_8/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`84KFN`** or the three words **space drum wheel**.
+
+
+
+![Texas Instruments ADC101C021CIMM/NOPB 10-bit I&#x00B2;C ADC with alert provisional KiCad model](data/intake_render/mat.png)
+
+Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+
+
+
+## Drawing and model handoff
+
+- **dimensions** — Body 2.90&#x2013;3.10 mm square, 4.75&#x2013;5.05 mm span, 1.10 mm maximum height, 0.65 mm pitch.
+- **land pattern** — TI example has 0.45 &#x00D7; 1.40 mm pads on 4.40 mm row centres. Source TSSOP-8 name describes 3 &#x00D7; 3 mm geometry. Check lands individually.
+- **marking** — X38C for ADC101C021CIMM/NOPB.
+- **model reference** — KiCad MSOP-8 in 3 &#x00D7; 3 mm, as selected by the KiCad CIMM master.
+- **orientation** — Pin 1 SCL at index, pin 2 ALERT. VIN at 4, VA at 5 and SDA at 8.
+- **package reference** — VSSOP-8 DGK, drawing 4214862/A, April 2023.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Texas Instruments |
+| OOMP ID | `electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb` |
+| Type | IC |
+| Package / style | vssop 8 |
+| Length &#x00D7; width | 3 &#x00D7; 3 mm |
+| Documented pins | 8 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Function | Single-channel SAR ADC with alert output and two address inputs |
+| Interface | I&#x00B2;C up to 3.4 MHz |
+| Resolution | 10 bits |
+| Supply voltage | 2.7 to 5.5 V |
+
+
+
+
+
+
+
+
+## Purchasing notes
+
+1000 per small reel. Six-pin CIMK lacks the two address contacts.
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Lead Pitch | 0.65 mm |
+| Length | 3 mm |
+| Maximum Height | 1.1 mm |
+| Overall Width Across Leads | 4.9 mm |
+| Width | 3 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `ADC101C021CIMM/NOPB` |
+| JLCPCB | [`C1543337`](https://jlcpcb.com/partdetail/C1543337) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | SCL | input |
+| 2 | ALERT | open_collector |
+| 3 | ADR0 | input |
+| 4 | VIN | input |
+| 5 | VA | power_in |
+| 6 | ADR1 | input |
+| 7 | GND | power_in |
+| 8 | SDA | bidirectional |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Texas Instruments SNAS446D ADC101C021/027. Pinout pp. 2&#x2013;3, order and code PDF p. 36, DGK0008A outline and lands pp. 40&#x2013;42.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `analog_to_digital_converter` |
+| 5 | `vssop_8` |
+| 14 | `texas_instruments` |
+| 15 | `adc101c021cimm_nopb` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
+| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Manifest** | — | [JSON](data/intake_render/manifest.json) |
+| **Mat** | <img src="data/intake_render/mat.png" alt="Mat" width="160"> | [PNG](data/intake_render/mat.png) |
+| **Mat manifest** | — | [JSON](data/intake_render/mat_manifest.json) |
+| **Mat preview** | <img src="data/intake_render/mat_preview.webp" alt="Mat preview" width="160"> | [WEBP](data/intake_render/mat_preview.webp) |
+| **Preview** | <img src="data/intake_render/preview.webp" alt="Preview" width="160"> | [WEBP](data/intake_render/preview.webp) |
+| **Render** | <img src="data/intake_render/render.png" alt="Render" width="160"> | [PNG](data/intake_render/render.png) |
+| **Scene** | — | [BLEND](data/intake_render/scene.blend) |
+| **Msop-8 3x3mm p0.65mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb)
+
+
+
+[Browse this category](../../navigation/electronic/ic/converter/analog_to_digital_converter/vssop_8/texas_instruments/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

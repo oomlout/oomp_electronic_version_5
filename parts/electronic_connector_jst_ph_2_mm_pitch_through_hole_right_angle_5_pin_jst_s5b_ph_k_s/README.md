@@ -20,7 +20,7 @@ Find this part by its short code **`4WYRWB`** or the three words **law there dia
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_5_pin_jst_s5b_ph_k_s` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 12.7 mm |
+| Nominal size | 11.9 &#x00D7; 7.6 mm |
 | Documented pins | 5 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`4WYRWB`** or the three words **law there dia
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 12.7 mm |
+| Length | 11.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -69,8 +69,11 @@ Find this part by its short code **`4WYRWB`** or the three words **law there dia
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. S5B-PH-K-S has 5 contacts at 2 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

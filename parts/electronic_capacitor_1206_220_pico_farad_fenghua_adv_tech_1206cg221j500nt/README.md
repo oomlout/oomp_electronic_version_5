@@ -1,6 +1,6 @@
 # Capacitor 220 pF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/220_pico_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/220_pico_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6QP0CT`** or the three words **proud decline baby**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`6QP0CT`** or the three words **proud decline
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 7 for the preferred part `1206CG221J500NT`. Check alternate parts separately.
 
 
 

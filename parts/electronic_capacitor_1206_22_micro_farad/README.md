@@ -1,6 +1,6 @@
 # Capacitor 22 uF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`47OQ6I`** or the three words **hip trash quality**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`47OQ6I`** or the three words **hip trash qua
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 22 for the preferred part `CL31A226KAHNNNE`. Check alternate parts separately.
 
 
 

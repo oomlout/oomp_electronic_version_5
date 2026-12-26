@@ -91,10 +91,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector_Generic:Conn_01x05
+kicad_assembly_note: C2318 XH-5A. Schematic convention only. Pin 1 at top, numbered
+  downward. Verify pin 1, mating face, key or bend, tail tolerances, finished holes
+  and clearance before layout or wiring. Logical contacts only.
 lcsc_search: XH-5A
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin
@@ -131,7 +134,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -316,9 +319,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_01x05
+      kicad_assembly_note: C2318 XH-5A. Schematic convention only. Pin 1 at top, numbered
+        downward. Verify pin 1, mating face, key or bend, tail tolerances, finished
+        holes and clearance before layout or wiring. Logical contacts only.
       lcsc_search: XH-5A
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -339,7 +346,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -1278,5 +1285,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: BOOMELE XH header requires verified contact numbering, body
-  and mating clearance, and finished-hole fit.

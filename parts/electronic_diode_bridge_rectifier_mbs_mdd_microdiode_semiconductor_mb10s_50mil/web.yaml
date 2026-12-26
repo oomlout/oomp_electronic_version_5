@@ -2,8 +2,8 @@ schema_version: 1
 id: electronic_diode_bridge_rectifier_mbs_mdd_microdiode_semiconductor_mb10s_50mil
 kind: component
 name: Diode MB10S-50MIL MBS
-summary: Diode MB10S-50MIL MBS is an OOMP electronic diode definition. It uses the mbs package or form factor. Its nominal
-  drawing size is 4.6 × 2.6 mm. The definition includes 4 documented pins.
+summary: Package review required. MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2 and negative
+  on 3. Verify the 50MIL variant and replace the symbol and footprint pairing before layout.
 taxonomy:
   path:
   - electronic
@@ -1098,6 +1098,8 @@ metadata:
   name_upper: ELECTRONIC DIODE BRIDGE RECTIFIER MBS MDD MICRODIODE SEMICONDUCTOR MB10S 50MIL
   oomp_key: oomp_electronic_diode_bridge_rectifier_mbs_mdd_microdiode_semiconductor_mb10s_50mil
   package_name_manufacturer: MBS (JEDEC bridge rectifier outline, 50 mil pitch)
+  package_warning: MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2 and negative on 3. Verify
+    the 50MIL variant and replace the symbol and footprint pairing before layout.
   part_id: D1
   part_number_jlcpcb: C2488
   part_number_jlcpcb_url: https://jlcpcb.com/partdetail/2865-MB10S50MIL/C2488
@@ -1233,6 +1235,8 @@ metadata:
       value: mdd_microdiode_semiconductor
     - level: 15
       value: mb10s_50mil
+  pin_note: This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table
+    or the previews until the package review is resolved.
   pins:
     pin_1:
       name: +
@@ -1256,10 +1260,8 @@ metadata:
   research_notes:
   - 'The official JLC page lists Basic MDD MB10S-50MIL (C2488): 1000 V 1.0 A single-phase bridge rectifier in MBS; reconfirmed
     live 2026-10-02 (stock 674,978).'
-  - Browser-downloaded the MDD MB1S-MB10S series datasheet (3 pages, Rev 2024A2) into this part; it anchors the MBS bridge
-    family (MB1S-MB10S voltage columns).
-  - 'Pinout per the page 1 drawing: pins (2)(1) on the top edge and (3)(4) on the bottom edge with + on the right and - on
-    the left, giving 1 = +, 2 = ~, 3 = -, 4 = ~; the KiCad Device:D_Bridge_+A-A symbol pairs pad-for-pad with Diode_Bridge_Vishay_MBLS.'
+  - MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2 and negative on 3. Verify the 50MIL variant
+    and replace the symbol and footprint pairing before layout.
   svg_details:
   - filename_extra: assembly
     make_a4: false

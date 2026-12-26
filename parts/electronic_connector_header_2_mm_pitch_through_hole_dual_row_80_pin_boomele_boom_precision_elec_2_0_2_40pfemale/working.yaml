@@ -89,9 +89,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Connector_Generic:Conn_02x40_Odd_Even
+kicad_assembly_note: C7242 2.0-2*40PFemale. Schematic convention only. Odd left, even
+  right from top in pairs. Verify pin 1, mating face, key or bend, tail tolerances,
+  finished holes and clearance before layout or wiring. Logical contacts only.
 lcsc_search: 2.0-2*40PFemale
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin_boomele_boom_precision_elec_2_0_2_40pfemale
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin_boomele_boom_precision_elec_2_0_2_40pfemale
@@ -134,7 +138,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -317,9 +321,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_02x40_Odd_Even
+      kicad_assembly_note: C7242 2.0-2*40PFemale. Schematic convention only. Odd left,
+        even right from top in pairs. Verify pin 1, mating face, key or bend, tail
+        tolerances, finished holes and clearance before layout or wiring. Logical
+        contacts only.
       lcsc_search: 2.0-2*40PFemale
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -342,7 +351,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

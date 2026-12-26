@@ -73,8 +73,11 @@ Rejected 2026-11-16. C2875161 identifies a TECH PUBLIC ESD9X5V diode, not this J
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 4. B4B-PH-SM4-TB has 4 contacts at 2 mm pitch, top entry, surface mount. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

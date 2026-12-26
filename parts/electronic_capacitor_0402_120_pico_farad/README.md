@@ -1,6 +1,6 @@
 # Capacitor 120 pF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1QZSFK`** or the three words **coast shell spoil**.
 
@@ -21,6 +21,18 @@ Find this part by its short code **`1QZSFK`** or the three words **coast shell s
 | Type | Capacitor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
+
+## Electrical specifications
+
+Ratings apply to CC0402JRNPO9BN121 from [LCSC C106996](https://www.lcsc.com/product-detail/C106996.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Capacitance | 120pF |
+| Rated voltage | 50V |
+| Tolerance | &#x00B1;5% |
+| Dielectric | NP0 |
 
 
 
@@ -55,6 +67,17 @@ Find this part by its short code **`1QZSFK`** or the three words **coast shell s
 
 
 
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://yageogroup.com/download/specsheet/CC0402JRNPO9BN121) · [Product listing](https://www.lcsc.com/product-detail/C106996.html)
+
+This record has no local PDF. The link opens the external source.
+
+YAGEO CC0402JRNPO9BN121 product specification. Check the 0402 C0G part rated 120 pF &#x00B1;5%, 50 V.
 
 
 

@@ -1,6 +1,6 @@
 # Capacitor 560 pF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5Y0M4F`** or the three words **obscure top absent**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`5Y0M4F`** or the three words **obscure top a
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 12 for the preferred part `1206B561K500NT`. Check alternate parts separately.
 
 
 

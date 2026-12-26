@@ -1,0 +1,190 @@
+# NXP MPR121QR2 12-electrode capacitive touch controller
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/capacitive_touch_controller/12_channel/qfn_20_3x3_mm/nxp/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`9DC5R`** or the three words **usual dinosaur tip**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **dimensions** — 3 &#x00D7; 3 mm, height 0.60 &#x00B1;0.10 mm, 0.40 mm pitch. Terminal width 0.15&#x2013;0.25 mm.
+- **land pattern** — Five contacts per side. No exposed pad on drawing. Check V2 artwork for central copper.
+- **model reference** — KiCad UQFN-20 3 mm square, 0.4 mm pitch. No fixed marking inferred.
+- **orientation** — Top view pin 1 IRQ at dot, 6 VSS, 20 VDD. Reverse bottom drawing to obtain the top view.
+- **package reference** — Freescale 98ASA00021D Rev O. 20 terminal QFN without a centre pad.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | NXP |
+| OOMP ID | `electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2` |
+| Type | IC |
+| Package / style | qfn 20 3x3 mm |
+| Length &#x00D7; width | 3 &#x00D7; 3 mm |
+| Documented pins | 20 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Electrodes | 12 |
+| Interface | I2C, selectable address 0x5A to 0x5D |
+| Operating temperature | &#x2212;40 to +85 &#x00B0;C |
+| Supply voltage | 1.71 to 3.6 V |
+
+
+
+
+
+
+
+
+## Purchasing notes
+
+Tape and reel. Controller has 12 physical inputs plus a simulated proximity electrode.
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 0.6 mm |
+| Lead Pitch | 0.4 mm |
+| Length | 3 mm |
+| Width | 3 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `MPR121QR2` |
+| JLCPCB | [`C91322`](https://jlcpcb.com/partdetail/C91322) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | ~{IRQ} | open_collector |
+| 2 | SCL | input |
+| 3 | SDA | bidirectional |
+| 4 | ADDR | input |
+| 5 | VREG | passive |
+| 6 | VSS | power_in |
+| 7 | REXT | passive |
+| 8 | ELE0 | passive |
+| 9 | ELE1 | passive |
+| 10 | ELE2 | passive |
+| 11 | ELE3 | passive |
+| 12 | LED0/ELE4 | passive |
+| 13 | LED1/ELE5 | passive |
+| 14 | LED2/ELE6 | passive |
+| 15 | LED3/ELE7 | passive |
+| 16 | LED4/ELE8 | passive |
+| 17 | LED5/ELE9 | passive |
+| 18 | LED6/ELE10 | passive |
+| 19 | LED7/ELE11 | passive |
+| 20 | VDD | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Freescale MPR121 Rev. 4, February 2013. Ordering and pinout p. 1, case 2059-01 pp. 23&#x2013;25. NXP listing C91322.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `capacitive_touch_controller` |
+| 4 | `12_channel` |
+| 5 | `qfn_20_3x3_mm` |
+| 14 | `nxp` |
+| 15 | `mpr121qr2` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2)
+
+
+
+[Browse this category](../../navigation/electronic/ic/capacitive_touch_controller/12_channel/qfn_20_3x3_mm/nxp/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -74,6 +74,9 @@ Find this part by its short code **`1EGJE`** or the three words **catalog gift o
 
 
 
+Gainsil GS321A/358A, March 2020, PDF page 1. Single-supply operation from 2.1 V to 5.5 V.
+
+
 
 
 

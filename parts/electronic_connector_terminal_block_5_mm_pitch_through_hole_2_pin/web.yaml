@@ -2,8 +2,9 @@ schema_version: 1
 id: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin
 kind: component
 name: Connector Terminal Block WJ127-5.0-02P-14-00A
-summary: Connector Terminal Block WJ127-5.0-02P-14-00A is an OOMP electronic connector definition. It uses the terminal block
-  package or form factor. Its nominal drawing size is 10.0 × 5.0 mm. The definition includes 2 documented pins.
+summary: Package review required. The WJ127 drawing shows an 8.12 mm body depth and a 10.16 mm height. The generic illustration
+  and Phoenix footprint have different outlines. Verify clearance, hole diameter and wire entry on the supplier drawing before
+  layout.
 taxonomy:
   path:
   - electronic
@@ -1095,11 +1096,12 @@ metadata:
     rows: 1
     termination: through_hole
     wire_protector: true
+  datasheet_note: Kangnex WJ127-5.0-02P-14-00A, sheet 1. Two positions on 5 mm centres, green housing (colour 4).
   dimension_reference:
-    document: LCSC C695629 (DORABO DB301V-3.5-2P-GN-S) and the built 3-pin exemplar
-    notes: 'Top view follows the built 3-pin exemplar style: body length positions x pitch with chamfered screw circles at
-      every position and the pin row on the board side. Nominal drawing dimensions.'
-    pages: []
+    document: Kangnex WJ127-5.0-XXP-1Y-00A, revision A, 2024-03-10
+    notes: Review the PCB layout against the selected supplier drawing. The catalogue illustration is generic.
+    pages:
+    - 1
   dimensions_mm:
     length: 10.0
     width: 5.0
@@ -1222,6 +1224,8 @@ metadata:
       - -4.6
       - 1.2
       - 0.9
+  package_warning: The WJ127 drawing shows an 8.12 mm body depth and a 10.16 mm height. The generic illustration and Phoenix
+    footprint have different outlines. Verify clearance, hole diameter and wire entry on the supplier drawing before layout.
   part_id: J1
   part_number_jlcpcb: C3703
   part_number_jlcpcb_url: https://jlcpcb.com/partdetail/4105-WJ127_5_0_02P_1400A/C3703
@@ -1234,7 +1238,7 @@ metadata:
   - manufacturer: Ningbo Kangnex Elec
     part_number: WJ127-5.0-02P-14-00A
   part_page:
-    datasheet_path: data/datasheet.pdf
+    datasheet_path: ../../parts_source/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin/datasheet.pdf
     diagrams:
     - png: data/working_svg_assembly.png
       preview: data/working_svg_assembly_300.png
@@ -1317,7 +1321,7 @@ metadata:
       title: Bottom view
     - preview: data/working_svg_side_300.png
       title: Side view
-    has_datasheet: false
+    has_datasheet: true
     identifiers:
     - title: Manufacturer part number
       url: ''
@@ -1354,6 +1358,7 @@ metadata:
     - title: Documented pins
       value: 2
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin
+    source_datasheet_page: 1
     summary: Connector Terminal Block WJ127-5.0-02P-14-00A is an OOMP electronic connector definition. It uses the terminal
       block package or form factor. Its nominal drawing size is 10.0 × 5.0 mm. The definition includes 2 documented pins.
     taxonomy:

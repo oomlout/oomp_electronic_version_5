@@ -70,7 +70,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Compatible components
 
 
-- **Contact option:** [JST GH crimp socket 30&#x2013;26 AWG, tin (SSHL-002T-P0.2)](../electronic_connector_jst_gh_1_25_mm_pitch_crimp_1_pin_socket_26_to_30_awg_tin_jst_sshl_002t_p0_2/README.md) — quantity 12.
+- **Contact option:** [JST GH crimp socket 30&#x2013;26 AWG, tin (SSHL-002T-P0.2)](../electronic_connector_jst_gh_1_25_mm_pitch_crimp_1_pin_socket_26_to_30_awg_tin_jst_sshl_002t_p0_2/README.md) &#x2014; quantity 12.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf).
 
 
@@ -98,14 +98,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_gh_1_25_mm_pitch_housing_10_pin_white_jst_ghr_10v_s/datasheet.pdf) · See PDF page 3 for the preferred part `GHR-12V-S`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=105)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=105)
 
-This record has no local PDF. The link opens the external source.
 
 
 

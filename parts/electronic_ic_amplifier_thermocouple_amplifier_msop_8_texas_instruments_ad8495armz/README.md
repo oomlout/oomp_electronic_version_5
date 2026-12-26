@@ -1,6 +1,6 @@
 # IC Amplifier Thermocouple Amplifier MSOP_8
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/amplifier/thermocouple_amplifier/msop_8/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/amplifier/thermocouple_amplifier/msop_8/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`647YE`** or the three words **orphan demand roast**.
 
@@ -16,6 +16,7 @@ Find this part by its short code **`647YE`** or the three words **orphan demand 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Analog Devices |
 | OOMP ID | `electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz` |
 | Type | IC |
 | Package / style | msop 8 |
@@ -23,10 +24,25 @@ Find this part by its short code **`647YE`** or the three words **orphan demand 
 | Documented pins | 8 |
 
 
+## Electrical specifications
+
+AD8495 has built-in cold junction compensation. The reference input sets the output offset.
+
+| Property | Value |
+| --- | --- |
+| Thermocouple | Type K |
+| Nominal scale factor | 5 mV/&#x00B0;C |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+Order AD8495ARMZ from Analog Devices. The Texas Instruments name in the legacy catalogue ID is incorrect. The ID is retained for board compatibility.
 
 
 
@@ -45,23 +61,43 @@ Find this part by its short code **`647YE`** or the three words **orphan demand 
 
 
 
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `AD8495ARMZ` |
+
+
 
 
 ## Pins
 
+Pin 4 is NC. Pin 5 is SENSE and pin 6 is OUT. The library symbol leaves the output name blank. Check the feedback connection and reference potential.
+
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | NC | no_connect |
-| 2 | -IN | signal |
-| 3 | +IN | signal |
-| 4 | V- | signal |
-| 5 | V+ | signal |
-| 6 | OUT | signal |
-| 7 | NC | no_connect |
-| 8 | REF | signal |
+| 1 | -IN | input |
+| 2 | REF | input |
+| 3 | -Vs | power_in |
+| 4 | NC | no_connect |
+| 5 | SENSE | input |
+| 6 | OUT | output |
+| 7 | +Vs | power_in |
+| 8 | +IN | input |
 
 
 
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf)
+
+This record has no local PDF. The link opens the external source.
+
+Analog Devices AD8494/AD8495/AD8496/AD8497, pin descriptions and ordering guide. AD8495ARMZ is MSOP-8 with marking Y33.
 
 
 

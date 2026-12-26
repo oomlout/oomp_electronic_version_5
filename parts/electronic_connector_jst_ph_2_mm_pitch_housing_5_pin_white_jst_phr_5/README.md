@@ -69,13 +69,13 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Compatible components
 
 
-- **Contact option:** [JST PH crimp socket 32&#x2013;28 AWG, tin (SPH-004T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_sph_004t_p0_5s/README.md) — quantity 5.
+- **Contact option:** [JST PH crimp socket 32&#x2013;28 AWG, tin (SPH-004T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_sph_004t_p0_5s/README.md) &#x2014; quantity 5.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf).
 
-- **Contact option:** [JST PH crimp socket 30&#x2013;24 AWG, tin (SPH-002T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s/README.md) — quantity 5.
+- **Contact option:** [JST PH crimp socket 30&#x2013;24 AWG, tin (SPH-002T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s/README.md) &#x2014; quantity 5.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf).
 
-- **Contact option:** [JST PH crimp socket 28&#x2013;24 AWG, tin (SPH-002T-P0.5L)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_28_awg_tin_jst_sph_002t_p0_5l/README.md) — quantity 5.
+- **Contact option:** [JST PH crimp socket 28&#x2013;24 AWG, tin (SPH-002T-P0.5L)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_28_awg_tin_jst_sph_002t_p0_5l/README.md) &#x2014; quantity 5.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf).
 
 
@@ -103,14 +103,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_ph_2_mm_pitch_housing_10_pin_white_jst_phr_10/datasheet.pdf) · See PDF page 3 for the preferred part `PHR-5`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
-This record has no local PDF. The link opens the external source.
 
 
 

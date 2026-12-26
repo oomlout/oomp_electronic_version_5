@@ -109,9 +109,11 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-kicad_review_blocked: IDC header requires exact order identity, keyed pin numbering,
-  finished-hole fit, body and mating clearance verification.
+  symbol: Connector_Generic:Conn_02x05_Odd_Even
+kicad_assembly_note: C5665 2.54-2*5P2.54 mm pitch 2×5 pin IDC box header. Schematic
+  convention only. Odd left, even right from top in pairs. Verify pin 1, mating face,
+  key or bend, tail tolerances, finished holes and clearance before layout or wiring.
+  Logical contacts only.
 lcsc_search: 2.54-2*5P2.54 mm pitch 2×5 pin IDC box header
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin
@@ -154,7 +156,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -356,9 +358,11 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
-      kicad_review_blocked: IDC header requires exact order identity, keyed pin numbering,
-        finished-hole fit, body and mating clearance verification.
+        symbol: Connector_Generic:Conn_02x05_Odd_Even
+      kicad_assembly_note: C5665 2.54-2*5P2.54 mm pitch 2×5 pin IDC box header. Schematic
+        convention only. Odd left, even right from top in pairs. Verify pin 1, mating
+        face, key or bend, tail tolerances, finished holes and clearance before layout
+        or wiring. Logical contacts only.
       lcsc_search: 2.54-2*5P2.54 mm pitch 2×5 pin IDC box header
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -382,7 +386,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

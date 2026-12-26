@@ -38,8 +38,11 @@ bip_39_full_space: sign night rug tenant theory mean upon strategy snake ranch s
 bip_39_full_underscore: sign_night_rug_tenant_theory_mean_upon_strategy_snake_ranch_spread_waste
 category: crystal
 category_name: Crystal
+dimension_reference:
+  document: UBR NDR series, SMD 5x5 reference, page 2
+  notes: Nominal case only. Confirm order, terminal view and lands before layout.
 dimensions_mm:
-  length: 10.0
+  length: 5.0
   width: 5.0
 directory: parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
 distributors:
@@ -51,6 +54,9 @@ distributors:
   part_number: C2275
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/Made_inChina-NDR_420_3158P/C2275
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p/ubr_ndr_series.pdf
 id: electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
 id_no_class: electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
 id_no_size: electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
@@ -85,9 +91,11 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-kicad_review_blocked: C2275 needs an exact NDR 420 315 8P drawing confirming signal,
-  case-ground and unused terminals, contact view and recommended lands.
+  symbol: OOMP_Custom:electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
+kicad_assembly_note: Schematic only. JLCPCB C2275 attachment, UBR NDR p2 SMD 5x5.
+  Two logical resonator electrodes and two case returns only. Empty positions omitted.
+  Verify exact order, frequency, package view, physical contacts and land drawing
+  before layout.
 lcsc_search: smd_5050_8p
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
@@ -114,9 +122,10 @@ name_no_size: Electronic Crystal Smd 5050 8P Surface Mount Saw Resonator Made In
   Ndr 420 315 8P
 name_no_type: Electronic Crystal Smd 5050 8P Surface Mount Saw Resonator Made In China
   Ndr 420 315 8P
-name_proper: Crystal SMD_5050_8P
-name_readable: Crystal SMD_5050_8P
-name_short: Crystal SMD_5050_8P
+name_proper: NDR 420 315 8P SAW resonator
+name_readable: NDR 420 315 8P SAW resonator
+name_readable_override: NDR 420 315 8P SAW resonator
+name_short: NDR 420 315 8P SAW resonator
 name_space: electronic crystal smd 5050 8p surface mount saw resonator made in china
   ndr 420 315 8p
 name_upper: ELECTRONIC CRYSTAL SMD 5050 8P SURFACE MOUNT SAW RESONATOR MADE IN CHINA
@@ -130,9 +139,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p/ubr_ndr_series.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -222,7 +241,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -236,7 +255,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -244,8 +263,11 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: crystal
       category_name: Crystal
+      dimension_reference:
+        document: UBR NDR series, SMD 5x5 reference, page 2
+        notes: Nominal case only. Confirm order, terminal view and lands before layout.
       dimensions_mm:
-        length: 10.0
+        length: 5.0
         width: 5.0
       directory: parts\electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
       distributors:
@@ -257,6 +279,9 @@ oomlout_ai_roboclick_4:
         part_number: C2275
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/Made_inChina-NDR_420_3158P/C2275
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p/ubr_ndr_series.pdf
       jlcpcb_selection:
         compatibility_notes: 'Exact active device with no prior OOMP entry: added
           one explicit crystal-family row electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
@@ -287,18 +312,21 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
-      kicad_review_blocked: C2275 needs an exact NDR 420 315 8P drawing confirming
-        signal, case-ground and unused terminals, contact view and recommended lands.
+        symbol: OOMP_Custom:electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
+      kicad_assembly_note: Schematic only. JLCPCB C2275 attachment, UBR NDR p2 SMD
+        5x5. Two logical resonator electrodes and two case returns only. Empty positions
+        omitted. Verify exact order, frequency, package view, physical contacts and
+        land drawing before layout.
       lcsc_search: smd_5050_8p
       manufacturer: Made in China
       manufacturers:
       - manufacturer: Made in China
         part_number: NDR 420 315 8P
       name: electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
-      name_proper: Crystal SMD_5050_8P
-      name_readable: Crystal SMD_5050_8P
-      name_short: Crystal SMD_5050_8P
+      name_proper: NDR 420 315 8P SAW resonator
+      name_readable: NDR 420 315 8P SAW resonator
+      name_readable_override: NDR 420 315 8P SAW resonator
+      name_short: NDR 420 315 8P SAW resonator
       name_space: electronic crystal smd 5050 8p surface mount saw resonator made
         in china ndr 420 315 8p
       name_upper: ELECTRONIC CRYSTAL SMD 5050 8P SURFACE MOUNT SAW RESONATOR MADE
@@ -312,9 +340,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p/ubr_ndr_series.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -405,7 +443,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -496,7 +534,7 @@ oomlout_ai_roboclick_4:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -523,11 +561,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: smd 5050 8p
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 5.0 × 5.0 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
-        summary: Crystal SMD_5050_8P is an OOMP electronic crystal definition. It
-          uses the smd 5050 8p package or form factor. Its nominal drawing size is
-          10.0 × 5.0 mm.
+        summary: NDR 420 315 8P SAW resonator is an OOMP electronic crystal definition.
+          It uses the smd 5050 8p package or form factor. Its nominal drawing size
+          is 5.0 × 5.0 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -723,7 +761,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -749,7 +787,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -840,7 +878,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -867,10 +905,11 @@ part_page:
   - title: Package / style
     value: smd 5050 8p
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 5.0 × 5.0 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
-  summary: Crystal SMD_5050_8P is an OOMP electronic crystal definition. It uses the
-    smd 5050 8p package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+  summary: NDR 420 315 8P SAW resonator is an OOMP electronic crystal definition.
+    It uses the smd 5050 8p package or form factor. Its nominal drawing size is 5.0
+    × 5.0 mm.
   taxonomy:
   - level: 1
     value: electronic

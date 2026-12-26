@@ -32,7 +32,7 @@ Find this part by its short code **`2Q1HPT`** or the three words **easy gather h
 
 ## Purchasing notes
 
-Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+JST SH drawing page 3 lists SM03B-SRSS-TB. LCSC C160403 uses the full label SM03B-SRSS-TB(LF)(SN). Reject C265338, a 0.8 mm SU connector.
 
 
 
@@ -55,6 +55,7 @@ Supplier research part_number_manufacturer does not match the established compon
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `SM03B-SRSS-TB` |
+| LCSC | [`C160403`](https://www.lcsc.com/product-detail/C160403.html) |
 
 
 

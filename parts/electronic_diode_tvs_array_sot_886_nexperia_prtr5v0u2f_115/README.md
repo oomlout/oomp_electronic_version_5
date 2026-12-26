@@ -1,6 +1,6 @@
 # Nexperia PRTR5V0U2F,115 dual-line ESD protection (XSON-6)
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_886/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6YF4BJ`** or the three words **rather debate sell**.
 
@@ -11,13 +11,13 @@ Find this part by its short code **`6YF4BJ`** or the three words **rather debate
 
 ## Drawing and model handoff
 
+- **assembly** — Reflow only. Verify the 0.13 mm mask web with the fabricator and pin 1 against tape orientation. Pins 1 and 6 are internally common I/O1. Pins 3 and 4 are internally common I/O2. Use the same net on each pair. Ground pin 2 and connect pin 5 to VCC.
 - **board evidence** — The queue estimates 19 positions across 18 projects. Individual board matches remain unconfirmed without inspecting each board file.
 - **dimensions** — Body is basic 1.45 mm length x 1.0 mm width with max height 0.5 mm above seating plane. Footprint occupied area is 1.700 x 1.250 mm.
-- **model reference** — No KiCad symbol or footprint for SOT886/XSON-6 dual ESD found in official libraries (Package_DFN_QFN, Package_TO_SOT_SMD, Power_Protection searched exhaustively). Model and symbol creation needed.
-- **open questions** — Solder mask clearance and pad spacing details should be confirmed with the foundry datasheet annex SOT886 (available from Nexperia). The exact pin-1 marking on the device body is not shown in the datasheet outline; marking code PF is documented but its placement on the package top is not dimensioned.
+- **open questions** — PF top marking placement is unspecified. The fabrication dot indicates land 1.
 - **orientation** — Bottom view in datasheet: pins 1, 2, 3 on one long side (left to right), pins 6, 5, 4 on opposite long side. Pin 1 is I/O1.
 - **package reference** — Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, Fig 6 (p. 8) for SOT886 package outline and Fig 8 (p. 9) for the reflow soldering footprint.
-- **terminals** — Six XSON terminations - no projecting leads, all four sides have terminals. Solder lands are 0.425 x 0.325 mm each (x6). Reflow soldering is the only recommended method per p. 9.
+- **terminals** — Two rows of three terminals, 0.5 mm pitch, row centres 0.675 mm apart. Copper and paste 0.325 x 0.270 mm each, mask openings 0.425 x 0.370 mm.
 
 
 [KiCad model availability, sources and placement](data/intake_assets.yaml)
@@ -57,7 +57,6 @@ The ,115 suffix specifies SOT886/XSON-6(1x1.5) package with T1 normal taping on 
 | --- | ---: |
 | Length | 1.45 mm |
 | Maximum Height | 0.5 mm |
-| Overall Width Across Leads | 1.7 mm |
 | Width | 1.0 mm |
 
 
@@ -89,14 +88,14 @@ The ,115 suffix specifies SOT886/XSON-6(1x1.5) package with T1 normal taping on 
 
 
 
-
-
 ## Datasheet
 
+[View the datasheet](data/datasheet.pdf)
 
-[Datasheet (PDF)](https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2F_PRTR5V0U2K.pdf) · [Part listing](https://www.lcsc.com/product-detail/C478118.html)
+
 
 Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, 19 February 2009, 12 pages. Table 3 (p. 2) gives the six-pin pinout for SOT886. Table 4 (p. 3) confirms PRTR5V0U2F in XSON-6/SOT886 with body 1 x 1.45 x 0.5 mm. Table 5 (p. 3) gives marking code "PF". Fig 6 (p. 8) is the package outline drawing. Fig 8 (p. 9) is the reflow soldering footprint. DigiKey listing 1727-4161-2-ND identifies the reel SKU; part is discontinued at DigiKey but LCSC has 80,000+ in stock.
+
 
 
 
@@ -128,8 +127,22 @@ Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, 19 February 2009, 12 pages. Table 3 (p
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -143,8 +156,6 @@ Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, 19 February 2009, 12 pages. Table 3 (p
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115)
 
 
-
-[Browse this category](../../navigation/electronic/diode/tvs_array/sot_886/nexperia/README.md)
 
 
 ---

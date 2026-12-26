@@ -20,7 +20,7 @@ Find this part by its short code **`34HVZK`** or the three words **exotic refuse
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_10_pin_jst_s10b_ph_k_s` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 25.4 mm |
+| Nominal size | 21.9 &#x00D7; 7.6 mm |
 | Documented pins | 10 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`34HVZK`** or the three words **exotic refuse
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 25.4 mm |
+| Length | 21.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -74,8 +74,11 @@ Find this part by its short code **`34HVZK`** or the three words **exotic refuse
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. S10B-PH-K-S has 10 contacts at 2 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

@@ -1,6 +1,6 @@
 # Capacitor 22 uF 10 V Tantalum 3216 AVX A
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/22_micro_farad/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/22_micro_farad/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2YICJZ`** or the three words **envelope only token**.
 
@@ -24,10 +24,29 @@ Find this part by its short code **`2YICJZ`** or the three words **envelope only
 | Documented pins | 2 |
 
 
+## Electrical specifications
+
+TAJ A case, 22 &#x00B5;F. Observe the voltage derating above 85 &#x00B0;C.
+
+| Property | Value |
+| --- | --- |
+| Capacitance | 22 uF |
+| Tolerance | 10% |
+| Voltage | 10 V |
+| Rated voltage at 85 c | 10 V |
+| Category voltage at 125 c | 7 V |
+| Maximum esr at 100 khz | 3 &#x03A9; |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+Allow up to 1.8 mm height for the A case (1.6 mm nominal). Check clearance on boards using a 1.0 mm high Kemet I footprint.
 
 
 
@@ -63,6 +82,15 @@ Find this part by its short code **`2YICJZ`** or the three words **envelope only
 | 2 | negative | passive |
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej/datasheet.pdf) · See PDF page 6 for the preferred part `TAJA226K010RNJ`. Check alternate parts separately.
+
+
+
+KYOCERA AVX TAJ, TDS-PTNO-0024 Rev. 3, PDF pages 1 and 6. TAJA226*010#NJ covers TAJA226K010RNJ. K specifies &#x00B1;10%. The stripe marks positive.
 
 
 

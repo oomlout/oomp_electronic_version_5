@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_jst_ph_2_mm_pitch_through_hole_4_pin_boomele_boom_precision_elec_ph_4a
 
-
+- [Symbol](electronic_connector_jst_ph_2_mm_pitch_through_hole_4_pin_boomele_boom_precision_elec_ph_4a.kicad_sym) — `Connector_Generic:Conn_01x04`
 
 ## Review
 
-- BOOMELE PH connector requires verified pin-one orientation, manufacturer-specific dimensions and finished-hole and mating fit.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+C2321 PH-4A. Schematic convention only. Pin 1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail tolerances, finished holes and clearance before layout or wiring. Logical contacts only.
 
 Silkscreen code: `1OXJID`. Source provenance: [manifest](manifest.yaml).
 

@@ -1,6 +1,6 @@
 # Capacitor 56 pF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8QBI7F`** or the three words **thank chalk second**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`8QBI7F`** or the three words **thank chalk s
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 6 for the preferred part `0402CG560J500NT`. Check alternate parts separately.
 
 
 

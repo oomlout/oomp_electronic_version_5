@@ -1,6 +1,6 @@
 # Connector Header KH-2.54PH180-1X14P-L11.5
 
-[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Pins](#pins) · [Assembly](#assembly) · [Files](#files)
 
 
 Find this part by its short code **`71V97T`** or the three words **regret swift stand**.
@@ -41,6 +41,28 @@ Nominal reference geometry derived from the [Harwin M20 six-position dimensions]
 
 One full plastic strip with every contact populated. Separate material meshes are provided for assembly rendering.
 
+
+
+## Pins
+
+The rectangular pad marks pin 1 at the KiCad footprint origin. Viewed from above before rotation, the numbers increase down the row at 2.54 mm pitch.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | Pin_1 | passive |
+| 2 | Pin_2 | passive |
+| 3 | Pin_3 | passive |
+| 4 | Pin_4 | passive |
+| 5 | Pin_5 | passive |
+| 6 | Pin_6 | passive |
+| 7 | Pin_7 | passive |
+| 8 | Pin_8 | passive |
+| 9 | Pin_9 | passive |
+| 10 | Pin_10 | passive |
+| 11 | Pin_11 | passive |
+| 12 | Pin_12 | passive |
+| 13 | Pin_13 | passive |
+| 14 | Pin_14 | passive |
 
 ## Assembly
 

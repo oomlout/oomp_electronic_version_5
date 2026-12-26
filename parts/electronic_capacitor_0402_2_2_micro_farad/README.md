@@ -1,6 +1,6 @@
 # Capacitor 2.2 uF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`CX44YC`** or the three words **ankle news brief**.
 
@@ -58,6 +58,17 @@ Find this part by its short code **`CX44YC`** or the three words **ankle news br
 
 
 
+
+
+
+## Datasheet
+
+
+[Samsung technical specifications](https://product.samsungsem.com/mlcc/CL05A225MQ5NSN.do) · [Product listing](https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530)
+
+This record has no local PDF. The link opens the external source.
+
+Samsung specifies 2.2 &#x00B5;F, 6.3 V, X5R, &#x00B1;20% for CL05A225MQ5NSNC. The specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0402_BATCH02_EVIDENCE.md). The November 2015 family catalogue omits this exact code.
 
 
 

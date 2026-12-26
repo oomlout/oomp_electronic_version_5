@@ -69,10 +69,14 @@ id_no_class: electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_ji
 id_no_size: electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100
 id_no_type: electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector:USB_A
+kicad_assembly_note: Schematic only. C42428 drawing p1 confirms one four-contact receptacle.
+  Logical USB-A convention only, 1 VBUS, 2 D-, 3 D+, 4 GND, SH shell. The drawing
+  does not number the PCB contacts. Verify view, continuity, shell, mounting and fit
+  before layout or wiring.
 lcsc_search: 912-121A2023S10100
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100
@@ -114,7 +118,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -286,9 +290,14 @@ oomlout_ai_roboclick_5:
       - file_destination: datasheet.pdf
         file_source: parts_source/electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100/datasheet.pdf
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector:USB_A
+      kicad_assembly_note: Schematic only. C42428 drawing p1 confirms one four-contact
+        receptacle. Logical USB-A convention only, 1 VBUS, 2 D-, 3 D+, 4 GND, SH shell.
+        The drawing does not number the PCB contacts. Verify view, continuity, shell,
+        mounting and fit before layout or wiring.
       lcsc_search: 912-121A2023S10100
       manufacturers:
       - manufacturer: ''
@@ -310,7 +319,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -1342,9 +1351,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: 'Drawing recommends two 0.60 x 1.61 mm shell slots on 12.80
-  mm centres and four contact lands spanning 7.00 mm. Find an official footprint matching
-  the contact lands and slots, then verify numbered orientation, shell electrical
-  connection, board edge and mating clearance. Drawing cached parts_source/electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100/datasheet.pdf.
-  Confirm the exact orderable part and select verified official masters or resolve
-  master policy. Existing SVGs are unverified. Guard in place; project fallback disabled. '

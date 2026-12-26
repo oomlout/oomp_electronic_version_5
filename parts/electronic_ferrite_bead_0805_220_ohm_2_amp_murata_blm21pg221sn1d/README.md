@@ -16,6 +16,7 @@ Find this part by its short code **`8SDOXY`** or the three words **thrive tip fi
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Murata |
 | OOMP ID | `electronic_ferrite_bead_0805_220_ohm_2_amp_murata_blm21pg221sn1d` |
 | Type | Ferrite Bead |
 | Package / style | 0805 |
@@ -26,6 +27,11 @@ Find this part by its short code **`8SDOXY`** or the three words **thrive tip fi
 
 
 
+
+
+## Purchasing notes
+
+The board value only gives 2 A. Verify the required impedance and test frequency before using the 0805 BLM21PG221SN1D, listed here as 220 &#x03A9;.
 
 
 

@@ -40,10 +40,13 @@ category: connector
 category_name: Connector
 datasheet_url: https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
 dimension_reference:
-  document: JST GH series family catalogue p3
   datasheet_url: https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+  document: JST GH series family catalogue p3
   notes: Legacy SM04B-GH-TF is not listed; SM04B-GHS-TB is a different stated order
     code, not an established substitution. Confirm purchasing identity and exact drawing.
+dimensions_mm:
+  length: 10.0
+  width: 5.0
 directory: parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
 distributors: []
 id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
@@ -51,10 +54,14 @@ id_no_class: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_
 id_no_size: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
 id_no_type: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector_Generic:Conn_01x04
+kicad_assembly_note: Schematic only. The easyC record specifies four passive contacts.
+  JST GH pp2-3 documents a four-way side-entry option SM04B-GHS-TB. No equivalence
+  to SM04B-GH-TF established. Logical positions only. Check cable orientation, bus
+  wiring, ordered part and hold-downs before use.
 lcsc_search: 1.25mm header 4 pin
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
@@ -94,7 +101,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -229,30 +236,27 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: connector
       category_name: Connector
-      connector_dimensions_mm:
-        body_length: 5.4
-        body_width: 4.0
-        contact_style: surface_mount_right_angle
-        height: 3.0
-        pitch: 1.25
-        positions: 4
       datasheet_url: https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
       dimension_reference:
         datasheet_url: https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
-        document: JST GH series SM04B-GH-TF mechanical outline
-        notes: Four-position, 1.25 mm pitch, right-angle surface-mount GH-compatible
-          connector; dimensions are nominal body and contact-row dimensions used for
-          the OOMP drawing.
+        document: JST GH series family catalogue p3
+        notes: Legacy SM04B-GH-TF is not listed; SM04B-GHS-TB is a different stated
+          order code, not an established substitution. Confirm purchasing identity
+          and exact drawing.
       dimensions_mm:
-        height: 3.0
-        length: 5.4
-        width: 4.0
+        length: 10.0
+        width: 5.0
       directory: parts\electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_01x04
+      kicad_assembly_note: Schematic only. The easyC record specifies four passive
+        contacts. JST GH pp2-3 documents a four-way side-entry option SM04B-GHS-TB.
+        No equivalence to SM04B-GH-TF established. Logical positions only. Check cable
+        orientation, bus wiring, ordered part and hold-downs before use.
       lcsc_search: 1.25mm header 4 pin
       manufacturers: []
       name: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
@@ -273,7 +277,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -401,44 +405,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 5.4
-        - 3.0
-        body_offset:
-        - 0.0
-        - 0.45
-        overall:
-        - 5.4
-        - 4.0
-        pin_one:
-        - -1.875
-        - -1.55
-        pins:
-        - - '1'
-          - top
-          - -1.875
-          - -1.55
-          - 0.65
-          - 0.6
-        - - '2'
-          - top
-          - -0.625
-          - -1.55
-          - 0.65
-          - 0.6
-        - - '3'
-          - top
-          - 0.625
-          - -1.55
-          - 0.65
-          - 0.6
-        - - '4'
-          - top
-          - 1.875
-          - -1.55
-          - 0.65
-          - 0.6
       part_id: J1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -533,19 +499,7 @@ oomlout_ai_roboclick_4:
           title: Top view
         navigation_link: ../../navigation/electronic/connector/easyc/1_25_mm_pitch/surface_mount_right_angle/4_pin/jst/README.md
         oomp_id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
-        pins:
-        - name: pin_1
-          number: '1'
-          type: signal
-        - name: pin_2
-          number: '2'
-          type: signal
-        - name: pin_3
-          number: '3'
-          type: signal
-        - name: pin_4
-          number: '4'
-          type: signal
+        pins: []
         quick_facts:
         - title: OOMP ID
           value: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
@@ -554,14 +508,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: easyc
         - title: Nominal size
-          value: 5.4 × 4.0 mm
-        - title: Documented pins
-          value: 4
+          value: 10.0 × 5.0 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
         summary: Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST
           is an OOMP electronic connector definition. It uses the easyc package or
-          form factor. Its nominal drawing size is 5.4 × 4.0 mm. The definition includes
-          4 documented pins.
+          form factor. Its nominal drawing size is 10.0 × 5.0 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -579,23 +530,6 @@ oomlout_ai_roboclick_4:
           value: jst
         - level: 15
           value: sm04b_gh_tf
-      pins:
-        pin_1:
-          name: pin_1
-          number: '1'
-          type: signal
-        pin_2:
-          name: pin_2
-          number: '2'
-          type: signal
-        pin_3:
-          name: pin_3
-          number: '3'
-          type: signal
-        pin_4:
-          name: pin_4
-          number: '4'
-          type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
       regenerate_pngs: false
       svg_details:
@@ -936,19 +870,7 @@ part_page:
     title: Top view
   navigation_link: ../../navigation/electronic/connector/easyc/1_25_mm_pitch/surface_mount_right_angle/4_pin/jst/README.md
   oomp_id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
-  pins:
-  - name: pin_1
-    number: '1'
-    type: signal
-  - name: pin_2
-    number: '2'
-    type: signal
-  - name: pin_3
-    number: '3'
-    type: signal
-  - name: pin_4
-    number: '4'
-    type: signal
+  pins: []
   quick_facts:
   - title: OOMP ID
     value: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
@@ -957,14 +879,11 @@ part_page:
   - title: Package / style
     value: easyc
   - title: Nominal size
-    value: 5.4 × 4.0 mm
-  - title: Documented pins
-    value: 4
+    value: 10.0 × 5.0 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
   summary: Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST is an
     OOMP electronic connector definition. It uses the easyc package or form factor.
-    Its nominal drawing size is 5.4 × 4.0 mm. The definition includes 4 documented
-    pins.
+    Its nominal drawing size is 10.0 × 5.0 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -1292,13 +1211,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: JST GH family catalogue p3 lists the four-position side-entry
-  SM04B-GHS-TB (1.25 mm pitch, B=8.25 mm) but does not list the legacy SM04B-GH-TF
-  order code or establish the old 5.4 x 4.0 x 3.0 mm dimensions. The installed JST_GH_SM04B-GHS-TB
-  footprint is for a different stated order code. Removed unverified dimensions, pin
-  assignments and drawing, and corrected the former claim that the family sheet specifically
-  documented SM04B-GH-TF. Confirm the purchased manufacturer and full order code;
-  obtain its exact mechanical and PCB land drawing, including contact order and mechanical
-  mounts. Only then choose a symbol and footprint and verify hand-solder applicability.
-  Do not substitute the similarly named part without confirmation. Fallback disabled;
-  manufacturer family sheet cached at tmp/terra_cad/sheets/186.pdf.

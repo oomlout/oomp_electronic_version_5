@@ -1,6 +1,6 @@
 # Capacitor 4.7 uF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/4_7_micro_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/4_7_micro_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`LXBBSR`** or the three words **auto tennis slow**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`LXBBSR`** or the three words **auto tennis s
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 21 for the preferred part `CL31A475KOHNNNE`. Check alternate parts separately.
 
 
 

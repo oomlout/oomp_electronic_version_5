@@ -5,6 +5,8 @@
 Find this part by its short code **`8BI93Q`** or the three words **steel since soft**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2 and negative on 3. Verify the 50MIL variant and replace the symbol and footprint pairing before layout. The MB10F sheet gives 0.8 A average and 30 A surge. It does not verify the 1 A and 35 A listing.
+
 
 ![Diode MB10F-50MIL MBF pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`8BI93Q`** or the three words **steel since s
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

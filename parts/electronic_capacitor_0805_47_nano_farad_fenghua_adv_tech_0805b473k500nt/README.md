@@ -1,6 +1,6 @@
 # Capacitor 47 nF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/47_nano_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/47_nano_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6M6ORS`** or the three words **praise member wrong**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`6M6ORS`** or the three words **praise member
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 11 for the preferred part `0805B473K500NT`. Check alternate parts separately.
 
 
 

@@ -20,7 +20,7 @@ Find this part by its short code **`6U5L6S`** or the three words **quality unusu
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_13_pin_jst_s13b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
-| Nominal size | 2.54 &#x00D7; 33.02 mm |
+| Nominal size | 34.9 &#x00D7; 11.5 mm |
 | Documented pins | 13 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`6U5L6S`** or the three words **quality unusu
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 33.02 mm |
+| Length | 34.9 mm |
+| Width | 11.5 mm |
 
 
 
@@ -77,8 +77,11 @@ Find this part by its short code **`6U5L6S`** or the three words **quality unusu
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. S13B-XH-A has 13 contacts at 2.5 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

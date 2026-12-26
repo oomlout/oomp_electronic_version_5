@@ -1,6 +1,6 @@
 # Capacitor 1 uF 16 V 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/1_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/1_micro_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5ZPMRA`** or the three words **affair cake minor**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`5ZPMRA`** or the three words **affair cake m
 
 
 
+
+
+
+## Datasheet
+
+[Source datasheet](../../parts_source/electronic_capacitor_0603_1_micro_farad_16_volt/datasheet.pdf) · See PDF page 1 for `CL10A105KO8NNNC`. [Product listing](https://jlcpcb.com/partdetail/1944-CL10A105KO8NNNC/C1592)
 
 
 

@@ -29,6 +29,11 @@ Find this part by its short code **`1CN98K`** or the three words **cargo assume 
 
 
 
+## Purchasing notes
+
+Mechanical reference for the 1 x 2 right-angle header at 2.54 mm pitch, [C3012223](https://www.lcsc.com/product-detail/C3012223.html), PZ254-1-02-W-8.5, sheet 1. Verify that the 3 mm leg faces the PCB before assigning a supplier code.
+
+
 
 
 

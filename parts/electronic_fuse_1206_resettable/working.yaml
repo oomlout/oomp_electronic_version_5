@@ -452,6 +452,10 @@ oomlout_ai_roboclick_4:
           value: '1206'
         - level: 4
           value: resettable
+      pin_note: The two passive terminals have no polarity. The machine and hand solder
+        footprints both leave 1.55 mm between the inner pad edges. Eight original
+        R1206 boards leave 1.244 mm. Compare the pad layout with the selected manufacturer's
+        drawing.
       pins:
         pin_1:
           name: '~'
@@ -461,6 +465,11 @@ oomlout_ai_roboclick_4:
           name: '~'
           number: '2'
           type: passive
+      procurement_notes: Of nine board positions, one calls for 250 mA, four say 500
+        mA and four omit current. Circuit Playground Express also specifies at least
+        6 V. For the 500 mA group, the archived nanoSMDC050F/13.2 example holds only
+        440 mA at 40 °C. Verify hold and trip currents, fault limits, timing and board
+        temperature before ordering. See the [nine board checks and PolySwitch tables](../../report/part_fuse_1206.md).
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_1206_resettable
       regenerate_pngs: false
       svg_details:
@@ -787,6 +796,9 @@ part_page:
     value: '1206'
   - level: 4
     value: resettable
+pin_note: The two passive terminals have no polarity. The machine and hand solder
+  footprints both leave 1.55 mm between the inner pad edges. Eight original R1206
+  boards leave 1.244 mm. Compare the pad layout with the selected manufacturer's drawing.
 pins:
   pin_1:
     name: '~'
@@ -796,6 +808,11 @@ pins:
     name: '~'
     number: '2'
     type: passive
+procurement_notes: Of nine board positions, one calls for 250 mA, four say 500 mA
+  and four omit current. Circuit Playground Express also specifies at least 6 V. For
+  the 500 mA group, the archived nanoSMDC050F/13.2 example holds only 440 mA at 40
+  °C. Verify hold and trip currents, fault limits, timing and board temperature before
+  ordering. See the [nine board checks and PolySwitch tables](../../report/part_fuse_1206.md).
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_fuse_1206_resettable
 regenerate_pngs: false
 svg_details:

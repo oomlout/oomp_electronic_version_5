@@ -45,7 +45,7 @@ highlights:
     length: 3.0
     width: 1.3
   pin_count: 4
-  manufacturer_count: 0
+  manufacturer_count: 1
   distributor_count: 0
 primary_assets:
 - name: working_svg_square_pins_300.png
@@ -974,11 +974,17 @@ metadata:
   bip_39_full_underscore: plug_crane_disagree_husband_abstract_average_clock_will_domain_mom_umbrella_chronic
   category: diode
   category_name: Diode
+  datasheet_note: Nexperia PRTR5V0U2X, pinning and package outline. Use the X variant in SOT-143.
+  datasheet_url: https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf
   dimensions_mm:
     length: 3.0
     width: 1.3
   directory: parts/electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
   distributors: []
+  electrical:
+    protected_lines: '2'
+    reverse_standoff_voltage: 5 V
+  electrical_note: PRTR5V0U2X protects two signal lines. Connect pin 1 to ground and pin 4 to the supply.
   id: electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
   id_no_class: electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
   id_no_size: electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
@@ -991,7 +997,10 @@ metadata:
   link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
   link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
   link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
-  manufacturers: []
+  manufacturer: NXP
+  manufacturers:
+  - manufacturer: NXP
+    part_number: PRTR5V0U2X
   md5: a6c648fb37f00e1f8adfd940f1dbb094
   md5_10: a6c648fb37
   md5_10_upper: A6C648FB37
@@ -1048,6 +1057,7 @@ metadata:
       - 0.7
       - 0.42
   part_id: D1
+  part_number_manufacturer: PRTR5V0U2X
   part_page:
     datasheet_path: data/datasheet.pdf
     diagrams:
@@ -1115,7 +1125,10 @@ metadata:
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
     has_datasheet: false
-    identifiers: []
+    identifiers:
+    - title: Manufacturer part number
+      url: ''
+      value: PRTR5V0U2X
     main_image:
       png: data/working_svg_square_pins.png
       preview: data/working_svg_square_pins_300.png
@@ -1180,6 +1193,8 @@ metadata:
       name: VCC
       number: '4'
       type: power
+  procurement_notes: Board D1 lists C2827688. Check the supplier manufacturer and SOT-143 pinout before assigning the stock
+    code.
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
   regenerate_pngs: false
   svg_details:

@@ -105,9 +105,10 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-kicad_review_blocked: BOOMELE PH connector requires verified pin-one orientation,
-  manufacturer-specific dimensions and finished-hole and mating fit.
+  symbol: Connector_Generic:Conn_01x06
+kicad_assembly_note: C5662 PH-6AW. Schematic convention only. Pin 1 at top, numbered
+  downward. Verify pin 1, mating face, key or bend, tail tolerances, finished holes
+  and clearance before layout or wiring. Logical contacts only.
 lcsc_search: PH-6AW
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_6_pin_boomele_boom_precision_elec_ph_6aw
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_6_pin_boomele_boom_precision_elec_ph_6aw
@@ -151,7 +152,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -360,9 +361,10 @@ oomlout_ai_roboclick_5:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
-      kicad_review_blocked: BOOMELE PH connector requires verified pin-one orientation,
-        manufacturer-specific dimensions and finished-hole and mating fit.
+        symbol: Connector_Generic:Conn_01x06
+      kicad_assembly_note: C5662 PH-6AW. Schematic convention only. Pin 1 at top,
+        numbered downward. Verify pin 1, mating face, key or bend, tail tolerances,
+        finished holes and clearance before layout or wiring. Logical contacts only.
       lcsc_search: PH-6AW
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -386,7 +388,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

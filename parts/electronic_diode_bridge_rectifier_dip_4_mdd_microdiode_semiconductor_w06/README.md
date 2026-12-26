@@ -5,6 +5,8 @@
 Find this part by its short code **`68DL0M`** or the three words **panic tower chalk**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows a round WOM bridge with opposite DC terminals and two AC terminals. The current DIP-4 footprint has 5.08 by 7.62 mm pad spacing. Verify the WOM lead pattern and polarity before layout.
+
 
 ![Diode W06 DIP-4 pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`68DL0M`** or the three words **panic tower c
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

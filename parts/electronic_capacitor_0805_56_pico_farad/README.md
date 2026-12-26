@@ -1,6 +1,6 @@
 # Capacitor 56 pF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`91KKTE`** or the three words **treat derive improve**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`91KKTE`** or the three words **treat derive 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 7 for the preferred part `0805CG560J500NT`. Check alternate parts separately.
 
 
 

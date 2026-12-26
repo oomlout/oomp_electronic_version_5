@@ -1,6 +1,6 @@
 # Capacitor 1.8 nF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/1_8_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/1_8_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1EBFZM`** or the three words **cat nature what**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`1EBFZM`** or the three words **cat nature wh
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 25 for the preferred part `CL05B182KB5NNNC`. Check alternate parts separately.
 
 
 

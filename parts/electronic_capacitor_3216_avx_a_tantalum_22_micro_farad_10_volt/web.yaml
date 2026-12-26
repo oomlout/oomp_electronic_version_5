@@ -1054,6 +1054,8 @@ metadata:
   bip_39_full_underscore: envelope_only_token_pledge_arrow_orphan_pool_barrel_insane_hope_local_manage
   category: capacitor
   category_name: Capacitor
+  datasheet_note: KYOCERA AVX TAJ, TDS-PTNO-0024 Rev. 3, PDF pages 1 and 6. TAJA226*010#NJ covers TAJA226K010RNJ. K specifies
+    ±10%. The stripe marks positive.
   dimensions_mm:
     length: 3.2
     width: 1.6
@@ -1065,8 +1067,12 @@ metadata:
     url: https://www.lcsc.com/product-detail/C11366.html
   electrical:
     capacitance: 22 uF
+    category_voltage_at_125_c: 7 V
+    maximum_esr_at_100_khz: 3 Ω
+    rated_voltage_at_85_c: 10 V
     tolerance: 10%
     voltage: 10 V
+  electrical_note: TAJ A case, 22 µF. Observe the voltage derating above 85 °C.
   generic_match:
     footprints:
     - Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I
@@ -1112,13 +1118,14 @@ metadata:
   name_short: Capacitor 22 uF 10 V Tantalum 3216 AVX A
   name_space: electronic capacitor 3216 avx a tantalum 22 micro farad 10 volt
   name_upper: ELECTRONIC CAPACITOR 3216 AVX A TANTALUM 22 MICRO FARAD 10 VOLT
+  oomp_datasheet_common_with: electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej
   oomp_key: oomp_electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt
   part_id: C1
   part_number_lcsc: C11366
   part_number_manufacturer: TAJA226K010RNJ
   part_number_manufacturer_kyocera_avx: TAJA226K010RNJ
   part_page:
-    datasheet_path: data/datasheet.pdf
+    datasheet_path: ../../parts_source/electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej/datasheet.pdf
     diagrams:
     - png: data/working_svg_assembly.png
       preview: data/working_svg_assembly_300.png
@@ -1183,7 +1190,7 @@ metadata:
       title: Dimensions
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
-    has_datasheet: false
+    has_datasheet: true
     identifiers:
     - title: Manufacturer part number
       url: ''
@@ -1217,6 +1224,7 @@ metadata:
     - title: Documented pins
       value: 2
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt
+    shared_datasheet_page: 6
     summary: Capacitor 22 uF 10 V Tantalum 3216 AVX A is an OOMP electronic capacitor definition. It uses the 3216 avx a package
       or form factor. Its nominal drawing size is 3.2 × 1.6 mm. The definition includes 2 documented pins.
     taxonomy:
@@ -1241,6 +1249,8 @@ metadata:
       name: negative
       number: '2'
       type: passive
+  procurement_notes: Allow up to 1.8 mm height for the A case (1.6 mm nominal). Check clearance on boards using a 1.0 mm high
+    Kemet I footprint.
   product_url: https://www.lcsc.com/product-detail/C11366.html
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt
   regenerate_pngs: false

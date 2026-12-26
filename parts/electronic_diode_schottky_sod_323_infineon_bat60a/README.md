@@ -24,6 +24,17 @@ Find this part by its short code **`9PRL4P`** or the three words **weekend also 
 | Documented pins | 2 |
 
 
+## Electrical specifications
+
+Infineon BAT60A maximum ratings at 25 C, page 1. Derate reverse voltage above 25 C and check thermal limits for continuous operation.
+
+| Property | Value |
+| --- | --- |
+| Maximum reverse voltage | 10 V at 25 C |
+| Maximum forward current | 3 A |
+| Non repetitive surge current | 5 A for up to 10 ms |
+
+
 
 
 
@@ -57,6 +68,8 @@ Find this part by its short code **`9PRL4P`** or the three words **weekend also 
 
 
 ## Pins
+
+Infineon BAT60A, page 1. SOD323 pin 1 is cathode and pin 2 is anode.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

@@ -1,6 +1,6 @@
 # Connector Header 2.54 mm pitch through-hole dual row 12 pin
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`5L3ECN`** or the three words **monkey entry ceiling**.
 
@@ -20,12 +20,18 @@ Find this part by its short code **`5L3ECN`** or the three words **monkey entry 
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 30.48 &#x00D7; 2.48 mm |
+| Documented pins | 12 |
 
 
 
 
 
 
+
+
+## Purchasing notes
+
+The board uses a horizontal 2&#x00D7;6 socket at 2.54 mm pitch. Check the female connector, mating direction and pin 1 position before selecting an order code.
 
 
 
@@ -43,6 +49,26 @@ Find this part by its short code **`5L3ECN`** or the three words **monkey entry 
 
 
 
+
+
+## Pins
+
+The current KiCad footprint is a horizontal socket. Viewed from above before rotation, rectangular pad 1 is at the top right, pad 2 is to its left and pad 3 is below pad 1. Verify the connector gender and mating direction before layout.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | Pin_1 | passive |
+| 2 | Pin_2 | passive |
+| 3 | Pin_3 | passive |
+| 4 | Pin_4 | passive |
+| 5 | Pin_5 | passive |
+| 6 | Pin_6 | passive |
+| 7 | Pin_7 | passive |
+| 8 | Pin_8 | passive |
+| 9 | Pin_9 | passive |
+| 10 | Pin_10 | passive |
+| 11 | Pin_11 | passive |
+| 12 | Pin_12 | passive |
 
 
 

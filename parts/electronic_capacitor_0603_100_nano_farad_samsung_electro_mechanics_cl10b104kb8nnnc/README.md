@@ -1,6 +1,6 @@
 # Capacitor 100 nF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/100_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/100_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9XTLCR`** or the three words **wrong trigger category**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`9XTLCR`** or the three words **wrong trigger
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 26 for the preferred part `CL10B104KB8NNNC`. Check alternate parts separately.
 
 
 

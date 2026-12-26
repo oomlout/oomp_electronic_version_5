@@ -1,12 +1,26 @@
 format_version: 1
 oomp_id: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+  file: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102.kicad_sym
+  source_sha256: 5f10751abb1f0c2c566f62a0bc9d447b340d09ecbb83994a1eba1179a7cacc65
+  symbol_metadata:
+    Datasheet: https://www.infineon.com/assets/row/public/documents/30/49/infineon-cy8cmbr3002-cy8cmbr3102-cy8cmbr3106s-cy8cmbr3108-cy8cmbr3110-cy8cmbr3116-datasheet-en.pdf
+    Description: CY8CMBR3102-SX1I with optional tape suffix only. Confirm purchase.
+      Never ground pin 7 at startup. Pin 3 is regulator output, shown passive to permit
+      1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple per Table 5.
+      Fit 2.2 nF on CMOD. Use I2C pull-ups.
+  sha256: ac6c2c0cf63f1cafed95437272d6c28675582dcd6ee16dd412956cb637a17e56
+- kind: machine_solder
+  source: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+  file: machine_solder/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102.kicad_mod
+  source_sha256: d46a1aef5d3bcd62a01795b1c001c95790ff264e83ecdea39d3f600bac51f19e
+  mark: 9066V
+  mark_y_mm: -4.28
+  sha256: f5d33d6b26dc8a969869b8a1e3266119b748771a109e6e4d9c7864268a4daee2
 issues:
-- CY8CMBR3102 needs the exact SOIC order code, multifunction symbol review and verified
-  package clearance.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

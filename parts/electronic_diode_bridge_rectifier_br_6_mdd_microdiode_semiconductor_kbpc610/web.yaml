@@ -2,8 +2,8 @@ schema_version: 1
 id: electronic_diode_bridge_rectifier_br_6_mdd_microdiode_semiconductor_kbpc610
 kind: component
 name: Diode KBPC610 BR-6
-summary: Diode KBPC610 BR-6 is an OOMP electronic diode definition. It uses the br 6 package or form factor. Its nominal drawing
-  size is 28.6 × 28.6 mm. The definition includes 4 documented pins.
+summary: Package review required. MDD page 1 shows BR-6 with opposite DC corners and two AC corners. The KiCad 16.6 mm pad
+  span exceeds the 15.7 mm maximum body width. Verify a BR-6 hole pattern before use.
 taxonomy:
   path:
   - electronic
@@ -1103,6 +1103,8 @@ metadata:
   oomp_datasheet_common_with: electronic_diode_bridge_rectifier_br_6_mdd_microdiode_semiconductor_kbpc608
   oomp_key: oomp_electronic_diode_bridge_rectifier_br_6_mdd_microdiode_semiconductor_kbpc610
   package_name_manufacturer: BR-6 THT bridge (KBPC-6 outline)
+  package_warning: MDD page 1 shows BR-6 with opposite DC corners and two AC corners. The KiCad 16.6 mm pad span exceeds the
+    15.7 mm maximum body width. Verify a BR-6 hole pattern before use.
   part_id: D1
   part_number_jlcpcb: C3085
   part_number_jlcpcb_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBPC610/C3085
@@ -1238,6 +1240,8 @@ metadata:
       value: mdd_microdiode_semiconductor
     - level: 15
       value: kbpc610
+  pin_note: This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table
+    or the previews until the package review is resolved.
   pins:
     pin_1:
       name: +
@@ -1261,8 +1265,8 @@ metadata:
   research_notes:
   - The official JLC page lists MDD(Microdiode Semiconductor) KBPC610 (C3085); identity and ratings observed live at intake
     2026-09-29.
-  - 'THT family batch 2026-10-05: Shares the series pdf anchored on c3084; Package outline and polarity follow the BR-6 THT
-    bridge (KBPC-6 outline) master; axial THT convention pin 1 = cathode (banded end), pin 2 = anode.'
+  - MDD page 1 shows BR-6 with opposite DC corners and two AC corners. The KiCad 16.6 mm pad span exceeds the 15.7 mm maximum
+    body width. Verify a BR-6 hole pattern before use.
   svg_details:
   - filename_extra: assembly
     make_a4: false

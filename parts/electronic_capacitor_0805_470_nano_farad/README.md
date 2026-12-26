@@ -1,6 +1,6 @@
 # Capacitor 470 nF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`89V1IM`** or the three words **staff hen lizard**.
 
@@ -56,6 +56,17 @@ Find this part by its short code **`89V1IM`** or the three words **staff hen liz
 
 
 
+
+
+
+## Datasheet
+
+
+[Samsung technical specifications](https://product.samsungsem.com/mlcc/CL21B474KBFNNN.do) · [Product listing](https://jlcpcb.com/partdetail/14623-CL21B474KBFNNNE/C13967)
+
+This record has no local PDF. The link opens the external source.
+
+Samsung specifies 470 nF, 50 V, X7R, &#x00B1;10% for CL21B474KBFNNNE. The specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0805_BATCH02_EVIDENCE.md). The November 2015 family catalogue omits this exact code.
 
 
 

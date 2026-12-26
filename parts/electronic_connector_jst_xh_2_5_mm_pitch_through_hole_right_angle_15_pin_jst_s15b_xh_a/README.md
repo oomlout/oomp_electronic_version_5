@@ -20,7 +20,7 @@ Find this part by its short code **`7FPI2M`** or the three words **salon put pan
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_15_pin_jst_s15b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
-| Nominal size | 2.54 &#x00D7; 38.1 mm |
+| Nominal size | 39.9 &#x00D7; 11.5 mm |
 | Documented pins | 15 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`7FPI2M`** or the three words **salon put pan
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 38.1 mm |
+| Length | 39.9 mm |
+| Width | 11.5 mm |
 
 
 
@@ -79,8 +79,11 @@ Find this part by its short code **`7FPI2M`** or the three words **salon put pan
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. S15B-XH-A has 15 contacts at 2.5 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

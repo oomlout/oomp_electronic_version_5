@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale
 
-
+- [Symbol](electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale.kicad_sym) — `Connector_Generic:Conn_01x40`
 
 ## Review
 
-- Cached family drawing requires exact purchased variant confirmation. Verify physical numbering, finished-hole fit, maximum courtyard and mating geometry; default official silkscreen is accepted. Fallback remains disabled. See component_records/BOOMELE_STRAIGHT_HEADER_CAD_EVIDENCE.md.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+C7243 2.0-1*40PFemale. Schematic convention only. Pin 1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail tolerances, finished holes and clearance before layout or wiring. Logical contacts only.
 
 Silkscreen code: `6LM7PC`. Source provenance: [manifest](manifest.yaml).
 

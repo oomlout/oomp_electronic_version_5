@@ -20,7 +20,7 @@ Find this part by its short code **`8OGONP`** or the three words **taxi neck sho
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_8_pin_jst_s8b_ph_k_s` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 20.32 mm |
+| Nominal size | 17.9 &#x00D7; 7.6 mm |
 | Documented pins | 8 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`8OGONP`** or the three words **taxi neck sho
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 20.32 mm |
+| Length | 17.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -72,8 +72,11 @@ Find this part by its short code **`8OGONP`** or the three words **taxi neck sho
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. S8B-PH-K-S has 8 contacts at 2 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

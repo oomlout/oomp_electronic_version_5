@@ -23,10 +23,27 @@ Find this part by its short code **`6IRC4C`** or the three words **poet already 
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Listing for SX3B16.000F2010F30 from [LCSC C2901671](https://www.lcsc.com/product-detail/C2901671.html). Verify drive level and temperature stability before substitution.
+
+| Property | Value |
+| --- | --- |
+| Frequency | 16 MHz |
+| Frequency tolerance | &#x00B1;10 ppm |
+| Load capacitance | 20 pF |
+| Listed resistance | 60 &#x03A9; |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+One 16 MHz project lists C13738. Check its load capacitance and pinout before using C2901671. Frequency and the 3225 body alone cannot establish equivalence.
 
 
 

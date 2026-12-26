@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073
 
-
+- [Symbol](electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073.kicad_sym) — `Connector:USB_C_Receptacle_USB2.0_16P`
 
 ## Review
 
-- SHOU HAN TYPE-C 16PIN 2MD(073) requires verified contact mapping, shell slots, locating pegs and PCB edge.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+Schematic only. C2765186 pp1,6. A and B rows have separate CC and SBU. Connect duplicate D+/D- pairs correctly. A1/B12 and B1/A12 are GND, A4/B9 and B4/A9 VBUS. SH denotes catalogue S1. Verify physical shell, paired lands, slots, locating pins and edge.
 
 Silkscreen code: `5IAAJW`. Source provenance: [manifest](manifest.yaml).
 

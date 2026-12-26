@@ -146,14 +146,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_gh_1_25_mm_pitch_housing_10_pin_white_jst_ghr_10v_s/datasheet.pdf) · See PDF page 2 for the preferred part `SSHL-002T-P0.2`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=105)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=105)
 
-This record has no local PDF. The link opens the external source.
 
 
 

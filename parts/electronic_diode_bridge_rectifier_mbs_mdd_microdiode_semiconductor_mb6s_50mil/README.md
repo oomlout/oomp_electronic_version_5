@@ -5,6 +5,8 @@
 Find this part by its short code **`4PSHDO`** or the three words **jump adjust enter**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2 and negative on 3. Verify the 50MIL variant and replace the symbol and footprint pairing before layout.
+
 
 ![Diode MB6S-50MIL MBS pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`4PSHDO`** or the three words **jump adjust e
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

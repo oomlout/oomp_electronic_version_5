@@ -1,12 +1,26 @@
 format_version: 1
 oomp_id: electronic_buzzer_surface_mount_mu_rata_mlt_8530
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: Device:Buzzer
+  file: electronic_buzzer_surface_mount_mu_rata_mlt_8530.kicad_sym
+  source_sha256: 5a781a9d17fa10475e1cc510e7e73a2abdee1d54044c5ab706db9a92376b6111
+  symbol_metadata:
+    Datasheet: https://jlcpcb.com/partdetail/C94599
+    Description: MLT-8530 C94599. Legacy mu_rata ID only. Keep the sound port on +X
+      clear of obstacles and contaminants. Drive externally at 2.7 kHz. Verify polarity,
+      coil driver and flyback protection. Leave both dummy pads isolated. Check paste
+      and reflow against the supplied lot.
+  sha256: 05566e3b15969dc70bb2a33429b590ccad86043c6ea7646621ba750d6752e34c
+- kind: machine_solder
+  source: OOMP_Custom:electronic_buzzer_surface_mount_mu_rata_mlt_8530
+  file: machine_solder/electronic_buzzer_surface_mount_mu_rata_mlt_8530.kicad_mod
+  source_sha256: 42e08afe9e73912c31cdf4c8a71c94dab982ea16fed931400b7bc6f7222690b1
+  mark: 44K1UN
+  mark_y_mm: -6.45
+  sha256: 6b6008f0e6f93969bb93c3e63638231f9ecb5bf1d632386262b96a2ff03190b8
 issues:
-- Huaneng MLT-8530 requires manufacturer land pattern, polarity, dummy pads and verified
-  official masters.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

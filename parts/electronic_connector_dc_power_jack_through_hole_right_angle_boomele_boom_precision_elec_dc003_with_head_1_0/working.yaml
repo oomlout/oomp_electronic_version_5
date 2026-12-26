@@ -38,10 +38,15 @@ bip_39_full_space: equip cause key jacket farm control achieve music razor inspi
 bip_39_full_underscore: equip_cause_key_jacket_farm_control_achieve_music_razor_inspire_long_puzzle
 category: connector
 category_name: Connector
+dimension_reference:
+  datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887093989163008-C3791.pdf
+  document: JLCPCB C3791 listing; cached DC-003A drawing needs variant confirmation
+  notes: Nominal listing dimensions only; verify DC-003A is the ordered variant and
+    confirm the numbered PCB layout.
 dimensions_mm:
+  height: 5.0
   length: 10.0
   width: 6.3
-  height: 5.0
 directory: parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 distributors:
 - key: lcsc
@@ -57,13 +62,6 @@ id_no_class: electronic_connector_dc_power_jack_through_hole_right_angle_boomele
 id_no_size: electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 id_no_type: electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 jlcpcb_selection:
-  verified_on: '2026-09-30'
-  official_url: https://jlcpcb.com/partdetail/4193-DC003With_head_10/C3791
-  tier: preferred_extended
-  tier_label_observed: Extended
-  stock_observed: 588
-  purchase_moq_observed: null
-  pcba_min_qty_observed: null
   compatibility_notes: 'Exact row added under the connector family lock in the same
     edit as the C3697/C3703/C3791 batch; new tokens are disclosed per row. New dc_power_jack
     sub-type with the BOOMELE maker token following the existing exact-row convention.
@@ -72,6 +70,12 @@ jlcpcb_selection:
     off the page. Rating comparison from the staged capture: package below, stock
     below recorded as observed. Stock 588 recorded as observed. Edits made under the
     connector family lock.'
+  datasheet_pages: []
+  footprint_checked: false
+  official_url: https://jlcpcb.com/partdetail/4193-DC003With_head_10/C3791
+  pcba_min_qty_observed: null
+  pinout_checked: false
+  purchase_moq_observed: null
   ratings:
     Assembly Type: Wave Soldering
     Attributes: Value
@@ -91,15 +95,20 @@ jlcpcb_selection:
     Source: JLCPCB
     Voltage Rating (Max): 30V
     Width: 6.3mm
-  datasheet_pages: []
-  pinout_checked: false
-  footprint_checked: false
+  stock_observed: 588
+  tier: preferred_extended
+  tier_label_observed: Extended
+  verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector:Barrel_Jack_Switch
+kicad_assembly_note: Schematic only. DC-003A reference circuit only, lower right on
+  p1. P centre, S sleeve, SW sleeve switch are logical labels. Drawing shows 2 centre
+  and 1 sleeve, reversed from KiCad. Verify C3791 variant, 1 mm centre, plug-in/out
+  continuity, finished slots and posts before layout.
 lcsc_search: DC003With head 1.0
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
@@ -142,7 +151,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -277,9 +286,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: connector
       category_name: Connector
+      dimension_reference:
+        datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887093989163008-C3791.pdf
+        document: JLCPCB C3791 listing; cached DC-003A drawing needs variant confirmation
+        notes: Nominal listing dimensions only; verify DC-003A is the ordered variant
+          and confirm the numbered PCB layout.
       dimensions_mm:
+        height: 5.0
         length: 10.0
-        width: 5.0
+        width: 6.3
       directory: parts\electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
       distributors:
       - key: lcsc
@@ -330,9 +345,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector:Barrel_Jack_Switch
+      kicad_assembly_note: Schematic only. DC-003A reference circuit only, lower right
+        on p1. P centre, S sleeve, SW sleeve switch are logical labels. Drawing shows
+        2 centre and 1 sleeve, reversed from KiCad. Verify C3791 variant, 1 mm centre,
+        plug-in/out continuity, finished slots and posts before layout.
       lcsc_search: DC003With head 1.0
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -355,7 +375,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -605,11 +625,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: dc power jack
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 10.0 × 6.3 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
         summary: Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic
           connector definition. It uses the dc power jack package or form factor.
-          Its nominal drawing size is 10.0 × 5.0 mm.
+          Its nominal drawing size is 10.0 × 6.3 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -994,11 +1014,11 @@ part_page:
   - title: Package / style
     value: dc power jack
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 10.0 × 6.3 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0
   summary: Connector Dc Power Jack DC003With head 1.0 is an OOMP electronic connector
     definition. It uses the dc power jack package or form factor. Its nominal drawing
-    size is 10.0 × 5.0 mm.
+    size is 10.0 × 6.3 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -1311,17 +1331,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-dimension_reference:
-  document: JLCPCB C3791 listing; cached DC-003A drawing needs variant confirmation
-  datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588887093989163008-C3791.pdf
-  notes: Nominal listing dimensions only; verify DC-003A is the ordered variant and
-    confirm the numbered PCB layout.
-kicad_review_blocked: JLCPCB C3791 lists BOOMELE DC003With head 1.0, 1 mm inside contact
-  diameter and nominal 10 x 6.3 x 5 mm body; corrected the old 10 x 5 mm dimensions.
-  The cached PDF is titled DC-003A and depicts three terminals and two mechanical
-  posts, but its exact equivalence to the ordered code is unconfirmed. The JLC linked
-  PDF returned HTTP 403 in this review. Confirm the exact purchased variant against
-  an order-specific manufacturer drawing, numbered switched contact functions, post
-  and terminal layout, finished holes and mating clearance. Then identify and verify
-  official masters and hand-solder applicability. Fallback disabled; original records
-  and assets archived.

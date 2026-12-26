@@ -1,6 +1,6 @@
 # Capacitor 2.2 uF 10 V 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/2_2_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/2_2_micro_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`73WJHH`** or the three words **renew initial lawsuit**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`73WJHH`** or the three words **renew initial
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 20 for the preferred part `CL10A225KP8NNNC`. Check alternate parts separately.
 
 
 

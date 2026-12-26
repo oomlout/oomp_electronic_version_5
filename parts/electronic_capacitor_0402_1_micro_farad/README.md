@@ -1,6 +1,6 @@
 # Capacitor 1 uF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`V25JZV`** or the three words **bid topple senior**.
 
@@ -56,6 +56,12 @@ Find this part by its short code **`V25JZV`** or the three words **bid topple se
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 19 for the preferred part `CL05A105KA5NQNC`. Check alternate parts separately.
 
 
 

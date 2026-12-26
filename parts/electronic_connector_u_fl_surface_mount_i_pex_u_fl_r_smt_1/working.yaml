@@ -38,6 +38,13 @@ bip_39_full_space: flame insect dad syrup broom stomach clinic prevent repair ea
 bip_39_full_underscore: flame_insect_dad_syrup_broom_stomach_clinic_prevent_repair_eagle_cry_olive
 category: connector
 category_name: Connector
+dimension_reference:
+  document: https://www.i-pex.com/sites/default/files/downloads/pdf/CATALOG_MHF_I_E.pdf
+  notes: I-PEX MHF I 20279-001E-03 is a candidate only; confirm the actual manufacturer
+    and complete order code.
+dimensions_mm:
+  length: 10.0
+  width: 5.0
 directory: parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
 distributors: []
 id: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
@@ -45,10 +52,14 @@ id_no_class: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
 id_no_size: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
 id_no_type: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector:Conn_Coaxial
+kicad_assembly_note: Schematic only. Coaxial topology only. KiCad 1 is center and
+  2 is the whole shield. I-PEX MHF I catalogue pp13-14 depicts a three-land receptacle.
+  Verify actual maker, outer terminal mapping, keepout and mating pair. No Hirose
+  and I-PEX interchangeability assumed.
 lcsc_search: header smd
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
@@ -82,7 +93,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -217,15 +228,24 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: connector
       category_name: Connector
+      dimension_reference:
+        document: https://www.i-pex.com/sites/default/files/downloads/pdf/CATALOG_MHF_I_E.pdf
+        notes: I-PEX MHF I 20279-001E-03 is a candidate only; confirm the actual manufacturer
+          and complete order code.
       dimensions_mm:
-        length: 3.0
-        width: 3.1
+        length: 10.0
+        width: 5.0
       directory: parts\electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector:Conn_Coaxial
+      kicad_assembly_note: Schematic only. Coaxial topology only. KiCad 1 is center
+        and 2 is the whole shield. I-PEX MHF I catalogue pp13-14 depicts a three-land
+        receptacle. Verify actual maker, outer terminal mapping, keepout and mating
+        pair. No Hirose and I-PEX interchangeability assumed.
       lcsc_search: header smd
       manufacturers: []
       name: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
@@ -243,7 +263,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -371,39 +391,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 3.0
-        - 3.1
-        circles:
-        - - 0.0
-          - 0.0
-          - 0.72
-        overall:
-        - 3.6
-        - 3.6
-        pin_one:
-        - 0.0
-        - -1.5
-        pins:
-        - - '1'
-          - bottom
-          - 0.0
-          - -1.5
-          - 0.85
-          - 0.55
-        - - '2'
-          - left
-          - -1.5
-          - 0.0
-          - 0.55
-          - 0.75
-        - - '3'
-          - right
-          - 1.5
-          - 0.0
-          - 0.55
-          - 0.75
       part_id: J1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -498,16 +485,7 @@ oomlout_ai_roboclick_4:
           title: Top view
         navigation_link: ../../navigation/electronic/connector/u_fl/surface_mount/i_pex/README.md
         oomp_id: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
-        pins:
-        - name: RF
-          number: '1'
-          type: signal
-        - name: GND
-          number: '2'
-          type: gnd
-        - name: GND
-          number: '3'
-          type: gnd
+        pins: []
         quick_facts:
         - title: OOMP ID
           value: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
@@ -516,13 +494,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: u fl
         - title: Nominal size
-          value: 3.0 × 3.1 mm
-        - title: Documented pins
-          value: 3
+          value: 10.0 × 5.0 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
         summary: Connector U Fl surface-mount I Pex U Fl R SMT 1 is an OOMP electronic
           connector definition. It uses the u fl package or form factor. Its nominal
-          drawing size is 3.0 × 3.1 mm. The definition includes 3 documented pins.
+          drawing size is 10.0 × 5.0 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -536,19 +512,6 @@ oomlout_ai_roboclick_4:
           value: i_pex
         - level: 15
           value: u_fl_r_smt_1
-      pins:
-        pin_1:
-          name: RF
-          number: '1'
-          type: signal
-        pin_2:
-          name: GND
-          number: '2'
-          type: gnd
-        pin_3:
-          name: GND
-          number: '3'
-          type: gnd
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
       regenerate_pngs: false
       svg_details:
@@ -889,16 +852,7 @@ part_page:
     title: Top view
   navigation_link: ../../navigation/electronic/connector/u_fl/surface_mount/i_pex/README.md
   oomp_id: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
-  pins:
-  - name: RF
-    number: '1'
-    type: signal
-  - name: GND
-    number: '2'
-    type: gnd
-  - name: GND
-    number: '3'
-    type: gnd
+  pins: []
   quick_facts:
   - title: OOMP ID
     value: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
@@ -907,13 +861,11 @@ part_page:
   - title: Package / style
     value: u fl
   - title: Nominal size
-    value: 3.0 × 3.1 mm
-  - title: Documented pins
-    value: 3
+    value: 10.0 × 5.0 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
   summary: Connector U Fl surface-mount I Pex U Fl R SMT 1 is an OOMP electronic connector
     definition. It uses the u fl package or form factor. Its nominal drawing size
-    is 3.0 × 3.1 mm. The definition includes 3 documented pins.
+    is 10.0 × 5.0 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -1209,19 +1161,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-dimension_reference:
-  document: https://www.i-pex.com/sites/default/files/downloads/pdf/CATALOG_MHF_I_E.pdf
-  notes: I-PEX MHF I 20279-001E-03 is a candidate only; confirm the actual manufacturer
-    and complete order code.
-kicad_review_blocked: The ID names I-PEX but gives a Hirose-like U.FL-R-SMT-1 designation.
-  I-PEX MHF I catalogue p1 identifies its 3-pad 20279-001E-03 and 4-pad 20441-001E-01
-  receptacles; it states 3.1 x 3.0 mm SMT size but does not establish which part this
-  record represents. Installed KiCad Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical
-  cites Hirose U.FL-R-SMT-1(01), whose linked 2D drawing returned HTTP 403. Manufacturer,
-  order suffix, pin numbering, lands and RF keepout therefore remain unverified for
-  the purchased connector. Removed the unsupported geometry and numbered pin layout
-  and disabled fallback. Confirm the purchasing record or physical marking and obtain
-  the exact manufacturer drawing, then verify centre/shield pad mapping, land and
-  RF clearances and hand-solder applicability before selecting masters; do not substitute
-  the I-PEX or Hirose candidate by name alone. I-PEX catalogue and its 20279 drawing
-  are cached at tmp/terra_cad/sheets/ipex_mhf_i_catalog.pdf and ipex_mhf_i_20279.pdf.

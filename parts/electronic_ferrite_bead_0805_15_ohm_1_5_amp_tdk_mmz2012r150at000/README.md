@@ -71,6 +71,9 @@ Find this part by its short code **`6315TD`** or the three words **orbit insect 
 
 
 
+TDK MMZ2012 series, PDF page 1. MMZ2012R150AT000 is listed at 15 ohms &#x00B1;25%, 0.05 ohm maximum DC resistance and 1500 mA maximum current.
+
+
 
 
 

@@ -1,6 +1,6 @@
 # Capacitor 1.2 nF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`19EI6I`** or the three words **cake nice net**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`19EI6I`** or the three words **cake nice net
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 11 for the preferred part `0805B122K500NT`. Check alternate parts separately.
 
 
 

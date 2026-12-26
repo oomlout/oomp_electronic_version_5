@@ -20,7 +20,7 @@ Find this part by its short code **`7VCL0W`** or the three words **situate senio
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_13_pin_jst_s13b_ph_k_s` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 33.02 mm |
+| Nominal size | 27.9 &#x00D7; 7.6 mm |
 | Documented pins | 13 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`7VCL0W`** or the three words **situate senio
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 33.02 mm |
+| Length | 27.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -77,8 +77,11 @@ Find this part by its short code **`7VCL0W`** or the three words **situate senio
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. S13B-PH-K-S has 13 contacts at 2 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

@@ -69,13 +69,13 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Compatible components
 
 
-- **Contact option:** [JST XH crimp socket 26&#x2013;22 AWG, tin (SXH-001T-P0.6N)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_26_awg_tin_jst_sxh_001t_p0_6n/README.md) — quantity 8.
+- **Contact option:** [JST XH crimp socket 26&#x2013;22 AWG, tin (SXH-001T-P0.6N)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_26_awg_tin_jst_sxh_001t_p0_6n/README.md) &#x2014; quantity 8.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf).
 
-- **Contact option:** [JST XH crimp socket 30&#x2013;26 AWG, tin (SXH-002T-P0.6)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_26_to_30_awg_tin_jst_sxh_002t_p0_6/README.md) — quantity 8.
+- **Contact option:** [JST XH crimp socket 30&#x2013;26 AWG, tin (SXH-002T-P0.6)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_26_to_30_awg_tin_jst_sxh_002t_p0_6/README.md) &#x2014; quantity 8.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf).
 
-- **Contact option:** [JST XH crimp socket 28&#x2013;22 AWG, tin (SXH-001T-P0.6)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_28_awg_tin_jst_sxh_001t_p0_6/README.md) — quantity 8.
+- **Contact option:** [JST XH crimp socket 28&#x2013;22 AWG, tin (SXH-001T-P0.6)](../electronic_connector_jst_xh_2_5_mm_pitch_crimp_1_pin_socket_22_to_28_awg_tin_jst_sxh_001t_p0_6/README.md) &#x2014; quantity 8.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf).
 
 
@@ -103,14 +103,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_xh_10_mm_pitch_housing_2_pin_white_plugged_cavities_jst_xhp_2_10_0_u/datasheet.pdf) · See PDF page 4 for the preferred part `XHP-8`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
-This record has no local PDF. The link opens the external source.
 
 
 

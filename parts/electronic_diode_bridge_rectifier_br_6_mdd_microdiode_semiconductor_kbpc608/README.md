@@ -5,6 +5,8 @@
 Find this part by its short code **`3SER2G`** or the three words **genre tornado renew**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows BR-6 with opposite DC corners and two AC corners. The KiCad 16.6 mm pad span exceeds the 15.7 mm maximum body width. Verify a BR-6 hole pattern before use.
+
 
 ![Diode KBPC608 BR-6 pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`3SER2G`** or the three words **genre tornado
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

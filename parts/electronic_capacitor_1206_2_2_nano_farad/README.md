@@ -1,6 +1,6 @@
 # Capacitor 2.2 nF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1WZNIT`** or the three words **country typical rigid**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`1WZNIT`** or the three words **country typic
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 12 for the preferred part `1206B222K500NT`. Check alternate parts separately.
 
 
 

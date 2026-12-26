@@ -20,7 +20,7 @@ Find this part by its short code **`96L6PL`** or the three words **twice sock le
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_4_pin_jst_s4b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
-| Nominal size | 2.54 &#x00D7; 10.16 mm |
+| Nominal size | 12.4 &#x00D7; 11.5 mm |
 | Documented pins | 4 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`96L6PL`** or the three words **twice sock le
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 10.16 mm |
+| Length | 12.4 mm |
+| Width | 11.5 mm |
 
 
 
@@ -68,8 +68,11 @@ Find this part by its short code **`96L6PL`** or the three words **twice sock le
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. S4B-XH-A has 4 contacts at 2.5 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

@@ -20,7 +20,7 @@ Find this part by its short code **`8LV5ZE`** or the three words **symptom sight
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_13_pin_jst_s13b_ph_sm4_tb` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 33.02 mm |
+| Nominal size | 29.9 &#x00D7; 7.6 mm |
 | Documented pins | 13 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`8LV5ZE`** or the three words **symptom sight
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 33.02 mm |
+| Length | 29.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -77,8 +77,11 @@ Find this part by its short code **`8LV5ZE`** or the three words **symptom sight
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 4. S13B-PH-SM4-TB has 13 contacts at 2 mm pitch, side entry, surface mount. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

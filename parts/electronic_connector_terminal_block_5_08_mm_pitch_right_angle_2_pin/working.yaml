@@ -39,9 +39,9 @@ bip_39_full_underscore: knee_vibrant_rely_original_media_zoo_sunset_chuckle_wron
 category: connector
 category_name: Connector
 dimensions_mm:
+  height: 12.2
   length: 12.06
   width: 8.3
-  height: 12.2
 directory: parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin
 distributors:
 - key: lcsc
@@ -102,10 +102,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector_Generic:Conn_01x02
+kicad_assembly_note: C3697 WJ2EDGRC-5.08-02P-14-00A. Schematic convention only. Pin
+  1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail tolerances,
+  finished holes and clearance before layout or wiring. Logical contacts only.
 lcsc_search: WJ2EDGRC-5.08-02P-14-00A
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin
@@ -142,7 +145,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -278,8 +281,9 @@ oomlout_ai_roboclick_4:
       category: connector
       category_name: Connector
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 12.2
+        length: 12.06
+        width: 8.3
       directory: parts\electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin
       distributors:
       - key: lcsc
@@ -336,9 +340,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_01x02
+      kicad_assembly_note: C3697 WJ2EDGRC-5.08-02P-14-00A. Schematic convention only.
+        Pin 1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail
+        tolerances, finished holes and clearance before layout or wiring. Logical
+        contacts only.
       lcsc_search: WJ2EDGRC-5.08-02P-14-00A
       manufacturer: Ningbo Kangnex Elec
       manufacturers:
@@ -361,7 +370,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -611,11 +620,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: terminal block
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 12.06 × 8.3 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin
         summary: Connector Terminal Block WJ2EDGRC-5.08-02P-14-00A is an OOMP electronic
           connector definition. It uses the terminal block package or form factor.
-          Its nominal drawing size is 10.0 × 5.0 mm.
+          Its nominal drawing size is 12.06 × 8.3 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -998,11 +1007,11 @@ part_page:
   - title: Package / style
     value: terminal block
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 12.06 × 8.3 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin
   summary: Connector Terminal Block WJ2EDGRC-5.08-02P-14-00A is an OOMP electronic
     connector definition. It uses the terminal block package or form factor. Its nominal
-    drawing size is 10.0 × 5.0 mm.
+    drawing size is 12.06 × 8.3 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -1299,12 +1308,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: Kangnex customer drawing cached parts_source/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin/datasheet.pdf
-  specifies the WJ2EDGRC-5.08-02P-14-00A series and ordering-code scheme, 5.08 mm
-  pitch, nominal 1.00 mm square tails and 1.60 mm PCB holes. Drawing formula gives
-  12.06 mm nominal body length for this pole count; body depth 8.30 mm, height 12.20
-  mm. Source and working dimensions corrected from the 10 x 5 mm placeholder. Verify
-  the exact order code, applicable drawing tolerances, finished holes, contact numbering
-  relative to mating side, body and plug clearance, and find a compatible official
-  footprint; similarly pitched terminal blocks alone do not establish interchangeability.
-  Guard in place; fallback disabled. https://jlcpcb.com/partdetail/4099-WJ2EDGRC_5_08_02P_1400A/C3697

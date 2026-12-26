@@ -1,6 +1,6 @@
 # Capacitor 4.7 uF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2KLOQV`** or the three words **draft green neglect**.
 
@@ -23,10 +23,27 @@ Find this part by its short code **`2KLOQV`** or the three words **draft green n
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Ratings apply to CL05A475KP5NRNC from [LCSC C368809](https://www.lcsc.com/product-detail/C368809.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Capacitance | 4.7uF |
+| Dielectric | X5R |
+| Rated voltage | 10V |
+| Tolerance | &#x00B1;10% |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+Confirm the assembly BOM before substituting CL05A475KP5NRNC. OSHCamp23 C25 and C27 specify C23733. Bus Pirate 5 C402 uses a different supplier link from C401 on both reviewed revisions. Check voltage, dielectric, tolerance and effective capacitance at operating bias. See the [board review](../../report/part_priority_evidence.md).
 
 
 
@@ -57,6 +74,17 @@ Find this part by its short code **`2KLOQV`** or the three words **draft green n
 
 
 
+
+
+
+## Datasheet
+
+
+[Samsung technical specifications](https://product.samsungsem.com/mlcc/CL05A475KP5NRN.do) · [Product listing](https://www.lcsc.com/product-detail/C368809.html)
+
+This record has no local PDF. The link opens the external source.
+
+Samsung specifies 4.7 &#x00B5;F, 10 V, X5R, &#x00B1;10% for CL05A475KP5NRNC. The specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0402_BATCH02_EVIDENCE.md). The November 2015 family catalogue omits this exact code.
 
 
 

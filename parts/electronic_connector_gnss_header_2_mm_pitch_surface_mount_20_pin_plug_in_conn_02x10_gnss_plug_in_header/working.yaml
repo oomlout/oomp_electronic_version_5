@@ -51,7 +51,9 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Connector_Generic:Conn_02x10_Odd_Even
+kicad_assembly_note: Schematic only. Generic 2x10. Logical odd left and even right
+  down the schematic. Verify gender, pegs, mapping and mate before wiring.
 lcsc_search: 2mm header 20 pin smd
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header
@@ -91,7 +93,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -235,7 +237,9 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_02x10_Odd_Even
+      kicad_assembly_note: Schematic only. Generic 2x10. Logical odd left and even
+        right down the schematic. Verify gender, pegs, mapping and mate before wiring.
       lcsc_search: 2mm header 20 pin smd
       manufacturers: []
       name: electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header
@@ -255,7 +259,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

@@ -1,9 +1,11 @@
 # Connector Terminal Block WJ127-5.0-02P-14-00A
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/5_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7O963F`** or the three words **seven forget yellow**.
 
+
+> **Package review required before layout or assembly.** The WJ127 drawing shows an 8.12 mm body depth and a 10.16 mm height. The generic illustration and Phoenix footprint have different outlines. Verify clearance, hole diameter and wire entry on the supplier drawing before layout.
 
 
 ![Connector Terminal Block WJ127-5.0-02P-14-00A top view](data/working_svg_top.svg)
@@ -64,6 +66,15 @@ Find this part by its short code **`7O963F`** or the three words **seven forget 
 | 2 | 2 | passive |
 
 
+
+
+## Datasheet
+
+[Source datasheet](../../parts_source/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin/datasheet.pdf) · See PDF page 1 for `WJ127-5.0-02P-14-00A`. [Product listing](https://jlcpcb.com/partdetail/4105-WJ127_5_0_02P_1400A/C3703)
+
+
+
+Kangnex WJ127-5.0-02P-14-00A, sheet 1. Two positions on 5 mm centres, green housing (colour 4).
 
 
 

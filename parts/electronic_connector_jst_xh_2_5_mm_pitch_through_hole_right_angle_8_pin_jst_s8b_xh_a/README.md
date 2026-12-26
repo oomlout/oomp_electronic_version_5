@@ -20,7 +20,7 @@ Find this part by its short code **`75S10P`** or the three words **resource canc
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_8_pin_jst_s8b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
-| Nominal size | 2.54 &#x00D7; 20.32 mm |
+| Nominal size | 22.4 &#x00D7; 11.5 mm |
 | Documented pins | 8 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`75S10P`** or the three words **resource canc
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 20.32 mm |
+| Length | 22.4 mm |
+| Width | 11.5 mm |
 
 
 
@@ -72,8 +72,11 @@ Find this part by its short code **`75S10P`** or the three words **resource canc
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. S8B-XH-A has 8 contacts at 2.5 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

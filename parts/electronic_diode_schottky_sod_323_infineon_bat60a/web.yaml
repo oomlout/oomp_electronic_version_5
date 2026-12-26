@@ -1072,6 +1072,12 @@ metadata:
     part_number: C520634
     title: LCSC
     url: https://www.lcsc.com/product-detail/C520634.html
+  electrical:
+    maximum_forward_current: 3 A
+    maximum_reverse_voltage: 10 V at 25 C
+    non_repetitive_surge_current: 5 A for up to 10 ms
+  electrical_note: Infineon BAT60A maximum ratings at 25 C, page 1. Derate reverse voltage above 25 C and check thermal limits
+    for continuous operation.
   generic_match:
     footprints:
     - Diode_SMD:D_SOD-323
@@ -1234,6 +1240,7 @@ metadata:
       value: infineon
     - level: 15
       value: bat60a
+  pin_note: Infineon BAT60A, page 1. SOD323 pin 1 is cathode and pin 2 is anode.
   pins:
     pin_1:
       name: cathode

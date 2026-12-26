@@ -194,14 +194,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Source datasheet](../../parts_source/electronic_connector_jst_sh_1_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_ssh_003t_p0_2_h/datasheet.pdf) · See PDF page 2 for `SSH-003T-P0.2-H`. [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=231)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eSH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=231)
 
-This record has no local PDF. The link opens the external source.
 
 
 

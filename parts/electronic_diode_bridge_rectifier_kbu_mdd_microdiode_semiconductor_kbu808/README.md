@@ -5,6 +5,8 @@
 Find this part by its short code **`1I6FNH`** or the three words **charge mountain spread**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows negative, AC, AC, positive from left to right on the marked face. The current library puts DC on pads 1 and 3. Replace the inline pairing before layout.
+
 
 ![Diode KBU808 KBU pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`1I6FNH`** or the three words **charge mounta
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

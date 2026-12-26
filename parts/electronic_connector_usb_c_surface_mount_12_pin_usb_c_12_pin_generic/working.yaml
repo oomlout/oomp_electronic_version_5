@@ -46,10 +46,14 @@ id_no_class: electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generi
 id_no_size: electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
 id_no_type: electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
 kicad:
-  symbol: ''
-  machine_solder: ''
-  hand_solder: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector:USB_C_Receptacle_USB2.0_16P
+kicad_assembly_note: Schematic only. Electrolama OSHCamp23 badge USBC_USB-C-12. KiCad
+  USB 2.0 logical interface with 16 mating contacts and shield. The 12 board contacts
+  in the reference use paired VBUS and GND contacts. Verify actual commoning, CC,
+  SBU, shell, pegs and board edge before mapping. No specific HRO part selected.
 lcsc_search: header 12 pin smd
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
@@ -83,7 +87,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -218,34 +222,19 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: connector
       category_name: Connector
-      connector_dimensions_mm:
-        body_depth: 7.35
-        bottom_body_depth: 6.28
-        contact_count: 16
-        contact_pitch: 0.5
-        contact_width: 0.2
-        overall_height: 3.26
-        pcb_pad_count: 12
-        pcb_pad_length: 1.5
-        pcb_power_pad_count: 4
-        pcb_power_pad_width: 0.6
-        pcb_signal_pad_count: 8
-        pcb_signal_pad_width: 0.3
-        receptacle_height: 2.56
-        receptacle_width: 8.34
-        shell_mount_count: 4
-        shell_mount_width: 0.6
-        shell_width: 8.94
-        side_depth: 6.77
-      dimensions_mm:
-        length: 8.94
-        width: 7.35
+      dimensions_mm: {}
       directory: parts\electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector:USB_C_Receptacle_USB2.0_16P
+      kicad_assembly_note: Schematic only. Electrolama OSHCamp23 badge USBC_USB-C-12.
+        KiCad USB 2.0 logical interface with 16 mating contacts and shield. The 12
+        board contacts in the reference use paired VBUS and GND contacts. Verify actual
+        commoning, CC, SBU, shell, pegs and board edge before mapping. No specific
+        HRO part selected.
       lcsc_search: header 12 pin smd
       manufacturers: []
       name: electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
@@ -263,7 +252,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -493,12 +482,9 @@ oomlout_ai_roboclick_4:
           value: Connector
         - title: Package / style
           value: usb c
-        - title: Nominal size
-          value: 8.94 × 7.35 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
         summary: Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP
           electronic connector definition. It uses the usb c package or form factor.
-          Its nominal drawing size is 8.94 × 7.35 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -860,12 +846,9 @@ part_page:
     value: Connector
   - title: Package / style
     value: usb c
-  - title: Nominal size
-    value: 8.94 × 7.35 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic
   summary: Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic is an OOMP electronic
-    connector definition. It uses the usb c package or form factor. Its nominal drawing
-    size is 8.94 × 7.35 mm.
+    connector definition. It uses the usb c package or form factor.
   taxonomy:
   - level: 1
     value: electronic
@@ -1161,9 +1144,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: Generic 12-pin USB-C record has no identified manufacturer,
-  orderable part or manufacturer drawing. Its previously recorded HRO dimensions and
-  16-contact details describe another part and have been removed. Select an exact
-  part and verify the contact numbering, shell, PCB lands, locating features, board
-  edge and mating clearance before selecting masters. Existing illustrations are unverified.
-  Guard in place; project fallback disabled.

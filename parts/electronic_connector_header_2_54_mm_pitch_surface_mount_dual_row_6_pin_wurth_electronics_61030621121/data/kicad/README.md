@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121
 
-
+- [Symbol](electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121.kicad_sym) — `Connector_Generic:Conn_02x03_Odd_Even`
 
 ## Review
 
-- Wurth 61030621121 requires its exact mechanical and PCB drawing; recorded dimensions conflict.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+Schematic only. Würth 61030621121. Six passive contacts per catalogue only. The 2 x 3 odd/even schematic numbering is a convention. Check actual contact arrangement, pin 1, mating view, pitch, mounting and lands against the order drawing. Resolve conflicting dimensions before layout.
 
 Silkscreen code: `6BH8BD`. Source provenance: [manifest](manifest.yaml).
 

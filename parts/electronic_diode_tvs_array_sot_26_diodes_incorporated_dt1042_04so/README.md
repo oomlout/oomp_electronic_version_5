@@ -1,6 +1,6 @@
 # Diode DT1042-04SO SOT-26
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_26/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_26/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7AD21H`** or the three words **river devote foam**.
 
@@ -22,6 +22,18 @@ Find this part by its short code **`7AD21H`** or the three words **river devote 
 | Package / style | sot 26 |
 | Nominal size | 3.0 &#x00D7; 1.6 mm |
 | Documented pins | 6 |
+
+
+## Electrical specifications
+
+DS36292 Rev. 2-2, pages 1&#x2013;2. Clamping and surge figures apply to the specified pulse waveform.
+
+| Property | Value |
+| --- | --- |
+| Reverse working voltage | 5 V (VCC to VSS) |
+| Maximum clamping voltage | 9 V (I/O to VSS, 6 A, 8/20 &#x00B5;s) |
+| Contact discharge | &#x00B1;16 kV (IEC 61000-4-2) |
+| Peak pulse power | 55 W (8/20 &#x00B5;s) |
 
 
 
@@ -57,16 +69,27 @@ Find this part by its short code **`7AD21H`** or the three words **river devote 
 
 ## Pins
 
+The SRV05-4 symbol uses VN for VSS (ground, pin 2) and VP for VCC (pin 5). Pins 1, 3, 4 and 6 protect the four signal lines.
+
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | io_1 | signal |
-| 2 | io_2 | signal |
-| 3 | gnd | gnd |
-| 4 | io_3 | signal |
-| 5 | vcc | power |
-| 6 | io_4 | signal |
+| 1 | IO1 | passive |
+| 2 | VN | power_in |
+| 3 | IO2 | passive |
+| 4 | IO3 | passive |
+| 5 | VP | power_in |
+| 6 | IO4 | passive |
 
 
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Diodes Incorporated DT1042-04SO, DS36292 Rev. 2-2, September 2013, advance information. See pages 1, 2 and 4 for the pinout, limits and ordering code DT1042-04SO-7 (marking BC1).
 
 
 
@@ -137,6 +160,7 @@ Find this part by its short code **`7AD21H`** or the three words **river devote 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

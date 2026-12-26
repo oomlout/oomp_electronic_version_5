@@ -5,6 +5,8 @@
 Find this part by its short code **`5ZSXAA`** or the three words **often badge pet**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows BR-8 with opposite DC corners and two AC corners. The lead spacing differs from the selected 16.6 mm KiCad pad span. Verify a BR-8 hole pattern before layout.
+
 
 ![Diode KBPC1010 KBPC-8 pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`5ZSXAA`** or the three words **often badge p
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

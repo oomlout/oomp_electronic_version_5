@@ -29,6 +29,11 @@ Find this part by its short code **`8YX7KZ`** or the three words **tourist celer
 
 
 
+## Purchasing notes
+
+Of nine board positions, one calls for 250 mA, four say 500 mA and four omit current. Circuit Playground Express also specifies at least 6 V. For the 500 mA group, the archived nanoSMDC050F/13.2 example holds only 440 mA at 40 &#x00B0;C. Verify hold and trip currents, fault limits, timing and board temperature before ordering. See the [nine board checks and PolySwitch tables](../../report/part_fuse_1206.md).
+
+
 
 
 
@@ -47,6 +52,8 @@ Find this part by its short code **`8YX7KZ`** or the three words **tourist celer
 
 
 ## Pins
+
+The two passive terminals have no polarity. The machine and hand solder footprints both leave 1.55 mm between the inner pad edges. Eight original R1206 boards leave 1.244 mm. Compare the pad layout with the selected manufacturer's drawing.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

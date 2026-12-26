@@ -1,6 +1,6 @@
 # Capacitor 2.2 nF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/2_2_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/2_2_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2HHGHJ`** or the three words **distance pink inhale**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`2HHGHJ`** or the three words **distance pink
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 26 for the preferred part `CL21B222KBANNNC`. Check alternate parts separately.
 
 
 

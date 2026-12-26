@@ -1,6 +1,6 @@
 # Capacitor 47 uF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6K95ZN`** or the three words **popular menu surge**.
 
@@ -58,6 +58,17 @@ Find this part by its short code **`6K95ZN`** or the three words **popular menu 
 
 
 
+
+
+
+## Datasheet
+
+
+[Samsung technical specifications](https://product.samsungsem.com/mlcc/CL31A476MPHNNN.do) · [Product listing](https://jlcpcb.com/partdetail/97327-CL31A476MPHNNNE/C96123)
+
+This record has no local PDF. The link opens the external source.
+
+Samsung specifies 47 &#x00B5;F, 10 V, X5R, &#x00B1;20% for CL31A476MPHNNNE. The specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_1206_BATCH01_EVIDENCE.md). The November 2015 family catalogue omits this exact code.
 
 
 

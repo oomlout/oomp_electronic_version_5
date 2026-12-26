@@ -1,6 +1,6 @@
 # Capacitor 270 pF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/270_pico_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/270_pico_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`82UPCH`** or the three words **someone legend develop**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`82UPCH`** or the three words **someone legen
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 15 for the preferred part `CL10C271JB8NNNC`. Check alternate parts separately.
 
 
 

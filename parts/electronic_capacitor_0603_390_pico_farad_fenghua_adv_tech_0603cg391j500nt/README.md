@@ -1,6 +1,6 @@
 # Capacitor 390 pF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/390_pico_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/390_pico_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`52MWVX`** or the three words **link cloud shrug**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`52MWVX`** or the three words **link cloud sh
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 6 for the preferred part `0603CG391J500NT`. Check alternate parts separately.
 
 
 

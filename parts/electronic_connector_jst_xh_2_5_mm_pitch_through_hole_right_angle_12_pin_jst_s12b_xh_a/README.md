@@ -20,7 +20,7 @@ Find this part by its short code **`3YL68U`** or the three words **grain better 
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_12_pin_jst_s12b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
-| Nominal size | 2.54 &#x00D7; 30.48 mm |
+| Nominal size | 32.4 &#x00D7; 11.5 mm |
 | Documented pins | 12 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`3YL68U`** or the three words **grain better 
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 30.48 mm |
+| Length | 32.4 mm |
+| Width | 11.5 mm |
 
 
 
@@ -76,8 +76,11 @@ Find this part by its short code **`3YL68U`** or the three words **grain better 
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. S12B-XH-A has 12 contacts at 2.5 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

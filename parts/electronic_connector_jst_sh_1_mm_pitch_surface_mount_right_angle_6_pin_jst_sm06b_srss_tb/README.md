@@ -75,8 +75,11 @@ Supplier research part_number_manufacturer does not match the established compon
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=231)
 
+
+
+JST SH header table, page 3. SM06B-SRSS-TB has 6 contacts at 1 mm pitch, side entry, surface mount. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

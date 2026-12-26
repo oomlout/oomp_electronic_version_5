@@ -29,6 +29,11 @@ Find this part by its short code **`9BJXXM`** or the three words **upon between 
 
 
 
+## Purchasing notes
+
+Mechanical reference for the 1 x 2 right-angle header at 2.54 mm pitch, [C2905424](https://www.lcsc.com/product-detail/C2905424.html), KH-2.54PH90-1X2P-L13.8, sheet 1. Verify that the 6 mm leg faces the PCB before assigning a supplier code.
+
+
 
 
 

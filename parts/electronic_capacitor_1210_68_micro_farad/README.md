@@ -28,6 +28,11 @@ Find this part by its short code **`7H4QNY`** or the three words **sauce size ta
 
 
 
+## Purchasing notes
+
+Both 68 &#x00B5;F board positions use a 1210 tantalum footprint. Confirm polarity, rated voltage, surge derating and ESR before choosing the case and order code.
+
+
 
 
 

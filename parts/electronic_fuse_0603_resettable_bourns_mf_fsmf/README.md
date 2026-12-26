@@ -30,6 +30,11 @@ Find this part by its short code **`4Y2R4D`** or the three words **learn crime c
 
 
 
+## Purchasing notes
+
+MF-FSMF is a series. F1 has no current value in the schematic. Select a suffix using hold current at operating temperature, trip current and maximum fault voltage.
+
+
 
 
 

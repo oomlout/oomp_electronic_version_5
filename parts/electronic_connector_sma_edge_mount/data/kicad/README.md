@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_sma_edge_mount
 
-
+- [Symbol](electronic_connector_sma_edge_mount.kicad_sym) — `Connector:Conn_Coaxial`
 
 ## Review
 
-- Awaiting re-ingestion. Default artwork accepted. Verify identity, pinout, lands and fit.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+Schematic only. SMA edge-mount coaxial interface. 1 center, 2 outer conductor per KiCad Conn_Coaxial. Ground tabs are a single logical shield. Verify ordered connector, ground mapping, board thickness, stackup, edge offset and RF launch before layout.
 
 Silkscreen code: `19KPRH`. Source provenance: [manifest](manifest.yaml).
 

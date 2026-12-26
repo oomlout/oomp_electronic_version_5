@@ -29,6 +29,11 @@ Find this part by its short code **`4W310C`** or the three words **later survey 
 
 
 
+## Purchasing notes
+
+Check 0603CG160J500NT against a Fenghua ordering table for 16 pF C0G. The 160 code represents 16 pF.
+
+
 
 
 

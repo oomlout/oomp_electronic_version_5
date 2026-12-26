@@ -16,6 +16,7 @@ Find this part by its short code **`8JO0JP`** or the three words **swallow dream
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Murata |
 | OOMP ID | `electronic_ferrite_bead_0603_220_ohm_2_2_amp_murata_blm18kg221sn1d` |
 | Type | Ferrite Bead |
 | Package / style | 0603 |
@@ -27,6 +28,11 @@ Find this part by its short code **`8JO0JP`** or the three words **swallow dream
 
 
 
+
+
+## Purchasing notes
+
+Check Murata BLM18KG221SN1D for the 0603 target of 220 &#x03A9; and 2.2 A. Confirm impedance test frequency and DC resistance at rated current.
 
 
 
@@ -42,6 +48,13 @@ Find this part by its short code **`8JO0JP`** or the three words **swallow dream
 | Width | 0.8 mm |
 
 
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `BLM18KG221SN1D` |
 
 
 

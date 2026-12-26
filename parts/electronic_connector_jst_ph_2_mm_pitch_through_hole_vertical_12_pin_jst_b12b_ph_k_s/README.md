@@ -76,8 +76,11 @@ Find this part by its short code **`8Z8YLN`** or the three words **tower abstrac
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. B12B-PH-K-S has 12 contacts at 2 mm pitch, top entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

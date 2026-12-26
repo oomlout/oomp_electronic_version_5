@@ -74,6 +74,9 @@ Find this part by its short code **`83T0P`** or the three words **soul unhappy g
 
 
 
+Gainsil LMV321/358/324, March 2020, PDF page 1. Single-supply operation from 2.1 V to 5.5 V.
+
+
 
 
 

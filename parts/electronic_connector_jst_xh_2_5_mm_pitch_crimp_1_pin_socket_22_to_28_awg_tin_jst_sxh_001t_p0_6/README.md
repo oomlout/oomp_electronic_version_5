@@ -161,14 +161,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_xh_10_mm_pitch_housing_2_pin_white_plugged_cavities_jst_xhp_2_10_0_u/datasheet.pdf) · See PDF page 3 for the preferred part `SXH-001T-P0.6`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
-This record has no local PDF. The link opens the external source.
 
 
 

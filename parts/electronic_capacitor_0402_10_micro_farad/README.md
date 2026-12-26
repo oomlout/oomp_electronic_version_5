@@ -1,6 +1,6 @@
 # Capacitor 10 uF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`XMC7RS`** or the three words **blood kingdom wedding**.
 
@@ -57,6 +57,15 @@ Find this part by its short code **`XMC7RS`** or the three words **blood kingdom
 
 
 
+
+
+## Datasheet
+
+[Source datasheet](../../parts_source/electronic_capacitor_0402_10_micro_farad/datasheet.pdf) · See PDF page 1 for `CL05A106MQ5NUNC`. [Product listing](https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525)
+
+
+
+Samsung CL05A106MQ5NUNC specification, page 1. The preferred C15525 is rated 6.3 V, X5R, &#x00B1;20%.
 
 
 

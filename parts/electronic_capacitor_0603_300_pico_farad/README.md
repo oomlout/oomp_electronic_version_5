@@ -29,6 +29,11 @@ Find this part by its short code **`5QXDRM`** or the three words **nation loop s
 
 
 
+## Purchasing notes
+
+Check the Fenghua 0603B301K500NT ordering row for 300 pF X7R. Code 301 means 300 pF.
+
+
 
 
 

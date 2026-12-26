@@ -39,9 +39,13 @@ bip_39_full_underscore: holiday_ski_weather_decorate_grace_start_mad_unit_mercy_
 category: connector
 category_name: Connector
 connector_dimensions_mm:
-  overall_width: 14.6
   body_depth: 17.3
   contact_count: 8
+  overall_width: 14.6
+dimension_reference:
+  document: parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf
+  notes: Nominal plan-view dimensions from this exact Jing drawing; verify full package
+    and PCB layout before CAD release.
 dimensions_mm:
   length: 14.6
   width: 17.3
@@ -99,10 +103,15 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
+kicad_assembly_note: Schematic only. Jing C2341 drawing p1 shows two USB-A ports each
+  numbered 1-4. Ports A and B are logical, with independent VBUS, D-, D+ and GND per
+  USB-A convention. SH1-SH4 expose individual shell tabs. Treat all tabs as potentially
+  shorted, never separate circuits. Verify shell continuity, bore sizes and which
+  physical row goes to each port before layout.
 lcsc_search: 907-111A1012D10200
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
@@ -145,7 +154,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -281,22 +290,16 @@ oomlout_ai_roboclick_4:
       category: connector
       category_name: Connector
       connector_dimensions_mm:
-        body_depth: 10.6
-        contact_count: 4
-        contact_pitch: 2.0
-        contact_span: 7.0
-        contact_width: 1.0
-        mounting_tail_length: 1.0
-        overall_height: 6.9
-        overall_width: 14.3
-        port_height: 5.7
-        shell_height: 5.7
-        shell_mount_count: 2
-        shell_mount_width: 1.45
-        shell_width: 13.1
+        body_depth: 17.3
+        contact_count: 8
+        overall_width: 14.6
+      dimension_reference:
+        document: parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf
+        notes: Nominal plan-view dimensions from this exact Jing drawing; verify full
+          package and PCB layout before CAD release.
       dimensions_mm:
-        length: 14.3
-        width: 10.6
+        length: 14.6
+        width: 17.3
       directory: parts\electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
       distributors:
       - key: lcsc
@@ -347,9 +350,15 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
+      kicad_assembly_note: Schematic only. Jing C2341 drawing p1 shows two USB-A ports
+        each numbered 1-4. Ports A and B are logical, with independent VBUS, D-, D+
+        and GND per USB-A convention. SH1-SH4 expose individual shell tabs. Treat
+        all tabs as potentially shorted, never separate circuits. Verify shell continuity,
+        bore sizes and which physical row goes to each port before layout.
       lcsc_search: 907-111A1012D10200
       manufacturer: Jing Extension of the Electronic Co.
       manufacturers:
@@ -372,7 +381,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -622,11 +631,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: usb a
         - title: Nominal size
-          value: 14.3 × 10.6 mm
+          value: 14.6 × 17.3 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
         summary: Connector USB-A 907-111A1012D10200 is an OOMP electronic connector
           definition. It uses the usb a package or form factor. Its nominal drawing
-          size is 14.3 × 10.6 mm.
+          size is 14.6 × 17.3 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -1013,10 +1022,10 @@ part_page:
   - title: Package / style
     value: usb a
   - title: Nominal size
-    value: 14.3 × 10.6 mm
+    value: 14.6 × 17.3 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
   summary: Connector USB-A 907-111A1012D10200 is an OOMP electronic connector definition.
-    It uses the usb a package or form factor. Its nominal drawing size is 14.3 × 10.6
+    It uses the usb a package or form factor. Its nominal drawing size is 14.6 × 17.3
     mm.
   taxonomy:
   - level: 1
@@ -1346,15 +1355,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-dimension_reference:
-  document: parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf
-  notes: Nominal plan-view dimensions from this exact Jing drawing; verify full package
-    and PCB layout before CAD release.
-kicad_review_blocked: Drawing shows a stacked two-port connector with eight 0.92 mm
-  contact holes in two rows 2.60 mm apart and four shell holes, two called out as
-  2.30 mm. Contact labels repeat 1-4 for each port. Establish all shell-hole sizes
-  and positions, row-to-port mapping, separate symbol pin numbering, finished-hole
-  fit and body and mating clearances. Drawing cached parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf.
-  Confirm the exact orderable part and select verified official masters or resolve
-  master policy. Existing SVGs are unverified. Guard in place; project fallback disabled.
-  https://jlcpcb.com/partdetail/2717-907111A1012D10200/C2341

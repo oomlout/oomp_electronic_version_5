@@ -83,6 +83,9 @@ Find this part by its short code **`7JO3R`** or the three words **scrap dilemma 
 
 
 
+Texas Instruments LMV324, PDF page 24. The package addendum lists LMV324IPWR in 14-pin TSSOP (PW).
+
+
 
 
 

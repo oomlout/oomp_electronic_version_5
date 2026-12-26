@@ -1,6 +1,6 @@
 # Capacitor 10 nF 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/10_nano_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0402/10_nano_farad/fenghua_adv_tech/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`55EVAL`** or the three words **loop wire monster**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`55EVAL`** or the three words **loop wire mon
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 9 for the preferred part `0402B103K500NT`. Check alternate parts separately.
 
 
 

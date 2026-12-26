@@ -5,6 +5,8 @@
 Find this part by its short code **`94XMAM`** or the three words **tuition ghost problem**.
 
 
+> **Package review required before layout or assembly.** MDD page 1 shows a KBPC-25 body with flat blade terminals. The round-hole PCB footprint is unsuitable. Confirm the terminal connections and mounting hardware.
+
 
 ![Diode KBPC5010 KBPC-25 pinout](data/working_svg_square_pins.svg)
 
@@ -58,6 +60,8 @@ Find this part by its short code **`94XMAM`** or the three words **tuition ghost
 
 
 ## Pins
+
+This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table or the previews until the package review is resolved.
 
 | Pin | Name | Type |
 | ---: | --- | --- |

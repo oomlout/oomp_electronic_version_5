@@ -20,7 +20,7 @@ Find this part by its short code **`2Q0OHY`** or the three words **easy display 
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_12_pin_jst_s12b_ph_sm4_tb` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 30.48 mm |
+| Nominal size | 27.9 &#x00D7; 7.6 mm |
 | Documented pins | 12 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`2Q0OHY`** or the three words **easy display 
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 30.48 mm |
+| Length | 27.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -76,8 +76,11 @@ Find this part by its short code **`2Q0OHY`** or the three words **easy display 
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 4. S12B-PH-SM4-TB has 12 contacts at 2 mm pitch, side entry, surface mount. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

@@ -1,9 +1,9 @@
 schema_version: 1
 id: electronic_display_lcd_character_16_by_2_backlight_yellow
 kind: component
-name: Display XL-1608UYC-06 LCD
-summary: Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the lcd package or form factor. Its nominal
-  drawing size is 80.0 × 36.0 mm. The definition includes 16 documented pins.
+name: Display Character 16 By 2 Backlight Yellow LCD
+summary: Display Character 16 By 2 Backlight Yellow LCD is an OOMP electronic display definition. It uses the lcd package
+  or form factor. Its nominal drawing size is 80.0 × 36.0 mm.
 taxonomy:
   path:
   - electronic
@@ -44,9 +44,9 @@ highlights:
   dimensions_mm:
     length: 80.0
     width: 36.0
-  pin_count: 16
-  manufacturer_count: 1
-  distributor_count: 1
+  pin_count: 0
+  manufacturer_count: 0
+  distributor_count: 0
 primary_assets:
 - name: working_svg_square_pins_300.png
   path: data/working_svg_square_pins_300.png
@@ -854,28 +854,25 @@ metadata:
     length: 80.0
     width: 36.0
   directory: parts/electronic_display_lcd_character_16_by_2_backlight_yellow
-  distributors:
-  - key: lcsc
-    part_number: C965802
-    product_name: Yellow 590nm LED Indication - Discrete 2.4V 0603
-    title: LCSC
-    url: https://www.lcsc.com/product-detail/C965802.html
+  distributors: []
   id: electronic_display_lcd_character_16_by_2_backlight_yellow
   id_no_class: electronic_display_lcd_character_16_by_2_backlight_yellow
   id_no_size: electronic_display_lcd_character_16_by_2_backlight_yellow
   id_no_type: electronic_display_lcd_character_16_by_2_backlight_yellow
   kicad:
+    allow_project_fallback: false
     hand_solder: ''
     machine_solder: ''
-    symbol: Display_Character:LCD-016N002L
-  lcsc_search: XL-1608UYC-06
+    symbol: OOMP_Custom:electronic_display_lcd_character_16_by_2_backlight_yellow
+  kicad_assembly_note: Schematic only. Parallel 16x2 reference only. KiCad HY1602E and WC1602A share these logical functions
+    but differ in backlight positions. No module selected. Excludes serial backpacks. Verify interface, pin order, supply,
+    contrast bias, backlight polarity and current limiting before wiring.
+  lcsc_research_status: rejected
+  lcsc_search: lcd character 16 by 2 backlight yellow display
   link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_lcd_character_16_by_2_backlight_yellow
   link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_lcd_character_16_by_2_backlight_yellow
   link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_lcd_character_16_by_2_backlight_yellow
-  manufacturer: XINGLIGHT
-  manufacturers:
-  - manufacturer: XINGLIGHT
-    part_number: XL-1608UYC-06
+  manufacturers: []
   md5: ececa9a417b548aeb13c13d0c5d84760
   md5_10: ececa9a417
   md5_10_upper: ECECA9A417
@@ -890,21 +887,13 @@ metadata:
   name_no_class: Electronic Display Lcd Character 16 By 2 Backlight Yellow
   name_no_size: Electronic Display Lcd Character 16 By 2 Backlight Yellow
   name_no_type: Electronic Display Lcd Character 16 By 2 Backlight Yellow
-  name_proper: Display XL-1608UYC-06 LCD
-  name_readable: Display XL-1608UYC-06 LCD
-  name_short: Display XL-1608UYC-06 LCD
+  name_proper: Display Character 16 By 2 Backlight Yellow LCD
+  name_readable: Display Character 16 By 2 Backlight Yellow LCD
+  name_short: Display Character 16 By 2 Backlight Yellow LCD
   name_space: electronic display lcd character 16 by 2 backlight yellow
   name_upper: ELECTRONIC DISPLAY LCD CHARACTER 16 BY 2 BACKLIGHT YELLOW
   oomp_key: oomp_electronic_display_lcd_character_16_by_2_backlight_yellow
   part_id: DS1
-  part_number_lcsc: C965802
-  part_number_manufacturer: XL-1608UYC-06
-  part_numbers_lcsc:
-  - part_number: C965802
-    product_name: Yellow 590nm LED Indication - Discrete 2.4V 0603
-  part_numbers_manufacturer:
-  - manufacturer: XINGLIGHT
-    part_number: XL-1608UYC-06
   part_page:
     datasheet_path: data/datasheet.pdf
     diagrams:
@@ -972,13 +961,7 @@ metadata:
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
     has_datasheet: false
-    identifiers:
-    - title: Manufacturer part number
-      url: ''
-      value: XL-1608UYC-06
-    - title: LCSC
-      url: https://www.lcsc.com/product-detail/C965802.html
-      value: C965802
+    identifiers: []
     main_image:
       png: data/working_svg_square_pins.png
       preview: data/working_svg_square_pins_300.png
@@ -986,55 +969,7 @@ metadata:
       title: Pinout
     navigation_link: ../../navigation/electronic/display/lcd/character/16_by_2/README.md
     oomp_id: electronic_display_lcd_character_16_by_2_backlight_yellow
-    pins:
-    - name: VSS
-      number: '1'
-      type: power_in
-    - name: VDD
-      number: '2'
-      type: power_in
-    - name: VO
-      number: '3'
-      type: passive
-    - name: RS
-      number: '4'
-      type: input
-    - name: R/W
-      number: '5'
-      type: input
-    - name: E
-      number: '6'
-      type: input
-    - name: DB0
-      number: '7'
-      type: bidirectional
-    - name: DB1
-      number: '8'
-      type: bidirectional
-    - name: DB2
-      number: '9'
-      type: bidirectional
-    - name: DB3
-      number: '10'
-      type: bidirectional
-    - name: DB4
-      number: '11'
-      type: bidirectional
-    - name: DB5
-      number: '12'
-      type: bidirectional
-    - name: DB6
-      number: '13'
-      type: bidirectional
-    - name: DB7
-      number: '14'
-      type: bidirectional
-    - name: A/VEE
-      number: '15'
-      type: power_in
-    - name: K
-      number: '16'
-      type: power_in
+    pins: []
     quick_facts:
     - title: OOMP ID
       value: electronic_display_lcd_character_16_by_2_backlight_yellow
@@ -1044,11 +979,9 @@ metadata:
       value: lcd
     - title: Nominal size
       value: 80.0 × 36.0 mm
-    - title: Documented pins
-      value: 16
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_lcd_character_16_by_2_backlight_yellow
-    summary: Display XL-1608UYC-06 LCD is an OOMP electronic display definition. It uses the lcd package or form factor. Its
-      nominal drawing size is 80.0 × 36.0 mm. The definition includes 16 documented pins.
+    summary: Display Character 16 By 2 Backlight Yellow LCD is an OOMP electronic display definition. It uses the lcd package
+      or form factor. Its nominal drawing size is 80.0 × 36.0 mm.
     taxonomy:
     - level: 1
       value: electronic
@@ -1062,77 +995,13 @@ metadata:
       value: 16_by_2
     - level: 6
       value: backlight_yellow
-  pins:
-    pin_1:
-      name: VSS
-      number: '1'
-      type: power_in
-    pin_10:
-      name: DB3
-      number: '10'
-      type: bidirectional
-    pin_11:
-      name: DB4
-      number: '11'
-      type: bidirectional
-    pin_12:
-      name: DB5
-      number: '12'
-      type: bidirectional
-    pin_13:
-      name: DB6
-      number: '13'
-      type: bidirectional
-    pin_14:
-      name: DB7
-      number: '14'
-      type: bidirectional
-    pin_15:
-      name: A/VEE
-      number: '15'
-      type: power_in
-    pin_16:
-      name: K
-      number: '16'
-      type: power_in
-    pin_2:
-      name: VDD
-      number: '2'
-      type: power_in
-    pin_3:
-      name: VO
-      number: '3'
-      type: passive
-    pin_4:
-      name: RS
-      number: '4'
-      type: input
-    pin_5:
-      name: R/W
-      number: '5'
-      type: input
-    pin_6:
-      name: E
-      number: '6'
-      type: input
-    pin_7:
-      name: DB0
-      number: '7'
-      type: bidirectional
-    pin_8:
-      name: DB1
-      number: '8'
-      type: bidirectional
-    pin_9:
-      name: DB2
-      number: '9'
-      type: bidirectional
-  product_url: https://www.lcsc.com/product-detail/C965802.html
+  procurement_notes: The C965802 listing is a discrete 0603 yellow LED, not a 16x2 LCD module. No verified LCSC replacement
+    is assigned.
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_lcd_character_16_by_2_backlight_yellow
   regenerate_pngs: false
   research_notes:
-  - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "16x2 LCD yellow backlight" (1,096,700
-    in stock at capture).'
+  - C965802 / XL-1608UYC-06 is a discrete yellow LED and was rejected as an LCD identity.
+  - Select an exact 16x2 LCD module and verify its pinout, body, mounting and backlight before CAD selection.
   svg_details:
   - filename_extra: assembly
     make_a4: false
@@ -1386,3 +1255,8 @@ metadata:
   taxonomy_8: ''
   taxonomy_9: ''
   url_chat: ''
+  label_drawer_overrides:
+    primary: 16 x 2
+    details:
+    - Character LCD
+    - Yellow backlight

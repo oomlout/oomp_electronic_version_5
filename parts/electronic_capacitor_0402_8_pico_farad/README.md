@@ -29,6 +29,11 @@ Find this part by its short code **`8T8XGT`** or the three words **tide squirrel
 
 
 
+## Purchasing notes
+
+The available table lists 8.2 pF. This 0402CG8R0C500NT part specifies 8.0 pF. Check the exact 8R0 row and absolute tolerance before substitution.
+
+
 
 
 

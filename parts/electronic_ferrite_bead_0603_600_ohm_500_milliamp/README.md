@@ -28,6 +28,11 @@ Find this part by its short code **`DY15RZ`** or the three words **antique hobby
 
 
 
+## Purchasing notes
+
+The catalogue target is 600 &#x03A9; and 500 mA. Board values include 30 &#x03A9;, 470 &#x03A9;, 2.5 k&#x03A9; and currents up to 1.8 A. Verify impedance at the specified frequency, DC resistance and current for each design before selecting a part.
+
+
 
 
 

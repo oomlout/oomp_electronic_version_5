@@ -51,7 +51,11 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Connector:Conn_Coaxial
+kicad_assembly_note: Schematic only. SMA edge-mount coaxial interface. 1 center, 2
+  outer conductor per KiCad Conn_Coaxial. Ground tabs are a single logical shield.
+  Verify ordered connector, ground mapping, board thickness, stackup, edge offset
+  and RF launch before layout.
 lcsc_search: header
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sma_edge_mount
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sma_edge_mount
@@ -85,7 +89,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -229,7 +233,11 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector:Conn_Coaxial
+      kicad_assembly_note: Schematic only. SMA edge-mount coaxial interface. 1 center,
+        2 outer conductor per KiCad Conn_Coaxial. Ground tabs are a single logical
+        shield. Verify ordered connector, ground mapping, board thickness, stackup,
+        edge offset and RF launch before layout.
       lcsc_search: header
       manufacturers: []
       name: electronic_connector_sma_edge_mount
@@ -247,7 +255,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

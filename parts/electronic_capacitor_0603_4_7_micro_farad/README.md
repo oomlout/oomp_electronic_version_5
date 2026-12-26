@@ -1,6 +1,6 @@
 # Capacitor 4.7 uF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`45VNWO`** or the three words **height organ damp**.
 
@@ -21,6 +21,18 @@ Find this part by its short code **`45VNWO`** or the three words **height organ 
 | Type | Capacitor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
+
+## Electrical specifications
+
+Ratings apply to CL10A475KA8NQNC from [LCSC C69335](https://www.lcsc.com/product-detail/C69335.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Capacitance | 4.7uF |
+| Rated voltage | 25V |
+| Tolerance | &#x00B1;10% |
+| Dielectric | X5R |
 
 
 
@@ -54,6 +66,15 @@ Find this part by its short code **`45VNWO`** or the three words **height organ 
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 20 for the preferred part `CL10A475KA8NQNC`. Check alternate parts separately.
+
+
+
+Samsung MLCC, November 2015. See page 4 for the packaging suffix and page 20 for CL10A475KA8NQN.
 
 
 

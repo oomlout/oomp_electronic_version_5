@@ -1,6 +1,6 @@
 # Capacitor 4.7 uF 16 V 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/4_7_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/4_7_micro_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`906KLB`** or the three words **traffic fall episode**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`906KLB`** or the three words **traffic fall 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 21 for the preferred part `CL21A475KOFNNNE`. Check alternate parts separately.
 
 
 

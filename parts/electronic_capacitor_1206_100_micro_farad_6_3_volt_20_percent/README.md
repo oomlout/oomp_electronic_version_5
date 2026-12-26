@@ -1,6 +1,6 @@
 # Capacitor 100 uF 6.3 V 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/100_micro_farad/6_3_volt/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/100_micro_farad/6_3_volt/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`30BRAB`** or the three words **escape vintage page**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`30BRAB`** or the three words **escape vintag
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 22 for the preferred part `CL31A107MQHNNNE`. Check alternate parts separately.
 
 
 

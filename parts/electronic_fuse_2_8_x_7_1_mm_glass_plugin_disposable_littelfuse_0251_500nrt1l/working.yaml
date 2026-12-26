@@ -94,9 +94,13 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:Fuse
+kicad_assembly_note: Schematic only. 0251.500NRT1L PICO II 251/253 pp2-4. Nonpolar
+  axial 0.5 A. Check lead diameter, bend pitch, assembly and temperature limits. Ignore
+  legacy plugin wording for fit.
 lcsc_search: 2_8_x_7_1_mm_glass_plugin disposable littelfuse 0251 500nrt1l fuse
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_2_8_x_7_1_mm_glass_plugin_disposable_littelfuse_0251_500nrt1l
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_2_8_x_7_1_mm_glass_plugin_disposable_littelfuse_0251_500nrt1l
@@ -136,7 +140,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -302,9 +306,13 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:Fuse
+      kicad_assembly_note: Schematic only. 0251.500NRT1L PICO II 251/253 pp2-4. Nonpolar
+        axial 0.5 A. Check lead diameter, bend pitch, assembly and temperature limits.
+        Ignore legacy plugin wording for fit.
       lcsc_search: 2_8_x_7_1_mm_glass_plugin disposable littelfuse 0251 500nrt1l fuse
       manufacturer: Littelfuse
       manufacturers:
@@ -327,7 +335,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

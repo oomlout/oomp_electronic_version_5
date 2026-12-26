@@ -1,6 +1,6 @@
 # Connector Header ZX-PZ2.54-1-1PZZ
 
-[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Pins](#pins) · [Assembly](#assembly) · [Files](#files)
 
 
 Find this part by its short code **`7IPJMN`** or the three words **scheme shoot peanut**.
@@ -41,6 +41,15 @@ Nominal reference geometry derived from the [Harwin M20 six-position dimensions]
 
 One full plastic strip with every contact populated. Separate material meshes are provided for assembly rendering.
 
+
+
+## Pins
+
+The rectangular pad marks pin 1 at the KiCad footprint origin.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | Pin_1 | passive |
 
 ## Assembly
 

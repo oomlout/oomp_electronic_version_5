@@ -1,6 +1,6 @@
 # Connector Terminal Block 3.5 mm pitch through-hole 3 pin Screw Terminal 1X03 P3 5 Mm
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_5_mm_pitch/through_hole/3_pin/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_5_mm_pitch/through_hole/3_pin/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2FLP8D`** or the three words **dinner undo crew**.
 
@@ -56,6 +56,17 @@ Find this part by its short code **`2FLP8D`** or the three words **dinner undo c
 
 
 
+
+
+
+## Datasheet
+
+
+[Board reference drawing](https://cdn.sparkfun.com/assets/b/1/8/d/9/OSTTEXX0104.pdf)
+
+This record has no local PDF. The link opens the external source.
+
+The SparkFun J5 schematic cites the OSTTEXX0104 drawing for CONN-08288. Verify the three-position variant and entry direction before purchasing.
 
 
 

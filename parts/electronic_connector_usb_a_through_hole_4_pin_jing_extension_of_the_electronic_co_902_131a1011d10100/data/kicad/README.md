@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_usb_a_through_hole_4_pin_jing_extension_of_the_electronic_co_902_131a1011d10100
 
-
+- [Symbol](electronic_connector_usb_a_through_hole_4_pin_jing_extension_of_the_electronic_co_902_131a1011d10100.kicad_sym) — `Connector:USB_A`
 
 ## Review
 
-- Jing USB-A requires its exact numbered contact mapping, mounting layout, finished-hole or land fit and mating clearance.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+Schematic only. C2345 front view gives 1 VBUS, 2 D-, 3 D+, 4 GND. SH is a separate shell node. Confirm shell continuity, PCB mapping, 14 mm shell span and finished holes.
 
 Silkscreen code: `694UVK`. Source provenance: [manifest](manifest.yaml).
 

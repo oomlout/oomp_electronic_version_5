@@ -1,6 +1,6 @@
 # Capacitor 4.7 uF 10 V 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/4_7_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/4_7_micro_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`KL5TAB`** or the three words **attitude donate island**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`KL5TAB`** or the three words **attitude dona
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 20 for the preferred part `CL10A475KP8NNNC`. Check alternate parts separately.
 
 
 

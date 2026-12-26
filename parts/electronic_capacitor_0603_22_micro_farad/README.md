@@ -1,6 +1,6 @@
 # Capacitor 22 uF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5Q4SRJ`** or the three words **naive wrestle total**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`5Q4SRJ`** or the three words **naive wrestle
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 20 for the preferred part `CL10A226MQ8NRNC`. Check alternate parts separately.
 
 
 

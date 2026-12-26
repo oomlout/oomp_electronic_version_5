@@ -71,8 +71,11 @@ Rejected 2026-11-16. C2875161 identifies a TECH PUBLIC ESD9X5V diode, not this J
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. B2B-XH-A has 2 contacts at 2.5 mm pitch, top entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

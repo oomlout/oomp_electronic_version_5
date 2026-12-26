@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102](electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102`. [License](../LICENSE.md).

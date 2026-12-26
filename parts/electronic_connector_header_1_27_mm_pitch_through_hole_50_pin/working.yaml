@@ -118,10 +118,10 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-kicad_review_blocked: C3408 needs verified square-tail tolerances, finished hole fit
-  and a numbered 1x50 1.27 mm pattern. Nominal drawing dimensions are for display
-  only.
+  symbol: Connector_Generic:Conn_01x50
+kicad_assembly_note: C3408 1.27-1*50PStraight pin. Schematic convention only. Pin
+  1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail tolerances,
+  finished holes and clearance before layout or wiring. Logical contacts only.
 lcsc_search: 1.27-1*50PStraight pin
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_1_27_mm_pitch_through_hole_50_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_1_27_mm_pitch_through_hole_50_pin
@@ -158,7 +158,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -369,10 +369,11 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
-      kicad_review_blocked: C3408 needs verified square-tail tolerances, finished
-        hole fit and a numbered 1x50 1.27 mm pattern. Nominal drawing dimensions are
-        for display only.
+        symbol: Connector_Generic:Conn_01x50
+      kicad_assembly_note: C3408 1.27-1*50PStraight pin. Schematic convention only.
+        Pin 1 at top, numbered downward. Verify pin 1, mating face, key or bend, tail
+        tolerances, finished holes and clearance before layout or wiring. Logical
+        contacts only.
       lcsc_search: 1.27-1*50PStraight pin
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -393,7 +394,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

@@ -52,9 +52,14 @@ id_no_class: electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225
 id_no_size: electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
 id_no_type: electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:Crystal
+kicad_assembly_note: Schematic only. Two logical resonator electrodes X1 and X2 only.
+  Verify actual order, frequency and load before use. The TXC 2016 four-pad description
+  conflicts with NDK NX3225GD family evidence for a 3225 two-pad case. Never infer
+  case connections, pad numbers or grounds from this symbol.
 lcsc_search: 2016 26MHz
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
@@ -88,7 +93,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -212,9 +217,15 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:Crystal
+      kicad_assembly_note: Schematic only. Two logical resonator electrodes X1 and
+        X2 only. Verify actual order, frequency and load before use. The TXC 2016
+        four-pad description conflicts with NDK NX3225GD family evidence for a 3225
+        two-pad case. Never infer case connections, pad numbers or grounds from this
+        symbol.
       lcsc_search: 2016 26MHz
       manufacturers: []
       name: electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
@@ -232,7 +243,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

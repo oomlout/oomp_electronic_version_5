@@ -20,7 +20,7 @@ Find this part by its short code **`CB35OO`** or the three words **angle boil gl
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_surface_mount_right_angle_9_pin_jst_s9b_ph_sm4_tb` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 22.86 mm |
+| Nominal size | 21.9 &#x00D7; 7.6 mm |
 | Documented pins | 9 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`CB35OO`** or the three words **angle boil gl
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 22.86 mm |
+| Length | 21.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -73,8 +73,11 @@ Find this part by its short code **`CB35OO`** or the three words **angle boil gl
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 4. S9B-PH-SM4-TB has 9 contacts at 2 mm pitch, side entry, surface mount. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

@@ -149,14 +149,11 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
-
-
 ## Datasheet
 
+[Shared family datasheet](../../parts_source/electronic_connector_jst_ph_2_mm_pitch_housing_10_pin_white_jst_phr_10/datasheet.pdf) · See PDF page 2 for the preferred part `SPH-002T-P0.5S`. Check alternate parts separately. [Online datasheet](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
-[Online datasheet or drawing](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
-This record has no local PDF. The link opens the external source.
 
 
 

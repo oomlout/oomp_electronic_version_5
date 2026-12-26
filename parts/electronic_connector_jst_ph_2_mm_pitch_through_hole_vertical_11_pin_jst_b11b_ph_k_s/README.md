@@ -75,8 +75,11 @@ Find this part by its short code **`646B2J`** or the three words **original wash
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. B11B-PH-K-S has 11 contacts at 2 mm pitch, top entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

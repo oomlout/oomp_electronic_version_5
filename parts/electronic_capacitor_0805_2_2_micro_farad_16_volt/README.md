@@ -1,6 +1,6 @@
 # Capacitor 2.2 uF 16 V 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/2_2_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/2_2_micro_farad/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4HGG3E`** or the three words **indicate metal spider**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`4HGG3E`** or the three words **indicate meta
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 20 for the preferred part `CL21A225KOFNNNE`. Check alternate parts separately.
 
 
 

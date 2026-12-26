@@ -514,6 +514,9 @@ oomlout_ai_roboclick_5:
         retries_until_complete: 0
       oomp_datasheet_common_with: electronic_diode_bridge_rectifier_mbs_mdd_microdiode_semiconductor_mb10s_50mil
       package_name_manufacturer: MBS / MBS-6 SMD bridge
+      package_warning: MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The
+        library puts AC on 2 and negative on 3. Verify the 50MIL variant and replace
+        the symbol and footprint pairing before layout.
       part_id: D1
       part_number_jlcpcb: C2487
       part_number_jlcpcb_url: https://jlcpcb.com/partdetail/2864-MB6S50MIL/C2487
@@ -650,6 +653,9 @@ oomlout_ai_roboclick_5:
           value: mdd_microdiode_semiconductor
         - level: 15
           value: mb6s_50mil
+      pin_note: This table describes the current KiCad symbol only. The tilde marks
+        each AC input. Do not wire from this table or the previews until the package
+        review is resolved.
       pins:
         pin_1:
           name: +
@@ -673,9 +679,9 @@ oomlout_ai_roboclick_5:
       research_notes:
       - The official JLC page lists MDD(Microdiode Semiconductor) MB6S-50MIL (C2487);
         identity and ratings observed live at intake 2026-09-29.
-      - 'THT family batch 2026-10-05: Shares the series pdf anchored on c2488; Package
-        outline and polarity follow the MBS / MBS-6 SMD bridge master; axial THT convention
-        pin 1 = cathode (banded end), pin 2 = anode.'
+      - MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC
+        on 2 and negative on 3. Verify the 50MIL variant and replace the symbol and
+        footprint pairing before layout.
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -895,6 +901,9 @@ oomlout_ai_roboclick_7:
 oomp_datasheet_common_with: electronic_diode_bridge_rectifier_mbs_mdd_microdiode_semiconductor_mb10s_50mil
 oomp_key: oomp_electronic_diode_bridge_rectifier_mbs_mdd_microdiode_semiconductor_mb6s_50mil
 package_name_manufacturer: MBS / MBS-6 SMD bridge
+package_warning: MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library
+  puts AC on 2 and negative on 3. Verify the 50MIL variant and replace the symbol
+  and footprint pairing before layout.
 part_id: D1
 part_number_jlcpcb: C2487
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/2864-MB6S50MIL/C2487
@@ -1031,6 +1040,9 @@ part_page:
     value: mdd_microdiode_semiconductor
   - level: 15
     value: mb6s_50mil
+pin_note: This table describes the current KiCad symbol only. The tilde marks each
+  AC input. Do not wire from this table or the previews until the package review is
+  resolved.
 pins:
   pin_1:
     name: +
@@ -1054,9 +1066,9 @@ regenerate_pngs: false
 research_notes:
 - The official JLC page lists MDD(Microdiode Semiconductor) MB6S-50MIL (C2487); identity
   and ratings observed live at intake 2026-09-29.
-- 'THT family batch 2026-10-05: Shares the series pdf anchored on c2488; Package outline
-  and polarity follow the MBS / MBS-6 SMD bridge master; axial THT convention pin
-  1 = cathode (banded end), pin 2 = anode.'
+- MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2
+  and negative on 3. Verify the 50MIL variant and replace the symbol and footprint
+  pairing before layout.
 svg_details:
 - filename_extra: assembly
   make_a4: false

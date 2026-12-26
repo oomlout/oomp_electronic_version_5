@@ -29,6 +29,11 @@ Find this part by its short code **`CTPXTG`** or the three words **ankle arm hal
 
 
 
+## Purchasing notes
+
+Use the vertical, unshrouded 2&#x00D7;3, 2.54 mm header pattern. Align pin 1 with the square pad. Confirm ICSP signal orientation against the board and cable before assembly.
+
+
 
 
 

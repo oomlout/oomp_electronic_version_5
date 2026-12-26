@@ -24,6 +24,15 @@ Find this part by its short code **`7JOHPE`** or the three words **scrap evil fu
 | Documented pins | 5 |
 
 
+## Electrical specifications
+
+NXP PESD3V3L4UG, PDF page 3, quick reference data per diode.
+
+| Property | Value |
+| --- | --- |
+| Reverse standoff voltage | 3.3 V maximum |
+
+
 
 
 
@@ -72,6 +81,9 @@ Find this part by its short code **`7JOHPE`** or the three words **scrap evil fu
 
 [View the datasheet](data/datasheet.pdf)
 
+
+
+NXP PESD3V3L4UG, PDF page 3, quick reference data per diode.
 
 
 

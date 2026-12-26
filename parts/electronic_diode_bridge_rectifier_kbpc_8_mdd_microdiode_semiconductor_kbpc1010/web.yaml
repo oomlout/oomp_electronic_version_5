@@ -2,8 +2,8 @@ schema_version: 1
 id: electronic_diode_bridge_rectifier_kbpc_8_mdd_microdiode_semiconductor_kbpc1010
 kind: component
 name: Diode KBPC1010 KBPC-8
-summary: Diode KBPC1010 KBPC-8 is an OOMP electronic diode definition. It uses the kbpc 8 package or form factor. Its nominal
-  drawing size is 28.6 × 28.6 mm. The definition includes 4 documented pins.
+summary: Package review required. MDD page 1 shows BR-8 with opposite DC corners and two AC corners. The lead spacing differs
+  from the selected 16.6 mm KiCad pad span. Verify a BR-8 hole pattern before layout.
 taxonomy:
   path:
   - electronic
@@ -1101,6 +1101,8 @@ metadata:
   name_upper: ELECTRONIC DIODE BRIDGE RECTIFIER KBPC 8 MDD MICRODIODE SEMICONDUCTOR KBPC1010
   oomp_key: oomp_electronic_diode_bridge_rectifier_kbpc_8_mdd_microdiode_semiconductor_kbpc1010
   package_name_manufacturer: KBPC THT bridge (8 A)
+  package_warning: MDD page 1 shows BR-8 with opposite DC corners and two AC corners. The lead spacing differs from the selected
+    16.6 mm KiCad pad span. Verify a BR-8 hole pattern before layout.
   part_id: D1
   part_number_jlcpcb: C3082
   part_number_jlcpcb_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBPC1010/C3082
@@ -1236,6 +1238,8 @@ metadata:
       value: mdd_microdiode_semiconductor
     - level: 15
       value: kbpc1010
+  pin_note: This table describes the current KiCad symbol only. The tilde marks each AC input. Do not wire from this table
+    or the previews until the package review is resolved.
   pins:
     pin_1:
       name: +
@@ -1259,8 +1263,8 @@ metadata:
   research_notes:
   - The official JLC page lists MDD(Microdiode Semiconductor) KBPC1010 (C3082); identity and ratings observed live at intake
     2026-09-29.
-  - 'THT family batch 2026-10-05: Own downloaded series specification; Package outline and polarity follow the KBPC THT bridge
-    (8 A) master; axial THT convention pin 1 = cathode (banded end), pin 2 = anode.'
+  - MDD page 1 shows BR-8 with opposite DC corners and two AC corners. The lead spacing differs from the selected 16.6 mm
+    KiCad pad span. Verify a BR-8 hole pattern before layout.
   svg_details:
   - filename_extra: assembly
     make_a4: false

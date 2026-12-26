@@ -1,6 +1,6 @@
 # Connector Header PZ254V-11-02P
 
-[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Pins](#pins) · [Assembly](#assembly) · [Files](#files)
 
 
 Find this part by its short code **`483JJS`** or the three words **hobby disorder target**.
@@ -41,6 +41,16 @@ Nominal reference geometry derived from the [Harwin M20 six-position dimensions]
 
 One full plastic strip with every contact populated. Separate material meshes are provided for assembly rendering.
 
+
+
+## Pins
+
+The rectangular pad marks pin 1 at the KiCad footprint origin. Viewed from above before rotation, the numbers increase down the row at 2.54 mm pitch.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | Pin_1 | passive |
+| 2 | Pin_2 | passive |
 
 ## Assembly
 

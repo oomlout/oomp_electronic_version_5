@@ -55,10 +55,22 @@ id_no_class: electronic_ic_capacitive_touch_controller_controller_soic_8_infineo
 id_no_size: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
 id_no_type: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+  symbol: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+kicad_assembly_note: CY8CMBR3102-SX1I with optional tape suffix only. Confirm purchase.
+  Never ground pin 7 at startup. Pin 3 is regulator output, shown passive to permit
+  1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple per Table 5. Fit
+  2.2 nF on CMOD. Use I2C pull-ups.
+kicad_cy8cmbr3102_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/assets/row/public/documents/30/49/infineon-cy8cmbr3002-cy8cmbr3102-cy8cmbr3106s-cy8cmbr3108-cy8cmbr3110-cy8cmbr3116-datasheet-en.pdf
+  Description: CY8CMBR3102-SX1I with optional tape suffix only. Confirm purchase.
+    Never ground pin 7 at startup. Pin 3 is regulator output, shown passive to permit
+    1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple per Table 5. Fit
+    2.2 nF on CMOD. Use I2C pull-ups.
 lcsc_search: capacitive touch controller controller soic 8 infineon cy8cmbr3102 ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
@@ -95,7 +107,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -222,9 +234,22 @@ oomlout_ai_roboclick_4:
         pin_pitch: 1.27
         pin_width: 0.42
       kicad:
-        hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+        symbol: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+      kicad_assembly_note: CY8CMBR3102-SX1I with optional tape suffix only. Confirm
+        purchase. Never ground pin 7 at startup. Pin 3 is regulator output, shown
+        passive to permit 1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple
+        per Table 5. Fit 2.2 nF on CMOD. Use I2C pull-ups.
+      kicad_cy8cmbr3102_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.infineon.com/assets/row/public/documents/30/49/infineon-cy8cmbr3002-cy8cmbr3102-cy8cmbr3106s-cy8cmbr3108-cy8cmbr3110-cy8cmbr3116-datasheet-en.pdf
+        Description: CY8CMBR3102-SX1I with optional tape suffix only. Confirm purchase.
+          Never ground pin 7 at startup. Pin 3 is regulator output, shown passive
+          to permit 1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple
+          per Table 5. Fit 2.2 nF on CMOD. Use I2C pull-ups.
       lcsc_search: capacitive touch controller controller soic 8 infineon cy8cmbr3102
         ic
       manufacturers: []
@@ -245,7 +270,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -488,28 +513,28 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/ic/capacitive_touch_controller/controller/soic_8/infineon/README.md
         oomp_id: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
         pins:
-        - name: '1'
+        - name: I2C_SCL
           number: '1'
           type: signal
-        - name: '2'
+        - name: CMOD
           number: '2'
           type: signal
-        - name: '3'
+        - name: VCC
           number: '3'
-          type: signal
-        - name: '4'
+          type: power
+        - name: VDD
           number: '4'
-          type: signal
-        - name: '5'
+          type: power
+        - name: VSS
           number: '5'
-          type: signal
-        - name: '6'
+          type: gnd
+        - name: CS1/PS1/GPO0/SH
           number: '6'
           type: signal
-        - name: '7'
+        - name: CS0/PS0
           number: '7'
           type: signal
-        - name: '8'
+        - name: I2C_SDA
           number: '8'
           type: signal
         quick_facts:
@@ -544,35 +569,35 @@ oomlout_ai_roboclick_4:
           value: cy8cmbr3102
       pins:
         pin_1:
-          name: '1'
+          name: I2C_SCL
           number: '1'
           type: signal
         pin_2:
-          name: '2'
+          name: CMOD
           number: '2'
           type: signal
         pin_3:
-          name: '3'
+          name: VCC
           number: '3'
-          type: signal
+          type: power
         pin_4:
-          name: '4'
+          name: VDD
           number: '4'
-          type: signal
+          type: power
         pin_5:
-          name: '5'
+          name: VSS
           number: '5'
-          type: signal
+          type: gnd
         pin_6:
-          name: '6'
+          name: CS1/PS1/GPO0/SH
           number: '6'
           type: signal
         pin_7:
-          name: '7'
+          name: CS0/PS0
           number: '7'
           type: signal
         pin_8:
-          name: '8'
+          name: I2C_SDA
           number: '8'
           type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
@@ -930,28 +955,28 @@ part_page:
   navigation_link: ../../navigation/electronic/ic/capacitive_touch_controller/controller/soic_8/infineon/README.md
   oomp_id: electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
   pins:
-  - name: '1'
+  - name: I2C_SCL
     number: '1'
     type: signal
-  - name: '2'
+  - name: CMOD
     number: '2'
     type: signal
-  - name: '3'
+  - name: VCC
     number: '3'
-    type: signal
-  - name: '4'
+    type: power
+  - name: VDD
     number: '4'
-    type: signal
-  - name: '5'
+    type: power
+  - name: VSS
     number: '5'
-    type: signal
-  - name: '6'
+    type: gnd
+  - name: CS1/PS1/GPO0/SH
     number: '6'
     type: signal
-  - name: '7'
+  - name: CS0/PS0
     number: '7'
     type: signal
-  - name: '8'
+  - name: I2C_SDA
     number: '8'
     type: signal
   quick_facts:
@@ -996,15 +1021,15 @@ pins:
   pin_3:
     name: VCC
     number: '3'
-    type: signal
+    type: power
   pin_4:
     name: VDD
     number: '4'
-    type: signal
+    type: power
   pin_5:
     name: VSS
     number: '5'
-    type: signal
+    type: gnd
   pin_6:
     name: CS1/PS1/GPO0/SH
     number: '6'
@@ -1286,5 +1311,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: CY8CMBR3102 needs the exact SOIC order code, multifunction symbol
-  review and verified package clearance.

@@ -1,6 +1,6 @@
 # Capacitor 4.7 pF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`PZBRQJ`** or the three words **above bring verb**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`PZBRQJ`** or the three words **above bring v
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 6 for the preferred part `0603CG4R7C500NT`. Check alternate parts separately.
 
 
 

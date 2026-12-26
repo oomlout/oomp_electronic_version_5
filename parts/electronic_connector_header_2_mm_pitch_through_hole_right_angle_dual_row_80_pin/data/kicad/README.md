@@ -1,13 +1,12 @@
 # KiCad assets: electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin
 
-
+- [Symbol](electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin.kicad_sym) — `Connector_Generic:Conn_02x40_Odd_Even`
 
 ## Review
 
-- BOOMELE 2x40 right-angle header needs exact order drawing, numbering, finished-hole fit and body and mating clearance verification.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+C3407 2.0-2*40PBend. Schematic convention only. Odd left, even right from top in pairs. Verify pin 1, mating face, key or bend, tail tolerances, finished holes and clearance before layout or wiring. Logical contacts only.
 
 Silkscreen code: `3IUQYG`. Source provenance: [manifest](manifest.yaml).
 

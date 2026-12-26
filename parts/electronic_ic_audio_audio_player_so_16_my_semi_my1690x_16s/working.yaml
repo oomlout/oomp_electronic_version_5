@@ -55,10 +55,15 @@ id_no_class: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
 id_no_size: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
 id_no_type: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
 kicad:
-  hand_solder: Package_SO:SO-16_3.9x9.9mm_P1.27mm
-  machine_solder: Package_SO:SO-16_3.9x9.9mm_P1.27mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: OOMP_Custom:electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
+kicad_assembly_note: Schematic only. MY1690X-16S manual V1.1 p3, Shenzhen Maiyou.
+  Legacy MY Semi maker relationship and order unverified. Pin 5 is the core LDO output.
+  Never tie it to another 3.3 V supply. Fit separate local 1 uF bypass capacitors
+  from pins 5, 9 and 15 to ground. Confirm manufacturer and resolve the p12 pitch
+  tolerance before layout.
 lcsc_search: audio audio player so 16 my semi my1690x 16s ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
@@ -92,7 +97,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -219,9 +224,15 @@ oomlout_ai_roboclick_4:
         pin_pitch: 1.27
         pin_width: 0.42
       kicad:
-        hand_solder: Package_SO:SO-16_3.9x9.9mm_P1.27mm
-        machine_solder: Package_SO:SO-16_3.9x9.9mm_P1.27mm
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: OOMP_Custom:electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
+      kicad_assembly_note: Schematic only. MY1690X-16S manual V1.1 p3, Shenzhen Maiyou.
+        Legacy MY Semi maker relationship and order unverified. Pin 5 is the core
+        LDO output. Never tie it to another 3.3 V supply. Fit separate local 1 uF
+        bypass capacitors from pins 5, 9 and 15 to ground. Confirm manufacturer and
+        resolve the p12 pitch tolerance before layout.
       lcsc_search: audio audio player so 16 my semi my1690x 16s ic
       manufacturers: []
       name: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
@@ -239,7 +250,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -530,52 +541,52 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/ic/audio/audio_player/so_16/my_semi/README.md
         oomp_id: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
         pins:
-        - name: '1'
+        - name: DACR
           number: '1'
           type: signal
-        - name: '2'
+        - name: BUSY
           number: '2'
           type: signal
-        - name: '3'
+        - name: GND
           number: '3'
-          type: signal
-        - name: '4'
+          type: gnd
+        - name: DC5V
           number: '4'
           type: signal
-        - name: '5'
+        - name: 3V3
           number: '5'
           type: signal
-        - name: '6'
+        - name: SD_CLK
           number: '6'
           type: signal
-        - name: '7'
+        - name: SD_CMD
           number: '7'
           type: signal
-        - name: '8'
+        - name: SD_DAT
           number: '8'
           type: signal
-        - name: '9'
+        - name: VCOM
           number: '9'
           type: signal
-        - name: '10'
+        - name: DM
           number: '10'
           type: signal
-        - name: '11'
+        - name: DP
           number: '11'
           type: signal
-        - name: '12'
+        - name: RX
           number: '12'
           type: signal
-        - name: '13'
+        - name: TX
           number: '13'
           type: signal
-        - name: '14'
+        - name: AGND
           number: '14'
-          type: signal
-        - name: '15'
+          type: gnd
+        - name: VPN
           number: '15'
           type: signal
-        - name: '16'
+        - name: DACL
           number: '16'
           type: signal
         quick_facts:
@@ -610,67 +621,67 @@ oomlout_ai_roboclick_4:
           value: my1690x_16s
       pins:
         pin_1:
-          name: '1'
+          name: DACR
           number: '1'
           type: signal
         pin_10:
-          name: '10'
+          name: DM
           number: '10'
           type: signal
         pin_11:
-          name: '11'
+          name: DP
           number: '11'
           type: signal
         pin_12:
-          name: '12'
+          name: RX
           number: '12'
           type: signal
         pin_13:
-          name: '13'
+          name: TX
           number: '13'
           type: signal
         pin_14:
-          name: '14'
+          name: AGND
           number: '14'
-          type: signal
+          type: gnd
         pin_15:
-          name: '15'
+          name: VPN
           number: '15'
           type: signal
         pin_16:
-          name: '16'
+          name: DACL
           number: '16'
           type: signal
         pin_2:
-          name: '2'
+          name: BUSY
           number: '2'
           type: signal
         pin_3:
-          name: '3'
+          name: GND
           number: '3'
-          type: signal
+          type: gnd
         pin_4:
-          name: '4'
+          name: DC5V
           number: '4'
           type: signal
         pin_5:
-          name: '5'
+          name: 3V3
           number: '5'
           type: signal
         pin_6:
-          name: '6'
+          name: SD_CLK
           number: '6'
           type: signal
         pin_7:
-          name: '7'
+          name: SD_CMD
           number: '7'
           type: signal
         pin_8:
-          name: '8'
+          name: SD_DAT
           number: '8'
           type: signal
         pin_9:
-          name: '9'
+          name: VCOM
           number: '9'
           type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
@@ -1076,52 +1087,52 @@ part_page:
   navigation_link: ../../navigation/electronic/ic/audio/audio_player/so_16/my_semi/README.md
   oomp_id: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
   pins:
-  - name: '1'
+  - name: DACR
     number: '1'
     type: signal
-  - name: '2'
+  - name: BUSY
     number: '2'
     type: signal
-  - name: '3'
+  - name: GND
     number: '3'
-    type: signal
-  - name: '4'
+    type: gnd
+  - name: DC5V
     number: '4'
     type: signal
-  - name: '5'
+  - name: 3V3
     number: '5'
     type: signal
-  - name: '6'
+  - name: SD_CLK
     number: '6'
     type: signal
-  - name: '7'
+  - name: SD_CMD
     number: '7'
     type: signal
-  - name: '8'
+  - name: SD_DAT
     number: '8'
     type: signal
-  - name: '9'
+  - name: VCOM
     number: '9'
     type: signal
-  - name: '10'
+  - name: DM
     number: '10'
     type: signal
-  - name: '11'
+  - name: DP
     number: '11'
     type: signal
-  - name: '12'
+  - name: RX
     number: '12'
     type: signal
-  - name: '13'
+  - name: TX
     number: '13'
     type: signal
-  - name: '14'
+  - name: AGND
     number: '14'
-    type: signal
-  - name: '15'
+    type: gnd
+  - name: VPN
     number: '15'
     type: signal
-  - name: '16'
+  - name: DACL
     number: '16'
     type: signal
   quick_facts:
@@ -1178,7 +1189,7 @@ pins:
   pin_14:
     name: AGND
     number: '14'
-    type: signal
+    type: gnd
   pin_15:
     name: VPN
     number: '15'
@@ -1194,7 +1205,7 @@ pins:
   pin_3:
     name: GND
     number: '3'
-    type: signal
+    type: gnd
   pin_4:
     name: DC5V
     number: '4'
@@ -1488,5 +1499,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: MY1690X-16S requires confirmed manufacturer identity, a verified
-  pin-compatible symbol and package clearance and land-pattern review.

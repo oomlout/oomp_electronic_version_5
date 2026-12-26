@@ -1,6 +1,6 @@
 # Capacitor 1 uF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/1_micro_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/1_micro_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2D9T7V`** or the three words **device point story**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`2D9T7V`** or the three words **device point 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 29 for the preferred part `CL21F105ZBFNNNE`. Check alternate parts separately.
 
 
 

@@ -48,10 +48,12 @@ id_no_class: electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_mi
 id_no_size: electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt
 id_no_type: electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Device:C_Polarized
+kicad_assembly_note: Schematic only. Generic 680 uF 16 V. OOMP 1 positive, 2 negative.
+  Check purchase, polarity, mounting and conflicting case sizes. No EMZR substitution.
 lcsc_search: 680uF 16V electrolytic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt
@@ -91,7 +93,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -211,9 +213,13 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:C_Polarized
+      kicad_assembly_note: Schematic only. Generic 680 uF 16 V. OOMP 1 positive, 2
+        negative. Check purchase, polarity, mounting and conflicting case sizes. No
+        EMZR substitution.
       lcsc_search: 680uF 16V electrolytic
       manufacturers: []
       name: electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt
@@ -233,7 +239,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -1020,8 +1026,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: The 680 uF 16 V electrolytic legacy ID identifies an 8 mm diameter
-  and 14.5 mm height, but the working record has 10 x 5 mm placeholder dimensions
-  and no manufacturer or part number. Obtain an exact orderable part and datasheet,
-  reconcile dimensions, and verify mounting style, polarity, lead pitch or PCB lands,
-  tolerances and clearance before selecting masters. Fallback disabled.

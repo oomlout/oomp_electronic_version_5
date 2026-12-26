@@ -1,6 +1,6 @@
 # Capacitor 1 nF 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/1_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0805/1_nano_farad/samsung_electro_mechanics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7594JZ`** or the three words **rescue castle word**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`7594JZ`** or the three words **rescue castle
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 17 for the preferred part `CL21C102JBCNNNC`. Check alternate parts separately.
 
 
 

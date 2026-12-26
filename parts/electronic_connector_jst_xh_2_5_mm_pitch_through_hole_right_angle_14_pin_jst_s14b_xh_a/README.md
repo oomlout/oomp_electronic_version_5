@@ -20,7 +20,7 @@ Find this part by its short code **`1XRGEJ`** or the three words **coyote faint 
 | OOMP ID | `electronic_connector_jst_xh_2_5_mm_pitch_through_hole_right_angle_14_pin_jst_s14b_xh_a` |
 | Type | Connector |
 | Package / style | jst xh |
-| Nominal size | 2.54 &#x00D7; 35.56 mm |
+| Nominal size | 37.4 &#x00D7; 11.5 mm |
 | Documented pins | 14 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`1XRGEJ`** or the three words **coyote faint 
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 35.56 mm |
+| Length | 37.4 mm |
+| Width | 11.5 mm |
 
 
 
@@ -78,8 +78,11 @@ Find this part by its short code **`1XRGEJ`** or the three words **coyote faint 
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=277)
 
+
+
+JST XH header table, page 5. S14B-XH-A has 14 contacts at 2.5 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

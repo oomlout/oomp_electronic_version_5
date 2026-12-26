@@ -24,6 +24,15 @@ Find this part by its short code **`5XSXHX`** or the three words **oblige pumpki
 | Documented pins | 5 |
 
 
+## Electrical specifications
+
+Toshiba DF5A5.6LFU, PDF page 1. This device is for ESD protection only.
+
+| Property | Value |
+| --- | --- |
+| Reverse current | 1.0 uA maximum at 3.5 V |
+
+
 
 
 
@@ -68,14 +77,14 @@ Find this part by its short code **`5XSXHX`** or the three words **oblige pumpki
 
 
 
-
-
 ## Datasheet
 
+[Source datasheet](../../parts_source/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu/datasheet.pdf) · See PDF page 1 for `DF5A5.6LFU`. [Product listing](https://www.lcsc.com/product-detail/C5445.html)
 
-[Online datasheet or drawing](https://www.toshiba.semicon-storage.com/info/docget.jsp?did=22260&prodname=df5a5.6lfu) · [Product listing](https://www.lcsc.com/product-detail/C5445.html)
 
-This record has no local PDF. The link opens the external source.
+
+Toshiba DF5A5.6LFU, PDF page 1. This device is for ESD protection only.
+
 
 
 

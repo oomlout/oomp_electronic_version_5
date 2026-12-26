@@ -1,6 +1,6 @@
 # Connector Dc Power Jack DC003With head 1.0
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/dc_power_jack/through_hole/right_angle/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`2YYDTL`** or the three words **equip cause key**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`2YYDTL`** or the three words **equip cause k
 | OOMP ID | `electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0` |
 | Type | Connector |
 | Package / style | dc power jack |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 10.0 &#x00D7; 6.3 mm |
 
 
 
@@ -38,8 +38,9 @@ Find this part by its short code **`2YYDTL`** or the three words **equip cause k
 
 | Measurement | Value |
 | --- | ---: |
+| Height | 5.0 mm |
 | Length | 10.0 mm |
-| Width | 5.0 mm |
+| Width | 6.3 mm |
 
 
 
@@ -110,9 +111,14 @@ Find this part by its short code **`2YYDTL`** or the three words **equip cause k
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -125,8 +131,6 @@ Find this part by its short code **`2YYDTL`** or the three words **equip cause k
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0)
 
 
-
-[Browse this category](../../navigation/electronic/connector/dc_power_jack/through_hole/right_angle/boomele_boom_precision_elec/README.md)
 
 
 ---

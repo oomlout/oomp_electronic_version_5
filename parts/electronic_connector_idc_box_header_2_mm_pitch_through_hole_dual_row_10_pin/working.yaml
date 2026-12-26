@@ -105,9 +105,12 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-kicad_review_blocked: IDC header requires exact order identity, keyed pin numbering,
-  finished-hole fit, body and mating clearance verification.
+  symbol: Connector_Generic:Conn_02x05_Odd_Even
+kicad_assembly_note: Schematic only. JLCPCB C5661 description, checked in Chrome 2026-12-26.
+  Order prefix and separate listing specification agree on 2x5P. Confirm complete
+  suffix and populated contacts. Odd left, even right from top by schematic convention.
+  Verify pin one, key, mating face, lead and finished-hole limits before wiring or
+  layout.
 lcsc_search: 2.0-2*5PStraight IDC Header, No Ejector
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin
@@ -150,7 +153,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -349,9 +352,12 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
-      kicad_review_blocked: IDC header requires exact order identity, keyed pin numbering,
-        finished-hole fit, body and mating clearance verification.
+        symbol: Connector_Generic:Conn_02x05_Odd_Even
+      kicad_assembly_note: Schematic only. JLCPCB C5661 description, checked in Chrome
+        2026-12-26. Order prefix and separate listing specification agree on 2x5P.
+        Confirm complete suffix and populated contacts. Odd left, even right from
+        top by schematic convention. Verify pin one, key, mating face, lead and finished-hole
+        limits before wiring or layout.
       lcsc_search: 2.0-2*5PStraight IDC Header, No Ejector
       manufacturer: BOOMELE(Boom Precision Elec)
       manufacturers:
@@ -375,7 +381,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

@@ -1,6 +1,6 @@
 # Capacitor 10 uF 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`46ZOYG`** or the three words **hidden various nature**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`46ZOYG`** or the three words **hidden variou
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 21 for the preferred part `CL31A106KBHNNNE`. Check alternate parts separately.
 
 
 

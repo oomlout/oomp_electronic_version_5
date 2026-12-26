@@ -1,6 +1,6 @@
 # Capacitor 10 uF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2BGZFM`** or the three words **accuse cruel seminar**.
 
@@ -27,6 +27,11 @@ Find this part by its short code **`2BGZFM`** or the three words **accuse cruel 
 
 
 
+
+
+## Purchasing notes
+
+C19702 is rated for 10 V. Tiny Reflow Controller C5, C10 and C12 specify 16 V X5R. Select a 16 V or higher part for those positions and check capacitance under bias.
 
 
 
@@ -58,6 +63,17 @@ Find this part by its short code **`2BGZFM`** or the three words **accuse cruel 
 
 
 
+
+
+
+## Datasheet
+
+
+[Samsung technical specifications](https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do) · [Product listing](https://jlcpcb.com/partdetail/20411-CL10A106KP8NNNC/C19702)
+
+This record has no local PDF. The link opens the external source.
+
+Samsung specifies 10 &#x00B5;F, 10 V, X5R, &#x00B1;10% for CL10A106KP8NNNC. The specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0603_BATCH04_EVIDENCE.md). The November 2015 family catalogue omits this exact code.
 
 
 

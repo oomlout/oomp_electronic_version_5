@@ -24,6 +24,17 @@ Find this part by its short code **`87DHVC`** or the three words **spoil dog win
 | Documented pins | 2 |
 
 
+## Electrical specifications
+
+TE 1776275-2, catalogue 1308389 page 96. Check the approval and wire range for the installation.
+
+| Property | Value |
+| --- | --- |
+| Ul voltage | 250 V |
+| Ul current | 7 A |
+| Wire range | 18&#x2013;26 AWG |
+
+
 
 
 
@@ -65,14 +76,14 @@ Find this part by its short code **`87DHVC`** or the three words **spoil dog win
 
 
 
-
-
 ## Datasheet
 
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.te.com/en/product-1776275-2.html)
 
-[Online datasheet or drawing](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=CustomerDrawing%7F1776275%7Fpdf%7FEnglish%7FENG_CD_1776275-2.pdf%7F1776275-2)
 
-This record has no local PDF. The link opens the external source.
+
+Tyco Electronics catalogue 1308389, revised June 2007, printed page 96. This single-page extract shows the 3.5 mm pitch terminal block and the two-position row for 1776275-2.
+
 
 
 
@@ -142,6 +153,7 @@ This record has no local PDF. The link opens the external source.
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_terminal_block_3_5_mm_pitch_through_hole_2_pin_te_connectivity_1776275_2.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

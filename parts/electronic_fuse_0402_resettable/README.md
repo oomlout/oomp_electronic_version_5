@@ -24,10 +24,25 @@ Find this part by its short code **`66OMLE`** or the three words **ozone door ki
 | Documented pins | 2 |
 
 
+## Electrical specifications
+
+Listing for SMD0402-004-12 from [LCSC C48951238](https://www.lcsc.com/product-detail/C48951238.html). Verify hold and trip currents separately before use.
+
+| Property | Value |
+| --- | --- |
+| Listed voltage | 12 V |
+| Listed current | 40 mA |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+The project lists C914087. Verify the manufacturer, hold current and trip curve before using C48951238 for this 0402 fuse.
 
 
 

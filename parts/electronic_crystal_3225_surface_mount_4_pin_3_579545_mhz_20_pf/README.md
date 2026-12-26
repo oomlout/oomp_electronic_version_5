@@ -1,12 +1,12 @@
-# Crystal 3.57954 MHz 20 pF 3225 4-pin
+# Crystal 3.579545 MHz 20 pF 3225 4-pin
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/3225/surface_mount/4_pin/3_579545_mhz/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`65NYMR`** or the three words **oven inner rebuild**.
 
 
 
-![Crystal 3.57954 MHz 20 pF 3225 4-pin pinout](data/working_svg_square_pins.svg)
+![Crystal 3.579545 MHz 20 pF 3225 4-pin pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -97,9 +97,14 @@ Find this part by its short code **`65NYMR`** or the three words **oven inner re
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -112,8 +117,6 @@ Find this part by its short code **`65NYMR`** or the three words **oven inner re
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf)
 
 
-
-[Browse this category](../../navigation/electronic/crystal/3225/surface_mount/4_pin/3_579545_mhz/README.md)
 
 
 ---

@@ -1,6 +1,6 @@
 # Capacitor 330 nF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6EGKYQ`** or the three words **piano merit load**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`6EGKYQ`** or the three words **piano merit l
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf) · See PDF page 10 for the preferred part `0603B334K250NT`. Check alternate parts separately.
 
 
 

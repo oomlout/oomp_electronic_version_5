@@ -30,6 +30,11 @@ Find this part by its short code **`5LQ21F`** or the three words **moon throw ka
 
 
 
+## Purchasing notes
+
+The board schematic links a Vishay 1N4148WS sheet. Use the onsemi 1N4148WT SOD-523F package drawing to check the SOD-523 footprint.
+
+
 
 
 

@@ -1,0 +1,246 @@
+# Hirose DF40C-70DP-0.4V(51) 70-contact board-to-board header
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/df40/0_4_mm_pitch/surface_mount/70_pin/plug/hirose/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`51F99O`** or the three words **license dumb kingdom**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **dimensions** — Body A = 15.52 &#x00B1;0.20 mm, width 1.85 &#x00B1;0.20 mm. Terminal span 2.97 &#x00B1;0.20 mm. Height 1.14 &#x00B1;0.15 mm. B = 13.60 &#x00B1;0.08 mm.
+- **land pattern** — 70 signal lands 0.23 &#x00D7; 0.66 mm on 0.40 mm pitch and 2.71 mm row centres. Four 0.35 &#x00D7; 0.66 mm corner MP lands are mechanical fittings only. Leave them free of power and signal nets.
+- **model reference** — KiCad DF40C-70DP header. Stacking height depends on the mating receptacle.
+- **orientation** — Mates perpendicular to the PCB. Unpolarized. KiCad puts 1 at upper left and 2 below it, with odd numbers across the upper row. Confirm the Edison net orientation against the mating PCB.
+- **package reference** — DF40C 70-contact vertical header, two rows of 35. Page 10 header drawing, not the DS receptacle.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Hirose |
+| OOMP ID | `electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51` |
+| Type | Connector |
+| Package / style | df40 |
+| Length &#x00D7; width | 15.52 &#x00D7; 1.85 mm |
+| Documented pins | 70 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Contact count | 70 |
+| Contacts per row | 35 |
+| Operating temperature | &#x2212;35 to +85 &#x00B0;C |
+| Polarized | No |
+| Rated current | 0.3 A |
+| Rated voltage | 30 V AC or DC |
+| Rows | 2 |
+
+
+
+
+
+
+
+
+## Purchasing notes
+
+The saved footprint omits the V in the order code. Do not substitute the shielded GB or DS receptacle. Confirm orientation on the mating board.
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 1.14 mm |
+| Lead Pitch | 0.4 mm |
+| Length | 15.52 mm |
+| Overall Width Across Leads | 2.97 mm |
+| Width | 1.85 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `DF40C-70DP-0.4V(51)` |
+| JLCPCB | [`C2692097`](https://jlcpcb.com/partdetail/C2692097) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | 1 | passive |
+| 2 | 2 | passive |
+| 3 | 3 | passive |
+| 4 | 4 | passive |
+| 5 | 5 | passive |
+| 6 | 6 | passive |
+| 7 | 7 | passive |
+| 8 | 8 | passive |
+| 9 | 9 | passive |
+| 10 | 10 | passive |
+| 11 | 11 | passive |
+| 12 | 12 | passive |
+| 13 | 13 | passive |
+| 14 | 14 | passive |
+| 15 | 15 | passive |
+| 16 | 16 | passive |
+| 17 | 17 | passive |
+| 18 | 18 | passive |
+| 19 | 19 | passive |
+| 20 | 20 | passive |
+| 21 | 21 | passive |
+| 22 | 22 | passive |
+| 23 | 23 | passive |
+| 24 | 24 | passive |
+| 25 | 25 | passive |
+| 26 | 26 | passive |
+| 27 | 27 | passive |
+| 28 | 28 | passive |
+| 29 | 29 | passive |
+| 30 | 30 | passive |
+| 31 | 31 | passive |
+| 32 | 32 | passive |
+| 33 | 33 | passive |
+| 34 | 34 | passive |
+| 35 | 35 | passive |
+| 36 | 36 | passive |
+| 37 | 37 | passive |
+| 38 | 38 | passive |
+| 39 | 39 | passive |
+| 40 | 40 | passive |
+| 41 | 41 | passive |
+| 42 | 42 | passive |
+| 43 | 43 | passive |
+| 44 | 44 | passive |
+| 45 | 45 | passive |
+| 46 | 46 | passive |
+| 47 | 47 | passive |
+| 48 | 48 | passive |
+| 49 | 49 | passive |
+| 50 | 50 | passive |
+| 51 | 51 | passive |
+| 52 | 52 | passive |
+| 53 | 53 | passive |
+| 54 | 54 | passive |
+| 55 | 55 | passive |
+| 56 | 56 | passive |
+| 57 | 57 | passive |
+| 58 | 58 | passive |
+| 59 | 59 | passive |
+| 60 | 60 | passive |
+| 61 | 61 | passive |
+| 62 | 62 | passive |
+| 63 | 63 | passive |
+| 64 | 64 | passive |
+| 65 | 65 | passive |
+| 66 | 66 | passive |
+| 67 | 67 | passive |
+| 68 | 68 | passive |
+| 69 | 69 | passive |
+| 70 | 70 | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Hirose DF40 series catalogue, February 2020. Ratings in product specifications. Header drawing, PCB layout, non-polarization and HRS number 684-4015-2 51 on p. 10. Order suffix verified with C2692097.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `df40` |
+| 4 | `0_4_mm_pitch` |
+| 5 | `surface_mount` |
+| 6 | `70_pin` |
+| 7 | `plug` |
+| 8 | `hirose` |
+| 9 | `df40c_70dp_0_4v_51` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51)
+
+
+
+[Browse this category](../../navigation/electronic/connector/df40/0_4_mm_pitch/surface_mount/70_pin/plug/hirose/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

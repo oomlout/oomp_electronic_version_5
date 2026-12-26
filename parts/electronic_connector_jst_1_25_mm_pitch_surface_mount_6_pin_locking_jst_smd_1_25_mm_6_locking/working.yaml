@@ -51,7 +51,9 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Connector_Generic:Conn_01x06
+kicad_assembly_note: Schematic only. Logical pins 1-6 down the schematic. Verify exact
+  series, key, pin one, cable orientation and anchors before wiring. No GH assumption.
 lcsc_search: 1.25mm header 6 pin smd
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_1_25_mm_pitch_surface_mount_6_pin_locking_jst_smd_1_25_mm_6_locking
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_1_25_mm_pitch_surface_mount_6_pin_locking_jst_smd_1_25_mm_6_locking
@@ -91,7 +93,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -235,7 +237,10 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Connector_Generic:Conn_01x06
+      kicad_assembly_note: Schematic only. Logical pins 1-6 down the schematic. Verify
+        exact series, key, pin one, cable orientation and anchors before wiring. No
+        GH assumption.
       lcsc_search: 1.25mm header 6 pin smd
       manufacturers: []
       name: electronic_connector_jst_1_25_mm_pitch_surface_mount_6_pin_locking_jst_smd_1_25_mm_6_locking
@@ -255,7 +260,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

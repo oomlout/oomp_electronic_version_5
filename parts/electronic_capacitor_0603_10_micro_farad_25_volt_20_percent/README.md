@@ -1,6 +1,6 @@
 # Capacitor 10 uF 25 V 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/10_micro_farad/25_volt/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/0603/10_micro_farad/25_volt/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3S37NZ`** or the three words **genius bamboo used**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`3S37NZ`** or the three words **genius bamboo
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf) · See PDF page 20 for the preferred part `CL10A106MA8NRNC`. Check alternate parts separately.
+
+
+
+Samsung MLCC, November 2015, page 20 lists CL10A106MA8NRN. Page 4 explains the packing suffix.
 
 
 

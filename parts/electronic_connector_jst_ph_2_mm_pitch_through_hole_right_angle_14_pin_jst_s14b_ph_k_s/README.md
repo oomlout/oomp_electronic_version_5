@@ -20,7 +20,7 @@ Find this part by its short code **`26KXXY`** or the three words **dawn method g
 | OOMP ID | `electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_14_pin_jst_s14b_ph_k_s` |
 | Type | Connector |
 | Package / style | jst ph |
-| Nominal size | 2.54 &#x00D7; 35.56 mm |
+| Nominal size | 29.9 &#x00D7; 7.6 mm |
 | Documented pins | 14 |
 
 
@@ -39,8 +39,8 @@ Find this part by its short code **`26KXXY`** or the three words **dawn method g
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 2.54 mm |
-| Width | 35.56 mm |
+| Length | 29.9 mm |
+| Width | 7.6 mm |
 
 
 
@@ -78,8 +78,11 @@ Find this part by its short code **`26KXXY`** or the three words **dawn method g
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.jst-mfg.com/product/index.php?lang=2&series=199)
 
+
+
+JST PH header table, page 3. S14B-PH-K-S has 14 contacts at 2 mm pitch, side entry, through hole. The product link is the manufacturer&#x2019;s series page. Confirm plating and packing suffixes before ordering.
 
 
 

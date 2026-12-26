@@ -1,6 +1,6 @@
 # IC AD8694ARUZ-REEL TSSOP 14
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/amplifier/operational_amplifier_quad_rail_to_rail/tssop_14/analog_devices/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/amplifier/operational_amplifier_quad_rail_to_rail/tssop_14/analog_devices/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7AA98`** or the three words **rival slice belt**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`7AA98`** or the three words **rival slice be
 | Type | IC |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
 
 
 
@@ -55,6 +56,28 @@ Find this part by its short code **`7AA98`** or the three words **rival slice be
 
 
 
+## Pins
+
+TSSOP-14, top view, PDF page 1. Figure 4 shows amplifiers A through D. +IN is noninverting and -IN is inverting. Pins 4 and 11 are the supply rails.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | OUT_A | output |
+| 2 | -IN_A | input |
+| 3 | +IN_A | input |
+| 4 | V+ | power_in |
+| 5 | +IN_B | input |
+| 6 | -IN_B | input |
+| 7 | OUT_B | output |
+| 8 | OUT_C | output |
+| 9 | -IN_C | input |
+| 10 | +IN_C | input |
+| 11 | V- | power_in |
+| 12 | +IN_D | input |
+| 13 | -IN_D | input |
+| 14 | OUT_D | output |
+
+
 
 
 
@@ -65,6 +88,8 @@ Find this part by its short code **`7AA98`** or the three words **rival slice be
 [Online datasheet or drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/ad8691_8692_8694.pdf) · [Product listing](https://jlcpcb.com/partdetail/AnalogDevices-AD8694ARUZREEL/C6166)
 
 This record has no local PDF. The link opens the external source.
+
+Analog Devices TSSOP-14 top view, page 1. See page 14 for the AD8694ARUZ-REEL ordering code.
 
 
 

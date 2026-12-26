@@ -32,7 +32,7 @@ Find this part by its short code **`819LRT`** or the three words **social ivory 
 
 ## Purchasing notes
 
-Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+JST SH drawing page 3 lists BM03B-SRSS-TB. LCSC C160389 uses the full label BM03B-SRSS-TB(LF)(SN). Use the top-entry BM version. The SM version mates from the side.
 
 
 
@@ -55,6 +55,7 @@ Supplier research part_number_manufacturer does not match the established compon
 | Identifier | Value |
 | --- | --- |
 | Manufacturer part number | `BM03B-SRSS-TB` |
+| LCSC | [`C160389`](https://www.lcsc.com/product-detail/C160389.html) |
 
 
 
