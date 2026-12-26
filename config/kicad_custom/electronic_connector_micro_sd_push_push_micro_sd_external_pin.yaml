@@ -1,0 +1,41 @@
+id: electronic_connector_micro_sd_push_push_micro_sd_external_pin
+evidence: Push-push external-pin microSD interface. Catalogue contacts 1-8 agree with KiCad Micro_SD_Card_Det2.
+  Expose logical detect pair 9/10 and separate SH without assigning insertion state or tying either to ground. Verify
+  detect presence, polarity, shell and travel on the purchased socket.
+symbol:
+  reference: J
+  left:
+  - - 1
+    - DAT2
+    - bidirectional
+  - - 2
+    - DAT3/CD
+    - bidirectional
+  - - 3
+    - CMD
+    - input
+  - - 5
+    - CLK
+    - input
+  - - 7
+    - DAT0
+    - bidirectional
+  - - 8
+    - DAT1
+    - bidirectional
+  right:
+  - - 4
+    - VDD
+    - power_in
+  - - 6
+    - VSS
+    - power_in
+  - - 9
+    - DETECT
+    - passive
+  - - 10
+    - CD_COMMON
+    - passive
+  - - SH
+    - SHIELD
+    - passive

@@ -1,0 +1,85 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_3_axis
+taxonomy_5: lga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: lis2dh12tr
+manufacturer: STMicroelectronics
+part_number_manufacturer: LIS2DH12TR
+product_url: https://www.st.com/resource/en/datasheet/lis2dh12.pdf
+datasheet_url: https://www.st.com/resource/en/datasheet/lis2dh12.pdf
+datasheet_note: ST DocID025056 Rev 6 May 2017. P. 1 order and ranges, Table 2 p. 9, package Fig. 12 p. 49 and
+  tape orientation p. 50.
+procurement_notes: Industrial tape and reel version, explicitly present in project values.
+dimensions_mm:
+  length: 2
+  width: 2
+  maximum_height: 1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.71 to 3.6 V
+  interface: I²C or SPI
+  full_scale: ±2, ±4, ±8 or ±16 g
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: SCL/SPC
+    type: input
+  pin_2:
+    number: '2'
+    name: CS
+    type: input
+  pin_3:
+    number: '3'
+    name: SDO/SA0
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: RES_GND
+    type: passive
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDD_IO
+    type: power_in
+  pin_11:
+    number: '11'
+    name: INT2
+    type: output
+  pin_12:
+    number: '12'
+    name: INT1
+    type: output
+kicad:
+  symbol: ''
+  machine_solder: Package_LGA:LGA-12_2x2mm_P0.5mm
+drawing_handoff:
+  package_reference: 12-lead LGA.
+  dimensions: 2.00 ±0.15 mm square. Maximum height 1.00 mm. Perimeter contacts at 0.50 mm pitch.
+  orientation: Pin 1 at upper left from the top. Bottom view pin 1 chamfer at upper right. Tie reserved pin
+    5 and pins 6–8 to ground.
+  land_pattern: 3 × 4 perimeter arrangement with 1.5 mm between corner centres. Check stock copper against
+    board and assembly guidance.
+  model_reference: Generic 2 mm KiCad LGA12.
+  open_questions: No exact native symbol. Check orientation relative to sensing axes.
+name_readable_override: STMicroelectronics LIS2DH12TR three-axis accelerometer

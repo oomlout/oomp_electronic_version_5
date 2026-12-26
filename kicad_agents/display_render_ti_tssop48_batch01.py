@@ -25,12 +25,20 @@ def prepare(recipes):
     result = {}
     for part, mpn, text, _ in rows:
         record = yaml.safe_load((ROOT/'parts_source'/part/'working.yaml').read_text(encoding='utf8')) or {}
+        lvcr = mpn == 'SN74LVCR162245DGGR'
+        footprint = 'OOMP_Custom:' + part if lvcr else 'Package_SO:TSSOP-48_6.1x12.5mm_P0.5mm'
+        dims = {'length': 12.5, 'width': 6.1, 'height': 1.2} if lvcr else {'length': 10.0, 'width': 5.0}
         if (record.get('manufacturer') != 'Texas Instruments' or record.get('part_number_manufacturer') != mpn
-            or (record.get('kicad') or {}).get('machine_solder') not in ('', None)
-            or record.get('dimensions_mm') != {'length': 10.0, 'width': 5.0}):
+            or (record.get('kicad') or {}).get('machine_solder') != footprint
+            or (lvcr and record.get('ic_function') != '16_bit_asynchronous_bus_transceiver')
+            or record.get('dimensions_mm') != dims):
             raise ValueError(f'Identity, footprint or dimensions changed for {part}')
         recipe = copy.deepcopy(pilot); recipe['represented_mpn'] = mpn
         recipe['appearance_status'] = ('Illustrative KiCad TSSOP-48 model is 1.0 mm high; TI DGG0048A body is 12.4-12.6 x 6.0-6.2 mm and maximum height 1.2 mm. Catalogue lists 10 x 5 mm without width reference, height or footprint. Not a verified mechanical model.')
+        if lvcr:
+            recipe['appearance_status'] = ('Illustrative KiCad TSSOP-48 model is 1.0 mm high. '
+                'TI DGG0048A nominal body is 12.5 x 6.1 mm with maximum height 1.2 mm. '
+                'Use the TI drawing for mechanical design.')
         mark = recipe['marking']; mark['text'] = text
         mark['evidence'] = {'file': EVIDENCE, 'sha256': hashlib.sha256(raw).hexdigest(),
             'document': 'TI TSSOP-48 exact marking and package review', 'source_record': f'parts_source/{part}/working.yaml'}

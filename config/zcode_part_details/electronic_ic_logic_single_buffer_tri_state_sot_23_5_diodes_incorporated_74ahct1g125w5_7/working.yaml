@@ -1,0 +1,56 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_buffer_tri_state
+taxonomy_5: sot_23_5
+taxonomy_14: diodes_incorporated
+taxonomy_15: 74ahct1g125w5_7
+manufacturer: Diodes Incorporated
+part_number_manufacturer: 74AHCT1G125W5-7
+part_number_jlcpcb: C842287
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-74AHCT1G125W57/C842287
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918109453627392-C842287.pdf
+datasheet_note: Diodes Incorporated DS35186 Rev. 1-2, May 2011. See pp. 1–2 for pin function, p. 7 order and
+  marking, p. 8 SOT25 outline.
+procurement_notes: 3000 per reel. AHCT has TTL inputs. Keep the distinct AHC order separate.
+dimensions_mm:
+  length: 3.05
+  width: 1.6
+  maximum_height: 1.3
+  overall_width_across_leads: 2.8
+  lead_pitch: 0.95
+electrical:
+  supply_voltage: 4.5 to 5.5 V
+  function: Non-inverting buffer with three-state output and active-low enable
+  input_levels: TTL compatible
+pins:
+  pin_1:
+    number: '1'
+    name: ~{OE}
+    type: input
+  pin_2:
+    number: '2'
+    name: A
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: tri_state
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: 74xGxx:74AHCT1G125
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  package_reference: W5, SOT25 with 0.95 mm pitch.
+  dimensions: Typical body 3.05 × 1.60 mm, 2.80 mm span and 1.30 mm maximum height.
+  orientation: Pin 1 active-low output enable, 2 data input, 3 ground, 4 output, 5 supply.
+  marking: ZY for W5. The SE version shares this code.
+  land_pattern: SOT23-5_1 sample uses 0.69 × 0.99 mm lands on 2.58 mm row centres. Check each alias.
+  model_reference: Generic KiCad SOT-23-5. Diodes specifies a slightly longer nominal body.
+name_readable_override: Diodes Incorporated 74AHCT1G125W5-7 three-state buffer

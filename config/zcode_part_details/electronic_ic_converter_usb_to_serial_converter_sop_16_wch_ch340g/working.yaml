@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: usb_to_serial_converter
+taxonomy_5: sop_16
+taxonomy_14: wch
+taxonomy_15: ch340g
+manufacturer: WCH
+part_number_manufacturer: CH340G
+part_number_jlcpcb: C14267
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH340G/C14267
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8618866522748174336-C14267.pdf
+datasheet_note: WCH CH340 manual part 1 rev. 3D (Chinese). Pages 1–3 SOP-16 order, pinout, serial speed, power
+  and crystal wiring. Pages 5–6 supply limits and clock.
+procurement_notes: G device needs a 12 MHz clock. Check the crystal, load capacitors and V3 connection. CH340C
+  has an internal oscillator and different pin functions.
+dimensions_mm:
+  length: 9.9
+  width: 3.9
+  lead_pitch: 1.27
+electrical:
+  interface: USB 2.0 full speed to UART
+  serial_rate: 50 bit/s to 2 Mbit/s
+  clock: 12 MHz external crystal or external clock into XI
+  supply_voltage: 2.9 to 3.6 V with V3 tied to VCC, or 4.0 to 5.3 V with V3 bypassed to ground by 100 nF
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: TXD
+    type: output
+  pin_3:
+    number: '3'
+    name: RXD
+    type: input
+  pin_4:
+    number: '4'
+    name: V3
+    type: power_out
+  pin_5:
+    number: '5'
+    name: UD+
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: UD-
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: XI
+    type: input
+  pin_8:
+    number: '8'
+    name: XO
+    type: output
+  pin_9:
+    number: '9'
+    name: ~{CTS}
+    type: input
+  pin_10:
+    number: '10'
+    name: ~{DSR}
+    type: input
+  pin_11:
+    number: '11'
+    name: ~{RI}
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{DCD}
+    type: input
+  pin_13:
+    number: '13'
+    name: ~{DTR}
+    type: output
+  pin_14:
+    number: '14'
+    name: ~{RTS}
+    type: output
+  pin_15:
+    number: '15'
+    name: R232
+    type: input
+  pin_16:
+    number: '16'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: Interface_USB:CH340G
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+drawing_handoff:
+  package_reference: CH340G narrow SOP-16, manual p. 2.
+  dimensions: WCH specifies 3.9 mm body width and 1.27 mm pitch. 9.9 mm nominal length from the KiCad SOIC-16
+    master.
+  orientation: Pin 1 GND, 16 VCC. USB D+ at 5 and D− at 6. XI at 7 and XO at 8. R232 at 15.
+  land_pattern: Use narrow SOIC-16 with two rows of eight. Confirm actual span and pad extensions before production.
+  model_reference: KiCad Package_SO:SOIC-16_3.9x9.9mm_P1.27mm.
+  open_questions: The electrical manual does not give a fully toleranced body length, height or manufacturer
+    land pattern.
+name_readable_override: WCH CH340G USB to serial converter, SOP-16

@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: barometric_pressure
+taxonomy_5: lcc_8
+taxonomy_14: bosch_sensortec
+taxonomy_15: bmp085
+manufacturer: Bosch Sensortec
+part_number_manufacturer: BMP085
+part_number_jlcpcb: C20555436
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BMP085/C20555436
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8604408113143291904-C20555436.pdf
+datasheet_note: Bosch BMP085 Rev. 1.2 p. 6 supplies and pp. 19–20 pin configuration and ceramic package.
+procurement_notes: Legacy part. Verify lifecycle and supply before ordering.
+dimensions_mm:
+  length: 5
+  width: 5
+  maximum_height: 1.32
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 1.8 to 3.6 V
+  interface_voltage: 1.62 to 3.6 V
+  interface: I²C
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: EOC
+    type: output
+  pin_3:
+    number: '3'
+    name: VDDA
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VDDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: SDA
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: XCLR
+    type: input
+kicad:
+  symbol: ''
+  machine_solder: ''
+drawing_handoff:
+  package_reference: LCC8 1.20 ±0.12 mm high.
+  dimensions: Body 5 × 5 mm. Height up to 1.32 mm. Pitch 1.27 mm.
+  orientation: Pin 1 ground. Pin 8 XCLR active low. Keep pressure port clear.
+  land_pattern: Three side contacts on each side at 1.27 mm pitch plus distinct top and bottom contacts. Use
+    the dimensioned top view and account for the angled pad.
+  model_reference: Use package drawing. No exact installed model selected.
+name_readable_override: Bosch Sensortec BMP085 barometric pressure sensor

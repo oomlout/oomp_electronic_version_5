@@ -1,0 +1,43 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_323
+taxonomy_5: nexperia
+taxonomy_6: pmeg2020aea_115
+manufacturer: Nexperia
+part_number_manufacturer: PMEG2020AEA,115
+part_number_jlcpcb: C389354
+product_url: https://jlcpcb.com/partdetail/Nexperia-PMEG2020AEA115/C389354
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588884160991662080-C389354.pdf
+datasheet_note: Nexperia PMEG2020AEA product data sheet, 23 September 2020. Pages 1–2 specify pinout, ratings,
+  marking and order family. Outline Fig. 5 and land patterns Figs. 6–7 on p. 5.
+procurement_notes: The BOM names the bent lead AEA. Verify the flat lead board layout and polarity before reuse.
+dimensions_mm:
+  length: 1.7
+  width: 1.25
+  height: 0.95
+  overall_length: 2.5
+electrical:
+  reverse_voltage: 20 V
+  forward_current: 2 A at solder point temperature ≤55 °C under specified mounting conditions
+  forward_voltage: 450 mV typical, 525 mV maximum at 2 A pulsed and 25 °C
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: Diode_SMD:D_SOD-323
+drawing_handoff:
+  package_reference: SOD323, SC-76, bent leads. C389354 confirms the order suffix.
+  dimensions: 1.60–1.80 × 1.15–1.35 mm body, 0.8–1.1 mm high, total length 2.3–2.7 mm.
+  orientation: Cathode K at band, pin 1. Anode A at pin 2. Project artwork uses A at left and C at right. Check
+    rotation.
+  marking: S3 and cathode band.
+  land_pattern: Compare reflow Fig. 6 with 1.00 × 0.80 mm pads on 2.00 mm centres in the eight source boards.
+  model_reference: Use KiCad bent lead SOD-323. The original SOD-323F name conflicts with the order code.
+name_readable_override: Nexperia PMEG2020AEA,115 20 V 2 A Schottky rectifier

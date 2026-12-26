@@ -1,0 +1,41 @@
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 0_012_ohm
+manufacturer: RALEC
+part_number_manufacturer: RTT03R012FTP
+part_number_jlcpcb: C458519
+product_url: https://jlcpcb.com/partdetail/RALEC-RTT03R012FTP/C458519
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586179848339664897-C104947.pdf
+datasheet_note: RALEC IE-SP-007 2015 p. 3 RTT03 sub-ohm table, p. 5 dimensions. R012 = 12 mΩ. Family sheet
+  via RTT06R500FTP. The 2024 sheet omits this range.
+procurement_notes: Check power and current limits with temperature derating.
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.45
+  maximum_height: 0.55
+electrical:
+  resistance_tolerance: ±1%
+  power_rating: 0.1 W
+  temperature_coefficient: ±1500 ppm/°C
+  resistance: 0.012 Ω
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+drawing_handoff:
+  package_reference: RALEC RTT03R012FTP imperial 0603
+  dimensions: 1.6 × 0.8 × 0.45 mm nominal, maximum height 0.55 mm.
+  terminals: Two nonpolar end terminations. Top termination length 0.3 mm nominal.
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric.
+diagram_evidence: RALEC IE-SP-007 2015 p. 3 RTT03 sub-ohm table, p. 5 dimensions. R012 = 12 mΩ. Family sheet
+  via RTT06R500FTP. The 2024 sheet omits this range. Two nonpolar contacts match Device:R_Small and Resistor_SMD:R_0603_1608Metric.

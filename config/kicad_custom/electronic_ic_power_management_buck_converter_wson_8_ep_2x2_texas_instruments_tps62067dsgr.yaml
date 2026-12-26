@@ -1,0 +1,30 @@
+id: electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+evidence: 'TI TPS62065 TPS62067 SLVS833E pp 3, 26-28, DSG0008A. EP 9 device GND must be soldered; board-specific thermal design required. 0.125 mm stencil; optional vias under paste must be filled, plugged, or tented.'
+symbol:
+  reference: U
+  left: [[1, PGND, power_in], [2, SW, output], [3, AGND, power_in], [4, FB, input], [9, GND, power_in]]
+  right: [[8, PVIN, power_in], [7, AVIN, power_in], [6, PG, open_collector], [5, EN, input]]
+footprint:
+  view: top
+  body: [0, 0, 2, 2]
+  margin: 0.25
+  smd_corner_radius: 0.05
+  smd_mask_margin: 0.05
+  pin_one: {layer: F.Fab, dot: [-0.75, -0.75, 0.2]}
+  pads:
+    - [1, -0.95, -0.75, 0.5, 0.25]
+    - [2, -0.95, -0.25, 0.5, 0.25]
+    - [3, -0.95, 0.25, 0.5, 0.25]
+    - [4, -0.95, 0.75, 0.5, 0.25]
+    - [5, 0.95, 0.75, 0.5, 0.25]
+    - [6, 0.95, 0.25, 0.5, 0.25]
+    - [7, 0.95, -0.25, 0.5, 0.25]
+    - [8, 0.95, -0.75, 0.5, 0.25]
+    - [9, 0, 0, 0.9, 1.6]
+  thermal:
+    number: 9
+    drawing_pin: 9
+    net: GND
+    mask_margin: 0.05
+    windows: [[0, -0.45, 0.9, 0.7, 0.05], [0, 0.45, 0.9, 0.7, 0.05]]
+    coverage_percent: 87.2

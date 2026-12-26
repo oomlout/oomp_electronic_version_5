@@ -1,0 +1,128 @@
+id: electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
+evidence: Diodes DS37274 Rev 5-2 pp1-2,14,20 AP7361C-33 U-DFN3030-8 Type E. SHA256 9b64f49c5975b2baf2360248a75212599bde8bf083d315d936e4f1c93b2e1f92.
+  Fixed 3.3 V only. Pin 3 NC, active high EN. Ground exposed pad (OOMP 9). Verify purchased order, lands, stencil,
+  thermal plane and vias before pairing.
+symbol:
+  reference: U
+  left:
+  - - 8
+    - IN
+    - power_in
+  - - 5
+    - EN
+    - input
+  - - 4
+    - GND
+    - power_in
+  - - 9
+    - EP_GND
+    - power_in
+  right:
+  - - 1
+    - OUT
+    - power_out
+  - - 2
+    - NC
+    - no_connect
+  - - 3
+    - NC
+    - no_connect
+  - - 6
+    - NC
+    - no_connect
+  - - 7
+    - NC
+    - no_connect
+footprint:
+  view: top
+  evidence: Diodes DS37274 Rev 5-2 pp1-2,14,17,20. AP7361C-33 fixed 3.3 V U-DFN3030-8 Type E only (SZ). Verify order
+    before buying. EN high, 3 NC. Ground both 4 and EP9 (library number). Engineering layout uses 0.65 pitch and
+    0.65 x 0.30 lands on 2.75 centres. Outer pad span is 2.25 from pitch and width, inconsistent with p20 C1=2.35.
+    KiCad DFN-8-1EP_3x3mm_P0.65mm_EP1.5x2.25mm rectangular nominal EP and four rounded paste windows (62.422%, 0.15
+    web), not a copy of the undimensioned corner cut. 0.30 EP gap, NSMD +0.05. No vias. Confirm mask, stencil, thermal
+    plane, via fill and reflow with assembler.
+  body:
+  - 0
+  - 0
+  - 3
+  - 3
+  margin: 0.28
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -1.1
+    - -0.975
+    - 0.2
+  smd_mask_margin: 0.05
+  pads:
+  - - 1
+    - -1.375
+    - -0.975
+    - 0.65
+    - 0.3
+  - - 2
+    - -1.375
+    - -0.325
+    - 0.65
+    - 0.3
+  - - 3
+    - -1.375
+    - 0.325
+    - 0.65
+    - 0.3
+  - - 4
+    - -1.375
+    - 0.975
+    - 0.65
+    - 0.3
+  - - 5
+    - 1.375
+    - 0.975
+    - 0.65
+    - 0.3
+  - - 6
+    - 1.375
+    - 0.325
+    - 0.65
+    - 0.3
+  - - 7
+    - 1.375
+    - -0.325
+    - 0.65
+    - 0.3
+  - - 8
+    - 1.375
+    - -0.975
+    - 0.65
+    - 0.3
+  - - 9
+    - 0
+    - 0
+    - 1.5
+    - 2.25
+  thermal:
+    number: 9
+    drawing_pin: EP
+    net: EP_GND
+    windows:
+    - - -0.375
+      - -0.56
+      - 0.6
+      - 0.91
+      - 0.15
+    - - -0.375
+      - 0.56
+      - 0.6
+      - 0.91
+      - 0.15
+    - - 0.375
+      - -0.56
+      - 0.6
+      - 0.91
+      - 0.15
+    - - 0.375
+      - 0.56
+      - 0.6
+      - 0.91
+      - 0.15
+    coverage_percent: 62.422

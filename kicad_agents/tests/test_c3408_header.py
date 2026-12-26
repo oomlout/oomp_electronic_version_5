@@ -18,7 +18,9 @@ def test_c3408_dimensions_survive_repopulation_and_prevent_fallback():
         assert dims['pin_pitch'] * 50 == dims['plastic_length'] == 63.5
         assert dims['pin_length_post'] + dims['plastic_height'] + dims['pin_length_tail'] == 7.2
         assert 'C3408' in part['dimension_reference']['document']
-        assert 'C3408' in part['kicad_review_blocked']
+        assert 'C3408' in part['kicad_assembly_note']
+        assert part['kicad']['symbol'] == 'Connector_Generic:Conn_01x50'
+        assert not part['kicad']['machine_solder'] and not part['kicad']['hand_solder']
         assert part['kicad']['allow_project_fallback'] is False
 
 

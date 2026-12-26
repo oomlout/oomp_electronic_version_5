@@ -118,7 +118,10 @@ def footprint(spec):
     """Explicit front copper, PTH, NPTH, oval slots, common terminals and EP paste windows."""
     data = spec['footprint']
     require(not set(data) - {'view', 'body', 'margin', 'pads', 'common', 'thermal',
-                             'anchors', 'pin_one', 'smd_corner_radius', 'smd_mask_margin'}, 'Unknown footprint field')
+                             'anchors', 'pin_one', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes',
+                             'evidence'}, 'Unknown footprint field')
+    evidence = data.get('evidence', spec['evidence'])
+    require(isinstance(evidence, str) and evidence.strip(), 'Missing footprint evidence')
     view = data['view']
     require(view in ('top', 'bottom'), 'Use top or bottom view')
     sign = -1 if view == 'bottom' else 1
@@ -127,16 +130,31 @@ def footprint(spec):
     margin = number(data['margin'])
     require(margin > 0, 'Specify a positive courtyard margin')
     root = ['footprint', sx.q(spec['id']), ['version', '20241229'], ['generator', sx.q('oomp')],
-            ['layer', sx.q('F.Cu')], ['descr', sx.q(spec['evidence'])]]
+            ['layer', sx.q('F.Cu')], ['descr', sx.q(evidence)]]
     used, boxes, contacts, plated = Counter(), [], [], False
     thermal = data.get('thermal')
     radius = number(data['smd_corner_radius']) if 'smd_corner_radius' in data else None
     mask_margin = number(data['smd_mask_margin']) if 'smd_mask_margin' in data else None
     require(radius is None or radius > 0, 'Corner radius must be positive')
     require(mask_margin is None or mask_margin >= 0, 'Mask margin must be nonnegative')
+    # Some modules specify different reductions per axis. A KiCad pad margin
+    # would reduce both axes equally. Match each land to a centred aperture.
+    apertures = {}
+    used_sizes = set()
+    if 'smd_paste_sizes' in data:
+        sizes = data['smd_paste_sizes']
+        require(isinstance(sizes, list) and sizes and radius is None,
+                'Expected paste sizes for rectangular SMD lands')
+        for size in sizes:
+            require(isinstance(size, list) and len(size) == 4, 'Expected copper and paste width and height')
+            cw, ch, pw, ph = map(number, size)
+            require(0 < pw <= cw and 0 < ph <= ch and (cw, ch) not in apertures,
+                    'Duplicate copper size or invalid paste aperture')
+            apertures[cw, ch] = pw, ph
     if thermal is not None:
-        require(set(thermal) - {'mask_margin'} == {'number', 'drawing_pin', 'net', 'windows', 'coverage_percent'}
+        require(set(thermal) - {'mask_margin', 'mask_opening'} == {'number', 'drawing_pin', 'net', 'windows', 'coverage_percent'}
                 and thermal['net'].strip() and thermal['windows'], 'Incomplete thermal mapping')
+        require(not {'mask_margin', 'mask_opening'} <= thermal.keys(), 'Choose one EP mask definition')
         if 'mask_margin' in thermal:
             require(number(thermal['mask_margin']) >= 0, 'EP mask margin must be nonnegative')
         ep = pin_id(thermal['number'])
@@ -172,9 +190,24 @@ def footprint(spec):
                     'Oval needs unequal axes and cannot be an exposed pad')
             kind, shape, drill = 'smd', 'oval' if oval else 'rect', ''
             layers = '"F.Cu" "F.Mask"'
-            if not thermal or n != ep:
+            if apertures and not (thermal and n == ep):
+                require(not oval and (w, h) in apertures, 'Missing rectangular SMD paste size')
+                used_sizes.add((w, h))
+                pw, ph = apertures[w, h]
+                root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {pw} {ph}) (layers "F.Paste"))'))
+            elif not thermal or n != ep:
                 layers += ' "F.Paste"'
             else:
+                # A solder-mask-defined PowerPAD may have different setbacks on each axis.
+                # Keep exactly one numbered copper pad. Measure coverage on exposed metal.
+                opening = thermal.get('mask_opening', [w, h])
+                require(isinstance(opening, list) and len(opening) == 2, 'Invalid EP mask size')
+                mw, mh = map(number, opening)
+                if 'mask_opening' in thermal:
+                    require(0 < mw < w and 0 < mh < h, 'EP mask must lie inside copper')
+                    layers = '"F.Cu"'
+                    root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {mw} {mh}) (layers "F.Mask"))'))
+                    box = bounds(x, y, mw, mh)
                 windows = []
                 area = 0
                 for window in thermal['windows']:
@@ -191,7 +224,7 @@ def footprint(spec):
                     ratio = f' (roundrect_rratio {corner[0]/min(a,b):.9g})' if corner else ''
                     root.append(sx.parse(f'(pad "" smd {shape_paste} (at {u} {v}) (size {a} {b}) '
                                          f'(layers "F.Paste"){ratio})'))
-                require(abs(100*area/(w*h) - number(thermal['coverage_percent'])) <= .1, 'Check EP paste coverage')
+                require(abs(100*area/(mw*mh) - number(thermal['coverage_percent'])) <= .1, 'Check EP paste coverage')
         require(not (thermal and n == ep and hole), 'EP must be an SMD pad')
         extra = ''
         if not hole and radius is not None and not (thermal and n == ep):
@@ -200,9 +233,10 @@ def footprint(spec):
             shape = 'roundrect'
             extra += f' (roundrect_rratio {radius/min(w, h):.9g})'
         mask = thermal.get('mask_margin', mask_margin) if thermal and n == ep else mask_margin
-        if not hole and mask is not None:
+        if not hole and mask is not None and 'F.Mask' in layers:
             extra += f' (solder_mask_margin {mask:g})'
         root.append(sx.parse(f'(pad "{n}" {kind} {shape} (at {x} {y}) (size {w} {h}) {drill} (layers {layers}){extra})'))
+    require(used_sizes == set(apertures), 'Unused SMD paste size')
     require(used and {n: c for n, c in used.items() if c > 1} ==
             {pin_id(k): v for k, v in data.get('common', {}).items()}, 'Declare exact shared pad counts')
     if thermal:
@@ -245,7 +279,15 @@ def footprint_path(key, write=False):
     return path
 
 
-def preview(spec):
+def research_directory(worker=None):
+    """Separate concurrent drafts while preserving single-review paths."""
+    if worker is None:
+        return ROOT / 'tmp/cad_research'
+    require(type(worker) is int and 1 <= worker <= 20, 'Worker must be 1 to 20')
+    return ROOT / 'tmp/cad_swarm' / f'agent_{worker:02d}'
+
+
+def preview(spec, worker=None):
     """Plot a draft with native KiCad without registering or publishing a master."""
     from kicad_agents.kicad_cli import find_kicad_cli
     from kicad_agents.kicad_render_action import render_footprint
@@ -258,7 +300,7 @@ def preview(spec):
         pads = {str(p[1]) for p in sx.children(fp, 'pad') if p[1]}
         require(pads == pins, f'Unmatched numbers {pads ^ pins}')
     content = sx.document(fp).encode()
-    dest = ROOT / 'tmp/cad_research/previews' / hashlib.sha256(content).hexdigest()[:16]
+    dest = research_directory(worker) / 'previews' / hashlib.sha256(content).hexdigest()[:16]
     dest.mkdir(parents=True, exist_ok=True)
     draft = dest / (key + '.kicad_mod')
     draft.write_bytes(content)
@@ -272,6 +314,13 @@ def check(key, selections, masters):
         return
     from working_oomp_populate_kicad_reviewed import reviewed_masters
     row = reviewed_masters().get(key, {})
+    if not row:
+        from working_oomp_populate_kicad_decisions import SYMBOL_RECIPES, decisions
+        partial = decisions().get(key, {})
+        if (key in SYMBOL_RECIPES and partial.get('decision') == 'partial_approved'
+                and partial['symbol'] == LIB + ':' + key
+                and not partial['machine_solder'] and not partial['hand_solder']):
+            row = partial
     require(set(custom) == {LIB + ':' + key} and selections.get('allow_project_fallback') is False and
             all(row.get(k) == selections.get(k) for k in KINDS), 'Unregistered custom CAD selection')
     spec = recipe(key)
@@ -297,10 +346,13 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--write', action='store_true', help='Materialize this exact footprint master')
     mode.add_argument('--preview', type=Path, metavar='DRAFT.yaml', help='Plot a draft in tmp only')
+    parser.add_argument('--worker', type=int, choices=range(1, 21), help='Isolate a swarm preview')
     args = parser.parse_args()
+    if args.worker is not None and not args.preview:
+        parser.error('--worker requires --preview')
     spec = recipe(args.id, args.preview)
     if args.preview:
-        print(preview(spec))
+        print(preview(spec, args.worker))
     else:
         if 'symbol' in spec:
             print(sx.document(symbol(spec)))

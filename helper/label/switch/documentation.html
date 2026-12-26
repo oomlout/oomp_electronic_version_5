@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switch drawer label · OOMP Electronics</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP Electronics / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>label</small><h1>Switch drawer label</h1><p>Format identity and ratings for switch.</p><p>Avoid when a family has its own more specific label rule.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/label/switch/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/label/common.py"><code>helper/label/common.py</code></a><a class="location" href="../../../helper/label/layout.py"><code>helper/label/layout.py</code></a><a class="location" href="../../../source_file/template_jinja/label_drawer/1_5x1.svg.j2"><code>source_file/template_jinja/label_drawer/1_5x1.svg.j2</code></a><a class="location" href="../../../source_file/template_jinja/label_drawer/3x2.svg.j2"><code>source_file/template_jinja/label_drawer/3x2.svg.j2</code></a><a class="location" href="../../../working_drawer_labels.py"><code>working_drawer_labels.py</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># label/switch
+
+Format identity and ratings for switch.
+
+Avoid when a family has its own more specific label rule.
+
+## Source files relative to the project root
+
+- [`helper/label/switch/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example label/switch
+python action_helper.py test label/switch
+python action_helper.py docs label/switch
+```
+
+## Example input
+
+```yaml
+part:
+  bip_39_3_word_space: mad chronic rocket
+  electrical:
+    actuator: 2.54mm 24V 25mA 8 Black SPST Slide, Rocked SMD,P=2.54mm DIP Switches
+      ROHS
+    circuit: SPST
+    current_rating: 25mA
+    device_type: slide DIP switch
+    operating_temperature: -30 to +85 C
+    positions: 08
+    voltage_rating: 24V
+  id: electronic_switch_dip_switch_surface_mount_spst_8_position_raised_actuator_cixi_tonver_had_08hwag_r
+  name_short: Switch HAD-08HWAG-R DIP SWITCH
+  part_number_jlcpcb: C4682
+  part_number_jlcpcb_url: https://jlcpcb.com/partdetail/Cixi_TonverElec-HAD_08HWAGR/C4682
+  part_number_lcsc: C4682
+  part_number_lcsc_url: https://www.lcsc.com/product-detail/C4682.html
+  part_number_manufacturer: HAD-08HWAG-R
+  pins:
+    pin_1:
+      name: &#x27;1&#x27;
+      number: &#x27;1&#x27;
+      type: passive
+    pin_10:
+      name: &#x27;10&#x27;
+      number: &#x27;10&#x27;
+      type: passive
+    pin_11:
+      name: &#x27;11&#x27;
+      number: &#x27;11&#x27;
+      type: passive
+    pin_12:
+      name: &#x27;12&#x27;
+      number: &#x27;12&#x27;
+      type: passive
+    pin_13:
+      name: &#x27;13&#x27;
+      number: &#x27;13&#x27;
+      type: passive
+    pin_14:
+      name: &#x27;14&#x27;
+      number: &#x27;14&#x27;
+      type: passive
+    pin_15:
+      name: &#x27;15&#x27;
+      number: &#x27;15&#x27;
+      type: passive
+    pin_16:
+      name: &#x27;16&#x27;
+      number: &#x27;16&#x27;
+      type: passive
+    pin_2:
+      name: &#x27;2&#x27;
+      number: &#x27;2&#x27;
+      type: passive
+    pin_3:
+      name: &#x27;3&#x27;
+      number: &#x27;3&#x27;
+      type: passive
+    pin_4:
+      name: &#x27;4&#x27;
+      number: &#x27;4&#x27;
+      type: passive
+    pin_5:
+      name: &#x27;5&#x27;
+      number: &#x27;5&#x27;
+      type: passive
+    pin_6:
+      name: &#x27;6&#x27;
+      number: &#x27;6&#x27;
+      type: passive
+    pin_7:
+      name: &#x27;7&#x27;
+      number: &#x27;7&#x27;
+      type: passive
+    pin_8:
+      name: &#x27;8&#x27;
+      number: &#x27;8&#x27;
+      type: passive
+    pin_9:
+      name: &#x27;9&#x27;
+      number: &#x27;9&#x27;
+      type: passive
+  taxonomy_1: electronic
+  taxonomy_14: cixi_tonver
+  taxonomy_15: had_08hwag_r
+  taxonomy_2: switch
+  taxonomy_3: dip_switch
+  taxonomy_4: surface_mount
+  taxonomy_5: spst_8_position
+  taxonomy_6: raised_actuator
+```
+
+## Expected result
+
+Text fields for the two existing drawer sizes.
+
+## Parameters
+
+- part (mapping, required) Populated part with taxonomy, identity and electrical data.
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;taxonomy_2&quot;: [&quot;switch&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.
+
+## Local dependencies
+
+- [`helper/label/common.py`](../../../helper/label/common.py)
+- [`helper/label/layout.py`](../../../helper/label/layout.py)
+- [`source_file/template_jinja/label_drawer/1_5x1.svg.j2`](../../../source_file/template_jinja/label_drawer/1_5x1.svg.j2)
+- [`source_file/template_jinja/label_drawer/3x2.svg.j2`](../../../source_file/template_jinja/label_drawer/3x2.svg.j2)
+- [`working_drawer_labels.py`](../../../working_drawer_labels.py)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Switch drawer label" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Text fields for the two existing drawer sizes.</p>
+<pre>python action_helper.py example label/switch
+python action_helper.py test label/switch</pre></section>
+<section><h2>Parameters</h2><ul><li>part (mapping, required) Populated part with taxonomy, identity and electrical data.</li></ul><h2>Verification</h2><p>Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>25 matches</summary><ul><li><a href="../../../parts/electronic_switch_dip_switch_surface_mount_spst_8_position_raised_actuator_cixi_tonver_had_08hwag_r/">electronic_switch_dip_switch_surface_mount_spst_8_position_raised_actuator_cixi_tonver_had_08hwag_r</a></li><li><a href="../../../parts/electronic_switch_dip_switch_surface_mount_spst_8_position_recessed_actuator_cixi_tonver_had_08lwag_2/">electronic_switch_dip_switch_surface_mount_spst_8_position_recessed_actuator_cixi_tonver_had_08lwag_2</a></li><li><a href="../../../parts/electronic_switch_dip_switch_through_hole_spst_10_position_recessed_actuator_cixi_tonver_ham_10lwa_r/">electronic_switch_dip_switch_through_hole_spst_10_position_recessed_actuator_cixi_tonver_ham_10lwa_r</a></li><li><a href="../../../parts/electronic_switch_dip_switch_through_hole_spst_5_position_raised_actuator_cixi_tonver_ham_05hwa_r/">electronic_switch_dip_switch_through_hole_spst_5_position_raised_actuator_cixi_tonver_ham_05hwa_r</a></li><li><a href="../../../parts/electronic_switch_dip_switch_through_hole_spst_9_position_raised_actuator_cixi_tonver_yam_09hwag/">electronic_switch_dip_switch_through_hole_spst_9_position_raised_actuator_cixi_tonver_yam_09hwag</a></li><li><a href="../../../parts/electronic_switch_navigation_surface_mount_7_5_mm/">electronic_switch_navigation_surface_mount_7_5_mm</a></li><li><a href="../../../parts/electronic_switch_navigation_surface_mount_9_9_mm/">electronic_switch_navigation_surface_mount_9_9_mm</a></li><li><a href="../../../parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch/">electronic_switch_roller_encoder_through_hole_roller_encoder_switch</a></li><li><a href="../../../parts/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl/">electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl</a></li><li><a href="../../../parts/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s/">electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s</a></li><li><a href="../../../parts/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b/">electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b</a></li><li><a href="../../../parts/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101/">electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_alps_alpine_skr_k/">electronic_switch_tactile_surface_mount_alps_alpine_skr_k</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_alps_alpine_skrpace010/">electronic_switch_tactile_surface_mount_alps_alpine_skrpace010</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_ck_kmr221nglfs/">electronic_switch_tactile_surface_mount_ck_kmr221nglfs</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_ck_pts636/">electronic_switch_tactile_surface_mount_ck_pts636</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs/">electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_omron_b3fs_100xp/">electronic_switch_tactile_surface_mount_omron_b3fs_100xp</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w/">electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_pts810/">electronic_switch_tactile_surface_mount_pts810</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_switronic_it_1109s/">electronic_switch_tactile_surface_mount_switronic_it_1109s</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b/">electronic_switch_tactile_surface_mount_xkb_connection_ts_1187a_b_a_b</a></li><li><a href="../../../parts/electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016/">electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016</a></li><li><a href="../../../parts/electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx/">electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx</a></li><li><a href="../../../parts/electronic_switch_tactile_through_hole_omron_b3f_1000/">electronic_switch_tactile_through_hole_omron_b3f_1000</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>

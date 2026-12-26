@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_eeprom_32_kilobit
+taxonomy_5: soic_8
+taxonomy_14: onsemi
+taxonomy_15: cat24c32wi_gt3
+manufacturer: onsemi
+part_number_manufacturer: CAT24C32WI-GT3
+part_number_jlcpcb: C81193
+product_url: https://jlcpcb.com/partdetail/onsemi-CAT24C32WIGT3/C81193
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586176127466917888-C81193.pdf
+datasheet_note: ON Semiconductor CAT24C32 Rev. 24, June 2015. Page 1 covers pinout and features, p. 9 ordering
+  and marking, p. 11 case 751BD.
+procurement_notes: Industrial NiPdAu finish, 3000 per reel. The project name alone does not specify the grade.
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  overall_width_across_leads: 6
+  maximum_height: 1.75
+  lead_pitch: 1.27
+electrical:
+  capacity: 32 Kbit, 4096 × 8
+  interface: I2C, up to 1 MHz subject to supply limits
+  supply_voltage: 1.7 to 5.5 V
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: A0
+    type: input
+  pin_2:
+    number: '2'
+    name: A1
+    type: input
+  pin_3:
+    number: '3'
+    name: A2
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: WP
+    type: input
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: Memory_EEPROM:24LC32
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+drawing_handoff:
+  package_reference: W suffix, 150 mil SOIC-8.
+  dimensions: 4.90 × 3.90 mm body, 6.00 mm span, 1.75 mm high maximum, 1.27 mm pitch.
+  orientation: Pin 1 A0 at index, pin 4 GND, 5 SDA, 8 VCC. KiCad 24LC32 supplies pin geometry only.
+  marking: 24C32F for the industrial W package.
+  land_pattern: Sample SOIC8_150MIL board uses 0.60 × 2.20 mm lands at 5.20 mm row spacing. Check solder fillets
+    separately.
+  model_reference: Generic KiCad narrow SOIC-8.
+name_readable_override: onsemi CAT24C32WI-GT3 32 Kbit I²C serial EEPROM

@@ -1,0 +1,60 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: chipled_6
+taxonomy_14: broadcom
+taxonomy_15: apds_9301_020
+manufacturer: Broadcom
+part_number_manufacturer: APDS-9301-020
+part_number_jlcpcb: C53090216
+product_url: https://jlcpcb.com/partdetail/BroadcomLimited-APDS_9301020/C53090216
+datasheet_url: https://docs.broadcom.com/docs/AV02-2315EN
+datasheet_note: Broadcom AV02-2315EN pp. 1–2 order, pin table and ratings, p. 14 outline and PCB lands, pp.
+  18–20 window and application.
+procurement_notes: 2500 per reel, MSL 3. Use the window design guidance on pp. 18–19.
+dimensions_mm:
+  length: 2.6
+  width: 2.2
+  height: 0.55
+  maximum_height: 0.65
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  operating_temperature: −30 to +85 °C
+  interface: I²C
+  address: 0x39 with ADR SEL floating
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: ADR_SEL
+    type: input
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: INT
+    type: open_collector
+kicad:
+  symbol: Sensor_Optical:APDS-9301
+  machine_solder: OptoDevice:Broadcom_APDS-9301
+drawing_handoff:
+  package_reference: Six-contact ChipLED.
+  dimensions: 2.60 × 2.20 × 0.55 mm, all ±0.10 mm.
+  orientation: Rotate top view on p. 14 clockwise 90° for KiCad. Marker at pin 1 VDD, pin 2 GND, pin 6 INT.
+  land_pattern: KiCad outer pads 0.60 × 1.10 mm, middle pads 0.70 × 1.10 mm, row spacing 2.20 mm and column
+    pitch 1 mm match rotated layout.
+  model_reference: OptoDevice Broadcom APDS-9301. Keep active area unobstructed.
+name_readable_override: Broadcom APDS-9301-020 digital ambient light sensor

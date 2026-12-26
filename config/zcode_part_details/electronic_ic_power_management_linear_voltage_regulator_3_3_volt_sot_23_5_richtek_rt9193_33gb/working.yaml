@@ -1,0 +1,57 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: richtek
+taxonomy_15: rt9193_33gb
+manufacturer: Richtek
+part_number_manufacturer: RT9193-33GB
+part_number_jlcpcb: C15651
+product_url: https://jlcpcb.com/partdetail/RichtekTech-RT919333GB/C15651
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586172348257218560-C15651.pdf
+datasheet_note: Richtek DS9193-16 pp. 1–2 ordering and B pin assignment, p. 12 package. Three EAGLE layouts
+  checked. OLED and ADXL377 output net 3.3V.
+procurement_notes: 33GB based on two explicit 3.3 V nets. SPX3819 master represents pin geometry only.
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  maximum_height: 1.295
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.8
+electrical:
+  input_voltage: 2.5 to 5.5 V, allow dropout margin
+  output_voltage: 3.3 V
+  output_current: 300 mA subject to thermal limits
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: BP
+    type: input
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+kicad:
+  symbol: Regulator_Linear:SPX3819M5-L-3-3
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  package_reference: B SOT-23-5.
+  dimensions: Body 2.9 × 1.6 mm. Height up to 1.295 mm. Pitch 0.95 mm. Typical lead span 2.8 mm.
+  orientation: VIN 1, ground 2, active-high enable 3, bypass 4, output 5.
+  land_pattern: Nominal 2.60 mm pad rows on sample boards.
+  model_reference: Package_TO_SOT_SMD:SOT-23-5
+  open_questions: Third available layout uses VDD. Two other EAGLE files unavailable. Check those voltages
+    before assignment.
+name_readable_override: Richtek RT9193-33GB 3.3 V regulator

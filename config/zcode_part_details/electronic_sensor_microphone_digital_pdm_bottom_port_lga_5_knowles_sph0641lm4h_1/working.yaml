@@ -1,0 +1,60 @@
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: digital_pdm_bottom_port
+taxonomy_5: lga_5
+manufacturer: Knowles
+part_number_manufacturer: SPH0641LM4H-1
+part_number_jlcpcb: C497724
+product_url: https://jlcpcb.com/partdetail/Knowles-SPH0641LM4H1/C497724
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588941139445080064-C497724.pdf
+datasheet_note: Knowles SPH0641LM4H-1 Rev D, 2018. Timing p. 5. Mechanical specifications, pin table and acoustic
+  path on p. 8.
+procurement_notes: Do not substitute LU for LM based on symbol name.
+dimensions_mm:
+  length: 3.5
+  width: 2.65
+  height: 0.98
+  acoustic_port_diameter: 0.325
+  pcb_aperture_minimum: 0.6
+  pcb_aperture_maximum: 1.0
+electrical:
+  interface: PDM digital output
+  supply_voltage: 1.6 to 3.6 V
+  normal_mode_clock: 1.0 to 4.8 MHz
+pins:
+  pin_1:
+    number: '1'
+    name: DATA
+    type: output
+  pin_2:
+    number: '2'
+    name: SEL
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: CLOCK
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Sensor_Audio:SPH0641LU4H-1
+  machine_solder: ''
+drawing_handoff:
+  package_reference: 5-contact bottom port SiSonic microphone, LM version.
+  dimensions: 3.50 × 2.65 × 0.98 mm, all ±0.10 mm. Acoustic port diameter 0.325 ±0.05 mm.
+  orientation: Top view dot at pin 1 DATA. Bottom view pin 1 is upper right. Ground pad 3 surrounds the port.
+    Pin 2 SELECT must be strapped.
+  land_pattern: Four 0.725 × 0.522 mm lands on 1.675 mm centres, 0.822 mm within each column. Ground ring OD
+    1.625 ID 1.025 mm. Aperture 0.6–1.0 mm. Sample PCB uses 0.8 mm.
+  model_reference: Do not cover the port. The KiCad LU variant provides compatible signal names only.
+  open_questions: KiCad Knowles_LGA-5_3.5x2.65mm uses a 0.5 mm aperture below the LM minimum. Requires a separate
+    reviewed land pattern.
+taxonomy_14: knowles
+taxonomy_15: sph0641lm4h_1
+name_readable_override: Knowles SPH0641LM4H-1 digital bottom port MEMS microphone

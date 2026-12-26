@@ -1,0 +1,41 @@
+taxonomy_2: resistor
+taxonomy_3: '1206'
+taxonomy_4: 0_01_ohm
+manufacturer: RALEC
+part_number_manufacturer: RTT06R010FTP
+part_number_jlcpcb: C104920
+product_url: https://jlcpcb.com/partdetail/RALEC-RTT06R010FTP/C104920
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588898557084504064-C104920.pdf
+datasheet_note: RALEC IE-SP-007 2015 p. 3 RTT06 sub-ohm table, p. 5 dimensions. R010 = 10 mΩ.
+procurement_notes: Distributor lists 250 mW. Use that lower limit until confirmed. Check power and current
+  limits with temperature derating.
+dimensions_mm:
+  length: 3.05
+  width: 1.55
+  height: 0.5
+  maximum_height: 0.6
+electrical:
+  resistance_tolerance: ±1%
+  power_rating: 1/3 W
+  temperature_coefficient: ±1500 ppm/°C
+  resistance: 0.01 Ω
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_1206_3216Metric
+  hand_solder: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+drawing_handoff:
+  package_reference: RALEC RTT06R010FTP imperial 1206
+  dimensions: 3.05 × 1.55 × 0.5 mm nominal, maximum height 0.6 mm.
+  terminals: Two nonpolar end terminations. Top termination length 0.45 mm nominal.
+  model_reference: KiCad Resistor_SMD:R_1206_3216Metric.
+diagram_evidence: RALEC IE-SP-007 2015 p. 3 RTT06 sub-ohm table, p. 5 dimensions. R010 = 10 mΩ. Two nonpolar
+  contacts match Device:R_Small and Resistor_SMD:R_1206_3216Metric.

@@ -14,9 +14,10 @@ EVIDENCE = Path('kicad_agents/component_records/DISPLAY_RENDER_TAJ_A_GENERIC_4U7
 
 def reviewed_recipe(record, recipes, sha):
     if (record.get('name_proper') != 'Capacitor 4.7 uF 16 V Tantalum 3216 AVX A'
-        or record.get('manufacturer') != 'Xiangyee'
-        or record.get('part_number_manufacturer') != 'CA45-B016K476T'
-        or record.get('part_number_lcsc') != 'C6387914'
+        or record.get('lcsc_research_status') != 'rejected'
+        or 'C6387914' not in record.get('procurement_notes', '')
+        or any(record.get(k) for k in ('manufacturer', 'part_number_manufacturer',
+                                       'part_number_lcsc', 'part_number_jlcpcb'))
         or record.get('dimensions_mm') != {'length': 3.2, 'width': 1.6}
         or record.get('kicad', {}).get('machine_solder')
         or record.get('electrical')):
@@ -32,8 +33,8 @@ def reviewed_recipe(record, recipes, sha):
     result['marking']['evidence'] = {'file': EVIDENCE.as_posix(), 'sha256': sha,
         'document': 'KYOCERA AVX TAJ specification and exact example listing',
         'source_record': f'parts_source/{PART}/working.yaml'}
-    result['marking']['appearance_status'] = ('AVX example marking is illustrative; it does not depict the incompatible selected Xiangyee supplier part.')
-    result['appearance_status'] = ('Illustrative AVX TAJA475K016RNJ 4.7 uF / 16 V A-case example. The currently linked Xiangyee CA45-B016K476T / C6387914 is listed as 47 uF, 16 V, 3528 B-case, conflicting with this item; do not treat it as interchangeable. The source procurement record is unresolved. Shape, marking, stripe and finish are illustrative.')
+    result['marking']['appearance_status'] = ('AVX example marking is illustrative; it does not depict the rejected Xiangyee supplier part.')
+    result['appearance_status'] = ('Illustrative AVX TAJA475K016RNJ 4.7 uF / 16 V A-case example. The rejected Xiangyee CA45-B016K476T / C6387914 is listed as 47 uF, 16 V, 3528 B-case, conflicting with this item; do not treat it as interchangeable. The source procurement record is unresolved. Shape, marking, stripe and finish are illustrative.')
     return result
 
 

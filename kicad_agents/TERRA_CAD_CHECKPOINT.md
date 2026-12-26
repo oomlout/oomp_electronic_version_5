@@ -1,4 +1,30 @@
-# December CAD retry continuation · 23 December 2026
+# CAD release checkpoint · 26 December 2026
+
+**All 178 retries have saved reviews.** There are 81 complete library sets and 97 schematic-only approvals. No reviews remain blocked or pending. The 97 schematic-only parts still need verified footprints for PCB use.
+
+[Per-part results and outstanding evidence](component_records/CAD_RELEASES.md) · [40 additional complete sets](component_records/CAD_RELEASES.png) · [30 custom schematic symbols](component_records/CAD_SYMBOLS.png) · [Sources and assumptions](component_records/CAD_2026_12_26_FOLLOWUP.md) · [Release procedure](TERRA_CAD_RETRY.md#releasing-a-reviewed-hold)
+
+Of the original 178, 41 already had complete sets. The 137 remaining holds yielded 40 more complete sets and 97 symbols without footprints. These include 24 stock passive headers, 43 other stock symbols and 30 custom symbols. The 143 post-B1 assignments now have 46 complete sets and 97 approved subsets. The 678-row catalogue has 502 complete, 6 pilot complete, 147 approved subsets and 23 exempt.
+
+The [fifth batch](component_records/CAD_2026_12_26_FOLLOWUP.md#fifth-batch--one-complete-set-and-thirteen-schematic-symbols) adds the EPM1270T144C5N library set and thirteen schematic symbols. Verify T144 pin assignments in Quartus before fabrication. Do not use the logical terminal names on schematic-only devices as numbered pad assignments.
+
+The G-Switch uses surface-mount lands despite its historical through-hole ID. Verify actuator height and force before ordering. For MY1690X-16S, keep pin 5 isolated from external supplies and bypass pins 5, 9 and 15 individually. For AP4953GM, use a common net within each drain pair.
+
+Keep the corrected names and `ic_function` fields for SN65LVDS32DR, SN74LVCR162245DGGR, ESP8285H16 and ESP-12S. The historical ID segments remain for stable references, queue history and short codes.
+
+Two matching builds and visual review covered each new release. The focused CAD and drawer label checks passed 526 tests and 787 subtests. Full verification found zero consistency errors across 678 rows. Check device notes and the actual board process before fabrication.
+
+Use the [release table](component_records/CAD_RELEASES.md) to plan footprint work separately. `python -B -X utf8 -m kicad_agents.cad_batches --requests` reports holds only and currently has none. Use `--orders` with an available purchase CSV for exact leads. Start a fresh [assignment](TERRA_CAD_SWARM.md) if new holds appear.
+
+## Historical checkpoint · 25 December 2026
+
+**Post-B1 finished.** All 143 assigned IDs have a saved outcome. Six are complete, 137 are held and zero are pending. The earlier Terra session completed TPS62067DSGR and TLP350(TP1,F) and held eleven. The follow-up completed TPS5430DDAR, ADS7128IRTER, PRTR5V0U2F,115 and SN74CBT3384APWRG4 and held another 126. Each hold retains its restrictions and prior evidence. The 178-ID retry now has 41 complete and 137 blocked, with zero open.
+
+[Batch totals and findings for every ID](component_records/CAD_POST_B1_RESULTS.md) · [Six-part contact sheet](component_records/POST_B1_CAD_CONTACT_SHEET.png) · [Next 20-agent research goal](TERRA_CAD_SWARM.md)
+
+The full queue verification found zero consistency errors across 678 rows. The focused suite passed 255 tests and eight subtests. The four new builds reproduced twice and matched independent contact tables. Board-level thermal, isolation, stencil and manufacturing checks remain separate. Resolve A1 before relying on purchasing and wiring data. Start from the new evidence requests. Do not resume a historical next ID or reset this pass.
+
+## Historical checkpoint · 23 December 2026
 
 B1 recheck completed: all **5 previously blocked fit-route IDs** are now complete: TPS62000DGSR, ADXL345, BMP388, L86-M33 and JST BM16B-SRSS-TB. The unfiltered retry queue moved from **148 blocked / 30 complete / 0 open** to **143 blocked / 35 complete / 0 open**. Each received exact reviewed assets, two matching builds, inspected KiCad previews, refreshed local file tables and a dry-run before recording. Evidence and manufacturing notes are in [B1 recheck](component_records/CAD_B1_RECHECK.md); [combined contact sheet](component_records/B1_CAD_CONTACT_SHEET.png). The recorder has an explicit blocked-only B1 allowlist and preserves historical evidence. Rounded SMD corners and mask margin have focused coverage. Full verification reports zero consistency errors; the relevant regression suite passed 220 tests and 748 subtests, plus 5 B1 geometry and guard tests. Stop after B1 for human inspection; remaining blocked IDs are outside this assignment.
 
@@ -1678,3 +1704,15 @@ Verify identity, pinout and dimensions against manufacturer drawings and officia
 
 Save progress regularly. Add regression tests and run the focused suite. Continue autonomously until every row is verified complete, legitimately not applicable or has an actionable blocker. Leave shared packaging untouched. Report counts by category, changed IDs, non-PCB items, remaining decisions and test results.
 ```
+
+## 2026-12-25 post-B1 specialist pass: 5 saved
+
+Starting live scope 143 pending. Live counts after five individually dry-run, saved and verified outcomes: 138 pending, 5 held, 0 newly completed. C1: KBL608 needs the second lead cross-section and finished-hole allowance; EPM1270T144C5N needs the exact 144-contact bank/pin list and package dimensions, with 1270 logic elements distinguished from the catalogue macrocell label. C2: TSOP4836 needs a corrected pin map and tolerance-qualified hole and lens courtyard; LTR-507ALS-01 needs identity and a valid datasheet (the recorded Lite-On URL returned HTML via approved browser); TLP701 needs proof of TP lead form and lands. Each exact ID and fresh evidence is in the live queue. Toshiba TLP350 official PDF was captured and isolated drafts for TLP350, TPS62067 and ADS7128 await coordinator review; no production candidate has yet been promoted. C3 and D1 investigations continue. Baseline focused research and recorder tests: 66 passed. Coordinator is sole queue writer. Next live item is TPS5430DDAR in B2; continue all assignments without pause.
+
+## Post-B1 coordinated review — 10 results
+
+Live `cad_batches --next 1`: 143 total, 133 pending, 8 held, 2 complete. B1 is outside this pass. The last saved result is E2 `electronic_fuse_5_mm_square_plugin_disposable_xucheng_elec_5te_10002r1bt`; the next live ID is B2 `electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar`. Every result was individually dry-run, saved, and part-verified with zero consistency errors.
+
+Completed TLP350 TP1 and TPS62067DSGR using exact-order custom symbols and manufacturer-reference footprints. Both were regenerated twice with matching KiCad outputs, inspected as native contact sheets and had local file tables refreshed; exact-order guards and negative tests passed. TLP350 retains isolation/assembly warning; TPS62067 records 87.2019% exposed-pad paste and thermal-via conditions. Held five C1/C2 devices and three E2 fuses with fresh cited identity, pin, land-pattern or lead-fit evidence in their live reviews. Detailed worker findings and assignment progress are in `tmp/cad_swarm/`.
+
+Continue the pending assignments immediately, preserving approved assets. Next reporting checkpoint at 15 saved results.

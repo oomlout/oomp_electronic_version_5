@@ -1,0 +1,103 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: three_axis_magnetometer
+taxonomy_5: lga_16
+taxonomy_14: memsic
+taxonomy_15: mmc5983ma
+manufacturer: MEMSIC
+part_number_manufacturer: MMC5983MA
+part_number_jlcpcb: C404329
+product_url: https://jlcpcb.com/partdetail/MEMSIC-MMC5983MA/C404329
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588884711872090112-C404329.pdf
+datasheet_note: MEMSIC MMC5983MA Rev. A pp. 1–2, 9 and 20. Height 1.00 mm shown without limits. Treat as drawing
+  value.
+procurement_notes: ''
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.8 to 3.6 V
+  interface: I²C or SPI
+  i2c_address: '0x30'
+  range: ±8 G
+  resolution: 18 bits
+pins:
+  pin_1:
+    number: '1'
+    name: SCL/SPI_SCK
+    type: input
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: SPI_CS
+    type: input
+  pin_5:
+    number: '5'
+    name: SPI_SDO
+    type: output
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: CAP
+    type: passive
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: VDDIO
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: INT
+    type: output
+  pin_16:
+    number: '16'
+    name: SDA/SPI_SDI
+    type: bidirectional
+kicad:
+  symbol: ''
+  machine_solder: Package_LGA:LGA-16_3x3mm_P0.5mm
+drawing_handoff:
+  package_reference: LGA16 four contacts per side.
+  dimensions: Body 3 × 3 mm. Height 1 mm without specified limits. Pitch 0.5 mm.
+  orientation: Pin 1 upper right on top edge in MEMSIC view. Pin 10 needs SET/RESET capacitor.
+  land_pattern: 0.45 × 0.30 mm lands on 2.55 mm row centres. Rotate master 90 degrees clockwise for page 20
+    top-view axes.
+  model_reference: Package_LGA:LGA-16_3x3mm_P0.5mm
+  marking: 5983 with lot code below and dot at pin 1.
+  open_questions: Height tolerance unspecified. Verify the sensor frame with board orientation after rotation.
+name_readable_override: MEMSIC MMC5983MA three-axis magnetic sensor

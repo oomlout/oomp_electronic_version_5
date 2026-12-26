@@ -1,0 +1,56 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_adjustable
+taxonomy_5: sot_23_5
+taxonomy_14: onsemi
+taxonomy_15: fan5331sx
+manufacturer: onsemi
+part_number_manufacturer: FAN5331SX
+part_number_jlcpcb: C890746
+product_url: https://jlcpcb.com/partdetail/onsemi-FAN5331SX/C890746
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588950634523869184-C890746.pdf
+datasheet_note: Fairchild FAN5331 August 2005. Device and circuit p. 1, pin assignments and recommended operation
+  p. 2, MO-178 drawing p. 9. C890746 identifies SX.
+procurement_notes: Exact SX suffix per onsemi listing at JLCPCB. Legacy Fairchild sheet omits ordering suffix.
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  maximum_height: 1.45
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.8
+electrical:
+  input_voltage: 2.7 to 5.5 V
+  output_voltage: VIN to 20 V
+  switching_frequency: 1.6 MHz
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: SW
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: FB
+    type: input
+  pin_4:
+    number: '4'
+    name: ~{SHDN}
+    type: input
+  pin_5:
+    number: '5'
+    name: IN
+    type: power_in
+kicad:
+  symbol: Regulator_Switching:AP3012
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  package_reference: 5 lead SOT-23.
+  dimensions: Body 2.9 × 1.6 mm. Height up to 1.45 mm. Pitch 0.95 mm. Typical lead span 2.8 mm.
+  orientation: 1 switch, 2 ground, 3 feedback, 4 active-low shutdown, 5 VIN. AP3012 is a pin template only.
+  land_pattern: 0.70 × 1.00 mm pads on 2.60 mm row centres.
+  model_reference: Package_TO_SOT_SMD:SOT-23-5
+name_readable_override: onsemi FAN5331SX LED and OLED boost converter

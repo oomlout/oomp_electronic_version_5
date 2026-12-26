@@ -1,12 +1,34 @@
 # Terra guide for the December CAD retry
 
+**26 December update.** All retry rows have outcomes. Read the [current checkpoint](TERRA_CAD_CHECKPOINT.md) and [swarm workflow](TERRA_CAD_SWARM.md) before starting more research. Preserve closed reviews and check the latest finding for each ID.
+
 Work in the electronics repository only. This guide supersedes older instructions for the [178 retry tasks](../queue/terra_cad_retry.csv) and the DIP IC footprint policy. The [main queue](../queue/terra_cad_review.csv) owns status. The retry file gives the order, primary reason and next check. Prior evidence and initial missing fields can describe an earlier build. Check current sources and the manifest. An open row gives permission to investigate. It cannot release CAD into the library.
 
 ## Pick work and resume
 
-For the 143 remaining blocked IDs, use the [post-B1 goal and batch commands](TERRA_CAD_POST_B1.md). That pass uses pending assignments and the scoped recorder even with zero open rows. For research alone, use [local evidence search, browser capture and isolated draft previews](CAD_RESEARCH.md) and keep existing outcomes intact.
+The 143 post-B1 investigations are closed. Check the [current releases and outstanding evidence](component_records/CAD_RELEASES.md) and run `python -B -X utf8 -m kicad_agents.cad_batches --requests` for remaining holds. The original assignment list includes parts that now have approvals. For research alone, use [local evidence search, browser capture and isolated draft previews](CAD_RESEARCH.md) and keep existing outcomes intact.
 
-Run these from the repository root with a single writer. Never copy an old queue over newer progress.
+## Releasing a reviewed hold
+
+Run these from the repository root with a single writer. Never copy an old queue over newer progress. A research assignment by itself does not authorize changes to the catalogue. For an authorized release, use the live row and inspect the exact evidence before changing the selections.
+
+1. Read the latest finding with `python -B -X utf8 -m kicad_agents.cad_batches --id ID`. Check the order, suffix, functions, pin numbers, polarity and any existing approved files. Preserve the original purchase fields and prior evidence.
+2. Register a complete set in the reviewed master table only when the physical mapping and fit are defensible. For an electrical subset, use the exact symbol and approved digest in `config/kicad_review_decisions.csv`. Keep both footprint columns empty. Restrict selections in `working_oomp_populate_kicad_decisions.py` by ID, maker, order and distributor. For an exact custom symbol add a symbol-only recipe in `config/kicad_custom` and a matching `SYMBOL_RECIPES` entry with a clear display value. Recheck missing purchase details when a supplier is added.
+3. Follow the targeted build and inspection procedure below. Check two matching builds, pin tables, ERC types and previews. For a schematic subset, confirm the exported Footprint property is empty, fallback is off and changing the purchase or adding a footprint invalidates approval. Include the physical blocker in the assembly note. Use `kicad_agents/tests/test_cad_releases.py` for examples.
+4. Run `python -B -X utf8 -m kicad_agents.cad_retry ID partial_approved "NEW EVIDENCE" --release-held` with actual values. Use `complete` for a full release. The recorder requires a post-B1 hold and preserves existing sources and history. Inspect the dry run. Repeat with `--save` only after it passes. This flag cannot promote or replace a previously approved subset.
+5. Verify with `python -B -X utf8 -m kicad_agents.cad_review --verify`, check the live counts and update the checkpoint. Board-specific process approvals remain separate.
+
+### Pairing an approved symbol with a footprint
+
+The six completed promotions cover CH342F, CH343P, SLB9665, SLB9670, FDS4935BZ and AP7361C-33. Do not run them again. The recorder's `--complete-symbol` mode only accepts their original post-B1 symbol-only approvals with an unchanged source digest, pin list and master. It requires a new verified machine footprint and fresh evidence. It rejects replacement symbols, hand variants and missing prior reviews. See `PROMOTED_SYMBOL_HASHES` in `working_oomp_populate_kicad_reviewed.py` and `test_footprint_promotion` in `kicad_agents/tests/test_cad_releases.py`.
+
+When reviewing a similar device, check the package code, top view, EP net and physical numbering, land centres, isolation, mask policy, rounded aperture areas, minimum web and drilled vias. Distinguish manufacturer dimensions from KiCad assembly defaults. A library approval never qualifies an assembler's process. Keep unverified purchases explicit. Do not bypass the source guard for an unrelated device.
+
+### Historical function tokens
+
+SN65LVDS32DR, SN74LVCR162245DGGR and ESP8285H16 retain their original ID and taxonomy path. Read the verified `ic_function` and display name when selecting CAD. The driver, registered and Bluetooth text in those historical paths is inaccurate. Do not create duplicate entries from the corrected names. A future rekey must migrate aliases, queue history and external references together.
+
+## Original retry loop
 
 For a continuous retry, use the following loop until the unfiltered retry list has zero open IDs.
 
@@ -130,3 +152,9 @@ footprint:
     windows: [[-0.5, 0, 0.8, 1.5], [0.5, 0, 0.8, 1.5]]
     coverage_percent: 60
 ```
+
+### Stencil apertures for rectangular surface-mount lands
+
+Use `footprint.smd_paste_sizes` when a drawing specifies a different centred aperture for each copper size. Each row gives copper width, copper height, paste width and paste height in millimetres. Include both orientations of rectangular pads and cover every ordinary SMD land size exactly once. The generator rejects unused sizes, oversize apertures, oval lands and rounded corners in this mode. It removes paste from the copper pads and adds separate unnumbered F.Paste rectangles. Exposed pads with thermal windows keep their separate window definitions.
+
+See the [DAN-F10N recipe](../config/kicad_custom/electronic_sensor_gnss_module_u_blox_dan_f10n.yaml) and [independent geometry checks](tests/test_dan_f10n_release.py). Compare position, dimensions and count against the stencil drawing independently of the copper layout. Confirm stencil thickness and fabrication limits with the assembler.

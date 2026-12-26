@@ -1,0 +1,100 @@
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: real_time_clock
+taxonomy_5: soic_16_wide
+taxonomy_14: maxim_integrated
+taxonomy_15: ds3231sn_t_r
+manufacturer: Maxim Integrated
+part_number_manufacturer: DS3231SN#T&R
+part_number_jlcpcb: C9866
+product_url: https://jlcpcb.com/partdetail/10398-DS3231SN_TR/C9866
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175691537207296-C9866.pdf
+datasheet_note: Maxim DS3231 p. 1 SN# ordering, p. 9 pin descriptions, p. 18 package reference.
+procurement_notes: SN# with reel suffix as listed. DS3231M used solely for pin mapping.
+dimensions_mm:
+  length: 10.3
+  width: 7.5
+  maximum_height: 2.65
+  lead_pitch: 1.27
+  overall_width_across_leads: 10.3
+electrical:
+  supply_voltage: 3.3 V nominal
+  interface: I²C
+  operating_temperature: −40 to +85 °C
+  timebase: Integrated crystal and TCXO
+pins:
+  pin_1:
+    number: '1'
+    name: 32kHz
+    type: open_collector
+  pin_2:
+    number: '2'
+    name: VCC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: ~{INT}/SQW
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: ~{RST}
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: NC_GND
+    type: passive
+  pin_6:
+    number: '6'
+    name: NC_GND
+    type: passive
+  pin_7:
+    number: '7'
+    name: NC_GND
+    type: passive
+  pin_8:
+    number: '8'
+    name: NC_GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: NC_GND
+    type: passive
+  pin_10:
+    number: '10'
+    name: NC_GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: NC_GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: NC_GND
+    type: passive
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VBAT
+    type: power_in
+  pin_15:
+    number: '15'
+    name: SDA
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: SCL
+    type: input
+kicad:
+  symbol: Timer_RTC:DS3231M
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+drawing_handoff:
+  package_reference: 16-pin wide SO. Nominal dimensions based on SO16W geometry.
+  dimensions: Body 10.3 × 7.5 mm. Height up to 2.65 mm. Pitch 1.27 mm. Typical lead span 10.3 mm.
+  orientation: Pin 1 32 kHz. Pins 5–12 must be tied to ground per p. 9. Ground 13 and backup 14.
+  land_pattern: KiCad master treats grounded NC pins as GND.
+  model_reference: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+  open_questions: Electrical sheet refers to a separate package drawing. Confirm mechanical limits independently.
+name_readable_override: Maxim Integrated DS3231SN#T&R temperature compensated real-time clock

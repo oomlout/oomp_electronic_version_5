@@ -1,0 +1,250 @@
+id: electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f
+evidence: WCH CH342 datasheet pp2-3 CH342F QFN24. SHA256 f4ce43f3fd3796b417adb13ec13c90eb908fc1f307a58537d65ccf7cf776ce35.
+  Pin 0 exposed ground recommended, pin 2 ground mandatory. V3 mode dependent. DTR0 and DTR1/DSR1 strap modes select
+  TNOW. Confirm purchase, exposed land, mask and stencil.
+symbol:
+  reference: U
+  left:
+  - - 7
+    - VDD5
+    - power_in
+  - - 5
+    - VIO
+    - power_in
+  - - 6
+    - V3
+    - passive
+  - - 8
+    - VBUS
+    - input
+  - - 3
+    - UD+
+    - bidirectional
+  - - 4
+    - UD-
+    - bidirectional
+  - - 9
+    - ~{RST}
+    - input
+  - - 1
+    - ~{RI0}
+    - input
+  - - 17
+    - ~{RI1}
+    - input
+  - - 2
+    - GND
+    - power_in
+  - - 0
+    - EP_GND
+    - passive
+  right:
+  - - 21
+    - TXD0
+    - output
+  - - 20
+    - RXD0
+    - input
+  - - 18
+    - ~{CTS0}
+    - input
+  - - 19
+    - ~{RTS0}
+    - output
+  - - 22
+    - ~{DSR0}
+    - input
+  - - 23
+    - ~{DTR0}/TNOW0
+    - output
+  - - 24
+    - ~{DCD0}
+    - input
+  - - 13
+    - TXD1
+    - output
+  - - 12
+    - RXD1
+    - input
+  - - 10
+    - ~{CTS1}
+    - input
+  - - 11
+    - ~{RTS1}
+    - output
+  - - 14
+    - ~{DSR1}/TNOW1
+    - bidirectional
+  - - 15
+    - ~{DTR1}/TNOW1
+    - output
+  - - 16
+    - ~{DCD1}
+    - input
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 4
+  - 4
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -1.75
+    - -1.25
+    - 0.18
+  smd_corner_radius: 0.0625
+  pads:
+  - - 1
+    - -1.9875
+    - -1.25
+    - 0.775
+    - 0.25
+  - - 2
+    - -1.9875
+    - -0.75
+    - 0.775
+    - 0.25
+  - - 3
+    - -1.9875
+    - -0.25
+    - 0.775
+    - 0.25
+  - - 4
+    - -1.9875
+    - 0.25
+    - 0.775
+    - 0.25
+  - - 5
+    - -1.9875
+    - 0.75
+    - 0.775
+    - 0.25
+  - - 6
+    - -1.9875
+    - 1.25
+    - 0.775
+    - 0.25
+  - - 7
+    - -1.25
+    - 1.9875
+    - 0.25
+    - 0.775
+  - - 8
+    - -0.75
+    - 1.9875
+    - 0.25
+    - 0.775
+  - - 9
+    - -0.25
+    - 1.9875
+    - 0.25
+    - 0.775
+  - - 10
+    - 0.25
+    - 1.9875
+    - 0.25
+    - 0.775
+  - - 11
+    - 0.75
+    - 1.9875
+    - 0.25
+    - 0.775
+  - - 12
+    - 1.25
+    - 1.9875
+    - 0.25
+    - 0.775
+  - - 13
+    - 1.9875
+    - 1.25
+    - 0.775
+    - 0.25
+  - - 14
+    - 1.9875
+    - 0.75
+    - 0.775
+    - 0.25
+  - - 15
+    - 1.9875
+    - 0.25
+    - 0.775
+    - 0.25
+  - - 16
+    - 1.9875
+    - -0.25
+    - 0.775
+    - 0.25
+  - - 17
+    - 1.9875
+    - -0.75
+    - 0.775
+    - 0.25
+  - - 18
+    - 1.9875
+    - -1.25
+    - 0.775
+    - 0.25
+  - - 19
+    - 1.25
+    - -1.9875
+    - 0.25
+    - 0.775
+  - - 20
+    - 0.75
+    - -1.9875
+    - 0.25
+    - 0.775
+  - - 21
+    - 0.25
+    - -1.9875
+    - 0.25
+    - 0.775
+  - - 22
+    - -0.25
+    - -1.9875
+    - 0.25
+    - 0.775
+  - - 23
+    - -0.75
+    - -1.9875
+    - 0.25
+    - 0.775
+  - - 24
+    - -1.25
+    - -1.9875
+    - 0.25
+    - 0.775
+  - - 0
+    - 0.0
+    - 0.0
+    - 2.8
+    - 2.8
+  thermal:
+    number: '0'
+    drawing_pin: '0'
+    net: EP_GND
+    windows:
+    - - -0.7
+      - -0.7
+      - 1.13
+      - 1.13
+      - 0.25
+    - - -0.7
+      - 0.7
+      - 1.13
+      - 1.13
+      - 0.25
+    - - 0.7
+      - -0.7
+      - 1.13
+      - 1.13
+      - 0.25
+    - - 0.7
+      - 0.7
+      - 1.13
+      - 1.13
+      - 0.25
+    coverage_percent: 62.4107

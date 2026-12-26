@@ -1,0 +1,47 @@
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+manufacturer: Alpha & Omega Semiconductor
+part_number_manufacturer: AO3406
+part_number_jlcpcb: C88051
+product_url: https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3406/C88051
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588917285193199616-C88051.pdf
+datasheet_note: AOS AO3406 p. 1 top and bottom views, limits and application conditions. P. 2 electrical characteristics.
+procurement_notes: Original Alpha & Omega part.
+dimensions_mm:
+  lead_pitch: 0.95
+electrical:
+  drain_source_voltage: 30 V
+  gate_source_voltage: ±20 V
+  continuous_drain_current: 3.6 A at 25 °C under datasheet conditions
+  on_resistance: 50 mΩ maximum at 10 V, 70 mΩ at 4.5 V gate drive
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+kicad:
+  symbol: Transistor_FET:Q_NMOS_GSD
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+drawing_handoff:
+  package_reference: SOT23, three leads.
+  dimensions: 0.95 mm half-spacing of the two outside leads from SOT23-WIDE artwork and KiCad geometry.
+  orientation: Top view with single lead above. Gate at lower left, source lower right and drain above.
+  land_pattern: Stock KiCad SOT-23. Sample SOT23-WIDE uses 1.00 × 1.20 mm pads on 2.00 mm row spacing.
+  model_reference: Generic SOT-23.
+  open_questions: No dimensioned package outline in the electrical PDF. Verify AOS tolerances and thermal copper
+    before fabrication.
+taxonomy_14: alpha_and_omega_semiconductor
+taxonomy_15: ao3406
+name_readable_override: Alpha & Omega AO3406 N-channel 30 V MOSFET

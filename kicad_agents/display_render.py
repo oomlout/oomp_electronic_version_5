@@ -33,7 +33,7 @@ STUDIO = ROOT / 'source_file/display_render/studio.json'
 # Existing queues hash this module. Include every extracted implementation in
 # that identity and reject edits until the new version has been reviewed.
 RENDER_SOURCES = {
-    "helper/render/studio/textures.py": "a1b2e47e6699acecf5c4ece57f8f2fbbb24136c30a47c951ed53e9335c5546c3",
+    "helper/render/studio/textures.py": "6fe19b9bcb819e2bf2316f69df145dfb8d3f8616f20a46866a6fe96277f2b00e",
     "helper/render/studio/markings.py": "7f8c98dc688c7e93fc1d74dd3122f98442c1a439bd6a891f42054eb06b7c03d5",
     "helper/render/studio/scene.py": "3bc9ca3e980fcf7129bb920b34569326ac9cfa6c8a789cce6038988e3145b0be",
     "helper/three_d/kicad_step/step.py": "7a59f0f0298664a765178d02bc93ded1753feac857d5b43b9f94101a7bf59ea3",

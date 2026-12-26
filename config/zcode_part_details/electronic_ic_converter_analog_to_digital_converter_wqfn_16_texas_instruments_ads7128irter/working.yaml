@@ -10,8 +10,8 @@ part_number_manufacturer: ADS7128IRTER
 product_url: https://www.ti.com/product/ADS7128
 datasheet_url: https://www.ti.com/lit/ds/symlink/ads7128.pdf
 datasheet_note: 'TI SBAS868A, revised May 2020: pp. 1, 4–6 give features, pin functions
-  and ratings; PDF p. 83 ordering and marking, pp. 86–88 package RTE0016C and example
-  land pattern.'
+  and ratings; PDF p. 83 ordering and marking, pp. 87–89 package RTE0016C and example
+  land pattern and stencil.'
 procurement_notes: 'IRTER: 16-pin WQFN RTE, 3000-piece large tape and reel; TI ordering
   addendum p. 83.'
 electrical:
@@ -53,7 +53,7 @@ pins:
   pin_8:
     number: '8'
     name: DECAP
-    type: power_in
+    type: passive
   pin_9:
     number: '9'
     name: GND
@@ -88,7 +88,7 @@ pins:
     type: bidirectional
   pin_17:
     number: '17'
-    name: Thermal pad
+    name: GND
     type: power_in
 dimensions_mm:
   length: 3.0
@@ -96,11 +96,14 @@ dimensions_mm:
   maximum_height: 0.8
   lead_pitch: 0.5
 drawing_handoff:
-  package_reference: TI RTE0016C, PDF pp. 87–88.
+  package_reference: TI RTE0016C, PDF pp. 87–89.
   dimensions: Body 2.9–3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed
     pad 1.68 ±0.07 mm square.
   terminals: 16 peripheral terminals plus exposed thermal pad 17, connected to ground.
   marking: TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable
     trace fields require further evidence.
-  open_questions: Exact KiCad symbol is unavailable; candidate generic QFN footprint
-    must be compared to TI example land pattern. No marking recipe yet.
+  assembly: >-
+    Solder exposed pad 17 to ground. Use a 0.125 mm stencil with one 1.55 mm square aperture on the 1.68 mm pad. Review board thermal design. Fill, plug or tent optional vias under paste. Connect DECAP to GND through 1 µF. ALERT defaults to open drain and needs a pull-up in that mode. Push-pull is selectable. Verify the address resistor to GND or DECAP.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+  machine_solder: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter

@@ -1,0 +1,186 @@
+id: electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p
+evidence: WCH CH343 manual pp2-3 CH343P QFN16. SHA256 656a3a7bd49d78a412744b91b269e4908b51ee1c0e7a27ca1cff76c8ace65196.
+  Pin 0 exposed ground recommended, pin 2 ground mandatory. V3 mode dependent. DTR pull-down selects TNOW. Verify
+  exposed land and paste windows before mapping pin 0.
+symbol:
+  reference: U
+  left:
+  - - 3
+    - VDD5
+    - power_in
+  - - 1
+    - VIO
+    - power_in
+  - - 6
+    - V3
+    - passive
+  - - 9
+    - VBUS
+    - input
+  - - 7
+    - UD+
+    - bidirectional
+  - - 8
+    - UD-
+    - bidirectional
+  - - 10
+    - ~{ACT}
+    - output
+  - - 2
+    - GND
+    - power_in
+  - - 0
+    - EP_GND
+    - passive
+  right:
+  - - 4
+    - TXD
+    - output
+  - - 5
+    - RXD
+    - input
+  - - 15
+    - ~{CTS}
+    - input
+  - - 13
+    - ~{RTS}
+    - output
+  - - 14
+    - ~{DSR}
+    - input
+  - - 12
+    - ~{DTR}/TNOW
+    - output
+  - - 11
+    - ~{DCD}
+    - input
+  - - 16
+    - ~{RI}
+    - input
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 3
+  - 3
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -1.25
+    - -0.75
+    - 0.18
+  smd_corner_radius: 0.075
+  pads:
+  - - 1
+    - -1.4875
+    - -0.75
+    - 0.775
+    - 0.3
+  - - 2
+    - -1.4875
+    - -0.25
+    - 0.775
+    - 0.3
+  - - 3
+    - -1.4875
+    - 0.25
+    - 0.775
+    - 0.3
+  - - 4
+    - -1.4875
+    - 0.75
+    - 0.775
+    - 0.3
+  - - 5
+    - -0.75
+    - 1.4875
+    - 0.3
+    - 0.775
+  - - 6
+    - -0.25
+    - 1.4875
+    - 0.3
+    - 0.775
+  - - 7
+    - 0.25
+    - 1.4875
+    - 0.3
+    - 0.775
+  - - 8
+    - 0.75
+    - 1.4875
+    - 0.3
+    - 0.775
+  - - 9
+    - 1.4875
+    - 0.75
+    - 0.775
+    - 0.3
+  - - 10
+    - 1.4875
+    - 0.25
+    - 0.775
+    - 0.3
+  - - 11
+    - 1.4875
+    - -0.25
+    - 0.775
+    - 0.3
+  - - 12
+    - 1.4875
+    - -0.75
+    - 0.775
+    - 0.3
+  - - 13
+    - 0.75
+    - -1.4875
+    - 0.3
+    - 0.775
+  - - 14
+    - 0.25
+    - -1.4875
+    - 0.3
+    - 0.775
+  - - 15
+    - -0.25
+    - -1.4875
+    - 0.3
+    - 0.775
+  - - 16
+    - -0.75
+    - -1.4875
+    - 0.3
+    - 0.775
+  - - 0
+    - 0.0
+    - 0.0
+    - 1.8
+    - 1.8
+  thermal:
+    number: '0'
+    drawing_pin: '0'
+    net: EP_GND
+    windows:
+    - - -0.45
+      - -0.45
+      - 0.73
+      - 0.73
+      - 0.1825
+    - - -0.45
+      - 0.45
+      - 0.73
+      - 0.73
+      - 0.1825
+    - - 0.45
+      - -0.45
+      - 0.73
+      - 0.73
+      - 0.1825
+    - - 0.45
+      - 0.45
+      - 0.73
+      - 0.73
+      - 0.1825
+    coverage_percent: 62.2605

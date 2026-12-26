@@ -1,0 +1,72 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+manufacturer: 4UCON Technology
+part_number_manufacturer: '20329'
+product_url: https://www.adafruit.com/product/1833
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/1833_MicroB_20329.pdf
+datasheet_note: 4UCON Technology 20329 Rev A3 dated 04/09/2013, supplied by Adafruit product 1833. Sheet 1
+  gives ratings, end views, section and board layout. Sheet 2 covers reel packing.
+procurement_notes: Adafruit 1833 supplies the linked 4UCON drawing. Manufacturer packs 1000 pieces on a reel.
+dimensions_mm:
+  width: 7.5
+  depth: 5.4
+  overall_width_reference: 8.02
+  lead_pitch: 0.65
+  locator_spacing: 3.9
+  shell_slot_spacing: 7.2
+  shell_hole_spacing: 6.6
+electrical:
+  interface: Micro USB Type B receptacle
+  rated_current: 1.8 A pins 1 and 5, 0.5 A other contacts
+  maximum_voltage: 30 V
+  durability: 10000 cycles
+  operating_temperature: −30 to +80 °C
+  contact_finish: Gold flash over nickel
+  shell: Nickel plated SUS301
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: power_out
+  pin_2:
+    number: '2'
+    name: D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_out
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: ''
+drawing_handoff:
+  package_reference: 20329, sheet 1. Right angle receptacle, SMT contacts and through-board shell tabs.
+  dimensions: Shell width 7.50 mm, depth 5.40 mm. Flared mouth 8.02 mm reference. Section A–A shows 2.55 ±0.10
+    mm and 2.70 mm reference. See section for datums.
+  orientation: Drawing front view shows pin 1 at left and 5 at right. Use standard Micro-B functions. SH denotes
+    shield, separate from pin 5. Establish shell bonding at board level.
+  land_pattern: Top view, opening toward PCB edge. Five lands 0.40 mm wide on 0.65 mm pitch. Locator centres
+    3.90 mm apart. Rear shell pair 6.60 mm apart with 0.80 mm holes. Front slots 0.85 × 1.50 mm on 7.20 mm
+    centres. See drawing for edge datum and ±0.05 mm PCB tolerance.
+  model_reference: Use drawing 20329, including the two oblong slots. Legacy board holes differ.
+  open_questions: No exact installed footprint. Five artwork variants across 38 placements use differing shell
+    holes and edge offsets. Confirm locator drill and pad lengths from the original drawing before producing
+    a footprint.
+taxonomy_14: 4ucon
+taxonomy_15: '20329'
+name_readable_override: 4UCON 20329 right-angle Micro USB Type B receptacle

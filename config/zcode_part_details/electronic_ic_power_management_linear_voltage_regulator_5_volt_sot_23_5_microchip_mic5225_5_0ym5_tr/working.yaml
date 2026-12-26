@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: sot_23_5
+taxonomy_14: microchip
+taxonomy_15: mic5225_5_0ym5_tr
+manufacturer: Microchip Technology
+part_number_manufacturer: MIC5225-5.0YM5-TR
+part_number_jlcpcb: C145704
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MIC5225_5_0YM5TR/C145704
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586199917005557760-C145704.pdf
+datasheet_note: Micrel MIC5225, July 2008, M9999-072908-A. Fixed 5.0 V order code, top mark and five pin functions
+  on p. 2. Ratings on p. 3, capacitors on pp. 1 and 7 and M5 outline on p. 9. JLCPCB C145704 specifies the
+  -TR orderable suffix.
+procurement_notes: Fixed 5.0 V. Pin 4 is NC, not the feedback pin of the adjustable part. Check any connection
+  on pad 4 when reviewing old LP298X schematics. No automatic board rematch.
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  overall_width_across_leads: 2.8
+  maximum_height: 1.45
+  lead_pitch: 0.95
+electrical:
+  output_voltage: 5.0 V fixed
+  output_current: 150 mA maximum
+  supply_voltage: 2.3 to 16 V operating range. Allow headroom for dropout at 5.0 V output.
+  enable: Active high. Low or open shuts down the regulator.
+  junction_temperature: −40 to +125 °C
+  output_capacitor: 2.2 µF in the typical circuit. Page 7 specifies at least 1 µF and recommends ESR up to
+    300 mΩ.
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+kicad:
+  symbol: Regulator_Linear:TPS76333
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  package_reference: M5 SOT-23-5, fixed output, p. 9.
+  dimensions: Body 2.9 ±0.1 × 1.6 ±0.1 mm, span 2.8 ±0.2 mm, height 1.45 mm maximum, 0.95 mm pitch.
+  orientation: Top view, pins 1 to 3 down the left, 4 and 5 up the right. The TPS76333 symbol provides the
+    same pin functions only. It is not a sourcing alternative.
+  marking: QT50 on p. 2. Only QT has an underbar.
+  model_reference: KiCad SOT-23-5. Scale the 1.55 mm model height to the documented maximum of 1.45 mm for
+    display.
+name_readable_override: Microchip MIC5225-5.0YM5-TR 5.0 V 150 mA linear regulator
+package_marking:
+  text: QT50
+  datasheet_page: 2
+  evidence_note: Micrel M9999-072908-A p. 2 specifies QT50 with QT underlined for the 5.0 V fixed M5. Font,
+    ink and position are illustrative.
+  template_part_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_tps76333dbvr
+diagram_evidence: Micrel M9999-072908-A p. 9, M5. Nominal 2.90 × 1.60 mm body, 2.80 mm span, 0.95 mm pitch.
+  Lead width is illustrative.

@@ -1,5 +1,7 @@
 # Terra CAD handoff after B1
 
+**Closed 25 December 2026.** All 143 reviews are saved. Start with the [next research goal](TERRA_CAD_SWARM.md) and [latest evidence](component_records/CAD_RELEASES.md). The original goal below is historical. The recording commands apply only to pending rows.
+
 [Batch findings](TERRA_CAD_BLOCKER_BATCHES.md) · [B1 evidence](component_records/CAD_B1_RECHECK.md) · [Research](CAD_RESEARCH.md) · [Release procedure](TERRA_CAD_RETRY.md) · [Review checks](TERRA_CAD_REVIEW.md)
 
 B1 finished with five completions. The post-B1 pass covers the other 143 IDs across 23 batches. The live queue owns all outcomes. No need to edit the queue to start. Use one writer.
@@ -83,7 +85,7 @@ python -B -X utf8 -m kicad_agents.cad_measure overlap --land 0.30 0.90 --lead 0.
 ```
 
 - **Pads** accepts a library master, `--file path.kicad_mod` or `--draft draft.yaml --id exact_id`. Open the numbered SVG from `--map`. It shows nominal pad geometry, including separate paste-only openings. Overlapping contacts can obscure labels. Inspect the KiCad plot too. Use `--span 1 2` for the signed X and Y displacement from one uniquely numbered pad to another. Check that input drawing axes and final positions agree.
-- **Stencil** uses one rectangular front copper land with a mask layer as reference. It reports other EP copper separately, corrects for rounded aperture area, gives a conservative bounding-box web and flags possible drills under paste. Multiple mask-bearing EP lands or paste overrides need manual plotting. Confirm mask openings, board rules, stencil thickness and net separately. The stock TI PowerPAD example has eight drills and four possible intersections. A 100% ratio alone cannot approve it.
+- **Stencil** uses a rectangular front EP with a mask layer or a single centred rectangular mask opening strictly inside a copper-only EP. In the latter case coverage uses the smaller opening. It reports EP copper separately, corrects for rounded aperture area, gives a conservative bounding-box web and flags possible drills under paste. Multiple mask-bearing EP lands or paste overrides need manual plotting. Confirm mask openings, board rules, stencil thickness and net separately. The stock TI PowerPAD example has eight drills and four possible intersections. A 100% ratio alone cannot approve it.
 - **Bore** uses minimum finished X/Y dimensions after plating and tolerance, maximum rectangular lead X/Y or one round diameter, and maximum relative radial displacement including pitch stack-up. Equal hole axes give a circle. Unequal axes give a round-ended slot. Margin must be positive even before any additional assembly allowance. Use documented bounds. Missing tolerances stay unresolved.
 - **Overlap** uses minimum rectangular land and contact sizes and maximum absolute centre offsets along X/Y, including nominal misalignment and positional errors. Do not use bounding boxes as guaranteed contact on rounded lands. Check toe, heel, fillet, adjacent pads and mask separately. The numbers above are demonstrations.
 

@@ -63,7 +63,7 @@ def test_native_pipeline_and_selective_cleanup(tmp_path):
     part=sample();labels.add_actions(part,root=tmp_path)
     (directory/'working.yaml').write_text(yaml.safe_dump(part),encoding='utf-8')
     source.write_text(yaml.safe_dump({'taxonomy_1':'electronic','electrical':{'resistance':'22 kOhm'}}),encoding='utf-8')
-    (directory/'working_manual.yaml').write_text('electrical:\n  tolerance: +/-5%\n',encoding='utf-8')
+    (directory/'working_manual.yaml').write_text('electrical:\n  tolerance: ≤5% at 25 °C\n',encoding='utf-8')
     (directory/'label_drawer_3x2.pdf').write_bytes(b'stale')
     (directory/'datasheet.pdf').write_bytes(b'keep')
     (directory/'other.png').write_bytes(b'keep')
@@ -77,7 +77,7 @@ def test_native_pipeline_and_selective_cleanup(tmp_path):
     for size in labels.FORMATS:
         svg=ET.parse(directory/f'label_drawer_{size}.svg').getroot()
         assert svg.find(".//*[@id='primary-1']").text=='22 kOhm'
-        assert '+/-5%' in svg.find(".//*[@id='detail-1']").text
+        assert '<=5% at 25 deg C' in svg.find(".//*[@id='detail-1']").text
     assert not (directory/'label_drawer_3x2.pdf').exists()
     assert (directory/'datasheet.pdf').read_bytes()==b'keep'
     assert (directory/'other.png').read_bytes()==b'keep'

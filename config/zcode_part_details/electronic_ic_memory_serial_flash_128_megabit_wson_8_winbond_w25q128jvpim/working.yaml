@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_128_megabit
+taxonomy_5: wson_8
+taxonomy_14: winbond
+taxonomy_15: w25q128jvpim
+manufacturer: Winbond
+part_number_manufacturer: W25Q128JVPIM
+part_number_jlcpcb: C2641199
+product_url: https://jlcpcb.com/partdetail/WinbondElec-W25Q128JVPIM/C2641199
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588941398733434880-C2641199.pdf
+datasheet_note: Winbond W25Q128JV-DTR revision C sections 3.2, 10.2 and order table PDF p. 100.
+procurement_notes: ''
+dimensions_mm:
+  length: 5
+  width: 6
+  maximum_height: 0.8
+  lead_pitch: 1.27
+  exposed_pad_length: 4.3
+  exposed_pad_width: 3.4
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  capacity: 128 Mbit
+  interface: SPI, dual and quad I/O
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: DO/IO_{1}
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ~{WP}/IO_{2}
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DI/IO_{0}
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CLK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}/~{RESET}/IO_{3}
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EP
+    type: passive
+kicad:
+  symbol: Memory_Flash:W25Q128JVP
+  machine_solder: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm
+drawing_handoff:
+  package_reference: P WSON, 6 mm across contacts.
+  dimensions: Body 5 × 6 mm. Height up to 0.8 mm. Pitch 1.27 mm. Exposed pad 4.3 × 3.4 mm.
+  orientation: Pin 1 active-low select. Ground 4 and VCC 8.
+  land_pattern: Centre pad has no internal connection. Leave floating or connect to GND. Check source skinny
+    centre pad against solder paste needs.
+  model_reference: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm
+  marking: 25Q128JVPM per order table.
+name_readable_override: Winbond W25Q128JVPIM 128 Mbit serial flash

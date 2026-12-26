@@ -1,0 +1,75 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: barometric_pressure
+taxonomy_5: lga_10
+taxonomy_14: bosch_sensortec
+taxonomy_15: bmp384
+manufacturer: Bosch Sensortec
+part_number_manufacturer: BMP384
+part_number_jlcpcb: C5577555
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BMP384/C5577555
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600662719104638976-C5577555.pdf
+datasheet_note: BST-BMP384-DS003-11 pp. 6, 45 and 48. See Table 50 and Fig. 26.
+procurement_notes: ''
+dimensions_mm:
+  length: 2
+  width: 2
+  maximum_height: 1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.65 to 3.6 V
+  interface_voltage: 1.2 to 3.6 V
+  interface: I²C or SPI
+  pressure_range: 300 to 1250 hPa
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCK
+    type: input
+  pin_3:
+    number: '3'
+    name: VSS
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDI
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SDO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CSB
+    type: input
+  pin_7:
+    number: '7'
+    name: INT
+    type: output
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: ''
+  machine_solder: ''
+drawing_handoff:
+  package_reference: LGA10 0.95 mm nominal height.
+  dimensions: Body 2 × 2 mm. Height up to 1 mm. Pitch 0.5 mm.
+  orientation: Pin 1 top right in top view. VDDIO at 1, VDD at 10. Keep vent uncovered.
+  land_pattern: Use bottom-view contacts with 0.50 and 0.515 mm offsets per Fig. 26. Verify mixed contact orientations
+    before PCB use.
+  model_reference: Use package drawing. No exact installed model selected.
+name_readable_override: Bosch Sensortec BMP384 barometric pressure sensor

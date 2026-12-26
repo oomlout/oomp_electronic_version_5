@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: real_time_clock_calendar
+taxonomy_5: soic_8
+taxonomy_14: maxim_integrated
+taxonomy_15: ds1307z_plus_t_and_r
+manufacturer: Maxim Integrated
+part_number_manufacturer: DS1307Z+T&R
+product_url: https://www.analog.com/en/products/ds1307.html
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590345949034938368-C3301114.pdf
+datasheet_note: Maxim DS1307 p. 1 order and top marks, pp. 2–3 limits, p. 6 pin definitions, p. 13 outline
+  reference. See local 21-0041 Rev J, variation A, SO 150 mil.
+procurement_notes: Commercial tape and reel. Family sheet sourced via older DS1307Z/TR listing. Do not use
+  that listing as an exact supplier match.
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  maximum_height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6.0
+electrical:
+  supply_voltage: 4.5 to 5.5 V
+  crystal: 32.768 kHz external
+  interface: I²C, up to 100 kHz
+  ram: 56 bytes battery-backed
+  operating_temperature: 0 to +70 °C
+pins:
+  pin_1:
+    number: '1'
+    name: X1
+    type: input
+  pin_2:
+    number: '2'
+    name: X2
+    type: input
+  pin_3:
+    number: '3'
+    name: VBAT
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: SQW/OUT
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: Timer_RTC:DS1307Z+
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+drawing_handoff:
+  package_reference: 21-0041 Rev J, variation A, SO 150 mil
+  dimensions: 4.90 × 3.90 mm, nominal span 6 mm, pitch 1.27 mm, height up to 1.75 mm.
+  orientation: Pin 1 X1 at index. Crystal on 1 and 2, battery on 3. Pin 7 open drain SQW/OUT.
+  marking: DS1307 with lead-free + indicator.
+  land_pattern: Use KiCad narrow SOIC-8. Check SO08-TIGHT pad lengths independently.
+  model_reference: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+name_readable_override: Maxim DS1307Z+T&R real-time clock and calendar

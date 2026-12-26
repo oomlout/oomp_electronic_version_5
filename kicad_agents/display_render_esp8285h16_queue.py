@@ -19,9 +19,11 @@ MODEL_SHA = '7e77a52b3e261a45529e0df739376ea7cd79204fb1afad81332a50f4f1607000'
 def candidate(record, recipes):
     drawing = record.get('package_drawing') or {}
     if (record.get('manufacturer') not in (None, '') or record.get('part_number_manufacturer') not in (None, '')
-            or record.get('dimensions_mm') != {'length': 5.0, 'width': 5.0, 'height': 1.0}
-            or len(drawing.get('pins', [])) != 33 or drawing.get('boxes') != [[0, 0, 2.1, 2.1]]
-            or (record.get('kicad') or {}).get('machine_solder') != ''):
+            or record.get('dimensions_mm') != {'length': 5.0, 'width': 5.0, 'height': 0.85}
+            or drawing or record.get('ic_function') != 'wifi'
+            or len(record.get('pins', {})) != 33 or record['pins']['pin_33']['type'] != 'gnd'
+            or (record.get('kicad') or {}).get('machine_solder') !=
+            'Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm'):
         raise ValueError('Source identity, dimensions, drawing or footprint changed; review again')
     ref = recipes[REFERENCE]
     if ref.get('family') != 'integrated_circuit' or ref['model'].get('required_roles') != ['coating', 'termination', 'pin_indicator']:
@@ -43,7 +45,7 @@ def candidate(record, recipes):
                      'source_record': f'parts_source/{PART}/working.yaml'},
         'appearance_status': ('ESP8285 and H16 are fixed portions from Espressif change notice; variable week/year and lot codes are omitted. Typeface, layout, orientation and omitted logo are illustrative; notice illustration was not visually confirmed.'),
     }
-    result['appearance_status'] = ('Espressif ESP8285H16 identity is inferred from the catalogue ID. KiCad display has 32 perimeter contacts plus an exposed pad, 5 x 5 mm body and 0.85 mm height. Source drawing instead shows 33 perimeter contacts and a 2.1 mm centre box, and source height is 1.0 mm. Manufacturer package table gives 3.7 mm pad and 0.85 mm nominal height; its drawing image was not visually confirmed. Display is not a verified footprint or mechanical model.')
+    result['appearance_status'] = ('Espressif ESP8285H16 identity is inferred from the catalogue ID. The display shows 32 perimeter contacts, a grounded exposed pad, a 5 x 5 mm body and 0.85 mm nominal height. Espressif Fig 6-1 specifies a 3.7 mm nominal paddle. Check the manufacturer drawing for mechanical design.')
     return result
 
 

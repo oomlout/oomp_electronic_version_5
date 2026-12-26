@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_humidity_pressure_temperature
+taxonomy_5: lga_8
+taxonomy_14: bosch_sensortec
+taxonomy_15: bme680
+manufacturer: Bosch Sensortec
+part_number_manufacturer: BME680
+part_number_jlcpcb: C125972
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BME680/C125972
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886842028122112-C125972.pdf
+datasheet_note: Bosch BST-BME680-DS001-00 pp. 41–43 Table 20 and Picture 13. Nominal height 0.93 ±0.07 mm.
+procurement_notes: ''
+dimensions_mm:
+  length: 3
+  width: 3
+  maximum_height: 1
+  lead_pitch: 0.8
+electrical:
+  supply_voltage: 1.71 to 3.6 V
+  interface_supply_voltage: 1.2 to 3.6 V
+  interfaces: I²C or SPI
+  pressure_range: 300 to 1100 hPa
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: CSB
+    type: input
+  pin_3:
+    number: '3'
+    name: SDI
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SCK
+    type: input
+  pin_5:
+    number: '5'
+    name: SDO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: VDDIO
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Sensor:BME680
+  machine_solder: Package_LGA:Bosch_LGA-8_3x3mm_P0.8mm_ClockwisePinNumbering
+drawing_handoff:
+  package_reference: Vented LGA8.
+  dimensions: Body 3 × 3 mm. Height up to 1 mm. Pitch 0.8 mm.
+  orientation: Clockwise from pin 1 viewed from above. VDDIO at 6.
+  land_pattern: Keep vent clear. Verify 0.4 mm square lands on 0.8 mm pitch.
+  model_reference: Package_LGA:Bosch_LGA-8_3x3mm_P0.8mm_ClockwisePinNumbering
+name_readable_override: Bosch Sensortec BME680 environmental sensor

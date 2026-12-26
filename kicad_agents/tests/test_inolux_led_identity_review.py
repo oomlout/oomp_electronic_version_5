@@ -11,7 +11,9 @@ def test_bottom_led_conflict_is_guarded_after_population():
     assert part['part_number_manufacturer'] == 'IN-S126ATG'
     assert 'top-emitting' in part['dimension_reference']['notes']
     assert [part['pins'][f'pin_{n}']['name'] for n in (1, 2)] == ['K', 'A']
-    assert 'conflicts' in part['kicad_review_blocked']
+    assert 'conflicts' in part['kicad_assembly_note']
+    assert part['kicad']['symbol'] == 'Device:LED'
+    assert not part['kicad']['machine_solder'] and not part['kicad']['hand_solder']
     assert not part['kicad']['allow_project_fallback']
 
 

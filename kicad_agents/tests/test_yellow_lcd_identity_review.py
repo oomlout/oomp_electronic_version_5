@@ -22,10 +22,14 @@ def test_unverified_lcd_identity_and_geometry_are_removed():
     assert 'symbol' not in part['kicad']
 
 
-def test_unknown_lcd_blocks_fallback():
+def test_unknown_lcd_allows_only_a_logical_parallel_symbol():
     part = {'taxonomy_1': 'electronic', 'taxonomy_2': 'display', 'taxonomy_3': 'lcd',
             'taxonomy_4': 'character', 'taxonomy_5': '16_by_2', 'taxonomy_6': 'backlight_yellow',
             'kicad': {'allow_project_fallback': True}}
     add_kicad_details(part)
     assert not part['kicad']['allow_project_fallback']
-    assert 'exact module identity' in part['kicad_review_blocked']
+    assert part['kicad']['symbol'] == 'OOMP_Custom:electronic_display_lcd_character_16_by_2_backlight_yellow'
+    assert not part['kicad']['machine_solder']
+    assert not part['kicad']['hand_solder']
+    assert 'No module selected' in part['kicad_assembly_note']
+    assert 'pin order' in part['kicad_assembly_note']

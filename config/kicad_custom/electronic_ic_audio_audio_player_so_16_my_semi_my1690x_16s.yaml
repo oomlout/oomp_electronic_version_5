@@ -1,0 +1,57 @@
+id: electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s
+evidence: MY1690X-16S manual V1.1 p3, Shenzhen Maiyou. Legacy MY Semi maker relationship and order unverified. Pin
+  5 is the core LDO output. Never tie it to another 3.3 V supply. Fit separate local 1 uF bypass capacitors from
+  pins 5, 9 and 15 to ground. Confirm manufacturer and resolve the p12 pitch tolerance before layout. https://docs.sparkfun.com/SparkFun_Audio_Player_Breakout_MY1690X-16S/assets/component_documentation/MY1690X%E2%80%9116S%20MP3%20Decoder%20IC%20User%20Manual.pdf
+  SHA256 57b570bcb237651fe2579df831b5bc95d54764f0b8cb51aea7789ce588b3067c
+symbol:
+  reference: U
+  left:
+  - - 1
+    - DACR
+    - output
+  - - 2
+    - BUSY
+    - output
+  - - 3
+    - GND
+    - power_in
+  - - 4
+    - DC5V
+    - power_in
+  - - 5
+    - 3V3_LDO
+    - power_out
+  - - 6
+    - SD_CLK
+    - output
+  - - 7
+    - SD_CMD
+    - bidirectional
+  - - 8
+    - SD_DAT
+    - bidirectional
+  right:
+  - - 16
+    - DACL
+    - output
+  - - 15
+    - VPN
+    - passive
+  - - 14
+    - AGND
+    - power_in
+  - - 13
+    - TX
+    - output
+  - - 12
+    - RX
+    - input
+  - - 11
+    - DP
+    - bidirectional
+  - - 10
+    - DM
+    - bidirectional
+  - - 9
+    - VCOM
+    - passive

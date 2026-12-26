@@ -6,6 +6,7 @@ import yaml
 import working_oomp_populate_led_extra
 import working_oomp_populate_unmatched_extra
 from kicad_agents.oomp_matching_agent import proposed_oomp_id
+from kicad_agents import kicad_sexpr as sx
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -58,9 +59,11 @@ class FollowupComponentRepairTests(unittest.TestCase):
         self.assertNotIn("connector_dimensions_mm", part)
         self.assertNotIn("pins", part)
         self.assertNotIn("package_drawing", part)
-        self.assertIn("order code", part["kicad_review_blocked"])
-
-
+        self.assertIn("order code", part["dimension_reference"]["notes"])
+        self.assertIn("No equivalence to SM04B-GH-TF", part["kicad_assembly_note"])
+        self.assertEqual(part["kicad"]["symbol"], "Connector_Generic:Conn_01x04")
+        for field in ("hand_solder", "machine_solder", "allow_project_fallback"):
+            self.assertFalse(part["kicad"][field])
 
     def test_shared_package_repairs_use_datasheet_envelopes(self):
         ids = [
@@ -91,9 +94,11 @@ class FollowupComponentRepairTests(unittest.TestCase):
         self.assertEqual(extras[ids[6]]["dimensions_mm"]["length"], 5.0)
         self.assertEqual(extras[ids[7]]["dimensions_mm"]["length"], 3.2)
         self.assertNotIn("pins", extras[ids[8]])  # U.FL identity is unresolved.
-        self.assertEqual(len(extras[ids[9]]["pins"]), 4)
+        # The four-pin breakout header is not the encoder's terminal layout.
+        self.assertNotIn("pins", extras[ids[9]])
+        self.assertNotIn("package_drawing", extras[ids[9]])
 
-    def test_tc33x_family_has_one_surface_mount_drawing(self):
+    def test_tc33x_family_uses_opposed_surface_mount_terminals(self):
         ids = [
             "electronic_potentiometer_trimmer_through_hole_10_kilo_ohm_bourns_tc33x_2_103e",
             "electronic_potentiometer_trimmer_through_hole_1_mega_ohm_bourns_tc33x_2_105e",
@@ -103,7 +108,12 @@ class FollowupComponentRepairTests(unittest.TestCase):
         for part_id in ids:
             self.assertEqual(extras[part_id]["form_factor"], "tc33x_2")
             self.assertEqual(extras[part_id]["mounting"], "surface_mount")
-            self.assertEqual(len(extras[part_id]["package_drawing"]["pins"]), 3)
+            # The old illustration incorrectly placed all three pins on one edge.
+            self.assertNotIn("package_drawing", extras[part_id])
+            footprint, = (ROOT / "parts" / part_id / "data/kicad").rglob("*.kicad_mod")
+            pads = sx.children(sx.parse(footprint.read_text(encoding="utf-8")), "pad")
+            self.assertEqual(sorted((p[1], *map(float, sx.child(p, 'at')[1:3])) for p in pads),
+                             [('1', -1.8, -1), ('2', 1.45, 0), ('3', -1.8, 1)])
 
     def test_imported_adxl_and_bottom_green_led_match_canonical_parts(self):
         adxl_component = {

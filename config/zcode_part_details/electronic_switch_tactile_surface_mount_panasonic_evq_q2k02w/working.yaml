@@ -1,0 +1,50 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_5: panasonic
+taxonomy_6: evq_q2k02w
+manufacturer: Panasonic
+part_number_manufacturer: EVQ-Q2K02W
+part_number_jlcpcb: C2680624
+product_url: https://jlcpcb.com/partdetail/PANASONIC-EVQQ2K02W/C2680624
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590904864187113472-C2680624.pdf
+datasheet_note: Panasonic Light Touch Switches EVQP0/Q2. Ratings on p. 1. Drawing No. 3 and EVQQ2K02W order
+  table on p. 3 specify white, 1.3 N, 2.5 mm and no ground terminal.
+procurement_notes: Force and height are explicit selections for this family. The footprint alone cannot establish
+  an exact variant.
+dimensions_mm:
+  length: 6.5
+  width: 6
+  height: 2.5
+  overall_length: 6.6
+electrical:
+  contact_form: SPST normally open, momentary
+  operating_force: 1.3 N
+  travel: 0.25 mm
+  mechanical_life: 1,000,000 cycles minimum
+  rating: 10 µA at 2 V DC to 20 mA at 15 V DC, resistive
+  contact_resistance: 100 mΩ maximum
+  operating_temperature: −40 to +85 °C
+  ground_terminal: false
+pins:
+  pin_1:
+    number: '1'
+    name: Contact A
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact B
+    type: passive
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: Button_Switch_SMD:SW_SPST_EVQQ2
+drawing_handoff:
+  package_reference: EVQQ2, short travel, top actuation, J-bent terminals. Panasonic drawing No. 3.
+  dimensions: 6.5 × 6.0 mm body, 6.6 mm reference span, 2.5 mm overall height. White push plate.
+  orientation: Each horizontal pair is common. KiCad top row is 1, bottom row 2. The two contacts are interchangeable.
+  land_pattern: Four 3.2 × 1.0 mm lands on 6.8 × 4.0 mm centres. Drawing specifies 1 mm minimum width.
+  board_evidence: 17 EVQ-Q2 instances use 3.2 × 1.2 mm lands. 13 EVQ-Q2_SMALLER instances use 2 × 1.2 mm lands
+    at X = ±3.1. Do not alias the smaller pattern.
+  model_reference: KiCad SW_SPST_EVQQ2, generic family illustration. Check actuator height and colour against
+    the selected variant.
+name_readable_override: Panasonic EVQQ2K02W 1.3 N tactile switch, 2.5 mm high

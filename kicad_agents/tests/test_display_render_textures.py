@@ -38,6 +38,17 @@ def test_middle_character_underline_is_short_and_centered(tmp_path, marking):
         create_textures({**marking, 'underline_character': 3}, '223', [1.6, .8, .45], tmp_path)
 
 
+def test_prefix_underline_stops_before_voltage_code(tmp_path, marking):
+    create_textures({**marking, 'underline_prefix': 2}, 'QT33', [1.6, .8, .45], tmp_path)
+    image = Image.open(tmp_path / 'marking.png').convert('L')
+    left, _, right, bottom = image.getbbox()
+    ink = [x for x in range(left, right) if image.getpixel((x, bottom - 2)) > 180]
+    assert min(ink) <= left + 2
+    assert .45 < (max(ink) - left) / (right - left) < .60
+    with pytest.raises(ValueError, match='Prefix underline'):
+        create_textures({**marking, 'underline_prefix': 4}, 'QT33', [1.6, .8, .45], tmp_path)
+
+
 def test_rotated_array_marking_fits_physical_coating(tmp_path, marking):
     options = {**marking, 'rotation_degrees': 90, 'maximum_width_mm': 1.1, 'maximum_height_mm': .32}
     create_textures(options, '332', [1., 2., .35], tmp_path)

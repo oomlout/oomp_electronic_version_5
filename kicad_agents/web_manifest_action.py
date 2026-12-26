@@ -294,6 +294,9 @@ def build_web_manifest(details: dict) -> dict:
         raise ValueError("Web manifest output must stay inside the part directory.")
     output_filename = output_path.relative_to(part_directory).as_posix()
 
+    if working.get("datasheet_warning"):
+        # Retain rejected evidence on disk without advertising it as a usable PDF.
+        config.setdefault("inventory", {}).setdefault("exclude", []).append("data/datasheet.pdf")
     files, stats = _inventory(part_directory, output_filename, config)
     if any(item['path'] == 'data/intake_render/mat_preview.webp' for item in files):
         if not __package__:
@@ -358,6 +361,8 @@ def build_web_manifest(details: dict) -> dict:
         },
         "metadata": _metadata_from_working(working, config),
     }
+    if working.get("package_warning"):
+        manifest["summary"] = "Package review required. " + working["package_warning"]
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     temporary_path = output_path.with_name(output_path.name + ".tmp")

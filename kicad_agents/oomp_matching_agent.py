@@ -9,6 +9,10 @@ from pathlib import Path
 
 import yaml
 from component_taxonomy import package_token
+if __package__:
+    from .placement_review import BEAD, review_placement
+else:
+    from placement_review import BEAD, review_placement
 
 
 PACKAGE_SIZES = ["0201", "0402", "0603", "0805", "1206", "1205", "1210", "2512", "3216", "1010", "5050"]
@@ -640,10 +644,8 @@ def proposed_oomp_id(component):
             return f"electronic_inductor_{package_size}_{inductance}"
 
     if kind == "ferrite_bead":
-        # The generic catalogue bead (created for the Soldered "0603L" boards);
-        # specific MPNs keep coming through aliases and overrides.
-        if package_size == "0603":
-            return "electronic_ferrite_bead_0603_600_ohm_500_milliamp"
+        if package_size == "0603" and not review_placement(BEAD, component):
+            return BEAD
 
     if kind == "led" and package_size:
         value_text = normalize_text(fields["value"])
@@ -1002,6 +1004,21 @@ def _rank_candidates(index, component, proposed_id, kind, maximum=5):
 
 
 def match_component(index, component, overrides=None, blocked=None):
+    result = _match_component(index, component, overrides, blocked)
+    # Apply the same check to explicit library IDs, old overrides and inferred matches.
+    review = review_placement(result.get("oomp_id"), component)
+    if review and result["accepted"]:
+        disposition, requirement, reason = review
+        if disposition == "family":
+            result.update(identity_scope="generic_family")
+            result["reasons"].append(f"{requirement}. {reason}")
+        else:
+            result.update(status="ambiguous", accepted=False, oomp_id=None, confidence=0.0,
+                          reasons=[f"{requirement}. {reason}"])
+    return result
+
+
+def _match_component(index, component, overrides, blocked):
     overrides = overrides or {}
     reference = component.get("reference", "")
     fields = component_fields(component)

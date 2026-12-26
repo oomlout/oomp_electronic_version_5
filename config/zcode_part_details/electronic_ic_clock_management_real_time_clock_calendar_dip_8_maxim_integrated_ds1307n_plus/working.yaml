@@ -1,0 +1,72 @@
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: real_time_clock_calendar
+taxonomy_5: dip_8
+taxonomy_14: maxim_integrated
+taxonomy_15: ds1307n_plus
+manufacturer: Maxim Integrated
+part_number_manufacturer: DS1307N+
+part_number_jlcpcb: C1520521
+product_url: https://jlcpcb.com/partdetail/1611319-DS1307N/C1520521
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588926313407528960-C1520521.pdf
+datasheet_note: Maxim DS1307 p. 1 order and top marks, pp. 2–3 limits, p. 6 pin definitions, p. 13 outline
+  reference. See local 21-0043 Rev F, variation AB, PDIP 300 mil.
+procurement_notes: Industrial grade selected for DIP.
+dimensions_mm:
+  minimum_length: 8.84
+  maximum_length: 9.91
+  minimum_width: 6.1
+  maximum_width: 7.87
+  maximum_height: 4.572
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 4.5 to 5.5 V
+  crystal: 32.768 kHz external
+  interface: I²C, up to 100 kHz
+  ram: 56 bytes battery-backed
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: X1
+    type: input
+  pin_2:
+    number: '2'
+    name: X2
+    type: input
+  pin_3:
+    number: '3'
+    name: VBAT
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: SQW/OUT
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: Timer_RTC:DS1307+
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+drawing_handoff:
+  package_reference: 21-0043 Rev F, variation AB, PDIP 300 mil
+  dimensions: 8.84–9.91 × 6.10–7.87 mm, maximum height 4.572 mm. Row centres 7.62 mm, pitch 2.54 mm.
+  orientation: Pin 1 X1 at index. Crystal on 1 and 2, battery on 3. Pin 7 open drain SQW/OUT.
+  marking: DS1307N with lead-free + indicator.
+  land_pattern: Use KiCad DIP-8 through-hole default.
+  model_reference: Package_DIP:DIP-8_W7.62mm
+name_readable_override: Maxim DS1307N+ real-time clock and calendar

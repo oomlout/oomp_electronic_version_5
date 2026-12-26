@@ -42,7 +42,11 @@ def create_textures(marking, text, bounds_mm, folder):
         if character is not None and (type(character) is not int or not 0 <= character < len(text)
                                       or '\n' in text or marking.get('underline', False)):
             raise ValueError('Character underline requires one valid index on a single line')
-        underline = marking.get('underline', False) or character is not None
+        prefix = marking.get('underline_prefix')
+        if prefix is not None and (type(prefix) is not int or not 0 < prefix < len(text)
+                                   or character is not None or marking.get('underline')):
+            raise ValueError('Prefix underline requires a proper prefix and no other underline')
+        underline = marking.get('underline', False) or character is not None or prefix is not None
         if underline and '\n' in text:
             raise ValueError('Underlined marking must be a single line')
         gap = max(3, round(text_height * .10)) if underline else 0
@@ -51,7 +55,10 @@ def create_textures(marking, text, bounds_mm, folder):
         draw = ImageDraw.Draw(glyph)
         draw.multiline_text((-left, -top), text, fill=255, font=font, align='center')
         if underline:
-            if character is None:
+            if prefix is not None:
+                x0 = 0
+                x1 = min(glyph_width - 1, math.ceil(draw.textlength(text[:prefix], font=font) - left) - 1)
+            elif character is None:
                 x0, x1 = 0, glyph_width - 1
             else:
                 offset = draw.textlength(text[:character], font=font)

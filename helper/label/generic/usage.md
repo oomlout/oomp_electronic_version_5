@@ -1,0 +1,17 @@
+# label/generic · 15 matches
+
+- [electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a](../../../parts/electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a/)
+- [electronic_battery_coin_cell_6_8_mm_maxell_ml414h](../../../parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h/)
+- [electronic_buzzer_surface_mount_hydz_hyg9605b](../../../parts/electronic_buzzer_surface_mount_hydz_hyg9605b/)
+- [electronic_buzzer_surface_mount_mu_rata_mlt_8530](../../../parts/electronic_buzzer_surface_mount_mu_rata_mlt_8530/)
+- [electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2310b](../../../parts/electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2310b/)
+- [electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2319](../../../parts/electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_2319/)
+- [electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_3015b](../../../parts/electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_3015b/)
+- [electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836](../../../parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836/)
+- [electronic_module_wifi_espressif_esp32_s2_wrover](../../../parts/electronic_module_wifi_espressif_esp32_s2_wrover/)
+- [electronic_photodiode_surface_mount_3_7_x_4_5_mm_osram_opto_semiconductors_bpw34fs](../../../parts/electronic_photodiode_surface_mount_3_7_x_4_5_mm_osram_opto_semiconductors_bpw34fs/)
+- [electronic_photointerrupter_dip_4_everlight_itr8105](../../../parts/electronic_photointerrupter_dip_4_everlight_itr8105/)
+- [electronic_photointerrupter_dip_4_everlight_itr8402_a](../../../parts/electronic_photointerrupter_dip_4_everlight_itr8402_a/)
+- [electronic_phototransistor_through_hole_3_mm_everlight_pt204_6b](../../../parts/electronic_phototransistor_through_hole_3_mm_everlight_pt204_6b/)
+- [electronic_phototransistor_through_hole_5_mm_everlight_pt333_3b](../../../parts/electronic_phototransistor_through_hole_5_mm_everlight_pt333_3b/)
+- [electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t](../../../parts/electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t/)

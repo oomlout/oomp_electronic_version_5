@@ -1,0 +1,41 @@
+id: electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e
+evidence: CH340E only. WCH CH340DS1 v3.4 pp1-3 E diagram confirms V3 pin 10, resolving
+  the older translation. V3 passive in ERC. At 3.3 V tie V3 to VCC. At 5 V bypass
+  V3 to ground with 0.1 uF only. Always bypass VCC with 0.1 uF. Pin 6 TNOW. WCH package
+  guide 2E p25 nominal MSOP10 3 x 3, width across leads 4.9, pitch 0.50. Stock KiCad
+  1.50 x 0.35 lands, row centres 4.20, 0.40 nominal toe and 0.15 interpad gap. Confirm
+  actual purchase, tolerances, mask web and clearance before manufacture.
+symbol:
+  reference: U
+  left:
+  - - 7
+    - VCC
+    - power_in
+  - - 10
+    - V3
+    - passive
+  - - 1
+    - UD+
+    - bidirectional
+  - - 2
+    - UD-
+    - bidirectional
+  - - 3
+    - GND
+    - power_in
+  right:
+  - - 8
+    - TXD
+    - output
+  - - 9
+    - RXD
+    - input
+  - - 4
+    - ~{RTS}
+    - output
+  - - 5
+    - ~{CTS}
+    - input
+  - - 6
+    - TNOW
+    - output

@@ -25,8 +25,9 @@ from kicad_agents import kicad_sexpr as sx
 from kicad_agents import cad_custom, reviewed_tht
 from kicad_agents.run_error_report import log_run_error
 from working_oomp_populate_kicad import add_kicad_details
+from working_oomp_populate_kicad_reviewed import AP7361C_33, CH340E, PROMOTED_SYMBOL_HASHES
 from working_oomp_populate_kicad_decisions import (
-    HOLE_LIBRARY, KINDS, decision_for, decisions, partial_matches,
+    HOLE_LIBRARY, KINDS, SCHEMATIC_ONLY, SYMBOL_RECIPES, decision_for, decisions, partial_matches,
 )
 
 
@@ -70,6 +71,39 @@ def find_kicad_root(configured=None):
         if (legacy_libraries.is_dir() or current_libraries.is_dir()) and (candidate / 'bin/kicad-cli.exe').is_file():
             return candidate.resolve()
     raise FileNotFoundError('Official KiCad libraries not found; set OOMP_KICAD_ROOT to the KiCad installation directory.')
+
+
+# Use the official circuit graphics while avoiding an unverified package pinout.
+# The two filter channels are the upper and lower paths of Filter_EMI_LL.
+LOGICAL_TERMINALS = {
+    'electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0':
+        (('', '', ''), ('P', 'S', 'SW')),
+    'electronic_battery_coin_cell_6_8_mm_maxell_ml414h': (('+', '-'), ('+', '-')),
+    'electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd': (('1', '2'), ('X1', 'X2')),
+    'electronic_led_1206_bottom_green': (('K', 'A'), ('K', 'A')),
+    'electronic_transistor_sot_23_bipolar_pnp': (('B', 'C', 'E'), ('B', 'C', 'E')),
+    'electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode': (('G', 'D', 'S'), ('G', 'D', 'S')),
+    'electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t':
+        (('1', '2', '3', '4'), ('A1', 'A2', 'B1', 'B2')),
+}
+
+
+def use_logical_terminals(symbol, key, row, selections):
+    expected, labels = LOGICAL_TERMINALS[key]
+    if (row.get('decision') != 'partial_approved' or selections['symbol'] != SCHEMATIC_ONLY[key][-1]
+            or selections.get('machine_solder') or selections.get('hand_solder')):
+        raise ValueError(f'{key}: logical terminals require a reviewed symbol without a footprint')
+    pins = [p for unit in sx.children(symbol, 'symbol') for p in sx.children(unit, 'pin')]
+    names = {sx.value(p, 'number'): sx.value(p, 'name') for p in pins}
+    if len(pins) != len(labels) or names != dict(zip(map(str, range(1, len(labels)+1)), expected)):
+        raise ValueError(f'{key}: unexpected master pin definitions')
+    for pin in pins:
+        label = labels[int(sx.value(pin, 'number')) - 1]
+        for field in ('name', 'number'):
+            sx.child(pin, field)[1] = sx.q(label)
+    for prop in sx.children(symbol, 'property'):
+        if prop[1] == 'Description':
+            prop[2] = sx.q(row['reason'])
 
 
 def rename_symbol(symbol, name):
@@ -2628,6 +2662,8 @@ def build_part(part_directory, masters=None, candidates=None):
     try:
         symbol = masters.symbol(symbol_id)
         renamed = rename_symbol(remapped_symbol if remap else symbol, part_id)
+        if part_id in LOGICAL_TERMINALS:
+            use_logical_terminals(renamed, part_id, row, selections)
         symbol_variant = part.get('kicad_symbol_variant')
         if symbol_variant:
             broadcom_ids = {'electronic_ic_optocoupler_phototransistor_output_optocoupler_soic_8_broadcom_limited_hcpl_0501_500e': ('Isolator:6N135', '0501'),
@@ -2961,8 +2997,20 @@ def build_part(part_directory, masters=None, candidates=None):
                          'alps_skrpace010_partial': 'SKRPACE010',
                          'switronic_it1109s_partial': 'IT-1109S'}.get(
                              symbol_variant, part.get('name_readable', part_id))
-                if symbol_variant == 'infineon_ir2103_family_partial':
-                    value = part['taxonomy_15'].upper()
+                if symbol_variant == 'infineon_ir2103_family_partial' or part_id in PROMOTED_SYMBOL_HASHES:
+                    value = 'AP7361C-33' if part_id == AP7361C_33 else part['taxonomy_15'].upper()
+                if part_id == CH340E:
+                    value = 'CH340E'
+                if part_id in LOGICAL_TERMINALS:
+                    # Keep unresolved case sizes and optical orientation off the schematic.
+                    value = {'Device:Battery_Cell': 'Rechargeable cell', 'Device:LED': 'Green LED',
+                             'Device:Crystal': 'Crystal (verify order)'}.get(symbol_id, value)
+                    if symbol_id == 'Device:LED':
+                        sx.child(prop, 'at')[2] = '-5.08'  # clear the emission arrows
+                if part_id in SYMBOL_RECIPES and row.get('decision') == 'partial_approved':
+                    # Distinguish the LPC and SPI devices even when the legacy
+                    # display name is identical. Avoid printing clipped orders.
+                    value = SYMBOL_RECIPES[part_id][3]
                 prop[2] = sx.q(value)
             if prop[1] == 'Footprint':
                 if (row.get('decision') == 'partial_approved' and row.get('symbol')

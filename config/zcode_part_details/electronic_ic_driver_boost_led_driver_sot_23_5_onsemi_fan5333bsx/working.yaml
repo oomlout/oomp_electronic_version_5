@@ -1,0 +1,59 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: boost_led_driver
+taxonomy_5: sot_23_5
+taxonomy_14: onsemi
+taxonomy_15: fan5333bsx
+manufacturer: onsemi
+part_number_manufacturer: FAN5333BSX
+part_number_jlcpcb: C457660
+product_url: https://jlcpcb.com/partdetail/onsemi-FAN5333BSX/C457660
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588912137913970688-C457660.pdf
+datasheet_note: onsemi FAN5333B/D Rev. 2, February 2022. Order and code p. 1, pin functions p. 2, operating
+  range p. 3, case 527AH issue A p. 9.
+procurement_notes: 3000 per reel. FAN5333A uses a different feedback threshold.
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  overall_width_across_leads: 2.8
+  maximum_height: 1.45
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 1.8 to 5.5 V
+  switching_frequency: 1.5 MHz
+  switch_current: 1.5 A peak typical limit
+  feedback_voltage: 315 mV
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: SW
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: FB
+    type: input
+  pin_4:
+    number: '4'
+    name: ~{SHDN}
+    type: input
+  pin_5:
+    number: '5'
+    name: VIN
+    type: power_in
+kicad:
+  symbol: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  package_reference: SOT-23, five leads, case 527AH.
+  dimensions: 2.90 × 1.60 mm body, 2.80 mm lead span, height 0.90–1.45 mm, pitch 0.95 mm.
+  orientation: Lower row from index is SW, GND, FB. Upper right pin 4 shutdown, high enables. Upper left pin
+    5 input supply.
+  marking: 33B with variable date code M.
+  land_pattern: SOT23-5@1 sample has 0.55 × 1.20 mm lands at 2.60 mm row spacing. No installed FAN5333B symbol.
+  model_reference: Generic KiCad SOT-23-5.
+name_readable_override: onsemi FAN5333BSX boost LED driver with 30 V switch

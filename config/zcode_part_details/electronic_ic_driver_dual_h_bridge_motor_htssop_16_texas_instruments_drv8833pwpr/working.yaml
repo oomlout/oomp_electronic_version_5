@@ -1,0 +1,104 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: dual_h_bridge_motor
+taxonomy_5: htssop_16
+taxonomy_14: texas_instruments
+taxonomy_15: drv8833pwpr
+manufacturer: Texas Instruments
+part_number_manufacturer: DRV8833PWPR
+part_number_jlcpcb: C50506
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV8833PWPR/C50506
+datasheet_url: https://www.ti.com/lit/ds/symlink/drv8833.pdf
+datasheet_note: TI DRV8833 pp. 1 and 3 PWP pin map and drive limits. PWP0016C pp. 26–28 outline and thermal
+  lands.
+procurement_notes: ''
+dimensions_mm:
+  length: 5
+  width: 4.4
+  maximum_height: 1.2
+  lead_pitch: 0.65
+  overall_width_across_leads: 6.4
+electrical:
+  motor_supply: 2.7 to 10.8 V
+  drive_current: Up to 1.5 A RMS per bridge for PWP under specified cooling
+  peak_current: 2 A per bridge
+pins:
+  pin_1:
+    number: '1'
+    name: ~{SLEEP}
+    type: input
+  pin_2:
+    number: '2'
+    name: AOUT1
+    type: power_out
+  pin_3:
+    number: '3'
+    name: AISEN
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: AOUT2
+    type: power_out
+  pin_5:
+    number: '5'
+    name: BOUT2
+    type: power_out
+  pin_6:
+    number: '6'
+    name: BISEN
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: BOUT1
+    type: power_out
+  pin_8:
+    number: '8'
+    name: ~{FAULT}
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: BIN1
+    type: input
+  pin_10:
+    number: '10'
+    name: BIN2
+    type: input
+  pin_11:
+    number: '11'
+    name: VCP
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: VM
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VINT
+    type: power_in
+  pin_15:
+    number: '15'
+    name: AIN2
+    type: input
+  pin_16:
+    number: '16'
+    name: AIN1
+    type: input
+  pin_17:
+    number: '17'
+    name: GND
+    type: passive
+kicad:
+  symbol: Driver_Motor:DRV8833PWP
+  machine_solder: Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias
+drawing_handoff:
+  package_reference: PWP0016C PowerPAD.
+  dimensions: Body 5 × 4.4 mm. Height up to 1.2 mm. Pitch 0.65 mm. Typical lead span 6.4 mm.
+  orientation: Pin 1 active-low sleep, pin 8 active-low fault, ground 13 and 17.
+  land_pattern: Exposed metal up to 2.46 × 2.31 mm, down to 1.75 mm square. KiCad uses larger copper under
+    mask. Verify thermal via fill and paste.
+  model_reference: Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias
+name_readable_override: Texas Instruments DRV8833PWPR dual H-bridge driver

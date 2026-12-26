@@ -1,0 +1,33 @@
+id: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+evidence: >-
+  TI SLVS632L pp3, 23, 35–37. DDA0008J 4221637/B. Ground exposed DAP 9 and pin 6.
+  Board designer must provide ground plane connections, vias and thermal design.
+  0.125 mm stencil. PH is the switching node. Keep BOOT capacitor close to PH.
+symbol:
+  reference: U
+  left: [[1, BOOT, output], [2, NC, no_connect], [3, NC, no_connect], [4, VSENSE, input]]
+  right: [[8, PH, passive], [7, VIN, power_in], [6, GND, power_in], [5, ENA, input], [9, GND, power_in]]
+footprint:
+  view: top
+  # Envelope includes 0.15 mm end and 0.25 mm interlead flash per side.
+  body: [0, 0, 4.5, 5.3]
+  margin: 0.25
+  smd_mask_margin: 0.05
+  pin_one: {layer: F.Fab, dot: [-1.65, -1.905, 0.3]}
+  pads:
+    - [1, -2.7, -1.905, 1.55, 0.6]
+    - [2, -2.7, -0.635, 1.55, 0.6]
+    - [3, -2.7, 0.635, 1.55, 0.6]
+    - [4, -2.7, 1.905, 1.55, 0.6]
+    - [5, 2.7, 1.905, 1.55, 0.6]
+    - [6, 2.7, 0.635, 1.55, 0.6]
+    - [7, 2.7, -0.635, 1.55, 0.6]
+    - [8, 2.7, -1.905, 1.55, 0.6]
+    - [9, 0, 0, 2.95, 4.9]
+  thermal:
+    number: 9
+    drawing_pin: 9
+    net: GND
+    mask_opening: [2.6, 3.1]
+    windows: [[0, 0, 2.6, 3.1]]
+    coverage_percent: 100

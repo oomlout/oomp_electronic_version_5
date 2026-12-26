@@ -1,5 +1,7 @@
 # Terra CAD research and draft footprints
 
+For multiple agents use the [20-worker workflow](TERRA_CAD_SWARM.md). Run shared text searches once through the coordinator. Isolate page renders with `inspect --output-dir` and use `--worker 1` through `--worker 20` with draft previews and pad maps. Check the [latest findings](component_records/CAD_POST_B1_RESULTS.md) before repeating a search.
+
 For the remaining blocked reviews see [post-B1 commands](TERRA_CAD_POST_B1.md) for searching PDF contents, checking order evidence, measuring finished holes and stencil apertures, numbered pad maps, electrical comparison and resumable recording.
 
 Use from the electronics repository root. [Batch list](TERRA_CAD_BLOCKER_BATCHES.md) · [Retry guide](TERRA_CAD_RETRY.md) · [Draft example](examples/cad_draft.yaml)

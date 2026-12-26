@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LED outline · OOMP Electronics</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP Electronics / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>dimension</small><h1>LED outline</h1><p>Draw the LED body in component views.</p><p>Avoid when the drawing selection rules indicate a different package.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/dimension/led/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/catalogue.py"><code>helper/catalogue.py</code></a><a class="location" href="../../../helper/dimension/annotations.py"><code>helper/dimension/annotations.py</code></a><a class="location" href="../../../helper/dimension/drawing.py"><code>helper/dimension/drawing.py</code></a><a class="location" href="../../../helper/dimension/preview.py"><code>helper/dimension/preview.py</code></a><a class="location" href="../../../helper/dimension/primitives.py"><code>helper/dimension/primitives.py</code></a><a class="location" href="../../../helper/dimension/resistor_smd/working.py"><code>helper/dimension/resistor_smd/working.py</code></a><a class="location" href="../../../helper/dimension/schematic.py"><code>helper/dimension/schematic.py</code></a><a class="location" href="../../../helper/dimension/sheets.py"><code>helper/dimension/sheets.py</code></a><a class="location" href="../../../helper/dimension/texts.py"><code>helper/dimension/texts.py</code></a><a class="location" href="../../../helper/dimension/views.py"><code>helper/dimension/views.py</code></a><a class="location" href="../../../working_svg.py"><code>working_svg.py</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># dimension/led
+
+Draw the LED body in component views.
+
+Avoid when the drawing selection rules indicate a different package.
+
+## Source files relative to the project root
+
+- [`helper/dimension/led/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example dimension/led
+python action_helper.py test dimension/led
+python action_helper.py docs dimension/led
+```
+
+## Example input
+
+```yaml
+thing:
+  dimensions_mm:
+    height: 1.88
+    length: 3.5
+    width: 2.8
+  id: electronic_led_3528_red_clear_hubei_kento_elec_3528_r
+  pins:
+    pin_1:
+      name: A
+      number: &#x27;1&#x27;
+      type: passive
+    pin_2:
+      name: K
+      number: &#x27;2&#x27;
+      type: passive
+  taxonomy_1: electronic
+  taxonomy_2: led
+  taxonomy_3: &#x27;3528&#x27;
+  taxonomy_4: red
+  taxonomy_5: clear
+  taxonomy_6: hubei_kento_elec
+  taxonomy_7: 3528_r
+```
+
+## Expected result
+
+The displayed width and height plus SVG primitives appended to the drawing.
+
+## Parameters
+
+- thing (mapping, required) Populated taxonomy and geometry. The helper appends to svg_components.
+- width (number, SVG units, default 22, min 0.001) Drawing width.
+- height (number, SVG units, default 10, min 0.001) Drawing height.
+- pos (array, optional) Optional drawing origin [x, y, z].
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;drawing&quot;: [&quot;standard&quot;], &quot;taxonomy_2&quot;: [&quot;led&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+Check the outline primitives against the original pilot. The preview shows the complete dimensioned view including shared annotations. Requires the project SVG environment.
+
+## Local dependencies
+
+- [`helper/catalogue.py`](../../../helper/catalogue.py)
+- [`helper/dimension/annotations.py`](../../../helper/dimension/annotations.py)
+- [`helper/dimension/drawing.py`](../../../helper/dimension/drawing.py)
+- [`helper/dimension/preview.py`](../../../helper/dimension/preview.py)
+- [`helper/dimension/primitives.py`](../../../helper/dimension/primitives.py)
+- [`helper/dimension/resistor_smd/working.py`](../../../helper/dimension/resistor_smd/working.py)
+- [`helper/dimension/schematic.py`](../../../helper/dimension/schematic.py)
+- [`helper/dimension/sheets.py`](../../../helper/dimension/sheets.py)
+- [`helper/dimension/texts.py`](../../../helper/dimension/texts.py)
+- [`helper/dimension/views.py`](../../../helper/dimension/views.py)
+- [`working_svg.py`](../../../working_svg.py)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="LED outline" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>The displayed width and height plus SVG primitives appended to the drawing.</p>
+<pre>python action_helper.py example dimension/led
+python action_helper.py test dimension/led</pre></section>
+<section><h2>Parameters</h2><ul><li>thing (mapping, required) Populated taxonomy and geometry. The helper appends to svg_components.</li><li>width (number, SVG units, default 22, min 0.001) Drawing width.</li><li>height (number, SVG units, default 10, min 0.001) Drawing height.</li><li>pos (array, optional) Optional drawing origin [x, y, z].</li></ul><h2>Verification</h2><p>Check the outline primitives against the original pilot. The preview shows the complete dimensioned view including shared annotations. Requires the project SVG environment.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>169 matches</summary><ul><li><a href="../../../parts/electronic_led_0201/">electronic_led_0201</a></li><li><a href="../../../parts/electronic_led_0201_blue/">electronic_led_0201_blue</a></li><li><a href="../../../parts/electronic_led_0201_blue_clear/">electronic_led_0201_blue_clear</a></li><li><a href="../../../parts/electronic_led_0201_blue_tint/">electronic_led_0201_blue_tint</a></li><li><a href="../../../parts/electronic_led_0201_clear/">electronic_led_0201_clear</a></li><li><a href="../../../parts/electronic_led_0201_green/">electronic_led_0201_green</a></li><li><a href="../../../parts/electronic_led_0201_green_clear/">electronic_led_0201_green_clear</a></li><li><a href="../../../parts/electronic_led_0201_green_tint/">electronic_led_0201_green_tint</a></li><li><a href="../../../parts/electronic_led_0201_red/">electronic_led_0201_red</a></li><li><a href="../../../parts/electronic_led_0201_red_clear/">electronic_led_0201_red_clear</a></li><li><a href="../../../parts/electronic_led_0201_red_tint/">electronic_led_0201_red_tint</a></li><li><a href="../../../parts/electronic_led_0201_tint/">electronic_led_0201_tint</a></li><li><a href="../../../parts/electronic_led_0201_white/">electronic_led_0201_white</a></li><li><a href="../../../parts/electronic_led_0201_white_clear/">electronic_led_0201_white_clear</a></li><li><a href="../../../parts/electronic_led_0201_white_tint/">electronic_led_0201_white_tint</a></li><li><a href="../../../parts/electronic_led_0201_yellow/">electronic_led_0201_yellow</a></li><li><a href="../../../parts/electronic_led_0201_yellow_clear/">electronic_led_0201_yellow_clear</a></li><li><a href="../../../parts/electronic_led_0201_yellow_tint/">electronic_led_0201_yellow_tint</a></li><li><a href="../../../parts/electronic_led_0402/">electronic_led_0402</a></li><li><a href="../../../parts/electronic_led_0402_blue/">electronic_led_0402_blue</a></li><li><a href="../../../parts/electronic_led_0402_blue_clear/">electronic_led_0402_blue_clear</a></li><li><a href="../../../parts/electronic_led_0402_blue_tint/">electronic_led_0402_blue_tint</a></li><li><a href="../../../parts/electronic_led_0402_clear/">electronic_led_0402_clear</a></li><li><a href="../../../parts/electronic_led_0402_green/">electronic_led_0402_green</a></li><li><a href="../../../parts/electronic_led_0402_green_clear/">electronic_led_0402_green_clear</a></li><li><a href="../../../parts/electronic_led_0402_green_tint/">electronic_led_0402_green_tint</a></li><li><a href="../../../parts/electronic_led_0402_red/">electronic_led_0402_red</a></li><li><a href="../../../parts/electronic_led_0402_red_clear/">electronic_led_0402_red_clear</a></li><li><a href="../../../parts/electronic_led_0402_red_tint/">electronic_led_0402_red_tint</a></li><li><a href="../../../parts/electronic_led_0402_tint/">electronic_led_0402_tint</a></li><li><a href="../../../parts/electronic_led_0402_white/">electronic_led_0402_white</a></li><li><a href="../../../parts/electronic_led_0402_white_clear/">electronic_led_0402_white_clear</a></li><li><a href="../../../parts/electronic_led_0402_white_tint/">electronic_led_0402_white_tint</a></li><li><a href="../../../parts/electronic_led_0402_yellow/">electronic_led_0402_yellow</a></li><li><a href="../../../parts/electronic_led_0402_yellow_clear/">electronic_led_0402_yellow_clear</a></li><li><a href="../../../parts/electronic_led_0402_yellow_tint/">electronic_led_0402_yellow_tint</a></li><li><a href="../../../parts/electronic_led_0603/">electronic_led_0603</a></li><li><a href="../../../parts/electronic_led_0603_blue/">electronic_led_0603_blue</a></li><li><a href="../../../parts/electronic_led_0603_blue_clear/">electronic_led_0603_blue_clear</a></li><li><a href="../../../parts/electronic_led_0603_blue_clear_hubei_kento_elec_kt_0603_b/">electronic_led_0603_blue_clear_hubei_kento_elec_kt_0603_b</a></li><li><a href="../../../parts/electronic_led_0603_blue_tint/">electronic_led_0603_blue_tint</a></li><li><a href="../../../parts/electronic_led_0603_clear/">electronic_led_0603_clear</a></li><li><a href="../../../parts/electronic_led_0603_green/">electronic_led_0603_green</a></li><li><a href="../../../parts/electronic_led_0603_green_clear/">electronic_led_0603_green_clear</a></li><li><a href="../../../parts/electronic_led_0603_green_tint/">electronic_led_0603_green_tint</a></li><li><a href="../../../parts/electronic_led_0603_red/">electronic_led_0603_red</a></li><li><a href="../../../parts/electronic_led_0603_red_clear/">electronic_led_0603_red_clear</a></li><li><a href="../../../parts/electronic_led_0603_red_clear_hubei_kento_elec_kt_0603_r/">electronic_led_0603_red_clear_hubei_kento_elec_kt_0603_r</a></li><li><a href="../../../parts/electronic_led_0603_red_tint/">electronic_led_0603_red_tint</a></li><li><a href="../../../parts/electronic_led_0603_tint/">electronic_led_0603_tint</a></li><li><a href="../../../parts/electronic_led_0603_white/">electronic_led_0603_white</a></li><li><a href="../../../parts/electronic_led_0603_white_clear/">electronic_led_0603_white_clear</a></li><li><a href="../../../parts/electronic_led_0603_white_tint/">electronic_led_0603_white_tint</a></li><li><a href="../../../parts/electronic_led_0603_white_tint_hubei_kento_elec_kt_0603_w/">electronic_led_0603_white_tint_hubei_kento_elec_kt_0603_w</a></li><li><a href="../../../parts/electronic_led_0603_yellow/">electronic_led_0603_yellow</a></li><li><a href="../../../parts/electronic_led_0603_yellow_clear/">electronic_led_0603_yellow_clear</a></li><li><a href="../../../parts/electronic_led_0603_yellow_clear_hubei_kento_elec_kt_0603_y/">electronic_led_0603_yellow_clear_hubei_kento_elec_kt_0603_y</a></li><li><a href="../../../parts/electronic_led_0603_yellow_green_clear_hubei_kento_elec_kt_0603_yg/">electronic_led_0603_yellow_green_clear_hubei_kento_elec_kt_0603_yg</a></li><li><a href="../../../parts/electronic_led_0603_yellow_tint/">electronic_led_0603_yellow_tint</a></li><li><a href="../../../parts/electronic_led_0805/">electronic_led_0805</a></li><li><a href="../../../parts/electronic_led_0805_blue/">electronic_led_0805_blue</a></li><li><a href="../../../parts/electronic_led_0805_blue_clear/">electronic_led_0805_blue_clear</a></li><li><a href="../../../parts/electronic_led_0805_blue_clear_hubei_kento_elec_kt_0805_b/">electronic_led_0805_blue_clear_hubei_kento_elec_kt_0805_b</a></li><li><a href="../../../parts/electronic_led_0805_blue_tint/">electronic_led_0805_blue_tint</a></li><li><a href="../../../parts/electronic_led_0805_clear/">electronic_led_0805_clear</a></li><li><a href="../../../parts/electronic_led_0805_green/">electronic_led_0805_green</a></li><li><a href="../../../parts/electronic_led_0805_green_clear/">electronic_led_0805_green_clear</a></li><li><a href="../../../parts/electronic_led_0805_green_clear_hubei_kento_elec_kt_0805_g/">electronic_led_0805_green_clear_hubei_kento_elec_kt_0805_g</a></li><li><a href="../../../parts/electronic_led_0805_green_tint/">electronic_led_0805_green_tint</a></li><li><a href="../../../parts/electronic_led_0805_red/">electronic_led_0805_red</a></li><li><a href="../../../parts/electronic_led_0805_red_clear/">electronic_led_0805_red_clear</a></li><li><a href="../../../parts/electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1/">electronic_led_0805_red_clear_foshan_nationstar_optoelectronics_ncd0805r1</a></li><li><a href="../../../parts/electronic_led_0805_red_clear_hubei_kento_elec_kt_0805_r/">electronic_led_0805_red_clear_hubei_kento_elec_kt_0805_r</a></li><li><a href="../../../parts/electronic_led_0805_red_tint/">electronic_led_0805_red_tint</a></li><li><a href="../../../parts/electronic_led_0805_tint/">electronic_led_0805_tint</a></li><li><a href="../../../parts/electronic_led_0805_white/">electronic_led_0805_white</a></li><li><a href="../../../parts/electronic_led_0805_white_clear/">electronic_led_0805_white_clear</a></li><li><a href="../../../parts/electronic_led_0805_white_tint/">electronic_led_0805_white_tint</a></li><li><a href="../../../parts/electronic_led_0805_white_tint_hubei_kento_elec_kt_0805_w/">electronic_led_0805_white_tint_hubei_kento_elec_kt_0805_w</a></li><li><a href="../../../parts/electronic_led_0805_yellow/">electronic_led_0805_yellow</a></li><li><a href="../../../parts/electronic_led_0805_yellow_clear/">electronic_led_0805_yellow_clear</a></li><li><a href="../../../parts/electronic_led_0805_yellow_clear_hubei_kento_elec_kt_0805_y/">electronic_led_0805_yellow_clear_hubei_kento_elec_kt_0805_y</a></li><li><a href="../../../parts/electronic_led_0805_yellow_green_clear_hubei_kento_elec_kt_0805_yg/">electronic_led_0805_yellow_green_clear_hubei_kento_elec_kt_0805_yg</a></li><li><a href="../../../parts/electronic_led_0805_yellow_tint/">electronic_led_0805_yellow_tint</a></li><li><a href="../../../parts/electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc/">electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc</a></li><li><a href="../../../parts/electronic_led_10_mm/">electronic_led_10_mm</a></li><li><a href="../../../parts/electronic_led_10_mm_blue/">electronic_led_10_mm_blue</a></li><li><a href="../../../parts/electronic_led_10_mm_blue_clear/">electronic_led_10_mm_blue_clear</a></li><li><a href="../../../parts/electronic_led_10_mm_blue_tint/">electronic_led_10_mm_blue_tint</a></li><li><a href="../../../parts/electronic_led_10_mm_clear/">electronic_led_10_mm_clear</a></li><li><a href="../../../parts/electronic_led_10_mm_green/">electronic_led_10_mm_green</a></li><li><a href="../../../parts/electronic_led_10_mm_green_clear/">electronic_led_10_mm_green_clear</a></li><li><a href="../../../parts/electronic_led_10_mm_green_tint/">electronic_led_10_mm_green_tint</a></li><li><a href="../../../parts/electronic_led_10_mm_red/">electronic_led_10_mm_red</a></li><li><a href="../../../parts/electronic_led_10_mm_red_clear/">electronic_led_10_mm_red_clear</a></li><li><a href="../../../parts/electronic_led_10_mm_red_tint/">electronic_led_10_mm_red_tint</a></li><li><a href="../../../parts/electronic_led_10_mm_tint/">electronic_led_10_mm_tint</a></li><li><a href="../../../parts/electronic_led_10_mm_white/">electronic_led_10_mm_white</a></li><li><a href="../../../parts/electronic_led_10_mm_white_clear/">electronic_led_10_mm_white_clear</a></li><li><a href="../../../parts/electronic_led_10_mm_white_tint/">electronic_led_10_mm_white_tint</a></li><li><a href="../../../parts/electronic_led_10_mm_yellow/">electronic_led_10_mm_yellow</a></li><li><a href="../../../parts/electronic_led_10_mm_yellow_clear/">electronic_led_10_mm_yellow_clear</a></li><li><a href="../../../parts/electronic_led_10_mm_yellow_tint/">electronic_led_10_mm_yellow_tint</a></li><li><a href="../../../parts/electronic_led_1206/">electronic_led_1206</a></li><li><a href="../../../parts/electronic_led_1206_blue/">electronic_led_1206_blue</a></li><li><a href="../../../parts/electronic_led_1206_blue_clear/">electronic_led_1206_blue_clear</a></li><li><a href="../../../parts/electronic_led_1206_blue_tint/">electronic_led_1206_blue_tint</a></li><li><a href="../../../parts/electronic_led_1206_clear/">electronic_led_1206_clear</a></li><li><a href="../../../parts/electronic_led_1206_green/">electronic_led_1206_green</a></li><li><a href="../../../parts/electronic_led_1206_green_clear/">electronic_led_1206_green_clear</a></li><li><a href="../../../parts/electronic_led_1206_green_tint/">electronic_led_1206_green_tint</a></li><li><a href="../../../parts/electronic_led_1206_red/">electronic_led_1206_red</a></li><li><a href="../../../parts/electronic_led_1206_red_clear/">electronic_led_1206_red_clear</a></li><li><a href="../../../parts/electronic_led_1206_red_tint/">electronic_led_1206_red_tint</a></li><li><a href="../../../parts/electronic_led_1206_tint/">electronic_led_1206_tint</a></li><li><a href="../../../parts/electronic_led_1206_white/">electronic_led_1206_white</a></li><li><a href="../../../parts/electronic_led_1206_white_clear/">electronic_led_1206_white_clear</a></li><li><a href="../../../parts/electronic_led_1206_white_tint/">electronic_led_1206_white_tint</a></li><li><a href="../../../parts/electronic_led_1206_yellow/">electronic_led_1206_yellow</a></li><li><a href="../../../parts/electronic_led_1206_yellow_clear/">electronic_led_1206_yellow_clear</a></li><li><a href="../../../parts/electronic_led_1206_yellow_clear_hubei_kento_elec_kt_1206_y/">electronic_led_1206_yellow_clear_hubei_kento_elec_kt_1206_y</a></li><li><a href="../../../parts/electronic_led_1206_yellow_tint/">electronic_led_1206_yellow_tint</a></li><li><a href="../../../parts/electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15/">electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15</a></li><li><a href="../../../parts/electronic_led_2020_rgb_apa102_led_color_apa102_2020/">electronic_led_2020_rgb_apa102_led_color_apa102_2020</a></li><li><a href="../../../parts/electronic_led_3528_red_clear_hubei_kento_elec_3528_r/">electronic_led_3528_red_clear_hubei_kento_elec_3528_r</a></li><li><a href="../../../parts/electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e/">electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e</a></li><li><a href="../../../parts/electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6/">electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6</a></li><li><a href="../../../parts/electronic_led_3_mm/">electronic_led_3_mm</a></li><li><a href="../../../parts/electronic_led_3_mm_blue/">electronic_led_3_mm_blue</a></li><li><a href="../../../parts/electronic_led_3_mm_blue_clear/">electronic_led_3_mm_blue_clear</a></li><li><a href="../../../parts/electronic_led_3_mm_blue_tint/">electronic_led_3_mm_blue_tint</a></li><li><a href="../../../parts/electronic_led_3_mm_clear/">electronic_led_3_mm_clear</a></li><li><a href="../../../parts/electronic_led_3_mm_green/">electronic_led_3_mm_green</a></li><li><a href="../../../parts/electronic_led_3_mm_green_clear/">electronic_led_3_mm_green_clear</a></li><li><a href="../../../parts/electronic_led_3_mm_green_tint/">electronic_led_3_mm_green_tint</a></li><li><a href="../../../parts/electronic_led_3_mm_infrared_850nm_clear_everlight_hir204c/">electronic_led_3_mm_infrared_850nm_clear_everlight_hir204c</a></li><li><a href="../../../parts/electronic_led_3_mm_infrared_940nm_clear_everlight_ir204_a_l/">electronic_led_3_mm_infrared_940nm_clear_everlight_ir204_a_l</a></li><li><a href="../../../parts/electronic_led_3_mm_red/">electronic_led_3_mm_red</a></li><li><a href="../../../parts/electronic_led_3_mm_red_clear/">electronic_led_3_mm_red_clear</a></li><li><a href="../../../parts/electronic_led_3_mm_red_tint/">electronic_led_3_mm_red_tint</a></li><li><a href="../../../parts/electronic_led_3_mm_tint/">electronic_led_3_mm_tint</a></li><li><a href="../../../parts/electronic_led_3_mm_white/">electronic_led_3_mm_white</a></li><li><a href="../../../parts/electronic_led_3_mm_white_clear/">electronic_led_3_mm_white_clear</a></li><li><a href="../../../parts/electronic_led_3_mm_white_tint/">electronic_led_3_mm_white_tint</a></li><li><a href="../../../parts/electronic_led_3_mm_yellow/">electronic_led_3_mm_yellow</a></li><li><a href="../../../parts/electronic_led_3_mm_yellow_clear/">electronic_led_3_mm_yellow_clear</a></li><li><a href="../../../parts/electronic_led_3_mm_yellow_tint/">electronic_led_3_mm_yellow_tint</a></li><li><a href="../../../parts/electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a/">electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a</a></li><li><a href="../../../parts/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w/">electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w</a></li><li><a href="../../../parts/electronic_led_5_mm/">electronic_led_5_mm</a></li><li><a href="../../../parts/electronic_led_5_mm_blue/">electronic_led_5_mm_blue</a></li><li><a href="../../../parts/electronic_led_5_mm_blue_clear/">electronic_led_5_mm_blue_clear</a></li><li><a href="../../../parts/electronic_led_5_mm_blue_tint/">electronic_led_5_mm_blue_tint</a></li><li><a href="../../../parts/electronic_led_5_mm_clear/">electronic_led_5_mm_clear</a></li><li><a href="../../../parts/electronic_led_5_mm_green/">electronic_led_5_mm_green</a></li><li><a href="../../../parts/electronic_led_5_mm_green_clear/">electronic_led_5_mm_green_clear</a></li><li><a href="../../../parts/electronic_led_5_mm_green_tint/">electronic_led_5_mm_green_tint</a></li><li><a href="../../../parts/electronic_led_5_mm_infrared_850nm_clear_everlight_hir333c_a/">electronic_led_5_mm_infrared_850nm_clear_everlight_hir333c_a</a></li><li><a href="../../../parts/electronic_led_5_mm_infrared_940nm_clear_everlight_ir333c_a/">electronic_led_5_mm_infrared_940nm_clear_everlight_ir333c_a</a></li><li><a href="../../../parts/electronic_led_5_mm_red/">electronic_led_5_mm_red</a></li><li><a href="../../../parts/electronic_led_5_mm_red_clear/">electronic_led_5_mm_red_clear</a></li><li><a href="../../../parts/electronic_led_5_mm_red_tint/">electronic_led_5_mm_red_tint</a></li><li><a href="../../../parts/electronic_led_5_mm_tint/">electronic_led_5_mm_tint</a></li><li><a href="../../../parts/electronic_led_5_mm_white/">electronic_led_5_mm_white</a></li><li><a href="../../../parts/electronic_led_5_mm_white_clear/">electronic_led_5_mm_white_clear</a></li><li><a href="../../../parts/electronic_led_5_mm_white_tint/">electronic_led_5_mm_white_tint</a></li><li><a href="../../../parts/electronic_led_5_mm_yellow/">electronic_led_5_mm_yellow</a></li><li><a href="../../../parts/electronic_led_5_mm_yellow_clear/">electronic_led_5_mm_yellow_clear</a></li><li><a href="../../../parts/electronic_led_5_mm_yellow_tint/">electronic_led_5_mm_yellow_tint</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>

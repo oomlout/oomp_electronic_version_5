@@ -40,9 +40,28 @@ def check_previews(directory):
             raise ValueError('Stale KiCad preview')
 
 
-def capture(row, directory, status, evidence, *, recheck_b1=False, recheck_batch=None):
+def capture(row, directory, status, evidence, *, recheck_b1=False, recheck_batch=None, release_held=False,
+            complete_symbol=False):
     """Use generated files for selections and numbers, never a proposed mapping."""
-    if recheck_batch is not None:
+    if complete_symbol:
+        from working_oomp_populate_kicad_reviewed import PROMOTED_SYMBOL_HASHES
+        entry = cad_batches.assignments().get(row['id'])
+        if (release_held or recheck_b1 or recheck_batch is not None or not entry
+                or row['id'] not in PROMOTED_SYMBOL_HASHES or row['status'] != 'partial_approved'
+                or row['symbol'] != 'OOMP_Custom:' + row['id'] or status != 'complete'
+                or row['machine_solder'] or row['hand_solder']
+                or ' Previous review: ' + cad_batches.marker(entry['batch']) not in row['result_evidence']
+                or evidence.strip() in row['result_evidence']):
+            raise ValueError('Expected new footprint evidence for an approved symbol')
+    elif release_held:
+        entry = cad_batches.assignments().get(row['id'])
+        if (recheck_b1 or recheck_batch is not None or not entry or row['status'] != 'blocked'
+                or not row['result_evidence'].startswith(cad_batches.marker(entry['batch']))
+                or status not in ('complete', 'partial_approved')):
+            raise ValueError('Expected a reviewed post-B1 hold and a new CAD release')
+        if evidence.strip() in row['result_evidence']:
+            raise ValueError('Supply new evidence resolving the hold')
+    elif recheck_batch is not None:
         if recheck_b1:
             raise ValueError('Choose one review scope')
         cad_batches.check_scope(row, recheck_batch)
@@ -58,6 +77,11 @@ def capture(row, directory, status, evidence, *, recheck_b1=False, recheck_batch
         evidence = cad_batches.marker(recheck_batch) + evidence.strip()
     output = directory / 'data/kicad'
     manifest = json.loads((output / 'manifest.json').read_bytes())
+    if complete_symbol:
+        symbols = [a for a in manifest['assets'] if a['kind'] == 'symbol']
+        if (manifest['status'] != 'complete' or len(symbols) != 1
+                or symbols[0]['source_sha256'] != PROMOTED_SYMBOL_HASHES[row['id']]):
+            raise ValueError('Original approved symbol master changed')
     result = {**row, 'status': status, 'result_evidence': evidence.strip() +
               ' Previous review: ' + row['result_evidence'], 'generated_symbol_pins': '',
               'machine_pad_numbers': '', **dict.fromkeys(review.KINDS, '')}
@@ -83,11 +107,18 @@ def capture(row, directory, status, evidence, *, recheck_b1=False, recheck_batch
                 raise ValueError('Wrong footprint ID')
             variants[kind] = [str(p[1]) for p in sx.children(node, 'pad') if p[1]]
     result['machine_pad_numbers'] = ' '.join(variants.get('machine_solder', []))
+    if complete_symbol and (result['generated_symbol_pins'] != row['generated_symbol_pins']
+                            or result['symbol'] != row['symbol'] or result['machine_solder'] != row['symbol']
+                            or result['hand_solder']):
+        raise ValueError('Changed approved pins or unexpected footprint')
     if status == 'complete':
         numbers = {n for n, _ in pins}
         if not numbers or 'machine_solder' not in variants or any(set(v) != numbers for v in variants.values()):
             raise ValueError('Incomplete or mismatched pin and pad numbers. Check all physical contacts.')
     if status in ('partial_approved', 'complete'):
+        if release_held and (not any(result[k] for k in review.KINDS)
+                             or any(row[k] and row[k] != result[k] for k in review.KINDS)):
+            raise ValueError('Release requires CAD and must preserve previously retained masters')
         check_previews(directory)
     if status == 'blocked' and any(result[k] != row[k] for k in review.KINDS):
         raise ValueError('Cannot change retained selections when recording a blocker')
@@ -128,6 +159,8 @@ def main():
     parser.add_argument('--save', action='store_true')
     scope = parser.add_mutually_exclusive_group()
     scope.add_argument('--recheck-b1', action='store_true', help='Review one of the five explicitly authorised blocked B1 IDs')
+    scope.add_argument('--release-held', action='store_true', help='Release one evidenced post-B1 hold with its history')
+    scope.add_argument('--complete-symbol', action='store_true', help='Pair an unchanged reviewed symbol with its verified footprint')
     scope.add_argument('--recheck-batch', choices=cad_batches.ORDER, help='Record one blocked ID in the post-B1 pass')
     args = parser.parse_args()
     snapshot = review.QUEUE.read_bytes()
@@ -140,7 +173,8 @@ def main():
     source = review.load_yaml(review.ROOT / 'parts_source' / args.id / 'working.yaml')
     try:
         rows[idx] = capture(rows[idx], directory, args.status, args.evidence,
-                            recheck_b1=args.recheck_b1, recheck_batch=args.recheck_batch)
+                            recheck_b1=args.recheck_b1, recheck_batch=args.recheck_batch,
+                            release_held=args.release_held, complete_symbol=args.complete_symbol)
         if args.recheck_batch:
             remaining = [r for r in cad_batches.work(rows) if r['state'] == 'pending']
     except ValueError as error:

@@ -67,6 +67,11 @@ def clean(value):
         ("×", "x"),
         ("、", " / "),
         ("℃", " C"),
+        # Native SVG generation encodes non-ASCII text before XML escaping.
+        # Measure the same readable equivalents that will go to the printer.
+        ("°", " deg "),
+        ("≤", "<="),
+        ("≥", ">="),
         ("–", "-"),
         ("−", "-"),
     ]:

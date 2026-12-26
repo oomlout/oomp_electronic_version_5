@@ -1,0 +1,40 @@
+taxonomy_2: resistor
+taxonomy_3: 0805
+taxonomy_4: 0_3_ohm
+manufacturer: RALEC
+part_number_manufacturer: RTT05R300FTP
+part_number_jlcpcb: C158128
+product_url: https://jlcpcb.com/partdetail/RALEC-RTT05R300FTP/C158128
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588909105088380928-C158128.pdf
+datasheet_note: RALEC IE-SP-007 2015 p. 3 RTT05 sub-ohm table, p. 5 dimensions. R300 = 300 mΩ.
+procurement_notes: Limit current by power and temperature derating.
+dimensions_mm:
+  length: 2
+  width: 1.25
+  height: 0.5
+  maximum_height: 0.6
+electrical:
+  resistance_tolerance: ±1%
+  power_rating: 0.125 W
+  temperature_coefficient: ±200 ppm/°C
+  resistance: 0.3 Ω
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_0805_2012Metric
+  hand_solder: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+drawing_handoff:
+  package_reference: RALEC RTT05R300FTP imperial 0805
+  dimensions: 2 × 1.25 × 0.5 mm nominal, maximum height 0.6 mm.
+  terminals: Two nonpolar end terminations. Top termination length 0.35 ±0.20 mm.
+  model_reference: KiCad Resistor_SMD:R_0805_2012Metric.
+diagram_evidence: RALEC IE-SP-007 2015 p. 3 RTT05 sub-ohm table, p. 5 dimensions. R300 = 300 mΩ. Two nonpolar
+  contacts match Device:R_Small and Resistor_SMD:R_0805_2012Metric.

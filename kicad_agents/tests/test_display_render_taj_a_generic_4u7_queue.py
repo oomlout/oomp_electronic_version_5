@@ -4,8 +4,8 @@ from kicad_agents.display_render_taj_a_generic_4u7_queue import REFERENCE, revie
 
 
 def sample():
-    return {'name_proper': 'Capacitor 4.7 uF 16 V Tantalum 3216 AVX A', 'manufacturer': 'Xiangyee',
-            'part_number_manufacturer': 'CA45-B016K476T', 'part_number_lcsc': 'C6387914',
+    return {'name_proper': 'Capacitor 4.7 uF 16 V Tantalum 3216 AVX A',
+            'lcsc_research_status': 'rejected', 'procurement_notes': 'C6387914 is 47 uF',
             'dimensions_mm': {'length': 3.2, 'width': 1.6}, 'kicad': {'machine_solder': ''}}
 
 

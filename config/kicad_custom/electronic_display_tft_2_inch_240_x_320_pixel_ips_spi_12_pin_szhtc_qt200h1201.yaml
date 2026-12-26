@@ -1,0 +1,45 @@
+id: electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201
+evidence: Surenoo STP0220B-240320 p5 QT200H1201 and p7 agree on the 12 functions by contact. BL2 and BL3 are passive
+  backlight terminals with polarity unverified. Page 5 K/A and diode drawing conflict with page 7 positive/negative
+  prose. Do not power before confirming polarity, supply and drive. Check flex termination, face and mounting before
+  layout.
+symbol:
+  reference: DS
+  left:
+  - - 7
+    - D/C
+    - input
+  - - 8
+    - CS
+    - input
+  - - 9
+    - SCL
+    - input
+  - - 10
+    - SDA
+    - bidirectional
+  - - 11
+    - RESET
+    - input
+  - - 4
+    - VDD
+    - power_in
+  right:
+  - - 2
+    - BL2?
+    - passive
+  - - 3
+    - BL3?
+    - passive
+  - - 1
+    - GND
+    - power_in
+  - - 5
+    - GND
+    - power_in
+  - - 6
+    - GND
+    - power_in
+  - - 12
+    - GND
+    - power_in

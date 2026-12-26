@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_sram_256_kilobit
+taxonomy_5: soic_8
+taxonomy_14: microchip
+taxonomy_15: 23k256_i_sn
+manufacturer: Microchip
+part_number_manufacturer: 23K256-I/SN
+part_number_jlcpcb: C219986
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-23K256_ISN/C219986
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883835966926848-C219986.pdf
+datasheet_note: Microchip DS22100F, p. 1 device selection and pinout, p. 13 pin descriptions, pp. 16–18 SN
+  dimensions and lands, p. 25 order code.
+procurement_notes: Industrial SN package.
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  maximum_height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  interface: SPI up to 20 MHz
+  capacity: 32,768 × 8 bits
+  page_size: 32 bytes
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: SO
+    type: tri_state
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI
+    type: input
+  pin_6:
+    number: '6'
+    name: SCK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}
+    type: input
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+drawing_handoff:
+  package_reference: SN, narrow 3.90 mm plastic SOIC.
+  dimensions: Body 4.9 × 3.9 mm. Height up to 1.75 mm. Pitch 1.27 mm. Typical lead span 6 mm.
+  orientation: Pin 1 active-low CS by index, pin 3 NC, pin 7 active-low HOLD.
+  land_pattern: Microchip C04-2057A recommends 0.60 × 1.55 mm lands, 5.40 mm row spacing.
+  model_reference: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  open_questions: No exact master symbol found. The 23AA02M master has SIO2 on pin 3 instead of NC.
+name_readable_override: Microchip 23K256-I/SN 256 Kbit SPI SRAM

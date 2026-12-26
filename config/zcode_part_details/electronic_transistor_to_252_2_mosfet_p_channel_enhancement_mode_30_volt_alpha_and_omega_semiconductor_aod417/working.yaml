@@ -1,0 +1,49 @@
+taxonomy_2: transistor
+taxonomy_3: to_252_2
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+manufacturer: Alpha & Omega Semiconductor
+part_number_manufacturer: AOD417
+product_url: https://www.aosmd.com/sites/default/files/res/datasheets/AOD417.pdf
+datasheet_url: https://www.aosmd.com/sites/default/files/res/datasheets/AOD417.pdf
+datasheet_note: AOS AOD417 p. 1 shows top and back views, DPAK tab polarity and absolute maximum ratings. The
+  linked manufacturer PDF is also the product reference.
+procurement_notes: AOD417 is the P-channel AOS device. VB and MS suffixed parts have separate manufacturers.
+dimensions_mm: {}
+electrical:
+  drain_source_voltage: −30 V
+  gate_source_voltage: ±20 V
+  on_resistance: 34 mΩ maximum at −10 V gate drive, 55 mΩ at −4.5 V
+  continuous_current: −25 A with case held at 25 °C
+  pulsed_current: −60 A
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: D
+    type: passive
+  pin_3:
+    number: '3'
+    name: S
+    type: passive
+kicad:
+  symbol: Transistor_FET:Q_PMOS_GDS
+  machine_solder: Package_TO_SOT_SMD:TO-252-2
+drawing_handoff:
+  package_reference: TO-252 DPAK with two outer leads and drain tab.
+  dimensions: Nominal outer pin spacing 4.56 mm in sample artwork. Manufacturer dimensions not established
+    from the electrical sheet.
+  orientation: Looking down at marked face with leads toward viewer, gate left, source right. Drain tab at
+    back maps to pad 2.
+  land_pattern: KiCad TO-252-2 default. Example EAGLE D-PAK_TO252AA labels the 5.40 × 6.20 mm drain land 4,
+    requiring net remapping.
+  model_reference: Generic TO-252-2, dimensions illustrative.
+  open_questions: Check AOS mechanical drawing and thermal area before fabrication.
+taxonomy_14: alpha_and_omega_semiconductor
+taxonomy_15: aod417
+name_readable_override: Alpha & Omega AOD417 P-channel 30 V MOSFET

@@ -1,0 +1,80 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_fuel_gauge
+taxonomy_5: tdfn_8
+taxonomy_14: maxim
+taxonomy_15: max17048g_plus_t10
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX17048G+T10
+part_number_jlcpcb: C2682616
+product_url: https://jlcpcb.com/partdetail/2777647-MAX17048GT10/C2682616
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588907428515614720-C2682616.pdf
+datasheet_note: Maxim 19-6171 Rev 7, November 2016. Pin functions p. 6. Page 18 names MAX17048G+T10, T822+3
+  and outline 21-0168. Separate Maxim drawing 21-0168 Rev M pp. 1–2, row T822-3, applies to + packages. https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/tdfn/21-0168.pdf
+procurement_notes: G+T10 is the orderable tape-and-reel TDFN. Do not infer an exact order from a /T label.
+  MAX17049 is a separate two-cell device.
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_x: 0.8
+  exposed_pad_y: 1.2
+electrical:
+  function: Single-cell lithium-ion fuel gauge
+  supply_voltage: 2.5 to 4.5 V
+  interface: I²C
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: CTG
+    type: power_in
+  pin_2:
+    number: '2'
+    name: CELL
+    type: passive
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: ALRT
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: QSTRT
+    type: input
+  pin_7:
+    number: '7'
+    name: SCL
+    type: input
+  pin_8:
+    number: '8'
+    name: SDA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: EP
+    type: power_in
+kicad:
+  symbol: ''
+  machine_solder: Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm
+drawing_handoff:
+  package_reference: 8 TDFN-EP T822+3. Use the 8-lead drawing, not WLP.
+  dimensions: 2.00 ±0.10 mm square, height 0.75 ±0.05 mm. Pitch 0.50 mm. D2 = 0.80 and E2 = 1.20 mm, each ±0.10
+    mm.
+  orientation: KiCad rotates the row of pads to the left. Pin 1 at upper left. Centre pad 9 is EP, tied to
+    GND. CTG connects to ground. Connect CELL and VDD to cell positive even though CELL is internally disconnected
+    on MAX17048. Ground QSTRT if unused.
+  land_pattern: 0.775 × 0.25 mm edge lands. EP 0.80 × 1.20 mm after rotating the drawing. Ten DFN-8 and five
+    TDFN layouts checked have longer 1.38 mm board lands. No automatic alias.
+  model_reference: KiCad TDFN-8-1EP references Maxim 21-0168.
+  open_questions: No exact installed MAX17048 symbol found. Verify land drawing 90-0065 separately before manufacturing.
+name_readable_override: Maxim MAX17048G+T10 single-cell lithium-ion fuel gauge

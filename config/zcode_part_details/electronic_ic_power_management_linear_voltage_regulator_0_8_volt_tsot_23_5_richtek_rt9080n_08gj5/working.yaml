@@ -1,0 +1,57 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_0_8_volt
+taxonomy_5: tsot_23_5
+taxonomy_14: richtek
+taxonomy_15: rt9080n_08gj5
+manufacturer: Richtek
+part_number_manufacturer: RT9080N-08GJ5
+part_number_jlcpcb: C2909826
+product_url: https://jlcpcb.com/partdetail/RichtekTech-RT9080N08GJ5/C2909826
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588919850685513728-C2909826.pdf
+datasheet_note: Richtek DS9080-07 May 2018. Page 1 ordering and features, p. 2 pin functions, p. 13 TSOT outline.
+procurement_notes: Green, lead-free J5 package. The older 3.3 V part has a different function on pin 4.
+dimensions_mm:
+  length: 2.8955
+  width: 1.6
+  overall_width_across_leads: 2.7955
+  maximum_height: 1
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 1.2 to 5.5 V
+  output_voltage: 0.8 V
+  output_current: 600 mA for VIN ≥ 2.3 V subject to thermal limits
+  output_accuracy: ±2%
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: SNS
+    type: input
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+kicad:
+  symbol: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-5
+drawing_handoff:
+  package_reference: J5 thin SOT-23-5. N includes output sense, 08 sets 0.8 V.
+  dimensions: Body 2.692–3.099 × 1.397–1.803 mm, span 2.591–3.000 mm, height 0.700–1.000 mm. Body values use
+    range midpoints. Pitch range 0.838–1.041 mm.
+  orientation: Pin 1 VIN, pin 4 SNS must sense the output. Do not use the NC pinout of RT9080.
+  land_pattern: KiCad thin SOT-23, 0.95 mm pitch. No recommended land diagram on p. 13.
+  model_reference: KiCad TSOT-23-5. Richtek requires a separate marking enquiry.
+  open_questions: No installed exact symbol. Retain separate SNS input.
+name_readable_override: Richtek RT9080N-08GJ5 0.8 V LDO with sense input

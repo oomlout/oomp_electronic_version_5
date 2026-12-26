@@ -1,0 +1,11 @@
+# three_d/oobb_vertical · 9 matches
+
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_10_row_12_position_10_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_10_row_12_position_10_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_7_row_9_position_7_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_7_row_9_position_7_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_8_row_10_position_8_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_8_row_10_position_8_contact/)
+- [electronic_connector_header_oobb_2_54_mm_pitch_vertical_9_row_11_position_9_contact](../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_9_row_11_position_9_contact/)

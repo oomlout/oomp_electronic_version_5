@@ -1,0 +1,51 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_5: ck
+taxonomy_6: kmr221nglfs
+manufacturer: C&K
+part_number_manufacturer: KMR221NGLFS
+part_number_jlcpcb: C269272
+product_url: https://jlcpcb.com/partdetail/CK-KMR221NGLFS/C269272
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588903008259723264-C269272.pdf
+datasheet_note: C&K KMR 2 series, 8 June 2016. B–11 (p. 1) gives the order key and force table. Type 221, standard
+  silver, NG without ground terminal, LFS lead-free silver finish. B–12 (p. 2) gives dimensions and land pattern.
+procurement_notes: Selected 2 N standard-current variant. Do not assume force or grounding from KMR2 alone.
+  Original EAGLE layouts include 0.9 mm square and 1 mm square lands. BTN_KMR2_SLIM uses 0.9 × 0.85 mm lands
+  on 4.1 × 1.65 mm centres. No board alias or interchangeability is implied.
+dimensions_mm:
+  length: 4.2
+  width: 2.8
+  height: 1.9
+  overall_length: 4.6
+electrical:
+  contact_form: SPST normally open, momentary
+  operating_force: 2.0 ±0.5 N
+  travel: 0.25 ±0.1 mm
+  mechanical_life: 200,000 cycles
+  rated_voltage: 20 mV to 32 V DC
+  rated_current: 1 to 50 mA
+  maximum_power: 1 VA
+  contact_resistance: 100 mΩ maximum
+  operating_temperature: −40 to +85 °C
+  ground_terminal: false
+pins:
+  pin_1:
+    number: '1'
+    name: Contact A
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact B
+    type: passive
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+drawing_handoff:
+  package_reference: KMR 2, 1.9 mm high, top actuated, without ground terminal. C&K B–12.
+  dimensions: 4.2 × 2.8 mm body, 4.6 mm terminal span. PCB pads 0.9 × 1.0 mm on 4.1 × 1.6 mm centres. Omit
+    the optional ground land.
+  terminals: Top view. Each horizontal pair is internally common. KiCad uses 1 above and 2 below, four gull-wing
+    leads in all. The two contacts are interchangeable.
+  marking: No fixed package text specified in the drawing. Model appearance is illustrative.
+  model_reference: KiCad SW_Push_1P1T_NO_CK_KMR2, without the optional ground terminal.

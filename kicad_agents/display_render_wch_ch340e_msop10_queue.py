@@ -29,7 +29,7 @@ def reviewed_recipe(record, recipes, evidence_sha256):
     if (record.get('manufacturer') not in ('', None)
         or record.get('part_number_manufacturer') not in ('', None)
         or (record.get('kicad') or {}).get('machine_solder') != 'Package_SO:MSOP-10_3x3mm_P0.5mm'
-        or record.get('dimensions_mm') != {'height': 1.1, 'length': 3.0, 'width': 3.0}):
+        or record.get('dimensions_mm') != {'height': 1.0, 'length': 3.0, 'width': 3.0}):
         raise ValueError('Pilot identity, footprint or dimensions changed; review again')
     reference = recipes[REFERENCE]
     if (reference.get('family') != 'integrated_circuit'
@@ -57,7 +57,7 @@ def reviewed_recipe(record, recipes, evidence_sha256):
         'appearance_status': ('CH340E is an illustrative identifier; the physical marking is unverified. '
                               'Typeface, orientation, placement and variable lot/date details are illustrative.'),
     }
-    result['appearance_status'] = ('KiCad MSOP-10 model has 3.0 x 3.0 mm body, 1.1 mm overall height and 0.5 mm pitch. WCH confirms CH340E MSOP-10 width and pitch; source manufacturer and part number are missing and identity is inferred from the catalogue ID. The source package drawing lists inconsistent 0.6 mm pin spacing. Not a verified mechanical model or footprint.')
+    result['appearance_status'] = ('KiCad MSOP-10 model has 3.0 x 3.0 mm body, 1.1 mm overall height and 0.5 mm pitch. WCH confirms CH340E MSOP-10 width and pitch; source manufacturer and part number are missing and identity is inferred from the catalogue ID. The catalogue drawing follows WCH guide 2E p25 at 0.5 mm pitch and 1.0 mm nominal height. The display model is 0.1 mm taller.')
     return result
 
 

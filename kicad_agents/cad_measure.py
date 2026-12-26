@@ -88,17 +88,28 @@ def stencil(pads, ep, overrides):
     """Measure only an unambiguous rectangular EP with explicit, contained paste geometry."""
     copper = [p for p in pads if p['number'] == ep and p['kind'] == 'smd' and 'F.Cu' in p['layers']]
     exposed = [p for p in copper if 'F.Mask' in p['layers']]
+    separate_mask = not exposed and len(copper) == 1 and copper[0]['shape'] == 'rect'
+    if separate_mask:
+        base = copper[0]
+        masks = [p for p in pads if 'F.Mask' in p['layers'] and separation(box(p), box(base)) < 0]
+        require(len(masks) == 1 and masks[0]['layers'] == ['F.Mask'] and not masks[0]['number']
+                and masks[0]['kind'] == 'smd' and masks[0]['xy'] == base['xy']
+                and all(a < b for a, b in zip(masks[0]['size'], base['size']))
+                and not masks[0]['overrides'].get('solder_mask_margin')
+                and not overrides.get('solder_mask_margin'), 'Ambiguous independent EP mask')
+        exposed = masks
     require(len(exposed) == 1 and exposed[0]['shape'] == 'rect',
             'Need exactly one rectangular front EP with a mask layer. Review split or irregular geometry manually.')
     land = exposed[0]
     border = box(land)
+    copper_border = box(copper[0]) if separate_mask else border
     apertures = []
     drills = []
     for pad in pads:
         rect = box(pad)
         if pad['drill'] and (pad['number'] == ep or separation(rect, border) < 0):
             drills.append(pad)
-        if 'F.Paste' not in pad['layers'] or separation(rect, border) >= 0:
+        if 'F.Paste' not in pad['layers'] or separation(rect, copper_border) >= 0:
             continue
         require(pad['number'] in ('', ep) and all(border[i] <= rect[i]+1e-9 and rect[i+2] <= border[i+2]+1e-9
                                                  for i in (0, 1)), 'Paste crosses EP boundary')
@@ -131,6 +142,8 @@ def measure(root, ep=None):
                   centres={axis: sorted({p['xy'][i] for p in pads if p['number']})
                            for i, axis in enumerate('xy')}, pads=pads)
     if ep:
+        require(not any(sx.value(item, 'layer') == 'F.Mask' for item in root if isinstance(item, list)),
+                'Additional mask graphics require plotted mask inspection')
         require(not any(sx.value(item, 'layer') == 'F.Paste' for item in root if isinstance(item, list)),
                 'Additional paste graphics require plotted stencil inspection')
         result['stencil'] = stencil(pads, ep, overrides)
@@ -242,7 +255,7 @@ def inspect(args):
         data['delta_xy'] = [round(b-a, 9) for a, b in zip(*pair)]
     if args.map:
         content = diagram(data)
-        path = custom.ROOT/'tmp/cad_research/maps'/(hashlib.sha256(content.encode()).hexdigest()[:16]+'.svg')
+        path = custom.research_directory(args.worker)/'maps'/(hashlib.sha256(content.encode()).hexdigest()[:16]+'.svg')
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf8')
         data['map'] = str(path)
@@ -268,6 +281,7 @@ def main():
     fp.add_argument('--ep')
     fp.add_argument('--span', nargs=2)
     fp.add_argument('--map', action='store_true')
+    fp.add_argument('--worker', type=int, choices=range(1, 21), help='Isolate a swarm map')
     fp.add_argument('--contacts', type=Path, help='Independent number,name,type,pads CSV')
     symbols = fp.add_mutually_exclusive_group()
     symbols.add_argument('--symbol')
@@ -280,6 +294,7 @@ def main():
             result = overlap(args.land, args.lead, args.offset)
         else:
             require(bool(args.id) == bool(args.draft), 'Use --id with --draft only')
+            require(args.worker is None or args.map, 'Use --worker with --map')
             require(args.contacts or not (args.symbol or args.symbol_file), 'Supply --contacts')
             result = inspect(args)
         print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

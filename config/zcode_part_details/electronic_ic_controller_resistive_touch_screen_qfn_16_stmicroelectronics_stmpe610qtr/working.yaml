@@ -1,0 +1,104 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: resistive_touch_screen
+taxonomy_5: qfn_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: stmpe610qtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: STMPE610QTR
+product_url: https://www.st.com/resource/en/datasheet/stmpe610.pdf
+datasheet_url: https://www.st.com/resource/en/datasheet/stmpe610.pdf
+datasheet_note: ST Doc ID 15432 Rev 4 September 2011. Device summary p. 1, pin configuration pp. 5–7, mechanical
+  and land data pp. 49–51.
+procurement_notes: Tape and reel. ST marks this document obsolete. Legacy boards only.
+dimensions_mm:
+  length: 3
+  width: 3
+  maximum_height: 1
+  lead_pitch: 0.5
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.7
+electrical:
+  supply_voltage: 1.8 to 3.3 V
+  interface: SPI or I²C
+  touch_panel: 4-wire resistive
+  gpio: 6 lines
+  adc: 6 inputs, 12 bits
+pins:
+  pin_1:
+    number: '1'
+    name: Y-/GPIO7
+    type: passive
+  pin_2:
+    number: '2'
+    name: INT
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: A0/DOUT
+    type: passive
+  pin_4:
+    number: '4'
+    name: SCLK
+    type: input
+  pin_5:
+    number: '5'
+    name: SDAT/CS
+    type: passive
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+  pin_7:
+    number: '7'
+    name: DIN
+    type: input
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: MODE
+    type: input
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: IN2/GPIO2
+    type: passive
+  pin_12:
+    number: '12'
+    name: IN3/GPIO3
+    type: passive
+  pin_13:
+    number: '13'
+    name: X+/GPIO4
+    type: passive
+  pin_14:
+    number: '14'
+    name: VIO
+    type: power_in
+  pin_15:
+    number: '15'
+    name: Y+/GPIO5
+    type: passive
+  pin_16:
+    number: '16'
+    name: X-/GPIO6
+    type: passive
+kicad:
+  symbol: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+drawing_handoff:
+  package_reference: QFN16 with exposed metal.
+  dimensions: Body 3 × 3 mm. Height up to 1 mm. Pitch 0.5 mm. Exposed pad 1.7 × 1.7 mm.
+  orientation: Top view per Fig. 2 has pin 1 at bottom left. Pin 8 NC. Ground 10. Mode low for I²C and high
+    for SPI.
+  land_pattern: Table 26 gives 0.30 × 0.80 mm lands and 3.80 mm span. Compare Fig. 14 centre pattern separately.
+  model_reference: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+  open_questions: No exact symbol. Pin table lists 16 pins and does not specify the electrical treatment of
+    pad 17. Confirm before routing.
+name_readable_override: STMicroelectronics STMPE610QTR touchscreen controller with GPIO

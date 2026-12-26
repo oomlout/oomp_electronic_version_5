@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: barometric_pressure
+taxonomy_5: lga_8
+taxonomy_14: bosch_sensortec
+taxonomy_15: bmp280
+manufacturer: Bosch Sensortec
+part_number_manufacturer: BMP280
+part_number_jlcpcb: C83291
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BMP280/C83291
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881905877573632-C83291.pdf
+datasheet_note: Bosch Sensortec BMP280 pp. 2, 38 and 39. Connection diagram figure 17, dimensions figure 18.
+procurement_notes: ''
+dimensions_mm:
+  length: 2.5
+  width: 2
+  maximum_height: 1
+  lead_pitch: 0.65
+electrical:
+  pressure_range: 300 to 1100 hPa
+  interface: I²C, three or four wire SPI
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: CSB
+    type: input
+  pin_3:
+    number: '3'
+    name: SDI
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SCK
+    type: input
+  pin_5:
+    number: '5'
+    name: SDO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: VDDIO
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Sensor_Pressure:BMP280
+  machine_solder: Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering
+drawing_handoff:
+  package_reference: Metal lid LGA8, nominal height 0.95 mm.
+  dimensions: Body 2.5 × 2 mm. Height up to 1 mm. Pitch 0.65 mm.
+  orientation: Clockwise numbering from marked ground pad 1. Strap CSB to VDDIO for I²C.
+  land_pattern: Four contacts per row. Keep the vent hole free of adhesive and conformal coating.
+  model_reference: Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering
+name_readable_override: Bosch Sensortec BMP280 digital pressure sensor

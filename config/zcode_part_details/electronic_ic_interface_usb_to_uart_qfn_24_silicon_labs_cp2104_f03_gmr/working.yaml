@@ -1,0 +1,142 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: qfn_24
+taxonomy_14: silicon_labs
+taxonomy_15: cp2104_f03_gmr
+manufacturer: Silicon Labs
+part_number_manufacturer: CP2104-F03-GMR
+part_number_jlcpcb: C47742
+product_url: https://jlcpcb.com/partdetail/SKYWORKS_SILICONLABS-CP2104_F03GMR/C47742
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579709389185470464-C47742.pdf
+datasheet_note: Silicon Laboratories CP2104 Rev. 1.1, November 2013. CP2104-F03-GM on p. 1 with R suffix from
+  C47742. Pins pp. 8–9, package and recommended lands pp. 10–11.
+procurement_notes: Reel option for F03. Check the actual die revision on older CP2104 boards.
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_length: 2.7
+  exposed_pad_width: 2.7
+electrical:
+  interface: USB 2.0 full speed to UART
+  data_rate: 300 bit/s to 2 Mbit/s UART
+  supply_voltage: 3.0 to 3.6 V self-powered or 4.0 to 5.25 V at REGIN
+  io_voltage: 1.8 V to VDD
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: ~{RI}
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: D-
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: VIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: REGIN
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VBUS
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{RST}
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: GPIO.3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: RS485/GPIO.2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: RXT/GPIO.1
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: TXT/GPIO.0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: ~{SUSPEND}
+    type: output
+  pin_16:
+    number: '16'
+    name: VPP
+    type: passive
+  pin_17:
+    number: '17'
+    name: SUSPEND
+    type: output
+  pin_18:
+    number: '18'
+    name: ~{CTS}
+    type: input
+  pin_19:
+    number: '19'
+    name: ~{RTS}
+    type: output
+  pin_20:
+    number: '20'
+    name: RXD
+    type: input
+  pin_21:
+    number: '21'
+    name: TXD
+    type: output
+  pin_22:
+    number: '22'
+    name: ~{DSR}
+    type: input
+  pin_23:
+    number: '23'
+    name: ~{DTR}
+    type: output
+  pin_24:
+    number: '24'
+    name: ~{DCD}
+    type: input
+  pin_25:
+    number: '25'
+    name: GND
+    type: passive
+kicad:
+  symbol: Interface_USB:CP2104
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.75x2.75mm
+drawing_handoff:
+  package_reference: QFN-24, MO-220 WGGD with custom dimensions.
+  dimensions: 4.00 mm square, 0.70–0.80 mm high, 0.50 mm pitch and nominal 2.70 mm square exposed metal.
+  orientation: Index at pin 1 RI. D+ at 3, D− at 4. Pin 10 NC. Centre contact 25 is optional ground per Fig.
+    2.
+  marking: Use pin 1 index. Figure 2 identifies orientation only.
+  land_pattern: Table 9 specifies centre land 2.70–2.80 mm square. Use 2.75 mm. The sampled original uses 2.50
+    mm and needs separate review. Check stencil note 7 on p. 11.
+  model_reference: Generic KiCad QFN-24, 4 × 4 mm with centre metal.
+name_readable_override: Silicon Labs CP2104-F03-GMR USB to UART bridge

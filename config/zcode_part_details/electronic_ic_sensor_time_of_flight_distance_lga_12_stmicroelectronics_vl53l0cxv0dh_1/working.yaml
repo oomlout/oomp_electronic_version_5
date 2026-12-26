@@ -1,0 +1,82 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_distance
+taxonomy_5: lga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l0cxv0dh_1
+manufacturer: STMicroelectronics
+part_number_manufacturer: VL53L0CXV0DH/1
+product_url: https://www.st.com/en/imaging-and-photonics/vl53l0x.html
+datasheet_url: https://www.st.com/resource/en/datasheet/vl53l0x.pdf
+datasheet_note: ST VL53L0X DS11555 Rev. 6 pp. 1 and 4 pinout, pp. 25–27 drawing, p. 34 exact with-liner order.
+procurement_notes: With-liner version. Remove protective liner before use.
+dimensions_mm:
+  length: 4.4
+  width: 2.4
+  maximum_height: 1.05
+  lead_pitch: 0.8
+electrical:
+  supply_voltage: 2.6 to 3.5 V
+  interface: I²C
+  range: Up to 2 m subject to conditions
+pins:
+  pin_1:
+    number: '1'
+    name: AVDDVCSEL
+    type: power_in
+  pin_2:
+    number: '2'
+    name: AVSSVCSEL
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+  pin_5:
+    number: '5'
+    name: XSHUT
+    type: input
+  pin_6:
+    number: '6'
+    name: GND
+    type: passive
+  pin_7:
+    number: '7'
+    name: GPIO1
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: DNC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+  pin_11:
+    number: '11'
+    name: AVDD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: GND
+    type: passive
+kicad:
+  symbol: Sensor_Distance:VL53L0CXV0DH1
+  machine_solder: Sensor_Distance:ST_VL53L1x
+drawing_handoff:
+  package_reference: Optical LGA12 with liner.
+  dimensions: Body 4.4 × 2.4 mm. Height up to 1.05 mm. Pitch 0.8 mm.
+  orientation: Pin 1 AVDDVCSEL, 8 do not connect. Check axis and optical windows.
+  land_pattern: Twelve 0.50 mm square lands with corner locations as Fig. 22. Check optical clearance.
+  model_reference: Sensor_Distance:ST_VL53L1x
+  open_questions: The KiCad master references a shared VL53L1x footprint. Verify against ST drawing before
+    fabrication.
+name_readable_override: STMicroelectronics VL53L0CXV0DH/1 VL53L0X optical ranging module

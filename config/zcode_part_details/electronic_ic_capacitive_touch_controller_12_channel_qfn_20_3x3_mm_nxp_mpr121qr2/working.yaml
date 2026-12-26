@@ -1,0 +1,115 @@
+taxonomy_2: ic
+taxonomy_3: capacitive_touch_controller
+taxonomy_4: 12_channel
+taxonomy_5: qfn_20_3x3_mm
+taxonomy_14: nxp
+taxonomy_15: mpr121qr2
+manufacturer: NXP
+part_number_manufacturer: MPR121QR2
+part_number_jlcpcb: C91322
+product_url: https://jlcpcb.com/partdetail/NXPSemicon-MPR121QR2/C91322
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881668799139840-C91322.pdf
+datasheet_note: Freescale MPR121 Rev. 4, February 2013. Ordering and pinout p. 1, case 2059-01 pp. 23–25. NXP
+  listing C91322.
+procurement_notes: Tape and reel. Controller has 12 physical inputs plus a simulated proximity electrode.
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.6
+  lead_pitch: 0.4
+electrical:
+  interface: I2C, selectable address 0x5A to 0x5D
+  electrodes: 12
+  supply_voltage: 1.71 to 3.6 V
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: ~{IRQ}
+    type: open_collector
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ADDR
+    type: input
+  pin_5:
+    number: '5'
+    name: VREG
+    type: passive
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: REXT
+    type: passive
+  pin_8:
+    number: '8'
+    name: ELE0
+    type: passive
+  pin_9:
+    number: '9'
+    name: ELE1
+    type: passive
+  pin_10:
+    number: '10'
+    name: ELE2
+    type: passive
+  pin_11:
+    number: '11'
+    name: ELE3
+    type: passive
+  pin_12:
+    number: '12'
+    name: LED0/ELE4
+    type: passive
+  pin_13:
+    number: '13'
+    name: LED1/ELE5
+    type: passive
+  pin_14:
+    number: '14'
+    name: LED2/ELE6
+    type: passive
+  pin_15:
+    number: '15'
+    name: LED3/ELE7
+    type: passive
+  pin_16:
+    number: '16'
+    name: LED4/ELE8
+    type: passive
+  pin_17:
+    number: '17'
+    name: LED5/ELE9
+    type: passive
+  pin_18:
+    number: '18'
+    name: LED6/ELE10
+    type: passive
+  pin_19:
+    number: '19'
+    name: LED7/ELE11
+    type: passive
+  pin_20:
+    number: '20'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Sensor_Touch:MPR121QR2
+  machine_solder: Package_DFN_QFN:UQFN-20_3x3mm_P0.4mm
+drawing_handoff:
+  package_reference: Freescale 98ASA00021D Rev O. 20 terminal QFN without a centre pad.
+  dimensions: 3 × 3 mm, height 0.60 ±0.10 mm, 0.40 mm pitch. Terminal width 0.15–0.25 mm.
+  orientation: Top view pin 1 IRQ at dot, 6 VSS, 20 VDD. Reverse bottom drawing to obtain the top view.
+  land_pattern: Five contacts per side. No exposed pad on drawing. Check V2 artwork for central copper.
+  model_reference: KiCad UQFN-20 3 mm square, 0.4 mm pitch. No fixed marking inferred.
+name_readable_override: NXP MPR121QR2 12-electrode capacitive touch controller

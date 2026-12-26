@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: air_quality
+taxonomy_5: lga_9
+taxonomy_14: sciosense
+taxonomy_15: ens160_bglm
+manufacturer: ScioSense
+part_number_manufacturer: ENS160-BGLM
+part_number_jlcpcb: C3659288
+product_url: https://jlcpcb.com/partdetail/Sciosense-ENS160BGLM/C3659288
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590342720821620736-C3659288.pdf
+datasheet_note: ScioSense ENS160 SC-001224-DS-9 v1.3 pp. 5, 7, 40 and 41. BGLM material ID 507870026.
+procurement_notes: BGLM is the 500 piece reel. Verify sensor warmup and humidity compensation.
+dimensions_mm:
+  length: 3
+  width: 3
+  maximum_height: 0.9
+  lead_pitch: 1.05
+electrical:
+  supply_voltage: 1.719 to 1.98 V
+  interface_supply_voltage: 1.71 to 3.6 V
+  interface: I²C or SPI
+  i2c_addresses: 0x52 or 0x53
+pins:
+  pin_1:
+    number: '1'
+    name: MOSI/SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCLK/SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: MISO/ADDR
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VDDIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: INTn
+    type: output
+  pin_7:
+    number: '7'
+    name: CSn
+    type: input
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+kicad:
+  symbol: ''
+  machine_solder: ''
+drawing_handoff:
+  package_reference: Nine lands, 0.83 mm nominal height.
+  dimensions: Body 3 × 3 mm. Height up to 0.9 mm. Pitch 1.05 mm.
+  orientation: Pin 1 MOSI and SDA. Centre pad 9 and pad 8 to VSS.
+  land_pattern: 3 × 3 layout, 0.70 mm nominal terminals. Keep the sensing area clear.
+  model_reference: Use package drawing. No exact installed model selected.
+  open_questions: Verify orientation of the 3 × 3 land array before releasing a footprint.
+name_readable_override: ScioSense ENS160-BGLM digital metal oxide gas sensor

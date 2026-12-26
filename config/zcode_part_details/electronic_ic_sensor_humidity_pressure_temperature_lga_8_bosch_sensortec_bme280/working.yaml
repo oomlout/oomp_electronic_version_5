@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_pressure_temperature
+taxonomy_5: lga_8
+taxonomy_14: bosch_sensortec
+taxonomy_15: bme280
+manufacturer: Bosch Sensortec
+part_number_manufacturer: BME280
+part_number_jlcpcb: C92489
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BME280/C92489
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886911154446336-C92489.pdf
+datasheet_note: Bosch Sensortec BST-BME280-DS001-23 revision 1.23, January 2022. Pages 1–2 give SPN 0 273 141
+  185 and ranges. Pin table on p. 38 and mechanical drawings on pp. 42–43.
+procurement_notes: For I²C tie CSB to VDDIO and strap SDO for the address. The BME680 footprint is excluded.
+dimensions_mm:
+  length: 2.5
+  width: 2.5
+  height: 0.93
+  maximum_height: 1
+  lead_pitch: 0.65
+  vent_diameter: 0.3
+electrical:
+  supply_voltage: 1.71 to 3.6 V VDD
+  interface_supply_voltage: 1.2 to 3.6 V VDDIO
+  interfaces: I²C or SPI
+  pressure_range: 300 to 1100 hPa
+  relative_humidity: 0 to 100% RH
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: CSB
+    type: input
+  pin_3:
+    number: '3'
+    name: SDI
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SCK
+    type: input
+  pin_5:
+    number: '5'
+    name: SDO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: VDDIO
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Sensor:BME280
+  machine_solder: Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering
+drawing_handoff:
+  package_reference: Eight-pad cavity MEMS LGA. Figures 16, 20 and 21.
+  dimensions: 2.50 mm square, height 0.93 ±0.07 mm. 0.35 mm square terminals at 0.65 mm pitch. Keep the 0.30
+    mm vent clear.
+  orientation: Clockwise numbering from the top. Fig. 21 places pad 1 at upper right. KiCad rotates the pattern
+    90 degrees counterclockwise to put pad 1 at upper left.
+  land_pattern: Bosch recommends 0.50 × 0.35 mm exposed lands at 0.65 mm pitch with 2.05 mm row spacing. KiCad
+    pad 1 is at (−0.975, −1.025) mm. Two project layouts lengthen lands to 0.70 mm.
+  model_reference: KiCad clockwise Bosch LGA-8. Verify orientation from the index on the package, not the vent.
+name_readable_override: Bosch Sensortec BME280 humidity, pressure and temperature sensor

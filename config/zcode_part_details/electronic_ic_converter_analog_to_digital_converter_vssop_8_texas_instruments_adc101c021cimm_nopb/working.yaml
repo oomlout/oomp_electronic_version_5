@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_converter
+taxonomy_5: vssop_8
+taxonomy_14: texas_instruments
+taxonomy_15: adc101c021cimm_nopb
+manufacturer: Texas Instruments
+part_number_manufacturer: ADC101C021CIMM/NOPB
+part_number_jlcpcb: C1543337
+product_url: https://jlcpcb.com/partdetail/1634141-ADC101C021CIMMNOPB/C1543337
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/adc101c027.pdf
+datasheet_note: Texas Instruments SNAS446D ADC101C021/027. Pinout pp. 2–3, order and code PDF p. 36, DGK0008A
+  outline and lands pp. 40–42.
+procurement_notes: 1000 per small reel. Six-pin CIMK lacks the two address contacts.
+dimensions_mm:
+  length: 3
+  width: 3
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  resolution: 10 bits
+  interface: I²C up to 3.4 MHz
+  function: Single-channel SAR ADC with alert output and two address inputs
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: ALERT
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: ADR0
+    type: input
+  pin_4:
+    number: '4'
+    name: VIN
+    type: input
+  pin_5:
+    number: '5'
+    name: VA
+    type: power_in
+  pin_6:
+    number: '6'
+    name: ADR1
+    type: input
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: SDA
+    type: bidirectional
+kicad:
+  symbol: Analog_ADC:ADC101C021CIMM
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+drawing_handoff:
+  package_reference: VSSOP-8 DGK, drawing 4214862/A, April 2023.
+  dimensions: Body 2.90–3.10 mm square, 4.75–5.05 mm span, 1.10 mm maximum height, 0.65 mm pitch.
+  orientation: Pin 1 SCL at index, pin 2 ALERT. VIN at 4, VA at 5 and SDA at 8.
+  marking: X38C for ADC101C021CIMM/NOPB.
+  land_pattern: TI example has 0.45 × 1.40 mm pads on 4.40 mm row centres. Source TSSOP-8 name describes 3
+    × 3 mm geometry. Check lands individually.
+  model_reference: KiCad MSOP-8 in 3 × 3 mm, as selected by the KiCad CIMM master.
+name_readable_override: Texas Instruments ADC101C021CIMM/NOPB 10-bit I²C ADC with alert

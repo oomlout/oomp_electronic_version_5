@@ -13,4 +13,13 @@ def test_generic_sensor_cannot_use_project_fallback(family, count, model):
             'taxonomy_15': model, 'kicad': {'allow_project_fallback': True}}
     add_kicad_details(part)
     assert part['kicad']['allow_project_fallback'] is False
-    assert 'exact manufacturer' in part['kicad_review_blocked']
+    if model == 'am312':
+        assert part['kicad'] == {
+            'symbol': 'OOMP_Custom:electronic_sensor_pir_3_pin_am312',
+            'machine_solder': '', 'hand_solder': '', 'allow_project_fallback': False}
+        assert 'logical connections' in part['kicad_assembly_note']
+    else:
+        assert part['kicad'] == {
+            'symbol': 'OOMP_Custom:electronic_sensor_mq_6_pin',
+            'machine_solder': '', 'hand_solder': '', 'allow_project_fallback': False}
+        assert 'No MQ model selected' in part['kicad_assembly_note']

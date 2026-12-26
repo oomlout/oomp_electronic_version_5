@@ -12,6 +12,23 @@ from kicad_agents import zcode_part_assets as assets
 PART = "electronic_resistor_0603_240_ohm"
 
 
+def test_mic5225_pin_template_keeps_its_own_datasheet_and_drawing(tmp_path):
+    key = 'electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr'
+    source = intake.ROOT / intake.SOURCE / key / 'working.yaml'
+    part = intake.read_definition(source)
+    metadata = part['kicad_symbol_metadata']
+    assert metadata['Datasheet'].endswith(f'/parts/{key}/data/datasheet.pdf')
+    assert 'MIC5225-3.3YM5-TR' in metadata['Description']
+    assert part['package_drawing']['pins'][0] == ['1', 'bottom', -.95, -1.1, .375, .6]
+    invalid = yaml.safe_load(source.read_bytes())
+    invalid['pins']['pin_4']['name'] = 'BYP'
+    destination = tmp_path / key / 'working.yaml'
+    destination.parent.mkdir()
+    destination.write_text(yaml.safe_dump(invalid), encoding='utf-8')
+    with pytest.raises(ValueError, match='diagram_evidence'):
+        intake.read_definition(destination)
+
+
 def test_kemet_high_capacitance_lands_and_guard(tmp_path):
     import shutil
     from kicad_agents import kicad_sexpr as sx

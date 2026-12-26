@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_32_megabit
+taxonomy_5: soic_8_wide
+taxonomy_14: winbond
+taxonomy_15: w25q32fvssig
+manufacturer: Winbond
+part_number_manufacturer: W25Q32FVSSIG
+part_number_jlcpcb: C29067
+product_url: https://jlcpcb.com/partdetail/WinbondElec-W25Q32FVSSIG/C29067
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600451027410046976-C19296995.pdf
+datasheet_note: Winbond W25Q32FV revision J via C19296995, sections 3.1, 10.1 and 11.1 explicitly include SSIG.
+  Listing C29067.
+procurement_notes: FV device. JV master used only for pin geometry. Confirm status bits and IO3 configuration
+  before programming.
+dimensions_mm:
+  length: 5.28
+  width: 5.28
+  maximum_height: 2.16
+  lead_pitch: 1.27
+  overall_width_across_leads: 7.9
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  capacity: 32 Mbit
+  interface: SPI, dual and quad I/O
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: DO/IO_{1}
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ~{WP}/IO_{2}
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DI/IO_{0}
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CLK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}/~{RESET}/IO_{3}
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: Memory_Flash:W25Q32JVSS
+  machine_solder: Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+drawing_handoff:
+  package_reference: 208 mil SS wide SOIC.
+  dimensions: Body 5.28 × 5.28 mm. Height up to 2.16 mm. Pitch 1.27 mm. Typical lead span 7.9 mm.
+  orientation: Pin 1 active-low select. Ground 4 and VCC 8.
+  land_pattern: Sample pad row spacing 6.5024 mm. Verify heel and toe against 7.7 to 8.1 mm lead span.
+  model_reference: Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+  marking: 25Q32FVSIG per order table.
+name_readable_override: Winbond W25Q32FVSSIG 32 Mbit serial flash

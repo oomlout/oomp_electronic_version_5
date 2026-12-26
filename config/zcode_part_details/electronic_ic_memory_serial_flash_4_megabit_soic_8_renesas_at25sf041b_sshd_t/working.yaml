@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_4_megabit
+taxonomy_5: soic_8
+taxonomy_14: renesas
+taxonomy_15: at25sf041b_sshd_t
+manufacturer: Renesas
+part_number_manufacturer: AT25SF041B-SSHD-T
+part_number_jlcpcb: C5127618
+product_url: https://jlcpcb.com/partdetail/RENESAS-AT25SF041B_SSHDT/C5127618
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589836970026704896-C5127618.pdf
+datasheet_note: Dialog AT25SF041B preliminary 190C June 2020 pp. 5–6 pin assignments and pp. 53–54 order and
+  narrow 8S1 package. Renesas listing C5127618.
+procurement_notes: B revision selected for a family request. Check command support and status-register defaults
+  against legacy firmware before replacement.
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  maximum_height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  capacity: 4 Mbit
+  interface: SPI, dual and quad I/O
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: SO/IO1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ~{WP}/IO2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI/IO0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}/IO3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+kicad:
+  symbol: Memory_Flash:AT25SF041B-SSHD-X
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+drawing_handoff:
+  package_reference: 8S1 narrow SOIC.
+  dimensions: Body 4.9 × 3.9 mm. Height up to 1.75 mm. Pitch 1.27 mm. Typical lead span 6 mm.
+  orientation: Pin 1 active-low select. Ground 4 and VCC 8.
+  land_pattern: Sample SO08 pad rows are 5.2324 mm apart. Check narrow 150 mil lands.
+  model_reference: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  open_questions: Original board values omit B revision. This selection does not establish the original order
+    code.
+name_readable_override: Renesas AT25SF041B-SSHD-T 4 Mbit serial flash

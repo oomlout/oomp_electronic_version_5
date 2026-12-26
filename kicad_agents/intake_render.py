@@ -40,6 +40,26 @@ def intake_recipe(part, report, directory, recipes):
                and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23-5'
                and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
                and marking.get('text') == 'KD' and marking.get('datasheet_page') == 19)
+    # Micrel M9999-072908-A p. 2 prints an underbar below QT only.
+    mic5225_codes = {'MIC5225-3.3YM5-TR': 'QT33', 'MIC5225-1.8YM5-TR': 'QT18',
+                     'MIC5225-5.0YM5-TR': 'QT50'}
+    mic5225 = (template.get('family') == 'integrated_circuit' and template.get('package') == 'sot_23_5'
+               and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_23_5'
+               and part.get('manufacturer') == 'Microchip Technology'
+               and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23-5'
+               and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+               and part.get('part_number_manufacturer') in mic5225_codes
+               and marking.get('text') == mic5225_codes[part['part_number_manufacturer']]
+               and marking.get('datasheet_page') == 2)
+    sot753_codes = {'74AHC1G125GV,125': 'A25', '74AHCT1G125GV,125': 'C25'}
+    sot753 = (template.get('family') == 'integrated_circuit' and template.get('package') == 'sot_23_5'
+              and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_23_5'
+              and part.get('manufacturer') == 'Nexperia'
+              and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23-5'
+              and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+              and part.get('part_number_manufacturer') in sot753_codes
+              and marking.get('text') == sot753_codes[part['part_number_manufacturer']]
+              and marking.get('datasheet_page') == 2)
     mosfet_codes = {'DMG2305UX-7': ('23X', 1.15), 'DMG2307L-7': ('G24', 1.1),
                     'DMG3415U-7': ('34P', 1.1)}
     mosfet_identity = mosfet_codes.get(part.get('part_number_manufacturer'))
@@ -49,6 +69,16 @@ def intake_recipe(part, report, directory, recipes):
               and part.get('kicad', {}).get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23'
               and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
               and marking.get('text') == mosfet_identity[0] and marking.get('datasheet_page') == 1)
+    taj = (template.get('family') == 'tantalum_capacitor'
+           and template.get('package') == 'tantalum_3216_avx_a'
+           and template.get('marking', {}).get('policy') == 'avx_taj_illustrative'
+           and part.get('taxonomy_2') == 'capacitor' and part.get('taxonomy_3') == '3216_avx_a'
+           and part.get('taxonomy_5') == '10_micro_farad' and part.get('taxonomy_6') == '16_volt'
+           and part.get('manufacturer') == 'KYOCERA AVX'
+           and part.get('part_number_manufacturer') == 'TAJA106K016RNJ'
+           and part.get('kicad', {}).get('machine_solder') == 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A'
+           and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
+           and marking['text'] == '106 C' and marking.get('datasheet_page') == 1)
     capacitor = (template.get('family') == 'chip_capacitor' and
                  (template.get('package'), part.get('taxonomy_3'), part.get('kicad', {}).get('machine_solder')) in {
                      ('1210_imperial_3225_metric', '1210', 'Capacitor_SMD:C_1210_3225Metric'),
@@ -72,9 +102,9 @@ def intake_recipe(part, report, directory, recipes):
                          and part.get('kicad', {}).get('machine_solder') == 'Resistor_SMD:R_0402_1005Metric'
                          and reference.get('kicad', {}).get('machine_solder') == part['kicad']['machine_solder']
                          and marking['text'] == '' and 'datasheet_page' in marking)
-    if not (array or regulator or charger or mosfet or capacitor or resistor or unmarked_resistor):
+    if not (array or regulator or charger or mic5225 or sot753 or mosfet or capacitor or taj or resistor or unmarked_resistor):
         raise ValueError('Unsupported package template for this marking')
-    if not (capacitor or charger or mosfet) and any((reference.get(k) or '') != (part.get(k) or '') for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
+    if not (capacitor or charger or mic5225 or sot753 or mosfet) and any((reference.get(k) or '') != (part.get(k) or '') for k in ('taxonomy_2', 'taxonomy_3', 'taxonomy_5')):
         raise ValueError('Render template package does not match the intake part')
     model = template.get('model', {})
     matches = [m for m in report.get('models', []) if m.get('footprint') == part.get('kicad', {}).get('machine_solder')
@@ -108,6 +138,14 @@ def intake_recipe(part, report, directory, recipes):
     recipe = copy.deepcopy(template)
     recipe['represented_manufacturer'] = part.get('manufacturer') or part.get('taxonomy_14') or 'Manufacturer identified in intake evidence'
     recipe['represented_mpn'] = part.get('part_number_manufacturer', directory.name)
+    if taj:
+        dimensions = part.get('dimensions_mm', {})
+        if ([dimensions.get(k) for k in ('length', 'width', 'maximum_height')] != [3.2, 1.6, 1.8]
+                or model.get('expected_bounds_mm') != [3.2, 1.6, 1.8]):
+            raise ValueError('TAJ case A requires the verified 3216-18 envelope')
+        recipe['marking'].update(case='A', capacitance_code='106', rated_voltage_v='16',
+                                 evidence=evidence, appearance_status=marking['evidence_note'])
+        return recipe
     if mosfet:
         dimensions = part.get('dimensions_mm', {})
         if [dimensions.get(k) for k in ('length', 'width', 'overall_width_across_leads', 'maximum_height', 'lead_pitch')] != [2.9, 1.3, 2.4, mosfet_identity[1], .915]:
@@ -122,16 +160,25 @@ def intake_recipe(part, report, directory, recipes):
                                  appearance_status=('Fixed product code is documented; the variable YM date '
                                                     'code is omitted. Font, ink and placement are illustrative.'))
         return recipe
-    if charger:
+    if charger or mic5225 or sot753:
         dimensions = part.get('dimensions_mm', {})
-        if [dimensions.get(k) for k in ('length', 'width', 'overall_width_across_leads', 'maximum_height', 'lead_pitch')] != [2.9, 1.6, 2.8, 1.45, .95]:
-            raise ValueError('Charger illustration requires the sourced SOT-23-5 dimensions')
+        expected = [2.9, 1.5, 2.75, 1.1, .95] if sot753 else [2.9, 1.6, 2.8, 1.45, .95]
+        if [dimensions.get(k) for k in ('length', 'width', 'overall_width_across_leads', 'maximum_height', 'lead_pitch')] != expected:
+            raise ValueError('SOT-23-5 illustration requires the sourced SOT-23-5 dimensions')
         bounds = model.get('expected_bounds_mm', [])
         if len(bounds) != 3 or bounds[:2] != [2.8, 2.9] or bounds[2] <= 0:
-            raise ValueError('Charger illustration requires matching model bounds')
+            raise ValueError('SOT-23-5 illustration requires matching model bounds')
         recipe['model']['display_scale_xyz'] = [1., 1., dimensions['maximum_height'] / bounds[2]]
-        recipe['appearance_status'] = ('KiCad SOT-23-5 model is scaled to the 1.45 mm maximum height; '
+        recipe['appearance_status'] = (f"KiCad SOT-23-5 model is scaled to the {dimensions['maximum_height']} mm maximum height; "
                                        'body colour, finish and marking placement are illustrative.')
+        if mic5225 or sot753:
+            for field in ('underline', 'underline_character', 'underline_prefix'):
+                recipe['marking'].pop(field, None)
+            recipe['marking'].update(policy='verified_literal', text=marking['text'], evidence=evidence,
+                                     appearance_status=marking['evidence_note'])
+            if mic5225:
+                recipe['marking']['underline_prefix'] = 2
+            return recipe
         recipe['marking'].update(policy='illustrative_literal', text='KD', evidence=evidence,
                                  appearance_status=('Fixed KD product code is documented; the variable '
                                                     'two-character traceability code is omitted. Font, ink '

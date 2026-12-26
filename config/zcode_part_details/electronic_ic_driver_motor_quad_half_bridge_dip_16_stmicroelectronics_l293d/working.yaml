@@ -1,0 +1,98 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: motor_quad_half_bridge
+taxonomy_5: dip_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: l293d
+manufacturer: STMicroelectronics
+part_number_manufacturer: L293D
+part_number_jlcpcb: C12340
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-L293D/C12340
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588896467922112512-C12340.pdf
+datasheet_note: ST L293D and L293DD pp. 1–3. Use 16-pin top view on p. 2. Powerdip drawing p. 5.
+procurement_notes: Through-hole D order. DD is a 20-pin surface mount device.
+dimensions_mm:
+  maximum_length: 20
+  maximum_width: 7.1
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  output_current: 600 mA per channel
+  peak_output_current: 1.2 A non-repetitive 100 µs
+  motor_supply: VSS to 36 V
+  logic_supply: 4.5 to 36 V
+pins:
+  pin_1:
+    number: '1'
+    name: EN1,2
+    type: input
+  pin_2:
+    number: '2'
+    name: 1A
+    type: input
+  pin_3:
+    number: '3'
+    name: 1Y
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: 2Y
+    type: output
+  pin_7:
+    number: '7'
+    name: 2A
+    type: input
+  pin_8:
+    number: '8'
+    name: VCC2
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EN3,4
+    type: input
+  pin_10:
+    number: '10'
+    name: 3A
+    type: input
+  pin_11:
+    number: '11'
+    name: 3Y
+    type: output
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: 4Y
+    type: output
+  pin_15:
+    number: '15'
+    name: 4A
+    type: input
+  pin_16:
+    number: '16'
+    name: VCC1
+    type: power_in
+kicad:
+  symbol: Driver_Motor:L293D
+  machine_solder: Package_DIP:DIP-16_W7.62mm
+drawing_handoff:
+  package_reference: Powerdip 16 with integrated clamp diodes.
+  dimensions: D 20.0 and F 7.10 mm maximum. 2.54 mm pitch, 17.78 mm end span.
+  orientation: Notch up, pin 1 enable upper left. Pin 8 motor supply, pin 16 logic supply. Pins 4, 5, 12 and
+    13 ground.
+  land_pattern: Standard narrow 7.62 mm DIP-16 with copper for heat dissipation.
+name_readable_override: STMicroelectronics L293D four-channel motor driver

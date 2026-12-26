@@ -1,0 +1,116 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_uart_full_handshake
+taxonomy_5: ssop_20
+taxonomy_14: ftdi
+taxonomy_15: ft231xs_r
+manufacturer: FTDI
+part_number_manufacturer: FT231XS-R
+part_number_jlcpcb: C132160
+product_url: https://jlcpcb.com/partdetail/FTDI-FT231XSR/C132160
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881782762033152-C132160.pdf
+datasheet_note: FTDI FT_000565 v1.2. Ordering p. 2, SSOP pinout p. 9, package and top marking pp. 36–37.
+procurement_notes: ''
+dimensions_mm:
+  length: 8.66
+  width: 3.91
+  overall_width_across_leads: 5.99
+  lead_pitch: 0.635
+  maximum_height: 1.753
+electrical:
+  interface: USB full speed to UART with full handshake
+  supply_voltage: 3.3 V or 5 V
+  io_voltage: 1.8 to 3.3 V
+  maximum_baud_rate: 3 Mbaud
+pins:
+  pin_1:
+    number: '1'
+    name: ~{DTR}
+    type: output
+  pin_2:
+    number: '2'
+    name: ~{RTS}
+    type: output
+  pin_3:
+    number: '3'
+    name: VCCIO
+    type: power_in
+  pin_4:
+    number: '4'
+    name: RXD
+    type: input
+  pin_5:
+    number: '5'
+    name: ~{RI}
+    type: input
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: ~{DSR}
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{DCD}
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{CTS}
+    type: input
+  pin_10:
+    number: '10'
+    name: CBUS2
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: USBDP
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: USBDM
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: 3V3OUT
+    type: power_out
+  pin_14:
+    number: '14'
+    name: ~{RESET}
+    type: input
+  pin_15:
+    number: '15'
+    name: VCC
+    type: power_in
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_17:
+    number: '17'
+    name: CBUS1
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: CBUS0
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: CBUS3
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: TXD
+    type: output
+kicad:
+  symbol: Interface_USB:FT231XS
+  machine_solder: Package_SO:SSOP-20_3.9x8.7mm_P0.635mm
+drawing_handoff:
+  package_reference: SSOP20, MO-137 AD. R specifies tape and reel.
+  dimensions: 8.66 × 3.91 mm nominal body, 5.99 mm span. 0.069 inch maximum height and 0.025 inch pitch.
+  orientation: Top view pin 1 DTR# at index. Pin 20 TXD opposite. GND at 6 and 16.
+  marking: FT231XS plus variable lot, date and revision, Fig. 9.2.
+  land_pattern: Check SSOP20_L toe extensions against KiCad 0.635 mm pitch lands. Do not use the QFN pinout.
+  model_reference: KiCad nominal SSOP-20 body 3.9 × 8.7 mm.
+name_readable_override: FTDI FT231XS-R USB to UART bridge with full handshake

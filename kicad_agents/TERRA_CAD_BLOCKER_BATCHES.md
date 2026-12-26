@@ -1,6 +1,6 @@
 # CAD blockers after the Terra retry
 
-**Current handoff** · [Terra goal and tools for the 143 remaining IDs](TERRA_CAD_POST_B1.md). All five B1 parts are now complete. The tables below preserve the original 148-part snapshot.
+**Current handoff** · [Terra research swarm](TERRA_CAD_SWARM.md) · [40 more complete sets, 97 schematic approvals and zero holds](component_records/CAD_RELEASES.md). The tables below preserve the original 148-part snapshot.
 
 23 December 2026 · [Batch CSV](../queue/terra_cad_blocker_batches.csv) · [Review evidence](../queue/terra_cad_review.csv) · [Checkpoint](TERRA_CAD_CHECKPOINT.md) · [Retry rules](TERRA_CAD_RETRY.md)
 

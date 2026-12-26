@@ -1,0 +1,83 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_type_c_pd_sink
+taxonomy_5: dfn_10
+taxonomy_14: hynetek
+taxonomy_15: husb238_002dd
+manufacturer: Hynetek
+part_number_manufacturer: HUSB238_002DD
+part_number_jlcpcb: C7471904
+product_url: https://jlcpcb.com/partdetail/Hynetek-HUSB238_002DD/C7471904
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590904840082042880-C7471904.pdf
+datasheet_note: Hynetek HUSB238 Rev. 2.5 pp. 4–5 functions and operating range, p. 13 package, p. 15 order
+  table.
+procurement_notes: 002DD has a Next PDO mismatch action and GATE during POR. Confirm the requested policy on
+  each board before fitting.
+dimensions_mm:
+  length: 3
+  width: 3
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_length: 2.4
+  exposed_pad_width: 1.7
+electrical:
+  input_voltage: 3.24 to 21 V
+  interface: USB Type-C PD and I²C
+  ambient_temperature: −40 to +85 °C
+  pdo_mismatch: Next PDO
+  sop_prime: 'No'
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: D+
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D-
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: CC1
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: CC2
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SCL
+    type: input
+  pin_8:
+    number: '8'
+    name: VSET
+    type: input
+  pin_9:
+    number: '9'
+    name: ISET
+    type: input
+  pin_10:
+    number: '10'
+    name: GATE
+    type: open_collector
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+kicad:
+  symbol: Interface_USB:HUSB238_xxxDD
+  machine_solder: Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm
+drawing_handoff:
+  package_reference: DD DFN-10L.
+  dimensions: Body 3 × 3 mm. Height up to 0.8 mm. Pitch 0.5 mm. Exposed pad 2.4 × 1.7 mm.
+  orientation: Pin 1 VIN, ground paddle 11.
+  land_pattern: KiCad 1.8 × 2.5 mm centre land equals maximum paddle size. Confirm paste and clearance.
+  model_reference: Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm
+name_readable_override: Hynetek HUSB238_002DD USB Type-C power delivery sink controller

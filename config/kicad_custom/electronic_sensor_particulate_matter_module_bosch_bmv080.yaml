@@ -1,0 +1,46 @@
+id: electronic_sensor_particulate_matter_module_bosch_bmv080
+evidence: Bosch BMV080 BST-BMV080-DS000-12 pp16-17 Fig 11, p27 Table 11. SHA256 3127ed447f56d4fcb872cb3ad26a47664d24c95173266da06f8702953140a0f1.
+  Flex numbering only. Leave 13 floating. Verify host interface numbering separately.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - VDDL
+    - power_in
+  - - 3
+    - VDDA
+    - power_in
+  - - 10
+    - VDDD
+    - power_in
+  - - 8
+    - VDDIO
+    - power_in
+  - - 2
+    - VSSA
+    - power_in
+  - - 9
+    - VSSD
+    - power_in
+  right:
+  - - 7
+    - PS
+    - input
+  - - 4
+    - CSB/IAB1
+    - input
+  - - 6
+    - SCK/SCL
+    - input
+  - - 5
+    - MOSI/SDA
+    - bidirectional
+  - - 11
+    - MISO/IAB0
+    - bidirectional
+  - - 12
+    - ~{IRQ}
+    - output
+  - - 13
+    - DNC
+    - no_connect

@@ -1,0 +1,56 @@
+id: electronic_display_lcd_character_16_by_2_backlight_yellow
+evidence: Parallel 16x2 reference only. KiCad HY1602E and WC1602A share these logical functions but differ in backlight
+  positions. No module selected. Excludes serial backpacks. Verify interface, pin order, supply, contrast bias,
+  backlight polarity and current limiting before wiring.
+symbol:
+  reference: DS
+  left:
+  - - VSS
+    - VSS
+    - power_in
+  - - VDD
+    - VDD
+    - power_in
+  - - VO
+    - VO
+    - input
+  - - RS
+    - RS
+    - input
+  - - RW
+    - R/W
+    - input
+  - - E
+    - E
+    - input
+  - - A
+    - LEDA
+    - passive
+  - - K
+    - LEDK
+    - passive
+  right:
+  - - D0
+    - DB0
+    - bidirectional
+  - - D1
+    - DB1
+    - bidirectional
+  - - D2
+    - DB2
+    - bidirectional
+  - - D3
+    - DB3
+    - bidirectional
+  - - D4
+    - DB4
+    - bidirectional
+  - - D5
+    - DB5
+    - bidirectional
+  - - D6
+    - DB6
+    - bidirectional
+  - - D7
+    - DB7
+    - bidirectional

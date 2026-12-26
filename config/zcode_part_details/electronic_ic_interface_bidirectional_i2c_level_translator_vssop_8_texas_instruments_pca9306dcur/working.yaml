@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: bidirectional_i2c_level_translator
+taxonomy_5: vssop_8
+taxonomy_14: texas_instruments
+taxonomy_15: pca9306dcur
+manufacturer: Texas Instruments
+part_number_manufacturer: PCA9306DCUR
+part_number_jlcpcb: C33196
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-PCA9306DCUR/C33196
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/pca9306.pdf
+datasheet_note: TI PCA9306, Chinese edition. DCU pinout p. 4 Fig. 5-2, ordering p. 24 (15 July 2026), DCU0008A
+  drawing and example lands pp. 31–33.
+procurement_notes: 3000 per reel. Board DC and DC-1 names are package leads only. They do not identify a supplier.
+dimensions_mm:
+  length: 2
+  width: 2.3
+  overall_width_across_leads: 3.1
+  maximum_height: 0.9
+  lead_pitch: 0.5
+electrical:
+  interface: Two bidirectional I2C / SMBus channels
+  reference_voltage: 1.2 V to 3.3 V low side, 1.8 V to 5 V high side per valid pairs on p. 1
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VREF1
+    type: power_in
+  pin_3:
+    number: '3'
+    name: SCL1
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SDA1
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SDA2
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL2
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VREF2
+    type: power_in
+  pin_8:
+    number: '8'
+    name: EN
+    type: input
+kicad:
+  symbol: Interface:PCA9306
+  machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+drawing_handoff:
+  package_reference: 8 pin VSSOP, TI DCU0008A 4225266/A.
+  dimensions: 2.0 × 2.3 mm body, 3.0–3.2 mm span, 0.9 mm maximum height and 0.5 mm pitch.
+  orientation: Pin 1 GND at index, 8 EN opposite. Low side SCL1/SDA1 on 3/4.
+  marking: Alternative markings 29O4, 7BDP, 7BDS or 7BDY.
+  land_pattern: TI recommends 0.85 × 0.30 mm lands at 3.10 mm row spacing. VSSOP_8PIN uses 0.80 × 0.30 mm at
+    the same spacing.
+  model_reference: KiCad VSSOP-8, 0.5 mm pitch.
+name_readable_override: Texas Instruments PCA9306DCUR dual bidirectional I2C level translator

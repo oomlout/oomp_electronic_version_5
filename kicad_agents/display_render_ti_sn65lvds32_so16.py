@@ -27,11 +27,12 @@ def prepare(recipes):
     for part, mpn, text, _ in rows:
         record = yaml.safe_load((ROOT/'parts_source'/part/'working.yaml').read_text(encoding='utf8')) or {}
         if (record.get('manufacturer') != 'Texas Instruments' or record.get('part_number_manufacturer') != mpn
-            or (record.get('kicad') or {}).get('machine_solder') not in ('', None)
-            or record.get('dimensions_mm') != {'length': 9.9, 'width': 3.9}):
+            or (record.get('kicad') or {}).get('machine_solder') != 'OOMP_Custom:' + part
+            or record.get('ic_function') != 'quad_lvds_line_receiver'
+            or record.get('dimensions_mm') != {'length': 9.9, 'width': 3.9, 'height': 1.75}):
             raise ValueError(f'Identity, footprint or dimensions changed for {part}')
         recipe = copy.deepcopy(pilot); recipe['represented_mpn'] = mpn; recipe['represented_manufacturer'] = 'Texas Instruments'
-        recipe['appearance_status'] = ('Illustrative KiCad SOIC-16 model selected from Texas Instruments D0016A package evidence. The catalogue omits package height and machine-solder footprint; Texas Instruments specifies 1.75 mm maximum height. This image is not a verified PCB footprint. TI describes SN65LVDS32DR as a receiver; the catalogue ID and some descriptions incorrectly call it a driver, a source-data conflict that remains unresolved.')
+        recipe['appearance_status'] = ('Illustrative KiCad SOIC-16 model selected from Texas Instruments D0016A package evidence. TI specifies 1.75 mm maximum height. The electrical function is a quad LVDS receiver. The historical driver token survives only in the catalogue path. Use the separately reviewed CAD lands for layout.')
         mark = recipe['marking']; mark['text'] = text
         mark['evidence'] = {'file': EVIDENCE, 'sha256': hashlib.sha256(raw).hexdigest(),
             'document': 'Texas Instruments SO16 exact marking and package review', 'source_record': f'parts_source/{part}/working.yaml'}

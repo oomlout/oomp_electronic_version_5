@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: dual_ideal_diode
+taxonomy_5: sot_583_8
+taxonomy_14: texas_instruments
+taxonomy_15: lm66200drlr
+manufacturer: Texas Instruments
+part_number_manufacturer: LM66200DRLR
+part_number_jlcpcb: C3235556
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM66200DRLR/C3235556
+datasheet_url: https://www.ti.com/lit/ds/symlink/lm66200.pdf
+datasheet_note: Texas Instruments LM66200 SLVSG04, November 2021. Ratings p. 1, pinout p. 3, ordering p. 15,
+  DRL0008A drawing and example lands pp. 18–20.
+procurement_notes: 4000 per reel.
+dimensions_mm:
+  length: 2.1
+  width: 1.2
+  overall_width_across_leads: 1.6
+  maximum_height: 0.6
+  lead_pitch: 0.5
+electrical:
+  input_voltage: 1.6 to 5.5 V
+  continuous_current: 2.5 A maximum
+  on_resistance: 40 mOhm typical
+  operating_temperature: −40 to +125 °C
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VOUT
+    type: power_out
+  pin_3:
+    number: '3'
+    name: VIN1
+    type: power_in
+  pin_4:
+    number: '4'
+    name: ~{ON}
+    type: input
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VIN2
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VOUT
+    type: power_out
+  pin_8:
+    number: '8'
+    name: ST
+    type: output
+kicad:
+  symbol: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-583-8
+drawing_handoff:
+  package_reference: 8 pin SOT-5X3, DRL0008A 4224486/G.
+  dimensions: 2.0–2.2 × 1.1–1.3 mm body, 1.5–1.7 mm span, 0.6 mm maximum height, 0.5 mm pitch.
+  orientation: Pin 1 GND. Join 1 and 5 to ground, 2 and 7 to output. Low at pin 4 enables both paths.
+  marking: LM66 per packaging addendum.
+  land_pattern: Example 0.67 × 0.30 mm lands at 1.48 mm row spacing. Sample SOT583 uses 0.65 × 0.275 mm at
+    1.27 mm, check heel and toe.
+  model_reference: KiCad SOT-583-8. Do not substitute a generic SO8.
+  open_questions: No installed exact symbol.
+name_readable_override: Texas Instruments LM66200DRLR dual ideal diode with automatic switchover

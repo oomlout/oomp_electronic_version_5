@@ -1,0 +1,56 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: single_operational
+taxonomy_5: sot_23_5
+taxonomy_14: microchip_technology
+taxonomy_15: mcp6021t_e_ot
+manufacturer: Microchip Technology
+part_number_manufacturer: MCP6021T-E/OT
+part_number_jlcpcb: C50538
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP6021T_EOT/C50538
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586178990386393088-C50538.pdf
+datasheet_note: Microchip DS21685D pp. 1 and 25 pinout and marking, p. 27 C04-091B drawing, p. 39 order reference.
+procurement_notes: MCP6001-OT used only as a pin template for the non-reversed MCP6021.
+dimensions_mm:
+  length: 2.9
+  width: 1.55
+  maximum_height: 1.45
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.7
+electrical:
+  supply_voltage: 2.5 to 5.5 V
+  gain_bandwidth_product: 10 MHz
+  slew_rate: 7 V/µs
+  operating_temperature: −40 to +125 °C
+pins:
+  pin_1:
+    number: '1'
+    name: VOUT
+    type: output
+  pin_2:
+    number: '2'
+    name: VSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VIN+
+    type: input
+  pin_4:
+    number: '4'
+    name: VIN-
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Amplifier_Operational:MCP6001-OT
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  package_reference: OT SOT-23-5. Body dimensions and span use midpoints of drawing limits.
+  dimensions: Body 2.9 × 1.55 mm. Height up to 1.45 mm. Pitch 0.95 mm. Typical lead span 2.7 mm.
+  orientation: Pin 1 output. VSS on 2, VDD on 5. Check non-inverting input on 3.
+  land_pattern: Use OT footprint. The R variant has a different pinout.
+  model_reference: Package_TO_SOT_SMD:SOT-23-5
+  marking: EY followed by trace code per p. 25.
+name_readable_override: Microchip Technology MCP6021T-E/OT single rail-to-rail op amp

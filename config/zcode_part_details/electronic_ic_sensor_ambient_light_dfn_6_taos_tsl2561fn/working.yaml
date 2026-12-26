@@ -1,0 +1,57 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: dfn_6
+taxonomy_14: taos
+taxonomy_15: tsl2561fn
+manufacturer: TAOS
+part_number_manufacturer: TSL2561FN
+product_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588904584773849088-C481878.pdf
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588904584773849088-C481878.pdf
+datasheet_note: TAOS059N pp. 2–3 ordering and pin functions, p. 34 FN outline. Family PDF obtained via T listing.
+procurement_notes: Historical FN order code. Verify availability. The T distributor SKU does not identify this
+  device.
+dimensions_mm:
+  length: 2
+  width: 2
+  maximum_height: 0.7
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  interface: I²C
+  operating_temperature: −30 to +70 °C
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: ADR
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: CLK
+    type: input
+  pin_5:
+    number: '5'
+    name: INT
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: DATA
+    type: bidirectional
+kicad:
+  symbol: ''
+  machine_solder: ''
+drawing_handoff:
+  package_reference: FN dual flat no-lead. Nominal height 0.65 mm.
+  dimensions: Body 2 × 2 mm. Height up to 0.7 mm. Pitch 0.65 mm.
+  orientation: Top view ADR 2, GND 3 and INT 5.
+  land_pattern: Use the FN contact map and observe the optical aperture. CL and T orders are distinct.
+  model_reference: Use package drawing. No exact installed model selected.
+name_readable_override: TAOS TSL2561FN light-to-digital converter

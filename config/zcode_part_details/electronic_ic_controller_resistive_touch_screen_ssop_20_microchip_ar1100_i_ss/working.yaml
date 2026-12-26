@@ -1,0 +1,118 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: resistive_touch_screen
+taxonomy_5: ssop_20
+taxonomy_14: microchip
+taxonomy_15: ar1100_i_ss
+manufacturer: Microchip
+part_number_manufacturer: AR1100-I/SS
+part_number_jlcpcb: C219149
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-AR1100_ISS/C219149
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588884421474988032-C219149.pdf
+datasheet_note: Microchip DS41606B pp. 3, 9, 42–44 for ratings, exact SSOP pin numbering, order and land pattern.
+procurement_notes: Industrial grade, tube.
+dimensions_mm:
+  length: 7.2
+  width: 5.3
+  maximum_height: 2
+  lead_pitch: 0.65
+  overall_width_across_leads: 7.8
+electrical:
+  supply_voltage: 3.3 to 5.0 V ±5%
+  interface: USB full speed or 9600 baud UART
+  touch_panel: 4, 5 or 8 wire resistive
+  resolution: 10 bits maximum
+  operating_temperature: −40 to +85 °C
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: OSC1
+    type: input
+  pin_3:
+    number: '3'
+    name: OSC2
+    type: output
+  pin_4:
+    number: '4'
+    name: MODE
+    type: input
+  pin_5:
+    number: '5'
+    name: LED
+    type: output
+  pin_6:
+    number: '6'
+    name: Y+ (5-wire)
+    type: passive
+  pin_7:
+    number: '7'
+    name: X+
+    type: passive
+  pin_8:
+    number: '8'
+    name: SY-
+    type: passive
+  pin_9:
+    number: '9'
+    name: SX+
+    type: passive
+  pin_10:
+    number: '10'
+    name: UART-TX
+    type: output
+  pin_11:
+    number: '11'
+    name: WAKE
+    type: input
+  pin_12:
+    number: '12'
+    name: UART-RX
+    type: input
+  pin_13:
+    number: '13'
+    name: SX-
+    type: passive
+  pin_14:
+    number: '14'
+    name: X-
+    type: passive
+  pin_15:
+    number: '15'
+    name: Y+/SY+
+    type: passive
+  pin_16:
+    number: '16'
+    name: Y-
+    type: passive
+  pin_17:
+    number: '17'
+    name: VUSB
+    type: passive
+  pin_18:
+    number: '18'
+    name: USB-D-
+    type: passive
+  pin_19:
+    number: '19'
+    name: USB-D+
+    type: passive
+  pin_20:
+    number: '20'
+    name: VSS
+    type: power_in
+kicad:
+  symbol: ''
+  machine_solder: Package_SO:SSOP-20_5.3x7.2mm_P0.65mm
+drawing_handoff:
+  package_reference: SS suffix, 208 mil SSOP. Board name TSSOP20-5.3MMBODY refers to the wider body.
+  dimensions: Body 7.2 × 5.3 mm. Height up to 2 mm. Pitch 0.65 mm. Typical lead span 7.8 mm.
+  orientation: SSOP column, 1 VDD and 20 VSS. Pin 6 Y+ on 5-wire panels only. Pin 15 Y+ or SY+ depending on
+    panel.
+  land_pattern: 0.45 × 1.75 mm pads on 7.20 mm row centres. Compare paste with stock KiCad footprint.
+  model_reference: Package_SO:SSOP-20_5.3x7.2mm_P0.65mm
+  open_questions: No native AR1100 symbol found. Check sensor wiring by mode in Table 3-1.
+name_readable_override: Microchip AR1100-I/SS resistive touchscreen controller

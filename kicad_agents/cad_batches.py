@@ -112,6 +112,24 @@ def order_leads(items, path):
                 yield dict(id=item['id'], line=line, matches=matching, conflicts=conflicts)
 
 
+def research_shards(items, workers):
+    """Freeze this result before dispatch. It grants no permission to change a status."""
+    if type(workers) is not int or not 1 <= workers <= 20:
+        raise ValueError('Expected 1 to 20 workers')
+    requests = [dict(**brief(r), evidence=latest(r)) for r in items if r['state'] in ('pending', 'held')]
+    if len({r['id'] for r in requests}) != len(requests):
+        raise ValueError('Duplicate review ID')
+    # Keep adjacent package families together, with a difference of at most one ID.
+    size, remainder = divmod(len(requests), workers)
+    start = 0
+    result = {}
+    for n in range(1, min(workers, len(requests)) + 1):
+        end = start + size + int(n <= remainder)
+        result[f'agent_{n:02d}'] = requests[start:end]
+        start = end
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--batch', choices=ORDER)
@@ -120,6 +138,7 @@ def main():
     modes.add_argument('--id')
     modes.add_argument('--orders', type=Path, help='Match a local BOM or order CSV by exact identifiers')
     modes.add_argument('--requests', action='store_true', help='List pending and still-held evidence requests')
+    modes.add_argument('--swarm', type=int, metavar='N', help='Split evidence requests among 1 to 20 researchers')
     args = parser.parse_args()
     try:
         items = work(review.read_queue(review.QUEUE), args.batch)
@@ -135,6 +154,8 @@ def main():
             result['part'] = dossier(row)
         elif args.orders:
             result['order_leads'] = list(order_leads(items, args.orders))
+        elif args.swarm is not None:
+            result['research_only'] = research_shards(items, args.swarm)
         elif args.requests:
             result['requests'] = [dict(**brief(r), mpn=r['mpn'], lcsc=r['lcsc'], evidence=latest(r))
                                   for r in items if r['state'] in ('pending', 'held')]

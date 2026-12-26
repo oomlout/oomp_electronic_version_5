@@ -1,0 +1,89 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_magnetometer
+taxonomy_5: lga_14
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm303dlhc
+manufacturer: STMicroelectronics
+part_number_manufacturer: LSM303DLHC
+part_number_jlcpcb: C5338286
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LSM303DLHC/C5338286
+datasheet_url: https://www.st.com/resource/en/datasheet/lsm303dlhc.pdf
+datasheet_note: ST DocID018771 Rev. 2 pp. 1 and 9 electrical and pin map. P. 40 LGA outline.
+procurement_notes: ''
+dimensions_mm:
+  length: 5
+  width: 3
+  maximum_height: 1
+  lead_pitch: 0.8
+electrical:
+  supply_voltage: 2.16 to 3.6 V
+  interface: I²C
+  accelerometer_range: ±2, ±4, ±8 or ±16 g
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: INT2
+    type: output
+  pin_5:
+    number: '5'
+    name: INT1
+    type: output
+  pin_6:
+    number: '6'
+    name: C1
+    type: passive
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: DRDY
+    type: output
+  pin_10:
+    number: '10'
+    name: GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: SETP
+    type: passive
+  pin_13:
+    number: '13'
+    name: SETC
+    type: passive
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+kicad:
+  symbol: Sensor_Motion:LSM303DLHC
+  machine_solder: Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y
+drawing_handoff:
+  package_reference: 14-pad LGA.
+  dimensions: Body 5 × 3 mm. Height up to 1 mm. Pitch 0.8 mm.
+  orientation: Pin 1 VDDIO and 14 VDD. Preserve compass axes.
+  land_pattern: Verify bottom-view rotation, SET capacitors and magnetic clearances.
+  model_reference: Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y
+name_readable_override: STMicroelectronics LSM303DLHC digital compass and accelerometer

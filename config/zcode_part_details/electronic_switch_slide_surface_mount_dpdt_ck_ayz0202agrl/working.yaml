@@ -1,0 +1,71 @@
+taxonomy_2: switch
+taxonomy_3: slide
+taxonomy_4: surface_mount
+taxonomy_5: dpdt
+taxonomy_6: ck
+taxonomy_7: ayz0202agrl
+manufacturer: C&K
+part_number_manufacturer: AYZ0202AGRL
+part_number_jlcpcb: C19412894
+product_url: https://jlcpcb.com/partdetail/CK-AYZ0202AGRL/C19412894
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600765671676792832-C19412894.pdf
+datasheet_note: C&K AYZ series. Ratings on J–46. J–47 (p. 2) top figure covers AYZ0202AGRL, contact table,
+  board holes and top-actuated slider. J–48 covers reel packaging.
+procurement_notes: Tape and reel, standard AYZ0202AGRL. Distinguish AYZ0203 with three positions and a different
+  pad layout.
+dimensions_mm:
+  length: 7.2
+  width: 3.5
+  height: 3
+  body_height: 1.5
+  terminal_span: 6
+  lead_pitch: 2.5
+electrical:
+  contact_form: DPDT ON-ON
+  rated_voltage: 12 V DC maximum
+  rated_current: 100 mA maximum
+  maximum_switching_power: 1.2 VA
+  mechanical_life: 10,000 operations
+  contact_resistance: <80 mΩ
+  operating_temperature: −10 to +60 °C
+pins:
+  pin_1:
+    number: '1'
+    name: A1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Common A
+    type: passive
+  pin_3:
+    number: '3'
+    name: A2
+    type: passive
+  pin_4:
+    number: '4'
+    name: B1
+    type: passive
+  pin_5:
+    number: '5'
+    name: Common B
+    type: passive
+  pin_6:
+    number: '6'
+    name: B2
+    type: passive
+kicad:
+  symbol: Switch:SW_DPDT_x2
+  machine_solder: ''
+drawing_handoff:
+  package_reference: AYZ0202AGRL, two positions, top actuation. See C&K J–47.
+  dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.5 mm slider. Six leads at 2.5 mm pitch. Slider moves
+    parallel to the long axis. Travel is not explicitly dimensioned.
+  orientation: Top view with terminals 1–3 above and 4–6 below. Position 1 connects 1–2 and 4–5. Position 2
+    connects 2–3 and 5–6.
+  land_pattern: Six 1.0 × 1.15 mm lands at X = −2.5, 0, 2.5 and Y = ±2.825 mm. Two 0.85 mm non-plated holes
+    at X = ±1.5, Y = 0 mm. Outer span 6.8 mm and inner gap 4.5 mm.
+  board_evidence: Both AYZ0202 and SWITCH_DPDT_SMD_AYZ0202 use this pitch and pattern in the available EAGLE
+    examples.
+  open_questions: No matching installed KiCad footprint or model identified. Create and check a dedicated pattern
+    before PCB use.
+name_readable_override: C&K AYZ0202AGRL DPDT surface-mount slide switch

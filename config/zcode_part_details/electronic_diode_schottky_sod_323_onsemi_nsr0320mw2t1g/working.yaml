@@ -1,0 +1,48 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_323
+taxonomy_5: onsemi
+taxonomy_6: nsr0320mw2t1g
+manufacturer: onsemi
+part_number_manufacturer: NSR0320MW2T1G
+part_number_jlcpcb: C48192
+product_url: https://jlcpcb.com/partdetail/onsemi-NSR0320MW2T1G/C48192
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586177535205498880-C48192.pdf
+datasheet_note: ON Semiconductor NSR0320MW2T1/D Rev. 4, November 2011. Page 1 shows the maximum ratings, marking
+  and order options. Page 3 case 477-02 issue H, style 1.
+procurement_notes: Pb-free, 3000 per reel. Check land width and polarity before using on any board labelled
+  MINI or F.
+dimensions_mm:
+  length: 1.7
+  width: 1.25
+  height: 0.9
+  overall_length: 2.5
+electrical:
+  reverse_voltage: 20 V DC
+  peak_reverse_voltage: 23 V
+  continuous_forward_current_absolute_maximum: 1 A subject to power dissipation and junction temperature limits
+  power_dissipation: 200 mW at 25 °C ambient
+  forward_voltage: 0.24 V typical at 10 mA
+  junction_temperature: −55 to +125 °C
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: Diode_SMD:D_SOD-323
+drawing_handoff:
+  package_reference: SOD-323, bent leads. Drawing on p. 3.
+  dimensions: Body 1.70 × 1.25 mm, height 0.90 mm and span 2.50 mm nominal.
+  orientation: 1 cathode at band on left, 2 anode on right. Five checked SOD-323F placements use the opposite
+    orientation. Verify polarity separately.
+  land_pattern: Drawing recommends 0.63 × 0.83 mm lands across 2.85 mm total. KiCad pads are 0.60 × 0.45 mm
+    on 2.10 mm centres. Sixteen checked MINI placements use 0.90 × 0.80 mm at 2.14 mm centres.
+  marking: RD fixed device code, variable date code omitted.
+  model_reference: KiCad D_SOD-323. Do not represent as SOD-323F.
+name_readable_override: onsemi NSR0320MW2T1G 20 V Schottky barrier diode

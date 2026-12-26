@@ -1,0 +1,91 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_gyroscope
+taxonomy_5: lga_14
+taxonomy_14: stmicroelectronics
+taxonomy_15: ism330dhcxtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: ISM330DHCXTR
+part_number_jlcpcb: C2655101
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-ISM330DHCXTR/C2655101
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918791643779072-C2655101.pdf
+datasheet_note: ST ISM330DHCX p. 1 sensing ranges, pp. 7–9 package and pins, p. 146 Fig. 24 mechanical drawing.
+procurement_notes: ''
+dimensions_mm:
+  length: 2.5
+  width: 3
+  maximum_height: 0.86
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.71 to 3.6 V
+  accelerometer_range: ±2, ±4, ±8 or ±16 g
+  gyroscope_range: ±125 to ±4000 degrees/s
+  interface: I²C or SPI
+pins:
+  pin_1:
+    number: '1'
+    name: SDO/SA0
+    type: output
+  pin_2:
+    number: '2'
+    name: SDx
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SCx
+    type: input
+  pin_4:
+    number: '4'
+    name: INT1
+    type: output
+  pin_5:
+    number: '5'
+    name: VDDIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: passive
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+  pin_9:
+    number: '9'
+    name: INT2
+    type: output
+  pin_10:
+    number: '10'
+    name: OCS_AUX
+    type: passive
+  pin_11:
+    number: '11'
+    name: SDO_AUX
+    type: passive
+  pin_12:
+    number: '12'
+    name: CS
+    type: input
+  pin_13:
+    number: '13'
+    name: SCL
+    type: input
+  pin_14:
+    number: '14'
+    name: SDA
+    type: bidirectional
+kicad:
+  symbol: Sensor_Motion:ISM330DHCX
+  machine_solder: Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y
+drawing_handoff:
+  package_reference: LGA-14L, 0.83 typical.
+  dimensions: Body 2.5 × 3 mm. Height up to 0.86 mm. Pitch 0.5 mm.
+  orientation: Pin 1 at dot. Preserve sensor axes. Ground pins 6 and 7.
+  land_pattern: Eight end pads and six side pads in total as in Fig. 24. Pitch varies by side. Verify orientation
+    against bottom view.
+  model_reference: Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y
+name_readable_override: STMicroelectronics ISM330DHCXTR six-axis inertial sensor

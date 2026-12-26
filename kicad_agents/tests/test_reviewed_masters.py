@@ -104,7 +104,8 @@ class ReviewedMasters(unittest.TestCase):
         self.assertEqual(parts[key]['pins']['pin_0']['number'], '0')
         self.assertEqual(parts[key]['pins']['pin_0']['name'], 'GND')
         self.assertEqual(parts[key]['pins']['pin_14']['name'], 'DSR1/TNOW1')
-        self.assertIn('omits this pad', parts[key]['dimension_reference']['notes'])
+        self.assertIn('Display diagram omits EP0', parts[key]['dimension_reference']['notes'])
+        self.assertIn('2.8 mm land', parts[key]['dimension_reference']['notes'])
         for mpn in ('ch340e', 'ch342f'):
             part = {'taxonomy_1': 'electronic', 'taxonomy_2': 'ic',
                     'taxonomy_14': 'wch', 'taxonomy_15': mpn}
@@ -239,11 +240,14 @@ class ReviewedMasters(unittest.TestCase):
                         'taxonomy_5': value, 'taxonomy_6': voltage}
                 part = dict(base)
                 add_kicad_details(part)
-                self.assertIn('part number', part['kicad_review_blocked'])
+                self.assertEqual(part['kicad']['symbol'], 'Device:C_Polarized')
+                self.assertFalse(part['kicad']['machine_solder'] or part['kicad']['hand_solder'])
+                self.assertIn('Schematic only', part['kicad_assembly_note'])
                 identified = {**base, 'manufacturer': 'Manufacturer',
                               'part_number_manufacturer': 'Part'}
                 add_kicad_details(identified)
-                self.assertNotIn('kicad_review_blocked', identified)
+                self.assertIn('kicad_review_blocked', identified)
+                self.assertFalse(identified['kicad']['symbol'])
 
     def test_ti_interface_soic_accepts_default_silk(self):
         cases = [('sn75189adr', 'Package_SO:SOIC-14_3.9x8.7mm_P1.27mm')]
@@ -506,8 +510,14 @@ class ReviewedMasters(unittest.TestCase):
     def test_regeneration_preserves_reviewed_selections(self):
         selections = reviewed_masters()
         options = {populate.build_oomp_id(p): p for p in populate.legacy_options()}
-        records = {key: options[key] for key in selections}
+        records = {key: options[key] for key in selections if key in options}
         details.main(extras=list(records.values()))
+        # Match population order. Definition-backed records already contain
+        # their details and must still pass every selection assertion below.
+        for key in selections.keys() - records.keys():
+            part, = populate.load_definitions(options.values(), key)
+            self.assertEqual(populate.build_oomp_id(part.copy()), key)
+            records[key] = part
         for key, part in records.items():
             with self.subTest(key=key):
                 add_kicad_details(part)
@@ -590,10 +600,14 @@ class ReviewedMasters(unittest.TestCase):
                     self.assertEqual(pins[number], name)
 
     def test_stock_dip_geometry_for_reviewed_ics(self):
-        from kicad_agents import kicad_library_agent as cad, reviewed_tht
+        from kicad_agents import cad_review, kicad_library_agent as cad, reviewed_tht
         masters = cad.Masters()
-        records = {key: {} for key, row in reviewed_masters().items()
-                   if key.startswith('electronic_ic_') and row['machine_solder'].startswith('Package_DIP:DIP-')}
+        records = {}
+        for key, row in reviewed_masters().items():
+            if key.startswith('electronic_ic_') and row['machine_solder'].startswith('Package_DIP:DIP-'):
+                source = cad_review.load_yaml(cad.ROOT / 'parts_source' / key / 'working.yaml')
+                records[key] = {field: source.get(field) for field in (
+                    'manufacturer', 'part_number_manufacturer', 'part_number_lcsc', 'part_number_jlcpcb')}
         apply_reviewed_masters(records)
         self.assertTrue(records)
         for key, part in records.items():

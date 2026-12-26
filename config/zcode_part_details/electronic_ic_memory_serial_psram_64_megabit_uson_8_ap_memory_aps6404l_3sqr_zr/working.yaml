@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_psram_64_megabit
+taxonomy_5: uson_8
+taxonomy_14: ap_memory
+taxonomy_15: aps6404l_3sqr_zr
+manufacturer: AP Memory
+part_number_manufacturer: APS6404L-3SQR-ZR
+part_number_jlcpcb: C3040877
+product_url: https://jlcpcb.com/partdetail/APMemory-APS6404L_3SQRZR/C3040877
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8778625090129494016-C3040877.pdf
+datasheet_note: AP Memory APS6404L-3SQR Rev. 2.3 pp. 1, 4 and 6, ZR USON-8L drawing.
+procurement_notes: ''
+dimensions_mm:
+  length: 2
+  width: 3
+  maximum_height: 0.5
+  lead_pitch: 0.5
+  exposed_pad_length: 1.6
+  exposed_pad_width: 0.2
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  organization: 8M × 8
+  interface: SPI and QPI SDR
+  linear_burst_clock: 84 MHz maximum
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CE}
+    type: input
+  pin_2:
+    number: '2'
+    name: SO/SIO1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SIO2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI/SIO0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCLK
+    type: input
+  pin_7:
+    number: '7'
+    name: SIO3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EPAD
+    type: passive
+kicad:
+  symbol: Memory_RAM:APS6404L-3SQRx-ZR
+  machine_solder: Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm
+drawing_handoff:
+  package_reference: ZR, 3 mm across contact rows.
+  dimensions: Body 2 × 3 mm. Height up to 0.5 mm. Pitch 0.5 mm. Exposed pad 1.6 × 0.2 mm.
+  orientation: Pin 1 chip enable. VSS on 4 and VDD on 8.
+  land_pattern: Use the skinny centre strip, 0.20 × 1.60 mm nominal.
+  model_reference: Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm
+  open_questions: Centre strip is absent from the signal table. Keep it isolated pending explicit connection
+    guidance.
+name_readable_override: AP Memory APS6404L-3SQR-ZR 64 Mbit serial PSRAM

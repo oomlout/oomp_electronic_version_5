@@ -1,0 +1,58 @@
+taxonomy_2: led
+taxonomy_3: '5050'
+taxonomy_4: rgb
+taxonomy_5: apa102
+taxonomy_6: ipixel_led
+taxonomy_7: apa102c
+manufacturer: iPixel LED
+part_number_manufacturer: APA102C
+product_url: https://cdn-shop.adafruit.com/datasheets/APA102.pdf
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/APA102.pdf
+datasheet_note: iPixel LED Shiji Lighting APA102C image sheet via Adafruit. Page 1 heading, specifications
+  table and six-contact top view.
+procurement_notes: Representative 5050 clocked LED. Confirm vendor and current consumption before ordering.
+  The 2020 package is separate.
+dimensions_mm:
+  length: 5
+  width: 5
+  height: 1.4
+electrical:
+  supply_voltage: 5 V DC
+  interface: Clock and data
+  viewing_angle: 160°
+  operating_temperature: −40 to +70 °C
+pins:
+  pin_1:
+    number: '1'
+    name: DI
+    type: input
+  pin_2:
+    number: '2'
+    name: CI
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: CO
+    type: output
+  pin_6:
+    number: '6'
+    name: DO
+    type: output
+kicad:
+  symbol: LED:APA102
+  machine_solder: LED_SMD:LED_RGB_5050-6
+drawing_handoff:
+  package_reference: APA102C 5050.
+  dimensions: 5 × 5 × 1.4 mm. No tolerance stated.
+  orientation: DI, CI, GND on left top to bottom. DO, CO, VCC on right top to bottom.
+  land_pattern: Generic KiCad 5050 six-pad pattern, 1.7 mm pitch. Confirm pad dimensions from physical sample
+    before fabrication.
+  open_questions: Pitch and stencil dimensions absent from the supplied drawing.

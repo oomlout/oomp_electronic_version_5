@@ -1,0 +1,59 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: sot_563
+taxonomy_14: texas_instruments
+taxonomy_15: tmp102aidrlr
+manufacturer: Texas Instruments
+part_number_manufacturer: TMP102AIDRLR
+part_number_jlcpcb: C99269
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TMP102AIDRLR/C99269
+datasheet_url: https://www.ti.com/lit/ds/symlink/tmp102.pdf
+datasheet_note: TI TMP102 p. 3 pin layout and p. 30 DRL0006A package.
+procurement_notes: ''
+dimensions_mm:
+  length: 1.6
+  width: 1.2
+  maximum_height: 0.6
+  lead_pitch: 0.5
+  overall_width_across_leads: 1.6
+electrical:
+  supply_voltage: 1.4 to 3.6 V
+  interface: I²C / SMBus
+  resolution: 12 bits
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: ADD0
+    type: input
+  pin_5:
+    number: '5'
+    name: V+
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+kicad:
+  symbol: Sensor_Temperature:TMP102xxDRL
+  machine_solder: Package_TO_SOT_SMD:SOT-563
+drawing_handoff:
+  package_reference: DRL SOT563.
+  dimensions: Body 1.6 × 1.2 mm. Height up to 0.6 mm. Pitch 0.5 mm. Typical lead span 1.6 mm.
+  orientation: Pin 1 clock. ADD0 at 4.
+  land_pattern: Use DRL 0.50 mm pitch land layout.
+  model_reference: Package_TO_SOT_SMD:SOT-563
+  marking: CBZ
+name_readable_override: Texas Instruments TMP102AIDRLR digital temperature sensor

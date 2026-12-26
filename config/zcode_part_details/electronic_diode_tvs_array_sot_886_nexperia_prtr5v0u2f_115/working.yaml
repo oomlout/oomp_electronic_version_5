@@ -32,12 +32,15 @@ dimensions_mm:
   length: 1.45
   width: 1.0
   maximum_height: 0.5
-  overall_width_across_leads: 1.70
 drawing_handoff:
   package_reference: "Nexperia PRTR5V0U2F_PRTR5V0U2K_2 Rev. 02, Fig 6 (p. 8) for SOT886 package outline and Fig 8 (p. 9) for the reflow soldering footprint."
   dimensions: "Body is basic 1.45 mm length x 1.0 mm width with max height 0.5 mm above seating plane. Footprint occupied area is 1.700 x 1.250 mm."
-  terminals: "Six XSON terminations - no projecting leads, all four sides have terminals. Solder lands are 0.425 x 0.325 mm each (x6). Reflow soldering is the only recommended method per p. 9."
+  terminals: "Two rows of three terminals, 0.5 mm pitch, row centres 0.675 mm apart. Copper and paste 0.325 x 0.270 mm each, mask openings 0.425 x 0.370 mm."
   orientation: "Bottom view in datasheet: pins 1, 2, 3 on one long side (left to right), pins 6, 5, 4 on opposite long side. Pin 1 is I/O1."
-  model_reference: "No KiCad symbol or footprint for SOT886/XSON-6 dual ESD found in official libraries (Package_DFN_QFN, Package_TO_SOT_SMD, Power_Protection searched exhaustively). Model and symbol creation needed."
   board_evidence: "The queue estimates 19 positions across 18 projects. Individual board matches remain unconfirmed without inspecting each board file."
-  open_questions: "Solder mask clearance and pad spacing details should be confirmed with the foundry datasheet annex SOT886 (available from Nexperia). The exact pin-1 marking on the device body is not shown in the datasheet outline; marking code PF is documented but its placement on the package top is not dimensioned."
+  open_questions: "PF top marking placement is unspecified. The fabrication dot indicates land 1."
+  assembly: >-
+    Reflow only. Verify the 0.13 mm mask web with the fabricator and pin 1 against tape orientation. Pins 1 and 6 are internally common I/O1. Pins 3 and 4 are internally common I/O2. Use the same net on each pair. Ground pin 2 and connect pin 5 to VCC.
+kicad:
+  symbol: OOMP_Custom:electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115
+  machine_solder: OOMP_Custom:electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115

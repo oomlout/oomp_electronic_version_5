@@ -36,6 +36,35 @@ class IntakeRenderTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             intake_render.run({}, {'models': [{'file': '../escape.step'}]}, self.part)
 
+    def test_taj_16_volt_does_not_inherit_10_volt_code(self):
+        from helper.render.studio.markings import marking_text
+        footprint = 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A'
+        source = self.root / 'config' / 'taj' / 'working.yaml'
+        source.parent.mkdir(parents=True)
+        writer = PdfWriter()
+        writer.add_blank_page(width=72, height=72)
+        with source.with_name('datsheet.pdf').open('wb') as stream:
+            writer.write(stream)
+        part = {'taxonomy_2': 'capacitor', 'taxonomy_3': '3216_avx_a', 'taxonomy_5': '10_micro_farad',
+                'taxonomy_6': '16_volt', 'manufacturer': 'KYOCERA AVX', 'part_number_manufacturer': 'TAJA106K016RNJ',
+                'zcode_part_source': 'config/taj/working.yaml', 'kicad': {'machine_solder': footprint},
+                'dimensions_mm': {'length': 3.2, 'width': 1.6, 'maximum_height': 1.8},
+                'package_marking': {'template_part_id': 'reference', 'text': '106 C', 'datasheet_page': 1,
+                                    'evidence_note': 'Illustrative colour and stripe'}}
+        ref = self.root / 'parts' / 'reference' / 'working.yaml'
+        ref.parent.mkdir()
+        ref.write_text(yaml.safe_dump(dict(part, taxonomy_6='10_volt')), encoding='utf-8')
+        recipes = {'reference': {'family': 'tantalum_capacitor', 'package': 'tantalum_3216_avx_a',
+                   'model': {'relative_path': 'example.step', 'sha256': 'abc', 'expected_bounds_mm': [3.2, 1.6, 1.8]},
+                   'marking': {'policy': 'avx_taj_illustrative', 'rated_voltage_v': '10'}}}
+        self.report['models'][0].update(footprint=footprint, sha256='abc')
+        recipe = intake_render.intake_recipe(part, self.report, self.part, recipes)
+        self.assertEqual(marking_text(recipe['marking']), '106 C')
+        self.assertEqual(recipes['reference']['marking']['rated_voltage_v'], '10')
+        part['package_marking']['text'] = '106 A'
+        with self.assertRaisesRegex(ValueError, 'Unsupported package'):
+            intake_render.intake_recipe(part, self.report, self.part, recipes)
+
     def test_existing_detailed_model_wins(self):
         result = intake_render.run({'model_3d': {'render': 'detailed.png'}}, self.report, self.part)
         self.assertEqual(result['status'], 'detailed_existing')
@@ -290,6 +319,15 @@ class IntakeRenderTests(unittest.TestCase):
             intake_render.intake_recipe(part, report, self.part, {template_id: template})
         report['models'][0]['sha256'] = 'abc'
         part['part_number_manufacturer'] = 'other'
+        with self.assertRaisesRegex(ValueError, 'Unsupported package'):
+            intake_render.intake_recipe(part, report, self.part, {template_id: template})
+
+        part['part_number_manufacturer'] = 'MIC5225-3.3YM5-TR'
+        part['package_marking'].update(text='QT33', datasheet_page=2, evidence_note='Underline QT only')
+        recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
+        self.assertEqual(recipe['marking']['text'], 'QT33')
+        self.assertEqual(recipe['marking']['underline_prefix'], 2)
+        part['package_marking']['text'] = 'QT18'
         with self.assertRaisesRegex(ValueError, 'Unsupported package'):
             intake_render.intake_recipe(part, report, self.part, {template_id: template})
 

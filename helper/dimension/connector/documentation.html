@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connector and USB outline · OOMP Electronics</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP Electronics / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>dimension</small><h1>Connector and USB outline</h1><p>Draw connector and usb outlines in component views.</p><p>Avoid when a reviewed package drawing has priority.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/dimension/connector/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/catalogue.py"><code>helper/catalogue.py</code></a><a class="location" href="../../../helper/dimension/annotations.py"><code>helper/dimension/annotations.py</code></a><a class="location" href="../../../helper/dimension/drawing.py"><code>helper/dimension/drawing.py</code></a><a class="location" href="../../../helper/dimension/header_2_54/working.py"><code>helper/dimension/header_2_54/working.py</code></a><a class="location" href="../../../helper/dimension/preview.py"><code>helper/dimension/preview.py</code></a><a class="location" href="../../../helper/dimension/primitives.py"><code>helper/dimension/primitives.py</code></a><a class="location" href="../../../helper/dimension/schematic.py"><code>helper/dimension/schematic.py</code></a><a class="location" href="../../../helper/dimension/sheets.py"><code>helper/dimension/sheets.py</code></a><a class="location" href="../../../helper/dimension/texts.py"><code>helper/dimension/texts.py</code></a><a class="location" href="../../../helper/dimension/views.py"><code>helper/dimension/views.py</code></a><a class="location" href="../../../working_svg.py"><code>working_svg.py</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># dimension/connector
+
+Draw connector and usb outlines in component views.
+
+Avoid when a reviewed package drawing has priority.
+
+## Source files relative to the project root
+
+- [`helper/dimension/connector/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example dimension/connector
+python action_helper.py test dimension/connector
+python action_helper.py docs dimension/connector
+```
+
+## Example input
+
+```yaml
+thing:
+  dimensions_mm:
+    length: 14.3
+    width: 10.6
+  id: electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100
+  part_number_manufacturer: 912-121A2023S10100
+  pins:
+    pin_1:
+      name: vbus
+      number: &#x27;1&#x27;
+      type: power
+    pin_2:
+      name: usb_negative
+      number: &#x27;2&#x27;
+      type: signal
+    pin_3:
+      name: usb_positive
+      number: &#x27;3&#x27;
+      type: signal
+    pin_4:
+      name: gnd
+      number: &#x27;4&#x27;
+      type: power
+    pin_5:
+      name: shield
+      number: &#x27;5&#x27;
+      type: shield
+    pin_6:
+      name: shield
+      number: &#x27;6&#x27;
+      type: shield
+  taxonomy_1: electronic
+  taxonomy_14: shenzhen_jing_tuo_jin_electronics
+  taxonomy_15: 912121a2023s10100
+  taxonomy_2: connector
+  taxonomy_3: usb_a
+  taxonomy_4: surface_mount
+  taxonomy_5: 4_pin
+```
+
+## Expected result
+
+Width, height and SVG primitives appended to the drawing.
+
+## Parameters
+
+- thing (mapping, required) Populated taxonomy and geometry. The helper appends to svg_components.
+- width (number, SVG units, default 22, min 0.001) Drawing width.
+- height (number, SVG units, default 10, min 0.001) Drawing height.
+- pos (array, optional) Optional drawing origin [x, y, z].
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;drawing&quot;: [&quot;standard&quot;], &quot;taxonomy_2&quot;: [&quot;connector&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+USB A and C have dedicated geometry. Other styles retain their existing schematic representations. The through-hole header has its own helper.
+
+## Local dependencies
+
+- [`helper/catalogue.py`](../../../helper/catalogue.py)
+- [`helper/dimension/annotations.py`](../../../helper/dimension/annotations.py)
+- [`helper/dimension/drawing.py`](../../../helper/dimension/drawing.py)
+- [`helper/dimension/header_2_54/working.py`](../../../helper/dimension/header_2_54/working.py)
+- [`helper/dimension/preview.py`](../../../helper/dimension/preview.py)
+- [`helper/dimension/primitives.py`](../../../helper/dimension/primitives.py)
+- [`helper/dimension/schematic.py`](../../../helper/dimension/schematic.py)
+- [`helper/dimension/sheets.py`](../../../helper/dimension/sheets.py)
+- [`helper/dimension/texts.py`](../../../helper/dimension/texts.py)
+- [`helper/dimension/views.py`](../../../helper/dimension/views.py)
+- [`working_svg.py`](../../../working_svg.py)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Connector and USB outline" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Width, height and SVG primitives appended to the drawing.</p>
+<pre>python action_helper.py example dimension/connector
+python action_helper.py test dimension/connector</pre></section>
+<section><h2>Parameters</h2><ul><li>thing (mapping, required) Populated taxonomy and geometry. The helper appends to svg_components.</li><li>width (number, SVG units, default 22, min 0.001) Drawing width.</li><li>height (number, SVG units, default 10, min 0.001) Drawing height.</li><li>pos (array, optional) Optional drawing origin [x, y, z].</li></ul><h2>Verification</h2><p>USB A and C have dedicated geometry. Other styles retain their existing schematic representations. The through-hole header has its own helper.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>99 matches</summary><ul><li><a href="../../../parts/electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs/">electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs</a></li><li><a href="../../../parts/electronic_connector_coin_cell_holder_through_hole_cr1220/">electronic_connector_coin_cell_holder_through_hole_cr1220</a></li><li><a href="../../../parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0/">electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0</a></li><li><a href="../../../parts/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51/">electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51</a></li><li><a href="../../../parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf/">electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf</a></li><li><a href="../../../parts/electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd/">electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd</a></li><li><a href="../../../parts/electronic_connector_header_1_27_mm_pitch_through_hole_50_pin/">electronic_connector_header_1_27_mm_pitch_through_hole_50_pin</a></li><li><a href="../../../parts/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121/">electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121</a></li><li><a href="../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5/">electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5</a></li><li><a href="../../../parts/electronic_connector_header_2_mm_pitch_through_hole_40_pin/">electronic_connector_header_2_mm_pitch_through_hole_40_pin</a></li><li><a href="../../../parts/electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale/">electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale</a></li><li><a href="../../../parts/electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin/">electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin</a></li><li><a href="../../../parts/electronic_connector_header_2_mm_pitch_through_hole_right_angle_40_pin/">electronic_connector_header_2_mm_pitch_through_hole_right_angle_40_pin</a></li><li><a href="../../../parts/electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin/">electronic_connector_header_2_mm_pitch_through_hole_right_angle_dual_row_80_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_10_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_10_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_11_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_11_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_12_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_12_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_13_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_13_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_14_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_14_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_15_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_15_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_16_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_16_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_17_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_17_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_18_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_18_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_19_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_19_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_1_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_1_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_20_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_20_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_21_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_21_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_22_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_22_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_23_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_23_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_24_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_24_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_25_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_25_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_26_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_26_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_27_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_27_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_28_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_28_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_29_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_29_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_2_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_2_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_30_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_30_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_31_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_31_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_32_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_32_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_33_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_33_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_34_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_34_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_35_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_35_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_36_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_36_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_37_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_37_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_38_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_38_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_39_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_39_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_3_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_3_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_40_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_40_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_4_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_4_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_5_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_5_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_7_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_7_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_8_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_8_pin</a></li><li><a href="../../../parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_9_pin/">electronic_connector_header_long_2_54_mm_pitch_through_hole_9_pin</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_basic_6_position_3_contact/">electronic_connector_header_oobb_2_54_mm_pitch_basic_6_position_3_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact/">electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_motor_4_position_2_contact/">electronic_connector_header_oobb_2_54_mm_pitch_motor_4_position_2_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_motor_stepper_6_position_4_contact/">electronic_connector_header_oobb_2_54_mm_pitch_motor_stepper_6_position_4_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_power_5_position_2_contact/">electronic_connector_header_oobb_2_54_mm_pitch_power_5_position_2_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_10_row_12_position_10_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_10_row_12_position_10_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_7_row_9_position_7_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_7_row_9_position_7_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_8_row_10_position_8_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_8_row_10_position_8_contact</a></li><li><a href="../../../parts/electronic_connector_header_oobb_2_54_mm_pitch_vertical_9_row_11_position_9_contact/">electronic_connector_header_oobb_2_54_mm_pitch_vertical_9_row_11_position_9_contact</a></li><li><a href="../../../parts/electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t/">electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t</a></li><li><a href="../../../parts/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_14_pin_7_62_mm_row_spacing/">electronic_connector_ic_socket_2_54_mm_pitch_through_hole_14_pin_7_62_mm_row_spacing</a></li><li><a href="../../../parts/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_16_pin_7_62_mm_row_spacing/">electronic_connector_ic_socket_2_54_mm_pitch_through_hole_16_pin_7_62_mm_row_spacing</a></li><li><a href="../../../parts/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_18_pin_7_62_mm_row_spacing/">electronic_connector_ic_socket_2_54_mm_pitch_through_hole_18_pin_7_62_mm_row_spacing</a></li><li><a href="../../../parts/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_20_pin_7_62_mm_row_spacing/">electronic_connector_ic_socket_2_54_mm_pitch_through_hole_20_pin_7_62_mm_row_spacing</a></li><li><a href="../../../parts/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_32_pin_15_24_mm_row_spacing/">electronic_connector_ic_socket_2_54_mm_pitch_through_hole_32_pin_15_24_mm_row_spacing</a></li><li><a href="../../../parts/electronic_connector_ic_socket_2_54_mm_pitch_through_hole_40_pin_15_24_mm_row_spacing/">electronic_connector_ic_socket_2_54_mm_pitch_through_hole_40_pin_15_24_mm_row_spacing</a></li><li><a href="../../../parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin/">electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin</a></li><li><a href="../../../parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_16_pin/">electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_16_pin</a></li><li><a href="../../../parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_20_pin/">electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_20_pin</a></li><li><a href="../../../parts/electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin/">electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin</a></li><li><a href="../../../parts/electronic_connector_jumper_shunt_2_54_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_54short_circuit_cap_opening/">electronic_connector_jumper_shunt_2_54_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_54short_circuit_cap_opening</a></li><li><a href="../../../parts/electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap/">electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap</a></li><li><a href="../../../parts/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb/">electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb</a></li><li><a href="../../../parts/electronic_connector_sma_edge_mount/">electronic_connector_sma_edge_mount</a></li><li><a href="../../../parts/electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_4_pin/">electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_4_pin</a></li><li><a href="../../../parts/electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_5_pin/">electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_5_pin</a></li><li><a href="../../../parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin/">electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin</a></li><li><a href="../../../parts/electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin/">electronic_connector_terminal_block_5_08_mm_pitch_right_angle_2_pin</a></li><li><a href="../../../parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1/">electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1</a></li><li><a href="../../../parts/electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100/">electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100</a></li><li><a href="../../../parts/electronic_connector_usb_a_through_hole_4_pin_jing_extension_of_the_electronic_co_902_131a1011d10100/">electronic_connector_usb_a_through_hole_4_pin_jing_extension_of_the_electronic_co_902_131a1011d10100</a></li><li><a href="../../../parts/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_901_211a1021d10100/">electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_901_211a1021d10100</a></li><li><a href="../../../parts/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_902_131a1021d10100/">electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_902_131a1021d10100</a></li><li><a href="../../../parts/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_903_232a1011d10100/">electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_903_232a1011d10100</a></li><li><a href="../../../parts/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/">electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200</a></li><li><a href="../../../parts/electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic/">electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic</a></li><li><a href="../../../parts/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12/">electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12</a></li><li><a href="../../../parts/electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin/">electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin</a></li><li><a href="../../../parts/electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin/">electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin</a></li><li><a href="../../../parts/electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin/">electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>

@@ -1,0 +1,94 @@
+id: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
+evidence: International Rectifier IR2136S rev 7/08/2008 pp9-10,34,36. https://jlcpcb.com/partdetail/C2980 SHA256
+  7ebd77902442f01410bf30160b711cd701baaf2c3b823441831f0728b83d563e IR2136STRPBF wide SOIC only. Leave unlabelled
+  17, 21 and 25 floating. DNU is an ERC restriction, not a claim of internal isolation. No high-voltage rating for
+  this layout. Independently review creepage, clearance, insulation, switching loops, bootstrap, grounding and thermal
+  design before use.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - VCC
+    - power_in
+  - - 2
+    - ~{HIN1}
+    - input
+  - - 3
+    - ~{HIN2}
+    - input
+  - - 4
+    - ~{HIN3}
+    - input
+  - - 5
+    - ~{LIN1}
+    - input
+  - - 6
+    - ~{LIN2}
+    - input
+  - - 7
+    - ~{LIN3}
+    - input
+  - - 8
+    - ~{FAULT}
+    - open_collector
+  - - 9
+    - ITRIP
+    - input
+  - - 10
+    - EN
+    - input
+  - - 11
+    - RCIN
+    - passive
+  - - 12
+    - VSS
+    - power_in
+  - - 13
+    - COM
+    - power_in
+  - - 14
+    - LO3
+    - output
+  right:
+  - - 28
+    - VB1
+    - power_in
+  - - 27
+    - HO1
+    - output
+  - - 26
+    - VS1
+    - power_in
+  - - 25
+    - DNU
+    - no_connect
+  - - 24
+    - VB2
+    - power_in
+  - - 23
+    - HO2
+    - output
+  - - 22
+    - VS2
+    - power_in
+  - - 21
+    - DNU
+    - no_connect
+  - - 20
+    - VB3
+    - power_in
+  - - 19
+    - HO3
+    - output
+  - - 18
+    - VS3
+    - power_in
+  - - 17
+    - DNU
+    - no_connect
+  - - 16
+    - LO1
+    - output
+  - - 15
+    - LO2
+    - output

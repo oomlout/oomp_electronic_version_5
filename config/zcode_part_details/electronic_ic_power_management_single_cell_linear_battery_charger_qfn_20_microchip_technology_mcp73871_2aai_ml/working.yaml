@@ -1,0 +1,121 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: single_cell_linear_battery_charger
+taxonomy_5: qfn_20
+taxonomy_14: microchip_technology
+taxonomy_15: mcp73871_2aai_ml
+manufacturer: Microchip Technology
+part_number_manufacturer: MCP73871-2AAI/ML
+part_number_jlcpcb: C144351
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP73871_2AAIML/C144351
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588884167904280576-C144351.pdf
+datasheet_note: Microchip DS20002090C pp. 1 and 17 pin functions, pp. 32–33 QFN and lands, p. 37 2AA order.
+procurement_notes: Verify charge voltage, timer option, thermistor and thermal budget on each application before
+  using 2AA.
+dimensions_mm:
+  length: 4
+  width: 4
+  maximum_height: 1
+  lead_pitch: 0.5
+  exposed_pad_length: 2.7
+  exposed_pad_width: 2.7
+electrical:
+  regulation_voltage: 4.20 V
+  fast_charge_current: 50 mA to 1 A programmable
+  supply_voltage: VREG + 0.3 V to 6 V recommended
+  battery: Single Li-ion or Li-polymer cell
+pins:
+  pin_1:
+    number: '1'
+    name: OUT
+    type: power_out
+  pin_2:
+    number: '2'
+    name: VPCC
+    type: input
+  pin_3:
+    number: '3'
+    name: SEL
+    type: input
+  pin_4:
+    number: '4'
+    name: PROG2
+    type: input
+  pin_5:
+    number: '5'
+    name: THERM
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: ~{PG}
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: STAT2
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: STAT1/~{LBO}
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: ~{TE}
+    type: input
+  pin_10:
+    number: '10'
+    name: V_{SS}
+    type: power_in
+  pin_11:
+    number: '11'
+    name: V_{SS}
+    type: passive
+  pin_12:
+    number: '12'
+    name: PROG3
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: PROG1
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: V_{BAT}
+    type: power_out
+  pin_15:
+    number: '15'
+    name: V_{BAT}
+    type: passive
+  pin_16:
+    number: '16'
+    name: V_{BAT_SENSE}
+    type: input
+  pin_17:
+    number: '17'
+    name: CE
+    type: input
+  pin_18:
+    number: '18'
+    name: IN
+    type: power_in
+  pin_19:
+    number: '19'
+    name: IN
+    type: passive
+  pin_20:
+    number: '20'
+    name: OUT
+    type: passive
+  pin_21:
+    number: '21'
+    name: V_{SS}
+    type: passive
+kicad:
+  symbol: Battery_Management:MCP73871-2AA
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm
+drawing_handoff:
+  package_reference: ML QFN-20 nominal height 0.9 mm.
+  dimensions: Body 4 × 4 mm. Height up to 1 mm. Pitch 0.5 mm. Exposed pad 2.7 × 2.7 mm.
+  orientation: Pin 1 OUT. Solder centre 21 to VSS with pins 10 and 11.
+  land_pattern: Physical 2.7 mm nominal paddle, recommended copper centre land 2.5 mm square.
+  model_reference: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm
+name_readable_override: Microchip Technology MCP73871-2AAI/ML 4.20 V charger with power path management
