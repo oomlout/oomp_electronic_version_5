@@ -1,6 +1,6 @@
 # Resistor 4.99 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`97ST4Q`** or the three words **umbrella regular chunk**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`97ST4Q`** or the three words **umbrella regu
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT054R99FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT054R99FTP specifies 0805, 4.99 &#x03A9;, &#x00B1;1% and 125 mW.
 
 
 

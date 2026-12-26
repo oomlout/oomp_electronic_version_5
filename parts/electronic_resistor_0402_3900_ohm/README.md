@@ -23,6 +23,17 @@ Find this part by its short code **`6DTPFA`** or the three words **phone unfair 
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C131467](https://www.lcsc.com/product-detail/C131467.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 3.9k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

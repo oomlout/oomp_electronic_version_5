@@ -1,6 +1,6 @@
 # Resistor 1400 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1GCBSX`** or the three words **absurd elephant switch**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`1GCBSX`** or the three words **absurd elepha
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT061401FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT061401FTP specifies 1206, 1400 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

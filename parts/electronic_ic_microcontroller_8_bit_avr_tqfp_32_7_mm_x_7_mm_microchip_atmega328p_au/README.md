@@ -24,6 +24,16 @@ Find this part by its short code **`2LLNC`** or the three words **dress bitter c
 | Documented pins | 32 |
 
 
+## Electrical specifications
+
+ATmega328P, document 7810D-AVR-01/15, PDF page 1. Verify the exact temperature grade and speed before choosing a supply.
+
+| Property | Value |
+| --- | --- |
+| Flash memory | 32 KiB |
+| Architecture | 8-bit AVR |
+
+
 
 
 

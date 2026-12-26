@@ -3,7 +3,7 @@ id: electronic_led_0201_red_clear
 kind: component
 name: LED Red Clear 0201
 summary: LED Red Clear 0201 is an OOMP electronic led definition. It uses the 0201 package or form factor. Its nominal drawing
-  size is 0.6 × 0.3 mm.
+  size is 0.6 × 0.3 mm. The definition includes 2 documented pins.
 taxonomy:
   path:
   - electronic
@@ -40,7 +40,7 @@ highlights:
   dimensions_mm:
     length: 0.6
     width: 0.3
-  pin_count: 0
+  pin_count: 2
   manufacturer_count: 0
   distributor_count: 0
 primary_assets:
@@ -1164,7 +1164,13 @@ metadata:
       title: Pinout
     navigation_link: ../../navigation/electronic/led/0201/red/README.md
     oomp_id: electronic_led_0201_red_clear
-    pins: []
+    pins:
+    - name: K
+      number: '1'
+      type: passive
+    - name: A
+      number: '2'
+      type: passive
     quick_facts:
     - title: OOMP ID
       value: electronic_led_0201_red_clear
@@ -1174,9 +1180,11 @@ metadata:
       value: '0201'
     - title: Nominal size
       value: 0.6 × 0.3 mm
+    - title: Documented pins
+      value: 2
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0201_red_clear
     summary: LED Red Clear 0201 is an OOMP electronic led definition. It uses the 0201 package or form factor. Its nominal
-      drawing size is 0.6 × 0.3 mm.
+      drawing size is 0.6 × 0.3 mm. The definition includes 2 documented pins.
     taxonomy:
     - level: 1
       value: electronic
@@ -1188,6 +1196,17 @@ metadata:
       value: red
     - level: 5
       value: clear
+  pin_note: Viewed from above before footprint rotation, pad 1 on the left is the cathode (K) and pad 2 on the right is the
+    anode (A). Check the selected LED manufacturer's polarity marking before assembly.
+  pins:
+    pin_1:
+      name: K
+      number: '1'
+      type: passive
+    pin_2:
+      name: A
+      number: '2'
+      type: passive
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0201_red_clear
   regenerate_pngs: false
   svg_details:

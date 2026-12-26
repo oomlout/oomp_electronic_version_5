@@ -1,0 +1,195 @@
+# Bosch Sensortec BME280 humidity, pressure and temperature sensor
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/sensor/humidity_pressure_temperature/lga_8/bosch_sensortec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`9865N`** or the three words **unaware spend there**.
+
+
+
+![Bosch Sensortec BME280 humidity, pressure and temperature sensor provisional KiCad model](data/intake_render/mat.png)
+
+Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+
+
+
+## Drawing and model handoff
+
+- **dimensions** — 2.50 mm square, height 0.93 &#x00B1;0.07 mm. 0.35 mm square terminals at 0.65 mm pitch. Keep the 0.30 mm vent clear.
+- **land pattern** — Bosch recommends 0.50 &#x00D7; 0.35 mm exposed lands at 0.65 mm pitch with 2.05 mm row spacing. KiCad pad 1 is at (&#x2212;0.975, &#x2212;1.025) mm. Two project layouts lengthen lands to 0.70 mm.
+- **model reference** — KiCad clockwise Bosch LGA-8. Verify orientation from the index on the package, not the vent.
+- **orientation** — Clockwise numbering from the top. Fig. 21 places pad 1 at upper right. KiCad rotates the pattern 90 degrees counterclockwise to put pad 1 at upper left.
+- **package reference** — Eight-pad cavity MEMS LGA. Figures 16, 20 and 21.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Bosch Sensortec |
+| OOMP ID | `electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280` |
+| Type | IC |
+| Package / style | lga 8 |
+| Length &#x00D7; width | 2.5 &#x00D7; 2.5 mm |
+| Documented pins | 8 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Interface supply voltage | 1.2 to 3.6 V VDDIO |
+| Interfaces | I&#x00B2;C or SPI |
+| Operating temperature | &#x2212;40 to +85 &#x00B0;C |
+| Pressure range | 300 to 1100 hPa |
+| Relative humidity | 0 to 100% RH |
+| Supply voltage | 1.71 to 3.6 V VDD |
+
+
+
+
+
+
+
+
+## Purchasing notes
+
+For I&#x00B2;C tie CSB to VDDIO and strap SDO for the address. The BME680 footprint is excluded.
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 0.93 mm |
+| Lead Pitch | 0.65 mm |
+| Length | 2.5 mm |
+| Maximum Height | 1 mm |
+| Vent Diameter | 0.3 mm |
+| Width | 2.5 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `BME280` |
+| JLCPCB | [`C92489`](https://jlcpcb.com/partdetail/C92489) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | GND | power_in |
+| 2 | CSB | input |
+| 3 | SDI | bidirectional |
+| 4 | SCK | input |
+| 5 | SDO | bidirectional |
+| 6 | VDDIO | power_in |
+| 7 | GND | power_in |
+| 8 | VDD | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Bosch Sensortec BST-BME280-DS001-23 revision 1.23, January 2022. Pages 1&#x2013;2 give SPN 0 273 141 185 and ranges. Pin table on p. 38 and mechanical drawings on pp. 42&#x2013;43.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `sensor` |
+| 4 | `humidity_pressure_temperature` |
+| 5 | `lga_8` |
+| 14 | `bosch_sensortec` |
+| 15 | `bme280` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
+| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Manifest** | — | [JSON](data/intake_render/manifest.json) |
+| **Mat** | <img src="data/intake_render/mat.png" alt="Mat" width="160"> | [PNG](data/intake_render/mat.png) |
+| **Mat manifest** | — | [JSON](data/intake_render/mat_manifest.json) |
+| **Mat preview** | <img src="data/intake_render/mat_preview.webp" alt="Mat preview" width="160"> | [WEBP](data/intake_render/mat_preview.webp) |
+| **Preview** | <img src="data/intake_render/preview.webp" alt="Preview" width="160"> | [WEBP](data/intake_render/preview.webp) |
+| **Render** | <img src="data/intake_render/render.png" alt="Render" width="160"> | [PNG](data/intake_render/render.png) |
+| **Scene** | — | [BLEND](data/intake_render/scene.blend) |
+| **Bosch lga-8 2.5x2.5mm p0.65mm clockwisepinnumbering** | — | [STEP](data/kicad_models/Package_LGA.3dshapes/Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280)
+
+
+
+[Browse this category](../../navigation/electronic/ic/sensor/humidity_pressure_temperature/lga_8/bosch_sensortec/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

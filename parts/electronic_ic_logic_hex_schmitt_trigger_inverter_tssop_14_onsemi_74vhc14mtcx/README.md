@@ -1,6 +1,6 @@
 # IC 74VHC14MTCX TSSOP 14
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_schmitt_trigger_inverter/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_schmitt_trigger_inverter/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`75EMC`** or the three words **resemble acquire chronic**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`75EMC`** or the three words **resemble acqui
 | Type | IC |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
 
 
 
@@ -55,6 +56,28 @@ Find this part by its short code **`75EMC`** or the three words **resemble acqui
 
 
 
+## Pins
+
+TSSOP-14, top view, PDF page 1. Inputs A drive inverted outputs O. The drawing numbers the six channels from 1.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | A1 | input |
+| 2 | O1 | output |
+| 3 | A2 | input |
+| 4 | O2 | output |
+| 5 | A3 | input |
+| 6 | O3 | output |
+| 7 | GND | power_in |
+| 8 | O4 | output |
+| 9 | A4 | input |
+| 10 | O5 | output |
+| 11 | A5 | input |
+| 12 | O6 | output |
+| 13 | A6 | input |
+| 14 | VCC | power_in |
+
+
 
 
 
@@ -65,6 +88,8 @@ Find this part by its short code **`75EMC`** or the three words **resemble acqui
 [Online datasheet or drawing](https://www.onsemi.com/download/data-sheet/pdf/74vhc14-d.pdf) · [Product listing](https://jlcpcb.com/partdetail/onsemi-74VHC14MTCX/C6145)
 
 This record has no local PDF. The link opens the external source.
+
+onsemi TSSOP-14 top view, page 1. See page 4 for the 74VHC14MTCX ordering code.
 
 
 

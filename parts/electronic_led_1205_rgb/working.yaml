@@ -51,7 +51,11 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: OOMP_Custom:electronic_led_1205_rgb
+kicad_assembly_note: Schematic only. Four-terminal RGB LED according to catalogue
+  roles. Logical R, G, B and common only. Common polarity unknown. Verify actual order,
+  common anode or cathode, pin numbers, drive, emission side and aperture before connecting
+  or laying out.
 lcsc_search: 1205 led
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1205_rgb
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1205_rgb
@@ -85,7 +89,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -208,7 +212,11 @@ oomlout_ai_roboclick_4:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_led_1205_rgb
+      kicad_assembly_note: Schematic only. Four-terminal RGB LED according to catalogue
+        roles. Logical R, G, B and common only. Common polarity unknown. Verify actual
+        order, common anode or cathode, pin numbers, drive, emission side and aperture
+        before connecting or laying out.
       lcsc_search: 1205 led
       manufacturers: []
       name: electronic_led_1205_rgb
@@ -226,7 +234,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

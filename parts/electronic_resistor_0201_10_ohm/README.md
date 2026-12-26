@@ -23,6 +23,17 @@ Find this part by its short code **`9ZBK6K`** or the three words **zone impulse 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C106226](https://www.lcsc.com/product-detail/C106226.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 10&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

@@ -38,9 +38,14 @@ bip_39_full_space: organ laptop film fee onion job nation company steel enjoy sc
 bip_39_full_underscore: organ_laptop_film_fee_onion_job_nation_company_steel_enjoy_scan_census
 category: ic
 category_name: IC
+dimension_reference:
+  document: IR2136S pp9-10,34,36, 28-lead wide SOIC, C2980
+  notes: Nominal molded body, maximum seated height. Overall span 10.00 to 10.65 mm.
+    Leave unlabelled pins 17, 21 and 25 open.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.65
+  length: 17.9
+  width: 7.5
 directory: parts/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
 distributors:
 - key: lcsc
@@ -51,6 +56,9 @@ distributors:
   part_number: C2980
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2136STRPBF/C2980
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf/datasheet.pdf
 id: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
 id_no_class: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
 id_no_size: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
@@ -102,10 +110,22 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
+kicad_assembly_note: IR2136STRPBF wide SOIC only. Leave unlabelled 17, 21 and 25 floating.
+  DNU is an ERC restriction, not a claim of internal isolation. No high-voltage rating
+  for this layout. Independently review creepage, clearance, insulation, switching
+  loops, bootstrap, grounding and thermal design before use.
+kicad_driver_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/C2980
+  Description: IR2136STRPBF wide SOIC only. Leave unlabelled 17, 21 and 25 floating.
+    DNU is an ERC restriction, not a claim of internal isolation. No high-voltage
+    rating for this layout. Independently review creepage, clearance, insulation,
+    switching loops, bootstrap, grounding and thermal design before use.
 lcsc_search: IR2136STRPBF
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
@@ -142,9 +162,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -234,7 +264,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -248,7 +278,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -256,9 +286,14 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: ic
       category_name: IC
+      dimension_reference:
+        document: IR2136S pp9-10,34,36, 28-lead wide SOIC, C2980
+        notes: Nominal molded body, maximum seated height. Overall span 10.00 to 10.65
+          mm. Leave unlabelled pins 17, 21 and 25 open.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 2.65
+        length: 17.9
+        width: 7.5
       directory: parts\electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
       distributors:
       - key: lcsc
@@ -269,6 +304,9 @@ oomlout_ai_roboclick_4:
         part_number: C2980
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2136STRPBF/C2980
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf/datasheet.pdf
       jlcpcb_selection:
         compatibility_notes: 'Exact Infineon row appended to the unmatched_ics list
           in working_oomp_populate_ic.py under the ic family lock; soic_16/soic_28
@@ -317,9 +355,23 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-29'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+        symbol: OOMP_Custom:electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
+      kicad_assembly_note: IR2136STRPBF wide SOIC only. Leave unlabelled 17, 21 and
+        25 floating. DNU is an ERC restriction, not a claim of internal isolation.
+        No high-voltage rating for this layout. Independently review creepage, clearance,
+        insulation, switching loops, bootstrap, grounding and thermal design before
+        use.
+      kicad_driver_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://jlcpcb.com/partdetail/C2980
+        Description: IR2136STRPBF wide SOIC only. Leave unlabelled 17, 21 and 25 floating.
+          DNU is an ERC restriction, not a claim of internal isolation. No high-voltage
+          rating for this layout. Independently review creepage, clearance, insulation,
+          switching loops, bootstrap, grounding and thermal design before use.
       lcsc_search: IR2136STRPBF
       manufacturer: Infineon Technologies
       manufacturers:
@@ -340,9 +392,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -433,7 +495,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -524,7 +586,7 @@ oomlout_ai_roboclick_4:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -542,7 +604,91 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/driver/three_phase_gate_driver/soic_28/infineon/README.md
         oomp_id: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
-        pins: []
+        pins:
+        - name: VCC
+          number: '1'
+          type: power
+        - name: ~HIN1
+          number: '2'
+          type: signal
+        - name: ~HIN2
+          number: '3'
+          type: signal
+        - name: ~HIN3
+          number: '4'
+          type: signal
+        - name: ~LIN1
+          number: '5'
+          type: signal
+        - name: ~LIN2
+          number: '6'
+          type: signal
+        - name: ~LIN3
+          number: '7'
+          type: signal
+        - name: ~FAULT
+          number: '8'
+          type: signal
+        - name: ITRIP
+          number: '9'
+          type: signal
+        - name: EN
+          number: '10'
+          type: signal
+        - name: RCIN
+          number: '11'
+          type: signal
+        - name: VSS
+          number: '12'
+          type: gnd
+        - name: COM
+          number: '13'
+          type: power
+        - name: LO3
+          number: '14'
+          type: signal
+        - name: LO2
+          number: '15'
+          type: signal
+        - name: LO1
+          number: '16'
+          type: signal
+        - name: DNU
+          number: '17'
+          type: no_connect
+        - name: VS3
+          number: '18'
+          type: power
+        - name: HO3
+          number: '19'
+          type: signal
+        - name: VB3
+          number: '20'
+          type: power
+        - name: DNU
+          number: '21'
+          type: no_connect
+        - name: VS2
+          number: '22'
+          type: power
+        - name: HO2
+          number: '23'
+          type: signal
+        - name: VB2
+          number: '24'
+          type: power
+        - name: DNU
+          number: '25'
+          type: no_connect
+        - name: VS1
+          number: '26'
+          type: power
+        - name: HO1
+          number: '27'
+          type: signal
+        - name: VB1
+          number: '28'
+          type: power
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
@@ -551,11 +697,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: soic 28
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 17.9 × 7.5 mm
+        - title: Documented pins
+          value: 28
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
         summary: IC IR2136STRPBF SOIC 28 is an OOMP electronic ic definition. It uses
-          the soic 28 package or form factor. Its nominal drawing size is 10.0 × 5.0
-          mm.
+          the soic 28 package or form factor. Its nominal drawing size is 17.9 × 7.5
+          mm. The definition includes 28 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -571,6 +719,119 @@ oomlout_ai_roboclick_4:
           value: infineon
         - level: 15
           value: ir2136strpbf
+      pins:
+        pin_1:
+          name: VCC
+          number: '1'
+          type: power
+        pin_10:
+          name: EN
+          number: '10'
+          type: signal
+        pin_11:
+          name: RCIN
+          number: '11'
+          type: signal
+        pin_12:
+          name: VSS
+          number: '12'
+          type: gnd
+        pin_13:
+          name: COM
+          number: '13'
+          type: power
+        pin_14:
+          name: LO3
+          number: '14'
+          type: signal
+        pin_15:
+          name: LO2
+          number: '15'
+          type: signal
+        pin_16:
+          name: LO1
+          number: '16'
+          type: signal
+        pin_17:
+          name: DNU
+          number: '17'
+          type: no_connect
+        pin_18:
+          name: VS3
+          number: '18'
+          type: power
+        pin_19:
+          name: HO3
+          number: '19'
+          type: signal
+        pin_2:
+          name: ~HIN1
+          number: '2'
+          type: signal
+        pin_20:
+          name: VB3
+          number: '20'
+          type: power
+        pin_21:
+          name: DNU
+          number: '21'
+          type: no_connect
+        pin_22:
+          name: VS2
+          number: '22'
+          type: power
+        pin_23:
+          name: HO2
+          number: '23'
+          type: signal
+        pin_24:
+          name: VB2
+          number: '24'
+          type: power
+        pin_25:
+          name: DNU
+          number: '25'
+          type: no_connect
+        pin_26:
+          name: VS1
+          number: '26'
+          type: power
+        pin_27:
+          name: HO1
+          number: '27'
+          type: signal
+        pin_28:
+          name: VB1
+          number: '28'
+          type: power
+        pin_3:
+          name: ~HIN2
+          number: '3'
+          type: signal
+        pin_4:
+          name: ~HIN3
+          number: '4'
+          type: signal
+        pin_5:
+          name: ~LIN1
+          number: '5'
+          type: signal
+        pin_6:
+          name: ~LIN2
+          number: '6'
+          type: signal
+        pin_7:
+          name: ~LIN3
+          number: '7'
+          type: signal
+        pin_8:
+          name: ~FAULT
+          number: '8'
+          type: signal
+        pin_9:
+          name: ITRIP
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2136STRPBF/C2980
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
       regenerate_pngs: false
@@ -751,7 +1012,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -777,7 +1038,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -868,7 +1129,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -886,7 +1147,91 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/driver/three_phase_gate_driver/soic_28/infineon/README.md
   oomp_id: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
-  pins: []
+  pins:
+  - name: VCC
+    number: '1'
+    type: power
+  - name: ~HIN1
+    number: '2'
+    type: signal
+  - name: ~HIN2
+    number: '3'
+    type: signal
+  - name: ~HIN3
+    number: '4'
+    type: signal
+  - name: ~LIN1
+    number: '5'
+    type: signal
+  - name: ~LIN2
+    number: '6'
+    type: signal
+  - name: ~LIN3
+    number: '7'
+    type: signal
+  - name: ~FAULT
+    number: '8'
+    type: signal
+  - name: ITRIP
+    number: '9'
+    type: signal
+  - name: EN
+    number: '10'
+    type: signal
+  - name: RCIN
+    number: '11'
+    type: signal
+  - name: VSS
+    number: '12'
+    type: gnd
+  - name: COM
+    number: '13'
+    type: power
+  - name: LO3
+    number: '14'
+    type: signal
+  - name: LO2
+    number: '15'
+    type: signal
+  - name: LO1
+    number: '16'
+    type: signal
+  - name: DNU
+    number: '17'
+    type: no_connect
+  - name: VS3
+    number: '18'
+    type: power
+  - name: HO3
+    number: '19'
+    type: signal
+  - name: VB3
+    number: '20'
+    type: power
+  - name: DNU
+    number: '21'
+    type: no_connect
+  - name: VS2
+    number: '22'
+    type: power
+  - name: HO2
+    number: '23'
+    type: signal
+  - name: VB2
+    number: '24'
+    type: power
+  - name: DNU
+    number: '25'
+    type: no_connect
+  - name: VS1
+    number: '26'
+    type: power
+  - name: HO1
+    number: '27'
+    type: signal
+  - name: VB1
+    number: '28'
+    type: power
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
@@ -895,10 +1240,13 @@ part_page:
   - title: Package / style
     value: soic 28
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 17.9 × 7.5 mm
+  - title: Documented pins
+    value: 28
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
   summary: IC IR2136STRPBF SOIC 28 is an OOMP electronic ic definition. It uses the
-    soic 28 package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    soic 28 package or form factor. Its nominal drawing size is 17.9 × 7.5 mm. The
+    definition includes 28 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -914,6 +1262,119 @@ part_page:
     value: infineon
   - level: 15
     value: ir2136strpbf
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power
+  pin_10:
+    name: EN
+    number: '10'
+    type: signal
+  pin_11:
+    name: RCIN
+    number: '11'
+    type: signal
+  pin_12:
+    name: VSS
+    number: '12'
+    type: gnd
+  pin_13:
+    name: COM
+    number: '13'
+    type: power
+  pin_14:
+    name: LO3
+    number: '14'
+    type: signal
+  pin_15:
+    name: LO2
+    number: '15'
+    type: signal
+  pin_16:
+    name: LO1
+    number: '16'
+    type: signal
+  pin_17:
+    name: DNU
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: VS3
+    number: '18'
+    type: power
+  pin_19:
+    name: HO3
+    number: '19'
+    type: signal
+  pin_2:
+    name: ~HIN1
+    number: '2'
+    type: signal
+  pin_20:
+    name: VB3
+    number: '20'
+    type: power
+  pin_21:
+    name: DNU
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: VS2
+    number: '22'
+    type: power
+  pin_23:
+    name: HO2
+    number: '23'
+    type: signal
+  pin_24:
+    name: VB2
+    number: '24'
+    type: power
+  pin_25:
+    name: DNU
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: VS1
+    number: '26'
+    type: power
+  pin_27:
+    name: HO1
+    number: '27'
+    type: signal
+  pin_28:
+    name: VB1
+    number: '28'
+    type: power
+  pin_3:
+    name: ~HIN2
+    number: '3'
+    type: signal
+  pin_4:
+    name: ~HIN3
+    number: '4'
+    type: signal
+  pin_5:
+    name: ~LIN1
+    number: '5'
+    type: signal
+  pin_6:
+    name: ~LIN2
+    number: '6'
+    type: signal
+  pin_7:
+    name: ~LIN3
+    number: '7'
+    type: signal
+  pin_8:
+    name: ~FAULT
+    number: '8'
+    type: signal
+  pin_9:
+    name: ITRIP
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2136STRPBF/C2980
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
 regenerate_pngs: false
@@ -1184,4 +1645,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: Driver requires verified symbol and package assembly clearance.

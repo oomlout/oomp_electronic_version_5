@@ -23,10 +23,26 @@ Find this part by its short code **`25KMP`** or the three words **damp snow kitc
 | Documented pins | 48 |
 
 
+## Electrical specifications
+
+ST STM32F103x8/xB, features and ordering information. C8 identifies the 48-pin, 64 KB device. Check the temperature suffix before ordering.
+
+| Property | Value |
+| --- | --- |
+| Flash memory | 64 KB |
+| Maximum cpu frequency | 72 MHz |
+| Supply voltage | 2.0&#x2013;3.6 V |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+U2 lists C8734. The final x in STM32F103C8Tx is a placeholder. Confirm the temperature grade and packing suffix before assigning the order code.
 
 
 

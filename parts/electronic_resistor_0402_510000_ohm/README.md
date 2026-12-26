@@ -1,6 +1,6 @@
 # Resistor 510000 Ohm 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7A80PG`** or the three words **rival ignore eight**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`7A80PG`** or the three words **rival ignore 
 | Type | Resistor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
+
+## Electrical specifications
+
+Ratings apply to RC0402FR-07510KL from [LCSC C137961](https://www.lcsc.com/product-detail/C137961.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Power rating | 62.5 mW |
+| Resistance | 510k&#x03A9; |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -54,6 +65,15 @@ Find this part by its short code **`7A80PG`** or the three words **rival ignore 
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts/electronic_resistor_0402_10200_ohm/data/datasheet.pdf) · See PDF page 5 for the preferred part `RC0402FR-07510KL`. Check alternate parts separately.
+
+
+
+YAGEO RC_L general purpose chip resistors, August 2022 v12. Page 2 decodes the standard-power 1% order code. Page 5 lists RC0402 at 1/16 W, 50 V maximum and 1 ohm to 10 megohms for 1%.
 
 
 

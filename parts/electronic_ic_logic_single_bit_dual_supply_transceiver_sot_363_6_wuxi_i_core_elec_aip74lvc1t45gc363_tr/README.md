@@ -16,11 +16,21 @@ Find this part by its short code **`7L6OY`** or the three words **second three o
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Wuxi I-CORE Electronics Co., Ltd. |
 | OOMP ID | `electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr` |
 | Type | IC |
 | Package / style | sot 363 6 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 | Documented pins | 6 |
+
+
+## Electrical specifications
+
+Wuxi I-CORE AiP74LVC1T45, PDF pages 2&#x2013;3. The order table specifies GC363.TR in SOT363.
+
+| Property | Value |
+| --- | --- |
+| Supply range per rail | 1.2&#x2013;5.5 V |
 
 
 
@@ -72,6 +82,9 @@ Find this part by its short code **`7L6OY`** or the three words **second three o
 
 [View the datasheet](data/datasheet.pdf)
 
+
+
+Wuxi I-CORE AiP74LVC1T45, PDF pages 2&#x2013;3. The order table specifies GC363.TR in SOT363.
 
 
 

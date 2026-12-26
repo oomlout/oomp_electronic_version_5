@@ -1,6 +1,6 @@
 # Ir Receiver TSOP4836 SIP 3
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`7ZALWQ`** or the three words **smart desert awake**.
 
@@ -20,7 +20,8 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 | OOMP ID | `electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836` |
 | Type | Ir Receiver |
 | Package / style | sip 3 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 6.0 &#x00D7; 5.6 mm |
+| Documented pins | 3 |
 
 
 
@@ -38,8 +39,9 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 6.95 mm |
+| Length | 6.0 mm |
+| Width | 5.6 mm |
 
 
 
@@ -53,6 +55,15 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 | JLCPCB | [`C5140`](https://jlcpcb.com/partdetail/VishayIntertech-TSOP4836/C5140) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | OUT | signal |
+| 2 | GND | gnd |
+| 3 | VS | signal |
 
 
 
@@ -106,9 +117,20 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836.kicad_mod) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -121,8 +143,6 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836)
 
 
-
-[Browse this category](../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md)
 
 
 ---

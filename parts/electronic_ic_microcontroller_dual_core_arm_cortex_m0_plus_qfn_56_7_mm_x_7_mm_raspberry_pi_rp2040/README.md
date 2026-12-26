@@ -127,6 +127,9 @@ Find this part by its short code **`7NG7J`** or the three words **series shoe tr
 
 
 
+RP2040 Datasheet, PDF page 12, figure 3 and table 1. The 56 perimeter pins are shown separately from the ground pad.
+
+
 
 
 

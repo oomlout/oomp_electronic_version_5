@@ -1,12 +1,30 @@
 format_version: 1
 oomp_id: electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
+  file: electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v.kicad_sym
+  source_sha256: fa8ec885f956c5f3b14c3cf29c617b9ba5710f40d05a7cb9d4e8a9a34bc0ff14
+  symbol_metadata:
+    Datasheet: https://www.diodes.com/datasheet/download/AP7361C.pdf
+    Description: Diodes DS37274 Rev 5-2 pp1-2,14,17,20. AP7361C-33 fixed 3.3 V U-DFN3030-8
+      Type E only (SZ). Verify order before buying. EN high, 3 NC. Ground both 4 and
+      EP9 (library number). Engineering layout uses 0.65 pitch and 0.65 x 0.30 lands
+      on 2.75 centres. Outer pad span is 2.25 from pitch and width, inconsistent with
+      p20 C1=2.35. KiCad DFN-8-1EP_3x3mm_P0.65mm_EP1.5x2.25mm rectangular nominal
+      EP and four rounded paste windows (62.422%, 0.15 web), not a copy of the undimensioned
+      corner cut. 0.30 EP gap, NSMD +0.05. No vias. Confirm mask, stencil, thermal
+      plane, via fill and reflow with assembler.
+  sha256: ed89fdc48a080acc286fac944d3a2d38b660a9d13f27d0bd38f398c61101b0b8
+- kind: machine_solder
+  source: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v
+  file: machine_solder/electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v.kicad_mod
+  source_sha256: 9f6007a98848e851eb00c162cc3567c6a2fc0e11d487bc44a1bfc850e84772f5
+  mark: 24OX1
+  mark_y_mm: -3.28
+  sha256: 6b04e3d5b012f18df58a4dcb1146a71893ce070eb7dd93a609ed60f5b19d3452
 issues:
-- Power device requires exact identity, verified package geometry and silkscreen clearance,
-  and correct symbol pins.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

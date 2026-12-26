@@ -1,6 +1,6 @@
 # USB-Serial CP2102N-A01-GQFN28R
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_28_5_mm_x_5_mm/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_28_5_mm_x_5_mm/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6GM4V`** or the three words **pitch spare viable**.
 
@@ -21,6 +21,16 @@ Find this part by its short code **`6GM4V`** or the three words **pitch spare vi
 | Type | IC |
 | Package / style | qfn 28 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
+| Documented pins | 29 |
+
+
+## Electrical specifications
+
+Silicon Labs CP2102N revision 1.5, PDF page 6, figure 2.3. Check revision-specific behaviour for A01 before use.
+
+| Property | Value |
+| --- | --- |
+| Supply without internal regulator | 3.0&#x2013;3.6 V |
 
 
 
@@ -52,6 +62,43 @@ Find this part by its short code **`6GM4V`** or the three words **pitch spare vi
 | LCSC | [`C105167`](https://www.lcsc.com/product-detail/C105167.html) |
 
 
+
+
+## Pins
+
+QFN28 numbering follows the KiCad symbol and CP2102N family table on PDF pages 27&#x2013;28. Pin 29 is the centre ground pad. The ordering table lists A02. Confirm A01 firmware behaviour separately.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | ~{DCD} | input |
+| 2 | ~{RI}/CLK | bidirectional |
+| 3 | GND | power_in |
+| 4 | D+ | bidirectional |
+| 5 | D- | bidirectional |
+| 6 | VDD | power_in |
+| 7 | VREGIN | power_in |
+| 8 | VBUS | input |
+| 9 | ~{RST} | input |
+| 10 | NC | no_connect |
+| 11 | ~{SUSPEND} | output |
+| 12 | SUSPEND | output |
+| 13 | CHREN | output |
+| 14 | CHR1 | output |
+| 15 | CHR0 | output |
+| 16 | ~{WAKEUP}/GPIO.3 | bidirectional |
+| 17 | RS485/GPIO.2 | bidirectional |
+| 18 | ~{RXT}/GPIO.1 | bidirectional |
+| 19 | ~{TXT}/GPIO.0 | bidirectional |
+| 20 | GPIO.6 | bidirectional |
+| 21 | GPIO.5 | bidirectional |
+| 22 | GPIO.4 | bidirectional |
+| 23 | ~{CTS} | input |
+| 24 | ~{RTS} | output |
+| 25 | RXD | input |
+| 26 | TXD | output |
+| 27 | ~{DSR} | input |
+| 28 | ~{DTR} | output |
+| 29 | GND | passive |
 
 
 

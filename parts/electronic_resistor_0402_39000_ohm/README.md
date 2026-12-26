@@ -23,6 +23,17 @@ Find this part by its short code **`5XNBMM`** or the three words **object skin m
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C137995](https://www.lcsc.com/product-detail/C137995.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 39k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

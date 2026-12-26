@@ -23,6 +23,17 @@ Find this part by its short code **`6Q8F9U`** or the three words **property odor
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C706443](https://www.lcsc.com/product-detail/C706443.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 133k&#x03A9; |
+| Tolerance | &#x00B1;0.5% |
+| Rated power | 250mW |
+
+
 
 
 

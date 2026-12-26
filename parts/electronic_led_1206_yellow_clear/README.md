@@ -1,6 +1,6 @@
 # LED Yellow Clear 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1206/yellow/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1206/yellow/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`8OKDUK`** or the three words **teach civil man**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`8OKDUK`** or the three words **teach civil m
 | Type | LED |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+| Documented pins | 2 |
 
 
 
@@ -43,6 +44,16 @@ Find this part by its short code **`8OKDUK`** or the three words **teach civil m
 
 
 
+
+
+## Pins
+
+Viewed from above before footprint rotation, pad 1 on the left is the cathode (K) and pad 2 on the right is the anode (A). Check the selected LED manufacturer's polarity marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

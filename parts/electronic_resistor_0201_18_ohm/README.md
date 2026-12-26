@@ -23,6 +23,17 @@ Find this part by its short code **`96XD6V`** or the three words **twist robust 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C54530619](https://www.lcsc.com/product-detail/C54530619.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 18&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

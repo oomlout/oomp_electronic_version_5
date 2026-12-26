@@ -1,6 +1,6 @@
 # Resistor 5100 Ohm 0201
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9ZDSSI`** or the three words **zone smooth canvas**.
 
@@ -54,6 +54,15 @@ Find this part by its short code **`9ZDSSI`** or the three words **zone smooth c
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0201WMJ0512TEE`. Check alternate parts separately.
+
+
+
+UNI-ROYAL thick film chip resistors, V.3, PDF pages 2 and 4. 0201WMJ0512TEE specifies 0201, 5100 &#x03A9;, &#x00B1;5% and 50 mW.
 
 
 

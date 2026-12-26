@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1](electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-23-6`. [License](../LICENSE.md).

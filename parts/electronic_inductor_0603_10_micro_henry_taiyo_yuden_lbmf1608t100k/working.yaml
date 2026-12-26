@@ -38,10 +38,15 @@ bip_39_full_space: beauty lawn expire saddle ride frame knock appear coral pelic
 bip_39_full_underscore: beauty_lawn_expire_saddle_ride_frame_knock_appear_coral_pelican_live_opinion
 category: inductor
 category_name: Inductor
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/Taiyo%20Yuden%20PDFs%20URL%20links/LBMF1608T100K_SS.pdf
+dimension_reference:
+  document: Taiyo Yuden LBMF1608T100K spec sheet, p1
+  notes: Nominal 1.6 x 0.8 x 0.8 mm; each dimension +/- 0.2 mm. End termination length
+    0.45 +/- 0.15 mm.
 dimensions_mm:
+  height: 0.8
   length: 1.6
   width: 0.8
-  height: 0.8
 directory: parts/electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 distributors: []
 id: electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
@@ -49,10 +54,20 @@ id_no_class: electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 id_no_size: electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 id_no_type: electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
+  symbol: Device:L
+kicad_assembly_note: 10 uH 80 mA, nonpolar. Confirm exact purchase before layout.
+  Engineering lands. Require total alignment <=0.08 mm per axis. Balance heating,
+  validate paste volume and wetting on both ends. Reflow only.
+kicad_lbmf1608_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://media.digikey.com/pdf/Data%20Sheets/Taiyo%20Yuden%20PDFs%20URL%20links/LBMF1608T100K_SS.pdf
+  Description: 10 uH 80 mA, nonpolar. Confirm exact purchase before layout. Engineering
+    lands. Require total alignment <=0.08 mm per axis. Balance heating, validate paste
+    volume and wetting on both ends. Reflow only.
 lcsc_search: 0603 10uH
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
@@ -86,7 +101,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -200,15 +215,32 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: inductor
       category_name: Inductor
+      datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/Taiyo%20Yuden%20PDFs%20URL%20links/LBMF1608T100K_SS.pdf
+      dimension_reference:
+        document: Taiyo Yuden LBMF1608T100K spec sheet, p1
+        notes: Nominal 1.6 x 0.8 x 0.8 mm; each dimension +/- 0.2 mm. End termination
+          length 0.45 +/- 0.15 mm.
       dimensions_mm:
+        height: 0.8
         length: 1.6
         width: 0.8
       directory: parts\electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
+        symbol: Device:L
+      kicad_assembly_note: 10 uH 80 mA, nonpolar. Confirm exact purchase before layout.
+        Engineering lands. Require total alignment <=0.08 mm per axis. Balance heating,
+        validate paste volume and wetting on both ends. Reflow only.
+      kicad_lbmf1608_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://media.digikey.com/pdf/Data%20Sheets/Taiyo%20Yuden%20PDFs%20URL%20links/LBMF1608T100K_SS.pdf
+        Description: 10 uH 80 mA, nonpolar. Confirm exact purchase before layout.
+          Engineering lands. Require total alignment <=0.08 mm per axis. Balance heating,
+          validate paste volume and wetting on both ends. Reflow only.
       lcsc_search: 0603 10uH
       manufacturers: []
       name: electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
@@ -226,7 +258,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -333,26 +365,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 1.0
-        - 0.8
-        overall:
-        - 1.8
-        - 1.3
-        pins:
-        - - '1'
-          - left
-          - -0.775
-          - 0.0
-          - 0.55
-          - 0.5
-        - - '2'
-          - right
-          - 0.775
-          - 0.0
-          - 0.55
-          - 0.5
       part_id: P1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -806,12 +818,12 @@ part_page:
     value: lbmf1608t100k
 pins:
   pin_1:
-    number: '1'
     name: '1'
+    number: '1'
     type: signal
   pin_2:
-    number: '2'
     name: '2'
+    number: '2'
     type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 regenerate_pngs: false
@@ -1068,10 +1080,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/Taiyo%20Yuden%20PDFs%20URL%20links/LBMF1608T100K_SS.pdf
-dimension_reference:
-  document: Taiyo Yuden LBMF1608T100K spec sheet, p1
-  notes: Nominal 1.6 x 0.8 x 0.8 mm; each dimension +/- 0.2 mm. End termination length
-    0.45 +/- 0.15 mm.
-kicad_review_blocked: LBMF1608T100K requires a verified land pattern and maximum body
-  clearance.

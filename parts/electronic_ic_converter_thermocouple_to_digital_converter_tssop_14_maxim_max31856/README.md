@@ -16,6 +16,7 @@ Find this part by its short code **`1OZJS`** or the three words **clock fit cate
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Maxim Integrated |
 | OOMP ID | `electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856` |
 | Type | IC |
 | Package / style | tssop 14 |
@@ -23,10 +24,25 @@ Find this part by its short code **`1OZJS`** or the three words **clock fit cate
 | Documented pins | 14 |
 
 
+## Electrical specifications
+
+MAX31856, PDF page 2, electrical characteristics.
+
+| Property | Value |
+| --- | --- |
+| Analog and digital supplies | 3.0&#x2013;3.6 V |
+| Supply difference | -100 to +100 mV |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+U3 uses TSSOP-14. The Maxim ordering table on page 29 lists MAX31856MUD+ and MAX31856MUD+T for -55 to +125 C. The T suffix specifies tape and reel. Check the purchasing format before assigning a distributor code. Package U14+2 uses outline 21-0066 and land pattern 90-0113.
 
 
 
@@ -43,6 +59,13 @@ Find this part by its short code **`1OZJS`** or the three words **clock fit cate
 | Width | 4.4 mm |
 
 
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `MAX31856` |
 
 
 

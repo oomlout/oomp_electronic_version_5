@@ -1,6 +1,6 @@
 # Resistor 56 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9IYU9C`** or the three words **vintage excuse gate**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`9IYU9C`** or the three words **vintage excus
 | Type | Resistor |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
+
+## Electrical specifications
+
+Ratings apply to FRC0805F56R0TS from [LCSC C2930207](https://www.lcsc.com/product-detail/C2930207.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 56&#x03A9; |
+| Power rating | 125 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -55,6 +66,17 @@ Find this part by its short code **`9IYU9C`** or the three words **vintage excus
 
 
 
+
+
+
+## Datasheet
+
+
+[FRC series datasheet](https://datasheet.lcsc.com/lcsc/2111020930_FOJAN-FRC0603F3603TS_C2907029.pdf) · [Product listing](https://www.lcsc.com/product-detail/C2930207.html)
+
+This record has no local PDF. The link opens the external source.
+
+FOJAN FRC general thick-film chip resistors, FJ-JS-3001 V2.0, part numbering and case dimensions. The family sheet is hosted under a different resistance (C2907029). Use the listing for FRC0805F56R0TS (C2930207) for this value and rating. See the [series review](../../kicad_agents/component_records/DISPLAY_RENDER_FOJAN_EVIDENCE.md).
 
 
 

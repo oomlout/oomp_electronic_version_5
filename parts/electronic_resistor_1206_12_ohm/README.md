@@ -1,6 +1,6 @@
 # Resistor 12 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8C8CLR`** or the three words **album legal august**.
 
@@ -54,6 +54,15 @@ Find this part by its short code **`8C8CLR`** or the three words **album legal a
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `1206W4F120JT5E`. Check alternate parts separately.
+
+
+
+UNI-ROYAL thick film chip resistors, V.3, PDF pages 2 and 4. 1206W4F120JT5E specifies 1206, 12 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

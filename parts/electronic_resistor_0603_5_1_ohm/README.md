@@ -1,6 +1,6 @@
 # Resistor 5.1 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9DAA5L`** or the three words **useless venue foot**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`9DAA5L`** or the three words **useless venue
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0603WAF510KT5E`. Check alternate parts separately.
 
 
 

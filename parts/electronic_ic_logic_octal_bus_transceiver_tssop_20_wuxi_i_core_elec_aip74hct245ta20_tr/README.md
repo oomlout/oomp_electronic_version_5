@@ -16,11 +16,23 @@ Find this part by its short code **`4YX0S`** or the three words **leg word breez
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Wuxi I-CORE Electronics Co., Ltd. |
 | OOMP ID | `electronic_ic_logic_octal_bus_transceiver_tssop_20_wuxi_i_core_elec_aip74hct245ta20_tr` |
 | Type | IC |
 | Package / style | tssop 20 |
 | Nominal size | 6.5 &#x00D7; 4.4 mm |
 | Documented pins | 20 |
+
+
+## Electrical specifications
+
+AiP74HCT245 function table. Pin 1 controls direction and pin 19 enables the outputs.
+
+| Property | Value |
+| --- | --- |
+| Logic family | HCT, TTL-compatible inputs |
+| Bus width | 8 bits |
+| Output enable | Active low, high impedance when disabled |
 
 
 
@@ -84,8 +96,13 @@ Find this part by its short code **`4YX0S`** or the three words **leg word breez
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+**Incompatible document.** The stored PDF covers AiP74LVC245, a different logic family from AiP74HCT245TA20.TR. Obtain the HCT document before use.
 
+[Correct online datasheet](https://uploadcdn.oneyac.com/attachments/files/brand_pdf/i-core/9E/41/AiP74HC245_AiP74HCT245-DATASHEET.pdf)
+
+
+
+Wuxi I-CORE ordering table, AiP74HCT245TA20.TR. Check the 74HCT245 marking and TSSOP20 outline with 0.65 mm pitch. The HC version has different input thresholds.
 
 
 
@@ -152,7 +169,6 @@ Find this part by its short code **`4YX0S`** or the three words **leg word breez
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_octal_bus_transceiver_tssop_20_wuxi_i_core_elec_aip74hct245ta20_tr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
-| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

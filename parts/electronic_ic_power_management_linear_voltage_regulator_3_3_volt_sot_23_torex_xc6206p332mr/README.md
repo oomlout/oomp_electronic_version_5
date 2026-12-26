@@ -24,6 +24,15 @@ Find this part by its short code **`8WXZB`** or the three words **tongue then un
 | Documented pins | 3 |
 
 
+## Electrical specifications
+
+Torex XC6206 series, PDF pages 4&#x2013;5. The output code specifies the nominal voltage. Check the load conditions for this variant.
+
+| Property | Value |
+| --- | --- |
+| Nominal output voltage | 3.3 V |
+
+
 
 
 

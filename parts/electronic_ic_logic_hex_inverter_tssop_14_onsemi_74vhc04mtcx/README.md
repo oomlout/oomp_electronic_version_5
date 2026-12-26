@@ -1,6 +1,6 @@
 # IC 74VHC04MTCX TSSOP 14
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_inverter/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_inverter/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5H6VZ`** or the three words **midnight axis window**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`5H6VZ`** or the three words **midnight axis 
 | Type | IC |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
 
 
 
@@ -55,6 +56,28 @@ Find this part by its short code **`5H6VZ`** or the three words **midnight axis 
 
 
 
+## Pins
+
+TSSOP-14, top view, PDF page 1. Inputs A drive inverted outputs O. Channel numbers start at 0.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | A0 | input |
+| 2 | O0 | output |
+| 3 | A1 | input |
+| 4 | O1 | output |
+| 5 | A2 | input |
+| 6 | O2 | output |
+| 7 | GND | power_in |
+| 8 | O3 | output |
+| 9 | A3 | input |
+| 10 | O4 | output |
+| 11 | A4 | input |
+| 12 | O5 | output |
+| 13 | A5 | input |
+| 14 | VCC | power_in |
+
+
 
 
 
@@ -65,6 +88,8 @@ Find this part by its short code **`5H6VZ`** or the three words **midnight axis 
 [Online datasheet or drawing](https://www.onsemi.com/download/data-sheet/pdf/74vhc04-d.pdf) · [Product listing](https://jlcpcb.com/partdetail/onsemi-74VHC04MTCX/C6634)
 
 This record has no local PDF. The link opens the external source.
+
+onsemi TSSOP-14 top view, page 1. See page 4 for the 74VHC04MTCX ordering code.
 
 
 

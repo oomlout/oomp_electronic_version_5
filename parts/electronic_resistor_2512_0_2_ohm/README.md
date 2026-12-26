@@ -16,7 +16,6 @@ Find this part by its short code **`7DDDKT`** or the three words **rude garlic d
 
 | Detail | Value |
 | --- | --- |
-| Manufacturer | FH |
 | OOMP ID | `electronic_resistor_2512_0_2_ohm` |
 | Type | Resistor |
 | Package / style | 2512 |
@@ -27,6 +26,11 @@ Find this part by its short code **`7DDDKT`** or the three words **rude garlic d
 
 
 
+
+
+## Purchasing notes
+
+C5119990 is 2 ohms. This part requires 0.2 ohm. No verified LCSC replacement is assigned. The board marking 0R2 means 200 m&#x03A9;. Verify dissipation and measurement tolerance for each 2512 position.
 
 
 
@@ -42,14 +46,6 @@ Find this part by its short code **`7DDDKT`** or the three words **rude garlic d
 | Width | 3.2 mm |
 
 
-
-
-## Identifiers
-
-| Identifier | Value |
-| --- | --- |
-| Manufacturer part number | `RPL-12L2R00FT` |
-| LCSC | [`C5119990`](https://www.lcsc.com/product-detail/C5119990.html) |
 
 
 

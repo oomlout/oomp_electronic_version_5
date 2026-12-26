@@ -1,6 +1,6 @@
 # Resistor 2000 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`P3COTL`** or the three words **balcony truth chunk**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`P3COTL`** or the three words **balcony truth
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `1206W4F2001T5E`. Check alternate parts separately.
 
 
 

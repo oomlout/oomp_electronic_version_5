@@ -1,6 +1,6 @@
 # USB-Serial CH340C SOP-16
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/sop_16/wch/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/sop_16/wch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6XYFI`** or the three words **rapid nerve mammal**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`6XYFI`** or the three words **rapid nerve ma
 | Type | IC |
 | Package / style | sop 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
+| Documented pins | 16 |
+
+
+## Electrical specifications
+
+WCH CH340 Datasheet (I), version 3B, pages 3 and 7&#x2013;8. Use the V3 connection for the chosen supply.
+
+| Property | Value |
+| --- | --- |
+| Supply 5v mode | 4.0&#x2013;5.3 V, decouple V3 to ground with 0.1 uF |
+| Supply 3v3 mode | 3.1&#x2013;3.6 V, tie V3 to VCC |
 
 
 
@@ -54,16 +65,37 @@ Find this part by its short code **`6XYFI`** or the three words **rapid nerve ma
 
 
 
+## Pins
+
+WCH version 3B, pages 3&#x2013;4, identifies pin 7 as NC and pin 8 as OUT# (optional second DTR# on some batches). The KiCad symbol marks both NC. Leave unused outputs open. Verify the batch and symbol before using pin 8.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | GND | power_in |
+| 2 | TXD | output |
+| 3 | RXD | input |
+| 4 | V3 | power_out |
+| 5 | UD+ | bidirectional |
+| 6 | UD- | bidirectional |
+| 7 | NC | no_connect |
+| 8 | OUT# | output |
+| 9 | CTS# | input |
+| 10 | DSR# | input |
+| 11 | RI# | input |
+| 12 | DCD# | input |
+| 13 | DTR# | output |
+| 14 | RTS# | output |
+| 15 | R232 | input |
+| 16 | VCC | power_in |
 
 
 
 
 ## Datasheet
 
+[Source datasheet](../../parts_source/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c/datasheet.pdf) · See PDF page 3 for `CH340C`. [Product listing](https://www.lcsc.com/product-detail/C84681.html)
 
-[Online datasheet or drawing](https://www.lcsc.com/datasheet/C84681.pdf) · [Product listing](https://www.lcsc.com/product-detail/C84681.html)
 
-This record has no local PDF. The link opens the external source.
 
 
 

@@ -1,6 +1,6 @@
 # LED Green Tint 0201
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0201/green/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0201/green/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`2N3UTV`** or the three words **dry pretty junk**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`2N3UTV`** or the three words **dry pretty ju
 | Type | LED |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
+| Documented pins | 2 |
 
 
 
@@ -43,6 +44,16 @@ Find this part by its short code **`2N3UTV`** or the three words **dry pretty ju
 
 
 
+
+
+## Pins
+
+Viewed from above before footprint rotation, pad 1 on the left is the cathode (K) and pad 2 on the right is the anode (A). Check the selected LED manufacturer's polarity marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

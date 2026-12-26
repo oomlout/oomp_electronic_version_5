@@ -1,6 +1,6 @@
 # IC Memory SPI Nor Flash USON_8
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/spi_nor_flash/uson_8/winbond/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7VKGX`** or the three words **size adapt kiwi**.
 
@@ -57,7 +57,7 @@ Find this part by its short code **`7VKGX`** or the three words **size adapt kiw
 | 4 | GND | gnd |
 | 5 | DI_IO0 | signal |
 | 6 | CLK | signal |
-| 7 | HOLD_RESET_IO3 | signal |
+| 7 | HOLD_IO3 | signal |
 | 8 | VCC | power |
 
 
@@ -68,7 +68,7 @@ Find this part by its short code **`7VKGX`** or the three words **size adapt kiw
 ## Datasheet
 
 
-[Online datasheet or drawing](https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2025-Product-Selection-Guide-Winbond-Code-Storage-Flash-Memory.pdf)
+[Online datasheet or drawing](https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/Winbond-W25Q16JVSSIQ-datasheet.pdf)
 
 This record has no local PDF. The link opens the external source.
 
@@ -125,9 +125,14 @@ This record has no local PDF. The link opens the external source.
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
 | **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
 | **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
 | **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
@@ -142,8 +147,6 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq)
 
 
-
-[Browse this category](../../navigation/electronic/ic/memory/spi_nor_flash/uson_8/winbond/README.md)
 
 
 ---

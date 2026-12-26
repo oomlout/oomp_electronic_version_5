@@ -103,10 +103,24 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SSOP-48_7.5x15.9mm_P0.635mm
+  symbol: 74xx:MC74LCX16245DT
+kicad_assembly_note: SN74LVCH16245ADLR. TI DL drawing 4040048-3/F. Active-low enables.
+  DIR high sends A to B. Pull OE high during power transitions. Avoid external pulls
+  on bus-hold data lines. Verify assembly for up to 0.035 mm toe overhang at maximum
+  centred span. Pin 1 at index. No separate hand master.
+kicad_land_pattern: ti_dl48_courtyard
+kicad_logic_48_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvch16245a.pdf
+  Description: SN74LVCH16245ADLR. TI DL drawing 4040048-3/F. Active-low enables. DIR
+    high sends A to B. Pull OE high during power transitions. Avoid external pulls
+    on bus-hold data lines. Verify assembly for up to 0.035 mm toe overhang at maximum
+    centred span. Pin 1 at index. No separate hand master.
+kicad_symbol_variant: ti_sn74lvch16245a
 lcsc_search: SN74LVCH16245ADLR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
@@ -149,7 +163,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -264,8 +278,8 @@ oomlout_ai_roboclick_4:
       category: logic
       category_name: Logic
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 15.88
+        width: 7.49
       directory: parts\electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
       distributors:
       - key: lcsc
@@ -324,9 +338,24 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: Package_SO:SSOP-48_7.5x15.9mm_P0.635mm
+        symbol: 74xx:MC74LCX16245DT
+      kicad_assembly_note: SN74LVCH16245ADLR. TI DL drawing 4040048-3/F. Active-low
+        enables. DIR high sends A to B. Pull OE high during power transitions. Avoid
+        external pulls on bus-hold data lines. Verify assembly for up to 0.035 mm
+        toe overhang at maximum centred span. Pin 1 at index. No separate hand master.
+      kicad_land_pattern: ti_dl48_courtyard
+      kicad_logic_48_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvch16245a.pdf
+        Description: SN74LVCH16245ADLR. TI DL drawing 4040048-3/F. Active-low enables.
+          DIR high sends A to B. Pull OE high during power transitions. Avoid external
+          pulls on bus-hold data lines. Verify assembly for up to 0.035 mm toe overhang
+          at maximum centred span. Pin 1 at index. No separate hand master.
+      kicad_symbol_variant: ti_sn74lvch16245a
       lcsc_search: SN74LVCH16245ADLR
       manufacturer: Texas Instruments
       manufacturers:
@@ -349,7 +378,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -551,7 +580,151 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md
         oomp_id: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
-        pins: []
+        pins:
+        - name: 1DIR
+          number: '1'
+          type: signal
+        - name: 1B1
+          number: '2'
+          type: signal
+        - name: 1B2
+          number: '3'
+          type: signal
+        - name: GND
+          number: '4'
+          type: gnd
+        - name: 1B3
+          number: '5'
+          type: signal
+        - name: 1B4
+          number: '6'
+          type: signal
+        - name: VCC
+          number: '7'
+          type: power
+        - name: 1B5
+          number: '8'
+          type: signal
+        - name: 1B6
+          number: '9'
+          type: signal
+        - name: GND
+          number: '10'
+          type: gnd
+        - name: 1B7
+          number: '11'
+          type: signal
+        - name: 1B8
+          number: '12'
+          type: signal
+        - name: 2B1
+          number: '13'
+          type: signal
+        - name: 2B2
+          number: '14'
+          type: signal
+        - name: GND
+          number: '15'
+          type: gnd
+        - name: 2B3
+          number: '16'
+          type: signal
+        - name: 2B4
+          number: '17'
+          type: signal
+        - name: VCC
+          number: '18'
+          type: power
+        - name: 2B5
+          number: '19'
+          type: signal
+        - name: 2B6
+          number: '20'
+          type: signal
+        - name: GND
+          number: '21'
+          type: gnd
+        - name: 2B7
+          number: '22'
+          type: signal
+        - name: 2B8
+          number: '23'
+          type: signal
+        - name: 2DIR
+          number: '24'
+          type: signal
+        - name: 2OE
+          number: '25'
+          type: signal
+        - name: 2A8
+          number: '26'
+          type: signal
+        - name: 2A7
+          number: '27'
+          type: signal
+        - name: GND
+          number: '28'
+          type: gnd
+        - name: 2A6
+          number: '29'
+          type: signal
+        - name: 2A5
+          number: '30'
+          type: signal
+        - name: VCC
+          number: '31'
+          type: power
+        - name: 2A4
+          number: '32'
+          type: signal
+        - name: 2A3
+          number: '33'
+          type: signal
+        - name: GND
+          number: '34'
+          type: gnd
+        - name: 2A2
+          number: '35'
+          type: signal
+        - name: 2A1
+          number: '36'
+          type: signal
+        - name: 1A8
+          number: '37'
+          type: signal
+        - name: 1A7
+          number: '38'
+          type: signal
+        - name: GND
+          number: '39'
+          type: gnd
+        - name: 1A6
+          number: '40'
+          type: signal
+        - name: 1A5
+          number: '41'
+          type: signal
+        - name: VCC
+          number: '42'
+          type: power
+        - name: 1A4
+          number: '43'
+          type: signal
+        - name: 1A3
+          number: '44'
+          type: signal
+        - name: GND
+          number: '45'
+          type: gnd
+        - name: 1A2
+          number: '46'
+          type: signal
+        - name: 1A1
+          number: '47'
+          type: signal
+        - name: 1OE
+          number: '48'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
@@ -560,11 +733,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: ssop 48 300mil
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 15.88 × 7.49 mm
+        - title: Documented pins
+          value: 48
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
         summary: IC SN74LVCH16245ADLR SSOP 48 300MIL is an OOMP electronic ic definition.
           It uses the ssop 48 300mil package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 15.88 × 7.49 mm. The definition includes 48 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -580,6 +755,199 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: sn74lvch16245adlr
+      pins:
+        pin_1:
+          name: 1DIR
+          number: '1'
+          type: signal
+        pin_10:
+          name: GND
+          number: '10'
+          type: gnd
+        pin_11:
+          name: 1B7
+          number: '11'
+          type: signal
+        pin_12:
+          name: 1B8
+          number: '12'
+          type: signal
+        pin_13:
+          name: 2B1
+          number: '13'
+          type: signal
+        pin_14:
+          name: 2B2
+          number: '14'
+          type: signal
+        pin_15:
+          name: GND
+          number: '15'
+          type: gnd
+        pin_16:
+          name: 2B3
+          number: '16'
+          type: signal
+        pin_17:
+          name: 2B4
+          number: '17'
+          type: signal
+        pin_18:
+          name: VCC
+          number: '18'
+          type: power
+        pin_19:
+          name: 2B5
+          number: '19'
+          type: signal
+        pin_2:
+          name: 1B1
+          number: '2'
+          type: signal
+        pin_20:
+          name: 2B6
+          number: '20'
+          type: signal
+        pin_21:
+          name: GND
+          number: '21'
+          type: gnd
+        pin_22:
+          name: 2B7
+          number: '22'
+          type: signal
+        pin_23:
+          name: 2B8
+          number: '23'
+          type: signal
+        pin_24:
+          name: 2DIR
+          number: '24'
+          type: signal
+        pin_25:
+          name: 2OE
+          number: '25'
+          type: signal
+        pin_26:
+          name: 2A8
+          number: '26'
+          type: signal
+        pin_27:
+          name: 2A7
+          number: '27'
+          type: signal
+        pin_28:
+          name: GND
+          number: '28'
+          type: gnd
+        pin_29:
+          name: 2A6
+          number: '29'
+          type: signal
+        pin_3:
+          name: 1B2
+          number: '3'
+          type: signal
+        pin_30:
+          name: 2A5
+          number: '30'
+          type: signal
+        pin_31:
+          name: VCC
+          number: '31'
+          type: power
+        pin_32:
+          name: 2A4
+          number: '32'
+          type: signal
+        pin_33:
+          name: 2A3
+          number: '33'
+          type: signal
+        pin_34:
+          name: GND
+          number: '34'
+          type: gnd
+        pin_35:
+          name: 2A2
+          number: '35'
+          type: signal
+        pin_36:
+          name: 2A1
+          number: '36'
+          type: signal
+        pin_37:
+          name: 1A8
+          number: '37'
+          type: signal
+        pin_38:
+          name: 1A7
+          number: '38'
+          type: signal
+        pin_39:
+          name: GND
+          number: '39'
+          type: gnd
+        pin_4:
+          name: GND
+          number: '4'
+          type: gnd
+        pin_40:
+          name: 1A6
+          number: '40'
+          type: signal
+        pin_41:
+          name: 1A5
+          number: '41'
+          type: signal
+        pin_42:
+          name: VCC
+          number: '42'
+          type: power
+        pin_43:
+          name: 1A4
+          number: '43'
+          type: signal
+        pin_44:
+          name: 1A3
+          number: '44'
+          type: signal
+        pin_45:
+          name: GND
+          number: '45'
+          type: gnd
+        pin_46:
+          name: 1A2
+          number: '46'
+          type: signal
+        pin_47:
+          name: 1A1
+          number: '47'
+          type: signal
+        pin_48:
+          name: 1OE
+          number: '48'
+          type: signal
+        pin_5:
+          name: 1B3
+          number: '5'
+          type: signal
+        pin_6:
+          name: 1B4
+          number: '6'
+          type: signal
+        pin_7:
+          name: VCC
+          number: '7'
+          type: power
+        pin_8:
+          name: 1B5
+          number: '8'
+          type: signal
+        pin_9:
+          name: 1B6
+          number: '9'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCH16245ADLR/C7037
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
       regenerate_pngs: false
@@ -895,7 +1263,151 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md
   oomp_id: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
-  pins: []
+  pins:
+  - name: 1DIR
+    number: '1'
+    type: signal
+  - name: 1B1
+    number: '2'
+    type: signal
+  - name: 1B2
+    number: '3'
+    type: signal
+  - name: GND
+    number: '4'
+    type: gnd
+  - name: 1B3
+    number: '5'
+    type: signal
+  - name: 1B4
+    number: '6'
+    type: signal
+  - name: VCC
+    number: '7'
+    type: power
+  - name: 1B5
+    number: '8'
+    type: signal
+  - name: 1B6
+    number: '9'
+    type: signal
+  - name: GND
+    number: '10'
+    type: gnd
+  - name: 1B7
+    number: '11'
+    type: signal
+  - name: 1B8
+    number: '12'
+    type: signal
+  - name: 2B1
+    number: '13'
+    type: signal
+  - name: 2B2
+    number: '14'
+    type: signal
+  - name: GND
+    number: '15'
+    type: gnd
+  - name: 2B3
+    number: '16'
+    type: signal
+  - name: 2B4
+    number: '17'
+    type: signal
+  - name: VCC
+    number: '18'
+    type: power
+  - name: 2B5
+    number: '19'
+    type: signal
+  - name: 2B6
+    number: '20'
+    type: signal
+  - name: GND
+    number: '21'
+    type: gnd
+  - name: 2B7
+    number: '22'
+    type: signal
+  - name: 2B8
+    number: '23'
+    type: signal
+  - name: 2DIR
+    number: '24'
+    type: signal
+  - name: 2OE
+    number: '25'
+    type: signal
+  - name: 2A8
+    number: '26'
+    type: signal
+  - name: 2A7
+    number: '27'
+    type: signal
+  - name: GND
+    number: '28'
+    type: gnd
+  - name: 2A6
+    number: '29'
+    type: signal
+  - name: 2A5
+    number: '30'
+    type: signal
+  - name: VCC
+    number: '31'
+    type: power
+  - name: 2A4
+    number: '32'
+    type: signal
+  - name: 2A3
+    number: '33'
+    type: signal
+  - name: GND
+    number: '34'
+    type: gnd
+  - name: 2A2
+    number: '35'
+    type: signal
+  - name: 2A1
+    number: '36'
+    type: signal
+  - name: 1A8
+    number: '37'
+    type: signal
+  - name: 1A7
+    number: '38'
+    type: signal
+  - name: GND
+    number: '39'
+    type: gnd
+  - name: 1A6
+    number: '40'
+    type: signal
+  - name: 1A5
+    number: '41'
+    type: signal
+  - name: VCC
+    number: '42'
+    type: power
+  - name: 1A4
+    number: '43'
+    type: signal
+  - name: 1A3
+    number: '44'
+    type: signal
+  - name: GND
+    number: '45'
+    type: gnd
+  - name: 1A2
+    number: '46'
+    type: signal
+  - name: 1A1
+    number: '47'
+    type: signal
+  - name: 1OE
+    number: '48'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
@@ -904,11 +1416,13 @@ part_page:
   - title: Package / style
     value: ssop 48 300mil
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 15.88 × 7.49 mm
+  - title: Documented pins
+    value: 48
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
   summary: IC SN74LVCH16245ADLR SSOP 48 300MIL is an OOMP electronic ic definition.
     It uses the ssop 48 300mil package or form factor. Its nominal drawing size is
-    10.0 × 5.0 mm.
+    15.88 × 7.49 mm. The definition includes 48 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -924,6 +1438,199 @@ part_page:
     value: texas_instruments
   - level: 15
     value: sn74lvch16245adlr
+pins:
+  pin_1:
+    name: 1DIR
+    number: '1'
+    type: signal
+  pin_10:
+    name: GND
+    number: '10'
+    type: gnd
+  pin_11:
+    name: 1B7
+    number: '11'
+    type: signal
+  pin_12:
+    name: 1B8
+    number: '12'
+    type: signal
+  pin_13:
+    name: 2B1
+    number: '13'
+    type: signal
+  pin_14:
+    name: 2B2
+    number: '14'
+    type: signal
+  pin_15:
+    name: GND
+    number: '15'
+    type: gnd
+  pin_16:
+    name: 2B3
+    number: '16'
+    type: signal
+  pin_17:
+    name: 2B4
+    number: '17'
+    type: signal
+  pin_18:
+    name: VCC
+    number: '18'
+    type: power
+  pin_19:
+    name: 2B5
+    number: '19'
+    type: signal
+  pin_2:
+    name: 1B1
+    number: '2'
+    type: signal
+  pin_20:
+    name: 2B6
+    number: '20'
+    type: signal
+  pin_21:
+    name: GND
+    number: '21'
+    type: gnd
+  pin_22:
+    name: 2B7
+    number: '22'
+    type: signal
+  pin_23:
+    name: 2B8
+    number: '23'
+    type: signal
+  pin_24:
+    name: 2DIR
+    number: '24'
+    type: signal
+  pin_25:
+    name: 2OE
+    number: '25'
+    type: signal
+  pin_26:
+    name: 2A8
+    number: '26'
+    type: signal
+  pin_27:
+    name: 2A7
+    number: '27'
+    type: signal
+  pin_28:
+    name: GND
+    number: '28'
+    type: gnd
+  pin_29:
+    name: 2A6
+    number: '29'
+    type: signal
+  pin_3:
+    name: 1B2
+    number: '3'
+    type: signal
+  pin_30:
+    name: 2A5
+    number: '30'
+    type: signal
+  pin_31:
+    name: VCC
+    number: '31'
+    type: power
+  pin_32:
+    name: 2A4
+    number: '32'
+    type: signal
+  pin_33:
+    name: 2A3
+    number: '33'
+    type: signal
+  pin_34:
+    name: GND
+    number: '34'
+    type: gnd
+  pin_35:
+    name: 2A2
+    number: '35'
+    type: signal
+  pin_36:
+    name: 2A1
+    number: '36'
+    type: signal
+  pin_37:
+    name: 1A8
+    number: '37'
+    type: signal
+  pin_38:
+    name: 1A7
+    number: '38'
+    type: signal
+  pin_39:
+    name: GND
+    number: '39'
+    type: gnd
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_40:
+    name: 1A6
+    number: '40'
+    type: signal
+  pin_41:
+    name: 1A5
+    number: '41'
+    type: signal
+  pin_42:
+    name: VCC
+    number: '42'
+    type: power
+  pin_43:
+    name: 1A4
+    number: '43'
+    type: signal
+  pin_44:
+    name: 1A3
+    number: '44'
+    type: signal
+  pin_45:
+    name: GND
+    number: '45'
+    type: gnd
+  pin_46:
+    name: 1A2
+    number: '46'
+    type: signal
+  pin_47:
+    name: 1A1
+    number: '47'
+    type: signal
+  pin_48:
+    name: 1OE
+    number: '48'
+    type: signal
+  pin_5:
+    name: 1B3
+    number: '5'
+    type: signal
+  pin_6:
+    name: 1B4
+    number: '6'
+    type: signal
+  pin_7:
+    name: VCC
+    number: '7'
+    type: power
+  pin_8:
+    name: 1B5
+    number: '8'
+    type: signal
+  pin_9:
+    name: 1B6
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCH16245ADLR/C7037
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr
 regenerate_pngs: false
@@ -1194,205 +1901,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-pins:
-  pin_1:
-    number: '1'
-    name: 1DIR
-    type: signal
-  pin_2:
-    number: '2'
-    name: 1B1
-    type: signal
-  pin_3:
-    number: '3'
-    name: 1B2
-    type: signal
-  pin_4:
-    number: '4'
-    name: GND
-    type: gnd
-  pin_5:
-    number: '5'
-    name: 1B3
-    type: signal
-  pin_6:
-    number: '6'
-    name: 1B4
-    type: signal
-  pin_7:
-    number: '7'
-    name: VCC
-    type: power
-  pin_8:
-    number: '8'
-    name: 1B5
-    type: signal
-  pin_9:
-    number: '9'
-    name: 1B6
-    type: signal
-  pin_10:
-    number: '10'
-    name: GND
-    type: gnd
-  pin_11:
-    number: '11'
-    name: 1B7
-    type: signal
-  pin_12:
-    number: '12'
-    name: 1B8
-    type: signal
-  pin_13:
-    number: '13'
-    name: 2B1
-    type: signal
-  pin_14:
-    number: '14'
-    name: 2B2
-    type: signal
-  pin_15:
-    number: '15'
-    name: GND
-    type: gnd
-  pin_16:
-    number: '16'
-    name: 2B3
-    type: signal
-  pin_17:
-    number: '17'
-    name: 2B4
-    type: signal
-  pin_18:
-    number: '18'
-    name: VCC
-    type: power
-  pin_19:
-    number: '19'
-    name: 2B5
-    type: signal
-  pin_20:
-    number: '20'
-    name: 2B6
-    type: signal
-  pin_21:
-    number: '21'
-    name: GND
-    type: gnd
-  pin_22:
-    number: '22'
-    name: 2B7
-    type: signal
-  pin_23:
-    number: '23'
-    name: 2B8
-    type: signal
-  pin_24:
-    number: '24'
-    name: 2DIR
-    type: signal
-  pin_25:
-    number: '25'
-    name: 2OE
-    type: signal
-  pin_26:
-    number: '26'
-    name: 2A8
-    type: signal
-  pin_27:
-    number: '27'
-    name: 2A7
-    type: signal
-  pin_28:
-    number: '28'
-    name: GND
-    type: gnd
-  pin_29:
-    number: '29'
-    name: 2A6
-    type: signal
-  pin_30:
-    number: '30'
-    name: 2A5
-    type: signal
-  pin_31:
-    number: '31'
-    name: VCC
-    type: power
-  pin_32:
-    number: '32'
-    name: 2A4
-    type: signal
-  pin_33:
-    number: '33'
-    name: 2A3
-    type: signal
-  pin_34:
-    number: '34'
-    name: GND
-    type: gnd
-  pin_35:
-    number: '35'
-    name: 2A2
-    type: signal
-  pin_36:
-    number: '36'
-    name: 2A1
-    type: signal
-  pin_37:
-    number: '37'
-    name: 1A8
-    type: signal
-  pin_38:
-    number: '38'
-    name: 1A7
-    type: signal
-  pin_39:
-    number: '39'
-    name: GND
-    type: gnd
-  pin_40:
-    number: '40'
-    name: 1A6
-    type: signal
-  pin_41:
-    number: '41'
-    name: 1A5
-    type: signal
-  pin_42:
-    number: '42'
-    name: VCC
-    type: power
-  pin_43:
-    number: '43'
-    name: 1A4
-    type: signal
-  pin_44:
-    number: '44'
-    name: 1A3
-    type: signal
-  pin_45:
-    number: '45'
-    name: GND
-    type: gnd
-  pin_46:
-    number: '46'
-    name: 1A2
-    type: signal
-  pin_47:
-    number: '47'
-    name: 1A1
-    type: signal
-  pin_48:
-    number: '48'
-    name: 1OE
-    type: signal
-kicad_review_blocked: TI SN74LVCH16245A SCES495C pp1,3-4 (tmp/terra_cad/sheets/ti_sn74lvch16245a.pdf)
-  gives DL 48-pin map, now added to generator and records; OE inputs are active low
-  and data pins bidirectional. Page 1 gives SSOP nominal 15.88 x 7.49 mm, correcting
-  the 10 x 5 mm placeholder; obtain full DL tolerances and land pattern, since the
-  cached package drawing is DGG rather than DL. Installed 74xx:MC74LCX16245DT has
-  corresponding 48 physical positions with 0-based channel labels instead of TI 1-based
-  sections and has TSSOP as default; it is a cross-vendor candidate requiring functional,
-  electrical-type and explicit pin-by-pin verification, and a separate compatible
-  SSOP footprint. Guard in place; fallback disabled.

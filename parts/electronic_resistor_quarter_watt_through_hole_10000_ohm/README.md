@@ -23,10 +23,26 @@ Find this part by its short code **`1MB8OV`** or the three words **civil brave c
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Ratings apply to MF1/4W-10K&#x00B1;1%-ST52 from [LCSC C2903232](https://www.lcsc.com/product-detail/C2903232.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 10k&#x03A9; |
+| Power rating | 250 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+The schematic links a YAGEO carbon-film sheet. Verify the selected metal-film part separately and check the 7.62 mm hole spacing.
 
 
 

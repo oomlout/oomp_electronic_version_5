@@ -23,6 +23,17 @@ Find this part by its short code **`7O7MBK`** or the three words **seven broken 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C55098269](https://www.lcsc.com/product-detail/C55098269.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 390k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

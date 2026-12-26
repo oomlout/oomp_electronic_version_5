@@ -23,6 +23,17 @@ Find this part by its short code **`NINCBN`** or the three words **awful vanish 
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2933571](https://www.lcsc.com/product-detail/C2933571.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 820&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 125mW |
+
+
 
 
 

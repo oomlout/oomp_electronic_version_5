@@ -1,6 +1,6 @@
 # Resistor 2700 Ohm 0201
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5LI8GS`** or the three words **month pig ability**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`5LI8GS`** or the three words **month pig abi
 | Type | Resistor |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
+
+
+## Electrical specifications
+
+Ratings apply to FRC0201F2701TS from [LCSC C7467314](https://www.lcsc.com/product-detail/C7467314.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 2.7k&#x03A9; |
+| Power rating | 50 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -55,6 +66,17 @@ Find this part by its short code **`5LI8GS`** or the three words **month pig abi
 
 
 
+
+
+
+## Datasheet
+
+
+[FRC series datasheet](https://datasheet.lcsc.com/lcsc/2111020930_FOJAN-FRC0603F3603TS_C2907029.pdf) · [Product listing](https://www.lcsc.com/product-detail/C7467314.html)
+
+This record has no local PDF. The link opens the external source.
+
+FOJAN FRC general thick-film chip resistors, FJ-JS-3001 V2.0, part numbering and case dimensions. The family sheet is hosted under a different resistance (C2907029). Use the listing for FRC0201F2701TS (C7467314) for this value and rating. See the [series review](../../kicad_agents/component_records/DISPLAY_RENDER_FOJAN_EVIDENCE.md).
 
 
 

@@ -1,0 +1,200 @@
+# Silicon Labs CP2104-F03-GMR USB to UART bridge
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/usb_to_uart/qfn_24/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`4B1YU`** or the three words **hover between potato**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **dimensions** — 4.00 mm square, 0.70&#x2013;0.80 mm high, 0.50 mm pitch and nominal 2.70 mm square exposed metal.
+- **land pattern** — Table 9 specifies centre land 2.70&#x2013;2.80 mm square. Use 2.75 mm. The sampled original uses 2.50 mm and needs separate review. Check stencil note 7 on p. 11.
+- **marking** — Use pin 1 index. Figure 2 identifies orientation only.
+- **model reference** — Generic KiCad QFN-24, 4 &#x00D7; 4 mm with centre metal.
+- **orientation** — Index at pin 1 RI. D+ at 3, D&#x2212; at 4. Pin 10 NC. Centre contact 25 is optional ground per Fig. 2.
+- **package reference** — QFN-24, MO-220 WGGD with custom dimensions.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Silicon Labs |
+| OOMP ID | `electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr` |
+| Type | IC |
+| Package / style | qfn 24 |
+| Length &#x00D7; width | 4 &#x00D7; 4 mm |
+| Documented pins | 25 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Data rate | 300 bit/s to 2 Mbit/s UART |
+| Interface | USB 2.0 full speed to UART |
+| Io voltage | 1.8 V to VDD |
+| Operating temperature | &#x2212;40 to +85 &#x00B0;C |
+| Supply voltage | 3.0 to 3.6 V self-powered or 4.0 to 5.25 V at REGIN |
+
+
+
+
+
+
+
+
+## Purchasing notes
+
+Reel option for F03. Check the actual die revision on older CP2104 boards.
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad Length | 2.7 mm |
+| Exposed Pad Width | 2.7 mm |
+| Height | 0.75 mm |
+| Lead Pitch | 0.5 mm |
+| Length | 4 mm |
+| Maximum Height | 0.8 mm |
+| Width | 4 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `CP2104-F03-GMR` |
+| JLCPCB | [`C47742`](https://jlcpcb.com/partdetail/C47742) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | ~{RI} | input |
+| 2 | GND | power_in |
+| 3 | D+ | bidirectional |
+| 4 | D- | bidirectional |
+| 5 | VIO | power_in |
+| 6 | VDD | power_in |
+| 7 | REGIN | power_in |
+| 8 | VBUS | input |
+| 9 | ~{RST} | bidirectional |
+| 10 | NC | no_connect |
+| 11 | GPIO.3 | bidirectional |
+| 12 | RS485/GPIO.2 | bidirectional |
+| 13 | RXT/GPIO.1 | bidirectional |
+| 14 | TXT/GPIO.0 | bidirectional |
+| 15 | ~{SUSPEND} | output |
+| 16 | VPP | passive |
+| 17 | SUSPEND | output |
+| 18 | ~{CTS} | input |
+| 19 | ~{RTS} | output |
+| 20 | RXD | input |
+| 21 | TXD | output |
+| 22 | ~{DSR} | input |
+| 23 | ~{DTR} | output |
+| 24 | ~{DCD} | input |
+| 25 | GND | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Silicon Laboratories CP2104 Rev. 1.1, November 2013. CP2104-F03-GM on p. 1 with R suffix from C47742. Pins pp. 8&#x2013;9, package and recommended lands pp. 10&#x2013;11.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `interface` |
+| 4 | `usb_to_uart` |
+| 5 | `qfn_24` |
+| 14 | `silicon_labs` |
+| 15 | `cp2104_f03_gmr` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr)
+
+
+
+[Browse this category](../../navigation/electronic/ic/interface/usb_to_uart/qfn_24/silicon_labs/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

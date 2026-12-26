@@ -1,6 +1,6 @@
 # Resistor 220 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`MC90CP`** or the three words **avocado destroy animal**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`MC90CP`** or the three words **avocado destr
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0603WAF2200T5E`. Check alternate parts separately.
 
 
 

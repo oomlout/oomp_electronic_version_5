@@ -16,11 +16,21 @@ Find this part by its short code **`711M9`** or the three words **reflect clog i
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Nexperia |
 | OOMP ID | `electronic_ic_logic_16_channel_analog_multiplexer_tssop_24_nexperia_74hct4067pw118` |
 | Type | IC |
 | Package / style | tssop 24 |
 | Nominal size | 7.8 &#x00D7; 4.4 mm |
 | Documented pins | 24 |
+
+
+## Electrical specifications
+
+Nexperia 74HCT4067, revision 10, PDF pages 2 and 7, table 5. Use the HCT column.
+
+| Property | Value |
+| --- | --- |
+| Recommended supply | 4.5&#x2013;5.5 V |
 
 
 
@@ -90,6 +100,9 @@ Find this part by its short code **`711M9`** or the three words **reflect clog i
 
 [View the datasheet](data/datasheet.pdf)
 
+
+
+Nexperia 74HCT4067, revision 10, PDF pages 2 and 7, table 5. Use the HCT column.
 
 
 

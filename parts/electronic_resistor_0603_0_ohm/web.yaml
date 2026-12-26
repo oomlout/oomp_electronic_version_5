@@ -1059,18 +1059,24 @@ metadata:
     part_number: C21189
     title: JLCPCB
     url: https://jlcpcb.com/partdetail/21903-0603WAF0000T5E/C21189
+  electrical:
+    maximum_overload_current: 2 A
+    nominal_resistance: 0 Ω
+    rated_current: 1 A
+    resistance_limit: <50 mΩ
+  electrical_note: UNI-ROYAL Thick Film Chip Resistors, June 2025 v9, page 5. The jumper current is distinct from its overload
+    limit.
   id: electronic_resistor_0603_0_ohm
   id_no_class: electronic_resistor_0603_0_ohm
   id_no_size: electronic_resistor_0603_0_ohm
   id_no_type: electronic_resistor_0603_0_ohm
   jlcpcb_selection:
-    compatibility_notes: Generic 0603 0Ω jumper already prefers exact C21189/0603WAF0000T5E. Confirm verified Basic identity
-      and retain alternatives. The listing's ±1% tolerance is not a meaningful jumper rating; maximum resistance and current
-      rating remain pending datasheet full pass.
+    compatibility_notes: Use the jumper limits on page 5. Percentage tolerance and nominal resistor power do not specify the
+      jumper current.
     datasheet_pages:
-      document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared family copy)
-      marking:
-      - 3
+      document: UNI-ROYAL Thick Film Chip Resistors, June 2025 v9
+      jumper_limits:
+      - 5
       part_number_system:
       - 2
       resistance_range_dimensions:
@@ -1087,6 +1093,8 @@ metadata:
       Tolerance: ±1%
       Type: Thick Film Resistor
       Voltage-Supply(Max): 75V
+      current_rating: 1 A
+      maximum_resistance: <50 mΩ
     stock_observed: 22666696
     tier: basic
     tier_label_observed: Basic
@@ -1138,7 +1146,7 @@ metadata:
   - manufacturer: UNI-ROYAL(Uniroyal Elec)
     part_number: 0603WAF0000T5E
   part_page:
-    datasheet_path: data/datasheet.pdf
+    datasheet_path: ../../parts_source/electronic_resistor_0603_0_ohm/datasheet.pdf
     diagrams:
     - png: data/working_svg_assembly.png
       preview: data/working_svg_assembly_300.png
@@ -1203,7 +1211,7 @@ metadata:
       title: Dimensions
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
-    has_datasheet: false
+    has_datasheet: true
     identifiers:
     - title: Manufacturer part number
       url: ''
@@ -1232,6 +1240,7 @@ metadata:
     - title: Nominal size
       value: 1.6 × 0.8 mm
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_0_ohm
+    source_datasheet_page: 5
     summary: Resistor 0 Ohm 0603 is an OOMP electronic resistor definition. It uses the 0603 package or form factor. Its nominal
       drawing size is 1.6 × 0.8 mm.
     taxonomy:

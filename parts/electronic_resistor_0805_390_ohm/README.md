@@ -1,6 +1,6 @@
 # Resistor 390 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3FFVSZ`** or the three words **fitness announce action**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`3FFVSZ`** or the three words **fitness annou
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0805W8F3900T5E`. Check alternate parts separately.
 
 
 

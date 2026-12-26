@@ -23,6 +23,17 @@ Find this part by its short code **`2C7HUM`** or the three words **desk nurse qu
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C114756](https://www.lcsc.com/product-detail/C114756.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 56k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

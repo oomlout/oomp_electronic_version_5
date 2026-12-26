@@ -1,6 +1,6 @@
 # Resistor 7500 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`S3Q8RX`** or the three words **beef audit arch**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`S3Q8RX`** or the three words **beef audit ar
 | Type | Resistor |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+
+
+## Electrical specifications
+
+Ratings apply to 0805W8F7501T5E from [LCSC C17807](https://www.lcsc.com/product-detail/C17807.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 7.5k&#x03A9; |
+| Power rating | 125 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -54,6 +65,15 @@ Find this part by its short code **`S3Q8RX`** or the three words **beef audit ar
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0805W8F7501T5E`. Check alternate parts separately.
+
+
+
+UNI-ROYAL Thick Film Chip Resistors, February 2019. See page 2 for the ordering code and page 4 for power and resistance range.
 
 
 

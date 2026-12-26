@@ -1,6 +1,6 @@
 # IC Converter Usb To Serial Converter QFN_24
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_24/wch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8OJ20`** or the three words **taxi video busy**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`8OJ20`** or the three words **taxi video bus
 | Type | IC |
 | Package / style | qfn 24 |
 | Nominal size | 4.0 &#x00D7; 4.0 mm |
-| Documented pins | 24 |
+| Documented pins | 25 |
 
 
 
@@ -51,30 +51,31 @@ Find this part by its short code **`8OJ20`** or the three words **taxi video bus
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
-| 11 | 11 | signal |
-| 12 | 12 | signal |
-| 13 | 13 | signal |
-| 14 | 14 | signal |
-| 15 | 15 | signal |
-| 16 | 16 | signal |
-| 17 | 17 | signal |
-| 18 | 18 | signal |
-| 19 | 19 | signal |
-| 20 | 20 | signal |
-| 21 | 21 | signal |
-| 22 | 22 | signal |
-| 23 | 23 | signal |
-| 24 | 24 | signal |
+| 0 | GND | gnd |
+| 1 | RI0 | signal |
+| 2 | GND | gnd |
+| 3 | UD+ | signal |
+| 4 | UD- | signal |
+| 5 | VIO | signal |
+| 6 | V3 | signal |
+| 7 | VDD5 | signal |
+| 8 | VBUS | signal |
+| 9 | RST | signal |
+| 10 | CTS1 | signal |
+| 11 | RTS1 | signal |
+| 12 | RXD1 | signal |
+| 13 | TXD1 | signal |
+| 14 | DSR1/TNOW1 | signal |
+| 15 | DTR1/TNOW1 | signal |
+| 16 | DCD1 | signal |
+| 17 | RI1 | signal |
+| 18 | CTS0 | signal |
+| 19 | RTS0 | signal |
+| 20 | RXD0 | signal |
+| 21 | TXD0 | signal |
+| 22 | DSR0 | signal |
+| 23 | DTR0/TNOW0 | signal |
+| 24 | DCD0 | signal |
 
 
 
@@ -84,7 +85,7 @@ Find this part by its short code **`8OJ20`** or the three words **taxi video bus
 ## Datasheet
 
 
-[Online datasheet or drawing](https://www.wch-ic.com/downloads/CH342DS1_PDF.html)
+[Online datasheet or drawing](https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf)
 
 This record has no local PDF. The link opens the external source.
 
@@ -139,13 +140,14 @@ This record has no local PDF. The link opens the external source.
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f.kicad_mod) |
-| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
-| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
 | **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
 | **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
 | **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
@@ -162,8 +164,6 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f)
 
 
-
-[Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_24/wch/README.md)
 
 
 ---

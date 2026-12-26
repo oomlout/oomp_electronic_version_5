@@ -1,6 +1,6 @@
 # Resistor 820000 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/820000_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/820000_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2660OQ`** or the three words **dash cool also**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`2660OQ`** or the three words **dash cool als
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT068203FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT068203FTP specifies 1206, 820000 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

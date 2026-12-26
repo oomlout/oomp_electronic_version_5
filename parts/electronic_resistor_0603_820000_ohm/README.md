@@ -1,6 +1,6 @@
 # Resistor 820000 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9Q8TQF`** or the three words **welcome scrap other**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`9Q8TQF`** or the three words **welcome scrap
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
+
+## Electrical specifications
+
+Ratings apply to FRC0603F8203TS from [LCSC C2907070](https://www.lcsc.com/product-detail/C2907070.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 820k&#x03A9; |
+| Power rating | 100 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -55,6 +66,17 @@ Find this part by its short code **`9Q8TQF`** or the three words **welcome scrap
 
 
 
+
+
+
+## Datasheet
+
+
+[FRC series datasheet](https://datasheet.lcsc.com/lcsc/2111020930_FOJAN-FRC0603F3603TS_C2907029.pdf) · [Product listing](https://www.lcsc.com/product-detail/C2907070.html)
+
+This record has no local PDF. The link opens the external source.
+
+FOJAN FRC general thick-film chip resistors, FJ-JS-3001 V2.0, part numbering and case dimensions. The family sheet is hosted under a different resistance (C2907029). Use the listing for FRC0603F8203TS (C2907070) for this value and rating. See the [series review](../../kicad_agents/component_records/DISPLAY_RENDER_FOJAN_EVIDENCE.md).
 
 
 

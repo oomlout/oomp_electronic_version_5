@@ -28,6 +28,11 @@ Find this part by its short code **`5VBOLZ`** or the three words **nose monkey f
 
 
 
+## Purchasing notes
+
+Both 1K6 and 1.6K specify 1,600 &#x03A9; in 0603. Confirm tolerance and power for each circuit before selecting a common part.
+
+
 
 
 

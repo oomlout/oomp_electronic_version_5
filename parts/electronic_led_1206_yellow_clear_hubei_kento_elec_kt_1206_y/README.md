@@ -1,6 +1,6 @@
 # LED KT-1206Y 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1206/yellow/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1206/yellow/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`7VVFJN`** or the three words **skate same wonder**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`7VVFJN`** or the three words **skate same wo
 | Type | LED |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+| Documented pins | 2 |
 
 
 
@@ -53,6 +54,16 @@ Find this part by its short code **`7VVFJN`** or the three words **skate same wo
 | JLCPCB | [`C2298`](https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT1206Y/C2298) |
 
 
+
+
+## Pins
+
+KiCad symbol and footprint convention. Pad 1 is the cathode (K) and pad 2 the anode (A). Check the manufacturer's case marking and lead orientation before assembly. The exact device sheet is still required.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

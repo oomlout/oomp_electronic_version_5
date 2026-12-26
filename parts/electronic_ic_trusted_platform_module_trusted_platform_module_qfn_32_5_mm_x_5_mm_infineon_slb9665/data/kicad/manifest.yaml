@@ -1,13 +1,30 @@
 format_version: 1
 oomp_id: electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665
+  file: electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665.kicad_sym
+  source_sha256: 337ecd79c4da25ef00e84be9c5fcf648c638fd3ef7bac895c1c31e03eefda6c7
+  symbol_metadata:
+    Datasheet: https://www.infineon.com/dgdl/Infineon-data-sheet-SLB9665_2.0_Rev1.2-DS-v01_02-EN.pdf?fileId=5546d462689a790c016929d1d3054feb
+    Description: PG-VQFN-32-13 VQ/XQ 2.0 only. Confirm temperature suffix. Connect
+      all supply pins, ground EP33 externally and bypass each VDD. LPC. Check GPIO
+      bias and PP. Only NC8 may connect to reset. Infineon 4.10 inner span gives +/-2.40
+      centres for 0.70 x 0.25 perimeter lands. EP3.6 square, 0.25 isolation, 0.50
+      pitch, NSMD +0.05, minimum nominal mask web 0.15. KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+      EP stencil only, 3x3 windows of 0.97 R0.2425 on 1.20 pitch, 0.23 web, 61.83%
+      coverage. No vias. Confirm mask, stencil thickness, paste transfer, via fill
+      and thermal design with assembler.
+  sha256: 8d865f2ad25b968fdf0ae8e3ca5564c33f706815111527f9095f89c3840d6e5c
+- kind: machine_solder
+  source: OOMP_Custom:electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665
+  file: machine_solder/electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665.kicad_mod
+  source_sha256: 3a0e84b3217e9a88b6982c365ff530163bc36434917baccca417eff18200e58f
+  mark: 7V60N
+  mark_y_mm: -4.5
+  sha256: 2532ccd7a1cee881ca001040766621a52990c5ea61959aaa0754ab47d82fb69a
 issues:
-- 'SLB9665 VQ/XQ requires verified official symbol and PG-VQFN-32-13 footprint: Infineon
-  recommends a 3.6 mm exposed land; the installed SLB9665xT symbol is for the 28-pin
-  TSSOP variant.'
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

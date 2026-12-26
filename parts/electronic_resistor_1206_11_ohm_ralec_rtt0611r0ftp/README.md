@@ -1,6 +1,6 @@
 # Resistor 11 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/11_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/11_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1UQQ3U`** or the three words **convince bundle stadium**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`1UQQ3U`** or the three words **convince bund
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT0611R0FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT0611R0FTP specifies 1206, 11 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

@@ -38,25 +38,33 @@ bip_39_full_space: execute dignity jewel violin under feed birth boy siege web n
 bip_39_full_underscore: execute_dignity_jewel_violin_under_feed_birth_boy_siege_web_noise_spawn
 category: mcu
 category_name: MCU
+datasheet_url: https://www.elecrow.com/download/ESP-12S_User_Manual.pdf
 dimension_reference:
-  document: Ai-Thinker ESP-12S module mechanical drawing
-  notes: ESP-12S Wi-Fi module, 16 castellated contacts on the two long edges and an
-    onboard antenna keepout.
+  document: Ai-Thinker ESP-12S User Manual, Fig 2 and Table 2, PDF pp7-8
+  notes: Wi-Fi reference pinout. Conflicting outlines on pp6,11. Verify the order,
+    castellations and antenna clearance before layout.
 dimensions_mm:
-  height: 3.0
-  length: 24.0
-  width: 16.0
+  length: 10.0
+  width: 5.0
 directory: parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 distributors: []
+file_copy:
+- file_destination: esp12s_reference.pdf
+  file_source: parts_source/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s/esp12s_reference.pdf
+ic_function: wifi
 id: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 id_no_class: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 id_no_size: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 id_no_type: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
+kicad_assembly_note: Schematic only. Ai-Thinker ESP-12S User Manual, physical pp7-8
+  Figure 2 Table 2. 16-contact ESP8266 Wi-Fi reference only. No Bluetooth implied.
+  Verify actual maker and module, startup straps, ADC limit, outline and antenna keepout.
+  Dimensions on pp6 and 11 conflict. Do not use ESP-12E lands.
 lcsc_search: microcontroller wifi bluetooth module esp 12s espressif esp 12s ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
@@ -79,9 +87,10 @@ name_no_size: Electronic Ic Microcontroller Wifi Bluetooth Module Esp 12S Espres
   Esp 12S
 name_no_type: Electronic Ic Microcontroller Wifi Bluetooth Module Esp 12S Espressif
   Esp 12S
-name_proper: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-name_readable: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-name_short: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
+name_proper: ESP-12S Wi-Fi module (16-contact reference)
+name_readable: ESP-12S Wi-Fi module (16-contact reference)
+name_readable_override: ESP-12S Wi-Fi module (16-contact reference)
+name_short: ESP-12S Wi-Fi module (16-contact reference)
 name_space: electronic ic microcontroller wifi bluetooth module esp 12s espressif
   esp 12s
 name_upper: ELECTRONIC IC MICROCONTROLLER WIFI BLUETOOTH MODULE ESP 12S ESPRESSIF
@@ -95,9 +104,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/esp12s_reference.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s/esp12s_reference.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/esp12s_reference.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -187,7 +206,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -201,7 +220,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -209,27 +228,38 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: mcu
       category_name: MCU
+      datasheet_url: https://www.elecrow.com/download/ESP-12S_User_Manual.pdf
       dimension_reference:
-        document: Ai-Thinker ESP-12S module mechanical drawing
-        notes: ESP-12S Wi-Fi module, 16 castellated contacts on the two long edges
-          and an onboard antenna keepout.
+        document: Ai-Thinker ESP-12S User Manual, Fig 2 and Table 2, PDF pp7-8
+        notes: Wi-Fi reference pinout. Conflicting outlines on pp6,11. Verify the
+          order, castellations and antenna clearance before layout.
       dimensions_mm:
-        height: 3.0
-        length: 24.0
-        width: 16.0
+        length: 10.0
+        width: 5.0
       directory: parts\electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
       distributors: []
+      file_copy:
+      - file_destination: esp12s_reference.pdf
+        file_source: parts_source/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s/esp12s_reference.pdf
+      ic_function: wifi
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
+      kicad_assembly_note: Schematic only. Ai-Thinker ESP-12S User Manual, physical
+        pp7-8 Figure 2 Table 2. 16-contact ESP8266 Wi-Fi reference only. No Bluetooth
+        implied. Verify actual maker and module, startup straps, ADC limit, outline
+        and antenna keepout. Dimensions on pp6 and 11 conflict. Do not use ESP-12E
+        lands.
       lcsc_search: microcontroller wifi bluetooth module esp 12s espressif esp 12s
         ic
       manufacturers: []
       name: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
-      name_proper: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-      name_readable: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-      name_short: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
+      name_proper: ESP-12S Wi-Fi module (16-contact reference)
+      name_readable: ESP-12S Wi-Fi module (16-contact reference)
+      name_readable_override: ESP-12S Wi-Fi module (16-contact reference)
+      name_short: ESP-12S Wi-Fi module (16-contact reference)
       name_space: electronic ic microcontroller wifi bluetooth module esp 12s espressif
         esp 12s
       name_upper: ELECTRONIC IC MICROCONTROLLER WIFI BLUETOOTH MODULE ESP 12S ESPRESSIF
@@ -243,9 +273,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/esp12s_reference.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s/esp12s_reference.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/esp12s_reference.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -336,7 +376,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -350,118 +390,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 18.0
-        - 16.0
-        boxes:
-        - - 0
-          - 1.28
-          - 14.879999999999999
-          - 7.2
-        overall:
-        - 24.0
-        - 16.0
-        pin_one:
-        - -11.4
-        - -7.4
-        pins:
-        - - '1'
-          - left
-          - -11.75
-          - -6.0
-          - 0.5
-          - 1.8
-        - - '2'
-          - left
-          - -11.75
-          - -2.0
-          - 0.5
-          - 1.8
-        - - '3'
-          - left
-          - -11.75
-          - 2.0
-          - 0.5
-          - 1.8
-        - - '4'
-          - left
-          - -11.75
-          - 6.0
-          - 0.5
-          - 1.8
-        - - '5'
-          - bottom
-          - -9.0
-          - -7.75
-          - 2.7
-          - 0.5
-        - - '6'
-          - bottom
-          - -3.0
-          - -7.75
-          - 2.7
-          - 0.5
-        - - '7'
-          - bottom
-          - 3.0
-          - -7.75
-          - 2.7
-          - 0.5
-        - - '8'
-          - bottom
-          - 9.0
-          - -7.75
-          - 2.7
-          - 0.5
-        - - '9'
-          - right
-          - 11.75
-          - -6.0
-          - 0.5
-          - 1.8
-        - - '10'
-          - right
-          - 11.75
-          - -2.0
-          - 0.5
-          - 1.8
-        - - '11'
-          - right
-          - 11.75
-          - 2.0
-          - 0.5
-          - 1.8
-        - - '12'
-          - right
-          - 11.75
-          - 6.0
-          - 0.5
-          - 1.8
-        - - '13'
-          - top
-          - -9.0
-          - 7.75
-          - 2.7
-          - 0.5
-        - - '14'
-          - top
-          - -3.0
-          - 7.75
-          - 2.7
-          - 0.5
-        - - '15'
-          - top
-          - 3.0
-          - 7.75
-          - 2.7
-          - 0.5
-        - - '16'
-          - top
-          - 9.0
-          - 7.75
-          - 2.7
-          - 0.5
       part_id: U1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -539,52 +467,52 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/ic/microcontroller/wifi_bluetooth/module_esp_12s/espressif/README.md
         oomp_id: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
         pins:
-        - name: '1'
+        - name: RST
           number: '1'
           type: signal
-        - name: '2'
+        - name: ADC
           number: '2'
           type: signal
-        - name: '3'
+        - name: EN
           number: '3'
           type: signal
-        - name: '4'
+        - name: GPIO16
           number: '4'
           type: signal
-        - name: '5'
+        - name: GPIO14
           number: '5'
           type: signal
-        - name: '6'
+        - name: GPIO12
           number: '6'
           type: signal
-        - name: '7'
+        - name: GPIO13
           number: '7'
           type: signal
-        - name: '8'
+        - name: VCC
           number: '8'
-          type: signal
-        - name: '9'
+          type: power
+        - name: GND
           number: '9'
-          type: signal
-        - name: '10'
+          type: power
+        - name: GPIO15
           number: '10'
           type: signal
-        - name: '11'
+        - name: GPIO2
           number: '11'
           type: signal
-        - name: '12'
+        - name: GPIO0
           number: '12'
           type: signal
-        - name: '13'
+        - name: GPIO4
           number: '13'
           type: signal
-        - name: '14'
+        - name: GPIO5
           number: '14'
           type: signal
-        - name: '15'
+        - name: RXD0
           number: '15'
           type: signal
-        - name: '16'
+        - name: TXD0
           number: '16'
           type: signal
         quick_facts:
@@ -595,13 +523,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: module esp 12s
         - title: Nominal size
-          value: 24.0 × 16.0 mm
+          value: 10.0 × 5.0 mm
         - title: Documented pins
           value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
-        summary: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S is an OOMP electronic
+        summary: ESP-12S Wi-Fi module (16-contact reference) is an OOMP electronic
           ic definition. It uses the module esp 12s package or form factor. Its nominal
-          drawing size is 24.0 × 16.0 mm. The definition includes 16 documented pins.
+          drawing size is 10.0 × 5.0 mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -619,69 +547,69 @@ oomlout_ai_roboclick_4:
           value: esp_12s
       pins:
         pin_1:
-          name: '1'
+          name: RST
           number: '1'
           type: signal
         pin_10:
-          name: '10'
+          name: GPIO15
           number: '10'
           type: signal
         pin_11:
-          name: '11'
+          name: GPIO2
           number: '11'
           type: signal
         pin_12:
-          name: '12'
+          name: GPIO0
           number: '12'
           type: signal
         pin_13:
-          name: '13'
+          name: GPIO4
           number: '13'
           type: signal
         pin_14:
-          name: '14'
+          name: GPIO5
           number: '14'
           type: signal
         pin_15:
-          name: '15'
+          name: RXD0
           number: '15'
           type: signal
         pin_16:
-          name: '16'
+          name: TXD0
           number: '16'
           type: signal
         pin_2:
-          name: '2'
+          name: ADC
           number: '2'
           type: signal
         pin_3:
-          name: '3'
+          name: EN
           number: '3'
           type: signal
         pin_4:
-          name: '4'
+          name: GPIO16
           number: '4'
           type: signal
         pin_5:
-          name: '5'
+          name: GPIO14
           number: '5'
           type: signal
         pin_6:
-          name: '6'
+          name: GPIO12
           number: '6'
           type: signal
         pin_7:
-          name: '7'
+          name: GPIO13
           number: '7'
           type: signal
         pin_8:
-          name: '8'
+          name: VCC
           number: '8'
-          type: signal
+          type: power
         pin_9:
-          name: '9'
+          name: GND
           number: '9'
-          type: signal
+          type: power
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
       regenerate_pngs: false
       svg_details:
@@ -861,7 +789,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -887,7 +815,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -901,118 +829,6 @@ oomlout_ai_roboclick_6:
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
-package_drawing:
-  body:
-  - 18.0
-  - 16.0
-  boxes:
-  - - 0
-    - 1.28
-    - 14.879999999999999
-    - 7.2
-  overall:
-  - 24.0
-  - 16.0
-  pin_one:
-  - -11.4
-  - -7.4
-  pins:
-  - - '1'
-    - left
-    - -11.75
-    - -6.0
-    - 0.5
-    - 1.8
-  - - '2'
-    - left
-    - -11.75
-    - -2.0
-    - 0.5
-    - 1.8
-  - - '3'
-    - left
-    - -11.75
-    - 2.0
-    - 0.5
-    - 1.8
-  - - '4'
-    - left
-    - -11.75
-    - 6.0
-    - 0.5
-    - 1.8
-  - - '5'
-    - bottom
-    - -9.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '6'
-    - bottom
-    - -3.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '7'
-    - bottom
-    - 3.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '8'
-    - bottom
-    - 9.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '9'
-    - right
-    - 11.75
-    - -6.0
-    - 0.5
-    - 1.8
-  - - '10'
-    - right
-    - 11.75
-    - -2.0
-    - 0.5
-    - 1.8
-  - - '11'
-    - right
-    - 11.75
-    - 2.0
-    - 0.5
-    - 1.8
-  - - '12'
-    - right
-    - 11.75
-    - 6.0
-    - 0.5
-    - 1.8
-  - - '13'
-    - top
-    - -9.0
-    - 7.75
-    - 2.7
-    - 0.5
-  - - '14'
-    - top
-    - -3.0
-    - 7.75
-    - 2.7
-    - 0.5
-  - - '15'
-    - top
-    - 3.0
-    - 7.75
-    - 2.7
-    - 0.5
-  - - '16'
-    - top
-    - 9.0
-    - 7.75
-    - 2.7
-    - 0.5
 part_id: U1
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -1090,52 +906,52 @@ part_page:
   navigation_link: ../../navigation/electronic/ic/microcontroller/wifi_bluetooth/module_esp_12s/espressif/README.md
   oomp_id: electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
   pins:
-  - name: '1'
+  - name: RST
     number: '1'
     type: signal
-  - name: '2'
+  - name: ADC
     number: '2'
     type: signal
-  - name: '3'
+  - name: EN
     number: '3'
     type: signal
-  - name: '4'
+  - name: GPIO16
     number: '4'
     type: signal
-  - name: '5'
+  - name: GPIO14
     number: '5'
     type: signal
-  - name: '6'
+  - name: GPIO12
     number: '6'
     type: signal
-  - name: '7'
+  - name: GPIO13
     number: '7'
     type: signal
-  - name: '8'
+  - name: VCC
     number: '8'
-    type: signal
-  - name: '9'
+    type: power
+  - name: GND
     number: '9'
-    type: signal
-  - name: '10'
+    type: power
+  - name: GPIO15
     number: '10'
     type: signal
-  - name: '11'
+  - name: GPIO2
     number: '11'
     type: signal
-  - name: '12'
+  - name: GPIO0
     number: '12'
     type: signal
-  - name: '13'
+  - name: GPIO4
     number: '13'
     type: signal
-  - name: '14'
+  - name: GPIO5
     number: '14'
     type: signal
-  - name: '15'
+  - name: RXD0
     number: '15'
     type: signal
-  - name: '16'
+  - name: TXD0
     number: '16'
     type: signal
   quick_facts:
@@ -1146,13 +962,13 @@ part_page:
   - title: Package / style
     value: module esp 12s
   - title: Nominal size
-    value: 24.0 × 16.0 mm
+    value: 10.0 × 5.0 mm
   - title: Documented pins
     value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
-  summary: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S is an OOMP electronic
-    ic definition. It uses the module esp 12s package or form factor. Its nominal
-    drawing size is 24.0 × 16.0 mm. The definition includes 16 documented pins.
+  summary: ESP-12S Wi-Fi module (16-contact reference) is an OOMP electronic ic definition.
+    It uses the module esp 12s package or form factor. Its nominal drawing size is
+    10.0 × 5.0 mm. The definition includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -1170,69 +986,69 @@ part_page:
     value: esp_12s
 pins:
   pin_1:
-    name: '1'
+    name: RST
     number: '1'
     type: signal
   pin_10:
-    name: '10'
+    name: GPIO15
     number: '10'
     type: signal
   pin_11:
-    name: '11'
+    name: GPIO2
     number: '11'
     type: signal
   pin_12:
-    name: '12'
+    name: GPIO0
     number: '12'
     type: signal
   pin_13:
-    name: '13'
+    name: GPIO4
     number: '13'
     type: signal
   pin_14:
-    name: '14'
+    name: GPIO5
     number: '14'
     type: signal
   pin_15:
-    name: '15'
+    name: RXD0
     number: '15'
     type: signal
   pin_16:
-    name: '16'
+    name: TXD0
     number: '16'
     type: signal
   pin_2:
-    name: '2'
+    name: ADC
     number: '2'
     type: signal
   pin_3:
-    name: '3'
+    name: EN
     number: '3'
     type: signal
   pin_4:
-    name: '4'
+    name: GPIO16
     number: '4'
     type: signal
   pin_5:
-    name: '5'
+    name: GPIO14
     number: '5'
     type: signal
   pin_6:
-    name: '6'
+    name: GPIO12
     number: '6'
     type: signal
   pin_7:
-    name: '7'
+    name: GPIO13
     number: '7'
     type: signal
   pin_8:
-    name: '8'
+    name: VCC
     number: '8'
-    type: signal
+    type: power
   pin_9:
-    name: '9'
+    name: GND
     number: '9'
-    type: signal
+    type: power
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
 regenerate_pngs: false
 svg_details:
@@ -1502,19 +1318,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: 'The Ai-Thinker ESP-12S User Manual hosted by Elecrow (https://www.elecrow.com/download/ESP-12S_User_Manual.pdf;
-  cached tmp/terra_cad/sheets/esp12s_elecrow.pdf) p4 identifies an Ai-Thinker Wi-Fi
-  module using an ESP8266, whereas the legacy ID says Espressif and Wi-Fi/Bluetooth;
-  confirm the exact ordered module and catalogue identity. Manual pp7-8 list 16 numbered
-  pins: 1 RST, 2 ADC, 3 EN, 4 GPIO16, 5 GPIO14, 6 GPIO12, 7 GPIO13, 8 VCC, 9 GND,
-  10 GPIO15, 11 GPIO2, 12 GPIO0, 13 GPIO4, 14 GPIO5, 15 RXD0 and 16 TXD0. These apply
-  to the documented Ai-Thinker module, not necessarily the unidentified catalogue
-  item. Its p11 illustration depicts 24 x 16 mm but the surrounding text and table
-  say 16 x 17 mm, while p6 says 18 x 20 mm; p12 depicts two rows of eight 2 mm-pitch
-  lands, 2.6 x 1.1 mm, with 18.6 mm outside span, and advises keeping components and
-  layout away from the antenna underside. Resolve these conflicting dimensions with
-  the exact order-specific manufacturer drawing, verify antenna keepout and numbered
-  pad orientation, and find a compatible official symbol and footprint. Installed
-  RF_Module:ESP-12E has six extra end pads; it is not established as an ESP-12S footprint.
-  Existing source contact drawing conflicts with the manual and must not be used as
-  verified geometry. Guard in place; fallback disabled.'

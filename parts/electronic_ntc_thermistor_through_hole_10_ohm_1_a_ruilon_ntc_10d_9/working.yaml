@@ -98,9 +98,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:Thermistor_NTC
+kicad_assembly_note: Schematic only. JLCPCB C3790 NTC 10D-9 checked in Chrome on 26
+  Dec 2026. Nonpolar 10 ohm NTC. JLC listing gives 1 A and 7.5 mm spacing, Ruilon
+  table gives 2 A. Do not rely on the current rating. Verify purchased lot, thermal
+  derating, lead form and hole clearances before use.
 lcsc_search: NTC 10D-9
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ntc_thermistor_through_hole_10_ohm_1_a_ruilon_ntc_10d_9
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ntc_thermistor_through_hole_10_ohm_1_a_ruilon_ntc_10d_9
@@ -137,7 +142,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -307,9 +312,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:Thermistor_NTC
+      kicad_assembly_note: Schematic only. JLCPCB C3790 NTC 10D-9 checked in Chrome
+        on 26 Dec 2026. Nonpolar 10 ohm NTC. JLC listing gives 1 A and 7.5 mm spacing,
+        Ruilon table gives 2 A. Do not rely on the current rating. Verify purchased
+        lot, thermal derating, lead form and hole clearances before use.
       lcsc_search: NTC 10D-9
       manufacturer: RUILON(Shenzhen Ruilongyuan Elec)
       manufacturers:
@@ -332,7 +342,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

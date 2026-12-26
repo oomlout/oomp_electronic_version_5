@@ -23,6 +23,17 @@ Find this part by its short code **`8YP71I`** or the three words **toss there en
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C295815](https://www.lcsc.com/product-detail/C295815.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 750k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

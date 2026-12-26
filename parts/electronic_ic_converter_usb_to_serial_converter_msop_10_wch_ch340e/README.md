@@ -1,12 +1,12 @@
-# IC Converter Usb To Serial Converter MSOP_10
+# CH340E USB to serial converter MSOP-10
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/msop_10/wch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`36G25`** or the three words **fabric solar fish**.
 
 
 
-![IC Converter Usb To Serial Converter MSOP_10 pinout](data/working_svg_square_pins.svg)
+![CH340E USB to serial converter MSOP-10 pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -38,7 +38,7 @@ Find this part by its short code **`36G25`** or the three words **fabric solar f
 
 | Measurement | Value |
 | --- | ---: |
-| Height | 1.1 mm |
+| Height | 1.0 mm |
 | Length | 3.0 mm |
 | Width | 3.0 mm |
 
@@ -51,17 +51,23 @@ Find this part by its short code **`36G25`** or the three words **fabric solar f
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
+| 1 | UD+ | signal |
+| 2 | UD- | signal |
+| 3 | GND | gnd |
+| 4 | RTS_N | signal |
+| 5 | CTS_N | signal |
+| 6 | TNOW | signal |
+| 7 | VCC | power |
+| 8 | TXD | signal |
+| 9 | RXD | signal |
+| 10 | V3 | power |
 
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -116,18 +122,23 @@ Find this part by its short code **`36G25`** or the three words **fabric solar f
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
-| **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e.kicad_mod) |
 | **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
 | **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
 | **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
 | **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
 | **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Ch340ds1 v3 4** | — | [PDF](data/CH340DS1_v3_4.pdf) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Wch package guide** | — | [PDF](data/wch_package_guide.pdf) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
@@ -139,8 +150,6 @@ Find this part by its short code **`36G25`** or the three words **fabric solar f
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e)
 
 
-
-[Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/msop_10/wch/README.md)
 
 
 ---

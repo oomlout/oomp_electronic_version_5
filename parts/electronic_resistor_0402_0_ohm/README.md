@@ -1,6 +1,6 @@
 # Resistor 0 Ohm 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9LP5IR`** or the three words **voyage syrup mammal**.
 
@@ -21,6 +21,18 @@ Find this part by its short code **`9LP5IR`** or the three words **voyage syrup 
 | Type | Resistor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
+
+## Electrical specifications
+
+UNI-ROYAL Thick Film Chip Resistors, February 2019 v3, page 5. The jumper current is distinct from its overload limit.
+
+| Property | Value |
+| --- | --- |
+| Nominal resistance | 0 &#x03A9; |
+| Resistance limit | <50 m&#x03A9; |
+| Rated current | 1 A |
+| Maximum overload current | 2 A |
 
 
 
@@ -56,6 +68,12 @@ Find this part by its short code **`9LP5IR`** or the three words **voyage syrup 
 
 
 
+
+
+
+## Datasheet
+
+[Source datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 5 for `0402WGF0000TCE`. [Product listing](https://jlcpcb.com/partdetail/17853-0402WGF0000TCE/C17168)
 
 
 

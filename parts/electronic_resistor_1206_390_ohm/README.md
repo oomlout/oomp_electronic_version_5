@@ -1,6 +1,6 @@
 # Resistor 390 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`27GNQA`** or the three words **decade mouse novel**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`27GNQA`** or the three words **decade mouse 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `1206W4F3900T5E`. Check alternate parts separately.
 
 
 

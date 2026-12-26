@@ -28,6 +28,11 @@ Find this part by its short code **`EI3VVO`** or the three words **apart off ver
 
 
 
+## Purchasing notes
+
+53K6 is 53.6 k&#x03A9; in 0603. Check the tolerance required by the circuit before rounding to a nearby preferred value.
+
+
 
 
 

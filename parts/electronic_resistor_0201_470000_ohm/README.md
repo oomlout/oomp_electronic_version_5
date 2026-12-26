@@ -23,6 +23,17 @@ Find this part by its short code **`8YK15B`** or the three words **toss aunt gui
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C138098](https://www.lcsc.com/product-detail/C138098.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 470k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

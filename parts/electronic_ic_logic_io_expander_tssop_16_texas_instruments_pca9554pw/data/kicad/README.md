@@ -1,13 +1,13 @@
 # KiCad assets: electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw
 
-
+- [Symbol](electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw.kicad_sym) — `OOMP_Custom:electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw`
+- [Machine Solder](machine_solder/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw.kicad_mod) — `OOMP_Custom:electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw`
 
 ## Review
 
-- PCA9554PW requires an exact orderable part, verified symbol, compatible lands and package protrusion clearance.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
+
+Common PW CAD for PCA9554PWR, PWR.A and PWR.B. Confirm order and finish before purchase. Strap A0-A2 directly to supply or ground and provide INT and bus pull-ups.
 
 Silkscreen code: `6WHAM`. Source provenance: [manifest](manifest.yaml).
 

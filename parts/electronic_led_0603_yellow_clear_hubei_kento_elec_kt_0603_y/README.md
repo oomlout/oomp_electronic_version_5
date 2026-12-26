@@ -1,6 +1,6 @@
 # LED KT-0603Y 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0603/yellow/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0603/yellow/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`63VDVJ`** or the three words **orient dial stomach**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`63VDVJ`** or the three words **orient dial s
 | Type | LED |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+| Documented pins | 2 |
 
 
 
@@ -53,6 +54,16 @@ Find this part by its short code **`63VDVJ`** or the three words **orient dial s
 | JLCPCB | [`C2287`](https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0603Y/C2287) |
 
 
+
+
+## Pins
+
+KiCad symbol and footprint convention. Pad 1 is the cathode (K) and pad 2 the anode (A). Check the manufacturer's case marking and lead orientation before assembly. The exact device sheet is still required.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

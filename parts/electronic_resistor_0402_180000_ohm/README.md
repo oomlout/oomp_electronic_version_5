@@ -23,6 +23,17 @@ Find this part by its short code **`9PB8EH`** or the three words **weather ill s
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C138046](https://www.lcsc.com/product-detail/C138046.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 180k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

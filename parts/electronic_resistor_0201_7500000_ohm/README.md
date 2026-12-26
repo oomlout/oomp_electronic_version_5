@@ -1,6 +1,6 @@
 # Resistor 7.5e+06 Ohm 0201
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7LMU7C`** or the three words **security humble upset**.
 
@@ -54,6 +54,15 @@ Find this part by its short code **`7LMU7C`** or the three words **security humb
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT01755JTH`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT01755JTH specifies 0201, 7500000 &#x03A9;, &#x00B1;5% and 50 mW.
 
 
 

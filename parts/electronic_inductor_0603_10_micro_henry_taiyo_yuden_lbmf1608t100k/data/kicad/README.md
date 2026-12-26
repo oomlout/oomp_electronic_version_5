@@ -1,13 +1,13 @@
 # KiCad assets: electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k
 
-
+- [Symbol](electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k.kicad_sym) — `Device:L`
+- [Machine Solder](machine_solder/electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k.kicad_mod) — `OOMP_Custom:electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k`
 
 ## Review
 
-- LBMF1608T100K requires a verified land pattern and maximum body clearance.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
+
+10 uH 80 mA, nonpolar. Confirm exact purchase before layout. Engineering lands. Require total alignment <=0.08 mm per axis. Balance heating, validate paste volume and wetting on both ends. Reflow only.
 
 Silkscreen code: `RNI9XH`. Source provenance: [manifest](manifest.yaml).
 

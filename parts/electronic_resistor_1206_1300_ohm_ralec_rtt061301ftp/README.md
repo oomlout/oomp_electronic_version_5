@@ -1,6 +1,6 @@
 # Resistor 1300 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/1300_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/1300_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8PNGVY`** or the three words **tent flash unaware**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`8PNGVY`** or the three words **tent flash un
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT061301FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT061301FTP specifies 1206, 1300 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

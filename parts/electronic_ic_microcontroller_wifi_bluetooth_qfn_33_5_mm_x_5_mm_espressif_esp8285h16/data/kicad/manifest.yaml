@@ -1,11 +1,27 @@
 format_version: 1
 oomp_id: electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16
+  file: electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16.kicad_sym
+  source_sha256: 32390370399d46f76c016149bd046ba87b81ac9e3fa7b167099a1ab81b9e9a45
+  symbol_metadata:
+    Datasheet: https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf
+    Description: ESP8285H16 2 MB Wi-Fi only, NRND. Bluetooth in the legacy ID is incorrect.
+      No purchase confirmed. Verify H16 before use. Leave VDD_RTC 5 open. Ground EP33.
+      Provide 12k to ground on 31. Reserve flash 20-23. Check straps 13-15, never
+      pull TXD low during power-up. Verify RF matching, return paths, oscillator,
+      thermal vias, mask, paste and stencil process at board level.
+  sha256: 362be4f6071651866fc6d2ccedb090e61300313d1be06435a5b9d3c54b74cc5e
+- kind: machine_solder
+  source: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm
+  file: machine_solder/electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16.kicad_mod
+  source_sha256: fd7e18102498c346cc1b45de3fa5f0b25fff82841ee60a407b96ea17a9969ccb
+  mark: 6WQNQ
+  mark_y_mm: -5.8
+  sha256: 593e7095b7c14d3888430c0a32790d3d090255a777e5aed0baa8bbafb7378164
 issues:
-- ESP8285H16 requires verified order identity, symbol and exposed-pad QFN footprint.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

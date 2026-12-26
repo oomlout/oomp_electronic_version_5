@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr](electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr`. [License](../LICENSE.md).

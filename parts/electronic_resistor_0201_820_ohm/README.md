@@ -23,6 +23,17 @@ Find this part by its short code **`952IFO`** or the three words **tumble chicke
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C54530665](https://www.lcsc.com/product-detail/C54530665.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 820&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

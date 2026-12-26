@@ -23,6 +23,17 @@ Find this part by its short code **`82SHTL`** or the three words **someone champ
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C55098541](https://www.lcsc.com/product-detail/C55098541.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 133k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 125mW |
+
+
 
 
 

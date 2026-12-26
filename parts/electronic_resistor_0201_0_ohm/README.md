@@ -1,6 +1,6 @@
 # Resistor 0 Ohm 0201
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4J2K3E`** or the three words **inject rural short**.
 
@@ -54,6 +54,15 @@ Find this part by its short code **`4J2K3E`** or the three words **inject rural 
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 5 for the preferred part `0201WMF0000TEE`. Check alternate parts separately.
+
+
+
+UNI-ROYAL thick film chip resistors, V.3, PDF pages 2 and 5. The 0201 jumper has a resistance below 50 m&#x03A9; and a rated current of 0.5 A.
 
 
 

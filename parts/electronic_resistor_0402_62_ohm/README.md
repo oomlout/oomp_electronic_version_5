@@ -1,6 +1,6 @@
 # Resistor 62 Ohm 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4M064H`** or the three words **involve indicate afford**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`4M064H`** or the three words **involve indic
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0402WGF620JTCE`. Check alternate parts separately.
 
 
 

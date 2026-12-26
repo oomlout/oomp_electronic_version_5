@@ -1,6 +1,6 @@
 # IC 74VHC32MTCX TSSOP 14
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_2_input_or_gate/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_2_input_or_gate/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2ASKV`** or the three words **depend maximum skate**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`2ASKV`** or the three words **depend maximum
 | Type | IC |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
 
 
 
@@ -55,6 +56,28 @@ Find this part by its short code **`2ASKV`** or the three words **depend maximum
 
 
 
+## Pins
+
+TSSOP-14, top view, PDF page 1. Each output O is the OR of the corresponding inputs A and B.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | A0 | input |
+| 2 | B0 | input |
+| 3 | O0 | output |
+| 4 | A1 | input |
+| 5 | B1 | input |
+| 6 | O1 | output |
+| 7 | GND | power_in |
+| 8 | O2 | output |
+| 9 | B2 | input |
+| 10 | A2 | input |
+| 11 | O3 | output |
+| 12 | B3 | input |
+| 13 | A3 | input |
+| 14 | VCC | power_in |
+
+
 
 
 
@@ -65,6 +88,8 @@ Find this part by its short code **`2ASKV`** or the three words **depend maximum
 [Online datasheet or drawing](https://www.onsemi.com/download/data-sheet/pdf/74vhc32-d.pdf) · [Product listing](https://jlcpcb.com/partdetail/onsemi-74VHC32MTCX/C6149)
 
 This record has no local PDF. The link opens the external source.
+
+onsemi TSSOP-14 top view, page 1. See page 4 for the 74VHC32MTCX ordering code.
 
 
 

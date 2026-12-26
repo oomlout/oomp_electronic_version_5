@@ -1,6 +1,6 @@
 # Inductor AHW1608FE100KTF 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/inductor/0603/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/inductor/0603/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9KSHOU`** or the three words **voice rapid clap**.
 
@@ -22,6 +22,18 @@ Find this part by its short code **`9KSHOU`** or the three words **voice rapid c
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
+
+## Electrical specifications
+
+Listing for AHW1608FE100KTF from [LCSC C6808014](https://www.lcsc.com/product-detail/C6808014.html). Check saturation and temperature-rise limits separately before use.
+
+| Property | Value |
+| --- | --- |
+| Inductance | 10 uH |
+| Tolerance | &#x00B1;10% |
+| Listed current | 280 mA |
+| Listed resistance | 2.4 &#x03A9; |
 
 
 
@@ -64,6 +76,17 @@ Find this part by its short code **`9KSHOU`** or the three words **voice rapid c
 
 
 
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://datasheet.lcsc.com/datasheet/pdf/6e5edbfbf65673704ece08d2c74ee912.pdf?productCode=C6808014) · [Product listing](https://www.lcsc.com/product-detail/C6808014.html)
+
+This record has no local PDF. The link opens the external source.
+
+APV AHW1608FE series, row AHW1608FE100&#x25A1;TF. K selects &#x00B1;10% for 10 &#x00B5;H. Check the maximum envelope of 1.8 &#x00D7; 1.25 &#x00D7; 1.1 mm.
 
 
 

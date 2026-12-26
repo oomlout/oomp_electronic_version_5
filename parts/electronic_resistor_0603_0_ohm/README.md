@@ -1,6 +1,6 @@
 # Resistor 0 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2O7WBR`** or the three words **dutch zone useful**.
 
@@ -21,6 +21,18 @@ Find this part by its short code **`2O7WBR`** or the three words **dutch zone us
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
+
+## Electrical specifications
+
+UNI-ROYAL Thick Film Chip Resistors, June 2025 v9, page 5. The jumper current is distinct from its overload limit.
+
+| Property | Value |
+| --- | --- |
+| Nominal resistance | 0 &#x03A9; |
+| Resistance limit | <50 m&#x03A9; |
+| Rated current | 1 A |
+| Maximum overload current | 2 A |
 
 
 
@@ -54,6 +66,12 @@ Find this part by its short code **`2O7WBR`** or the three words **dutch zone us
 
 
 
+
+
+
+## Datasheet
+
+[Source datasheet](../../parts_source/electronic_resistor_0603_0_ohm/datasheet.pdf) · See PDF page 5 for `0603WAF0000T5E`. [Product listing](https://jlcpcb.com/partdetail/21903-0603WAF0000T5E/C21189)
 
 
 

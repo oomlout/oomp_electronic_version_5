@@ -1,6 +1,6 @@
 # IC 74LCX14MTCX TSSOP 14
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_schmitt_trigger_inverter/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_schmitt_trigger_inverter/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1RHFA`** or the three words **coffee moral much**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`1RHFA`** or the three words **coffee moral m
 | Type | IC |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
 
 
 
@@ -55,6 +56,28 @@ Find this part by its short code **`1RHFA`** or the three words **coffee moral m
 
 
 
+## Pins
+
+TSSOP-14, top view, PDF page 2. Use the TSSOP drawing in Figure 1. I denotes an input and O its inverted output.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | I0 | input |
+| 2 | O0 | output |
+| 3 | I1 | input |
+| 4 | O1 | output |
+| 5 | I2 | input |
+| 6 | O2 | output |
+| 7 | GND | power_in |
+| 8 | O3 | output |
+| 9 | I3 | input |
+| 10 | O4 | output |
+| 11 | I4 | input |
+| 12 | O5 | output |
+| 13 | I5 | input |
+| 14 | VCC | power_in |
+
+
 
 
 
@@ -65,6 +88,8 @@ Find this part by its short code **`1RHFA`** or the three words **coffee moral m
 [Online datasheet or drawing](https://www.onsemi.com/download/data-sheet/pdf/74lcx14-d.pdf) · [Product listing](https://jlcpcb.com/partdetail/onsemi-74LCX14MTCX/C6011)
 
 This record has no local PDF. The link opens the external source.
+
+onsemi TSSOP-14 top view, page 2. See page 7 for the 74LCX14MTCX ordering code.
 
 
 

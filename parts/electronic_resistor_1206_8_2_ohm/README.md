@@ -1,6 +1,6 @@
 # Resistor 8.2 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4WETVU`** or the three words **laugh review timber**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`4WETVU`** or the three words **laugh review 
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_150000_ohm_5_percent/datasheet.pdf) · See PDF page 3 for the preferred part `RS-06L8R2JT`. Check alternate parts separately.
+
+
+
+Fenghua general thick film chip resistor, PDF pages 1 to 3. RS-06L8R2JT specifies 1206, 8.2 &#x03A9;, &#x00B1;5% and 250 mW.
 
 
 

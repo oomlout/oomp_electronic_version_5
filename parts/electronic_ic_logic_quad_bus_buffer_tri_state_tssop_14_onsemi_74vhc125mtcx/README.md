@@ -1,6 +1,6 @@
 # IC 74VHC125MTCX TSSOP 14
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_bus_buffer_tri_state/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/quad_bus_buffer_tri_state/tssop_14/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`RAI9`** or the three words **beach hurdle increase**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`RAI9`** or the three words **beach hurdle in
 | Type | IC |
 | Package / style | tssop 14 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
 
 
 
@@ -55,6 +56,28 @@ Find this part by its short code **`RAI9`** or the three words **beach hurdle in
 
 
 
+## Pins
+
+TSSOP-14, top view, PDF page 1. OE# is active low (A with an overbar in the drawing). A high level puts the corresponding output O in high impedance. B is the data input.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | OE0# | input |
+| 2 | B0 | input |
+| 3 | O0 | tri_state |
+| 4 | OE1# | input |
+| 5 | B1 | input |
+| 6 | O1 | tri_state |
+| 7 | GND | power_in |
+| 8 | O2 | tri_state |
+| 9 | B2 | input |
+| 10 | OE2# | input |
+| 11 | O3 | tri_state |
+| 12 | B3 | input |
+| 13 | OE3# | input |
+| 14 | VCC | power_in |
+
+
 
 
 
@@ -65,6 +88,8 @@ Find this part by its short code **`RAI9`** or the three words **beach hurdle in
 [Online datasheet or drawing](https://www.onsemi.com/download/data-sheet/pdf/74vhc125-d.pdf) · [Product listing](https://jlcpcb.com/partdetail/onsemi-74VHC125MTCX/C6143)
 
 This record has no local PDF. The link opens the external source.
+
+onsemi TSSOP-14 top view, page 1. See page 4 for the 74VHC125MTCX ordering code.
 
 
 

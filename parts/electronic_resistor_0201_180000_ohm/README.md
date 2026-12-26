@@ -23,6 +23,17 @@ Find this part by its short code **`9ALHZF`** or the three words **until pencil 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C295779](https://www.lcsc.com/product-detail/C295779.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 180k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

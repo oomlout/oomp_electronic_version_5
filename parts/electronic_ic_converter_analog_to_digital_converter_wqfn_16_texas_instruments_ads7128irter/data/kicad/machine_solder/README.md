@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter](electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter`. [License](../LICENSE.md).

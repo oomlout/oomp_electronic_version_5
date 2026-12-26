@@ -3,7 +3,7 @@ id: electronic_led_0402_tint
 kind: component
 name: LED Tint 0402
 summary: LED Tint 0402 is an OOMP electronic led definition. It uses the 0402 package or form factor. Its nominal drawing
-  size is 1.0 × 0.5 mm.
+  size is 1.0 × 0.5 mm. The definition includes 2 documented pins.
 taxonomy:
   path:
   - electronic
@@ -36,7 +36,7 @@ highlights:
   dimensions_mm:
     length: 1.0
     width: 0.5
-  pin_count: 0
+  pin_count: 2
   manufacturer_count: 0
   distributor_count: 0
 primary_assets:
@@ -1160,7 +1160,13 @@ metadata:
       title: Pinout
     navigation_link: ../../navigation/electronic/led/0402/README.md
     oomp_id: electronic_led_0402_tint
-    pins: []
+    pins:
+    - name: K
+      number: '1'
+      type: passive
+    - name: A
+      number: '2'
+      type: passive
     quick_facts:
     - title: OOMP ID
       value: electronic_led_0402_tint
@@ -1170,9 +1176,11 @@ metadata:
       value: '0402'
     - title: Nominal size
       value: 1.0 × 0.5 mm
+    - title: Documented pins
+      value: 2
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0402_tint
     summary: LED Tint 0402 is an OOMP electronic led definition. It uses the 0402 package or form factor. Its nominal drawing
-      size is 1.0 × 0.5 mm.
+      size is 1.0 × 0.5 mm. The definition includes 2 documented pins.
     taxonomy:
     - level: 1
       value: electronic
@@ -1182,6 +1190,17 @@ metadata:
       value: '0402'
     - level: 5
       value: tint
+  pin_note: Viewed from above before footprint rotation, pad 1 on the left is the cathode (K) and pad 2 on the right is the
+    anode (A). Check the selected LED manufacturer's polarity marking before assembly.
+  pins:
+    pin_1:
+      name: K
+      number: '1'
+      type: passive
+    pin_2:
+      name: A
+      number: '2'
+      type: passive
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_0402_tint
   regenerate_pngs: false
   svg_details:

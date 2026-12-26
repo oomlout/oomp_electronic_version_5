@@ -1,6 +1,6 @@
 # IC CJ431-TA TO 92 3
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/voltage_reference/to_92_3/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2Z8D9`** or the three words **era rib habit**.
 
@@ -20,7 +20,7 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 | OOMP ID | `electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta` |
 | Type | IC |
 | Package / style | to 92 3 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 4.7 &#x00D7; 3.7 mm |
 
 
 
@@ -38,8 +38,9 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 4.7 mm |
+| Length | 4.7 mm |
+| Width | 3.7 mm |
 
 
 
@@ -54,6 +55,12 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 
 
 
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -107,9 +114,15 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -122,8 +135,6 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta)
 
 
-
-[Browse this category](../../navigation/electronic/ic/power_management/voltage_reference/to_92_3/jiangsu_changjing_electronics_technology_co_ltd/README.md)
 
 
 ---

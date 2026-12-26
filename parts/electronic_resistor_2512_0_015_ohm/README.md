@@ -28,6 +28,11 @@ Find this part by its short code **`36SZUP`** or the three words **faculty surge
 
 
 
+## Purchasing notes
+
+R2 specifies 15mR (0.015 &#x03A9;), 1 W, but its symbol says 13.3 &#x03A9; and shares RES-25932 with R6. Resolve the value with the board design before ordering.
+
+
 
 
 

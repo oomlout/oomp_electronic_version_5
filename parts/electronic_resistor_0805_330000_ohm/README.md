@@ -23,6 +23,17 @@ Find this part by its short code **`M7CHJE`** or the three words **average intac
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2907320](https://www.lcsc.com/product-detail/C2907320.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 330k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 125mW |
+
+
 
 
 

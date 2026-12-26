@@ -51,6 +51,9 @@ distributors:
   part_number: C9864
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-TPS5430DDAR/C9864
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar/datasheet.pdf
 id: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
 id_no_class: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
 id_no_size: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -89,10 +92,17 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+kicad_assembly_note: TI DDA0008J. Solder ground DAP 9 to top ground and tie pin 6.
+  Add board vias to internal ground planes and at filter capacitors. Review heat removal
+  and creepage. Vias under paste need fill, plug or tenting. No vias predrilled. Use
+  0.125 mm stencil and 2.6 x 3.1 mm mask opening. PH is a switching node. Connect
+  10 nF from BOOT to PH. Do not pull ENA down through a resistor.
+kicad_no_auto_hand_solder: true
+kicad_ti_power_review_verified: true
 lcsc_search: TPS5430DDAR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -134,9 +144,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -226,7 +246,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -240,7 +260,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -249,8 +269,8 @@ oomlout_ai_roboclick_4:
       category: power_management
       category_name: Power management
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 4.9
+        width: 3.9
       directory: parts\electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
       distributors:
       - key: lcsc
@@ -261,6 +281,9 @@ oomlout_ai_roboclick_4:
         part_number: C9864
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/TexasInstruments-TPS5430DDAR/C9864
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar/datasheet.pdf
       jlcpcb_selection:
         compatibility_notes: 'Exact active device with no prior OOMP entry: added
           one explicit IC family row electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -296,9 +319,18 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-25'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+        symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+      kicad_assembly_note: TI DDA0008J. Solder ground DAP 9 to top ground and tie
+        pin 6. Add board vias to internal ground planes and at filter capacitors.
+        Review heat removal and creepage. Vias under paste need fill, plug or tenting.
+        No vias predrilled. Use 0.125 mm stencil and 2.6 x 3.1 mm mask opening. PH
+        is a switching node. Connect 10 nF from BOOT to PH. Do not pull ENA down through
+        a resistor.
+      kicad_no_auto_hand_solder: true
+      kicad_ti_power_review_verified: true
       lcsc_search: TPS5430DDAR
       manufacturer: Texas Instruments
       manufacturers:
@@ -321,9 +353,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -414,7 +456,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -505,7 +547,7 @@ oomlout_ai_roboclick_4:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -523,7 +565,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/soic_8_ep/texas_instruments/README.md
         oomp_id: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
-        pins: []
+        pins:
+        - name: BOOT
+          number: '1'
+          type: signal
+        - name: NC
+          number: '2'
+          type: no_connect
+        - name: NC
+          number: '3'
+          type: no_connect
+        - name: VSENSE
+          number: '4'
+          type: signal
+        - name: ENA
+          number: '5'
+          type: signal
+        - name: GND
+          number: '6'
+          type: gnd
+        - name: VIN
+          number: '7'
+          type: power
+        - name: PH
+          number: '8'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -532,11 +598,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: soic 8 ep
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 4.9 × 3.9 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
         summary: IC TPS5430DDAR SOIC 8 EP is an OOMP electronic ic definition. It
-          uses the soic 8 ep package or form factor. Its nominal drawing size is 10.0
-          × 5.0 mm.
+          uses the soic 8 ep package or form factor. Its nominal drawing size is 4.9
+          × 3.9 mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -552,6 +620,39 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: tps5430ddar
+      pins:
+        pin_1:
+          name: BOOT
+          number: '1'
+          type: signal
+        pin_2:
+          name: NC
+          number: '2'
+          type: no_connect
+        pin_3:
+          name: NC
+          number: '3'
+          type: no_connect
+        pin_4:
+          name: VSENSE
+          number: '4'
+          type: signal
+        pin_5:
+          name: ENA
+          number: '5'
+          type: signal
+        pin_6:
+          name: GND
+          number: '6'
+          type: gnd
+        pin_7:
+          name: VIN
+          number: '7'
+          type: power
+        pin_8:
+          name: PH
+          number: '8'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS5430DDAR/C9864
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
       regenerate_pngs: false
@@ -732,7 +833,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -758,7 +859,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -849,7 +950,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -867,7 +968,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/soic_8_ep/texas_instruments/README.md
   oomp_id: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
-  pins: []
+  pins:
+  - name: BOOT
+    number: '1'
+    type: signal
+  - name: NC
+    number: '2'
+    type: no_connect
+  - name: NC
+    number: '3'
+    type: no_connect
+  - name: VSENSE
+    number: '4'
+    type: signal
+  - name: ENA
+    number: '5'
+    type: signal
+  - name: GND
+    number: '6'
+    type: gnd
+  - name: VIN
+    number: '7'
+    type: power
+  - name: PH
+    number: '8'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -876,10 +1001,13 @@ part_page:
   - title: Package / style
     value: soic 8 ep
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 4.9 × 3.9 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
   summary: IC TPS5430DDAR SOIC 8 EP is an OOMP electronic ic definition. It uses the
-    soic 8 ep package or form factor. Its nominal drawing size is 10.0 × 5.0 mm.
+    soic 8 ep package or form factor. Its nominal drawing size is 4.9 × 3.9 mm. The
+    definition includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -895,6 +1023,39 @@ part_page:
     value: texas_instruments
   - level: 15
     value: tps5430ddar
+pins:
+  pin_1:
+    name: BOOT
+    number: '1'
+    type: signal
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: VSENSE
+    number: '4'
+    type: signal
+  pin_5:
+    name: ENA
+    number: '5'
+    type: signal
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: VIN
+    number: '7'
+    type: power
+  pin_8:
+    name: PH
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS5430DDAR/C9864
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
 regenerate_pngs: false
@@ -1165,45 +1326,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-pins:
-  pin_1:
-    number: '1'
-    name: BOOT
-    type: signal
-  pin_2:
-    number: '2'
-    name: NC
-    type: no_connect
-  pin_3:
-    number: '3'
-    name: NC
-    type: no_connect
-  pin_4:
-    number: '4'
-    name: VSENSE
-    type: signal
-  pin_5:
-    number: '5'
-    name: ENA
-    type: signal
-  pin_6:
-    number: '6'
-    name: GND
-    type: gnd
-  pin_7:
-    number: '7'
-    name: VIN
-    type: power
-  pin_8:
-    number: '8'
-    name: PH
-    type: signal
-kicad_review_blocked: TI TPS5430 SLVS632L pp3,35-37 (tmp/terra_cad/sheets/ti_tps5430.pdf)
-  establishes pins 1 BOOT, 2-3 NC, 4 VSENSE, 5 ENA, 6 GND, 7 VIN, 8 PH; source generator
-  and records updated. GND must connect to exposed DAP. Official Regulator_Switching:TPS5430DDA
-  labels pin 5 EN and exposed pad 9 GNDPAD; verify electrical types and mapping. DDA0008J
-  nominal body 4.9 x 3.9 mm replaces 10 x 5 mm; maximum length 5.0 mm excludes up
-  to 0.15 mm protrusions each side. TI_SO-PowerPAD-8_ThermalVias has 1.55 x 0.6 mm
-  peripheral lands on 5.4 mm row centres matching example nominal lands; verify exposed
-  pad and stencil, via and fabrication choices, maximum body and protrusion clearances.
-  Guard in place; fallback disabled.

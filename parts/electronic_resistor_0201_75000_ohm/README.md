@@ -23,6 +23,17 @@ Find this part by its short code **`3JKOJH`** or the three words **action conduc
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C295816](https://www.lcsc.com/product-detail/C295816.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 75k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

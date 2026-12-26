@@ -38,9 +38,13 @@ bip_39_full_space: smart desert awake asset small illegal cage chalk champion sh
 bip_39_full_underscore: smart_desert_awake_asset_small_illegal_cage_chalk_champion_shed_party_mass
 category: other
 category_name: Other
+dimension_reference:
+  document: Vishay 82459 Rev 1.4 pp1,6
+  notes: Lens included. Body height excludes leads and board standoff.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 6.95
+  length: 6.0
+  width: 5.6
 directory: parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
 distributors:
 - key: lcsc
@@ -95,9 +99,18 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+  machine_solder: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+  symbol: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+kicad_assembly_note: Lens faces +Y, pin 1 at left when looking into lens. Keep the
+  optical path clear. Stand body at least 3 mm above PCB on straight lead sections.
+  Require finished holes 1.40 +/-0.05 and combined radial error <=0.20 mm per lead.
+kicad_symbol_metadata:
+  Datasheet: https://www.vishay.com/docs/82459/tsop48.pdf
+  Description: Lens faces +Y, pin 1 at left when looking into lens. Keep the optical
+    path clear. Stand body at least 3 mm above PCB on straight lead sections. Require
+    finished holes 1.40 +/-0.05 and combined radial error <=0.20 mm per lead.
 lcsc_search: TSOP4836
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
@@ -134,7 +147,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -248,9 +261,13 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: other
       category_name: Other
+      dimension_reference:
+        document: Vishay 82459 Rev 1.4 pp1,6
+        notes: Lens included. Body height excludes leads and board standoff.
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 6.95
+        length: 6.0
+        width: 5.6
       directory: parts\electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
       distributors:
       - key: lcsc
@@ -302,9 +319,20 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+        machine_solder: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+        symbol: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+      kicad_assembly_note: Lens faces +Y, pin 1 at left when looking into lens. Keep
+        the optical path clear. Stand body at least 3 mm above PCB on straight lead
+        sections. Require finished holes 1.40 +/-0.05 and combined radial error <=0.20
+        mm per lead.
+      kicad_symbol_metadata:
+        Datasheet: https://www.vishay.com/docs/82459/tsop48.pdf
+        Description: Lens faces +Y, pin 1 at left when looking into lens. Keep the
+          optical path clear. Stand body at least 3 mm above PCB on straight lead
+          sections. Require finished holes 1.40 +/-0.05 and combined radial error
+          <=0.20 mm per lead.
       lcsc_search: TSOP4836
       manufacturer: Vishay Intertech
       manufacturers:
@@ -325,7 +353,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -527,7 +555,16 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md
         oomp_id: electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
-        pins: []
+        pins:
+        - name: OUT
+          number: '1'
+          type: signal
+        - name: GND
+          number: '2'
+          type: gnd
+        - name: VS
+          number: '3'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
@@ -536,11 +573,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: sip 3
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 6.0 × 5.6 mm
+        - title: Documented pins
+          value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
         summary: Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition.
-          It uses the sip 3 package or form factor. Its nominal drawing size is 10.0
-          × 5.0 mm.
+          It uses the sip 3 package or form factor. Its nominal drawing size is 6.0
+          × 5.6 mm. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -554,6 +593,19 @@ oomlout_ai_roboclick_4:
           value: vishay_intertech
         - level: 15
           value: tsop4836
+      pins:
+        pin_1:
+          name: OUT
+          number: '1'
+          type: signal
+        pin_2:
+          name: GND
+          number: '2'
+          type: gnd
+        pin_3:
+          name: VS
+          number: '3'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/VishayIntertech-TSOP4836/C5140
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
       regenerate_pngs: false
@@ -869,7 +921,16 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md
   oomp_id: electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
-  pins: []
+  pins:
+  - name: OUT
+    number: '1'
+    type: signal
+  - name: GND
+    number: '2'
+    type: gnd
+  - name: VS
+    number: '3'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
@@ -878,11 +939,13 @@ part_page:
   - title: Package / style
     value: sip 3
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 6.0 × 5.6 mm
+  - title: Documented pins
+    value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
   summary: Ir Receiver TSOP4836 SIP 3 is an OOMP electronic ir receiver definition.
-    It uses the sip 3 package or form factor. Its nominal drawing size is 10.0 × 5.0
-    mm.
+    It uses the sip 3 package or form factor. Its nominal drawing size is 6.0 × 5.6
+    mm. The definition includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -896,6 +959,19 @@ part_page:
     value: vishay_intertech
   - level: 15
     value: tsop4836
+pins:
+  pin_1:
+    name: OUT
+    number: '1'
+    type: signal
+  pin_2:
+    name: GND
+    number: '2'
+    type: gnd
+  pin_3:
+    name: VS
+    number: '3'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-TSOP4836/C5140
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
 regenerate_pngs: false

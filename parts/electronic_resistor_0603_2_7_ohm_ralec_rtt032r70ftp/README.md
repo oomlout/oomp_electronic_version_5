@@ -1,6 +1,6 @@
 # Resistor 2.7 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/2_7_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/2_7_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2K5NWF`** or the three words **dose talent bless**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`2K5NWF`** or the three words **dose talent b
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT032R70FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT032R70FTP specifies 0603, 2.7 &#x03A9;, &#x00B1;1% and 100 mW.
 
 
 

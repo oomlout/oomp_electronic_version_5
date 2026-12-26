@@ -1,6 +1,6 @@
 # Resistor 27 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8YHN9N`** or the three words **tortoise push dutch**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`8YHN9N`** or the three words **tortoise push
 | Type | Resistor |
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
+
+
+## Electrical specifications
+
+Ratings apply to 0603WAF270JT5E from [LCSC C25190](https://www.lcsc.com/product-detail/C25190.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 27&#x03A9; |
+| Power rating | 100 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -54,6 +65,15 @@ Find this part by its short code **`8YHN9N`** or the three words **tortoise push
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0603WAF270JT5E`. Check alternate parts separately.
+
+
+
+UNI-ROYAL Thick Film Chip Resistors, February 2019. See page 2 for the ordering code and page 4 for power and resistance range.
 
 
 

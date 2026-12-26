@@ -987,6 +987,8 @@ metadata:
   bip_39_full_underscore: series_shoe_trade_stand_chef_unlock_swap_cannon_sponsor_alien_ridge_sad
   category: mcu
   category_name: MCU
+  datasheet_note: RP2040 Datasheet, PDF page 12, figure 3 and table 1. The 56 perimeter pins are shown separately from the
+    ground pad.
   dimensions_mm:
     length: 7.0
     width: 7.0
@@ -1011,7 +1013,10 @@ metadata:
     compatibility_notes: 'Reuse the existing exact Raspberry Pi RP2040 OOMP ID: the live JLC page and LCSC C2040 page agree
       on full MPN RP2040 and package LQFN-56(7x7). The datasheet identifies the 56 perimeter leads and separate central GND
       pad (terminal 57); existing population pin map matches. Keep JLC class Extended as preferred_extended.'
-    datasheet_pages: []
+    datasheet_pages:
+      document: Raspberry Pi RP2040 Datasheet
+      pinout:
+      - 12
     footprint_checked: false
     official_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
     pcba_min_qty_observed: null

@@ -23,6 +23,17 @@ Find this part by its short code **`7COCWR`** or the three words **round hedgeho
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C93940](https://www.lcsc.com/product-detail/C93940.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 6.8k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

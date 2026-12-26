@@ -38,9 +38,15 @@ bip_39_full_space: maze acquire laptop quote sting rigid initial topple repeat e
 bip_39_full_underscore: maze_acquire_laptop_quote_sting_rigid_initial_topple_repeat_exact_album_live
 category: logic
 category_name: Logic
+dimension_reference:
+  document: TI SCES047E pp. 1-3, 7, 13-15
+  notes: Nominal body and leads, maximum height. The historical ID segment is obsolete.
+    Use ic_function for the verified circuit role.
+  url: https://www.ti.com/lit/ds/symlink/sn74lvcr162245.pdf
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 1.2
+  length: 12.5
+  width: 6.1
 directory: parts/electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
 distributors:
 - key: lcsc
@@ -51,6 +57,14 @@ distributors:
   part_number: C7039
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCR162245DGGR/C7039
+ic_dimensions_mm:
+  body_height: 1.2
+  body_length: 12.5
+  body_width: 6.1
+  overall_width: 8.1
+  pin_pitch: 0.5
+  pin_width: 0.22
+ic_function: 16_bit_asynchronous_bus_transceiver
 id: electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
 id_no_class: electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
 id_no_size: electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
@@ -92,8 +106,20 @@ jlcpcb_selection:
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
+  symbol: OOMP_Custom:electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
+kicad_assembly_note: SN74LVCR162245DGGR asynchronous bus transceiver C7039. The registered
+  token in the legacy ID is obsolete. OE low enables each bank, DIR high A to B, low
+  B to A. Pull OE up for power transitions. Bus hold remains active. Avoid external
+  pulls on data. Equivalent 26 ohm series outputs.
+kicad_logic_48_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvcr162245.pdf
+  Description: SN74LVCR162245DGGR asynchronous bus transceiver C7039. The registered
+    token in the legacy ID is obsolete. OE low enables each bank, DIR high A to B,
+    low B to A. Pull OE up for power transitions. Bus hold remains active. Avoid external
+    pulls on data. Equivalent 26 ohm series outputs.
 lcsc_search: SN74LVCR162245DGGR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
@@ -120,9 +146,10 @@ name_no_size: Electronic Ic Logic 16 Bit Registered Bus Transceiver Tssop 48 Tex
   Instruments Sn74Lvcr162245Dggr
 name_no_type: Electronic Ic Logic 16 Bit Registered Bus Transceiver Tssop 48 Texas
   Instruments Sn74Lvcr162245Dggr
-name_proper: IC SN74LVCR162245DGGR TSSOP 48
-name_readable: IC SN74LVCR162245DGGR TSSOP 48
-name_short: IC SN74LVCR162245DGGR TSSOP 48
+name_proper: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+name_readable: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+name_readable_override: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+name_short: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
 name_space: electronic ic logic 16 bit registered bus transceiver tssop 48 texas instruments
   sn74lvcr162245dggr
 name_upper: ELECTRONIC IC LOGIC 16 BIT REGISTERED BUS TRANSCEIVER TSSOP 48 TEXAS INSTRUMENTS
@@ -136,7 +163,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -250,9 +277,15 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: logic
       category_name: Logic
+      dimension_reference:
+        document: TI SCES047E pp. 1-3, 7, 13-15
+        notes: Nominal body and leads, maximum height. The historical ID segment is
+          obsolete. Use ic_function for the verified circuit role.
+        url: https://www.ti.com/lit/ds/symlink/sn74lvcr162245.pdf
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        height: 1.2
+        length: 12.5
+        width: 6.1
       directory: parts\electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
       distributors:
       - key: lcsc
@@ -263,6 +296,14 @@ oomlout_ai_roboclick_4:
         part_number: C7039
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCR162245DGGR/C7039
+      ic_dimensions_mm:
+        body_height: 1.2
+        body_length: 12.5
+        body_width: 6.1
+        overall_width: 8.1
+        pin_pitch: 0.5
+        pin_width: 0.22
+      ic_function: 16_bit_asynchronous_bus_transceiver
       jlcpcb_selection:
         compatibility_notes: Exact device row appended to the unmatched_ics list in
           working_oomp_populate_ic.py under the ic family lock; new tokens disclosed
@@ -299,18 +340,33 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
+        symbol: OOMP_Custom:electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
+      kicad_assembly_note: SN74LVCR162245DGGR asynchronous bus transceiver C7039.
+        The registered token in the legacy ID is obsolete. OE low enables each bank,
+        DIR high A to B, low B to A. Pull OE up for power transitions. Bus hold remains
+        active. Avoid external pulls on data. Equivalent 26 ohm series outputs.
+      kicad_logic_48_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvcr162245.pdf
+        Description: SN74LVCR162245DGGR asynchronous bus transceiver C7039. The registered
+          token in the legacy ID is obsolete. OE low enables each bank, DIR high A
+          to B, low B to A. Pull OE up for power transitions. Bus hold remains active.
+          Avoid external pulls on data. Equivalent 26 ohm series outputs.
       lcsc_search: SN74LVCR162245DGGR
       manufacturer: Texas Instruments
       manufacturers:
       - manufacturer: Texas Instruments
         part_number: SN74LVCR162245DGGR
       name: electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
-      name_proper: IC SN74LVCR162245DGGR TSSOP 48
-      name_readable: IC SN74LVCR162245DGGR TSSOP 48
-      name_short: IC SN74LVCR162245DGGR TSSOP 48
+      name_proper: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+      name_readable: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+      name_readable_override: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver
+        TSSOP-48
+      name_short: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
       name_space: electronic ic logic 16 bit registered bus transceiver tssop 48 texas
         instruments sn74lvcr162245dggr
       name_upper: ELECTRONIC IC LOGIC 16 BIT REGISTERED BUS TRANSCEIVER TSSOP 48 TEXAS
@@ -324,7 +380,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -535,11 +591,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: tssop 48
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 12.5 × 6.1 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
-        summary: IC SN74LVCR162245DGGR TSSOP 48 is an OOMP electronic ic definition.
-          It uses the tssop 48 package or form factor. Its nominal drawing size is
-          10.0 × 5.0 mm.
+        summary: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48 is
+          an OOMP electronic ic definition. It uses the tssop 48 package or form factor.
+          Its nominal drawing size is 12.5 × 6.1 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -879,11 +935,11 @@ part_page:
   - title: Package / style
     value: tssop 48
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 12.5 × 6.1 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
-  summary: IC SN74LVCR162245DGGR TSSOP 48 is an OOMP electronic ic definition. It
-    uses the tssop 48 package or form factor. Its nominal drawing size is 10.0 × 5.0
-    mm.
+  summary: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48 is an OOMP
+    electronic ic definition. It uses the tssop 48 package or form factor. Its nominal
+    drawing size is 12.5 × 6.1 mm.
   taxonomy:
   - level: 1
     value: electronic

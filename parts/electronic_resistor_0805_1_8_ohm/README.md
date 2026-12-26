@@ -1,6 +1,6 @@
 # Resistor 1.8 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3OGA8A`** or the three words **furnace fortune bunker**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`3OGA8A`** or the three words **furnace fortu
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_150000_ohm_5_percent/datasheet.pdf) · See PDF page 3 for the preferred part `RS-05L1R8JT`. Check alternate parts separately.
+
+
+
+Fenghua general thick film chip resistor, PDF pages 1 to 3. RS-05L1R8JT specifies 0805, 1.8 &#x03A9;, &#x00B1;5% and 125 mW.
 
 
 

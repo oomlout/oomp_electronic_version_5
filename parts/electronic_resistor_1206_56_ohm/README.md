@@ -23,6 +23,17 @@ Find this part by its short code **`6LSMOY`** or the three words **power face cu
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2933788](https://www.lcsc.com/product-detail/C2933788.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 56&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

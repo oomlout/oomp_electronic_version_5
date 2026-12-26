@@ -23,6 +23,17 @@ Find this part by its short code **`2G31OI`** or the three words **accuse urge e
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C137839](https://www.lcsc.com/product-detail/C137839.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 7.5M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 62.5mW |
+
+
 
 
 

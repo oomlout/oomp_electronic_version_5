@@ -23,6 +23,17 @@ Find this part by its short code **`2E7ICN`** or the three words **diary wire ad
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C273280](https://www.lcsc.com/product-detail/C273280.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 3.9k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

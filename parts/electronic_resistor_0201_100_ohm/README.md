@@ -23,6 +23,17 @@ Find this part by its short code **`9FXWKU`** or the three words **velvet basket
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C77623](https://www.lcsc.com/product-detail/C77623.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 100&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

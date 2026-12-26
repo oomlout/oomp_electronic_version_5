@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712](electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712`. [License](../LICENSE.md).

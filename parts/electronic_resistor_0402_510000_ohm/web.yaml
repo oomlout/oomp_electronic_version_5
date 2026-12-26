@@ -1046,6 +1046,8 @@ metadata:
   bip_39_full_underscore: rival_ignore_eight_eyebrow_trouble_receive_brick_fault_lady_base_dry_move
   category: resistor
   category_name: Resistor
+  datasheet_note: YAGEO RC_L general purpose chip resistors, August 2022 v12. Page 2 decodes the standard-power 1% order code.
+    Page 5 lists RC0402 at 1/16 W, 50 V maximum and 1 ohm to 10 megohms for 1%.
   dimensions_mm:
     length: 1.0
     width: 0.5
@@ -1056,6 +1058,12 @@ metadata:
     product_name: 50V Thick Film Resistor 62.5mW 510kΩ ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount RoHS
     title: LCSC
     url: https://www.lcsc.com/product-detail/C137961.html
+  electrical:
+    power_rating: 62.5 mW
+    resistance: 510kΩ
+    tolerance: ±1%
+  electrical_note: Ratings apply to RC0402FR-07510KL from [LCSC C137961](https://www.lcsc.com/product-detail/C137961.html).
+    Check alternate parts separately.
   id: electronic_resistor_0402_510000_ohm
   id_no_class: electronic_resistor_0402_510000_ohm
   id_no_size: electronic_resistor_0402_510000_ohm
@@ -1104,7 +1112,7 @@ metadata:
   - manufacturer: YAGEO
     part_number: RC0402FR-07510KL
   part_page:
-    datasheet_path: data/datasheet.pdf
+    datasheet_path: ../../parts/electronic_resistor_0402_10200_ohm/data/datasheet.pdf
     diagrams:
     - png: data/working_svg_assembly.png
       preview: data/working_svg_assembly_300.png
@@ -1169,7 +1177,7 @@ metadata:
       title: Dimensions
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
-    has_datasheet: false
+    has_datasheet: true
     identifiers:
     - title: Manufacturer part number
       url: ''
@@ -1195,6 +1203,7 @@ metadata:
     - title: Nominal size
       value: 1.0 × 0.5 mm
     repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_510000_ohm
+    shared_datasheet_page: 5
     summary: Resistor 510000 Ohm 0402 is an OOMP electronic resistor definition. It uses the 0402 package or form factor.
       Its nominal drawing size is 1.0 × 0.5 mm.
     taxonomy:
@@ -1208,6 +1217,7 @@ metadata:
       value: 510000_ohm
   product_url: https://www.lcsc.com/product-detail/C137961.html
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0402_510000_ohm
+  published_datasheet_owner: electronic_resistor_0402_10200_ohm
   regenerate_pngs: false
   research_notes:
   - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "0402 510KΩ" (595,700 in stock at capture).'

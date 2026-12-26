@@ -16,11 +16,21 @@ Find this part by its short code **`720G6`** or the three words **regular purcha
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Microne |
 | OOMP ID | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n` |
 | Type | IC |
 | Package / style | sot 89 3 |
 | Nominal size | 4.5 &#x00D7; 2.5 mm |
 | Documented pins | 3 |
+
+
+## Electrical specifications
+
+For the P package, pin 1 is ground, pin 2 is input and pin 3 is output. Verify these connections before using a substitute symbol.
+
+| Property | Value |
+| --- | --- |
+| Nominal output voltage | 3.3 V fixed |
 
 
 
@@ -67,8 +77,13 @@ Find this part by its short code **`720G6`** or the three words **regular purcha
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+**Incompatible document.** The stored PDF describes ME6118. Obtain the ME6211A33PG-N document and verify the SOT-89-3 pinout before use.
 
+[Correct online datasheet](https://www.huazhoucn.com/upFiles/common/2022/12/ME6211%20Series_E30.0.pdf)
+
+
+
+Microne ME6211 series E30.0, ordering information and P package pin table. ME6211A33PG-N uses SOT-89-3.
 
 
 
@@ -140,7 +155,6 @@ Find this part by its short code **`720G6`** or the three words **regular purcha
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
-| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

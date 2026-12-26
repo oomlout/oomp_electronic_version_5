@@ -1,6 +1,6 @@
 # Resistor 470 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/470_ohm/uni_royal_uniroyal_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/470_ohm/uni_royal_uniroyal_elec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4T7FHP`** or the three words **kitten ivory drill**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`4T7FHP`** or the three words **kitten ivory 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `1206W4F4700T5E`. Check alternate parts separately.
 
 
 

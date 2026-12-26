@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb](electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-223-3_TabPin2`. [License](../LICENSE.md).

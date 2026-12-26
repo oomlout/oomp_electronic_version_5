@@ -1,6 +1,6 @@
 # Resistor 140 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`142AEW`** or the three words **broken coach panel**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`142AEW`** or the three words **broken coach 
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT061400FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT061400FTP specifies 1206, 140 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

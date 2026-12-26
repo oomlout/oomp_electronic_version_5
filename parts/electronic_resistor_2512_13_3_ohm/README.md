@@ -16,17 +16,31 @@ Find this part by its short code **`1OPPQA`** or the three words **clinic siren 
 
 | Detail | Value |
 | --- | --- |
-| Manufacturer | SEI(Stackpole Electronics Inc.) |
 | OOMP ID | `electronic_resistor_2512_13_3_ohm` |
 | Type | Resistor |
 | Package / style | 2512 |
 | Nominal size | 6.3 &#x00D7; 3.2 mm |
 
 
+## Electrical specifications
+
+SparkFun schematic R6 specifies 13.3 &#x03A9;, 1 W in 2512. This is a design requirement. Confirm the supplier rating at operating temperature.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 13.3 &#x03A9; |
+| Required power | 1 W |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+C6981998 is 133 ohms. This part requires 13.3 ohms. No verified LCSC replacement is assigned. R6 specifies 13.3 &#x03A9;. The reused RES-25932 identifier also appears on a conflicting 15 m&#x03A9; position. Check each value separately.
 
 
 
@@ -42,14 +56,6 @@ Find this part by its short code **`1OPPQA`** or the three words **clinic siren 
 | Width | 3.2 mm |
 
 
-
-
-## Identifiers
-
-| Identifier | Value |
-| --- | --- |
-| Manufacturer part number | `RMEF2512FT133R` |
-| LCSC | [`C6981998`](https://www.lcsc.com/product-detail/C6981998.html) |
 
 
 

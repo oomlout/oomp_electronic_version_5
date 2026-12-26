@@ -1,6 +1,6 @@
 # Resistor 22 Ohm 0201
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0201/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4RH0SW`** or the three words **key number beauty**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`4RH0SW`** or the three words **key number be
 | Type | Resistor |
 | Package / style | 0201 |
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
+
+
+## Electrical specifications
+
+Ratings apply to FRC0201J220 TS from [LCSC C7467268](https://www.lcsc.com/product-detail/C7467268.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 22&#x03A9; |
+| Power rating | 50 mW |
+| Tolerance | &#x00B1;5% |
 
 
 
@@ -55,6 +66,17 @@ Find this part by its short code **`4RH0SW`** or the three words **key number be
 
 
 
+
+
+
+## Datasheet
+
+
+[FRC series datasheet](https://datasheet.lcsc.com/lcsc/2111020930_FOJAN-FRC0603F3603TS_C2907029.pdf) · [Product listing](https://www.lcsc.com/product-detail/C7467268.html)
+
+This record has no local PDF. The link opens the external source.
+
+FOJAN FRC general thick-film chip resistors, FJ-JS-3001 V2.0, part numbering and case dimensions. The family sheet is hosted under a different resistance (C2907029). Use the listing for FRC0201J220 TS (C7467268) for this value and rating. See the [series review](../../kicad_agents/component_records/DISPLAY_RENDER_FOJAN_EVIDENCE.md).
 
 
 

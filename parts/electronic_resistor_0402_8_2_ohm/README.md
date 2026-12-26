@@ -1,6 +1,6 @@
 # Resistor 8.2 Ohm 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2E6MBT`** or the three words **accuse pen pet**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`2E6MBT`** or the three words **accuse pen pe
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT028R20FTH`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT028R20FTH specifies 0402, 8.2 &#x03A9;, &#x00B1;1% and 62.5 mW.
 
 
 

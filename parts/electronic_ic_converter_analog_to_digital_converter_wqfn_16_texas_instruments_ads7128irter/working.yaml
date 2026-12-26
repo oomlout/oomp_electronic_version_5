@@ -39,8 +39,8 @@ bip_39_full_underscore: gate_proof_attend_argue_wife_glory_life_jealous_whisper_
 category: interface
 category_name: Interface
 datasheet_note: 'TI SBAS868A, revised May 2020: pp. 1, 4–6 give features, pin functions
-  and ratings; PDF p. 83 ordering and marking, pp. 86–88 package RTE0016C and example
-  land pattern.'
+  and ratings; PDF p. 83 ordering and marking, pp. 87–89 package RTE0016C and example
+  land pattern and stencil.'
 datasheet_url: https://www.ti.com/lit/ds/symlink/ads7128.pdf
 dimensions_mm:
   lead_pitch: 0.5
@@ -50,13 +50,16 @@ dimensions_mm:
 directory: parts/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
 distributors: []
 drawing_handoff:
+  assembly: Solder exposed pad 17 to ground. Use a 0.125 mm stencil with one 1.55
+    mm square aperture on the 1.68 mm pad. Review board thermal design. Fill, plug
+    or tent optional vias under paste. Connect DECAP to GND through 1 µF. ALERT defaults
+    to open drain and needs a pull-up in that mode. Push-pull is selectable. Verify
+    the address resistor to GND or DECAP.
   dimensions: Body 2.9–3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed
     pad 1.68 ±0.07 mm square.
   marking: TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable
     trace fields require further evidence.
-  open_questions: Exact KiCad symbol is unavailable; candidate generic QFN footprint
-    must be compared to TI example land pattern. No marking recipe yet.
-  package_reference: TI RTE0016C, PDF pp. 87–88.
+  package_reference: TI RTE0016C, PDF pp. 87–89.
   terminals: 16 peripheral terminals plus exposed thermal pad 17, connected to ground.
 electrical:
   analog_supply: 2.35 to 5.5 V
@@ -72,8 +75,13 @@ id_no_type: electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_in
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+  symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+kicad_assembly_note: Solder exposed pad 17 to ground. Use a 0.125 mm stencil with
+  one 1.55 mm square aperture on the 1.68 mm pad. Review board thermal design. Fill,
+  plug or tent optional vias under paste. Connect DECAP to GND through 1 µF. ALERT
+  defaults to open drain and needs a pull-up in that mode. Push-pull is selectable.
+  Verify the address resistor to GND or DECAP.
 lcsc_search: ADS7128IRTER
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
@@ -120,6 +128,18 @@ oomlout_ai_roboclick_1:
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -127,8 +147,8 @@ oomlout_ai_roboclick_2:
       category: interface
       category_name: Interface
       datasheet_note: 'TI SBAS868A, revised May 2020: pp. 1, 4–6 give features, pin
-        functions and ratings; PDF p. 83 ordering and marking, pp. 86–88 package RTE0016C
-        and example land pattern.'
+        functions and ratings; PDF p. 83 ordering and marking, pp. 87–89 package RTE0016C
+        and example land pattern and stencil.'
       datasheet_url: https://www.ti.com/lit/ds/symlink/ads7128.pdf
       dimensions_mm:
         lead_pitch: 0.5
@@ -138,13 +158,16 @@ oomlout_ai_roboclick_2:
       directory: parts\electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
       distributors: []
       drawing_handoff:
+        assembly: Solder exposed pad 17 to ground. Use a 0.125 mm stencil with one
+          1.55 mm square aperture on the 1.68 mm pad. Review board thermal design.
+          Fill, plug or tent optional vias under paste. Connect DECAP to GND through
+          1 µF. ALERT defaults to open drain and needs a pull-up in that mode. Push-pull
+          is selectable. Verify the address resistor to GND or DECAP.
         dimensions: Body 2.9–3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed
           pad 1.68 ±0.07 mm square.
         marking: TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable
           trace fields require further evidence.
-        open_questions: Exact KiCad symbol is unavailable; candidate generic QFN footprint
-          must be compared to TI example land pattern. No marking recipe yet.
-        package_reference: TI RTE0016C, PDF pp. 87–88.
+        package_reference: TI RTE0016C, PDF pp. 87–89.
         terminals: 16 peripheral terminals plus exposed thermal pad 17, connected
           to ground.
       electrical:
@@ -157,8 +180,13 @@ oomlout_ai_roboclick_2:
       kicad:
         allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+        symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+      kicad_assembly_note: Solder exposed pad 17 to ground. Use a 0.125 mm stencil
+        with one 1.55 mm square aperture on the 1.68 mm pad. Review board thermal
+        design. Fill, plug or tent optional vias under paste. Connect DECAP to GND
+        through 1 µF. ALERT defaults to open drain and needs a pull-up in that mode.
+        Push-pull is selectable. Verify the address resistor to GND or DECAP.
       lcsc_search: ADS7128IRTER
       manufacturer: Texas Instruments
       manufacturers:
@@ -182,6 +210,18 @@ oomlout_ai_roboclick_2:
           file_python: kicad_agents/zcode_part_assets.py
           timeout: '3600'
         description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
         file_test: ''
         retries_until_complete: 0
       part_number_manufacturer: ADS7128IRTER
@@ -221,7 +261,7 @@ oomlout_ai_roboclick_2:
           type: power_in
         - name: DECAP
           number: '8'
-          type: power_in
+          type: passive
         - name: GND
           number: '9'
           type: power_in
@@ -246,7 +286,7 @@ oomlout_ai_roboclick_2:
         - name: AIN1/GPIO1
           number: '16'
           type: bidirectional
-        - name: Thermal pad
+        - name: GND
           number: '17'
           type: power_in
         quick_facts:
@@ -314,7 +354,7 @@ oomlout_ai_roboclick_2:
           number: '16'
           type: bidirectional
         pin_17:
-          name: Thermal pad
+          name: GND
           number: '17'
           type: power_in
         pin_2:
@@ -344,7 +384,7 @@ oomlout_ai_roboclick_2:
         pin_8:
           name: DECAP
           number: '8'
-          type: power_in
+          type: passive
         pin_9:
           name: GND
           number: '9'
@@ -380,7 +420,7 @@ oomlout_ai_roboclick_2:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -406,7 +446,7 @@ oomlout_ai_roboclick_3:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -457,7 +497,7 @@ part_page:
     type: power_in
   - name: DECAP
     number: '8'
-    type: power_in
+    type: passive
   - name: GND
     number: '9'
     type: power_in
@@ -482,7 +522,7 @@ part_page:
   - name: AIN1/GPIO1
     number: '16'
     type: bidirectional
-  - name: Thermal pad
+  - name: GND
     number: '17'
     type: power_in
   quick_facts:
@@ -549,7 +589,7 @@ pins:
     number: '16'
     type: bidirectional
   pin_17:
-    name: Thermal pad
+    name: GND
     number: '17'
     type: power_in
   pin_2:
@@ -579,7 +619,7 @@ pins:
   pin_8:
     name: DECAP
     number: '8'
-    type: power_in
+    type: passive
   pin_9:
     name: GND
     number: '9'

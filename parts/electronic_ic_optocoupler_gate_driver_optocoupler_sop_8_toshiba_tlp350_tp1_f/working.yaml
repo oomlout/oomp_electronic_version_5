@@ -102,9 +102,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f
+  symbol: OOMP_Custom:electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f
+kicad_assembly_note: Toshiba TLP350 TP1 reference lands; verify application isolation,
+  creepage, assembly and stencil before fabrication. No separate hand-solder footprint.
+kicad_no_auto_hand_solder: true
 lcsc_search: TLP350(TP1,F)
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f
@@ -146,7 +150,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -321,9 +325,14 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f
+        symbol: OOMP_Custom:electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f
+      kicad_assembly_note: Toshiba TLP350 TP1 reference lands; verify application
+        isolation, creepage, assembly and stencil before fabrication. No separate
+        hand-solder footprint.
+      kicad_no_auto_hand_solder: true
       lcsc_search: TLP350(TP1,F)
       manufacturer: TOSHIBA
       manufacturers:
@@ -346,7 +355,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

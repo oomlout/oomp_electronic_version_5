@@ -1,6 +1,6 @@
 # Resistor 56000 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/56000_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/56000_ohm/ralec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6W8RIQ`** or the three words **radar spray quality**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`6W8RIQ`** or the three words **radar spray q
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT065602FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT065602FTP specifies 1206, 56000 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

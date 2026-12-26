@@ -1,6 +1,6 @@
 # Texas Instruments ADS7128IRTER 8-channel 12-bit I2C ADC
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/analog_to_digital_converter/wqfn_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3RBEW`** or the three words **gate proof attend**.
 
@@ -11,10 +11,10 @@ Find this part by its short code **`3RBEW`** or the three words **gate proof att
 
 ## Drawing and model handoff
 
+- **assembly** — Solder exposed pad 17 to ground. Use a 0.125 mm stencil with one 1.55 mm square aperture on the 1.68 mm pad. Review board thermal design. Fill, plug or tent optional vias under paste. Connect DECAP to GND through 1 &#x00B5;F. ALERT defaults to open drain and needs a pull-up in that mode. Push-pull is selectable. Verify the address resistor to GND or DECAP.
 - **dimensions** — Body 2.9&#x2013;3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed pad 1.68 &#x00B1;0.07 mm square.
 - **marking** — TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable trace fields require further evidence.
-- **open questions** — Exact KiCad symbol is unavailable; candidate generic QFN footprint must be compared to TI example land pattern. No marking recipe yet.
-- **package reference** — TI RTE0016C, PDF pp. 87&#x2013;88.
+- **package reference** — TI RTE0016C, PDF pp. 87&#x2013;89.
 - **terminals** — 16 peripheral terminals plus exposed thermal pad 17, connected to ground.
 
 
@@ -94,7 +94,7 @@ IRTER: 16-pin WQFN RTE, 3000-piece large tape and reel; TI ordering addendum p. 
 | 5 | AIN6/GPIO6 | bidirectional |
 | 6 | AIN7/GPIO7 | bidirectional |
 | 7 | AVDD | power_in |
-| 8 | DECAP | power_in |
+| 8 | DECAP | passive |
 | 9 | GND | power_in |
 | 10 | DVDD | power_in |
 | 11 | ADDR | input |
@@ -103,7 +103,7 @@ IRTER: 16-pin WQFN RTE, 3000-piece large tape and reel; TI ordering addendum p. 
 | 14 | SDA | bidirectional |
 | 15 | AIN0/GPIO0 | bidirectional |
 | 16 | AIN1/GPIO1 | bidirectional |
-| 17 | Thermal pad | power_in |
+| 17 | GND | power_in |
 
 
 
@@ -114,7 +114,7 @@ IRTER: 16-pin WQFN RTE, 3000-piece large tape and reel; TI ordering addendum p. 
 
 
 
-TI SBAS868A, revised May 2020: pp. 1, 4&#x2013;6 give features, pin functions and ratings; PDF p. 83 ordering and marking, pp. 86&#x2013;88 package RTE0016C and example land pattern.
+TI SBAS868A, revised May 2020: pp. 1, 4&#x2013;6 give features, pin functions and ratings; PDF p. 83 ordering and marking, pp. 87&#x2013;89 package RTE0016C and example land pattern and stencil.
 
 
 
@@ -148,8 +148,21 @@ TI SBAS868A, revised May 2020: pp. 1, 4&#x2013;6 give features, pin functions an
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
@@ -164,8 +177,6 @@ TI SBAS868A, revised May 2020: pp. 1, 4&#x2013;6 give features, pin functions an
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter)
 
 
-
-[Browse this category](../../navigation/electronic/ic/converter/analog_to_digital_converter/wqfn_16/texas_instruments/README.md)
 
 
 ---

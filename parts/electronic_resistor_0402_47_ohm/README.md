@@ -23,6 +23,17 @@ Find this part by its short code **`8UNTGY`** or the three words **tissue thing 
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C137973](https://www.lcsc.com/product-detail/C137973.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 47&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

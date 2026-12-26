@@ -16,6 +16,7 @@ Find this part by its short code **`4GXL0`** or the three words **income mother 
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Nexperia |
 | OOMP ID | `electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq` |
 | Type | IC |
 | Package / style | qfn 14 |
@@ -23,10 +24,24 @@ Find this part by its short code **`4GXL0`** or the three words **income mother 
 | Documented pins | 14 |
 
 
+## Electrical specifications
+
+Nexperia 74HC4066BQ, PDF pages 1 and 4, table 5. Use the HC column.
+
+| Property | Value |
+| --- | --- |
+| Recommended supply | 2.0&#x2013;10.0 V |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+In the Nexperia ordering table select 74HC4066BQ, SOT762-1. Check the BQ footprint before ordering. PW uses a different TSSOP package.
 
 
 
@@ -43,6 +58,13 @@ Find this part by its short code **`4GXL0`** or the three words **income mother 
 | Width | 2.5 mm |
 
 
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `74HC4066BQ` |
 
 
 
@@ -74,7 +96,7 @@ Find this part by its short code **`4GXL0`** or the three words **income mother 
 ## Datasheet
 
 
-[Online datasheet or drawing](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4066.pdf)
+[Online datasheet or drawing](https://assets.nexperia.com/documents/data-sheet/74HC_HCT4066.pdf) · [Product listing](https://www.nexperia.com/products/analog-logic-ics/analog-switches-and-multiplexers/analog-switches/series/74HC4066-74HCT4066.html)
 
 This record has no local PDF. The link opens the external source.
 

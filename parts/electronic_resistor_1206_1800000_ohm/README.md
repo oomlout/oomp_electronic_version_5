@@ -1,6 +1,6 @@
 # Resistor 1.8e+06 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8XX9VJ`** or the three words **topple intact wedding**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`8XX9VJ`** or the three words **topple intact
 | Type | Resistor |
 | Package / style | 1206 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
+
+## Electrical specifications
+
+Ratings apply to FRC1206F1804TS from [LCSC C2933615](https://www.lcsc.com/product-detail/C2933615.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 1.8M&#x03A9; |
+| Power rating | 250 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -55,6 +66,17 @@ Find this part by its short code **`8XX9VJ`** or the three words **topple intact
 
 
 
+
+
+
+## Datasheet
+
+
+[FRC series datasheet](https://datasheet.lcsc.com/lcsc/2111020930_FOJAN-FRC0603F3603TS_C2907029.pdf) · [Product listing](https://www.lcsc.com/product-detail/C2933615.html)
+
+This record has no local PDF. The link opens the external source.
+
+FOJAN FRC general thick-film chip resistors, FJ-JS-3001 V2.0, part numbering and case dimensions. The family sheet is hosted under a different resistance (C2907029). Use the listing for FRC1206F1804TS (C2933615) for this value and rating. See the [series review](../../kicad_agents/component_records/DISPLAY_RENDER_FOJAN_EVIDENCE.md).
 
 
 

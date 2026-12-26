@@ -23,6 +23,17 @@ Find this part by its short code **`2XL9CN`** or the three words **enroll galler
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C55098252](https://www.lcsc.com/product-detail/C55098252.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 270&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

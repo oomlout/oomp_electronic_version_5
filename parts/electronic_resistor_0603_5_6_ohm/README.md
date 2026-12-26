@@ -28,6 +28,11 @@ Find this part by its short code **`8LSR4D`** or the three words **symptom grief
 
 
 
+## Purchasing notes
+
+SparkFun references RES-28570 for 5.6 &#x03A9; in 0603. Confirm power and tolerance before using the linked resistor family as a purchasing reference.
+
+
 
 
 

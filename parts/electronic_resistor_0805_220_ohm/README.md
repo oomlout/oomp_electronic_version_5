@@ -1,6 +1,6 @@
 # Resistor 220 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3JY22N`** or the three words **force rally save**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`3JY22N`** or the three words **force rally s
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0805W8F2200T5E`. Check alternate parts separately.
 
 
 

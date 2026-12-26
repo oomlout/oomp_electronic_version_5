@@ -1,6 +1,6 @@
 # LED Tint 3_MM
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3_mm/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3_mm/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`5QECVM`** or the three words **napkin lift sudden**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`5QECVM`** or the three words **napkin lift s
 | Type | LED |
 | Package / style | 3 mm |
 | Nominal size | 3.0 &#x00D7; 3.0 mm |
+| Documented pins | 2 |
 
 
 
@@ -43,6 +44,16 @@ Find this part by its short code **`5QECVM`** or the three words **napkin lift s
 
 
 
+
+
+## Pins
+
+Viewed from above before rotation, rectangular pad 1 is the cathode (K). Round pad 2 is the anode (A), 2.54 mm to the right. Check the selected LED manufacturer's polarity marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

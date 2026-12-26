@@ -1,6 +1,6 @@
 # LED Green Tint 5_MM
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/5_mm/green/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/5_mm/green/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3YVCGZ`** or the three words **grant ranch diesel**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`3YVCGZ`** or the three words **grant ranch d
 | Type | LED |
 | Package / style | 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
+| Documented pins | 2 |
 
 
 
@@ -43,6 +44,16 @@ Find this part by its short code **`3YVCGZ`** or the three words **grant ranch d
 
 
 
+
+
+## Pins
+
+Viewed from above before rotation, rectangular pad 1 is the cathode (K). Round pad 2 is the anode (A), 2.54 mm to the right. Check the selected LED manufacturer's polarity marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

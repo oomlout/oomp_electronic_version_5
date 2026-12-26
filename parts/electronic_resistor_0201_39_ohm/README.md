@@ -23,6 +23,17 @@ Find this part by its short code **`3MHJZF`** or the three words **friend cliff 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C55098201](https://www.lcsc.com/product-detail/C55098201.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 39&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

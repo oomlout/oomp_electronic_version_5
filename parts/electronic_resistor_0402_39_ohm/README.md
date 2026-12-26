@@ -23,6 +23,17 @@ Find this part by its short code **`76VUPA`** or the three words **agree visit m
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C185420](https://www.lcsc.com/product-detail/C185420.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 39&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

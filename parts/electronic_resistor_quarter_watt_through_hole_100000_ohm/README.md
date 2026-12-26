@@ -23,6 +23,17 @@ Find this part by its short code **`68UVYW`** or the three words **parade pepper
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2843019](https://www.lcsc.com/product-detail/C2843019.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 100k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

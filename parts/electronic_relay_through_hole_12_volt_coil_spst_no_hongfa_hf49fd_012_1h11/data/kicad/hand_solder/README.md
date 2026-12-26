@@ -1,3 +1,5 @@
 # Hand Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_hf49fd_012_1h11](electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_hf49fd_012_1h11.kicad_mod)
+
+Source: `OOMP_Custom:electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_hf49fd_012_1h11`. [License](../LICENSE.md).

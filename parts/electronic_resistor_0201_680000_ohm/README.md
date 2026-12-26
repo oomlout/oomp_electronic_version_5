@@ -23,6 +23,17 @@ Find this part by its short code **`4S1ZRZ`** or the three words **kidney trim v
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C49655543](https://www.lcsc.com/product-detail/C49655543.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 680k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

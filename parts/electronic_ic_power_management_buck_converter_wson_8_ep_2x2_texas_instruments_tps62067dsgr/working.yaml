@@ -92,10 +92,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+kicad_assembly_note: 'TI DSG0008A: exposed pad 9 must be soldered to device ground.
+  Example stencil 0.125 mm; board-specific thermal design required. Optional vias
+  under paste must be filled, plugged or tented. No separate hand-solder footprint.'
+kicad_no_auto_hand_solder: true
+kicad_ti_power_review_verified: true
 lcsc_search: TPS62067DSGR
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
@@ -138,7 +143,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -253,8 +258,8 @@ oomlout_ai_roboclick_4:
       category: power_management
       category_name: Power management
       dimensions_mm:
-        length: 10.0
-        width: 5.0
+        length: 2.0
+        width: 2.0
       directory: parts\electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
       distributors:
       - key: lcsc
@@ -302,9 +307,16 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+        symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+      kicad_assembly_note: 'TI DSG0008A: exposed pad 9 must be soldered to device
+        ground. Example stencil 0.125 mm; board-specific thermal design required.
+        Optional vias under paste must be filled, plugged or tented. No separate hand-solder
+        footprint.'
+      kicad_no_auto_hand_solder: true
+      kicad_ti_power_review_verified: true
       lcsc_search: TPS62067DSGR
       manufacturer: Texas Instruments
       manufacturers:
@@ -327,7 +339,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -529,7 +541,31 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/wson_8_ep_2x2/texas_instruments/README.md
         oomp_id: electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
-        pins: []
+        pins:
+        - name: PGND
+          number: '1'
+          type: signal
+        - name: SW
+          number: '2'
+          type: signal
+        - name: AGND
+          number: '3'
+          type: gnd
+        - name: FB
+          number: '4'
+          type: signal
+        - name: EN
+          number: '5'
+          type: signal
+        - name: PG
+          number: '6'
+          type: signal
+        - name: AVIN
+          number: '7'
+          type: signal
+        - name: PVIN
+          number: '8'
+          type: signal
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
@@ -538,11 +574,13 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: wson 8 ep 2x2
         - title: Nominal size
-          value: 10.0 × 5.0 mm
+          value: 2.0 × 2.0 mm
+        - title: Documented pins
+          value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
         summary: IC TPS62067DSGR WSON 8 EP 2X2 is an OOMP electronic ic definition.
           It uses the wson 8 ep 2x2 package or form factor. Its nominal drawing size
-          is 10.0 × 5.0 mm.
+          is 2.0 × 2.0 mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -558,6 +596,39 @@ oomlout_ai_roboclick_4:
           value: texas_instruments
         - level: 15
           value: tps62067dsgr
+      pins:
+        pin_1:
+          name: PGND
+          number: '1'
+          type: signal
+        pin_2:
+          name: SW
+          number: '2'
+          type: signal
+        pin_3:
+          name: AGND
+          number: '3'
+          type: gnd
+        pin_4:
+          name: FB
+          number: '4'
+          type: signal
+        pin_5:
+          name: EN
+          number: '5'
+          type: signal
+        pin_6:
+          name: PG
+          number: '6'
+          type: signal
+        pin_7:
+          name: AVIN
+          number: '7'
+          type: signal
+        pin_8:
+          name: PVIN
+          number: '8'
+          type: signal
       product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62067DSGR/C7098
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
       regenerate_pngs: false
@@ -873,7 +944,31 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/wson_8_ep_2x2/texas_instruments/README.md
   oomp_id: electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
-  pins: []
+  pins:
+  - name: PGND
+    number: '1'
+    type: signal
+  - name: SW
+    number: '2'
+    type: signal
+  - name: AGND
+    number: '3'
+    type: gnd
+  - name: FB
+    number: '4'
+    type: signal
+  - name: EN
+    number: '5'
+    type: signal
+  - name: PG
+    number: '6'
+    type: signal
+  - name: AVIN
+    number: '7'
+    type: signal
+  - name: PVIN
+    number: '8'
+    type: signal
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
@@ -882,11 +977,13 @@ part_page:
   - title: Package / style
     value: wson 8 ep 2x2
   - title: Nominal size
-    value: 10.0 × 5.0 mm
+    value: 2.0 × 2.0 mm
+  - title: Documented pins
+    value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
   summary: IC TPS62067DSGR WSON 8 EP 2X2 is an OOMP electronic ic definition. It uses
-    the wson 8 ep 2x2 package or form factor. Its nominal drawing size is 10.0 × 5.0
-    mm.
+    the wson 8 ep 2x2 package or form factor. Its nominal drawing size is 2.0 × 2.0
+    mm. The definition includes 8 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -902,6 +999,39 @@ part_page:
     value: texas_instruments
   - level: 15
     value: tps62067dsgr
+pins:
+  pin_1:
+    name: PGND
+    number: '1'
+    type: signal
+  pin_2:
+    name: SW
+    number: '2'
+    type: signal
+  pin_3:
+    name: AGND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: FB
+    number: '4'
+    type: signal
+  pin_5:
+    name: EN
+    number: '5'
+    type: signal
+  pin_6:
+    name: PG
+    number: '6'
+    type: signal
+  pin_7:
+    name: AVIN
+    number: '7'
+    type: signal
+  pin_8:
+    name: PVIN
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62067DSGR/C7098
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
 regenerate_pngs: false
@@ -1172,44 +1302,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-pins:
-  pin_1:
-    number: '1'
-    name: PGND
-    type: signal
-  pin_2:
-    number: '2'
-    name: SW
-    type: signal
-  pin_3:
-    number: '3'
-    name: AGND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: FB
-    type: signal
-  pin_5:
-    number: '5'
-    name: EN
-    type: signal
-  pin_6:
-    number: '6'
-    name: PG
-    type: signal
-  pin_7:
-    number: '7'
-    name: AVIN
-    type: signal
-  pin_8:
-    number: '8'
-    name: PVIN
-    type: signal
-kicad_review_blocked: TI TPS62065/67 SLVS833E pp3,26-28 (tmp/terra_cad/sheets/ti_tps62067.pdf)
-  specifies TPS62067 power-good option and pin names now added to generator and records;
-  pin 6 is PG for TPS62067 while TPS62065 uses MODE. Thermal PowerPAD should be device
-  ground and must be soldered. DSG0008A nominal 2 x 2 mm body and 0.9 x 1.6 mm exposed
-  pad; corrected nominal body to 2 x 2 mm. Official Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm
-  is a package-specific candidate; verify perimeter lands, paste, thermal pad 9 electrical
-  mapping and clearances. No exact installed TPS62067 symbol was found. Guard in place;
-  fallback disabled.

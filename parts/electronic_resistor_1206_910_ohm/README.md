@@ -1,6 +1,6 @@
 # Resistor 910 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9YVLWQ`** or the three words **youth umbrella design**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`9YVLWQ`** or the three words **youth umbrell
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT069100FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT069100FTP specifies 1206, 910 &#x03A9;, &#x00B1;1% and 250 mW.
 
 
 

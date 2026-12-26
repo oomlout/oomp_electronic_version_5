@@ -1,6 +1,6 @@
 # LED  5_MM
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`4GYQ5D`** or the three words **income salmon fuel**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`4GYQ5D`** or the three words **income salmon
 | Type | LED |
 | Package / style | 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
+| Documented pins | 2 |
 
 
 
@@ -43,6 +44,16 @@ Find this part by its short code **`4GYQ5D`** or the three words **income salmon
 
 
 
+
+
+## Pins
+
+Viewed from above before rotation, rectangular pad 1 is the cathode (K). Round pad 2 is the anode (A), 2.54 mm to the right. Check the selected LED manufacturer's polarity marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

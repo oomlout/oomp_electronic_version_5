@@ -1,6 +1,6 @@
 # Resistor 8.2 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`73GIOE`** or the three words **remind twelve damp**.
 
@@ -55,6 +55,15 @@ Find this part by its short code **`73GIOE`** or the three words **remind twelve
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf) · See PDF page 1 for the preferred part `RTT058R20FTP`. Check alternate parts separately.
+
+
+
+RALEC RTT specification IE-SP-007, PDF page 1. RTT058R20FTP specifies 0805, 8.2 &#x03A9;, &#x00B1;1% and 125 mW.
 
 
 

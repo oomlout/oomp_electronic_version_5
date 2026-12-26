@@ -23,6 +23,17 @@ Find this part by its short code **`4H6ROM`** or the three words **index aerobic
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C54530611](https://www.lcsc.com/product-detail/C54530611.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 1.2k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

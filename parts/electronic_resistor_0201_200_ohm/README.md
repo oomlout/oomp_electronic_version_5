@@ -23,6 +23,17 @@ Find this part by its short code **`7NEMHA`** or the three words **series main h
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C304517](https://www.lcsc.com/product-detail/C304517.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 200&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

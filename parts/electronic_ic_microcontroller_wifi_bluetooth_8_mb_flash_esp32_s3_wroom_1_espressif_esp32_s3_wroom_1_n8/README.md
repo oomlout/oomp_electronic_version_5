@@ -1,6 +1,6 @@
 # WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth_8_mb_flash/esp32_s3_wroom_1/espressif/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth_8_mb_flash/esp32_s3_wroom_1/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`IX6M`** or the three words **aspect sentence mystery**.
 
@@ -21,6 +21,18 @@ Find this part by its short code **`IX6M`** or the three words **aspect sentence
 | Type | IC |
 | Package / style | esp32 s3 wroom 1 |
 | Nominal size | 18.0 &#x00D7; 25.5 mm |
+| Documented pins | 41 |
+
+
+## Electrical specifications
+
+Espressif ESP32-S3-WROOM-1 v1.8, PDF pages 3 and 27, table 6-2.
+
+| Property | Value |
+| --- | --- |
+| Recommended supply | 3.0&#x2013;3.6 V |
+| External supply capacity | At least 0.5 A |
+| Flash | 8 MB Quad SPI |
 
 
 
@@ -53,6 +65,55 @@ Find this part by its short code **`IX6M`** or the three words **aspect sentence
 | LCSC | [`C2913198`](https://www.lcsc.com/product-detail/C2913198.html) |
 
 
+
+
+## Pins
+
+See PDF pages 10&#x2013;12. USB D&#x2212; and D+ correspond to IO19 and IO20. Pin 41 is the ground pad under the module.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | GND | power_in |
+| 2 | 3V3 | power_in |
+| 3 | EN | input |
+| 4 | IO4 | bidirectional |
+| 5 | IO5 | bidirectional |
+| 6 | IO6 | bidirectional |
+| 7 | IO7 | bidirectional |
+| 8 | IO15 | bidirectional |
+| 9 | IO16 | bidirectional |
+| 10 | IO17 | bidirectional |
+| 11 | IO18 | bidirectional |
+| 12 | IO8 | bidirectional |
+| 13 | USB_D- | bidirectional |
+| 14 | USB_D+ | bidirectional |
+| 15 | IO3 | bidirectional |
+| 16 | IO46 | bidirectional |
+| 17 | IO9 | bidirectional |
+| 18 | IO10 | bidirectional |
+| 19 | IO11 | bidirectional |
+| 20 | IO12 | bidirectional |
+| 21 | IO13 | bidirectional |
+| 22 | IO14 | bidirectional |
+| 23 | IO21 | bidirectional |
+| 24 | IO47 | bidirectional |
+| 25 | IO48 | bidirectional |
+| 26 | IO45 | bidirectional |
+| 27 | IO0 | bidirectional |
+| 28 | IO35 | bidirectional |
+| 29 | IO36 | bidirectional |
+| 30 | IO37 | bidirectional |
+| 31 | IO38 | bidirectional |
+| 32 | IO39 | bidirectional |
+| 33 | IO40 | bidirectional |
+| 34 | IO41 | bidirectional |
+| 35 | IO42 | bidirectional |
+| 36 | RXD0 | bidirectional |
+| 37 | TXD0 | bidirectional |
+| 38 | IO2 | bidirectional |
+| 39 | IO1 | bidirectional |
+| 40 | GND | passive |
+| 41 | GND | passive |
 
 
 

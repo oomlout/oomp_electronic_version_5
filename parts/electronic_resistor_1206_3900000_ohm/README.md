@@ -23,6 +23,17 @@ Find this part by its short code **`2MEINJ`** or the three words **drip pony sol
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2907475](https://www.lcsc.com/product-detail/C2907475.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 3.9M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

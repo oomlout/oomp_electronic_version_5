@@ -23,6 +23,17 @@ Find this part by its short code **`4TW69L`** or the three words **knock genre e
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C137948](https://www.lcsc.com/product-detail/C137948.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 680&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

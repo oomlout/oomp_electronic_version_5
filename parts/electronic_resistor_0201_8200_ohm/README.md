@@ -23,6 +23,17 @@ Find this part by its short code **`6F3BAO`** or the three words **pig category 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C321051](https://www.lcsc.com/product-detail/C321051.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 8.2k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

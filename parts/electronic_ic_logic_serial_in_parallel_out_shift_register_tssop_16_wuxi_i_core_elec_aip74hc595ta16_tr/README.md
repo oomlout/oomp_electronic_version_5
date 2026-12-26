@@ -16,11 +16,21 @@ Find this part by its short code **`6XNLU`** or the three words **random task or
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Wuxi I-CORE Electronics Co., Ltd. |
 | OOMP ID | `electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr` |
 | Type | IC |
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
+
+
+## Electrical specifications
+
+Wuxi I-CORE AiP74HC595, PDF pages 4 and 8. The HC row applies to TA16.TR.
+
+| Property | Value |
+| --- | --- |
+| Recommended supply | 2.0&#x2013;6.0 V |
 
 
 
@@ -82,6 +92,9 @@ Find this part by its short code **`6XNLU`** or the three words **random task or
 
 [View the datasheet](data/datasheet.pdf)
 
+
+
+Wuxi I-CORE AiP74HC595, PDF pages 4 and 8. The HC row applies to TA16.TR.
 
 
 

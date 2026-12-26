@@ -1,6 +1,6 @@
 # Resistor 3300 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1FKNJD`** or the three words **caution risk second**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`1FKNJD`** or the three words **caution risk 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0603WAF3301T5E`. Check alternate parts separately.
 
 
 

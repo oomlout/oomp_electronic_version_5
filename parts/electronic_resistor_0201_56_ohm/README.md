@@ -23,6 +23,17 @@ Find this part by its short code **`7O25HF`** or the three words **setup dish ev
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C54530591](https://www.lcsc.com/product-detail/C54530591.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 56&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

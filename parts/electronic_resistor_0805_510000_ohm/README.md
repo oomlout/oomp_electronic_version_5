@@ -23,6 +23,17 @@ Find this part by its short code **`7F00PO`** or the three words **safe plug hol
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2907332](https://www.lcsc.com/product-detail/C2907332.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 510k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 125mW |
+
+
 
 
 

@@ -23,6 +23,16 @@ Find this part by its short code **`4QJW8M`** or the three words **just flush co
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C173063](https://www.lcsc.com/product-detail/C173063.html) product description. Verify the axial dimensions and lead spacing before assembly. Use the jumper current rating for design. Confirm this limit in the manufacturer sheet.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 0 ohms |
+| Listed power | 250mW |
+
+
 
 
 

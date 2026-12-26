@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228](electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228`. [License](../LICENSE.md).

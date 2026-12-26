@@ -23,6 +23,17 @@ Find this part by its short code **`2YI98N`** or the three words **envelope numb
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C172777](https://www.lcsc.com/product-detail/C172777.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 7.5k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

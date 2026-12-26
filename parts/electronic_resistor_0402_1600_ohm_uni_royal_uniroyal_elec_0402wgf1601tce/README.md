@@ -1,6 +1,6 @@
 # Resistor 1600 Ohm 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/1600_ohm/uni_royal_uniroyal_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/1600_ohm/uni_royal_uniroyal_elec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9R6ROH`** or the three words **wheel cage cream**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`9R6ROH`** or the three words **wheel cage cr
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0402WGF1601TCE`. Check alternate parts separately.
 
 
 

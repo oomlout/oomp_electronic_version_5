@@ -1,6 +1,6 @@
 # Resistor 10 Ohm 1206
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/1206/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1X2QFJ`** or the three words **couple hamster trade**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`1X2QFJ`** or the three words **couple hamste
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `1206W4F100JT5E`. Check alternate parts separately.
 
 
 

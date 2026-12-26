@@ -55,6 +55,11 @@ distributors:
   part_number: C2913198
   title: LCSC
   url: https://www.lcsc.com/product-detail/C2913198.html
+electrical:
+  external_supply_capacity: At least 0.5 A
+  flash: 8 MB Quad SPI
+  recommended_supply: 3.0–3.6 V
+electrical_note: Espressif ESP32-S3-WROOM-1 v1.8, PDF pages 3 and 27, table 6-2.
 id: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
 id_no_class: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
 id_no_size: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
@@ -237,6 +242,12 @@ oomlout_ai_roboclick_4:
         part_number: C2913198
         title: LCSC
         url: https://www.lcsc.com/product-detail/C2913198.html
+      electrical:
+        external_supply_capacity: At least 0.5 A
+        flash: 8 MB Quad SPI
+        recommended_supply: 3.0–3.6 V
+      electrical_note: Espressif ESP32-S3-WROOM-1 v1.8, PDF pages 3 and 27, table
+        6-2.
       kicad:
         hand_solder: ''
         machine_solder: RF_Module:ESP32-S3-WROOM-1
@@ -455,7 +466,130 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/ic/microcontroller/wifi_bluetooth_8_mb_flash/esp32_s3_wroom_1/espressif/README.md
         oomp_id: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
-        pins: []
+        pins:
+        - name: GND
+          number: '1'
+          type: power_in
+        - name: 3V3
+          number: '2'
+          type: power_in
+        - name: EN
+          number: '3'
+          type: input
+        - name: IO4
+          number: '4'
+          type: bidirectional
+        - name: IO5
+          number: '5'
+          type: bidirectional
+        - name: IO6
+          number: '6'
+          type: bidirectional
+        - name: IO7
+          number: '7'
+          type: bidirectional
+        - name: IO15
+          number: '8'
+          type: bidirectional
+        - name: IO16
+          number: '9'
+          type: bidirectional
+        - name: IO17
+          number: '10'
+          type: bidirectional
+        - name: IO18
+          number: '11'
+          type: bidirectional
+        - name: IO8
+          number: '12'
+          type: bidirectional
+        - name: USB_D-
+          number: '13'
+          type: bidirectional
+        - name: USB_D+
+          number: '14'
+          type: bidirectional
+        - name: IO3
+          number: '15'
+          type: bidirectional
+        - name: IO46
+          number: '16'
+          type: bidirectional
+        - name: IO9
+          number: '17'
+          type: bidirectional
+        - name: IO10
+          number: '18'
+          type: bidirectional
+        - name: IO11
+          number: '19'
+          type: bidirectional
+        - name: IO12
+          number: '20'
+          type: bidirectional
+        - name: IO13
+          number: '21'
+          type: bidirectional
+        - name: IO14
+          number: '22'
+          type: bidirectional
+        - name: IO21
+          number: '23'
+          type: bidirectional
+        - name: IO47
+          number: '24'
+          type: bidirectional
+        - name: IO48
+          number: '25'
+          type: bidirectional
+        - name: IO45
+          number: '26'
+          type: bidirectional
+        - name: IO0
+          number: '27'
+          type: bidirectional
+        - name: IO35
+          number: '28'
+          type: bidirectional
+        - name: IO36
+          number: '29'
+          type: bidirectional
+        - name: IO37
+          number: '30'
+          type: bidirectional
+        - name: IO38
+          number: '31'
+          type: bidirectional
+        - name: IO39
+          number: '32'
+          type: bidirectional
+        - name: IO40
+          number: '33'
+          type: bidirectional
+        - name: IO41
+          number: '34'
+          type: bidirectional
+        - name: IO42
+          number: '35'
+          type: bidirectional
+        - name: RXD0
+          number: '36'
+          type: bidirectional
+        - name: TXD0
+          number: '37'
+          type: bidirectional
+        - name: IO2
+          number: '38'
+          type: bidirectional
+        - name: IO1
+          number: '39'
+          type: bidirectional
+        - name: GND
+          number: '40'
+          type: passive
+        - name: GND
+          number: '41'
+          type: passive
         quick_facts:
         - title: OOMP ID
           value: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
@@ -465,10 +599,12 @@ oomlout_ai_roboclick_4:
           value: esp32 s3 wroom 1
         - title: Nominal size
           value: 18.0 × 25.5 mm
+        - title: Documented pins
+          value: 41
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
         summary: WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB is an OOMP electronic ic
           definition. It uses the esp32 s3 wroom 1 package or form factor. Its nominal
-          drawing size is 18.0 × 25.5 mm.
+          drawing size is 18.0 × 25.5 mm. The definition includes 41 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -484,6 +620,173 @@ oomlout_ai_roboclick_4:
           value: espressif
         - level: 15
           value: esp32_s3_wroom_1_n8
+      pin_note: See PDF pages 10–12. USB D− and D+ correspond to IO19 and IO20. Pin
+        41 is the ground pad under the module.
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: power_in
+        pin_10:
+          name: IO17
+          number: '10'
+          type: bidirectional
+        pin_11:
+          name: IO18
+          number: '11'
+          type: bidirectional
+        pin_12:
+          name: IO8
+          number: '12'
+          type: bidirectional
+        pin_13:
+          name: USB_D-
+          number: '13'
+          type: bidirectional
+        pin_14:
+          name: USB_D+
+          number: '14'
+          type: bidirectional
+        pin_15:
+          name: IO3
+          number: '15'
+          type: bidirectional
+        pin_16:
+          name: IO46
+          number: '16'
+          type: bidirectional
+        pin_17:
+          name: IO9
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: IO10
+          number: '18'
+          type: bidirectional
+        pin_19:
+          name: IO11
+          number: '19'
+          type: bidirectional
+        pin_2:
+          name: 3V3
+          number: '2'
+          type: power_in
+        pin_20:
+          name: IO12
+          number: '20'
+          type: bidirectional
+        pin_21:
+          name: IO13
+          number: '21'
+          type: bidirectional
+        pin_22:
+          name: IO14
+          number: '22'
+          type: bidirectional
+        pin_23:
+          name: IO21
+          number: '23'
+          type: bidirectional
+        pin_24:
+          name: IO47
+          number: '24'
+          type: bidirectional
+        pin_25:
+          name: IO48
+          number: '25'
+          type: bidirectional
+        pin_26:
+          name: IO45
+          number: '26'
+          type: bidirectional
+        pin_27:
+          name: IO0
+          number: '27'
+          type: bidirectional
+        pin_28:
+          name: IO35
+          number: '28'
+          type: bidirectional
+        pin_29:
+          name: IO36
+          number: '29'
+          type: bidirectional
+        pin_3:
+          name: EN
+          number: '3'
+          type: input
+        pin_30:
+          name: IO37
+          number: '30'
+          type: bidirectional
+        pin_31:
+          name: IO38
+          number: '31'
+          type: bidirectional
+        pin_32:
+          name: IO39
+          number: '32'
+          type: bidirectional
+        pin_33:
+          name: IO40
+          number: '33'
+          type: bidirectional
+        pin_34:
+          name: IO41
+          number: '34'
+          type: bidirectional
+        pin_35:
+          name: IO42
+          number: '35'
+          type: bidirectional
+        pin_36:
+          name: RXD0
+          number: '36'
+          type: bidirectional
+        pin_37:
+          name: TXD0
+          number: '37'
+          type: bidirectional
+        pin_38:
+          name: IO2
+          number: '38'
+          type: bidirectional
+        pin_39:
+          name: IO1
+          number: '39'
+          type: bidirectional
+        pin_4:
+          name: IO4
+          number: '4'
+          type: bidirectional
+        pin_40:
+          name: GND
+          number: '40'
+          type: passive
+        pin_41:
+          name: GND
+          number: '41'
+          type: passive
+        pin_5:
+          name: IO5
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: IO6
+          number: '6'
+          type: bidirectional
+        pin_7:
+          name: IO7
+          number: '7'
+          type: bidirectional
+        pin_8:
+          name: IO15
+          number: '8'
+          type: bidirectional
+        pin_9:
+          name: IO16
+          number: '9'
+          type: bidirectional
       product_url: https://www.lcsc.com/product-detail/C2913198.html
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
       regenerate_pngs: false
@@ -788,7 +1091,130 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/ic/microcontroller/wifi_bluetooth_8_mb_flash/esp32_s3_wroom_1/espressif/README.md
   oomp_id: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
-  pins: []
+  pins:
+  - name: GND
+    number: '1'
+    type: power_in
+  - name: 3V3
+    number: '2'
+    type: power_in
+  - name: EN
+    number: '3'
+    type: input
+  - name: IO4
+    number: '4'
+    type: bidirectional
+  - name: IO5
+    number: '5'
+    type: bidirectional
+  - name: IO6
+    number: '6'
+    type: bidirectional
+  - name: IO7
+    number: '7'
+    type: bidirectional
+  - name: IO15
+    number: '8'
+    type: bidirectional
+  - name: IO16
+    number: '9'
+    type: bidirectional
+  - name: IO17
+    number: '10'
+    type: bidirectional
+  - name: IO18
+    number: '11'
+    type: bidirectional
+  - name: IO8
+    number: '12'
+    type: bidirectional
+  - name: USB_D-
+    number: '13'
+    type: bidirectional
+  - name: USB_D+
+    number: '14'
+    type: bidirectional
+  - name: IO3
+    number: '15'
+    type: bidirectional
+  - name: IO46
+    number: '16'
+    type: bidirectional
+  - name: IO9
+    number: '17'
+    type: bidirectional
+  - name: IO10
+    number: '18'
+    type: bidirectional
+  - name: IO11
+    number: '19'
+    type: bidirectional
+  - name: IO12
+    number: '20'
+    type: bidirectional
+  - name: IO13
+    number: '21'
+    type: bidirectional
+  - name: IO14
+    number: '22'
+    type: bidirectional
+  - name: IO21
+    number: '23'
+    type: bidirectional
+  - name: IO47
+    number: '24'
+    type: bidirectional
+  - name: IO48
+    number: '25'
+    type: bidirectional
+  - name: IO45
+    number: '26'
+    type: bidirectional
+  - name: IO0
+    number: '27'
+    type: bidirectional
+  - name: IO35
+    number: '28'
+    type: bidirectional
+  - name: IO36
+    number: '29'
+    type: bidirectional
+  - name: IO37
+    number: '30'
+    type: bidirectional
+  - name: IO38
+    number: '31'
+    type: bidirectional
+  - name: IO39
+    number: '32'
+    type: bidirectional
+  - name: IO40
+    number: '33'
+    type: bidirectional
+  - name: IO41
+    number: '34'
+    type: bidirectional
+  - name: IO42
+    number: '35'
+    type: bidirectional
+  - name: RXD0
+    number: '36'
+    type: bidirectional
+  - name: TXD0
+    number: '37'
+    type: bidirectional
+  - name: IO2
+    number: '38'
+    type: bidirectional
+  - name: IO1
+    number: '39'
+    type: bidirectional
+  - name: GND
+    number: '40'
+    type: passive
+  - name: GND
+    number: '41'
+    type: passive
   quick_facts:
   - title: OOMP ID
     value: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
@@ -798,10 +1224,12 @@ part_page:
     value: esp32 s3 wroom 1
   - title: Nominal size
     value: 18.0 × 25.5 mm
+  - title: Documented pins
+    value: 41
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
   summary: WiFi/BLE Module ESP32-S3-WROOM-1-N8 8MB is an OOMP electronic ic definition.
     It uses the esp32 s3 wroom 1 package or form factor. Its nominal drawing size
-    is 18.0 × 25.5 mm.
+    is 18.0 × 25.5 mm. The definition includes 41 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -817,6 +1245,173 @@ part_page:
     value: espressif
   - level: 15
     value: esp32_s3_wroom_1_n8
+pin_note: See PDF pages 10–12. USB D− and D+ correspond to IO19 and IO20. Pin 41 is
+  the ground pad under the module.
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IO17
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO18
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO8
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: USB_D-
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: USB_D+
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: IO3
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: IO46
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO9
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO10
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: IO11
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: 3V3
+    number: '2'
+    type: power_in
+  pin_20:
+    name: IO12
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IO13
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: IO14
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO21
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO47
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO48
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: IO45
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: IO0
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO35
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO36
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_30:
+    name: IO37
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO38
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: IO39
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: IO40
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: IO41
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: IO42
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: RXD0
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: TXD0
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: IO2
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: IO1
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: IO4
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: GND
+    number: '40'
+    type: passive
+  pin_41:
+    name: GND
+    number: '41'
+    type: passive
+  pin_5:
+    name: IO5
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: IO6
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: IO7
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: IO15
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO16
+    number: '9'
+    type: bidirectional
 product_url: https://www.lcsc.com/product-detail/C2913198.html
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
 regenerate_pngs: false

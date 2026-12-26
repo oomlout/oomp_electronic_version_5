@@ -1,12 +1,26 @@
 format_version: 1
 oomp_id: electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq
 master_installation: C:\Program Files\KiCad\10.99
-status: needs_review
-assets: []
+status: complete
+assets:
+- kind: symbol
+  source: OOMP_Custom:electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq
+  file: electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq.kicad_sym
+  source_sha256: c65549dcbcf004c3f2c5290d0ad1bd5276e4912d6ce06f02f0288d5033755d91
+  symbol_metadata:
+    Datasheet: https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/Winbond-W25Q16JVSSIQ-datasheet.pdf
+    Description: UX only, no centre pad. IQ defaults to Quad enabled. No dedicated
+      RESET. Derived NSMD lands with +0.03 mm mask and nominal paste. Check 0.10 mm
+      stencil and process. Total transverse lead-to-pad deviation must stay within
+      0.08 mm.
+  sha256: af0f8868780da37dc76d5da565fcdd421bd1ab901215977958f0cd734a4863d0
+- kind: machine_solder
+  source: OOMP_Custom:electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq
+  file: machine_solder/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq.kicad_mod
+  source_sha256: e5a69faf6e34abbdd3a92ad4583227f36bd3829362ed794ba762b4aa1a6d57e5
+  mark: 7VKGX
+  mark_y_mm: -2.8
+  sha256: bd4a0a34c8cbe8b9d0eca5b42de96af0375ae1f8066e3f0da221604f2b2290ce
 issues:
-- W25Q16JV UX requires a verified eight-terminal footprint without an exposed pad
-  and a reviewed land pattern.
-- 'Official symbol master unavailable: not selected'
-- 'Official machine_solder footprint unavailable: not selected'
 - 'Official hand_solder footprint unavailable: not selected'
 license: Derived from KiCad official libraries; see https://www.kicad.org/libraries/license/

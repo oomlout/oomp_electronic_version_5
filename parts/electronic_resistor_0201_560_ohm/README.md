@@ -23,6 +23,17 @@ Find this part by its short code **`16BV1P`** or the three words **bullet behave
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C54530589](https://www.lcsc.com/product-detail/C54530589.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 560&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

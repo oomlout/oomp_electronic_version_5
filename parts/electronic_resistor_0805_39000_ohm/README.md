@@ -23,6 +23,17 @@ Find this part by its short code **`7EXKUL`** or the three words **aim depart ch
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C113306](https://www.lcsc.com/product-detail/C113306.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 39k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 125mW |
+
+
 
 
 

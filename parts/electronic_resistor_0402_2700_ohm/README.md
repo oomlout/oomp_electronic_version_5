@@ -23,6 +23,17 @@ Find this part by its short code **`6JGBPO`** or the three words **pole will fai
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C138017](https://www.lcsc.com/product-detail/C138017.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 2.7k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 62.5mW |
+
+
 
 
 

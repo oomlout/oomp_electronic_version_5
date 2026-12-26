@@ -23,6 +23,17 @@ Find this part by its short code **`4VXEJN`** or the three words **large walnut 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C131396](https://www.lcsc.com/product-detail/C131396.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 1k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 50mW |
+
+
 
 
 

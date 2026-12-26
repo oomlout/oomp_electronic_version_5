@@ -23,6 +23,17 @@ Find this part by its short code **`6PTW6Q`** or the three words **promote erosi
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C137380](https://www.lcsc.com/product-detail/C137380.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 180&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

@@ -23,6 +23,17 @@ Find this part by its short code **`UK0LKB`** or the three words **beyond allow 
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C137586](https://www.lcsc.com/product-detail/C137586.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 180k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 125mW |
+
+
 
 
 

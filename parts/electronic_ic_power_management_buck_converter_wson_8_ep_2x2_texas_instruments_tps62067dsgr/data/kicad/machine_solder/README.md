@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr](electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr`. [License](../LICENSE.md).

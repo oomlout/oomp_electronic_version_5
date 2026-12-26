@@ -23,6 +23,17 @@ Find this part by its short code **`6M6RWW`** or the three words **praise mobile
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2933569](https://www.lcsc.com/product-detail/C2933569.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 7.5M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 125mW |
+
+
 
 
 

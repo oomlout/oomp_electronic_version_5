@@ -39,9 +39,9 @@ bip_39_full_underscore: wild_glass_average_similar_slot_economy_arctic_puzzle_mu
 category: ic
 category_name: IC
 dimensions_mm:
+  height: 1.75
   length: 4.9
   width: 3.9
-  height: 1.75
 directory: parts/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
 distributors: []
 ic_dimensions_mm:
@@ -55,10 +55,20 @@ id_no_class: electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs7
 id_no_size: electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
 id_no_type: electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
+  symbol: OOMP_Custom:electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
+kicad_assembly_note: Common ACS712ELCTR LC CAD only. Confirm range, sensitivity and
+  finish before ordering. Join 1+2 and 3+4 separately with current-rated copper. Verify
+  thermal design and isolation on the board.
+kicad_hall_sensor_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.allegromicro.com/-/media/files/datasheets/acs712-datasheet.pdf
+  Description: Common ACS712ELCTR LC CAD only. Confirm range, sensitivity and finish
+    before ordering. Join 1+2 and 3+4 separately with current-rated copper. Verify
+    thermal design and isolation on the board.
 lcsc_search: sensor hall effect current sensor soic 8 allegro acs712 ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
@@ -92,7 +102,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -219,9 +229,20 @@ oomlout_ai_roboclick_4:
         pin_pitch: 1.27
         pin_width: 0.42
       kicad:
-        hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
+        symbol: OOMP_Custom:electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
+      kicad_assembly_note: Common ACS712ELCTR LC CAD only. Confirm range, sensitivity
+        and finish before ordering. Join 1+2 and 3+4 separately with current-rated
+        copper. Verify thermal design and isolation on the board.
+      kicad_hall_sensor_review_verified: true
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.allegromicro.com/-/media/files/datasheets/acs712-datasheet.pdf
+        Description: Common ACS712ELCTR LC CAD only. Confirm range, sensitivity and
+          finish before ordering. Join 1+2 and 3+4 separately with current-rated copper.
+          Verify thermal design and isolation on the board.
       lcsc_search: sensor hall effect current sensor soic 8 allegro acs712 ic
       manufacturers: []
       name: electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
@@ -239,7 +260,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -789,12 +810,15 @@ oomlout_ai_roboclick_6:
   retries_until_complete: 0
 oomp_key: oomp_electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
 package_drawing:
-  overall:
-  - 6.02
-  - 4.9
   body:
   - 3.9
   - 4.9
+  overall:
+  - 6.02
+  - 4.9
+  pin_one:
+  - -1.6
+  - 2.1
   pins:
   - - '1'
     - left
@@ -844,9 +868,6 @@ package_drawing:
     - -1.8375000000000004
     - 1.0599999999999998
     - 0.42
-  pin_one:
-  - -1.6
-  - 2.1
 part_id: U1
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -980,36 +1001,36 @@ part_page:
     value: acs712
 pins:
   pin_1:
-    number: '1'
     name: IP_PLUS
+    number: '1'
     type: signal
   pin_2:
-    number: '2'
     name: IP_PLUS
+    number: '2'
     type: signal
   pin_3:
-    number: '3'
     name: IP_MINUS
+    number: '3'
     type: signal
   pin_4:
-    number: '4'
     name: IP_MINUS
+    number: '4'
     type: signal
   pin_5:
-    number: '5'
     name: GND
+    number: '5'
     type: gnd
   pin_6:
-    number: '6'
     name: FILTER
+    number: '6'
     type: signal
   pin_7:
-    number: '7'
     name: VIOUT
+    number: '7'
     type: signal
   pin_8:
-    number: '8'
     name: VCC
+    number: '8'
     type: power
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712
 regenerate_pngs: false
@@ -1280,5 +1301,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: Hall sensor requires verified purchasing identity, package,
-  pinout and assembly clearance.

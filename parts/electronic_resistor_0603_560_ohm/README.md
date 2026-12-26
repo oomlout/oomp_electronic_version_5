@@ -1,6 +1,6 @@
 # Resistor 560 Ohm 0603
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0603/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`YD1HGL`** or the three words **blur reflect favorite**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`YD1HGL`** or the three words **blur reflect 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0603WAF5600T5E`. Check alternate parts separately.
 
 
 

@@ -1,6 +1,6 @@
 # Resistor 15000 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`CNLTEN`** or the three words **animal beef fog**.
 
@@ -54,6 +54,12 @@ Find this part by its short code **`CNLTEN`** or the three words **animal beef f
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0805W8F1502T5E`. Check alternate parts separately.
 
 
 

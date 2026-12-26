@@ -23,6 +23,17 @@ Find this part by its short code **`8L6ICE`** or the three words **swing ticket 
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C474751](https://www.lcsc.com/product-detail/C474751.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 5.6M&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

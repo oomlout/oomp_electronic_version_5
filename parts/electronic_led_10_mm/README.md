@@ -1,6 +1,6 @@
 # LED  10_MM
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`7A9BBI`** or the three words **rival pioneer sound**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`7A9BBI`** or the three words **rival pioneer
 | Type | LED |
 | Package / style | 10 mm |
 | Nominal size | 10.0 &#x00D7; 10.0 mm |
+| Documented pins | 2 |
 
 
 
@@ -43,6 +44,16 @@ Find this part by its short code **`7A9BBI`** or the three words **rival pioneer
 
 
 
+
+
+## Pins
+
+Viewed from above before rotation, rectangular pad 1 is the cathode (K). Round pad 2 is the anode (A), 2.54 mm to the right. Check the selected LED manufacturer's polarity marking before assembly.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

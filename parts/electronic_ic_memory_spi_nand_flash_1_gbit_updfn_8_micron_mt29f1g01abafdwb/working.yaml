@@ -38,9 +38,13 @@ bip_39_full_space: fork scheme refuse feature note salmon exile spray bronze ada
 bip_39_full_underscore: fork_scheme_refuse_feature_note_salmon_exile_spray_bronze_adapt_wrap_crowd
 category: memory
 category_name: Memory
+dimension_reference:
+  document: Micron Rev H p59 Fig 37 WB
+  notes: 8 x 6 mm nominal. Height 0.65 mm maximum. No centre pad.
 dimensions_mm:
-  length: 6.0
-  width: 5.0
+  height: 0.65
+  length: 8.0
+  width: 6.0
 directory: parts/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
 distributors:
 - key: lcsc
@@ -55,9 +59,19 @@ id_no_class: electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01
 id_no_size: electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
 id_no_type: electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
+  symbol: OOMP_Custom:electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
+kicad_assembly_note: WB 8 x 6 mm only. Derived lands without EP. Use NSMD +0.05 mm,
+  1:1 aperture on 0.10 mm stencil as a starting point. Check wetting and voids. Require
+  pad-to-terminal error <=0.075 mm per axis.
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.lcsc.com/datasheet/C2905686.pdf
+  Description: WB 8 x 6 mm only. Derived lands without EP. Use NSMD +0.05 mm, 1:1
+    aperture on 0.10 mm stencil as a starting point. Check wetting and voids. Require
+    pad-to-terminal error <=0.075 mm per axis.
 lcsc_search: MT29F1G01ABAFDWB
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
@@ -93,7 +107,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -217,9 +231,13 @@ oomlout_ai_roboclick_5:
     dict_data:
       category: memory
       category_name: Memory
+      dimension_reference:
+        document: Micron Rev H p59 Fig 37 WB
+        notes: 8 x 6 mm nominal. Height 0.65 mm maximum. No centre pad.
       dimensions_mm:
-        length: 6.0
-        width: 5.0
+        height: 0.65
+        length: 8.0
+        width: 6.0
       directory: parts\electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
       distributors:
       - key: lcsc
@@ -230,9 +248,19 @@ oomlout_ai_roboclick_5:
       - file_destination: datasheet.pdf
         file_source: parts_source/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb/datasheet.pdf
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        machine_solder: OOMP_Custom:electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
+        symbol: OOMP_Custom:electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
+      kicad_assembly_note: WB 8 x 6 mm only. Derived lands without EP. Use NSMD +0.05
+        mm, 1:1 aperture on 0.10 mm stencil as a starting point. Check wetting and
+        voids. Require pad-to-terminal error <=0.075 mm per axis.
+      kicad_no_auto_hand_solder: true
+      kicad_symbol_metadata:
+        Datasheet: https://www.lcsc.com/datasheet/C2905686.pdf
+        Description: WB 8 x 6 mm only. Derived lands without EP. Use NSMD +0.05 mm,
+          1:1 aperture on 0.10 mm stencil as a starting point. Check wetting and voids.
+          Require pad-to-terminal error <=0.075 mm per axis.
       lcsc_search: MT29F1G01ABAFDWB
       manufacturers:
       - manufacturer: ''
@@ -252,7 +280,7 @@ oomlout_ai_roboclick_5:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -486,13 +514,13 @@ oomlout_ai_roboclick_5:
         - title: Package / style
           value: updfn 8
         - title: Nominal size
-          value: 6.0 × 5.0 mm
+          value: 8.0 × 6.0 mm
         - title: Documented pins
           value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
         summary: IC MT29F1G01ABAFDWB UPDFN 8 is an OOMP electronic ic definition.
           It uses the updfn 8 package or form factor. Its nominal drawing size is
-          6.0 × 5.0 mm. The definition includes 8 documented pins.
+          8.0 × 6.0 mm. The definition includes 8 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -877,12 +905,12 @@ part_page:
   - title: Package / style
     value: updfn 8
   - title: Nominal size
-    value: 6.0 × 5.0 mm
+    value: 8.0 × 6.0 mm
   - title: Documented pins
     value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
   summary: IC MT29F1G01ABAFDWB UPDFN 8 is an OOMP electronic ic definition. It uses
-    the updfn 8 package or form factor. Its nominal drawing size is 6.0 × 5.0 mm.
+    the updfn 8 package or form factor. Its nominal drawing size is 8.0 × 6.0 mm.
     The definition includes 8 documented pins.
   taxonomy:
   - level: 1

@@ -1,6 +1,6 @@
 # Resistor 560 Ohm 0402
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0402/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`24BB7N`** or the three words **curve pear spin**.
 
@@ -21,6 +21,17 @@ Find this part by its short code **`24BB7N`** or the three words **curve pear sp
 | Type | Resistor |
 | Package / style | 0402 |
 | Nominal size | 1.0 &#x00D7; 0.5 mm |
+
+
+## Electrical specifications
+
+Ratings apply to 0402WGF5600TCE from [LCSC C25126](https://www.lcsc.com/product-detail/C25126.html). Check alternate parts separately.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 560&#x03A9; |
+| Power rating | 62.5 mW |
+| Tolerance | &#x00B1;1% |
 
 
 
@@ -56,6 +67,15 @@ Find this part by its short code **`24BB7N`** or the three words **curve pear sp
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0402WGF5600TCE`. Check alternate parts separately.
+
+
+
+UNI-ROYAL Thick Film Chip Resistors, February 2019. See page 2 for the ordering code and page 4 for power and resistance range.
 
 
 

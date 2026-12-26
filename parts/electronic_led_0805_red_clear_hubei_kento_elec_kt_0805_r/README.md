@@ -1,6 +1,6 @@
 # LED KT-0805R 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0805/red/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/0805/red/clear/hubei_kento_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`2AJARJ`** or the three words **depart bag stamp**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`2AJARJ`** or the three words **depart bag st
 | Type | LED |
 | Package / style | 0805 |
 | Nominal size | 2.0 &#x00D7; 1.25 mm |
+| Documented pins | 2 |
 
 
 
@@ -53,6 +54,16 @@ Find this part by its short code **`2AJARJ`** or the three words **depart bag st
 | JLCPCB | [`C2295`](https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0805R/C2295) |
 
 
+
+
+## Pins
+
+KiCad symbol and footprint convention. Pad 1 is the cathode (K) and pad 2 the anode (A). Check the manufacturer's case marking and lead orientation before assembly. The exact device sheet is still required.
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
 
 
 

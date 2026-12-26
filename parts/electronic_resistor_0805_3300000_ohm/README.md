@@ -1,6 +1,6 @@
 # Resistor 3.3e+06 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1Y7U7H`** or the three words **cradle truly want**.
 
@@ -54,6 +54,15 @@ Find this part by its short code **`1Y7U7H`** or the three words **cradle truly 
 
 
 
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0805W8F3304T5E`. Check alternate parts separately.
+
+
+
+UNI-ROYAL thick film chip resistors, V.3, PDF pages 2 and 4. 0805W8F3304T5E specifies 0805, 3300000 &#x03A9;, &#x00B1;1% and 125 mW.
 
 
 

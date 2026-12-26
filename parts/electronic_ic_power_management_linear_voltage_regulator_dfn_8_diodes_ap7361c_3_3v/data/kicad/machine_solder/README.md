@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v](electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v`. [License](../LICENSE.md).

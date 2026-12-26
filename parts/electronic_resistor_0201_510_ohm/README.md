@@ -23,6 +23,17 @@ Find this part by its short code **`23PBWY`** or the three words **curious child
 | Nominal size | 0.6 &#x00D7; 0.3 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C57784](https://www.lcsc.com/product-detail/C57784.html) product description.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 510&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 50mW |
+
+
 
 
 

@@ -29,6 +29,11 @@ Find this part by its short code **`6CYJCL`** or the three words **pepper yard d
 
 
 
+## Purchasing notes
+
+Board R5 specifies 0R1 (100 m&#x03A9;) in 1210. Confirm current, dissipation and tolerance before choosing a sense resistor.
+
+
 
 
 
