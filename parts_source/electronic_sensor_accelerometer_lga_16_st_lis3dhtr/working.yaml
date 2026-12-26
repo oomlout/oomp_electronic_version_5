@@ -9,12 +9,20 @@ dimensions_mm:
   length: 3.0
   width: 3.0
 distributors: []
+electrical:
+  full_scale_ranges: ±2, ±4, ±8 or ±16 g
+  interface: I2C or SPI
+electrical_note: The catalogue KiCad symbol identifies the LIS3DH measurement ranges
+  and digital interfaces.
 kicad:
   hand_solder: ''
   machine_solder: ''
   symbol: ''
 lcsc_search: accelerometer lga 16 st lis3dhtr sensor
-manufacturers: []
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LIS3DHTR
 name_proper: Sensor Lga 16 St LIS3DHTR ACCELEROMETER
 name_readable: Sensor Lga 16 St LIS3DHTR ACCELEROMETER
 name_short: Sensor Lga 16 St LIS3DHTR ACCELEROMETER
@@ -126,6 +134,7 @@ package_drawing:
     - 0.36
     - 0.5
 part_id: P1
+part_number_manufacturer: LIS3DHTR
 pins:
   pin_1:
     name: VDDIO
@@ -191,6 +200,11 @@ pins:
     name: INT2
     number: '9'
     type: signal
+procurement_notes: Verify LIS3DHTR in the ST LGA-16 tape and reel ordering table.
+  LIS3DH alone leaves packing open. Hold Adafruit LIS331 U1 for BOM confirmation.
+  The board text says LIS331HH while the EAGLE part says LIS3DHTR. See the [board
+  review](../../report/part_priority_evidence.md).
+product_url: https://www.st.com/en/mems-and-sensors/lis3dh.html
 svg_details:
 - filename_extra: assembly
   make_a4: false

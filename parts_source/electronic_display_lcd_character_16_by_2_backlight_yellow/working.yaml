@@ -2,16 +2,23 @@ category: display
 category_name: Display
 distributors: []
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_display_lcd_character_16_by_2_backlight_yellow
+kicad_assembly_note: Schematic only. Parallel 16x2 reference only. KiCad HY1602E and
+  WC1602A share these logical functions but differ in backlight positions. No module
+  selected. Excludes serial backpacks. Verify interface, pin order, supply, contrast
+  bias, backlight polarity and current limiting before wiring.
+lcsc_research_status: rejected
+lcsc_search: lcd character 16 by 2 backlight yellow display
 manufacturers: []
-name_proper: 16x2 character LCD, yellow backlight
-name_readable: 16x2 character LCD, yellow backlight
-name_short: 16x2 character LCD, yellow backlight
+name_proper: Display Character 16 By 2 Backlight Yellow LCD
+name_readable: Display Character 16 By 2 Backlight Yellow LCD
+name_short: Display Character 16 By 2 Backlight Yellow LCD
 part_id: DS1
-part_numbers_lcsc: []
-part_numbers_manufacturer: []
+procurement_notes: The C965802 listing is a discrete 0603 yellow LED, not a 16x2 LCD
+  module. No verified LCSC replacement is assigned.
 research_notes:
 - C965802 / XL-1608UYC-06 is a discrete yellow LED and was rejected as an LCD identity.
 - Select an exact 16x2 LCD module and verify its pinout, body, mounting and backlight
@@ -184,12 +191,8 @@ taxonomy_6: backlight_yellow
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: The cached LCSC research entry explicitly describes XINGLIGHT
-  XL-1608UYC-06 / C965802 as a discrete 0603 yellow LED, not a 16x2 character LCD.
-  Rejected that purchasing association and removed it from active source and working
-  records. No actual LCD module identity is established; the previous 80 x 36 mm dimensions
-  and 16-pin map are generic assumptions and were removed, as was the unverified LCD-016N002L
-  symbol selection. Choose the actual yellow-backlit 16x2 module, obtain its manufacturer
-  drawing and numbered electrical and backlight connections, verify body and mounting,
-  board connection, and official symbol and footprint, then assess hand-solder applicability.
-  Fallback disabled; originals archived.
+label_drawer_overrides:
+  primary: 16 x 2
+  details:
+  - Character LCD
+  - Yellow backlight

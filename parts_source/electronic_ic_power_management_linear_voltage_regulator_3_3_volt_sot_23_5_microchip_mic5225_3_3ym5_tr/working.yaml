@@ -1,0 +1,144 @@
+category: power_management
+category_name: Power management
+datasheet_note: Micrel MIC5225, July 2008, M9999-072908-A. Fixed 3.3 V order code,
+  top mark and five pin functions on p. 2. Ratings on p. 3, capacitors on pp. 1 and
+  7 and M5 outline on p. 9. JLCPCB C512101 specifies the -TR orderable suffix.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588885114453430272-C512101.pdf
+diagram_evidence: Micrel M9999-072908-A p. 9, M5. Nominal 2.90 × 1.60 mm body, 2.80
+  mm span, 0.95 mm pitch. Lead width is illustrative.
+dimensions_mm:
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C512101
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C512101
+drawing_handoff:
+  board_evidence: 38 local EAGLE symbol mappings reviewed. All use 1 IN, 2 GND, 3
+    EN, 5 OUT. Pin 4 is P4 on 28, BYP on nine LP298X and NC/FB on one LP2985. For
+    the fixed MIC5225 leave it open.
+  dimensions: Body 2.9 ±0.1 × 1.6 ±0.1 mm, span 2.8 ±0.2 mm, height 1.45 mm maximum,
+    0.95 mm pitch.
+  marking: QT33 on p. 2. Only QT has an underbar.
+  model_reference: KiCad SOT-23-5. Scale the 1.55 mm model height to the documented
+    maximum of 1.45 mm for display.
+  orientation: Top view, pins 1 to 3 down the left, 4 and 5 up the right. The TPS76333
+    symbol provides the same pin functions only. It is not a sourcing alternative.
+  package_reference: M5 SOT-23-5, fixed output, p. 9.
+electrical:
+  enable: Active high. Low or open shuts down the regulator.
+  junction_temperature: −40 to +125 °C
+  output_capacitor: 2.2 µF in the typical circuit. Page 7 specifies at least 1 µF
+    and recommends ESR up to 300 mΩ.
+  output_current: 150 mA maximum
+  output_voltage: 3.3 V fixed
+  supply_voltage: 2.3 to 16 V operating range. Allow headroom for dropout at 3.3 V
+    output.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Linear:TPS76333
+kicad_symbol_metadata:
+  Datasheet: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr/data/datasheet.pdf
+  Description: Microchip MIC5225-3.3YM5-TR 3.3 V 150 mA linear regulator
+lcsc_search: MIC5225-3.3YM5-TR
+manufacturer: Microchip Technology
+manufacturers:
+- manufacturer: Microchip Technology
+  part_number: MIC5225-3.3YM5-TR
+name_proper: Microchip MIC5225-3.3YM5-TR 3.3 V 150 mA linear regulator
+name_readable: Microchip MIC5225-3.3YM5-TR 3.3 V 150 mA linear regulator
+name_readable_override: Microchip MIC5225-3.3YM5-TR 3.3 V 150 mA linear regulator
+name_short: Microchip MIC5225-3.3YM5-TR 3.3 V 150 mA linear regulator
+package_drawing:
+  body:
+  - 2.9
+  - 1.6
+  overall:
+  - 2.9
+  - 2.8
+  pins:
+  - - '1'
+    - bottom
+    - -0.95
+    - -1.1
+    - 0.375
+    - 0.6
+  - - '2'
+    - bottom
+    - 0
+    - -1.1
+    - 0.375
+    - 0.6
+  - - '3'
+    - bottom
+    - 0.95
+    - -1.1
+    - 0.375
+    - 0.6
+  - - '4'
+    - top
+    - 0.95
+    - 1.1
+    - 0.375
+    - 0.6
+  - - '5'
+    - top
+    - -0.95
+    - 1.1
+    - 0.375
+    - 0.6
+package_marking:
+  datasheet_page: 2
+  evidence_note: Micrel M9999-072908-A p. 2 specifies QT33 with QT underlined for
+    the 3.3 V fixed M5. Font, ink and position are illustrative.
+  template_part_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_tps76333dbvr
+  text: QT33
+part_number_jlcpcb: C512101
+part_number_manufacturer: MIC5225-3.3YM5-TR
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+procurement_notes: Fixed 3.3 V. Pin 4 is NC, not the feedback pin of the adjustable
+  part. Check any connection on pad 4 when reviewing old LP298X schematics. No automatic
+  board rematch.
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MIC5225_3_3YM5TR/C512101
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mic5225_3_3ym5_tr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr/working.yaml

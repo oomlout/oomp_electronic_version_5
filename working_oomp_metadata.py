@@ -57,6 +57,14 @@ def _format_number(value_text):
     return f"{number:g}"
 
 
+def _frequency_text(number_text):
+    # Six significant digits change 3.579545 MHz by five hertz.
+    text = number_text.replace("_", ".")
+    if re.fullmatch(r"[0-9]+\.[0-9]+", text):
+        return text.rstrip("0").rstrip(".")
+    return _format_number(number_text)
+
+
 def _format_value(value_token):
     value_text = str(value_token).lower()
     unit_rows = [
@@ -79,6 +87,8 @@ def _format_value(value_token):
     for suffix, unit in unit_rows:
         if value_text.endswith(suffix):
             number_text = value_text[: -len(suffix)]
+            if unit in ("MHz", "kHz", "Hz"):
+                return f"{_frequency_text(number_text)} {unit}"
             return f"{_format_number(number_text)} {unit}"
     return _pretty_token(value_text)
 
@@ -324,6 +334,8 @@ def _lcsc_value_text(value_token):
     for suffix, unit in _LCSC_UNIT_SUFFIXES:
         if value_text.endswith(suffix):
             number_text = value_text[: -len(suffix)].replace("_", ".")
+            if unit in ("MHz", "kHz", "Hz"):
+                return _frequency_text(number_text) + unit
             try:
                 number = float(number_text)
             except ValueError:

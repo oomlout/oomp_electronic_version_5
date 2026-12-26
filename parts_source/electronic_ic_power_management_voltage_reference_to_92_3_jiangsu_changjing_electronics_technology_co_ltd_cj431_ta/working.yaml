@@ -1,8 +1,13 @@
 category: power_management
 category_name: Power management
+dimension_reference:
+  document: CJ431 TO-92 p4, C2080 supplier link
+  notes: Maximum molded envelope. Verify manufacturer and lead forming before PCB
+    use.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 4.7
+  length: 4.7
+  width: 3.7
 distributors:
 - key: lcsc
   part_number: C2080
@@ -12,6 +17,9 @@ distributors:
   part_number: C2080
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/2437-CJ431TA/C2080
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta/datasheet.pdf
 jlcpcb_selection:
   compatibility_notes: 'Exact active device with no prior OOMP entry: added one explicit
     IC family row electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta.
@@ -44,10 +52,14 @@ jlcpcb_selection:
   verified_on: '2026-09-28'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta
+kicad_assembly_note: Schematic only. C2080 linked TO-92 CJ431 p1, 1 REF 2 anode 3
+  cathode. JLCPCB lists Changjing CJ431-TA Forming1. The linked drawing says Changjiang.
+  Confirm lot maker, pinout and grading before use. Verify actual formed pitch and
+  holes against pp4-5. Never assume inline 0.75 mm holes.
 lcsc_search: CJ431-TA
 manufacturer: Jiangsu Changjing Electronics Technology Co., Ltd.
 manufacturers:
@@ -236,9 +248,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: JCET CJ431-TA datasheet cached tmp/terra_cad/sheets/j524.pdf
-  pp1,4 gives TO-92 pins 1 REF, 2 A, 3 K and maximum rectangular leads 0.55 x 0.51
-  mm. Their maximum cross-section diagonal is about 0.7501 mm, so the candidate TO-92_Inline
-  0.75 mm finished hole does not establish positive fit clearance. Verify the actual
-  lead and finished-hole tolerances and a compatible footprint; wider pitch also requires
-  evidence for lead forming. The known footprint is guarded.

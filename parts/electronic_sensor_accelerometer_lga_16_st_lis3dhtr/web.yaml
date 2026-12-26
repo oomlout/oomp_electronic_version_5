@@ -45,7 +45,7 @@ highlights:
     length: 3.0
     width: 3.0
   pin_count: 16
-  manufacturer_count: 0
+  manufacturer_count: 1
   distributor_count: 0
 primary_assets:
 - name: working_svg_square_pins_300.png
@@ -973,6 +973,10 @@ metadata:
     width: 3.0
   directory: parts/electronic_sensor_accelerometer_lga_16_st_lis3dhtr
   distributors: []
+  electrical:
+    full_scale_ranges: ±2, ±4, ±8 or ±16 g
+    interface: I2C or SPI
+  electrical_note: The catalogue KiCad symbol identifies the LIS3DH measurement ranges and digital interfaces.
   id: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
   id_no_class: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
   id_no_size: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
@@ -985,7 +989,10 @@ metadata:
   link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_16_st_lis3dhtr
   link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_16_st_lis3dhtr
   link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_16_st_lis3dhtr
-  manufacturers: []
+  manufacturer: STMicroelectronics
+  manufacturers:
+  - manufacturer: STMicroelectronics
+    part_number: LIS3DHTR
   md5: 9806a55e0a1db9ff72f9cb2e8fafc8d3
   md5_10: 9806a55e0a
   md5_10_upper: 9806A55E0A
@@ -1114,6 +1121,7 @@ metadata:
       - 0.36
       - 0.5
   part_id: P1
+  part_number_manufacturer: LIS3DHTR
   part_page:
     datasheet_path: data/datasheet.pdf
     diagrams:
@@ -1181,7 +1189,10 @@ metadata:
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
     has_datasheet: false
-    identifiers: []
+    identifiers:
+    - title: Manufacturer part number
+      url: ''
+      value: LIS3DHTR
     main_image:
       png: data/working_svg_square_pins.png
       preview: data/working_svg_square_pins_300.png
@@ -1330,6 +1341,10 @@ metadata:
       name: INT2
       number: '9'
       type: signal
+  procurement_notes: Verify LIS3DHTR in the ST LGA-16 tape and reel ordering table. LIS3DH alone leaves packing open. Hold
+    Adafruit LIS331 U1 for BOM confirmation. The board text says LIS331HH while the EAGLE part says LIS3DHTR. See the [board
+    review](../../report/part_priority_evidence.md).
+  product_url: https://www.st.com/en/mems-and-sensors/lis3dh.html
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_accelerometer_lga_16_st_lis3dhtr
   regenerate_pngs: false
   svg_details:

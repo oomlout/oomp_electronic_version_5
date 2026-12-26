@@ -2,17 +2,19 @@ category: connector
 category_name: Connector
 distributors: []
 kicad:
-  symbol: ''
-  machine_solder: ''
-  hand_solder: ''
   allow_project_fallback: false
-lcsc_search: MICRO-USB
-manufacturers:
-- manufacturer: RocketScream Electronics
-  part_number: MICRO-USB
-name_proper: Connector Micro Usb MICRO-USB
-name_readable: Connector Micro Usb MICRO-USB
-name_short: Connector Micro Usb MICRO-USB
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector:USB_B_Micro
+kicad_assembly_note: Schematic only. RocketScream MICRO-USB project interface, pins
+  1-5 VBUS, D-, D+, ID and GND. KiCad USB_B_Micro represents the four documented shield
+  positions 6-9 with one logical SH. Verify actual Micro-B mating type, shell continuity,
+  remapping, slots and edge offset before layout.
+lcsc_search: header 9 pin smd
+manufacturers: []
+name_proper: Connector Micro Usb surface-mount 9 pin Rocketscream Micro Usb
+name_readable: Connector Micro Usb surface-mount 9 pin Rocketscream Micro Usb
+name_short: Connector Micro Usb surface-mount 9 pin Rocketscream Micro Usb
 part_id: J1
 svg_details:
 - filename_extra: assembly
@@ -209,14 +211,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: RocketScream MICRO-USB is a project library name, not a confirmed
-  connector manufacturer or order code. Its library symbol labels contacts 1–5 VBUS,
-  D-, D+, ID and GND and 6–9 shield; its footprint uses five 0.65 mm pitch SMT contacts
-  and four plated through-hole shield pads, two round 0.7 mm drills and two 0.7 x
-  1.1 mm slots. This historical footprint is not a manufacturer drawing. The previous
-  generated preview incorrectly depicted overlapping surface-mount shield pads and
-  unsupported body dimensions. Select or identify the physical connector and obtain
-  its order-specific drawing, then verify contact and shield mapping, finished-hole
-  fit, mating direction, board-edge offset, body clearance and compatible official
-  symbol and footprint. Fallback disabled; originals archived and legacy previews
-  unverified.

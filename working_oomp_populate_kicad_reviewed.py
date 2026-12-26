@@ -10,14 +10,211 @@ from kicad_agents import reviewed_tht
 R3000_DO41 = 'electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_r3000'
 SP3232_NS = 'electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp3232eben_l_tr'
 TI_DL48 = {
+    'electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvch16245adlr': ('SN74LVCH16245ADLR', 'C7037', 'ti_sn74lvch16245a'),
     'electronic_ic_logic_16_bit_bus_buffer_tri_state_ssop_48_300mil_texas_instruments_sn74abt162244dlrg4': ('SN74ABT162244DLRG4', 'C6916', 'ti_sn74x162244'),
     'electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr': ('SN74LVTH16245ADLR', 'C7048', 'ti_sn74lvch16245a'),
 }
 
 
+# These catalogue IDs describe families with a common package and pinout.
+# An order-specific record must be reviewed separately, including its suffix.
+TPM_QFN = {
+    'electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665':
+        '337ecd79c4da25ef00e84be9c5fcf648c638fd3ef7bac895c1c31e03eefda6c7',
+    'electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9670':
+        'cfc1f2bc55351f96aae46bfd15fa64d7c850f82c310410dd8b40000f70c4a3a9',
+}
+AP7361C_33 = 'electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v'
+CH340E = 'electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e'
+FDS4935BZ = 'electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz'
+QFN_SYMBOL_HASHES = {
+    **TPM_QFN,
+    'electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f':
+        '76cb44fef3f4ad6adb68b6fa2ebdd143ae760739c19f7a91dbbd3907eab27adb',
+    'electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p':
+        '6d333dc2126b7b729aae705eccbf543f953c4be97e55ae328b820c59c8827b81',
+}
+# Pair only previously inspected symbol masters, even if a pin list looks identical.
+PROMOTED_SYMBOL_HASHES = {
+    **QFN_SYMBOL_HASHES,
+    AP7361C_33: 'fa8ec885f956c5f3b14c3cf29c617b9ba5710f40d05a7cb9d4e8a9a34bc0ff14',
+    FDS4935BZ: '927c5b8b100374a5091eeff56e042529e7b19967a73fd35f9065778a323df64f',
+}
+FAMILY_CAD = {
+    'electronic_sensor_gnss_module_u_blox_dan_f10n': 'kicad_gnss_review_verified',
+    AP7361C_33: 'kicad_power_review_verified',
+    'electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f': 'kicad_wch_usb_review_verified',
+    **{key: f"kicad_{key.rsplit('_', 1)[1]}_review_verified" for key in TPM_QFN},
+    'electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq': 'kicad_winbond_ux_review_verified',
+    'electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228': '',
+    'electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw': 'kicad_pca9554pw_review_verified',
+    'electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712': 'kicad_hall_sensor_review_verified',
+    'electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403': '',
+}
+
+# Exact orders. None means a part-specific master. Keep through-hole
+# assemblies on the same finished hole pattern for both solder processes.
+EL817_B_F = 'electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_everlight_el817_b_f'
+SRV05_4_P_T7 = 'electronic_diode_tvs_array_sot_23_6_protek_srv054pt7'
+XC_CLIP = 'electronic_fuse_5_x_20_mm_clip_fuseholder_xucheng_elec_5x20_environmentally_friendly_fuse_clip_socket'
+THROUGH_HOLE_CAD = {
+    XC_CLIP,
+    EL817_B_F,
+    'electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hf32f_012_zs3',
+    'electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_hf49fd_012_1h11',
+    'electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_32f_012_hs3_555',
+    'electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836',
+    'electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hfd23_012_1zs',
+}
+TI_LEGACY_FUNCTIONS = {
+    'electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr':
+        'quad_lvds_line_receiver',
+    'electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr':
+        '16_bit_asynchronous_bus_transceiver',
+}
+ESP8285_H16 = 'electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16'
+TI_ALVC16244_DGG = 'electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_texas_instruments_sn74alvc16244adggrg4'
+
+XL_1010 = 'electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc'
+IR2136S = 'electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf'
+OPSCO_MINI_E = 'electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e'
+MLT_8530 = 'electronic_buzzer_surface_mount_mu_rata_mlt_8530'
+GT_TC026 = 'electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx'
+DRAWING_CHECKS = {
+    GT_TC026: ('G-Switch Electronic (HongKong) Co., Ltd.', (3.35, 3.35, None),
+               ('contact_A', 'contact_A', 'contact_B', 'contact_B')),
+    XL_1010: ('XINGLIGHT', (1, 1, .8), ('data_out', 'vdd', 'gnd', 'data_in')),
+    OPSCO_MINI_E: ('OPSCO Optoelectronics', (3.2, 2.8, 1.78), ('gnd', 'data_in', 'vdd', 'data_out')),
+    MLT_8530: ('Jiangsu Huaneng Elec', (8.5, 8.5, 3), ('+', '-')),
+}
+SKRK = 'electronic_switch_tactile_surface_mount_alps_alpine_skr_k'
+EPM1270 = 'electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n'
+MIXED_MASTERS = {
+    EPM1270: ('EPM1270T144C5N', 'C5358', 'CPLD_Altera:EPM1270T144',
+              'Package_QFP:TQFP-144_20x20mm_P0.5mm', 'kicad_epm1270t144_review_verified', ''),
+    SKRK: (None, None, 'Switch:SW_Push', 'Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK',
+           'kicad_skrk_review_verified', ''),
+    GT_TC026: (None, None, 'Switch:SW_Push', None, 'kicad_gt_tc026_review_verified', ''),
+    XC_CLIP: ('5x20 Environmentally Friendly Fuse Clip/Socket', 'C3130', 'Connector_Generic:Conn_01x01', None, '', ''),
+    IR2136S: ('IR2136STRPBF', 'C2980', None, 'Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm',
+              'kicad_driver_review_verified', ''),
+    XL_1010: ('XL-1010RGBC-2812B', 'C5349953', None, None, '', ''),
+    OPSCO_MINI_E: ('SK6812MINI-E', 'C5149201', 'LED:SK6812MINI-E',
+                   'LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount', 'kicad_opsco_reverse_review_verified', ''),
+    MLT_8530: ('MLT-8530', 'C94599', 'Device:Buzzer', None, 'kicad_mlt8530_review_verified', ''),
+    EL817_B_F: ('EL817(B)-F', 'C5353', 'Isolator:EL817', 'Package_DIP:DIP-4_W7.62mm', '', ''),
+    SRV05_4_P_T7: ('SRV05-4-P-T7', 'C85364', 'Power_Protection:SRV05-4', None, '', ''),
+    TI_ALVC16244_DGG: ('SN74ALVC16244ADGGRG4', 'C7127', None, None, 'kicad_logic_48_review_verified', ''),
+    CH340E: (None, None, None, 'Package_SO:MSOP-10_3x3mm_P0.5mm', 'kicad_wch_usb_review_verified', ''),
+    FDS4935BZ: ('FDS4935BZ', 'C6651', None, None, 'kicad_so8_mosfet_review_verified', ''),
+    ESP8285_H16: (None, None, None, 'Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm',
+                  'kicad_esp8285_review_verified', ''),
+    'electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p':
+        ('CH343P', 'C2846043', None, None, 'kicad_usb_ic_review_verified', ''),
+    'electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr':
+        ('SN65LVDS32DR', 'C6913', None, None, 'kicad_interface_review_verified', ''),
+    'electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr':
+        ('SN74LVCR162245DGGR', 'C7039', None, None, 'kicad_logic_48_review_verified', ''),
+    'electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hf32f_012_zs3':
+        ('HF32F/012-ZS3', 'C3633', None, None, '', ''),
+    'electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_hf49fd_012_1h11':
+        ('HF49FD/012-1H11', 'C3639', None, None, '', ''),
+    'electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_32f_012_hs3_555':
+        ('JZC-32F/012-HS3(555)', 'C3632', None, None, '', ''),
+    'electronic_inductor_0603_10_micro_henry_taiyo_yuden_lbmf1608t100k':
+        (None, None, 'Device:L', None, 'kicad_lbmf1608_review_verified', ''),
+    'electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102':
+        (None, None, None, None, 'kicad_cy8cmbr3102_review_verified', ''),
+    'electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb':
+        ('MT29F1G01ABAFDWB', 'C2905686', None, None, '', ''),
+    'electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836':
+        ('TSOP4836', 'C5140', None, None, '', ''),
+    'electronic_buzzer_surface_mount_hydz_hyg9605b':
+        ('HYG-9605B 5V', None, 'Device:Buzzer', None, 'kicad_hyg9605b_review_verified', ''),
+    'electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hfd23_012_1zs':
+        ('HFD23/012-1ZS', 'C3646', None, None, '', ''),
+    'electronic_transistor_sot_363_6_bipolar_pnp_dual_general_purpose_40_volt_200_milliamp_cbi_mmdt3906dw':
+        ('MMDT3906DW', 'C2836075', 'Transistor_BJT:MMDT3906', 'Package_TO_SOT_SMD:SOT-363_SC-70-6', '', ''),
+    'electronic_ic_driver_darlington_array_soic_16_toshiba_uln2003afwg':
+        ('ULN2003AFWG', 'C5437', 'Transistor_Array:ULN2003A', None, 'kicad_driver_review_verified', ''),
+    'electronic_ic_logic_parallel_in_serial_out_shift_register_soic_16_nexperia_hef4014bt':
+        ('HEF4014BT', 'C6727', None, 'Package_SO:SOIC-16_3.9x9.9mm_P1.27mm',
+         'kicad_nexperia_so16_logic_verified', 'nexperia_sot109_max_body_courtyard'),
+}
+
+
 def verify_ordered_masters(key, part, selection):
     """Keep variant-specific selections tied to the reviewed supplier order."""
-    if key in TI_DL48:
+    if key in FAMILY_CAD:
+        custom = 'OOMP_Custom:' + key
+        symbol = 'Transistor_BJT:Q_PNP_BEC' if key.endswith('_mmbt4403') else custom
+        if (any(part.get(f) for f in ('manufacturer', 'part_number_manufacturer', 'part_number_lcsc',
+                                      'part_number_jlcpcb', 'kicad_symbol_variant', 'kicad_land_pattern', 'kicad_pin_remap'))
+                or not key.endswith('_' + part.get('taxonomy_14', '') + '_' + part.get('taxonomy_15', ''))
+                or tuple(selection.get(f, '') for f in ('symbol', 'machine_solder', 'hand_solder'))
+                != (symbol, custom, '') or selection.get('allow_project_fallback') is not False
+                or not part.get('kicad_assembly_note')):
+            raise ValueError(f'{key}: check family, order, assembly caveats and reviewed masters')
+        return
+    if key in MIXED_MASTERS:
+        order, code, sym, fp, flag, land = MIXED_MASTERS[key]
+        maker = {EPM1270: 'Intel/Altera', EL817_B_F: 'Everlight Elec', SRV05_4_P_T7: 'ProTek Devices',
+                 IR2136S: 'Infineon Technologies', XC_CLIP: 'Xucheng Elec'}.get(key)
+        if key in DRAWING_CHECKS:
+            maker, dimensions, labels = DRAWING_CHECKS[key]
+            pins = part.get('pins') or {}
+            if (tuple((part.get('dimensions_mm') or {}).get(axis) for axis in ('length', 'width', 'height')) != dimensions
+                    or len(pins) != len(labels)
+                    or any((pins.get(f'pin_{i}', {}).get('number'), pins.get(f'pin_{i}', {}).get('name')) != (str(i), name)
+                           for i, name in enumerate(labels, 1))):
+                raise ValueError(f'{key}: recheck package dimensions and numbered terminals against drawing')
+        if maker and (part.get('manufacturer') != maker or part.get('part_number_jlcpcb') != code):
+            raise ValueError(f'{key}: recheck manufacturer and JLCPCB order')
+        if key == EPM1270 and (part.get('ic_function') != 'cpld_1270_logic_elements'
+                              or part.get('taxonomy_5') != 'tqfp_144'
+                              or 'Quartus' not in (part.get('kicad_assembly_note') or '')):
+            raise ValueError(f'{key}: recheck MAX II T144 identity and pin assignment warning')
+        if key == TI_ALVC16244_DGG and (part.get('manufacturer') != 'Texas Instruments'
+                                        or part.get('part_number_jlcpcb') != code
+                                        or 'Confirm order' not in (part.get('kicad_assembly_note') or '')):
+            raise ValueError(f'{key}: recheck C7127 DGG package and unresolved order spelling')
+        if key == CH340E and (part.get('part_number_jlcpcb')
+                              or part.get('taxonomy_14') != 'wch' or part.get('taxonomy_15') != 'ch340e'):
+            raise ValueError(f'{key}: confirm the E variant and MSOP-10 before using this footprint')
+        if key == FDS4935BZ and (part.get('manufacturer') != 'onsemi'
+                                 or part.get('part_number_jlcpcb') != code):
+            raise ValueError(f'{key}: recheck the onsemi 751EB order')
+        if key == ESP8285_H16 and (part.get('ic_function') != 'wifi' or part.get('part_number_jlcpcb')):
+            raise ValueError(f'{key}: check ESP8285H16 Wi-Fi identity and purchase')
+        if key in QFN_SYMBOL_HASHES and (
+                part.get('part_number_jlcpcb') or part.get('manufacturer')
+                or part.get('taxonomy_14') != 'wch' or part.get('taxonomy_15') != 'ch343p'):
+            raise ValueError(f'{key}: check CH343P identity before using the reviewed lands')
+        if key in TI_LEGACY_FUNCTIONS and (
+                part.get('ic_function') != TI_LEGACY_FUNCTIONS[key]
+                or part.get('manufacturer') != 'Texas Instruments'
+                or part.get('part_number_jlcpcb') != code):
+            raise ValueError(f'{key}: incorrect TI function, manufacturer or JLCPCB order')
+        if key == GT_TC026:
+            if (part.get('mounting_type') != 'surface_mount'
+                    or part.get('taxonomy_15') != 'gt_tc026x_hxxx_lx'):
+                raise ValueError(f'{key}: verify the surface-mount GT-TC026X family')
+        elif key == SKRK and (part.get('part_number_jlcpcb') or
+                              (part.get('taxonomy_14'), part.get('taxonomy_15')) != ('alps_alpine', 'skr_k')):
+            raise ValueError(f'{key}: verify Alps SKRK family and recheck any selected order')
+        elif order is None and (part.get('manufacturer') or not key.endswith(
+                '_' + part.get('taxonomy_14', '') + '_' + part.get('taxonomy_15', ''))):
+            raise ValueError(f'{key}: recheck family and purchase before using unassigned CAD')
+        custom = 'OOMP_Custom:' + key
+        expected = (sym or custom, fp or custom, (fp or custom) if key in THROUGH_HOLE_CAD else '')
+        if (part.get('kicad_symbol_variant') or part.get('kicad_pin_remap')
+                or part.get('kicad_land_pattern', '') != land or not part.get('kicad_assembly_note')
+                or (flag and not part.get(flag))):
+            raise ValueError(f'{key}: unexpected transformation or missing assembly review')
+    elif key in CUSTOM_ORDERS:
+        order, code = CUSTOM_ORDERS[key]
+        expected = ('OOMP_Custom:' + key, 'OOMP_Custom:' + key, '')
+    elif key in TI_DL48:
         order, code, variant = TI_DL48[key]
         expected = ('74xx:MC74LCX16245DT', 'Package_SO:SSOP-48_7.5x15.9mm_P0.635mm', '')
         if (part.get('kicad_symbol_variant') != variant
@@ -36,6 +233,14 @@ def verify_ordered_masters(key, part, selection):
             or tuple(selection.get(f, '') for f in ('symbol', 'machine_solder', 'hand_solder')) != expected
             or selection.get('allow_project_fallback') is not False):
         raise ValueError(f'{key}: expected reviewed order {order}, {code} and matching masters')
+
+
+CUSTOM_ORDERS = {
+    'electronic_ic_logic_10_bit_fet_bus_switch_tssop_24_texas_instruments_sn74cbt3384apwrg4':
+        ('SN74CBT3384APWRG4', 'C7150'),
+    'electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar':
+        ('TPS5430DDAR', 'C9864'),
+}
 
 
 NXP_SOT96_TRANSCEIVERS = {
@@ -102,6 +307,50 @@ def apply_reviewed_masters(extras):
                 raise ValueError(f"{key}: conflicting {field} master")
             cad[field] = row[field]
         cad["allow_project_fallback"] = False
+        if key in MIXED_MASTERS:
+            flag, land = MIXED_MASTERS[key][-2:]
+            if flag:
+                part[flag] = True
+            if land:
+                part['kicad_land_pattern'] = land
+            if key not in THROUGH_HOLE_CAD:
+                part['kicad_no_auto_hand_solder'] = True
+            part['kicad_assembly_note'] = row['description']
+            verify_ordered_masters(key, part, cad)
+        if key in FAMILY_CAD:
+            if FAMILY_CAD[key]:
+                part[FAMILY_CAD[key]] = True
+            part['kicad_no_auto_hand_solder'] = True
+            part['kicad_assembly_note'] = row['description']
+            verify_ordered_masters(key, part, cad)
+        if key in CUSTOM_ORDERS:
+            verify_ordered_masters(key, part, cad)
+            sheet = dict(file_source=f'parts_source/{key}/datasheet.pdf',
+                         file_destination='datasheet.pdf')
+            copies = part.setdefault('file_copy', [])
+            if sheet not in copies:
+                copies.append(sheet)
+            if part['part_number_manufacturer'] == 'TPS5430DDAR':
+                part['kicad_ti_power_review_verified'] = True
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_ic_optocoupler_gate_driver_optocoupler_sop_8_toshiba_tlp350_tp1_f':
+            if (part.get('part_number_manufacturer') != 'TLP350(TP1,F)'
+                    or part.get('part_number_lcsc') != 'C5003'
+                    or row['symbol'] != 'OOMP_Custom:' + key
+                    or row['machine_solder'] != 'OOMP_Custom:' + key or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected TLP350 TP1 order or selection')
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
+        if key == 'electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr':
+            if (part.get('part_number_manufacturer') != 'TPS62067DSGR'
+                    or part.get('part_number_lcsc') != 'C7098'
+                    or row['symbol'] != 'OOMP_Custom:' + key
+                    or row['machine_solder'] != 'OOMP_Custom:' + key or row['hand_solder']):
+                raise ValueError(f'{key}: unexpected TPS62067 DSG order or selection')
+            part['kicad_ti_power_review_verified'] = True
+            part['kicad_assembly_note'] = row['description']
+            part['kicad_no_auto_hand_solder'] = True
         if key == 'electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_16_pin_jst_bm16b_srss_tb':
             if (row['symbol'] != 'Connector_Generic:Conn_01x16' or row['machine_solder'] != 'OOMP_Custom:' + key
                     or row['hand_solder']):

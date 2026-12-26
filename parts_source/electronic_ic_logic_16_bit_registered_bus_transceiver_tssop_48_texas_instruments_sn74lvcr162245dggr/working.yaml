@@ -1,8 +1,14 @@
 category: logic
 category_name: Logic
+dimension_reference:
+  document: TI SCES047E pp. 1-3, 7, 13-15
+  notes: Nominal body and leads, maximum height. The historical ID segment is obsolete.
+    Use ic_function for the verified circuit role.
+  url: https://www.ti.com/lit/ds/symlink/sn74lvcr162245.pdf
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 1.2
+  length: 12.5
+  width: 6.1
 distributors:
 - key: lcsc
   part_number: C7039
@@ -12,6 +18,14 @@ distributors:
   part_number: C7039
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCR162245DGGR/C7039
+ic_dimensions_mm:
+  body_height: 1.2
+  body_length: 12.5
+  body_width: 6.1
+  overall_width: 8.1
+  pin_pitch: 0.5
+  pin_width: 0.22
+ic_function: 16_bit_asynchronous_bus_transceiver
 jlcpcb_selection:
   compatibility_notes: Exact device row appended to the unmatched_ics list in working_oomp_populate_ic.py
     under the ic family lock; new tokens disclosed per row (hex_inverter_open_collector,
@@ -49,16 +63,29 @@ jlcpcb_selection:
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
+  symbol: OOMP_Custom:electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr
+kicad_assembly_note: SN74LVCR162245DGGR asynchronous bus transceiver C7039. The registered
+  token in the legacy ID is obsolete. OE low enables each bank, DIR high A to B, low
+  B to A. Pull OE up for power transitions. Bus hold remains active. Avoid external
+  pulls on data. Equivalent 26 ohm series outputs.
+kicad_logic_48_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn74lvcr162245.pdf
+  Description: SN74LVCR162245DGGR asynchronous bus transceiver C7039. The registered
+    token in the legacy ID is obsolete. OE low enables each bank, DIR high A to B,
+    low B to A. Pull OE up for power transitions. Bus hold remains active. Avoid external
+    pulls on data. Equivalent 26 ohm series outputs.
 lcsc_search: SN74LVCR162245DGGR
 manufacturer: Texas Instruments
 manufacturers:
 - manufacturer: Texas Instruments
   part_number: SN74LVCR162245DGGR
-name_proper: IC SN74LVCR162245DGGR TSSOP 48
-name_readable: IC SN74LVCR162245DGGR TSSOP 48
-name_short: IC SN74LVCR162245DGGR TSSOP 48
+name_proper: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+name_readable: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+name_readable_override: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
+name_short: SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48
 part_id: U1
 part_number_jlcpcb: C7039
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVCR162245DGGR/C7039

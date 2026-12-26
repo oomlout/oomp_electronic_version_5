@@ -23,6 +23,17 @@ Find this part by its short code **`87N54W`** or the three words **sponsor shrug
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2848591](https://www.lcsc.com/product-detail/C2848591.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 56k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

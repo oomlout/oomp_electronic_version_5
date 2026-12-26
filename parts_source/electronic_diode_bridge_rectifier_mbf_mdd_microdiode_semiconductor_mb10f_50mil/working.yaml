@@ -90,6 +90,10 @@ name_proper: Diode MB10F-50MIL MBF
 name_readable: Diode MB10F-50MIL MBF
 name_short: Diode MB10F-50MIL MBF
 package_name_manufacturer: MBF flat SMD bridge
+package_warning: MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library
+  puts AC on 2 and negative on 3. Verify the 50MIL variant and replace the symbol
+  and footprint pairing before layout. The MB10F sheet gives 0.8 A average and 30
+  A surge. It does not verify the 1 A and 35 A listing.
 part_id: D1
 part_number_jlcpcb: C2491
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/2868-MB10F50MIL/C2491
@@ -101,6 +105,9 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: MDD(Microdiode Semiconductor)
   part_number: MB10F-50MIL
+pin_note: This table describes the current KiCad symbol only. The tilde marks each
+  AC input. Do not wire from this table or the previews until the package review is
+  resolved.
 pins:
   pin_1:
     name: +
@@ -122,10 +129,10 @@ product_url: https://jlcpcb.com/partdetail/2868-MB10F50MIL/C2491
 research_notes:
 - The official JLC page lists MDD(Microdiode Semiconductor) MB10F-50MIL (C2491); identity
   and ratings observed live at intake 2026-09-29.
-- 'THT family batch 2026-10-05: Own downloaded series specification; Package outline
-  and polarity follow the MBF flat SMD bridge master; axial THT convention pin 1 =
-  cathode (banded end), pin 2 = anode. MBF flat outline uses the MBLS master as the
-  nearest KiCad match, noted honestly.'
+- MDD page 1 shows 1 positive, 2 negative, 3 AC and 4 AC. The library puts AC on 2
+  and negative on 3. Verify the 50MIL variant and replace the symbol and footprint
+  pairing before layout. The MB10F sheet gives 0.8 A average and 30 A surge. It does
+  not verify the 1 A and 35 A listing.
 svg_details:
 - filename_extra: assembly
   make_a4: false

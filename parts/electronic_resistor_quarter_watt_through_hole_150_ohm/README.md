@@ -5,6 +5,8 @@
 Find this part by its short code **`1GFHFH`** or the three words **absurd enter humor**.
 
 
+> **Package review required before layout or assembly.** C1392170 lists 3W for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 150 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`1GFHFH`** or the three words **absurd enter 
 
 
 
+
+
+## Purchasing notes
+
+C1392170 lists 3W for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

@@ -6,155 +6,171 @@ dimension_reference:
   notes: Nominal 5 x 5 x 0.85 mm QFN with 32 perimeter contacts and exposed ground
     pad 33; 0.9 mm maximum height.
 dimensions_mm:
+  height: 0.85
   length: 5.0
   width: 5.0
-  height: 0.85
 distributors: []
+ic_function: wifi
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16
+kicad_assembly_note: ESP8285H16 2 MB Wi-Fi only, NRND. Bluetooth in the legacy ID
+  is incorrect. No purchase confirmed. Verify H16 before use. Leave VDD_RTC 5 open.
+  Ground EP33. Provide 12k to ground on 31. Reserve flash 20-23. Check straps 13-15,
+  never pull TXD low during power-up. Verify RF matching, return paths, oscillator,
+  thermal vias, mask, paste and stencil process at board level.
+kicad_esp8285_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf
+  Description: ESP8285H16 2 MB Wi-Fi only, NRND. Bluetooth in the legacy ID is incorrect.
+    No purchase confirmed. Verify H16 before use. Leave VDD_RTC 5 open. Ground EP33.
+    Provide 12k to ground on 31. Reserve flash 20-23. Check straps 13-15, never pull
+    TXD low during power-up. Verify RF matching, return paths, oscillator, thermal
+    vias, mask, paste and stencil process at board level.
 lcsc_search: microcontroller wifi bluetooth qfn 33 5 mm x 5 mm espressif esp8285h16
   ic
 manufacturers: []
-name_proper: IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM
-name_readable: IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM
-name_short: IC Microcontroller Wifi Bluetooth QFN_33_5_MM_X_5_MM
+name_proper: ESP8285H16 Wi-Fi SoC 2 MB QFN-32 + EP
+name_readable: ESP8285H16 Wi-Fi SoC 2 MB QFN-32 + EP
+name_readable_override: ESP8285H16 Wi-Fi SoC 2 MB QFN-32 + EP
+name_short: ESP8285H16 Wi-Fi SoC 2 MB QFN-32 + EP
 part_id: U1
 pins:
   pin_1:
-    number: '1'
     name: VDDA
+    number: '1'
     type: power
-  pin_2:
-    number: '2'
-    name: LNA
-    type: signal
-  pin_3:
-    number: '3'
-    name: VDD3P3
-    type: power
-  pin_4:
-    number: '4'
-    name: VDD3P3
-    type: power
-  pin_5:
-    number: '5'
-    name: VDD_RTC
-    type: no_connect
-  pin_6:
-    number: '6'
-    name: TOUT
-    type: signal
-  pin_7:
-    number: '7'
-    name: CHIP_EN
-    type: signal
-  pin_8:
-    number: '8'
-    name: XPD_DCDC
-    type: signal
-  pin_9:
-    number: '9'
-    name: MTMS
-    type: signal
   pin_10:
-    number: '10'
     name: MTDI
+    number: '10'
     type: signal
   pin_11:
-    number: '11'
     name: VDDPST
+    number: '11'
     type: power
   pin_12:
-    number: '12'
     name: MTCK
+    number: '12'
     type: signal
   pin_13:
-    number: '13'
     name: MTDO
+    number: '13'
     type: signal
   pin_14:
-    number: '14'
     name: GPIO2
+    number: '14'
     type: signal
   pin_15:
-    number: '15'
     name: GPIO0
+    number: '15'
     type: signal
   pin_16:
-    number: '16'
     name: GPIO4
+    number: '16'
     type: signal
   pin_17:
-    number: '17'
     name: VDDPST
+    number: '17'
     type: power
   pin_18:
-    number: '18'
     name: SDIO_DATA_2
+    number: '18'
     type: signal
   pin_19:
-    number: '19'
     name: SDIO_DATA_3
+    number: '19'
+    type: signal
+  pin_2:
+    name: LNA
+    number: '2'
     type: signal
   pin_20:
-    number: '20'
     name: SDIO_CMD
+    number: '20'
     type: signal
   pin_21:
-    number: '21'
     name: SDIO_CLK
+    number: '21'
     type: signal
   pin_22:
-    number: '22'
     name: SDIO_DATA_0
+    number: '22'
     type: signal
   pin_23:
-    number: '23'
     name: SDIO_DATA_1
+    number: '23'
     type: signal
   pin_24:
-    number: '24'
     name: GPIO5
+    number: '24'
     type: signal
   pin_25:
-    number: '25'
     name: U0RXD
+    number: '25'
     type: signal
   pin_26:
-    number: '26'
     name: U0TXD
+    number: '26'
     type: signal
   pin_27:
-    number: '27'
     name: XTAL_OUT
+    number: '27'
     type: signal
   pin_28:
-    number: '28'
     name: XTAL_IN
+    number: '28'
     type: signal
   pin_29:
-    number: '29'
     name: VDDD
+    number: '29'
+    type: power
+  pin_3:
+    name: VDD3P3
+    number: '3'
     type: power
   pin_30:
-    number: '30'
     name: VDDA
+    number: '30'
     type: power
   pin_31:
-    number: '31'
     name: RES12K
+    number: '31'
     type: signal
   pin_32:
-    number: '32'
     name: EXT_RSTB
+    number: '32'
     type: signal
   pin_33:
-    number: '33'
     name: GND
+    number: '33'
     type: gnd
+  pin_4:
+    name: VDD3P3
+    number: '4'
+    type: power
+  pin_5:
+    name: VDD_RTC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: TOUT
+    number: '6'
+    type: signal
+  pin_7:
+    name: CHIP_EN
+    number: '7'
+    type: signal
+  pin_8:
+    name: XPD_DCDC
+    number: '8'
+    type: signal
+  pin_9:
+    name: MTMS
+    number: '9'
+    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -323,15 +339,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: Espressif ESP8285 datasheet 2025.11 pp1,4-6,21 identifies ESP8285H16
-  (NRND), its 32 perimeter leads plus exposed ground pad 33 and nominal 5.00 x 5.00
-  x 0.85 mm QFN (0.90 mm maximum height). Pin 5 VDD_RTC is specified NC (1.1 V); pins
-  20-23 connect the embedded flash and are not recommended for other uses. Recorded
-  the 33 numbered functions and removed the former erroneous 33-perimeter-contact
-  drawing. Catalogue taxonomy says Bluetooth, but this source identifies Wi-Fi and
-  does not establish Bluetooth capability. No exact installed ESP8285 symbol was found.
-  Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm is a candidate; verify orientation,
-  copper, exposed-pad paste and manufacturing clearance against the device and recommended
-  land drawings and establish hand-solder applicability. Confirm the intended orderable
-  part and correct the misleading catalogue category through the appropriate identity
-  workflow. Fallback disabled; datasheet cached at tmp/terra_cad/sheets/esp8285.pdf.

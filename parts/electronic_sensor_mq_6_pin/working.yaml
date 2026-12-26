@@ -48,10 +48,15 @@ id_no_class: electronic_sensor_mq_6_pin
 id_no_size: electronic_sensor_mq_6_pin
 id_no_type: electronic_sensor_mq_6_pin
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_sensor_mq_6_pin
+kicad_assembly_note: Schematic only. Hanwei MQ-2 and MQ-5 p1 Figures 1 and 2. Logical
+  contacts for this six-lead topology only. A1 and A2 share electrode A, B1 and B2
+  share B. H1 and H2 are separate ends of the heater. No MQ model selected. Verify
+  actual model, heater cycle and drive, sensing circuit, lead positions and diameters
+  before use.
 lcsc_search: mq 6 pin sensor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_mq_6_pin
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_mq_6_pin
@@ -85,7 +90,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -205,9 +210,15 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_sensor_mq_6_pin
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_sensor_mq_6_pin
+      kicad_assembly_note: Schematic only. Hanwei MQ-2 and MQ-5 p1 Figures 1 and 2.
+        Logical contacts for this six-lead topology only. A1 and A2 share electrode
+        A, B1 and B2 share B. H1 and H2 are separate ends of the heater. No MQ model
+        selected. Verify actual model, heater cycle and drive, sensing circuit, lead
+        positions and diameters before use.
       lcsc_search: mq 6 pin sensor
       manufacturers: []
       name: electronic_sensor_mq_6_pin
@@ -225,7 +236,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -974,9 +985,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: MQ identifies a family rather than an exact gas sensor, and
-  the catalogue contains no manufacturer, variant, numbered pinout or physical drawing.
-  The existing 10 x 5 mm dimensions are placeholders. Obtain the exact manufacturer
-  and orderable MQ model and its pin and mechanical drawing; verify the specific heater
-  and sensing connections, lead layout, holes and applicable official masters. Fallback
-  disabled.

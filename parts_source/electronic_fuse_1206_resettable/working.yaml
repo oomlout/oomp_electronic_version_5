@@ -21,6 +21,9 @@ name_proper: Fuse Resettable 1206
 name_readable: Fuse Resettable 1206
 name_short: Fuse Resettable 1206
 part_id: P1
+pin_note: The two passive terminals have no polarity. The machine and hand solder
+  footprints both leave 1.55 mm between the inner pad edges. Eight original R1206
+  boards leave 1.244 mm. Compare the pad layout with the selected manufacturer's drawing.
 pins:
   pin_1:
     name: '~'
@@ -30,6 +33,11 @@ pins:
     name: '~'
     number: '2'
     type: passive
+procurement_notes: Of nine board positions, one calls for 250 mA, four say 500 mA
+  and four omit current. Circuit Playground Express also specifies at least 6 V. For
+  the 500 mA group, the archived nanoSMDC050F/13.2 example holds only 440 mA at 40
+  °C. Verify hold and trip currents, fault limits, timing and board temperature before
+  ordering. See the [nine board checks and PolySwitch tables](../../report/part_fuse_1206.md).
 svg_details:
 - filename_extra: assembly
   make_a4: false

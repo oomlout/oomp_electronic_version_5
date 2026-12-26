@@ -283,7 +283,7 @@ def main(**kwargs):
     # lightweight population layer only; datasheet, pinout, dimensions, and
     # exact matching records are added in the subsequent ledger pass.
     unmatched_ics = [
-        ["module_esp_12s", "microcontroller", "wifi_bluetooth", "espressif", "esp_12s"],
+        ["module_esp_12s", "microcontroller", "wifi", "espressif", "esp_12s"],
         ["qfn_32_5_mm_x_5_mm", "microcontroller", "8_bit_avr", "microchip", "atmega328p_mu"],
         ["sot_23_3", "power_management", "linear_voltage_regulator_3_3_volt", "microchip", "mcp1700t_3302e_tt"],
         ["tssop_14", "converter", "thermocouple_to_digital_converter", "maxim", "max31856"],
@@ -291,7 +291,7 @@ def main(**kwargs):
         ["qfn_32_5_mm_x_5_mm", "trusted_platform_module", "trusted_platform_module", "infineon", "slb9665"],
         ["sop_16", "converter", "usb_to_serial_converter", "wch", "ch343g"],
         ["sot_223_4", "power_management", "linear_voltage_regulator_3_3_volt", "st", "ld1117_3_3"],
-        ["qfn_33_5_mm_x_5_mm", "microcontroller", "wifi_bluetooth", "espressif", "esp8285h16"],
+        ["qfn_33_5_mm_x_5_mm", "microcontroller", "wifi", "espressif", "esp8285h16"],
         ["lqfp_48", "microcontroller", "stm32", "st", "stm32f103c8tx"],
         ["uson_8", "memory", "spi_nor_flash", "winbond", "w25q16jvuxiq"],
         ["sot_23_5", "power_management", "linear_voltage_regulator", "", "se5218"],
@@ -427,7 +427,7 @@ def main(**kwargs):
         ["dip_8", "optocoupler", "logic_output_optocoupler", "onsemi", "6n137m"],
         ["dip_4", "optocoupler", "phototransistor_output_optocoupler", "sharp_microelectronics", "pc817x2nszw"],
         ["dip_4", "optocoupler", "phototransistor_output_optocoupler", "everlight", "el817_b_f"],
-        ["tqfp_144", "cpld", "cpld_1270_macrocells", "intel_altera", "epm1270t144c5n"],
+        ["tqfp_144", "cpld", "cpld_1270_logic_elements", "intel_altera", "epm1270t144c5n"],
         ["dip_20", "microcontroller", "8_bit_8051", "microchip", "at89c2051_24pu"],
         # Infineon IR21xx half-bridge gate drivers (first driver rows in
         # this list; DIP-8 and SOIC-8 bodies).
@@ -809,7 +809,7 @@ def main(**kwargs):
         # Tranche-90: the ABT 16-bit buffers (DL SSOP-48-300mil token new
         # here), the ACT TTL-input quartet, the classic bipolar 7406 and the
         # AHC08 AND gate, plus the LVDS32 driver.
-        ["soic_16", "interface", "quad_lvds_line_driver", "texas_instruments", "sn65lvds32dr"],
+        ["soic_16", "interface", "quad_lvds_line_receiver", "texas_instruments", "sn65lvds32dr"],
         ["soic_14", "logic", "hex_inverter_open_collector", "texas_instruments", "sn7406dr"],
         ["tssop_48", "logic", "16_bit_bus_buffer_tri_state", "texas_instruments", "sn74abt162244dggr"],
         ["ssop_48_300mil", "logic", "16_bit_bus_buffer_tri_state", "texas_instruments", "sn74abt162244dlrg4"],
@@ -870,7 +870,7 @@ def main(**kwargs):
         ["tssop_48", "logic", "16_bit_bus_transceiver_tri_state", "texas_instruments", "sn74lvch16245adggr"],
         ["ssop_48_300mil", "logic", "16_bit_bus_transceiver_tri_state", "texas_instruments", "sn74lvch16245adlr"],
         ["tssop_20", "logic", "octal_bus_buffer_tri_state", "texas_instruments", "sn74lvch244apwr"],
-        ["tssop_48", "logic", "16_bit_registered_bus_transceiver", "texas_instruments", "sn74lvcr162245dggr"],
+        ["tssop_48", "logic", "16_bit_asynchronous_bus_transceiver", "texas_instruments", "sn74lvcr162245dggr"],
         ["tssop_14", "logic", "quad_bus_buffer_tri_state", "texas_instruments", "sn74lvth125pwr"],
         ["tssop_48", "logic", "16_bit_bus_buffer_tri_state", "texas_instruments", "sn74lvth162244dggr"],
         ["ssop_48_300mil", "logic", "16_bit_bus_transceiver_tri_state", "texas_instruments", "sn74lvth16245adlr"],
@@ -937,6 +937,15 @@ def main(**kwargs):
         ["dip_8", "amplifier", "operational_amplifier_dual_jfet_input", "texas_instruments", "tl072cp"],
         ["sop_4", "optocoupler", "phototransistor_output_optocoupler", "toshiba", "tlp185_gb_tplse"],
     ]
+    # Preserve incoming links, printed codes and immutable CAD assignments.
+    # These legacy ID segments are historical. Use ic_function for circuit roles.
+    legacy_segments = {
+        ("intel_altera", "epm1270t144c5n"): "cpld_1270_macrocells",
+        ("espressif", "esp_12s"): "wifi_bluetooth",
+        ("espressif", "esp8285h16"): "wifi_bluetooth",
+        ("texas_instruments", "sn65lvds32dr"): "quad_lvds_line_driver",
+        ("texas_instruments", "sn74lvcr162245dggr"): "16_bit_registered_bus_transceiver",
+    }
     for package, ic_type, function, manufacturer, part_number in unmatched_ics:
         option = {
             "taxonomy_2": "ic",
@@ -948,6 +957,9 @@ def main(**kwargs):
         }
         if manufacturer:
             option["taxonomy_14"] = manufacturer
+        if (manufacturer, part_number) in legacy_segments:
+            option["ic_function"] = function
+            option["taxonomy_4"] = legacy_segments[manufacturer, part_number]
         options.append(option)
 
     # Exact Bus Pirate 5 devices.  Keep each row independent so package,

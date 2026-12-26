@@ -57,3 +57,5 @@ def main(**kwargs):
     apply_reviewed_masters(extras_dict)
     from working_oomp_populate_display_render import apply_extras as apply_display_renders
     apply_display_renders(extras_dict)
+    from working_oomp_populate_reviewed import apply_reviews
+    apply_reviews(extras_dict)

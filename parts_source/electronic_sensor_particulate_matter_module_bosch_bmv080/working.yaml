@@ -6,15 +6,20 @@ dimension_reference:
   notes: Nominal 20.0 mm flex length, 4.4 mm width (5.5 mm at ZIF ears), and 3.005
     mm total height. Thirteen sensor flex contacts; PCB connector numbering may differ.
 dimensions_mm:
+  height: 3.005
   length: 20.0
   width: 5.5
-  height: 3.005
 distributors: []
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_sensor_particulate_matter_module_bosch_bmv080
+kicad_assembly_note: Schematic only. Bosch BMV080 BST-BMV080-DS000-12 pp16-17 and
+  Table 11 p27. Sensor flex numbers only. Keep 13 floating. Strap PS at power-up,
+  low SPI or high I2C. Check four supply domains, decoupling and address straps. Verify
+  numbering, orientation, cable bend, latch clearance and host lands against the exact
+  13-way 0.30 mm connector separately.
 lcsc_search: particulate matter module bosch bmv080 sensor
 manufacturers: []
 name_proper: Sensor Module Bosch BMV080 PARTICULATE MATTER
@@ -23,57 +28,57 @@ name_short: Sensor Module Bosch BMV080 PARTICULATE MATTER
 part_id: P1
 pins:
   pin_1:
-    number: '1'
     name: VDDL
+    number: '1'
     type: power
-  pin_2:
-    number: '2'
-    name: VSSA
-    type: gnd
-  pin_3:
-    number: '3'
-    name: VDDA
-    type: power
-  pin_4:
-    number: '4'
-    name: CSB
-    type: signal
-  pin_5:
-    number: '5'
-    name: MOSI
-    type: signal
-  pin_6:
-    number: '6'
-    name: SCK
-    type: signal
-  pin_7:
-    number: '7'
-    name: PS
-    type: signal
-  pin_8:
-    number: '8'
-    name: VDDIO
-    type: power
-  pin_9:
-    number: '9'
-    name: VSSD
-    type: gnd
   pin_10:
-    number: '10'
     name: VDDD
+    number: '10'
     type: power
   pin_11:
-    number: '11'
     name: MISO
+    number: '11'
     type: signal
   pin_12:
-    number: '12'
     name: IRQ
+    number: '12'
     type: signal
   pin_13:
-    number: '13'
     name: NC
+    number: '13'
     type: no_connect
+  pin_2:
+    name: VSSA
+    number: '2'
+    type: gnd
+  pin_3:
+    name: VDDA
+    number: '3'
+    type: power
+  pin_4:
+    name: CSB
+    number: '4'
+    type: signal
+  pin_5:
+    name: MOSI
+    number: '5'
+    type: signal
+  pin_6:
+    name: SCK
+    number: '6'
+    type: signal
+  pin_7:
+    name: PS
+    number: '7'
+    type: signal
+  pin_8:
+    name: VDDIO
+    number: '8'
+    type: power
+  pin_9:
+    name: VSSD
+    number: '9'
+    type: gnd
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -242,13 +247,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: Bosch BST-BMV080-DS000-12 pp14,16-17,27 verifies nominal 20.0
-  x 5.5 x 3.005 mm flex assembly and 13 sensor contacts; 4.4 mm width excludes connector
-  ears. Pin 13 must remain floating. The sensor mates through a separately purchased
-  13-way 0.30 mm FPC connector; Bosch lists Molex 503566-1302, KYOCERA AVX 046844713002846+
-  and Greenconn CFTD104-1302A001C2AD as compatible examples. Bosch warns sensor and
-  connector numbering can differ. Select an exact compatible connector, verify its
-  contact orientation and sensor-to-PCB pin mapping, mounting lands, mating and sensor
-  clearance, and official symbol and footprint. No exact installed master was found.
-  Removed unverified illustrative package drawing; fallback disabled. Datasheet cached
-  at tmp/terra_cad/sheets/bmv080.pdf.

@@ -9,10 +9,10 @@ from working_oomp_populate_connector_crimp_data import MODEL_ASSETS
 
 FAMILIES = {
     # Pitch, manufacturer series number, housing plastic and document owner.
-    "sh": (1, 231, "PBT", "SHR-02V-S-B"),
-    "gh": (1.25, 105, "PBT", "GHR-02V-S"),
-    "ph": (2, 199, "PA", "PHR-2"),
-    "xh": (2.5, 277, "PA 6", "XHP-1"),
+    "sh": (1, 231, "PBT", "SSH-003T-P0.2-H"),
+    "gh": (1.25, 105, "PBT", "GHR-10V-S"),
+    "ph": (2, 199, "PA", "PHR-10"),
+    "xh": (2.5, 277, "PA 6", "XHP-2(10.0)-U"),
 }
 SOURCE_ROOT = Path(__file__).resolve().parent / "parts_source"
 
@@ -132,7 +132,7 @@ HOUSINGS = [
     _housing("xh", "XHP-6(5.0)-U", 6, (29.8, 7.75, 5.7), pitch=5, filled=5),
 ]
 PARTS = CONTACTS + HOUSINGS
-PDF_OWNERS = {row["family"]: row["id"] for row in HOUSINGS
+PDF_OWNERS = {row["family"]: row["id"] for row in PARTS
               if row["mpn"] == FAMILIES[row["family"]][3]}
 
 for housing in HOUSINGS:
@@ -186,7 +186,10 @@ def apply_extras(extras_dict):
         owner = PDF_OWNERS[row["family"]]
         if owner != row["id"]:
             part["oomp_datasheet_common_with"] = owner
-        assets = ["datasheet.pdf"] if (SOURCE_ROOT / owner / "datasheet.pdf").is_file() else []
+        else:
+            part.pop("oomp_datasheet_common_with", None)
+        # Keep one reviewed PDF per series. Page links point directly to the source.
+        assets = []
         if all((SOURCE_ROOT / row["id"] / name).is_file() for name in MODEL_ASSETS):
             assets.extend(MODEL_ASSETS)
             part["model_3d"] = dict(zip(("step", "render", "provenance"),

@@ -5,6 +5,8 @@
 Find this part by its short code **`81VSUN`** or the three words **soft wheat material**.
 
 
+> **Package review required before layout or assembly.** C2903196 lists 1W for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 1500 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`81VSUN`** or the three words **soft wheat ma
 
 
 
+
+
+## Purchasing notes
+
+C2903196 lists 1W for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

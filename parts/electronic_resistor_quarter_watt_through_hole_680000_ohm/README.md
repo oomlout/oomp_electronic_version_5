@@ -5,6 +5,8 @@
 Find this part by its short code **`4J0C1G`** or the three words **inject glory embark**.
 
 
+> **Package review required before layout or assembly.** C119242 lists 125mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 680000 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`4J0C1G`** or the three words **inject glory 
 
 
 
+
+
+## Purchasing notes
+
+C119242 lists 125mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

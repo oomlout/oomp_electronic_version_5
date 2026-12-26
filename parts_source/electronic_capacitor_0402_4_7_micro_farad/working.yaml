@@ -1,5 +1,10 @@
 category: capacitor
 category_name: Capacitor
+datasheet_label: Samsung technical specifications
+datasheet_note: Samsung specifies 4.7 µF, 10 V, X5R, ±10% for CL05A475KP5NRNC. The
+  specification URL omits the final packaging letter. See the [order code review](../../kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0402_BATCH02_EVIDENCE.md).
+  The November 2015 family catalogue omits this exact code.
+datasheet_url: https://product.samsungsem.com/mlcc/CL05A475KP5NRN.do
 dimensions_mm:
   length: 1.0
   width: 0.5
@@ -19,6 +24,13 @@ distributors:
   product_name: 4.7uF ±20% 10V Ceramic Capacitor X5R 0402
   title: LCSC
   url: https://www.lcsc.com/product-detail/C23733.html
+electrical:
+  capacitance: 4.7uF
+  dielectric: X5R
+  rated_voltage: 10V
+  tolerance: ±10%
+electrical_note: Ratings apply to CL05A475KP5NRNC from [LCSC C368809](https://www.lcsc.com/product-detail/C368809.html).
+  Check alternate parts separately.
 kicad:
   hand_solder: ''
   machine_solder: Capacitor_SMD:C_0402_1005Metric
@@ -52,6 +64,10 @@ part_numbers_manufacturer:
   part_number: CL05A475MO5NUNC
 - manufacturer: Samsung Electro-Mechanics
   part_number: CL05A475MP5NRNC
+procurement_notes: Confirm the assembly BOM before substituting CL05A475KP5NRNC. OSHCamp23
+  C25 and C27 specify C23733. Bus Pirate 5 C402 uses a different supplier link from
+  C401 on both reviewed revisions. Check voltage, dielectric, tolerance and effective
+  capacitance at operating bias. See the [board review](../../report/part_priority_evidence.md).
 product_url: https://www.lcsc.com/product-detail/C368809.html
 research_notes:
 - 'LCSC stock research 2026-09: highest-stock listing first (C368809, 1,616,950 in

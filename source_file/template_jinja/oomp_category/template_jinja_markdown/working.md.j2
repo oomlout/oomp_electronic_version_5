@@ -8,6 +8,10 @@ Find this part by its short code **`{{ p.md5_6_alpha_upper }}`** or the three wo
 {{ p.part_page.summary }}
 {% endif %}
 
+{% if p.package_warning -%}
+> **Package review required before layout or assembly.** {{ p.package_warning }}
+
+{% endif -%}
 {% if p.display_render is defined and p.display_render %}
 {% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
 {% if mat %}
@@ -71,9 +75,13 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 {% for fact in p.part_page.quick_facts -%}
 | {{ fact.title }} | {% if fact.title == 'OOMP ID' %}`{{ fact.value }}`{% elif fact.title == 'Type' and fact.value in ['Ic', 'Led'] %}{{ fact.value | upper }}{% else %}{{ fact.value }}{% endif %} |
 {% endfor %}
-{% if p.zcode_part_source is defined and p.electrical is mapping and p.electrical %}
+{% if (p.zcode_part_source is defined or p.electrical_note) and p.electrical is mapping and p.electrical %}
 ## Electrical specifications
 
+{% if p.electrical_note -%}
+{{ p.electrical_note }}
+
+{% endif -%}
 | Property | Value |
 | --- | --- |
 {% for key, value in p.electrical.items() -%}
@@ -168,6 +176,10 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 {% if p.part_page.pins %}
 ## Pins
 
+{% if p.pin_note -%}
+{{ p.pin_note }}
+
+{% endif -%}
 | Pin | Name | Type |
 | ---: | --- | --- |
 {% for pin in p.part_page.pins -%}
@@ -178,7 +190,17 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 {% if p.part_page.has_datasheet %}
 ## Datasheet
 
-[View the datasheet]({{ p.part_page.datasheet_path }})
+{% if p.datasheet_warning -%}
+**Incompatible document.** {{ p.datasheet_warning }}{% if p.datasheet_url and p.datasheet_note %}
+
+[Correct online datasheet]({{ p.datasheet_url }}){% endif %}
+{% elif p.part_page.shared_datasheet_page is defined -%}
+[Shared family datasheet]({{ p.part_page.datasheet_path }}) · See PDF page {{ p.part_page.shared_datasheet_page }} for the preferred part `{{ p.part_number_manufacturer }}`. Check alternate parts separately.{% if p.datasheet_url %} [Online datasheet]({{ p.datasheet_url }}){% if p.product_url %} · [Product listing]({{ p.product_url }}){% endif %}{% endif %}
+{% elif p.part_page.source_datasheet_page is defined -%}
+[Source datasheet]({{ p.part_page.datasheet_path }}) · See PDF page {{ p.part_page.source_datasheet_page }} for `{{ p.part_number_manufacturer }}`.{% if p.product_url %} [Product listing]({{ p.product_url }}){% endif %}
+{% else -%}
+[View the datasheet]({{ p.part_page.datasheet_path }}){% if p.product_url and not p.distributors %} · [Product listing]({{ p.product_url }}){% endif %}
+{% endif -%}
 {% if p.supplier_page_capture is defined %} · [Supplier page capture]({{ p.supplier_page_capture }})
 {% endif %}
 {% if p.datasheet_note is defined and p.datasheet_note %}
@@ -195,9 +217,11 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 
 {{ p.datasheet_note | default('') }}
 {% else %}
-[Online datasheet or drawing]({{ p.datasheet_url }}){% if p.product_url is defined and p.product_url %} · [Product listing]({{ p.product_url }}){% endif %}
+[{{ p.datasheet_label | default('Online datasheet or drawing') }}]({{ p.datasheet_url }}){% if p.product_url is defined and p.product_url %} · [Product listing]({{ p.product_url }}){% endif %}
 
-This record has no local PDF. The link opens the external source.
+This record has no local PDF. The link opens the external source.{% if p.datasheet_note %}
+
+{{ p.datasheet_note }}{% endif %}
 {% endif %}
 
 {% endif %}

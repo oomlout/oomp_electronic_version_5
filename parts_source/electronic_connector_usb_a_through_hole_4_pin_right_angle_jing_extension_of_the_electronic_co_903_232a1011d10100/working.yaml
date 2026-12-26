@@ -1,9 +1,13 @@
 category: connector
 category_name: Connector
 connector_dimensions_mm:
-  overall_width: 14.4
   body_depth: 13.6
   contact_count: 4
+  overall_width: 14.4
+dimension_reference:
+  document: parts_source/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_903_232a1011d10100/datasheet.pdf
+  notes: Nominal plan-view dimensions from this exact Jing drawing; verify full package
+    and PCB layout before CAD release.
 dimensions_mm:
   length: 14.4
   width: 13.6
@@ -57,10 +61,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector:USB_A
+kicad_assembly_note: Schematic only. C5393 drawing p1 confirms one four-contact receptacle.
+  Logical USB-A convention only, 1 VBUS, 2 D-, 3 D+, 4 GND, SH shell. The drawing
+  does not number the PCB contacts. Verify view, continuity, shell, mounting and fit
+  before layout or wiring.
 lcsc_search: 903-232A1011D10100
 manufacturer: Jing Extension of the Electronic Co.
 manufacturers:
@@ -276,14 +284,3 @@ taxonomy_6: right_angle
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-dimension_reference:
-  document: parts_source/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_903_232a1011d10100/datasheet.pdf
-  notes: Nominal plan-view dimensions from this exact Jing drawing; verify full package
-    and PCB layout before CAD release.
-kicad_review_blocked: Drawing shows a nominal 14.40 x 13.60 mm body and four contacts
-  spanning 7.00 mm, but the cached PCB layout is incomplete. Obtain the exact recommended
-  mounting and contact-hole layout and verify numbered orientation, shell mapping
-  and mating clearance. Drawing cached parts_source/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_903_232a1011d10100/datasheet.pdf.
-  Confirm the exact orderable part and select verified official masters or resolve
-  master policy. Existing SVGs are unverified. Guard in place; project fallback disabled.
-  https://jlcpcb.com/partdetail/5830-903232A1011D10100/C5393

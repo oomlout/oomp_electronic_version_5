@@ -1,8 +1,12 @@
 category: memory
 category_name: Memory
+dimension_reference:
+  document: Micron Rev H p59 Fig 37 WB
+  notes: 8 x 6 mm nominal. Height 0.65 mm maximum. No centre pad.
 dimensions_mm:
-  length: 6.0
-  width: 5.0
+  height: 0.65
+  length: 8.0
+  width: 6.0
 distributors:
 - key: lcsc
   part_number: C2905686
@@ -12,9 +16,19 @@ file_copy:
 - file_destination: datasheet.pdf
   file_source: parts_source/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb/datasheet.pdf
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
+  symbol: OOMP_Custom:electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb
+kicad_assembly_note: WB 8 x 6 mm only. Derived lands without EP. Use NSMD +0.05 mm,
+  1:1 aperture on 0.10 mm stencil as a starting point. Check wetting and voids. Require
+  pad-to-terminal error <=0.075 mm per axis.
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.lcsc.com/datasheet/C2905686.pdf
+  Description: WB 8 x 6 mm only. Derived lands without EP. Use NSMD +0.05 mm, 1:1
+    aperture on 0.10 mm stencil as a starting point. Check wetting and voids. Require
+    pad-to-terminal error <=0.075 mm per axis.
 lcsc_search: MT29F1G01ABAFDWB
 manufacturers:
 - manufacturer: ''

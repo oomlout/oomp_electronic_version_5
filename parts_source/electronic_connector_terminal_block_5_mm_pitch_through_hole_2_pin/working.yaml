@@ -6,12 +6,14 @@ connector_dimensions_mm:
   rows: 1
   termination: through_hole
   wire_protector: true
+datasheet_note: Kangnex WJ127-5.0-02P-14-00A, sheet 1. Two positions on 5 mm centres,
+  green housing (colour 4).
 dimension_reference:
-  document: LCSC C695629 (DORABO DB301V-3.5-2P-GN-S) and the built 3-pin exemplar
-  notes: 'Top view follows the built 3-pin exemplar style: body length positions x
-    pitch with chamfered screw circles at every position and the pin row on the board
-    side. Nominal drawing dimensions.'
-  pages: []
+  document: Kangnex WJ127-5.0-XXP-1Y-00A, revision A, 2024-03-10
+  notes: Review the PCB layout against the selected supplier drawing. The catalogue
+    illustration is generic.
+  pages:
+  - 1
 dimensions_mm:
   length: 10.0
   width: 5.0
@@ -112,6 +114,9 @@ package_drawing:
     - -4.6
     - 1.2
     - 0.9
+package_warning: The WJ127 drawing shows an 8.12 mm body depth and a 10.16 mm height.
+  The generic illustration and Phoenix footprint have different outlines. Verify clearance,
+  hole diameter and wire entry on the supplier drawing before layout.
 part_id: J1
 part_number_jlcpcb: C3703
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/4105-WJ127_5_0_02P_1400A/C3703

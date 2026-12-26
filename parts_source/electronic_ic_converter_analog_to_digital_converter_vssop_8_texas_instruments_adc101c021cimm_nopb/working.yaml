@@ -1,0 +1,98 @@
+category: interface
+category_name: Interface
+datasheet_note: Texas Instruments SNAS446D ADC101C021/027. Pinout pp. 2–3, order and
+  code PDF p. 36, DGK0008A outline and lands pp. 40–42.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/adc101c027.pdf
+dimensions_mm:
+  lead_pitch: 0.65
+  length: 3
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C1543337
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1543337
+drawing_handoff:
+  dimensions: Body 2.90–3.10 mm square, 4.75–5.05 mm span, 1.10 mm maximum height,
+    0.65 mm pitch.
+  land_pattern: TI example has 0.45 × 1.40 mm pads on 4.40 mm row centres. Source
+    TSSOP-8 name describes 3 × 3 mm geometry. Check lands individually.
+  marking: X38C for ADC101C021CIMM/NOPB.
+  model_reference: KiCad MSOP-8 in 3 × 3 mm, as selected by the KiCad CIMM master.
+  orientation: Pin 1 SCL at index, pin 2 ALERT. VIN at 4, VA at 5 and SDA at 8.
+  package_reference: VSSOP-8 DGK, drawing 4214862/A, April 2023.
+electrical:
+  function: Single-channel SAR ADC with alert output and two address inputs
+  interface: I²C up to 3.4 MHz
+  resolution: 10 bits
+  supply_voltage: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+  symbol: Analog_ADC:ADC101C021CIMM
+lcsc_search: ADC101C021CIMM/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: ADC101C021CIMM/NOPB
+name_proper: Texas Instruments ADC101C021CIMM/NOPB 10-bit I²C ADC with alert
+name_readable: Texas Instruments ADC101C021CIMM/NOPB 10-bit I²C ADC with alert
+name_readable_override: Texas Instruments ADC101C021CIMM/NOPB 10-bit I²C ADC with
+  alert
+name_short: Texas Instruments ADC101C021CIMM/NOPB 10-bit I²C ADC with alert
+part_number_jlcpcb: C1543337
+part_number_manufacturer: ADC101C021CIMM/NOPB
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_2:
+    name: ALERT
+    number: '2'
+    type: open_collector
+  pin_3:
+    name: ADR0
+    number: '3'
+    type: input
+  pin_4:
+    name: VIN
+    number: '4'
+    type: input
+  pin_5:
+    name: VA
+    number: '5'
+    type: power_in
+  pin_6:
+    name: ADR1
+    number: '6'
+    type: input
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: SDA
+    number: '8'
+    type: bidirectional
+procurement_notes: 1000 per small reel. Six-pin CIMK lacks the two address contacts.
+product_url: https://jlcpcb.com/partdetail/1634141-ADC101C021CIMMNOPB/C1543337
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: adc101c021cimm_nopb
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_converter
+taxonomy_5: vssop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb/working.yaml

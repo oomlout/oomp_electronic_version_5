@@ -5,6 +5,8 @@
 Find this part by its short code **`6C1KQQ`** or the three words **pelican sick rent**.
 
 
+> **Package review required before layout or assembly.** C2903173 lists 2W for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 7.5e+06 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`6C1KQQ`** or the three words **pelican sick 
 
 
 
+
+
+## Purchasing notes
+
+C2903173 lists 2W for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

@@ -48,9 +48,14 @@ id_no_class: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
 id_no_size: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
 id_no_type: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Transistor_FET:Q_NMOS_GDS
+kicad_assembly_note: Schematic only. Generic enhancement N-channel MOSFET per catalogue.
+  G gate, D drain and S source are logical terminal IDs. Check the exact order, source
+  and drain numbering, body diode, drive voltage and ratings before assigning any
+  SOT-23 pads.
 lcsc_search: sot 23 mosfet n channel enhancement mode transistor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
@@ -84,7 +89,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -204,9 +209,14 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Transistor_FET:Q_NMOS_GDS
+      kicad_assembly_note: Schematic only. Generic enhancement N-channel MOSFET per
+        catalogue. G gate, D drain and S source are logical terminal IDs. Check the
+        exact order, source and drain numbering, body diode, drive voltage and ratings
+        before assigning any SOT-23 pads.
       lcsc_search: sot 23 mosfet n channel enhancement mode transistor
       manufacturers: []
       name: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
@@ -224,7 +234,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

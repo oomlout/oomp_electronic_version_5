@@ -6,6 +6,7 @@ def main(**kwargs):
     current = "electronic_display_lcd_character_16_by_2_backlight_yellow"
     if current in extras_dict:
         part = extras_dict[current]
+        part['label_drawer_overrides'] = {'primary': '16 x 2', 'details': ['Character LCD', 'Yellow backlight']}
         for field in ('dimensions_mm', 'pins', 'package_drawing'):
             part.pop(field, None)
         for field in ('manufacturer', 'part_number_manufacturer', 'part_number_lcsc', 'lcsc_search', 'product_url'):

@@ -1,6 +1,25 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    # C3130 is one conductive end clip. C3131 holds a whole cartridge.
+    clip = 'electronic_fuse_5_x_20_mm_clip_fuseholder_xucheng_elec_5x20_environmentally_friendly_fuse_clip_socket'
+    bracket = 'electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7'
+    for key in (clip, bracket):
+        if key in extras_dict:
+            part = extras_dict[key]
+            part['file_copy'] = [dict(file_source=f'parts_source/{key}/datasheet.pdf', file_destination='datasheet.pdf')]
+            if key == clip:
+                part['name_readable_override'] = 'XC single end clip for 5.2 x 20 mm fuse'
+                part['pins'] = {'pin_1': dict(number='1', name='CLIP', type='passive')}
+                part['dimension_reference'] = dict(document='XC 9A.520SWG1 p2, C3130',
+                    notes='Single brass clip, 7.2 +/-0.2 mm wide and 9.0 +/-0.5 mm above PCB. Both tails are one contact.')
+                part['dimensions_mm'] = dict(width=7.2, height=9.0)
+            else:
+                part['name_readable_override'] = 'XC BLX-A fuse holder for 5.2 x 20 mm fuse'
+                part['dimension_reference'] = dict(document='XC BLX-A p2, C3131',
+                    notes='Closed width 9.5 and height 13.5 mm, each +/-0.5 mm. Check lid clearance and XC-7 variant.')
+                part['dimensions_mm'] = dict(width=9.5, height=13.5)
+
     current = "electronic_fuse_2410_disposable_littelfuse_0451001_mrl"
     if current in extras_dict:
         part = extras_dict[current]

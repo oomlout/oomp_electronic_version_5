@@ -5,6 +5,8 @@
 Find this part by its short code **`3506WZ`** or the three words **expire oil cart**.
 
 
+> **Package review required before layout or assembly.** C119879 lists 167mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 2400 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`3506WZ`** or the three words **expire oil ca
 
 
 
+
+
+## Purchasing notes
+
+C119879 lists 167mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

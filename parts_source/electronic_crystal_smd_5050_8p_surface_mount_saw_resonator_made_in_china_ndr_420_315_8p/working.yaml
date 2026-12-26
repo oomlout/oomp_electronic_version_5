@@ -1,7 +1,10 @@
 category: crystal
 category_name: Crystal
+dimension_reference:
+  document: UBR NDR series, SMD 5x5 reference, page 2
+  notes: Nominal case only. Confirm order, terminal view and lands before layout.
 dimensions_mm:
-  length: 10.0
+  length: 5.0
   width: 5.0
 distributors:
 - key: lcsc
@@ -12,6 +15,9 @@ distributors:
   part_number: C2275
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/Made_inChina-NDR_420_3158P/C2275
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p/ubr_ndr_series.pdf
 jlcpcb_selection:
   compatibility_notes: 'Exact active device with no prior OOMP entry: added one explicit
     crystal-family row electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
@@ -42,17 +48,20 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-kicad_review_blocked: C2275 needs an exact NDR 420 315 8P drawing confirming signal,
-  case-ground and unused terminals, contact view and recommended lands.
+  symbol: OOMP_Custom:electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p
+kicad_assembly_note: Schematic only. JLCPCB C2275 attachment, UBR NDR p2 SMD 5x5.
+  Two logical resonator electrodes and two case returns only. Empty positions omitted.
+  Verify exact order, frequency, package view, physical contacts and land drawing
+  before layout.
 lcsc_search: smd_5050_8p
 manufacturer: Made in China
 manufacturers:
 - manufacturer: Made in China
   part_number: NDR 420 315 8P
-name_proper: Crystal SMD_5050_8P
-name_readable: Crystal SMD_5050_8P
-name_short: Crystal SMD_5050_8P
+name_proper: NDR 420 315 8P SAW resonator
+name_readable: NDR 420 315 8P SAW resonator
+name_readable_override: NDR 420 315 8P SAW resonator
+name_short: NDR 420 315 8P SAW resonator
 part_id: Y1
 part_number_jlcpcb: C2275
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/Made_inChina-NDR_420_3158P/C2275

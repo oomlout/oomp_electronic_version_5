@@ -1,8 +1,8 @@
 category: interface
 category_name: Interface
 datasheet_note: 'TI SBAS868A, revised May 2020: pp. 1, 4–6 give features, pin functions
-  and ratings; PDF p. 83 ordering and marking, pp. 86–88 package RTE0016C and example
-  land pattern.'
+  and ratings; PDF p. 83 ordering and marking, pp. 87–89 package RTE0016C and example
+  land pattern and stencil.'
 datasheet_url: https://www.ti.com/lit/ds/symlink/ads7128.pdf
 dimensions_mm:
   lead_pitch: 0.5
@@ -11,13 +11,16 @@ dimensions_mm:
   width: 3.0
 distributors: []
 drawing_handoff:
+  assembly: Solder exposed pad 17 to ground. Use a 0.125 mm stencil with one 1.55
+    mm square aperture on the 1.68 mm pad. Review board thermal design. Fill, plug
+    or tent optional vias under paste. Connect DECAP to GND through 1 µF. ALERT defaults
+    to open drain and needs a pull-up in that mode. Push-pull is selectable. Verify
+    the address resistor to GND or DECAP.
   dimensions: Body 2.9–3.1 mm square, maximum height 0.8 mm; pitch 0.5 mm; exposed
     pad 1.68 ±0.07 mm square.
   marking: TI ordering addendum PDF p. 83 lists X71X8; exact placement and variable
     trace fields require further evidence.
-  open_questions: Exact KiCad symbol is unavailable; candidate generic QFN footprint
-    must be compared to TI example land pattern. No marking recipe yet.
-  package_reference: TI RTE0016C, PDF pp. 87–88.
+  package_reference: TI RTE0016C, PDF pp. 87–89.
   terminals: 16 peripheral terminals plus exposed thermal pad 17, connected to ground.
 electrical:
   analog_supply: 2.35 to 5.5 V
@@ -29,8 +32,13 @@ electrical:
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+  symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter
+kicad_assembly_note: Solder exposed pad 17 to ground. Use a 0.125 mm stencil with
+  one 1.55 mm square aperture on the 1.68 mm pad. Review board thermal design. Fill,
+  plug or tent optional vias under paste. Connect DECAP to GND through 1 µF. ALERT
+  defaults to open drain and needs a pull-up in that mode. Push-pull is selectable.
+  Verify the address resistor to GND or DECAP.
 lcsc_search: ADS7128IRTER
 manufacturer: Texas Instruments
 manufacturers:
@@ -75,7 +83,7 @@ pins:
     number: '16'
     type: bidirectional
   pin_17:
-    name: Thermal pad
+    name: GND
     number: '17'
     type: power_in
   pin_2:
@@ -105,7 +113,7 @@ pins:
   pin_8:
     name: DECAP
     number: '8'
-    type: power_in
+    type: passive
   pin_9:
     name: GND
     number: '9'

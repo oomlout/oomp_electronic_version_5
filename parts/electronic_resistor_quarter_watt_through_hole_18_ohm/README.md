@@ -23,6 +23,17 @@ Find this part by its short code **`5GKE9R`** or the three words **message link 
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C723642](https://www.lcsc.com/product-detail/C723642.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 18&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

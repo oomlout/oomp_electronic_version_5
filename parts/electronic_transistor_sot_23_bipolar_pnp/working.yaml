@@ -48,9 +48,14 @@ id_no_class: electronic_transistor_sot_23_bipolar_pnp
 id_no_size: electronic_transistor_sot_23_bipolar_pnp
 id_no_type: electronic_transistor_sot_23_bipolar_pnp
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Transistor_BJT:Q_PNP_BCE
+kicad_assembly_note: Schematic only. Generic PNP function per catalogue. B base, C
+  collector and E emitter are logical terminal IDs. No manufacturer order or physical
+  numbering. Confirm exact SOT-23 order, pinout and ratings before layout. Do not
+  inherit the MMBT4403 mapping.
 lcsc_search: sot 23 bipolar pnp transistor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_bipolar_pnp
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_bipolar_pnp
@@ -84,7 +89,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -204,9 +209,14 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_transistor_sot_23_bipolar_pnp
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Transistor_BJT:Q_PNP_BCE
+      kicad_assembly_note: Schematic only. Generic PNP function per catalogue. B base,
+        C collector and E emitter are logical terminal IDs. No manufacturer order
+        or physical numbering. Confirm exact SOT-23 order, pinout and ratings before
+        layout. Do not inherit the MMBT4403 mapping.
       lcsc_search: sot 23 bipolar pnp transistor
       manufacturers: []
       name: electronic_transistor_sot_23_bipolar_pnp
@@ -224,7 +234,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

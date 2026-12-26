@@ -5,6 +5,8 @@
 Find this part by its short code **`2FWHNA`** or the three words **direct peace tip**.
 
 
+> **Package review required before layout or assembly.** C51904831 lists 600mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 102000 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`2FWHNA`** or the three words **direct peace 
 
 
 
+
+
+## Purchasing notes
+
+C51904831 lists 600mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

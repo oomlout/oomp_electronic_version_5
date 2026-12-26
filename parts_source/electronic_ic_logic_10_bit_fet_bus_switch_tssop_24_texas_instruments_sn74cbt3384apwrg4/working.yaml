@@ -12,6 +12,9 @@ distributors:
   part_number: C7150
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-SN74CBT3384APWRG4/C7150
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_logic_10_bit_fet_bus_switch_tssop_24_texas_instruments_sn74cbt3384apwrg4/datasheet.pdf
 jlcpcb_selection:
   compatibility_notes: Exact device row appended to the unmatched_ics list in working_oomp_populate_ic.py
     under the ic family lock; new tokens disclosed per row (hex_inverter_open_collector,
@@ -37,9 +40,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_ic_logic_10_bit_fet_bus_switch_tssop_24_texas_instruments_sn74cbt3384apwrg4
+  symbol: OOMP_Custom:electronic_ic_logic_10_bit_fet_bus_switch_tssop_24_texas_instruments_sn74cbt3384apwrg4
+kicad_assembly_note: TI PW0024A example lands. Verify the 0.10 mm mask web, stencil
+  and placement. The two active-low enables control separate five-bit passive buses.
+kicad_no_auto_hand_solder: true
 lcsc_search: SN74CBT3384APWRG4
 manufacturer: Texas Instruments
 manufacturers:

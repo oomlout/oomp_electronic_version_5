@@ -16,6 +16,7 @@ Find this part by its short code **`5XJMTH`** or the three words **object cry fi
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | STMicroelectronics |
 | OOMP ID | `electronic_sensor_accelerometer_lga_16_st_lis3dhtr` |
 | Type | Sensor |
 | Package / style | accelerometer |
@@ -23,10 +24,25 @@ Find this part by its short code **`5XJMTH`** or the three words **object cry fi
 | Documented pins | 16 |
 
 
+## Electrical specifications
+
+The catalogue KiCad symbol identifies the LIS3DH measurement ranges and digital interfaces.
+
+| Property | Value |
+| --- | --- |
+| Full scale ranges | &#x00B1;2, &#x00B1;4, &#x00B1;8 or &#x00B1;16 g |
+| Interface | I2C or SPI |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+Verify LIS3DHTR in the ST LGA-16 tape and reel ordering table. LIS3DH alone leaves packing open. Hold Adafruit LIS331 U1 for BOM confirmation. The board text says LIS331HH while the EAGLE part says LIS3DHTR. See the [board review](../../report/part_priority_evidence.md).
 
 
 
@@ -42,6 +58,13 @@ Find this part by its short code **`5XJMTH`** or the three words **object cry fi
 | Width | 3.0 mm |
 
 
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `LIS3DHTR` |
 
 
 
@@ -75,7 +98,7 @@ Find this part by its short code **`5XJMTH`** or the three words **object cry fi
 ## Datasheet
 
 
-[Online datasheet or drawing](https://www.st.com/resource/en/datasheet/lis3dh.pdf)
+[Online datasheet or drawing](https://www.st.com/resource/en/datasheet/lis3dh.pdf) · [Product listing](https://www.st.com/en/mems-and-sensors/lis3dh.html)
 
 This record has no local PDF. The link opens the external source.
 

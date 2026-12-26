@@ -49,10 +49,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_wson_8_ep_2x2_texas_instruments_tps62067dsgr
+kicad_assembly_note: 'TI DSG0008A: exposed pad 9 must be soldered to device ground.
+  Example stencil 0.125 mm; board-specific thermal design required. Optional vias
+  under paste must be filled, plugged or tented. No separate hand-solder footprint.'
+kicad_no_auto_hand_solder: true
+kicad_ti_power_review_verified: true
 lcsc_search: TPS62067DSGR
 manufacturer: Texas Instruments
 manufacturers:
@@ -72,6 +77,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: TPS62067DSGR
+pins:
+  pin_1:
+    name: PGND
+    number: '1'
+    type: signal
+  pin_2:
+    name: SW
+    number: '2'
+    type: signal
+  pin_3:
+    name: AGND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: FB
+    number: '4'
+    type: signal
+  pin_5:
+    name: EN
+    number: '5'
+    type: signal
+  pin_6:
+    name: PG
+    number: '6'
+    type: signal
+  pin_7:
+    name: AVIN
+    number: '7'
+    type: signal
+  pin_8:
+    name: PVIN
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62067DSGR/C7098
 svg_details:
 - filename_extra: assembly
@@ -241,44 +279,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-pins:
-  pin_1:
-    number: '1'
-    name: PGND
-    type: signal
-  pin_2:
-    number: '2'
-    name: SW
-    type: signal
-  pin_3:
-    number: '3'
-    name: AGND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: FB
-    type: signal
-  pin_5:
-    number: '5'
-    name: EN
-    type: signal
-  pin_6:
-    number: '6'
-    name: PG
-    type: signal
-  pin_7:
-    number: '7'
-    name: AVIN
-    type: signal
-  pin_8:
-    number: '8'
-    name: PVIN
-    type: signal
-kicad_review_blocked: TI TPS62065/67 SLVS833E pp3,26-28 (tmp/terra_cad/sheets/ti_tps62067.pdf)
-  specifies TPS62067 power-good option and pin names now added to generator and records;
-  pin 6 is PG for TPS62067 while TPS62065 uses MODE. Thermal PowerPAD should be device
-  ground and must be soldered. DSG0008A nominal 2 x 2 mm body and 0.9 x 1.6 mm exposed
-  pad; corrected nominal body to 2 x 2 mm. Official Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm
-  is a package-specific candidate; verify perimeter lands, paste, thermal pad 9 electrical
-  mapping and clearances. No exact installed TPS62067 symbol was found. Guard in place;
-  fallback disabled.

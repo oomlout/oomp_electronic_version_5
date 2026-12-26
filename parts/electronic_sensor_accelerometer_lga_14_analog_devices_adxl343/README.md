@@ -16,6 +16,7 @@ Find this part by its short code **`1YV4BE`** or the three words **crash obscure
 
 | Detail | Value |
 | --- | --- |
+| Manufacturer | Analog Devices |
 | OOMP ID | `electronic_sensor_accelerometer_lga_14_analog_devices_adxl343` |
 | Type | Sensor |
 | Package / style | accelerometer |
@@ -23,10 +24,25 @@ Find this part by its short code **`1YV4BE`** or the three words **crash obscure
 | Documented pins | 14 |
 
 
+## Electrical specifications
+
+The ADXL343 KiCad symbol identifies the available measurement ranges and digital interfaces.
+
+| Property | Value |
+| --- | --- |
+| Full scale ranges | &#x00B1;2, &#x00B1;4, &#x00B1;8 or &#x00B1;16 g |
+| Interface | I2C or SPI |
 
 
 
 
+
+
+
+
+## Purchasing notes
+
+Select the Analog Devices CC-14-1 LGA package, 5 &#x00D7; 3 mm. Check the order suffix and packing quantity before assigning a distributor code to ADXL343.
 
 
 
@@ -42,6 +58,13 @@ Find this part by its short code **`1YV4BE`** or the three words **crash obscure
 | Width | 3.0 mm |
 
 
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `ADXL343` |
 
 
 

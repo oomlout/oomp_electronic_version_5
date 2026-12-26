@@ -1,5 +1,9 @@
 category: diode
 category_name: Diode
+datasheet_note: Diodes Incorporated DT1042-04SO, DS36292 Rev. 2-2, September 2013,
+  advance information. See pages 1, 2 and 4 for the pinout, limits and ordering code
+  DT1042-04SO-7 (marking BC1).
+datasheet_url: https://www.diodes.com/assets/Datasheets/DT1042-04SO.pdf
 dimensions_mm:
   length: 3.0
   width: 1.6
@@ -8,6 +12,16 @@ distributors:
   part_number: C460064
   title: LCSC
   url: https://www.lcsc.com/product-detail/C460064.html
+electrical:
+  contact_discharge: ±16 kV (IEC 61000-4-2)
+  maximum_clamping_voltage: 9 V (I/O to VSS, 6 A, 8/20 µs)
+  peak_pulse_power: 55 W (8/20 µs)
+  reverse_working_voltage: 5 V (VCC to VSS)
+electrical_note: DS36292 Rev. 2-2, pages 1–2. Clamping and surge figures apply to
+  the specified pulse waveform.
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so/datasheet.pdf
 kicad:
   hand_solder: ''
   machine_solder: Package_TO_SOT_SMD:SOT-23-6
@@ -23,31 +37,33 @@ name_short: Diode DT1042-04SO SOT-26
 part_id: D1
 part_number_lcsc: C460064
 part_number_manufacturer: DT1042-04SO
+pin_note: The SRV05-4 symbol uses VN for VSS (ground, pin 2) and VP for VCC (pin 5).
+  Pins 1, 3, 4 and 6 protect the four signal lines.
 pins:
   pin_1:
-    name: io_1
+    name: IO1
     number: '1'
-    type: signal
+    type: passive
   pin_2:
-    name: io_2
+    name: VN
     number: '2'
-    type: signal
+    type: power_in
   pin_3:
-    name: gnd
+    name: IO2
     number: '3'
-    type: gnd
+    type: passive
   pin_4:
-    name: io_3
+    name: IO3
     number: '4'
-    type: signal
+    type: passive
   pin_5:
-    name: vcc
+    name: VP
     number: '5'
-    type: power
+    type: power_in
   pin_6:
-    name: io_4
+    name: IO4
     number: '6'
-    type: signal
+    type: passive
 product_url: https://www.lcsc.com/product-detail/C460064.html
 svg_details:
 - filename_extra: assembly

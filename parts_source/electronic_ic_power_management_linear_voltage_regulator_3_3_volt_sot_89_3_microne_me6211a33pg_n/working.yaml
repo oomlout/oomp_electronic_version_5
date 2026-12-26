@@ -1,5 +1,10 @@
 category: power_management
 category_name: Power management
+datasheet_note: Microne ME6211 series E30.0, ordering information and P package pin
+  table. ME6211A33PG-N uses SOT-89-3.
+datasheet_url: https://www.huazhoucn.com/upFiles/common/2022/12/ME6211%20Series_E30.0.pdf
+datasheet_warning: The stored PDF describes ME6118. Obtain the ME6211A33PG-N document
+  and verify the SOT-89-3 pinout before use.
 dimensions_mm:
   length: 4.5
   width: 2.5
@@ -8,6 +13,10 @@ distributors:
   part_number: C236673
   title: LCSC
   url: https://www.lcsc.com/product-detail/C236673.html
+electrical:
+  nominal_output_voltage: 3.3 V fixed
+electrical_note: For the P package, pin 1 is ground, pin 2 is input and pin 3 is output.
+  Verify these connections before using a substitute symbol.
 file_copy:
 - file_destination: datasheet.pdf
   file_source: parts_source/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n/datasheet.pdf
@@ -16,8 +25,9 @@ kicad:
   machine_solder: ''
   symbol: ''
 lcsc_search: ME6211A33PG-N
+manufacturer: Microne
 manufacturers:
-- manufacturer: ''
+- manufacturer: Microne
   part_number: ME6211A33PG-N
 name_proper: IC ME6211A33PG-N SOT 89 3
 name_readable: IC ME6211A33PG-N SOT 89 3

@@ -1,6 +1,6 @@
 # Switch Surface Mount Omron B3FS 100XP TACTILE
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/omron/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/omron/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4Y67YL`** or the three words **learn say quote**.
 
@@ -27,6 +27,11 @@ Find this part by its short code **`4Y67YL`** or the three words **learn say quo
 
 
 
+
+
+## Purchasing notes
+
+The board lists C271751. Check operating force and actuator height against the exact B3FS variant before assigning this stock code.
 
 
 
@@ -57,6 +62,17 @@ Find this part by its short code **`4Y67YL`** or the three words **learn say quo
 
 
 
+
+
+
+## Datasheet
+
+
+[Omron B3FS series datasheet](https://components.omron.com/system/files/2024-11/datasheet_pdf/A113-E1.pdf)
+
+This record has no local PDF. The link opens the external source.
+
+Omron B3FS, A113-E1, pages 1 and 3. B3FS-100xP describes a footprint family. Select the operating force before assigning a complete order code.
 
 
 

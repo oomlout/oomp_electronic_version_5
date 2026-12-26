@@ -30,6 +30,11 @@ Find this part by its short code **`5JJ1XO`** or the three words **mix giant fab
 
 
 
+## Purchasing notes
+
+The onsemi BSS138 ordering table on page 1 covers SOT-23-3. Check the order suffix and packing against the quote. Verify gate on pin 1, source on pin 2 and drain on pin 3 before selecting an alternate.
+
+
 
 
 

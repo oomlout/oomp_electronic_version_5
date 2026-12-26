@@ -41,8 +41,15 @@ def main(**kwargs):
 
     current = "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7"
     if current in extras_dict:
-        extras_dict[current]["part_number_manufacturer"] = "SRV05-4-P-T7"
-        extras_dict[current]["part_number_lcsc"] = "C85364"
+        part = extras_dict[current]
+        part["part_number_manufacturer"] = "SRV05-4-P-T7"
+        part["manufacturer"] = "ProTek Devices"
+        part["part_number_lcsc"] = part["part_number_jlcpcb"] = "C85364"
+        part["product_url"] = "https://jlcpcb.com/partdetail/C85364"
+        part["dimensions_mm"] = dict(length=2.925, width=1.625, height=1.45)
+        part["dimension_reference"] = dict(document="ProTek 05150.R16 pp1,6-7",
+            notes="Metric body midpoints, max height, 2.60 to 3.00 mm lead span. Use controlling inch values for lands.")
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
 
     current = "electronic_diode_switching_sod_523f_onsemi_1n4148wt"
     if current in extras_dict:

@@ -1,8 +1,14 @@
 category: transistor
 category_name: Transistor
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/fds4935bz-d.pdf
+dimension_reference:
+  document: onsemi 98AON13735G case 751EB issue A
+  notes: Nominal body, 6.00 ±0.20 mm lead span, 1.75 mm maximum height.
+  pages:
+  - 1
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  length: 4.9
+  width: 3.9
 distributors:
 - key: lcsc
   part_number: C6651
@@ -12,6 +18,11 @@ distributors:
   part_number: C6651
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/onsemi-FDS4935BZ/C6651
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz/datasheet.pdf
+- file_destination: case_751eb.pdf
+  file_source: parts_source/electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz/case_751eb.pdf
 jlcpcb_selection:
   compatibility_notes: Exact or generic row appended to its family populate file under
     that family lock; new tokens disclosed per row (housing_contact category, 2_mm_pitch
@@ -47,10 +58,26 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz
+  symbol: OOMP_Custom:electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz
+kicad_assembly_note: FDS4935BZ C6651 only. onsemi FDS4935BZ-D pp2-3 and product page
+  case 751EB, 98AON13735G issue A p1. Rotate top view clockwise to put 1 S2 at upper
+  left. 1.75 x 0.65 lands at 1.27 pitch with 5.60 centre span. Body 3.90 x 4.90, leads
+  span 6.00 +/-0.20, height 1.75 max. Tie 5/6 (D1) and 7/8 (D2) separately. Gate diodes
+  are ESD only. Size drain copper for the board load and temperature. Minimum pads
+  alone give 135 C/W in datasheet note 1c.
+kicad_no_auto_hand_solder: true
+kicad_so8_mosfet_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.onsemi.com/download/package-drawing/pdf/751eb.pdf
+  Description: FDS4935BZ C6651 only. onsemi FDS4935BZ-D pp2-3 and product page case
+    751EB, 98AON13735G issue A p1. Rotate top view clockwise to put 1 S2 at upper
+    left. 1.75 x 0.65 lands at 1.27 pitch with 5.60 centre span. Body 3.90 x 4.90,
+    leads span 6.00 +/-0.20, height 1.75 max. Tie 5/6 (D1) and 7/8 (D2) separately.
+    Gate diodes are ESD only. Size drain copper for the board load and temperature.
+    Minimum pads alone give 135 C/W in datasheet note 1c.
 lcsc_search: FDS4935BZ
 manufacturer: onsemi
 manufacturers:
@@ -59,6 +86,65 @@ manufacturers:
 name_proper: Transistor FDS4935BZ SO 8
 name_readable: Transistor FDS4935BZ SO 8
 name_short: Transistor FDS4935BZ SO 8
+package_drawing:
+  body:
+  - 3.9
+  - 4.9
+  overall:
+  - 6.0
+  - 4.9
+  pin_one:
+  - -1.45
+  - 1.905
+  pins:
+  - - '1'
+    - left
+    - -2.475
+    - 1.905
+    - 1.05
+    - 0.42
+  - - '8'
+    - right
+    - 2.475
+    - 1.905
+    - 1.05
+    - 0.42
+  - - '2'
+    - left
+    - -2.475
+    - 0.635
+    - 1.05
+    - 0.42
+  - - '7'
+    - right
+    - 2.475
+    - 0.635
+    - 1.05
+    - 0.42
+  - - '3'
+    - left
+    - -2.475
+    - -0.635
+    - 1.05
+    - 0.42
+  - - '6'
+    - right
+    - 2.475
+    - -0.635
+    - 1.05
+    - 0.42
+  - - '4'
+    - left
+    - -2.475
+    - -1.905
+    - 1.05
+    - 0.42
+  - - '5'
+    - right
+    - 2.475
+    - -1.905
+    - 1.05
+    - 0.42
 part_id: Q1
 part_number_jlcpcb: C6651
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/onsemi-FDS4935BZ/C6651
@@ -70,6 +156,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: onsemi
   part_number: FDS4935BZ
+pins:
+  pin_1:
+    name: S2
+    number: '1'
+    type: signal
+  pin_2:
+    name: G2
+    number: '2'
+    type: signal
+  pin_3:
+    name: S1
+    number: '3'
+    type: signal
+  pin_4:
+    name: G1
+    number: '4'
+    type: signal
+  pin_5:
+    name: D1
+    number: '5'
+    type: signal
+  pin_6:
+    name: D1
+    number: '6'
+    type: signal
+  pin_7:
+    name: D2
+    number: '7'
+    type: signal
+  pin_8:
+    name: D2
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/onsemi-FDS4935BZ/C6651
 svg_details:
 - filename_extra: assembly
@@ -239,10 +358,3 @@ taxonomy_6: enhancement_mode
 taxonomy_7: dual
 taxonomy_8: 30_volt
 taxonomy_9: 6_9_amp
-kicad_review_blocked: Fairchild FDS4935BZ datasheet Rev B1 cached tmp/terra_cad/sheets/j627.pdf
-  p1 identifies a dual P-channel MOSFET with pins 1 S2, 2 G2, 3 S1, 4 G1, 5-6 D1,
-  7-8 D2 and gate-source ESD protection. It cannot use a single-transistor symbol.
-  The cached five-page datasheet contains no package dimension drawing. Obtain the
-  manufacturer SO-8 drawing and recommended lands, then verify numbered dual-device
-  symbol, gate protection representation and package clearance. Guard in place; fallback
-  disabled. https://jlcpcb.com/partdetail/onsemi-FDS4935BZ/C6651

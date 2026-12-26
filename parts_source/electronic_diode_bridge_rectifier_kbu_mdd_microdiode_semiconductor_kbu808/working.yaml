@@ -86,6 +86,9 @@ name_proper: Diode KBU808 KBU
 name_readable: Diode KBU808 KBU
 name_short: Diode KBU808 KBU
 package_name_manufacturer: KBU THT bridge
+package_warning: MDD page 1 shows negative, AC, AC, positive from left to right on
+  the marked face. The current library puts DC on pads 1 and 3. Replace the inline
+  pairing before layout.
 part_id: D1
 part_number_jlcpcb: C3087
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBU808/C3087
@@ -97,6 +100,9 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: MDD(Microdiode Semiconductor)
   part_number: KBU808
+pin_note: This table describes the current KiCad symbol only. The tilde marks each
+  AC input. Do not wire from this table or the previews until the package review is
+  resolved.
 pins:
   pin_1:
     name: +
@@ -118,9 +124,8 @@ product_url: https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-KBU808/C
 research_notes:
 - The official JLC page lists MDD(Microdiode Semiconductor) KBU808 (C3087); identity
   and ratings observed live at intake 2026-09-29.
-- 'THT family batch 2026-10-05: Own downloaded series specification; Package outline
-  and polarity follow the KBU THT bridge master; axial THT convention pin 1 = cathode
-  (banded end), pin 2 = anode.'
+- MDD page 1 shows negative, AC, AC, positive from left to right on the marked face.
+  The current library puts DC on pads 1 and 3. Replace the inline pairing before layout.
 svg_details:
 - filename_extra: assembly
   make_a4: false

@@ -1,9 +1,13 @@
 category: connector
 category_name: Connector
 connector_dimensions_mm:
-  overall_width: 14.6
   body_depth: 17.3
   contact_count: 8
+  overall_width: 14.6
+dimension_reference:
+  document: parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf
+  notes: Nominal plan-view dimensions from this exact Jing drawing; verify full package
+    and PCB layout before CAD release.
 dimensions_mm:
   length: 14.6
   width: 17.3
@@ -56,10 +60,15 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200
+kicad_assembly_note: Schematic only. Jing C2341 drawing p1 shows two USB-A ports each
+  numbered 1-4. Ports A and B are logical, with independent VBUS, D-, D+ and GND per
+  USB-A convention. SH1-SH4 expose individual shell tabs. Treat all tabs as potentially
+  shorted, never separate circuits. Verify shell continuity, bore sizes and which
+  physical row goes to each port before layout.
 lcsc_search: 907-111A1012D10200
 manufacturer: Jing Extension of the Electronic Co.
 manufacturers:
@@ -275,15 +284,3 @@ taxonomy_6: right_angle
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-dimension_reference:
-  document: parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf
-  notes: Nominal plan-view dimensions from this exact Jing drawing; verify full package
-    and PCB layout before CAD release.
-kicad_review_blocked: Drawing shows a stacked two-port connector with eight 0.92 mm
-  contact holes in two rows 2.60 mm apart and four shell holes, two called out as
-  2.30 mm. Contact labels repeat 1-4 for each port. Establish all shell-hole sizes
-  and positions, row-to-port mapping, separate symbol pin numbering, finished-hole
-  fit and body and mating clearances. Drawing cached parts_source/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200/datasheet.pdf.
-  Confirm the exact orderable part and select verified official masters or resolve
-  master policy. Existing SVGs are unverified. Guard in place; project fallback disabled.
-  https://jlcpcb.com/partdetail/2717-907111A1012D10200/C2341

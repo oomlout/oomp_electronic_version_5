@@ -72,6 +72,9 @@ Find this part by its short code **`22OXCV`** or the three words **cry grain agr
 
 
 
+MMBT7002K, PDF page 1. The absolute maximum ratings table lists 60 V drain to source and 300 mA continuous drain current.
+
+
 
 
 

@@ -52,10 +52,14 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Device:Buzzer
+kicad_assembly_note: Schematic only. JLCPCB C2878 HND-2319 checked in Chrome on 26
+  Dec 2026. Active piezo buzzer with internal driver, nominal 12 V. Logical supply
+  polarity only. Verify physical polarity before wiring. Resolve the 23 versus 23.8
+  mm body views and lead tolerances.
 lcsc_search: HND-2319
 manufacturer: Jiangsu Huaneng Elec
 manufacturers:
@@ -244,9 +248,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: Huaneng HND-2319 specification V1.0 cached tmp/terra_cad/sheets/j177.pdf
-  pp2,4 gives 23 mm nominal diameter, 19 mm height, two 0.8 mm nominal leads on 15
-  mm spacing and general +/-0.3 mm drawing tolerance; its side view also labels a
-  23.8 mm diameter. Confirm the envelope and physical polarity orientation from an
-  exact drawing, verify finished-hole fit and clearance, and select compatible official
-  masters. Generator guard in place; fallback disabled.

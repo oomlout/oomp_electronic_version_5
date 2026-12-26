@@ -2,10 +2,12 @@ category: connector
 category_name: Connector
 distributors: []
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Connector_Generic:Conn_02x05_Odd_Even
+kicad_assembly_note: Schematic only. Generic female 2x5. Logical odd left and even
+  right down the schematic. Verify entry direction, pin one and clearance before wiring.
 lcsc_search: 1.27mm header 10 pin smd
 manufacturers: []
 name_proper: Connector Header 1.27 mm pitch surface-mount 10 pin Socket
@@ -207,12 +209,3 @@ taxonomy_6: 10_pin
 taxonomy_7: socket
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: The ID specifies a 1.27 mm pitch, 2x5 surface-mount female socket
-  but no manufacturer or order code. Its previous dimension reference, Kinghelm KH-2.54FH-1X3P-H8.5
-  / LCSC C2932670, belongs to a 2.54 mm pitch 1x3 through-hole socket and is unrelated.
-  Removed that reference, the 2.54 mm header dimensions, unverified 7 x 5.5 mm body,
-  assumed pad drawing and contact numbering from generators and records. Legacy previews
-  are unverified. Select the actual socket and obtain its order-specific manufacturer
-  drawing; verify numbering, lands, body tolerances, mating clearance, official symbol
-  and footprint, and hand-solder applicability. Fallback disabled; original records
-  and assets archived.

@@ -23,6 +23,17 @@ Find this part by its short code **`2CDJVP`** or the three words **despair mimic
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C119313](https://www.lcsc.com/product-detail/C119313.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 330&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

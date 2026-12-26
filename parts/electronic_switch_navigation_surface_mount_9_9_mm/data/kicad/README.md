@@ -1,13 +1,12 @@
 # KiCad assets: electronic_switch_navigation_surface_mount_9_9_mm
 
-
+- [Symbol](electronic_switch_navigation_surface_mount_9_9_mm.kicad_sym) — `OOMP_Custom:electronic_switch_navigation_surface_mount_9_9_mm`
 
 ## Review
 
-- Awaiting re-ingestion. Default artwork accepted. Verify identity, pinout, lands and fit.
-- Official symbol master unavailable: not selected
-- Official machine_solder footprint unavailable: not selected
-- Official hand_solder footprint unavailable: not selected
+- Approved partial CAD. The footprints are unavailable. Verify compatibility before board use.
+
+Schematic only. SparkFun Qwiic Directional Pad. Five actions and five separate return pins tied to board ground in the project. Logical names only. Verify internal links, mounting tabs, orientation and actual order.
 
 Silkscreen code: `5D20SE`. Source provenance: [manifest](manifest.yaml).
 

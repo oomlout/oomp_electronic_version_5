@@ -45,7 +45,7 @@ highlights:
     length: 5.0
     width: 3.0
   pin_count: 14
-  manufacturer_count: 0
+  manufacturer_count: 1
   distributor_count: 0
 primary_assets:
 - name: working_svg_square_pins_300.png
@@ -984,6 +984,10 @@ metadata:
     width: 3.0
   directory: parts/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
   distributors: []
+  electrical:
+    full_scale_ranges: ±2, ±4, ±8 or ±16 g
+    interface: I2C or SPI
+  electrical_note: The ADXL343 KiCad symbol identifies the available measurement ranges and digital interfaces.
   id: electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
   id_no_class: electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
   id_no_size: electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
@@ -996,7 +1000,10 @@ metadata:
   link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
   link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
   link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
-  manufacturers: []
+  manufacturer: Analog Devices
+  manufacturers:
+  - manufacturer: Analog Devices
+    part_number: ADXL343
   md5: 32730b9c8743c17024d94293c2259fa8
   md5_10: 32730b9c87
   md5_10_upper: 32730B9C87
@@ -1113,6 +1120,7 @@ metadata:
       - 0.55
       - 0.5
   part_id: P1
+  part_number_manufacturer: ADXL343
   part_page:
     datasheet_path: data/datasheet.pdf
     diagrams:
@@ -1180,7 +1188,10 @@ metadata:
     - preview: data/working_svg_dimensioned_titles_300.png
       title: Dimensions with labels
     has_datasheet: false
-    identifiers: []
+    identifiers:
+    - title: Manufacturer part number
+      url: ''
+      value: ADXL343
     main_image:
       png: data/working_svg_square_pins.png
       preview: data/working_svg_square_pins_300.png
@@ -1315,6 +1326,8 @@ metadata:
       name: INT2
       number: '9'
       type: signal
+  procurement_notes: Select the Analog Devices CC-14-1 LGA package, 5 × 3 mm. Check the order suffix and packing quantity
+    before assigning a distributor code to ADXL343.
   project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
   regenerate_pngs: false
   svg_details:

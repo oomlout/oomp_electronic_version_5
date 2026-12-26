@@ -5,6 +5,8 @@
 Find this part by its short code **`8T0GYV`** or the three words **ticket laptop nothing**.
 
 
+> **Package review required before layout or assembly.** C337041 lists 125mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 39000 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`8T0GYV`** or the three words **ticket laptop
 
 
 
+
+
+## Purchasing notes
+
+C337041 lists 125mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

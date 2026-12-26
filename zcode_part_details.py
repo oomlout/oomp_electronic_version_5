@@ -26,6 +26,46 @@ TEXT_FIELDS = {
 }
 
 
+REVIEWED_INTAKE_ORDERS = {
+    "electronic_ic_converter_analog_to_digital_converter_wqfn_16_texas_instruments_ads7128irter":
+        ("ADS7128IRTER", None, "Texas Instruments"),
+    "electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115":
+        ("PRTR5V0U2F,115", "C478118", "Nexperia"),
+}
+
+
+def check_reviewed_intake(key, part):
+    """Keep exact-order custom masters aligned with the additive definition."""
+    if key not in REVIEWED_INTAKE_ORDERS:
+        return
+    from kicad_agents import cad_custom
+    from working_oomp_populate_kicad_reviewed import reviewed_masters
+
+    order, code, maker = REVIEWED_INTAKE_ORDERS[key]
+    cad = part["kicad"]
+    row = reviewed_masters()[key]
+    if (part.get("part_number_manufacturer") != order or part.get("part_number_lcsc") != code
+            or part.get("part_number_jlcpcb") != code or part.get("manufacturer", maker) != maker
+            or cad["symbol"] != "OOMP_Custom:" + key or cad["machine_solder"] != cad["symbol"]
+            or cad["hand_solder"] or cad.get("allow_project_fallback") is not False
+            or any(cad[k] != row[k] for k in cad_custom.KINDS)
+            or part.get("kicad_pin_remap") or part.get("kicad_step")
+            or part["drawing_handoff"].get("assembly") != row["description"]):
+        raise ValueError(f"{key}: check exact order, reviewed selections and assembly conditions")
+    symbol = cad_custom.recipe(key)["symbol"]
+    pins = part["pins"]
+    expected = symbol["left"] + symbol["right"]
+    if len(pins) != len(expected):
+        raise ValueError(f"{key}: check contact count")
+    for number, label, role in expected:
+        pin = pins.get(f"pin_{number}", {})
+        name = pin.get("name", "").replace("I/O", "IO").replace("/", "_")
+        kind = pin.get("type")
+        if name != label or {"gnd": "power_in", "signal": "passive"}.get(kind, kind) != role:
+            raise ValueError(f"{key}: check pin {number} against reviewed symbol")
+    part["kicad_assembly_note"] = row["description"]
+
+
 def read_definition(path):
     with path.open(encoding="utf-8-sig") as stream:
         part = yaml.safe_load(stream)
@@ -133,12 +173,40 @@ def read_definition(path):
                              + path.parent.name + "/data/datasheet.pdf",
                 "Description": "OPSCO SK6805-EC15 RGB LED with integrated controller, 1.5 x 1.5 mm",
             }
+    # These masters supply pin geometry only. Never publish their device-specific
+    # datasheet and description as procurement information for the intake part.
+    template_orders = {
+        "Regulator_Linear:TPS76333": {"MIC5225-1.8YM5-TR", "MIC5225-3.3YM5-TR", "MIC5225-5.0YM5-TR", "AP2127K-1.8TRG1"},
+        "LED:APA102": {"APA102C"},
+        "4xxx:4050": {"74HC4050D,653", "74HC4050PW,118"},
+        "Memory_EEPROM:24LC32": {"CAT24C32WI-GT3"},
+        "Memory_Flash:AT25SF081-SSHD-X": {"GD25Q16CTIG", "GD25Q16CSIGR", "GD25Q16CEIGR", "GD25Q64CSIGR"},
+        "Sensor_Audio:SPH0641LU4H-1": {"SPH0641LM4H-1"},
+        "74xx:74HC245": {"74AHCT245PW,118", "74AHCT245BQ,115", "SN74AHCT245DBR"},
+        "74xx:74AHCT125": {"74VHCT125PW,118"},
+        "Regulator_Linear:SPX3819M5-L-3-3": {"RT9193-33GB"},
+        "Timer_RTC:DS3231M": {"DS3231SN#T&R"},
+        "Memory_Flash:W25Q32JVSS": {"W25Q32FVSSIG"},
+        "Amplifier_Operational:MCP6001-OT": {"MCP6021T-E/OT"},
+        "4xxx:4066": {"74LVC4066D,112"},
+        "74xGxx:74AHC1G04": {"74HC1G04GW,125"},
+        "74xGxx:74AHC1G125": {"74HCT1G125GV-Q100H"},
+        "Regulator_Switching:AP3012": {"FAN5331SX"},
+        "Power_Protection:SP0505BAHT": {"SMF05CT1G"},
+    }
+    if part.get("part_number_manufacturer") in template_orders.get(selections.get("symbol"), ()):
+        part["kicad_symbol_metadata"] = {
+            "Datasheet": "https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/"
+                         + path.parent.name + "/data/datasheet.pdf",
+            "Description": part.get("name_readable_override") or part["part_number_manufacturer"],
+        }
     if part.get("part_number_manufacturer") == "SK6805-EC15" and selections.get("machine_solder") and (
             part.get("kicad_land_pattern") != "opsco_sk6805_ec15"):
         raise ValueError("SK6805-EC15 requires its reviewed land pattern")
     # Only explicitly verified masters may be selected for a YAML part.
     part["kicad"] = dict.fromkeys(("symbol", "machine_solder", "hand_solder"), "")
     part["kicad"].update(selections, allow_project_fallback=False)
+    check_reviewed_intake(path.parent.name, part)
     if part.get('diagram_evidence'):
         array = (part['taxonomy_2'] == 'resistor_array' and part.get('taxonomy_3') == '4_x_0603_convex'
                  and part.get('manufacturer') == 'YAGEO'
@@ -195,8 +263,19 @@ def read_definition(path):
                         and all(dimensions.get(k) == v for k, v in {
                             'length': 2.9, 'width': 1.3, 'overall_width_across_leads': 2.4,
                             'lead_pitch': .915}.items()))
-        if (not (array or mlcc or chip_resistor or ncp1117 or mcp73831 or diodes_sot23) or not selections.get('symbol') or not selections.get('machine_solder')
-                or (not (ncp1117 or mcp73831 or diodes_sot23) and not all(k in dimensions for k in ('length', 'width', 'height')))):
+        mic5225 = (part.get('part_number_manufacturer') in {'MIC5225-1.8YM5-TR', 'MIC5225-3.3YM5-TR', 'MIC5225-5.0YM5-TR'}
+                   and part.get('manufacturer') == 'Microchip Technology'
+                   and part.get('taxonomy_2') == 'ic' and part.get('taxonomy_5') == 'sot_23_5'
+                   and selections.get('symbol') == 'Regulator_Linear:TPS76333'
+                   and selections.get('machine_solder') == 'Package_TO_SOT_SMD:SOT-23-5'
+                   and {k: v.get('name') for k, v in pins.items()} == {
+                       'pin_1': 'IN', 'pin_2': 'GND', 'pin_3': 'EN', 'pin_4': 'NC', 'pin_5': 'OUT'}
+                   and all(dimensions.get(k) == v for k, v in {
+                       'length': 2.9, 'width': 1.6, 'overall_width_across_leads': 2.8,
+                       'lead_pitch': .95, 'maximum_height': 1.45}.items()))
+        outlined = ncp1117 or mcp73831 or mic5225 or diodes_sot23
+        if (not (array or mlcc or chip_resistor or outlined) or not selections.get('symbol') or not selections.get('machine_solder')
+                or (not outlined and not all(k in dimensions for k in ('length', 'width', 'height')))):
             raise ValueError('diagram_evidence requires a supported package with verified pins, dimensions, symbol and footprint')
         if ncp1117:
             # onsemi NCP1117/D p. 17, case 318H: nominal body, span, pitch,
@@ -208,16 +287,18 @@ def read_definition(path):
                          ['3', 'bottom', 2.3, -2.625, .74, 1.75],
                          ['2', 'top', 0, 2.625, 3.0, 1.75]],
             }
-        if mcp73831:
+        if mcp73831 or mic5225:
             # Microchip DS20001984H pp. 22–23: basic body, span and pitch.
-            # Lead width .355 is illustrative, midway through .20–.51 mm.
+            # Micrel M9999-072908-A p. 9 uses the same envelope, pitch and numbering.
+            # Draw mid-range lead widths (.25–.50 or .20–.51 mm).
+            lead = .375 if mic5225 else .355
             part['package_drawing'] = {
                 'overall': [2.9, 2.8], 'body': [2.9, 1.6],
-                'pins': [['1', 'bottom', -.95, -1.1, .355, .6],
-                         ['2', 'bottom', 0, -1.1, .355, .6],
-                         ['3', 'bottom', .95, -1.1, .355, .6],
-                         ['4', 'top', .95, 1.1, .355, .6],
-                         ['5', 'top', -.95, 1.1, .355, .6]],
+                'pins': [['1', 'bottom', -.95, -1.1, lead, .6],
+                         ['2', 'bottom', 0, -1.1, lead, .6],
+                         ['3', 'bottom', .95, -1.1, lead, .6],
+                         ['4', 'top', .95, 1.1, lead, .6],
+                         ['5', 'top', -.95, 1.1, lead, .6]],
             }
         if diodes_sot23:
             # Diodes datasheets: nominal body, span, pitch and 0.40 mm lead width.

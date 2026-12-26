@@ -1,0 +1,94 @@
+category: power_management
+category_name: Power management
+datasheet_note: BCD Semiconductor AP3602A/B Rev. 2.0, December 2012. PDF pp. 1–3 give
+  ratings, pinout, G1 order code and marking. Mechanical dimensions on p. 16. Listing
+  C460358 identifies Diodes Incorporated.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588924621463044096-C460358.pdf
+dimensions_mm:
+  lead_pitch: 0.95
+  length: 2.92
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C460358
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C460358
+drawing_handoff:
+  dimensions: Body length 2.82–3.02 mm, width 1.50–1.70 mm, span 2.65–2.95 mm, maximum
+    height 1.45 mm. Lead pitch 0.95 mm.
+  land_pattern: Eight original SOT23-6 layouts use 0.55 × 1.20 mm pads and 2.6 mm
+    row spacing. No installed AP3602 symbol. Check shutdown polarity when creating
+    one.
+  marking: G7T for the green A variant. The B variant has a different voltage.
+  model_reference: Generic KiCad SOT-23-6, verify height against the mechanical limits.
+  orientation: Pin 1 dot at lower left. VOUT, GND, SHDN along the lower edge from
+    left to right, C+, VIN, C− on the upper edge from left to right.
+  package_reference: SOT-23-6 K package. See p. 16.
+electrical:
+  input_voltage: 3.0 to 5.0 V for 100 mA load
+  operating_temperature: −40 to +85 °C
+  output_current: 100 mA continuous, 250 mA peak for 100 ms
+  output_voltage: 5 V regulated, ±4%
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+  symbol: ''
+lcsc_search: AP3602AKTR-G1
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: AP3602AKTR-G1
+name_proper: Diodes Incorporated AP3602AKTR-G1 5 V 100 mA regulated charge pump
+name_readable: Diodes Incorporated AP3602AKTR-G1 5 V 100 mA regulated charge pump
+name_readable_override: Diodes Incorporated AP3602AKTR-G1 5 V 100 mA regulated charge
+  pump
+name_short: Diodes Incorporated AP3602AKTR-G1 5 V 100 mA regulated charge pump
+part_number_jlcpcb: C460358
+part_number_manufacturer: AP3602AKTR-G1
+pins:
+  pin_1:
+    name: VOUT
+    number: '1'
+    type: power_out
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: ~{SHDN}
+    number: '3'
+    type: input
+  pin_4:
+    name: C-
+    number: '4'
+    type: passive
+  pin_5:
+    name: VIN
+    number: '5'
+    type: power_in
+  pin_6:
+    name: C+
+    number: '6'
+    type: passive
+procurement_notes: Order code selected from the AP3602AKTR symbol. The remaining AP3602
+  family mentions do not independently resolve output voltage.
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-AP3602AKTRG1/C460358
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap3602aktr_g1
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: charge_pump_regulated_converter
+taxonomy_5: sot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1/working.yaml

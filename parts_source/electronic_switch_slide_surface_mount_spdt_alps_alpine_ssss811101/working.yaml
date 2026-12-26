@@ -1,0 +1,88 @@
+category: switch
+category_name: Switch
+datasheet_note: ALPS SSSS8 series basic information, 19 June 2017. Page 1 gives SSSS811101
+  and ratings. Pages 2–3 show the with-ground-terminal variant, view A, land pattern
+  and contact circuit.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588894528888066048-C109335.pdf
+dimensions_mm:
+  actuator_projection: 1.5
+  actuator_thickness: 1.1
+  height: 1.4
+  length: 6.7
+  peg_diameter: 0.8
+  peg_pitch: 3
+  travel: 1.5
+  width: 2.6
+distributors:
+- key: jlcpcb
+  part_number: C109335
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C109335
+drawing_handoff:
+  dimensions: 6.7 × 2.6 mm body, height 1.4 mm. Actuator projects 1.5 mm toward the
+    edge. Two 0.8 mm locating pegs on 3 mm centres project 0.5 mm.
+  land_pattern: Two Ø0.9 mm non-plated holes on 3.0 mm centres. Three 0.7 × 1.5 mm
+    contacts and four 1.0 × 0.8 mm ground lands. See view A on p. 3.
+  open_questions: Switch symbol represents only the three switched contacts. Provide
+    explicit shell grounding for the four other lands in a custom footprint and symbol
+    before board use. No official matching footprint selected.
+  orientation: Looking down as arrow A with slider at bottom, terminals 1, 2 (C),
+    3 are at X = −2.25, +0.75, +2.25 mm. Slider moves left and right by 1.5 mm between
+    positions.
+  package_reference: Horizontal side-actuated reflow switch, with ground terminals.
+    ALPS drawing p. 2.
+electrical:
+  contact_form: SPDT, two positions, changeover timing unspecified
+  contact_resistance: 70 mΩ maximum initial, 130 mΩ maximum after lifetime
+  ground_terminal: true
+  operating_force: 1.5 N
+  operating_temperature: −40 to +85 °C
+  rating: 50 µA at 3 V DC minimum to 0.3 A at 5 V DC maximum, resistive
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Switch:SW_SPDT
+lcsc_search: SSSS811101
+manufacturer: Alps Alpine
+manufacturers:
+- manufacturer: Alps Alpine
+  part_number: SSSS811101
+name_proper: Alps Alpine SSSS811101 side-actuated SPDT slide switch
+name_readable: Alps Alpine SSSS811101 side-actuated SPDT slide switch
+name_readable_override: Alps Alpine SSSS811101 side-actuated SPDT slide switch
+name_short: Alps Alpine SSSS811101 side-actuated SPDT slide switch
+part_number_jlcpcb: C109335
+part_number_manufacturer: SSSS811101
+pins:
+  pin_1:
+    name: Throw 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Common
+    number: '2'
+    type: passive
+  pin_3:
+    name: Throw 2
+    number: '3'
+    type: passive
+procurement_notes: Do not substitute the variant without ground terminals. The project
+  footprint name identifies the with-ground-terminal order code.
+product_url: https://jlcpcb.com/partdetail/C109335
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: switch
+taxonomy_3: slide
+taxonomy_4: surface_mount
+taxonomy_5: spdt
+taxonomy_6: alps_alpine
+taxonomy_7: ssss811101
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101/working.yaml

@@ -1,202 +1,96 @@
 category: mcu
 category_name: MCU
+datasheet_url: https://www.elecrow.com/download/ESP-12S_User_Manual.pdf
 dimension_reference:
-  document: Ai-Thinker ESP-12S module mechanical drawing
-  notes: ESP-12S Wi-Fi module, 16 castellated contacts on the two long edges and an
-    onboard antenna keepout.
-dimensions_mm:
-  height: 3.0
-  length: 24.0
-  width: 16.0
+  document: Ai-Thinker ESP-12S User Manual, Fig 2 and Table 2, PDF pp7-8
+  notes: Wi-Fi reference pinout. Conflicting outlines on pp6,11. Verify the order,
+    castellations and antenna clearance before layout.
 distributors: []
+file_copy:
+- file_destination: esp12s_reference.pdf
+  file_source: parts_source/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s/esp12s_reference.pdf
+ic_function: wifi
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s
+kicad_assembly_note: Schematic only. Ai-Thinker ESP-12S User Manual, physical pp7-8
+  Figure 2 Table 2. 16-contact ESP8266 Wi-Fi reference only. No Bluetooth implied.
+  Verify actual maker and module, startup straps, ADC limit, outline and antenna keepout.
+  Dimensions on pp6 and 11 conflict. Do not use ESP-12E lands.
 lcsc_search: microcontroller wifi bluetooth module esp 12s espressif esp 12s ic
 manufacturers: []
-name_proper: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-name_readable: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-name_short: IC Microcontroller Wifi Bluetooth MODULE_ESP_12S
-package_drawing:
-  body:
-  - 18.0
-  - 16.0
-  boxes:
-  - - 0
-    - 1.28
-    - 14.879999999999999
-    - 7.2
-  overall:
-  - 24.0
-  - 16.0
-  pin_one:
-  - -11.4
-  - -7.4
-  pins:
-  - - '1'
-    - left
-    - -11.75
-    - -6.0
-    - 0.5
-    - 1.8
-  - - '2'
-    - left
-    - -11.75
-    - -2.0
-    - 0.5
-    - 1.8
-  - - '3'
-    - left
-    - -11.75
-    - 2.0
-    - 0.5
-    - 1.8
-  - - '4'
-    - left
-    - -11.75
-    - 6.0
-    - 0.5
-    - 1.8
-  - - '5'
-    - bottom
-    - -9.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '6'
-    - bottom
-    - -3.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '7'
-    - bottom
-    - 3.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '8'
-    - bottom
-    - 9.0
-    - -7.75
-    - 2.7
-    - 0.5
-  - - '9'
-    - right
-    - 11.75
-    - -6.0
-    - 0.5
-    - 1.8
-  - - '10'
-    - right
-    - 11.75
-    - -2.0
-    - 0.5
-    - 1.8
-  - - '11'
-    - right
-    - 11.75
-    - 2.0
-    - 0.5
-    - 1.8
-  - - '12'
-    - right
-    - 11.75
-    - 6.0
-    - 0.5
-    - 1.8
-  - - '13'
-    - top
-    - -9.0
-    - 7.75
-    - 2.7
-    - 0.5
-  - - '14'
-    - top
-    - -3.0
-    - 7.75
-    - 2.7
-    - 0.5
-  - - '15'
-    - top
-    - 3.0
-    - 7.75
-    - 2.7
-    - 0.5
-  - - '16'
-    - top
-    - 9.0
-    - 7.75
-    - 2.7
-    - 0.5
+name_proper: ESP-12S Wi-Fi module (16-contact reference)
+name_readable: ESP-12S Wi-Fi module (16-contact reference)
+name_readable_override: ESP-12S Wi-Fi module (16-contact reference)
+name_short: ESP-12S Wi-Fi module (16-contact reference)
 part_id: U1
 pins:
   pin_1:
-    name: '1'
+    name: RST
     number: '1'
     type: signal
   pin_10:
-    name: '10'
+    name: GPIO15
     number: '10'
     type: signal
   pin_11:
-    name: '11'
+    name: GPIO2
     number: '11'
     type: signal
   pin_12:
-    name: '12'
+    name: GPIO0
     number: '12'
     type: signal
   pin_13:
-    name: '13'
+    name: GPIO4
     number: '13'
     type: signal
   pin_14:
-    name: '14'
+    name: GPIO5
     number: '14'
     type: signal
   pin_15:
-    name: '15'
+    name: RXD0
     number: '15'
     type: signal
   pin_16:
-    name: '16'
+    name: TXD0
     number: '16'
     type: signal
   pin_2:
-    name: '2'
+    name: ADC
     number: '2'
     type: signal
   pin_3:
-    name: '3'
+    name: EN
     number: '3'
     type: signal
   pin_4:
-    name: '4'
+    name: GPIO16
     number: '4'
     type: signal
   pin_5:
-    name: '5'
+    name: GPIO14
     number: '5'
     type: signal
   pin_6:
-    name: '6'
+    name: GPIO12
     number: '6'
     type: signal
   pin_7:
-    name: '7'
+    name: GPIO13
     number: '7'
     type: signal
   pin_8:
-    name: '8'
+    name: VCC
     number: '8'
-    type: signal
+    type: power
   pin_9:
-    name: '9'
+    name: GND
     number: '9'
-    type: signal
+    type: power
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -365,19 +259,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: 'The Ai-Thinker ESP-12S User Manual hosted by Elecrow (https://www.elecrow.com/download/ESP-12S_User_Manual.pdf;
-  cached tmp/terra_cad/sheets/esp12s_elecrow.pdf) p4 identifies an Ai-Thinker Wi-Fi
-  module using an ESP8266, whereas the legacy ID says Espressif and Wi-Fi/Bluetooth;
-  confirm the exact ordered module and catalogue identity. Manual pp7-8 list 16 numbered
-  pins: 1 RST, 2 ADC, 3 EN, 4 GPIO16, 5 GPIO14, 6 GPIO12, 7 GPIO13, 8 VCC, 9 GND,
-  10 GPIO15, 11 GPIO2, 12 GPIO0, 13 GPIO4, 14 GPIO5, 15 RXD0 and 16 TXD0. These apply
-  to the documented Ai-Thinker module, not necessarily the unidentified catalogue
-  item. Its p11 illustration depicts 24 x 16 mm but the surrounding text and table
-  say 16 x 17 mm, while p6 says 18 x 20 mm; p12 depicts two rows of eight 2 mm-pitch
-  lands, 2.6 x 1.1 mm, with 18.6 mm outside span, and advises keeping components and
-  layout away from the antenna underside. Resolve these conflicting dimensions with
-  the exact order-specific manufacturer drawing, verify antenna keepout and numbered
-  pad orientation, and find a compatible official symbol and footprint. Installed
-  RF_Module:ESP-12E has six extra end pads; it is not established as an ESP-12S footprint.
-  Existing source contact drawing conflicts with the manual and must not be used as
-  verified geometry. Guard in place; fallback disabled.'

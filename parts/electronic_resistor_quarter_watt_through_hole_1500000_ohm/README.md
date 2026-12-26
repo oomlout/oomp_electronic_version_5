@@ -23,6 +23,17 @@ Find this part by its short code **`6XD3FI`** or the three words **ranch crowd t
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C2894609](https://www.lcsc.com/product-detail/C2894609.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 1.5M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

@@ -1,14 +1,45 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    current = "electronic_ic_optocoupler_phototransistor_output_optocoupler_dip_4_everlight_el817_b_f"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["dimensions_mm"] = dict(length=4.58, width=6.50, height=4.50)
+        part["dimension_reference"] = dict(document="Everlight DPC-0000046 Rev.20 pp1,6-7",
+            notes="Standard DIP-4, 2.54 mm pitch, nominal 7.62 mm rows, free lead spread up to 9.5 mm. F is an iron frame.")
+        part["product_url"] = "https://jlcpcb.com/partdetail/EverlightElec-EL817_B_F/C5353"
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
+
+    for key, title, document, mpn, dims in [
+        ("electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr",
+         "SN65LVDS32DR quad LVDS line receiver SOIC-16", "TI SLLS262R pp. 5, 17, 29, 35",
+         "sn65lvds32", (9.9, 3.9, 1.75, 6.0, 1.27, .41)),
+        ("electronic_ic_logic_16_bit_registered_bus_transceiver_tssop_48_texas_instruments_sn74lvcr162245dggr",
+         "SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48", "TI SCES047E pp. 1-3, 7, 13-15",
+         "sn74lvcr162245", (12.5, 6.1, 1.2, 8.1, .5, .22)),
+    ]:
+        if key in extras_dict:
+            part = extras_dict[key]
+            length, width, height, span, pitch, lead = dims
+            part["name_readable_override"] = title
+            part["dimensions_mm"] = dict(length=length, width=width, height=height)
+            part["ic_dimensions_mm"] = dict(body_length=length, body_width=width, body_height=height,
+                                            overall_width=span, pin_pitch=pitch, pin_width=lead)
+            part["dimension_reference"] = dict(document=document,
+                url=f"https://www.ti.com/lit/ds/symlink/{mpn}.pdf",
+                notes="Nominal body and leads, maximum height. The historical ID segment is obsolete. "
+                      "Use ic_function for the verified circuit role.")
+
     current = "electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_texas_instruments_sn74alvc16244adggrg4"
     if current in extras_dict:
         part = extras_dict[current]
-        part["dimensions_mm"] = {"length": 12.5, "width": 6.1}
+        part["dimensions_mm"] = {"length": 12.5, "width": 6.1, "height": 1.2}
+        part["ic_dimensions_mm"] = dict(body_length=12.5, body_width=6.1, body_height=1.2,
+                                        overall_width=8.1, pin_pitch=.5, pin_width=.22)
         part["dimension_reference"] = {
             "document": "TI SN74ALVC16244A DGG0048A drawing 4214859/B, PDF p. 13",
             "url": "https://www.ti.com/lit/ds/symlink/sn74alvc16244a.pdf",
-            "notes": "TSSOP-48 per C7127. Both listed DGG alternatives have 12.4 to 12.6 x 6.0 to 6.2 mm bodies. Exact SN plus G4 order code unconfirmed.",
+            "notes": "TSSOP-48 per C7127. Nominal body 12.5 x 6.1 mm, maximum height 1.2 mm. Exact SN plus G4 order code unconfirmed.",
         }
 
     for current, (url, reference, notes) in {
@@ -66,6 +97,9 @@ def main(**kwargs):
     if current in extras_dict:
         part = extras_dict[current]
         # JLC C5358 identifies TQFP-144 with a nominal 20 x 20 mm body.
+        part['label_drawer_overrides'] = {'details': ['1270 logic elements', 'LCSC C5358']}
+        part['datasheet_url'] = 'https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579711451155648512-C5358.pdf'
+        part['file_copy'] = [{'file_source': f'parts_source/{current}/max_ii_handbook.pdf', 'file_destination': 'datasheet.pdf'}]
         # The 10 x 5 mm fallback was not an order-specific dimension.
         part['dimensions_mm'] = {'length': 20.0, 'width': 20.0}
         part.pop('ic_dimensions_mm', None)

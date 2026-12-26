@@ -23,6 +23,17 @@ Find this part by its short code **`F7N0OP`** or the three words **approve pet c
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C120105](https://www.lcsc.com/product-detail/C120105.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 120k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

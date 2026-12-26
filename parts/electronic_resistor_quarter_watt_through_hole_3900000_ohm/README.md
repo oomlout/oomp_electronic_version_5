@@ -23,6 +23,17 @@ Find this part by its short code **`9TIJME`** or the three words **wing genre ox
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C136527](https://www.lcsc.com/product-detail/C136527.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 3.9M&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

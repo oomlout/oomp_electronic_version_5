@@ -23,6 +23,17 @@ Find this part by its short code **`6UBR0K`** or the three words **quantum tree 
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C173041](https://www.lcsc.com/product-detail/C173041.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 68&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

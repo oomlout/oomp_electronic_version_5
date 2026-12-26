@@ -3,18 +3,39 @@ category_name: Interface
 datasheet_url: https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf
 dimension_reference:
   document: WCH CH342 datasheet v1E, QFN24 package
-  notes: 4 x 4 mm body, 0.5 mm pitch; exposed backplane is pin 0 GND. Drawing is provisional
-    and omits this pad; obtain exact pad dimensions and orientation.
+  notes: 4 x 4 mm body, 0.5 mm pitch; exposed backplane is pin 0 GND. Display diagram
+    omits EP0. See the reviewed CAD for the 2.8 mm land based on WCH guide p45. The
+    0.8 mm catalogue height is provisional. Confirm actual clearance.
 dimensions_mm:
   height: 0.8
   length: 4.0
   width: 4.0
 distributors: []
 kicad:
-  hand_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
-  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f
+  symbol: OOMP_Custom:electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f
+kicad_assembly_note: CH342F only. Verify order and height. WCH top view rotated 90
+  degrees clockwise. KiCad QFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm default lands. EP25
+  renumbered to WCH 0, recommended GND. Pin 2 GND mandatory. Check V3 ties for 3.3
+  V, decoupling in both modes, VIO, TNOW straps and direct USB pair. WCH nominal 0.4
+  x 0.25 leads, 0.5 pitch. Perimeter lands 0.775 x 0.25, 0.375 toe, nominal 0.20 gap
+  to square EP2.8. Board mask rules. Four rounded paste apertures, 0.27 web, 62.4107%
+  nominal coverage. No vias. Confirm tolerances, chamfer, mask registration, stencil
+  and via fill with assembler.
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.wch.cn/uploads/file/20200305/1583372123113134.pdf
+  Description: CH342F only. Verify order and height. WCH top view rotated 90 degrees
+    clockwise. KiCad QFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm default lands. EP25 renumbered
+    to WCH 0, recommended GND. Pin 2 GND mandatory. Check V3 ties for 3.3 V, decoupling
+    in both modes, VIO, TNOW straps and direct USB pair. WCH nominal 0.4 x 0.25 leads,
+    0.5 pitch. Perimeter lands 0.775 x 0.25, 0.375 toe, nominal 0.20 gap to square
+    EP2.8. Board mask rules. Four rounded paste apertures, 0.27 web, 62.4107% nominal
+    coverage. No vias. Confirm tolerances, chamfer, mask registration, stencil and
+    via fill with assembler.
+kicad_wch_usb_review_verified: true
 lcsc_search: converter usb to serial converter qfn 24 wch ch342f ic
 manufacturers: []
 name_proper: IC Converter Usb To Serial Converter QFN_24
@@ -177,106 +198,106 @@ package_drawing:
     - 0.25
 part_id: U1
 pins:
-  pin_1:
-    number: '1'
-    name: RI0
-    type: signal
-  pin_2:
-    number: '2'
+  pin_0:
     name: GND
+    number: '0'
     type: gnd
-  pin_3:
-    number: '3'
-    name: UD+
-    type: signal
-  pin_4:
-    number: '4'
-    name: UD-
-    type: signal
-  pin_5:
-    number: '5'
-    name: VIO
-    type: signal
-  pin_6:
-    number: '6'
-    name: V3
-    type: signal
-  pin_7:
-    number: '7'
-    name: VDD5
-    type: signal
-  pin_8:
-    number: '8'
-    name: VBUS
-    type: signal
-  pin_9:
-    number: '9'
-    name: RST
+  pin_1:
+    name: RI0
+    number: '1'
     type: signal
   pin_10:
-    number: '10'
     name: CTS1
+    number: '10'
     type: signal
   pin_11:
-    number: '11'
     name: RTS1
+    number: '11'
     type: signal
   pin_12:
-    number: '12'
     name: RXD1
+    number: '12'
     type: signal
   pin_13:
-    number: '13'
     name: TXD1
+    number: '13'
     type: signal
   pin_14:
-    number: '14'
     name: DSR1/TNOW1
+    number: '14'
     type: signal
   pin_15:
-    number: '15'
     name: DTR1/TNOW1
+    number: '15'
     type: signal
   pin_16:
-    number: '16'
     name: DCD1
+    number: '16'
     type: signal
   pin_17:
-    number: '17'
     name: RI1
+    number: '17'
     type: signal
   pin_18:
-    number: '18'
     name: CTS0
+    number: '18'
     type: signal
   pin_19:
-    number: '19'
     name: RTS0
+    number: '19'
     type: signal
+  pin_2:
+    name: GND
+    number: '2'
+    type: gnd
   pin_20:
-    number: '20'
     name: RXD0
+    number: '20'
     type: signal
   pin_21:
-    number: '21'
     name: TXD0
+    number: '21'
     type: signal
   pin_22:
-    number: '22'
     name: DSR0
+    number: '22'
     type: signal
   pin_23:
-    number: '23'
     name: DTR0/TNOW0
+    number: '23'
     type: signal
   pin_24:
-    number: '24'
     name: DCD0
+    number: '24'
     type: signal
-  pin_0:
-    number: '0'
-    name: GND
-    type: gnd
+  pin_3:
+    name: UD+
+    number: '3'
+    type: signal
+  pin_4:
+    name: UD-
+    number: '4'
+    type: signal
+  pin_5:
+    name: VIO
+    number: '5'
+    type: signal
+  pin_6:
+    name: V3
+    number: '6'
+    type: signal
+  pin_7:
+    name: VDD5
+    number: '7'
+    type: signal
+  pin_8:
+    name: VBUS
+    number: '8'
+    type: signal
+  pin_9:
+    name: RST
+    number: '9'
+    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -445,16 +466,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: WCH CH342 datasheet v1E (https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf;
-  cached tmp/terra_cad/sheets/ch342.pdf) pp2-3 specifies CH342F QFN-24 4 x 4 mm at
-  0.5 mm pitch and side pins 1 RI0, 2 GND, 3 UD+, 4 UD-, 5 VIO, 6 V3, 7 VDD5, 8 VBUS,
-  9 RST, 10 CTS1, 11 RTS1, 12 RXD1, 13 TXD1, 14 DSR1/TNOW1, 15 DTR1/TNOW1, 16 DCD1,
-  17 RI1, 18 CTS0, 19 RTS0, 20 RXD0, 21 TXD0, 22 DSR0, 23 DTR0/TNOW0, 24 DCD0. Its
-  exposed backplane is pin 0 GND, optional but recommended, while pin 2 is mandatory.
-  Generator and source/working pin records corrected; prior claim of no exposed pad
-  removed. The provisional display drawing omits the exposed pad and must not be used
-  as a verified footprint. Obtain an exact package and land drawing including exposed-pad
-  size and orientation; find and verify compatible symbol and footprint, including
-  pin-0 numbering and electrical types. The installed QFN-24-1EP candidate numbers
-  its center pad 25, not 0, and its dimensions have not been established as compatible.
-  Guard in place; fallback disabled.

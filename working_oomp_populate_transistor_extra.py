@@ -1,6 +1,35 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    current = "electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_5_amp_apec_advanced_power_elec_ap4953gm"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/datasheet.pdf", "file_destination": "datasheet.pdf"}]
+
+    current = "electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_dual_30_volt_6_9_amp_onsemi_fds4935bz"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["dimensions_mm"] = {"length": 4.90, "width": 3.90}
+        part["dimension_reference"] = {
+            "document": "onsemi 98AON13735G case 751EB issue A", "pages": [1],
+            "notes": "Nominal body, 6.00 ±0.20 mm lead span, 1.75 mm maximum height.",
+        }
+        part["datasheet_url"] = "https://www.onsemi.com/download/data-sheet/pdf/fds4935bz-d.pdf"
+        part["file_copy"] = [
+            {"file_source": f"parts_source/{current}/{name}", "file_destination": name}
+            for name in ("datasheet.pdf", "case_751eb.pdf")
+        ]
+        part["pins"] = {
+            f"pin_{n}": {"number": str(n), "name": label, "type": "signal"}
+            for n, label in enumerate("S2 G2 S1 G1 D1 D1 D2 D2".split(), 1)
+        }
+        part["package_drawing"] = {
+            "overall": [6.0, 4.9], "body": [3.9, 4.9], "pin_one": [-1.45, 1.905],
+            "pins": [[str(n), side, x, y, 1.05, .42]
+                     for i, y in enumerate((1.905, .635, -.635, -1.905))
+                     for n, side, x in [(i + 1, "left", -2.475), (8 - i, "right", 2.475)]],
+        }
+
     current = "electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050"
     if current in extras_dict:
         part = extras_dict[current]

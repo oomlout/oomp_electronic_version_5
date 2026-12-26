@@ -29,6 +29,11 @@ Find this part by its short code **`7YBBHT`** or the three words **slim please j
 
 
 
+## Purchasing notes
+
+The schematic specifies SW_SPST with a PTS810 footprint. Select actuator height and force and check the terminal layout against the chosen variant.
+
+
 
 
 

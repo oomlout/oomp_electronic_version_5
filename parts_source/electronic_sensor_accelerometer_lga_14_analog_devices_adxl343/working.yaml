@@ -9,12 +9,20 @@ dimensions_mm:
   length: 5.0
   width: 3.0
 distributors: []
+electrical:
+  full_scale_ranges: ±2, ±4, ±8 or ±16 g
+  interface: I2C or SPI
+electrical_note: The ADXL343 KiCad symbol identifies the available measurement ranges
+  and digital interfaces.
 kicad:
   hand_solder: Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y
   machine_solder: Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y
   symbol: Sensor_Motion:ADXL343
 lcsc_search: accelerometer lga 14 analog devices adxl343 sensor
-manufacturers: []
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADXL343
 name_proper: Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER
 name_readable: Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER
 name_short: Sensor Lga 14 Analog Devices ADXL343 ACCELEROMETER
@@ -114,6 +122,7 @@ package_drawing:
     - 0.55
     - 0.5
 part_id: P1
+part_number_manufacturer: ADXL343
 pins:
   pin_1:
     name: VDD
@@ -171,6 +180,8 @@ pins:
     name: INT2
     number: '9'
     type: signal
+procurement_notes: Select the Analog Devices CC-14-1 LGA package, 5 × 3 mm. Check
+  the order suffix and packing quantity before assigning a distributor code to ADXL343.
 svg_details:
 - filename_extra: assembly
   make_a4: false

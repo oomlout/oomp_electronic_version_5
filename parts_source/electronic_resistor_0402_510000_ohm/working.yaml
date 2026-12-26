@@ -1,5 +1,8 @@
 category: resistor
 category_name: Resistor
+datasheet_note: YAGEO RC_L general purpose chip resistors, August 2022 v12. Page 2
+  decodes the standard-power 1% order code. Page 5 lists RC0402 at 1/16 W, 50 V maximum
+  and 1 ohm to 10 megohms for 1%.
 dimensions_mm:
   length: 1.0
   width: 0.5
@@ -10,6 +13,12 @@ distributors:
     - Surface Mount RoHS
   title: LCSC
   url: https://www.lcsc.com/product-detail/C137961.html
+electrical:
+  power_rating: 62.5 mW
+  resistance: 510kΩ
+  tolerance: ±1%
+electrical_note: Ratings apply to RC0402FR-07510KL from [LCSC C137961](https://www.lcsc.com/product-detail/C137961.html).
+  Check alternate parts separately.
 kicad:
   hand_solder: ''
   machine_solder: Resistor_SMD:R_0402_1005Metric
@@ -35,6 +44,7 @@ part_numbers_manufacturer:
 - manufacturer: YAGEO
   part_number: RC0402FR-07510KL
 product_url: https://www.lcsc.com/product-detail/C137961.html
+published_datasheet_owner: electronic_resistor_0402_10200_ohm
 research_notes:
 - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "0402
   510KΩ" (595,700 in stock at capture).'

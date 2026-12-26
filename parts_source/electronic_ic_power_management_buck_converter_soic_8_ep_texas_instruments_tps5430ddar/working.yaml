@@ -12,6 +12,9 @@ distributors:
   part_number: C9864
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-TPS5430DDAR/C9864
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar/datasheet.pdf
 jlcpcb_selection:
   compatibility_notes: 'Exact active device with no prior OOMP entry: added one explicit
     IC family row electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
@@ -46,10 +49,17 @@ jlcpcb_selection:
   verified_on: '2026-09-25'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_soic_8_ep_texas_instruments_tps5430ddar
+kicad_assembly_note: TI DDA0008J. Solder ground DAP 9 to top ground and tie pin 6.
+  Add board vias to internal ground planes and at filter capacitors. Review heat removal
+  and creepage. Vias under paste need fill, plug or tenting. No vias predrilled. Use
+  0.125 mm stencil and 2.6 x 3.1 mm mask opening. PH is a switching node. Connect
+  10 nF from BOOT to PH. Do not pull ENA down through a resistor.
+kicad_no_auto_hand_solder: true
+kicad_ti_power_review_verified: true
 lcsc_search: TPS5430DDAR
 manufacturer: Texas Instruments
 manufacturers:
@@ -69,6 +79,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Texas Instruments
   part_number: TPS5430DDAR
+pins:
+  pin_1:
+    name: BOOT
+    number: '1'
+    type: signal
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: VSENSE
+    number: '4'
+    type: signal
+  pin_5:
+    name: ENA
+    number: '5'
+    type: signal
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: VIN
+    number: '7'
+    type: power
+  pin_8:
+    name: PH
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS5430DDAR/C9864
 svg_details:
 - filename_extra: assembly
@@ -238,45 +281,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-pins:
-  pin_1:
-    number: '1'
-    name: BOOT
-    type: signal
-  pin_2:
-    number: '2'
-    name: NC
-    type: no_connect
-  pin_3:
-    number: '3'
-    name: NC
-    type: no_connect
-  pin_4:
-    number: '4'
-    name: VSENSE
-    type: signal
-  pin_5:
-    number: '5'
-    name: ENA
-    type: signal
-  pin_6:
-    number: '6'
-    name: GND
-    type: gnd
-  pin_7:
-    number: '7'
-    name: VIN
-    type: power
-  pin_8:
-    number: '8'
-    name: PH
-    type: signal
-kicad_review_blocked: TI TPS5430 SLVS632L pp3,35-37 (tmp/terra_cad/sheets/ti_tps5430.pdf)
-  establishes pins 1 BOOT, 2-3 NC, 4 VSENSE, 5 ENA, 6 GND, 7 VIN, 8 PH; source generator
-  and records updated. GND must connect to exposed DAP. Official Regulator_Switching:TPS5430DDA
-  labels pin 5 EN and exposed pad 9 GNDPAD; verify electrical types and mapping. DDA0008J
-  nominal body 4.9 x 3.9 mm replaces 10 x 5 mm; maximum length 5.0 mm excludes up
-  to 0.15 mm protrusions each side. TI_SO-PowerPAD-8_ThermalVias has 1.55 x 0.6 mm
-  peripheral lands on 5.4 mm row centres matching example nominal lands; verify exposed
-  pad and stencil, via and fabrication choices, maximum body and protrusion clearances.
-  Guard in place; fallback disabled.

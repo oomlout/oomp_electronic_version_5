@@ -987,14 +987,16 @@ def main(**kwargs):
         family_taxonomy = family_part.get("taxonomy", {})
         family_taxonomy_5 = str(family_taxonomy.get("taxonomy_5", ""))
         family_taxonomy_6 = str(family_taxonomy.get("taxonomy_6", ""))
-        if "right_angle" in family_taxonomy_5:
+        # A side-entry JST connector has its own F.Fab outline and pitch.
+        bent_header = family_taxonomy.get("taxonomy_3") == "header" and "right_angle" in family_taxonomy_5
+        if bent_header:
             drawing = _right_angle_header_drawing(family_part["pin_count"])
         elif "dual_row" in family_taxonomy_6:
             drawing = _dual_row_header_drawing(family_part["pin_count"])
         else:
             drawing = family_part["package_drawing"]
         part["package_drawing"] = drawing
-        if "right_angle" in family_taxonomy_5:
+        if bent_header:
             # The LCSC side profiles give PA=6.0 mm and PC=3.0 mm around a
             # 2.5 mm carrier. The OOMP short/long identity specifies which
             # one is the board-facing leg, so preserve that distinction.
@@ -1015,7 +1017,7 @@ def main(**kwargs):
             "pages": [],
             "notes": family_part["note"],
         }
-        if "right_angle" in family_taxonomy_5:
+        if bent_header:
             is_long_pin = "long_pin" in family_taxonomy_5
             datasheet_url = right_angle_long_datasheet if is_long_pin else right_angle_short_datasheet
             source_part = "C2905424 / KH-2.54PH90-1X2P-L13.8" if is_long_pin else "C3012223 / PZ254-1-02-W-8.5"

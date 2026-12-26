@@ -23,6 +23,17 @@ Find this part by its short code **`3HZ5YR`** or the three words **fluid kick ro
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C120037](https://www.lcsc.com/product-detail/C120037.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 180&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

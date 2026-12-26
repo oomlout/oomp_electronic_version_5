@@ -1,11 +1,29 @@
 category: switch
 category_name: Switch
+datasheet_url: https://tech.alpsalpine.com/cms.media/product_catalog_ta_02_skrk_en_150c125452.pdf
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_switch_tactile_surface_mount_alps_alpine_skr_k/skrk_series.pdf
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK
+  symbol: Switch:SW_Push
+kicad_assembly_note: Alps Alpine SKRK series only. Drawings 1 and 2 share the SPST
+  normally open circuit and mounting lands for SKRKAHE020, SKRKAEE020 and SKRKAGE020.
+  Confirm order, force, actuator and 1.5 or 2 mm height. Retain insulating solder
+  resist across the central 2.5 x 2 mm zone. Do not assume fit for other manufacturers
+  or historical project substitutes.
+kicad_no_auto_hand_solder: true
+kicad_skrk_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://tech.alpsalpine.com/cms.media/product_catalog_ta_02_skrk_en_150c125452.pdf
+  Description: Alps Alpine SKRK series only. Drawings 1 and 2 share the SPST normally
+    open circuit and mounting lands for SKRKAHE020, SKRKAEE020 and SKRKAGE020. Confirm
+    order, force, actuator and 1.5 or 2 mm height. Retain insulating solder resist
+    across the central 2.5 x 2 mm zone. Do not assume fit for other manufacturers
+    or historical project substitutes.
 lcsc_search: tactile alps alpine skr k switch
 manufacturers: []
 name_proper: Switch Surface Mount Alps Alpine Skr K TACTILE
@@ -180,12 +198,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: The SKR_K label is not a full switch ordering code. The official
-  KiCad SW_Push_SPST_NO_Alps_SKRK footprint cites Alps SKRKAHE020, while a known Easyduino
-  ESP32 project using this footprint specifies XUNPU TS-1088-AR02016 (C720477), not
-  Alps. An Alps 2001 SKRK series announcement lists 3.9 x 2.9 x 2.0 mm for SKRKAAE010
-  and SKRKACE010, but does not establish the identity, pin assignments or land pattern
-  of this generic record. Obtain the actual purchased switch manufacturer and order
-  code and its assembly drawing, then verify contacts, recommended lands, clearance,
-  official symbol and footprint, and hand-solder applicability. Fallback disabled,
-  originals archived and legacy preview unverified.

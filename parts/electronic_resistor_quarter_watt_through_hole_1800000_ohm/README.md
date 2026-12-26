@@ -23,6 +23,17 @@ Find this part by its short code **`1J935H`** or the three words **chef puppy ge
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C1370519](https://www.lcsc.com/product-detail/C1370519.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 1.8M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

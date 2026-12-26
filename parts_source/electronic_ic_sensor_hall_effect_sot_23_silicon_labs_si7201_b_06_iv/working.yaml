@@ -1,19 +1,20 @@
 category: ic
 category_name: IC
-dimensions_mm:
-  length: 2.9
-  width: 2.6
 distributors: []
 kicad:
-  hand_solder: Package_TO_SOT_SMD:SOT-23
-  machine_solder: Package_TO_SOT_SMD:SOT-23
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: OOMP_Custom:electronic_ic_sensor_hall_effect_sot_23_silicon_labs_si7201_b_06_iv
+kicad_assembly_note: Schematic only. Soldered digital Hall breakout U1, Si7201-B-06-IV
+  BOM. Logical VDD, OUT, GND only. Confirm output drive, pull-up, polarity, axis and
+  package against the ordered variant.
 lcsc_search: sensor hall effect sot 23 silicon labs si7201 b 06 iv ic
 manufacturers: []
-name_proper: IC Sensor Hall Effect SOT_23
-name_readable: IC Sensor Hall Effect SOT_23
-name_short: IC Sensor Hall Effect SOT_23
+name_proper: Si7201-B-06-IV digital Hall sensor
+name_readable: Si7201-B-06-IV digital Hall sensor
+name_readable_override: Si7201-B-06-IV digital Hall sensor
+name_short: Si7201-B-06-IV digital Hall sensor
 part_id: U1
 svg_details:
 - filename_extra: assembly
@@ -183,10 +184,8 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: Catalogue ID implies Si7201-B-06-IV but manufacturer and orderable
-  fields are empty. Existing kicad_agents/component_records/DISPLAY_RENDER_SILABS_SI7201_SOT23_RESEARCH.md
-  cites manufacturer Si720x datasheet for this three-pin SOT-23 orderable; listed
-  2.9 x 2.6 mm source dimensions do not distinguish body from lead span. Confirm purchased
-  identity, obtain an accessible manufacturer pin table and complete toleranced package/land
-  drawing, then verify matching symbol, pins, lands and clearances. Direct manufacturer
-  datasheet request returned HTTP 403 during this review.
+label_drawer_overrides:
+  package: ''
+  primary: Si7201-B-06-IV
+  details:
+  - Digital Hall sensor

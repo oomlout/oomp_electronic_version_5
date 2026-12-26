@@ -63,10 +63,13 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: OOMP_Custom:electronic_ic_logic_spdt_analog_switch_soic_8_vishay_intertech_dg419dy_t1_e3
+kicad_assembly_note: Schematic only. Vishay 70051 Rev F p1 DG419 SOIC. SHA256 32ddbc30ce7ed19aa7138d9f2dcb3410f4636c35a6d01a9578afc8d37d93eb78.
+  IN low closes D to S1, high closes D to S2. Check DY terminal dimensions and land
+  pattern.
 lcsc_search: DG419DY-T1-E3
 manufacturer: Vishay Intertech
 manufacturers:
@@ -86,6 +89,39 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Vishay Intertech
   part_number: DG419DY-T1-E3
+pins:
+  pin_1:
+    name: D
+    number: '1'
+    type: signal
+  pin_2:
+    name: S1
+    number: '2'
+    type: signal
+  pin_3:
+    name: GND
+    number: '3'
+    type: gnd
+  pin_4:
+    name: V+
+    number: '4'
+    type: signal
+  pin_5:
+    name: VL
+    number: '5'
+    type: signal
+  pin_6:
+    name: IN
+    number: '6'
+    type: signal
+  pin_7:
+    name: V-
+    number: '7'
+    type: signal
+  pin_8:
+    name: S2
+    number: '8'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-DG419DY_T1E3/C6581
 svg_details:
 - filename_extra: assembly
@@ -255,42 +291,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-pins:
-  pin_1:
-    number: '1'
-    name: D
-    type: signal
-  pin_2:
-    number: '2'
-    name: S1
-    type: signal
-  pin_3:
-    number: '3'
-    name: GND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: V+
-    type: signal
-  pin_5:
-    number: '5'
-    name: VL
-    type: signal
-  pin_6:
-    number: '6'
-    name: IN
-    type: signal
-  pin_7:
-    number: '7'
-    name: V-
-    type: signal
-  pin_8:
-    number: '8'
-    name: S2
-    type: signal
-kicad_review_blocked: Vishay DG417/418/419 document 70051 Rev F pp1-2 (tmp/terra_cad/sheets/j88.pdf)
-  identifies exact DG419DY-T1-E3 narrow SOIC and numbered SPDT pins; pins recorded.
-  IN low connects D to S1, high connects D to S2. Find the applicable Vishay DY package
-  drawing and recommended land pattern, including tolerances and mold protrusions;
-  verify clearance and compare the different-vendor Analog_Switch:DG419xY switch logic,
-  pin mapping and electrical types before reuse.

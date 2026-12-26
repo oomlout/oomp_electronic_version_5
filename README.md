@@ -53,6 +53,10 @@ Open [Parts Explorer on port 5703](http://127.0.0.1:5703/explore) or use the por
 
 Start with [Adding components](ADDING_COMPONENTS.md). Update the source definition and supporting evidence. Generated part pages pick up the shared templates on the next Make All.
 
+Check a part with `python action_audit_parts.py electronic_resistor_0603_10000_ohm`. The [completeness guide](docs/part_completeness.md) explains the score, [catalogue report](report/part_completeness.md) and [per-part checklist](report/part_completeness.csv).
+
+Start with the [most used parts needing work](report/part_priorities.md) or filter the [priority list](report/part_priorities.csv). Both exclude parts already listed in the queue.
+
 ### Rebuild the catalogue
 
 Run `python action_make_all.py` in the repository’s Python environment. It builds the components, packages the combined KiCad libraries once, refreshes catalogue navigation and regenerates the helper documentation. Dedicated [studio renders](kicad_agents/DISPLAY_RENDER_AGENT.md) remain a separate workflow.

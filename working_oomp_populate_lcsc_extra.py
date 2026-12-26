@@ -59,10 +59,14 @@ def main(**kwargs):
                     "product_name": research.get("lcsc_description", ""),
                 }
             ]
-            notes.append(
-                "LCSC stock research 2026-09 (batch): highest-stock in-stock listing "
-                f"for query \"{research.get('lcsc_query', '')}\" ({research.get('lcsc_stock', 0):,} in stock at capture)."
-            )
+            if research.get("supplier_mpn"):
+                notes.append(f"LCSC {lcsc_code} lists {research['supplier_mpn']}. "
+                             "See JST SH page 3 for the base model and label suffixes.")
+            else:
+                notes.append(
+                    "LCSC stock research 2026-09 (batch): highest-stock in-stock listing "
+                    f"for query \"{research.get('lcsc_query', '')}\" ({research.get('lcsc_stock', 0):,} in stock at capture)."
+                )
         if not part.get("part_number_manufacturer") and mpn:
             if manufacturer:
                 part["manufacturer"] = manufacturer

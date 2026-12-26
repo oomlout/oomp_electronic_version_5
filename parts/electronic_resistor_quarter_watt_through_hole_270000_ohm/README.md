@@ -5,6 +5,8 @@
 Find this part by its short code **`2RDUBX`** or the three words **egg alley wheat**.
 
 
+> **Package review required before layout or assembly.** C2586012 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 270000 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`2RDUBX`** or the three words **egg alley whe
 
 
 
+
+
+## Purchasing notes
+
+C2586012 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

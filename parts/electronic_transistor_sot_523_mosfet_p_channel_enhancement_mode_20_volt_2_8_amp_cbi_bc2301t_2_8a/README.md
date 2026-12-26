@@ -76,6 +76,9 @@ Supplier research part_number_manufacturer does not match the established compon
 
 
 
+BC2301T family P-channel MOSFET document, PDF page 1. Absolute maxima include -20 V drain to source and -2.8 A continuous drain current. Check thermal limits separately.
+
+
 
 
 

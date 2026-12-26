@@ -23,6 +23,17 @@ Find this part by its short code **`6MAQXJ`** or the three words **predict consi
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C714002](https://www.lcsc.com/product-detail/C714002.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 2.2k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

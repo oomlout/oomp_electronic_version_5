@@ -1,8 +1,12 @@
 category: other
 category_name: Other
+dimension_reference:
+  document: Vishay 82459 Rev 1.4 pp1,6
+  notes: Lens included. Body height excludes leads and board standoff.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 6.95
+  length: 6.0
+  width: 5.6
 distributors:
 - key: lcsc
   part_number: C5140
@@ -52,9 +56,18 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  allow_project_fallback: false
+  hand_solder: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+  machine_solder: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+  symbol: OOMP_Custom:electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836
+kicad_assembly_note: Lens faces +Y, pin 1 at left when looking into lens. Keep the
+  optical path clear. Stand body at least 3 mm above PCB on straight lead sections.
+  Require finished holes 1.40 +/-0.05 and combined radial error <=0.20 mm per lead.
+kicad_symbol_metadata:
+  Datasheet: https://www.vishay.com/docs/82459/tsop48.pdf
+  Description: Lens faces +Y, pin 1 at left when looking into lens. Keep the optical
+    path clear. Stand body at least 3 mm above PCB on straight lead sections. Require
+    finished holes 1.40 +/-0.05 and combined radial error <=0.20 mm per lead.
 lcsc_search: TSOP4836
 manufacturer: Vishay Intertech
 manufacturers:
@@ -74,6 +87,19 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Vishay Intertech
   part_number: TSOP4836
+pins:
+  pin_1:
+    name: OUT
+    number: '1'
+    type: signal
+  pin_2:
+    name: GND
+    number: '2'
+    type: gnd
+  pin_3:
+    name: VS
+    number: '3'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/VishayIntertech-TSOP4836/C5140
 svg_details:
 - filename_extra: assembly

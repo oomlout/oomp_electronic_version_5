@@ -50,10 +50,15 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_photointerrupter_dip_4_everlight_itr8402_a
+kicad_assembly_note: Schematic only. Everlight ITR8402-A per JLCPCB C5117, DIP-4 slot
+  photointerrupter with transistor output. A and K identify the emitter LED. C and
+  E identify the detector. All four IDs are logical functions only. Verify LED polarity,
+  transistor pinout, slot orientation, lead size and placement on the ordered part
+  before layout.
 lcsc_search: ITR8402-A
 manufacturer: Everlight Elec
 manufacturers:
@@ -242,10 +247,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: JLC listing identifies Everlight ITR8402-A / C5117. The cached
-  10 x 5 mm dimensions are a generic placeholder; emitter and detector pin numbers,
-  package outline, slot, lead diameter and spacing remain unverified. The LCSC datasheet
-  host returned HTTP 403 and a Mouser attempt timed out. Obtain an accessible manufacturer
-  drawing and pinout, then verify an official symbol and slotted footprint including
-  holes, placement and hand-solder applicability. No exact named installed master
-  was found. Fallback disabled.

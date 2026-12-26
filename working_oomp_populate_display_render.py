@@ -214,6 +214,9 @@ def apply_extras(extras_dict, recipes_override=None):
             samples = settings.get('samples_per_master') if manifest.get('composite') else settings.get('samples')
             marking = recipe.get('marking', {})
             expected_text = '' if marking.get('policy') == 'none' else marking.get('text')
+            if marking.get('policy') == 'avx_taj_illustrative':
+                from helper.render.studio.markings import marking_text
+                expected_text = marking_text(marking)
             if (settings.get('pixels') != recipe['output']['pixels'] or samples != recipe['output']['samples']
                 or manifest.get('model', {}).get('sha256') != recipe['model']['sha256']
                 or expected_text is None or manifest.get('marking', {}).get('text') != expected_text):

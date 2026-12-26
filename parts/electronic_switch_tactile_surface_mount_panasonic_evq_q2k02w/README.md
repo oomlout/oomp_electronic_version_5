@@ -1,0 +1,176 @@
+# Panasonic EVQQ2K02W 1.3 N tactile switch, 2.5 mm high
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/panasonic/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`3GZ05M`** or the three words **flight script erase**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **board evidence** — 17 EVQ-Q2 instances use 3.2 &#x00D7; 1.2 mm lands. 13 EVQ-Q2_SMALLER instances use 2 &#x00D7; 1.2 mm lands at X = &#x00B1;3.1. Do not alias the smaller pattern.
+- **dimensions** — 6.5 &#x00D7; 6.0 mm body, 6.6 mm reference span, 2.5 mm overall height. White push plate.
+- **land pattern** — Four 3.2 &#x00D7; 1.0 mm lands on 6.8 &#x00D7; 4.0 mm centres. Drawing specifies 1 mm minimum width.
+- **model reference** — KiCad SW_SPST_EVQQ2, generic family illustration. Check actuator height and colour against the selected variant.
+- **orientation** — Each horizontal pair is common. KiCad top row is 1, bottom row 2. The two contacts are interchangeable.
+- **package reference** — EVQQ2, short travel, top actuation, J-bent terminals. Panasonic drawing No. 3.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Panasonic |
+| OOMP ID | `electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w` |
+| Type | Switch |
+| Package / style | tactile |
+| Length &#x00D7; width | 6.5 &#x00D7; 6 mm |
+| Documented pins | 2 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Contact form | SPST normally open, momentary |
+| Contact resistance | 100 m&#x03A9; maximum |
+| Ground terminal | No |
+| Mechanical life | 1,000,000 cycles minimum |
+| Operating force | 1.3 N |
+| Operating temperature | &#x2212;40 to +85 &#x00B0;C |
+| Rating | 10 &#x00B5;A at 2 V DC to 20 mA at 15 V DC, resistive |
+| Travel | 0.25 mm |
+
+
+
+
+
+
+
+
+## Purchasing notes
+
+Force and height are explicit selections for this family. The footprint alone cannot establish an exact variant.
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 2.5 mm |
+| Length | 6.5 mm |
+| Overall Length | 6.6 mm |
+| Width | 6 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `EVQ-Q2K02W` |
+| JLCPCB | [`C2680624`](https://jlcpcb.com/partdetail/C2680624) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | Contact A | passive |
+| 2 | Contact B | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Panasonic Light Touch Switches EVQP0/Q2. Ratings on p. 1. Drawing No. 3 and EVQQ2K02W order table on p. 3 specify white, 1.3 N, 2.5 mm and no ground terminal.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `tactile` |
+| 4 | `surface_mount` |
+| 5 | `panasonic` |
+| 6 | `evq_q2k02w` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w)
+
+
+
+[Browse this category](../../navigation/electronic/switch/tactile/surface_mount/panasonic/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

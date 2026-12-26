@@ -21,7 +21,7 @@ def _pin_map(names):
     return pins
 
 
-def _gullwing(names, body=(4.9, 3.9), overall=(6.0, 5.0), pad_width=0.7, pin_one=True):
+def _gullwing(names, body=(4.9, 3.9), overall=(6.0, 5.0), pad_width=0.7, pin_one=True, pitch=None):
     """Create a top-view two-row package drawing for SO/MSOP/VSSOP/SOT parts."""
     count = len(names)
     left_count = (count + 1) // 2
@@ -31,10 +31,10 @@ def _gullwing(names, body=(4.9, 3.9), overall=(6.0, 5.0), pad_width=0.7, pin_one
     pin_length = max(0.55, (overall_w - body_w) / 2)
     pins = []
     for index in range(left_count):
-        y = body_h / 2 - (index + 0.5) * body_h / max(left_count, 1)
+        y = body_h / 2 - (index + 0.5) * body_h / max(left_count, 1) if pitch is None else ((left_count - 1) / 2 - index) * pitch
         pins.append([str(index + 1), "left", -(body_w + pin_length) / 2, y, pin_length, pad_width])
     for index in range(right_count):
-        y = body_h / 2 - (index + 0.5) * body_h / max(right_count, 1)
+        y = body_h / 2 - (index + 0.5) * body_h / max(right_count, 1) if pitch is None else ((right_count - 1) / 2 - index) * pitch
         pins.append([str(count - index), "right", (body_w + pin_length) / 2, y, pin_length, pad_width])
     drawing = {
         "overall": list(overall),
@@ -277,29 +277,6 @@ def _chip_passive(length, width):
     }
 
 
-def _roller_encoder():
-    """SparkFun roller-encoder board footprint for Panasonic EVQWGD001.
-
-    The breakout exposes the fitted encoder as four board contacts (A, B,
-    switch and ground) in one 2.54 mm row.  The large side wheel is retained
-    as a circle so the drawing reads as the physical component rather than a
-    generic five-pin switch.
-    """
-    pins = [
-        ["1", "bottom", -3.81, -6.0, 1.0, 1.0],
-        ["2", "bottom", -1.27, -6.0, 1.0, 1.0],
-        ["3", "bottom", 1.27, -6.0, 1.0, 1.0],
-        ["4", "bottom", 3.81, -6.0, 1.0, 1.0],
-    ]
-    return {
-        "overall": [16.8, 14.0],
-        "body": [11.0, 10.0],
-        "body_offset": [-1.0, 0.6],
-        "pins": pins,
-        "circles": [[4.6, 0.6, 2.2], [-1.0, 0.6, 1.6]],
-        "pin_one": [-3.81, -6.0],
-    }
-
 
 def _tc33x2_trimmer():
     """Bourns TC33X-2 3 mm top-adjust J-lead trimmer."""
@@ -385,6 +362,35 @@ def _set(part, *, dimensions, pins, drawing, reference=None, url=None):
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    # The nominal outlines replace generic placeholder dimensions. Keep
+    # maximum envelopes and process allowances in the footprint recipes.
+    micron = extras_dict.get("electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb")
+    if micron is not None:
+        micron["dimensions_mm"] = dict(length=8.0, width=6.0, height=0.65)
+        micron["dimension_reference"] = dict(document="Micron Rev H p59 Fig 37 WB",
+                                            notes="8 x 6 mm nominal. Height 0.65 mm maximum. No centre pad.")
+    for suffix, doc, dimensions in [
+        ("spdt_hongfa_hf32f_012_zs3", "HF32F p3 changeover", (18.4, 10.2, 15.3)),
+        ("spst_no_hongfa_hf49fd_012_1h11", "HF49FD p2 1HX1", (20., 5., 12.5)),
+        ("spst_no_hongfa_jzc_32f_012_hs3_555", "JZC-32F p3 1H", (18.4, 10.2, 15.3)),
+    ]:
+        relay = extras_dict.get("electronic_relay_through_hole_12_volt_coil_" + suffix)
+        if relay is not None:
+            relay["dimensions_mm"] = dict(zip(("length", "width", "height"), dimensions))
+            relay["dimension_reference"] = dict(document="Hongfa " + doc,
+                                               notes="Nominal case. PCB view reflected once from bottom.")
+    relay = extras_dict.get("electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hfd23_012_1zs")
+    if relay is not None:
+        relay["dimensions_mm"] = dict(length=12.5, width=7.5, height=10.0)
+        relay["dimension_reference"] = dict(document="Hongfa HFD23 p3, 1Z bottom view",
+                                           notes="Nominal case. Both COM terminals are connected internally.")
+    receiver = extras_dict.get("electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836")
+    if receiver is not None:
+        receiver["dimensions_mm"] = dict(length=6.0, width=5.6, height=6.95)
+        receiver["pins"] = _pin_map(["OUT", "GND", "VS"])
+        receiver["dimension_reference"] = dict(document="Vishay 82459 Rev 1.4 pp1,6",
+                                              notes="Lens included. Body height excludes leads and board standoff.")
+
     # Exact packages with manufacturer drawings.
     exact = {
         "electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu": {
@@ -455,10 +461,12 @@ def main(**kwargs):
             "reference": {"document": "TXC NX3225GD package drawing", "notes": "Four-pad 2.0 x 1.6 mm ceramic crystal, 0.8 mm maximum height."},
         },
         "electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s": {
-            "dimensions": {"length": 24.0, "width": 16.0, "height": 3.0},
-            "pins": [str(index) for index in range(1, 17)],
-            "drawing": _module(24.0, 16.0, [str(index) for index in range(1, 17)], antenna=True, body=(18.0, 16.0)),
-            "reference": {"document": "Ai-Thinker ESP-12S module mechanical drawing", "notes": "ESP-12S Wi-Fi module, 16 castellated contacts on the two long edges and an onboard antenna keepout."},
+            "dimensions": {},
+            "pins": "RST ADC EN GPIO16 GPIO14 GPIO12 GPIO13 VCC GND GPIO15 GPIO2 GPIO0 GPIO4 GPIO5 RXD0 TXD0".split(),
+            "drawing": None,
+            "reference": {"document": "Ai-Thinker ESP-12S User Manual, Fig 2 and Table 2, PDF pp7-8",
+                          "notes": "Wi-Fi reference pinout. Conflicting outlines on pp6,11. Verify the order, castellations and antenna clearance before layout."},
+            "url": "https://www.elecrow.com/download/ESP-12S_User_Manual.pdf",
         },
         "electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx": {
             "dimensions": {"length": 9.7, "width": 9.7, "height": 1.6},
@@ -476,7 +484,7 @@ def main(**kwargs):
         },
         "electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq": {
             "dimensions": {"length": 3.0, "width": 2.0, "height": 0.55},
-            "pins": ["CS", "DO_IO1", "WP_IO2", "GND", "DI_IO0", "CLK", "HOLD_RESET_IO3", "VCC"],
+            "pins": ["CS", "DO_IO1", "WP_IO2", "GND", "DI_IO0", "CLK", "HOLD_IO3", "VCC"],
             "drawing": _winbond_ux(),
             "reference": {"document": "Winbond W25Q16JV Rev D, UX package drawing", "notes": "3 x 2 mm body, eight terminals on two opposite sides, 0.5 mm pitch; no centre terminal shown."},
             "url": "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/Winbond-W25Q16JVSSIQ-datasheet.pdf",
@@ -489,7 +497,7 @@ def main(**kwargs):
             "url": "https://www.diodes.com/datasheet/download/AP7361C.pdf",
         },
         # 74HC4066BQ moved to the manufacturer-verified IC family definition.
-        "electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f": {"dimensions": {"length": 4.0, "width": 4.0, "height": 0.8}, "pins": ["RI0", "GND", "UD+", "UD-", "VIO", "V3", "VDD5", "VBUS", "RST", "CTS1", "RTS1", "RXD1", "TXD1", "DSR1/TNOW1", "DTR1/TNOW1", "DCD1", "RI1", "CTS0", "RTS0", "RXD0", "TXD0", "DSR0", "DTR0/TNOW0", "DCD0"], "drawing": _qfn24([str(index) for index in range(1, 25)]), "reference": {"document": "WCH CH342 datasheet v1E, QFN24 package", "notes": "4 x 4 mm body, 0.5 mm pitch; exposed backplane is pin 0 GND. Drawing is provisional and omits this pad; obtain exact pad dimensions and orientation."}, "url": "https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf"},
+        "electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f": {"dimensions": {"length": 4.0, "width": 4.0, "height": 0.8}, "pins": ["RI0", "GND", "UD+", "UD-", "VIO", "V3", "VDD5", "VBUS", "RST", "CTS1", "RTS1", "RXD1", "TXD1", "DSR1/TNOW1", "DTR1/TNOW1", "DCD1", "RI1", "CTS0", "RTS0", "RXD0", "TXD0", "DSR0", "DTR0/TNOW0", "DCD0"], "drawing": _qfn24([str(index) for index in range(1, 25)]), "reference": {"document": "WCH CH342 datasheet v1E, QFN24 package", "notes": "4 x 4 mm body, 0.5 mm pitch; exposed backplane is pin 0 GND. Display diagram omits EP0. See the reviewed CAD for the 2.8 mm land based on WCH guide p45. The 0.8 mm catalogue height is provisional. Confirm actual clearance."}, "url": "https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf"},
         "electronic_ic_power_meter_energy_metering_qfn_28_analog_devices_ade7953acpz": {
             "dimensions": {"length": 5.0, "width": 5.0, "height": 0.8},
             "pins": ["ZX", "nRESET", "VINTD", "DGND", "IAP", "IAN", "PULL_HIGH", "PULL_HIGH", "IBP", "IBN", "VN", "VP", "REF", "PULL_LOW", "VINTA", "AGND", "VDD", "CLKIN", "CLKOUT", "nREVP", "ZX_I", "nIRQ", "CF1", "CF2", "SCLK", "MISO/SDA/TX", "MOSI/SCL/RX", "nCS", "GND"],
@@ -536,10 +544,17 @@ def main(**kwargs):
         "electronic_ic_audio_audio_player_so_16_my_semi_my1690x_16s": {"dimensions": {"length": 10.0, "width": 4.0, "height": 1.75}, "pins": ["DACR", "BUSY", "GND", "DC5V", "3V3", "SD_CLK", "SD_CMD", "SD_DAT", "VCOM", "DM", "DP", "RX", "TX", "AGND", "VPN", "DACL"], "drawing": _soic([str(index) for index in range(1, 17)], 10.0, 4.0, 6.0)},
         "electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr": {"dimensions": {"length": 3.0, "width": 3.0, "height": 1.1}, "pins": ["OUTA", "INA_MINUS", "INA_PLUS", "V_MINUS", "INB_PLUS", "INB_MINUS", "OUTB", "V_PLUS"], "drawing": _gullwing([str(index) for index in range(1, 9)], body=(3.0, 3.0), overall=(4.8, 3.2), pad_width=0.42)},
         "electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz": {"dimensions": {"length": 3.0, "width": 3.0, "height": 1.1}, "pins": ["NC", "-IN", "+IN", "V-", "V+", "OUT", "NC", "REF"], "drawing": _gullwing([str(index) for index in range(1, 9)], body=(3.0, 3.0), overall=(4.8, 3.2), pad_width=0.42)},
-        "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e": {"dimensions": {"length": 3.0, "width": 3.0, "height": 1.1}, "pins": [str(index) for index in range(1, 11)], "drawing": _gullwing([str(index) for index in range(1, 11)], body=(3.0, 3.0), overall=(4.8, 3.2), pad_width=0.42)},
+        "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e": {
+            "dimensions": {"length": 3.0, "width": 3.0, "height": 1.0},
+            "pins": ["UD+", "UD-", "GND", "RTS_N", "CTS_N", "TNOW", "VCC", "TXD", "RXD", "V3"],
+            "drawing": _gullwing(range(10), body=(3.0, 3.0), overall=(4.9, 3.0), pad_width=.22, pitch=.5),
+            "reference": {"document": "WCH package guide 2E", "pages": [25],
+                          "notes": "Nominal MSOP10. CH340DS1 v3.4 pp1-3 gives V3 on pin 10. Tie to VCC at 3.3 V or bypass to ground with 0.1 uF at 5 V."},
+            "url": "https://www.wch.cn/downloads/CH340DS1_PDF.html",
+        },
         "electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw": {"dimensions": {"length": 5.0, "width": 4.4, "height": 1.2}, "pins": ["A0", "A1", "RESET", "DGND", "AGND", "AIN3", "AIN2", "REFN", "REFP", "AIN1", "AIN0", "AVDD", "DVDD", "DRDY", "SDA", "SCL"], "drawing": _gullwing([str(index) for index in range(1, 17)], body=(5.0, 4.4), overall=(6.4, 6.4), pad_width=0.28)},
-        "electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw": {"dimensions": {"length": 5.0, "width": 4.4, "height": 1.2}, "pins": ["A0", "A1", "A2", "P0", "P1", "P2", "P3", "GND", "P4", "P5", "P6", "P7", "INT", "SCL", "SDA", "VCC"], "drawing": _gullwing([str(index) for index in range(1, 17)], body=(5.0, 4.4), overall=(6.4, 6.4), pad_width=0.28)},
-        "electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228": {"dimensions": {"length": 4.9, "width": 3.0, "height": 1.1}, "pins": ["IN_PLUS", "IN_MINUS", "VBUS", "GND", "VCC", "SCL", "SDA", "ALERT", "A0", "A1"], "drawing": _gullwing([str(index) for index in range(1, 11)], body=(4.9, 3.0), overall=(6.2, 4.0), pad_width=0.3)},
+        "electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw": {"dimensions": {"length": 5.0, "width": 4.4, "height": 1.2}, "pins": ["A0", "A1", "A2", "P0", "P1", "P2", "P3", "GND", "P4", "P5", "P6", "P7", "INT", "SCL", "SDA", "VCC"], "drawing": _gullwing([str(index) for index in range(1, 17)], body=(4.4, 5.0), overall=(6.4, 5.0), pad_width=0.24, pitch=0.65)},
+        "electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228": {"dimensions": {"length": 3.0, "width": 3.0, "height": 1.1}, "pins": ["A1", "A0", "ALERT", "SDA", "SCL", "VS", "GND", "VBUS", "IN_MINUS", "IN_PLUS"], "drawing": _gullwing([str(index) for index in range(1, 11)], body=(3.0, 3.0), overall=(4.9, 3.0), pad_width=0.22, pitch=0.5)},
         "electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219": {"dimensions": {"length": 2.9, "width": 1.6, "height": 1.1}, "pins": ["IN_PLUS", "IN_MINUS", "VCC", "GND", "SCL", "SDA", "A0", "A1"], "drawing": _gullwing([str(index) for index in range(1, 9)], body=(2.9, 1.6), overall=(4.2, 3.2), pad_width=0.42)},
         "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3": {"dimensions": {"length": 2.9, "width": 1.6, "height": 1.1}, "pins": ["VIN", "GND", "EN", "NC", "VOUT"], "drawing": _gullwing([str(index) for index in range(1, 6)], body=(2.9, 1.6), overall=(4.2, 3.2), pad_width=0.42)},
         "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218": {"dimensions": {"length": 2.9, "width": 1.6, "height": 1.1}, "pins": [str(index) for index in range(1, 6)], "drawing": _gullwing([str(index) for index in range(1, 6)], body=(2.9, 1.6), overall=(4.2, 3.2), pad_width=0.42)},
@@ -579,8 +594,19 @@ def main(**kwargs):
     if hx711 is not None:
         hx711['pins']['pin_1']['type'] = 'power'
         hx711.pop('package_drawing', None)
+    current = 'electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s'
+    if current in extras_dict:
+        module = extras_dict[current]
+        module['name_readable_override'] = 'ESP-12S Wi-Fi module (16-contact reference)'
+        for field in ('dimensions_mm', 'package_drawing'):
+            module.pop(field, None)
+        for pin in (8, 9):
+            module['pins'][f'pin_{pin}']['type'] = 'power'
+        module['file_copy'] = [{'file_source': f'parts_source/{current}/esp12s_reference.pdf',
+                                'file_destination': 'esp12s_reference.pdf'}]
     esp8285 = extras_dict.get('electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16')
     if esp8285 is not None:
+        esp8285['name_readable_override'] = 'ESP8285H16 Wi-Fi SoC 2 MB QFN-32 + EP'
         for pin in (3, 4, 11, 17):
             esp8285['pins'][f'pin_{pin}']['type'] = 'power'
         esp8285['pins']['pin_5']['type'] = 'no_connect'
@@ -594,6 +620,15 @@ def main(**kwargs):
         if part is not None:
             part.pop('package_drawing', None)
 
+    ch340e_id = 'electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e'
+    if ch340e_id in extras_dict:
+        ch340e = extras_dict[ch340e_id]
+        ch340e['name_readable_override'] = 'CH340E USB to serial converter MSOP-10'
+        ch340e['pins']['pin_10']['type'] = 'power'
+        ch340e['file_copy'] = [
+            dict(file_source=f'parts_source/{ch340e_id}/{name}', file_destination=name)
+            for name in ('datasheet.pdf', 'CH340DS1_v3_4.pdf', 'wch_package_guide.pdf')
+        ]
     ap7361 = extras_dict.get('electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v')
     if ap7361 is not None:
         # Previous four-sided drawing placed terminals on the wrong edges. The
@@ -1028,6 +1063,27 @@ def main(**kwargs):
     for current, (length, width, pins, drawing) in sensors.items():
         if current in extras_dict:
             _set(extras_dict[current], dimensions={"length": length, "width": width}, pins=pins, drawing=drawing)
+    cj_id = 'electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta'
+    if cj_id in extras_dict:
+        cj = extras_dict[cj_id]
+        cj['file_copy'] = [dict(file_source=f'parts_source/{cj_id}/datasheet.pdf', file_destination='datasheet.pdf')]
+        cj['dimension_reference'] = dict(document='CJ431 TO-92 p4, C2080 supplier link',
+            notes='Maximum molded envelope. Verify manufacturer and lead forming before PCB use.')
+        cj['dimensions_mm'] = dict(length=4.7, width=3.7, height=4.7)
+    ir_id = 'electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf'
+    if ir_id in extras_dict:
+        ir = extras_dict[ir_id]
+        ir['dimensions_mm'] = dict(length=17.9, width=7.5, height=2.65)
+        ir['dimension_reference'] = dict(
+            document='IR2136S pp9-10,34,36, 28-lead wide SOIC, C2980',
+            notes='Nominal molded body, maximum seated height. Overall span 10.00 to 10.65 mm. Leave unlabelled pins 17, 21 and 25 open.')
+        ir['file_copy'] = [dict(file_source=f'parts_source/{ir_id}/datasheet.pdf', file_destination='datasheet.pdf')]
+        ir['pins'] = _pin_map(('VCC ~HIN1 ~HIN2 ~HIN3 ~LIN1 ~LIN2 ~LIN3 ~FAULT ITRIP EN RCIN VSS COM '
+                               'LO3 LO2 LO1 DNU VS3 HO3 VB3 DNU VS2 HO2 VB2 DNU VS1 HO1 VB1').split())
+        for n in (17, 21, 25):
+            ir['pins'][f'pin_{n}']['type'] = 'no_connect'
+        for n in (13, 18, 20, 22, 24, 26, 28):
+            ir['pins'][f'pin_{n}']['type'] = 'power'
     bmv080 = extras_dict.get('electronic_sensor_particulate_matter_module_bosch_bmv080')
     if bmv080 is not None:
         bmv080['dimensions_mm']['height'] = 3.005  # nominal, datasheet Table 7
@@ -1102,9 +1158,14 @@ def main(**kwargs):
              'GND', 'LNA_EN'] + ['GND'] * 5 + ['RESERVED', 'RESERVED'] + ['GND'] * 5 +
             ['VCC', 'VCC', 'GND', 'V_BCKP', 'GND'])
         dan.pop('package_drawing', None)
-        dan['datasheet_url'] = 'https://raw.githubusercontent.com/sparkfun/SparkFun_GNSS_DAN-F10N/main/docs/assets/component_documentation/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf'
-        dan['dimension_reference'] = {'document': 'u-blox DAN-F10N data sheet UBXDOC-963802114-13074 R04, sections 3 and 6',
-                                      'notes': '56-pin module, nominal 20.0 x 20.0 x 11.6 mm; account for residual tabs.'}
+        dan['datasheet_url'] = 'https://www.u-blox.com/sites/default/files/documents/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf'
+        dan['dimension_reference'] = {'document': 'u-blox DAN-F10N UBXDOC-963802114-13074 R05 sections 3, 6 and integration manual UBXDOC-963802114-13252 R03 sections 1.3, 4.5',
+                                      'notes': 'DAN-F10N-01B-00. Nominal 20 x 20 x 11.6 mm. Allow for residual tabs. The 21 mm courtyard does not include the RF clearance.'}
+        for filename in ('datasheet.pdf', 'integration_manual.pdf'):
+            copy = dict(file_source=f'parts_source/electronic_sensor_gnss_module_u_blox_dan_f10n/{filename}',
+                        file_destination=filename)
+            if copy not in dan.setdefault('file_copy', []):
+                dan['file_copy'].append(copy)
 
     # Simple, physically legible two-terminal and protection parts.
     simple = {
@@ -1163,15 +1224,21 @@ def main(**kwargs):
         rfcmf.pop('pins', None)
         rfcmf.pop('package_drawing', None)
 
-    mlt = extras_dict.get('electronic_buzzer_surface_mount_mu_rata_mlt_8530')
+    mlt_id = 'electronic_buzzer_surface_mount_mu_rata_mlt_8530'
+    mlt = extras_dict.get(mlt_id)
     if mlt is not None:
         # Project BOM identifies C94599 as Huaneng, not the legacy Murata ID.
         mlt.update({'manufacturer': 'Jiangsu Huaneng Elec',
                     'part_number_manufacturer': 'MLT-8530',
-                    'dimensions_mm': {'length': 8.5, 'width': 8.5, 'height': 3.3},
-                    'dimension_reference': {'document': 'https://jlcpcb.com/partdetail/C94599',
-                                            'notes': 'Supplier listing: passive electromagnetic MLT-8530, nominal 8.5 x 8.5 x 3.3 mm. Confirm tolerances and PCB lands from manufacturer drawing.'}})
-        mlt.pop('pins', None)
+                    'part_number_jlcpcb': 'C94599', 'part_number_lcsc': 'C94599',
+                    'product_url': 'https://jlcpcb.com/partdetail/C94599',
+                    'name_readable_override': 'Huaneng MLT-8530 passive SMD buzzer',
+                    'file_copy': [dict(file_source=f'parts_source/{mlt_id}/datasheet.pdf', file_destination='datasheet.pdf')],
+                    'dimensions_mm': {'length': 8.5, 'width': 8.5, 'height': 3.0},
+                    'pins': {'pin_1': dict(number='1', name='+', type='passive'),
+                             'pin_2': dict(number='2', name='-', type='passive')},
+                    'dimension_reference': {'document': 'Jiangsu Huaneng MLT-8530, 2017-05-22 pp2,4',
+                                            'notes': 'Body 8.5 square, terminal envelope 8.7 square, height 3.0 mm. General tolerance +/-0.3 mm. Pin numbers assigned by KiCad polarity. Two isolated dummy lands.'}})
         mlt.pop('package_drawing', None)
 
     ml414h = extras_dict.get('electronic_battery_coin_cell_6_8_mm_maxell_ml414h')
@@ -1274,25 +1341,57 @@ def main(**kwargs):
         "electronic_switch_tactile_surface_mount_omron_b3fs_100xp": (8.0, 8.0, 4),
         "electronic_switch_tactile_surface_mount_switronic_it_1109s": (6.0, 6.0, 4),
         "electronic_switch_tactile_surface_mount_alps_alpine_skrpace010": (4.2, 3.2, 4),
-        "electronic_switch_navigation_surface_mount_7_5_mm": (7.5, 7.5, 5),
-        "electronic_switch_navigation_surface_mount_9_9_mm": (9.9, 9.9, 5),
-        "electronic_switch_roller_encoder_through_hole_roller_encoder_switch": (16.8, 14.0, 4),
     }
     for current, (length, width, count) in switches.items():
         if current not in extras_dict:
             continue
-        if current == "electronic_switch_roller_encoder_through_hole_roller_encoder_switch":
-            drawing = _roller_encoder()
-        elif count == 5:
-            drawing = {"overall": [length, width], "body": [length * .72, width * .72], "pins": [["1", "left", -length / 2 + .35, -width * .25, .7, .7], ["2", "left", -length / 2 + .35, width * .25, .7, .7], ["3", "right", length / 2 - .35, width * .25, .7, .7], ["4", "right", length / 2 - .35, -width * .25, .7, .7], ["5", "bottom", 0, -width / 2 + .35, .7, .7]], "circles": [[0, 0, min(length, width) * .18]]}
-        else:
-            drawing = _button(length, width, count)
+        drawing = _button(length, width, count)
         _set(extras_dict[current], dimensions={"length": length, "width": width}, pins=[str(i) for i in range(1, count + 1)], drawing=drawing)
+
+    # Stable IDs include historical package, maker and pole-count guesses.
+    # Soldered and SparkFun reference circuits establish connectivity only.
+    for current, label in {
+        'electronic_switch_navigation_surface_mount_7_5_mm': 'Five-way navigation switch 7.5 mm',
+        'electronic_switch_navigation_surface_mount_9_9_mm': 'Five-way navigation switch 9.9 mm',
+        'electronic_switch_roller_encoder_through_hole_roller_encoder_switch': 'Roller encoder with push switch',
+        'electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs':
+            '3.5 mm TRRS jack, surface mount, right angle',
+        'electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s': 'DSHP03TS-S three independent SPST switches',
+        'electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv': 'Si7211-B-00-IV analog Hall sensor',
+        'electronic_ic_sensor_hall_effect_sot_23_silicon_labs_si7201_b_06_iv': 'Si7201-B-06-IV digital Hall sensor',
+        'electronic_sensor_light_proximity_ch_6_liteon_ltr_507als_01': 'LTR-507ALS-01 ambient light and proximity sensor',
+    }.items():
+        if current in extras_dict:
+            part = extras_dict[current]
+            part['name_readable_override'] = label
+            for field in ('dimensions_mm', 'ic_dimensions_mm', 'package_drawing', 'pins'):
+                part.pop(field, None)
+
+    # Printed labels must not promote historical guesses from the ID to specifications.
+    for current, override in {
+        'electronic_switch_navigation_surface_mount_7_5_mm': dict(details=['Five-way | 7.5 mm']),
+        'electronic_switch_navigation_surface_mount_9_9_mm': dict(details=['Five-way | 9.9 mm']),
+        'electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s': dict(primary='DSHP03TS-S', details=['3 independent SPST']),
+        'electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv':
+            dict(package='', primary='Si7211-B-00-IV', details=['Analog Hall sensor']),
+        'electronic_ic_sensor_hall_effect_sot_23_silicon_labs_si7201_b_06_iv':
+            dict(package='', primary='Si7201-B-06-IV', details=['Digital Hall sensor']),
+        'electronic_sensor_light_proximity_ch_6_liteon_ltr_507als_01':
+            dict(package='', primary='LTR-507ALS-01', details=['Light and proximity']),
+        'electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs':
+            dict(primary='3.5 mm TRRS', details=['SMD | Right angle']),
+    }.items():
+        if current in extras_dict:
+            extras_dict[current]['label_drawer_overrides'] = override
 
     current = 'electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx'
     if current in extras_dict:
         part = extras_dict[current]
         part['manufacturer'] = 'G-Switch Electronic (HongKong) Co., Ltd.'
+        # Preserve the published through_hole ID and label codes only.
+        part['mounting_type'] = 'surface_mount'
+        part['label_drawer_overrides'] = dict(package='SMD', primary='GT-TC026X', details=['Tactile switch', 'Check actuator suffix'])
+        part['name_readable_override'] = 'G-Switch GT-TC026X-HXXX-LX surface-mount tactile switch'
         part['dimensions_mm'] = {'length': 3.35, 'width': 3.35}
         part['dimension_reference'] = {'document': 'G-Switch GT-TC026X-HXXX-LX drawing, rev X1, 2019-05-29',
                                        'notes': 'Surface-mount series; body 3.35 +/-0.1 mm square; height depends on suffix.'}
@@ -1305,8 +1404,17 @@ def main(**kwargs):
         part = extras_dict[current]
         # SKR_K is a footprint-family label, not an identified ordering code.
         # A known project using the footprint specifies a different manufacturer.
+        part['datasheet_url'] = 'https://tech.alpsalpine.com/cms.media/product_catalog_ta_02_skrk_en_150c125452.pdf'
+        part['file_copy'] = [{'file_source': f'parts_source/{current}/skrk_series.pdf', 'file_destination': 'datasheet.pdf'}]
         for field in ('dimensions_mm', 'dimension_reference', 'pins', 'package_drawing'):
             part.pop(field, None)
+
+    current = 'electronic_sensor_pir_3_pin_am312'
+    if current in extras_dict:
+        # Reference module only. No numbered connector or mechanical interchangeability implied.
+        extras_dict[current]['datasheet_url'] = 'https://cdn-shop.adafruit.com/product-files/4871/4871_C15784.pdf'
+        extras_dict[current]['file_copy'] = [{'file_source': f'parts_source/{current}/hc_sr312_reference.pdf',
+                                             'file_destination': 'hc_sr312_reference.pdf'}]
 
     current = 'electronic_switch_tactile_surface_mount_ck_pts636'
     if current in extras_dict:
@@ -1364,7 +1472,6 @@ def main(**kwargs):
         "electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x": "Power_Protection:PRTR5V0U2X",
         "electronic_connector_micro_sd_push_push_micro_sd_external_pin": "Connector:Micro_SD_Card_Det2",
         "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit": "Connector:Micro_SD_Card_Det2",
-        "electronic_display_lcd_character_16_by_2_backlight_yellow": "Display_Character:LCD-016N002L",
         "electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz": "Sensor_Temperature:AD8495",
         "electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8": "RF_Module:ESP32-WROOM-32E",
     }
@@ -1387,7 +1494,6 @@ def main(**kwargs):
         "electronic_connector_micro_sd_push_push_micro_sd_external_pin": (15.0, 11.0, 10),
         "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit": (15.0, 11.0, 10),
         "electronic_connector_jst_1_25_mm_pitch_surface_mount_6_pin_locking_jst_smd_1_25_mm_6_locking": (9.5, 4.5, 6),
-        "electronic_connector_audio_jack_surface_mount_right_angle_trrs_3_5_mm_audio_jack_3_5_mm_trrs": (13.5, 6.5, 5),
         "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p3_5_mm": (11.0, 8.0, 3),
         "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header": (20.0, 5.0, 20),
         "electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma": (30.0, 5.0, 2),
@@ -1407,8 +1513,6 @@ def main(**kwargs):
         elif current.startswith("electronic_connector_terminal_block"):
             pins = [[str(index + 1), "bottom", -3.5 + index * 3.5, -width / 2 + .45, 1.2, .8] for index in range(count)]
             drawing = {"overall": [length, width], "body": [length - .6, width - .6], "pins": pins, "circles": [[-3.5 + index * 3.5, 0, 1.0] for index in range(count)]}
-        elif current.startswith("electronic_connector_audio_jack"):
-            drawing = {"overall": [length, width], "body": [length, width], "pins": [[str(index + 1), "bottom", -4.0 + index * 2.0, -width / 2 + .35, .8, .7] for index in range(count)], "circles": [[length * .25, 0, width * .28]]}
         elif current.startswith("electronic_connector_rf_cable"):
             drawing = {"overall": [length, width], "body": [length * .45, width], "pins": [["1", "left", -length / 2 + .5, 0, 1.0, 1.0], ["2", "right", length / 2 - .5, 0, 1.0, 1.0]], "circles": [[length * .28, 0, width * .48]]}
         else:

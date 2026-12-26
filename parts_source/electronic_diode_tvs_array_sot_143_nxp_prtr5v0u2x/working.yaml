@@ -1,15 +1,26 @@
 category: diode
 category_name: Diode
+datasheet_note: Nexperia PRTR5V0U2X, pinning and package outline. Use the X variant
+  in SOT-143.
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf
 dimensions_mm:
   length: 3.0
   width: 1.3
 distributors: []
+electrical:
+  protected_lines: '2'
+  reverse_standoff_voltage: 5 V
+electrical_note: PRTR5V0U2X protects two signal lines. Connect pin 1 to ground and
+  pin 4 to the supply.
 kicad:
   hand_solder: Package_TO_SOT_SMD:SOT-143
   machine_solder: Package_TO_SOT_SMD:SOT-143
   symbol: Power_Protection:PRTR5V0U2X
 lcsc_search: tvs array sot 143 nxp prtr5v0u2x diode
-manufacturers: []
+manufacturer: NXP
+manufacturers:
+- manufacturer: NXP
+  part_number: PRTR5V0U2X
 name_proper: Diode Tvs Array SOT-143
 name_readable: Diode Tvs Array SOT-143
 name_short: Diode Tvs Array SOT-143
@@ -49,6 +60,7 @@ package_drawing:
     - 0.7
     - 0.42
 part_id: D1
+part_number_manufacturer: PRTR5V0U2X
 pins:
   pin_1:
     name: GND
@@ -66,6 +78,8 @@ pins:
     name: VCC
     number: '4'
     type: power
+procurement_notes: Board D1 lists C2827688. Check the supplier manufacturer and SOT-143
+  pinout before assigning the stock code.
 svg_details:
 - filename_extra: assembly
   make_a4: false

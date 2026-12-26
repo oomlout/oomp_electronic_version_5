@@ -5,6 +5,8 @@
 Find this part by its short code **`X9W6GS`** or the three words **bless live occur**.
 
 
+> **Package review required before layout or assembly.** C1379222 lists 1W for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 15000 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`X9W6GS`** or the three words **bless live oc
 
 
 
+
+
+## Purchasing notes
+
+C1379222 lists 1W for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

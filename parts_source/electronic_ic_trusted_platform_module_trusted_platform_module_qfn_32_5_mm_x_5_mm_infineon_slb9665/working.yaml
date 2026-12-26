@@ -1,20 +1,41 @@
 category: ic
 category_name: IC
+datasheet_url: https://www.infineon.com/dgdl/Infineon-data-sheet-SLB9665_2.0_Rev1.2-DS-v01_02-EN.pdf?fileId=5546d462689a790c016929d1d3054feb
 dimension_reference:
   document: Infineon SLB9665 datasheet rev 1.2, p19
   notes: VQ/XQ PG-VQFN-32-13, 5 x 5 mm body, 0.5 mm pitch, 3.6 x 3.6 mm exposed pad
     connected to GND. Height 0.9 mm maximum. Verify official footprint against recommended
     pattern.
 dimensions_mm:
+  height: 0.9
   length: 5.0
   width: 5.0
-  height: 0.9
 distributors: []
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665
+  symbol: OOMP_Custom:electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665
+kicad_assembly_note: PG-VQFN-32-13 VQ/XQ 2.0 only. Confirm temperature suffix. Connect
+  all supply pins, ground EP33 externally and bypass each VDD. LPC. Check GPIO bias
+  and PP. Only NC8 may connect to reset. Infineon 4.10 inner span gives +/-2.40 centres
+  for 0.70 x 0.25 perimeter lands. EP3.6 square, 0.25 isolation, 0.50 pitch, NSMD
+  +0.05, minimum nominal mask web 0.15. KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+  EP stencil only, 3x3 windows of 0.97 R0.2425 on 1.20 pitch, 0.23 web, 61.83% coverage.
+  No vias. Confirm mask, stencil thickness, paste transfer, via fill and thermal design
+  with assembler.
+kicad_no_auto_hand_solder: true
+kicad_slb9665_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/dgdl/Infineon-data-sheet-SLB9665_2.0_Rev1.2-DS-v01_02-EN.pdf?fileId=5546d462689a790c016929d1d3054feb
+  Description: PG-VQFN-32-13 VQ/XQ 2.0 only. Confirm temperature suffix. Connect all
+    supply pins, ground EP33 externally and bypass each VDD. LPC. Check GPIO bias
+    and PP. Only NC8 may connect to reset. Infineon 4.10 inner span gives +/-2.40
+    centres for 0.70 x 0.25 perimeter lands. EP3.6 square, 0.25 isolation, 0.50 pitch,
+    NSMD +0.05, minimum nominal mask web 0.15. KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+    EP stencil only, 3x3 windows of 0.97 R0.2425 on 1.20 pitch, 0.23 web, 61.83% coverage.
+    No vias. Confirm mask, stencil thickness, paste transfer, via fill and thermal
+    design with assembler.
 lcsc_search: trusted platform module trusted platform module qfn 32 5 mm x 5 mm infineon
   slb9665 ic
 manufacturers: []
@@ -190,14 +211,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-datasheet_url: https://www.infineon.com/dgdl/Infineon-data-sheet-SLB9665_2.0_Rev1.2-DS-v01_02-EN.pdf?fileId=5546d462689a790c016929d1d3054feb
-kicad_review_blocked: Infineon SLB9665 datasheet rev 1.2 pp9-11 and p19 distinguishes
-  VQ/XQ PG-VQFN-32-13 from TT/XT PG-TSSOP-28-2 and specifies a 5 x 5 mm QFN body,
-  0.5 mm pitch, 3.6 +/-0.1 mm exposed pad and 3.6 x 3.6 mm recommended exposed land,
-  externally grounded. The old illustration incorrectly shows 0.625 mm pitch and 2.1
-  mm exposed pad; the previously selected footprint has a 3.1 mm exposed land. Installed
-  official Interface:SLB9665xT is a 28-pin TSSOP symbol and cannot represent the VQ/XQ
-  pinout. Verify exact VQ/XQ order suffix, obtain a compatible official QFN symbol,
-  and compare footprint, exposed pad, numbered pins, paste and clearance with manufacturer
-  recommendations; decide hand-solder applicability. Fallback disabled, originals
-  archived and old preview unverified.

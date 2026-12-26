@@ -1,131 +1,164 @@
 category: interface
 category_name: Interface
+datasheet_url: https://www.wch.cn/downloads/CH340DS1_PDF.html
+dimension_reference:
+  document: WCH package guide 2E
+  notes: Nominal MSOP10. CH340DS1 v3.4 pp1-3 gives V3 on pin 10. Tie to VCC at 3.3
+    V or bypass to ground with 0.1 uF at 5 V.
+  pages:
+  - 25
 dimensions_mm:
-  height: 1.1
+  height: 1.0
   length: 3.0
   width: 3.0
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e/datasheet.pdf
+- file_destination: CH340DS1_v3_4.pdf
+  file_source: parts_source/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e/CH340DS1_v3_4.pdf
+- file_destination: wch_package_guide.pdf
+  file_source: parts_source/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e/wch_package_guide.pdf
 kicad:
-  hand_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
-  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e
+kicad_assembly_note: CH340E only. WCH CH340DS1 v3.4 pp1-3 E diagram confirms V3 pin
+  10, resolving the older translation. V3 passive in ERC. At 3.3 V tie V3 to VCC.
+  At 5 V bypass V3 to ground with 0.1 uF only. Always bypass VCC with 0.1 uF. Pin
+  6 TNOW. WCH package guide 2E p25 nominal MSOP10 3 x 3, width across leads 4.9, pitch
+  0.50. Stock KiCad 1.50 x 0.35 lands, row centres 4.20, 0.40 nominal toe and 0.15
+  interpad gap. Confirm actual purchase, tolerances, mask web and clearance before
+  manufacture.
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.wch.cn/downloads/CH340DS1_PDF.html
+  Description: CH340E only. WCH CH340DS1 v3.4 pp1-3 E diagram confirms V3 pin 10,
+    resolving the older translation. V3 passive in ERC. At 3.3 V tie V3 to VCC. At
+    5 V bypass V3 to ground with 0.1 uF only. Always bypass VCC with 0.1 uF. Pin 6
+    TNOW. WCH package guide 2E p25 nominal MSOP10 3 x 3, width across leads 4.9, pitch
+    0.50. Stock KiCad 1.50 x 0.35 lands, row centres 4.20, 0.40 nominal toe and 0.15
+    interpad gap. Confirm actual purchase, tolerances, mask web and clearance before
+    manufacture.
+kicad_wch_usb_review_verified: true
 lcsc_search: converter usb to serial converter msop 10 wch ch340e ic
 manufacturers: []
-name_proper: IC Converter Usb To Serial Converter MSOP_10
-name_readable: IC Converter Usb To Serial Converter MSOP_10
-name_short: IC Converter Usb To Serial Converter MSOP_10
+name_proper: CH340E USB to serial converter MSOP-10
+name_readable: CH340E USB to serial converter MSOP-10
+name_readable_override: CH340E USB to serial converter MSOP-10
+name_short: CH340E USB to serial converter MSOP-10
 package_drawing:
   body:
   - 3.0
   - 3.0
   overall:
-  - 4.8
-  - 3.2
+  - 4.9
+  - 3.0
   pin_one:
   - -1.15
   - 1.15
   pins:
   - - '1'
     - left
-    - -1.95
-    - 1.2
-    - 0.8999999999999999
-    - 0.42
+    - -1.975
+    - 1.0
+    - 0.9500000000000002
+    - 0.22
   - - '2'
     - left
-    - -1.95
-    - 0.6
-    - 0.8999999999999999
-    - 0.42
+    - -1.975
+    - 0.5
+    - 0.9500000000000002
+    - 0.22
   - - '3'
     - left
-    - -1.95
+    - -1.975
     - 0.0
-    - 0.8999999999999999
-    - 0.42
+    - 0.9500000000000002
+    - 0.22
   - - '4'
     - left
-    - -1.95
-    - -0.6000000000000001
-    - 0.8999999999999999
-    - 0.42
+    - -1.975
+    - -0.5
+    - 0.9500000000000002
+    - 0.22
   - - '5'
     - left
-    - -1.95
-    - -1.2000000000000002
-    - 0.8999999999999999
-    - 0.42
+    - -1.975
+    - -1.0
+    - 0.9500000000000002
+    - 0.22
   - - '10'
     - right
-    - 1.95
-    - 1.2
-    - 0.8999999999999999
-    - 0.42
+    - 1.975
+    - 1.0
+    - 0.9500000000000002
+    - 0.22
   - - '9'
     - right
-    - 1.95
-    - 0.6
-    - 0.8999999999999999
-    - 0.42
+    - 1.975
+    - 0.5
+    - 0.9500000000000002
+    - 0.22
   - - '8'
     - right
-    - 1.95
+    - 1.975
     - 0.0
-    - 0.8999999999999999
-    - 0.42
+    - 0.9500000000000002
+    - 0.22
   - - '7'
     - right
-    - 1.95
-    - -0.6000000000000001
-    - 0.8999999999999999
-    - 0.42
+    - 1.975
+    - -0.5
+    - 0.9500000000000002
+    - 0.22
   - - '6'
     - right
-    - 1.95
-    - -1.2000000000000002
-    - 0.8999999999999999
-    - 0.42
+    - 1.975
+    - -1.0
+    - 0.9500000000000002
+    - 0.22
 part_id: U1
 pins:
   pin_1:
-    name: '1'
+    name: UD+
     number: '1'
     type: signal
   pin_10:
-    name: '10'
+    name: V3
     number: '10'
-    type: signal
+    type: power
   pin_2:
-    name: '2'
+    name: UD-
     number: '2'
     type: signal
   pin_3:
-    name: '3'
+    name: GND
     number: '3'
-    type: signal
+    type: gnd
   pin_4:
-    name: '4'
+    name: RTS_N
     number: '4'
     type: signal
   pin_5:
-    name: '5'
+    name: CTS_N
     number: '5'
     type: signal
   pin_6:
-    name: '6'
+    name: TNOW
     number: '6'
     type: signal
   pin_7:
-    name: '7'
+    name: VCC
     number: '7'
-    type: signal
+    type: power
   pin_8:
-    name: '8'
+    name: TXD
     number: '8'
     type: signal
   pin_9:
-    name: '9'
+    name: RXD
     number: '9'
     type: signal
 svg_details:
@@ -296,5 +329,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: WCH USB converter requires verified pinout, exact package drawing,
-  lands and compatible symbol and footprint.

@@ -63,10 +63,14 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: Relay:Relay_SPST-NO
+kicad_assembly_note: Schematic only. JLCPCB C3631 description, checked in Chrome 2026-12-26.
+  JQX-105F-1/012D-1HS. Single 12 V nonpolar coil, one normally open contact. EN 50005
+  A1/A2 coil and 13/14 switch are logical labels only. Confirm actual terminal view,
+  spacing, insulation, coil drive and load ratings before wiring or layout.
 lcsc_search: JQX-105F-1/012D-1HS
 manufacturer: HF(Xiamen Hongfa Electroacoustic)
 manufacturers:
@@ -255,11 +259,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: JLC C3631 identifies JQX-105F-1/012D-1HS as a 12 V SPST-NO relay
-  and describes a 32.3 x 27.1 mm package, but the available catalogue page and local
-  research record kicad_agents/component_records/JLC_C3631.yaml do not supply an exact
-  manufacturer board-layout drawing. Obtain the order-specific Hongfa drawing to establish
-  the four terminal locations, coil and contact mapping, package tolerances, finished
-  holes and isolation clearance; then select matching verified official masters. Do
-  not use the legacy 10 x 5 mm placeholder or infer pin positions from the contact
-  count. Fallback is disabled.

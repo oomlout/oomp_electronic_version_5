@@ -24,6 +24,15 @@ Find this part by its short code **`790IKU`** or the three words **right moment 
 | Documented pins | 3 |
 
 
+## Electrical specifications
+
+JSMSEMI SS8050, PDF page 1, maximum ratings at 25 &#x00B0;C.
+
+| Property | Value |
+| --- | --- |
+| Maximum collector current | 1.5 A |
+
+
 
 
 

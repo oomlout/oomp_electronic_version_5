@@ -1,0 +1,90 @@
+category: power_management
+category_name: Power management
+datasheet_note: Texas Instruments SNOS412Q pp. 1, 3, and PDF p. 25 order table. LM1117IMPX-ADJ/NOPB
+  is DCY with fixed code N03B. Package DCY0004A on PDF pp. 44–46.
+datasheet_url: https://www.ti.com/lit/ds/symlink/lm1117.pdf
+dimensions_mm:
+  lead_pitch: 2.3
+  length: 6.5
+  maximum_height: 1.8
+  overall_width_across_leads: 7
+  width: 3.5
+distributors:
+- key: jlcpcb
+  part_number: C19228
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C19228
+drawing_handoff:
+  board_evidence: All nine readable EAGLE originals checked use a feedback divider
+    at pin 1. The 3.3 V and 5 V rail labels do not indicate a fixed-output part. Confirm
+    remaining boards individually.
+  dimensions: Body 6.3–6.7 × 3.3–3.7 mm, total span 6.7–7.3 mm, height 1.8 mm maximum
+    and 2.3 mm pin pitch.
+  land_pattern: TI example p. 45 shows three 0.95 × 2.15 mm lands and a 3.25 × 2.15
+    mm tab. KiCad layout dimensions may differ.
+  model_reference: KiCad SOT-223 with the tab assigned to output. Preserve the three-pin
+    orientation.
+  orientation: Top view with tab up. Leads left to right are ADJ, OUT, IN. TI terminal
+    4 is the output tab, electrically identical to pin 2. KiCad uses 2 for both pads.
+  package_reference: SOT-223, DCY0004A, 4214843/C (May 2026).
+electrical:
+  dropout_voltage: 1.2 V typical at 800 mA
+  operating_temperature: −40 to +125 °C
+  output_current: 800 mA subject to thermal limits
+  output_voltage: 1.25 to 13.8 V adjustable
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+  symbol: Regulator_Linear:LM1117MP-ADJ
+lcsc_search: LM1117IMPX-ADJ/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM1117IMPX-ADJ/NOPB
+name_proper: Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator
+name_readable: Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator
+name_readable_override: Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear
+  regulator
+name_short: Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator
+package_marking:
+  datasheet_page: 25
+  evidence_note: TI package option addendum, row LM1117IMPX-ADJ/NOPB. Only the fixed
+    code N03B is shown. Font, placement and finish are illustrative.
+  template_part_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5
+  text: N03B
+part_number_jlcpcb: C19228
+part_number_manufacturer: LM1117IMPX-ADJ/NOPB
+pins:
+  pin_1:
+    name: ADJ
+    number: '1'
+    type: input
+  pin_2:
+    name: OUT
+    number: '2'
+    type: power_out
+  pin_3:
+    name: IN
+    number: '3'
+    type: power_in
+procurement_notes: Industrial grade adjustable selection on tape and reel, 2000 units.
+  Verify the precise suffix per BOM. Not interchangeable with the pin-1-grounded fixed
+  regulators.
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM1117IMPX_ADJNOPB/C19228
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm1117impx_adj_nopb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_adjustable
+taxonomy_5: sot_223_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb/working.yaml

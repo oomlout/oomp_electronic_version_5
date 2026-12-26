@@ -23,6 +23,17 @@ Find this part by its short code **`1QEPAA`** or the three words **cluster hunt 
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C127226](https://www.lcsc.com/product-detail/C127226.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 330k&#x03A9; |
+| Tolerance | &#x00B1;1% |
+| Rated power | 250mW |
+
+
 
 
 

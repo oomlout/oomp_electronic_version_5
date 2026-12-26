@@ -1122,6 +1122,7 @@ def add_kicad_details(part):
     # recommends 1.8 mm. Verify that difference and the board cutout first.
     if (part.get('taxonomy_2') == 'led' and part.get('taxonomy_6') == 'opsco_optoelectronics'
             and part.get('taxonomy_7') == 'sk6812mini_e'
+            and not part.get('kicad_opsco_reverse_review_verified')
             and any(selections.get(field) == 'LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount'
                     for field in ('machine_solder', 'hand_solder'))):
         part['kicad_review_blocked'] = (

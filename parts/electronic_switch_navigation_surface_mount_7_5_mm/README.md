@@ -1,12 +1,12 @@
-# Switch Surface Mount 7 5 Mm NAVIGATION
+# Five-way navigation switch 7.5 mm
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/navigation/surface_mount/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5KXZ7B`** or the three words **monitor hybrid tissue**.
 
 
 
-![Switch Surface Mount 7 5 Mm NAVIGATION pinout](data/working_svg_square_pins.svg)
+![Five-way navigation switch 7.5 mm pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -19,8 +19,7 @@ Find this part by its short code **`5KXZ7B`** or the three words **monitor hybri
 | OOMP ID | `electronic_switch_navigation_surface_mount_7_5_mm` |
 | Type | Switch |
 | Package / style | navigation |
-| Nominal size | 7.5 &#x00D7; 7.5 mm |
-| Documented pins | 5 |
+| Nominal size | 10.0 &#x00D7; 5.0 mm |
 
 
 
@@ -38,23 +37,12 @@ Find this part by its short code **`5KXZ7B`** or the three words **monitor hybri
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 7.5 mm |
-| Width | 7.5 mm |
+| Length | 10.0 mm |
+| Width | 5.0 mm |
 
 
 
 
-
-
-## Pins
-
-| Pin | Name | Type |
-| ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
 
 
 
@@ -107,9 +95,14 @@ Find this part by its short code **`5KXZ7B`** or the three words **monitor hybri
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_switch_navigation_surface_mount_7_5_mm.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -122,8 +115,6 @@ Find this part by its short code **`5KXZ7B`** or the three words **monitor hybri
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_navigation_surface_mount_7_5_mm)
 
 
-
-[Browse this category](../../navigation/electronic/switch/navigation/surface_mount/README.md)
 
 
 ---

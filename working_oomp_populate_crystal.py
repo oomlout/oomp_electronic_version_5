@@ -312,7 +312,7 @@ def main(**kwargs):
         "taxonomy_8": "35_ohm_esr",
     })
 
-    # YXC SMD5050-8P SAW resonator (C2275) and Murata SIP-3 ceramic
+    # NDR SMD5050-8P SAW resonator (C2275) and Murata SIP-3 ceramic
     # resonator (C2284) land here as well; the crystal family hosts
     # mechanical resonators generally.
     options.append({

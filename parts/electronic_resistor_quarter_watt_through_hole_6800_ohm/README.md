@@ -23,6 +23,17 @@ Find this part by its short code **`6AIUGP`** or the three words **pattern butte
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C1366599](https://www.lcsc.com/product-detail/C1366599.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 6.8k&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

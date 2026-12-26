@@ -38,10 +38,14 @@ bip_39_full_space: apple dirt undo potato broken trick sunny same skate wrong et
 bip_39_full_underscore: apple_dirt_undo_potato_broken_trick_sunny_same_skate_wrong_ethics_recall
 category: other
 category_name: Other
+datasheet_url: https://raw.githubusercontent.com/sparkfun/SparkFun_u-blox_NEO-F10N/main/docs/assets/component_documentation/NEO-F10N_DataSheet_UBX-23002117.pdf
+dimension_reference:
+  document: u-blox NEO-F10N data sheet UBX-23002117 R03, sections 3 and 6
+  notes: 24-pin module, nominal 16.0 x 12.2 x 2.4 mm; account for residual tabs.
 dimensions_mm:
+  height: 2.4
   length: 12.2
   width: 16.0
-  height: 2.4
 directory: parts/electronic_sensor_gnss_module_u_blox_neo_f10n
 distributors: []
 id: electronic_sensor_gnss_module_u_blox_neo_f10n
@@ -49,10 +53,14 @@ id_no_class: electronic_sensor_gnss_module_u_blox_neo_f10n
 id_no_size: electronic_sensor_gnss_module_u_blox_neo_f10n
 id_no_type: electronic_sensor_gnss_module_u_blox_neo_f10n
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_sensor_gnss_module_u_blox_neo_f10n
+kicad_assembly_note: Schematic only. u-blox NEO-F10N UBX-23002117 R03 pp8-9. SHA256
+  bff7426539ec04ce6b8c897f7051a6a03a601f7cd13f34e386b8b9ec66f04f5c. Keep SAFEBOOT_N
+  open, internally coupled via 1 kohm to TIMEPULSE. No drive in backup. Confirm order,
+  residual tabs and RF clearances against integration manual before layout.
 lcsc_search: gnss module u blox neo f10n sensor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_neo_f10n
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_neo_f10n
@@ -86,7 +94,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -200,15 +208,26 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: other
       category_name: Other
+      datasheet_url: https://raw.githubusercontent.com/sparkfun/SparkFun_u-blox_NEO-F10N/main/docs/assets/component_documentation/NEO-F10N_DataSheet_UBX-23002117.pdf
+      dimension_reference:
+        document: u-blox NEO-F10N data sheet UBX-23002117 R03, sections 3 and 6
+        notes: 24-pin module, nominal 16.0 x 12.2 x 2.4 mm; account for residual tabs.
       dimensions_mm:
+        height: 2.4
         length: 12.2
         width: 16.0
       directory: parts\electronic_sensor_gnss_module_u_blox_neo_f10n
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_sensor_gnss_module_u_blox_neo_f10n
+      kicad_assembly_note: Schematic only. u-blox NEO-F10N UBX-23002117 R03 pp8-9.
+        SHA256 bff7426539ec04ce6b8c897f7051a6a03a601f7cd13f34e386b8b9ec66f04f5c. Keep
+        SAFEBOOT_N open, internally coupled via 1 kohm to TIMEPULSE. No drive in backup.
+        Confirm order, residual tabs and RF clearances against integration manual
+        before layout.
       lcsc_search: gnss module u blox neo f10n sensor
       manufacturers: []
       name: electronic_sensor_gnss_module_u_blox_neo_f10n
@@ -226,7 +245,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -333,161 +352,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 10.004
-        - 13.12
-        overall:
-        - 12.2
-        - 16.0
-        pin_one:
-        - -5.5
-        - -7.4
-        pins:
-        - - '1'
-          - left
-          - -5.85
-          - -6.666666666666667
-          - 0.5
-          - 1.2
-        - - '2'
-          - left
-          - -5.85
-          - -4.0
-          - 0.5
-          - 1.2
-        - - '3'
-          - left
-          - -5.85
-          - -1.333333333333333
-          - 0.5
-          - 1.2
-        - - '4'
-          - left
-          - -5.85
-          - 1.333333333333334
-          - 0.5
-          - 1.2
-        - - '5'
-          - left
-          - -5.85
-          - 4.0
-          - 0.5
-          - 1.2
-        - - '6'
-          - left
-          - -5.85
-          - 6.666666666666666
-          - 0.5
-          - 1.2
-        - - '7'
-          - bottom
-          - -5.083333333333333
-          - -7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '8'
-          - bottom
-          - -3.05
-          - -7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '9'
-          - bottom
-          - -1.0166666666666666
-          - -7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '10'
-          - bottom
-          - 1.0166666666666675
-          - -7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '11'
-          - bottom
-          - 3.049999999999999
-          - -7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '12'
-          - bottom
-          - 5.083333333333332
-          - -7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '13'
-          - right
-          - 5.85
-          - -6.666666666666667
-          - 0.5
-          - 1.2
-        - - '14'
-          - right
-          - 5.85
-          - -4.0
-          - 0.5
-          - 1.2
-        - - '15'
-          - right
-          - 5.85
-          - -1.333333333333333
-          - 0.5
-          - 1.2
-        - - '16'
-          - right
-          - 5.85
-          - 1.333333333333334
-          - 0.5
-          - 1.2
-        - - '17'
-          - right
-          - 5.85
-          - 4.0
-          - 0.5
-          - 1.2
-        - - '18'
-          - right
-          - 5.85
-          - 6.666666666666666
-          - 0.5
-          - 1.2
-        - - '19'
-          - top
-          - -5.083333333333333
-          - 7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '20'
-          - top
-          - -3.05
-          - 7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '21'
-          - top
-          - -1.0166666666666666
-          - 7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '22'
-          - top
-          - 1.0166666666666675
-          - 7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '23'
-          - top
-          - 3.049999999999999
-          - 7.75
-          - 0.9149999999999999
-          - 0.5
-        - - '24'
-          - top
-          - 5.083333333333332
-          - 7.75
-          - 0.9149999999999999
-          - 0.5
       part_id: P1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -565,78 +429,78 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/sensor/gnss/module/u_blox/README.md
         oomp_id: electronic_sensor_gnss_module_u_blox_neo_f10n
         pins:
-        - name: '1'
+        - name: SAFEBOOT_N
           number: '1'
           type: signal
-        - name: '2'
+        - name: RESERVED
           number: '2'
-          type: signal
-        - name: '3'
+          type: no_connect
+        - name: TIMEPULSE
           number: '3'
           type: signal
-        - name: '4'
+        - name: EXTINT
           number: '4'
           type: signal
-        - name: '5'
+        - name: RESERVED
           number: '5'
-          type: signal
-        - name: '6'
+          type: no_connect
+        - name: RESERVED
           number: '6'
-          type: signal
-        - name: '7'
+          type: no_connect
+        - name: RESERVED
           number: '7'
-          type: signal
-        - name: '8'
+          type: no_connect
+        - name: RESET_N
           number: '8'
           type: signal
-        - name: '9'
+        - name: VCC_RF
           number: '9'
-          type: signal
-        - name: '10'
+          type: power
+        - name: GND
           number: '10'
-          type: signal
-        - name: '11'
+          type: gnd
+        - name: RF_IN
           number: '11'
           type: signal
-        - name: '12'
+        - name: GND
           number: '12'
-          type: signal
-        - name: '13'
+          type: gnd
+        - name: GND
           number: '13'
-          type: signal
-        - name: '14'
+          type: gnd
+        - name: LNA_EN
           number: '14'
           type: signal
-        - name: '15'
+        - name: RESERVED
           number: '15'
-          type: signal
-        - name: '16'
+          type: no_connect
+        - name: RESERVED
           number: '16'
-          type: signal
-        - name: '17'
+          type: no_connect
+        - name: RESERVED
           number: '17'
-          type: signal
-        - name: '18'
+          type: no_connect
+        - name: RESERVED
           number: '18'
-          type: signal
-        - name: '19'
+          type: no_connect
+        - name: RESERVED
           number: '19'
-          type: signal
-        - name: '20'
+          type: no_connect
+        - name: TXD
           number: '20'
           type: signal
-        - name: '21'
+        - name: RXD
           number: '21'
           type: signal
-        - name: '22'
+        - name: V_BCKP
           number: '22'
-          type: signal
-        - name: '23'
+          type: power
+        - name: VCC
           number: '23'
-          type: signal
-        - name: '24'
+          type: power
+        - name: GND
           number: '24'
-          type: signal
+          type: gnd
         quick_facts:
         - title: OOMP ID
           value: electronic_sensor_gnss_module_u_blox_neo_f10n
@@ -667,101 +531,101 @@ oomlout_ai_roboclick_4:
           value: neo_f10n
       pins:
         pin_1:
-          name: '1'
+          name: SAFEBOOT_N
           number: '1'
           type: signal
         pin_10:
-          name: '10'
+          name: GND
           number: '10'
-          type: signal
+          type: gnd
         pin_11:
-          name: '11'
+          name: RF_IN
           number: '11'
           type: signal
         pin_12:
-          name: '12'
+          name: GND
           number: '12'
-          type: signal
+          type: gnd
         pin_13:
-          name: '13'
+          name: GND
           number: '13'
-          type: signal
+          type: gnd
         pin_14:
-          name: '14'
+          name: LNA_EN
           number: '14'
           type: signal
         pin_15:
-          name: '15'
+          name: RESERVED
           number: '15'
-          type: signal
+          type: no_connect
         pin_16:
-          name: '16'
+          name: RESERVED
           number: '16'
-          type: signal
+          type: no_connect
         pin_17:
-          name: '17'
+          name: RESERVED
           number: '17'
-          type: signal
+          type: no_connect
         pin_18:
-          name: '18'
+          name: RESERVED
           number: '18'
-          type: signal
+          type: no_connect
         pin_19:
-          name: '19'
+          name: RESERVED
           number: '19'
-          type: signal
+          type: no_connect
         pin_2:
-          name: '2'
+          name: RESERVED
           number: '2'
-          type: signal
+          type: no_connect
         pin_20:
-          name: '20'
+          name: TXD
           number: '20'
           type: signal
         pin_21:
-          name: '21'
+          name: RXD
           number: '21'
           type: signal
         pin_22:
-          name: '22'
+          name: V_BCKP
           number: '22'
-          type: signal
+          type: power
         pin_23:
-          name: '23'
+          name: VCC
           number: '23'
-          type: signal
+          type: power
         pin_24:
-          name: '24'
+          name: GND
           number: '24'
-          type: signal
+          type: gnd
         pin_3:
-          name: '3'
+          name: TIMEPULSE
           number: '3'
           type: signal
         pin_4:
-          name: '4'
+          name: EXTINT
           number: '4'
           type: signal
         pin_5:
-          name: '5'
+          name: RESERVED
           number: '5'
-          type: signal
+          type: no_connect
         pin_6:
-          name: '6'
+          name: RESERVED
           number: '6'
-          type: signal
+          type: no_connect
         pin_7:
-          name: '7'
+          name: RESERVED
           number: '7'
-          type: signal
+          type: no_connect
         pin_8:
-          name: '8'
+          name: RESET_N
           number: '8'
           type: signal
         pin_9:
-          name: '9'
+          name: VCC_RF
           number: '9'
-          type: signal
+          type: power
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_gnss_module_u_blox_neo_f10n
       regenerate_pngs: false
       svg_details:
@@ -1058,78 +922,78 @@ part_page:
   navigation_link: ../../navigation/electronic/sensor/gnss/module/u_blox/README.md
   oomp_id: electronic_sensor_gnss_module_u_blox_neo_f10n
   pins:
-  - name: '1'
+  - name: SAFEBOOT_N
     number: '1'
     type: signal
-  - name: '2'
+  - name: RESERVED
     number: '2'
-    type: signal
-  - name: '3'
+    type: no_connect
+  - name: TIMEPULSE
     number: '3'
     type: signal
-  - name: '4'
+  - name: EXTINT
     number: '4'
     type: signal
-  - name: '5'
+  - name: RESERVED
     number: '5'
-    type: signal
-  - name: '6'
+    type: no_connect
+  - name: RESERVED
     number: '6'
-    type: signal
-  - name: '7'
+    type: no_connect
+  - name: RESERVED
     number: '7'
-    type: signal
-  - name: '8'
+    type: no_connect
+  - name: RESET_N
     number: '8'
     type: signal
-  - name: '9'
+  - name: VCC_RF
     number: '9'
-    type: signal
-  - name: '10'
+    type: power
+  - name: GND
     number: '10'
-    type: signal
-  - name: '11'
+    type: gnd
+  - name: RF_IN
     number: '11'
     type: signal
-  - name: '12'
+  - name: GND
     number: '12'
-    type: signal
-  - name: '13'
+    type: gnd
+  - name: GND
     number: '13'
-    type: signal
-  - name: '14'
+    type: gnd
+  - name: LNA_EN
     number: '14'
     type: signal
-  - name: '15'
+  - name: RESERVED
     number: '15'
-    type: signal
-  - name: '16'
+    type: no_connect
+  - name: RESERVED
     number: '16'
-    type: signal
-  - name: '17'
+    type: no_connect
+  - name: RESERVED
     number: '17'
-    type: signal
-  - name: '18'
+    type: no_connect
+  - name: RESERVED
     number: '18'
-    type: signal
-  - name: '19'
+    type: no_connect
+  - name: RESERVED
     number: '19'
-    type: signal
-  - name: '20'
+    type: no_connect
+  - name: TXD
     number: '20'
     type: signal
-  - name: '21'
+  - name: RXD
     number: '21'
     type: signal
-  - name: '22'
+  - name: V_BCKP
     number: '22'
-    type: signal
-  - name: '23'
+    type: power
+  - name: VCC
     number: '23'
-    type: signal
-  - name: '24'
+    type: power
+  - name: GND
     number: '24'
-    type: signal
+    type: gnd
   quick_facts:
   - title: OOMP ID
     value: electronic_sensor_gnss_module_u_blox_neo_f10n
@@ -1160,101 +1024,101 @@ part_page:
     value: neo_f10n
 pins:
   pin_1:
-    number: '1'
     name: SAFEBOOT_N
+    number: '1'
     type: signal
-  pin_2:
-    number: '2'
-    name: RESERVED
-    type: no_connect
-  pin_3:
-    number: '3'
-    name: TIMEPULSE
-    type: signal
-  pin_4:
-    number: '4'
-    name: EXTINT
-    type: signal
-  pin_5:
-    number: '5'
-    name: RESERVED
-    type: no_connect
-  pin_6:
-    number: '6'
-    name: RESERVED
-    type: no_connect
-  pin_7:
-    number: '7'
-    name: RESERVED
-    type: no_connect
-  pin_8:
-    number: '8'
-    name: RESET_N
-    type: signal
-  pin_9:
-    number: '9'
-    name: VCC_RF
-    type: power
   pin_10:
-    number: '10'
     name: GND
+    number: '10'
     type: gnd
   pin_11:
-    number: '11'
     name: RF_IN
+    number: '11'
     type: signal
   pin_12:
-    number: '12'
     name: GND
+    number: '12'
     type: gnd
   pin_13:
-    number: '13'
     name: GND
+    number: '13'
     type: gnd
   pin_14:
-    number: '14'
     name: LNA_EN
+    number: '14'
     type: signal
   pin_15:
-    number: '15'
     name: RESERVED
+    number: '15'
     type: no_connect
   pin_16:
-    number: '16'
     name: RESERVED
+    number: '16'
     type: no_connect
   pin_17:
-    number: '17'
     name: RESERVED
+    number: '17'
     type: no_connect
   pin_18:
-    number: '18'
     name: RESERVED
+    number: '18'
     type: no_connect
   pin_19:
-    number: '19'
     name: RESERVED
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: RESERVED
+    number: '2'
     type: no_connect
   pin_20:
-    number: '20'
     name: TXD
+    number: '20'
     type: signal
   pin_21:
-    number: '21'
     name: RXD
+    number: '21'
     type: signal
   pin_22:
-    number: '22'
     name: V_BCKP
+    number: '22'
     type: power
   pin_23:
-    number: '23'
     name: VCC
+    number: '23'
     type: power
   pin_24:
-    number: '24'
     name: GND
+    number: '24'
     type: gnd
+  pin_3:
+    name: TIMEPULSE
+    number: '3'
+    type: signal
+  pin_4:
+    name: EXTINT
+    number: '4'
+    type: signal
+  pin_5:
+    name: RESERVED
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: RESERVED
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: RESERVED
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: RESET_N
+    number: '8'
+    type: signal
+  pin_9:
+    name: VCC_RF
+    number: '9'
+    type: power
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_gnss_module_u_blox_neo_f10n
 regenerate_pngs: false
 svg_details:
@@ -1510,14 +1374,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-datasheet_url: https://raw.githubusercontent.com/sparkfun/SparkFun_u-blox_NEO-F10N/main/docs/assets/component_documentation/NEO-F10N_DataSheet_UBX-23002117.pdf
-dimension_reference:
-  document: u-blox NEO-F10N data sheet UBX-23002117 R03, sections 3 and 6
-  notes: 24-pin module, nominal 16.0 x 12.2 x 2.4 mm; account for residual tabs.
-kicad_review_blocked: 'u-blox NEO-F10N UBX-23002117 R03 pp8-9,13,16 documents 24-pin
-  assignment, nominal 16 x 12.2 x 2.4 mm body and NEO-F10N-00B ordering code. Pins
-  1 SAFEBOOT_N and 3 TIMEPULSE are internally linked through 1 kohm. The catalogue
-  has only the family name: confirm its ordering code. No exact official installed
-  symbol or footprint was found. Obtain verified masters; compare all numbered pads,
-  copper, orientation, depaneling tabs and tolerances with the manufacturer drawing
-  and integration guide; evaluate hand solder separately.'

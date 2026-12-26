@@ -1,8 +1,13 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: IR2136S pp9-10,34,36, 28-lead wide SOIC, C2980
+  notes: Nominal molded body, maximum seated height. Overall span 10.00 to 10.65 mm.
+    Leave unlabelled pins 17, 21 and 25 open.
 dimensions_mm:
-  length: 10.0
-  width: 5.0
+  height: 2.65
+  length: 17.9
+  width: 7.5
 distributors:
 - key: lcsc
   part_number: C2980
@@ -12,6 +17,9 @@ distributors:
   part_number: C2980
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2136STRPBF/C2980
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf/datasheet.pdf
 jlcpcb_selection:
   compatibility_notes: 'Exact Infineon row appended to the unmatched_ics list in working_oomp_populate_ic.py
     under the ic family lock; soic_16/soic_28 (300 mil) are new package tokens. IR2136STRPBF
@@ -59,10 +67,22 @@ jlcpcb_selection:
   verified_on: '2026-09-29'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_driver_three_phase_gate_driver_soic_28_infineon_ir2136strpbf
+kicad_assembly_note: IR2136STRPBF wide SOIC only. Leave unlabelled 17, 21 and 25 floating.
+  DNU is an ERC restriction, not a claim of internal isolation. No high-voltage rating
+  for this layout. Independently review creepage, clearance, insulation, switching
+  loops, bootstrap, grounding and thermal design before use.
+kicad_driver_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/C2980
+  Description: IR2136STRPBF wide SOIC only. Leave unlabelled 17, 21 and 25 floating.
+    DNU is an ERC restriction, not a claim of internal isolation. No high-voltage
+    rating for this layout. Independently review creepage, clearance, insulation,
+    switching loops, bootstrap, grounding and thermal design before use.
 lcsc_search: IR2136STRPBF
 manufacturer: Infineon Technologies
 manufacturers:
@@ -82,6 +102,119 @@ part_numbers_lcsc:
 part_numbers_manufacturer:
 - manufacturer: Infineon Technologies
   part_number: IR2136STRPBF
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power
+  pin_10:
+    name: EN
+    number: '10'
+    type: signal
+  pin_11:
+    name: RCIN
+    number: '11'
+    type: signal
+  pin_12:
+    name: VSS
+    number: '12'
+    type: gnd
+  pin_13:
+    name: COM
+    number: '13'
+    type: power
+  pin_14:
+    name: LO3
+    number: '14'
+    type: signal
+  pin_15:
+    name: LO2
+    number: '15'
+    type: signal
+  pin_16:
+    name: LO1
+    number: '16'
+    type: signal
+  pin_17:
+    name: DNU
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: VS3
+    number: '18'
+    type: power
+  pin_19:
+    name: HO3
+    number: '19'
+    type: signal
+  pin_2:
+    name: ~HIN1
+    number: '2'
+    type: signal
+  pin_20:
+    name: VB3
+    number: '20'
+    type: power
+  pin_21:
+    name: DNU
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: VS2
+    number: '22'
+    type: power
+  pin_23:
+    name: HO2
+    number: '23'
+    type: signal
+  pin_24:
+    name: VB2
+    number: '24'
+    type: power
+  pin_25:
+    name: DNU
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: VS1
+    number: '26'
+    type: power
+  pin_27:
+    name: HO1
+    number: '27'
+    type: signal
+  pin_28:
+    name: VB1
+    number: '28'
+    type: power
+  pin_3:
+    name: ~HIN2
+    number: '3'
+    type: signal
+  pin_4:
+    name: ~HIN3
+    number: '4'
+    type: signal
+  pin_5:
+    name: ~LIN1
+    number: '5'
+    type: signal
+  pin_6:
+    name: ~LIN2
+    number: '6'
+    type: signal
+  pin_7:
+    name: ~LIN3
+    number: '7'
+    type: signal
+  pin_8:
+    name: ~FAULT
+    number: '8'
+    type: signal
+  pin_9:
+    name: ITRIP
+    number: '9'
+    type: signal
 product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IR2136STRPBF/C2980
 svg_details:
 - filename_extra: assembly
@@ -251,4 +384,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: Driver requires verified symbol and package assembly clearance.

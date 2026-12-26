@@ -22,7 +22,13 @@ def main(**kwargs):
         extras_dict[current]["pins"] = {}
         if current == "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc":
             # Xinglight XL-1010RGBC-WS2812B, linked from C5349953, p11.
-            # Confirm the catalogue suffix before releasing CAD assets.
+            # Only for the distributor SKU linked to this drawing.
+            extras_dict[current].update(
+                part_number_jlcpcb='C5349953',
+                dimensions_mm=dict(length=1.0, width=1.0, height=0.8),
+                dimension_reference=dict(document='Xinglight XL-1010RGBC-WS2812B p11, C5349953',
+                                         notes='General tolerance +/-0.1 mm. Check the lot against the linked drawing.'),
+                file_copy=[dict(file_source=f'parts_source/{current}/datasheet.pdf', file_destination='datasheet.pdf')])
             pins = [["1", "data_out"], ["2", "vdd"], ["3", "gnd"], ["4", "data_in"]]
         else:
             # Worldsemi WS2812B 5050: 1 VDD, 2 DOUT, 3 VSS, 4 DIN.
@@ -73,6 +79,14 @@ def main(**kwargs):
         else:
             # OPSCO SK6812MINI-E-012 Rev B/1 pp4-5: 1 GND, 2 DIN,
             # 3 VDD, 4 DOUT. It is not pin-compatible with WS2812B.
+            extras_dict[current].update(
+                manufacturer='OPSCO Optoelectronics', part_number_jlcpcb='C5149201',
+                product_url='https://jlcpcb.com/partdetail/C5149201',
+                name_readable_override='LED SK6812MINI-E 3.2 x 2.8 mm reverse mount',
+                dimensions_mm=dict(length=3.2, width=2.8, height=1.78),
+                dimension_reference=dict(document='OPSCO SK6812MINI-E-012 Rev B/1 pp4-5, C5149201',
+                                         notes='3535 is a legacy ID. Body dimensions exclude leads. Span 5.88 mm, general tolerance +/-0.1 mm.'),
+                file_copy=[dict(file_source=f'parts_source/{current}/datasheet.pdf', file_destination='datasheet.pdf')])
             pins = [["1", "gnd"], ["2", "data_in"], ["3", "vdd"], ["4", "data_out"]]
         for pin_index in range(len(pins)):
             pin = pins[pin_index]

@@ -6,15 +6,25 @@ dimension_reference:
   notes: 9.6 +/- 0.3 x 9.6 +/- 0.3 x 5.0 +/- 0.5 mm body. Opposing contacts are marked
     + and -; the drawing does not number them or specify PCB lands.
 dimensions_mm:
+  height: 5.0
   length: 9.6
   width: 9.6
-  height: 5.0
 distributors: []
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_buzzer_surface_mount_hydz_hyg9605b
+  symbol: Device:Buzzer
+kicad_assembly_note: Engineering lands. OOMP 1 is positive at top, 2 negative at bottom.
+  Check part markings before fitting. Keep the sound port clear. Cool to ambient between
+  reflows. Hand solder at 350 C for at most 5 s.
+kicad_hyg9605b_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://datasheet.lcsc.com/datasheet/pdf/7a99017a170c12c7fe13794ea56ac312.pdf?productCode=C7544819
+  Description: Engineering lands. OOMP 1 is positive at top, 2 negative at bottom.
+    Check part markings before fitting. Keep the sound port clear. Cool to ambient
+    between reflows. Hand solder at 350 C for at most 5 s.
 lcsc_search: HYG-9605B 5V
 manufacturer: HYDZ
 manufacturers:
@@ -193,5 +203,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: HYG-9605B needs a verified PCB land pattern, polarity mapping
-  and compatible official masters before CAD release.

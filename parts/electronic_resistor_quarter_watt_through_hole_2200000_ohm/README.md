@@ -23,6 +23,17 @@ Find this part by its short code **`2Y45OJ`** or the three words **entire fragil
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C5200510](https://www.lcsc.com/product-detail/C5200510.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 2.2M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

@@ -39,8 +39,8 @@ bip_39_full_underscore: sing_popular_oil_screen_chest_hundred_cluster_awful_peli
 category: switch
 category_name: Switch
 dimensions_mm:
-  length: 16.8
-  width: 14.0
+  length: 10.0
+  width: 5.0
 directory: parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch
 distributors: []
 id: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
@@ -51,7 +51,10 @@ kicad:
   allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
+  symbol: Device:RotaryEncoder_Switch
+kicad_assembly_note: Schematic only. SparkFun Roller Encoder Breakout. Encoder A/B/C
+  and separate push S1/S2. The board ties C and S2 together and exposes four header
+  pins. Check actual phase, contact states, unused NC and mounting features.
 lcsc_search: roller encoder roller encoder switch switch
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch
@@ -71,9 +74,10 @@ name: Electronic Switch Roller Encoder Through Hole Roller Encoder Switch
 name_no_class: Electronic Switch Roller Encoder Through Hole Roller Encoder Switch
 name_no_size: Electronic Switch Roller Encoder Through Hole Roller Encoder Switch
 name_no_type: Electronic Switch Roller Encoder Through Hole Roller Encoder Switch
-name_proper: Switch Through Hole Roller Encoder Switch ROLLER ENCODER
-name_readable: Switch Through Hole Roller Encoder Switch ROLLER ENCODER
-name_short: Switch Through Hole Roller Encoder Switch ROLLER ENCODER
+name_proper: Roller encoder with push switch
+name_readable: Roller encoder with push switch
+name_readable_override: Roller encoder with push switch
+name_short: Roller encoder with push switch
 name_space: electronic switch roller encoder through hole roller encoder switch
 name_upper: ELECTRONIC SWITCH ROLLER ENCODER THROUGH HOLE ROLLER ENCODER SWITCH
 oomlout_ai_roboclick_1:
@@ -85,7 +89,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -200,21 +204,26 @@ oomlout_ai_roboclick_4:
       category: switch
       category_name: Switch
       dimensions_mm:
-        length: 16.8
-        width: 14.0
+        length: 10.0
+        width: 5.0
       directory: parts\electronic_switch_roller_encoder_through_hole_roller_encoder_switch
       distributors: []
       kicad:
         allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: Device:RotaryEncoder_Switch
+      kicad_assembly_note: Schematic only. SparkFun Roller Encoder Breakout. Encoder
+        A/B/C and separate push S1/S2. The board ties C and S2 together and exposes
+        four header pins. Check actual phase, contact states, unused NC and mounting
+        features.
       lcsc_search: roller encoder roller encoder switch switch
       manufacturers: []
       name: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
-      name_proper: Switch Through Hole Roller Encoder Switch ROLLER ENCODER
-      name_readable: Switch Through Hole Roller Encoder Switch ROLLER ENCODER
-      name_short: Switch Through Hole Roller Encoder Switch ROLLER ENCODER
+      name_proper: Roller encoder with push switch
+      name_readable: Roller encoder with push switch
+      name_readable_override: Roller encoder with push switch
+      name_short: Roller encoder with push switch
       name_space: electronic switch roller encoder through hole roller encoder switch
       name_upper: ELECTRONIC SWITCH ROLLER ENCODER THROUGH HOLE ROLLER ENCODER SWITCH
       oomlout_ai_roboclick_1:
@@ -226,7 +235,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -333,51 +342,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 11.0
-        - 10.0
-        body_offset:
-        - -1.0
-        - 0.6
-        circles:
-        - - 4.6
-          - 0.6
-          - 2.2
-        - - -1.0
-          - 0.6
-          - 1.6
-        overall:
-        - 16.8
-        - 14.0
-        pin_one:
-        - -3.81
-        - -6.0
-        pins:
-        - - '1'
-          - bottom
-          - -3.81
-          - -6.0
-          - 1.0
-          - 1.0
-        - - '2'
-          - bottom
-          - -1.27
-          - -6.0
-          - 1.0
-          - 1.0
-        - - '3'
-          - bottom
-          - 1.27
-          - -6.0
-          - 1.0
-          - 1.0
-        - - '4'
-          - bottom
-          - 3.81
-          - -6.0
-          - 1.0
-          - 1.0
       part_id: P1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -454,19 +418,7 @@ oomlout_ai_roboclick_4:
           title: Pinout
         navigation_link: ../../navigation/electronic/switch/roller_encoder/through_hole/README.md
         oomp_id: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
-        pins:
-        - name: '1'
-          number: '1'
-          type: signal
-        - name: '2'
-          number: '2'
-          type: signal
-        - name: '3'
-          number: '3'
-          type: signal
-        - name: '4'
-          number: '4'
-          type: signal
+        pins: []
         quick_facts:
         - title: OOMP ID
           value: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
@@ -475,14 +427,11 @@ oomlout_ai_roboclick_4:
         - title: Package / style
           value: roller encoder
         - title: Nominal size
-          value: 16.8 × 14.0 mm
-        - title: Documented pins
-          value: 4
+          value: 10.0 × 5.0 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch
-        summary: Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP
-          electronic switch definition. It uses the roller encoder package or form
-          factor. Its nominal drawing size is 16.8 × 14.0 mm. The definition includes
-          4 documented pins.
+        summary: Roller encoder with push switch is an OOMP electronic switch definition.
+          It uses the roller encoder package or form factor. Its nominal drawing size
+          is 10.0 × 5.0 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -494,23 +443,6 @@ oomlout_ai_roboclick_4:
           value: through_hole
         - level: 15
           value: roller_encoder_switch
-      pins:
-        pin_1:
-          name: '1'
-          number: '1'
-          type: signal
-        pin_2:
-          name: '2'
-          number: '2'
-          type: signal
-        pin_3:
-          name: '3'
-          number: '3'
-          type: signal
-        pin_4:
-          name: '4'
-          number: '4'
-          type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_roller_encoder_through_hole_roller_encoder_switch
       regenerate_pngs: false
       svg_details:
@@ -730,51 +662,6 @@ oomlout_ai_roboclick_6:
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_switch_roller_encoder_through_hole_roller_encoder_switch
-package_drawing:
-  body:
-  - 11.0
-  - 10.0
-  body_offset:
-  - -1.0
-  - 0.6
-  circles:
-  - - 4.6
-    - 0.6
-    - 2.2
-  - - -1.0
-    - 0.6
-    - 1.6
-  overall:
-  - 16.8
-  - 14.0
-  pin_one:
-  - -3.81
-  - -6.0
-  pins:
-  - - '1'
-    - bottom
-    - -3.81
-    - -6.0
-    - 1.0
-    - 1.0
-  - - '2'
-    - bottom
-    - -1.27
-    - -6.0
-    - 1.0
-    - 1.0
-  - - '3'
-    - bottom
-    - 1.27
-    - -6.0
-    - 1.0
-    - 1.0
-  - - '4'
-    - bottom
-    - 3.81
-    - -6.0
-    - 1.0
-    - 1.0
 part_id: P1
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -851,19 +738,7 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/switch/roller_encoder/through_hole/README.md
   oomp_id: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
-  pins:
-  - name: '1'
-    number: '1'
-    type: signal
-  - name: '2'
-    number: '2'
-    type: signal
-  - name: '3'
-    number: '3'
-    type: signal
-  - name: '4'
-    number: '4'
-    type: signal
+  pins: []
   quick_facts:
   - title: OOMP ID
     value: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
@@ -872,13 +747,11 @@ part_page:
   - title: Package / style
     value: roller encoder
   - title: Nominal size
-    value: 16.8 × 14.0 mm
-  - title: Documented pins
-    value: 4
+    value: 10.0 × 5.0 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch
-  summary: Switch Through Hole Roller Encoder Switch ROLLER ENCODER is an OOMP electronic
-    switch definition. It uses the roller encoder package or form factor. Its nominal
-    drawing size is 16.8 × 14.0 mm. The definition includes 4 documented pins.
+  summary: Roller encoder with push switch is an OOMP electronic switch definition.
+    It uses the roller encoder package or form factor. Its nominal drawing size is
+    10.0 × 5.0 mm.
   taxonomy:
   - level: 1
     value: electronic
@@ -890,23 +763,6 @@ part_page:
     value: through_hole
   - level: 15
     value: roller_encoder_switch
-pins:
-  pin_1:
-    name: '1'
-    number: '1'
-    type: signal
-  pin_2:
-    name: '2'
-    number: '2'
-    type: signal
-  pin_3:
-    name: '3'
-    number: '3'
-    type: signal
-  pin_4:
-    name: '4'
-    number: '4'
-    type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_roller_encoder_through_hole_roller_encoder_switch
 regenerate_pngs: false
 svg_details:

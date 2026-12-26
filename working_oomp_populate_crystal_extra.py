@@ -1,6 +1,18 @@
 def main(**kwargs):
     extras_dict = kwargs.get("extras_dict", {})
 
+    current = "electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p"
+    if current in extras_dict:
+        part = extras_dict[current]
+        part["name_readable_override"] = "NDR 420 315 8P SAW resonator"
+        part["dimensions_mm"] = {"length": 5.0, "width": 5.0}
+        part["dimension_reference"] = {
+            "document": "UBR NDR series, SMD 5x5 reference, page 2",
+            "notes": "Nominal case only. Confirm order, terminal view and lands before layout.",
+        }
+        part["file_copy"] = [{"file_source": f"parts_source/{current}/ubr_ndr_series.pdf",
+                              "file_destination": "datasheet.pdf"}]
+
     current = "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf"
     if current in extras_dict:
         extras_dict[current]["part_number_manufacturer_yxc"] = "X322512MSB4SI"

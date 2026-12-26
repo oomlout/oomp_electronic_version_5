@@ -23,6 +23,17 @@ Find this part by its short code **`6UNUKQ`** or the three words **agent alarm p
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C601771](https://www.lcsc.com/product-detail/C601771.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 1.2M&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

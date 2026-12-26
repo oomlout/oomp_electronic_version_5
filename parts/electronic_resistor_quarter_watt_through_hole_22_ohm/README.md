@@ -23,6 +23,17 @@ Find this part by its short code **`4QCQEC`** or the three words **junk dash mai
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C1365706](https://www.lcsc.com/product-detail/C1365706.html) product description. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 22&#x03A9; |
+| Tolerance | &#x00B1;5% |
+| Rated power | 250mW |
+
+
 
 
 

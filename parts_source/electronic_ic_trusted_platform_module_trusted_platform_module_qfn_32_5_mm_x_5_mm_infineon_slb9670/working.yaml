@@ -5,15 +5,35 @@ dimension_reference:
   notes: PG-VQFN-32-13, 5 x 5 mm body, 0.5 mm pitch, 3.6 x 3.6 mm exposed pad connected
     to GND. Height 0.9 mm maximum. Verify official footprint against recommended pattern.
 dimensions_mm:
+  height: 0.9
   length: 5.0
   width: 5.0
-  height: 0.9
 distributors: []
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9670
+  symbol: OOMP_Custom:electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9670
+kicad_assembly_note: PG-VQFN-32-13 VQ/XQ 2.0 only. Confirm temperature suffix. Connect
+  all supply pins, ground EP33 externally and bypass each VDD. SPI mode 0. Tie 14
+  to VDD. Pins 1/16 optional supply ties. Float 29/30. PIRQ needs a pull-up. Infineon
+  4.10 inner span gives +/-2.40 centres for 0.70 x 0.25 perimeter lands. EP3.6 square,
+  0.25 isolation, 0.50 pitch, NSMD +0.05, minimum nominal mask web 0.15. KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+  EP stencil only, 3x3 windows of 0.97 R0.2425 on 1.20 pitch, 0.23 web, 61.83% coverage.
+  No vias. Confirm mask, stencil thickness, paste transfer, via fill and thermal design
+  with assembler.
+kicad_no_auto_hand_solder: true
+kicad_slb9670_review_verified: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/assets/row/public/documents/30/49/infineon-slb-9670vq2.0-datasheet-en.pdf?fileId=5546d4626fc1ce0b016fc78270350cd6%2F
+  Description: PG-VQFN-32-13 VQ/XQ 2.0 only. Confirm temperature suffix. Connect all
+    supply pins, ground EP33 externally and bypass each VDD. SPI mode 0. Tie 14 to
+    VDD. Pins 1/16 optional supply ties. Float 29/30. PIRQ needs a pull-up. Infineon
+    4.10 inner span gives +/-2.40 centres for 0.70 x 0.25 perimeter lands. EP3.6 square,
+    0.25 isolation, 0.50 pitch, NSMD +0.05, minimum nominal mask web 0.15. KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+    EP stencil only, 3x3 windows of 0.97 R0.2425 on 1.20 pitch, 0.23 web, 61.83% coverage.
+    No vias. Confirm mask, stencil thickness, paste transfer, via fill and thermal
+    design with assembler.
 lcsc_search: trusted platform module trusted platform module qfn 32 5 mm x 5 mm infineon
   slb9670 ic
 manufacturers: []
@@ -189,14 +209,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-datasheet_url: https://github.com/Stab-Rabbit-coding/Serenity-UAV/blob/main/avionics/datasheets/infineon/SLB_9670VQ20_Infineon.pdf
-kicad_review_blocked: Infineon SLB 9670 datasheet rev 1.4 p15 specifies PG-VQFN-32-13,
-  5 x 5 mm body, 0.5 mm pitch, 3.6 +/-0.1 mm exposed pad and a 3.6 x 3.6 mm recommended
-  exposed land; EP must be connected to GND. The formerly selected official QFN footprint
-  has a 3.1 mm exposed land and needs engineering assessment against the recommended
-  land. The old illustration incorrectly has 0.625 mm pitch and 2.1 mm exposed pad.
-  Obtain and verify an official symbol for the exact SPI variant, reserved pins and
-  EP ground; compare candidate official footprint peripheral lands, pad numbering,
-  paste apertures, clearance and exposed pad with Infineon recommendations, then determine
-  hand-solder applicability. Fallback disabled; originals archived and legacy preview
-  unverified.

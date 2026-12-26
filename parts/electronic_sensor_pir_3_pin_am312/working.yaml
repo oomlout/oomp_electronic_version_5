@@ -38,20 +38,28 @@ bip_39_full_space: siren unusual speak recall vacuum own hospital blossom silent
 bip_39_full_underscore: siren_unusual_speak_recall_vacuum_own_hospital_blossom_silent_marriage_april_jump
 category: other
 category_name: Other
+datasheet_url: https://cdn-shop.adafruit.com/product-files/4871/4871_C15784.pdf
 dimensions_mm:
   length: 10.0
   width: 5.0
 directory: parts/electronic_sensor_pir_3_pin_am312
 distributors: []
+file_copy:
+- file_destination: hc_sr312_reference.pdf
+  file_source: parts_source/electronic_sensor_pir_3_pin_am312/hc_sr312_reference.pdf
 id: electronic_sensor_pir_3_pin_am312
 id_no_class: electronic_sensor_pir_3_pin_am312
 id_no_size: electronic_sensor_pir_3_pin_am312
 id_no_type: electronic_sensor_pir_3_pin_am312
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
   machine_solder: ''
-  symbol: ''
-  allow_project_fallback: false
+  symbol: OOMP_Custom:electronic_sensor_pir_3_pin_am312
+kicad_assembly_note: Schematic only. AM312 functional reference only. Adafruit 4871
+  HC-SR312 (AM312) sheet p1 and product description show +, centre OUT and minus.
+  V+, OUT and GND are logical connections. Confirm exact module, voltage, header order,
+  orientation, lead size, lens and enclosure clearance before layout.
 lcsc_search: pir 3 pin am312 sensor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_pir_3_pin_am312
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_pir_3_pin_am312
@@ -85,9 +93,19 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/hc_sr312_reference.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_sensor_pir_3_pin_am312/hc_sr312_reference.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/hc_sr312_reference.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -177,7 +195,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -191,7 +209,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -199,15 +217,25 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: other
       category_name: Other
+      datasheet_url: https://cdn-shop.adafruit.com/product-files/4871/4871_C15784.pdf
       dimensions_mm:
         length: 10.0
         width: 5.0
       directory: parts\electronic_sensor_pir_3_pin_am312
       distributors: []
+      file_copy:
+      - file_destination: hc_sr312_reference.pdf
+        file_source: parts_source/electronic_sensor_pir_3_pin_am312/hc_sr312_reference.pdf
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: OOMP_Custom:electronic_sensor_pir_3_pin_am312
+      kicad_assembly_note: Schematic only. AM312 functional reference only. Adafruit
+        4871 HC-SR312 (AM312) sheet p1 and product description show +, centre OUT
+        and minus. V+, OUT and GND are logical connections. Confirm exact module,
+        voltage, header order, orientation, lead size, lens and enclosure clearance
+        before layout.
       lcsc_search: pir 3 pin am312 sensor
       manufacturers: []
       name: electronic_sensor_pir_3_pin_am312
@@ -225,9 +253,19 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/hc_sr312_reference.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_sensor_pir_3_pin_am312/hc_sr312_reference.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/hc_sr312_reference.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -318,7 +356,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -612,7 +650,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -638,7 +676,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -993,8 +1031,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-kicad_review_blocked: The catalogue identifies an AM312 three-pin PIR module but records
-  no manufacturer, exact assembly revision, numbered pinout or physical drawing. The
-  existing 10 x 5 mm dimensions are placeholders. Identify the intended physical module
-  and supplier, obtain its drawing and confirm numbered power, output and ground connections,
-  mounting and clearance before selecting official masters. Fallback disabled.

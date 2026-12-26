@@ -14,6 +14,11 @@ distributors:
   part_number: C84681
   title: LCSC
   url: https://www.lcsc.com/product-detail/C84681.html
+electrical:
+  supply_3v3_mode: 3.1–3.6 V, tie V3 to VCC
+  supply_5v_mode: 4.0–5.3 V, decouple V3 to ground with 0.1 uF
+electrical_note: WCH CH340 Datasheet (I), version 3B, pages 3 and 7–8. Use the V3
+  connection for the chosen supply.
 ic_dimensions_mm:
   body_length: 9.9
   body_length_max: 10.0
@@ -43,6 +48,74 @@ name_short: USB-Serial CH340C SOP-16
 part_id: U1
 part_number_lcsc: C84681
 part_number_manufacturer: CH340C
+pin_note: WCH version 3B, pages 3–4, identifies pin 7 as NC and pin 8 as OUT# (optional
+  second DTR# on some batches). The KiCad symbol marks both NC. Leave unused outputs
+  open. Verify the batch and symbol before using pin 8.
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: DSR#
+    number: '10'
+    type: input
+  pin_11:
+    name: RI#
+    number: '11'
+    type: input
+  pin_12:
+    name: DCD#
+    number: '12'
+    type: input
+  pin_13:
+    name: DTR#
+    number: '13'
+    type: output
+  pin_14:
+    name: RTS#
+    number: '14'
+    type: output
+  pin_15:
+    name: R232
+    number: '15'
+    type: input
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: TXD
+    number: '2'
+    type: output
+  pin_3:
+    name: RXD
+    number: '3'
+    type: input
+  pin_4:
+    name: V3
+    number: '4'
+    type: power_out
+  pin_5:
+    name: UD+
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: UD-
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: OUT#
+    number: '8'
+    type: output
+  pin_9:
+    name: CTS#
+    number: '9'
+    type: input
 product_url: https://www.lcsc.com/product-detail/C84681.html
 svg_details:
 - filename_extra: assembly

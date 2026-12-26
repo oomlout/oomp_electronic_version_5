@@ -25,16 +25,20 @@ distributors:
   part_number: C17168
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/17853-0402WGF0000TCE/C17168
+electrical:
+  maximum_overload_current: 2 A
+  nominal_resistance: 0 Ω
+  rated_current: 1 A
+  resistance_limit: <50 mΩ
+electrical_note: UNI-ROYAL Thick Film Chip Resistors, February 2019 v3, page 5. The
+  jumper current is distinct from its overload limit.
 jlcpcb_selection:
-  compatibility_notes: Existing generic 0402 zero-ohm jumper already listed C17168
-    as an alternative. Promote the verified Basic house choice and retain FOJAN C2906877.
-    Maximum resistance and current rating must be checked from the series datasheet
-    before use in current-sensitive circuits; full pass also checks pad geometry.
+  compatibility_notes: Use the jumper limits on page 5. Percentage tolerance and nominal
+    resistor power do not specify the jumper current.
   datasheet_pages:
-    document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared
-      family copy)
-    marking:
-    - 3
+    document: UNI-ROYAL Thick Film Chip Resistors, February 2019 v3
+    jumper_limits:
+    - 5
     part_number_system:
     - 2
     resistance_range_dimensions:
@@ -45,8 +49,8 @@ jlcpcb_selection:
   pinout_checked: true
   purchase_moq_observed: 1
   ratings:
-    current_rating: pending datasheet review
-    maximum_resistance: pending datasheet review
+    current_rating: 1 A
+    maximum_resistance: <50 mΩ
     nominal_resistance: 0 ohm
     operating_temperature: -55 to +155 C
     power_as_listed: 62.5 mW

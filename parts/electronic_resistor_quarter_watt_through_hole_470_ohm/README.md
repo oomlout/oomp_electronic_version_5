@@ -5,6 +5,8 @@
 Find this part by its short code **`2YAQ6F`** or the three words **entry grid reduce**.
 
 
+> **Package review required before layout or assembly.** C2894503 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 470 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`2YAQ6F`** or the three words **entry grid re
 
 
 
+
+
+## Purchasing notes
+
+C2894503 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

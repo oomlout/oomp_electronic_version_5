@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417](electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:TO-252-2`. [License](../LICENSE.md).

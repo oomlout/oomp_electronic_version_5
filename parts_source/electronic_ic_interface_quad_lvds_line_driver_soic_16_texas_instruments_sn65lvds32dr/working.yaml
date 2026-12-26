@@ -1,6 +1,12 @@
 category: ic
 category_name: IC
+dimension_reference:
+  document: TI SLLS262R pp. 5, 17, 29, 35
+  notes: Nominal body and leads, maximum height. The historical ID segment is obsolete.
+    Use ic_function for the verified circuit role.
+  url: https://www.ti.com/lit/ds/symlink/sn65lvds32.pdf
 dimensions_mm:
+  height: 1.75
   length: 9.9
   width: 3.9
 distributors:
@@ -13,11 +19,13 @@ distributors:
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/TexasInstruments-SN65LVDS32DR/C6913
 ic_dimensions_mm:
+  body_height: 1.75
   body_length: 9.9
   body_width: 3.9
-  overall_width: 6.04
+  overall_width: 6.0
   pin_pitch: 1.27
-  pin_width: 0.42
+  pin_width: 0.41
+ic_function: quad_lvds_line_receiver
 jlcpcb_selection:
   compatibility_notes: Exact device row appended to the unmatched_ics list in working_oomp_populate_ic.py
     under the ic family lock; new tokens disclosed per row (hex_inverter_open_collector,
@@ -58,18 +66,29 @@ jlcpcb_selection:
   verified_on: '2026-09-30'
   visual_review: pending
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr
+  symbol: OOMP_Custom:electronic_ic_interface_quad_lvds_line_driver_soic_16_texas_instruments_sn65lvds32dr
+kicad_assembly_note: SN65LVDS32DR quad LVDS receiver C6913. The driver token in the
+  legacy ID is obsolete. A positive and B negative inputs, tri-state Y. Enabled when
+  G4 high or /G12 low. Check differential impedance and termination at receiver.
+kicad_interface_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.ti.com/lit/ds/symlink/sn65lvds32.pdf
+  Description: SN65LVDS32DR quad LVDS receiver C6913. The driver token in the legacy
+    ID is obsolete. A positive and B negative inputs, tri-state Y. Enabled when G4
+    high or /G12 low. Check differential impedance and termination at receiver.
 lcsc_search: SN65LVDS32DR
 manufacturer: Texas Instruments
 manufacturers:
 - manufacturer: Texas Instruments
   part_number: SN65LVDS32DR
-name_proper: IC SN65LVDS32DR SOIC 16
-name_readable: IC SN65LVDS32DR SOIC 16
-name_short: IC SN65LVDS32DR SOIC 16
+name_proper: SN65LVDS32DR quad LVDS line receiver SOIC-16
+name_readable: SN65LVDS32DR quad LVDS line receiver SOIC-16
+name_readable_override: SN65LVDS32DR quad LVDS line receiver SOIC-16
+name_short: SN65LVDS32DR quad LVDS line receiver SOIC-16
 part_id: U1
 part_number_jlcpcb: C6913
 part_number_jlcpcb_url: https://jlcpcb.com/partdetail/TexasInstruments-SN65LVDS32DR/C6913

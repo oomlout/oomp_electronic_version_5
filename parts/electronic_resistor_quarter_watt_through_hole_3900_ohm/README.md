@@ -5,6 +5,8 @@
 Find this part by its short code **`5APMQL`** or the three words **march claw mango**.
 
 
+> **Package review required before layout or assembly.** C1375312 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 3900 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`5APMQL`** or the three words **march claw ma
 
 
 
+
+
+## Purchasing notes
+
+C1375312 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

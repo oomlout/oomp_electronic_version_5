@@ -9,6 +9,7 @@ from functools import lru_cache
 
 import working_oomp_metadata
 import working_drawer_labels
+from shared_datasheets import reviewed_sheet
 from component_taxonomy import package_token, validate_ic_taxonomy
 
 
@@ -272,13 +273,20 @@ def add_part_page_details(part):
         "navigation_link": working_oomp_metadata.navigation_link_for_part(part),
         "datasheet_path": f"{DATA_DIRECTORY}/datasheet.pdf",
     }
+    page = part["part_page"]
     if part.get("zcode_part_source"):
-        page = part["part_page"]
         if not part.get("diagram_evidence"):
             page.update(main_image={}, diagrams=[], file_previews=[])
         page["has_datasheet"] = os.path.isfile(os.path.join(
             os.path.dirname(__file__), os.path.dirname(part["zcode_part_source"]), "datsheet.pdf"
         ))
+    elif not has_datasheet:
+        sheet = reviewed_sheet(part_name, part)
+        if "path" in sheet:
+            page.update(has_datasheet=True, datasheet_path=sheet["path"])
+            shared = part.get("oomp_datasheet_common_with") or part.get("published_datasheet_owner")
+            field = "shared_datasheet_page" if shared else "source_datasheet_page"
+            page[field] = sheet["page"]
     return part
 
 

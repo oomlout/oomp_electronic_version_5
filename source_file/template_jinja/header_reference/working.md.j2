@@ -1,6 +1,6 @@
 # {{ p.name_short | default(p.name_proper, true) }}
 
-[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details) · [Assembly](#assembly) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Connectors](../../navigation/electronic/connector/README.md) · [Details](#details){% if p.part_page.pins %} · [Pins](#pins){% endif %} · [Assembly](#assembly) · [Files](#files)
 
 {% if p.md5_6_alpha_upper and p.bip_39_3_word_space %}
 Find this part by its short code **`{{ p.md5_6_alpha_upper }}`** or the three words **{{ p.bip_39_3_word_space }}**.
@@ -93,6 +93,17 @@ The prepared header is the starting strip after modification, not an additional 
 One full plastic strip with every contact populated. Separate material meshes are provided for assembly rendering.
 {% endif %}
 
+{% if p.part_page.pins %}
+## Pins
+
+{{ p.pin_note }}
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+{% for pin in p.part_page.pins -%}
+| {{ pin.number }} | {{ pin.name }} | {{ pin.type }} |
+{% endfor %}
+{% endif -%}
 ## Assembly
 
 {% if p.removed_pin_positions is defined %}

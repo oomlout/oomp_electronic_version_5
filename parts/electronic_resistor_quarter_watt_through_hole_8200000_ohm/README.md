@@ -5,6 +5,8 @@
 Find this part by its short code **`7XFJBS`** or the three words **sleep palace sponsor**.
 
 
+> **Package review required before layout or assembly.** C19511659 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 8.2e+06 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`7XFJBS`** or the three words **sleep palace 
 
 
 
+
+
+## Purchasing notes
+
+C19511659 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

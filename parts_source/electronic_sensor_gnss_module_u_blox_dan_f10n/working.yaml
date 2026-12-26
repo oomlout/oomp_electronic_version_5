@@ -1,15 +1,45 @@
 category: other
 category_name: Other
+datasheet_url: https://www.u-blox.com/sites/default/files/documents/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf
+dimension_reference:
+  document: u-blox DAN-F10N UBXDOC-963802114-13074 R05 sections 3, 6 and integration
+    manual UBXDOC-963802114-13252 R03 sections 1.3, 4.5
+  notes: DAN-F10N-01B-00. Nominal 20 x 20 x 11.6 mm. Allow for residual tabs. The
+    21 mm courtyard does not include the RF clearance.
 dimensions_mm:
+  height: 11.6
   length: 20.0
   width: 20.0
-  height: 11.6
 distributors: []
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_sensor_gnss_module_u_blox_dan_f10n/datasheet.pdf
+- file_destination: integration_manual.pdf
+  file_source: parts_source/electronic_sensor_gnss_module_u_blox_dan_f10n/integration_manual.pdf
 kicad:
-  hand_solder: ''
-  machine_solder: ''
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_gnss_module_u_blox_dan_f10n
+  symbol: OOMP_Custom:electronic_sensor_gnss_module_u_blox_dan_f10n
+kicad_assembly_note: Use only for DAN-F10N-01B-00. Confirm order. RXD 9 and TXD 10
+  per integration manual Table 1 and data sheet Table 9. Disregard conflicting pin-state
+  numbering in Table 10. SAFEBOOT_N 18 and TIMEPULSE 20 are linked through 1 kohm.
+  Leave reserved open. Connect EP and all GND pads to a via-stitched solid ground
+  plane, no signal traces beneath. Centre on 70 x 70 mm ground, keep components 10
+  mm away and review signal transitions per manual p71. Courtyard 21 x 21 mm only.
+  Allow for panel tabs, height up to 12.4 mm, RF routing and stencil process (130
+  um recommended).
+kicad_gnss_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.u-blox.com/sites/default/files/documents/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf
+  Description: Use only for DAN-F10N-01B-00. Confirm order. RXD 9 and TXD 10 per integration
+    manual Table 1 and data sheet Table 9. Disregard conflicting pin-state numbering
+    in Table 10. SAFEBOOT_N 18 and TIMEPULSE 20 are linked through 1 kohm. Leave reserved
+    open. Connect EP and all GND pads to a via-stitched solid ground plane, no signal
+    traces beneath. Centre on 70 x 70 mm ground, keep components 10 mm away and review
+    signal transitions per manual p71. Courtyard 21 x 21 mm only. Allow for panel
+    tabs, height up to 12.4 mm, RF routing and stencil process (130 um recommended).
 lcsc_search: gnss module u blox dan f10n sensor
 manufacturers: []
 name_proper: Sensor Module U Blox Dan F10N GNSS
@@ -18,229 +48,229 @@ name_short: Sensor Module U Blox Dan F10N GNSS
 part_id: P1
 pins:
   pin_1:
+    name: GND
     number: '1'
-    name: GND
     type: gnd
-  pin_2:
-    number: '2'
-    name: GND
-    type: gnd
-  pin_3:
-    number: '3'
-    name: GND
-    type: gnd
-  pin_4:
-    number: '4'
-    name: GND
-    type: gnd
-  pin_5:
-    number: '5'
-    name: GND
-    type: gnd
-  pin_6:
-    number: '6'
-    name: GND
-    type: gnd
-  pin_7:
-    number: '7'
-    name: GND
-    type: gnd
-  pin_8:
-    number: '8'
-    name: GND
-    type: gnd
-  pin_9:
-    number: '9'
-    name: RXD
-    type: signal
   pin_10:
-    number: '10'
     name: TXD
+    number: '10'
     type: signal
   pin_11:
-    number: '11'
     name: RESERVED
+    number: '11'
     type: no_connect
   pin_12:
-    number: '12'
     name: RESERVED
+    number: '12'
     type: no_connect
   pin_13:
-    number: '13'
     name: GND
+    number: '13'
     type: gnd
   pin_14:
-    number: '14'
     name: GND
+    number: '14'
     type: gnd
   pin_15:
-    number: '15'
     name: GND
+    number: '15'
     type: gnd
   pin_16:
-    number: '16'
     name: RESET_N
+    number: '16'
     type: signal
   pin_17:
-    number: '17'
     name: EXTINT
+    number: '17'
     type: signal
   pin_18:
-    number: '18'
     name: SAFEBOOT_N
+    number: '18'
     type: signal
   pin_19:
-    number: '19'
     name: GND
+    number: '19'
+    type: gnd
+  pin_2:
+    name: GND
+    number: '2'
     type: gnd
   pin_20:
-    number: '20'
     name: TIMEPULSE
+    number: '20'
     type: signal
   pin_21:
-    number: '21'
     name: GND
+    number: '21'
     type: gnd
   pin_22:
-    number: '22'
     name: GND
+    number: '22'
     type: gnd
   pin_23:
-    number: '23'
     name: GND
+    number: '23'
     type: gnd
   pin_24:
-    number: '24'
     name: RESERVED
+    number: '24'
     type: no_connect
   pin_25:
-    number: '25'
     name: RESERVED
+    number: '25'
     type: no_connect
   pin_26:
-    number: '26'
     name: GND
+    number: '26'
     type: gnd
   pin_27:
-    number: '27'
     name: GND
+    number: '27'
     type: gnd
   pin_28:
-    number: '28'
     name: GND
+    number: '28'
     type: gnd
   pin_29:
-    number: '29'
     name: GND
+    number: '29'
+    type: gnd
+  pin_3:
+    name: GND
+    number: '3'
     type: gnd
   pin_30:
-    number: '30'
     name: GND
+    number: '30'
     type: gnd
   pin_31:
-    number: '31'
     name: VCC_RF
+    number: '31'
     type: power
   pin_32:
-    number: '32'
     name: ANT_CTRL
+    number: '32'
     type: signal
   pin_33:
-    number: '33'
     name: GND
+    number: '33'
     type: gnd
   pin_34:
-    number: '34'
     name: EXT_RF_IN
+    number: '34'
     type: signal
   pin_35:
-    number: '35'
     name: GND
+    number: '35'
     type: gnd
   pin_36:
-    number: '36'
     name: RESERVED
+    number: '36'
     type: no_connect
   pin_37:
-    number: '37'
     name: GND
+    number: '37'
     type: gnd
   pin_38:
-    number: '38'
     name: GND
+    number: '38'
     type: gnd
   pin_39:
-    number: '39'
     name: LNA_EN
+    number: '39'
     type: signal
-  pin_40:
-    number: '40'
+  pin_4:
     name: GND
+    number: '4'
+    type: gnd
+  pin_40:
+    name: GND
+    number: '40'
     type: gnd
   pin_41:
-    number: '41'
     name: GND
+    number: '41'
     type: gnd
   pin_42:
-    number: '42'
     name: GND
+    number: '42'
     type: gnd
   pin_43:
-    number: '43'
     name: GND
+    number: '43'
     type: gnd
   pin_44:
-    number: '44'
     name: GND
+    number: '44'
     type: gnd
   pin_45:
-    number: '45'
     name: RESERVED
+    number: '45'
     type: no_connect
   pin_46:
-    number: '46'
     name: RESERVED
+    number: '46'
     type: no_connect
   pin_47:
-    number: '47'
     name: GND
+    number: '47'
     type: gnd
   pin_48:
-    number: '48'
     name: GND
+    number: '48'
     type: gnd
   pin_49:
-    number: '49'
     name: GND
+    number: '49'
+    type: gnd
+  pin_5:
+    name: GND
+    number: '5'
     type: gnd
   pin_50:
-    number: '50'
     name: GND
+    number: '50'
     type: gnd
   pin_51:
-    number: '51'
     name: GND
+    number: '51'
     type: gnd
   pin_52:
-    number: '52'
     name: VCC
+    number: '52'
     type: power
   pin_53:
-    number: '53'
     name: VCC
+    number: '53'
     type: power
   pin_54:
-    number: '54'
     name: GND
+    number: '54'
     type: gnd
   pin_55:
-    number: '55'
     name: V_BCKP
+    number: '55'
     type: power
   pin_56:
-    number: '56'
     name: GND
+    number: '56'
     type: gnd
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: GND
+    number: '7'
+    type: gnd
+  pin_8:
+    name: GND
+    number: '8'
+    type: gnd
+  pin_9:
+    name: RXD
+    number: '9'
+    type: signal
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -409,17 +439,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-datasheet_url: https://raw.githubusercontent.com/sparkfun/SparkFun_GNSS_DAN-F10N/main/docs/assets/component_documentation/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf
-dimension_reference:
-  document: u-blox DAN-F10N data sheet UBXDOC-963802114-13074 R04, sections 3 and
-    6
-  notes: 56-pin module, nominal 20.0 x 20.0 x 11.6 mm; account for residual tabs.
-kicad_review_blocked: 'u-blox DAN-F10N UBXDOC-963802114-13074 R04 pp10-11,17,21 documents
-  56-pin assignment, nominal 20 x 20 x 11.6 mm body and DAN-F10N-00B ordering code.
-  The catalogue has only the family name: confirm its ordering code. Table 12 on p12
-  lists pin numbers inconsistent with the actual Table 11 pin assignment (for example
-  RXD is 9, not 21); use Table 11 for assignments and obtain clarification before
-  relying on pin-state information. No exact installed official symbol or footprint
-  was found. Obtain verified masters; compare all pads, copper and depaneling tabs
-  against the manufacturer drawing and integration guide, and assess antenna placement
-  and hand solder.'

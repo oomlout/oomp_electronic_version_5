@@ -5,6 +5,8 @@
 Find this part by its short code **`5XWTJA`** or the three words **obscure enroll visit**.
 
 
+> **Package review required before layout or assembly.** C119144 lists 125mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 27 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`5XWTJA`** or the three words **obscure enrol
 
 
 
+
+
+## Purchasing notes
+
+C119144 lists 125mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

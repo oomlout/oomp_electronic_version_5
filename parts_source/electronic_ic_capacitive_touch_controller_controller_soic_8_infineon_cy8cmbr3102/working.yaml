@@ -12,10 +12,22 @@ ic_dimensions_mm:
   pin_pitch: 1.27
   pin_width: 0.42
 kicad:
-  hand_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
-  symbol: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+  symbol: OOMP_Custom:electronic_ic_capacitive_touch_controller_controller_soic_8_infineon_cy8cmbr3102
+kicad_assembly_note: CY8CMBR3102-SX1I with optional tape suffix only. Confirm purchase.
+  Never ground pin 7 at startup. Pin 3 is regulator output, shown passive to permit
+  1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple per Table 5. Fit
+  2.2 nF on CMOD. Use I2C pull-ups.
+kicad_cy8cmbr3102_review_verified: true
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://www.infineon.com/assets/row/public/documents/30/49/infineon-cy8cmbr3002-cy8cmbr3102-cy8cmbr3106s-cy8cmbr3108-cy8cmbr3110-cy8cmbr3116-datasheet-en.pdf
+  Description: CY8CMBR3102-SX1I with optional tape suffix only. Confirm purchase.
+    Never ground pin 7 at startup. Pin 3 is regulator output, shown passive to permit
+    1.8 V bypass. Strap to VDD for 1.71-1.89 V, otherwise decouple per Table 5. Fit
+    2.2 nF on CMOD. Use I2C pull-ups.
 lcsc_search: capacitive touch controller controller soic 8 infineon cy8cmbr3102 ic
 manufacturers: []
 name_proper: IC Capacitive Touch Controller Controller SOIC_8
@@ -93,15 +105,15 @@ pins:
   pin_3:
     name: VCC
     number: '3'
-    type: signal
+    type: power
   pin_4:
     name: VDD
     number: '4'
-    type: signal
+    type: power
   pin_5:
     name: VSS
     number: '5'
-    type: signal
+    type: gnd
   pin_6:
     name: CS1/PS1/GPO0/SH
     number: '6'
@@ -282,5 +294,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-kicad_review_blocked: CY8CMBR3102 needs the exact SOIC order code, multifunction symbol
-  review and verified package clearance.

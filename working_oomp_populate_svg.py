@@ -633,7 +633,8 @@ def add_svg_details(option):
         option.pop('pins', None)
         option.pop('package_drawing', None)
     if (option.get('taxonomy_2'), option.get('taxonomy_14'), option.get('taxonomy_15')) == ('buzzer', 'mu_rata', 'mlt_8530'):
-        option.pop('pins', None)
+        if not option.get('kicad_mlt8530_review_verified'):
+            option.pop('pins', None)
         option.pop('package_drawing', None)
     if (option.get('taxonomy_2'), option.get('taxonomy_15')) == ('switch', 'gt_tc026x_hxxx_lx'):
         option.pop('package_drawing', None)

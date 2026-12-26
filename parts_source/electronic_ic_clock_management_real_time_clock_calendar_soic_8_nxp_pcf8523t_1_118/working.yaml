@@ -1,0 +1,98 @@
+category: ic
+category_name: IC
+datasheet_note: NXP PCF8523 Rev. 7, 28 April 2015, pp. 1–2 features, order and marking.
+  Pin functions pp. 4–5. Fig. 39 p. 56.
+datasheet_url: https://www.nxp.com.cn/docs/en/data-sheet/PCF8523.pdf
+dimensions_mm:
+  lead_pitch: 1.27
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C2651516
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2651516
+drawing_handoff:
+  dimensions: Body 4.8–5.0 × 3.8–4.0 mm, span 5.8–6.2 mm, 1.75 mm high maximum. Pitch
+    1.27 mm.
+  land_pattern: Narrow SOIC-8, four leads per side. SOIC8_150MIL board name agrees
+    with package class.
+  marking: 8523T per table 3.
+  model_reference: KiCad generic narrow SOIC-8.
+  orientation: Pin 1 OSCI at index. Keep crystal wiring to pins 1–2 short. Pin 3 VBAT,
+    pin 4 VSS, pin 8 VDD.
+  package_reference: SO8 SOT96-1. Ordering code 935293581118.
+electrical:
+  backup_current: 150 nA typical at 3 V and 25 °C
+  clock_operating_voltage: 1.0 to 5.5 V
+  crystal: 32.768 kHz
+  interface: I2C up to 1 MHz under specified conditions
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Timer_RTC:PCF8523T
+lcsc_search: PCF8523T/1,118
+manufacturer: NXP
+manufacturers:
+- manufacturer: NXP
+  part_number: PCF8523T/1,118
+name_proper: NXP PCF8523T/1,118 I2C real-time clock and calendar
+name_readable: NXP PCF8523T/1,118 I2C real-time clock and calendar
+name_readable_override: NXP PCF8523T/1,118 I2C real-time clock and calendar
+name_short: NXP PCF8523T/1,118 I2C real-time clock and calendar
+part_number_jlcpcb: C2651516
+part_number_manufacturer: PCF8523T/1,118
+pins:
+  pin_1:
+    name: OSCI
+    number: '1'
+    type: input
+  pin_2:
+    name: OSCO
+    number: '2'
+    type: output
+  pin_3:
+    name: VBAT
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCL
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{INT1}/CLKOUT
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+procurement_notes: 13 inch tape and reel, SO8 only.
+product_url: https://jlcpcb.com/partdetail/NXPSemicon-PCF8523T_1118/C2651516
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: pcf8523t_1_118
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: real_time_clock_calendar
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118/working.yaml

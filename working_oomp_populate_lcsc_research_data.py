@@ -74,6 +74,8 @@ LCSC_RESEARCH = {
         "lcsc_query": "0603 4.7uF",
     },
     "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt": {
+        "research_status": "rejected",
+        "rejection_reason": "C6387914 is a 47 uF 3528 B-case capacitor. This entry requires 4.7 uF in a 3216 A case.",
         "manufacturer": "Xiangyee",
         "part_number_manufacturer": "CA45-B016K476T",
         "part_number_lcsc": "C6387914",
@@ -334,7 +336,8 @@ LCSC_RESEARCH = {
     },
     "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb": {
         "manufacturer": "JST",
-        "part_number_manufacturer": "SM02B-SRSS-TB(LF)(SN)",
+        "part_number_manufacturer": "SM02B-SRSS-TB",
+        "supplier_mpn": "SM02B-SRSS-TB(LF)(SN)",
         "part_number_lcsc": "C160402",
         "lcsc_description": "Connector Header 2 position 1mm Pitch 1A Surface Mount, Right Angle -25℃~+85℃",
         "lcsc_stock": 83995,
@@ -342,10 +345,11 @@ LCSC_RESEARCH = {
     },
     "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb": {
         "manufacturer": "JST",
-        "part_number_manufacturer": "SM03B-SURS-TF(LF)(SN)",
-        "part_number_lcsc": "C265338",
-        "lcsc_description": "Connector Header 3 position 0.8mm Pitch 0.5A Surface Mount, Right Angle -25℃~+85℃",
-        "lcsc_stock": 34695,
+        "part_number_manufacturer": "SM03B-SRSS-TB",
+        "supplier_mpn": "SM03B-SRSS-TB(LF)(SN)",
+        "part_number_lcsc": "C160403",
+        "lcsc_description": "Connector Header 3 position 1mm Pitch 1A Surface Mount, Right Angle -25℃~+85℃",
+        "lcsc_stock": 24095,
         "lcsc_query": "SH-1-MM-PITCH-SURFACE-MOUNT-RIGHT-ANGLE-3-PIN-JST-SM03B-SRSS-TB",
     },
     "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb": {
@@ -459,7 +463,8 @@ LCSC_RESEARCH = {
     },
     "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_3_pin_jst_bm03b_srss_tb": {
         "manufacturer": "JST",
-        "part_number_manufacturer": "BM03B-SRSS-TB(LF)(SN)",
+        "part_number_manufacturer": "BM03B-SRSS-TB",
+        "supplier_mpn": "BM03B-SRSS-TB(LF)(SN)",
         "part_number_lcsc": "C160389",
         "lcsc_description": "Connector Header 3 position 1mm Pitch 1A Surface Mount,Vertical -25℃~+85℃",
         "lcsc_stock": 38090,
@@ -3551,6 +3556,8 @@ LCSC_RESEARCH = {
         "lcsc_query": "1206 82Ω",
     },
     "electronic_resistor_2512_0_2_ohm": {
+        "research_status": "rejected",
+        "rejection_reason": "C5119990 is 2 ohms. This part requires 0.2 ohm.",
         "manufacturer": "FH",
         "part_number_manufacturer": "RPL-12L2R00FT",
         "part_number_lcsc": "C5119990",
@@ -3559,6 +3566,8 @@ LCSC_RESEARCH = {
         "lcsc_query": "2512 2Ω",
     },
     "electronic_resistor_2512_13_3_ohm": {
+        "research_status": "rejected",
+        "rejection_reason": "C6981998 is 133 ohms. This part requires 13.3 ohms.",
         "manufacturer": "SEI(Stackpole Electronics Inc.)",
         "part_number_manufacturer": "RMEF2512FT133R",
         "part_number_lcsc": "C6981998",

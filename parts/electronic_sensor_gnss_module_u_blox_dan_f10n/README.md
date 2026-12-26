@@ -1,6 +1,6 @@
 # Sensor Module U Blox Dan F10N GNSS
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5M4M0W`** or the three words **morning conduct club**.
 
@@ -38,6 +38,7 @@ Find this part by its short code **`5M4M0W`** or the three words **morning condu
 
 | Measurement | Value |
 | --- | ---: |
+| Height | 11.6 mm |
 | Length | 20.0 mm |
 | Width | 20.0 mm |
 
@@ -50,63 +51,69 @@ Find this part by its short code **`5M4M0W`** or the three words **morning condu
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
-| 11 | 11 | signal |
-| 12 | 12 | signal |
-| 13 | 13 | signal |
-| 14 | 14 | signal |
-| 15 | 15 | signal |
-| 16 | 16 | signal |
-| 17 | 17 | signal |
-| 18 | 18 | signal |
-| 19 | 19 | signal |
-| 20 | 20 | signal |
-| 21 | 21 | signal |
-| 22 | 22 | signal |
-| 23 | 23 | signal |
-| 24 | 24 | signal |
-| 25 | 25 | signal |
-| 26 | 26 | signal |
-| 27 | 27 | signal |
-| 28 | 28 | signal |
-| 29 | 29 | signal |
-| 30 | 30 | signal |
-| 31 | 31 | signal |
-| 32 | 32 | signal |
-| 33 | 33 | signal |
-| 34 | 34 | signal |
-| 35 | 35 | signal |
-| 36 | 36 | signal |
-| 37 | 37 | signal |
-| 38 | 38 | signal |
-| 39 | 39 | signal |
-| 40 | 40 | signal |
-| 41 | 41 | signal |
-| 42 | 42 | signal |
-| 43 | 43 | signal |
-| 44 | 44 | signal |
-| 45 | 45 | signal |
-| 46 | 46 | signal |
-| 47 | 47 | signal |
-| 48 | 48 | signal |
-| 49 | 49 | signal |
-| 50 | 50 | signal |
-| 51 | 51 | signal |
-| 52 | 52 | signal |
-| 53 | 53 | signal |
-| 54 | 54 | signal |
-| 55 | 55 | signal |
-| 56 | 56 | signal |
+| 1 | GND | gnd |
+| 2 | GND | gnd |
+| 3 | GND | gnd |
+| 4 | GND | gnd |
+| 5 | GND | gnd |
+| 6 | GND | gnd |
+| 7 | GND | gnd |
+| 8 | GND | gnd |
+| 9 | RXD | signal |
+| 10 | TXD | signal |
+| 11 | RESERVED | no_connect |
+| 12 | RESERVED | no_connect |
+| 13 | GND | gnd |
+| 14 | GND | gnd |
+| 15 | GND | gnd |
+| 16 | RESET_N | signal |
+| 17 | EXTINT | signal |
+| 18 | SAFEBOOT_N | signal |
+| 19 | GND | gnd |
+| 20 | TIMEPULSE | signal |
+| 21 | GND | gnd |
+| 22 | GND | gnd |
+| 23 | GND | gnd |
+| 24 | RESERVED | no_connect |
+| 25 | RESERVED | no_connect |
+| 26 | GND | gnd |
+| 27 | GND | gnd |
+| 28 | GND | gnd |
+| 29 | GND | gnd |
+| 30 | GND | gnd |
+| 31 | VCC_RF | power |
+| 32 | ANT_CTRL | signal |
+| 33 | GND | gnd |
+| 34 | EXT_RF_IN | signal |
+| 35 | GND | gnd |
+| 36 | RESERVED | no_connect |
+| 37 | GND | gnd |
+| 38 | GND | gnd |
+| 39 | LNA_EN | signal |
+| 40 | GND | gnd |
+| 41 | GND | gnd |
+| 42 | GND | gnd |
+| 43 | GND | gnd |
+| 44 | GND | gnd |
+| 45 | RESERVED | no_connect |
+| 46 | RESERVED | no_connect |
+| 47 | GND | gnd |
+| 48 | GND | gnd |
+| 49 | GND | gnd |
+| 50 | GND | gnd |
+| 51 | GND | gnd |
+| 52 | VCC | power |
+| 53 | VCC | power |
+| 54 | GND | gnd |
+| 55 | V_BCKP | power |
+| 56 | GND | gnd |
 
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -159,9 +166,21 @@ Find this part by its short code **`5M4M0W`** or the three words **morning condu
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_sensor_gnss_module_u_blox_dan_f10n.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_sensor_gnss_module_u_blox_dan_f10n.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Integration manual** | — | [PDF](data/integration_manual.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -174,8 +193,6 @@ Find this part by its short code **`5M4M0W`** or the three words **morning condu
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_dan_f10n)
 
 
-
-[Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md)
 
 
 ---

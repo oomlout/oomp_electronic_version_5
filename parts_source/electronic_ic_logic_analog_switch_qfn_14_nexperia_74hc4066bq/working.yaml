@@ -12,6 +12,9 @@ dimensions_mm:
   length: 3.0
   width: 2.5
 distributors: []
+electrical:
+  recommended_supply: 2.0–10.0 V
+electrical_note: Nexperia 74HC4066BQ, PDF pages 1 and 4, table 5. Use the HC column.
 kicad:
   allow_project_fallback: false
   hand_solder: ''
@@ -23,7 +26,10 @@ kicad_symbol_metadata:
     to VCC
 kicad_symbol_variant: nexperia_74hc4066bq_optional_exposed_land
 lcsc_search: logic analog switch qfn 14 nexperia 74hc4066bq ic
-manufacturers: []
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: 74HC4066BQ
 name_proper: IC Logic Analog Switch QFN_14
 name_readable: IC Logic Analog Switch QFN_14
 name_short: IC Logic Analog Switch QFN_14
@@ -124,6 +130,7 @@ package_drawing:
     - 0.25
     - 0.4
 part_id: U1
+part_number_manufacturer: 74HC4066BQ
 pins:
   pin_1:
     name: 1Y
@@ -181,6 +188,9 @@ pins:
     name: 3Z
     number: '9'
     type: signal
+procurement_notes: In the Nexperia ordering table select 74HC4066BQ, SOT762-1. Check
+  the BQ footprint before ordering. PW uses a different TSSOP package.
+product_url: https://www.nexperia.com/products/analog-logic-ics/analog-switches-and-multiplexers/analog-switches/series/74HC4066-74HCT4066.html
 svg_details:
 - filename_extra: assembly
   make_a4: false

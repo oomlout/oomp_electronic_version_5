@@ -15,6 +15,10 @@ distributors:
   part_number: C105167
   title: LCSC
   url: https://www.lcsc.com/product-detail/C105167.html
+electrical:
+  supply_without_internal_regulator: 3.0–3.6 V
+electrical_note: Silicon Labs CP2102N revision 1.5, PDF page 6, figure 2.3. Check
+  revision-specific behaviour for A01 before use.
 kicad:
   hand_solder: ''
   machine_solder: Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm
@@ -31,6 +35,126 @@ name_short: USB-Serial CP2102N-A01-GQFN28R
 part_id: U1
 part_number_lcsc: C105167
 part_number_manufacturer: CP2102N-A01-GQFN28R
+pin_note: QFN28 numbering follows the KiCad symbol and CP2102N family table on PDF
+  pages 27–28. Pin 29 is the centre ground pad. The ordering table lists A02. Confirm
+  A01 firmware behaviour separately.
+pins:
+  pin_1:
+    name: ~{DCD}
+    number: '1'
+    type: input
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: ~{SUSPEND}
+    number: '11'
+    type: output
+  pin_12:
+    name: SUSPEND
+    number: '12'
+    type: output
+  pin_13:
+    name: CHREN
+    number: '13'
+    type: output
+  pin_14:
+    name: CHR1
+    number: '14'
+    type: output
+  pin_15:
+    name: CHR0
+    number: '15'
+    type: output
+  pin_16:
+    name: ~{WAKEUP}/GPIO.3
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: RS485/GPIO.2
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: ~{RXT}/GPIO.1
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: ~{TXT}/GPIO.0
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: ~{RI}/CLK
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: GPIO.6
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GPIO.5
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: GPIO.4
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: ~{CTS}
+    number: '23'
+    type: input
+  pin_24:
+    name: ~{RTS}
+    number: '24'
+    type: output
+  pin_25:
+    name: RXD
+    number: '25'
+    type: input
+  pin_26:
+    name: TXD
+    number: '26'
+    type: output
+  pin_27:
+    name: ~{DSR}
+    number: '27'
+    type: input
+  pin_28:
+    name: ~{DTR}
+    number: '28'
+    type: output
+  pin_29:
+    name: GND
+    number: '29'
+    type: passive
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: D+
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: D-
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: VDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VREGIN
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VBUS
+    number: '8'
+    type: input
+  pin_9:
+    name: ~{RST}
+    number: '9'
+    type: input
 product_url: https://www.lcsc.com/product-detail/C105167.html
 svg_details:
 - filename_extra: assembly

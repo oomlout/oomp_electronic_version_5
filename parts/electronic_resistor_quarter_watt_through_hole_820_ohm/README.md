@@ -5,6 +5,8 @@
 Find this part by its short code **`1SN9YV`** or the three words **come concert peanut**.
 
 
+> **Package review required before layout or assembly.** C1374618 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 820 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`1SN9YV`** or the three words **come concert 
 
 
 
+
+
+## Purchasing notes
+
+C1374618 lists 500mW for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

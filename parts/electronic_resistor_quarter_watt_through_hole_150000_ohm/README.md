@@ -5,6 +5,8 @@
 Find this part by its short code **`9MMWLB`** or the three words **walnut crisp fall**.
 
 
+> **Package review required before layout or assembly.** C121884 lists 3W for a 250 mW target. Confirm axial size and lead spacing before sourcing. Do not assume that this listing is a drop-in replacement.
+
 
 ![Resistor 150000 Ohm QUARTER_WATT_THROUGH_HOLE pinout](data/working_svg_square_pins.svg)
 
@@ -27,6 +29,11 @@ Find this part by its short code **`9MMWLB`** or the three words **walnut crisp 
 
 
 
+
+
+## Purchasing notes
+
+C121884 lists 3W for a 250 mW target. Confirm axial size and lead spacing before sourcing.
 
 
 

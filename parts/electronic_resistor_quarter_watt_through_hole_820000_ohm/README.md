@@ -23,6 +23,17 @@ Find this part by its short code **`39CZXB`** or the three words **fatal half fl
 | Nominal size | 6.5 &#x00D7; 2.5 mm |
 
 
+## Electrical specifications
+
+Archived [LCSC C136537](https://www.lcsc.com/product-detail/C136537.html) product description. The recorded manufacturer code is incomplete. Check the full ordering code with the supplier. Verify the axial dimensions and lead spacing before assembly.
+
+| Property | Value |
+| --- | --- |
+| Resistance | 820k&#x03A9; |
+| Tolerance | &#x00B1;2% |
+| Rated power | 250mW |
+
+
 
 
 

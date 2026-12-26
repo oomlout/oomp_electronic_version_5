@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115](electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-323_SC-70`. [License](../LICENSE.md).

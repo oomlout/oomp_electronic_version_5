@@ -1,5 +1,7 @@
 category: capacitor
 category_name: Capacitor
+datasheet_note: KYOCERA AVX TAJ, TDS-PTNO-0024 Rev. 3, PDF pages 1 and 6. TAJA226*010#NJ
+  covers TAJA226K010RNJ. K specifies ±10%. The stripe marks positive.
 dimensions_mm:
   length: 3.2
   width: 1.6
@@ -10,8 +12,12 @@ distributors:
   url: https://www.lcsc.com/product-detail/C11366.html
 electrical:
   capacitance: 22 uF
+  category_voltage_at_125_c: 7 V
+  maximum_esr_at_100_khz: 3 Ω
+  rated_voltage_at_85_c: 10 V
   tolerance: 10%
   voltage: 10 V
+electrical_note: TAJ A case, 22 µF. Observe the voltage derating above 85 °C.
 generic_match:
   footprints:
   - Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I
@@ -34,6 +40,7 @@ manufacturers:
 name_proper: Capacitor 22 uF 10 V Tantalum 3216 AVX A
 name_readable: Capacitor 22 uF 10 V Tantalum 3216 AVX A
 name_short: Capacitor 22 uF 10 V Tantalum 3216 AVX A
+oomp_datasheet_common_with: electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej
 part_id: C1
 part_number_lcsc: C11366
 part_number_manufacturer: TAJA226K010RNJ
@@ -47,6 +54,8 @@ pins:
     name: negative
     number: '2'
     type: passive
+procurement_notes: Allow up to 1.8 mm height for the A case (1.6 mm nominal). Check
+  clearance on boards using a 1.0 mm high Kemet I footprint.
 product_url: https://www.lcsc.com/product-detail/C11366.html
 research_notes:
 - LCSC verifies AVX A case 3.2 x 1.6 x 1.8 mm. The project uses a Kemet-I height-1.0

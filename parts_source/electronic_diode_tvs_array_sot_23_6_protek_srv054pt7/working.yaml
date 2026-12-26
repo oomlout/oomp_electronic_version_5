@@ -1,27 +1,51 @@
 category: diode
 category_name: Diode
+dimension_reference:
+  document: ProTek 05150.R16 pp1,6-7
+  notes: Metric body midpoints, max height, 2.60 to 3.00 mm lead span. Use controlling
+    inch values for lands.
 dimensions_mm:
-  length: 2.9
-  width: 1.6
+  height: 1.45
+  length: 2.925
+  width: 1.625
 distributors:
 - key: lcsc
   part_number: C85364
   title: LCSC
   url: https://www.lcsc.com/product-detail/C85364.html
+- key: jlcpcb
+  part_number: C85364
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C85364
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_diode_tvs_array_sot_23_6_protek_srv054pt7/datasheet.pdf
 kicad:
+  allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
-  symbol: ''
+  machine_solder: OOMP_Custom:electronic_diode_tvs_array_sot_23_6_protek_srv054pt7
+  symbol: Power_Protection:SRV05-4
+kicad_assembly_note: ProTek SRV05-4-P-T7. VN pin 2 to GND, VP pin 5 to REF. IO1-4
+  on 1,3,4,6. Keep ESD current paths short. Confirm REF wiring, placement, mask and
+  stencil.
+kicad_no_auto_hand_solder: true
+kicad_symbol_metadata:
+  Datasheet: https://jlcpcb.com/partdetail/C85364
+  Description: ProTek SRV05-4-P-T7. VN pin 2 to GND, VP pin 5 to REF. IO1-4 on 1,3,4,6.
+    Keep ESD current paths short. Confirm REF wiring, placement, mask and stencil.
 lcsc_search: SRV05-4-P-T7
+manufacturer: ProTek Devices
 manufacturers:
-- manufacturer: ''
+- manufacturer: ProTek Devices
   part_number: SRV05-4-P-T7
 name_proper: Diode SRV05-4-P-T7 SOT-23-6
 name_readable: Diode SRV05-4-P-T7 SOT-23-6
 name_short: Diode SRV05-4-P-T7 SOT-23-6
 part_id: D1
+part_number_jlcpcb: C85364
 part_number_lcsc: C85364
 part_number_manufacturer: SRV05-4-P-T7
+product_url: https://jlcpcb.com/partdetail/C85364
 svg_details:
 - filename_extra: assembly
   make_a4: false
