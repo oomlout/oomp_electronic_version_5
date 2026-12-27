@@ -33,6 +33,13 @@ PREVIOUS_4UCON_PACKAGE_SCRIPT = '3dd371faedc2ad74d08bb025253789ab82cf74926f211e8
 PREVIOUS_WIDE_CONNECTOR_ACTION = '176dcb579c5ae956436803c1bd09b22d84991abd60e9d36fad35c6338d47269e'
 PREVIOUS_IDC_ACTION = 'a840f1c8fab6aa6af2334e8ed00bc22c5453075f5855844d2d33375524b62888'
 PREVIOUS_IDC_PACKAGE_SCRIPT = 'a3bba5b7d4674526d441d8d19d70282ed1bc8c79f15396d656f341d8a5f0e2d5'
+# The archive loader fix changes no geometry for already-rendered packages.
+PREVIOUS_ARCHIVE_ACTION = '47a9869b019a3940d846c175f5610975d00012e16ae8e6e4efdf0b2ea0f8eca6'
+PREVIOUS_ARCHIVE_PACKAGE_SCRIPT = '60f4a7536228c671d680377f35e7d595970c8697b47f07fe7c293d5bf1365fc2'
+# Texture hooks are opt-in through a pinned adapter.  The old package worker
+# produced identical output for manifests without an adapter.
+PREVIOUS_TEXTURE_HOOK_ACTION = '04e46cfa89a0217210cb631d649d784787f5301153e53f1dc21c10bd94d43859'
+PREVIOUS_TEXTURE_HOOK_PACKAGE = '40df3237f2ed36dea9bd3b6893647aa1fec4bb6c5b9289947872b9f481d90b13'
 JST_PH_SIDE_MODEL = 'kicad_agents/display_model_jst_ph_sm4_side.py'
 TERMINAL_4UCON_MODEL = 'kicad_agents/display_model_4ucon_1406.py'
 IDC_BOX_HEADER_MODEL = 'kicad_agents/display_model_idc_box_header.py'
@@ -90,7 +97,17 @@ def current(folder):
         expected = inputs(folder)
         recorded = manifest['inputs']
         if recorded != expected:
-            recipe = json.loads((folder / 'manifest.json').read_bytes())['recipe']
+            studio = json.loads((folder / 'manifest.json').read_bytes())
+            if (not studio.get('model', {}).get('adapter_sha256') and
+                    recorded.get(PACKAGE_SCRIPT.name) == PREVIOUS_TEXTURE_HOOK_PACKAGE):
+                expected[PACKAGE_SCRIPT.name] = PREVIOUS_TEXTURE_HOOK_PACKAGE
+            unchanged_texture_hook = dict(expected)
+            unchanged_texture_hook['mat_render_action.py'] = PREVIOUS_TEXTURE_HOOK_ACTION
+            if recorded.get('mat_render_action.py') == PREVIOUS_ARCHIVE_ACTION:
+                expected['mat_render_action.py'] = PREVIOUS_ARCHIVE_ACTION
+                if recorded.get(PACKAGE_SCRIPT.name) == PREVIOUS_ARCHIVE_PACKAGE_SCRIPT:
+                    expected[PACKAGE_SCRIPT.name] = PREVIOUS_ARCHIVE_PACKAGE_SCRIPT
+            recipe = studio['recipe']
             model = recipe.get('model', {}).get('relative_path')
             if model != IDC_BOX_HEADER_MODEL and recorded.get(PACKAGE_SCRIPT.name) == PREVIOUS_IDC_PACKAGE_SCRIPT:
                 expected[PACKAGE_SCRIPT.name] = PREVIOUS_IDC_PACKAGE_SCRIPT
@@ -126,7 +143,7 @@ def current(folder):
             changed_selection = needs_large_mat(folder) and footprint_extent(folder) <= 70
             if ((model != TERMINAL_4UCON_MODEL and recorded == unchanged_4ucon) or
                 (model != IDC_BOX_HEADER_MODEL and recorded == unchanged_idc) or
-                recorded in (unchanged_wide, unchanged_package, unchanged_jst, unchanged_framing,
+                recorded in (unchanged_texture_hook, unchanged_wide, unchanged_package, unchanged_jst, unchanged_framing,
                              unchanged_selection, unchanged_clearance) or
                 (not changed_selection and (recorded == previous or
                  (not radial_led and recorded == legacy)))):

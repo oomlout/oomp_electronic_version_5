@@ -69,9 +69,9 @@ def create_textures(marking, text, bounds_mm, folder):
                     raise ValueError('Character underline has no visible width')
             draw.rectangle((x0, text_height + gap, x1, glyph.height - 1), fill=255)
         rotation = marking.get('rotation_degrees', 0)
-        if rotation not in (0, 90) or isinstance(rotation, bool):
-            raise ValueError('Marking rotation must be 0 or 90 degrees')
-        if rotation == 90:
+        if rotation not in (0, 90, 180, 270) or isinstance(rotation, bool):
+            raise ValueError('Marking rotation must be 0, 90, 180 or 270 degrees')
+        if rotation in (90, 270):
             # Width follows physical Y, height follows X; compensate for the
             # rectangular bitmap and the different physical dimensions.
             along, across = marking['maximum_width_mm'], marking['maximum_height_mm']
@@ -80,7 +80,8 @@ def create_textures(marking, text, bounds_mm, folder):
             scale_mm = min(along / glyph.width, across / glyph.height)
             pixel_width = round(glyph.height * scale_mm * width / bounds_mm[0])
             pixel_height = round(glyph.width * scale_mm * height / bounds_mm[1])
-            glyph = glyph.transpose(Image.Transpose.ROTATE_90).resize(
+            direction = Image.Transpose.ROTATE_90 if rotation == 90 else Image.Transpose.ROTATE_270
+            glyph = glyph.transpose(direction).resize(
                 (max(1, pixel_width), max(1, pixel_height)), Image.Resampling.LANCZOS)
         elif marking.get('physical_aspect', False):
             # Bitmap pixels represent different physical distances on each
@@ -99,6 +100,8 @@ def create_textures(marking, text, bounds_mm, folder):
                 raise ValueError('Marking exceeds the reviewed central coating area')
             scale = min(max_width / glyph.width, max_height / glyph.height)
             glyph = glyph.resize((round(glyph.width * scale), round(glyph.height * scale)), Image.Resampling.LANCZOS)
+        if rotation == 180:
+            glyph = glyph.transpose(Image.Transpose.ROTATE_180)
         offset = marking.get('offset_x_mm', 0)
         if isinstance(offset, bool) or not isinstance(offset, (int, float)) or not math.isfinite(offset):
             raise ValueError('Marking offset must be a finite number of millimetres')

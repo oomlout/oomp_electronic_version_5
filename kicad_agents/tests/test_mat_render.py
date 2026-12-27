@@ -11,6 +11,31 @@ from working_oomp import add_part_build_actions
 
 
 class MatRenderTests(unittest.TestCase):
+    def test_texture_hook_compatibility_only_reuses_unaffected_packages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for name in mat.OUTPUTS:
+                (folder / name).write_bytes(name.encode())
+            for adapter, old_package, accepted in (
+                    (False, True, True), (True, True, False),
+                    (False, False, True), (True, False, True)):
+                model = {'actual_bounds_mm': [2, 3, 4]}
+                if adapter:
+                    model['adapter_sha256'] = 'a' * 64
+                (folder / 'manifest.json').write_text(json.dumps({
+                    'model': model, 'recipe': {'family': 'example'},
+                }))
+                previous = mat.inputs(folder)
+                previous['mat_render_action.py'] = mat.PREVIOUS_TEXTURE_HOOK_ACTION
+                if old_package:
+                    previous['mat_package.py'] = mat.PREVIOUS_TEXTURE_HOOK_PACKAGE
+                (folder / 'mat_manifest.json').write_text(json.dumps({
+                    'inputs': previous, 'artifacts': {
+                        name: mat.digest(folder / name) for name in mat.OUTPUTS}}))
+                self.assertEqual(mat.current(folder), accepted)
+            (folder / 'mat.png').write_bytes(b'changed')
+            self.assertFalse(mat.current(folder))
+
     def test_reviewed_render_is_scheduled_in_normal_build(self):
         part = {'name': 'electronic_example', 'display_render': {'image': 'data/display_render/render.png'}}
         add_part_build_actions(part, 0)
@@ -103,6 +128,24 @@ class MatRenderTests(unittest.TestCase):
             previous = mat.inputs(folder)
             previous.pop(mat.LARGE_BLENDER_SCRIPT.name)
             previous['mat_render_action.py'] = mat.PREVIOUS_ACTION
+            manifest = {'inputs': previous,
+                        'artifacts': {name: mat.digest(folder / name) for name in mat.OUTPUTS}}
+            (folder / 'mat_manifest.json').write_text(json.dumps(manifest))
+            self.assertTrue(mat.current(folder))
+            (folder / 'mat.png').write_bytes(b'changed')
+            self.assertFalse(mat.current(folder))
+
+    def test_archive_loader_fix_preserves_reviewed_mats_but_not_changed_images(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder / 'manifest.json').write_text(json.dumps({
+                'model': {'actual_bounds_mm': [2, 3, 4]}, 'recipe': {'family': 'example'},
+            }))
+            for name in mat.OUTPUTS:
+                (folder / name).write_bytes(name.encode())
+            previous = mat.inputs(folder)
+            previous['mat_render_action.py'] = mat.PREVIOUS_ARCHIVE_ACTION
+            previous['mat_package.py'] = mat.PREVIOUS_ARCHIVE_PACKAGE_SCRIPT
             manifest = {'inputs': previous,
                         'artifacts': {name: mat.digest(folder / name) for name in mat.OUTPUTS}}
             (folder / 'mat_manifest.json').write_text(json.dumps(manifest))

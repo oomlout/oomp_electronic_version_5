@@ -61,6 +61,19 @@ def test_rotated_array_marking_fits_physical_coating(tmp_path, marking):
         create_textures({**options, 'rotation_degrees': 45}, '332', [1., 2., .35], tmp_path)
 
 
+def test_270_degree_marking_reverses_90_degree_orientation(tmp_path, marking):
+    import numpy as np
+    options = {**marking, 'maximum_width_mm': 1.1, 'maximum_height_mm': .32}
+    images = []
+    for rotation in (90, 270):
+        create_textures({**options, 'rotation_degrees': rotation}, 'A25', [1., 2., .35], tmp_path)
+        image = Image.open(tmp_path / 'marking.png').convert('L')
+        images.append(image.crop(image.getbbox()))
+    opposite = images[1].transpose(Image.Transpose.ROTATE_180)
+    assert images[0].size == opposite.size
+    assert np.abs(np.asarray(images[0], dtype=float) - np.asarray(opposite, dtype=float)).mean() < 1
+
+
 def test_multiline_text_renders_without_float_image_dimensions(tmp_path, marking):
     create_textures(marking, 'ABC\n123', [1.6, .8, .45], tmp_path)
     assert Image.open(tmp_path / 'marking.png').getbbox() is not None

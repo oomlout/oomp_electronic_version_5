@@ -9,12 +9,12 @@ part_number_manufacturer: Si7021-A20-IM1
 part_number_jlcpcb: C3664321
 product_url: https://jlcpcb.com/partdetail/SKYWORKS_SILICONLABS-SI7021_A20IM1/C3664321
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590363559542108160-C3664321.pdf
-datasheet_note: Si7021-A20 Rev. 1.2 pp. 28–30. IM1 is the protected industrial cut tape option.
+datasheet_note: Si7021-A20 Rev. 1.2 pp. 29–31 and 33. IM1 is the protected industrial cut tape option. Page 30 H2 is an opening diameter, not package height; page 31 specifies covered height.
 procurement_notes: ''
 dimensions_mm:
   length: 3
   width: 3
-  maximum_height: 1.49
+  maximum_height: 1.21
   lead_pitch: 1
   exposed_pad_length: 2.4
   exposed_pad_width: 1.5
@@ -55,8 +55,10 @@ kicad:
   symbol: Sensor_Humidity:Si7021-A20
   machine_solder: Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.5x2.4mm
 drawing_handoff:
-  package_reference: DFN6 with cover H2 1.44 mm nominal. Bare body up to 0.80 mm.
-  dimensions: Body 3 × 3 mm. Height up to 1.49 mm. Pitch 1 mm. Exposed pad 2.4 × 1.5 mm.
+  marking: Page 33 shows only variable manufacturing text on the bare package. The protective cover surface and visibility of the underlying markings need exact-order evidence; do not assume the bare opening is visible through the cover.
+  marking_source: datsheet.pdf p. 33
+  package_reference: DFN6 with protective cover; drawing page 31. Bare-body opening diameter H2 is 1.44 mm nominal on page 30, not the covered height.
+  dimensions: Body 3 × 3 mm. Height with protective cover up to 1.21 mm. Pitch 1 mm. Exposed pad 2.4 × 1.5 mm.
   orientation: Pin 1 SDA. Float pins 3 and 4 or tie to VDD, never ground.
   land_pattern: Solder internally grounded paddle to an isolated floating pad. Keep the humidity opening clear.
   model_reference: Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.5x2.4mm

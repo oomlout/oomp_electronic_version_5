@@ -1,10 +1,12 @@
 """Prepare the reviewed package meshes, UVs and ink for the Blender mat."""
 import argparse
+import ast
 import importlib.util
 import json
 from pathlib import Path
 import re
 import sys
+import types
 from unittest.mock import patch
 
 import numpy as np
@@ -22,6 +24,60 @@ def checked_module(path, expected_hash):
     return module
 
 
+def checked_renderer(path, expected_hash):
+    """Load an archived split renderer with its exact, hash-checked texture helper.
+
+    Split renderers resolve their project root from ``__file__``. An archive
+    lives elsewhere, so executing it at the archive path changes that root.
+    The historical code is executed unchanged with its original virtual path;
+    a historical helper is substituted only after verifying its pinned hash.
+    """
+    current = Path(display_render.__file__).resolve()
+    if path.resolve() == current:
+        return checked_module(path, expected_hash)
+    if digest(path) != expected_hash:
+        raise ValueError(f'Reviewed source changed: {path}')
+    source = path.read_text(encoding='utf-8')
+    tree = ast.parse(source)
+    assignments = [node for node in tree.body if isinstance(node, ast.Assign)
+                   and any(isinstance(t, ast.Name) and t.id == 'RENDER_SOURCES' for t in node.targets)]
+    if not assignments:
+        return checked_module(path, expected_hash)
+    if len(assignments) != 1:
+        raise ValueError('Archived split renderer has no unambiguous dependency list')
+    dependencies = ast.literal_eval(assignments[0].value)
+    texture_name = 'helper/render/studio/textures.py'
+    texture_hash = dependencies.get(texture_name)
+    if not isinstance(texture_hash, str) or not re.fullmatch('[0-9a-f]{64}', texture_hash):
+        raise ValueError('Archived renderer has no pinned texture helper')
+    for name, expected in dependencies.items():
+        dependency = (ROOT / name).resolve()
+        if not dependency.is_relative_to(ROOT) or not re.fullmatch('[0-9a-f]{64}', expected):
+            raise ValueError('Invalid archived renderer dependency')
+        if name != texture_name and (not dependency.is_file() or digest(dependency) != expected):
+            raise ValueError(f'Historical renderer dependency unavailable: {name}')
+    texture_path = ROOT / texture_name
+    if not texture_path.is_file() or digest(texture_path) != texture_hash:
+        texture_path = ROOT / 'source_file/display_render/renderer_versions' / (texture_hash + '.py')
+    if not texture_path.is_file() or digest(texture_path) != texture_hash:
+        raise ValueError('Historical renderer texture helper unavailable')
+    texture = checked_module(texture_path, texture_hash)
+    actual_digest = texture.digest
+
+    def historical_digest(candidate):
+        if Path(candidate).resolve() == (ROOT / texture_name).resolve():
+            return actual_digest(texture_path)
+        return actual_digest(candidate)
+
+    texture.digest = historical_digest
+    module = types.ModuleType('kicad_agents.archived_display_render_' + expected_hash)
+    module.__file__ = str(current)
+    module.__package__ = 'kicad_agents'
+    with patch.dict(sys.modules, {'helper.render.studio.textures': texture}):
+        exec(compile(source, str(path), 'exec'), module.__dict__)
+    return module
+
+
 def apply_package_adapter(part, manifest, renderer, scratch):
     """Reuse the studio adapter's geometry and marking hooks in the CAD worker."""
     expected = manifest['model'].get('adapter_sha256')
@@ -36,6 +92,19 @@ def apply_package_adapter(part, manifest, renderer, scratch):
         path = archive
     adapter = checked_module(path, expected)
     source = path.read_text(encoding='utf-8')
+    # Explicit opt-in for reviewed texture-only adapters. Geometry adapters
+    # can also opt in; the hash above pins the entire hook implementation.
+    if getattr(adapter, 'MAT_TEXTURE_HOOK', False):
+        if not callable(getattr(adapter, 'create_textures', None)):
+            raise ValueError('Package texture hook is unavailable')
+        if not callable(getattr(renderer, 'create_textures', None)):
+            raise ValueError('Reviewed renderer texture helper is unavailable')
+        if not hasattr(adapter, 'original_textures'):
+            raise ValueError('Package texture hook has no original helper binding')
+        # Use the helper belonging to the hash-checked renderer, including an
+        # archived helper when the original render used an older version.
+        adapter.original_textures = renderer.create_textures
+        renderer.create_textures = adapter.create_textures
     needs_hooks = (re.search(r'renderer\.(write_meshes|create_textures)\s*=', source)
                    or (not hasattr(adapter, 'load') and 'display_lead_length_mm' in manifest['recipe']['model']))
     if not needs_hooks:
@@ -120,7 +189,7 @@ def prepare(part, scratch):
     if not re.fullmatch('[0-9a-f]{64}', renderer_hash):
         raise ValueError('Invalid renderer digest')
     archive = ROOT / 'source_file/display_render/renderer_versions' / (renderer_hash + '.py')
-    renderer = checked_module(archive if archive.exists() else Path(display_render.__file__), renderer_hash)
+    renderer = checked_renderer(archive if archive.exists() else Path(display_render.__file__), renderer_hash)
     apply_package_adapter(part, manifest, renderer, scratch)
     groups, lower, upper, _ = package_geometry(part, manifest, renderer)
     radial = recipe['family'] == 'radial_aluminum_capacitor'

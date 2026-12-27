@@ -91,6 +91,7 @@ def intake_recipe(part, report, directory, recipes):
     resistor = (template.get('family') == 'chip_resistor'
                 and (template.get('package'), part.get('taxonomy_3'), part.get('kicad', {}).get('machine_solder')) in {
                     ('0603_imperial', '0603', 'Resistor_SMD:R_0603_1608Metric'),
+                    ('0603_imperial_1608_metric', '0603', 'Resistor_SMD:R_0603_1608Metric'),
                     ('0805_imperial', '0805', 'Resistor_SMD:R_0805_2012Metric'),
                     ('1206_imperial', '1206', 'Resistor_SMD:R_1206_3216Metric')}
                 and part.get('taxonomy_2') == 'resistor'
@@ -178,6 +179,10 @@ def intake_recipe(part, report, directory, recipes):
                                      appearance_status=marking['evidence_note'])
             if mic5225:
                 recipe['marking']['underline_prefix'] = 2
+            if sot753:
+                # Nexperia's marking table places pin 1 below the left end of
+                # the readable code; the KiCad model's pin-1 dot is fixed.
+                recipe['marking']['rotation_degrees'] = 270
             return recipe
         recipe['marking'].update(policy='illustrative_literal', text='KD', evidence=evidence,
                                  appearance_status=('Fixed KD product code is documented; the variable '
@@ -221,6 +226,11 @@ def intake_recipe(part, report, directory, recipes):
                                        f"{dimensions['height']:g} mm. Body colour and terminal finish are illustrative.")
         recipe['marking'].update(text='', evidence=evidence, appearance_status=marking['evidence_note'])
         return recipe
+    if resistor:
+        # These fields describe the reference resistor, not its package.  The
+        # selected part's documented literal code replaces the template rule.
+        for key in ('resistance_ohm', 'tolerance_percent'):
+            recipe['marking'].pop(key, None)
     for key in ('underline', 'underline_character'):
         recipe['marking'].pop(key, None)
         if key in marking:
@@ -322,6 +332,18 @@ def run(part, report, directory):
     recipes=json.loads(detailed_recipe.read_text(encoding='utf-8')) if detailed_recipe.is_file() else {}
     if directory.name in recipes:
         recipe=recipes[directory.name]
+        from kicad_agents.required_render_adapter import required_adapter
+        if required_adapter(recipe):
+            # Only explicit, hash-pinned adapters may replace the generic view.
+            # The dispatcher stages and validates both views before installing.
+            from kicad_agents.specialized_render_dispatch import dispatch
+            dispatch(directory.name, recipe, data/'display_render',
+                     os.environ.get('OOMP_DETAILED_RENDER_PYTHON', cad_python()))
+            from working_oomp_populate_display_render import apply_extras
+            apply_extras({directory.name: part})
+            if not part.get('display_render'):
+                raise ValueError('Specialized render did not pass provenance verification')
+            return {'status':'detailed','image':'data/display_render/render.png'}
         if directory.name in _REVIEWED_LED_RENDERERS:
             _reviewed_led_bundle(directory.name, data/'display_render', _REVIEWED_LED_RENDERERS[directory.name])
             from working_oomp_populate_display_render import apply_extras
@@ -338,6 +360,9 @@ def run(part, report, directory):
         return {'status':'detailed','image':'data/display_render/render.png'}
     recipe = intake_recipe(part, report, directory, recipes)
     if recipe:
+        from kicad_agents.required_render_adapter import required_adapter
+        if required_adapter(recipe):
+            raise ValueError('This derived recipe requires a package adapter; specialized dispatch is not registered')
         from working_oomp_populate_display_render import apply_extras
         apply_extras({directory.name: part}, recipes_override={directory.name: recipe})
         if part.get('display_render'):

@@ -36,6 +36,59 @@ class IntakeRenderTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             intake_render.run({}, {'models': [{'file': '../escape.step'}]}, self.part)
 
+    def test_nexperia_sot753_marking_has_pin_one_below_left(self):
+        footprint = 'Package_TO_SOT_SMD:SOT-23-5'
+        source = self.root / 'config' / 'sot753' / 'working.yaml'
+        source.parent.mkdir(parents=True)
+        writer = PdfWriter()
+        writer.add_blank_page(width=72, height=72)
+        writer.add_blank_page(width=72, height=72)
+        with source.with_name('datsheet.pdf').open('wb') as stream:
+            writer.write(stream)
+        ref = self.root / 'parts' / 'reference' / 'working.yaml'
+        ref.parent.mkdir()
+        ref.write_text(yaml.safe_dump({'kicad': {'machine_solder': footprint}}), encoding='utf-8')
+        template = {'family': 'integrated_circuit', 'package': 'sot_23_5',
+                    'model': {'relative_path': 'example.step', 'sha256': 'abc',
+                              'expected_bounds_mm': [2.8, 2.9, 1.45]},
+                    'marking': {'policy': 'verified_literal', 'text': 'old', 'rotation_degrees': 90}}
+        part = {'taxonomy_2': 'ic', 'taxonomy_5': 'sot_23_5', 'manufacturer': 'Nexperia',
+                'part_number_manufacturer': '74AHC1G125GV,125', 'zcode_part_source': 'config/sot753/working.yaml',
+                'kicad': {'machine_solder': footprint},
+                'dimensions_mm': {'length': 2.9, 'width': 1.5, 'overall_width_across_leads': 2.75,
+                                  'maximum_height': 1.1, 'lead_pitch': .95},
+                'package_marking': {'template_part_id': 'reference', 'text': 'A25',
+                                    'datasheet_page': 2, 'evidence_note': 'Pin 1 below left'}}
+        report = {'models': [{'footprint': footprint, 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {'reference': template})
+        self.assertEqual(recipe['marking']['rotation_degrees'], 270)
+        self.assertEqual(template['marking']['rotation_degrees'], 90)
+
+    def test_resistor_does_not_inherit_reference_electrical_value(self):
+        footprint = 'Resistor_SMD:R_0603_1608Metric'
+        source = self.root / 'config' / 'resistor' / 'working.yaml'
+        source.parent.mkdir(parents=True)
+        source.write_text('evidence: exact-part photo\n', encoding='utf-8')
+        ref = self.root / 'parts' / 'reference' / 'working.yaml'
+        ref.parent.mkdir()
+        ref.write_text(yaml.safe_dump({'taxonomy_2': 'resistor', 'taxonomy_3': '0603',
+                                       'kicad': {'machine_solder': footprint}}), encoding='utf-8')
+        template = {'family': 'chip_resistor', 'package': '0603_imperial',
+                    'model': {'relative_path': 'example.step', 'sha256': 'abc'},
+                    'marking': {'policy': 'uniroyal_0603_e96', 'resistance_ohm': 1000,
+                                'tolerance_percent': 1}}
+        part = {'taxonomy_2': 'resistor', 'taxonomy_3': '0603',
+                'zcode_part_source': 'config/resistor/working.yaml',
+                'kicad': {'machine_solder': footprint},
+                'package_marking': {'template_part_id': 'reference', 'text': '02C',
+                                    'photo_url': 'https://example.test/item', 'evidence_note': '02C'}}
+        report = {'models': [{'footprint': footprint, 'file': 'kicad_models/example.step', 'sha256': 'abc'}]}
+        recipe = intake_render.intake_recipe(part, report, self.part, {'reference': template})
+        self.assertEqual(recipe['marking']['text'], '02C')
+        self.assertNotIn('resistance_ohm', recipe['marking'])
+        self.assertNotIn('tolerance_percent', recipe['marking'])
+        self.assertEqual(template['marking']['resistance_ohm'], 1000)
+
     def test_taj_16_volt_does_not_inherit_10_volt_code(self):
         from helper.render.studio.markings import marking_text
         footprint = 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A'
@@ -395,6 +448,8 @@ class IntakeRenderTests(unittest.TestCase):
         recipe = intake_render.intake_recipe(part, report, self.part, {template_id: template})
         self.assertEqual(recipe['marking']['text'], '241')
         self.assertEqual(recipe['represented_manufacturer'], 'YAGEO')
+        template['package'] = '0603_imperial_1608_metric'
+        self.assertEqual(intake_render.intake_recipe(part, report, self.part, {template_id: template})['marking']['text'], '241')
         report['models'][0]['sha256'] = 'wrong'
         with self.assertRaisesRegex(ValueError, 'model'):
             intake_render.intake_recipe(part, report, self.part, {template_id: template})

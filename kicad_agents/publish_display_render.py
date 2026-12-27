@@ -1,5 +1,6 @@
 """Refresh one existing component page after an explicit, validated display render."""
 import argparse
+import json
 from pathlib import Path
 import re
 import os
@@ -17,6 +18,23 @@ def publish(part_id):
         raise FileNotFoundError(f'No source record for {part_id}')
     part = yaml.safe_load(source.read_text(encoding='utf-8'))
     apply_extras({part_id: part})
+    if not part.get('display_render'):
+        # Intake definitions can derive a reviewed recipe instead of storing an
+        # entry in recipes.json. Validate that recipe and its existing images in
+        # exactly the same way as the intake renderer before publishing them.
+        definition_path = ROOT / 'config/zcode_part_details' / part_id / 'working.yaml'
+        report_path = ROOT / 'parts' / part_id / 'data/intake_assets.yaml'
+        if definition_path.is_file() and report_path.is_file():
+            from kicad_agents.intake_render import intake_recipe
+            from zcode_part_details import read_definition
+            definition = read_definition(definition_path)
+            if definition.get('package_marking'):
+                report = yaml.safe_load(report_path.read_bytes())
+                recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_text(encoding='utf-8'))
+                recipe = (intake_recipe(definition, report, ROOT / 'parts' / part_id, recipes)
+                          if part_id not in recipes else None)
+                if recipe:
+                    apply_extras({part_id: part}, recipes_override={part_id: recipe})
     if not part.get('display_render'):
         raise ValueError('Render is missing, outdated or damaged. Re-render and inspect it before publishing.')
     # Only display metadata changes. Preserve source notes, local overrides and
