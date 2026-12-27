@@ -61,6 +61,9 @@ drawing_handoff:
   land_pattern: Bosch recommends 0.50 × 0.35 mm exposed lands at 0.65 mm pitch with
     2.05 mm row spacing. KiCad pad 1 is at (−0.975, −1.025) mm. Two project layouts
     lengthen lands to 0.70 mm.
+  marking: '"U". BME280 production version. Use U in the type field. Omit lot CCC
+    and subcontractor L. Preserve vent and pin 1.'
+  marking_source: datsheet.pdf p. 44
   model_reference: KiCad clockwise Bosch LGA-8. Verify orientation from the index
     on the package, not the vent.
   orientation: Clockwise numbering from the top. Fig. 21 places pad 1 at upper right.
@@ -169,6 +172,9 @@ oomlout_ai_roboclick_3:
         land_pattern: Bosch recommends 0.50 × 0.35 mm exposed lands at 0.65 mm pitch
           with 2.05 mm row spacing. KiCad pad 1 is at (−0.975, −1.025) mm. Two project
           layouts lengthen lands to 0.70 mm.
+        marking: '"U". BME280 production version. Use U in the type field. Omit lot
+          CCC and subcontractor L. Preserve vent and pin 1.'
+        marking_source: datsheet.pdf p. 44
         model_reference: KiCad clockwise Bosch LGA-8. Verify orientation from the
           index on the package, not the vent.
         orientation: Clockwise numbering from the top. Fig. 21 places pad 1 at upper
@@ -626,11 +632,17 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: U
+  description: Display-only nominal BME280 2.5 mm package with vent and pads. Finish,
+    cap corners, index size and internal cavity illustrative; not fabrication CAD.
+    Bosch specifies U, vent and pin-one relationship; text size, exact placement and
+    finish illustrative. Variable codes omitted.
+  model_credit: Procedural model generated in this repository
+  model_source: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886911154446336-C92489.pdf
+  license: Project source; procedural display geometry
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp

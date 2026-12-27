@@ -1,13 +1,17 @@
 # Electronic / Transistor
 
 [Up one level](../README.md)
-This category contains 192 parts in total.
+This category contains 200 parts in total.
 
 ## Categories
 
+- [Dfn 3 Mm X 3 Mm 8](dfn_3_mm_x_3_mm_8/README.md)
 - [So 8](so_8/README.md)
 - [Sot 223](sot_223/README.md)
 - [Sot 23](sot_23/README.md)
+- [Sot 26](sot_26/README.md)
+- [Sot 323](sot_323/README.md)
+- [Sot 363](sot_363/README.md)
 - [Sot 363 6](sot_363_6/README.md)
 - [Sot 523](sot_523/README.md)
 - [Sot 89 3](sot_89_3/README.md)
@@ -19,10 +23,12 @@ This category contains 192 parts in total.
 - [To 247AC](to_247ac/README.md)
 - [To 251](to_251/README.md)
 - [To 252](to_252/README.md)
+- [To 252 2](to_252_2/README.md)
 - [To 263](to_263/README.md)
 - [To 3P 3](to_3p_3/README.md)
 - [To 3PN](to_3pn/README.md)
 - [To 92](to_92/README.md)
+- [X2 DFN2015 3](x2_dfn2015_3/README.md)
 
 
 ---

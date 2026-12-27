@@ -6,9 +6,27 @@ Find this part by its short code **`9865N`** or the three words **unaware spend 
 
 
 
-![Bosch Sensortec BME280 humidity, pressure and temperature sensor provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Bosch Sensortec BME280 humidity, pressure and temperature sensor on the millimetre mat](data/display_render/mat.png) | ![Bosch Sensortec BME280 humidity, pressure and temperature sensor studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Display-only nominal BME280 2.5 mm package with vent and pads. Finish, cap corners, index size and internal cavity illustrative; not fabrication CAD. Bosch specifies U, vent and pin-one relationship; text size, exact placement and finish illustrative. Variable codes omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886911154446336-C92489.pdf)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,6 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 2.50 mm square, height 0.93 &#x00B1;0.07 mm. 0.35 mm square terminals at 0.65 mm pitch. Keep the 0.30 mm vent clear.
 - **land pattern** — Bosch recommends 0.50 &#x00D7; 0.35 mm exposed lands at 0.65 mm pitch with 2.05 mm row spacing. KiCad pad 1 is at (&#x2212;0.975, &#x2212;1.025) mm. Two project layouts lengthen lands to 0.70 mm.
+- **marking** — "U". BME280 production version. Use U in the type field. Omit lot CCC and subcontractor L. Preserve vent and pin 1.
+- **marking source** — datsheet.pdf p. 44
 - **model reference** — KiCad clockwise Bosch LGA-8. Verify orientation from the index on the package, not the vent.
 - **orientation** — Clockwise numbering from the top. Fig. 21 places pad 1 at upper right. KiCad rotates the pattern 90 degrees counterclockwise to put pad 1 at upper left.
 - **package reference** — Eight-pad cavity MEMS LGA. Figures 16, 20 and 21.
@@ -146,6 +166,8 @@ Bosch Sensortec BST-BME280-DS001-23 revision 1.23, January 2022. Pages 1&#x2013;
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -162,6 +184,8 @@ Bosch Sensortec BST-BME280-DS001-23 revision 1.23, January 2022. Pages 1&#x2013;
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

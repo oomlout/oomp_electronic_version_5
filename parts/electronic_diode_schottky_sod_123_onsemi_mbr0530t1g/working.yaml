@@ -56,7 +56,8 @@ drawing_handoff:
   dimensions: Nominal 2.69 × 1.60 mm body, height 1.17 mm, lead span 3.68 mm.
   land_pattern: One original layout uses 1.40 mm square lands at 3.70 mm centres.
     KiCad uses 0.90 × 1.20 mm at 3.30 mm pitch. Review each alias.
-  marking: B3, cathode stripe and variable date code.
+  marking: '"B3". Retain cathode stripe. Omit date.'
+  marking_source: datsheet.pdf p. 1
   model_reference: KiCad D_SOD-123, illustrative lead geometry.
   orientation: Left band marks cathode K, pad 1. Right anode A, pad 2. Check C and
     A labels on legacy boards.
@@ -151,7 +152,8 @@ oomlout_ai_roboclick_3:
         dimensions: Nominal 2.69 × 1.60 mm body, height 1.17 mm, lead span 3.68 mm.
         land_pattern: One original layout uses 1.40 mm square lands at 3.70 mm centres.
           KiCad uses 0.90 × 1.20 mm at 3.30 mm pitch. Review each alias.
-        marking: B3, cathode stripe and variable date code.
+        marking: '"B3". Retain cathode stripe. Omit date.'
+        marking_source: datsheet.pdf p. 1
         model_reference: KiCad D_SOD-123, illustrative lead geometry.
         orientation: Left band marks cathode K, pad 1. Right anode A, pad 2. Check
           C and A labels on legacy boards.
@@ -497,11 +499,14 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: B3 ·
+  description: KiCad package illustration. Materials and finish are illustrative.
+    Model height adjusted to 1.17 mm for display. Fixed B3 code, cathode stripe and
+    Pb-free microdot; date omitted. Microdot position and typography are illustrative.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

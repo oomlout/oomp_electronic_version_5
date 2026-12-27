@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "integrated_circuit",
+    "package": "lga_8_bme280",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bosch_bme280.py",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886911154446336-C92489.pdf",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "expected_bounds_mm": [
+        2.5,
+        2.5,
+        0.936
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "sha256": "8ebd4defe65dca2f571c10323fbc3e1c7ac325762291ae6c95820118fa3abace",
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "required_adapter": {
+        "module": "display_render_bosch_bme280",
+        "sha256": "5b8a518c792b2e65189cdaff786aa7af4a6f5ed08fe58ee55fb622364e8c74a9"
+      }
+    },
+    "represented_manufacturer": "Bosch Sensortec",
+    "represented_mpn": "BME280",
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "U",
+      "font_file": "arialbd.ttf",
+      "rotation_degrees": 0,
+      "offset_x_mm": 0.3,
+      "maximum_width_mm": 0.45,
+      "maximum_height_mm": 0.4,
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280/datsheet.pdf",
+        "sha256": "5be31e7713077646b11a4a35b3930cb6629f15402ae672bf4e1be9e2f8b6c7d9",
+        "document": "Bosch BST-BME280-DS001-23 pp. 42, 44; production type code U, with variable lot and subcontractor codes omitted",
+        "url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886911154446336-C92489.pdf",
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280/working.yaml"
+      },
+      "appearance_status": "Bosch specifies U, vent and pin-one relationship; text size, exact placement and finish illustrative. Variable codes omitted."
+    },
+    "appearance_status": "Display-only nominal BME280 2.5 mm package with vent and pads. Finish, cap corners, index size and internal cavity illustrative; not fabrication CAD.",
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 512
+    }
+  },
+  "input_fingerprint": "d6efd6dcb3e7ccc9f07619b3e3edd35d7b45a77462a210d378ffd3e9cf0c7aa0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "16514c3cc7d18905d0138a319f4b63b0fc4db434f94b3f63e9cdc73ab5ec7323",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bosch_bme280.py",
+    "sha256": "8ebd4defe65dca2f571c10323fbc3e1c7ac325762291ae6c95820118fa3abace",
+    "actual_bounds_mm": [
+      2.5,
+      2.5,
+      0.936
+    ],
+    "source_face_colours": {
+      "procedural": 1
+    },
+    "triangle_count": 9470,
+    "source_header": "Procedural display-only geometry; see kicad_agents/display_model_bosch_bme280.py",
+    "generator_sha256": "8ebd4defe65dca2f571c10323fbc3e1c7ac325762291ae6c95820118fa3abace",
+    "adapter_sha256": "5b8a518c792b2e65189cdaff786aa7af4a6f5ed08fe58ee55fb622364e8c74a9"
+  },
+  "marking": {
+    "text": "U",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5be31e7713077646b11a4a35b3930cb6629f15402ae672bf4e1be9e2f8b6c7d9"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 518.14,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.7,
+            0.51,
+            0.2
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.28
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.04,
+            0.065,
+            0.025
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.48
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.006,
+            0.007,
+            0.008
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomp-display-zfika9b6\\marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.56,
+              0.59,
+              0.62
+            ]
+          },
+          "metallic": 1.0,
+          "roughness": 0.3
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.025,
+              0.027,
+              0.029
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.48
+        }
+      }
+    },
+    "normalized_unit_mm": 2.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
+  "artifacts": {
+    "render.png": {
+      "sha256": "43d87b8f32e902cd5510bac0a6882dcd82a2f9983c6aae425300e5cb96689b56",
+      "bytes": 233871
+    },
+    "preview.webp": {
+      "sha256": "4d148bbe66c7e291add1f5ca1657a69da8d421cfc038d5893cbf51ca5b56cc4b",
+      "bytes": 6464
+    }
+  }
+}

@@ -6,9 +6,27 @@ Find this part by its short code **`8A0K5N`** or the three words **stage enjoy l
 
 
 
-![onsemi MBR0540 40 V 500 mA Schottky rectifier provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![onsemi MBR0540 40 V 500 mA Schottky rectifier on the millimetre mat](data/display_render/mat.png) | ![onsemi MBR0540 40 V 500 mA Schottky rectifier studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 1.08 mm for display. "B4". Retain cathode band. Typography and placement are illustrative. Variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body length 2.55&#x2013;2.85 mm, width 1.40&#x2013;1.80 mm, mounted height 0.88&#x2013;1.28 mm and lead span 3.60&#x2013;3.90 mm.
 - **land pattern** — Drawing shows 0.88 &#x00D7; 1.02 mm minimum lands at 3.27 mm pitch. KiCad uses 0.90 &#x00D7; 1.20 mm at 3.30 mm pitch.
-- **marking** — B4 device code and cathode band.
+- **marking** — "B4". Retain cathode band.
+- **marking source** — datsheet.pdf p. 1
 - **model reference** — KiCad D_SOD-123. Body and lead form are illustrative.
 - **orientation** — Band and KiCad pad 1 at left identify the cathode. Pad 2 is the anode.
 - **package reference** — SOD-123 two-lead package, dimensions at range midpoints.
@@ -136,6 +155,8 @@ Fairchild MBR0540 Rev. 1.1.0. Page 1 gives ordering, cathode identification and 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -152,6 +173,8 @@ Fairchild MBR0540 Rev. 1.1.0. Page 1 gives ordering, cathode identification and 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sod_123_onsemi_mbr0540.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

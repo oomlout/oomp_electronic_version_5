@@ -6,9 +6,27 @@ Find this part by its short code **`4V34EJ`** or the three words **lake cluster 
 
 
 
-![Nexperia PMEG4005EJ 40 V 500 mA flat lead Schottky rectifier provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Nexperia PMEG4005EJ 40 V 500 mA flat lead Schottky rectifier on the millimetre mat](data/display_render/mat.png) | ![Nexperia PMEG4005EJ 40 V 500 mA flat lead Schottky rectifier studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.725 mm for display. "CE". Retain cathode bar. Typography and placement are illustrative. Variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323F.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body 1.60&#x2013;1.80 &#x00D7; 1.15&#x2013;1.35 mm, 0.65&#x2013;0.80 mm high. Overall span 2.30&#x2013;2.70 mm.
 - **land pattern** — KiCad D_SOD-323F has 0.50 mm square pads on 2.20 mm centres. Twenty local layouts labelled SOD-323 have 0.63 &#x00D7; 0.83 mm lands on 2.30 mm centres. Check the reflow drawing before substitution.
-- **marking** — CE identification code and cathode bar.
+- **marking** — "CE". Retain cathode bar.
+- **marking source** — datsheet.pdf p. 2
 - **model reference** — KiCad D_SOD-323F flat lead model.
 - **orientation** — Bar identifies cathode K on pad 1 at left. Anode A on pad 2.
 - **package reference** — SOD323F (SC-90) flat lead package. Dimensions use range midpoints.
@@ -134,6 +153,8 @@ Nexperia PMEG4005EJ product data sheet dated 1 October 2022. Pages 1&#x2013;2 gi
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -150,6 +171,8 @@ Nexperia PMEG4005EJ product data sheet dated 1 October 2022. Pages 1&#x2013;2 gi
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

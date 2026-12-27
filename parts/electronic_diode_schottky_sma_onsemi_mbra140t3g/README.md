@@ -6,9 +6,27 @@ Find this part by its short code **`8Y3XPA`** or the three words **torch lock fl
 
 
 
-![onsemi MBRA140T3G 40 V 1 A Schottky rectifier provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![onsemi MBRA140T3G 40 V 1 A Schottky rectifier on the millimetre mat](data/display_render/mat.png) | ![onsemi MBRA140T3G 40 V 1 A Schottky rectifier studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 2.1 mm for display. "B14". Fixed code only. Retain cathode indicator. Omit assembly site, year and week. Typography and placement are illustrative. Variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body E = 4.32 mm, D = 2.60 mm. Overall HE = 5.21 mm, A = 2.10 mm nominal.
 - **land pattern** — Onsemi shows two 2 &#x00D7; 2 mm pads on 4 mm centres. KiCad D_SMA uses 2.5 &#x00D7; 1.8 mm on the same centres. Check solder process before release.
-- **marking** — B14 fixed device code, followed by variable assembly location, year and week. Do not invent trace fields.
+- **marking** — "B14". Fixed code only. Retain cathode indicator. Omit assembly site, year and week.
+- **marking source** — datsheet.pdf p. 1
 - **model reference** — KiCad D_SMA, generic body and terminals.
 - **orientation** — Pad 1 cathode at left, indicated by the band or notch. Pad 2 anode at right.
 - **package reference** — SMA (DO-214AC), case 403D.
@@ -137,6 +156,8 @@ ON Semiconductor MBRA140T3/D, April 2017 Rev 11. Page 1 ordering and marking, p.
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -153,6 +174,8 @@ ON Semiconductor MBRA140T3/D, April 2017 Rev 11. Page 1 ordering and marking, p.
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sma_onsemi_mbra140t3g.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

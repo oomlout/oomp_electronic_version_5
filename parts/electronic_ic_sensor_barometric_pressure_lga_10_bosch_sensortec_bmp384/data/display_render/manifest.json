@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp384",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "integrated_circuit",
+    "package": "lga_10_bmp384",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bosch_bmp384.py",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600662719104638976-C5577555.pdf",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "expected_bounds_mm": [
+        2,
+        2,
+        0.956
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "sha256": "adab498fc1b1e9751798c5eb6fc81a49be2e40e335af31ebcd4d1276562e810f",
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "required_adapter": {
+        "module": "display_render_bosch_bmp384",
+        "sha256": "2b890f621513e97284b089a05916c7c2d16d6545b43782b8bf42eee22b67d2f5"
+      }
+    },
+    "represented_manufacturer": "Bosch Sensortec",
+    "represented_mpn": "BMP384",
+    "marking": {
+      "policy": "unmarked_illustration",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp384/datsheet.pdf",
+        "sha256": "b117ed4c92c595d5ffc221d1673e8af01d73d71cb4e7af05f7c67bfef8dc9479",
+        "document": "Bosch BST-BMP384-DS003-11 pp. 48-49",
+        "url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600662719104638976-C5577555.pdf",
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp384/working.yaml"
+      },
+      "appearance_status": "Top-side trace characters omitted because they vary; pin-one ring and port follow Bosch diagram. Rear product code P is outside this view."
+    },
+    "appearance_status": "Display-only nominal BMP384 2 mm package and central port; ring size, cavity and finish are illustrative, not fabrication geometry.",
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 512
+    },
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ]
+  },
+  "input_fingerprint": "6fdbe2e3a10630416318bc161d427c18e57595ec937665e9631e2d86fc498673",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4cbe9ee3dff1688122c809e47dfa6f9fbe8b0c2a68177ee8291831c45431544b",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bosch_bmp384.py",
+    "sha256": "adab498fc1b1e9751798c5eb6fc81a49be2e40e335af31ebcd4d1276562e810f",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.956
+    ],
+    "source_face_colours": {
+      "procedural": 1
+    },
+    "triangle_count": 12684,
+    "source_header": "Procedural display-only geometry; see kicad_agents/display_model_bosch_bmp384.py",
+    "generator_sha256": "adab498fc1b1e9751798c5eb6fc81a49be2e40e335af31ebcd4d1276562e810f",
+    "adapter_sha256": "2b890f621513e97284b089a05916c7c2d16d6545b43782b8bf42eee22b67d2f5"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b117ed4c92c595d5ffc221d1673e8af01d73d71cb4e7af05f7c67bfef8dc9479"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 554.31,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.7,
+            0.51,
+            0.2
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.28
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.04,
+            0.065,
+            0.025
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.48
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.006,
+            0.007,
+            0.008
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.56,
+            0.59,
+            0.62
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.3
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
+  "artifacts": {
+    "render.png": {
+      "sha256": "df5731f8d220a5a0bcb6d2bea9a833dc6727148e40e637a49c055a2a67f60942",
+      "bytes": 254248
+    },
+    "preview.webp": {
+      "sha256": "9fb192f6b5bac10a18ed04299391f40a73296ce7080d0a5afeb14383ff896f55",
+      "bytes": 6776
+    }
+  }
+}

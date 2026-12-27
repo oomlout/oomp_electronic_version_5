@@ -1,10 +1,11 @@
 # Electronic / Inductor
 
 [Up one level](../README.md)
-This category contains 16 parts in total.
+This category contains 24 parts in total.
 
 ## Categories
 
+- [0402](0402/README.md)
 - [0603](0603/README.md)
 - [0805](0805/README.md)
 - [0806](0806/README.md)

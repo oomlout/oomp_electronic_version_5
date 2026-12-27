@@ -1,7 +1,7 @@
 # Electronic / IC / Logic
 
 [Up one level](../README.md)
-This category contains 325 parts in total.
+This category contains 340 parts in total.
 
 ## Categories
 
@@ -43,12 +43,14 @@ This category contains 325 parts in total.
 - [Dual 4 Input Nand Gate](dual_4_input_nand_gate/README.md)
 - [Dual 4 Input Or Gate](dual_4_input_or_gate/README.md)
 - [Dual Bcd Up Counter](dual_bcd_up_counter/README.md)
+- [Dual Buffer](dual_buffer/README.md)
 - [Dual D Type Flip Flop](dual_d_type_flip_flop/README.md)
 - [Dual D Type Flip Flop Set Reset](dual_d_type_flip_flop_set_reset/README.md)
 - [Dual Jk Flip Flop](dual_jk_flip_flop/README.md)
 - [Dual Jk Flip Flop Set Reset](dual_jk_flip_flop_set_reset/README.md)
 - [Dual Retriggerable Monostable Multivibrator](dual_retriggerable_monostable_multivibrator/README.md)
 - [Dual Schmitt Trigger Inverter](dual_schmitt_trigger_inverter/README.md)
+- [Hex Buffer Level Shifter](hex_buffer_level_shifter/README.md)
 - [Hex Buffer Open Collector](hex_buffer_open_collector/README.md)
 - [Hex Bus Buffer Tri State](hex_bus_buffer_tri_state/README.md)
 - [Hex Bus Buffer Tri State Inverting](hex_bus_buffer_tri_state_inverting/README.md)
@@ -85,11 +87,16 @@ This category contains 325 parts in total.
 - [Quad 2 To 1 Line Multiplexer](quad_2_to_1_line_multiplexer/README.md)
 - [Quad 2 To 1 Line Multiplexer Tri State](quad_2_to_1_line_multiplexer_tri_state/README.md)
 - [Quad Bilateral Analog Switch](quad_bilateral_analog_switch/README.md)
+- [Quad Bilateral Switch](quad_bilateral_switch/README.md)
+- [Quad Buffer Three State](quad_buffer_three_state/README.md)
 - [Quad Bus Buffer Tri State](quad_bus_buffer_tri_state/README.md)
+- [Quad Bus Transceiver Level Shifter](quad_bus_transceiver_level_shifter/README.md)
 - [Quad D Type Flip Flop](quad_d_type_flip_flop/README.md)
 - [Serial In Parallel Out Shift Register](serial_in_parallel_out_shift_register/README.md)
 - [Serial In Parallel Out Shift Register Latched Tri State](serial_in_parallel_out_shift_register_latched_tri_state/README.md)
+- [Single Bilateral Switch](single_bilateral_switch/README.md)
 - [Single Bit Dual Supply Transceiver](single_bit_dual_supply_transceiver/README.md)
+- [Single Buffer Tri State](single_buffer_tri_state/README.md)
 - [Single Inverter](single_inverter/README.md)
 - [Single Or Gate](single_or_gate/README.md)
 - [Single Schmitt Trigger Buffer](single_schmitt_trigger_buffer/README.md)

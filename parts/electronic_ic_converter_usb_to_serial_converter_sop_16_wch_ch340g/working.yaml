@@ -1,0 +1,737 @@
+bip_39_2_word_array:
+- gossip
+- only
+bip_39_2_word_no_space: gossiponly
+bip_39_2_word_space: gossip only
+bip_39_2_word_underscore: gossip_only
+bip_39_3_word_array:
+- gossip
+- only
+- way
+bip_39_3_word_no_space: gossiponlyway
+bip_39_3_word_space: gossip only way
+bip_39_3_word_underscore: gossip_only_way
+bip_39_4_word_array:
+- gossip
+- only
+- way
+- captain
+bip_39_4_word_no_space: gossiponlywaycaptain
+bip_39_4_word_space: gossip only way captain
+bip_39_4_word_underscore: gossip_only_way_captain
+bip_39_full_array:
+- gossip
+- only
+- way
+- captain
+- pledge
+- bitter
+- puppy
+- snack
+- elevator
+- shoulder
+- goat
+- street
+bip_39_full_no_space: gossiponlywaycaptainpledgebitterpuppysnackelevatorshouldergoatstreet
+bip_39_full_space: gossip only way captain pledge bitter puppy snack elevator shoulder
+  goat street
+bip_39_full_underscore: gossip_only_way_captain_pledge_bitter_puppy_snack_elevator_shoulder_goat_street
+category: interface
+category_name: Interface
+datasheet_note: WCH CH340 manual part 1 rev. 3D (Chinese). Pages 1–3 SOP-16 order,
+  pinout, serial speed, power and crystal wiring. Pages 5–6 supply limits and clock.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8618866522748174336-C14267.pdf
+dimensions_mm:
+  lead_pitch: 1.27
+  length: 9.9
+  width: 3.9
+directory: parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+distributors:
+- key: jlcpcb
+  part_number: C14267
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C14267
+drawing_handoff:
+  dimensions: WCH specifies 3.9 mm body width and 1.27 mm pitch. 9.9 mm nominal length
+    from the KiCad SOIC-16 master.
+  land_pattern: Use narrow SOIC-16 with two rows of eight. Confirm actual span and
+    pad extensions before production.
+  marking: '"CH340G". JLCPCB sample only. WCH G variant. Omit logo and trace code.
+    Do not use CH340C.'
+  marking_source: https://rs.jlcpcb.com/smt-static/inner/image/component/8821092641475366912-C14267-front.jpg
+  model_reference: KiCad Package_SO:SOIC-16_3.9x9.9mm_P1.27mm.
+  open_questions: The electrical manual does not give a fully toleranced body length,
+    height or manufacturer land pattern.
+  orientation: Pin 1 GND, 16 VCC. USB D+ at 5 and D− at 6. XI at 7 and XO at 8. R232
+    at 15.
+  package_reference: CH340G narrow SOP-16, manual p. 2.
+electrical:
+  clock: 12 MHz external crystal or external clock into XI
+  interface: USB 2.0 full speed to UART
+  serial_rate: 50 bit/s to 2 Mbit/s
+  supply_voltage: 2.9 to 3.6 V with V3 tied to VCC, or 4.0 to 5.3 V with V3 bypassed
+    to ground by 100 nF
+id: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+id_no_class: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+id_no_size: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+id_no_type: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: Interface_USB:CH340G
+lcsc_search: CH340G
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+manufacturer: WCH
+manufacturers:
+- manufacturer: WCH
+  part_number: CH340G
+md5: 64f363e0111a682dab866847f8dd906b
+md5_10: 64f363e011
+md5_10_upper: 64F363E011
+md5_5: 64f36
+md5_5_upper: 64F36
+md5_6: 64f363
+md5_6_alpha: 3xsv7
+md5_6_alpha_legacy: 3xsv7
+md5_6_alpha_upper: 3XSV7
+md5_6_upper: 64F363
+name: Electronic Ic Converter Usb To Serial Converter Sop 16 Wch Ch340G
+name_no_class: Electronic Ic Converter Usb To Serial Converter Sop 16 Wch Ch340G
+name_no_size: Electronic Ic Converter Usb To Serial Converter Sop 16 Wch Ch340G
+name_no_type: Electronic Ic Converter Usb To Serial Converter Sop 16 Wch Ch340G
+name_proper: WCH CH340G USB to serial converter, SOP-16
+name_readable: WCH CH340G USB to serial converter, SOP-16
+name_readable_override: WCH CH340G USB to serial converter, SOP-16
+name_short: WCH CH340G USB to serial converter, SOP-16
+name_space: electronic ic converter usb to serial converter sop 16 wch ch340g
+name_upper: ELECTRONIC IC CONVERTER USB TO SERIAL CONVERTER SOP 16 WCH CH340G
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: interface
+      category_name: Interface
+      datasheet_note: WCH CH340 manual part 1 rev. 3D (Chinese). Pages 1–3 SOP-16
+        order, pinout, serial speed, power and crystal wiring. Pages 5–6 supply limits
+        and clock.
+      datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8618866522748174336-C14267.pdf
+      dimensions_mm:
+        lead_pitch: 1.27
+        length: 9.9
+        width: 3.9
+      directory: parts\electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+      distributors:
+      - key: jlcpcb
+        part_number: C14267
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C14267
+      drawing_handoff:
+        dimensions: WCH specifies 3.9 mm body width and 1.27 mm pitch. 9.9 mm nominal
+          length from the KiCad SOIC-16 master.
+        land_pattern: Use narrow SOIC-16 with two rows of eight. Confirm actual span
+          and pad extensions before production.
+        marking: '"CH340G". JLCPCB sample only. WCH G variant. Omit logo and trace
+          code. Do not use CH340C.'
+        marking_source: https://rs.jlcpcb.com/smt-static/inner/image/component/8821092641475366912-C14267-front.jpg
+        model_reference: KiCad Package_SO:SOIC-16_3.9x9.9mm_P1.27mm.
+        open_questions: The electrical manual does not give a fully toleranced body
+          length, height or manufacturer land pattern.
+        orientation: Pin 1 GND, 16 VCC. USB D+ at 5 and D− at 6. XI at 7 and XO at
+          8. R232 at 15.
+        package_reference: CH340G narrow SOP-16, manual p. 2.
+      electrical:
+        clock: 12 MHz external crystal or external clock into XI
+        interface: USB 2.0 full speed to UART
+        serial_rate: 50 bit/s to 2 Mbit/s
+        supply_voltage: 2.9 to 3.6 V with V3 tied to VCC, or 4.0 to 5.3 V with V3
+          bypassed to ground by 100 nF
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+        symbol: Interface_USB:CH340G
+      lcsc_search: CH340G
+      manufacturer: WCH
+      manufacturers:
+      - manufacturer: WCH
+        part_number: CH340G
+      name: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+      name_proper: WCH CH340G USB to serial converter, SOP-16
+      name_readable: WCH CH340G USB to serial converter, SOP-16
+      name_readable_override: WCH CH340G USB to serial converter, SOP-16
+      name_short: WCH CH340G USB to serial converter, SOP-16
+      name_space: electronic ic converter usb to serial converter sop 16 wch ch340g
+      name_upper: ELECTRONIC IC CONVERTER USB TO SERIAL CONVERTER SOP 16 WCH CH340G
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C14267
+      part_number_manufacturer: CH340G
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: CH340G
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C14267
+          value: C14267
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/converter/usb_to_serial_converter/sop_16/wch/README.md
+        oomp_id: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+        pins:
+        - name: GND
+          number: '1'
+          type: power_in
+        - name: TXD
+          number: '2'
+          type: output
+        - name: RXD
+          number: '3'
+          type: input
+        - name: V3
+          number: '4'
+          type: power_out
+        - name: UD+
+          number: '5'
+          type: bidirectional
+        - name: UD-
+          number: '6'
+          type: bidirectional
+        - name: XI
+          number: '7'
+          type: input
+        - name: XO
+          number: '8'
+          type: output
+        - name: ~{CTS}
+          number: '9'
+          type: input
+        - name: ~{DSR}
+          number: '10'
+          type: input
+        - name: ~{RI}
+          number: '11'
+          type: input
+        - name: ~{DCD}
+          number: '12'
+          type: input
+        - name: ~{DTR}
+          number: '13'
+          type: output
+        - name: ~{RTS}
+          number: '14'
+          type: output
+        - name: R232
+          number: '15'
+          type: input
+        - name: VCC
+          number: '16'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: sop 16
+        - title: Length × width
+          value: 9.9 × 3.9 mm
+        - title: Documented pins
+          value: 16
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+        summary: WCH CH340G USB to serial converter, SOP-16 is an OOMP electronic
+          ic definition. It uses the sop 16 package or form factor. Its listed length
+          and width are 9.9 × 3.9 mm. The definition includes 16 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: converter
+        - level: 4
+          value: usb_to_serial_converter
+        - level: 5
+          value: sop_16
+        - level: 14
+          value: wch
+        - level: 15
+          value: ch340g
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: power_in
+        pin_10:
+          name: ~{DSR}
+          number: '10'
+          type: input
+        pin_11:
+          name: ~{RI}
+          number: '11'
+          type: input
+        pin_12:
+          name: ~{DCD}
+          number: '12'
+          type: input
+        pin_13:
+          name: ~{DTR}
+          number: '13'
+          type: output
+        pin_14:
+          name: ~{RTS}
+          number: '14'
+          type: output
+        pin_15:
+          name: R232
+          number: '15'
+          type: input
+        pin_16:
+          name: VCC
+          number: '16'
+          type: power_in
+        pin_2:
+          name: TXD
+          number: '2'
+          type: output
+        pin_3:
+          name: RXD
+          number: '3'
+          type: input
+        pin_4:
+          name: V3
+          number: '4'
+          type: power_out
+        pin_5:
+          name: UD+
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: UD-
+          number: '6'
+          type: bidirectional
+        pin_7:
+          name: XI
+          number: '7'
+          type: input
+        pin_8:
+          name: XO
+          number: '8'
+          type: output
+        pin_9:
+          name: ~{CTS}
+          number: '9'
+          type: input
+      procurement_notes: G device needs a 12 MHz clock. Check the crystal, load capacitors
+        and V3 connection. CH340C has an internal oscillator and different pin functions.
+      product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH340G/C14267
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: wch
+      taxonomy_15: ch340g
+      taxonomy_2: ic
+      taxonomy_3: converter
+      taxonomy_4: usb_to_serial_converter
+      taxonomy_5: sop_16
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+part_number_jlcpcb: C14267
+part_number_manufacturer: CH340G
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: CH340G
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C14267
+    value: C14267
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/converter/usb_to_serial_converter/sop_16/wch/README.md
+  oomp_id: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+  pins:
+  - name: GND
+    number: '1'
+    type: power_in
+  - name: TXD
+    number: '2'
+    type: output
+  - name: RXD
+    number: '3'
+    type: input
+  - name: V3
+    number: '4'
+    type: power_out
+  - name: UD+
+    number: '5'
+    type: bidirectional
+  - name: UD-
+    number: '6'
+    type: bidirectional
+  - name: XI
+    number: '7'
+    type: input
+  - name: XO
+    number: '8'
+    type: output
+  - name: ~{CTS}
+    number: '9'
+    type: input
+  - name: ~{DSR}
+    number: '10'
+    type: input
+  - name: ~{RI}
+    number: '11'
+    type: input
+  - name: ~{DCD}
+    number: '12'
+    type: input
+  - name: ~{DTR}
+    number: '13'
+    type: output
+  - name: ~{RTS}
+    number: '14'
+    type: output
+  - name: R232
+    number: '15'
+    type: input
+  - name: VCC
+    number: '16'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: sop 16
+  - title: Length × width
+    value: 9.9 × 3.9 mm
+  - title: Documented pins
+    value: 16
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+  summary: WCH CH340G USB to serial converter, SOP-16 is an OOMP electronic ic definition.
+    It uses the sop 16 package or form factor. Its listed length and width are 9.9
+    × 3.9 mm. The definition includes 16 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: converter
+  - level: 4
+    value: usb_to_serial_converter
+  - level: 5
+    value: sop_16
+  - level: 14
+    value: wch
+  - level: 15
+    value: ch340g
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: ~{DSR}
+    number: '10'
+    type: input
+  pin_11:
+    name: ~{RI}
+    number: '11'
+    type: input
+  pin_12:
+    name: ~{DCD}
+    number: '12'
+    type: input
+  pin_13:
+    name: ~{DTR}
+    number: '13'
+    type: output
+  pin_14:
+    name: ~{RTS}
+    number: '14'
+    type: output
+  pin_15:
+    name: R232
+    number: '15'
+    type: input
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: TXD
+    number: '2'
+    type: output
+  pin_3:
+    name: RXD
+    number: '3'
+    type: input
+  pin_4:
+    name: V3
+    number: '4'
+    type: power_out
+  pin_5:
+    name: UD+
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: UD-
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: XI
+    number: '7'
+    type: input
+  pin_8:
+    name: XO
+    number: '8'
+    type: output
+  pin_9:
+    name: ~{CTS}
+    number: '9'
+    type: input
+procurement_notes: G device needs a 12 MHz clock. Check the crystal, load capacitors
+  and V3 connection. CH340C has an internal oscillator and different pin functions.
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH340G/C14267
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wch
+taxonomy_14_capital: Wch
+taxonomy_14_first_letter: w
+taxonomy_14_first_letter_upper: W
+taxonomy_14_length_1: w
+taxonomy_14_length_2: wc
+taxonomy_14_length_3: wch
+taxonomy_14_length_4: wch
+taxonomy_14_length_5: wch
+taxonomy_14_upper: WCH
+taxonomy_14_upper_length_1: W
+taxonomy_14_upper_length_2: WC
+taxonomy_14_upper_length_3: WCH
+taxonomy_14_upper_length_4: WCH
+taxonomy_14_upper_length_5: WCH
+taxonomy_15: ch340g
+taxonomy_15_capital: Ch340G
+taxonomy_15_first_letter: c
+taxonomy_15_first_letter_upper: C
+taxonomy_15_length_1: c
+taxonomy_15_length_2: ch
+taxonomy_15_length_3: ch3
+taxonomy_15_length_4: ch34
+taxonomy_15_length_5: ch340
+taxonomy_15_upper: CH340G
+taxonomy_15_upper_length_1: C
+taxonomy_15_upper_length_2: CH
+taxonomy_15_upper_length_3: CH3
+taxonomy_15_upper_length_4: CH34
+taxonomy_15_upper_length_5: CH340
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: converter
+taxonomy_3_capital: Converter
+taxonomy_3_first_letter: c
+taxonomy_3_first_letter_upper: C
+taxonomy_3_length_1: c
+taxonomy_3_length_2: co
+taxonomy_3_length_3: con
+taxonomy_3_length_4: conv
+taxonomy_3_length_5: conve
+taxonomy_3_upper: CONVERTER
+taxonomy_3_upper_length_1: C
+taxonomy_3_upper_length_2: CO
+taxonomy_3_upper_length_3: CON
+taxonomy_3_upper_length_4: CONV
+taxonomy_3_upper_length_5: CONVE
+taxonomy_4: usb_to_serial_converter
+taxonomy_4_capital: Usb To Serial Converter
+taxonomy_4_first_letter: u
+taxonomy_4_first_letter_upper: U
+taxonomy_4_length_1: u
+taxonomy_4_length_2: us
+taxonomy_4_length_3: usb
+taxonomy_4_length_4: usb_
+taxonomy_4_length_5: usb_t
+taxonomy_4_upper: USB_TO_SERIAL_CONVERTER
+taxonomy_4_upper_length_1: U
+taxonomy_4_upper_length_2: US
+taxonomy_4_upper_length_3: USB
+taxonomy_4_upper_length_4: USB_
+taxonomy_4_upper_length_5: USB_T
+taxonomy_5: sop_16
+taxonomy_5_capital: Sop 16
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: so
+taxonomy_5_length_3: sop
+taxonomy_5_length_4: sop_
+taxonomy_5_length_5: sop_1
+taxonomy_5_upper: SOP_16
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SO
+taxonomy_5_upper_length_3: SOP
+taxonomy_5_upper_length_4: SOP_
+taxonomy_5_upper_length_5: SOP_1
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g/working.yaml
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: CH340G
+  description: KiCad package illustration. Materials and finish are illustrative.
+    "CH340G". JLCPCB sample only. WCH G variant. Omit logo and trace code. Do not
+    use CH340C. Typography and placement are illustrative. Variable codes are omitted.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

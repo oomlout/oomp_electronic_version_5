@@ -6,9 +6,27 @@ Find this part by its short code **`3Q4UYR`** or the three words **garage valid 
 
 
 
-![onsemi NSR0320MW2T1G 20 V Schottky barrier diode provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![onsemi NSR0320MW2T1G 20 V Schottky barrier diode on the millimetre mat](data/display_render/mat.png) | ![onsemi NSR0320MW2T1G 20 V Schottky barrier diode studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.9 mm for display. "RD". Omit date code. Keep polarity visible. Typography and placement are illustrative. Variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body 1.70 &#x00D7; 1.25 mm, height 0.90 mm and span 2.50 mm nominal.
 - **land pattern** — Drawing recommends 0.63 &#x00D7; 0.83 mm lands across 2.85 mm total. KiCad pads are 0.60 &#x00D7; 0.45 mm on 2.10 mm centres. Sixteen checked MINI placements use 0.90 &#x00D7; 0.80 mm at 2.14 mm centres.
-- **marking** — RD fixed device code, variable date code omitted.
+- **marking** — "RD". Omit date code. Keep polarity visible.
+- **marking source** — datsheet.pdf p. 1
 - **model reference** — KiCad D_SOD-323. Do not represent as SOD-323F.
 - **orientation** — 1 cathode at band on left, 2 anode on right. Five checked SOD-323F placements use the opposite orientation. Verify polarity separately.
 - **package reference** — SOD-323, bent leads. Drawing on p. 3.
@@ -138,6 +157,8 @@ ON Semiconductor NSR0320MW2T1/D Rev. 4, November 2011. Page 1 shows the maximum 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -154,6 +175,8 @@ ON Semiconductor NSR0320MW2T1/D Rev. 4, November 2011. Page 1 shows the maximum 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

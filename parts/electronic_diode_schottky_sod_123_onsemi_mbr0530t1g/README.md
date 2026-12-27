@@ -6,9 +6,27 @@ Find this part by its short code **`4U9KIW`** or the three words **lab legend ra
 
 
 
-![onsemi MBR0530T1G 30 V 500 mA Schottky rectifier provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![onsemi MBR0530T1G 30 V 500 mA Schottky rectifier on the millimetre mat](data/display_render/mat.png) | ![onsemi MBR0530T1G 30 V 500 mA Schottky rectifier studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 1.17 mm for display. Fixed B3 code, cathode stripe and Pb-free microdot; date omitted. Microdot position and typography are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Nominal 2.69 &#x00D7; 1.60 mm body, height 1.17 mm, lead span 3.68 mm.
 - **land pattern** — One original layout uses 1.40 mm square lands at 3.70 mm centres. KiCad uses 0.90 &#x00D7; 1.20 mm at 3.30 mm pitch. Review each alias.
-- **marking** — B3, cathode stripe and variable date code.
+- **marking** — "B3". Retain cathode stripe. Omit date.
+- **marking source** — datsheet.pdf p. 1
 - **model reference** — KiCad D_SOD-123, illustrative lead geometry.
 - **orientation** — Left band marks cathode K, pad 1. Right anode A, pad 2. Check C and A labels on legacy boards.
 - **package reference** — SOD-123, two terminals.
@@ -135,6 +154,8 @@ ON Semiconductor MBR0530T1/D Rev. 8, December 2014. Pages 1&#x2013;2 show order,
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -151,6 +172,8 @@ ON Semiconductor MBR0530T1/D Rev. 8, December 2014. Pages 1&#x2013;2 show order,
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

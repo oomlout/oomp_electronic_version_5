@@ -1,6 +1,6 @@
 # KYOCERA AVX TAJA106K016RNJ 10 &#x00B5;F 16 V &#x00B1;10% tantalum capacitor
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/10_micro_farad/16_volt/avx/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`60FYIX`** or the three words **old rent power**.
 
@@ -197,8 +197,6 @@ KYOCERA AVX TAJ, TDS-PTNO-0024 Rev 3. PDF p. 1 case A, polarity, ratings and ord
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj)
 
 
-
-[Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/10_micro_farad/16_volt/avx/README.md)
 
 
 ---

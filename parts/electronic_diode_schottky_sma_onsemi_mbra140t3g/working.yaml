@@ -57,8 +57,9 @@ drawing_handoff:
   dimensions: Body E = 4.32 mm, D = 2.60 mm. Overall HE = 5.21 mm, A = 2.10 mm nominal.
   land_pattern: Onsemi shows two 2 × 2 mm pads on 4 mm centres. KiCad D_SMA uses 2.5
     × 1.8 mm on the same centres. Check solder process before release.
-  marking: B14 fixed device code, followed by variable assembly location, year and
-    week. Do not invent trace fields.
+  marking: '"B14". Fixed code only. Retain cathode indicator. Omit assembly site,
+    year and week.'
+  marking_source: datsheet.pdf p. 1
   model_reference: KiCad D_SMA, generic body and terminals.
   orientation: Pad 1 cathode at left, indicated by the band or notch. Pad 2 anode
     at right.
@@ -155,8 +156,9 @@ oomlout_ai_roboclick_3:
           mm nominal.
         land_pattern: Onsemi shows two 2 × 2 mm pads on 4 mm centres. KiCad D_SMA
           uses 2.5 × 1.8 mm on the same centres. Check solder process before release.
-        marking: B14 fixed device code, followed by variable assembly location, year
-          and week. Do not invent trace fields.
+        marking: '"B14". Fixed code only. Retain cathode indicator. Omit assembly
+          site, year and week.'
+        marking_source: datsheet.pdf p. 1
         model_reference: KiCad D_SMA, generic body and terminals.
         orientation: Pad 1 cathode at left, indicated by the band or notch. Pad 2
           anode at right.
@@ -504,11 +506,15 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sma_onsemi_mbra140t3g/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: B14
+  description: KiCad package illustration. Materials and finish are illustrative.
+    Model height adjusted to 2.1 mm for display. "B14". Fixed code only. Retain cathode
+    indicator. Omit assembly site, year and week. Typography and placement are illustrative.
+    Variable codes are omitted.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

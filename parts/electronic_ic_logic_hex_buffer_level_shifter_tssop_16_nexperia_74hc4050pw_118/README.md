@@ -6,9 +6,27 @@ Find this part by its short code **`5DF3K`** or the three words **meadow night c
 
 
 
-![Nexperia 74HC4050PW,118 hex non-inverting level shifter provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Nexperia 74HC4050PW,118 hex non-inverting level shifter on the millimetre mat](data/display_render/mat.png) | ![Nexperia 74HC4050PW,118 hex non-inverting level shifter studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. One supplier sample shows stable type code and dark recessed-looking pin-one mark below-left. Typeface and finish illustrative; lot and trace fields omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,6 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 5 &#x00D7; 4.4 mm body, 6.4 mm nominal lead span, 1.2 mm maximum height, 0.65 mm pitch.
 - **land pattern** — KiCad 1.475 &#x00D7; 0.40 mm pads on 5.725 mm row centres. Use the selected package only.
+- **marking** — "HC4050". JLCPCB sample only. TSSOP16 sample. Omit lot and plant codes.
+- **marking source** — https://rs.jlcpcb.com/smt-static/inner/image/component/8821941554013253632-C546991/C546991-%E6%AD%A3%E9%9D%A2.jpg
 - **model reference** — KiCad TSSOP-16_4.4x5mm_P0.65mm. Package illustration only. No fixed marking in the cited order table.
 - **orientation** — Top view pin 1 at index, numbers increase counterclockwise. 1 = VCC and 8 = GND. Pins 13 and 16 have no connection. The generic 4050 symbol omits these two NC pins.
 - **package reference** — SOT403-1 (TSSOP16), Fig. 10, p. 8
@@ -151,6 +171,8 @@ Nexperia 74HC4050 Rev. 6, 12 March 2023. Package ordering table p. 1 and pinout 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -179,6 +201,8 @@ Nexperia 74HC4050 Rev. 6, 12 March 2023. Package ordering table p. 1 and pinout 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

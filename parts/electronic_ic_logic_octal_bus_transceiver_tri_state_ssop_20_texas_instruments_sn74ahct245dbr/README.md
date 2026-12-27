@@ -1,14 +1,32 @@
 # Texas Instruments SN74AHCT245DBR octal three-state bus transceiver
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/octal_bus_transceiver_tri_state/ssop_20/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8PUA5`** or the three words **term hockey inspire**.
 
 
 
-![Texas Instruments SN74AHCT245DBR octal three-state bus transceiver provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Texas Instruments SN74AHCT245DBR octal three-state bus transceiver on the millimetre mat](data/display_render/mat.png) | ![Texas Instruments SN74AHCT245DBR octal three-state bus transceiver studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 2 mm for display. "HB245". DB package. Keep separate from the Nexperia PW and BQ orders. Typography and placement are illustrative. Variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-20_5.3x7.2mm_P0.65mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,6 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 7.2 &#x00D7; 5.3 mm body. 0.65 mm pitch and 2 mm maximum height. Span 7.8 mm.
 - **land pattern** — TI example lands 1.85 &#x00D7; 0.45 mm at 7.00 mm row spacing. Sample SSOP20 uses 1.20 &#x00D7; 0.40 mm at 6.84 mm.
+- **marking** — "HB245". DB package. Keep separate from the Nexperia PW and BQ orders.
+- **marking source** — datsheet.pdf p. 13
 - **model reference** — Package_SO:SSOP-20_5.3x7.2mm_P0.65mm. HB245 per addendum.
 - **orientation** — Pin 1 DIR at index, 10 GND, 19 active-low OE, 20 VCC. KiCad 74HC245 represents connectivity only. TI A1&#x2013;A8 and B1&#x2013;B8 correspond to KiCad A0&#x2013;A7 and B0&#x2013;B7.
 - **package reference** — DB0020A pp. 26&#x2013;28
@@ -154,6 +174,8 @@ TI SNx4AHCT245 pp. 3 and 13, DB0020A pp. 26&#x2013;28.
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -170,6 +192,8 @@ TI SNx4AHCT245 pp. 3 and 13, DB0020A pp. 26&#x2013;28.
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
@@ -192,8 +216,6 @@ TI SNx4AHCT245 pp. 3 and 13, DB0020A pp. 26&#x2013;28.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr)
 
 
-
-[Browse this category](../../navigation/electronic/ic/logic/octal_bus_transceiver_tri_state/ssop_20/texas_instruments/README.md)
 
 
 ---

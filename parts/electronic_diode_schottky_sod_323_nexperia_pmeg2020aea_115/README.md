@@ -1,14 +1,32 @@
 # Nexperia PMEG2020AEA,115 20 V 2 A Schottky rectifier
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sod_323/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`DH8QBL`** or the three words **another session save**.
 
 
 
-![Nexperia PMEG2020AEA,115 20 V 2 A Schottky rectifier provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Nexperia PMEG2020AEA,115 20 V 2 A Schottky rectifier on the millimetre mat](data/display_render/mat.png) | ![Nexperia PMEG2020AEA,115 20 V 2 A Schottky rectifier studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.95 mm for display. "S3". Retain cathode band. Typography and placement are illustrative. Variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 1.60&#x2013;1.80 &#x00D7; 1.15&#x2013;1.35 mm body, 0.8&#x2013;1.1 mm high, total length 2.3&#x2013;2.7 mm.
 - **land pattern** — Compare reflow Fig. 6 with 1.00 &#x00D7; 0.80 mm pads on 2.00 mm centres in the eight source boards.
-- **marking** — S3 and cathode band.
+- **marking** — "S3". Retain cathode band.
+- **marking source** — datsheet.pdf p. 2
 - **model reference** — Use KiCad bent lead SOD-323. The original SOD-323F name conflicts with the order code.
 - **orientation** — Cathode K at band, pin 1. Anode A at pin 2. Project artwork uses A at left and C at right. Check rotation.
 - **package reference** — SOD323, SC-76, bent leads. C389354 confirms the order suffix.
@@ -135,6 +154,8 @@ Nexperia PMEG2020AEA product data sheet, 23 September 2020. Pages 1&#x2013;2 spe
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -151,6 +172,8 @@ Nexperia PMEG2020AEA product data sheet, 23 September 2020. Pages 1&#x2013;2 spe
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_schottky_sod_323_nexperia_pmeg2020aea_115.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
@@ -173,8 +196,6 @@ Nexperia PMEG2020AEA product data sheet, 23 September 2020. Pages 1&#x2013;2 spe
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_323_nexperia_pmeg2020aea_115)
 
 
-
-[Browse this category](../../navigation/electronic/diode/schottky/sod_323/nexperia/README.md)
 
 
 ---

@@ -58,7 +58,8 @@ drawing_handoff:
   land_pattern: Drawing recommends 0.63 × 0.83 mm lands across 2.85 mm total. KiCad
     pads are 0.60 × 0.45 mm on 2.10 mm centres. Sixteen checked MINI placements use
     0.90 × 0.80 mm at 2.14 mm centres.
-  marking: RD fixed device code, variable date code omitted.
+  marking: '"RD". Omit date code. Keep polarity visible.'
+  marking_source: datsheet.pdf p. 1
   model_reference: KiCad D_SOD-323. Do not represent as SOD-323F.
   orientation: 1 cathode at band on left, 2 anode on right. Five checked SOD-323F
     placements use the opposite orientation. Verify polarity separately.
@@ -158,7 +159,8 @@ oomlout_ai_roboclick_3:
         land_pattern: Drawing recommends 0.63 × 0.83 mm lands across 2.85 mm total.
           KiCad pads are 0.60 × 0.45 mm on 2.10 mm centres. Sixteen checked MINI placements
           use 0.90 × 0.80 mm at 2.14 mm centres.
-        marking: RD fixed device code, variable date code omitted.
+        marking: '"RD". Omit date code. Keep polarity visible.'
+        marking_source: datsheet.pdf p. 1
         model_reference: KiCad D_SOD-323. Do not represent as SOD-323F.
         orientation: 1 cathode at band on left, 2 anode on right. Five checked SOD-323F
           placements use the opposite orientation. Verify polarity separately.
@@ -510,11 +512,14 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: RD
+  description: KiCad package illustration. Materials and finish are illustrative.
+    Model height adjusted to 0.9 mm for display. "RD". Omit date code. Keep polarity
+    visible. Typography and placement are illustrative. Variable codes are omitted.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

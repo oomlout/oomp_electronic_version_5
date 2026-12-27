@@ -1,6 +1,6 @@
 # Microchip MIC5225-3.3YM5-TR 3.3 V 150 mA linear regulator
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_23_5/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1L3ER`** or the three words **chunk clown stuff**.
 
@@ -213,8 +213,6 @@ Micrel MIC5225, July 2008, M9999-072908-A. Fixed 3.3 V order code, top mark and 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr)
 
 
-
-[Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_3_3_volt/sot_23_5/microchip/README.md)
 
 
 ---

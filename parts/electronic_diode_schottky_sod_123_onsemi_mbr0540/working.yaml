@@ -58,7 +58,8 @@ drawing_handoff:
     mm and lead span 3.60–3.90 mm.
   land_pattern: Drawing shows 0.88 × 1.02 mm minimum lands at 3.27 mm pitch. KiCad
     uses 0.90 × 1.20 mm at 3.30 mm pitch.
-  marking: B4 device code and cathode band.
+  marking: '"B4". Retain cathode band.'
+  marking_source: datsheet.pdf p. 1
   model_reference: KiCad D_SOD-123. Body and lead form are illustrative.
   orientation: Band and KiCad pad 1 at left identify the cathode. Pad 2 is the anode.
   package_reference: SOD-123 two-lead package, dimensions at range midpoints.
@@ -154,7 +155,8 @@ oomlout_ai_roboclick_3:
           mm and lead span 3.60–3.90 mm.
         land_pattern: Drawing shows 0.88 × 1.02 mm minimum lands at 3.27 mm pitch.
           KiCad uses 0.90 × 1.20 mm at 3.30 mm pitch.
-        marking: B4 device code and cathode band.
+        marking: '"B4". Retain cathode band.'
+        marking_source: datsheet.pdf p. 1
         model_reference: KiCad D_SOD-123. Body and lead form are illustrative.
         orientation: Band and KiCad pad 1 at left identify the cathode. Pad 2 is the
           anode.
@@ -503,11 +505,14 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sod_123_onsemi_mbr0540/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: B4
+  description: KiCad package illustration. Materials and finish are illustrative.
+    Model height adjusted to 1.08 mm for display. "B4". Retain cathode band. Typography
+    and placement are illustrative. Variable codes are omitted.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

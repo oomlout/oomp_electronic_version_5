@@ -6,9 +6,27 @@ Find this part by its short code **`FCOL`** or the three words **april hurry for
 
 
 
-![Texas Instruments PCA9306DCUR dual bidirectional I2C level translator provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Texas Instruments PCA9306DCUR dual bidirectional I2C level translator on the millimetre mat](data/display_render/mat.png) | ![Texas Instruments PCA9306DCUR dual bidirectional I2C level translator studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad VSSOP-8, 3.1 x 2.0 x 0.85 mm overall. TI DCU drawing permits 3.0&#x2013;3.2 x 1.9&#x2013;2.1 mm and 0.9 mm maximum height. Materials illustrative. 29O4 is one of four manufacturer-listed alternatives, not the only valid marking. Typeface, placement, and orientation relative to pin one are illustrative; lot information is omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/VSSOP-8_2.3x2mm_P0.5mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 2.0 &#x00D7; 2.3 mm body, 3.0&#x2013;3.2 mm span, 0.9 mm maximum height and 0.5 mm pitch.
 - **land pattern** — TI recommends 0.85 &#x00D7; 0.30 mm lands at 3.10 mm row spacing. VSSOP_8PIN uses 0.80 &#x00D7; 0.30 mm at the same spacing.
-- **marking** — Alternative markings 29O4, 7BDP, 7BDS or 7BDY.
+- **marking** — "29O4". Third character is capital O. Other valid markings are 7BDP, 7BDS and 7BDY.
+- **marking source** — datsheet.pdf p. 24
 - **model reference** — KiCad VSSOP-8, 0.5 mm pitch.
 - **orientation** — Pin 1 GND at index, 8 EN opposite. Low side SCL1/SDA1 on 3/4.
 - **package reference** — 8 pin VSSOP, TI DCU0008A 4225266/A.
@@ -143,6 +162,8 @@ TI PCA9306, Chinese edition. DCU pinout p. 4 Fig. 5-2, ordering p. 24 (15 July 2
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -159,6 +180,8 @@ TI PCA9306, Chinese edition. DCU pinout p. 4 Fig. 5-2, ordering p. 24 (15 July 2
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

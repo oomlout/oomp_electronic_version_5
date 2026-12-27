@@ -1,7 +1,7 @@
 # Electronic / IC / Memory
 
 [Up one level](../README.md)
-This category contains 22 parts in total.
+This category contains 33 parts in total.
 
 ## Categories
 
@@ -23,6 +23,15 @@ This category contains 22 parts in total.
 - [SPI Nor Flash](spi_nor_flash/README.md)
 - [SPI Nor Flash 128 Mbit](spi_nor_flash_128_mbit/README.md)
 - [SPI Nor Flash 32 Mbit](spi_nor_flash_32_mbit/README.md)
+- [Secure Serial Eeprom](secure_serial_eeprom/README.md)
+- [Serial Eeprom 2 Kilobit](serial_eeprom_2_kilobit/README.md)
+- [Serial Eeprom 32 Kilobit](serial_eeprom_32_kilobit/README.md)
+- [Serial Flash 128 Megabit](serial_flash_128_megabit/README.md)
+- [Serial Flash 32 Megabit](serial_flash_32_megabit/README.md)
+- [Serial Nor Flash 16 Megabit](serial_nor_flash_16_megabit/README.md)
+- [Serial Nor Flash 64 Megabit](serial_nor_flash_64_megabit/README.md)
+- [Serial Sram 256 Kilobit](serial_sram_256_kilobit/README.md)
+- [Serial Sram 64 Kilobit](serial_sram_64_kilobit/README.md)
 
 
 ---

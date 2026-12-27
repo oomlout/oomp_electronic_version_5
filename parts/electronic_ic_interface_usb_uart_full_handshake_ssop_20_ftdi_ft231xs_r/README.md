@@ -1,14 +1,32 @@
 # FTDI FT231XS-R USB to UART bridge with full handshake
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/usb_uart_full_handshake/ssop_20/ftdi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`8N24U`** or the three words **talent nerve pulp**.
 
 
 
-![FTDI FT231XS-R USB to UART bridge with full handshake provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![FTDI FT231XS-R USB to UART bridge with full handshake on the millimetre mat](data/display_render/mat.png) | ![FTDI FT231XS-R USB to UART bridge with full handshake studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad SSOP-20 model. Lead span scaled to 5.99 mm and height scaled to 1.6256 mm to match nominal manufacturer drawing; length 8.7 mm is within tolerance. Finish illustrative. FTDI Fig. 9.2 shows FT231XS relative to pin 1. Font and precise location are illustrative; logo and variable codes are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-20_3.9x8.7mm_P0.635mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 8.66 &#x00D7; 3.91 mm nominal body, 5.99 mm span. 0.069 inch maximum height and 0.025 inch pitch.
 - **land pattern** — Check SSOP20_L toe extensions against KiCad 0.635 mm pitch lands. Do not use the QFN pinout.
-- **marking** — FT231XS plus variable lot, date and revision, Fig. 9.2.
+- **marking** — "FT231XS". Fig. 9.2. Omit logo, variable lot, date and revision.
+- **marking source** — datsheet.pdf p. 37
 - **model reference** — KiCad nominal SSOP-20 body 3.9 &#x00D7; 8.7 mm.
 - **orientation** — Top view pin 1 DTR# at index. Pin 20 TXD opposite. GND at 6 and 16.
 - **package reference** — SSOP20, MO-137 AD. R specifies tape and reel.
@@ -151,6 +170,8 @@ FTDI FT_000565 v1.2. Ordering p. 2, SSOP pinout p. 9, package and top marking pp
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -167,6 +188,8 @@ FTDI FT_000565 v1.2. Ordering p. 2, SSOP pinout p. 9, package and top marking pp
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
@@ -189,8 +212,6 @@ FTDI FT_000565 v1.2. Ordering p. 2, SSOP pinout p. 9, package and top marking pp
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r)
 
 
-
-[Browse this category](../../navigation/electronic/ic/interface/usb_uart_full_handshake/ssop_20/ftdi/README.md)
 
 
 ---

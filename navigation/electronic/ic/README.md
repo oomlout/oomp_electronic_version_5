@@ -1,7 +1,7 @@
 # Electronic / IC
 
 [Up one level](../README.md)
-This category contains 603 parts in total.
+This category contains 701 parts in total.
 
 ## Categories
 

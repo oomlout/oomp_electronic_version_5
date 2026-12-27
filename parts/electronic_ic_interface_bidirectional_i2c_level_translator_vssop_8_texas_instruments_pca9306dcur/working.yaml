@@ -58,7 +58,9 @@ drawing_handoff:
     pitch.
   land_pattern: TI recommends 0.85 × 0.30 mm lands at 3.10 mm row spacing. VSSOP_8PIN
     uses 0.80 × 0.30 mm at the same spacing.
-  marking: Alternative markings 29O4, 7BDP, 7BDS or 7BDY.
+  marking: '"29O4". Third character is capital O. Other valid markings are 7BDP, 7BDS
+    and 7BDY.'
+  marking_source: datsheet.pdf p. 24
   model_reference: KiCad VSSOP-8, 0.5 mm pitch.
   orientation: Pin 1 GND at index, 8 EN opposite. Low side SCL1/SDA1 on 3/4.
   package_reference: 8 pin VSSOP, TI DCU0008A 4225266/A.
@@ -161,7 +163,9 @@ oomlout_ai_roboclick_3:
           0.5 mm pitch.
         land_pattern: TI recommends 0.85 × 0.30 mm lands at 3.10 mm row spacing. VSSOP_8PIN
           uses 0.80 × 0.30 mm at the same spacing.
-        marking: Alternative markings 29O4, 7BDP, 7BDS or 7BDY.
+        marking: '"29O4". Third character is capital O. Other valid markings are 7BDP,
+          7BDS and 7BDY.'
+        marking_source: datsheet.pdf p. 24
         model_reference: KiCad VSSOP-8, 0.5 mm pitch.
         orientation: Pin 1 GND at index, 8 EN opposite. Low side SCL1/SDA1 on 3/4.
         package_reference: 8 pin VSSOP, TI DCU0008A 4225266/A.
@@ -615,11 +619,16 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp
+display_render:
+  image: data/display_render/render.png
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+  marking: 29O4
+  description: Illustrative KiCad VSSOP-8, 3.1 x 2.0 x 0.85 mm overall. TI DCU drawing
+    permits 3.0–3.2 x 1.9–2.1 mm and 0.9 mm maximum height. Materials illustrative.
+    29O4 is one of four manufacturer-listed alternatives, not the only valid marking.
+    Typeface, placement, and orientation relative to pin one are illustrative; lot
+    information is omitted.
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/VSSOP-8_2.3x2mm_P0.5mm.step
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header

@@ -6,9 +6,27 @@ Find this part by its short code **`1KFH4`** or the three words **choice glare b
 
 
 
-![Nexperia 74AHCT245PW,118 octal three-state bus transceiver provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Nexperia 74AHCT245PW,118 octal three-state bus transceiver on the millimetre mat](data/display_render/mat.png) | ![Nexperia 74AHCT245PW,118 octal three-state bus transceiver studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 1.1 mm for display. "AHCT245". JLCPCB sample only. Nexperia PW sample. Do not transfer to BQ. Typography and placement are illustrative. Variable codes are omitted. Sample photo places pin-one indicator below-left of upright text; variable lines omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,6 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 6.5 &#x00D7; 4.4 mm body. 0.65 mm pitch and 1.1 mm maximum height. Span 6.4 mm.
 - **land pattern** — Sample TSSOP20 uses 0.3048 &#x00D7; 0.9906 mm lands. A second layout lengthens the outer span. Check pins 1, 10, 11 and 20.
+- **marking** — "AHCT245". JLCPCB sample only. Nexperia PW sample. Do not transfer to BQ.
+- **marking source** — https://rs.jlcpcb.com/smt-static/inner/image/component/8821335155201511424-C173388/C173388-%E6%AD%A3%E9%9D%A2.jpg
 - **model reference** — Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm. No marking inferred.
 - **orientation** — Pin 1 DIR at index, 10 GND, 19 active-low OE, 20 VCC. KiCad 74HC245 represents connectivity only. A0&#x2013;A7 on 2&#x2013;9, B7&#x2013;B0 on 11&#x2013;18.
 - **package reference** — SOT360-1, p. 12
@@ -154,6 +174,8 @@ Nexperia 74AHC245 and 74AHCT245 Rev. 7, 21 September 2023, pp. 1&#x2013;4, SOT36
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -170,6 +192,8 @@ Nexperia 74AHC245 and 74AHCT245 Rev. 7, 21 September 2023, pp. 1&#x2013;4, SOT36
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

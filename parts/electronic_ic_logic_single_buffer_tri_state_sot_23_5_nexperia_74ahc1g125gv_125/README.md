@@ -1,6 +1,6 @@
 # Nexperia 74AHC1G125GV single three-state buffer
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/single_buffer_tri_state/sot_23_5/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6TKC3`** or the three words **put muscle size**.
 
@@ -18,7 +18,7 @@ Find this part by its short code **`6TKC3`** or the three words **put muscle siz
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad SOT-23-5 model is scaled to the 1.1 mm maximum height; body colour, finish and marking placement are illustrative. Nexperia Rev. 15 p. 2 marking table gives A25 for 74AHC1G125GV. Position and font are illustrative.
+KiCad SOT-23-5 model is scaled to the 1.1 mm maximum height; body colour, finish and marking placement are illustrative. Nexperia Rev. 15 p. 2 gives A25 for 74AHC1G125GV and locates pin 1 below the left end of the code. Font and exact placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step)
 
@@ -193,8 +193,6 @@ Nexperia 74AHC1G125 and 74AHCT1G125 Rev. 15, 15 July 2024. Pages 1&#x2013;3 give
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125)
 
 
-
-[Browse this category](../../navigation/electronic/ic/logic/single_buffer_tri_state/sot_23_5/nexperia/README.md)
 
 
 ---

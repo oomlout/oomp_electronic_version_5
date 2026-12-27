@@ -1,0 +1,205 @@
+# Winbond W25Q128JVPIM 128 Mbit serial flash
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/serial_flash_128_megabit/wson_8/winbond/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`59052`** or the three words **make hurry move**.
+
+
+
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Winbond W25Q128JVPIM 128 Mbit serial flash on the millimetre mat](data/display_render/mat.png) | ![Winbond W25Q128JVPIM 128 Mbit serial flash studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad WSON-8 nominal 6 x 4.98 x 0.75 mm matches manufacturer 6 x 5 x 0.75 mm package drawing. Materials illustrative. Documented fixed manufacturer code; typography, exact placement and orientation relative to pin one illustrative; variable production codes omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SON.3dshapes/WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+
+
+
+
+## Drawing and model handoff
+
+- **dimensions** — Body 5 &#x00D7; 6 mm. Height up to 0.8 mm. Pitch 1.27 mm. Exposed pad 4.3 &#x00D7; 3.4 mm.
+- **land pattern** — Centre pad has no internal connection. Leave floating or connect to GND. Check source skinny centre pad against solder paste needs.
+- **marking** — "25Q128JVPM". Use the P package order table and omit the temperature character.
+- **marking source** — datsheet.pdf p. 100
+- **model reference** — Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm
+- **orientation** — Pin 1 active-low select. Ground 4 and VCC 8.
+- **package reference** — P WSON, 6 mm across contacts.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Winbond |
+| OOMP ID | `electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim` |
+| Type | IC |
+| Package / style | wson 8 |
+| Length &#x00D7; width | 5 &#x00D7; 6 mm |
+| Documented pins | 9 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Capacity | 128 Mbit |
+| Interface | SPI, dual and quad I/O |
+| Supply voltage | 2.7 to 3.6 V |
+
+
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad Length | 4.3 mm |
+| Exposed Pad Width | 3.4 mm |
+| Lead Pitch | 1.27 mm |
+| Length | 5 mm |
+| Maximum Height | 0.8 mm |
+| Width | 6 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `W25Q128JVPIM` |
+| JLCPCB | [`C2641199`](https://jlcpcb.com/partdetail/C2641199) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | ~{CS} | input |
+| 2 | DO/IO_{1} | bidirectional |
+| 3 | ~{WP}/IO_{2} | bidirectional |
+| 4 | GND | power_in |
+| 5 | DI/IO_{0} | bidirectional |
+| 6 | CLK | input |
+| 7 | ~{HOLD}/~{RESET}/IO_{3} | bidirectional |
+| 8 | VCC | power_in |
+| 9 | EP | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Winbond W25Q128JV-DTR revision C sections 3.2, 10.2 and order table PDF p. 100.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `memory` |
+| 4 | `serial_flash_128_megabit` |
+| 5 | `wson_8` |
+| 14 | `winbond` |
+| 15 | `w25q128jvpim` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
+| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Wson-8-1ep 6x5mm p1.27mm ep3.4x4.3mm** | — | [STEP](data/kicad_models/Package_SON.3dshapes/WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim)
+
+
+
+[Browse this category](../../navigation/electronic/ic/memory/serial_flash_128_megabit/wson_8/winbond/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

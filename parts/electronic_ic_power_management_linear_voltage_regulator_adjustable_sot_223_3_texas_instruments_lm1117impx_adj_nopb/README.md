@@ -1,6 +1,6 @@
 # Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_adjustable/sot_223_3/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`W37F`** or the three words **bitter scrub then**.
 
@@ -192,8 +192,6 @@ Texas Instruments SNOS412Q pp. 1, 3, and PDF p. 25 order table. LM1117IMPX-ADJ/N
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb)
 
 
-
-[Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_adjustable/sot_223_3/texas_instruments/README.md)
 
 
 ---
