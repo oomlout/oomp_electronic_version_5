@@ -1,0 +1,91 @@
+category: resistor
+category_name: Resistor
+datasheet_note: YAGEO RL V.2 June 2017 pp. 2–3 decode 7W as double power. P. 4 marking
+  and dimensions. Pp. 5–6 half-watt limits. Nominal 1.58 A at rated power.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588899590413668352-C136988.pdf
+diagram_evidence: YAGEO RL p. 4 Fig. 4 shows the two passive terminations represented
+  by Device:R_Small and both KiCad footprints.
+dimensions_mm:
+  height: 0.55
+  length: 3.1
+  maximum_height: 0.65
+  width: 1.6
+display_render:
+  description: KiCad resistor model scaled to sourced nominal package dimensions;
+    body colour, terminal finish and marking placement are illustrative. Marking text
+    is documented; font, ink and placement are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: R200
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: 2018 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+distributors:
+- key: jlcpcb
+  part_number: C136988
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C136988
+drawing_handoff:
+  dimensions: 3.10 ±0.10 × 1.60 ±0.10 mm, height 0.55 ±0.10 mm. Top and bottom terminations
+    0.45 and 0.40 mm nominal.
+  model_reference: KiCad R_1206_3216Metric.
+  package_reference: RL1206, p. 4 Table 1 and Fig. 4.
+  terminals: Two nonpolar matte tin ends over nickel.
+electrical:
+  continuous_rated_voltage: 0.316 V at rated power
+  operating_temperature: −55 to +125 °C
+  power_rating: 0.5 W at 70 °C
+  resistance: 0.2 Ω
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±600 ppm/°C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  machine_solder: Resistor_SMD:R_1206_3216Metric
+  symbol: Device:R_Small
+lcsc_search: 1206 0.2Ω
+manufacturer: YAGEO
+manufacturers:
+- manufacturer: YAGEO
+  part_number: RL1206FR-7W0R2L
+name_proper: Resistor 0.2 Ohm 1206
+name_readable: Resistor 0.2 Ohm 1206
+name_short: Resistor 0.2 Ohm 1206
+package_marking:
+  datasheet_page: 4
+  evidence_note: YAGEO RL V.2 p. 4 Fig. 3 specifies the four character R decimal code
+    for RL1206, so 200 mΩ is R200.
+  template_part_id: electronic_resistor_1206_1000_ohm
+  text: R200
+part_number_jlcpcb: C136988
+part_number_manufacturer: RL1206FR-7W0R2L
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+procurement_notes: Double power reel version. Check dissipation on the target board.
+product_url: https://jlcpcb.com/partdetail/YAGEO-RL1206FR7W0R2L/C136988
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: '1206'
+taxonomy_4: 0_2_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_1206_0_2_ohm/working.yaml

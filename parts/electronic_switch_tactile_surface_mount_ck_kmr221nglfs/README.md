@@ -6,9 +6,27 @@ Find this part by its short code **`3IR71V`** or the three words **focus truly h
 
 
 
-![Switch KMR221NGLFS TACTILE provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Switch KMR221NGLFS TACTILE on the millimetre mat](data/display_render/mat.png) | ![Switch KMR221NGLFS TACTILE studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad KMR2 model matches the C&K datasheet nominal 4.6 mm terminal span, 2.8 mm width, and 1.9 mm height. Black actuator and silver metal shown as in the retained supplier photo; finish is illustrative. No inscription is visible in the retained upper-view supplier photo. Other surfaces and production variants are not established.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KMR2.step)
+
+Model credit: KiCad contributors. CC-BY-SA-4.0 with KiCad library exception.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -141,6 +159,8 @@ C&K KMR 2 series, 8 June 2016. B&#x2013;11 (p. 1) gives the order key and force 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -157,6 +177,8 @@ C&K KMR 2 series, 8 June 2016. B&#x2013;11 (p. 1) gives the order key and force 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_switch_tactile_surface_mount_ck_kmr221nglfs.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

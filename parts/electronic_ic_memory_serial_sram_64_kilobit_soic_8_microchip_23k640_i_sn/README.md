@@ -1,6 +1,6 @@
 # Microchip 23K640-I/SN 64 Kbit SPI SRAM
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/serial_sram_64_kilobit/soic_8/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`11GAM`** or the three words **boy evil pond**.
 
@@ -18,7 +18,7 @@ Find this part by its short code **`11GAM`** or the three words **boy evil pond*
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. Materials and finish are illustrative. Microchip p. 14 shows 23K640I and SN with pin one below-left. Text styling and index finish are illustrative; trace and date fields omitted.
+KiCad package illustration. Materials and finish are illustrative. Marking layout follows the manufacturer example; font, symbol size, white KiCad index and finish are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step)
 
@@ -192,6 +192,8 @@ Microchip DS22126E p. 1 part selection, p. 13 pins, pp. 14&#x2013;19 package sec
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_sram_64_kilobit_soic_8_microchip_23k640_i_sn)
 
 
+
+[Browse this category](../../navigation/electronic/ic/memory/serial_sram_64_kilobit/soic_8/microchip/README.md)
 
 
 ---

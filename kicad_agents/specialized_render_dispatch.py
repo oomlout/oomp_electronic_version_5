@@ -89,6 +89,12 @@ def _yageo_pe_bar_args(part_id, staging):
     return [part_id, '--output', str(staging)]
 
 
+def _ads1015_logo_args(part_id, staging):
+    if part_id != 'electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr':
+        raise ValueError('ADS1015 logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
 def _bme280_args(part_id, staging):
     if part_id != 'electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280':
         raise ValueError('BME280 adapter has not been approved for this part')
@@ -170,6 +176,7 @@ REGISTRY = {
     'display_render_pmeg4005_stripes': _pmeg4005_args,
     'display_render_microchip_23k_symbols': _microchip_23k_symbols_args,
     'display_render_yageo_pe_bar': _yageo_pe_bar_args,
+    'display_render_ads1015_ti_logo': _ads1015_logo_args,
     'display_render_bosch_bme280': _bme280_args,
     'display_render_bosch_bmp280': _bmp280_args,
     'display_render_bosch_bmp384': _bmp384_args,

@@ -1,0 +1,133 @@
+category: ic
+category_name: IC
+datasheet_note: TI DRV8833 pp. 1 and 3 PWP pin map and drive limits. PWP0016C pp.
+  26–28 outline and thermal lands.
+datasheet_url: https://www.ti.com/lit/ds/symlink/drv8833.pdf
+dimensions_mm:
+  lead_pitch: 0.65
+  length: 5
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+distributors:
+- key: jlcpcb
+  part_number: C50506
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C50506
+drawing_handoff:
+  dimensions: Body 5 × 4.4 mm. Height up to 1.2 mm. Pitch 0.65 mm. Typical lead span
+    6.4 mm.
+  land_pattern: Exposed metal up to 2.46 × 2.31 mm, down to 1.75 mm square. KiCad
+    uses larger copper under mask. Verify thermal via fill and paste.
+  marking: '"DRV8833". PWP package. Omit trace fields.'
+  marking_source: datsheet.pdf p. 18
+  model_reference: Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias
+  orientation: Pin 1 active-low sleep, pin 8 active-low fault, ground 13 and 17.
+  package_reference: PWP0016C PowerPAD.
+electrical:
+  drive_current: Up to 1.5 A RMS per bridge for PWP under specified cooling
+  motor_supply: 2.7 to 10.8 V
+  peak_current: 2 A per bridge
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias
+  symbol: Driver_Motor:DRV8833PWP
+lcsc_search: DRV8833PWPR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DRV8833PWPR
+name_proper: Texas Instruments DRV8833PWPR dual H-bridge driver
+name_readable: Texas Instruments DRV8833PWPR dual H-bridge driver
+name_readable_override: Texas Instruments DRV8833PWPR dual H-bridge driver
+name_short: Texas Instruments DRV8833PWPR dual H-bridge driver
+part_number_jlcpcb: C50506
+part_number_manufacturer: DRV8833PWPR
+pins:
+  pin_1:
+    name: ~{SLEEP}
+    number: '1'
+    type: input
+  pin_10:
+    name: BIN2
+    number: '10'
+    type: input
+  pin_11:
+    name: VCP
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: VM
+    number: '12'
+    type: power_in
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: VINT
+    number: '14'
+    type: power_in
+  pin_15:
+    name: AIN2
+    number: '15'
+    type: input
+  pin_16:
+    name: AIN1
+    number: '16'
+    type: input
+  pin_17:
+    name: GND
+    number: '17'
+    type: passive
+  pin_2:
+    name: AOUT1
+    number: '2'
+    type: power_out
+  pin_3:
+    name: AISEN
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: AOUT2
+    number: '4'
+    type: power_out
+  pin_5:
+    name: BOUT2
+    number: '5'
+    type: power_out
+  pin_6:
+    name: BISEN
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: BOUT1
+    number: '7'
+    type: power_out
+  pin_8:
+    name: ~{FAULT}
+    number: '8'
+    type: open_collector
+  pin_9:
+    name: BIN1
+    number: '9'
+    type: input
+procurement_notes: ''
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV8833PWPR/C50506
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: drv8833pwpr
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: dual_h_bridge_motor
+taxonomy_5: htssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr/working.yaml

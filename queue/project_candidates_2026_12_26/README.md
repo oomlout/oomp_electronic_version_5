@@ -1,5 +1,7 @@
 # Project component intake · 26 December 2026
 
+[Package markings by exact order](markings.yaml) · [Photo evidence](photo_markings.md) · [Terra goal for studio and mat views](../../kicad_agents/PROJECT_CANDIDATE_RENDER_TERRA.md)
+
 [Ranked queue](queue.csv) · [Original candidate list](oomp_electronic_component_candidates.yaml) · [PDF evidence](evidence.csv) · [Intake guide](../../kicad_agents/ASTRA_PART_INTAKE.md)
 
 The upload groups 2,195 placements on 885 boards into 301 ranked candidates. Read the original YAML by rank for project IDs, reference designators, BOM values, package evidence and the verification request. Counts indicate potential coverage. An orderable example does not establish what every board used.

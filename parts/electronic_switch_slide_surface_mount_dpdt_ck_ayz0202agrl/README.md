@@ -12,7 +12,7 @@ Find this part by its short code **`7F63RQ`** or the three words **sail outdoor 
 ## Drawing and model handoff
 
 - **board evidence** — Both AYZ0202 and SWITCH_DPDT_SMD_AYZ0202 use this pitch and pattern in the available EAGLE examples.
-- **dimensions** — Body 7.2 &#x00D7; 3.5 mm. 1.5 mm case height plus 1.5 mm slider. Six leads at 2.5 mm pitch. Slider moves parallel to the long axis. Travel is not explicitly dimensioned.
+- **dimensions** — Body 7.2 &#x00D7; 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection. Six leads at 2.5 mm pitch. Slider moves parallel to the long axis. Travel is not explicitly dimensioned.
 - **land pattern** — Six 1.0 &#x00D7; 1.15 mm lands at X = &#x2212;2.5, 0, 2.5 and Y = &#x00B1;2.825 mm. Two 0.85 mm non-plated holes at X = &#x00B1;1.5, Y = 0 mm. Outer span 6.8 mm and inner gap 4.5 mm.
 - **open questions** — No matching installed KiCad footprint or model identified. Create and check a dedicated pattern before PCB use.
 - **orientation** — Top view with terminals 1&#x2013;3 above and 4&#x2013;6 below. Position 1 connects 1&#x2013;2 and 4&#x2013;5. Position 2 connects 2&#x2013;3 and 5&#x2013;6.
@@ -69,7 +69,7 @@ Tape and reel, standard AYZ0202AGRL. Distinguish AYZ0203 with three positions an
 | Measurement | Value |
 | --- | ---: |
 | Body Height | 1.5 mm |
-| Height | 3 mm |
+| Height | 2.5 mm |
 | Lead Pitch | 2.5 mm |
 | Length | 7.2 mm |
 | Terminal Span | 6 mm |

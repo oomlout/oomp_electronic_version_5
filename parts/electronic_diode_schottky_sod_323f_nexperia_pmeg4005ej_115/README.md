@@ -18,7 +18,7 @@ Find this part by its short code **`4V34EJ`** or the three words **lake cluster 
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.725 mm for display. "CE". Retain cathode bar. Typography and placement are illustrative. Variable codes are omitted.
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.725 mm for display. CE orientation and cathode lines follow a supplier sample. Line count, spacing, finish and text style are illustrative and production appearance may vary.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323F.step)
 

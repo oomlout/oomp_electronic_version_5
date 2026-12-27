@@ -6,9 +6,27 @@ Find this part by its short code **`6DQHRI`** or the three words **phone helmet 
 
 
 
-![Nexperia 2N7002PW,115 60 V N-channel MOSFET provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Nexperia 2N7002PW,115 60 V N-channel MOSFET on the millimetre mat](data/display_render/mat.png) | ![Nexperia 2N7002PW,115 60 V N-channel MOSFET studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad SOT-323 model within the manufacturer drawing envelope (datasheet p. 11): 2.0 mm length, 2.1 mm lead span, 1.1 mm maximum height. Materials illustrative; dark index surface follows the saved product photograph, which cannot prove every lot appearance. Fixed X8 product code shown; variable manufacturing-site suffix omitted. Font and exact placement are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-323_SC-70.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 1.8&#x2013;2.2 &#x00D7; 1.15&#x2013;1.35 mm body, span 2.0&#x2013;2.2 mm and height 0.8&#x2013;1.1 mm. Gate and source centres 1.30 mm apart.
 - **land pattern** — Fig. 19 reflow land drawing has 1.30 mm centre separation between pads 1 and 2. The original SOT323 board also has 1.30 mm.
-- **marking** — X8 followed by manufacturing site character.
+- **marking** — "X8". Omit manufacturing site suffix.
+- **marking source** — datsheet.pdf p. 3
 - **model reference** — KiCad SOT-323_SC-70. Separate from the wider SOT-23 versions.
 - **orientation** — 1 gate at index, 2 source and 3 drain opposite.
 - **package reference** — SOT323 (SC-70), three leads.
@@ -142,6 +161,8 @@ NXP 2N7002PW Rev. 02, 29 July 2010 with Nexperia transition notice. PDF pp. 2&#x
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -158,6 +179,8 @@ NXP 2N7002PW Rev. 02, 29 July 2010 with Nexperia transition notice. PDF pp. 2&#x
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

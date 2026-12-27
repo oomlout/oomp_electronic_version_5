@@ -1,0 +1,100 @@
+category: memory
+category_name: Memory
+datasheet_note: Microchip DS22100F, p. 1 device selection and pinout, p. 13 pin descriptions,
+  pp. 16–18 SN dimensions and lands, p. 25 order code.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883835966926848-C219986.pdf
+dimensions_mm:
+  lead_pitch: 1.27
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C219986
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C219986
+drawing_handoff:
+  dimensions: Body 4.9 × 3.9 mm. Height up to 1.75 mm. Pitch 1.27 mm. Typical lead
+    span 6 mm.
+  land_pattern: Microchip C04-2057A recommends 0.60 × 1.55 mm lands, 5.40 mm row spacing.
+  marking: '"23K256I\nSN". Industrial temperature SOIC example. Omit variable fields.'
+  marking_source: datsheet.pdf p. 14
+  model_reference: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  open_questions: No exact master symbol found. The 23AA02M master has SIO2 on pin
+    3 instead of NC.
+  orientation: Pin 1 active-low CS by index, pin 3 NC, pin 7 active-low HOLD.
+  package_reference: SN, narrow 3.90 mm plastic SOIC.
+electrical:
+  capacity: 32,768 × 8 bits
+  interface: SPI up to 20 MHz
+  operating_temperature: −40 to +85 °C
+  page_size: 32 bytes
+  supply_voltage: 2.7 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: ''
+lcsc_search: 23K256-I/SN
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: 23K256-I/SN
+name_proper: Microchip 23K256-I/SN 256 Kbit SPI SRAM
+name_readable: Microchip 23K256-I/SN 256 Kbit SPI SRAM
+name_readable_override: Microchip 23K256-I/SN 256 Kbit SPI SRAM
+name_short: Microchip 23K256-I/SN 256 Kbit SPI SRAM
+part_number_jlcpcb: C219986
+part_number_manufacturer: 23K256-I/SN
+pins:
+  pin_1:
+    name: ~{CS}
+    number: '1'
+    type: input
+  pin_2:
+    name: SO
+    number: '2'
+    type: tri_state
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SI
+    number: '5'
+    type: input
+  pin_6:
+    name: SCK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{HOLD}
+    number: '7'
+    type: input
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+procurement_notes: Industrial SN package.
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-23K256_ISN/C219986
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: 23k256_i_sn
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_sram_256_kilobit
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn/working.yaml

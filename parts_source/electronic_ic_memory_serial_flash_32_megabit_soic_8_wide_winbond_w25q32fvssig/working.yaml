@@ -1,0 +1,100 @@
+category: memory
+category_name: Memory
+datasheet_note: Winbond W25Q32FV revision J via C19296995, sections 3.1, 10.1 and
+  11.1 explicitly include SSIG. Listing C29067.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600451027410046976-C19296995.pdf
+dimensions_mm:
+  lead_pitch: 1.27
+  length: 5.28
+  maximum_height: 2.16
+  overall_width_across_leads: 7.9
+  width: 5.28
+distributors:
+- key: jlcpcb
+  part_number: C29067
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C29067
+drawing_handoff:
+  dimensions: Body 5.28 × 5.28 mm. Height up to 2.16 mm. Pitch 1.27 mm. Typical lead
+    span 7.9 mm.
+  land_pattern: Sample pad row spacing 6.5024 mm. Verify heel and toe against 7.7
+    to 8.1 mm lead span.
+  marking: 25Q32FVSIG per order table.
+  model_reference: Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+  orientation: Pin 1 active-low select. Ground 4 and VCC 8.
+  package_reference: 208 mil SS wide SOIC.
+electrical:
+  capacity: 32 Mbit
+  interface: SPI, dual and quad I/O
+  supply_voltage: 2.7 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+  symbol: Memory_Flash:W25Q32JVSS
+kicad_symbol_metadata:
+  Datasheet: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig/data/datasheet.pdf
+  Description: Winbond W25Q32FVSSIG 32 Mbit serial flash
+lcsc_search: W25Q32FVSSIG
+manufacturer: Winbond
+manufacturers:
+- manufacturer: Winbond
+  part_number: W25Q32FVSSIG
+name_proper: Winbond W25Q32FVSSIG 32 Mbit serial flash
+name_readable: Winbond W25Q32FVSSIG 32 Mbit serial flash
+name_readable_override: Winbond W25Q32FVSSIG 32 Mbit serial flash
+name_short: Winbond W25Q32FVSSIG 32 Mbit serial flash
+part_number_jlcpcb: C29067
+part_number_manufacturer: W25Q32FVSSIG
+pins:
+  pin_1:
+    name: ~{CS}
+    number: '1'
+    type: input
+  pin_2:
+    name: DO/IO_{1}
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ~{WP}/IO_{2}
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: DI/IO_{0}
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: CLK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{HOLD}/~{RESET}/IO_{3}
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+procurement_notes: FV device. JV master used only for pin geometry. Confirm status
+  bits and IO3 configuration before programming.
+product_url: https://jlcpcb.com/partdetail/WinbondElec-W25Q32FVSSIG/C29067
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: winbond
+taxonomy_15: w25q32fvssig
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_32_megabit
+taxonomy_5: soic_8_wide
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig/working.yaml

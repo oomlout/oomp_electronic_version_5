@@ -9,6 +9,19 @@ dimensions_mm:
   length: 1.7
   overall_length: 2.5
   width: 1.25
+display_render:
+  description: KiCad package illustration. Materials and finish are illustrative.
+    Model height adjusted to 0.95 mm for display. "S3". Retain cathode band. Typography
+    and placement are illustrative. Variable codes are omitted.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: S3
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-323.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: jlcpcb
   part_number: C389354
@@ -19,7 +32,8 @@ drawing_handoff:
     mm.
   land_pattern: Compare reflow Fig. 6 with 1.00 × 0.80 mm pads on 2.00 mm centres
     in the eight source boards.
-  marking: S3 and cathode band.
+  marking: '"S3". Retain cathode band.'
+  marking_source: datsheet.pdf p. 2
   model_reference: Use KiCad bent lead SOD-323. The original SOD-323F name conflicts
     with the order code.
   orientation: Cathode K at band, pin 1. Anode A at pin 2. Project artwork uses A

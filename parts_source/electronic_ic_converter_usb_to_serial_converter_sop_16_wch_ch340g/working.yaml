@@ -1,0 +1,134 @@
+category: interface
+category_name: Interface
+datasheet_note: WCH CH340 manual part 1 rev. 3D (Chinese). Pages 1–3 SOP-16 order,
+  pinout, serial speed, power and crystal wiring. Pages 5–6 supply limits and clock.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8618866522748174336-C14267.pdf
+dimensions_mm:
+  lead_pitch: 1.27
+  length: 9.9
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C14267
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C14267
+drawing_handoff:
+  dimensions: WCH specifies 3.9 mm body width and 1.27 mm pitch. 9.9 mm nominal length
+    from the KiCad SOIC-16 master.
+  land_pattern: Use narrow SOIC-16 with two rows of eight. Confirm actual span and
+    pad extensions before production.
+  marking: '"CH340G". JLCPCB sample only. WCH G variant. Omit logo and trace code.
+    Do not use CH340C.'
+  marking_source: https://rs.jlcpcb.com/smt-static/inner/image/component/8821092641475366912-C14267-front.jpg
+  model_reference: KiCad Package_SO:SOIC-16_3.9x9.9mm_P1.27mm.
+  open_questions: The electrical manual does not give a fully toleranced body length,
+    height or manufacturer land pattern.
+  orientation: Pin 1 GND, 16 VCC. USB D+ at 5 and D− at 6. XI at 7 and XO at 8. R232
+    at 15.
+  package_reference: CH340G narrow SOP-16, manual p. 2.
+electrical:
+  clock: 12 MHz external crystal or external clock into XI
+  interface: USB 2.0 full speed to UART
+  serial_rate: 50 bit/s to 2 Mbit/s
+  supply_voltage: 2.9 to 3.6 V with V3 tied to VCC, or 4.0 to 5.3 V with V3 bypassed
+    to ground by 100 nF
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: Interface_USB:CH340G
+lcsc_search: CH340G
+manufacturer: WCH
+manufacturers:
+- manufacturer: WCH
+  part_number: CH340G
+name_proper: WCH CH340G USB to serial converter, SOP-16
+name_readable: WCH CH340G USB to serial converter, SOP-16
+name_readable_override: WCH CH340G USB to serial converter, SOP-16
+name_short: WCH CH340G USB to serial converter, SOP-16
+part_number_jlcpcb: C14267
+part_number_manufacturer: CH340G
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: ~{DSR}
+    number: '10'
+    type: input
+  pin_11:
+    name: ~{RI}
+    number: '11'
+    type: input
+  pin_12:
+    name: ~{DCD}
+    number: '12'
+    type: input
+  pin_13:
+    name: ~{DTR}
+    number: '13'
+    type: output
+  pin_14:
+    name: ~{RTS}
+    number: '14'
+    type: output
+  pin_15:
+    name: R232
+    number: '15'
+    type: input
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: TXD
+    number: '2'
+    type: output
+  pin_3:
+    name: RXD
+    number: '3'
+    type: input
+  pin_4:
+    name: V3
+    number: '4'
+    type: power_out
+  pin_5:
+    name: UD+
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: UD-
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: XI
+    number: '7'
+    type: input
+  pin_8:
+    name: XO
+    number: '8'
+    type: output
+  pin_9:
+    name: ~{CTS}
+    number: '9'
+    type: input
+procurement_notes: G device needs a 12 MHz clock. Check the crystal, load capacitors
+  and V3 connection. CH340C has an internal oscillator and different pin functions.
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH340G/C14267
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wch
+taxonomy_15: ch340g
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: usb_to_serial_converter
+taxonomy_5: sop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g/working.yaml

@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import copy
+from kicad_agents.required_render_adapter import adapter_provenance_valid
 
 ROOT = Path(__file__).resolve().parent
 
@@ -149,12 +150,17 @@ def renderer_source_available(expected_hash):
 
 
 def renderer_supports_marking(expected_hash, marking):
-    """Do not advertise a character underline with a renderer that ignores it."""
-    if marking.get('underline_character') is None:
+    """Do not advertise underlines with a renderer that ignores them."""
+    character = marking.get('underline_character') is not None
+    prefix = marking.get('underline_prefix') is not None
+    if not character and not prefix:
         return True
     source = _renderer_source(expected_hash) or b''
-    return (b"marking.get('underline_character')" in source or
-            b'marking.get("underline_character")' in source)
+    for required, key in ((character, b'underline_character'), (prefix, b'underline_prefix')):
+        if required and not (b"marking.get('" + key + b"')" in source or
+                             b'marking.get("' + key + b'")' in source):
+            return False
+    return True
 
 
 def composite_sources_valid(manifest, recipe, studio):
@@ -227,6 +233,7 @@ def apply_extras(extras_dict, recipes_override=None):
             continue
         if (manifest.get('part_id') != part_id or manifest.get('recipe_sha256') != recipe_hash
             or manifest.get('studio') != expected_studio
+            or not adapter_provenance_valid(recipe, manifest, source_available)
             or not renderer_source_available(manifest.get('renderer_source_sha256'))
             or not renderer_supports_marking(manifest.get('renderer_source_sha256'), recipe.get('marking', {}))
             or not composite_sources_valid(manifest, recipe, expected_studio)

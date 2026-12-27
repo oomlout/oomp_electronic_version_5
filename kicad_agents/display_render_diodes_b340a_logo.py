@@ -57,14 +57,14 @@ def main():
     digest = renderer.digest(__file__)
     with patch.object(renderer, 'create_textures', create_textures):
         renderer.generate(args.part, output=args.output, pixels=args.pixels, samples=args.samples, force=True)
+    if renderer.digest(__file__) != digest or renderer.digest(LOGO) != LOGO_SHA256:
+        raise RuntimeError('Adapter or source-derived logo changed during rendering')
     path = Path(args.output) / 'manifest.json'
     manifest = json.loads(path.read_text(encoding='utf8'))
-    manifest['recipe']['marking']['appearance_status'] = ('Diodes datasheet p. 1 shows the manufacturer code mark, B340A and cathode band. Font and placement are illustrative; variable date code omitted.')
-    manifest['recipe_sha256'] = hashlib.sha256(json.dumps(manifest['recipe'], sort_keys=True).encode()).hexdigest()
     manifest['model']['adapter_sha256'] = digest
     manifest['model']['marking_symbol_sha256'] = {'logo': LOGO_SHA256}
     manifest['model']['material_note'] = 'Diodes B340A datasheet p. 1 code mark; ink and placement illustrative; date code omitted.'
-    manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + manifest['recipe_sha256'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
+    manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
     path.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf8')
 
 

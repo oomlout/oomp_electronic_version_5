@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7](electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-23-6`. [License](../LICENSE.md).

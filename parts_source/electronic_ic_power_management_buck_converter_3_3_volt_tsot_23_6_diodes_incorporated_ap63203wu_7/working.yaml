@@ -1,0 +1,105 @@
+category: power_management
+category_name: Power management
+datasheet_note: Diodes DS41326 Rev. 3-2. AP63203 in the AP63200 family, pp. 1–2 pinout
+  and ratings, p. 16 variant and marking, p. 17 outline and copper.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8560106476636299264-C780769.pdf
+dimensions_mm:
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1
+  overall_width_across_leads: 2.8
+  width: 1.6
+display_render:
+  description: KiCad TSOT-23-6 model dimensions 2.8 x 2.9 x 0.95 mm meet datasheet
+    p. 17; materials and surface finish illustrative. T4 is documented and oriented
+    relative to pin 1 per datasheet diagram; font, ink and exact placement illustrative.
+    Variable production codes omitted.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: T4
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
+distributors:
+- key: jlcpcb
+  part_number: C780769
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C780769
+drawing_handoff:
+  dimensions: Body 2.9 × 1.6 mm. Height up to 1 mm. Pitch 0.95 mm. Typical lead span
+    2.8 mm.
+  land_pattern: 0.70 × 1.00 mm lands, 3.20 mm overall span. Use low-profile TSOT for
+    the SOT23-6 artwork.
+  marking: '"T4". Omit trace code.'
+  marking_source: datsheet.pdf p. 16
+  model_reference: Package_TO_SOT_SMD:TSOT-23-6
+  orientation: Pin 1 FB at index. 3 VIN opposite 4 ground. 5 SW, 6 bootstrap.
+  package_reference: WU, TSOT26.
+electrical:
+  input_voltage: 3.8 to 32 V
+  mode: PFM/PWM
+  output_current: 2 A
+  output_voltage: 3.3 V fixed
+  switching_frequency: 1.1 MHz
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+  symbol: Regulator_Switching:AP63203WU
+lcsc_search: AP63203WU-7
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: AP63203WU-7
+name_proper: Diodes Incorporated AP63203WU-7 3.3 V synchronous buck converter
+name_readable: Diodes Incorporated AP63203WU-7 3.3 V synchronous buck converter
+name_readable_override: Diodes Incorporated AP63203WU-7 3.3 V synchronous buck converter
+name_short: Diodes Incorporated AP63203WU-7 3.3 V synchronous buck converter
+part_number_jlcpcb: C780769
+part_number_manufacturer: AP63203WU-7
+pins:
+  pin_1:
+    name: FB
+    number: '1'
+    type: input
+  pin_2:
+    name: EN
+    number: '2'
+    type: input
+  pin_3:
+    name: IN
+    number: '3'
+    type: power_in
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SW
+    number: '5'
+    type: output
+  pin_6:
+    name: BST
+    number: '6'
+    type: passive
+procurement_notes: 3000 per reel.
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-AP63203WU7/C780769
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap63203wu_7
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_3_3_volt
+taxonomy_5: tsot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7/working.yaml
