@@ -1,0 +1,61 @@
+taxonomy_2: buzzer
+taxonomy_3: magnetic
+taxonomy_4: passive
+taxonomy_5: surface_mount
+taxonomy_6: 9_mm
+taxonomy_7: 2730_hz
+taxonomy_14: same_sky
+taxonomy_15: cbt_09427_smt_tr
+manufacturer: Same Sky
+part_number_manufacturer: CBT-09427-SMT-TR
+name_readable_override: Same Sky CBT-09427-SMT-TR 9 mm magnetic sounder, 2730 Hz side port
+product_url: https://www.sameskydevices.com/product/audio/buzzers/audio-transducers/cbt-09427-smt-tr
+datasheet_url: https://www.sameskydevices.com/product/resource/cbt-09427-smt-tr.pdf
+datasheet_note: Same Sky CBT-09427-SMT-TR 2024-12-17 pp. 1-2. Photo, ratings, mechanical and PCB views. Same
+  Sky recommends this for discontinued https://www.sameskydevices.com/product/discontinued/audio/buzzers/audio-transducers/ccv-084b16-smt
+  .
+kicad:
+  symbol: Device:Buzzer
+  machine_solder: OOMP_Custom:electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 10.5
+  width: 10.5
+  height: 2.5
+  body_diameter: 9.0
+  peg_length: 0.4
+  overall_width: 10.5
+  locator_diameter: 0.7
+  lead_pitch: 7.9
+electrical:
+  drive: Externally driven 2730 Hz square wave, 50 percent duty. Rated 3.6 V zero to peak, operating 2.5 to
+    4.5 V.
+  current: 110 mA maximum at rated drive
+  coil_resistance: 16 ohm nominal, 13 to 19 ohm
+  sound_pressure: 83 dBA minimum, 87 dBA typical at 10 cm under rated drive
+  operating_temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: 9 mm magnetic transducer, gold plated SMT terminals. Off-axis 0.70 mm locating pegs.
+  dimensions: 9.0 mm body diameter, 10.50 mm across terminals and 10.50 mm to end of port, 2.50 +/-0.20 mm
+    thick plus 0.40 +/-0.20 mm peg projection.
+  orientation: PCB top view with port at top, 1 positive left, 2 negative right. Display port along +Y.
+  marking: P. 1 photo and p. 2 top view show circled plus near positive lead. Model as fixed geometry. Omit
+    date fields, 01 and 19 are examples.
+  model_reference: Pp. 1-2. Dark LCP housing, gold contacts and rectangular side opening. Aperture depth, mould
+    radii and plus ink approximate. Height 2.90 mm includes posts.
+  land_pattern: P. 2 top view. Use dashed boundaries 0.50 mm beyond 2.60 x 1.50 contacts for 3.60 x 2.50 lands
+    at +/-3.95. NPTH 0.90, pitch 8.79 across 150 degrees gives nominal radius 4.55. Confirm dashed land interpretation
+    before fabrication.
+  board_evidence: Rank 320 COMP-08568. All seven use 0.80 drills and 3.20 x 2.50 lands on 8 mm centres. Five
+    have locator orientation compatible after 180 degree rotation, two mirrored. No exact MPN.
+  assembly: Hold for hole tolerance, polarity, drive transistor, coil protection and sound port clearance.
+    Avoid direct MCU drive at 110 mA.

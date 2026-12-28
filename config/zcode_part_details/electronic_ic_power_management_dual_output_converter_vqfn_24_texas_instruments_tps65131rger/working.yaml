@@ -1,0 +1,143 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: dual_output_converter
+taxonomy_5: vqfn_24
+taxonomy_14: texas_instruments
+taxonomy_15: tps65131rger
+name_readable_override: Texas Instruments TPS65131RGER dual positive and negative rail DC-DC converter, VQFN-24
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS65131RGER
+part_number_jlcpcb: C87663
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS65131RGER/C87663
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/tps65130.pdf
+datasheet_note: TI TPS6513x, RGER order and marking PDF p. 31, RGE0024B outline and example layout pp. 37–39.
+  C87663 view 3.
+kicad:
+  symbol: Regulator_Switching:TPS65131RGE
+  machine_solder: Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm
+pins:
+  pin_1:
+    number: '1'
+    name: INP
+    type: input
+  pin_2:
+    number: '2'
+    name: PGND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: PGND
+    type: passive
+  pin_4:
+    number: '4'
+    name: VIN
+    type: power_in
+  pin_5:
+    number: '5'
+    name: INN
+    type: input
+  pin_6:
+    number: '6'
+    name: INN
+    type: input
+  pin_7:
+    number: '7'
+    name: BSW
+    type: output
+  pin_8:
+    number: '8'
+    name: ENP
+    type: input
+  pin_9:
+    number: '9'
+    name: PSP
+    type: input
+  pin_10:
+    number: '10'
+    name: ENN
+    type: input
+  pin_11:
+    number: '11'
+    name: PSN
+    type: input
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: OUTN
+    type: output
+  pin_14:
+    number: '14'
+    name: OUTN
+    type: passive
+  pin_15:
+    number: '15'
+    name: VNEG
+    type: input
+  pin_16:
+    number: '16'
+    name: FBN
+    type: input
+  pin_17:
+    number: '17'
+    name: VREF
+    type: output
+  pin_18:
+    number: '18'
+    name: CN
+    type: passive
+  pin_19:
+    number: '19'
+    name: AGND
+    type: power_in
+  pin_20:
+    number: '20'
+    name: NC
+    type: no_connect
+  pin_21:
+    number: '21'
+    name: CP
+    type: passive
+  pin_22:
+    number: '22'
+    name: FBP
+    type: input
+  pin_23:
+    number: '23'
+    name: VPOS
+    type: input
+  pin_24:
+    number: '24'
+    name: INP
+    type: input
+  pin_25:
+    number: '25'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.9
+  maximum_height: 1
+  lead_pitch: 0.5
+  exposed_pad: 2.45
+electrical:
+  input_voltage: 2.7 to 5.5 V
+  output_voltage: Adjustable up to +15 V and down to -15 V
+  switch_current_limit: 2 A option
+drawing_handoff:
+  package_reference: RGE0024B, 24 perimeter pads and ground pad 25.
+  dimensions: 4 mm square, 1 mm max, 0.5 mm pitch, 2.45 mm exposed square.
+  orientation: Pin 1 INP at upper left, dot above the lettering.
+  marking: TI package addendum and C87663 view 3 confirm TPS6 over 5131 with index at upper left. Exclude TI
+    logo and variable lines.
+  model_reference: RGE0024B drawing, 0.90 mm display height. Centred square thermal metal, simplified side
+    exposure.
+  land_pattern: KiCad 0.775 × 0.25 mm at ±1.9875 mm, EP 2.45 mm. TI example 0.6 × 0.25 mm at ±1.90 mm. Review
+    paste and thermal vias.
+  board_evidence: Rank 218 Adafruit split-rail U1, 12 and 20 open, enables tied, nominal ±12 V. Original 0.84
+    × 0.26 mm at ±1.935 mm and 2.1 mm square grounded EP.
+  assembly: Check EP coverage and grounding with the smaller board pad. Review feedback, compensation and inductor
+    currents independently on each rail.

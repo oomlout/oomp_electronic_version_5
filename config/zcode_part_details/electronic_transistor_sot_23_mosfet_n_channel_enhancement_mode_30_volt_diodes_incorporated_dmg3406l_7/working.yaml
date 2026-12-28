@@ -1,0 +1,55 @@
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_14: diodes_incorporated
+taxonomy_15: dmg3406l_7
+name_readable_override: Diodes Incorporated DMG3406L-7 30 V N-channel enhancement MOSFET, SOT-23
+manufacturer: Diodes Incorporated
+part_number_manufacturer: DMG3406L-7
+part_number_jlcpcb: C460978
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-DMG3406L7/C460978
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588885238978392064-C460978.pdf
+datasheet_note: Diodes Inc. DS37639 Rev 2-2, DMG3406L marking and pins p. 1, limits p. 2 and SOT23 outline
+  p. 5.
+kicad:
+  symbol: Transistor_FET:DMG3406L
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 2.9
+  width: 1.3
+  height: 1.025
+  overall_width_across_leads: 2.4
+  lead_pitch: 0.915
+electrical:
+  drain_source_voltage: 30 V
+  gate_source_voltage: ±20 V
+  continuous_drain_current: 3.6 A at 25 °C with 10 V drive per note 6
+  on_resistance: 50 mΩ max at 10 V, 70 mΩ max at 4.5 V
+drawing_handoff:
+  package_reference: SOT23, -7 tape and reel.
+  dimensions: 2.9 × 1.3 mm body, 2.4 mm lead span and 1.025 mm total height typical.
+  orientation: Upright text with the two leads below. Turn clockwise to match KiCad G1 upper left.
+  marking: N36 fixed code per p. 1. Keep right edge free of the variable YM suffix.
+  model_reference: KiCad SOT-23 scaled to typical span, length and K1 height. Lead pitch near nominal, within
+    G limits.
+  land_pattern: Compare KiCad 1.475 × 0.60 mm lands with p. 5. Eagle SOT23-WIDE pads 1.0 × 1.2 mm at 2 mm row
+    separation.
+  board_evidence: Rank 168. Prop Maker Q2/Q4/Q5/Q6 all G1 S2 D3. Order chosen from DMG3406 base and SOT-23
+    pattern.
+  assembly: Verify RDS(on) at actual drive and thermal dissipation on RGB channels. Check enable pull-up.

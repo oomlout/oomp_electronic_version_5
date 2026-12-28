@@ -1,0 +1,125 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: sd_card_player
+taxonomy_5: ssop_20
+taxonomy_14: waytronic
+taxonomy_15: wtv020sd_20ss
+name_readable_override: Waytronic WTV020SD-20SS SD card audio player, SSOP-20 (display candidate)
+manufacturer: Waytronic
+part_number_manufacturer: WTV020SD-20SS
+product_url: https://www.jotrin.com/product/parts/WTV020SD-20SS
+datasheet_url: https://robu-prod-media.s3.ap-south-1.amazonaws.com/products/attachments/IJiHERiJk3msPao1AKkYsdbZnJM9v7SKhj2fyzJt.pdf
+datasheet_note: Display candidate WTV020SD-20SS. Jotrin lists WT SSOP20 and shows a marked bare device. The
+  attached Waytronic WTV020-SD family manual p. 18 only corroborates the circuit. Pages 23 and 26 describe
+  20S, a different 1.27 mm SOP. Exact 20SS manufacturer outline and ratings unavailable.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_sd_card_player_ssop_20_waytronic_wtv020sd_20ss
+  machine_solder: Package_SO:SSOP-20_5.3x7.2mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: P03
+    type: passive
+  pin_2:
+    number: '2'
+    name: P04
+    type: passive
+  pin_3:
+    number: '3'
+    name: P05
+    type: passive
+  pin_4:
+    number: '4'
+    name: P06
+    type: passive
+  pin_5:
+    number: '5'
+    name: P07
+    type: passive
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+  pin_7:
+    number: '7'
+    name: SPK_P
+    type: passive
+  pin_8:
+    number: '8'
+    name: SPK_N
+    type: passive
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: PAD_EQO
+    type: passive
+  pin_11:
+    number: '11'
+    name: PAD_EQI
+    type: passive
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: VPP
+    type: passive
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: OSCI/P10
+    type: passive
+  pin_16:
+    number: '16'
+    name: OSCO/P11
+    type: passive
+  pin_17:
+    number: '17'
+    name: RESET
+    type: passive
+  pin_18:
+    number: '18'
+    name: P00
+    type: passive
+  pin_19:
+    number: '19'
+    name: P01
+    type: passive
+  pin_20:
+    number: '20'
+    name: P02
+    type: passive
+dimensions_mm:
+  length: 7.8
+  width: 7.2
+  height: 2.1
+  body_width: 5.3
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 3.3 V observed on WIG-11125 pins 6 and 14. Bare-device operating limits unverified.
+  interface: SD card and playback controls per SparkFun IC1
+drawing_handoff:
+  package_reference: WT SSOP20 per Jotrin. Pitch 0.65 mm from SparkFun WIG-11125 IC1. The family PDF covers
+    a different package.
+  dimensions: Illustrative KiCad SSOP-20, 5.3 × 7.2 mm body, 7.8 mm across leads and 2.1 mm high. Confirm with
+    the 20SS manufacturer drawing before mechanical use.
+  orientation: Read with the pin-one dimple at lower left, leads above and below, as on the bare chip and WIG-11125.
+  marking: WTV020SD-20SS visible on the WT chip at https://www.jotrin.com/productFiles/b/202310/bc10d2ff-d7f3-46b1-81ca-0fa7cb46810f.webp
+    and the SparkFun WIG-11125 board. Use the part line only. Omit logo and variable lines. The 20S family
+    PDF p. 18 supplies circuit context only.
+  model_reference: Illustrative unscaled KiCad SSOP-20 based on the observed lead pitch and package proportions.
+    Exact body dimensions and finish unverified.
+  land_pattern: Two rows of ten on 0.65 mm pitch. KiCad lands 1.90 × 0.40 mm at X ±3.50, SparkFun 0.8128 ×
+    0.4064 at ±3.90. Confirm toe overlap. No exposed pad on the board.
+  board_evidence: Rank 206. The original board and schematic match the guide hashes. SparkFun IC-11012 has
+    the older 20S value but the photograph and WT listing support 20SS. Board pin names used. No alias. See
+    queue/next_300/evidence/206/README.md.
+  assembly: HOLD ASSEMBLY. Obtain the 20SS outline, pin table, supply limits and firmware option. Do not fit
+    the 1.27 mm 20S or use module ratings.

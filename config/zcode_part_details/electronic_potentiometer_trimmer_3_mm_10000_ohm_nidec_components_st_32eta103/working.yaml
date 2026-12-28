@@ -1,0 +1,58 @@
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: 3_mm
+taxonomy_5: 10000_ohm
+taxonomy_14: nidec_components
+taxonomy_15: st_32eta103
+manufacturer: Nidec Components
+part_number_manufacturer: ST-32ETA103
+name_readable_override: Nidec ST-32ETA103 10 kΩ sealed top-adjust SMT trimmer, single turn
+product_url: https://uk.farnell.com/nidec-copal-electronics/st-32eta103/trimmer-pot-cermet-10k-1turn-smd/dp/2859752
+datasheet_url: https://www.nidec-components.com/e/catalog/trimmer/st-32.pdf
+datasheet_note: Nidec ST-32 family pp. 1-4, sealed top adjust A, tape T. Exact ST-32ETA103 listing at Farnell.
+  Resistance code 14 on p. 3.
+kicad:
+  symbol: Device:R_Potentiometer
+  machine_solder: OOMP_Custom:electronic_potentiometer_trimmer_3_mm_10000_ohm_nidec_components_st_32eta103
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: CCW
+    type: passive
+  pin_2:
+    number: '2'
+    name: Wiper
+    type: passive
+  pin_3:
+    number: '3'
+    name: CW
+    type: passive
+dimensions_mm:
+  length: 3.4
+  width: 3.5
+  height: 2.05
+  lead_pitch: 2.1
+  slot_depth: 0.45
+electrical:
+  resistance: 10 kΩ ±20%, linear
+  power: 125 mW at 70 °C derate to zero at 125 °C
+  voltage: 35.4 V max for 10 kΩ
+  wiper_current: 3.54 mA max for 10 kΩ
+  temperature: −55 to +125 °C
+  temperature_coefficient: ±100 ppm/°C max
+  adjustment: 210° effective
+drawing_handoff:
+  package_reference: Sealed single-turn cermet. J hooks, Sn-Cu finish. Distinct from TC33X and open frame 3303W-4.
+  dimensions: ST-32EA p. 4. Body 3.4 square. Lead span 3.5, thickness 2 plus 0.05 standoff. Cross slot 1.50
+    by 1.90 with 0.50 width and 0.45 depth.
+  orientation: Looking down, wiper 2 at top. Terminal 3 lower left and 1 lower right. Clockwise travels toward
+    3.
+  marking: 10 kΩ code 14 per p. 3. One digit at each lower corner per p. 4. Exclude the variable upper factory
+    characters and dot.
+  model_reference: Pp. 1 and 4. Stainless cover, PPS rotor and J hooks. Finishes and digit shapes illustrative.
+  land_pattern: P. 3 ST-32EA. Wiper at Y -1.65, 1.60 x 1.50. Ends at X ±1.00, Y 1.60, 1.20 square.
+  board_evidence: All three RES-09285 layouts use smaller lands at ±0.85. Source end 1 is on left, not right.
+    Wiper VREF, N$1 or SET and source end 3 grounded. No original files available.
+  assembly: Redesign only. Swap end assignments, check direction and land size. Rating matches 1/8 W ±20% request.
+    Existing Bourns 3303W-4 is open frame ±25% and TC33X uses different copper.

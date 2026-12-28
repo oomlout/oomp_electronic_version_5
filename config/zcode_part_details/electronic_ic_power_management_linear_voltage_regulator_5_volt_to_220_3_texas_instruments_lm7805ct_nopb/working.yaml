@@ -1,0 +1,57 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: to_220_3
+taxonomy_14: texas_instruments
+taxonomy_15: lm7805ct_nopb
+name_readable_override: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator, TO-220-3
+manufacturer: Texas Instruments
+part_number_manufacturer: LM7805CT/NOPB
+part_number_jlcpcb: C50931
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM7805CTNOPB/C50931
+datasheet_url: https://www.ti.com/cn/lit/gpn/lm7800
+datasheet_note: TI SNOSBT0L, LM340 and LM7805. Pinout p. 3, limits and 5 V tests pp. 4–6, order and marking
+  p. 23, NDE0003B mechanical drawing p. 28.
+kicad:
+  symbol: Regulator_Linear:LM7805_TO220
+  machine_solder: Package_TO_SOT_THT:TO-220-3_Vertical
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: power_out
+dimensions_mm:
+  length: 28.7
+  width: 10.16
+  height: 4.57
+  body_length: 8.64
+  lead_pitch: 2.54
+  mounting_hole_diameter: 3.84
+electrical:
+  output_voltage: 5 V nominal
+  load: 5 mA to 1 A at 7.5–20 V in with dissipation limited to 15 W per p. 6
+  output_current: Up to 1.5 A with sufficient heatsinking
+  junction_temperature: 0 to 125 °C
+drawing_handoff:
+  dimensions: 10.16 mm wide, 4.57 mm thick. Straight lead projection 13.71 mm. Hole Ø3.78–3.89 mm, centre 2.54–3.05
+    mm from tab end.
+  orientation: Viewed from the marked face with tab above, 1 input left, 2 ground centre, 3 output right. Tab
+    grounded. Display rotated 90° CCW.
+  marking: TI tube order p. 23 gives LM340T5 over 7805 P+. Omit factory and date. Text position illustrative.
+  model_reference: Package at rest, dimensioned from NDE0003B with unbent leads. Hole centre to tips 25.91
+    mm. Mould taper, rear step and index approximate. Do not use this pose to infer mounted height.
+  land_pattern: KiCad vertical 2.54 mm pitch, 1.10 mm drills. Check 0.94 × 0.56 mm maximum lead cross section
+    and finished hole tolerances.
+  board_evidence: Rank 73. All three use IN, GND, OUT and 1.016 mm drills. Check fit. SparkFun TO-220-ALT has
+    a separate 3.302 mm mounting hole 14.986 mm behind the leads. Keep existing horizontal layout and verify
+    bend allowance. Vertical pattern does not include this hole.
+  assembly: Confirm input headroom, bypass capacitors and thermal path. Check tab isolation before sharing
+    a heatsink.

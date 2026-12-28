@@ -1,0 +1,46 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_regulator_adjustable
+taxonomy_5: to_252_2
+taxonomy_14: onsemi
+taxonomy_15: lm317mabdtg
+name_readable_override: onsemi LM317MABDTG adjustable 500 mA regulator, DPAK
+manufacturer: onsemi
+part_number_manufacturer: LM317MABDTG
+part_number_jlcpcb: C897423
+product_url: https://jlcpcb.com/partdetail/onsemi-LM317MABDTG/C897423
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588929471835746304-C897423.pdf
+datasheet_note: onsemi LM317M/D Rev. 26. Order and DPAK information pp. 10–11.
+kicad:
+  symbol: Regulator_Linear:LM317_TO-252
+  machine_solder: Package_TO_SOT_SMD:TO-252-2
+pins:
+  pin_1:
+    number: '1'
+    name: ADJ
+    type: input
+  pin_2:
+    number: '2'
+    name: VO
+    type: power_out
+  pin_3:
+    number: '3'
+    name: VI
+    type: power_in
+dimensions_mm:
+  length: 6.5
+  width: 9.9
+  height: 2.32
+  lead_pitch: 2.28
+electrical:
+  output_voltage: 1.2 to 37 V adjustable
+  output_current: 500 mA subject to thermal limits
+drawing_handoff:
+  package_reference: DPAK, two formed leads and output tab.
+  dimensions: 6.5 mm wide, 9.90 mm overall, 2.32 mm nominal including tab.
+  orientation: Tab up, pin 1 adjust at left and 3 input at right. Rotate KiCad master to point leads down.
+  marking: 317ABG per C897423 photograph. No date code.
+  model_reference: Nominal dimensions from KiCad TO-252-2. Formed leads and centre stub, simplified draft.
+  land_pattern: KiCad TO-252-2, tab pad 2. Original board uses pad 4 for the same output.
+  board_evidence: Rank 252 SparkFun EiBotBoard IC5. Original pitch 2.28 mm, pin 4 on 5V_ALT. Remap by function.
+  assembly: Check regulator dissipation, adjust divider and copper clearances around live tab.

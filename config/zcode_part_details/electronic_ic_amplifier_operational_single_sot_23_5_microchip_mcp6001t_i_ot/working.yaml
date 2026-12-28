@@ -1,0 +1,54 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: operational_single
+taxonomy_5: sot_23_5
+taxonomy_14: microchip
+taxonomy_15: mcp6001t_i_ot
+name_readable_override: Microchip MCP6001T-I/OT rail-to-rail operational amplifier, SOT-23-5
+manufacturer: Microchip
+part_number_manufacturer: MCP6001T-I/OT
+part_number_jlcpcb: C116490
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP6001T_IOT/C116490
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8552528238317756416-C116490.pdf
+datasheet_note: Microchip MCP6001/2/4. Table of pins p. 11, SOT code p. 19 and order p. 47.
+kicad:
+  symbol: Amplifier_Operational:MCP6001-OT
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: VOUT
+    type: output
+  pin_2:
+    number: '2'
+    name: VSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VIN+
+    type: input
+  pin_4:
+    number: '4'
+    name: VIN-
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1.1
+  lead_pitch: 0.95
+electrical:
+  supply_voltage: 1.8 to 6 V
+  gain_bandwidth: 1 MHz typical
+drawing_handoff:
+  package_reference: SOT-23-5. OT standard pin order. Exclude R and U variants.
+  dimensions: 1.6 × 2.9 mm body, 0.95 mm pitch. Display span 2.8 mm and height 1.1 mm.
+  orientation: VOUT at pin 1 by the index. Count counterclockwise in top view.
+  marking: Microchip p. 19 assigns AANN for I grade. Only AA is invariant, retain space for the two trace characters.
+  model_reference: KiCad SOT-23-5 nominal envelope. Index detail and placement of any lettering illustrative.
+  land_pattern: OT standard pin order. Exclude R and U variants.
+  board_evidence: Rank 276. 5 V supply, output on 1, positive input pin 3 grounded. Original 2.6 mm land rows.
+  assembly: Check input common-mode and output headroom in the single-supply circuit.

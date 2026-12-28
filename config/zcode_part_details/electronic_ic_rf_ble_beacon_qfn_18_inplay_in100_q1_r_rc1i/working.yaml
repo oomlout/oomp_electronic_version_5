@@ -1,0 +1,119 @@
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: ble_beacon
+taxonomy_5: qfn_18
+taxonomy_14: inplay
+taxonomy_15: in100_q1_r_rc1i
+manufacturer: InPlay
+part_number_manufacturer: IN100-Q1-R-RC1I
+name_readable_override: InPlay IN100-Q1-R-RC1I NanoBeacon BLE transmitter, QFN-18
+product_url: https://jlcpcb.com/partdetail/INPLAY-IN100_Q1_RRC1I/C6062024
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8591755002065612800-C6062024.pdf
+datasheet_note: InPlay N1EDOC-DS-IN100-EN-V1.3. PDF pp. 12–13 pins, p. 43 figure 22 RC1I outline, p. 47 figure
+  26 marking, p. 48 order.
+part_number_jlcpcb: C6062024
+kicad:
+  symbol: OOMP_Custom:electronic_ic_rf_ble_beacon_qfn_18_inplay_in100_q1_r_rc1i
+  machine_solder: OOMP_Custom:electronic_ic_rf_ble_beacon_qfn_18_inplay_in100_q1_r_rc1i
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: XO_N
+    type: passive
+  pin_2:
+    number: '2'
+    name: XO_P
+    type: passive
+  pin_3:
+    number: '3'
+    name: MGPIO7
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: MGPIO6
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: MGPIO5
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SW0
+    type: passive
+  pin_7:
+    number: '7'
+    name: SW1
+    type: passive
+  pin_8:
+    number: '8'
+    name: GPIO0
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: GPIO1
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GPIO2
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: GPIO3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: MGPIO4
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: VDDQ
+    type: power_in
+  pin_14:
+    number: '14'
+    name: RTC_XO_P
+    type: passive
+  pin_15:
+    number: '15'
+    name: RTC_XO_N
+    type: passive
+  pin_16:
+    number: '16'
+    name: RF_TX
+    type: output
+  pin_17:
+    number: '17'
+    name: VCC
+    type: power_in
+  pin_18:
+    number: '18'
+    name: CHIP_EN
+    type: input
+  pin_19:
+    number: '19'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.75
+  lead_pitch: 0.4
+  secondary_pitch: 0.5
+electrical:
+  supply: 1.1 to 3.6 V on VCC
+  temperature: -40 to +85 °C
+  radio: 2.4 GHz BLE transmitter, external matching network
+  configuration: Review eFuse settings and programming supply separately
+drawing_handoff:
+  package_reference: Q1 RC1I, 0.75 mm thick grade. Do not use the 0.55 mm YC1I sheet or DFN-8.
+  dimensions: 3 × 3 × 0.75 mm, lead width 0.20 mm and length 0.35 mm. Two distinct pitches 0.40 and 0.50 mm.
+  orientation: Rotate the top outline in figure 22 clockwise for XO_N upper left, as on both guide boards.
+  marking: IN100 per table 21 and QFN18 figure 26. Omit YWWXX and factory code. Centred as an illustration.
+  model_reference: Nominal QFN envelope, 7/2/7/2 leads with 1.50 × 1.70 mm underside metal. Mould, index and
+    lettering illustrative.
+  land_pattern: Both guide patterns use 0.50 × 0.20 mm lands at 2.80 mm opposing row spacing. Pad 19 is 1.50
+    × 1.70 mm. Check thermal via and paste design.
+  board_evidence: Rank 124. Both designs power 13 and 17 from VCC. Pins 14 and 15 open, RF on 16, GPIO0 RX
+    and GPIO1 TX. Check the actual assembly thickness and programmed profile.
+  assembly: Ground the paddle. Verify crystal, RF network, antenna clearance, CHIP_EN and programming conditions.
+    No programming implied.

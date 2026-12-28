@@ -1,0 +1,65 @@
+taxonomy_2: connector
+taxonomy_3: dc_power_jack
+taxonomy_4: surface_mount
+taxonomy_5: right_angle
+taxonomy_14: adam_tech
+taxonomy_15: adc_028_1_t_r_pa10t
+name_readable_override: Adam Tech ADC-028-1-T/R-PA10T switched 5 A surface-mount DC power jack
+manufacturer: Adam Tech
+part_number_manufacturer: ADC-028-1-T/R-PA10T
+product_url: https://www.digikey.co.uk/en/products/detail/adam-tech/ADC-028-1-T-R-PA10T/9832093
+datasheet_url: https://app.adam-tech.com/products/download/data_sheet/203723/adc-028-x-t-r-pa10t-data-sheet.pdf
+datasheet_note: Adam Tech ADC-028-X-T/R-PA10T 2018-11-27 p. 1. ADC-028-1-T/R-PA10T order table. Tape and reel
+  p. 2. DigiKey lists a normally closed switch.
+kicad:
+  symbol: Connector:Barrel_Jack_Switch
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: Centre
+    type: passive
+  pin_2:
+    number: '2'
+    name: Sleeve
+    type: passive
+  pin_3:
+    number: '3'
+    name: Sleeve_NC
+    type: passive
+dimensions_mm:
+  length: 14.7
+  width: 12.5
+  height: 12.2
+  body_width: 9.0
+  body_height: 11.0
+  axis_height: 6.5
+  centre_pin_diameter: 2.0
+  entry_diameter: 6.4
+  locator_projection: 1.2
+electrical:
+  voltage_rating: 20 V DC
+  current_rating: 5 A
+  contact_resistance: 30 milliohms maximum
+  operating_temperature: -20 to +70 C
+  housing: Black PA10T UL94V-0
+  contacts: Silver over copper
+  centre_pin: CuSn plated copper alloy
+drawing_handoff:
+  package_reference: 2.00 mm pin, plug chart 2.05 mm, 5.50 mm plug OD. Confirm plug tolerance. Two locating
+    posts and four SMT feet.
+  dimensions: 14.70 mm overall, 9 x 11 mm body section. Span 12.50 mm with feet, 1.20 mm post projection. Display
+    height includes posts. Drawing shows .047 inch and an apparent metric typo at post length.
+  orientation: Top view with opening at left. Smaller locator nearest entry. 1 centre contact, 2 sleeve, 3
+    sleeve break. Confirm switching by continuity.
+  marking: No fixed package text established on p. 1. Omit code, reference and manufacturing marks.
+  model_reference: Black PA10T, silver tabs and CuSn centre pin. P. 1. Approximate latch profiles, spring,
+    rear cover and bends.
+  land_pattern: P. 1. Four 2 x 2 mm lands at X 5.00 and 11.15 from entry and Y +/-5.50. NPTH diameters 1.60
+    and 1.80 at X 5 and 9.50. Physical pads unnumbered. Hold footprint until electrical terminal mapping is
+    verified.
+  board_evidence: Rank 304. SparkFun PRT-12748 links an older family sheet showing ADC-028-2. Do not infer
+    exact PA10T or high-current identity. All 21 VIN1 pads have no assigned net. Do not assume the fourth pad
+    is connected.
+  assembly: HOLD ASSEMBLY. Check plug, electrical tab numbering, normally closed switch operation, solder paste,
+    locators and edge position. No pin-to-land assignment approved.

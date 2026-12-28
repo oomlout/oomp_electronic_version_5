@@ -1,0 +1,73 @@
+taxonomy_2: transistor
+taxonomy_3: dfn_3_mm_x_3_mm_8
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_14: alpha_and_omega_semiconductor
+taxonomy_15: aonr21307
+manufacturer: Alpha & Omega Semiconductor
+part_number_manufacturer: AONR21307
+name_readable_override: Alpha & Omega AONR21307 30 V P-channel MOSFET DFN3x3A-8L
+product_url: https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AONR21307/C3277813
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838276649005056-C3277813.pdf
+datasheet_note: AOS AONR21307 Rev 1.1 October 2023. Order, absolute limits and pinout p. 1, electrical p. 2.
+  Separate AOS PO-00047 version I and PD-02823 version A in queue/next_300/evidence/070.
+part_number_jlcpcb: C3277813
+kicad:
+  symbol: OOMP_Custom:electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307
+  machine_solder: OOMP_Custom:electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: S
+    type: passive
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: S
+    type: passive
+  pin_4:
+    number: '4'
+    name: G
+    type: input
+  pin_5678:
+    number: '5678'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 3.2
+  height: 0.8
+  maximum_height: 0.9
+  body_length: 3.0
+  body_width: 3.0
+  lead_pitch: 0.65
+electrical:
+  drain_source_voltage: −30 V
+  gate_source_voltage: ±25 V
+  continuous_drain_current: −24 A at 25 °C case with thermal constraints, see page 1
+  on_resistance: 11 mΩ maximum at −10 V gate drive, 18.5 mΩ at −4.5 V
+  junction_temperature: −55 to +150 °C
+drawing_handoff:
+  package_reference: https://www.aosmd.com/sites/default/files/res/packaging_information/DFN3x3A_8L_EP1_P.pdf
+  marking_source: https://www.aosmd.com/sites/default/files/res/markings/AONR21307.pdf
+  dimensions: Nominal 3 × 3 mm mould. E1 and lateral drain extension D4 give a 3.2 mm envelope. 0.80 ±0.10
+    high. Pitch 0.65.
+  orientation: Top view as PD-02823. Index and source 1 lower left. Three sources 1–3 and gate 4 along bottom.
+    Drain fingers 5–8 at top.
+  marking: 21307 per AOS PD-02823 page 1. Omit logo and FAYWLT production fields. Datasheet p. 1 gives the
+    orientation.
+  model_reference: AOS DFN3x3A_8L_EP1_P drawing PO-00047. Connected drain with side extensions and four fingers.
+    Mould and index treatment illustrative.
+  land_pattern: PO-00047 top view. Source and gate lands 0.35 × 0.50. Single shaped 5678 drain with 2.45 mm
+    spine, four 0.40 mm fingers and two 0.38 × 0.43 ears. Verify stencil and thermals.
+  board_evidence: Guide 70. Three POWERDI3333 boards combine 5678 and use source pins 1–3 on VBUS or VBUS1.
+    Rotate clockwise 90° for left source row. Their rectangular 2.35 × 2.25 drain and 0.70 × 0.42 lands differ
+    from AOS. No drop-in signoff.
+  assembly: Check gate drive, source polarity, drain current and thermal copper. Treat 5678 as one common drain.
+    Confirm shared metal and stencil against PO-00047.

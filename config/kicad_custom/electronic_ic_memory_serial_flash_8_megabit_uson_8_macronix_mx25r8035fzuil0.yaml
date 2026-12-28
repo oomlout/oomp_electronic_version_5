@@ -1,0 +1,105 @@
+id: electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0
+evidence: Macronix PM2164 Rev 1.6. Pinout p. 8, ZUIL0 order pp. 84–85, exposed metal p. 89. Shared sheet obtained
+  from ZUIH1 listing. Use project pad pattern and check against p. 89. 0.25 × 0.40 mm peripheral lands. Engineering
+  choice of 70% paste on the centre strip. Verify stencil release and pad tolerances.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - ~CS
+    - input
+  - - 2
+    - SO/IO1
+    - bidirectional
+  - - 3
+    - ~WP/IO2
+    - bidirectional
+  - - 4
+    - GND
+    - power_in
+  right:
+  - - 5
+    - SI/IO0
+    - bidirectional
+  - - 6
+    - SCLK
+    - input
+  - - 7
+    - ~RESET/IO3
+    - bidirectional
+  - - 8
+    - VCC
+    - power_in
+  - - 9
+    - GND
+    - passive
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 2
+  - 3
+  margin: 0.25
+  pads:
+  - - 1
+    - -0.75
+    - 1.25
+    - 0.25
+    - 0.4
+  - - 5
+    - 0.75
+    - -1.25
+    - 0.25
+    - 0.4
+  - - 2
+    - -0.25
+    - 1.25
+    - 0.25
+    - 0.4
+  - - 6
+    - 0.25
+    - -1.25
+    - 0.25
+    - 0.4
+  - - 3
+    - 0.25
+    - 1.25
+    - 0.25
+    - 0.4
+  - - 7
+    - -0.25
+    - -1.25
+    - 0.25
+    - 0.4
+  - - 4
+    - 0.75
+    - 1.25
+    - 0.25
+    - 0.4
+  - - 8
+    - -0.75
+    - -1.25
+    - 0.25
+    - 0.4
+  - - 9
+    - 0
+    - 0
+    - 1.6
+    - 0.2
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -0.75
+    - 0.84
+    - 0.13
+  thermal:
+    number: 9
+    drawing_pin: 9
+    net: GND
+    windows:
+    - - 0
+      - 0
+      - 1.4
+      - 0.16
+    coverage_percent: 70

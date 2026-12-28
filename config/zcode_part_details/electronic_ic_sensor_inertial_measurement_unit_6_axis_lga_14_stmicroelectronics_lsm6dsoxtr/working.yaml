@@ -1,0 +1,101 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: inertial_measurement_unit_6_axis
+taxonomy_5: lga_14
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm6dsoxtr
+name_readable_override: ST LSM6DSOXTR six-axis accelerometer and gyroscope with machine learning core, LGA-14L
+manufacturer: STMicroelectronics
+part_number_manufacturer: LSM6DSOXTR
+part_number_jlcpcb: C481766
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LSM6DSOXTR/C481766
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588904583804018688-C481766.pdf
+datasheet_note: ST DS12814 Rev 3, ordering and ranges p. 1, pinout and modes pp. 7–9, electrical table 3 p.
+  13, package figure 28 p. 175. Fixed S4 from ST technical moderator as cited in marking.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr
+  machine_solder: Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y
+pins:
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VDDIO
+    type: power_in
+  pin_12:
+    number: '12'
+    name: CS
+    type: input
+  pin_13:
+    number: '13'
+    name: SCL/SPC
+    type: input
+  pin_14:
+    number: '14'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_1:
+    number: '1'
+    name: SDO/SA0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: INT1
+    type: output
+  pin_9:
+    number: '9'
+    name: INT2/DEN
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SDx
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SCx
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: OCS_Aux
+    type: input
+  pin_11:
+    number: '11'
+    name: SDO_Aux
+    type: output
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 2.5
+  height: 0.83
+  maximum_height: 0.86
+  terminal_pitch: 0.5
+electrical:
+  supply: 1.71 to 3.6 V VDD, 1.62 to 3.6 V VDDIO
+  range: ±2/4/8/16 g and ±125/250/500/1000/2000 degrees per second
+  interface: I²C or I3C with CS high, SPI with CS low
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: LGA-14L, 3 mm along X. TR selects tape and reel.
+  dimensions: 3.00 × 2.50 ±0.10 mm, 0.83 typical and 0.86 mm maximum height. 0.475 × 0.25 mm terminals inset
+    0.10 mm.
+  orientation: Top view p. 175 with pin 1 upper left, four contacts down the left side. Use p. 7 for axis directions.
+  marking: S4 confirmed by ST technical moderator Peter Bensch, 25 February 2026, https://community.st.com/mems-sensors-48/help-with-top-marking-code-for-lsm6dsoxtr-163185.
+    JLC C481766 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821924900256727040-C481766/C481766-%E7%99%BD.jpg
+    supports top-left dot but text alignment and size are illustrative. Omit matrix and YWW date.
+  model_reference: Figure 28 nominal geometry, including pin-one terminal bevel. Layer split and finishes illustrative.
+  land_pattern: KiCad 0.625 × 0.35 lands. Signal centres match ST nominal terminal positions. Verify mask and
+    paste.
+  board_evidence: Rank 42. Six 3.3 V rail pairs. Four layouts match nominal centres, two use 0.45 mm pads at
+    X ±1.175. Two have open CS and one with CS high has both SDx and SCx open. Verify interface and external
+    strapping against table 1 before assigning.
+  assembly: Place a 100 nF filter at each supply. For Mode 1 tie SDx and SCx to VDDIO or GND, leave OCS_Aux
+    open, SDO_Aux high or open. Check CS strap and SA0 address.

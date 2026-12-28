@@ -34,9 +34,9 @@ def main():
             raise ValueError('Unexpected material roles')
         return groups, lower, upper, counts
 
-    renderer.locate_model = locate
-    renderer.load_coloured_step = load
-    renderer.generate(PART, output=args.output, pixels=args.pixels, samples=args.samples, force=True)
+    from unittest.mock import patch
+    with patch.object(renderer, 'locate_model', locate), patch.object(renderer, 'load_coloured_step', load):
+        renderer.generate(PART, output=args.output, pixels=args.pixels, samples=args.samples, force=True)
     if renderer.digest(model_file) != model_hash or renderer.digest(__file__) != adapter_hash:
         raise RuntimeError('Procedural model or adapter changed during rendering')
     path = Path(args.output) / 'manifest.json'

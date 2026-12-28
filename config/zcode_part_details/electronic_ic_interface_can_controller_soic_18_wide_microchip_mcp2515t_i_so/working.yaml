@@ -1,0 +1,110 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: can_controller
+taxonomy_5: soic_18_wide
+taxonomy_14: microchip
+taxonomy_15: mcp2515t_i_so
+name_readable_override: Microchip MCP2515T-I/SO standalone SPI CAN controller, SOIC-18 wide
+manufacturer: Microchip
+part_number_manufacturer: MCP2515T-I/SO
+part_number_jlcpcb: C153782
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP2515T_ISO/C153782
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586194761938587648-C153782.pdf
+datasheet_note: Microchip DS20001801H. Pinout p. 1, SO marking format p. 79. C153782 supplies the industrial
+  suffix photograph.
+kicad:
+  symbol: Interface_CAN_LIN:MCP2515-xSO
+  machine_solder: Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: TXCAN
+    type: output
+  pin_2:
+    number: '2'
+    name: RXCAN
+    type: input
+  pin_3:
+    number: '3'
+    name: CLKOUT
+    type: output
+  pin_4:
+    number: '4'
+    name: TX0RTS
+    type: input
+  pin_5:
+    number: '5'
+    name: TX1RTS
+    type: input
+  pin_6:
+    number: '6'
+    name: TX2RTS
+    type: input
+  pin_7:
+    number: '7'
+    name: OSC2
+    type: output
+  pin_8:
+    number: '8'
+    name: OSC1
+    type: input
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: RX1BF
+    type: output
+  pin_11:
+    number: '11'
+    name: RX0BF
+    type: output
+  pin_12:
+    number: '12'
+    name: INT
+    type: output
+  pin_13:
+    number: '13'
+    name: SCK
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: SI
+    type: input
+  pin_15:
+    number: '15'
+    name: SO
+    type: output
+  pin_16:
+    number: '16'
+    name: CS
+    type: input
+  pin_17:
+    number: '17'
+    name: RESET
+    type: input
+  pin_18:
+    number: '18'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 10.3
+  width: 11.55
+  height: 2.65
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  interface: SPI, CAN 2.0B up to 1 Mbit/s
+drawing_handoff:
+  package_reference: SOIC-18W_7.5x11.6mm_P1.27mm. SO, 7.50 mm wide. Exclude PDIP and TSSOP.
+  dimensions: 7.5 × 11.55 mm body, 1.27 mm pitch. Display span 10.3 mm and height 2.65 mm.
+  orientation: TXCAN at pin 1 by the index. Count counterclockwise in top view.
+  marking: C153782 photo 3 shows MCP2515 then I/SO with dot lower left. Omit tape prefix, logo, plating symbol
+    and variable lot digits.
+  model_reference: KiCad SOIC-18W_7.5x11.6mm_P1.27mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: SO, 7.50 mm wide. Exclude PDIP and TSSOP.
+  board_evidence: Rank 260. Original 10.058 mm land rows at 1.27 mm pitch. TXCAN, RXCAN and SPI agree, 3.3
+    V supply.
+  assembly: Needs a transceiver. Check oscillator frequency, SPI clock and logic levels at 3.3 V.

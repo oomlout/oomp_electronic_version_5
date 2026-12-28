@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: one_wire_gpio
+taxonomy_5: tsoc_6
+taxonomy_14: maxim_integrated
+taxonomy_15: ds2413p_plus
+name_readable_override: Maxim DS2413P+ dual 1-Wire programmable I/O, TSOC-6
+manufacturer: Maxim Integrated
+part_number_manufacturer: DS2413P+
+part_number_jlcpcb: C1519512
+product_url: https://jlcpcb.com/partdetail/1610310-DS2413P/C1519512
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588926046574432256-C1519512.pdf
+datasheet_note: Maxim DS2413 19-5316 3/15 pp. 1, 4 and 17. D6+1. Maxim 21-0382 Rev. E variation A via https://www.alldatasheet.com/html-pdf/481446/MAXIM/21-0382/150/1/21-0382.html
+  .
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_one_wire_gpio_tsoc_6_maxim_integrated_ds2413p_plus
+  machine_solder: Package_SO_J-Lead:TSOC-6_3.76x3.94mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: IO
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: PIOB
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: PIOA
+    type: bidirectional
+dimensions_mm:
+  length: 4.29
+  width: 3.94
+  height: 1.4
+  body_width: 3.76
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.8 to 5.25 V
+  temperature: 0 to 70 °C
+  interface: 1-Wire
+  output: Two open-drain PIO, up to 20 mA sink
+drawing_handoff:
+  package_reference: Maxim TSOC-6 D6+1 variation A. Do not use wider D6N variation B.
+  dimensions: Nominal body 3.76 × 3.94 × 1.40 mm, total lead span 4.29 mm, lead thickness 0.18 mm.
+  orientation: Pin 1 top right on Maxim drawing. Rotate counterclockwise for KiCad pad 1 upper left.
+  marking: Adafruit 1551-04.jpg https://cdn-shop.adafruit.com/970x728/1551-04.jpg shows DS + over 2413 with
+    dot upper right when read upright. No trace fields.
+  model_reference: Nominal TSOC with return bends below mould. J-lead radii simplified.
+  land_pattern: KiCad D6+1 per 90-0321. 1.33 × 0.53 mm at ±1.525 mm.
+  board_evidence: Rank 291 DS2413_TSOC6L has longer 1.83 × 0.53 lands at ±1.775 mm with the same 0.86 mm inner
+    reach. Functions agree.
+  assembly: Ground 1 and 5. Leave pin 3 open. Check pull-up and parasite power margins.

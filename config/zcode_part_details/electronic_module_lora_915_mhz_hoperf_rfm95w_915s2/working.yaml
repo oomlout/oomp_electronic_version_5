@@ -1,0 +1,105 @@
+taxonomy_2: module
+taxonomy_3: lora
+taxonomy_4: 915_mhz
+taxonomy_14: hoperf
+taxonomy_15: rfm95w_915s2
+name_readable_override: HopeRF RFM95W-915S2 915 MHz LoRa SPI radio module
+manufacturer: HopeRF
+part_number_manufacturer: RFM95W-915S2
+product_url: https://learn.sparkfun.com/tutorials/sparkfun-lora-gateway-1-channel-hookup-guide/resources-and-going-further
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf
+datasheet_note: HopeRF RFM95/96/97/98(W) V1.0 preliminary. Pin arrangement pp. 10–11, limits p. 12, dimensions
+  p. 120 and RFM95W-915S2 order p. 121.
+kicad:
+  symbol: RF_Module:RFM95W-915S2
+  machine_solder: RF_Module:HOPERF_RFM9xW_SMD
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: MISO
+    type: output
+  pin_3:
+    number: '3'
+    name: MOSI
+    type: input
+  pin_4:
+    number: '4'
+    name: SCK
+    type: input
+  pin_5:
+    number: '5'
+    name: NSS
+    type: input
+  pin_6:
+    number: '6'
+    name: RESET
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: DIO5
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: ANT
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: DIO3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: DIO4
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: 3.3V
+    type: power_in
+  pin_14:
+    number: '14'
+    name: DIO0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: DIO1
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: DIO2
+    type: bidirectional
+dimensions_mm:
+  length: 16
+  width: 16
+  height: 1.8
+  terminal_pitch: 2
+electrical:
+  supply_voltage: 1.8–3.7 V, see §5.4.3 for +20 dBm limits
+  frequency: 915 MHz
+  interface: SPI and DIO
+  temperature: -20 to +70 °C
+drawing_handoff:
+  package_reference: HopeRF sixteen castellated contacts. Figure on p. 120 shows the PCB and parts on top.
+  dimensions: 16 mm square, 1 mm PCB, 1.8 mm nominal overall. Castellations R0.4 at 2 mm pitch.
+  orientation: GND 1 upper left and ANT 9 lower right in top view. Chip dot lower right.
+  marking: Both SparkFun close-ups show H over RF96 on the IC, upside down with the antenna at lower right.
+    This identifies a photographed chip marking only. Exclude production lines and crystal text. https://cdn.sparkfun.com/assets/learn_tutorials/8/1/0/Radio_and_LoRa_Jumpers.jpg
+    and https://cdn.sparkfun.com/assets/learn_tutorials/8/2/6/15006-SparkFun_LoRa_Gateway_-_1-Channel__ESP32_bottom_rfm95.jpg
+  model_reference: Board dimensions from p. 120. Populated board illustration based on SparkFun photos, simplified
+    QFN, crystal, passives and exposed gold castellations. No shield.
+  land_pattern: KiCad HOPERF_RFM9xW_SMD. 2.95 × 1.27 mm lands at X ±7.525 mm. Match pin 9 to the antenna feed.
+  board_evidence: Rank 160. Both B.Cu patterns match after reversing local Y. Original lands 3.0 × 1.0 at X
+    ±7.5 mm. SparkFun gateway hardware overview and SAMD21 Pro RF guide specify 915 MHz operation. Verify fitted
+    order and region. The module order differs from the chip legend.
+  assembly: Check 3.3 V current headroom, reset, DIO and matched antenna. MISO is data out and MOSI data in
+    on module, per descriptions despite inverted I/O column on p. 11.

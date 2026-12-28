@@ -1,0 +1,67 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_2_8_volt
+taxonomy_5: sot_23_5
+taxonomy_14: texas_instruments
+taxonomy_15: tlv74328pdbvr
+name_readable_override: Texas Instruments TLV74328PDBVR 2.8 V 300 mA fixed LDO, SOT-23-5
+manufacturer: Texas Instruments
+part_number_manufacturer: TLV74328PDBVR
+part_number_jlcpcb: C408971
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TLV74328PDBVR/C408971
+datasheet_url: https://www.ti.com/cn/lit/gpn/tlv743p
+datasheet_note: TI ZHCSGF2C Rev C June 2019. DBV pins p. 4, limits p. 5, TLV74328PDBVR and mark PDF p. 27,
+  DBV0005A outline and example lands PDF pp. 33–34.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_2_8_volt_sot_23_5_texas_instruments_tlv74328pdbvr
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 2.9
+  width: 2.8
+  height: 1.45
+  body_width: 1.6
+  lead_pitch: 0.95
+  maximum_height: 1.45
+electrical:
+  input_voltage: 1.4 to 5.5 V, allow dropout above 2.8 V
+  output_voltage: 2.8 V fixed
+  output_current: 300 mA
+  enable: Active high
+  operating_temperature: −40 to +125 °C junction
+  protection: Foldback current limiting and thermal shutdown
+drawing_handoff:
+  package_reference: Five-lead SOT-23. No exposed pad. See package drawing in the saved datasheet.
+  dimensions: 2.90 × 1.60 mm nominal mould, 2.80 lead span. Display height set to 1.45 mm maximum.
+  orientation: KiCad top view. IN upper left, GND middle left, EN lower left, NC lower right and OUT upper
+    right. Rotate 90° counterclockwise for guide pin 1 at bottom left.
+  marking: 1DFT per order table PDF p. 27, fixed device identifier only. Omit date and lot. Position and font
+    illustrative.
+  model_reference: KiCad SOT-23-5 STEP with length and height adjusted to the package limit. Mould and lead
+    details illustrative.
+  land_pattern: KiCad 0.95 pitch, 1.325 × 0.60 pads on 2.275 row centres. Check solder overlap against original
+    1.20 × 0.55 lands on 2.60 centres.
+  board_evidence: Guide 72. Three 2.8V rails, one fed by VPWR and two from 3.3V. Pin 3 tied to input and pin
+    4 open. Confirm order suffix and capacitor values against BOM.
+  assembly: Check thermal dissipation and input headroom. Fit close input bypass and a 1 µF ceramic output
+    capacitor. Confirm effective capacitance at bias.

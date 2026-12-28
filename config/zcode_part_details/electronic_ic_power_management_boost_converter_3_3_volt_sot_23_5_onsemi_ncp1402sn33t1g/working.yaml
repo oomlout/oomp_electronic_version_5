@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: onsemi
+taxonomy_15: ncp1402sn33t1g
+name_readable_override: onsemi NCP1402SN33T1G 3.3 V PFM boost regulator, SOT-23-5
+manufacturer: onsemi
+part_number_manufacturer: NCP1402SN33T1G
+part_number_jlcpcb: C724870
+product_url: https://jlcpcb.com/partdetail/onsemi-NCP1402SN33T1G/C724870
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893941765197824-C724870.pdf
+datasheet_note: onsemi NCP1402/D Rev. 10 July 2014. Pins and enable pp. 1–2, limits p. 3, NCP1402SN33T1G selection
+  and top code p. 17, case 483-02 p. 18.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_3_3_volt_sot_23_5_onsemi_ncp1402sn33t1g
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: CE
+    type: input
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: LX
+    type: open_collector
+  pin_2:
+    number: '2'
+    name: OUT
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 2.75
+  body_width: 1.5
+  height: 1.0
+  lead_pitch: 0.95
+electrical:
+  output_voltage: 3.3 V fixed
+  enable: CE active high from 0.9 V, off at or below 0.3 V, enabled when floating
+  startup: 0.8 V per overview, check load conditions
+  lx_peak_sink_current: 400 mA absolute maximum
+  ambient_temperature: -40 to 85 °C
+drawing_handoff:
+  package_reference: SN TSOP-5 case 483-02, no exposed pad.
+  dimensions: 3.00 × 1.50 mm body, span 2.50–3.00 mm and height 0.90–1.10 mm.
+  marking: DAG per p. 17. Read with three leads below per p. 1. Omit assembly, year, week and optional-position
+    Pb-free dot. Illustrative centring.
+  orientation: KiCad top view CE1 upper left, OUT2 middle left, NC3 lower left, GND4 lower right and LX5 upper
+    right. OUT senses the boosted rail and powers the IC. Check board side and mirror transforms.
+  model_reference: KiCad SOT-23-5 with length and height scaled to 3.0 and 1.0 mm. Lead bends, mould width
+    and index illustrative.
+  land_pattern: KiCad 0.95 mm pitch, 1.325 × 0.60 on 2.275 mm rows. Page 18 shows 1.0 × 0.7 on 2.4 mm rows.
+    Compare 1.2 × 0.55 on 2.60 mm rows originally.
+  board_evidence: Rank 82. Select only for the SparkFun 3.3 V breakout U1. CE1 tied to OUT2, NC3 open, GND4
+    grounded, LX5 switched. Do not assign Mr. Roboto IC1. Its upstream Hardware/MrRoboto.sch uses generic NCP1402
+    with VCC and mentions both voltages.
+  assembly: Check achievable load current against input voltage and efficiency curves. Use the external Schottky
+    and inductor. Do not interpret the headline 200 mA at 2 V in and 3 V out as guaranteed here.

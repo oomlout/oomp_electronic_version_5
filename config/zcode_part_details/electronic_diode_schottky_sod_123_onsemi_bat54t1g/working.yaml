@@ -1,0 +1,45 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_123
+taxonomy_14: onsemi
+taxonomy_15: bat54t1g
+name_readable_override: onsemi BAT54T1G Schottky diode, 30 V 200 mA, SOD-123
+manufacturer: onsemi
+part_number_manufacturer: BAT54T1G
+part_number_jlcpcb: C152458
+product_url: https://jlcpcb.com/partdetail/onsemi-BAT54T1G/C152458
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8587603249154674688-C152458.pdf
+datasheet_note: onsemi BAT54T1/D April 2014 Rev. 10. Order, polarity, marking and limits p. 1, characteristics
+  p. 2, case 425-04 style 1 p. 4.
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: Diode_SMD:D_SOD-123
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 2.69
+  width: 1.6
+  height: 1.17
+  overall_length: 3.68
+electrical:
+  reverse_voltage: 30 V
+  forward_current: 200 mA DC
+  repetitive_peak: 300 mA, 1 s at 66% duty
+  nonrepetitive_peak: 600 mA under 10 ms
+drawing_handoff:
+  dimensions: Nominal 2.69 × 1.60 × 1.17 mm. Span 3.68 mm nominal, 3.56 to 3.86 mm.
+  orientation: Stripe at left, pin 1 K. Pin 2 A right.
+  marking: Page 1, device code SB with cathode stripe. Use the right-hand permitted Pb-free dot and omit date
+    field M.
+  model_reference: KiCad SOD-123 STEP, span 3.80 within tolerance and height scaled to nominal. Dot size, ink
+    and lettering placement illustrative.
+  land_pattern: Page 4 calls for 0.91 × 1.22 mm pads across a 2.36 mm gap. Check overlap before switching footprints.
+  board_evidence: Rank 80. All three OLED boost circuits use SOD-123, A on switching node and C on 12 or 13
+    V rail. Map C to 1, A to 2. Original pads 1.4 mm square on 3.70 centres. Verify peak current at full load.

@@ -1,0 +1,52 @@
+taxonomy_2: inductor
+taxonomy_3: 6_mm_x_6_mm
+taxonomy_4: 33_micro_henry
+taxonomy_14: bourns
+taxonomy_15: srn6045_330m
+manufacturer: Bourns
+part_number_manufacturer: SRN6045-330M
+name_readable_override: Bourns SRN6045-330M 33 µH semi-shielded power inductor
+product_url: https://www.digikey.co.uk/en/products/detail/bourns-inc/SRN6045-330M/2756123
+datasheet_url: https://www.bourns.com/docs/Product-Datasheets/SRN6045.pdf
+datasheet_note: Bourns SRN6045 Rev 01/20 p. 1. Exact 330M row and value code table. Reel of 1000.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_6_mm_x_6_mm_33_micro_henry_bourns_srn6045_330m
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 6.0
+  width: 6.0
+  height: 4.5
+  terminal_gap: 2.5
+electrical:
+  inductance: 33 µH ±20% at 100 kHz, 1 V
+  dcr: 188 milliohms max
+  heat_rating_current: 1.4 A at 40 C rise
+  saturation_current: 1.5 A at 30% inductance drop
+  self_resonance: 9 MHz typical
+  operating_temperature: -40 to +125 C including self heating
+  finish: Sn/Ag/Cu
+drawing_handoff:
+  package_reference: Standard SRN6045, semi-shielded ferrite, magnetic epoxy and enamelled copper. Exclude
+    TA.
+  dimensions: 6.0 x 6.0 ±0.2 mm, height 4.5 max, underside separation 2.5 reference.
+  orientation: Left land 1, right 2. Nonpolar. Value reads bottom to top per drawing.
+  marking: Illustrative 330 from p. 1 exact 330M value code. Family shows 100 and 6R2 in matching format. Exact
+    reel photo pending.
+  model_reference: P. 1 flanges, epoxy waist, underside terminal gap and marking angle. Relief and proportions
+    illustrative.
+  land_pattern: Bourns 2.0 x 6.0 lands, 2.3 gap and 4.3 pitch. KiCad SRN6045TA 2.35 x 5.1 lands at 4.15 pitch
+    excluded.
+  board_evidence: Four NDUC-11627 references with 33 µH ±20% 1.4 A. Identical 4.30 pitch. Original 2.50 x 6
+    lands have 1.80 gap and -0.025 offset. Check solder volume.
+  assembly: Verify fitted order and peak current at temperature. Maintain SW loop geometry and check nearby
+    magnetic components.

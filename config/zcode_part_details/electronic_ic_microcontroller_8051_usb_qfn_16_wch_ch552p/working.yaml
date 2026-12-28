@@ -1,0 +1,109 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8051_usb
+taxonomy_5: qfn_16
+taxonomy_14: wch
+taxonomy_15: ch552p
+name_readable_override: WCH CH552P 8-bit USB microcontroller, QFN-16
+manufacturer: WCH
+part_number_manufacturer: CH552P
+part_number_jlcpcb: C968536
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH552P/C968536
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8618867652526170112-C968536.pdf
+datasheet_note: WCH CH552/CH551 manual v1H, CH552P pin assignment pp. 2–4 and QFN16 section 19.2 p. 51. C968536
+  photograph.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8051_usb_qfn_16_wch_ch552p
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: V33
+    type: power_in
+  pin_2:
+    number: '2'
+    name: P1.5/MOSI
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: P1.4/SCS
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: P3.2/INT0
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: P1.6/MISO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: P1.7/SCK
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: RST
+    type: input
+  pin_8:
+    number: '8'
+    name: P1.0
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: P3.1/TXD
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: P3.0/RXD
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P1.1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: P3.3/INT1
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: P3.4/T0
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: P3.6/UDP
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: P3.7/UDM
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: VCC
+    type: power_in
+  pin_17:
+    number: '17'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.75
+  lead_pitch: 0.5
+  exposed_pad: 1.7
+electrical:
+  core: Enhanced E8051 up to 24 MHz
+  memory: 16 KB ROM, 256 B iRAM, 1 KB xRAM
+  interface: USB full-speed device, SPI and UART
+drawing_handoff:
+  package_reference: CH552P QFN16. WCH pin 0 GND mapped to KiCad exposed pad 17.
+  dimensions: 3 × 3 × 0.75 mm, 1.70 mm square ground contact, 0.5 mm pitch.
+  orientation: V33 pin 1 upper left, index at lower left in the reading view.
+  marking: C968536 view 3 reads 552P followed by sample-dependent characters. Keep 552P and pin index only.
+    Omit trailing characters, line and WCH logo.
+  model_reference: Section 19.2 lead and thermal dimensions with simplified corners and chamfer toward pin
+    1.
+  land_pattern: KiCad 3 mm QFN, 1.7 mm ground pad. Connect pad 17 even though WCH calls it 0.
+  board_evidence: Rank 219 Adafruit QT Py IC1 CH552PP combines device CH552P and variant P. THERMAL grounded,
+    V33 and VCC on 3.3 V, USB D+ and D- at 14 and 15. Original copper 1.8 mm square, 0.60 × 0.28 mm perimeter
+    pads.
+  assembly: Check ground pad soldering, V33 decoupling and USB programming method. Firmware is separate.

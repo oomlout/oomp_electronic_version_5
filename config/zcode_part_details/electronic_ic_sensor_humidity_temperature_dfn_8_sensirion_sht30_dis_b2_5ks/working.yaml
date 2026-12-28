@@ -1,0 +1,76 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_8
+taxonomy_14: sensirion
+taxonomy_15: sht30_dis_b2_5ks
+name_readable_override: Sensirion SHT30-DIS-B2.5KS digital relative humidity and temperature sensor
+manufacturer: Sensirion
+part_number_manufacturer: SHT30-DIS-B2.5KS
+part_number_jlcpcb: C77361
+product_url: https://jlcpcb.com/partdetail/Sensirion-SHT30_DIS_B25KS/C77361
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586192474855919616-C77361.pdf
+datasheet_note: Sensirion SHT3x-DIS Feb 2019 v6. Supply p. 6, pins p. 8, marking and dimensions pp. 16–18.
+kicad:
+  symbol: Sensor_Humidity:SHT30-DIS
+  machine_solder: Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: ADDR
+    type: input
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: output
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: nRESET
+    type: input
+  pin_7:
+    number: '7'
+    name: R
+    type: passive
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.5
+  height: 0.9
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.15 to 5.5 V
+  interface: I²C 0x44 or 0x45
+  humidity: 0–100 %RH
+  temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: Fig. 14. DFN-8, chamfered central VSS die pad.
+  dimensions: 2.5 mm square, 0.9 mm nominal. Centre contact 1.1 × 1.8 mm. Max cavity envelope 1.5 mm.
+  orientation: Top view. Dot and pin 1 SDA at upper left.
+  marking: §5.1 Fig. 13. SHT30 followed by DI at the start of line two. Omit year and tracking characters.
+  model_reference: Open moulding and inset sensor. Port depth, die appearance and ink tone illustrative. Two
+    text regions avoid the port.
+  land_pattern: KiCad Sensirion DFN-8, 0.55 × 0.25 mm lands, 2.35 mm row span. Inspect chamfer and stencil
+    offsets against Fig. 15 before manufacture.
+  board_evidence: Rank 162. Both boards strap ADDR and R low, THERMAL is VSS (9). Eagle 0.60 × 0.25 mm lands
+    at X ±1.15 mm. Review second board direct 3.3 V connection to nRESET against p. 8.
+  assembly: Tie R to VSS. If unused, float ALERT and float nRESET or pull it up via at least 2 kΩ. Keep cavity
+    clean.

@@ -1,0 +1,58 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: smd_4
+taxonomy_14: vishay
+taxonomy_15: veml7700_tt
+manufacturer: Vishay
+part_number_manufacturer: VEML7700-TT
+name_readable_override: Vishay VEML7700-TT top-view 16-bit ambient light sensor, I²C
+product_url: https://uk.farnell.com/vishay/veml7700-tt/ambient-light-sensor-i2c-3-6v/dp/2627812
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589835238357426176-C504893.pdf
+datasheet_note: Vishay 84286 Rev 1.4. Pin labels, product photo and TR vs TT table p. 1. Outline and top-view
+  pads p. 8, TT reel p. 10. Shared sheet from TR listing. TT order verified on Farnell 2627812.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 6.6
+  width: 3
+  height: 2.35
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.5 to 3.6 V
+  interface: I²C, bus 1.7 to 3.6 V
+  range: 0 to 120000 lx
+drawing_handoff:
+  package_reference: VEML7700-TT top-view tape. Do not order side-view TR for this orientation.
+  dimensions: Nominal body 6.6 × 3 mm, top-view height 2.35 mm including formed terminals. Allow 6.8 mm with
+    mould residue.
+  orientation: Optical face up, contacts toward viewer, SCL at left. Keep the sensitive area clear.
+  marking: Page 8 labels a marking area but gives no code. No legible text on the light-facing surface on p.
+    1. Leave legend unresolved.
+  model_reference: Optical cutaway based on p. 1 photo and p. 8 dimensions. Resin, leadframe, die and bond
+    wires illustrative. No optical simulation.
+  land_pattern: Page 8 top-view pads 0.7 × 1.6 mm on 1.27 mm centres. Offset +1.10 mm from legacy board. Confirm
+    centroid and rotation.
+  board_evidence: Rank 150. Both use SCL, 3.3 V, GND, SDA and nominal 1.60 mm land length. Check actual copper
+    rotation because guide pad width and height are transposed. Verify top-view packing before assigning.
+  assembly: Confirm optical direction, pull-ups and enclosure window. Verify TT availability and placement
+    tape rotation.

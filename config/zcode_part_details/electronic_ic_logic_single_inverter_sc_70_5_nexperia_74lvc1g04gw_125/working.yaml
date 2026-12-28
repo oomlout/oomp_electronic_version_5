@@ -1,0 +1,61 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_inverter
+taxonomy_5: sc_70_5
+taxonomy_14: nexperia
+taxonomy_15: 74lvc1g04gw_125
+name_readable_override: Nexperia 74LVC1G04GW,125 single inverter, SC-70-5
+manufacturer: Nexperia
+part_number_manufacturer: 74LVC1G04GW,125
+product_url: https://www.nexperia.com/product/74LVC1G04GW
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74LVC1G04.pdf
+datasheet_note: Nexperia 74LVC1G04 Rev 18.1 pp. 2–5,9. Product page lists GW,125. Standard LVC, exclude GV
+  and leadless options.
+kicad:
+  symbol: 74xGxx:74LVC1G04
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: A
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: output
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2.1
+  width: 2.0
+  height: 1.1
+  body_width: 1.25
+  lead_pitch: 0.65
+electrical:
+  function: Y = NOT A. Low input drives high output and high input drives low output.
+  supply: 1.65 to 5.5 V
+  input: 0 to 5.5 V. At VCC 2.7 to 3.6 V VIH ≥2.0 V and VIL ≤0.8 V. At 4.5 to 5.5 V VIH ≥0.7 VCC and VIL ≤0.3
+    VCC per table 7 at -40 to +85 C.
+  temperature: -40 to +125 C
+drawing_handoff:
+  package_reference: TSSOP5 SOT353-1 SC-88A, MO-203. Three leads on pin 1 side.
+  dimensions: 2.00 x 1.25 nominal body, 2.10 nominal span and 1.10 maximum height.
+  orientation: Marking readable with pin 1 lower left per Table 2. Rotate clockwise for KiCad pin 1 upper left.
+  marking: VC fixed code per Table 2 GW. Pin indicator below left via KiCad model. No lot codes.
+  model_reference: KiCad SC-70-5 STEP. Font size approximate.
+  land_pattern: KiCad 1.025 x 0.35 mm on 1.675 row pitch. Source 0.42 x 0.70 on 1.90 twice and 0.35 x 1.15
+    on 1.70 once. Both 0.65 pitch. Rotate 90 degrees.
+  board_evidence: All three 1 open, 2 A, 3 GND, 4 Y and 5 powered. Pixel shifter input via IC2. Other inputs
+    RESET and STEP_ENABLE. Two 5 V, one VCCIO. Neither IC-10843 nor value establishes maker.
+  assembly: Verify 5 V applications meet 3.5 V VIH. A 3.3 V high alone is insufficient. Check VCCIO, upstream
+    levels and toe clearance before assignment.

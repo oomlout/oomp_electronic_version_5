@@ -1,0 +1,104 @@
+taxonomy_2: ic
+taxonomy_3: power_monitor
+taxonomy_4: triple_channel
+taxonomy_5: vqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: ina3221airgvr
+name_readable_override: INA3221AIRGVR three-channel high-side power monitor
+manufacturer: Texas Instruments
+part_number_manufacturer: INA3221AIRGVR
+part_number_jlcpcb: C181255
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-INA3221AIRGVR/C181255
+datasheet_url: https://www.ti.com/cn/lit/gpn/ina3221
+datasheet_note: TI ZHCS890C. Pins p. 3, addendum p. 41, outline and layout pp. 46–48.
+kicad:
+  symbol: Power_Management:INA3221
+  machine_solder: Package_DFN_QFN:Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm
+pins:
+  pin_1:
+    number: '1'
+    name: IN-3
+    type: input
+  pin_2:
+    number: '2'
+    name: IN+3
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: A0
+    type: input
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: SDA
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: WARNING
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: CRITICAL
+    type: open_collector
+  pin_10:
+    number: '10'
+    name: PV
+    type: open_collector
+  pin_11:
+    number: '11'
+    name: IN-1
+    type: input
+  pin_12:
+    number: '12'
+    name: IN+1
+    type: input
+  pin_13:
+    number: '13'
+    name: TC
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: IN-2
+    type: input
+  pin_15:
+    number: '15'
+    name: IN+2
+    type: input
+  pin_16:
+    number: '16'
+    name: VPU
+    type: power_in
+  pin_17:
+    number: '17'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.9
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  bus_voltage: 0 to 26 V
+  interface: I²C / SMBus, 13 bit
+drawing_handoff:
+  package_reference: RGV0016A with grounded or floating EP.
+  dimensions: 4 mm square by 0.9 mm nominal. EP 2.16 ±0.1 mm.
+  orientation: IN-3 pin 1 at upper left.
+  marking: TI p. 41 specifies INA then 3221. Position illustrative, omit production codes.
+  model_reference: Nominal RGV, approximate metal and index.
+  land_pattern: KiCad RGV0016A, 2.1 mm EP within paddle range. TI example lands 0.75 × 0.305 mm.
+  board_evidence: Rank 273 uses 1.05 × 0.35 at ±2.1 and larger 2.7 mm ground EP with vias. Treat vias as EP
+    connections.
+  assembly: Check via tenting and solder loss, keep alert pull-ups in range and route Kelvin sense pairs.

@@ -1,0 +1,159 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: qfn_28_ep
+taxonomy_14: allegro_microsystems
+taxonomy_15: a4988settr_t
+manufacturer: Allegro MicroSystems
+part_number_manufacturer: A4988SETTR-T
+name_readable_override: Allegro A4988SETTR-T microstepping bipolar stepper driver, ET QFN-28 with exposed pad
+product_url: https://jlcpcb.com/partdetail/Allegro_MicroSystems_LLC-A4988SETTRT/C38437
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175152995880960-C38437.pdf
+datasheet_note: Allegro A4988, selection guide p. 2, operating conditions pp. 4–5, pin table p. 18 and ET package
+  p. 19. C38437 product photograph.
+part_number_jlcpcb: C38437
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_stepper_motor_qfn_28_ep_allegro_microsystems_a4988settr_t
+  machine_solder: OOMP_Custom:electronic_ic_driver_stepper_motor_qfn_28_ep_allegro_microsystems_a4988settr_t
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: OUT2B
+    type: output
+  pin_2:
+    number: '2'
+    name: ~{ENABLE}
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: CP1
+    type: passive
+  pin_5:
+    number: '5'
+    name: CP2
+    type: passive
+  pin_6:
+    number: '6'
+    name: VCP
+    type: passive
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VREG
+    type: power_out
+  pin_9:
+    number: '9'
+    name: MS1
+    type: input
+  pin_10:
+    number: '10'
+    name: MS2
+    type: input
+  pin_11:
+    number: '11'
+    name: MS3
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{RESET}
+    type: input
+  pin_13:
+    number: '13'
+    name: ROSC
+    type: input
+  pin_14:
+    number: '14'
+    name: ~{SLEEP}
+    type: input
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: STEP
+    type: input
+  pin_17:
+    number: '17'
+    name: REF
+    type: input
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: DIR
+    type: input
+  pin_20:
+    number: '20'
+    name: NC
+    type: no_connect
+  pin_21:
+    number: '21'
+    name: OUT1B
+    type: output
+  pin_22:
+    number: '22'
+    name: VBB1
+    type: power_in
+  pin_23:
+    number: '23'
+    name: SENSE1
+    type: passive
+  pin_24:
+    number: '24'
+    name: OUT1A
+    type: output
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: OUT2A
+    type: output
+  pin_27:
+    number: '27'
+    name: SENSE2
+    type: passive
+  pin_28:
+    number: '28'
+    name: VBB2
+    type: power_in
+  pin_29:
+    number: '29'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 5
+  width: 5
+  height: 0.9
+  lead_pitch: 0.5
+  exposed_pad: 3.15
+electrical:
+  logic_supply: 3 to 5.5 V
+  motor_supply: 8 to 35 V
+  output_current: Up to ±2 A subject to thermal and current limit design
+  microstepping: Full, half, quarter, eighth and sixteenth
+drawing_handoff:
+  package_reference: Allegro ET 28-contact QFN, exposed pad assigned 29 in CAD.
+  dimensions: 5.0 × 5.0 × 0.90 mm, 0.5 mm pitch and 3.15 mm square thermal pad.
+  orientation: Top view pin 1 OUT2B at upper left. Exposed pad faces PCB.
+  marking: JLC C38437 photograph shows 4988ET beside upper left index. Omit stylized logo, date and trace characters.
+  model_reference: ET drawing p. 19, nominal outline. Approximate lead ends, pad identifier and dot.
+  land_pattern: Allegro p. 19 uses 1.15 × 0.30 mm lands on 4.8 mm span. Thermal pad 29 with four proposed 1.26
+    mm square paste windows, 64% coverage.
+  board_evidence: Rank 215 Adafruit A4988 breakout U1 has 0.27 mm wide lands. In source_eagle.brd pad 3 and
+    THERMAL are grounded. Pad 18 exists but has no U1 contactref. Allegro p. 18 requires both GND pins connected
+    to the PAD plane.
+  assembly: Hold original layout until continuity from 18 to 3 and EP is established. Connect all three externally.
+    Check current limits, thermal vias and stencil before build.

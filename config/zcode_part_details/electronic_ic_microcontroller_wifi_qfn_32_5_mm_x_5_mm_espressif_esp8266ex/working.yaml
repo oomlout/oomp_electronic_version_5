@@ -1,0 +1,178 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: wifi
+taxonomy_5: qfn_32_5_mm_x_5_mm
+taxonomy_14: espressif
+taxonomy_15: esp8266ex
+name_readable_override: Espressif ESP8266EX 2.4 GHz Wi-Fi microcontroller, QFN-32 with exposed ground pad
+manufacturer: Espressif
+part_number_manufacturer: ESP8266EX
+product_url: https://www.lcsc.com/product-detail/C77967.html
+datasheet_url: https://documentation.espressif.com/0a-esp8266ex_datasheet_en.pdf
+datasheet_note: Espressif ESP8266EX v7.1 NRND, pp. 7, 9–10 and 27. Marking from LCSC C77967 front photograph,
+  not the package label in Figure 6-1.
+kicad:
+  symbol: MCU_Espressif:ESP8266EX
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDDA
+    type: power_in
+  pin_2:
+    number: '2'
+    name: LNA
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: VDD3P3
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VDD3P3
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VDD_RTC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: TOUT
+    type: input
+  pin_7:
+    number: '7'
+    name: CHIP_EN
+    type: input
+  pin_8:
+    number: '8'
+    name: XPD_DCDC
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: MTMS
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: MTDI
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: VDDPST
+    type: power_in
+  pin_12:
+    number: '12'
+    name: MTCK
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: MTDO
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: GPIO2
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: GPIO0
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: GPIO4
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: VDDPST
+    type: power_in
+  pin_18:
+    number: '18'
+    name: SDIO_DATA_2
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: SDIO_DATA_3
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: SDIO_CMD
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: SDIO_CLK
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: SDIO_DATA_0
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: SDIO_DATA_1
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: GPIO5
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: U0RXD
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: U0TXD
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: XTAL_OUT
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: XTAL_IN
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: VDDD
+    type: power_in
+  pin_30:
+    number: '30'
+    name: VDDA
+    type: power_in
+  pin_31:
+    number: '31'
+    name: RES12K
+    type: input
+  pin_32:
+    number: '32'
+    name: ~EXT_RSTB
+    type: input
+  pin_33:
+    number: '33'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.85
+  lead_pitch: 0.5
+  exposed_pad_width: 3.7
+  exposed_pad_length: 3.7
+electrical:
+  supply: 2.5 to 3.6 V, VDDPST 1.8 to 3.6 V
+  temperature: -40 to +125 °C
+  cpu: 32-bit Tensilica L106
+  radio: 802.11 b/g/n HT20 2.4 GHz
+  flash: External SPI flash required
+drawing_handoff:
+  package_reference: QFN32 5 × 5 mm, exposed ground pad 33. Exclude ESP8285 with flash and ESP modules.
+  dimensions: Body 5.00 ±0.05 mm square, height 0.80 to 0.90 nominal 0.85. Exposed metal 3.70 ±0.05 mm square.
+    Terminals 0.25 × 0.40 nominal.
+  orientation: Upper left pin one dot, VDDA. EP grounded. Leave VDD_RTC pin 5 unconnected. RES12K to ground
+    via 12 kΩ.
+  marking: LCSC C77967 front image https://assets.lcsc.com/images/lcsc/900x900/20221231_Espressif-Systems-ESP8266EX_C77967_front.jpg
+    shows ESP8266EX upright with dot upper left. Omit logo and two traceability lines. Page 27 establishes
+    pin-one dot only.
+  model_reference: KiCad QFN32 3.70 mm EP STEP, textual marking only. Generic corner dot and centred type illustrative.
+  land_pattern: KiCad EP 3.70 square selected to match drawing instead of symbol default EP 3.45. Lands 0.80
+    × 0.25 on 4.90 row centres. Confirm stencil and ground vias.
+  board_evidence: Rank 330. Five IC-12452 sites in QFN32 and QFN32-5X5MM, all EP grounded, pin 5 open, matching
+    buses. Source lands 0.80 × 0.2846 on 5.00 rows and 3.15 square EP.
+  assembly: Hold for pad and thermal review, external flash, boot straps, RF and BOM confirmation. NRND for
+    legacy designs.

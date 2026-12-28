@@ -1,0 +1,170 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_host_peripheral
+taxonomy_5: tqfp_32
+taxonomy_14: maxim
+taxonomy_15: max3421eehj_plus
+name_readable_override: Maxim MAX3421EEHJ+ SPI USB peripheral and host controller, 32-lead TQFP
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX3421EEHJ+
+part_number_jlcpcb: C45862
+product_url: https://jlcpcb.com/partdetail/46865-MAX3421EEHJ/C45862
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175130833989632-C45862.pdf
+datasheet_note: Maxim 19-3953 Rev 4. TQFP order p. 1, pin functions pp. 5–6, H32+1 package references p. 27.
+  Adafruit 5858-13 photograph.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_usb_host_peripheral_tqfp_32_maxim_max3421eehj_plus
+  machine_solder: Package_QFP:TQFP-32_5x5mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: GPIN7
+    type: input
+  pin_2:
+    number: '2'
+    name: VL
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GPOUT0
+    type: output
+  pin_5:
+    number: '5'
+    name: GPOUT1
+    type: output
+  pin_6:
+    number: '6'
+    name: GPOUT2
+    type: output
+  pin_7:
+    number: '7'
+    name: GPOUT3
+    type: output
+  pin_8:
+    number: '8'
+    name: GPOUT4
+    type: output
+  pin_9:
+    number: '9'
+    name: GPOUT5
+    type: output
+  pin_10:
+    number: '10'
+    name: GPOUT6
+    type: output
+  pin_11:
+    number: '11'
+    name: GPOUT7
+    type: output
+  pin_12:
+    number: '12'
+    name: RES_N
+    type: input
+  pin_13:
+    number: '13'
+    name: SCK
+    type: input
+  pin_14:
+    number: '14'
+    name: SS_N
+    type: input
+  pin_15:
+    number: '15'
+    name: MISO
+    type: output
+  pin_16:
+    number: '16'
+    name: MOSI
+    type: input
+  pin_17:
+    number: '17'
+    name: GPX
+    type: output
+  pin_18:
+    number: '18'
+    name: INT
+    type: output
+  pin_19:
+    number: '19'
+    name: GND
+    type: power_in
+  pin_20:
+    number: '20'
+    name: D-
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: D+
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: VBCOMP
+    type: input
+  pin_23:
+    number: '23'
+    name: VCC
+    type: power_in
+  pin_24:
+    number: '24'
+    name: XI
+    type: input
+  pin_25:
+    number: '25'
+    name: XO
+    type: output
+  pin_26:
+    number: '26'
+    name: GPIN0
+    type: input
+  pin_27:
+    number: '27'
+    name: GPIN1
+    type: input
+  pin_28:
+    number: '28'
+    name: GPIN2
+    type: input
+  pin_29:
+    number: '29'
+    name: GPIN3
+    type: input
+  pin_30:
+    number: '30'
+    name: GPIN4
+    type: input
+  pin_31:
+    number: '31'
+    name: GPIN5
+    type: input
+  pin_32:
+    number: '32'
+    name: GPIN6
+    type: input
+dimensions_mm:
+  length: 7
+  width: 7
+  height: 1.1
+  lead_pitch: 0.5
+  body_width: 5
+electrical:
+  supply_voltage: 3.3 V nominal VCC, 1.4 to 3.6 V VL
+  temperature: -40 to +85 °C
+  clock: 12 MHz
+  interface: SPI, USB full speed or low speed host
+drawing_handoff:
+  package_reference: EEHJ+, H32+1. Do not use EETJ+ TQFN or its BTBG legend.
+  orientation: Pin 1 GPIN7 at upper left on model. Numbering follows pad order counterclockwise.
+  dimensions: 5 mm square body, 0.50 mm pitch. Approximate 7 mm overall and 1.1 mm thickness.
+  marking: https://cdn-shop.adafruit.com/970x728/5858-13.jpg shows Maxim branding and 3421E. Use family digits
+    and E only. Omit trace, finish and logo. Orientation inferred from XI/XO by crystal. Page 1 lists no TQFP
+    code.
+  model_reference: Illustrative 32-lead TQFP from KiCad pattern and body size. Exact lead bends, mould details
+    and standoff pending outline 21-0110.
+  land_pattern: KiCad 5 × 5 TQFP 0.5 pitch, no EP. Check Maxim 90-0149 before release.
+  board_evidence: Rank 146. Both PQFP32 patterns have 32 peripheral lands, VL and VCC at 3.3 V and oscillator
+    on 24/25. Ignore compact QFN board revision. Confirm USB series resistors and VBCOMP.
+  assembly: Check pin 1 against footprint rotation, clock loading and SPI mode. Separate host VBUS switch required.

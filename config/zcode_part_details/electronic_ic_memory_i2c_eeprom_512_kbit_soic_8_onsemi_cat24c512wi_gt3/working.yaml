@@ -1,0 +1,76 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: i2c_eeprom_512_kbit
+taxonomy_5: soic_8
+taxonomy_14: onsemi
+taxonomy_15: cat24c512wi_gt3
+name_readable_override: onsemi CAT24C512WI-GT3 512 Kbit I2C serial EEPROM, 150 mil SOIC-8
+manufacturer: onsemi
+part_number_manufacturer: CAT24C512WI-GT3
+product_url: https://www.sparkfun.com/sparkfun-qwiic-eeprom-breakout-512kbit.html
+datasheet_url: https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf
+datasheet_note: onsemi CAT24C512/D Rev. 10. Pins p. 1, marking p. 2, WI-GT3 ordering row p. 10, case 751BD
+  p. 12. SparkFun Qwiic EEPROM product page identifies CAT24C512.
+kicad:
+  symbol: Memory_EEPROM:24LC512
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: A0
+    type: input
+  pin_2:
+    number: '2'
+    name: A1
+    type: input
+  pin_3:
+    number: '3'
+    name: A2
+    type: input
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: WP
+    type: input
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 6.0
+  width: 4.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  memory: 65536 x 8 bits, 128-byte write pages
+  supply: 1.8 to 5.5 V
+  temperature: -40 to +85 C
+  interface: I2C up to 1 MHz under specified timing conditions
+  address: 7-bit 0x50 to 0x57 set by A2 A1 A0
+  write_protect: WP high inhibits writes to the entire array
+drawing_handoff:
+  package_reference: W suffix 150 mil JEDEC SOIC-8, NiPdAu, 3000/reel. Exclude XI-T2 208 mil.
+  dimensions: 4.80 to 5.00 x 3.80 to 4.00 mm body, 5.80 to 6.20 span, 1.35 to 1.75 height. Display uses maximum
+    height.
+  orientation: Pin 1 A0 at upper left in KiCad. Rotate p. 2 top view clockwise 90 degrees from pin 1 at lower
+    left.
+  marking: Pp. 2 and 10. Fixed code 24512A and Pb-free microdot below. Omit assembly, date and lot line.
+  model_reference: KiCad narrow SOIC-8, pin marker at negative X and positive Y. Type and dot sizes illustrative.
+  land_pattern: KiCad lands 1.95 x 0.60 on 4.95 mm row centres and 1.27 mm pitch. Source uses 1.20 x 0.60 on
+    5.60 mm rows. Check toe overlap.
+  board_evidence: Rank 311. Eleven IC-14645 SO08 sites have matching pin roles. Qwiic supports CAT24C512 family.
+    Order suffix is a selection. KiCad 24LC512 supplies pin geometry only.
+  assembly: Verify A0 to A2 straps, WP state, bus pull-ups and voltage. Confirm narrow case and actual BOM
+    before assigning.

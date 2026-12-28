@@ -1,0 +1,93 @@
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: 2_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: single_row
+taxonomy_7: 10_pin
+taxonomy_8: socket
+taxonomy_14: sullins
+taxonomy_15: nppn101bfld_rc
+name_readable_override: Sullins 2 mm pitch 10-way single-row surface-mount socket, gold flash
+manufacturer: Sullins
+part_number_manufacturer: NPPN101BFLD-RC
+product_url: https://www.sparkfun.com/2mm-10pin-xbee-socket-smd.html
+datasheet_url: https://cdn.sparkfun.com/assets/4/d/3/d/a/xbee-socket-dimensional-drawing-PRT-10030.pdf
+datasheet_note: Sullins 10489 Rev F, p. 1. NPPN101BFLD-RC, 10 contacts, style D. Exact order verified at https://www.digikey.co.uk/en/products/detail/sullins-connector-solutions/NPPN101BFLD-RC/810025.
+  The older family sheet https://cdn.sparkfun.com/assets/a/0/2/5/a/xbee-socket-datasheet-PRT-10030.pdf lists
+  1 A and 20 mm. Use the order drawing for this specific socket.
+kicad:
+  symbol: Connector_Generic:Conn_01x10
+  machine_solder: Connector_PinSocket_2.00mm:PinSocket_1x10_P2.00mm_Vertical_SMD_Pin1Left
+pins:
+  pin_1:
+    number: '1'
+    name: Contact 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact 2
+    type: passive
+  pin_3:
+    number: '3'
+    name: Contact 3
+    type: passive
+  pin_4:
+    number: '4'
+    name: Contact 4
+    type: passive
+  pin_5:
+    number: '5'
+    name: Contact 5
+    type: passive
+  pin_6:
+    number: '6'
+    name: Contact 6
+    type: passive
+  pin_7:
+    number: '7'
+    name: Contact 7
+    type: passive
+  pin_8:
+    number: '8'
+    name: Contact 8
+    type: passive
+  pin_9:
+    number: '9'
+    name: Contact 9
+    type: passive
+  pin_10:
+    number: '10'
+    name: Contact 10
+    type: passive
+dimensions_mm:
+  length: 20.5
+  width: 4.0
+  height: 4.6
+  insulator_width: 2.4
+  pitch: 2.0
+  lead_width: 0.5
+  lead_thickness: 0.2
+electrical:
+  current: 2 A per drawing 10489 and DigiKey
+  voltage: 150 V AC/DC
+  temperature: −40 to +105 °C
+  contact: Gold flash over nickel on phosphor bronze. 20 mΩ maximum contact resistance. Accepts 0.50 mm square
+    posts.
+drawing_handoff:
+  package_reference: One black nylon 6T socket with ten alternating SMT tails. Wave or manual soldering per
+    N material option. Do not assume the LCP thermal profile.
+  dimensions: 20.50 ±0.35 × 2.40 mm insulator, height 4.60 ±0.25 mm, overall lead span 4.00 ±0.30 mm.
+  orientation: Drawing style D has contact 1 at bottom left in the horizontal plan. Rotate clockwise to match
+    KiCad pad 1 at upper left.
+  marking: No printed legend on the visible surfaces of the DigiKey order photograph https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/001/143/254/NPPN101BFLD-RC_sml%28200x200%29.jpg
+    or the SparkFun 10030-04.jpg socket. Do not print the SKU or a pin index.
+  model_reference: Drawing 10489 outer dimensions, 10 openings and gold contacts. Throats, spring form and
+    transition under housing illustrative. Generic library STEP differs in length, height and span.
+  land_pattern: KiCad Pin1Left in vertical orientation matches drawing D rotated clockwise. 2.0 × 0.9 mm pads
+    at ±1.60 mm with 5.20 mm outside span.
+  board_evidence: Rank 33. Nine XBEE-1B3 footprints, two sockets each on 22 mm centres. Map contacts 1–10 and
+    11–20 with second socket rotated 180°. Arduino Fio is on the reverse. Legacy pads 1.70 × 0.85 at ±1.50
+    differ from drawing. Check toe solder and radio keepout. CONN-09042 on four boards does not identify the
+    order. This is a socket candidate only, never an alias for a radio or pair.
+procurement_notes: Buy two sockets per XBee module. SparkFun PRT-10030 supplies the drawing but does not specify
+  all Sullins suffixes. Order NPPN101BFLD-RC for the stated style and finish.

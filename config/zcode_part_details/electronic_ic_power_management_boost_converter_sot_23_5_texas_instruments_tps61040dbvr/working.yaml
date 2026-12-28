@@ -1,0 +1,60 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter
+taxonomy_5: sot_23_5
+taxonomy_14: texas_instruments
+taxonomy_15: tps61040dbvr
+name_readable_override: Texas Instruments TPS61040DBVR adjustable boost converter, SOT-23-5
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS61040DBVR
+part_number_jlcpcb: C7722
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS61040DBVR/C7722
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/tps61040.pdf
+datasheet_note: TI TPS6104x ZHCSMS0L, Chinese edition of SLVS413. Pins p. 3, order addendum p. 22, DBV0005A
+  pp. 29–31.
+kicad:
+  symbol: Regulator_Switching:TPS61040DBV
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: SW
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: FB
+    type: input
+  pin_4:
+    number: '4'
+    name: EN
+    type: input
+  pin_5:
+    number: '5'
+    name: VIN
+    type: power_in
+dimensions_mm:
+  length: 2.9
+  width: 2.8
+  height: 1.45
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 1.8 to 6 V
+  output_voltage: Adjustable to 28 V
+  switch_current: 400 mA nominal limit, not output current
+  enable: Active high
+drawing_handoff:
+  package_reference: DBV 5-pin SOT-23. Exclude DDC thin variant and DRV WSON.
+  dimensions: Body 2.9 × 1.60, span 2.80, maximum height 1.45 mm. Pitch 0.95 mm.
+  orientation: Pin 1 SW upper left. Rotate 90° counterclockwise for SW at lower left as on the two boards.
+  marking: PDF page 22 DBVR row PHOI. O and I are letters. No lot, date or logo. Placement illustrative.
+  model_reference: KiCad SOT-23-5 with height scaled to DBV limit. Representative mould, dot and leads.
+  land_pattern: KiCad 0.95 mm pitch with 2.275 mm row spacing. Check solder overlap with 2.60 mm legacy row
+    spacing.
+  board_evidence: Rank 110. GP8403 U3 ties EN to VIN. The boost board U1 controls EN separately. Both have
+    GND 2 and FB 3.
+  assembly: Check feedback divider and diode reverse voltage. Minimize switching loop. Keep EN defined.

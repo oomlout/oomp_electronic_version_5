@@ -1,0 +1,47 @@
+taxonomy_2: inductor
+taxonomy_3: '1008'
+taxonomy_4: 4_7_micro_henry
+taxonomy_14: tdk
+taxonomy_15: tfm252012alma4r7mtaa
+manufacturer: TDK
+part_number_manufacturer: TFM252012ALMA4R7MTAA
+name_readable_override: TDK TFM252012ALMA4R7MTAA shielded 4.7 µH 1008 power inductor
+product_url: https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=TFM252012ALMA4R7MTAA
+datasheet_url: https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_automotive_power_tfm252012alma_en.pdf
+datasheet_note: TDK TFM252012ALMA automotive series p. 1 exact 4R7 row and derating note, p. 2 curves, p. 3
+  drawing. Product listing confirms magnetic shielding.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_1008_4_7_micro_henry_tdk_tfm252012alma4r7mtaa
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.0
+  height: 1.2
+  termination_length: 0.6
+electrical:
+  inductance: 4.7 µH ±20% at 1 MHz
+  dc_resistance: 180 milliohms typical, 200 maximum
+  saturation_current: 1.9 A limit, 2.2 A typical at 30% drop
+  thermal_current: 1.6 A limit, 1.8 A typical at 40 C rise
+  rated_voltage: 20 V max
+drawing_handoff:
+  package_reference: 1008 inch (2520 metric). Thin film closed metal core, soft terminations. Automotive grade.
+  dimensions: 2.50 x 2.00 mm ±0.20. Height 1.20 maximum. Terminal length 0.60 ±0.30.
+  orientation: Nonpolar. Pad 1 left and pad 2 right.
+  marking: No marking in p. 3 outline. No directivity. Leave blank until a literal is documented.
+  model_reference: P. 3 at maximum height. Body colour and corner radii illustrative.
+  land_pattern: P. 3. Two 0.70 x 2.00 mm lands with 1.50 mm gap, 2.20 mm centres.
+  board_evidence: NDUC-14880. Two Teensy originals explicitly rotate their pads 90°, giving 0.80 x 2.00 on
+    1.80 pitch (DCDC_LP to VDD_SOC_IN). Third site 1.1V to N$23 lacks original. No MPN.
+  assembly: Check terminal coverage over tolerance on narrower-pitch source, regulator peak and thermal currents,
+    DCR and derating at 85 C. Not a confirmed board fit.

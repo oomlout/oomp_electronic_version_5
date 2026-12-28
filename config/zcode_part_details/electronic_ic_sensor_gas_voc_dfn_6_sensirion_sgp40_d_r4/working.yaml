@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_voc
+taxonomy_5: dfn_6
+taxonomy_14: sensirion
+taxonomy_15: sgp40_d_r4
+manufacturer: Sensirion
+part_number_manufacturer: SGP40-D-R4
+name_readable_override: Sensirion SGP40-D-R4 VOC sensor
+product_url: https://jlcpcb.com/partdetail/Sensirion-SGP40_DR4/C2874215
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918883666808832-C2874215.pdf
+datasheet_note: Sensirion SGP40 v1.1 September 2021 pp. 6–7 electrical and pins, pp. 15–16 figures 12–14.
+part_number_jlcpcb: C2874215
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp40_d_r4
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp40_d_r4
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: NC_GND
+    type: passive
+  pin_5:
+    number: '5'
+    name: VDDH
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SCL
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 2.44
+  width: 2.44
+  height: 0.85
+  lead_pitch: 0.8
+  aperture_diameter: 0.8
+electrical:
+  supply: 1.7 to 3.6 V for VDD and VDDH
+  interface: I²C
+  signal: Raw VOC signal for gas index algorithm
+drawing_handoff:
+  package_reference: SGP40-D-R4 6 contacts plus exposed pad
+  dimensions: 2.44 × 2.44 × 0.85 mm nominal. Pitch 0.80 mm.
+  orientation: White index at upper left, aperture at lower right.
+  marking: Figure 12 and JLC C2874215 photograph, index then SGP40. Exclude the four tracking characters.
+  model_reference: Nominal envelope and lands. Aperture depth, surface finish and legend placement illustrative.
+    No internal die geometry.
+  land_pattern: NSMD. Opposing row centres 2.3 mm, contacts 0.55 × 0.40 mm. EP 1.25 × 1.70 mm with 0.30 mm
+    chamfer and 1.05 × 1.50 mm stencil. Figure 14 centres the signal apertures.
+  board_evidence: Rank 126. Both 3.3 V designs ground 2, 4 and DIEPAD (7), feed 5 directly and 1 through a
+    filter. Legacy 0.6096 × 0.3048 mm DIEPAD differs from recommended land.
+  assembly: Ground 2, 4 and EP. Use the specified filter on VDD and protect the opening from wash and coating.
+    Verify filtering and gas-index firmware.

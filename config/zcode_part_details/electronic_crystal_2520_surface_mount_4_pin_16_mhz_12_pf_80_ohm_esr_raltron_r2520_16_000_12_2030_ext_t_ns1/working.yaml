@@ -1,0 +1,59 @@
+taxonomy_2: crystal
+taxonomy_3: '2520'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 16_mhz
+taxonomy_7: 12_pf
+taxonomy_8: 80_ohm_esr
+taxonomy_14: raltron
+taxonomy_15: r2520_16_000_12_2030_ext_t_ns1
+name_readable_override: Raltron R2520 16 MHz 12 pF 80 Ω fundamental crystal
+manufacturer: Raltron
+part_number_manufacturer: R2520-16.000-12-2030-EXT-T-NS1
+product_url: https://uk.farnell.com/raltron/r2520-16-000-12-2030-ext-tr-ns1/xtal-16mhz-12pf-smd-2-5mm-x-2mm/dp/4410524RL
+datasheet_url: https://www.farnell.com/datasheets/4191355.pdf
+datasheet_note: Raltron R2520-16.000-12-2030-EXT-T-NS1 p. 1 limits, terminals and lands, p. 2 profile, p. 3
+  marking. Farnell lists EXT-TR-NS1. Retain the drawing code and verify suffix when ordering.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.0
+  height: 0.65
+electrical:
+  frequency: 16 MHz fundamental
+  load: 12 pF
+  esr: 80 Ω maximum
+  drive: 100 µW maximum
+  shunt: 3.5 pF maximum
+  tolerance: ±20 ppm at 25 °C
+  stability: ±30 ppm from -40 to +85 °C
+drawing_handoff:
+  package_reference: Four-terminal 2520 SMD crystal, 3,000 per reel.
+  dimensions: 2.5 ±0.2 × 2.0 ±0.2 mm, 0.65 maximum height.
+  orientation: Top view 1 bottom left, 3 top right. Ground the case on 2 and 4.
+  marking: Page 3 fixed first line R16.00. Omit the production and date row. Page 1 photograph is illustrative.
+  model_reference: KiCad 2520-4 scaled to the 0.65 mm height limit. Lid bevels approximate.
+  land_pattern: Page 1 recommends 1.0 × 0.9 mm at 1.8 × 1.4 pitch. KiCad 1.15 × 1.0 at 1.75 × 1.4. Review paste
+    and copper.
+  board_evidence: Rank 383. Both 1 OSC2 and 3 OSC1 layouts use smaller 0.9 × 0.75 lands at 1.65 × 1.25 and
+    leave 2 and 4 open. Redesign for case grounding.
+  assembly: Verify drive, start-up margin, stray capacitance and both load capacitors. No board assignment.

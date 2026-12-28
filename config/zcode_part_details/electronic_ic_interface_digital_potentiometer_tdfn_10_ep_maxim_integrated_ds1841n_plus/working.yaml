@@ -1,0 +1,80 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: digital_potentiometer
+taxonomy_5: tdfn_10_ep
+taxonomy_14: maxim_integrated
+taxonomy_15: ds1841n_plus
+manufacturer: Maxim Integrated
+part_number_manufacturer: DS1841N+
+name_readable_override: Maxim DS1841N+ temperature-controlled 7-bit logarithmic digital resistor, TDFN-10
+product_url: https://jlcpcb.com/partdetail/766549-DS1841N/C722451
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590904748868513792-C722451.pdf
+datasheet_note: Maxim DS1841 Rev 2, 5/08. Pins p. 6 and T1033+1 package reference p. 16.
+part_number_jlcpcb: C722451
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_digital_potentiometer_tdfn_10_ep_maxim_integrated_ds1841n_plus
+  machine_solder: OOMP_Custom:electronic_ic_interface_digital_potentiometer_tdfn_10_ep_maxim_integrated_ds1841n_plus
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: A1
+    type: input
+  pin_5:
+    number: '5'
+    name: A0
+    type: input
+  pin_6:
+    number: '6'
+    name: RGND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: RW
+    type: passive
+  pin_8:
+    number: '8'
+    name: RH
+    type: passive
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+  pin_11:
+    number: '11'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.8
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  interface: I²C up to 400 kHz
+  wiper_positions: 128
+drawing_handoff:
+  package_reference: T1033+1, outline 21-0137.
+  dimensions: 3 × 3 mm. Height, lead ends and paddle model nominal from TDFN and board.
+  orientation: Pin 1 SDA upper left, EP represented by 11.
+  marking: JLCPCB C722451 top photograph shows 1841, index lower left with text upright. Omit trace codes.
+  model_reference: Nominal mould and underside contacts. Confirm paddle tolerance from outline before fabrication.
+  land_pattern: Rank 290 copper, 0.80 × 0.25 mm lands and 1.58 × 2.35 mm GND paddle. Review stencil separately.
+  board_evidence: Original pin 6 and paddle both on GND, pin 9 open.
+  assembly: Ground both RGND and EP. Leave 9 open.

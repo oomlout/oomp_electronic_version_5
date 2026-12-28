@@ -1,0 +1,74 @@
+taxonomy_2: connector
+taxonomy_3: fpc
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: 6_pin
+taxonomy_7: right_angle
+taxonomy_8: dual_contact
+taxonomy_9: back_flip
+taxonomy_14: hirose
+taxonomy_15: fh34srj_6s_0_5sh_50
+manufacturer: Hirose
+part_number_manufacturer: FH34SRJ-6S-0.5SH(50)
+name_readable_override: Hirose FH34SRJ-6S-0.5SH(50) 6-way 0.50 mm dual-contact back-flip ZIF flex connector
+product_url: https://jlcpcb.com/partdetail/HRS_Hirose-FH34SRJ_6S_0_5SH_50/C224194
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588894282468376576-C224194.pdf
+datasheet_note: Hirose FH34SRJ catalogue May 2017 pp. 1–5 via C224194. Order 580-1236-1 50. Gray LCP, black
+  actuator, gold over nickel on phosphor bronze. Not a GPS receiver.
+part_number_jlcpcb: C224194
+kicad:
+  symbol: OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50
+  machine_solder: OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+  pin_3:
+    number: '3'
+    name: '3'
+    type: passive
+  pin_4:
+    number: '4'
+    name: '4'
+    type: passive
+  pin_5:
+    number: '5'
+    name: '5'
+    type: passive
+  pin_6:
+    number: '6'
+    name: '6'
+    type: passive
+dimensions_mm:
+  length: 5
+  width: 3.8
+  height: 1
+  pitch: 0.5
+  flex_thickness: 0.3
+electrical:
+  current: 0.5 A per contact, 0.35 A each with all loaded
+  voltage: 50 Vrms AC
+  temperature: -55 to +85 °C including rise
+drawing_handoff:
+  package_reference: Hirose FH34SRJ dual contact. See table p. 3, six positions. Use specified stiffener and
+    gold contact tail.
+  dimensions: A 5.00, B 2.50, C 3.53, D 4.38, depth 3.80, height 1.00 mm closed. Flex width 3.50 ±0.05 and
+    thickness 0.30 ±0.03.
+  orientation: Top view per p. 3. Contact 1 at right with six signal lands above the two hold-downs. Back-flip
+    actuator over rear.
+  marking: Page 3 shows lot field on closed top. Omit variable lot and cavity. HRS, polarity triangle and contact
+    count indicator shown in elevation, not projected as top lettering.
+  model_reference: Closed actuator. Simplified spring beams, retainers, tapers and latch. Mould marks not modelled.
+  land_pattern: Hirose p. 4 E 4.1 F 4.9. Six 0.30 × 0.80 mm lands and two 0.40 × 0.80 anchors. 0.10 stencil
+    with 0.25 × 0.65 signal apertures flush to outer edge.
+  board_evidence: Both GP-2106 U1 patterns match after translation. 1 TX, 2 RX, 3 ONOFF, 4 1PPS, 5 GND, 6 VCC
+    by position. Evaluation uses 1.8 V. Two unconnected anchors. GPS-11010 links an earlier FH34(S) family
+    guide, original suffix unknown.
+  assembly: Verify flex side and order against actual module before wiring. Check insertion, stiffener, latch
+    sweep, paste and board cutout. Do not assign the receiver.

@@ -1,0 +1,86 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: efuse
+taxonomy_5: wson_8
+taxonomy_14: texas_instruments
+taxonomy_15: tps259573dsgr
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS259573DSGR
+name_readable_override: Texas Instruments TPS259573DSGR active-low eFuse with adjustable overvoltage lockout,
+  WSON-8
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS259573DSGR/C2653844
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps2595
+datasheet_note: TI ZHCSHV0C rev. C. Variant p. 3, pins p. 4, limits p. 5, exact order and marking PDF p. 40,
+  DSG0008A outline and example layouts PDF pp. 46–48.
+part_number_jlcpcb: C2653844
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr
+  machine_solder: OOMP_Custom:electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: dVdt
+    type: passive
+  pin_2:
+    number: '2'
+    name: ~{EN}/OVLO
+    type: input
+  pin_3:
+    number: '3'
+    name: IN
+    type: power_in
+  pin_4:
+    number: '4'
+    name: IN
+    type: power_in
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+  pin_6:
+    number: '6'
+    name: ~{FLT}
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: ILM
+    type: passive
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_length: 0.9
+  exposed_pad_width: 1.6
+electrical:
+  input_voltage: 2.7 to 18 V
+  continuous_current: 4 A through 125 °C junction, 5 A through 105 °C subject to thermal and PCB limits
+  enable: Active low, programmable overvoltage lockout
+  protection: Adjustable current limit, auto-retry, open-drain fault
+  current_limit_resistor: 487 to 5000 Ω
+  junction_temperature: −40 to +125 °C
+drawing_handoff:
+  package_reference: DSG0008A WSON with grounded pad 9. R is the 3000-unit reel.
+  dimensions: 2 × 2 mm nominal. Height 0.70–0.80 mm. 0.50 pitch, 0.90 × 1.60 exposed pad.
+  orientation: Top view, dVdt pin 1 at upper left and pins 1–4 down the left side.
+  marking: ES73 for TPS259573DSGR in TI packaging addendum PDF p. 40. No date or production codes. Position,
+    orientation and index treatment illustrative.
+  model_reference: TI 4218900/E nominal body, terminals and underside slug. Simplified terminal ends, index
+    and mould draft.
+  land_pattern: TI PDF pp. 47–48. 0.50 × 0.25 lands on 1.90 row centres. EP 0.90 × 1.60 with two 0.90 × 0.70
+    paste openings at ±0.45. Verify thermal vias and stencil.
+  board_evidence: Guide 63. Four WSON layouts match pad sizes and row positions. Map PAD to 9 GND. Pins 3/4
+    VIN, 5 on 5.0V, 2 active low TPSEN. Confirm actual VIN, fault pull-up and ILM resistor. This part limits
+    current and does not regulate output to 5 V.
+  assembly: Tie 8 and exposed 9 to GND. Do not float EN/OVLO. Check dVdt slew capacitance, fault pull-up, ILM
+    resistor, copper and thermal derating.

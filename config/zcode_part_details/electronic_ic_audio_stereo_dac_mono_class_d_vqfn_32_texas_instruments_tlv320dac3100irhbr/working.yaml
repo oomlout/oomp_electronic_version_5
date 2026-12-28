@@ -1,0 +1,173 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_dac_mono_class_d
+taxonomy_5: vqfn_32
+taxonomy_14: texas_instruments
+taxonomy_15: tlv320dac3100irhbr
+name_readable_override: Texas Instruments TLV320DAC3100IRHBR stereo DAC and mono class-D amplifier, VQFN-32
+manufacturer: Texas Instruments
+part_number_manufacturer: TLV320DAC3100IRHBR
+part_number_jlcpcb: C179677
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TLV320DAC3100IRHBR/C179677
+datasheet_url: https://www.ti.com/cn/lit/gpn/tlv320dac3100
+datasheet_note: Texas Instruments SLAS671C pp. 5–7 pins and operating conditions. PDF p. 103 order and part
+  marking, pp. 108–110 RHB0032E package and stencil.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_stereo_dac_mono_class_d_vqfn_32_texas_instruments_tlv320dac3100irhbr
+  machine_solder: Package_DFN_QFN:Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm
+pins:
+  pin_1:
+    number: '1'
+    name: IOVSS
+    type: power_in
+  pin_2:
+    number: '2'
+    name: IOVDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: DVDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: DIN
+    type: input
+  pin_6:
+    number: '6'
+    name: WCLK
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: BCLK
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: MCLK
+    type: input
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCL
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: VOL/MICDET
+    type: input
+  pin_12:
+    number: '12'
+    name: MICBIAS
+    type: power_out
+  pin_13:
+    number: '13'
+    name: AIN1
+    type: input
+  pin_14:
+    number: '14'
+    name: AIN2
+    type: input
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: AVSS
+    type: power_in
+  pin_17:
+    number: '17'
+    name: AVDD
+    type: power_in
+  pin_18:
+    number: '18'
+    name: DVSS
+    type: power_in
+  pin_19:
+    number: '19'
+    name: SPKM
+    type: output
+  pin_20:
+    number: '20'
+    name: SPKVSS
+    type: power_in
+  pin_21:
+    number: '21'
+    name: SPKVDD
+    type: power_in
+  pin_22:
+    number: '22'
+    name: SPKP
+    type: output
+  pin_23:
+    number: '23'
+    name: SPKM
+    type: output
+  pin_24:
+    number: '24'
+    name: SPKVDD
+    type: power_in
+  pin_25:
+    number: '25'
+    name: SPKVSS
+    type: power_in
+  pin_26:
+    number: '26'
+    name: SPKP
+    type: output
+  pin_27:
+    number: '27'
+    name: HPL
+    type: output
+  pin_28:
+    number: '28'
+    name: HPVDD
+    type: power_in
+  pin_29:
+    number: '29'
+    name: HPVSS
+    type: power_in
+  pin_30:
+    number: '30'
+    name: HPR
+    type: output
+  pin_31:
+    number: '31'
+    name: ~{RESET}
+    type: input
+  pin_32:
+    number: '32'
+    name: GPIO1
+    type: bidirectional
+  pin_33:
+    number: '33'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 5
+  width: 5
+  height: 0.8
+  lead_pitch: 0.5
+  maximum_height: 1
+  exposed_pad: 3.45
+electrical:
+  supply: DVDD 1.65–1.95 V, AVDD and HPVDD 2.7–3.6 V, IOVDD 1.1–3.6 V, SPKVDD 2.7–5.5 V
+  interface: I²S audio and I²C control
+  temperature: -40 to +85 °C
+drawing_handoff:
+  package_reference: TI RHB0032E VQFN-32 with exposed pad 33.
+  dimensions: 5 × 5 mm body, 1 mm maximum height, 0.5 mm pitch. Paddle 3.45 mm square.
+  orientation: Top view pin 1 IOVSS at upper left. Speaker pairs on right edge.
+  marking: DAC3100 per exact TI order row and JLC C179677 product photograph. Omit variable lines and logo.
+  model_reference: KiCad TI RHB0032E STEP at 0.80 mm. Reserve 1 mm in the assembly. Ink layout illustrative.
+  land_pattern: KiCad 0.875 × 0.25 mm at ±2.4375 mm, 3.45 mm EP. Board designer to add thermal vias and check
+    the stencil.
+  board_evidence: Rank 130. Both use IOVDD 3.3 V and DVDD 1.8 V. Speaker supply 5 V or VIN. Check VIN limits
+    and SPKVDD relative to AVDD. Legacy 0.60 × 0.25 mm pads at ±2.40 mm.
+  assembly: Connect the thermal pad to analog output driver ground through multiple vias. Pair SPKM 19/23 and
+    SPKP 22/26. Keep NC 4 and 15 open. Verify clocking and reset.

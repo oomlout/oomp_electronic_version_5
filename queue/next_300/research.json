@@ -1,8 +1,13 @@
 {
-  "7": "20 placements have a 1.27 mm grid, 4.30 mm pad row spacing and two 1.00 mm holes 3.81 mm apart. Need 4UCON 20317 drawing and mating orientation. Do not use the through-hole Samtec part.",
-  "13": "15 Edison carrier references have 70 lands at 0.40 mm pitch on rows 2.64 mm apart, 0.20 × 1.14 mm. Compare the existing Hirose DF40C-70DP plug and DS sockets before adding a new order. Confirm mating side, stack height and hold-downs. The DF40 series alone does not identify the order.",
+  "13": "All 15 rank 013 sites match the SparkFun 70DS socket geometry. Selected 3 mm stack for COM-13187 standoffs. Original order and actual spacer height unconfirmed. Preserve the Edison board holes. See evidence/013/README.md.",
   "21": "Reuse the existing 128 Mbit P-package WSON, 2.7–3.6 V SPI and Quad SPI. All 12 legacy patterns omit the centre pad. Confirm paste, underside clearance, IC-15107 suffix and the supply called VDD. Two placements tie pins 3 and 7 high for SPI. The SOIC order and 8 × 6 mm E package are excluded.",
+  "44": "Reuse HRO TYPE-C-31-M-12 as a candidate only. Guide CUSB31-CFM2AX-01-X does not identify a maker. All six have twelve lands, paired D+/D−, distinct CCs, 5.78 mm locating span and shell rows 4.18 mm apart. Three matching originals contain four outline slots on layer 46. See evidence/044/README.md for slot, drill and PCB checks. Keep the legacy schematic-only status.",
+  "79": "TE 2041021-4 is a display candidate for the three Adafruit SDMMC06132 layouts. Check 21.00 vs 21.10 mm locator spacing, shell tabs on both revisions and switch wiring. See evidence/079/README.md.",
+  "138": "Connector only. Both IC1 layouts match the Molex 52892-1095 land arrangement. Panel unresolved. Legacy board has 3.3 V on 7. The 2.7 inch board says 400 × 240 and has 5 V on 7 despite the LS013B4DN04 schematic value. Verify both panel suffixes, driver and tail from their respective drawings. See https://learn.adafruit.com/adafruit-sharp-memory-display-breakout/downloads . Do not substitute the 96 × 96 panel on the larger board.",
+  "157": "Connector only. Both GP-2106 U1 patterns match the Hirose FH34SRJ six-contact copper. Verify orientation, 1.8 V and flex before use. Historical suffix unknown. See evidence/157/README.md.",
+  "184": "Toshiba CUS05S40,H3F(T is a candidate from apparent 7A marks on the Adafruit backpack. Legacy CUS530 identity unresolved. Check formed leads, 2.30 vs 2.00 mm spacing and polarity. See evidence/184/README.md.",
   "201": "EN tied to VIN. Bulk order is a catalogue choice. Confirm fixed output, board population and bypass capacitor.",
+  "225": "Connector only. TE 4-1734839-0 aligns within 0.02 mm per hold-down, but the contact order reverses. Do not wire by number. Confirm tail, LEDK, 24V, DISP, DEN and touch. KD070GD21-40NT panel unresolved. See evidence/225/README.md.",
   "234": "VIN on 5 V. Verify the /EN net drives the active-high enable correctly and pin 4 is bypass.",
   "235": "VIN on 5 V. Verify the /EN net drives the active-high enable correctly and pin 4 is bypass."
 }

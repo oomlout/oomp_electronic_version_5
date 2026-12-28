@@ -1,0 +1,351 @@
+id: electronic_module_wifi_renesas_da16200mod_aac4wa32
+evidence: Renesas R19DS0151EK0390 Rev 3.9 September 2025. Pins and operating conditions pp. 7–9, AAC dimensions
+  p. 16, shield p. 17, land and keepout pp. 18–20, ordering p. 25. Top copper per fig. 11 rotated clockwise.
+  Central GND given pad 38. Board designer must implement antenna ground and keepout separately per figs. 11–13.
+  In footprint axes, keep X −6.95 to +3.05 and Y −11.05 to −5.85 clear of ground except on bottom. Provide
+  bottom GND 9 × 3.7 mm at (−2.45, −9.2).
+symbol:
+  reference: U
+  left:
+  - - 1
+    - NC
+    - no_connect
+  - - 2
+    - GND
+    - power_in
+  - - 3
+    - RTC_PWR_KEY
+    - input
+  - - 4
+    - RTC_WAKE_UP
+    - input
+  - - 5
+    - RTC_SENSOR
+    - output
+  - - 6
+    - NC
+    - no_connect
+  - - 7
+    - JTAG_TMS
+    - bidirectional
+  - - 8
+    - JTAG_TCLK
+    - input
+  - - 9
+    - GPIOC8
+    - bidirectional
+  - - 10
+    - GPIOC7
+    - bidirectional
+  - - 11
+    - GPIOC6
+    - bidirectional
+  - - 12
+    - UART_TXD
+    - output
+  - - 13
+    - UART_RXD
+    - input
+  - - 14
+    - RTC_WAKE_UP2
+    - input
+  - - 15
+    - VDD_DIO2
+    - power_in
+  - - 16
+    - F_CSN
+    - no_connect
+  - - 17
+    - F_IO1
+    - no_connect
+  - - 18
+    - F_IO2
+    - no_connect
+  - - 19
+    - F_IO0
+    - no_connect
+  right:
+  - - 20
+    - F_IO3
+    - no_connect
+  - - 21
+    - F_CLK
+    - no_connect
+  - - 22
+    - GPIOA11
+    - bidirectional
+  - - 23
+    - GPIOA10
+    - bidirectional
+  - - 24
+    - GPIOA9
+    - bidirectional
+  - - 25
+    - GPIOA8
+    - bidirectional
+  - - 26
+    - GPIOA7
+    - bidirectional
+  - - 27
+    - GPIOA6
+    - bidirectional
+  - - 28
+    - GPIOA5
+    - bidirectional
+  - - 29
+    - GPIOA4
+    - bidirectional
+  - - 30
+    - GPIOA3
+    - bidirectional
+  - - 31
+    - GPIOA2
+    - bidirectional
+  - - 32
+    - GPIOA1
+    - bidirectional
+  - - 33
+    - GPIOA0
+    - bidirectional
+  - - 34
+    - VDD_DIO1
+    - power_in
+  - - 35
+    - VBAT_3V3
+    - power_in
+  - - 36
+    - NC
+    - no_connect
+  - - 37
+    - NC
+    - no_connect
+  - - 38
+    - GND
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 13.8
+  - 22.1
+  margin: 0.5
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -5.34
+    - -3.25
+    - 0.28
+  pads:
+  - - 1
+    - -6.6
+    - -3.25
+    - 1.5
+    - 0.5
+  - - 2
+    - -6.6
+    - -2.25
+    - 1.5
+    - 0.5
+  - - 3
+    - -6.6
+    - -1.25
+    - 1.5
+    - 0.5
+  - - 4
+    - -6.6
+    - -0.25
+    - 1.5
+    - 0.5
+  - - 5
+    - -6.6
+    - 0.75
+    - 1.5
+    - 0.5
+  - - 6
+    - -6.6
+    - 1.75
+    - 1.5
+    - 0.5
+  - - 7
+    - -6.6
+    - 2.75
+    - 1.5
+    - 0.5
+  - - 8
+    - -6.6
+    - 3.75
+    - 1.5
+    - 0.5
+  - - 9
+    - -6.6
+    - 4.75
+    - 1.5
+    - 0.5
+  - - 10
+    - -6.6
+    - 5.75
+    - 1.5
+    - 0.5
+  - - 11
+    - -6.6
+    - 6.75
+    - 1.5
+    - 0.5
+  - - 12
+    - -6.6
+    - 7.75
+    - 1.5
+    - 0.5
+  - - 13
+    - -6.6
+    - 8.75
+    - 1.5
+    - 0.5
+  - - 14
+    - -4.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 15
+    - -3.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 16
+    - -2.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 17
+    - -1.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 18
+    - -0.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 19
+    - 0.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 20
+    - 1.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 21
+    - 2.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 22
+    - 3.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 23
+    - 4.5
+    - 10.75
+    - 0.5
+    - 1.5
+  - - 24
+    - 6.6
+    - 8.75
+    - 1.5
+    - 0.5
+  - - 25
+    - 6.6
+    - 7.75
+    - 1.5
+    - 0.5
+  - - 26
+    - 6.6
+    - 6.75
+    - 1.5
+    - 0.5
+  - - 27
+    - 6.6
+    - 5.75
+    - 1.5
+    - 0.5
+  - - 28
+    - 6.6
+    - 4.75
+    - 1.5
+    - 0.5
+  - - 29
+    - 6.6
+    - 3.75
+    - 1.5
+    - 0.5
+  - - 30
+    - 6.6
+    - 2.75
+    - 1.5
+    - 0.5
+  - - 31
+    - 6.6
+    - 1.75
+    - 1.5
+    - 0.5
+  - - 32
+    - 6.6
+    - 0.75
+    - 1.5
+    - 0.5
+  - - 33
+    - 6.6
+    - -0.25
+    - 1.5
+    - 0.5
+  - - 34
+    - 6.6
+    - -1.25
+    - 1.5
+    - 0.5
+  - - 35
+    - 6.6
+    - -2.25
+    - 1.5
+    - 0.5
+  - - 36
+    - 6.6
+    - -4.25
+    - 1.5
+    - 0.5
+  - - 37
+    - 6.6
+    - -5.25
+    - 1.5
+    - 0.5
+  - - 38
+    - 0.61
+    - 0.45
+    - 4.6
+    - 4.6
+  thermal:
+    number: 38
+    drawing_pin: 38
+    net: GND
+    windows:
+    - - -0.49
+      - -0.65
+      - 1.75
+      - 1.75
+    - - -0.49
+      - 1.55
+      - 1.75
+      - 1.75
+    - - 1.71
+      - -0.65
+      - 1.75
+      - 1.75
+    - - 1.71
+      - 1.55
+      - 1.75
+      - 1.75
+    coverage_percent: 57.9

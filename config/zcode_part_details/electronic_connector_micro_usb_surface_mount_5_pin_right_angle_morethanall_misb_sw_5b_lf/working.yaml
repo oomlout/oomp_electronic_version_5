@@ -1,0 +1,79 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_14: morethanall
+taxonomy_15: misb_sw_5b_lf
+manufacturer: Morethanall
+part_number_manufacturer: MISB-SW-5B-LF
+name_readable_override: Morethanall MISB-SW-5B-LF right-angle SMT Micro USB Type B receptacle
+product_url: https://m.morethanall.com/product/index/btype_id/7/type_id/81/id/939
+datasheet_url: https://m.morethanall.com/images/products/January2025/oDAXt3zdno1tOP23Nf0V.pdf
+datasheet_note: Morethanall MISB-SW-5B-LF order diagram and dimensions p. 1. Five-pin B female, 90 degree SMT,
+  lead-free.
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_morethanall_misb_sw_5b_lf
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: passive
+  pin_2:
+    number: '2'
+    name: D-
+    type: passive
+  pin_3:
+    number: '3'
+    name: D+
+    type: passive
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 8.8
+  width: 5.9
+  height: 2.9
+  shell_width: 7.4
+  shell_length: 5.0
+  shell_height: 2.35
+  pitch: 0.65
+  opening_width: 6.9
+electrical:
+  contacts: 5
+  contact_material: Phosphor bronze
+  housing: LCP
+  shell: Stainless steel 304
+  current_rating: Pins 1 and 5 at 1.8 A with pins 2, 3 and 4 at 0.5 A simultaneously. Pins 2, 3 and 4 alone
+    at 1 A.
+  contact_resistance: 30 milliohms maximum
+  insulation_resistance: 100 megohms minimum at 500 V DC
+  dielectric_withstand: 100 V AC for 1 min, 10 mA
+drawing_handoff:
+  package_reference: Micro USB Type B female, all SMT. Four shell lands. No locator posts shown on the drawing.
+  dimensions: 8.80 mm across ears, 8.00 mm across mouth, 7.40 x 5.00 x 2.35 mm shield. Overall 2.90 mm high.
+    Display depth estimated at 5.90 mm including flare and tails.
+  orientation: PCB top view, opening toward lower board edge. Pin 1 VBUS at left, pin 5 GND at right. Shell
+    SH separate from GND.
+  marking: No fixed legend established by p. 1. Omit text, pin labels and variable production marks.
+  model_reference: Morethanall p. 1. Stainless shell with two flat side ears, folded lips and dark LCP insert.
+    Spring profile, plastic colour, tails and contact finish illustrative.
+  land_pattern: P. 1. Five 0.40 x 1.40 mm lands on 0.65 mm pitch. Shell row 2.65 mm forward. Two 1.80 x 1.90
+    mm lands at X +/-4.00, two 1.90 mm squares at X +/-1.20. Board edge Y +1.80 mm, 1.45 mm from shell row.
+    Lip projects 1.30 mm.
+  board_evidence: Rank 301. Display candidate only. CONN-11752 identity unconfirmed. 19 layouts use a 2.725
+    mm row offset and 7 use 2.70 mm with three shield lands. All have two 0.85 mm locator holes. Reject three
+    further sites without shield lands. No automatic assignment.
+  assembly: HOLD ASSEMBLY. Check shield copper and paste, unused holes, lip overhang and ID wiring. Use the
+    four-land manufacturer pattern for new designs.

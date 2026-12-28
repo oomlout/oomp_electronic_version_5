@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope
+taxonomy_5: lga_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: l3gd20tr
+name_readable_override: ST L3GD20TR three-axis digital gyroscope, LGA-16
+manufacturer: STMicroelectronics
+part_number_manufacturer: L3GD20TR
+part_number_jlcpcb: C116866
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-L3GD20TR/C116866
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881954854326273-C116866.pdf
+datasheet_note: ST DocID022116 Rev 2 pp. 7–10, Fig. 21 p. 42, JLCPCB C116866 photo.
+kicad:
+  symbol: Sensor_Motion:L3GD20
+  machine_solder: Package_LGA:LGA-16_4x4mm_P0.65mm_LayoutBorder4x4y
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL/SPC
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SDO/SA0
+    type: output
+  pin_5:
+    number: '5'
+    name: CS
+    type: input
+  pin_6:
+    number: '6'
+    name: DRDY/INT2
+    type: output
+  pin_7:
+    number: '7'
+    name: INT1
+    type: output
+  pin_8:
+    number: '8'
+    name: RES(GND)
+    type: passive
+  pin_9:
+    number: '9'
+    name: RES(GND)
+    type: passive
+  pin_10:
+    number: '10'
+    name: RES(GND)
+    type: passive
+  pin_11:
+    number: '11'
+    name: RES(GND)
+    type: passive
+  pin_12:
+    number: '12'
+    name: RES(GND)
+    type: passive
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: RES(CAP)
+    type: passive
+  pin_15:
+    number: '15'
+    name: RES(VDD)
+    type: passive
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 1
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.4 to 3.6 V
+  logic_voltage: 1.71 V to VDD + 0.1 V
+  interface: I²C and SPI
+  full_scale: ±250, ±500 or ±2000 °/s
+drawing_handoff:
+  package_reference: ST 8125097_A, LGA-16.
+  dimensions: 4.00 ±0.15 mm square, 1 mm nominal height, 0.65 mm pitch.
+  orientation: Pin 1 VDDIO upper left. Follow ST axes in Fig. 1.
+  marking: C116866 top photograph shows AGD2 alongside the upper-left dot. Omit the two trace lines. Fig. 21
+    confirms index.
+  model_reference: Nominal 16-contact moulded package from Fig. 21. Face lettering from product image.
+  land_pattern: KiCad LGA-16 LayoutBorder4x4y, 0.55 × 0.40 mm, centre span 3.4 mm. Compare ST TN0018 before
+    fabrication.
+  board_evidence: Rank 158. HOLD both Adafruit 9-DOF and 10-DOF U1 placements. Both original Eagle files explicitly
+    connect P$15 to GND. ST Table 2 requires VDD there. Legacy L3G4200D_LGA16L pads are 1.2 × 0.3 mm. Confirm
+    populated device and revise PCB before use.
+  assembly: Connect reserved pins 8–12 to ground, 15 to VDD, and 14 to ground via a ceramic capacitor retaining
+    at least 1 nF at 11 V. Do not fit to these boards until pin 15 is resolved.

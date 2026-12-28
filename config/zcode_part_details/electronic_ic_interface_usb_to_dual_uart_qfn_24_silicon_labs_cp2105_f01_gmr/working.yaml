@@ -1,0 +1,136 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_dual_uart
+taxonomy_5: qfn_24
+taxonomy_14: silicon_labs
+taxonomy_15: cp2105_f01_gmr
+name_readable_override: CP2105-F01-GMR USB to dual UART bridge
+manufacturer: Silicon Labs
+part_number_manufacturer: CP2105-F01-GMR
+part_number_jlcpcb: C109102
+product_url: https://jlcpcb.com/partdetail/SKYWORKS_SILICONLABS-CP2105_F01GMR/C109102
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586182637606350848-C109102.pdf
+datasheet_note: Silicon Laboratories CP2105 Rev. 1.1. Figure 2 and Tables 8 and 9 pp. 10–12.
+kicad:
+  symbol: Interface_USB:CP2105-F01-GM
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: RI_SCI
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: D-
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: VIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: REGIN
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VBUS
+    type: input
+  pin_9:
+    number: '9'
+    name: RST
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: CTS_ECI
+    type: input
+  pin_11:
+    number: '11'
+    name: RTS_ECI
+    type: output
+  pin_12:
+    number: '12'
+    name: RXD_ECI
+    type: input
+  pin_13:
+    number: '13'
+    name: TXD_ECI
+    type: output
+  pin_14:
+    number: '14'
+    name: DSR_ECI
+    type: input
+  pin_15:
+    number: '15'
+    name: DTR_ECI
+    type: output
+  pin_16:
+    number: '16'
+    name: DCD_ECI
+    type: input
+  pin_17:
+    number: '17'
+    name: RI_ECI
+    type: input
+  pin_18:
+    number: '18'
+    name: CTS_SCI
+    type: input
+  pin_19:
+    number: '19'
+    name: RTS_SCI
+    type: output
+  pin_20:
+    number: '20'
+    name: RXD_SCI
+    type: input
+  pin_21:
+    number: '21'
+    name: TXD_SCI
+    type: output
+  pin_22:
+    number: '22'
+    name: DSR_SCI
+    type: input
+  pin_23:
+    number: '23'
+    name: DTR_SCI
+    type: output
+  pin_24:
+    number: '24'
+    name: DCD_SCI
+    type: input
+  pin_25:
+    number: '25'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.75
+  lead_pitch: 0.5
+electrical:
+  interface: USB full speed, enhanced and standard UART
+  supply: USB bus-powered or self-powered, separate VIO
+drawing_handoff:
+  package_reference: QFN-24 GM with optional ground paddle.
+  dimensions: 4 mm square, 0.75 mm nominal height. Paddle 2.70 mm nominal.
+  orientation: Pin 1 RI_SCI / SUSPEND beside upper-left dot.
+  marking: C109102 photograph shows SIL over 2105. Omit lower, partly legible revision, lot and date fields.
+  model_reference: Nominal QFN-24 with simplified pin indicator.
+  land_pattern: KiCad 2.70 mm EP. Table 9 gives 2.70–2.80 mm, 0.5 mm pitch.
+  board_evidence: Rank 289 uses smaller 1.778 mm square pad. USB data on 3/4, both VDD and VIO at 3.3 V. Pin
+    16 shares VPP.
+  assembly: Check EP solder process, VBUS sensing and optional pin modes. Confirm OTP configuration before
+    use.

@@ -1,0 +1,65 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: uv_a
+taxonomy_5: oplga_6
+taxonomy_14: vishay
+taxonomy_15: veml6070
+manufacturer: Vishay
+part_number_manufacturer: VEML6070
+name_readable_override: Vishay VEML6070 UV A light sensor, OPLGA-6
+product_url: https://learn.adafruit.com/adafruit-veml6070-uv-light-sensor-breakout/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/032/482/original/veml6070.pdf
+datasheet_note: Vishay VEML6070 document 84277 Rev 1.6. Order and appearance p. 1, pin and PCB figures 11–12
+  p. 9, application figure 13 p. 10.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_uv_a_oplga_6_vishay_veml6070
+  machine_solder: OOMP_Custom:electronic_ic_sensor_uv_a_oplga_6_vishay_veml6070
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: ACK
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: RSET
+    type: passive
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 2.35
+  width: 1.8
+  height: 1.0
+  lead_pitch: 0.6
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  bus_voltage: 1.7 to 5.5 V
+  interface: I²C, 16-bit result
+  peak_sensitivity: 355 nm
+  temperature: -40 to 85 °C
+drawing_handoff:
+  package_reference: A3OP OPLGA, six lands. Base ordering code per p. 1.
+  dimensions: 2.35 × 1.8 × 1.0 mm, 0.6 pitch. Terminals 0.45 × 0.40 mm.
+  orientation: Gold triangle by GND upper left, VDD upper right.
+  marking: Gold triangle in p. 1 photo and p. 9 figure 11. Exposed optical view without printed text.
+  model_reference: Figure 11. Illustrative open cutaway shows detector, wire bonds and gold triangle through
+    the clear encapsulation. Resin represented by its rim, internal dimensions approximate.
+  land_pattern: Figure 12. 1.0 × 0.4 mm pads on 2.25 mm row centres, 0.60 mm pitch.
+  board_evidence: Rank 112. Both six-pin layouts match by function. Adafruit uses 2.25 mm row centres and SparkFun
+    2.20 mm. Both narrow copper to 0.35 mm. Verify SET resistor and ACK pull-up.
+  assembly: Keep optical path unobstructed. Check UV transmission of cover, RSET timing, bus voltage and reflow
+    profile. Verify availability before specifying.

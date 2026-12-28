@@ -1,0 +1,122 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: motor_3_phase_bldc
+taxonomy_5: qfn_20
+taxonomy_14: trinamic
+taxonomy_15: tmc6300_la
+name_readable_override: Trinamic TMC6300-LA three-phase BLDC motor driver, QFN-20
+manufacturer: Trinamic
+part_number_manufacturer: TMC6300-LA
+part_number_jlcpcb: C5196961
+product_url: https://jlcpcb.com/partdetail/5877674-TMC6300LA/C5196961
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589835339843211264-C5196961.pdf
+datasheet_note: Trinamic TMC6300 Rev 1.07. Pinout p. 5, dimensions and package codes pp. 18–19.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_motor_3_phase_bldc_qfn_20_trinamic_tmc6300_la
+  machine_solder: Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: W
+    type: output
+  pin_2:
+    number: '2'
+    name: VCP
+    type: passive
+  pin_3:
+    number: '3'
+    name: UH
+    type: input
+  pin_4:
+    number: '4'
+    name: VH
+    type: input
+  pin_5:
+    number: '5'
+    name: WH
+    type: input
+  pin_6:
+    number: '6'
+    name: UL
+    type: input
+  pin_7:
+    number: '7'
+    name: WL
+    type: input
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VL
+    type: input
+  pin_11:
+    number: '11'
+    name: VIO/NSTDBY
+    type: power_in
+  pin_12:
+    number: '12'
+    name: DIAG
+    type: output
+  pin_13:
+    number: '13'
+    name: 1.8VOUT
+    type: power_out
+  pin_14:
+    number: '14'
+    name: GND
+    type: power_in
+  pin_15:
+    number: '15'
+    name: U
+    type: output
+  pin_16:
+    number: '16'
+    name: BRUV
+    type: passive
+  pin_17:
+    number: '17'
+    name: V
+    type: output
+  pin_18:
+    number: '18'
+    name: VS
+    type: power_in
+  pin_19:
+    number: '19'
+    name: NC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: BRW
+    type: passive
+  pin_21:
+    number: '21'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.85
+  lead_pitch: 0.4
+electrical:
+  motor_supply: 2 to 11 V
+  logic_supply: 1.8 to 5 V
+  output: Up to 2 A peak, thermally limited
+drawing_handoff:
+  package_reference: LA 20-lead exposed-pad QFN. EP assigned KiCad pad 21.
+  dimensions: 3 × 3 × 0.85 mm nominal. 0.40 mm pitch, 1.70 mm square exposed pad.
+  orientation: W pin 1 upper left, U pin 15 upper right. Legend orientation illustrative.
+  marking: 6300 per p. 19 section 9.2 and JLC C5196961 view 3. Omit TMC logo and variable codes.
+  model_reference: Nominal body, pad and standoff. Simplified lead frame, corners, dot and typeface.
+  land_pattern: KiCad VQFN-20 with 1.70 mm square pad and 0.40 mm pitch. Legacy boards use smaller 1.27 mm
+    centre copper and 2.80 mm opposed row spacing. Review stencil and thermal escape.
+  board_evidence: Rank 118. Both use pin 11 for logic supply/standby, pins 16 and 20 on SENSE, 19 open and
+    PAD grounded. ESP design names bridge outputs SENSE_W, SENSE_U and SENSE_V.
+  assembly: Ground EP and pins 8, 9 and 14. Add thermal vias and short local bypass paths. Leave 19 open. Check
+    sense resistor and PWM timing.

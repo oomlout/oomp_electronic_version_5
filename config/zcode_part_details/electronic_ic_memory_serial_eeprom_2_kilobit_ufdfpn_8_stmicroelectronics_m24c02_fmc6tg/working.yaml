@@ -1,0 +1,79 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_eeprom_2_kilobit
+taxonomy_5: ufdfpn_8
+taxonomy_14: stmicroelectronics
+taxonomy_15: m24c02_fmc6tg
+manufacturer: STMicroelectronics
+part_number_manufacturer: M24C02-FMC6TG
+name_readable_override: STMicroelectronics M24C02-FMC6TG 2 Kbit I²C EEPROM, UFDFPN-8
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-M24C02FMC6TG/C2061399
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588939573762539520-C2061399.pdf
+datasheet_note: ST DocID024020 Rev 6. Pins and WC pp. 6–8. MC package and layout Figs. 19–20 pp. 36–37, ordering
+  p. 38. Marking from C2061399 package photo.
+part_number_jlcpcb: C2061399
+kicad:
+  symbol: OOMP_Custom:electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg
+  machine_solder: OOMP_Custom:electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: E0
+    type: input
+  pin_2:
+    number: '2'
+    name: E1
+    type: input
+  pin_3:
+    number: '3'
+    name: E2
+    type: input
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: WC
+    type: input
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: passive
+dimensions_mm:
+  length: 2
+  width: 3
+  height: 0.55
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.7 to 5.5 V full range, 1.6 V minimum at 0 to +85 °C
+  capacity: 256 × 8 bits, 16-byte pages
+  interface: I²C up to 400 kHz
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: MC, UFDFPN8 industrial tape and reel order. Centre pad to VSS or floating.
+  dimensions: 2 × 3 mm, 0.55 mm nominal height. Central metal spans 1.2–1.6 mm in each direction.
+  orientation: Pin 1 E0 lower left per Fig. 19. Rotate the C2061399 sample 90 degrees counterclockwise.
+  marking: C2061399 photo shows dot and 4AFT above a trace line. ST change notice indexed at https://www.farnell.com/datasheets/4817878.pdf
+    also shows 4AFT with variable plant and YWW. Omit lower line.
+  model_reference: Nominal UFDFPN8, centre metal based on recommended copper dimensions. Termination rounding
+    and pin dot approximate.
+  land_pattern: ST Fig. 20. 0.30 × 0.60 mm lands at ±1.3 mm with centre pad 1.4 × 1.2 mm. Illustrative 1.2
+    × 1.0 mm paste window. Verify stencil.
+  board_evidence: Rank 198 E0–E2 low, address 0x50, EPAD and VSS grounded. Legacy pattern uses ±1.4 mm and
+    1.6 mm square EP. Pin 7 marked active-low WC in board symbol. ST disables writes when WC is HIGH.
+  assembly: Check write-protect polarity, supply ramp and I²C pull-ups. Review EP paste and pad overlap on
+    the original layout.

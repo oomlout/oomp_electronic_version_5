@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: analog_matrix_switch
+taxonomy_5: tssop_16
+taxonomy_14: analog_devices
+taxonomy_15: adg729bruz
+name_readable_override: Analog Devices ADG729BRUZ dual 4-channel I²C matrix switch, TSSOP-16
+manufacturer: Analog Devices
+part_number_manufacturer: ADG729BRUZ
+part_number_jlcpcb: C657611
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADG729BRUZ/C657611
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589801872569118720-C657611.pdf
+datasheet_note: Analog Devices ADG728/ADG729 Rev. C, ADG729 functional diagram and RU-16 outline/order p. 13.
+  C657611 photograph.
+kicad:
+  symbol: Analog_Switch:ADG729
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: A1
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: S1A
+    type: passive
+  pin_5:
+    number: '5'
+    name: S2A
+    type: passive
+  pin_6:
+    number: '6'
+    name: S3A
+    type: passive
+  pin_7:
+    number: '7'
+    name: S4A
+    type: passive
+  pin_8:
+    number: '8'
+    name: DA
+    type: passive
+  pin_9:
+    number: '9'
+    name: DB
+    type: passive
+  pin_10:
+    number: '10'
+    name: S4B
+    type: passive
+  pin_11:
+    number: '11'
+    name: S3B
+    type: passive
+  pin_12:
+    number: '12'
+    name: S2B
+    type: passive
+  pin_13:
+    number: '13'
+    name: S1B
+    type: passive
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: GND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: A0
+    type: input
+dimensions_mm:
+  length: 5
+  width: 4.4
+  height: 1.1
+  maximum_height: 1.2
+  lead_pitch: 0.65
+  overall_width_across_leads: 6.4
+electrical:
+  supply_voltage: 3 V and 5 V specified
+  interface: I²C, two hardware address inputs
+  channels: Two banks of four switches, common DA and DB
+  on_resistance: 2.5 Ω typical
+drawing_handoff:
+  package_reference: RU-16, industrial grade -40 to +85 °C.
+  dimensions: 5 × 4.4 mm body, 6.4 mm span, 0.65 mm pitch, 1.2 mm maximum height.
+  orientation: Pin 1 SCL upper left. Pin indicator at lower left in reading view.
+  marking: C657611 sample shows ADG729 over BRUZ. Omit logo and trace line.
+  model_reference: KiCad TSSOP-16, simplified pin index and lettering.
+  land_pattern: KiCad 1.475 × 0.40 mm at ±2.8625 mm.
+  board_evidence: Rank 220 Adafruit matrix switch X2 has 0.9906 × 0.3048 mm lands at ±2.9178 mm. SCL and SDA
+    on 1 and 3, DA and DB on 8 and 9, A0 on 16.
+  assembly: Check solder toe on shorter source lands. ADG728 has different common and control pins. Confirm
+    address straps and pull-ups.

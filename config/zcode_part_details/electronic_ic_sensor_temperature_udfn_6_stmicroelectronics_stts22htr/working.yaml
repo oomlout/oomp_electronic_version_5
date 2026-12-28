@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: udfn_6
+taxonomy_14: stmicroelectronics
+taxonomy_15: stts22htr
+manufacturer: STMicroelectronics
+part_number_manufacturer: STTS22HTR
+name_readable_override: ST STTS22HTR high-accuracy digital temperature sensor, UDFN-6L
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STTS22HTR/C2969838
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838622754177024-C2969838.pdf
+datasheet_note: ST DS12606 Rev 7. Order p. 1, pinout p. 4 and UDFN drawings pp. 21–22.
+part_number_jlcpcb: C2969838
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_temperature_udfn_6_stmicroelectronics_stts22htr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_temperature_udfn_6_stmicroelectronics_stts22htr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: ALERT/INT
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: ADDR
+    type: input
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.5
+  lead_pitch: 0.65
+electrical:
+  supply: 1.5 to 3.6 V
+  interface: I2C or SMBus 3.0, up to 1 MHz
+  temperature: -40 to 125 °C, ±0.5 °C maximum error from -10 to +60 °C
+drawing_handoff:
+  package_reference: UDFN-6L with downward thermal pad. EP numbered 7 for the two guide designs.
+  dimensions: 2 × 2 mm body, nominal 0.50 mm high, 0.55 mm max. Pitch 0.65 mm.
+  orientation: Top view SCL upper left after rotating ST figure 10 clockwise. EP chamfer near pin 1.
+  marking: Index only. JLC C2969838 view 3 shows two lines without a confirmed invariant part code. No lettering
+    until resolved. https://rs.jlcpcb.com/smt-static/inner/image/component/8822118166574768128-C2969838/C2969838-%E7%99%BD.jpg
+  model_reference: Figure 9 body and lead envelope. Rounding, index and lead thickness illustrative.
+  land_pattern: Figure 10 0.70 × 0.27 mm, 1.78 mm row spacing, 0.65 × 1.45 mm EP. Individual mask apertures
+    expanded by 0.10 mm. Review 0.015 mm nominal web at EP with fabricator against combined opening in figure
+    11.
+  board_evidence: Rank 117. Both use 3.3 V, P1–P6 numbered as table 1, P7 grounded. Table 1 does not specify
+    an electrical function for the thermal pad. Centre aligned here instead of the legacy 0.01 mm offset.
+  assembly: Review EP grounding and mask web. Select address at startup and check interrupt pull-up. Minimize
+    thermal interference.

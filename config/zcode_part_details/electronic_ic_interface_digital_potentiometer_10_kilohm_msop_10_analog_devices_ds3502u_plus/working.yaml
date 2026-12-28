@@ -1,0 +1,77 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: digital_potentiometer_10_kilohm
+taxonomy_5: msop_10
+taxonomy_14: analog_devices
+taxonomy_15: ds3502u_plus
+name_readable_override: Analog Devices DS3502U+ 7-bit I²C digital potentiometer, MSOP-10
+manufacturer: Analog Devices
+part_number_manufacturer: DS3502U+
+part_number_jlcpcb: C1520935
+product_url: https://jlcpcb.com/partdetail/1611733-DS3502U/C1520935
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588926085278928896-C1520935.pdf
+datasheet_note: Maxim DS3502. Order p. 1 and package p. 10.
+kicad:
+  symbol: Potentiometer_Digital:DS3502
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: A1
+    type: input
+  pin_5:
+    number: '5'
+    name: A0
+    type: input
+  pin_6:
+    number: '6'
+    name: RH
+    type: passive
+  pin_7:
+    number: '7'
+    name: RW
+    type: passive
+  pin_8:
+    number: '8'
+    name: RL
+    type: passive
+  pin_9:
+    number: '9'
+    name: V+
+    type: power_in
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+dimensions_mm:
+  length: 4.9
+  width: 3
+  height: 1.1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.5 to 5.5 V
+  analog_voltage: 4.5 to 15.5 V
+  resistance: 10 kΩ, 128 taps
+drawing_handoff:
+  package_reference: MSOP-10_3x3mm_P0.5mm. 10 µSOP, 21-0061.
+  dimensions: 3 × 3 mm body, 0.5 mm pitch. Display span 4.9 mm and height 1.1 mm.
+  orientation: SDA at pin 1 by the index. Count counterclockwise in top view.
+  marking: Adafruit product 4286 photo https://cdn-shop.adafruit.com/970x728/4286-09.jpg shows DS3502 above
+    a variable trace line, index lower left.
+  model_reference: KiCad MSOP-10_3x3mm_P0.5mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: 10 µSOP, 21-0061.
+  board_evidence: Rank 292. 0.5 mm pitch with 4.226 mm land rows. VBIAS on 9 is V+.
+  assembly: Check external analog supply separately from logic VCC.

@@ -1,0 +1,153 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: rs_232_transceiver
+taxonomy_5: ssop_28
+taxonomy_14: maxim
+taxonomy_15: max3243cai_plus
+name_readable_override: Maxim MAX3243CAI+ RS-232 transceiver with AutoShutdown, SSOP-28
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX3243CAI+
+part_number_jlcpcb: C1543823
+product_url: https://jlcpcb.com/partdetail/1634627-MAX3243CAI/C1543823
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589034641408348160-C1543823.pdf
+datasheet_note: Maxim 19-0306 Rev 10. MAX3243CAI commercial grade p. 1, pinout p. 14, A28+1 package p. 15.
+  C1543823 lists the + order.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_rs_232_transceiver_ssop_28_maxim_max3243cai_plus
+  machine_solder: Package_SO:SSOP-28_5.3x10.2mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: C2+
+    type: passive
+  pin_2:
+    number: '2'
+    name: C2-
+    type: passive
+  pin_3:
+    number: '3'
+    name: V-
+    type: power_out
+  pin_4:
+    number: '4'
+    name: R1IN
+    type: input
+  pin_5:
+    number: '5'
+    name: R2IN
+    type: input
+  pin_6:
+    number: '6'
+    name: R3IN
+    type: input
+  pin_7:
+    number: '7'
+    name: R4IN
+    type: input
+  pin_8:
+    number: '8'
+    name: R5IN
+    type: input
+  pin_9:
+    number: '9'
+    name: T1OUT
+    type: output
+  pin_10:
+    number: '10'
+    name: T2OUT
+    type: output
+  pin_11:
+    number: '11'
+    name: T3OUT
+    type: output
+  pin_12:
+    number: '12'
+    name: T3IN
+    type: input
+  pin_13:
+    number: '13'
+    name: T2IN
+    type: input
+  pin_14:
+    number: '14'
+    name: T1IN
+    type: input
+  pin_15:
+    number: '15'
+    name: R5OUT
+    type: output
+  pin_16:
+    number: '16'
+    name: R4OUT
+    type: output
+  pin_17:
+    number: '17'
+    name: R3OUT
+    type: output
+  pin_18:
+    number: '18'
+    name: R2OUT
+    type: output
+  pin_19:
+    number: '19'
+    name: R1OUT
+    type: output
+  pin_20:
+    number: '20'
+    name: R2OUTB
+    type: output
+  pin_21:
+    number: '21'
+    name: ~INVALID
+    type: output
+  pin_22:
+    number: '22'
+    name: ~FORCEOFF
+    type: input
+  pin_23:
+    number: '23'
+    name: FORCEON
+    type: input
+  pin_24:
+    number: '24'
+    name: C1-
+    type: passive
+  pin_25:
+    number: '25'
+    name: GND
+    type: power_in
+  pin_26:
+    number: '26'
+    name: VCC
+    type: power_in
+  pin_27:
+    number: '27'
+    name: V+
+    type: power_out
+  pin_28:
+    number: '28'
+    name: C1+
+    type: passive
+dimensions_mm:
+  length: 7.8
+  width: 10.2
+  height: 2
+  body_width: 5.3
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 3.0 to 5.5 V
+  temperature: 0 to +70 °C
+  channels: 3 drivers, 5 receivers and always-active complementary R2OUTB
+drawing_handoff:
+  package_reference: A28+1 SSOP. Exclude CUI TSSOP and CWI wide SO.
+  dimensions: Approximate 7.8 × 10.2 mm lead envelope and 2 mm height. Pitch 0.65 mm.
+  orientation: C2+ pin 1 upper left in top view. Pin 28 C1+ is opposite.
+  marking: Legend unresolved. Pages 1 and 15 specify order and outline only. C1543823 has no readable device
+    photograph. Preserve index and leave text blank.
+  model_reference: KiCad SSOP-28, Z scaled from 2.1 to 2.0 mm as an illustration. Check Maxim 21-0056 before
+    mechanical use.
+  land_pattern: KiCad SSOP-28. Verify against Maxim 90-0095 before fabrication.
+  board_evidence: Rank 190 board order MAX3243CAI+ resolves the transposed MAX3243AIC value. R2OUTB open. Eagle
+    lands 1.5 × 0.4 mm at ±3.625 vs KiCad 1.9 × 0.4 at ±3.5 mm.
+  assembly: Confirm FORCEOFF and FORCEON logic for shutdown mode and charge-pump capacitor sizes for the selected
+    supply.

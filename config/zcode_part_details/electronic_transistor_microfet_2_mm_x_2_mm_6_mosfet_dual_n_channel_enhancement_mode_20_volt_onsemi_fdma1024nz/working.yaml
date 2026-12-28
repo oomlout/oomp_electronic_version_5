@@ -1,0 +1,71 @@
+taxonomy_2: transistor
+taxonomy_3: microfet_2_mm_x_2_mm_6
+taxonomy_4: mosfet
+taxonomy_5: dual_n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 20_volt
+taxonomy_14: onsemi
+taxonomy_15: fdma1024nz
+manufacturer: onsemi
+part_number_manufacturer: FDMA1024NZ
+name_readable_override: onsemi FDMA1024NZ dual 20 V N-channel MOSFET, MicroFET 2 × 2 mm
+product_url: https://jlcpcb.com/partdetail/onsemi-FDMA1024NZ/C890891
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588927866448437248-C890891.pdf
+datasheet_note: onsemi FDMA1024NZ Oct 2017 Rev 2, device code and pinout p. 1, electrical limits pp. 1–2 and
+  MKT-UMLP6T drawing p. 7.
+part_number_jlcpcb: C890891
+kicad:
+  symbol: OOMP_Custom:electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz
+  machine_solder: OOMP_Custom:electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: S1
+    type: passive
+  pin_2:
+    number: '2'
+    name: G1
+    type: input
+  pin_3:
+    number: '3'
+    name: D2
+    type: passive
+  pin_4:
+    number: '4'
+    name: S2
+    type: passive
+  pin_5:
+    number: '5'
+    name: G2
+    type: input
+  pin_6:
+    number: '6'
+    name: D1
+    type: passive
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.75
+  lead_pitch: 0.65
+electrical:
+  drain_source_voltage: 20 V
+  gate_source_voltage: ±8 V
+  continuous_drain_current: 5 A per note 1a test board
+  on_resistance: 54 mΩ max at 4.5 V, 82 mΩ at 1.8 V
+  junction_temperature: -55 to +150 °C
+drawing_handoff:
+  package_reference: MicroFET 2×2, six peripheral contacts and two exposed drain contacts.
+  dimensions: 2.00 mm square, 0.75 ±0.05 mm high. Six 0.33 × 0.275 mm terminals at 0.65 mm pitch.
+  orientation: Top view pin 1 S1 lower left. Left large drain connects to pin 6 D1 at upper left. Right large
+    drain connects to pin 3 D2 at lower right.
+  marking: 024 per p. 1. C890891 photograph shows dot lower left and small code toward the right. Exclude variable
+    lines.
+  model_reference: Nominal drawing-based MicroFET. Drain cut-ins, edge contacts and light index. Recess profile
+    and finish illustrative.
+  land_pattern: Page 7 land diagram. Six 0.42 mm square lands, opposed centres 1.83 mm. Two 0.80 × 1.00 mm
+    drain islands, each shares its pin number with the associated drain terminal.
+  board_evidence: Rank 166. Rotate 180° vs Mini FET shield Q1–Q4. S1 and S2 grounded. Eagle D1/D1_2 are both
+    pin 6, D2/D2_2 both pin 3. No shared drain.
+  assembly: Verify both drain islands and the two independent gate drives. Check dissipation with both channels
+    on.

@@ -1,0 +1,111 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: dual_h_bridge
+taxonomy_5: wqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: drv8411arter
+manufacturer: Texas Instruments
+part_number_manufacturer: DRV8411ARTER
+name_readable_override: Texas Instruments DRV8411ARTER dual H-bridge driver with current regulation, WQFN-16
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV8411ARTER/C18816315
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/drv8411a.pdf
+datasheet_note: TI DRV8411A ZHCSOS2B. Fig. 5-2 and pin table pp. 3–4. RTE order and marking p. 42. RTE0016C
+  outline, PCB and stencil pp. 46–48.
+part_number_jlcpcb: C18816315
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_dual_h_bridge_wqfn_16_texas_instruments_drv8411arter
+  machine_solder: OOMP_Custom:electronic_ic_driver_dual_h_bridge_wqfn_16_texas_instruments_drv8411arter
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: PGNDA
+    type: power_in
+  pin_2:
+    number: '2'
+    name: AOUT2
+    type: output
+  pin_3:
+    number: '3'
+    name: BOUT2
+    type: output
+  pin_4:
+    number: '4'
+    name: PGNDB
+    type: power_in
+  pin_5:
+    number: '5'
+    name: BOUT1
+    type: output
+  pin_6:
+    number: '6'
+    name: ~FAULT
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: BIN1
+    type: input
+  pin_8:
+    number: '8'
+    name: BIN2
+    type: input
+  pin_9:
+    number: '9'
+    name: BIPROPI
+    type: output
+  pin_10:
+    number: '10'
+    name: VM
+    type: power_in
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: AIPROPI
+    type: output
+  pin_13:
+    number: '13'
+    name: AIN2
+    type: input
+  pin_14:
+    number: '14'
+    name: AIN1
+    type: input
+  pin_15:
+    number: '15'
+    name: VREF
+    type: input
+  pin_16:
+    number: '16'
+    name: AOUT1
+    type: output
+  pin_17:
+    number: '17'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.8
+  lead_pitch: 0.5
+electrical:
+  motor_voltage: 1.65 to 11 V
+  current: 4 A peak, thermal limits apply
+  logic: 1.8, 3.3 and 5 V PWM inputs
+  on_resistance: 400 mΩ typical high plus low side at 25 °C
+drawing_handoff:
+  package_reference: RTE0016C exposed pad 1.68 mm square. Exclude other RTE versions and differently pinned
+    PowerPAD packages.
+  dimensions: 3 mm square body, 0.8 mm maximum height. Pitch 0.50 mm.
+  orientation: PGNDA on pin 1, index upper left when reading.
+  marking: TI p. 42 and C18816315 show 8411A. Keep dot above first line, omit TI logo and traceability text.
+  model_reference: TI outline at maximum height with nominal lands, side metal option 1. Edge radii illustrative.
+  land_pattern: TI pp. 47–48. 0.60 × 0.24 mm lands and 1.68 mm exposed pad with single 1.55 mm paste aperture,
+    0.125 mm stencil. Review thermal vias separately.
+  board_evidence: Rank 181. U7 and U8 use 0.90 × 0.29 mm pads and 1.60 mm ground EP mapped to 17. Pin 13 goes
+    to nets named IN1 but is AIN2. Pin 14 goes to IN2 but is AIN1. Both B channels route BOUT2 to positive
+    and BOUT1 to negative.
+  assembly: Verify firmware direction and motor polarity. Check IPROPI resistors, VREF, fault pull-up, VM bulk
+    and 100 nF bypass. Ground thermal pad and both power returns.

@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_temperature
+taxonomy_5: dsbga_8
+taxonomy_14: texas_instruments
+taxonomy_15: tmp006aiyzfr
+manufacturer: Texas Instruments
+part_number_manufacturer: TMP006AIYZFR
+name_readable_override: Texas Instruments TMP006AIYZFR infrared thermopile sensor, DSBGA-8
+product_url: https://www.digikey.com/en/products/detail/texas-instruments/TMP006AIYZFR/2672544
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4819/TMP006%28B%29.pdf
+datasheet_note: TI SBOS518E April 2015, pinout p. 4. Historical order addendum TMP006AIYZFR p. 33. YZF drawing
+  p. 37.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_temperature_dsbga_8_texas_instruments_tmp006aiyzfr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_temperature_dsbga_8_texas_instruments_tmp006aiyzfr
+  hand_solder: ''
+pins:
+  pin_A1:
+    number: A1
+    name: DGND
+    type: power_in
+  pin_A2:
+    number: A2
+    name: AGND
+    type: power_in
+  pin_A3:
+    number: A3
+    name: V+
+    type: power_in
+  pin_B1:
+    number: B1
+    name: ADR1
+    type: input
+  pin_B3:
+    number: B3
+    name: SCL
+    type: input
+  pin_C1:
+    number: C1
+    name: ADR0
+    type: input
+  pin_C2:
+    number: C2
+    name: DRDY
+    type: open_collector
+  pin_C3:
+    number: C3
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 1.536
+  width: 1.536
+  height: 0.625
+  lead_pitch: 0.5
+  ball_diameter: 0.3
+electrical:
+  supply_voltage: 2.2 to 5.5 V
+  interface: 3.3 V two-wire
+  temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: TI YZF DSBGA. Legacy A order listed obsolete on DigiKey.
+  dimensions: 1.506 to 1.566 mm square, 0.625 mm maximum.
+  orientation: A1 DGND upper left in catalogue orientation, no B2.
+  marking: Historical TI addendum specifies TMP006, distinct from T006B. Placement approximate.
+  model_reference: Silicon with nominal ball caps. No invented optical window.
+  land_pattern: Breakout uses circular 0.25 mm pads at 0.50 mm pitch. Verify NSMD clearance.
+  board_evidence: Rank 241. Legacy footprint has A1 at lower right, equivalent to 180 degree rotation. Verify
+    actual rail and sensor choice on TMP006 and TMP007 PCB.
+  assembly: Keep the field of view clear, avoid thermal gradients and check board thermal isolation.

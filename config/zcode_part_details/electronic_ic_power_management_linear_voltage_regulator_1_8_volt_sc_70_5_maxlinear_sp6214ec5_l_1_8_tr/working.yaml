@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_1_8_volt
+taxonomy_5: sc_70_5
+taxonomy_14: maxlinear
+taxonomy_15: sp6214ec5_l_1_8_tr
+name_readable_override: MaxLinear SP6214EC5-L-1-8/TR 1.8 V 100 mA CMOS LDO, SC-70-5
+manufacturer: MaxLinear
+part_number_manufacturer: SP6214EC5-L-1-8/TR
+product_url: https://www.mouser.com/ProductDetail/MaxLinear/SP6214EC5-L-1-8-TR?qs=3EMgrMjM0faFPlWnusuxLA%3D%3D
+datasheet_url: https://www.mouser.com/datasheet/2/146/SP6213_SP6214-32424.pdf
+datasheet_note: Sipex SP6213/SP6214, 13 December 2005 via Mouser. Pinout and NC footnote p. 1, limits
+  and logic pp. 2-4, SC-70 p. 9, order and bar marking pp. 10-11.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sc_70_5_maxlinear_sp6214ec5_l_1_8_tr
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: NC_GND
+    type: passive
+dimensions_mm:
+  length: 2.1
+  width: 2.0
+  height: 1.1
+  body_width: 1.25
+  lead_pitch: 0.65
+electrical:
+  input_voltage: 2.5 to 6 V
+  output_voltage: Fixed 1.8 V
+  output_current: 100 mA subject to thermal limits
+  enable: High to run, low to shut down
+  capacitors: 1 uF ceramic output, use local input bypass per p. 4
+  thermal_resistance: 330 C/W junction to ambient
+drawing_handoff:
+  package_reference: 5 pin SC-70, JEDEC MO-203 AA. Lead-free tape and reel. Original Sipex design.
+  dimensions: 2.00 x 1.25 mm body, 2.10 mm span. 1.10 mm maximum height. 0.65 mm pitch.
+  orientation: KiCad pin 1 upper left. Rotate p. 1 counterclockwise by 90 degrees from pin 1 at upper right.
+  marking: P. 10. D01 preceded by a vertical bar for the L lead-free option. Code orientation inferred from
+    p. 1 pin diagram. No variable data.
+  model_reference: KiCad SOT-353 SC-70-5 at maximum height. Typeface, bar spacing and mould detail illustrative.
+  land_pattern: KiCad 1.025 x 0.35 mm at 1.675 row pitch, 0.65 along row. Source 0.75 x 0.40 on 1.65 rows.
+  board_evidence: Rank 313 VREG-08428. Nine top and one mirrored bottom SC70 layouts. Three NC pins grounded
+    per thermal option. SP6213 pinout incompatible.
+  assembly: Check the EN drive and dissipation, especially at 5 V. Pin 4 may be grounded per the thermal note.
+    No exposed pad or feedback divider.

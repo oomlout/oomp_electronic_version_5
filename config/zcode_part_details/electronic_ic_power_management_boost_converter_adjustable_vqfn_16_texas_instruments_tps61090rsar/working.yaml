@@ -1,0 +1,110 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_adjustable
+taxonomy_5: vqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: tps61090rsar
+name_readable_override: Texas Instruments TPS61090RSAR adjustable synchronous boost converter, 2 A switch,
+  VQFN-16
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS61090RSAR
+part_number_jlcpcb: C206167
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS61090RSAR/C206167
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps61090
+datasheet_note: TI SLVS484C pp. 1, 3–4, 22, 27–29. RSA0016B, 16 peripheral contacts plus thermal pad. The p.
+  3 caption says 10 pins in error. Use the pin table and dimensioned drawing.
+kicad:
+  symbol: Regulator_Switching:TPS61090
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: VOUT
+    type: power_out
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: SW
+    type: passive
+  pin_4:
+    number: '4'
+    name: SW
+    type: passive
+  pin_5:
+    number: '5'
+    name: PGND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: PGND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: PGND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VBAT
+    type: power_in
+  pin_9:
+    number: '9'
+    name: LBI
+    type: input
+  pin_10:
+    number: '10'
+    name: SYNC
+    type: input
+  pin_11:
+    number: '11'
+    name: EN
+    type: input
+  pin_12:
+    number: '12'
+    name: LBO
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: FB
+    type: input
+  pin_15:
+    number: '15'
+    name: VOUT
+    type: passive
+  pin_16:
+    number: '16'
+    name: VOUT
+    type: passive
+  pin_17:
+    number: '17'
+    name: PGND_EP
+    type: power_in
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.9
+  lead_pitch: 0.65
+  exposed_pad: 2.7
+electrical:
+  input_voltage: 1.8 to 5.5 V
+  switch_current: 2 A switch, not output current
+  enable: active high
+  ambient_temperature: -40 to 85 °C
+  output: adjustable with external feedback divider
+drawing_handoff:
+  dimensions: 4 × 4 × 0.8–1.0 mm, 0.65 mm pitch. 2.7 mm square exposed pad.
+  orientation: Pin 1 VOUT upper left. Connect thermal land 17 to PGND and leave pin 2 open.
+  marking: Order addendum p. 22 gives TPS6 and 1090 for RSAR. Preserve this order on two lines, omit trace
+    marks. Placement illustrative.
+  model_reference: Nominal RSA0016B outline. Midrange height and lead dimensions. Dot and finishes illustrative.
+  land_pattern: KiCad 0.825 × 0.30 lands on 3.925 mm rows. TI p. 28 uses 0.6 × 0.31 on 3.8 mm centres. Check
+    solder coverage and segmented EP paste before fabrication.
+  board_evidence: Rank 77. All three 5 V PowerBoost layouts use adjustable FB14, SYNC10 low, switch 3/4 and
+    battery 8. Old lands 1.05 × 0.35 on 4.2 mm rows. Map ground islands to 17, verify divider values, inductor
+    peak current and thermal vias before substitution.

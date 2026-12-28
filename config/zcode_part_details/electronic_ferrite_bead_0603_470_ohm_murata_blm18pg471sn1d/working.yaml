@@ -1,0 +1,46 @@
+taxonomy_2: ferrite_bead
+taxonomy_3: '0603'
+taxonomy_4: 470_ohm
+taxonomy_14: murata
+taxonomy_15: blm18pg471sn1d
+manufacturer: Murata
+part_number_manufacturer: BLM18PG471SN1D
+name_readable_override: Murata BLM18PG471SN1D 0603 power line ferrite bead, 470 ohm at 100 MHz, 1 A
+product_url: https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0003_PDF_FERRITEBEADINDUCTORTYPEFILTER?lastModifiedDatetime=20260603144239
+datasheet_url: https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0003_PDF_FERRITEBEADINDUCTORTYPEFILTER?lastModifiedDatetime=20260603144239
+datasheet_note: Murata JENF243A_0003AN-01. P. 2 BLM18PG471SN1D row, p. 5 drawing and marking, p. 10 BLM18P
+  reflow lands.
+kicad:
+  symbol: Device:FerriteBead
+  machine_solder: OOMP_Custom:electronic_ferrite_bead_0603_470_ohm_murata_blm18pg471sn1d
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.8
+  termination_length: 0.4
+electrical:
+  impedance: 470 ohm ±25% at 100 MHz
+  rated_current: 1 A at 125 °C
+  dc_resistance: 0.20 ohm max initial, 0.26 ohm max after testing
+drawing_handoff:
+  package_reference: BLM18PG, 0603 inch (1608 metric), D tape.
+  dimensions: 1.60 × 0.80 × 0.80 mm, each ±0.15. Ends 0.40 ±0.20 mm.
+  orientation: Nonpolar. Pad 1 left, 2 right.
+  marking: Section 6 explicitly specifies no marking.
+  model_reference: P. 5 0.40 mm wraparound ends. Ferrite colour and corner radii illustrative.
+  land_pattern: Section 12.1 reflow. Two 0.65 × 0.70 mm lands, 0.70 mm inner gap, 2.00 mm outer span, 0.70
+    mm trace width for 1 A.
+  board_evidence: Rank 344. Eight NDUC-12579, 1.10 × 1.00 mm lands at 1.70 pitch. https://github.com/sparkfun/SparkFun-Eagle-Libraries/blob/main/SparkFun-Coils.lbr
+    specifies 0603 470Ω 100MHz 1A 200mΩ without MPN.
+  assembly: Equivalent candidate. Confirm filter curve, voltage drop, rail current, BOM and soldering on larger
+    existing lands.

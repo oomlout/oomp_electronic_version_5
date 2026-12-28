@@ -1,0 +1,98 @@
+taxonomy_2: connector
+taxonomy_3: memory_card
+taxonomy_4: sd
+taxonomy_5: surface_mount
+taxonomy_6: 9_pin
+taxonomy_7: right_angle
+taxonomy_8: push_pull
+taxonomy_14: te_connectivity
+taxonomy_15: '2041021_4'
+name_readable_override: TE Connectivity 2041021-4 full-size SD push-pull top-mount socket with locating posts
+manufacturer: TE Connectivity
+part_number_manufacturer: 2041021-4
+part_number_jlcpcb: C593038
+product_url: https://jlcpcb.com/partdetail/TEConnectivity-20410214/C593038
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590150592703197184-C593038.pdf
+datasheet_note: TE Quick Reference Guide for SD Memory Cards, p. 2. 2041021-4, standard top mount push/pull
+  with posts, 10 Au, tape and reel. KiCad cites customer drawing 2041021 B. Obtain current print and ratings
+  before fabrication.
+kicad:
+  symbol: Connector:SD_Card_Receptacle
+  machine_solder: Connector_Card:SD_TE_2041021
+pins:
+  pin_1:
+    number: '1'
+    name: CD/DAT3
+    type: passive
+  pin_2:
+    number: '2'
+    name: CMD
+    type: passive
+  pin_3:
+    number: '3'
+    name: VSS
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: passive
+  pin_5:
+    number: '5'
+    name: CLK
+    type: passive
+  pin_6:
+    number: '6'
+    name: VSS
+    type: passive
+  pin_7:
+    number: '7'
+    name: DAT0
+    type: passive
+  pin_8:
+    number: '8'
+    name: DAT1
+    type: passive
+  pin_9:
+    number: '9'
+    name: DAT2
+    type: passive
+  pin_10:
+    number: '10'
+    name: CARD_DETECT
+    type: passive
+  pin_11:
+    number: '11'
+    name: WRITE_PROTECT
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHELL
+    type: passive
+dimensions_mm:
+  length: 28.2
+  width: 26
+  height: 4.3
+  body_length: 25
+  body_width: 26.6
+  height_above_board: 3.3
+electrical:
+  temperature: -25 to +85 °C per JLC C593038
+  supply: Board uses 3.3 V. Confirm current and voltage limits from TE before release.
+drawing_handoff:
+  package_reference: TE 2041021 standard SD, 9 card contacts plus detect, write-protect and common shell. No
+    microSD or push-push mechanism.
+  dimensions: Body 26.60 × 25.00 mm per TE. Height 3.30 mm based on DigiKey listing index. Model envelope includes
+    estimated tabs and 1.0 mm posts below PCB.
+  orientation: Signal row at rear. Pin 1 right of centre when viewed from above with slot towards viewer. Pin
+    9 at far right.
+  marking: Family photographs on p. 1 include variable inscriptions. Page 2 identifies order only. No verified
+    fixed shell legend, leave blank.
+  model_reference: KiCad SD_TE_2041021 F.Fab outline and TE guide. Shell cutouts, post sizes, insulator, internal
+    switches and contacts simplified for display. See evidence/079/README.md.
+  land_pattern: Use KiCad 2041021 footprint. Locator drills 1.10 and 1.60 mm on 21.00 mm centres. Four SH tabs
+    and eleven signal lands. Check actual TE drawing and clear insertion path.
+  board_evidence: Rank 079. All three SDMMC06132 layouts use SPI on 1,2,5,7 with grounds on 3 and 6, 3V3 on
+    4, unused 8/9, CD on 10, WP on 11. Check switch polarity. GP and GP3 grounded, GP2 and GP4 unconnected.
+    See evidence/079/README.md.
+  assembly: Candidate only. Hold pending post fit (board pitch 21.10 mm), tab overlap in both layout variants,
+    shell commoning, switch operation and slot clearance. Original order unknown.

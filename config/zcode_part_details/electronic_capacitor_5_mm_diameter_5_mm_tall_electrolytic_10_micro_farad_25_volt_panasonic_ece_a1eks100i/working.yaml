@@ -1,0 +1,56 @@
+taxonomy_2: capacitor
+taxonomy_3: 5_mm_diameter
+taxonomy_4: 5_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 10_micro_farad
+taxonomy_7: 25_volt
+taxonomy_14: panasonic
+taxonomy_15: ece_a1eks100i
+name_readable_override: Panasonic ECE-A1EKS100I KS-A 10 uF 25 V radial aluminium electrolytic, 5 x 5 mm, taped
+  2.5 mm pitch
+manufacturer: Panasonic
+part_number_manufacturer: ECE-A1EKS100I
+product_url: https://www.digikey.com/en/products/detail/panasonic-industry/ECE-A1EKS100I/2689096
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4806/KS-A_Series_DS.pdf
+datasheet_note: Panasonic KS-A series 28 February 2020. P. 1 lead outline and limits. P. 2 ECEA1EKS100 row
+  with taped suffix I (2.5 mm). DigiKey confirms order with hyphen.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  diameter: 5.0
+  height: 5.0
+  lead_pitch: 2.5
+  lead_diameter: 0.45
+electrical:
+  capacitance: 10 uF +/-20% at 120 Hz, 20 C
+  voltage: 25 V DC
+  temperature: -40 to +85 C
+  ripple_current: 28 mA RMS at 120 Hz, 85 C
+  endurance: 1000 hours at 85 C
+  dissipation_factor: 0.14 max at 120 Hz and 20 C. No separate ESR specified.
+drawing_handoff:
+  package_reference: Polarised 5 x 5 mm radial aluminium, low profile. I denotes taped 2.50 mm pitch. Straight
+    lead version has 2.00 mm pitch.
+  dimensions: Body 5.0 +/-0.5 mm diameter, 5.0 +/-1.0 mm length. Lead wire 0.45 +/-0.05 mm.
+  orientation: KiCad positive 1 left, negative stripe over 2 right. Rotate 180 degrees to source layout.
+  marking: Illustrative nominal capacitance and voltage only from p. 2. Exact sleeve print and colour unresolved.
+    No series lettering, logo or production data inferred.
+  model_reference: KiCad 5 x 5 mm radial can with 2.50 mm pitch and 2 mm clipped leads below board. Lead forming,
+    end details and sleeve finish illustrative.
+  land_pattern: KiCad P2.50, 0.80 mm drills in 1.60 mm pads. Source 2.54 pitch and 0.70 drills in 1.651 pads.
+  board_evidence: Rank 312 CAP-08440, both standard and kit. 5 mm silkscreen diameter. The SparkFun COM-00523
+    description gives no exact order. Exclude 1 uF variants.
+  assembly: Allow for 5.5 mm diameter and 6 mm height. Check polarisation across floating nodes and charge
+    pumps, ripple and ESR requirement before fitting.

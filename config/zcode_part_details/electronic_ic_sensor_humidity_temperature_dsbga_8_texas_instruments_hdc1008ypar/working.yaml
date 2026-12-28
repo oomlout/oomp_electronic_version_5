@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dsbga_8
+taxonomy_14: texas_instruments
+taxonomy_15: hdc1008ypar
+manufacturer: Texas Instruments
+part_number_manufacturer: HDC1008YPAR
+name_readable_override: Texas Instruments HDC1008YPAR digital humidity and temperature sensor, DSBGA-8
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-HDC1008YPAR/C17362796
+datasheet_url: https://www.ti.com/cn/lit/gpn/hdc1008
+datasheet_note: TI ZHCSCW0A. HDC1008 family PDF from YPAT listing, YPAR confirmed in order table p. 23. Pins
+  p. 3, YPA pp. 26–27. Ignore distributor HDC1010 link.
+part_number_jlcpcb: C17362796
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar
+  machine_solder: OOMP_Custom:electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar
+  hand_solder: ''
+pins:
+  pin_A1:
+    number: A1
+    name: SCL
+    type: input
+  pin_A2:
+    number: A2
+    name: SDA
+    type: bidirectional
+  pin_B1:
+    number: B1
+    name: VDD
+    type: power_in
+  pin_B2:
+    number: B2
+    name: GND
+    type: power_in
+  pin_C1:
+    number: C1
+    name: ADR0
+    type: input
+  pin_C2:
+    number: C2
+    name: DNC
+    type: no_connect
+  pin_D1:
+    number: D1
+    name: ADR1
+    type: input
+  pin_D2:
+    number: D2
+    name: DRDYn
+    type: open_collector
+dimensions_mm:
+  length: 1.59
+  width: 2.04
+  height: 0.675
+  lead_pitch: 0.5
+  column_pitch: 1
+electrical:
+  supply_voltage: 3 to 5 V
+  humidity_range: 0 to 100 % RH
+  interface: I²C
+drawing_handoff:
+  package_reference: TI YPA 8-ball humidity sensor.
+  dimensions: 1.59 × 2.04 mm with 0.50 mm rows and 1 mm columns.
+  orientation: A1 upper left, A2 upper right.
+  marking: GK per TI order table. Orientation schematic. Omit lot codes.
+  model_reference: Nominal die and cut spheres, underside sensing film omitted.
+  land_pattern: TI circular lands Ø0.263 mm. Review solder mask and paste.
+  board_evidence: Rank 272 matches spacing, all eight functions and open C2. Reel size selected from TI order
+    table.
+  assembly: Leave C2 disconnected. Keep the underside sensor exposed to air and away from contaminants.

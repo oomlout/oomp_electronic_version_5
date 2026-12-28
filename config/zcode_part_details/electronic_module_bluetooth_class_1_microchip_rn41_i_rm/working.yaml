@@ -1,0 +1,173 @@
+taxonomy_2: module
+taxonomy_3: bluetooth
+taxonomy_4: class_1
+taxonomy_14: microchip
+taxonomy_15: rn41_i_rm
+manufacturer: Microchip
+part_number_manufacturer: RN41-I/RM
+name_readable_override: Microchip RN41-I/RM Bluetooth 2.1 + EDR Class 1 SPP module with chip antenna
+product_url: https://www.microchip.com/en-us/product/rn41
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/50002280A.pdf
+datasheet_note: Microchip RN41/RN41N DS50002280A pp. 1, 4-9, 19. Standard RN41-I/RM order with latest production
+  firmware at time of shipment.
+kicad:
+  symbol: OOMP_Custom:electronic_module_bluetooth_class_1_microchip_rn41_i_rm
+  machine_solder: OOMP_Custom:electronic_module_bluetooth_class_1_microchip_rn41_i_rm
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SPI_MOSI
+    type: input
+  pin_3:
+    number: '3'
+    name: GPIO6
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GPIO7
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: ~{RESET}
+    type: input
+  pin_6:
+    number: '6'
+    name: SPI_CLK
+    type: input
+  pin_7:
+    number: '7'
+    name: PCM_CLK
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: PCM_SYNC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: PCM_IN
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: PCM_OUT
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: VDD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: UART_RX
+    type: input
+  pin_14:
+    number: '14'
+    name: UART_TX
+    type: output
+  pin_15:
+    number: '15'
+    name: UART_RTS
+    type: output
+  pin_16:
+    number: '16'
+    name: UART_CTS
+    type: input
+  pin_17:
+    number: '17'
+    name: USB_D+
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: USB_D-
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: GPIO2
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: GPIO3
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: GPIO5
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: GPIO4
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: ~{SPI_CS}
+    type: input
+  pin_24:
+    number: '24'
+    name: SPI_MISO
+    type: output
+  pin_28:
+    number: '28'
+    name: GND
+    type: power_in
+  pin_29:
+    number: '29'
+    name: GND
+    type: power_in
+  pin_30:
+    number: '30'
+    name: AIO0
+    type: input
+  pin_31:
+    number: '31'
+    name: GPIO8
+    type: bidirectional
+  pin_32:
+    number: '32'
+    name: GPIO9
+    type: bidirectional
+  pin_33:
+    number: '33'
+    name: GPIO10
+    type: bidirectional
+  pin_34:
+    number: '34'
+    name: GPIO11
+    type: bidirectional
+  pin_35:
+    number: '35'
+    name: AIO1
+    type: input
+dimensions_mm:
+  length: 25.8
+  width: 13.2
+  height: 2.1
+  pitch: 1.2
+  pcb_thickness: 0.6
+electrical:
+  supply: 3.0 to 3.6 V, 3.3 V nominal
+  current: TX 100 mA max, RX 60 mA max
+  temperature: -40 to +85 C
+  protocol: Bluetooth 2.1 + EDR, Class 1 SPP, UART, USB
+  lifecycle: End of life per Microchip product page
+drawing_handoff:
+  package_reference: 32 castellations, integral chip antenna. Omit 25-27 reserved for RN41N with external RF
+    feed.
+  dimensions: Fig. 1-2 25.8 x 13.2 x 2.1 mm incl. 0.6 PCB. Table 1-3 gives 13.4 x 25.8 x 2. Allow larger clearance.
+  orientation: Footprint antenna up, pin 1 at upper end of left row. Display rotated clockwise so antenna at
+    right and pin 1 top right.
+  marking: RN41 on white shield label per p. 1 photograph. Omit logo and antenna text.
+  model_reference: Fig. 1-2. Castellation bore, antenna contacts, shield corner radii and label illustrative.
+  land_pattern: Fig. 2-1. 1.50 x 0.80 lands with 1.0 mm inboard. End row applies same extension. No 25-27.
+    MANUAL RF AND SHIELD KEEPOUT REQUIRED. Exclude copper under antenna beyond 20.1 mm from tail and traces
+    or vias under four diagonal 0.8 x 1.3 shield positions per pp. 8–9.
+  board_evidence: BlueSMiRF, Bluetooth Mate and RooTooth use 32 pads, RX 13, TX 14 and all four grounds. Legacy
+    lands 1.6 x 0.8 centred on edges, bottom row offsets up to 0.1. RooTooth GPIO7 DD. Check UART orientation,
+    voltage and straps.
+  assembly: End of life. Verify firmware, GPIO4 reset, flow control, keepouts, shield and antenna clearance
+    before use. Leave 7-10 open. Do not assign RN41N or a firmware-specific order.

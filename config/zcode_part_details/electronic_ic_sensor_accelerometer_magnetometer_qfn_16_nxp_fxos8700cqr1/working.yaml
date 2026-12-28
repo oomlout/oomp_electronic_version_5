@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_magnetometer
+taxonomy_5: qfn_16
+taxonomy_14: nxp
+taxonomy_15: fxos8700cqr1
+manufacturer: NXP
+part_number_manufacturer: FXOS8700CQR1
+name_readable_override: NXP FXOS8700CQR1 six-axis motion sensor, QFN-16
+product_url: https://jlcpcb.com/partdetail/NXPSemicon-FXOS8700CQR1/C432308
+datasheet_url: https://www.nxp.com.cn/docs/en/data-sheet/FXOS8700CQ.pdf
+datasheet_note: NXP FXOS8700CQ Rev. 8.0, pins pp. 4–5, Figs. 20–22 pp. 105–107, land recommendation p. 110.
+part_number_jlcpcb: C432308
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_qfn_16_nxp_fxos8700cqr1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_qfn_16_nxp_fxos8700cqr1
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: BYP
+    type: passive
+  pin_3:
+    number: '3'
+    name: RSVD_GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SCL/SCLK
+    type: input
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA/MOSI
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SA0/MISO
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: CRST
+    type: passive
+  pin_9:
+    number: '9'
+    name: INT2
+    type: output
+  pin_10:
+    number: '10'
+    name: SA1/CS
+    type: input
+  pin_11:
+    number: '11'
+    name: INT1
+    type: output
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: RSVD_GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: RST
+    type: input
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 1.2
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.95 to 3.6 V
+  acceleration: ±2, ±4 or ±8 g
+  interface: I²C or SPI
+drawing_handoff:
+  package_reference: Freescale case 2188-02.
+  dimensions: 3 mm square, 1.2 mm height. 5 pads per side and 3 on each end.
+  orientation: Index upper left with longest contact rows vertical. Count down the left edge.
+  marking: Fig. 20 shows the pin 1 laser dot. No verified fixed alphanumeric legend.
+  model_reference: Drawing-based QFN. Lead ends and mould finish simplified.
+  land_pattern: Use the breakout copper at ±1.275 mm. Fig. 24 uses 0.30 mm instead of 0.275 mm width. No central
+    pad.
+  board_evidence: Rank 251 Adafruit 9-axis board, 5 by 3 layout. Original 0.8 × 0.275 mm at 0.5 mm pitch. NC
+    15 open. Pins 3 and 13 grounded.
+  assembly: Keep copper clear below package, check local stress, sensor axes and stencil openings.

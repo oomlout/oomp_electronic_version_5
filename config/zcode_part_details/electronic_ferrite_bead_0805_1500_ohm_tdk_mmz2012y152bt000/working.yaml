@@ -1,0 +1,44 @@
+taxonomy_2: ferrite_bead
+taxonomy_3: 0805
+taxonomy_4: 1500_ohm
+taxonomy_14: tdk
+taxonomy_15: mmz2012y152bt000
+name_readable_override: TDK MMZ2012Y152BT000 1500 Ω at 100 MHz 500 mA signal ferrite bead, 0805
+manufacturer: TDK
+part_number_manufacturer: MMZ2012Y152BT000
+part_number_jlcpcb: C275472
+product_url: https://jlcpcb.com/partdetail/TDK-MMZ2012Y152BT000/C275472
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588904072481558528-C275472.pdf
+datasheet_note: TDK MMZ2012 May 2018, package and lands p. 6, Y152B row p. 7, frequency curves pp. 8–10.
+kicad:
+  symbol: Device:FerriteBead
+  machine_solder: Inductor_SMD:L_0805_2012Metric
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 2
+  width: 1.25
+  height: 0.85
+  termination_length: 0.5
+electrical:
+  impedance: 1500 Ω ±25% at 100 MHz
+  dc_resistance: 0.40 Ω max
+  rated_current: 500 mA max, apply temperature derating
+drawing_handoff:
+  package_reference: MMZ2012 general signal bead, metric 2012 / 0805.
+  dimensions: 2 × 1.25 × 0.85 mm each ±0.2 mm, caps 0.5 ±0.3 mm.
+  orientation: Nonpolar. End caps across the short sides.
+  marking: C275472 photograph shows a dark unlettered face with metal end caps. TDK p. 6 shows no legend.
+  model_reference: Nominal chip dimensions and end caps, illustrative rounded edges.
+  land_pattern: KiCad lands 0.875 × 1.20 mm at ±1.0625. TDK recommends 0.80 × 1.20 mm with 1 mm inner gap.
+  board_evidence: Rank 179. Both VDD and ground return networks use MMZ2012Y152B with pads 1.3 × 1.5 mm at
+    ±0.95 mm. Selected T000 order per p. 7.
+  assembly: Check 500 mA limit, DC drop, transient return route and filter resonance. Do not use a generic
+    higher-current bead without reviewing impedance.

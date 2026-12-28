@@ -1,0 +1,40 @@
+"""PJ-102AH p. 2. Open end at negative X. Board plane Z = 0."""
+PART = "electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_102ah"
+PACKAGE = "pj_102ah"
+BOUNDS = [14.4, 9.35, 14.5]
+PAGE = 2
+MATERIALS = {
+    "ceramic": ("plastic", [.012, .012, .014], .26),
+    "termination": ("metal", [.74, .75, .74], .18),
+    "nickel": ("metal", [.63, .62, .60], .22),
+}
+
+
+def solids():
+    import cadquery as cq
+
+    def box(x, y, z, w, d, h):
+        return cq.Workplane("XY", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))
+
+    def axial(x, r, length):
+        return cq.Workplane("YZ", origin=(x, 0, 6.5)).circle(r).extrude(length)
+
+    # Local X starts at the mouth. The section and face drawing show a stepped
+    # rectangular lower body, an arched cover and a projecting collar.
+    face = box(1.75, 0, 0, 3.5, 9., 11.).edges("|X").fillet(.12)
+    face = face.cut(box(1.75, 0, 9.5, 1.5, 9.2, 1.75))
+    base = box(8.95, 0, .10, 10.50, 9., 6.40)
+    crown = axial(3.5, 4., 10.25).intersect(box(8.5, 0, 6.45, 11, 9, 4.1))
+    body = face.union(base).union(crown).cut(axial(-.1, 3.25, 9.60))
+    yield "ceramic", body.translate((-7.2, 0, 0)).val()
+    centre = axial(1.5, 1., 9.).edges("<X").fillet(.92)
+    yield "nickel", centre.translate((-7.2, 0, 0)).val()
+    yield "termination", axial(13.7, 1.5, .7).translate((-7.2, 0, 0)).val()
+    # Bowed sleeve spring visible inside the opening.
+    profile = [(1.0, 3.05), (2.5, 3.10), (5.8, 4.35), (8.5, 3.4),
+               (9.6, 3.5), (9.6, 3.25), (8.5, 3.15), (5.8, 4.1), (2.5, 2.85), (1., 2.8)]
+    yield "termination", (cq.Workplane("XZ", origin=(-7.2, .90, 0))
+                          .polyline(profile).close().extrude(1.8).val())
+    for x, y, w, d in ((6.5, 0, .30, 1.), (.50, 0, .30, 1.), (3.50, -4.70, 1., .30)):
+        yield "termination", box(x, y, -3.5, w, d, 4.1).edges("<Z").chamfer(.10).val()
+    yield "termination", box(3.5, -4.64, 0, 2.50, .42, 4.55).edges("|Y").fillet(.20).val()

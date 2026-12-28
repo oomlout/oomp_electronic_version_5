@@ -1,0 +1,77 @@
+taxonomy_2: ic
+taxonomy_3: power_monitor
+taxonomy_4: external_shunt
+taxonomy_5: vssop_10
+taxonomy_14: texas_instruments
+taxonomy_15: ina237aidgsr
+name_readable_override: Texas Instruments INA237AIDGSR 85 V digital power monitor, VSSOP-10
+manufacturer: Texas Instruments
+part_number_manufacturer: INA237AIDGSR
+part_number_jlcpcb: C2864837
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-INA237AIDGSR/C2864837
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/ina237.pdf
+datasheet_note: TI INA237, pins p. 3, DGS order p. 36.
+kicad:
+  symbol: Sensor_Energy:INA237
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: A1
+    type: input
+  pin_2:
+    number: '2'
+    name: A0
+    type: input
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: SDA
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: VS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VBUS
+    type: input
+  pin_9:
+    number: '9'
+    name: IN-
+    type: input
+  pin_10:
+    number: '10'
+    name: IN+
+    type: input
+dimensions_mm:
+  length: 4.9
+  width: 3
+  height: 1.1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  common_mode: -0.3 to +85 V
+  interface: I²C, 16-bit ADC
+drawing_handoff:
+  package_reference: MSOP-10_3x3mm_P0.5mm. DGS10, 0.5 mm pitch MSOP equivalent.
+  dimensions: 3 × 3 mm body, 0.5 mm pitch. Display span 4.9 mm and height 1.1 mm.
+  orientation: A1 at pin 1 by the index. Count counterclockwise in top view.
+  marking: TI p. 36 fixes 237I. Orientation follows the usual DGS pin 1 lower-left reading convention, photo
+    C2864837 is indistinct.
+  model_reference: KiCad MSOP-10_3x3mm_P0.5mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: DGS10, 0.5 mm pitch MSOP equivalent.
+  board_evidence: Rank 296. Original 4.226 mm land row spacing and 0.25 mm widths. A1 then A0 with IN+ last.
+  assembly: Use a Kelvin connection to the external shunt and check its power rating.

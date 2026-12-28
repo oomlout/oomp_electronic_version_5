@@ -1,0 +1,68 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: dual_linear_voltage_regulator_1_8_volt_3_3_volt
+taxonomy_5: sot_23_6
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap7312_1833w6_7
+name_readable_override: Diodes AP7312-1833W6-7 dual 1.8 V and 3.3 V 150 mA LDO, SOT26
+manufacturer: Diodes Incorporated
+part_number_manufacturer: AP7312-1833W6-7
+part_number_jlcpcb: C195066
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-AP7312_1833W67/C195066
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588901542749745152-C195066.pdf
+datasheet_note: Diodes Incorporated AP7312 DS35133 Rev. 2-2 January 2011. SOT26 pinout p. 2, recommended limits
+  and electrical characteristics pp. 4–5, W6 ordering p. 14, CBR p. 15, package p. 16.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_dual_linear_voltage_regulator_1_8_volt_3_3_volt_sot_23_6_diodes_incorporated_ap7312_1833w6_7
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_5:
+    number: '5'
+    name: IN
+    type: power_in
+  pin_4:
+    number: '4'
+    name: EN1
+    type: input
+  pin_3:
+    number: '3'
+    name: EN2
+    type: input
+  pin_6:
+    number: '6'
+    name: OUT1
+    type: power_out
+  pin_1:
+    number: '1'
+    name: OUT2
+    type: power_out
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 1.6
+  height: 1.45
+  lead_span: 2.85
+  terminal_pitch: 0.95
+electrical:
+  supply: 2–6 V recommended, allow headroom for each output
+  output: OUT1 1.8 V, OUT2 3.3 V. Up to 150 mA per channel subject to dissipation.
+  dropout: At 150 mA, OUT1 300 mV max and OUT2 200 mV max.
+  quiescent_current: 60 µA typical both channels on, unloaded
+  operating_temperature: −40 to +85 °C ambient
+drawing_handoff:
+  package_reference: W6 SOT26, six gull-wing leads. No exposed pad. DFN has a different pinout.
+  dimensions: Body 2.9–3.1 × 1.5–1.7 mm, 1.45 mm max height. Overall lead span 2.7–3.0 mm.
+  orientation: Dot at pin 1 OUT2, opposite pin 6 OUT1. Pin 2 ground is opposite pin 5 supply.
+  marking: CBR on first line for 1833, underlined as a group in the top view on p. 15. Omit the variable year,
+    week and internal code row. Pin one dot at lower left with text upright.
+  model_reference: KiCad SOT-23-6 scaled to 1.45 mm maximum height. 2.9 mm length and 2.8 mm lead span are
+    within drawing tolerance. Dark package with pin index and silver leads. Legend centred.
+  land_pattern: Standard KiCad SOT-23-6. 1.325 × 0.60 mm, 2.275 mm across rows. Diodes recommends 1.10 × 0.60
+    mm on 2.60 mm centres. Review toe coverage and stencil.
+  board_evidence: Rank 30. All ten use 1 for 3.3 V, 6 for 1.8 V and tie both enables to VIN. Two tie VIN directly
+    to the 3.3 V output net. Review those circuits before assuming regulation or isolation.
+  assembly: Use at least 1 µF on VIN and 1 µF ceramic on each output. Drive both active-high enables. Verify
+    dropout under load, heat and any existing 3.3 V rail connection before fitting.

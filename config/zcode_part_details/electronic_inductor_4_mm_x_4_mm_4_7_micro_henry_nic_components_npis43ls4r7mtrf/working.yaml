@@ -1,0 +1,50 @@
+taxonomy_2: inductor
+taxonomy_3: 4_mm_x_4_mm
+taxonomy_4: 4_7_micro_henry
+taxonomy_14: nic_components
+taxonomy_15: npis43ls4r7mtrf
+manufacturer: NIC Components
+part_number_manufacturer: NPIS43LS4R7MTRF
+name_readable_override: NIC NPIS43LS4R7MTRF shielded 4.7 µH 4 mm power inductor
+product_url: https://www.niccomp.com/wp-content/uploads/catalog/npis_ls.pdf
+datasheet_url: https://www.wts-electronic.de/download/nic-npis_ls-power_inductors.pdf?id=241
+datasheet_note: NIC NPIS LS series via WTS. Characteristics and case drawing p. 1, order p. 7, packing p. 12.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 3.0
+  terminal_width: 0.95
+  terminal_length: 2.1
+electrical:
+  inductance: 4.7 µH ±20% at 100 kHz and 1 V
+  dcr: 60 milliohms
+  heat_rating_current: 2 A at 40 C rise
+  saturation_current: 2.9 A at 30% inductance drop
+  self_resonance: 31 MHz
+  operating_temperature: -25 to +120 C including self heating
+drawing_handoff:
+  package_reference: Shielded NPIS43LS, 2000 per reel. Selected as a candidate for its 2 A thermal rating.
+    Exact fitted height unknown.
+  dimensions: 4.0 ±0.3 square, 3.0 high maximum. Terminals 0.95 by 2.10 ±0.30 mm.
+  orientation: Nonpolar. Land 1 at left, 2 at right. Rotate clockwise for upper P$1 switch node.
+  marking: 4R7 on p. 1 family photo consistent with exact p. 7 row. Case size of photographed unit unspecified.
+    Placement illustrative.
+  model_reference: Case 43 drawing and photo p. 1. Height at maximum. Waist, notches and dark contrast estimated.
+  land_pattern: P. 1 G, H, I. Two 1.2 x 3.7 mm lands on 3 mm centres. No holes.
+  board_evidence: NDUC-15245 on three boards. Two 1.143 x 4.0894 lands on 2.9464 pitch after rotation. Same
+    land recommendation for 41/42/43. Reject inherited 2520 description.
+  assembly: No automatic fit. Check 3 mm clearance, 2 A thermal limit, ripple and saturation. Earlier YSMC0420V-4R7M
+    is 2 mm high with 2.8 pitch, DCR 52 typical / 63 max milliohms, 4 A thermal and 5.5 A saturation.

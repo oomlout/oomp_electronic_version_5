@@ -1,0 +1,143 @@
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_14: u_blox
+taxonomy_15: neo_d9s_00b
+manufacturer: u-blox
+part_number_manufacturer: NEO-D9S-00B
+name_readable_override: u-blox NEO-D9S-00B GNSS L-band correction data receiver module
+product_url: https://www.u-blox.com/docs/UBX-18012996
+datasheet_url: https://content.u-blox.com/sites/default/files/NEO-D9S-00B_DataSheet_UBX-18012996.pdf?utm_content=UBX-18012996
+datasheet_note: u-blox UBX-18012996 R10 pp. 7-10, 15-16, 18-19. Board pattern including separate paste shapes
+  measured from three SparkFun original Eagle packages.
+kicad:
+  symbol: OOMP_Custom:electronic_module_gnss_u_blox_neo_d9s_00b
+  machine_solder: OOMP_Custom:electronic_module_gnss_u_blox_neo_d9s_00b
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: ~{SAFEBOOT}
+    type: input
+  pin_2:
+    number: '2'
+    name: D_SEL
+    type: input
+  pin_3:
+    number: '3'
+    name: TXD2
+    type: output
+  pin_4:
+    number: '4'
+    name: RXD2
+    type: input
+  pin_5:
+    number: '5'
+    name: USB_DM
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: USB_DP
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: V_USB
+    type: power_in
+  pin_8:
+    number: '8'
+    name: ~{RESET}
+    type: input
+  pin_9:
+    number: '9'
+    name: VCC_RF
+    type: power_out
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: RF_IN
+    type: input
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: ANT_OFF
+    type: output
+  pin_15:
+    number: '15'
+    name: ANT_DETECT
+    type: input
+  pin_16:
+    number: '16'
+    name: ~{ANT_SHORT}
+    type: output
+  pin_17:
+    number: '17'
+    name: EXTINT
+    type: input
+  pin_18:
+    number: '18'
+    name: SDA/~{CS}
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: SCL/CLK
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: TXD/SDO
+    type: output
+  pin_21:
+    number: '21'
+    name: RXD/SDI
+    type: input
+  pin_22:
+    number: '22'
+    name: V_BCKP
+    type: power_in
+  pin_23:
+    number: '23'
+    name: VCC
+    type: power_in
+  pin_24:
+    number: '24'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 16.0
+  width: 12.2
+  height: 2.4
+  pitch: 1.1
+  central_pitch: 3.0
+  pcb_thickness: 0.82
+  castellation_diameter: 0.5
+electrical:
+  supply: 2.7 to 3.6 V
+  usb_supply: 3.0 to 3.6 V
+  backup: Connect pin 22 to VCC or leave open
+  antenna: External active L-band antenna, VCC_RF output
+  interfaces: UART and I2C with D_SEL high or open. SPI with D_SEL low. USB.
+drawing_handoff:
+  package_reference: NEO-D9S-00B professional grade. 24 castellations with 3 mm gap between 7 and 8, 17 and
+    18.
+  dimensions: 16.0 x 12.2 x 2.4 typical, 0.82 PCB. Allow 0.50 mm depanel tab on one end. Display omits tabs.
+  orientation: Viewed with marking upright, pin 1 lower left, inputs 1 to 12 along bottom. Rotate clockwise
+    for footprint, 180 degrees from KiCad to source.
+  marking: Pp. 18-19. Label type line, fixed NEO-D9S-00B portion only, lower-left pin dot. Omit logo, revision
+    suffix, date, serial and matrix code.
+  model_reference: P. 15 castellations 0.5 mm with 0.8 x 0.9 terminals. Shield vents, finishes and etching
+    approximate.
+  land_pattern: Three original boards, 1.8 x 0.8 copper at ±6.0. Inner paste 0.9 x 0.6, outer 1.2 x 0.8 meeting
+    at ±6.1. Differs from RF_GPS:ublox_NEO full pad paste. Source derived, not vendor approved.
+  board_evidence: Rank 342. Four named D9S values including one back-side part (mirror before rotating). Three
+    original shared Eagle package names use slashes. RF pin 11, pins 7,22,23 at 3.3 V. Pin 16 is an output
+    per table 3.
+  assembly: Check 50 ohm feed, ground, antenna protection, SAFEBOOT strap, backup and split stencil against
+    D9S integration manual before fabrication. Never infer M8T, M8U or M9N interchange.

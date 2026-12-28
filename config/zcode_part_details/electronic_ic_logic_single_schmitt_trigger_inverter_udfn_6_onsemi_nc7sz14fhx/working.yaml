@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_schmitt_trigger_inverter
+taxonomy_5: udfn_6
+taxonomy_14: onsemi
+taxonomy_15: nc7sz14fhx
+manufacturer: onsemi
+part_number_manufacturer: NC7SZ14FHX
+name_readable_override: onsemi NC7SZ14FHX TinyLogic Schmitt trigger inverter, UDFN6 MicroPak2
+product_url: https://www.onsemi.com/pdf/datasheet/nc7sz14-d.pdf
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588876909421998080-C895592.pdf
+datasheet_note: onsemi NC7SZ14/D Rev. 6 pp. 1–2, order table p. 5 and UDFN6 CASE 517DP drawing p. 10. Shared
+  PDF from rank 176. Different package and order.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_udfn_6_onsemi_nc7sz14fhx
+  machine_solder: OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_udfn_6_onsemi_nc7sz14fhx
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: A
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: output
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 1.0
+  width: 1.0
+  height: 0.5
+  lead_pitch: 0.35
+electrical:
+  supply_voltage: 1.65 to 5.5 V
+  input: Schmitt trigger, tolerates up to 5.5 V
+  drive: ±24 mA at 3 V
+  temperature: -40 to +85 °C
+drawing_handoff:
+  package_reference: MicroPak2 UDFN6 CASE 517DP. The similarly marked 0.50 pitch SIP6 L6X will not fit.
+  dimensions: 1.00 × 1.00 × 0.50 mm nominal, 0.35 mm pitch. Pin 1 is 0.35 mm long with 0.075 mm chamfer, others
+    0.30 mm.
+  orientation: Case drawing top view, index lower left, pins 1 to 3 on lower row.
+  marking: B6 upper line per pp. 1 and 5. Rectangular lower-left pin index. Omit variable KK, XYZ fields.
+  model_reference: P. 10 terminal layout, rectangular printed index. Illustrative corners, face colour and
+    font.
+  land_pattern: P. 10 universal pattern. Six lands 0.20 wide, 0.52 long except 0.57 on pin 1. Pitch 0.35, rows
+    0.73 apart.
+  board_evidence: Rank 346 IC-17000. All six P1/P5 open, P2 WT or DIR, P3 GND, P4 inverted output, P6 3.3 V.
+    Eagle description links NC7SZ14/D. 1 mm square and 0.35 pitch select FHX despite SIP6 naming.
+  assembly: Review 0.19 × 0.50 lands on 0.83 row spacing and reduced heel contact on existing PCB. Check bypass
+    and inversion.

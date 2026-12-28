@@ -1,0 +1,103 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: binary_counter_8_bit
+taxonomy_5: soic_16
+taxonomy_14: texas_instruments
+taxonomy_15: sn74hc590adr
+name_readable_override: Texas Instruments SN74HC590ADR 8-bit binary counter with registered tri-state outputs,
+  SOIC-16
+manufacturer: Texas Instruments
+part_number_manufacturer: SN74HC590ADR
+part_number_jlcpcb: C2652997
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74HC590ADR/C2652997
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/sn74hc590a.pdf
+datasheet_note: TI SCLS039F pinout and conditions pp. 1–4. Addendum p. 11, order SN74HC590ADR, D package. JLC
+  C2652997 top photo.
+kicad:
+  symbol: 74xx:74HC590A
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: Q1
+    type: output
+  pin_2:
+    number: '2'
+    name: Q2
+    type: output
+  pin_3:
+    number: '3'
+    name: Q3
+    type: output
+  pin_4:
+    number: '4'
+    name: Q4
+    type: output
+  pin_5:
+    number: '5'
+    name: Q5
+    type: output
+  pin_6:
+    number: '6'
+    name: Q6
+    type: output
+  pin_7:
+    number: '7'
+    name: Q7
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: ~{RCO}
+    type: output
+  pin_10:
+    number: '10'
+    name: ~{CCLR}
+    type: input
+  pin_11:
+    number: '11'
+    name: CCLK
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{CCKEN}
+    type: input
+  pin_13:
+    number: '13'
+    name: RCLK
+    type: input
+  pin_14:
+    number: '14'
+    name: ~{OE}
+    type: input
+  pin_15:
+    number: '15'
+    name: Q0
+    type: output
+  pin_16:
+    number: '16'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 6
+  width: 9.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2 to 6 V
+  logic_family: HC
+  function: 8-bit synchronous counter, separate register clock, asynchronous counter clear
+drawing_handoff:
+  package_reference: TI narrow D SOIC-16, 150 mil.
+  dimensions: 3.9 × 9.9 mm body, 6 mm span, 1.27 mm pitch, 1.75 mm maximum.
+  orientation: Pin 1 Q1 upper left. Q0 on pin 15. Photo dot at lower left in reading view.
+  marking: TI p. 11 and C2652997 agree on HC590A. Lower line only. Exclude factory and lot characters.
+  model_reference: KiCad narrow SOIC-16, indexed face with gull-wing contacts.
+  land_pattern: KiCad 1.95 × 0.60 mm lands at ±2.475 mm.
+  board_evidence: Rank 209 SparkFun Magnetic Imaging Tile U104 uses 1.20 × 0.60 mm lands at ±2.8 mm. CCLK and
+    RCLK tied together. CCKEN and OE tied low.
+  assembly: Check clock timing. With shared clocks, the registered outputs lag the counter by one clock.

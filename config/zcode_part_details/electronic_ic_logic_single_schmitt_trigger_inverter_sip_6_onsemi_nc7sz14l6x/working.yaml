@@ -1,0 +1,65 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_schmitt_trigger_inverter
+taxonomy_5: sip_6
+taxonomy_14: onsemi
+taxonomy_15: nc7sz14l6x
+manufacturer: onsemi
+part_number_manufacturer: NC7SZ14L6X
+name_readable_override: onsemi NC7SZ14L6X TinyLogic Schmitt trigger inverter, six-pad MicroPak
+product_url: https://jlcpcb.com/partdetail/onsemi-NC7SZ14L6X/C895592
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588876909421998080-C895592.pdf
+datasheet_note: onsemi NC7SZ14/D Rev. 6 pp. 1–2, order table p. 5 and SIP6 CASE 127EB drawing p. 6.
+part_number_jlcpcb: C895592
+kicad:
+  symbol: OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_sip_6_onsemi_nc7sz14l6x
+  machine_solder: OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_sip_6_onsemi_nc7sz14l6x
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: A
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: output
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 1.45
+  width: 1
+  height: 0.5
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.65 to 5.5 V
+  input: Schmitt trigger, tolerates up to 5.5 V
+  drive: ±24 mA at 3 V
+  temperature: -40 to +85 °C
+drawing_handoff:
+  package_reference: SIP6 CASE 127EB MicroPak. Do not use SOT23, SC88 or smaller UDFN.
+  dimensions: 1.45 × 1.00 × 0.50 mm nominal. Terminal one extended to 0.4 mm, inner corner chamfer 0.075 mm.
+  orientation: Case drawing top view. Pin 1 lower left, row 1–3 below. Pin table on p. 2 is rotated.
+  marking: B6 upper line per pp. 1 and 5 with rectangular lower-left index. Omit KK and XYZ lot, date and plant
+    information.
+  model_reference: Nominal MicroPak outline, longer pin 1 with 45 degree corner cut. Letter proportions illustrative.
+  land_pattern: CASE 127EB recommended six 0.30 mm lands. Length 0.52 mm on pad 1 and 0.49 on others. 0.50
+    mm pitch and 0.75 mm between rows.
+  board_evidence: Rank 176. RTK Express Plus U8 and U9 translate EXT_WT and EXT_DIR into inverted ZED signals.
+    P1 and P5 unused. Eagle 0.52 mm long pads all around with a small origin shift.
+  assembly: Confirm 3.3 V logic thresholds, inversion and rail bypass. NC7SZ14-D is the board value, L6X selected
+    by footprint.

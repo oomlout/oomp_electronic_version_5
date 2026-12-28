@@ -1,0 +1,150 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: dip_28
+taxonomy_14: microchip
+taxonomy_15: atmega48v_10pu
+name_readable_override: Microchip ATmega48V-10PU AVR 8-bit microcontroller, DIP-28
+manufacturer: Microchip
+part_number_manufacturer: ATMEGA48V-10PU
+product_url: https://www.microchip.com/en-us/product/atmega48
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
+datasheet_note: Microchip DS40002074A, ATMEGA48V-10PU ordering p. 364, 28P3 p. 370.
+kicad:
+  symbol: MCU_Microchip_ATmega:ATmega48V-10P
+  machine_solder: Package_DIP:DIP-28_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: PC6/RESET
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: PD0
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: PD1
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: PD2
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: PD3
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PD4
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VCC
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: PB6
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PB7
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PD5
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PD6
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: PD7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PB0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PB1
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PB2
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: PB3
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: PB4
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: PB5
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: AVCC
+    type: power_in
+  pin_21:
+    number: '21'
+    name: AREF
+    type: input
+  pin_22:
+    number: '22'
+    name: GND
+    type: power_in
+  pin_23:
+    number: '23'
+    name: PC0
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: PC1
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: PC2
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: PC3
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: PC4
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: PC5
+    type: bidirectional
+dimensions_mm:
+  length: 35.56
+  width: 7.874
+  height: 6.98
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 1.8 to 5.5 V, frequency dependent
+  frequency: 10 MHz maximum at 2.7 V or above
+  flash: 4 KiB
+drawing_handoff:
+  package_reference: Microchip 28P3, 28-lead PDIP.
+  dimensions: 2.54 mm pitch, 7.62 mm centres. Display bounds include pins.
+  orientation: Notch at top, PC6 upper left.
+  marking: Adafruit kit 89 https://cdn-shop.adafruit.com/970x728/89-04.jpg shows ATMEGA48V-10PU with notch
+    left. Omit logo and trace.
+  model_reference: KiCad 28-pin narrow DIP nominal, no socket.
+  land_pattern: Through-hole, 0.3 inch row spacing.
+  board_evidence: Rank 238 Game of Life kit https://learn.adafruit.com/game-of-life/parts-list identifies the
+    V speed grade. Legacy -10PI text differs.
+  assembly: Requires programming and fuse setup. AREF tied high on this design, avoid conflicting internal
+    reference.

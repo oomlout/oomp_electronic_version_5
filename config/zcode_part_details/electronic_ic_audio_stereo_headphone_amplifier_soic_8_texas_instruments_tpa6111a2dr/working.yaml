@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_headphone_amplifier
+taxonomy_5: soic_8
+taxonomy_14: texas_instruments
+taxonomy_15: tpa6111a2dr
+name_readable_override: Texas Instruments TPA6111A2DR stereo headphone amplifier, SOIC-8
+manufacturer: Texas Instruments
+part_number_manufacturer: TPA6111A2DR
+part_number_jlcpcb: C497472
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPA6111A2DR/C497472
+datasheet_url: https://www.ti.com/cn/lit/gpn/tpa6111a2
+datasheet_note: TI SLOS313C. Pin functions p. 3, operating range p. 4, order addendum p. 20, D0008A pp. 25–27.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_stereo_headphone_amplifier_soic_8_texas_instruments_tpa6111a2dr
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VO1
+    type: output
+  pin_2:
+    number: '2'
+    name: IN1-
+    type: input
+  pin_3:
+    number: '3'
+    name: BYPASS
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SHUTDOWN
+    type: input
+  pin_6:
+    number: '6'
+    name: IN2-
+    type: input
+  pin_7:
+    number: '7'
+    name: VO2
+    type: output
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 6
+  width: 4.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: 2.5 to 5.5 V
+  temperature: -40 to 85 °C
+  shutdown: Active high
+  channels: Two inverting inputs, stereo outputs
+drawing_handoff:
+  package_reference: D narrow SOIC-8 on reel. Exclude DGN exposed-pad package.
+  dimensions: 3.90 × 4.90 mm body with 6 mm overall span and 1.75 mm maximum height, pitch 1.27 mm.
+  orientation: VO1 upper left. Rotate 90° counterclockwise for lead 1 at lower left.
+  marking: 6111A2 per DR row on p. 20 and JLC C497472 view 3. Omit TI logo and production codes.
+  model_reference: KiCad narrow SOIC-8. Pin-one indicator style and marking position illustrative.
+  land_pattern: KiCad 1.27 mm pitch lands. Check solder overlap with board row spacings 5.60 and 5.2324 mm
+    and TI example p. 26.
+  board_evidence: Rank 119. Both boards use 3.3 V on pin 8 and ground SHUTDOWN pin 5 to enable the device.
+  assembly: Check input and feedback resistors, BYPASS capacitor, supply decoupling and load impedance.

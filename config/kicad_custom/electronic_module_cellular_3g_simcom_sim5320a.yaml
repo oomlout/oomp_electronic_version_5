@@ -1,0 +1,663 @@
+id: electronic_module_cellular_3g_simcom_sim5320a
+evidence: SIMCom SIM5320 Hardware Design V1.07 pp. 10, 14–19. Confirm redistribution rights for the confidential-marked
+  manual before publication. Rank 279 1.8 × 0.6 mm at ±15 mm with 1 mm pitch. Compare Fig. 7 before release,
+  including rounded ends and keepouts. Review paste separately.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - GND
+    - power_in
+  - - 2
+    - GND
+    - power_in
+  - - 3
+    - POWER_ON
+    - input
+  - - 4
+    - RESET
+    - input
+  - - 5
+    - GND
+    - power_in
+  - - 6
+    - SPI_CLK
+    - output
+  - - 7
+    - SPI_MISO_DATA
+    - input
+  - - 8
+    - SPI_MOSI_DATA
+    - output
+  - - 9
+    - SPI_CS_N
+    - output
+  - - 10
+    - GND
+    - power_in
+  - - 11
+    - USB_VBUS
+    - input
+  - - 12
+    - USB_DM
+    - bidirectional
+  - - 13
+    - USB_DP
+    - bidirectional
+  - - 14
+    - GND
+    - power_in
+  - - 15
+    - RESERVED
+    - no_connect
+  - - 16
+    - RESERVED
+    - no_connect
+  - - 17
+    - USIM_DATA
+    - bidirectional
+  - - 18
+    - USIM_RESET
+    - output
+  - - 19
+    - USIM_CLK
+    - output
+  - - 20
+    - V_USIM
+    - power_out
+  - - 21
+    - SPK_M
+    - output
+  - - 22
+    - SPK_P
+    - output
+  - - 23
+    - MIC1P
+    - input
+  - - 24
+    - MIC1N
+    - input
+  - - 25
+    - EAR1N
+    - output
+  - - 26
+    - EAR1P
+    - output
+  - - 27
+    - KEYSENSE_N1
+    - input
+  - - 28
+    - KEYSENSE_N0
+    - input
+  - - 29
+    - KEYPAD_0
+    - output
+  - - 30
+    - KEYPAD_2
+    - output
+  - - 31
+    - KEYSENSE_N2
+    - input
+  - - 32
+    - KEYSENSE_N3
+    - input
+  - - 33
+    - KEYPAD_1
+    - output
+  - - 34
+    - KEYPAD_4
+    - output
+  - - 35
+    - KEYPAD_3
+    - output
+  - - 36
+    - KEYSENSE_N4
+    - input
+  - - 37
+    - GND
+    - power_in
+  - - 38
+    - VBAT_BB
+    - power_in
+  - - 39
+    - VBAT_BB
+    - power_in
+  - - 40
+    - GND
+    - power_in
+  right:
+  - - 41
+    - GND
+    - power_in
+  - - 42
+    - VRTC
+    - bidirectional
+  - - 43
+    - GND
+    - power_in
+  - - 44
+    - VREG_AUX
+    - power_out
+  - - 45
+    - CURRENT_SINK
+    - open_collector
+  - - 46
+    - ADC2
+    - input
+  - - 47
+    - ADC1
+    - input
+  - - 48
+    - GPIO44
+    - bidirectional
+  - - 49
+    - GPIO40
+    - output
+  - - 50
+    - GPIO43
+    - bidirectional
+  - - 51
+    - GPIO1
+    - output
+  - - 52
+    - GPIO41
+    - bidirectional
+  - - 53
+    - GPIO42
+    - bidirectional
+  - - 54
+    - GPIO4
+    - input
+  - - 55
+    - I2C_SCL
+    - output
+  - - 56
+    - I2C_SDA
+    - bidirectional
+  - - 57
+    - GND
+    - power_in
+  - - 58
+    - GND
+    - power_in
+  - - 59
+    - MAIN_ANT
+    - passive
+  - - 60
+    - GND
+    - power_in
+  - - 61
+    - GND
+    - power_in
+  - - 62
+    - VBAT_RF
+    - power_in
+  - - 63
+    - VBAT_RF
+    - power_in
+  - - 64
+    - GND
+    - power_in
+  - - 65
+    - GND
+    - power_in
+  - - 66
+    - UART_RTS
+    - input
+  - - 67
+    - UART_CTS
+    - output
+  - - 68
+    - UART_RXD
+    - input
+  - - 69
+    - UART_RI
+    - output
+  - - 70
+    - UART_DCD
+    - output
+  - - 71
+    - UART_TXD
+    - output
+  - - 72
+    - UART_DTR
+    - input
+  - - 73
+    - PCM_DOUT
+    - output
+  - - 74
+    - PCM_DIN
+    - input
+  - - 75
+    - PCM_SYNC
+    - input
+  - - 76
+    - PCM_CLK
+    - output
+  - - 77
+    - GND
+    - power_in
+  - - 78
+    - GND
+    - power_in
+  - - 79
+    - GPS_ANT
+    - passive
+  - - 80
+    - GND
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 30
+  - 30
+  margin: 0.25
+  pads:
+  - - 1
+    - -15
+    - -9.5
+    - 1.8
+    - 0.6
+  - - 2
+    - -15
+    - -8.5
+    - 1.8
+    - 0.6
+  - - 3
+    - -15
+    - -7.5
+    - 1.8
+    - 0.6
+  - - 4
+    - -15
+    - -6.5
+    - 1.8
+    - 0.6
+  - - 5
+    - -15
+    - -5.5
+    - 1.8
+    - 0.6
+  - - 6
+    - -15
+    - -4.5
+    - 1.8
+    - 0.6
+  - - 7
+    - -15
+    - -3.5
+    - 1.8
+    - 0.6
+  - - 8
+    - -15
+    - -2.5
+    - 1.8
+    - 0.6
+  - - 9
+    - -15
+    - -1.5
+    - 1.8
+    - 0.6
+  - - 10
+    - -15
+    - -0.5
+    - 1.8
+    - 0.6
+  - - 11
+    - -15
+    - 0.5
+    - 1.8
+    - 0.6
+  - - 12
+    - -15
+    - 1.5
+    - 1.8
+    - 0.6
+  - - 13
+    - -15
+    - 2.5
+    - 1.8
+    - 0.6
+  - - 14
+    - -15
+    - 3.5
+    - 1.8
+    - 0.6
+  - - 15
+    - -15
+    - 4.5
+    - 1.8
+    - 0.6
+  - - 16
+    - -15
+    - 5.5
+    - 1.8
+    - 0.6
+  - - 17
+    - -15
+    - 6.5
+    - 1.8
+    - 0.6
+  - - 18
+    - -15
+    - 7.5
+    - 1.8
+    - 0.6
+  - - 19
+    - -15
+    - 8.5
+    - 1.8
+    - 0.6
+  - - 20
+    - -15
+    - 9.5
+    - 1.8
+    - 0.6
+  - - 21
+    - -9.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 22
+    - -8.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 23
+    - -7.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 24
+    - -6.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 25
+    - -5.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 26
+    - -4.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 27
+    - -3.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 28
+    - -2.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 29
+    - -1.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 30
+    - -0.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 31
+    - 0.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 32
+    - 1.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 33
+    - 2.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 34
+    - 3.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 35
+    - 4.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 36
+    - 5.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 37
+    - 6.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 38
+    - 7.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 39
+    - 8.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 40
+    - 9.5
+    - 15
+    - 0.6
+    - 1.8
+  - - 41
+    - 15
+    - 9.5
+    - 1.8
+    - 0.6
+  - - 42
+    - 15
+    - 8.5
+    - 1.8
+    - 0.6
+  - - 43
+    - 15
+    - 7.5
+    - 1.8
+    - 0.6
+  - - 44
+    - 15
+    - 6.5
+    - 1.8
+    - 0.6
+  - - 45
+    - 15
+    - 5.5
+    - 1.8
+    - 0.6
+  - - 46
+    - 15
+    - 4.5
+    - 1.8
+    - 0.6
+  - - 47
+    - 15
+    - 3.5
+    - 1.8
+    - 0.6
+  - - 48
+    - 15
+    - 2.5
+    - 1.8
+    - 0.6
+  - - 49
+    - 15
+    - 1.5
+    - 1.8
+    - 0.6
+  - - 50
+    - 15
+    - 0.5
+    - 1.8
+    - 0.6
+  - - 51
+    - 15
+    - -0.5
+    - 1.8
+    - 0.6
+  - - 52
+    - 15
+    - -1.5
+    - 1.8
+    - 0.6
+  - - 53
+    - 15
+    - -2.5
+    - 1.8
+    - 0.6
+  - - 54
+    - 15
+    - -3.5
+    - 1.8
+    - 0.6
+  - - 55
+    - 15
+    - -4.5
+    - 1.8
+    - 0.6
+  - - 56
+    - 15
+    - -5.5
+    - 1.8
+    - 0.6
+  - - 57
+    - 15
+    - -6.5
+    - 1.8
+    - 0.6
+  - - 58
+    - 15
+    - -7.5
+    - 1.8
+    - 0.6
+  - - 59
+    - 15
+    - -8.5
+    - 1.8
+    - 0.6
+  - - 60
+    - 15
+    - -9.5
+    - 1.8
+    - 0.6
+  - - 61
+    - 9.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 62
+    - 8.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 63
+    - 7.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 64
+    - 6.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 65
+    - 5.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 66
+    - 4.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 67
+    - 3.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 68
+    - 2.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 69
+    - 1.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 70
+    - 0.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 71
+    - -0.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 72
+    - -1.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 73
+    - -2.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 74
+    - -3.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 75
+    - -4.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 76
+    - -5.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 77
+    - -6.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 78
+    - -7.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 79
+    - -8.5
+    - -15
+    - 0.6
+    - 1.8
+  - - 80
+    - -9.5
+    - -15
+    - 0.6
+    - 1.8
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -13.85
+    - -9.5
+    - 0.65

@@ -1,0 +1,79 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_multiplexer
+taxonomy_5: uqfn_10
+taxonomy_14: texas_instruments
+taxonomy_15: ts3usb221arser
+name_readable_override: Texas Instruments TS3USB221ARSER USB 2.0 1:2 differential switch, UQFN-10
+manufacturer: Texas Instruments
+part_number_manufacturer: TS3USB221ARSER
+part_number_jlcpcb: C128396
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TS3USB221ARSER/C128396
+datasheet_url: https://www.ti.com/cn/lit/gpn/ts3usb221a
+datasheet_note: TI SCDS277C. RSE pinout p. 3, table 5.3, order and marking PDF p. 20, RSE0010A pp. 24–26.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_usb_multiplexer_uqfn_10_texas_instruments_ts3usb221arser
+  machine_solder: Package_DFN_QFN:Texas_UQFN-10_1.5x2mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: 1D+
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: 1D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: 2D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: 2D-
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: ~{OE}
+    type: input
+  pin_7:
+    number: '7'
+    name: D-
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: D+
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: S
+    type: input
+  pin_10:
+    number: '10'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 1.5
+  width: 2
+  height: 0.55
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.3 to 3.6 V recommended
+  temperature: -40 to 85 °C
+  data_rate: 480 Mbps USB 2.0
+  input_voltage: 0 to 5.5 V on I/O, increased resistance over 3.6 V
+drawing_handoff:
+  package_reference: RSE0010A 10 terminal UQFN.
+  dimensions: 1.5 × 2.0 mm, height 0.5 to 0.6 mm, pitch 0.50 mm.
+  orientation: Pin 1 at upper left, GND centered at bottom, VCC centered at top.
+  marking: TI p. 20 accepts LH7, LHH, LHO, LHR and LHV. JLC C128396 photo 3 shows LH7 with dot below left when
+    read. Omit auxiliary strokes.
+  model_reference: TI RSE0010A midpoints. Simplified index pad chamfer and lead ends.
+  land_pattern: KiCad Texas UQFN-10 with 0.55 mm long side lands on 0.5 mm pitch, wider corners. Review p.
+    25 against the older 0.58 mm side lands.
+  board_evidence: Rank 105. Both boards route pin 9 to SELECT. One uses 3.3 V and the other places TXO and
+    RXI on common pins 7 and 8. Verify VCC and UART logic levels there.
+  assembly: Check active-low enable and both pair polarities. Match USB lengths, limit stubs and decouple VCC.

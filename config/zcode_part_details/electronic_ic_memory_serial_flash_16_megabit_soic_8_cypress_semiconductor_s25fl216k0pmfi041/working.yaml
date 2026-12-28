@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_16_megabit
+taxonomy_5: soic_8
+taxonomy_14: cypress_semiconductor
+taxonomy_15: s25fl216k0pmfi041
+name_readable_override: Cypress Semiconductor S25FL216K0PMFI041 16 Mbit dual-output SPI flash, SOIC-8
+manufacturer: Cypress Semiconductor
+part_number_manufacturer: S25FL216K0PMFI041
+part_number_jlcpcb: C6472018
+product_url: https://jlcpcb.com/partdetail/7425220-S25FL216K0PMFI041/C6472018
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603215822165340160-C6472018.pdf
+datasheet_note: Cypress 002-00719 Rev. *K, pinout pp. 4–5, selection and marking p. 6, SOA008 p. 31.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_memory_serial_flash_16_megabit_soic_8_cypress_semiconductor_s25fl216k0pmfi041
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: CS
+    type: input
+  pin_2:
+    number: '2'
+    name: SO
+    type: output
+  pin_3:
+    number: '3'
+    name: WP
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI/IO0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCK
+    type: input
+  pin_7:
+    number: '7'
+    name: HOLD
+    type: input
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 6
+  width: 4.9
+  height: 1.75
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  capacity: 16 Mbit
+  interface: SPI, dual output, up to 65 MHz
+drawing_handoff:
+  package_reference: SOIC-8_3.9x4.9mm_P1.27mm. Model 04 is 150 mil SOIC. Packing 1 is tube. Exclude model 01
+    at 208 mil.
+  dimensions: 3.9 × 4.9 mm body, 1.27 mm pitch. Display span 6 mm and height 1.75 mm.
+  orientation: CS at pin 1 by the index. Count counterclockwise in top view.
+  marking: Table 4.1 specifies FL216KIF for 01 and 04. Position approximate, no trace or logo.
+  model_reference: KiCad SOIC-8_3.9x4.9mm_P1.27mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: Model 04 is 150 mil SOIC. Packing 1 is tube. Exclude model 01 at 208 mil.
+  board_evidence: Rank 261. SOIC8_150MIL land rows 5.2 mm apart with WP and HOLD high. Select 04 by package,
+    tube by catalogue choice.
+  assembly: Only dual output on this flash. WP and HOLD are not IO2 and IO3 despite library aliases. Confirm
+    boot commands.

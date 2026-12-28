@@ -1,0 +1,107 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: qfn_16
+taxonomy_14: nxp
+taxonomy_15: mma8452qr1
+manufacturer: NXP Semiconductors
+part_number_manufacturer: MMA8452QR1
+name_readable_override: NXP MMA8452QR1 three-axis 12-bit accelerometer, QFN-16
+product_url: https://jlcpcb.com/partdetail/NXPSemicon-MMA8452QR1/C11360
+datasheet_url: https://www.nxp.com.cn/docs/en/data-sheet/MMA8452Q.pdf
+datasheet_note: NXP MMA8452Q. Order p. 1, pins p. 5, board guidance pp. 47–48, outline 98ASA00063D p. 50.
+part_number_jlcpcb: C11360
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8452qr1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8452qr1
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: BYP
+    type: passive
+  pin_3:
+    number: '3'
+    name: DNC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: SCL
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SA0
+    type: input
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: INT2
+    type: output
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: INT1
+    type: output
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.95 to 3.6 V
+  io_supply: 1.62 to 3.6 V
+  temperature: -40 to 85 °C
+  range: ±2, ±4 or ±8 g
+  interface: I²C 0x1C or 0x1D
+drawing_handoff:
+  package_reference: QFN-COL 16 terminals 98ASA00063D, five on each side and three at each end.
+  dimensions: 3 × 3 × 1 mm, pitch 0.5 mm.
+  orientation: VDDIO pin 1 at upper left. Check the sensor axes before changing footprint rotation.
+  marking: JLC C11360 photo 3, 8452 on middle line with dot below left as read. Omit the other two lines as
+    trace fields. Current NXP outline confirms index only.
+  model_reference: NXP page 50 nominal package, simplified terminal tips and underside. No solderable centre
+    in footprint.
+  land_pattern: Figure 14. Copper 0.813 × 0.305 mm at 1.275 offset. No EP or central paste per p. 47. Verify
+    0.787 × 0.280 mm stencil openings before release.
+  board_evidence: Rank 108. Both boards use 3.3 V, same 5/3/5/3 layout with 0.80 × 0.30 mm pads. Second leaves
+    INT1 and INT2 unused. Confirm SA0 and BYP.
+  assembly: Keep pin 3 floating. Use 0.1 µF at BYP. Follow NXP stress guidance including 2 mm clearance, isolated
+    copper under body and reflow only.

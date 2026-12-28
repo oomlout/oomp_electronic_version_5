@@ -1,0 +1,140 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_6_axis
+taxonomy_5: qfn_24
+taxonomy_14: invensense
+taxonomy_15: icm_20649
+manufacturer: InvenSense
+part_number_manufacturer: ICM-20649
+name_readable_override: InvenSense ICM-20649 wide-range six-axis accelerometer and gyroscope, QFN-24
+product_url: https://jlcpcb.com/partdetail/TDKInvenSense-ICM20649/C475538
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590908723881988096-C475538.pdf
+datasheet_note: InvenSense DS-000192 Rev. 1.0, pp. 14, 20–21, Fig. 13 and Table 20 pp. 84–85, Table 21 and
+  Fig. 14 p. 86.
+part_number_jlcpcb: C475538
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_imu_6_axis_qfn_24_invensense_icm_20649
+  machine_solder: OOMP_Custom:electronic_ic_sensor_imu_6_axis_qfn_24_invensense_icm_20649
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: AUX_CL
+    type: output
+  pin_8:
+    number: '8'
+    name: VDDIO
+    type: power_in
+  pin_9:
+    number: '9'
+    name: AD0/SDO
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: REGOUT
+    type: power_out
+  pin_11:
+    number: '11'
+    name: FSYNC
+    type: input
+  pin_12:
+    number: '12'
+    name: INT1
+    type: output
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: INT2
+    type: output
+  pin_20:
+    number: '20'
+    name: RESV_GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: AUX_DA
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: ~{CS}
+    type: input
+  pin_23:
+    number: '23'
+    name: SCL/SCLK
+    type: input
+  pin_24:
+    number: '24'
+    name: SDA/SDI
+    type: bidirectional
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.9
+  lead_pitch: 0.4
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.54
+electrical:
+  supply_voltage: VDD and VDDIO 1.71 to 3.6 V
+  interface: SPI to 7 MHz or I²C to 400 kHz
+  axes: Three acceleration and three angular velocity
+drawing_handoff:
+  package_reference: 24-pin package with rectangular die attach pad. Centre is unnumbered in the pin table.
+  dimensions: 3 × 3 × 0.90 mm. 0.4 mm pitch, 1.70 × 1.54 mm exposed metal.
+  orientation: Pin 1 at upper left. Maintain axis convention from sensor datasheet when orienting the board.
+  marking: Table 21 and Fig. 14 explicitly show IC2649 below and right of the top left index. Exclude the lot
+    and YYWW lines.
+  model_reference: Nominal Fig. 13 package. Simplified contact ends. Rectangular underside with pin 1 corner
+    relief.
+  land_pattern: 0.55 × 0.20 mm at ±1.50 mm from the source. Perimeter only pending specific die-attach and
+    stencil instructions.
+  board_evidence: Rank 231 Adafruit ICM20649. VDDIO and VDD on 3.3 V, pin 20 correctly grounded. Original THERMAL
+    1.54 mm square connected to ground. This extra land is excluded.
+  assembly: Hold centre pad and paste approval until sensor-specific mounting instructions confirm whether
+    it may be soldered. Ground unused FSYNC. Do not reuse MPU-9250 pin 1 or 19 wiring.

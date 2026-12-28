@@ -1,0 +1,80 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_boost
+taxonomy_5: pwson_10_ep
+taxonomy_14: texas_instruments
+taxonomy_15: tps63060dscr
+name_readable_override: Texas Instruments TPS63060DSCR adjustable buck-boost converter, PWSON-10
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS63060DSCR
+part_number_jlcpcb: C48567
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS63060DSCR/C48567
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/tps63060.pdf
+datasheet_note: TI TPS63060, DSC package. Order table PDF p. 23, outline and copper pp. 28–29.
+kicad:
+  symbol: Regulator_Switching:TPS63060
+  machine_solder: Package_SON:Texas_S-PWSON-N10_ThermalVias
+pins:
+  pin_1:
+    number: '1'
+    name: L1
+    type: input
+  pin_2:
+    number: '2'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: PS/SYNC
+    type: input
+  pin_5:
+    number: '5'
+    name: PG
+    type: output
+  pin_6:
+    number: '6'
+    name: VAUX
+    type: passive
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: FB
+    type: input
+  pin_9:
+    number: '9'
+    name: VOUT
+    type: power_out
+  pin_10:
+    number: '10'
+    name: L2
+    type: input
+  pin_11:
+    number: '11'
+    name: PGND
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.8
+  lead_pitch: 0.5
+electrical:
+  input_voltage: 2.5 to 12 V
+  output_voltage: Adjustable
+  topology: Synchronous buck-boost
+drawing_handoff:
+  package_reference: TI DSC 10-lead power WSON.
+  dimensions: 3 mm square, 0.80 mm maximum height. 1.70 × 2.15 mm exposed ground.
+  orientation: L1 at upper left after rotating TI plan to lead rows on left and right.
+  marking: QUJ per order table. Dot lower left when read upright. Omit lot and tracking codes.
+  model_reference: Nominal mould, side lands and four thermal tabs per end.
+  land_pattern: KiCad DSC via pattern, 0.85 × 0.28 mm side lands at 0.5 mm pitch. Check tenting and paste.
+  board_evidence: Rank 269 Verter board has rotated rows, multiple PGND contacts and vias. Original ground
+    width 1.66 mm.
+  assembly: Use the adjustable part and check feedback divider. Solder pad 11 to power ground.

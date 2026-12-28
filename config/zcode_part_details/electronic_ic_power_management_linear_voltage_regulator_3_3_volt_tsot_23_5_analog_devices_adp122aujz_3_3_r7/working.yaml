@@ -1,0 +1,56 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: tsot_23_5
+taxonomy_14: analog_devices
+taxonomy_15: adp122aujz_3_3_r7
+name_readable_override: Analog Devices ADP122AUJZ-3.3-R7 300 mA linear regulator, TSOT-23-5
+manufacturer: Analog Devices
+part_number_manufacturer: ADP122AUJZ-3.3-R7
+part_number_jlcpcb: C143910
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADP122AUJZ_3_3R7/C143910
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586205476682285056-C143910.pdf
+datasheet_note: Analog Devices ADP122/123. Fixed part UJ pins p. 6, order and marking p. 21.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_tsot_23_5_analog_devices_adp122aujz_3_3_r7
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1
+  lead_pitch: 0.95
+electrical:
+  output_voltage: 3.3 V fixed
+  output_current: 300 mA maximum, thermally limited
+  input_voltage: 2.3 to 5.5 V subject to dropout
+drawing_handoff:
+  package_reference: UJ-5 thin SOT.
+  dimensions: 2.8 × 2.9 mm nominal span. Lead pitch 0.95 mm.
+  orientation: VIN at pin 1, EN at 3.
+  marking: LEF per Analog Devices p. 21 and JLCPCB C143910. No variable symbols.
+  model_reference: KiCad TSOT-23-5 with representative 1 mm height.
+  land_pattern: Thin SOT, Vin and Vout adjacent across the body.
+  board_evidence: Rank 282 TFT shield. 5 V input, enable high, BYP left open as needed for pin 4 NC. Verify
+    that VCC requires 3.3 V.
+  assembly: Check dropout and heat dissipation under load.

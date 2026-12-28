@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: cclga_7
+taxonomy_14: stmicroelectronics
+taxonomy_15: lps28dfwtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: LPS28DFWTR
+name_readable_override: STMicroelectronics LPS28DFWTR water-resistant dual-range pressure sensor, CCLGA-7
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LPS28DFWTR/C3263277
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589784713004560384-C3263277.pdf
+datasheet_note: ST DS13317 Rev 1. Features p. 1, pin table p. 3, outline figure 19 on p. 42.
+part_number_jlcpcb: C3263277
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_cclga_7_stmicroelectronics_lps28dfwtr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_cclga_7_stmicroelectronics_lps28dfwtr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SA0
+    type: input
+  pin_3:
+    number: '3'
+    name: SCL
+    type: input
+  pin_4:
+    number: '4'
+    name: INT_DRDY
+    type: output
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: PAD2LID
+    type: passive
+dimensions_mm:
+  length: 2.8
+  width: 2.8
+  height: 1.95
+  port_diameter: 1.58
+electrical:
+  supply_voltage: 1.7 to 3.6 V
+  temperature: -40 to 85 °C
+  range: 260 to 1260 or 260 to 4060 hPa
+  interface: I²C or MIPI I3C
+  resolution: 24 bits, 1 to 200 Hz
+drawing_handoff:
+  package_reference: CCLGA-7L with metal pressure port.
+  dimensions: 2.8 × 2.8 mm, height 1.95 typical and 2.1 maximum. Neck diameter 1.88, upper flange 2.35 and
+    aperture 1.58 mm.
+  orientation: Top view with SDA on left. Pad 1 chamfer near top, SA0 below. Figure 19 shows the pads from
+    underneath.
+  marking: Figure 19 and JLC C3263277 photo 3 show the open pressure port without a readable top legend. Keep
+    port clear. Index chamfer below.
+  model_reference: ST figure 19 seal envelope and aperture. Transition radii, gel surface depth, metal finish
+    and ceramic colour illustrative.
+  land_pattern: Mirrored terminal dimensions from figure 19, outer centres 2.25 mm apart and paired pad pitch
+    1.15 mm. Check mask, stencil and O-ring pressure before fabrication.
+  board_evidence: Rank 106. Rotate both 3.3 V board patterns 180 degrees to match this view. Both tie pad 7
+    to ground, distinct from pin 5 in the device definition.
+  assembly: Keep liquid seal pressure off the sensor diaphragm. Check lid grounding, port access, address strap,
+    bus pull-ups and decoupling. No cleaning fluid in port.

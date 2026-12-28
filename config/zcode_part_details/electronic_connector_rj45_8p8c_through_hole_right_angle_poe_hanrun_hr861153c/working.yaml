@@ -1,0 +1,110 @@
+taxonomy_2: connector
+taxonomy_3: rj45
+taxonomy_4: 8p8c
+taxonomy_5: through_hole
+taxonomy_6: right_angle
+taxonomy_7: poe
+taxonomy_14: hanrun
+taxonomy_15: hr861153c
+manufacturer: HanRun
+part_number_manufacturer: HR861153C
+name_readable_override: HanRun HR861153C 10/100BASE-TX PoE magnetic jack, yellow and green LEDs
+product_url: https://www.lcsc.com/product-detail/C19724782.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/2094541381a18a5bff6454bf5ebc1136.pdf?productCode=C19724782
+datasheet_note: HanRun HR861153C Rev 00 pp. 1-2. P8 NC internally, physically absent per p. 2. LCSC C19724782
+  listing confirms marking.
+part_number_jlcpcb: C19724782
+kicad:
+  symbol: OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c
+  machine_solder: OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: TD+
+    type: passive
+  pin_2:
+    number: '2'
+    name: TD-
+    type: passive
+  pin_3:
+    number: '3'
+    name: RD+
+    type: passive
+  pin_4:
+    number: '4'
+    name: TCT
+    type: passive
+  pin_5:
+    number: '5'
+    name: RCT
+    type: passive
+  pin_6:
+    number: '6'
+    name: RD-
+    type: passive
+  pin_7:
+    number: '7'
+    name: GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: V+
+    type: passive
+  pin_10:
+    number: '10'
+    name: V-
+    type: passive
+  pin_11:
+    number: '11'
+    name: YLW+
+    type: passive
+  pin_12:
+    number: '12'
+    name: YLW-
+    type: passive
+  pin_13:
+    number: '13'
+    name: GRN+
+    type: passive
+  pin_14:
+    number: '14'
+    name: GRN-
+    type: passive
+  pin_S1:
+    number: S1
+    name: SHLD1
+    type: passive
+  pin_S2:
+    number: S2
+    name: SHLD2
+    type: passive
+dimensions_mm:
+  length: 17.98
+  width: 21.6
+  height: 18.26
+  body_height: 13.95
+  body_width: 16.0
+  tail_length: 3.05
+  post_pitch: 11.43
+electrical:
+  interface: 10/100BASE-TX 1CT:1CT, IEEE 802.3af, rectified PoE outputs
+  isolation: 1500 Vrms 1 minute 0.5 mA P1+P6 to J2+J3
+  ocl: 350 µH minimum at 100 kHz 100 mV with 8 mA DC
+  led: 585 nm yellow and 568 nm green, 1.8 to 2.8 V at 20 mA
+drawing_handoff:
+  package_reference: Tab down, integrated magnetics and rectifier. No equivalence asserted to LPJ0284GDNL.
+  dimensions: 16 wide by 21.60 max by 13.95 max. With springs 17.98 ±0.50 wide and 15.21 ±0.50 above board.
+    Tails 3.05 min.
+  orientation: P. 2 mounting view rotated 180 degrees for entry at positive PCB Y. Looking into port, yellow
+    left anode 11 and green right anode 13. Pair polarity follows dotted ends 1 and 3.
+  marking: HanRun and HR861153C on shield per p. 2 top view and https://assets.lcsc.com/images/lcsc/900x900/20240116_HANRUN-Zhongshan-HanRun-Elec-HR861153C_C19724782_front.jpg
+    (plain type, omit date and agency marks).
+  model_reference: Drawing p. 2. Display entry at -Y. Interpret depth and body height at maximum, tail length
+    at minimum, post shapes and spring profiles approximate.
+  land_pattern: P. 2. Nine 0.89 holes, omit 8. Four 1.02 LED holes, two 1.63 shields 15.49 apart and two 3.25
+    NPTH. Copper diameters chosen for annulus. Flange 10.92 forward of posts.
+  board_evidence: Three CONN-16253 boards. Pins 1-7, 9-14 agree by function, S1 and S2 grounded to GND-ISO.
+    Unused pin 8 also tied to GND-ISO in layout. LED drill 0.90 below 1.02, shell pitch 15.75 not 15.49.
+  assembly: Hold for footprint review. Revise LED and shield holes before use. Check isolation, external LED
+    resistors, PoE load and board edge. Never assign the other named part on shared description alone.

@@ -1,0 +1,129 @@
+taxonomy_2: module
+taxonomy_3: gps
+taxonomy_14: globaltop
+taxonomy_15: fgpmmopa6h
+manufacturer: GlobalTop
+part_number_manufacturer: FGPMMOPA6H
+name_readable_override: GlobalTop FGPMMOPA6H GPS module with ceramic patch antenna
+product_url: https://learn.adafruit.com/adafruit-ultimate-gps/downloads
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/GlobalTop-FGPMMOPA6H-Datasheet-V0A.pdf
+datasheet_note: GlobalTop FGPMMOPA6H preliminary datasheet V0A, 2012-01-31. Cover, mechanical views p. 10,
+  layout p. 11, pin descriptions pp. 13–15 and ratings pp. 16–17. Local reference only. Check redistribution
+  rights before publishing.
+kicad:
+  symbol: OOMP_Custom:electronic_module_gps_globaltop_fgpmmopa6h
+  machine_solder: OOMP_Custom:electronic_module_gps_globaltop_fgpmmopa6h
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: passive
+  pin_2:
+    number: '2'
+    name: NRESET
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: VBACKUP
+    type: passive
+  pin_5:
+    number: '5'
+    name: 3D-FIX
+    type: passive
+  pin_6:
+    number: '6'
+    name: NC
+    type: passive
+  pin_7:
+    number: '7'
+    name: NC
+    type: passive
+  pin_8:
+    number: '8'
+    name: GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: TX
+    type: passive
+  pin_10:
+    number: '10'
+    name: RX
+    type: passive
+  pin_11:
+    number: '11'
+    name: EX_ANT
+    type: passive
+  pin_12:
+    number: '12'
+    name: GND
+    type: passive
+  pin_13:
+    number: '13'
+    name: 1PPS
+    type: passive
+  pin_14:
+    number: '14'
+    name: RTCM
+    type: passive
+  pin_15:
+    number: '15'
+    name: NC
+    type: passive
+  pin_16:
+    number: '16'
+    name: NC
+    type: passive
+  pin_17:
+    number: '17'
+    name: NC
+    type: passive
+  pin_18:
+    number: '18'
+    name: NC
+    type: passive
+  pin_19:
+    number: '19'
+    name: GND
+    type: passive
+  pin_20:
+    number: '20'
+    name: NC
+    type: passive
+dimensions_mm:
+  length: 16.0
+  width: 16.0
+  height: 5.2
+  patch_size: 15.0
+  patch_thickness: 2.5
+  pitch: 1.5
+  clearance_hole_diameter: 1.2
+electrical:
+  supply: 3.0–4.3 V, typically 3.3 V. Ripple below 50 mVpp.
+  backup: 2.0–4.3 V, typically 3.0 V. Leave open if unused.
+  current: 25 mA acquisition, 20 mA tracking at 3.3 V and 1 Hz
+  receiver: GPS L1 1575.42 MHz, 66 channels, 1 Hz default, up to 10 Hz
+  serial: TTL UART 9600 bps default. 1PPS 2.8 V CMOS output.
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: 20-pin castellated GPS receiver with ceramic patch antenna and shielding cover.
+  dimensions: 16 × 16 mm. Use 5.2 mm overall including the feed dome per p. 10. The 4.7 mm summary dimension
+    on p. 17 stops at the patch face. Assembly tolerance ±0.2 mm.
+  orientation: Top view, pin 1 VCC at upper left. Pin 10 RX at lower left, 11 EX_ANT lower right, 20 NC upper
+    right. Display rotated 90° counterclockwise.
+  marking: GTPA013 below feed in V0A cover photograph. Antenna sample only. Do not assume all revisions share
+    it. Underside revision, logo and production details omitted.
+  model_reference: Front and rear photos p. 1, outline p. 10. Gold castellations, green substrate, shield,
+    tan ceramic and silver patch. Tuning cuts, feed profile and individual layer detail illustrative.
+  land_pattern: P. 11 top view. Two rows of ten 2 × 1 mm lands at X ±8 mm, pitch 1.5 mm. Ø1.20 mm clearance
+    at X +0.20, Y −0.80 mm. Centre origin, positive Y down.
+  board_evidence: Rank 28. All 11 match pin order and Y spacing. Five use X ±8 and six use ±7.5 mm. All use
+    3 mm relief rather than 1.20 mm, six centred at (+0.50, −0.85) mm. Confirm feed clearance and module revision.
+  assembly: Keep antenna horizontal with clear sky view. Keep NC pins open. NRESET active low, float if unused.
+    EX_ANT carries RF input and DC output. Check active antenna load, detection and bias on pp. 15–17 before
+    connecting.

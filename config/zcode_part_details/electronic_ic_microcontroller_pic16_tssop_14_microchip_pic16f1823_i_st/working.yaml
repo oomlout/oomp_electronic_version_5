@@ -1,0 +1,99 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: pic16
+taxonomy_5: tssop_14
+taxonomy_14: microchip
+taxonomy_15: pic16f1823_i_st
+name_readable_override: Microchip PIC16F1823-I/ST 8-bit flash microcontroller, industrial TSSOP-14
+manufacturer: Microchip
+part_number_manufacturer: PIC16F1823-I/ST
+part_number_jlcpcb: C194076
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-PIC16F1823_IST/C194076
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883666449666048-C194076.pdf
+datasheet_note: Microchip DS40001413E. Allocation p. 5, supply limits p. 325, ST marking p. 394, outline pp.
+  410–411, footprint p. 412, ordering p. 420.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_pic16_tssop_14_microchip_pic16f1823_i_st
+  machine_solder: Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: RA5/OSC1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: RA4/OSC2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: RA3/MCLR/VPP
+    type: input
+  pin_5:
+    number: '5'
+    name: RC5/RX
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: RC4/TX
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: RC3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: RC2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: RC1/SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: RC0/SCL
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: RA2
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: RA1/ICSPCLK
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: RA0/ICSPDAT/DACOUT
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 4.4
+  lead_span: 6.4
+  height: 1.2
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 1.8 to 5.5 V up to 16 MHz, 2.5 to 5.5 V up to 32 MHz
+  memory: 2K flash words, 128 B RAM, 256 B EEPROM
+  temperature: −40 to +85 °C
+  peripherals: EUSART, SPI or I²C, eight 10-bit ADC channels
+drawing_handoff:
+  package_reference: ST plastic TSSOP, industrial F grade device. Do not substitute LF or the 16-pad QFN pinout.
+  dimensions: Body 4.9–5.1 × 4.3–4.5 mm. 6.40 mm lead span, 1.20 maximum height and 0.65 mm pitch.
+  orientation: VDD1 upper left and VSS14 upper right. Rotate printed code clockwise 90° from leads-below photograph.
+  marking: Microchip p. 394 gives F1823EST for extended grade. Exact industrial sample https://rs.jlcpcb.com/smt-static/inner/image/component/8821383637925216256-C194076/C194076-%E7%99%BD.jpg
+    reads F1823IST. Omit logo, date and trace lines.
+  model_reference: KiCad TSSOP-14 at maximum height, 6.40 × 5.00 mm overall. Pin index and ink illustrative.
+  land_pattern: Microchip p. 412 rows 5.90 mm apart with 1.45 × 0.45 lands versus KiCad 5.75 mm and 1.55 ×
+    0.40.
+  board_evidence: Rank 90. Both SparkFun IC-11992 placements are on B.Cu with 0.3048 × 0.9906 lands on 5.8356
+    rows. Mirror for bottom. RC1 and RC0 are SDA and SCL, while UART_TX is at RX5 and UART_RX at TX6. Net names
+    appear host-relative. Confirm APFCON selection and firmware.
+  assembly: Program the correct board firmware and configuration words. Verify UART direction at both ends
+    and protect ICSP access to RA0, RA1 and MCLR.

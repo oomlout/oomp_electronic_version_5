@@ -1,0 +1,76 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_14: amphenol_fci
+taxonomy_15: 10104111_0001lf
+manufacturer: Amphenol FCI
+part_number_manufacturer: 10104111-0001LF
+name_readable_override: Amphenol FCI 10104111-0001LF right-angle SMT Micro USB Type AB receptacle
+product_url: https://www.amphenol-cs.com/product/101041110001lf.html
+datasheet_url: https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10104111.pdf
+datasheet_note: Amphenol FCI drawing 10104111 p. 1 and GS-12-641 pp. 2, 3 and 7. Exact Micro A/B five-position
+  receptacle. The KiCad Micro B symbol is used only for the identical USB pin roles.
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10104111_0001lf
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: passive
+  pin_2:
+    number: '2'
+    name: D-
+    type: passive
+  pin_3:
+    number: '3'
+    name: D+
+    type: passive
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 8.8
+  width: 6.3
+  height: 3.07
+  shell_width: 7.5
+  shell_length: 5.0
+  shell_height: 2.5
+  pitch: 0.65
+  opening_width: 6.9
+electrical:
+  contacts: 5
+  contact_material: Copper alloy, 30 microinch gold over nickel
+  housing: Gray glass-filled thermoplastic
+  shell: Stainless steel, tin over nickel
+  current_rating: Pins 1 and 5 at 1.8 A with pins 2, 3 and 4 at 0.5 A simultaneously. Signal contacts alone
+    1 A per contact. GS-12-641 p. 3 at 25 C.
+  operating_temperature: -30 to +80 C
+drawing_handoff:
+  package_reference: Micro USB Type AB female, all SMT. Four shell lands. No locator posts.
+  dimensions: 8.80 mm across ears, 8.06 mm across mouth, 7.50 x 5.00 x 2.50 mm shield. Overall 3.07 mm high.
+    Display depth estimated at 6.30 mm with lips and tails.
+  orientation: PCB top view, opening toward lower board edge. Pin 1 VBUS at left, pin 5 GND at right. Shell
+    SH separate from GND.
+  marking: No fixed legend on drawing 10104111. Omit text, pin labels and variable production marks.
+  model_reference: 10104111 p. 1. Rectangular opening, 3.45 mm tongue, 4.75 mm spring spacing, gray insert
+    and gold contacts. Fold, tail and spring profiles illustrative.
+  land_pattern: Drawing PCB layout. Five 0.40 x 1.40 mm lands on 0.65 mm pitch. Shell row 2.85 mm forward.
+    Two 2.30 x 1.90 mm lands at X +/-3.75, two 1.80 x 1.90 mm at X +/-1.15. Board edge Y +1.10 mm, 1.45 mm
+    from shell row.
+  board_evidence: Rank 315. Redesign only. Reject all nine CONN-11794 sites as drop-ins. Two 0.85 mm locator
+    holes, different setback and either three shield lands or no numbered shield contacts. Identity unconfirmed.
+  assembly: HOLD ASSEMBLY. Redesign shell copper, stencil and board edge. Check ID wiring and shell grounding
+    individually.

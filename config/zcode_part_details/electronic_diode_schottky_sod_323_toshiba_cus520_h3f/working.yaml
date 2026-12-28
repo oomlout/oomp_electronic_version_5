@@ -1,0 +1,46 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_323
+taxonomy_14: toshiba
+taxonomy_15: cus520_h3f
+name_readable_override: Toshiba CUS520,H3F Schottky diode, 30 V 200 mA, USC SOD-323
+manufacturer: Toshiba
+part_number_manufacturer: CUS520,H3F
+part_number_jlcpcb: C324473
+product_url: https://jlcpcb.com/partdetail/TOSHIBA-CUS520H3F/C324473
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838187649392640-C324473.pdf
+datasheet_note: Toshiba CUS520 Rev. 5.0, 2014-04-14. USC circuit p. 1, limits and marking p. 2, layout p. 3
+  and package p. 5. H3F suffix per order listing.
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: Diode_SMD:D_SOD-323
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 1.7
+  width: 1.25
+  height: 0.9
+  overall_length: 2.5
+electrical:
+  reverse_voltage: 30 V
+  average_forward_current: 200 mA
+  peak_forward_current: 300 mA
+  nonrepetitive_peak: 1 A
+  operating_temperature: -40 to 100 °C
+  forward_voltage: 0.6 V max at 200 mA
+drawing_handoff:
+  dimensions: 1.70 × 1.25 × 0.90 mm nominal. Overall 2.5 ±0.2 mm.
+  orientation: Cathode band left at pin 1 K, anode right at pin 2.
+  marking: Figure 6.1, p. 2. RA reads upright with the cathode band on the left. Font illustrative.
+  model_reference: KiCad SOD-323 STEP with nominal USC height. Bend radii illustrative.
+  land_pattern: Toshiba p. 3 recommends 0.8 × 0.9 mm on 2.3 mm centres. Check wetting and paste against existing
+    pads.
+  board_evidence: Rank 83. All three GPS revisions place C on VBACKUP and A on N$1. Map C to 1, A to 2. Original
+    pads 1.35 × 0.8 mm rotated 90° at ±1.27 mm. Confirm reverse leakage against backup budget.

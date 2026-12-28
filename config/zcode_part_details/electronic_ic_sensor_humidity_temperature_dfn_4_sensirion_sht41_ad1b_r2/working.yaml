@@ -1,0 +1,56 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_4
+taxonomy_14: sensirion
+taxonomy_15: sht41_ad1b_r2
+name_readable_override: Sensirion SHT41-AD1B-R2 digital relative humidity and temperature sensor
+manufacturer: Sensirion
+part_number_manufacturer: SHT41-AD1B-R2
+part_number_jlcpcb: C7461861
+product_url: https://jlcpcb.com/partdetail/Sensirion-SHT41_AD1BR2/C7461861
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590905828335427584-C7461861.pdf
+datasheet_note: Sensirion SHT4x v6.2 August 2023, p. 1 and Figs. 15, 17, 18 pp. 14–16. Standard open version.
+kicad:
+  symbol: Sensor_Humidity:SHT4x
+  machine_solder: Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 1.5
+  width: 1.5
+  height: 0.54
+  lead_pitch: 0.8
+electrical:
+  supply_voltage: 1.08 to 3.6 V
+  interface: I²C 0x44
+  humidity: 0–100 %RH
+  temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: Fig. 15. DFN-4 with isolated central pad and no filter.
+  dimensions: 1.50 mm square, 0.54 mm high. Opening diameter 0.60 mm, centre metal 0.4 × 1.0 mm.
+  orientation: Top view. Dot and pin 1 SDA at upper left.
+  marking: §5.4 Fig. 18 specifies SH4x and product characters AD1. Use SH41 and AD1. Omit three trace characters.
+  model_reference: Open moulding and inset sensor. Port depth, die appearance and ink tone illustrative. Two
+    text regions avoid the port.
+  land_pattern: KiCad Sensirion SHT4x NoCentralPad, 0.50 × 0.30 mm pads on 1.40 × 0.80 mm centres per Fig.
+    17.
+  board_evidence: Rank 163. Both boards place SDA on 1, SCL on 2, VDD on 3.3 V. Original 0.55 × 0.35 mm pads
+    have the recommended centres.
+  assembly: No copper under the body except pin lands. Leave centre unsoldered. Observe heater duty limits,
+    avoid board wash.

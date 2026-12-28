@@ -1,0 +1,52 @@
+taxonomy_2: diode
+taxonomy_3: tvs
+taxonomy_4: sod_523
+taxonomy_14: nexperia
+taxonomy_15: pesd24vs1ub_115
+manufacturer: Nexperia
+part_number_manufacturer: PESD24VS1UB,115
+name_readable_override: Nexperia PESD24VS1UB,115 24 V unidirectional ESD protection diode, SOD523
+product_url: https://www.nexperia.com/product/PESD24VS1UB
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/PESD24VS1UB.pdf
+datasheet_note: PESD24VS1UB Nexperia pp. 2-4, 8-9. Product ordering table confirms ,115 reel and N5. Zener
+  symbol for unidirectional avalanche suppression.
+kicad:
+  symbol: Device:D_Zener
+  machine_solder: OOMP_Custom:electronic_diode_tvs_sod_523_nexperia_pesd24vs1ub_115
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.63
+  body_length: 1.2
+  lead_width: 0.3
+electrical:
+  reverse_standoff: 24 V
+  breakdown_voltage: 26.5 to 27.5 V at 5 mA, 25 C
+  clamping_voltage: 36 V max at 1 A, 70 V max at 3 A, 8/20 us
+  peak_pulse: 160 W, 3 A, non-repetitive 8/20 us
+  capacitance: 23 pF typical, 50 pF maximum at 0 V and 1 MHz
+  esd: 23 kV contact IEC 61000-4-2
+drawing_handoff:
+  package_reference: SC-79 SOD523. Unidirectional, 24 V working voltage. Generic 0603 designation alone is
+    insufficient.
+  dimensions: Moulding 1.2 x 0.8 mm. Mounted height range 0.58 to 0.65 mm, span 1.55 to 1.70 mm.
+  orientation: Band at negative X, pad 1 cathode left, 2 anode right. Source A=1 and C=2 reversed. Remap by
+    function.
+  marking: P. 2 table 4 N5 with bar at cathode. Character size and alignment illustrative.
+  model_reference: KiCad D_SOD-523 1.60 x 0.80 x 0.63 mm. Cathode stripe from X -0.516 to -0.266. N5 right
+    of stripe.
+  land_pattern: P. 9 Fig. 10. Lands 0.50 x 0.60 mm, 1.40 pitch. Centred paste windows 0.40 x 0.50 mm.
+  board_evidence: Rank 319 DIO-14502. All twelve sites use 1.10 x 1.00 mm generic lands at 1.70 mm pitch with
+    anode 1 grounded. No verified MPN. Reorient by 180 degrees if using the legacy copper.
+  assembly: Hold. Check polarity and terminal overlap. Verify clamp and capacitance per protected net, especially
+    3.3 V, CC, WAKE and RESET. No automatic substitution.

@@ -1,0 +1,77 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_6
+taxonomy_14: te_connectivity
+taxonomy_15: hpp845e131r1
+name_readable_override: TE HTU21DF I²C humidity and temperature sensor with PTFE membrane, HPP845E131R1
+manufacturer: TE Connectivity
+part_number_manufacturer: HPP845E131R1
+part_number_jlcpcb: C3664375
+product_url: https://jlcpcb.com/partdetail/TEConnectivity-HPP845E131R1/C3664375
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8565223979380981760-C3664375.pdf
+datasheet_note: TE Connectivity HTU21D(F) May 2017. Electrical p. 3, lands p. 6, interface p. 8, membrane outline
+  pp. 17–18, marking pp. 18–19, filtered HPP845E131R1 p. 21.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_dfn_6_te_connectivity_hpp845e131r1
+  machine_solder: Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.5x2.4mm
+pins:
+  pin_1:
+    number: '1'
+    name: DATA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SCK
+    type: input
+  pin_7:
+    number: '7'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.13
+  body_height: 0.9
+  membrane_height: 0.23
+  lead_pitch: 1.0
+  pad_length: 2.4
+  pad_width: 1.5
+electrical:
+  supply: 1.5–3.6 V, 3 V recommended
+  interface: I²C
+  humidity: 0–100 %RH, ±2 %RH typical at 25 °C from 20 to 80 %RH
+  measuring_current: 450 µA typical at 3 V and 25 °C
+drawing_handoff:
+  package_reference: HTU21DF six-lead DFN, PTFE membrane, R1 reel of 1500. The unfiltered HTU21D uses a different
+    order code.
+  dimensions: Body 3 × 3 × 0.90 mm, membrane 2.50 × 1.90 × 0.23 mm. Overall 1.13 mm. EP 2.4 × 1.5 mm.
+  orientation: With text upright and filter above text, pin 1 DATA is lower right. Page 8 underside is mirrored.
+    Turn 180° to align with KiCad pin 1 upper left. Display illustration turns clockwise 90° from text upright.
+  marking: HTU21 on line 1, D for the digital 20–80 %RH accuracy option on line 2 per pp. 18–19. Omit the manufacturing
+    year and tracking digits. Second line centred for display.
+  model_reference: Ni/Pd/Au-plated leads and white PTFE overmould detail per pp. 17–19. With filter on right,
+    pin 1 lower left. Corner relief and texture illustrative.
+  land_pattern: KiCad 0.8 × 0.4 mm lands at 1 mm pitch, 2.9 mm row spacing, 1.5 × 2.4 mm centre. Compare TE
+    p. 6 for mask and paste.
+  board_evidence: Rank 58. Adafruit HTU21D-F and HTU21DF use pad numbers 4/5/6/1/2/3 for manufacturer 1/2/3/4/5/6,
+    with 1.6 × 2.5 mm floating PAD. SparkFun HTU21D has named pads and a tiny grounded centre pad. Those two
+    do not establish a membrane and remain unassigned.
+  assembly: Do not wash after soldering. Leave NC pins isolated, centre pad grounded or open, bypass VDD with
+    100 nF. Verify orientation by DATA, not legacy numbering.

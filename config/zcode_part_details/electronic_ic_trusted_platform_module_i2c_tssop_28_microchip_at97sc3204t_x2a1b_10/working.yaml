@@ -1,0 +1,158 @@
+taxonomy_2: ic
+taxonomy_3: trusted_platform_module
+taxonomy_4: i2c
+taxonomy_5: tssop_28
+taxonomy_14: microchip
+taxonomy_15: at97sc3204t_x2a1b_10
+name_readable_override: Microchip AT97SC3204T-X2A1B-10 I2C trusted platform module, commercial TSSOP-28
+manufacturer: Microchip Technology
+part_number_manufacturer: AT97SC3204T-X2A1B-10
+product_url: https://www.microchipdirect.com/product/AT97SC3204T-X2A1B-10
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8728-TPM-AT97SC3204-3204T-Addendum.pdf
+datasheet_note: Atmel 8728D ordering addendum, p. 1 section 2. AT97SC3204T-X2A1B-10 is the commercial TWI option.
+  NRND. Ordering data only. Pin names from SparkFun CryptoCape TPM1 and CryptoShield U6, not a released manufacturer
+  pin specification.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_trusted_platform_module_i2c_tssop_28_microchip_at97sc3204t_x2a1b_10
+  machine_solder: Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: ATEST0
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND0
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SB3V
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GPIO6
+    type: passive
+  pin_7:
+    number: '7'
+    name: NC1
+    type: passive
+  pin_8:
+    number: '8'
+    name: TESTTI
+    type: passive
+  pin_9:
+    number: '9'
+    name: TESTBI
+    type: passive
+  pin_10:
+    number: '10'
+    name: VCC1
+    type: power_in
+  pin_11:
+    number: '11'
+    name: GND1
+    type: power_in
+  pin_12:
+    number: '12'
+    name: NBO0
+    type: passive
+  pin_13:
+    number: '13'
+    name: NBO1
+    type: passive
+  pin_14:
+    number: '14'
+    name: NBO2
+    type: passive
+  pin_15:
+    number: '15'
+    name: ATEST1
+    type: passive
+  pin_16:
+    number: '16'
+    name: RST
+    type: input
+  pin_17:
+    number: '17'
+    name: ATEST2
+    type: passive
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: VCC2
+    type: power_in
+  pin_20:
+    number: '20'
+    name: ATEST3
+    type: passive
+  pin_21:
+    number: '21'
+    name: CLK
+    type: input
+  pin_22:
+    number: '22'
+    name: ATEST4
+    type: passive
+  pin_23:
+    number: '23'
+    name: ATEST5
+    type: passive
+  pin_24:
+    number: '24'
+    name: VCC3
+    type: power_in
+  pin_25:
+    number: '25'
+    name: GND3
+    type: power_in
+  pin_26:
+    number: '26'
+    name: ATEST6
+    type: passive
+  pin_27:
+    number: '27'
+    name: ATEST7
+    type: passive
+  pin_28:
+    number: '28'
+    name: ATEST8
+    type: passive
+dimensions_mm:
+  length: 6.4
+  width: 9.7
+  height: 1.1
+  body_width: 4.4
+  lead_pitch: 0.65
+electrical:
+  temperature: 0 to +70 °C
+  interface: TWI (I2C)
+  supply_voltage: 3.3 V observed on both boards. Operating limits unverified.
+drawing_handoff:
+  package_reference: 8728D p. 1 section 2 specifies the 28-lead 4.4 mm TSSOP. Do not use the LPC part or the
+    40-pad QFN.
+  dimensions: 4.4 × 9.7 mm body, 6.4 mm across leads, 1.1 mm maximum height and 0.65 mm pitch per comparable
+    Atmel 28X1 package drawing 5295ES p. 5. Confirm dimensions for this variant.
+  orientation: KiCad pin 1 at upper left. Read along the long axis with the index at lower left as on the SparkFun
+    board. The Microchip artwork is stylized.
+  marking: Illustrative AT97SC3204T from the Microchip Direct AT97SC3204T-X2A1B-10 product artwork https://media.microchip.com/assets/8/e/b/9/61df5fb45f757caadda5826c42e4.xl.png
+    . No logo, order suffix or trace codes. The order addendum does not specify production lettering.
+  model_reference: KiCad TSSOP-28 study, 4.4 mm body. Generic geometry. Do not use for mechanical clearance
+    without confirmation.
+  land_pattern: 28 lands, no exposed pad. KiCad 1.475 × 0.4 mm at ±2.8625 mm. Legacy boards 0.8 × 0.25 mm at
+    about ±2.921 mm and 0.6604 mm pitch. Recheck overlap at the ends.
+  board_evidence: Rank 097. All four upstream SparkFun board and schematic files match the guide hashes. Both
+    symbols agree on all 28 pin names. The commercial order is a display candidate only. Historical grade unknown.
+    See queue/next_300/evidence/097/README.md.
+  assembly: HOLD ASSEMBLY. Verify exact manufacturer pinout, supply limits, test straps and land pattern. Do
+    not reuse the LPC pin table or infer the installed suffix.

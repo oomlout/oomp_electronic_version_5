@@ -1,0 +1,47 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: adjustable_shunt_reference
+taxonomy_5: sot_23_3
+taxonomy_14: texas_instruments
+taxonomy_15: tlvh431aqdbzr
+name_readable_override: Texas Instruments TLVH431AQDBZR adjustable shunt reference, SOT-23
+manufacturer: Texas Instruments
+part_number_manufacturer: TLVH431AQDBZR
+part_number_jlcpcb: C109228
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TLVH431AQDBZR/C109228
+datasheet_url: https://www.ti.com/cn/lit/gpn/tlvh431a
+datasheet_note: Texas Instruments TLVH431A. DBZ pin functions p. 4 and order table p. 25.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_adjustable_shunt_reference_sot_23_3_texas_instruments_tlvh431aqdbzr
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+pins:
+  pin_1:
+    number: '1'
+    name: REF
+    type: input
+  pin_2:
+    number: '2'
+    name: K
+    type: passive
+  pin_3:
+    number: '3'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 3
+  height: 1.2
+  lead_pitch: 1.9
+electrical:
+  reference_voltage: 1.24 V nominal, 1% grade
+  output_voltage: 1.24 to 18 V
+  cathode_current: 100 µA to 70 mA
+drawing_handoff:
+  package_reference: DBZ 3-pin SOT-23.
+  dimensions: 2.5 × 3 mm illustrative envelope, 1.9 mm outer pitch.
+  orientation: Pin 1 REF by dot. Pair down for text.
+  marking: Y3NS as shown by JLCPCB C109228 photo 3, an allowed TI marking. Y3NU also listed.
+  model_reference: KiCad SOT-23 nominal. Dot and letter placement approximate.
+  land_pattern: Standard 3-terminal lands. Check pin order, including cathode at 2.
+  board_evidence: Rank 280 board REF and K tied, anode grounded.
+  assembly: Verify shunt current and capacitive load stability.

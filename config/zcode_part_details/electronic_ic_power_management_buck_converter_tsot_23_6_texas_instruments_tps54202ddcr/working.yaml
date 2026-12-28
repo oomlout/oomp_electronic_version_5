@@ -1,0 +1,59 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter
+taxonomy_5: tsot_23_6
+taxonomy_14: texas_instruments
+taxonomy_15: tps54202ddcr
+name_readable_override: Texas Instruments TPS54202DDCR 2 A synchronous buck converter, TSOT-23-6
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS54202DDCR
+part_number_jlcpcb: C191884
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS54202DDCR/C191884
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps54202
+datasheet_note: TI TPS54202 pin table p. 3 and DDC ordering addendum p. 23.
+kicad:
+  symbol: Regulator_Switching:TPS54202DDC
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SW
+    type: output
+  pin_3:
+    number: '3'
+    name: VIN
+    type: power_in
+  pin_4:
+    number: '4'
+    name: FB
+    type: input
+  pin_5:
+    number: '5'
+    name: EN
+    type: input
+  pin_6:
+    number: '6'
+    name: BOOT
+    type: power_in
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 0.95
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 4.5 to 28 V
+  output_current: 2 A subject to cooling
+  switching_frequency: 500 kHz
+drawing_handoff:
+  package_reference: TSOT-23-6. DDC thin 6-lead package.
+  dimensions: 1.6 × 2.9 mm body, 0.95 mm pitch. Display span 2.8 mm and height 0.95 mm.
+  orientation: GND at pin 1 by the index. Count counterclockwise in top view.
+  marking: TI p. 23 and C191884 package view confirm 4202. Pin 1 at lower left when read.
+  model_reference: KiCad TSOT-23-6 nominal envelope. Index detail and placement of any lettering illustrative.
+  land_pattern: DDC thin 6-lead package.
+  board_evidence: Rank 268. 24 V input and 2.6 mm land row spacing. Pin 5 open is permitted per TI p. 3.
+  assembly: Check input transients against limits and use a 100 nF bootstrap capacitor from BOOT to SW.

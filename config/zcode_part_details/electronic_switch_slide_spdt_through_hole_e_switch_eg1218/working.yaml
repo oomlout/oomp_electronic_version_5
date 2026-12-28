@@ -1,0 +1,60 @@
+taxonomy_2: switch
+taxonomy_3: slide
+taxonomy_4: spdt
+taxonomy_5: through_hole
+taxonomy_14: e_switch
+taxonomy_15: eg1218
+manufacturer: E-Switch
+part_number_manufacturer: EG1218
+name_readable_override: E-Switch EG1218 vertical SPDT slide switch, 2.50 mm pitch, 200 mA at 30 V DC
+product_url: https://www.sparkfun.com/mini-power-switch-spdt.html
+datasheet_url: https://cdn.sparkfun.com/assets/8/b/a/3/c/P040040c.pdf
+datasheet_note: E-Switch EG1218 P040040 rev C, 30 October 2007, p. 1 via SparkFun COM-00102. Revised terminal
+  length. Silver plated copper alloy contacts.
+kicad:
+  symbol: Switch:SW_SPDT
+  machine_solder: OOMP_Custom:electronic_switch_slide_spdt_through_hole_e_switch_eg1218
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: T1
+    type: passive
+  pin_2:
+    number: '2'
+    name: COM
+    type: passive
+  pin_3:
+    number: '3'
+    name: T2
+    type: passive
+dimensions_mm:
+  length: 11.6
+  width: 4.0
+  height: 12.1
+  body_height: 5.4
+  actuator_height: 2.0
+  post_length: 4.7
+  lead_pitch: 2.5
+  travel: 2.5
+electrical:
+  configuration: SPDT non-shorting
+  rating: 0.2 A at 30 V DC
+  contact_resistance: 50 milliohm maximum
+  insulation_resistance: 100 megohm minimum
+  operating_temperature: -20 to +70 C
+drawing_handoff:
+  package_reference: Vertical three terminal through-hole slide switch. Black actuator, 50 +/-10 gf operating
+    force.
+  dimensions: 11.60 x 4.00 x 5.40 mm housing, 2.00 mm square actuator extending 2.00 mm, 2.50 mm travel, 4.70
+    mm tails of section 0.60 x 0.50 mm.
+  orientation: Terminal 2 common, 1 left throw and 3 right throw with actuator at left as in drawing.
+  marking: No fixed case text established. Omit diagram labels, pin numbers and title block logo.
+  model_reference: P040040 display geometry at left detent, formed end tabs. Slot clearance, base colour and
+    corner treatment illustrative.
+  land_pattern: P. 1. Three 0.90 mm holes on 2.50 mm pitch, no anchors. Copper diameter 1.80 mm chosen for
+    annulus.
+  board_evidence: Rank 310. COM-00102 links this drawing. SWCH-08261 alone is weaker. Source uses 2.54 and
+    2.7178 mm pitch, not nominal.
+  assembly: Verify retention layout fit, common and throws before connecting power. Do not assume breadboard
+    pitch or interchange with COM-09609.

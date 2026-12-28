@@ -1,0 +1,112 @@
+id: electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr
+evidence: TI ZHCSHV0C rev. C. Variant p. 3, pins p. 4, limits p. 5, exact order and marking PDF p. 40, DSG0008A
+  outline and example layouts PDF pp. 46–48. TI PDF pp. 47–48. 0.50 × 0.25 lands on 1.90 row centres. EP 0.90
+  × 1.60 with two 0.90 × 0.70 paste openings at ±0.45. Verify thermal vias and stencil.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - dVdt
+    - passive
+  - - 2
+    - ~{EN}/OVLO
+    - input
+  - - 3
+    - IN
+    - power_in
+  - - 4
+    - IN
+    - power_in
+  right:
+  - - 5
+    - OUT
+    - power_out
+  - - 6
+    - ~{FLT}
+    - open_collector
+  - - 7
+    - ILM
+    - passive
+  - - 8
+    - GND
+    - power_in
+  - - 9
+    - GND
+    - passive
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 2.0
+  - 2.0
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -0.58
+    - -0.75
+    - 0.12
+  pads:
+  - - 1
+    - -0.95
+    - -0.75
+    - 0.5
+    - 0.25
+  - - 2
+    - -0.95
+    - -0.25
+    - 0.5
+    - 0.25
+  - - 3
+    - -0.95
+    - 0.25
+    - 0.5
+    - 0.25
+  - - 4
+    - -0.95
+    - 0.75
+    - 0.5
+    - 0.25
+  - - 5
+    - 0.95
+    - 0.75
+    - 0.5
+    - 0.25
+  - - 6
+    - 0.95
+    - 0.25
+    - 0.5
+    - 0.25
+  - - 7
+    - 0.95
+    - -0.25
+    - 0.5
+    - 0.25
+  - - 8
+    - 0.95
+    - -0.75
+    - 0.5
+    - 0.25
+  - - 9
+    - 0
+    - 0
+    - 0.9
+    - 1.6
+  smd_corner_radius: 0.05
+  thermal:
+    number: 9
+    drawing_pin: 9
+    net: GND
+    windows:
+    - - 0
+      - -0.45
+      - 0.9
+      - 0.7
+      - 0.05
+    - - 0
+      - 0.45
+      - 0.9
+      - 0.7
+      - 0.05
+    coverage_percent: 87.2

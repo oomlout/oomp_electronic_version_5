@@ -1,0 +1,134 @@
+taxonomy_2: module
+taxonomy_3: lora
+taxonomy_4: 915_mhz
+taxonomy_14: ebyte
+taxonomy_15: e19_915m30s
+manufacturer: Ebyte
+part_number_manufacturer: E19-915M30S
+name_readable_override: Ebyte E19-915M30S 915 MHz SX1276 LoRa radio module, 1 W, SPI
+product_url: https://www.sparkfun.com/lora-1w-breakout-915m30s.html
+datasheet_url: https://cdn.sparkfun.com/assets/6/3/e/e/3/E19-915M30S_Usermanual_EN_v1.20.pdf
+datasheet_note: Chengdu Ebyte E19-915M30S User Manual. PDF pp. 5–7 operating limits, top and bottom views,
+  contacts and pin definitions. See SparkFun 18572 gallery image 3 for actual can.
+kicad:
+  symbol: OOMP_Custom:electronic_module_lora_915_mhz_ebyte_e19_915m30s
+  machine_solder: OOMP_Custom:electronic_module_lora_915_mhz_ebyte_e19_915m30s
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: DIO5
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: DIO4
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: DIO3
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: DIO2
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: DIO1
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: DIO0
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: RST
+    type: input
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: VCC
+    type: power_in
+  pin_12:
+    number: '12'
+    name: SCK
+    type: input
+  pin_13:
+    number: '13'
+    name: MISO
+    type: output
+  pin_14:
+    number: '14'
+    name: MOSI
+    type: input
+  pin_15:
+    number: '15'
+    name: NSS
+    type: input
+  pin_16:
+    number: '16'
+    name: TXEN
+    type: input
+  pin_17:
+    number: '17'
+    name: RXEN
+    type: input
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: ANT
+    type: passive
+  pin_20:
+    number: '20'
+    name: GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+  pin_22:
+    number: '22'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 25.0
+  width: 40.0
+  height: 4.85
+  terminal_pitch: 2.54
+electrical:
+  supply_voltage: Use 5 V nominal. Pin table specifies 4.75 to 5.5 V, section 2.2 lists 3.3 to 5.5 V and requires
+    at least 5 V for full output.
+  logic: 3.3 V, avoid 5 V logic
+  transmit: Up to 30 dBm, 630 mA instantaneous typical
+  frequency_range: 900 to 931 MHz
+  interface: SPI up to 10 Mbps
+  operating_temperature: -40 to 85 °C
+drawing_handoff:
+  package_reference: Shielded SMD 915 MHz module with 22 castellations and IPX position.
+  dimensions: 25 × 40 × 4.85 mm, 2.54 mm pitch along the two sides. ANT19 inset 5.5 mm from left edge.
+  orientation: Manual p. 6 top view. IPX lower left, pin 1 lowest on right side. ANT19 leftmost on bottom edge.
+  marking: 'SparkFun 18572 image 3 https://www.sparkfun.com/media/catalog/product/1/8/18572-LoRa_1W_Breakout_-_915M30S-04.jpg
+    shows E19 915M30S, EBYTE, Manufacturer: EBYTE and FCC ID: 2ALPH-E19. Turn 90 degrees clockwise for IPX
+    at lower left. Simplified placement. Omit serial, QR and compliance marks.'
+  model_reference: Manual p. 6 and breakout photo. Shield, PCB thickness, RF jack, colours and gold cutaways
+    approximate. Small routing passives omitted.
+  land_pattern: Manual p. 6 side and lower contacts. 2.5 × 1.5 mm lands per SparkFun, lower row rotated to
+    follow bottom lands. Confirm stencil independently as both original boards omit paste and have transverse
+    bottom lands.
+  board_evidence: Rank 100. Mirroring back to front verifies all 22 centres on each board. U4 IC-14076 is 915MHZ.
+    Exclude U4 IC-16573 (868MHZ), despite identical value and layout. 5 V on 11, ANT19 and TXEN16 RXEN17.
+  assembly: Verify region, 3.3 V interface, regulated supply headroom, RF switch truth table and antenna routing.
+    Confirm the 50 ohm path and whether IPX or land 19 is populated.

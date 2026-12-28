@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: rgb_led
+taxonomy_5: sop_8
+taxonomy_14: worldsemi
+taxonomy_15: ws2811
+name_readable_override: Worldsemi WS2811 three-channel single-wire RGB constant current LED driver, SOP-8
+manufacturer: Worldsemi
+part_number_manufacturer: WS2811
+part_number_jlcpcb: C114581
+product_url: https://jlcpcb.com/partdetail/WS2811/C114581
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588879589351837696-C114581.pdf
+datasheet_note: Worldsemi WS2811 V2.2, pin functions p. 2, electrical conditions p. 3 and SOP8 p. 6. JLC C114581.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_rgb_led_sop_8_worldsemi_ws2811
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: OUTR
+    type: output
+  pin_2:
+    number: '2'
+    name: OUTG
+    type: output
+  pin_3:
+    number: '3'
+    name: OUTB
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DO
+    type: output
+  pin_6:
+    number: '6'
+    name: DIN
+    type: input
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6
+electrical:
+  supply_voltage: 4.5 to 5.5 V electrical test conditions
+  output_current: 16 mA typical per channel at 5 V
+  interface: Single wire, 24 bits per pixel
+drawing_handoff:
+  package_reference: Worldsemi V2.2 SOP8, standard 1.27 mm pitch. Exclude MSOP and FSOP.
+  dimensions: 4.7–5.1 × 3.8–4.0 mm body, 5.8–6.2 mm span. Height 1.35–1.75 mm.
+  orientation: Pin 1 OUTR upper left. Lower left in reading view.
+  marking: C114581 photograph reads WORLDSEMI over WS2811. Retain those lines, omit numeric trace line. No
+    print guarantee across revisions.
+  model_reference: KiCad narrow SOIC-8, pin index, nominal outline and maximum height.
+  land_pattern: KiCad SOIC-8 lands 1.95 × 0.60 mm at ±2.475 mm, 1.27 mm pitch.
+  board_evidence: Rank 212 Adafruit RP2040 Tester Brains IC1, original lands 1.524 × 0.6604 mm at ±2.9734 mm.
+    Legacy SET pad 7 floating, V2.2 calls it NC. Board supplies 3.3 V, below V2.2 electrical conditions.
+  assembly: Hold substitution on the 3.3 V board. Verify the installed revision or a guaranteed low-voltage
+    order before use. Do not connect pin 7 or infer 3.3 V operation from the board.

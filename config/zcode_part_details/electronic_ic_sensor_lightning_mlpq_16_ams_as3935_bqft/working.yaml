@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: lightning
+taxonomy_5: mlpq_16
+taxonomy_14: ams
+taxonomy_15: as3935_bqft
+name_readable_override: ams AS3935-BQFT Franklin lightning sensor, MLPQ-16
+manufacturer: ams
+part_number_manufacturer: AS3935-BQFT
+product_url: https://learn.sparkfun.com/tutorials/sparkfun-as3935-lightning-detector-hookup-guide-v20/all
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/9/2/1/AS3935_Datasheet_EN_v2.pdf
+datasheet_note: ams AS3935 v1-04 via SparkFun. AS3935-BQFT figure 49 p. 38, dimensions and marking variables
+  p. 37, pins pp. 4–5.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft
+  machine_solder: Package_DFN_QFN:MLPQ-16-1EP_4x4mm_P0.65mm_EP2.8x2.8mm
+pins:
+  pin_1:
+    number: '1'
+    name: ACG
+    type: passive
+  pin_2:
+    number: '2'
+    name: INN
+    type: input
+  pin_3:
+    number: '3'
+    name: INP
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VREG
+    type: passive
+  pin_7:
+    number: '7'
+    name: EN_VREG
+    type: input
+  pin_8:
+    number: '8'
+    name: CS
+    type: input
+  pin_9:
+    number: '9'
+    name: SI
+    type: input
+  pin_10:
+    number: '10'
+    name: IRQ
+    type: output
+  pin_11:
+    number: '11'
+    name: I2CL/SCL
+    type: input
+  pin_12:
+    number: '12'
+    name: MISO
+    type: output
+  pin_13:
+    number: '13'
+    name: I2CD/MOSI
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: ADD0
+    type: input
+  pin_16:
+    number: '16'
+    name: ADD1
+    type: input
+  pin_17:
+    number: '17'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.75
+  lead_pitch: 0.65
+electrical:
+  supply: 2.4–5.5 V with regulator on, 2.4–3.6 V with regulator off
+  interface: SPI or I2C selected by SI
+  temperature: -40 to 85 °C
+drawing_handoff:
+  package_reference: 16LD MLPQ plus ground pad. Symbol shows NC pin 14 explicitly.
+  dimensions: 4 × 4 × 0.75 mm, pitch 0.65 mm, nominal EP 2.70 mm square.
+  orientation: ACG upper left in top view, EP underneath. Text orientation illustrative.
+  marking: AS3935 per p. 38 ordering table. Omit all date, site and trace characters described in figure 48.
+  model_reference: Nominal figure 47 envelope. Corner radii, dot and typeface illustrative.
+  land_pattern: KiCad MLPQ 2.80 mm EP and 0.80 × 0.35 mm peripheral lands. Both guides use 2.70 mm EP and 0.70
+    × 0.35 mm leads with small centre offset. Review stencil.
+  board_evidence: Rank 121. Both tie VDD and VREG to 3.3 V with EN_VREG grounded. First board selects SPI.
+    Second breaks out SI and ADD pins. Pin 14 open.
+  assembly: Ground EP to pin 4 plane, verify regulator strapping and tune the external resonant network.

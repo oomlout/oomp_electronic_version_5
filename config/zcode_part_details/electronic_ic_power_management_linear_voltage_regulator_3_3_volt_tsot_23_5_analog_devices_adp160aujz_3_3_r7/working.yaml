@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: tsot_23_5
+taxonomy_14: analog_devices
+taxonomy_15: adp160aujz_3_3_r7
+name_readable_override: Analog Devices ADP160AUJZ-3.3-R7 3.3 V 150 mA fixed CMOS LDO, TSOT-23-5
+manufacturer: Analog Devices
+part_number_manufacturer: ADP160AUJZ-3.3-R7
+product_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adp160_161_162_163.pdf
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adp160_161_162_163.pdf
+datasheet_note: Analog Devices ADP160 family Rev K. Electrical limits pp. 1-4, fixed TSOT pinout p. 6, drawing
+  p. 20 and order LG1 p. 21.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_tsot_23_5_analog_devices_adp160aujz_3_3_r7
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: NC
+    type: passive
+dimensions_mm:
+  length: 2.9
+  width: 2.8
+  height: 1.0
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 2.2 to 5.5 V family, allow dropout above 3.3 V
+  output_voltage: 3.3 V fixed
+  output_current: 150 mA subject to thermal limits
+  quiescent_current: 560 nA typical no load
+  enable: Active high, connect to VIN for automatic startup
+  dropout: 195 mV typical at 150 mA
+drawing_handoff:
+  package_reference: Five-lead UJ-5 thin SOT, fixed voltage with output discharge. Distinguish adjustable ADP161
+    and WLCSP.
+  dimensions: Body 2.90 by 1.60. Span 2.80. Height 1.00 maximum. 0.95 pitch.
+  orientation: Pin 1 upper left in KiCad after clockwise rotation from p. 20. No EP.
+  marking: LG1 (final numeral one) per p. 21. Read with three leads below, position and angle illustrative.
+  model_reference: KiCad SOT-23-5 scaled in Z to UJ-5 maximum thickness. Dot and leads illustrative.
+  land_pattern: KiCad 1.325 x 0.60 on 2.275 row pitch. Existing lands 1.20 x 0.55 on 2.6002 after quarter turn.
+  board_evidence: VREG-11306. Wake on Shake U3 carries exact DigiKey ADP160AUJZ-3.3-R7TR-ND. Two Simblee boards
+    name ADP160 only. All leave 4 open and connect 5 to 3.3V. EN tied high on two, N$3 on one.
+  assembly: Check headroom and dissipation. Use ceramic bypass of at least 1 µF each on VIN and VOUT. Pin 4
+    may float or connect to GND. No thermal pad or feedback divider.

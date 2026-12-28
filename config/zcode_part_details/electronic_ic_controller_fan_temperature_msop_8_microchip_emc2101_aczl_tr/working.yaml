@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: fan_temperature
+taxonomy_5: msop_8
+taxonomy_14: microchip
+taxonomy_15: emc2101_aczl_tr
+name_readable_override: Microchip EMC2101-ACZL-TR SMBus fan controller, MSOP-8
+manufacturer: Microchip
+part_number_manufacturer: EMC2101-ACZL-TR
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/EMC2101-ACZL-TR/3872079
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589795114152595456-C622873.pdf
+datasheet_note: Microchip EMC2101-ACZL-TR DS20006703A pp. 11, 41–44 and 53. Family PDF obtained from ACZT listing.
+  Order per manufacturer p. 53.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_controller_fan_temperature_msop_8_microchip_emc2101_aczl_tr
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: DP
+    type: input
+  pin_3:
+    number: '3'
+    name: DN
+    type: input
+  pin_4:
+    number: '4'
+    name: FAN
+    type: output
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: ~{ALERT}/TACH
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SDA
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: SCL
+    type: input
+dimensions_mm:
+  length: 4.9
+  width: 3
+  height: 0.95
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 3.0 to 3.6 V
+  interface: SMBus
+  control: PWM or DAC fan output, remote diode sensing
+drawing_handoff:
+  package_reference: MSOP-8, base order without -R EEPROM.
+  dimensions: C04-111-UA, 3 × 3 mm body, 4.9 mm span, 0.65 pitch.
+  orientation: Pin 1 VDD, lower left in marking diagram.
+  marking: Microchip p. 41 example 2101. Omit additional characters and reverse trace data. Older SMSC lots
+    may differ.
+  model_reference: KiCad MSOP-8. Nominal mould and first line only.
+  land_pattern: p. 44 recommends 1.45 × 0.45 lands at ±2.20, check solder fillets with standard KiCad land
+    pattern.
+  board_evidence: Rank 245 Adafruit EMC2101, board text AZCL transposes letters in ACZL. 1.30 × 0.40 mm at
+    ±2.20 mm. Diode, FAN, ALERT/TACH, SDA and SCL agree.
+  assembly: Check FAN output mode and pull-ups before connecting fan drive. Confirm fitted variant, especially
+    EEPROM requirement.

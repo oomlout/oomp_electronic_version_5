@@ -1,0 +1,46 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_128
+taxonomy_14: nexperia
+taxonomy_15: pmeg3050ep_115
+name_readable_override: Nexperia PMEG3050EP,115 30 V 5 A Schottky rectifier, CFP5 SOD128
+manufacturer: Nexperia
+part_number_manufacturer: PMEG3050EP,115
+part_number_jlcpcb: C50603
+product_url: https://jlcpcb.com/partdetail/Nexperia-PMEG3050EP115/C50603
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588884586323042304-C50603.pdf
+datasheet_note: Nexperia PMEG3050EP, Tables 1–5 pp. 1–2. Figs. 14 and 15 p. 8 outline and reflow pattern.
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: Diode_SMD:D_SOD-128
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 3.8
+  width: 2.5
+  height: 1.01
+  overall_length: 4.7
+electrical:
+  reverse_voltage: 30 V at 25 °C
+  average_forward_current: 5 A square wave, 50% at 20 kHz with solder point at or below 130 °C
+  forward_voltage: 360 mV max at 5 A, 25 °C
+  reverse_current: 8 mA max at 30 V, 25 °C
+drawing_handoff:
+  package_reference: CFP5 SOD128. The EP variant matches the board package. Confirm order before purchasing.
+  dimensions: 3.6–4.0 × 2.3–2.7 mm body, 0.9–1.1 mm height. Terminal span 4.4–5.0 mm.
+  orientation: Cathode 1 under stripe on left, anode 2 right.
+  marking: A7 per Table 4, centred in C50603 photograph. Omit perpendicular production characters. KiCad represents
+    the four cathode lines with a single band.
+  model_reference: KiCad D_SOD-128 at 4.7 × 2.5 × 1.01 mm overall. Simplified cathode band.
+  land_pattern: KiCad 1.4 × 2.1 mm on 4.4 mm centres per Fig. 15 reflow pattern. See separate paste guidance.
+  board_evidence: Rank 182. Both D1 and D2 use 1.778 × 2.159 mm lands centred at ±2.0193 mm. Shared cathode
+    C on N$13 maps to 1. A maps to 2.
+  assembly: Verify polarity, dissipation, reverse leakage and original variant. Do not assign a 5 A continuous
+    board rating from the pulsed test.

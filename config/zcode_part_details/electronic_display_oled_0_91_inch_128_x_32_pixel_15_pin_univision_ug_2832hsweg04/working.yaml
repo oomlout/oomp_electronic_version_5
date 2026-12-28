@@ -1,0 +1,105 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 0_91_inch
+taxonomy_5: 128_x_32_pixel
+taxonomy_6: 15_pin
+taxonomy_14: univision
+taxonomy_15: ug_2832hsweg04
+manufacturer: Univision Technology
+part_number_manufacturer: UG-2832HSWEG04
+name_readable_override: UG-2832HSWEG04 0.91 inch 128 × 32 white SPI OLED, 15-way flex
+product_url: https://learn.adafruit.com/monochrome-oled-breakouts/downloads
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/UG-2832HSWEG04.pdf
+datasheet_note: Univision UG-2832HSWEG04 SAS1-B020-B, PDF pp. 6–10, 13. Confidential drawing, check permission
+  before redistribution.
+kicad:
+  symbol: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04
+  machine_solder: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: C2P
+    type: passive
+  pin_2:
+    number: '2'
+    name: C2N
+    type: passive
+  pin_3:
+    number: '3'
+    name: C1P
+    type: passive
+  pin_4:
+    number: '4'
+    name: C1N
+    type: passive
+  pin_5:
+    number: '5'
+    name: VBAT
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{RES}
+    type: input
+  pin_10:
+    number: '10'
+    name: D/C
+    type: input
+  pin_11:
+    number: '11'
+    name: SCLK
+    type: input
+  pin_12:
+    number: '12'
+    name: SDIN
+    type: input
+  pin_13:
+    number: '13'
+    name: IREF
+    type: passive
+  pin_14:
+    number: '14'
+    name: VCOMH
+    type: passive
+  pin_15:
+    number: '15'
+    name: VCC
+    type: passive
+dimensions_mm:
+  length: 46.3
+  width: 11.5
+  height: 1.45
+  panel_length: 30
+  active_width: 22.384
+  active_height: 5.584
+  lead_pitch: 0.65
+electrical:
+  driver: SSD1306, 4-wire SPI
+  supply_voltage: VDD 1.65–3.3 V, VBAT 3.3–4.2 V, VCC 7–7.5 V
+drawing_handoff:
+  package_reference: Folding glass panel with 15 solder contacts.
+  dimensions: Glass 30 × 11.50 × 1.45, flex extends 16.3. Hole centres 9.25 apart, 5.8 from end.
+  orientation: Face up, tail on right, pin 1 at bottom. Footprint uses the folded Adafruit land order with
+    alignment holes on positive X.
+  land_pattern: Adafruit pattern with 2.6 × 0.35 lands, pitch 0.65, two 0.8 NPTH. Tail fingers 1.8 × 0.35.
+    Holes 5.30 from land centres versus nominal 4.90 from finger centres.
+  board_evidence: Rank 236 Adafruit SPI. C2, C1, VBAT, VSS, VDD and control/data match. Both VBAT and VDD at
+    3.3 V, their limits meet at 3.3 V. Check tolerances.
+  marking: Mechanical outline has no fixed legend on the viewing face. Omit drafting labels, rear ink and unverified
+    flex codes.
+  model_reference: Unfolded glass, dark active area, amber flex, alignment holes and underside fingers. Layers
+    and neck transitions illustrative. No folded volume inferred.
+  assembly: Flex termination footprint only. Verify contact side, folding clearance, hole registration, land
+    overlap and solder process on a sample before assembly.

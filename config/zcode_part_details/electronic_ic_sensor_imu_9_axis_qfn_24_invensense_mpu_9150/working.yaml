@@ -1,0 +1,132 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_9_axis
+taxonomy_5: qfn_24
+taxonomy_14: invensense
+taxonomy_15: mpu_9150
+name_readable_override: InvenSense MPU-9150 9-axis motion sensor, I²C, QFN-24
+manufacturer: InvenSense
+part_number_manufacturer: MPU-9150
+product_url: https://www.digikey.in/en/products/detail/tdk-invensense/MPU-9150/4038013
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4847/DS_445_MPU-9150.pdf
+datasheet_note: InvenSense MPU-9150 PS-MPU-9150A-00 Rev. 4.3, pin table p. 20, assembly pp. 39–41 and marking
+  p. 44. Distributor copy marked proprietary and confidential. Check redistribution rights.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9150
+  machine_solder: Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: CLKIN
+    type: input
+  pin_2:
+    number: '2'
+    name: RESV
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: RESV
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: RESV
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: ES_DA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: ES_CL
+    type: output
+  pin_8:
+    number: '8'
+    name: VLOGIC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: AD0
+    type: input
+  pin_10:
+    number: '10'
+    name: REGOUT
+    type: passive
+  pin_11:
+    number: '11'
+    name: FSYNC
+    type: input
+  pin_12:
+    number: '12'
+    name: INT
+    type: output
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: RESV
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: GND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: RESV
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: GND
+    type: power_in
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: RESV
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: CPOUT
+    type: passive
+  pin_21:
+    number: '21'
+    name: RESV
+    type: no_connect
+  pin_22:
+    number: '22'
+    name: RESV
+    type: no_connect
+  pin_23:
+    number: '23'
+    name: SCL
+    type: input
+  pin_24:
+    number: '24'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 1
+  lead_pitch: 0.5
+electrical:
+  interface: I²C, auxiliary I²C
+  axes: 3 accelerometer, 3 gyro, 3 magnetic
+drawing_handoff:
+  package_reference: Rev. 4.3 QFN24. No solderable central land.
+  dimensions: 4 mm square, 1 mm nominal thickness. 0.35 × 0.25 mm contacts, inset by 0.12 mm.
+  orientation: CLKIN upper left by laser dot.
+  marking: Figure p. 44 shows InvenSense above MPU9150 with no hyphen. Omit variable lines.
+  model_reference: Nominal body and inset contacts per p. 39. No centre metal shown because size is unspecified.
+  land_pattern: KiCad 24 peripheral lands 0.85 × 0.30 at ±1.95 mm. Keep centre clear.
+  board_evidence: Rank 278 legacy symbol exposes CLKOUT net on 22. Revision 4.3 specifies reserved, do not
+    connect. Verify actual net and fitted revision before assembly.
+  assembly: Hold board use until pin 22 confirmed isolated. No underfill, solder, vias or traces at die pad.
+    Ground unused CLKIN and FSYNC.

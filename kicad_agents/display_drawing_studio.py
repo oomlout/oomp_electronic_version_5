@@ -75,6 +75,60 @@ def surface(kind, colour, roughness):
     return {"type": "principled", "base_color": rgb, "roughness": roughness, **options[kind]}
 
 
+def drawing_scene(groups, lower, upper, recipe, settings, scratch, pixels, samples, *, model, check):
+    """Keep custom regions separate from the four material names in the KiCad studio."""
+    import mitsuba as mi
+    from re import fullmatch
+    if set(groups) != set(model.MATERIALS) or any(not fullmatch(r"[a-z][a-z0-9_]*", k) for k in groups):
+        raise ValueError("Invalid drawing material names")
+    base = {k: v for k, v in groups.items() if k in {"coating", "ceramic", "termination", "pin_indicator"}}
+    if not base or set(recipe["disable_bump_for"]) != set(groups):
+        raise ValueError("Review the model's material and bump assignments")
+    original = mi.load_dict
+    extra = {}
+    ink = getattr(model, "INK", None)
+
+    def meshes(_, lo, hi, directory):
+        # Preserve a single physical coordinate system for all material regions.
+        return float(max(hi-lo)) if check else studio.write_meshes(groups, lo, hi, directory)
+
+    class Prepared(Exception):
+        pass
+
+    def assemble(scene):
+        for role, definition in model.MATERIALS.items():
+            if role not in base:
+                object_id = "drawing_" + role
+                if object_id in scene:
+                    raise ValueError("Drawing region collides with a studio object: " + role)
+                extra[role] = surface(*definition)
+                scene[object_id] = dict(type="obj", filename=str(scratch / (role + ".obj")),
+                                   face_normals=False, bsdf=extra[role])
+            elif role == "coating" and recipe["marking"]["text"]:
+                bsdf = scene[role]["bsdf"]
+                if bsdf.get("type") != "blendbsdf" or "ink" not in bsdf:
+                    raise ValueError("Missing studio marking material")
+                bsdf["body"] = surface(*definition)
+                if ink is not None:
+                    bsdf["ink"] = surface(*ink)
+            else:
+                scene[role]["bsdf"] = surface(*definition)
+        if check:
+            # Stop before Mitsuba opens any mesh or texture or starts tracing.
+            raise Prepared
+        return original(scene)
+
+    with patch.object(mi, "load_dict", assemble):
+        try:
+            result, info = studio._scene(base, lower, upper, dict(recipe, disable_bump_for=list(base)),
+                                         settings, scratch, pixels, samples, mesh_writer=meshes)
+        except Prepared:
+            return
+    info["materials"].update(extra)
+    info["bump_disabled_roles"] = list(groups)
+    return result, info
+
+
 def run(model, adapter, output=None):
     import mitsuba as mi
     expected = recipe(model)
@@ -93,29 +147,28 @@ def run(model, adapter, output=None):
     def load(path, spec):
         if path != source or spec != expected["model"]:
             raise ValueError("Unexpected model specification")
-        return geometry(model)
+        groups, lo, hi, counts = geometry(model)
+        if output is None:
+            drawing_scene(groups, lo, hi, expected, json.loads(studio.STUDIO.read_bytes()), Path("."),
+                          128, 1, model=model, check=True)
+        return groups, lo, hi, counts
 
     # Check the material plugins even in no-image mode.
     mi.set_variant(studio.render_variant())
     original = mi.load_dict
     for definition in model.MATERIALS.values():
         original(surface(*definition))
+    ink = getattr(model, "INK", None)
+    if ink is not None:
+        if not expected["marking"]["text"]:
+            raise ValueError("An ink override requires a marking")
+        original(surface(*ink))
 
-    def materials(scene, *args, **kwargs):
-        for role, definition in model.MATERIALS.items():
-            bsdf = scene[role]["bsdf"]
-            if role == "coating" and expected["marking"]["text"]:
-                # Preserve the studio's top-face mask and ink. Only replace the substrate.
-                if bsdf.get("type") != "blendbsdf" or "ink" not in bsdf:
-                    raise ValueError("Missing studio marking material")
-                bsdf["body"] = surface(*definition)
-                continue
-            bsdf.clear()
-            bsdf.update(surface(*definition))
-        return original(scene, *args, **kwargs)
+    def render(*args):
+        return drawing_scene(*args, model=model, check=False)
 
     with patch.object(studio, "locate_model", locate), patch.object(studio, "load_coloured_step", load), \
-            patch.object(mi, "load_dict", materials):
+            patch.object(studio, "render_scene", render):
         studio.generate(model.PART, output=output, check=output is None, force=True)
     if output is None:
         return

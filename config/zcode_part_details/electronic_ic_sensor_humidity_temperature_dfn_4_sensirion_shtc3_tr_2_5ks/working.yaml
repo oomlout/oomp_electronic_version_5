@@ -1,0 +1,68 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_4
+taxonomy_14: sensirion
+taxonomy_15: shtc3_tr_2_5ks
+name_readable_override: Sensirion SHTC3 I²C humidity and temperature sensor DFN-4, 2500-unit reel
+manufacturer: Sensirion
+part_number_manufacturer: SHTC3-TR-2.5KS
+part_number_jlcpcb: C194656
+product_url: https://sensirion.com/products/catalog/SHTC3
+datasheet_url: https://sensirion.com/media/documents/643F9C8E/63A5A436/Datasheet_SHTC3.pdf
+datasheet_note: Sensirion SHTC3 version 4, December 2022. SHTC3-TR-2.5KS (JLC C194656) is the 2500-unit reel,
+  order 3.000.047 in table 17. Pins p. 6, laser marking and orders p. 9, outline and PCB pp. 10–11.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_shtc3_tr_2_5ks
+  machine_solder: Sensor_Humidity:Sensirion_DFN-4-1EP_2x2mm_P1mm_EP0.7x1.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VSS_EP
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 1.0
+  pad_length: 1.6
+  pad_width: 0.7
+electrical:
+  supply: 1.62–3.6 V
+  interface: I²C address 0x70, up to 1 MHz, optional clock stretching
+  typical_accuracy: ±2 %RH and ±0.2 °C under specified conditions
+  moisture_sensitivity: MSL 1
+drawing_handoff:
+  package_reference: DFN-4. Sensirion 3.000.047. The generic KiCad SHTC3 symbol labels pad 5 NC. The reviewed
+    symbol reflects the internal ground connection per p. 6.
+  dimensions: 2 ±0.1 mm square and 0.75 ±0.05 mm high. Centre pad 0.70 × 1.60 mm. Cavity at most 1 mm across.
+  orientation: VDD pin 1 at upper left with text upright. Studio model turns clockwise so dot and chamfer are
+    upper right.
+  marking: SHTC3 and the pin 1 dot per figure 8 and https://rs.jlcpcb.com/smt-static/inner/image/component/8821353523691126784-C194656/C194656-%E7%99%BD.jpg.
+    Omit five-character tracking line.
+  model_reference: Nominal outline per figure 9, Ni/Pd/Au plating. Central opening 0.92 mm for display. Taper,
+    sensor geometry and colour are illustrative.
+  land_pattern: Sensirion KiCad footprint with 0.55 × 0.35 mm lands at X ±0.925 and Y ±0.50 mm, centre pad
+    0.70 × 1.60. Figure 10 recommends NSMD and 100 µm stencil.
+  board_evidence: Rank 59. All four use 3.3 V and VDD/SCL/SDA/VSS in order. Three MNT or 5 pads grounded, one
+    isolated, both allowed by p. 6. Small position differences including ±0.473 mm Y on the STC31 board merit
+    overlap review. Reel choice is illustrative of the exact sensor.
+  assembly: Solder centre pad 5 for mechanical support. Ground or isolate it. Keep the opening clear. Place
+    100 nF close to VDD and VSS. Check I²C pull-ups and address.

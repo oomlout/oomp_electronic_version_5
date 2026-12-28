@@ -1,0 +1,101 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: digital_to_analog_8_channel_12_bit
+taxonomy_5: tssop_16
+taxonomy_14: texas_instruments
+taxonomy_15: dac7578spw
+name_readable_override: Texas Instruments DAC7578SPW octal 12-bit voltage DAC, TSSOP-16
+manufacturer: Texas Instruments
+part_number_manufacturer: DAC7578SPW
+part_number_jlcpcb: C1554686
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DAC7578SPW/C1554686
+datasheet_url: https://www.ti.com/cn/lit/gpn/dac7578
+datasheet_note: TI SBAS496B, PW pin configuration and addendum p. 48.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_digital_to_analog_8_channel_12_bit_tssop_16_texas_instruments_dac7578spw
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: LDAC
+    type: input
+  pin_2:
+    number: '2'
+    name: ADDR0
+    type: input
+  pin_3:
+    number: '3'
+    name: AVDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VOUTA
+    type: output
+  pin_5:
+    number: '5'
+    name: VOUTC
+    type: output
+  pin_6:
+    number: '6'
+    name: VOUTE
+    type: output
+  pin_7:
+    number: '7'
+    name: VOUTG
+    type: output
+  pin_8:
+    number: '8'
+    name: VREFIN
+    type: input
+  pin_9:
+    number: '9'
+    name: CLR
+    type: input
+  pin_10:
+    number: '10'
+    name: VOUTH
+    type: output
+  pin_11:
+    number: '11'
+    name: VOUTF
+    type: output
+  pin_12:
+    number: '12'
+    name: VOUTD
+    type: output
+  pin_13:
+    number: '13'
+    name: VOUTB
+    type: output
+  pin_14:
+    number: '14'
+    name: GND
+    type: power_in
+  pin_15:
+    number: '15'
+    name: SDA
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: SCL
+    type: input
+dimensions_mm:
+  length: 6.4
+  width: 5
+  height: 1.1
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  interface: I²C
+  outputs: 8 voltage outputs, 12-bit resolution
+drawing_handoff:
+  package_reference: TSSOP-16_4.4x5mm_P0.65mm. PW16 gull wing. Do not use RGE24.
+  dimensions: 4.4 × 5 mm body, 0.65 mm pitch. Display span 6.4 mm and height 1.1 mm.
+  orientation: LDAC at pin 1 by the index. Count counterclockwise in top view.
+  marking: TI p. 48 specifies DAC7578. Upper line with index at lower left is illustrative, no trace codes.
+  model_reference: KiCad TSSOP-16_4.4x5mm_P0.65mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: PW16 gull wing. Do not use RGE24.
+  board_evidence: Rank 256. Legacy lands 0.305 × 0.991 mm. A,C,E,G then H,F,D,B and the single address input
+    agree.
+  assembly: Check external reference, reset behaviour and address strap.

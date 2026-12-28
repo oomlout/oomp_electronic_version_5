@@ -1,0 +1,75 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_64_megabit
+taxonomy_5: soic_8_wide
+taxonomy_14: winbond
+taxonomy_15: w25q64jvssiq
+name_readable_override: Winbond W25Q64JVSSIQ 64 Mbit serial NOR flash, SOIC-8 208 mil
+manufacturer: Winbond
+part_number_manufacturer: W25Q64JVSSIQ
+part_number_jlcpcb: C179171
+product_url: https://jlcpcb.com/partdetail/WinbondElec-W25Q64JVSSIQ/C179171
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588885052821786624-C179171.pdf
+datasheet_note: Winbond W25Q64JV Rev J, March 2018. PDF p. 6 SOIC pinout, sections 10 and 11 package and ordering.
+  PDF p. 76 exact top marking.
+kicad:
+  symbol: Memory_Flash:W25Q32JVSS
+  machine_solder: Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: DO/IO1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ~{WP}/IO2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DI/IO0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CLK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}/~{RESET}/IO3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 5.3
+  width: 7.8
+  body_width: 5.3
+  height: 2.16
+  lead_pitch: 1.27
+electrical:
+  supply: 2.7 to 3.6 V
+  capacity: 64 Mbit (8 MiB)
+  interface: SPI, Dual SPI, Quad SPI
+  temperature: -40 to +85 °C
+drawing_handoff:
+  package_reference: SS 208 mil wide eight-lead SOIC. IQ option.
+  dimensions: 5.3 mm square nominal mould, 7.8 mm illustrated lead span, 1.27 mm pitch. KiCad maximum-height
+    illustration.
+  orientation: Top view chip select at pin 1 upper left. Read with pin 1 lower left when leads face down.
+  marking: 25Q64JVSIQ per Winbond section 11.1. JLC C179171 sample shows lowercase winbond above it. Plain
+    text approximation, no production line.
+  model_reference: KiCad wide SOIC-8. Approximate legend, index and finish.
+  land_pattern: KiCad 1.625 × 0.65 mm lands at ±3.5875 mm. Check fillet against 2.20 × 0.60 mm original lands
+    at ±3.315 mm.
+  board_evidence: Rank 134. Both have 3.3 V supply and all four IO lines on pins 5/2/3/7. Guide specifies SSIQ.
+    Reuse pin-compatible W25Q32JVSS symbol geometry only. Capacity is 64 Mbit.
+  assembly: Check quad-enable defaults, host address range, pull-ups and supply bypass. Verify exact IQ marking
+    before loading firmware.

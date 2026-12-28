@@ -1,0 +1,111 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: resistive_touch_screen
+taxonomy_5: qfn_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: stmpe811qtr
+name_readable_override: STMicroelectronics STMPE811QTR resistive touch controller with 8 GPIO, QFN-16
+manufacturer: STMicroelectronics
+part_number_manufacturer: STMPE811QTR
+part_number_jlcpcb: C118017
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STMPE811QTR/C118017
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586182982915280896-C118017.pdf
+datasheet_note: ST Doc ID 14489 Rev 6 September 2011. Order p. 1, pin assignments p. 7, outline and dimensions
+  pp. 59–60. JLCPCB C118017 photo 3.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_controller_resistive_touch_screen_qfn_16_stmicroelectronics_stmpe811qtr
+  machine_solder: Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm
+pins:
+  pin_1:
+    number: '1'
+    name: Y-/GPIO7
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: INT
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: A0/MISO
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SCLK
+    type: input
+  pin_5:
+    number: '5'
+    name: SDAT/CS
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+  pin_7:
+    number: '7'
+    name: MOSI
+    type: input
+  pin_8:
+    number: '8'
+    name: IN0/GPIO0
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: IN1/GPIO1/MODE
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: IN2/GPIO2
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: IN3/GPIO3
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: X+/GPIO4
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: VIO
+    type: power_in
+  pin_15:
+    number: '15'
+    name: Y+/GPIO5
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: X-/GPIO6
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.9
+  lead_pitch: 0.5
+  exposed_pad: 1.8
+electrical:
+  supply_voltage: 1.8 to 3.3 V
+  interface: SPI or I²C
+  adc: 8-input 12-bit
+  touchscreen: 4-wire resistive
+drawing_handoff:
+  package_reference: STMPE811QTR 16-pin QFN on reel. Compare model with STMPE610 before choosing a board assignment.
+  orientation: Y-/GPIO7 at pin 1, upper left.
+  dimensions: 3.00 × 3.00 × 0.90 mm typical. Paddle 1.80 mm nominal, 1.70–1.90 mm range.
+  marking: JLCPCB C118017 photo 3 shows 811C below ST logo with dot upper left. Sample-specific suffix, check
+    revisions. Omit logos and trace line. Page 59 for orientation.
+  model_reference: Nominal package from tables 25–26. Moulding, lead ends, pin dot and finish simplified.
+  land_pattern: KiCad QFN16 with 1.80 mm centre land. Verify paddle connection before release. Pin table has
+    no EP net.
+  board_evidence: Rank 149. Both U2 values are STMPE811 but use STMPE610 devicesets. Legacy pin 8 called NC
+    is IN0/GPIO0 on the 811. Pin 9 MODE high selects SPI. Both 1.50 mm centre lands float. Confirm fitted silicon
+    and panel variant.
+  assembly: Verify chip identification, pin 8 bias, EP, VIO and touch axis polarity. Do not substitute the
+    610 without reviewing firmware.

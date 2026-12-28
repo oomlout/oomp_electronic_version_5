@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: color_light
+taxonomy_5: dfn_6
+taxonomy_14: ams
+taxonomy_15: tcs34725fn
+manufacturer: ams
+part_number_manufacturer: TCS34725FN
+name_readable_override: ams TCS34725FN RGB and clear light sensor with IR filter, I²C, FN-6
+product_url: https://jlcpcb.com/partdetail/AMS-TCS34725FN/C2649487
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893297116504064-C2649487.pdf
+datasheet_note: ams TCS3472 v1-04 2020-04-10. Pins and supply pp. 5–7, layout p. 29, FN drawing p. 30, TCS34725FN
+  order p. 34.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_color_light_dfn_6_ams_tcs34725fn
+  machine_solder: OOMP_Custom:electronic_ic_sensor_color_light_dfn_6_ams_tcs34725fn
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: INT
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 2.0
+  width: 2.4
+  height: 0.65
+  lead_pitch: 0.65
+  window_width: 0.369
+  window_height: 0.406
+electrical:
+  interface: I²C, 7-bit address 0x29, bus at VDD
+  supply_voltage: 2.7 to 3.6 V
+  operating_temperature: -30 to 70 °C
+  channels: Red, green, blue and clear, 16 bits each
+drawing_handoff:
+  package_reference: Optical six-lead dual flat no-lead. TCS34727FN requires different bus voltage.
+  dimensions: 2.00 × 2.40 × 0.65 mm, 0.65 mm pitch. Clear compound and NiPdAu contacts. Active array starts
+    0.877 mm from left, 0.871 mm from top.
+  orientation: Rectangular pin 1 VDD upper left. Pins descend the left side, SDA upper right. Preserve clear
+    optical path.
+  marking: No printed legend visible in package figure 37 p. 30 or sample https://rs.jlcpcb.com/smt-static/inner/image/component/8821862627395878912-C2649487/C2649487-%E7%99%BD.jpg.
+    Index is the square contact. The RGB diagram describes filters, not ink.
+  model_reference: Figure 37 clear encapsulation, six contacts and 3 × 4 array at 0.295 mm above base. Die
+    extent, colour and optical transmission illustrative.
+  land_pattern: Figure 36. Rectangular 1 × 0.4 mm lands on 1.5 mm centres, pitch 0.65 mm. Inner tips simplified
+    to square. Check stencil.
+  board_evidence: Rank 81. All three layouts have pin 1 at +3V3, SDA6 and SCL2 at 3 V logic, 4 open and INT5.
+    Legacy pads reach 0.2 mm further outwards, pin 1 extended.
+  assembly: Decouple VDD, use pullups to VDD, keep NC4 floating and keep optical window clean.

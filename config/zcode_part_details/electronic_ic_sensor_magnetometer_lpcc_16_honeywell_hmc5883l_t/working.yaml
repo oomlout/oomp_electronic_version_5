@@ -1,0 +1,101 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer
+taxonomy_5: lpcc_16
+taxonomy_14: honeywell
+taxonomy_15: hmc5883l_t
+manufacturer: Honeywell
+part_number_manufacturer: HMC5883L-T
+name_readable_override: Honeywell HMC5883L-T three-axis digital compass, LPCC-16
+product_url: https://makerselectronics.com/product/hmc5883l-compass-module/
+datasheet_url: https://makerselectronics.com/wp-content/uploads/2019/09/HMC5883L_3-Axis_Digital_Compass_IC.pdf
+datasheet_note: Honeywell HMC5883L pinout and drawings pp. 3–5, HMC5883L-T cut tape p. 20. Distributor module
+  page used only to locate the original sheet.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_magnetometer_lpcc_16_honeywell_hmc5883l_t
+  machine_solder: OOMP_Custom:electronic_ic_sensor_magnetometer_lpcc_16_honeywell_hmc5883l_t
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: S1
+    type: power_in
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: SETP
+    type: passive
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: C1
+    type: passive
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: SETC
+    type: passive
+  pin_13:
+    number: '13'
+    name: VDDIO
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: DRDY
+    type: output
+  pin_16:
+    number: '16'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.9
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.16 to 3.6 V
+  io_voltage: 1.71 V to VDD
+  interface: I²C
+drawing_handoff:
+  package_reference: Honeywell LPCC.
+  dimensions: 3 × 3 × 0.9 mm.
+  orientation: SCL upper left. Positive X down and Y right in Honeywell top view.
+  marking: P. 4 confirms index only. No verified fixed legend, omit text.
+  model_reference: Simplified LPCC with nominal contacts.
+  land_pattern: Honeywell p. 5, 0.45 × 0.30 on 0.5 pitch.
+  board_evidence: Rank 258 HMC5883L-T. S1 tied to 3.3 V as required for VDDIO. Verify original silicon, avoid
+    QMC substitutes.
+  assembly: Check reservoir and set/reset capacitors. Keep ferrous hardware and current loops away.

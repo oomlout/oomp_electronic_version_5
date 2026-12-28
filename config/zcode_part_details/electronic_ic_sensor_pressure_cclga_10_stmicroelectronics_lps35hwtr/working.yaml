@@ -1,0 +1,78 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: cclga_10
+taxonomy_14: stmicroelectronics
+taxonomy_15: lps35hwtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: LPS35HWTR
+name_readable_override: STMicroelectronics LPS35HWTR absolute pressure sensor, CCLGA-10
+product_url: https://learn.adafruit.com/lps35hw-water-resistant-pressure-sensor/downloads
+datasheet_url: https://www.st.com/resource/en/datasheet/lps35hw.pdf
+datasheet_note: ST LPS35HWTR DocID029129 Rev 1, Fig. 22 and Table 39 p. 44.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_cclga_10_stmicroelectronics_lps35hwtr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_cclga_10_stmicroelectronics_lps35hwtr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL/SPC
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SDO/SA0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CS
+    type: input
+  pin_7:
+    number: '7'
+    name: INT/DRDY
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 3.5
+  width: 3.5
+  height: 1.85
+  lead_pitch: 0.6
+electrical:
+  supply_voltage: 1.7 to 3.6 V
+  interface: I²C or SPI
+  pressure_range: 260 to 1260 hPa absolute
+  output_rate: 1 to 75 Hz
+drawing_handoff:
+  package_reference: Water resistant ceramic sensor with flat vented cover.
+  dimensions: 3.5 mm square with 1.85 mm nominal height.
+  orientation: VDDIO is uppermost on the left, viewed from above. Follow bottom-view numbering mirrored to
+    top view.
+  marking: Drawing identifies pin 1 but provides no verified fixed text. Omit unknown lettering.
+  model_reference: Metal cover with central 0.30 mm opening. Seal and recess approximate.
+  land_pattern: Ten lands on 0.60 mm pitch with 0.45 × 0.3 mm contacts at ±1.425 mm. No central solder pad.
+  board_evidence: Rank 275. Original breakout matches 2.85 mm land row separation. Distinguish raised-port
+    LPS33W.
+  assembly: Keep vent clear and check enclosure seal against actual package. Validate wet use and stencil.

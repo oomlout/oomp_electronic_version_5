@@ -1,0 +1,45 @@
+taxonomy_2: ferrite_bead
+taxonomy_3: '0603'
+taxonomy_4: 30_ohm
+taxonomy_14: tdk
+taxonomy_15: mpz1608d300bta00
+manufacturer: TDK
+part_number_manufacturer: MPZ1608D300BTA00
+name_readable_override: TDK MPZ1608D300BTA00 0603 power line ferrite bead, 30 ohm at 100 MHz, 1.8 A
+product_url: https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MPZ1608D300BTA00
+datasheet_url: https://product.tdk.com/en/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz1608_en.pdf
+datasheet_note: TDK MPZ1608 series p. 2 exact D300BTA00 current, resistance and thickness. P. 5 derating. P.
+  6 drawing and land pattern.
+kicad:
+  symbol: Device:FerriteBead
+  machine_solder: OOMP_Custom:electronic_ferrite_bead_0603_30_ohm_tdk_mpz1608d300bta00
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.8
+  termination_length: 0.3
+electrical:
+  impedance: 30 ohm +/-10 ohm at 100 MHz
+  rated_current: 1.8 A, derate from 85 C
+  dc_resistance: 0.060 ohm maximum
+drawing_handoff:
+  package_reference: MPZ1608, 0603 inch (1608 metric), 0.8 mm thick variant.
+  dimensions: 1.60 x 0.80 x 0.80 mm, each +/-0.15. Ends 0.30 +/-0.20 mm.
+  orientation: Nonpolar. Pad 1 left, 2 right.
+  marking: No legend shown in p. 6 outline. Leave blank, no assertion that every lot is unmarked.
+  model_reference: P. 6 chip with 0.30 mm terminations. Body colour and corner radii illustrative.
+  land_pattern: P. 6 regular TA00 layout. Two 0.60 x 0.80 mm lands, 0.80 mm inner gap, 2.00 mm outer span.
+  board_evidence: Rank 316. Five NDUC-07859 and four RES-07859. Generic 0603, two 1.10 x 1.00 mm lands at 1.70
+    mm pitch. No MPN.
+  assembly: Check existing larger lands and confirm rail current, DC drop and noise curve. RES prefix does
+    not establish a resistor or authorize substitution.

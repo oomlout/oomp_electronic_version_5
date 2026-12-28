@@ -1,0 +1,109 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_pic
+taxonomy_5: qfn_16
+taxonomy_14: microchip_technology
+taxonomy_15: pic16f1455_i_ml
+name_readable_override: Microchip PIC16F1455-I/ML 8-bit USB microcontroller, QFN-16
+manufacturer: Microchip Technology
+part_number_manufacturer: PIC16F1455-I/ML
+part_number_jlcpcb: C144343
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-PIC16F1455_IML/C144343
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883829180272640-C144343.pdf
+datasheet_note: Microchip DS40001639B, Fig. 2 p. 3, Table 2 p. 6, marking p. 377 and C04-127B p. 385. C144343
+  view 3.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8_bit_pic_qfn_16_microchip_technology_pic16f1455_i_ml
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: RA5/CLKIN
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: RA4/CLKOUT
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: RA3/MCLR/VPP
+    type: input
+  pin_4:
+    number: '4'
+    name: RC5/RX
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: RC4/TX
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: RC3
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: RC2
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: RC1/ICSPCLK
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: RC0/ICSPDAT
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: VUSB3V3
+    type: power_out
+  pin_11:
+    number: '11'
+    name: RA1/D-
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: RA0/D+
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: VSS
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+  pin_17:
+    number: '17'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.9
+  lead_pitch: 0.65
+  exposed_pad: 2.65
+electrical:
+  supply_voltage: 2.3 to 5.5 V, check USB-specific limits
+  interface: USB device, EUSART, MSSP, ICSP
+  temperature: -40 to +85 °C
+drawing_handoff:
+  package_reference: ML 16-lead QFN with pad 17 as CAD identifier. Custom symbol retains pins 14 and 15 and
+    exposed metal absent from the library pin list.
+  dimensions: 4 × 4 × 0.90 mm. Terminal pitch 0.65 mm, exposed square 2.65 mm nominal, 2.50–2.80 mm limits.
+  orientation: Pin 1 RA5 upper left. Marking upright in C144343 view 3.
+  marking: C144343 shows PIC16 over F1455 over I/ML, industrial variant of the p. 377 E/ML example. Omit compliance
+    symbol, date and trace lines.
+  model_reference: C04-127B nominal QFN. Contact fillets and indicator simplified.
+  land_pattern: KiCad 0.825 × 0.30 mm at ±1.9625 mm with 2.70 mm EP. Check centre pad treatment separately.
+  board_evidence: Rank 229 QFN-16-1EP. Export shows sixteen 0.80 × 0.35 mm lands at ±2 mm. USB on 11/12, ICSP
+    on 8/9, 3.3 V on 16. No separately numbered EP in supplied pads.
+  assembly: Hold board sign-off until exposed pad, VUSB3V3 capacitor and programming configuration are verified.
+    Do not infer a net for the thermal metal. Leave NC pins 14 and 15 open.

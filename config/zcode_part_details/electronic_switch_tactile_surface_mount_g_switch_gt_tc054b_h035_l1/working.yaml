@@ -1,29 +1,21 @@
 taxonomy_2: switch
 taxonomy_3: tactile
 taxonomy_4: surface_mount
-taxonomy_5: g_switch
-taxonomy_6: gt_tc054b_h035_l1
+taxonomy_14: g_switch
+taxonomy_15: gt_tc054b_h035_l1
 manufacturer: G-Switch
 part_number_manufacturer: GT-TC054B-H035-L1
-part_number_jlcpcb: C778159
+name_readable_override: G-Switch GT-TC054B-H035-L1 right-angle tactile switch
 product_url: https://jlcpcb.com/partdetail/GSwitch-GT_TC054B_H035L1/C778159
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8797173659711991808-C778159.pdf
-datasheet_note: G-Switch GT-TC054X-HXXX-LX drawing p. 1. B force, H035 height, L1 endurance.
+datasheet_note: G-Switch GT-TC054X-HXXX-LX Rev A0, 2025-10-09 p. 1. GT-TC054B-H035-L1, force B (250 gf), H035
+  height, L1 endurance.
+part_number_jlcpcb: C778159
 procurement_notes: Verify edge clearance and locator fit.
-dimensions_mm:
-  length: 7
-  width: 2.5
-  height: 3.5
-  overall_length: 7.8
-  lead_pitch: 3.2
-  peg_diameter: 0.7
-  peg_pitch: 2.3
-electrical:
-  contact_form: SPST normally open, right angle
-  rated_current: 50 mA
-  rated_voltage: 12 V DC
-  operating_force: 250 gf
-  electrical_life: 100000 cycles
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: OOMP_Custom:electronic_switch_tactile_surface_mount_g_switch_gt_tc054b_h035_l1
+  hand_solder: ''
 pins:
   pin_1:
     number: '1'
@@ -33,13 +25,42 @@ pins:
     number: '2'
     name: '2'
     type: passive
-kicad:
-  symbol: Switch:SW_Push
-  machine_solder: ''
+dimensions_mm:
+  length: 3.8
+  width: 7.0
+  height: 3.5
+  overall_width: 7.8
+  body_depth: 2.5
+  lead_pitch: 4.2
+  peg_diameter: 0.7
+  peg_pitch: 2.3
+  peg_length: 0.7
+  actuation_height: 1.85
+electrical:
+  contact_form: SPST normally open, right angle
+  rated_current: 50 mA
+  rated_voltage: 12 V DC
+  operating_force: 250 gf
+  electrical_life: 100000 cycles
+  travel: 0.3 +/- 0.2 mm
+  operating_temperature: -40 to +85 C
+  contact_resistance: 100 milliohms maximum
 drawing_handoff:
-  package_reference: Right-angle tactile, white base and black actuator.
-  dimensions: 7.0 × 2.5 mm body, 7.8 mm including metal tabs. H035 gives 3.5 mm height.
-  orientation: Side actuator. Use terminals 1 and 2, not the outer mechanical anchors.
-  land_pattern: Two 1 × 1.2 mm signal lands on 3.2 mm centres. Locator holes 0.9 mm on 2.3 mm centres. Check
-    8.2 mm outside anchor span.
-name_readable_override: G-Switch GT-TC054B-H035-L1 right-angle tactile switch
+  package_reference: Right-angle tactile switch with two mechanical tabs. Black LCP stem, white plastic base
+    and silver-plated terminals.
+  dimensions: 7.00 mm wide body, 7.80 mm across tabs, depth 2.50 mm plus actuator and tails (3.80 mm total).
+    H035 is 3.50 mm high. General front view shows 3.60 +/- 0.20 mm. Actuator centre 1.85 mm above board.
+  orientation: Top PCB view as in recommended layout. Actuator faces upper board edge. 1 at left, 2 right.
+    Unnumbered anchors have no circuit assignment.
+  marking: G-Switch appears on the locator side in the p. 1 drawing. No verified top text. Leave visible faces
+    plain. Underside relief omitted.
+  model_reference: G-Switch p. 1. White base, black stem, silver-coloured cover as in C778158 product photos.
+    Common H035 outline. Clip shape, return folds and fillets illustrative.
+  land_pattern: P. 1. Signal lands 1.00 x 1.20 mm separated by 3.20 mm clear (4.20 mm centres), Y +1.40. Anchors
+    1.20 x 1.30 on 7.00 centres, Y -0.55. Two 0.90 mm NPTH on 2.30 mm centres at Y 0. Actuator forward 2.00
+    mm.
+  board_evidence: Rank 302. 15 placements cite C778159. Signal and locator pitch agree. Legacy 1.00 mm holes
+    and anchor offsets differ. Check actual force option, mounting-tab nets and clearance. Assembly population
+    unspecified.
+  assembly: HOLD ASSEMBLY. Verify edge clearance, 1.85 mm button centre, locator fit and terminal overlap.
+    The drawing does not establish an electrical rating or ground function for MT1 and MT2.

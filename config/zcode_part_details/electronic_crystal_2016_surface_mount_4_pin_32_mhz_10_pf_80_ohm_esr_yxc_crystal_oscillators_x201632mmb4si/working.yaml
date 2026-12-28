@@ -1,0 +1,64 @@
+taxonomy_2: crystal
+taxonomy_3: '2016'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 32_mhz
+taxonomy_7: 10_pf
+taxonomy_8: 80_ohm_esr
+taxonomy_14: yxc_crystal_oscillators
+taxonomy_15: x201632mmb4si
+name_readable_override: YXC Crystal Oscillators X201632MMB4SI 32 MHz 10 pF 2016 quartz crystal
+manufacturer: YXC Crystal Oscillators
+part_number_manufacturer: X201632MMB4SI
+part_number_jlcpcb: C383840
+product_url: https://jlcpcb.com/partdetail/357112-X201632MMB4SI/C383840
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756943837120352256-C383840.pdf
+datasheet_note: YXC YSX211SL p. 1. Family limits, ESR table, package, grounding and land pattern. Exact X201632MMB4SI
+  frequency, 10 pF load and ±10/20 ppm selection from JLCPCB C383840.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: CASE
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: CASE
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 1.6
+  height: 0.45
+electrical:
+  frequency: 32 MHz fundamental
+  load_capacitance: 10 pF
+  esr: 80 Ω maximum
+  operating_temperature: −40 to +85 °C
+  drive_level: 100 µW typical, 10–200 µW family range
+  shunt_capacitance: 3 pF maximum
+  tolerance: ±10 ppm at 25 °C, ±20 ppm stability
+drawing_handoff:
+  package_reference: 2016 four-pad passive crystal. Do not fit a powered oscillator.
+  dimensions: 2.0 × 1.6 mm ±0.10 mm. Height 0.45 ±0.10 mm. The feature summary gives 2.05 × 1.65 mm, within
+    the dimensioned outline. Use the drawing nominal.
+  orientation: Top view pin 1 lower left, 3 upper right. Ground pads 2 and 4 per the top view.
+  marking: Illustrative frequency only, 32 MHz. Datasheet shows the marking area. The exact inscription cannot
+    be established from C383840 gallery photo 3. Omit logo, date and batch.
+  model_reference: KiCad 2016 display geometry. Height scaled from 0.93 to 0.45 mm. Seam, colours and print
+    placement illustrative.
+  land_pattern: KiCad and manufacturer both specify 0.90 × 0.80 mm pads on 1.40 × 1.10 mm centres.
+  board_evidence: Rank 194. All 1 legacy footprints use 0.75 × 0.70 mm on 1.35 × 1.00 mm centres. Case pads
+    open. Check case connection before reuse. Load and exact order are catalogue choices. No historical MPN
+    established. Confirm XTAL-13459 for Artemis.
+  assembly: Check effective load including stray capacitance, frequency error, ESR margin, drive and case grounding
+    for each board.

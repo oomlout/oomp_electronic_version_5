@@ -1,0 +1,103 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: single_cell_charger
+taxonomy_5: vqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: bq24074rgtr
+name_readable_override: BQ24074RGTR single-cell Li-ion power-path charger
+manufacturer: Texas Instruments
+part_number_manufacturer: BQ24074RGTR
+part_number_jlcpcb: C54313
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-BQ24074RGTR/C54313
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf
+datasheet_note: TI BQ2407x, device comparison p. 6, order p. 44, RGT0016C pp. 52–54.
+kicad:
+  symbol: Battery_Management:BQ24074RGT
+  machine_solder: Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm
+pins:
+  pin_1:
+    number: '1'
+    name: TS
+    type: passive
+  pin_2:
+    number: '2'
+    name: BAT
+    type: power_out
+  pin_3:
+    number: '3'
+    name: BAT
+    type: passive
+  pin_4:
+    number: '4'
+    name: CE
+    type: input
+  pin_5:
+    number: '5'
+    name: EN2
+    type: input
+  pin_6:
+    number: '6'
+    name: EN1
+    type: input
+  pin_7:
+    number: '7'
+    name: PGOOD
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: CHG
+    type: open_collector
+  pin_10:
+    number: '10'
+    name: OUT
+    type: power_out
+  pin_11:
+    number: '11'
+    name: OUT
+    type: passive
+  pin_12:
+    number: '12'
+    name: ILIM
+    type: passive
+  pin_13:
+    number: '13'
+    name: IN
+    type: power_in
+  pin_14:
+    number: '14'
+    name: TMR
+    type: input
+  pin_15:
+    number: '15'
+    name: ITERM
+    type: input
+  pin_16:
+    number: '16'
+    name: ISET
+    type: passive
+  pin_17:
+    number: '17'
+    name: VSS
+    type: passive
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.9
+  lead_pitch: 0.5
+electrical:
+  charge_voltage: 4.2 V
+  output_voltage: 4.4 V regulated
+  charge_current: up to 1.5 A subject to thermal limits
+drawing_handoff:
+  package_reference: RGT0016C, VQFN16. Use ITERM variant.
+  dimensions: 3 mm square, height 0.8 to 1.0 mm, 1.68 mm paddle.
+  orientation: Pin 1 TS beside upper-left index.
+  marking: C54313 photo selects BZF of BZF and NXK alternatives on p. 44. Omit trace.
+  model_reference: Nominal RGT body, lead ends and index illustrative.
+  land_pattern: KiCad 1.68 mm EP. TI p. 53 suggests 0.60 × 0.24 lands at ±1.4 mm.
+  board_evidence: Rank 270 has 0.80 × 0.28 at ±1.5 mm, 1.5 mm EP on GND and ITERM on 15.
+  assembly: Check input limit straps, TMR, thermistor and battery polarity. Solder EP to ground.

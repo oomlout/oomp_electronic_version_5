@@ -1,0 +1,107 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: adc_24_bit_dual_channel
+taxonomy_5: sop_16
+taxonomy_14: nuvoton
+taxonomy_15: nau7802sgi_tr
+name_readable_override: Nuvoton NAU7802SGI TR dual-channel 24-bit bridge ADC, SOP-16
+manufacturer: Nuvoton
+part_number_manufacturer: NAU7802SGI TR
+part_number_jlcpcb: C6704663
+product_url: https://jlcpcb.com/partdetail/NuvotonTech-NAU7802SGITR/C6704663
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600500252612964352-C6704663.pdf
+datasheet_note: Nuvoton NAU7802 Rev 1.7, pin table p. 6, 150 mil SOP p. 38, order code p. 40. JLC and SparkFun
+  publicly link the identical PDF carrying a Nuvoton Confidential footer. Check distribution rights before
+  publication.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_adc_24_bit_dual_channel_sop_16_nuvoton_nau7802sgi_tr
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: REFP
+    type: input
+  pin_2:
+    number: '2'
+    name: VIN1N
+    type: input
+  pin_3:
+    number: '3'
+    name: VIN1P
+    type: input
+  pin_4:
+    number: '4'
+    name: VIN2N
+    type: input
+  pin_5:
+    number: '5'
+    name: VIN2P
+    type: input
+  pin_6:
+    number: '6'
+    name: VBG
+    type: output
+  pin_7:
+    number: '7'
+    name: REFN
+    type: input
+  pin_8:
+    number: '8'
+    name: AVSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: DVSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: XIN
+    type: input
+  pin_11:
+    number: '11'
+    name: XOUT
+    type: output
+  pin_12:
+    number: '12'
+    name: DRDY
+    type: output
+  pin_13:
+    number: '13'
+    name: SCLK
+    type: input
+  pin_14:
+    number: '14'
+    name: SDIO
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: DVDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: AVDD/LDO
+    type: passive
+dimensions_mm:
+  length: 6
+  width: 9.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: DVDD 2.7 to 5.5 V
+  interface: Two-wire serial
+  gain: Programmable 1 to 128
+  temperature: -40 to 85 °C
+drawing_handoff:
+  package_reference: SGI 150 mil SOP. TR from the JLC order, excluded from the face.
+  dimensions: Body 9.8–10 × 3.8–4 mm. Span 5.8–6.2 mm, height 1.35–1.75 mm, pitch 1.27 mm.
+  orientation: Pin 1 REFP upper left. Turn 90° counterclockwise for the dot below the first letter.
+  marking: Adafruit product 4538 top view https://cdn-shop.adafruit.com/970x728/4538-16.jpg shows NAU7802SGI.
+    Omit Nuvoton logo and variable lower line. PDF p. 38 confirms index only.
+  model_reference: KiCad narrow SOIC-16 within Nuvoton SOP envelope. Mould and print layout illustrative.
+  land_pattern: KiCad 1.27 mm pitch. Compare solder fillets with historical 5.20 mm row centres and 1.651 mm
+    long lands.
+  board_evidence: Rank 116. Both use AVDD as REFP, ground pins 7–9 and leave crystal pins open. SCL/SDA correspond
+    to SCLK/SDIO.
+  assembly: Check AVDD source selection before applying external power. Decouple VBG and keep bridge leads
+    away from digital clocks.

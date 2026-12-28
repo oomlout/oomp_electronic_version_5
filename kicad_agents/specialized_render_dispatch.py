@@ -49,6 +49,12 @@ def _mbr0520_args(part_id, staging):
     return ['--output', str(staging)]
 
 
+def _bat54_args(part_id, staging):
+    if part_id != 'electronic_diode_schottky_sod_123_onsemi_bat54t1g':
+        raise ValueError('BAT54 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
 def _mbr0530_args(part_id, staging):
     if part_id != 'electronic_diode_schottky_sod_123_onsemi_mbr0530t1g':
         raise ValueError('MBR0530 adapter has not been approved for this part')
@@ -323,6 +329,7 @@ REGISTRY = {
     'display_render_mmun2133_microdot': _mmun2133_args,
     'display_render_24lc02_plain_index': _24lc02_args,
     'display_render_mbr0520_microdot': _mbr0520_args,
+    'display_render_bat54_microdot': _bat54_args,
     'display_render_mbr0530_microdot': _mbr0530_args,
     'display_render_smf05_microdot': _smf05_args,
     'display_render_tmp102_stripe': _tmp102_args,

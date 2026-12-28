@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: air_quality
+taxonomy_5: lga_9
+taxonomy_14: sciosense
+taxonomy_15: ens161_blgm
+manufacturer: ScioSense
+part_number_manufacturer: ENS161-BLGM
+name_readable_override: ScioSense ENS161-BLGM metal oxide multi-gas sensor, LGA-9
+product_url: https://www.adafruit.com/product/6431
+datasheet_url: https://cdn-shop.adafruit.com/product-files/6431/ENS161-Datasheet.pdf
+datasheet_note: ScioSense SC-001855-DS-6 v1.1, pins p. 5, supply p. 7, mechanical pp. 41–42, ENS161-BLGM and
+  mark p. 43.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_air_quality_lga_9_sciosense_ens161_blgm
+  machine_solder: OOMP_Custom:electronic_ic_sensor_air_quality_lga_9_sciosense_ens161_blgm
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SDA/MOSI
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL/SCLK
+    type: input
+  pin_3:
+    number: '3'
+    name: ADDR/MISO
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VDDIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: INTn
+    type: output
+  pin_7:
+    number: '7'
+    name: CSn
+    type: input
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.83
+  lead_pitch: 1.05
+electrical:
+  supply_voltage: 1.71 to 1.98 V
+  io_voltage: 1.71 to 3.6 V
+  interface: I²C or SPI
+drawing_handoff:
+  package_reference: LGA-9 gas sensor, 500 per reel.
+  dimensions: 3 × 3 × 0.83 mm display envelope.
+  orientation: Contact 1 upper left beside gas opening, 9 central.
+  marking: Fig. 20 specifies 161 over variable XXXX. Omit second line.
+  model_reference: Metal cover with 0.30 mm opening, rim and lettering per Figs. 18–20. Finish representative.
+  land_pattern: 0.8 mm lands at 1.05 mm pitch per Fig. 19. Connect centre to ground.
+  board_evidence: Rank 293 uses ENS160 library name but value ENS161. Coordinates match. Original pads are
+    0.05 mm narrower in one axis. Packing selected for catalogue.
+  assembly: Avoid contamination. Check heater current, airflow and sensor conditioning.

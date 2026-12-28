@@ -26,11 +26,12 @@ MODEL_SHA256 = 'aea2ad86a0ec5591a1225982fcdcbe73a32e8045de30a31a054daf0370af6726
 
 def reviewed_recipe(record, recipes, evidence_sha256):
     """Reject changed source identity or an unreviewed reference model."""
-    if (record.get('manufacturer') not in ('', None)
-        or record.get('part_number_manufacturer') not in ('', None)
-        or (record.get('kicad') or {}).get('machine_solder') != 'Package_DFN_QFN:QFN-14-1EP_3x3mm_P0.5mm_EP1.65x1.65mm'
-        or record.get('dimensions_mm') != {'height': 0.9, 'length': 3.0, 'width': 3.0}):
-        raise ValueError('Pilot identity, footprint or dimensions changed; review again')
+    if (record.get('manufacturer') != 'Nexperia'
+        or record.get('part_number_manufacturer') != '74HC4066BQ'
+        or record.get('kicad_symbol_variant') != 'nexperia_74hc4066bq_optional_exposed_land'
+        or (record.get('kicad') or {}).get('machine_solder') != 'Package_DFN_QFN:DHVQFN-14-1EP_2.5x3mm_P0.5mm_EP1x1.5mm'
+        or record.get('dimensions_mm') != {'height': 0.85, 'length': 3.0, 'width': 2.5}):
+        raise ValueError('Recheck the DHVQFN14 identity and exposed land')
     reference = recipes[REFERENCE]
     if (reference.get('family') != 'integrated_circuit'
         or reference.get('model', {}).get('required_roles') != ['coating', 'termination', 'pin_indicator']):
@@ -47,21 +48,29 @@ def reviewed_recipe(record, recipes, evidence_sha256):
     result['model']['license'] = 'Project source; procedural display geometry'
     result['model'].pop('license_url', None)
     result['model'].pop('role_by_source_colour', None)
-    result['represented_manufacturer'] = 'Nexperia (inferred from catalogue ID)'
+    result['represented_manufacturer'] = 'Nexperia'
     result['represented_mpn'] = '74HC4066BQ'
     result['marking'] = {
-        'policy': 'illustrative_literal', 'text': 'HC4066',
+        'policy': 'verified_literal', 'text': 'C4066',
         'font_file': 'arialbd.ttf', 'rotation_degrees': 90,
         'maximum_width_mm': 1.7, 'maximum_height_mm': 0.6,
         'evidence': {'file': EVIDENCE.as_posix(), 'sha256': evidence_sha256,
-                     'document': 'Nexperia 74HC4066BQ SOT762-1 package review',
+                     'document': 'Nexperia 74HC4066BQ SOT762-1 package review', 'page': 3,
+                     'url': 'https://www.nexperia.com/product/74HC4066BQ',
+                     'rule': 'Ordering table 935273684115 gives C4066. Omit production codes.',
                      'source_record': f'parts_source/{PART}/working.yaml'},
-        'appearance_status': ('HC4066 is an illustrative family identifier; exact physical marking is unverified. '
-                              'Typeface, orientation, placement and variable lot/date details are illustrative.'),
+        'appearance_status': ('Nexperia 74HC4066BQ,115 fixed code C4066. '
+                              'Typeface, placement and orientation are illustrative.'),
     }
-    result['appearance_status'] = ('Illustrative procedural SOT762-1 model uses a 2.5 x 3.0 x 0.85 mm body and 14 contacts at 0.5 mm pitch. Nexperia and 74HC4066BQ are inferred from the catalogue ID. Source lists 3 x 3 x 0.9 mm and a different footprint; contacts extend 0.012 mm beyond each body edge for visibility; contact shape, exposed pad and pin-one indicator are approximate. Not a verified mechanical model or footprint.')
+    result['appearance_status'] = ('Illustrative procedural SOT762-1 model uses a 2.5 x 3.0 x 0.85 mm body and 14 contacts at 0.5 mm pitch. Contacts extend 0.012 mm beyond each body edge for visibility; contact shape, exposed pad and pin-one indicator are approximate. Not a verified mechanical model or footprint.')
     result['disable_bump_for'] = ['coating', 'termination', 'pin_indicator']
     return result
+
+
+def prepare(recipes):
+    record = yaml.safe_load((ROOT / 'parts_source' / PART / 'working.yaml').read_bytes())
+    sha = hashlib.sha256((ROOT / EVIDENCE).read_bytes()).hexdigest()
+    return reviewed_recipe(record, recipes, sha)
 
 
 def main():

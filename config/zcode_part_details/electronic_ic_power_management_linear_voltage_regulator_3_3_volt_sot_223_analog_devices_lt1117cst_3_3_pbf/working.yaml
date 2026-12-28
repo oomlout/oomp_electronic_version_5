@@ -1,0 +1,49 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_223
+taxonomy_14: analog_devices
+taxonomy_15: lt1117cst_3_3_pbf
+name_readable_override: Analog Devices LT1117CST-3.3#PBF 3.3 V linear regulator, SOT-223
+manufacturer: Analog Devices
+part_number_manufacturer: LT1117CST-3.3#PBF
+part_number_jlcpcb: C140395
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-LT1117CST_3_3PBF/C140395
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588899920112074752-C140395.pdf
+datasheet_note: Linear Technology 1117fd. Pinout, grade and marking p. 2. Commercial grade selected for catalogue.
+kicad:
+  symbol: Regulator_Linear:LT1117-3.3
+  machine_solder: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: OUT
+    type: power_out
+  pin_3:
+    number: '3'
+    name: IN
+    type: power_in
+dimensions_mm:
+  length: 7
+  width: 6.5
+  height: 1.7
+  lead_pitch: 2.3
+electrical:
+  output_voltage: 3.3 V
+  output_current: 800 mA subject to thermal limits
+  junction_temperature: 0 to +125 °C
+drawing_handoff:
+  package_reference: SOT-223-3_TabPin2. ST three-terminal SOT-223 with tab common to pin 2.
+  dimensions: 3.5 × 6.5 mm body, 2.3 mm pitch. Display span 7 mm and height 1.7 mm.
+  orientation: GND at pin 1 by the index. Count counterclockwise in top view.
+  marking: 11173 on second line per Linear Technology p. 2 and photo C140395. Exclude logo and
+    lot.
+  model_reference: KiCad SOT-223-3_TabPin2 nominal envelope. Index detail and placement of any lettering illustrative.
+  land_pattern: ST three-terminal SOT-223 with tab common to pin 2.
+  board_evidence: Rank 263. Legacy LT1117-3v value, output pad and tab on 3.3 V. Verify grade and packing on
+    original CC3000 shield.
+  assembly: Check copper heatsinking, dropout and output capacitor stability.

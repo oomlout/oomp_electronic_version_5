@@ -1,0 +1,161 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 0_66_inch
+taxonomy_5: 64_x_48_pixel
+taxonomy_6: blue
+taxonomy_7: 28_pin
+taxonomy_14: eastrising
+taxonomy_15: er_oled0_66_1b
+manufacturer: EastRising
+part_number_manufacturer: ER-OLED0.66-1B
+name_readable_override: EastRising ER-OLED0.66-1B 0.66 inch 64 × 48 blue SSD1306 OLED with solder tail
+product_url: https://www.buydisplay.com/serial-spi-i2c-0-66-inch-very-smalll-oled-display-module-64x48-ssd1306
+datasheet_url: https://www.buydisplay.com/download/manual/ER-OLED0.66-1_Series_Datasheet.pdf
+datasheet_note: EastRising ER-OLED0.66-1 Rev 1.0. Blue order p. 2, outline p. 5, pin map pp. 5–7, driver circuit
+  pp. 8–9, voltage table p. 11.
+kicad:
+  symbol: OOMP_Custom:electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b
+  machine_solder: OOMP_Custom:electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC(GND)
+    type: passive
+  pin_2:
+    number: '2'
+    name: C2P
+    type: passive
+  pin_3:
+    number: '3'
+    name: C2N
+    type: passive
+  pin_4:
+    number: '4'
+    name: C1P
+    type: passive
+  pin_5:
+    number: '5'
+    name: C1N
+    type: passive
+  pin_6:
+    number: '6'
+    name: VBAT
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VSS
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+  pin_9:
+    number: '9'
+    name: BS1
+    type: input
+  pin_10:
+    number: '10'
+    name: BS2
+    type: input
+  pin_11:
+    number: '11'
+    name: ~{CS}
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{RES}
+    type: input
+  pin_13:
+    number: '13'
+    name: D/C
+    type: input
+  pin_14:
+    number: '14'
+    name: R/W
+    type: input
+  pin_15:
+    number: '15'
+    name: E/RD
+    type: input
+  pin_16:
+    number: '16'
+    name: D0
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: D1
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: D2
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: D3
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: D4
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: D5
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: D6
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: D7
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: IREF
+    type: passive
+  pin_25:
+    number: '25'
+    name: VCOMH
+    type: passive
+  pin_26:
+    number: '26'
+    name: VCC
+    type: passive
+  pin_27:
+    number: '27'
+    name: VLSS
+    type: power_in
+  pin_28:
+    number: '28'
+    name: NC(GND)
+    type: passive
+dimensions_mm:
+  length: 18.55
+  width: 27.9
+  height: 1.45
+  panel_width: 18.46
+  panel_height: 18.1
+  active_width: 13.42
+  active_height: 10.06
+  lead_pitch: 0.65
+electrical:
+  driver: SSD1306, 4-wire SPI, I2C or parallel
+  supply_voltage: VDD 1.65–3.3 V, VBAT 3.5–4.2 V with internal DC/DC, external VCC 8.5–9.5 V per p. 11
+drawing_handoff:
+  package_reference: Bare 28-way solder tail panel, not a socket. SSD1306 segment window 32–95.
+  dimensions: 18.46 × 18.10 × 1.45 mm glass. Flat overall length 27.90. Tail width 18.55. Finger centres span
+    17.55.
+  orientation: Page 5 viewing face up with tail below and pin 1 at left. Pads are on the underside. Footprint
+    follows source with holes above row.
+  land_pattern: SparkFun solder termination, 0.35 × 2.0 mm lands. Two 0.80 NPTH 16.75 apart and 3.40 from row
+    vs 3.35 drawing finger centre distance. Tail fingers 0.32 × 1.50.
+  board_evidence: Rank 329. Five SSD1306-compatible pin maps. Two LCD-12019. SparkFun Micro OLED breakout is
+    blue. Four sites place holes on opposite side of row, original Eagle states viewing face on bottom. Reject
+    those placements for this footprint.
+  marking: Page 5 front face has no fixed legend. Omit diagram labels, removable film and flex production codes.
+  model_reference: Flat glass, polarizer, dark active area, amber flex and underside fingers. Illustrative
+    neck, colour and layers. No fold or PCB clearance inferred.
+  assembly: Hold all five. Listing claims 3.3 V single supply but VBAT table minimum is 3.5 V and at least
+    one board ties VBAT to 3.3 V. Confirm with supplier. Check CS strap on I2C site, contact side, hole orientation,
+    fold and soldering.

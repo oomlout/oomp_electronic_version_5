@@ -1,0 +1,54 @@
+taxonomy_2: connector
+taxonomy_3: rp_sma
+taxonomy_4: edge_mount
+taxonomy_14: sparkfun
+taxonomy_15: wrl_00592
+manufacturer: SparkFun
+part_number_manufacturer: WRL-00592
+name_readable_override: SparkFun WRL-00592 RP-SMA edge jack, male centre pin, 1.6 mm PCB
+product_url: https://www.sparkfun.com/reverse-polarized-sma-connector.html
+datasheet_url: https://cdn.sparkfun.com/assets/6/1/9/a/1/RPSMA-Connector.pdf
+datasheet_note: SparkFun order WRL-00592. Linked Chang Hong Technology SMA-02-89-TGG Rev A p. 1 is a drawing
+  number. Listing specifies 0.063 inch nominal board.
+kicad:
+  symbol: Connector:Conn_Coaxial
+  machine_solder: OOMP_Custom:electronic_connector_rp_sma_edge_mount_sparkfun_wrl_00592
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SIGNAL
+    type: passive
+  pin_2:
+    number: '2'
+    name: SHELL
+    type: passive
+dimensions_mm:
+  length: 7.93
+  width: 11.9
+  height: 7.93
+  flange_diameter: 7.93
+  shell_to_tail: 11.4
+  tail_length: 3.9
+  board_gap: 1.73
+  contact_pitch: 2.54
+electrical:
+  interface: External 1/4-36 UNS, reverse SMA jack with male pin
+  material: Brass shell, PTFE insulator, BeCu pin. Gold finish on metal.
+  ratings: No frequency or power rating in mechanical drawing
+drawing_handoff:
+  package_reference: Female RP-SMA, male centre. Exclude normal SMA, cable plugs and 0.8 mm board version.
+  dimensions: Flange diameter 7.93. Shell face to tail end 11.40. Male tip projection estimated 0.50 for display
+    only. Gap 1.73. Tail length 3.90.
+  orientation: Mating face toward negative Y. Origin on board edge. Centre signal is top land 1, four shell
+    tabs share pin 2.
+  marking: No fixed lettering shown on drawing. Leave shell plain.
+  model_reference: Rev A p. 1. Illustrative gold tone, PTFE recess, male tip, solder tab profiles and annular
+    thread crests. No manufacturing threads.
+  land_pattern: Source-derived 1.50 x 4 mm top signal and two pairs of ground lands on both faces, centred
+    2 mm inside edge. 4.06 clearance plus 1.02 width gives 5.08 pitch. Manual solder. No holes. No manufacturer
+    PCB recommendation.
+  board_evidence: Three CONN-00827 patterns. EAGLE layers 1 and 16 checked, shell nets GND, SIG to N$13 or
+    LORA_ANT. Conventional generic SMA record has different contact polarity.
+  assembly: Confirm actual edge setback, 1.6 mm stackup and RF launch. Check board and contact clearances,
+    mask to routed edge and continuity on both faces. No automatic assignment.

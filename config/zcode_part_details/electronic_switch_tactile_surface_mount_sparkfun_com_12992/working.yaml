@@ -1,0 +1,52 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_14: sparkfun
+taxonomy_15: com_12992
+manufacturer: SparkFun
+part_number_manufacturer: COM-12992
+name_readable_override: SparkFun COM-12992 6 mm square SMT tactile pushbutton, 7 mm overall height
+product_url: https://www.sparkfun.com/tactile-button-smd-6mm.html
+datasheet_url: https://file.aichiplink.com/r/datasheets/sparkfunelectronics-com12992-datasheets-5057.pdf
+datasheet_note: SparkFun COM-12992 archived listing and photo p. 1 via AIChipLink. Dimensions and contacts
+  from current listing linked SW-033 drawing https://cdn.sparkfun.com/datasheets/Components/Switches/COM-12922_datasheet%20SW-033.jpg
+  . Filename says COM-12922. Verify revision with vendor.
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: OOMP_Custom:electronic_switch_tactile_surface_mount_sparkfun_com_12992
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 9.0
+  width: 6.0
+  height: 7.0
+  body_length: 6.0
+  body_height: 3.45
+  actuator_diameter: 3.5
+  lead_pitch: 4.5
+electrical:
+  configuration: SPST momentary normally open. A and B common, C and D common.
+drawing_handoff:
+  package_reference: 6 mm square top push, four gull-wing terminals. No locators shown. SparkFun order, OEM
+    unspecified.
+  dimensions: SW-033 gives 7.00 +/-0.10 mm free height, 3.45 mm to cover top, 3.5 mm button diameter and 9.0
+    +/-0.15 mm span.
+  orientation: Turn SW-033 top view clockwise 90 degrees. A and B at positive Y are pin 1, C and D at negative
+    Y pin 2. Never short the two rows.
+  marking: Listing PDF p. 1 photograph shows plain black button and no readable cover text. Leave blank.
+  model_reference: Linked SW-033 geometry, archived SparkFun photo for black plastic actuator, dark housing,
+    four stakes and bright metal cover. Bends, draft and base relief illustrative.
+  land_pattern: SW-033 recommended 9.5 mm outer and 7.5 mm inner span, 5.5 mm outer and 3.5 mm inner depth.
+    Four 1 mm squares at X +/-4.25 and Y +/-2.25.
+  board_evidence: Rank 318. Six explicit COM-12992 also say 6.2 mm tall. Seven placements at X +/-3.975, two
+    at +/-4.475, all use 1.30 x 1.55 mm copper. Source A1/A2 common and B1/B2 common.
+  assembly: Hold for button height and pad overlap. Confirm stroke, force, voltage and current with supplier.
+    Neither sheet establishes these ratings.

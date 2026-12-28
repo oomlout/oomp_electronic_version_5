@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: spi_fram_64_kbit
+taxonomy_5: soic_8
+taxonomy_14: fujitsu
+taxonomy_15: mb85rs64vpnf_g_jnere1
+name_readable_override: Fujitsu MB85RS64VPNF-G-JNERE1 64 Kbit SPI FRAM, 150 mil SOP-8
+manufacturer: Fujitsu
+part_number_manufacturer: MB85RS64VPNF-G-JNERE1
+part_number_jlcpcb: C126731
+product_url: https://jlcpcb.com/partdetail/RAMXEEDFUJITSU-MB85RS64VPNF_GJNERE1/C126731
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586197192403402752-C126731.pdf
+datasheet_note: Fujitsu DS501-00015-4v0-E, pin details p. 2, MB85RS64VPNF-G-JNERE1 order p. 20, drawing p.
+  21 and marking p. 22.
+kicad:
+  symbol: Memory_NVRAM:MB85RS64
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: SO
+    type: output
+  pin_3:
+    number: '3'
+    name: ~{WP}
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI
+    type: input
+  pin_6:
+    number: '6'
+    name: SCK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}
+    type: input
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 5.05
+  width: 3.9
+  height: 1.55
+  lead_pitch: 1.27
+  overall_width_across_leads: 6
+electrical:
+  endurance: 10¹² cycles per byte
+  supply_voltage: 3.0 to 5.5 V
+  memory: 8192 × 8 bits
+  interface: SPI modes 0 and 3 up to 20 MHz
+drawing_handoff:
+  package_reference: FPT-8P-M02 narrow PNF, tape and reel.
+  dimensions: 5.05 × 3.90 mm, 6.00 mm span, height 1.55 ±0.20 mm. Pitch 1.27 mm.
+  orientation: CS pin 1 upper left, index at lower left in reading view.
+  marking: Fujitsu p. 22 explicitly illustrates RS64V for the reel order. Omit E11200 and 300.
+  model_reference: KiCad SOIC-8 adjusted for 5.05 mm nominal length and 1.55 mm height. Pin dot simplified.
+  land_pattern: KiCad standard 1.95 × 0.60 mm at ±2.475 mm.
+  board_evidence: Rank 224 Adafruit SPI FRAM U1 specifies 150 mil package. Original 2.20 × 0.60 mm lands at
+    ±2.6 mm. CS, SO, WP and HOLD agree with KiCad MB85RS64.
+  assembly: Verify CS, WP and HOLD bias and SPI mode. This variant requires at least 3.0 V.

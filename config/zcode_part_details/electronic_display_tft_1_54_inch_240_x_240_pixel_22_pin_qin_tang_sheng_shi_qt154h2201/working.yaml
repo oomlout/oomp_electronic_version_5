@@ -1,0 +1,145 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_54_inch
+taxonomy_5: 240_x_240_pixel
+taxonomy_6: 22_pin
+taxonomy_14: qin_tang_sheng_shi
+taxonomy_15: qt154h2201
+name_readable_override: QT154H2201 1.54 inch 240 × 240 TFT panel with 22-pin flex
+manufacturer: Shenzhen Qin Tang Sheng Shi
+part_number_manufacturer: QT154H2201
+product_url: https://www.adafruit.com/product/4421
+datasheet_url: https://cdn-shop.adafruit.com/product-files/4421/4421_specs.pdf
+datasheet_note: 深圳秦唐盛世科技有限公司 QT154H2201 V1.0 via Adafruit 4421. Specs p. 3, pins p. 4, power pp. 5 and 7. Dimensions,
+  contact side, SPI and MCU connections p. 14.
+kicad:
+  symbol: ''
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: LEDA
+    type: power_in
+  pin_2:
+    number: '2'
+    name: LEDK
+    type: power_in
+  pin_3:
+    number: '3'
+    name: IM2
+    type: input
+  pin_4:
+    number: '4'
+    name: IM1
+    type: input
+  pin_5:
+    number: '5'
+    name: IM0
+    type: input
+  pin_6:
+    number: '6'
+    name: VCI
+    type: power_in
+  pin_7:
+    number: '7'
+    name: DB7
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: DB6
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: DB5
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: DB4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: DB3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: DB2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: DB1
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: DB0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: RD
+    type: input
+  pin_16:
+    number: '16'
+    name: WR
+    type: input
+  pin_17:
+    number: '17'
+    name: RS
+    type: input
+  pin_18:
+    number: '18'
+    name: CS
+    type: input
+  pin_19:
+    number: '19'
+    name: TE
+    type: output
+  pin_20:
+    number: '20'
+    name: RESET
+    type: input
+  pin_21:
+    number: '21'
+    name: SDA
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 31.52
+  width: 60.1
+  height: 1.72
+  panel_width: 31.52
+  panel_length: 35.1
+  active_width: 27.72
+  active_height: 27.72
+  viewing_width: 28.32
+  tail_length: 25.0
+  lead_pitch: 0.5
+  contact_length: 3.5
+  tail_thickness: 0.3
+electrical:
+  driver: ST7789V, 240 × RGB × 240. Normally black transmissive TFT.
+  supply: VCI 2.6 to 3.3 V, typical 2.8 V
+  interface: 8-bit MCU or four-line SPI
+  temperature: −20 to +70 °C operating
+  backlight: 45 mA total typical at 3.0 V, 60 mA maximum per drawing. Current limiting required. Three parallel
+    LEDs per p. 7 and circuit. Drawing note says two, confirm before design.
+drawing_handoff:
+  package_reference: Bare TFT with flexible tail for 22-way bottom-contact connector. The board receptacle
+    is a separate part.
+  dimensions: 31.52 × 35.10 × 1.72 mm nominal, active 27.72 square. Displayed flat with 25.00 mm tail. End
+    width 10.01 ±0.1 mm on p. 14 conflicts with 10.50 mm contact centre span. Verify against sample.
+  orientation: Tail down in front view. Contacts on rear, pad 1 right from front, left when viewed from the
+    rear. LEDA 1, LEDK 2. SPI straps IM2:0 = 110.
+  marking: No front legend in https://cdn-shop.adafruit.com/970x728/4421-02.jpg. Rear https://cdn-shop.adafruit.com/970x728/4421-01.jpg
+    has a different apparent flex prefix, contact numbers, backlight codes and date. Do not transfer them to
+    the QT panel.
+  model_reference: Unfolded, front up, unpowered. Panel outline and active area position from p. 14. Flex taper,
+    11.50 mm assumed width, copper routes, layers and finish illustrative. No claim of connector fit.
+  land_pattern: Off-board display with bottom contacts. Adafruit suggests Molex 5051102291. No board footprint
+    assigned to the panel itself.
+  board_evidence: Rank 37. Eight socket patterns, all use four-wire SPI with IM2/1 high, IM0, RD and DB0–7
+    grounded. Hold-downs SUPPORT1 and SUPPORT2 are board sockets only. Seven have 14.1 mm anchor spacing, one
+    16.3 mm. Verify actual socket, backlight limiting, Gizmo V+ and flex fold separately. Assembly unconfirmed.
+procurement_notes: Adafruit 4421 links this exact specification. Confirm the shipped revision and exposed contact
+  orientation. No socket included.

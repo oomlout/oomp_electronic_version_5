@@ -1,0 +1,52 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: smd_4
+taxonomy_14: sharp
+taxonomy_15: ga1a1s202wp
+manufacturer: Sharp
+part_number_manufacturer: GA1A1S202WP
+name_readable_override: Sharp GA1A1S202WP logarithmic ambient light sensor, SMD-4
+product_url: https://forum.arduino.cc/t/ga1a12s202-log-scale-light-sensor-power-supply-and-read-frquency/690953
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/GA1A1S202WP_Spec.pdf
+datasheet_note: Sharp GA1A1S202WP ED-07G046 CY14103L02 via Adafruit. Outline, plating and pattern p. 6, ratings
+  p. 7.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_smd_4_sharp_ga1a1s202wp
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_smd_4_sharp_ga1a1s202wp
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: IO
+    type: output
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2
+  width: 1.6
+  height: 0.6
+electrical:
+  supply_voltage: 2.3 to 3.2 V recommended
+  illuminance: 3 to 55000 lx
+  peak_wavelength: 555 nm
+drawing_handoff:
+  package_reference: Sharp GA1A1S202WP reference drawing.
+  dimensions: 2.0 × 1.6 × 0.6 mm. Light detection centre 0.23 mm left of centre.
+  orientation: Flip underside vertically for PCB top. Pin 1 lower left, VCC lower right.
+  marking: No fixed package text established. Keep the optical face clear.
+  model_reference: Nominal stepped body with optical centre shown schematically. Draft, recess and tint approximate.
+  land_pattern: Sharp example 0.60 mm squares at ±0.80, ±0.65 mm.
+  board_evidence: Rank 246 original 0.80 mm squares at ±0.90, ±0.75 mm. Compare solder coverage before changing
+    board.
+  assembly: Ground both returns. Check VCC against bare sensor limits, keep optics clear.

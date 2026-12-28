@@ -1,0 +1,90 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_ambient_light
+taxonomy_5: lga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl6180xv0nr_1
+manufacturer: STMicroelectronics
+part_number_manufacturer: VL6180XV0NR/1
+name_readable_override: ST VL6180XV0NR/1 time-of-flight ranging and ambient light sensor, LGA-12
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-VL6180XV0NR1/C2688732
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893536427118592-C2688732.pdf
+datasheet_note: ST DocID026171 Rev 7, pinout pp. 9–10, ratings p. 46, outline pp. 78–79 and marking and order
+  p. 81.
+part_number_jlcpcb: C2688732
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GPIO1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: GPIO0
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: AVDD_VCSEL
+    type: power_in
+  pin_9:
+    number: '9'
+    name: AVSS_VCSEL
+    type: power_in
+  pin_10:
+    number: '10'
+    name: AVDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: AVSS
+    type: power_in
+dimensions_mm:
+  length: 2.8
+  width: 4.8
+  height: 1
+  lead_pitch: 0.75
+electrical:
+  supply_voltage: 2.6–3.0 V functional, 2.7–2.9 V optimum
+  temperature: -20 to +70 °C functional
+  interface: I²C, GPIO0 shutdown and GPIO1 interrupt
+drawing_handoff:
+  package_reference: ST Figs. 37–38. Twelve gold contacts, two rows of six.
+  dimensions: 2.80 × 4.80 × 1.00 mm, all ±0.10 mm. Optical aperture diameters 0.30, 0.80 and 0.50 mm.
+  orientation: Pin 1 GPIO1 upper left in top view. Emitter nearest 1/12. Ambient light aperture nearest 6/7.
+  marking: Underside only. Fig. 40 shows VL6180X and a small triangular index near 1. Omit the entire lot,
+    week and ROM revision line. C2688732 top photo shows no printed text.
+  model_reference: Figs. 37–40. Fixed underside ID modelled in solid lettering. Recess depths, gate, vent and
+    lens colours illustrative.
+  land_pattern: Existing board pattern 1.00 × 0.50 mm at X ±1.20 mm on 0.75 mm pitch. Part metal 0.70 × 0.55
+    mm per Fig. 38. Check solder area and mask before fabrication.
+  board_evidence: Rank 156. Both boards show GPIO1 on pin 1 and shutdown on 4. AVDD and VCSEL on 2.8 V with
+    separate ground contacts. Check actual bus voltage on nets labelled 3V.
+  assembly: Leave all NC pads floating, verify GPIO0 pull-up, loader sequence, cover glass, apertures and optical
+    crosstalk. Keep 2.8 V domains within limits.

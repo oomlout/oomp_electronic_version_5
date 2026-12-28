@@ -1,0 +1,162 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_matrix
+taxonomy_5: qfn_28
+taxonomy_14: issi
+taxonomy_15: is31fl3731_qfls2_tr
+name_readable_override: ISSI IS31FL3731-QFLS2-TR I²C 144 LED matrix driver QFN-28
+manufacturer: ISSI
+part_number_manufacturer: IS31FL3731-QFLS2-TR
+part_number_jlcpcb: C191206
+product_url: https://jlcpcb.com/partdetail/214396-IS31FL3731_QFLS2TR/C191206
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883876534235136-C191206.pdf
+datasheet_note: ISSI IS31FL3731 Rev D 2013-04-22, pinout pp. 2–3, ordering p. 4, electrical p. 5, QFN dimensions
+  p. 21.
+kicad:
+  symbol: Driver_LED:IS31FL3731-QF
+  machine_solder: Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.4mm_EP2.3x2.3mm
+pins:
+  pin_1:
+    number: '1'
+    name: CA9
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: VCC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: SDB
+    type: input
+  pin_4:
+    number: '4'
+    name: INTB
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: R_EXT
+    type: passive
+  pin_7:
+    number: '7'
+    name: CB1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: CB2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: CB3
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: CB4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: CB5
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: CB6
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: CB7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: CB8
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: CB9
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: C_FILT
+    type: passive
+  pin_17:
+    number: '17'
+    name: IN
+    type: input
+  pin_18:
+    number: '18'
+    name: AD
+    type: input
+  pin_19:
+    number: '19'
+    name: SDA
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: SCL
+    type: input
+  pin_21:
+    number: '21'
+    name: CA1
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: CA2
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: CA3
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: CA4
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: CA5
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: CA6
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: CA7
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: CA8
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: GND_EP
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.4
+  exposed_pad: 2.3
+electrical:
+  supply: 2.7–5.5 V
+  control: I²C
+  matrix: Two 72-LED blocks, 1/9 multiplex
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: QFLS2-TR 28-pin QFN with grounded thermal pad, reel. SALS2 is SSOP-28 in tubes and does
+    not fit these boards.
+  dimensions: 4.00 ±0.05 mm square, 0.75 ±0.05 mm height, 2.30 mm nominal square pad. Pitch 0.40 mm, nominal
+    lead 0.20 × 0.40 mm.
+  orientation: Top view pin 1 CA9 upper left. Pad 29 is the centre ground.
+  marking: 3731 second line on C191206 photograph https://rs.jlcpcb.com/smt-static/inner/image/component/8821391907511861248-C191206/C191206-%E7%99%BD.jpg.
+    Rotate clockwise to put the lower-left dot at upper left. Omit unverified first line.
+  model_reference: Nominal dimensions per p. 21. Pin index and termination finish illustrative. Small exposed-pad
+    corner relief omitted.
+  land_pattern: Official QF footprint. Pin 1 centre (−1.9375, −1.20) mm, 0.825 × 0.20 mm. Pad 29 2.30 mm square.
+  board_evidence: Rank 54. All four Adafruit sources say IS31FL3731-SALS2 but have seven terminals per side
+    at 0.4 mm pitch, 0.18 × 0.60 lands on 4 mm row centres and a grounded THERMAL pad 2.30 mm square. Pin functions
+    and geometry identify the QFN option. Retain the discrepancy for BOM review.
+  assembly: Confirm QFLS2-TR substitution before ordering. Ground the exposed pad. Check R_EXT, address strapping,
+    LED duty cycle and paste coverage.

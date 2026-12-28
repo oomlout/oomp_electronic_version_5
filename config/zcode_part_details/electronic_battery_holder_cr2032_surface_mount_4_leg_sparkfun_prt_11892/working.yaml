@@ -1,0 +1,55 @@
+taxonomy_2: battery_holder
+taxonomy_3: cr2032
+taxonomy_4: surface_mount
+taxonomy_5: 4_leg
+taxonomy_14: sparkfun
+taxonomy_15: prt_11892
+manufacturer: SparkFun
+part_number_manufacturer: PRT-11892
+name_readable_override: SparkFun PRT-11892 20 mm four-leg surface mount coin cell holder
+product_url: https://www.sparkfun.com/coin-cell-battery-holder-20mm-smd.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Prototyping/BAT-BLH-001.jpg
+datasheet_note: SparkFun PRT-11892 product overview and BAT-BLH-001 drawing. Sheet 1, top, side and recommended
+  land pattern. SparkFun supplies a JPEG, embedded unchanged in a one-page PDF. Original maker unspecified.
+kicad:
+  symbol: Device:Battery_Cell
+  machine_solder: OOMP_Custom:electronic_battery_holder_cr2032_surface_mount_4_leg_sparkfun_prt_11892
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 22.9
+  width: 15.3
+  height: 4.2
+  body_length: 21.1
+  stock_thickness: 0.25
+  cell_diameter: 20.0
+electrical:
+  contacts: Four metal legs common positive. Negative through exposed PCB contact.
+  retention: Friction, two spring tongues. Cell not included. No current rating established.
+drawing_handoff:
+  package_reference: 20 mm coin cell retainer with four surface mount feet. SparkFun order. Not a complete
+    battery.
+  dimensions: 21.1 × 15.3 mm body. Add two 0.9 mm foot projections for 22.9 mm overall. Sheet thickness 0.25
+    mm. Model uses 4.2 mm end view. Conflicting 3.1 mm side dimension requires confirmation.
+  orientation: View from above, curved opening toward bottom. Cell positive face up. Both side rails connect
+    to 1 (+), centre disk to 2 (−).
+  marking: No fixed ink or stamped text visible in https://www.sparkfun.com/media/catalog/product/1/1/11892-02.jpg.
+    Treat the drawing plus as a polarity annotation.
+  model_reference: Empty stamped retainer. Two 6.2 mm reliefs at 11.1 mm centres. Four feet, spring tongues
+    and curved entry lip. Bend profile, spring deflection and finish illustrative.
+  land_pattern: BAT-BLH-001. Two 2.54 × 5.08 mm positive rails at X ±11.43 mm. Round exposed Ø17.78 mm negative
+    PCB contact at centre with no stencil. Positive paste follows land size, confirm aperture for process.
+  board_evidence: Rank 29. Eleven placements. Six standard and five OVERPASTE. Legacy positive pads are split
+    into four legs and may have unused pad numbers. Mask, paste and centre copper differ. Confirm clip identity
+    for BATT-10373, insertion path and CR2032 thickness before reuse.
+  assembly: Confirm 3.2 mm cell thickness against the actual retainer. Check preload, side entry, pad finish
+    and stencil before assembly. Keep solder, vias and tracks off the negative contact. Remove cell before
+    heating.

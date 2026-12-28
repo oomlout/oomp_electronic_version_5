@@ -1,0 +1,93 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_multizone
+taxonomy_5: olga_12
+taxonomy_14: ams
+taxonomy_15: tmf8821_1a
+name_readable_override: ams TMF8821-1A 3x3, 4x4 and 3x6 multizone time-of-flight sensor with VCSEL, OLGA-12
+manufacturer: ams
+part_number_manufacturer: TMF8821-1A
+product_url: https://ams-osram.com/products/sensor-solutions/direct-time-of-flight-sensors-dtof/ams-tmf8821-configurable-4x4-multi-zone-time-of-flight-sensor
+datasheet_note: ams DS000693 v7-00 pp. 7–10 and 94. Read online at https://www.scribd.com/document/888915203/TMF882X-DS000693-7-00
+  . No local PDF. Manufacturer link https://look.ams-osram.com/m/52236c476132a095/original/TMF8820-21-28-Multizone-Time-of-Flight-Sensor.pdf
+  . Product page confirms 4000 per reel Q65114A1279.
+kicad:
+  symbol: Sensor_Distance:TMF8821
+  machine_solder: Sensor_Distance:AMS_OLGA12
+pins:
+  pin_1:
+    number: '1'
+    name: VDDC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GNDC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GPIO0
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: INT
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EN
+    type: input
+  pin_10:
+    number: '10'
+    name: GPIO1
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: GNDV
+    type: power_in
+  pin_12:
+    number: '12'
+    name: VDDV
+    type: power_in
+dimensions_mm:
+  length: 4.6
+  width: 2.0
+  height: 1.4
+  pitch: 0.82
+  row_spacing: 1.35
+electrical:
+  supply: 2.7 to 3.5 V, 3.0 V nominal
+  pull_up: 1.62 to 3.5 V SDA, SCL, INT
+  temperature: -40 to +85 C
+  protocol: I2C
+  zones: 3x3, 4x4 and 3x6
+  range: Up to 5000 mm
+drawing_handoff:
+  package_reference: OLGA12, 3x3, 4x4 and 3x6. Use -1A as catalogue order. Board does not specify reel size.
+    Exclude separate -1AM reel entry.
+  dimensions: Fig. 153. 4.6 x 2.0 x 1.4 mm, 1.5 mm max height, terminal 0.50 x 0.35 on 0.82 pitch.
+  orientation: Pin 1 upper left at VCSEL end. Display rotated 90 degrees counterclockwise to VCSEL left and
+    pin 1 lower left.
+  marking: Fig. 153 note 6. Only 8-digit bottom-side trace code, variable and omitted. Use pin 1 feature only.
+  model_reference: DS000693 Fig. 153 based illustration. Port shape, lens material, recesses, index dimple
+    and finishes approximate. Do not design cover glass from this model.
+  land_pattern: Sensor_Distance:AMS_OLGA12. KiCad centres +/-0.68 vs nominal +/-0.675. P1-P12 in order. Schematic
+    stacks VDDC,VDD,VDDV and GNDC,GND,GNDV per mandated connections.
+  board_evidence: Both SparkFun IC-16433 boards share 12 contacts after backside reflection and origin correction.
+    3.3 V on 1/7/12, 2/8/11 grounded, 3 sync, 4 INT, 5/6 I2C, 9 EN, 10 GPIO1.
+  assembly: Check each rail bypass, optical clearances, laser safety, firmware and calibration. Inspect backside
+    orientation and stencil before release.

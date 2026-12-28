@@ -1,0 +1,175 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_16_channel
+taxonomy_5: vqfn_32
+taxonomy_14: texas_instruments
+taxonomy_15: tlc5940rhbr
+name_readable_override: Texas Instruments TLC5940RHBR 16-channel constant-current PWM LED driver, VQFN-32
+manufacturer: Texas Instruments
+part_number_manufacturer: TLC5940RHBR
+part_number_jlcpcb: C702079
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TLC5940RHBR/C702079
+datasheet_url: https://www.ti.com/cn/lit/gpn/tlc5940
+datasheet_note: TI SLVS515D. RHB pins pp. 3–4, order and marking PDF p. 28, outline pp. 33–34.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_led_16_channel_vqfn_32_texas_instruments_tlc5940rhbr
+  machine_solder: Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.15x3.15mm
+pins:
+  pin_1:
+    number: '1'
+    name: SCLK
+    type: input
+  pin_2:
+    number: '2'
+    name: SIN
+    type: input
+  pin_3:
+    number: '3'
+    name: VPRG
+    type: input
+  pin_4:
+    number: '4'
+    name: OUT0
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: OUT1
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: OUT2
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: OUT3
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: OUT4
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: OUT5
+    type: open_collector
+  pin_10:
+    number: '10'
+    name: OUT6
+    type: open_collector
+  pin_11:
+    number: '11'
+    name: OUT7
+    type: open_collector
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: OUT8
+    type: open_collector
+  pin_15:
+    number: '15'
+    name: OUT9
+    type: open_collector
+  pin_16:
+    number: '16'
+    name: OUT10
+    type: open_collector
+  pin_17:
+    number: '17'
+    name: OUT11
+    type: open_collector
+  pin_18:
+    number: '18'
+    name: OUT12
+    type: open_collector
+  pin_19:
+    number: '19'
+    name: OUT13
+    type: open_collector
+  pin_20:
+    number: '20'
+    name: OUT14
+    type: open_collector
+  pin_21:
+    number: '21'
+    name: OUT15
+    type: open_collector
+  pin_22:
+    number: '22'
+    name: ~{XERR}
+    type: open_collector
+  pin_23:
+    number: '23'
+    name: SOUT
+    type: output
+  pin_24:
+    number: '24'
+    name: GSCLK
+    type: input
+  pin_25:
+    number: '25'
+    name: DCPRG
+    type: input
+  pin_26:
+    number: '26'
+    name: IREF
+    type: passive
+  pin_27:
+    number: '27'
+    name: VCC
+    type: power_in
+  pin_28:
+    number: '28'
+    name: NC
+    type: no_connect
+  pin_29:
+    number: '29'
+    name: NC
+    type: no_connect
+  pin_30:
+    number: '30'
+    name: GND
+    type: power_in
+  pin_31:
+    number: '31'
+    name: BLANK
+    type: input
+  pin_32:
+    number: '32'
+    name: XLAT
+    type: input
+  pin_33:
+    number: '33'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 5
+  width: 5
+  height: 0.9
+  lead_pitch: 0.5
+  exposed_pad: 3.15
+electrical:
+  supply_voltage: 3 to 5.5 V
+  temperature: -40 to 85 °C
+  output: 16 sinks, up to 60 mA below 3.6 V and 120 mA above 3.6 V, subject to dissipation
+  led_supply: 17 V maximum
+  control: 12-bit grayscale, 6-bit dot correction
+drawing_handoff:
+  package_reference: RHB 32 lead VQFN with thermal pad 33.
+  dimensions: 5 × 5 mm, height 0.8 to 1 mm, pitch 0.50 mm, exposed pad 3.15 ±0.10 mm.
+  orientation: SCLK pin 1 at upper left on the KiCad land pattern. TI page 3 has pin 1 at lower left. Rotate
+    the whole part a quarter turn to compare.
+  marking: TI p. 28 RHB order and JLC C702079 photo 3. TLC above 5940 with index at upper left. Omit logo and
+    trace codes.
+  model_reference: TI RHB midpoint dimensions, simplified exposed pad chamfer and pin dot.
+  land_pattern: KiCad VQFN-32, 3.15 mm square thermal land and 0.875 × 0.25 mm peripheral lands. Review stencil
+    and thermal vias.
+  board_evidence: Rank 104. Both 5 V boards use DCPRG high, VCC 27, GND 30. Legacy pad 1 on lower left edge
+    and thermal pad unassigned. Resolve heat sinking before reuse.
+  assembly: Solder EP33 to ground copper with thermal vias. Size IREF resistor for allowable channel and total
+    power, verify BLANK during start-up.

@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: udfn_8
+taxonomy_14: microchip
+taxonomy_15: attiny10_mahr
+name_readable_override: ATtiny10 AVR microcontroller, 1 KB, UDFN-8
+manufacturer: Microchip
+part_number_manufacturer: ATTINY10-MAHR
+part_number_jlcpcb: C2054592
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATTINY10MAHR/C2054592
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589837683599585280-C2054592.pdf
+datasheet_note: Atmel 8127H summary, November 2016, pp. 4, 8 and 13. JLC C2054592 photograph 3.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_avr_8_bit_udfn_8_microchip_attiny10_mahr
+  machine_solder: Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: PB1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: PB0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: ~{RESET}/PB3
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VCC
+    type: power_in
+  pin_8:
+    number: '8'
+    name: PB2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.6
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.8 to 5.5 V
+  clock: Up to 12 MHz subject to supply
+  flash: 1024 bytes
+drawing_handoff:
+  package_reference: 8MA4 UDFN/USON.
+  dimensions: 2 × 2 mm with 0.60 mm maximum height, 1.50 × 0.90 paddle.
+  orientation: PB1 pin 1 upper left on land pattern, dot lower left when reading.
+  marking: C2054592 original view shows T10. Omit lower lines of uncertain significance.
+  model_reference: 8MA4 at height limit, simplified terminal edges and index.
+  land_pattern: KiCad 0.7 × 0.25 lands at ±1.0 and separate pad 9. Added paddle to symbol because library symbol
+    omits it.
+  board_evidence: Rank 239 iCufflinks. Source pads 0.75 × 0.25 at ±1.1 with isolated 1.524 × 1.016 THERM. Pins
+    2 and 3 NC.
+  assembly: Confirm paddle connection and stencil against current assembly guidance. Verify TPI access and
+    clock fuses.

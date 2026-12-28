@@ -1,0 +1,109 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: io_expander_8_bit
+taxonomy_5: soic_18_wide
+taxonomy_14: microchip
+taxonomy_15: mcp23008_e_so
+name_readable_override: Microchip MCP23008-E/SO I²C eight-bit port expander, SOIC-18 wide
+manufacturer: Microchip
+part_number_manufacturer: MCP23008-E/SO
+part_number_jlcpcb: C92253
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP23008_ESO/C92253
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588882198052790272-C92253.pdf
+datasheet_note: Microchip DS21919B_CN. Pins p. 1, marking p. 31, drawing p. 33 and -E/SO example p. 37.
+kicad:
+  symbol: Interface_Expansion:MCP23008-xSO
+  machine_solder: Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: SDA
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: A2
+    type: input
+  pin_4:
+    number: '4'
+    name: A1
+    type: input
+  pin_5:
+    number: '5'
+    name: A0
+    type: input
+  pin_6:
+    number: '6'
+    name: RESET
+    type: input
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: INT
+    type: output
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: GP0
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: GP1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: GP2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: GP3
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: GP4
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: GP5
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: GP6
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: GP7
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 10.3
+  width: 11.55
+  height: 2.65
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 1.8 to 5.5 V industrial range, 4.5 to 5.5 V through +125 °C
+  interface: I²C
+drawing_handoff:
+  package_reference: SOIC-18W_7.5x11.6mm_P1.27mm. 300 mil SO, 18 leads.
+  dimensions: 7.5 × 11.55 mm body, 1.27 mm pitch. Display span 10.3 mm and height 2.65 mm.
+  orientation: SCL at pin 1 by the index. Count counterclockwise in top view.
+  marking: JLCPCB C92253 photo shows MCP23008 over E/SO with dot lower left. Omit logo, plating symbol and
+    trace line.
+  model_reference: KiCad SOIC-18W_7.5x11.6mm_P1.27mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: 300 mil SO, 18 leads.
+  board_evidence: Rank 253. 9.2 mm land rows, 2.2 mm lands. Clock and data first, pin 6 is active-low reset
+    even where CS is the net name.
+  assembly: Check LCD logic thresholds, address straps and reset before use.

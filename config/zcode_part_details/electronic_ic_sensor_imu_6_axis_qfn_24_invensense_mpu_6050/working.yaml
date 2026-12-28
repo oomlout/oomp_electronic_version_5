@@ -1,0 +1,137 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_6_axis
+taxonomy_5: qfn_24
+taxonomy_14: invensense
+taxonomy_15: mpu_6050
+name_readable_override: MPU-6050 6-axis motion sensor, I²C, QFN-24
+manufacturer: InvenSense
+part_number_manufacturer: MPU-6050
+product_url: https://jlcpcb.com/partdetail/TDKInvenSense-MPU6000/C92401
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893692040396800-C92401.pdf
+datasheet_note: InvenSense MPU-6050 PS-MPU-6000A-00 Rev 3.1, pp. 21, 45–47, 51. Advance information. Confirm
+  the production silicon revision before assembly.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_imu_6_axis_qfn_24_invensense_mpu_6050
+  machine_solder: Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: CLKIN
+    type: input
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: AUX_DA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: AUX_CL
+    type: output
+  pin_8:
+    number: '8'
+    name: VLOGIC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: AD0
+    type: input
+  pin_10:
+    number: '10'
+    name: REGOUT
+    type: passive
+  pin_11:
+    number: '11'
+    name: FSYNC
+    type: input
+  pin_12:
+    number: '12'
+    name: INT
+    type: output
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: RESV
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: CPOUT
+    type: passive
+  pin_21:
+    number: '21'
+    name: RESV
+    type: no_connect
+  pin_22:
+    number: '22'
+    name: CLKOUT
+    type: output
+  pin_23:
+    number: '23'
+    name: SCL
+    type: input
+  pin_24:
+    number: '24'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.9
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.375 to 3.46 V
+  interface: I²C, separate VLOGIC
+  acceleration: ±2/4/8/16 g
+  gyro: ±250/500/1000/2000 °/s
+drawing_handoff:
+  package_reference: PS-MPU-6000A-00 Rev 3.1 QFN-24, pp. 45–47.
+  dimensions: 4 × 4 × 0.9 mm. Terminals 0.25 × 0.35 mm, corner length 0.40. Isolated 2.70 × 2.60 mm paddle.
+  orientation: Laser dot upper left in reading view. Pin 1 CLKIN.
+  marking: Rev 3.1 p. 51 top view InvenSense above MPU-6050. Exclude lot, foundry, date, vendor and revision.
+    Confirm other marking revisions by lot.
+  model_reference: Drawing-based plated contacts and unsoldered die pad. Corner details and font approximate.
+  land_pattern: KiCad 24 peripheral lands 0.85 × 0.30 at ±1.95 mm versus p. 46 lengths 0.8/0.85 and width 0.35.
+    No exposed die land.
+  board_evidence: Rank 277 Adafruit has 3.3 V VLOGIC, I²C and a 2.5 mm THERM pad grounded. Review centre copper,
+    pin 22 reserved in board symbol versus CLKOUT here. Shared document obtained from MPU-6000 listing, not
+    an order link.
+  assembly: Hold historical stencil until checked. Section 11.4 explicitly prohibits solder on exposed die
+    pad and routing traces or vias beneath it. Leave 19 and 21 open. Verify pin 22 by die revision.

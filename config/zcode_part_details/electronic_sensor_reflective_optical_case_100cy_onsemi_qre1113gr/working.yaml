@@ -1,0 +1,56 @@
+taxonomy_2: sensor
+taxonomy_3: reflective_optical
+taxonomy_4: case_100cy
+taxonomy_14: onsemi
+taxonomy_15: qre1113gr
+name_readable_override: onsemi QRE1113GR reflective IR emitter and phototransistor, surface mount CASE 100CY
+manufacturer: onsemi
+part_number_manufacturer: QRE1113GR
+part_number_jlcpcb: C232862
+product_url: https://jlcpcb.com/partdetail/onsemi-QRE1113GR/C232862
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586195406581194752-C232862.pdf
+datasheet_note: onsemi QRE1113/D Rev. 7, February 2020. Pinout and absolute ratings p. 1, surface mount CASE
+  100CY drawing and lands p. 8.
+kicad:
+  symbol: Sensor_Proximity:QRE1113GR
+  machine_solder: OptoDevice:OnSemi_CASE100CY
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: passive
+  pin_2:
+    number: '2'
+    name: K
+    type: passive
+  pin_3:
+    number: '3'
+    name: C
+    type: passive
+  pin_4:
+    number: '4'
+    name: E
+    type: passive
+dimensions_mm:
+  length: 3.4
+  width: 2.7
+  height: 1.6
+  lead_span: 4.6
+  terminal_pitch: 1.8
+electrical:
+  emitter_absolute_max: 50 mA continuous, 5 V reverse
+  receiver_absolute_max: VCEO 30 V, VECO 5 V, collector 20 mA
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: QRE1113GR gull wing. Do not substitute the through-hole QRE1113 drawing on p. 7.
+  dimensions: Body 3.20–3.60 × 2.50–2.90 × 1.50–1.70 mm, span 4.40–4.80 mm, pitch 1.80 mm.
+  orientation: A1 at upper left by the chamfer, K2 below it, collector 3 lower right, emitter 4 upper right.
+  marking: No text shown in the p. 8 outline or sample photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821290450384834560-C232862/C232862-%E7%99%BD.jpg.
+    Retain moulded features and optical windows.
+  model_reference: KiCad OnSemi CASE 100CY. Scale lead span from 4.80 to 4.60 mm and height from 1.45 to 1.60
+    mm for display. Optical surfaces share the housing colour.
+  land_pattern: KiCad 1.66 × 0.79 mm long-axis pads centred at x ±0.90 and y ±2.00 mm. Check solder coverage
+    to p. 8.
+  board_evidence: Rank 86. Three SparkFun layouts rotate 90° CCW from KiCad with A1 lower left and K2 lower
+    right. Legacy lands are 1.2 × 0.6 at x ±1.8, y ±0.9 mm. Two Magician encoders feed collector from 5 V,
+    while the digital breakout takes output at collector with emitter grounded. Preserve the individual circuits.

@@ -1,0 +1,55 @@
+taxonomy_2: potentiometer
+taxonomy_3: slide
+taxonomy_4: 30_mm
+taxonomy_5: 10000_ohm
+taxonomy_14: sparkfun
+taxonomy_15: com_11621
+name_readable_override: SparkFun COM-11621 10 kΩ linear slide potentiometer, 30 mm travel
+manufacturer: SparkFun
+part_number_manufacturer: COM-11621
+product_url: https://www.sparkfun.com/slide-pot-medium-10k-linear-taper.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/Switches/C-31-.pdf
+datasheet_note: SparkFun COM-11621 lists C3031N-1A2-B10K-GP and C-31 family sheet pp. 1, 4–5. Single-gang outline
+  and pinout need confirmation. OEM unspecified.
+kicad:
+  symbol: Device:R_Potentiometer
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: Bottom
+    type: passive
+  pin_2:
+    number: '2'
+    name: Wiper
+    type: passive
+  pin_3:
+    number: '3'
+    name: Top
+    type: passive
+dimensions_mm:
+  length: 45.0
+  width: 9.5
+  height: 20.0
+  body_height: 6.5
+  travel: 30.0
+  lever_height: 10.0
+  tail_length: 3.5
+electrical:
+  resistance: 10 kΩ linear B, ±20% per family p. 4
+  power: 0.1 W per SparkFun listing, use lower value than family sheet single B 0.2 W
+  life: 15000 cycles per family p. 5
+drawing_handoff:
+  package_reference: 30 mm travel, black insulated lever and two top mounting holes. Retail order only.
+  dimensions: 45 x 9.5 housing, 6.5 high. Approximate 10 mm lever from photo 11621-02. C3031 mounting centres
+    B=41 mm. Verify thread before use.
+  orientation: Top view, lever slides along X. Two-pin end at left as in SparkPunk. Verify polarity by continuity.
+  marking: SparkFun 11621-01 and 11621-02 show no legible text on exposed top and side. Underside unknown.
+  model_reference: C-31 p. 1 and retail photos. Lever type C, side tabs and three pins illustrative. Tails
+    reflect project assumptions only.
+  land_pattern: Footprint withheld. SparkPunk TOP (-21.65,2), WIPER (-21.65,-2), BOTTOM (21.65,2), 2.5 pads
+    with 1.2 holes. Family drawing E=43.5, F=33 shows extra and offset contacts.
+  board_evidence: Ten RES-11931 positions ground BOTTOM. https://learn.sparkfun.com/tutorials/sparkpunk-sequencer-hookup-guide/all
+    confirms ten 10 kΩ linear sliders. SKU inferred. Assembly and pinout unverified.
+  assembly: Hold. Check lever, hole pattern, wiper, direction and power on actual sample. No automatic substitution.
+part_number_sparkfun: COM-11621

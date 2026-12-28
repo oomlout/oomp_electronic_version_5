@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: psram
+taxonomy_5: sop_8
+taxonomy_14: ap_memory
+taxonomy_15: aps6404l_3sqr_sn
+name_readable_override: AP Memory APS6404L-3SQR-SN 64 Mbit SPI/QPI PSRAM, SOP-8 150 mil
+manufacturer: AP Memory
+part_number_manufacturer: APS6404L-3SQR-SN
+product_url: https://www.lcsc.com/product-detail/DRAM_AP-Memory-APS6404L-3SQR-SN_C5333729.html
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8778625090129494016-C3040877.pdf
+datasheet_note: AP Memory APS6404L-3SQR-SN. Family Rev. 2.3 pp. 4–5 obtained via ZR listing. Use the SN drawing
+  only. Exact order and photo on LCSC C5333729.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_memory_psram_sop_8_ap_memory_aps6404l_3sqr_sn
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: CE#
+    type: input
+  pin_2:
+    number: '2'
+    name: SO/SIO1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SIO2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI/SIO0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCLK
+    type: input
+  pin_7:
+    number: '7'
+    name: SIO3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 6
+  width: 4.9
+  height: 1.6
+  lead_pitch: 1.27
+  body_width: 3.9
+electrical:
+  supply_voltage: 2.7 to 3.6 V
+  capacity: 64 Mbit
+  interface: SPI or QPI SDR
+drawing_handoff:
+  package_reference: SOP-8L(150), code SN.
+  dimensions: 3.9 × 4.9 mm nominal body. 6 mm lead span.
+  orientation: CE# upper left with index dot, rows vertical.
+  marking: LCSC C5333729 top photo C5333729_blank.jpg reads AP MEMORY above 6404L-3SQR with dot lower left.
+    Omit trace lines.
+  model_reference: Nominal SOP geometry and leads per p. 5.
+  land_pattern: KiCad narrow 150 mil land pattern. Original 208 mil pattern extends from 2.215 to 4.415 mm
+    either side allowing nominal 3 mm lead reach.
+  board_evidence: Rank 283 Fruit Jam U3 has PSRAM_CS and 3.3 V. Adafruit 6200-17.jpg shows both body widths.
+    Selected SN fits the nets and narrow device silhouette. Exact factory order unconfirmed.
+  assembly: Check toe, heel and stencil margins on the wider original footprint. Do not substitute a USON order.

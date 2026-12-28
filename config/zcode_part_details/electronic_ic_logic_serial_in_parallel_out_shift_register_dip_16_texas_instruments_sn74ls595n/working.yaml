@@ -1,0 +1,107 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: serial_in_parallel_out_shift_register
+taxonomy_5: dip_16
+taxonomy_14: texas_instruments
+taxonomy_15: sn74ls595n
+name_readable_override: Texas Instruments SN74LS595N octal LS serial-in parallel-out shift register with three-state
+  latched outputs
+manufacturer: Texas Instruments
+part_number_manufacturer: SN74LS595N
+product_url: https://www.ti.com/product/SN74LS595/part-details/SN74LS595N
+datasheet_url: https://www.ti.com/lit/ds/symlink/sn54ls595.pdf?ts=1798456204202
+datasheet_note: Texas Instruments SDLS006. Pinout p. 1, conditions p. 3, ordering and marking p. 6, N mechanical
+  data p. 15. Active, 25 per tube, NiPdAu.
+kicad:
+  symbol: 74xx:74LS595
+  machine_solder: Package_DIP:DIP-16_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: QB
+    type: tri_state
+  pin_2:
+    number: '2'
+    name: QC
+    type: tri_state
+  pin_3:
+    number: '3'
+    name: QD
+    type: tri_state
+  pin_4:
+    number: '4'
+    name: QE
+    type: tri_state
+  pin_5:
+    number: '5'
+    name: QF
+    type: tri_state
+  pin_6:
+    number: '6'
+    name: QG
+    type: tri_state
+  pin_7:
+    number: '7'
+    name: QH
+    type: tri_state
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: QH_prime
+    type: output
+  pin_10:
+    number: '10'
+    name: ~SRCLR
+    type: input
+  pin_11:
+    number: '11'
+    name: SRCK
+    type: input
+  pin_12:
+    number: '12'
+    name: RCK
+    type: input
+  pin_13:
+    number: '13'
+    name: ~G
+    type: input
+  pin_14:
+    number: '14'
+    name: SER
+    type: input
+  pin_15:
+    number: '15'
+    name: QA
+    type: tri_state
+  pin_16:
+    number: '16'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 7.874
+  width: 19.177
+  height: 6.98
+  body_width: 6.35
+  lead_pitch: 2.54
+  row_pitch: 7.62
+electrical:
+  supply: 4.75 to 5.25 V
+  temperature: 0 to 70 °C
+  interface: LS TTL, VIH 2 V minimum, VIL 0.8 V maximum
+  clock: 20 MHz maximum shift clock
+  outputs: Three-state QA through QH, serial QH prime
+drawing_handoff:
+  package_reference: N 16-pin PDIP, JEDEC MS-001 BB.
+  dimensions: 18.92–19.69 x 6.10–6.60 mm body, 5.08 mm max above seating plane. Dimensions include nominal
+    KiCad leads.
+  orientation: Pin 1 QB top left in KiCad. Rotate counterclockwise to put 1 at lower left as on source boards.
+  marking: TI ordering addendum p. 6 lists SN74LS595N. Omit variable production codes. Placement illustrative.
+  model_reference: Standard KiCad DIP-16, moulded notch at pin 1 end. Lead form illustrative.
+  land_pattern: KiCad default DIP, 2.54 pitch, 7.62 rows, 0.80 drill. Source 0.8128 mm drill. Confirm finished
+    hole clearance.
+  board_evidence: Five 74595NLS sites match after rotation. 8 and 13 grounded, 16 VCC. SCL on 10 is clear,
+    four on CLEAR and one tied high. Check 9 to 14 serial chain and VCC.
+  assembly: Candidate. Verify TTL supply, LED currents and actual manufacturer. Exclude 74HC595N, HCT and SOIC.

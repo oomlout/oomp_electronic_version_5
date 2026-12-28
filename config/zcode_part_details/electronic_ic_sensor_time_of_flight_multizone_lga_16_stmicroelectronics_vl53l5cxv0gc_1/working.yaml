@@ -1,0 +1,113 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_multizone
+taxonomy_5: lga_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l5cxv0gc_1
+manufacturer: STMicroelectronics
+part_number_manufacturer: VL53L5CXV0GC/1
+name_readable_override: ST VL53L5CXV0GC/1 multizone 8 × 8 time-of-flight sensor, LGA-16
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-VL53L5CXV0GC1/C3178303
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589042173643788288-C3178303.pdf
+datasheet_note: ST DS13754 Rev 8, table 3 p. 6, figures 21–22 pp. 24–25 and figures 28–29 p. 28. See also queue/next_300/evidence/113/thermal.pdf,
+  ST AN5657 Rev 2 p. 4.
+part_number_jlcpcb: C3178303
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l5cxv0gc_1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l5cxv0gc_1
+  hand_solder: ''
+pins:
+  pin_A1:
+    number: A1
+    name: I2C_RST
+    type: input
+  pin_A2:
+    number: A2
+    name: RSVD4
+    type: power_in
+  pin_A3:
+    number: A3
+    name: INT
+    type: bidirectional
+  pin_A4:
+    number: A4
+    name: IOVDD
+    type: power_in
+  pin_A5:
+    number: A5
+    name: LPn
+    type: input
+  pin_A6:
+    number: A6
+    name: RSVD1
+    type: power_in
+  pin_A7:
+    number: A7
+    name: RSVD2
+    type: power_in
+  pin_C1:
+    number: C1
+    name: GND
+    type: power_in
+  pin_C2:
+    number: C2
+    name: RSVD6
+    type: bidirectional
+  pin_C3:
+    number: C3
+    name: SDA
+    type: bidirectional
+  pin_C4:
+    number: C4
+    name: SCL
+    type: input
+  pin_C5:
+    number: C5
+    name: RSVD5
+    type: no_connect
+  pin_C6:
+    number: C6
+    name: RSVD3
+    type: power_in
+  pin_C7:
+    number: C7
+    name: GND
+    type: power_in
+  pin_B1:
+    number: B1
+    name: AVDD
+    type: power_in
+  pin_B4:
+    number: B4
+    name: THERMALPAD
+    type: power_in
+  pin_B7:
+    number: B7
+    name: AVDD
+    type: power_in
+dimensions_mm:
+  length: 6.4
+  width: 3.0
+  height: 1.5
+  lead_pitch: 0.75
+electrical:
+  range: 2 to 400 cm subject to target, ambient and mode
+  interface: I2C, default write byte 0x52 (7-bit address 0x29)
+  supply: AVDD 2.8 or 3.3 V, IOVDD 1.8, 2.8 or 3.3 V
+  optics: 940 nm, 4 × 4 or 8 × 8 zones, up to 60 Hz in 4 × 4 mode
+drawing_handoff:
+  package_reference: LGA-16 plus B4 thermal pad, dual optical apertures.
+  dimensions: 6.40 × 3.00 × 1.50 mm. Substrate 6.20 × 2.83 mm. Column pitch 0.75 mm, outer row separation 2.10
+    mm.
+  orientation: Top view A1 lower right. The corner code is at C7 upper left and does not identify pin 1.
+  marking: L5C- on underside only per p. 28. Shown in a marking zone with illustrative font and alignment.
+    Omit variable 2D code at C7.
+  model_reference: Figures 21 and 22 at nominal scale. Underside legend, metallization, optical inserts, baffle
+    ribs, recess finish and internal stack illustrative. No protective liner.
+  land_pattern: Board pattern with 16 square 0.50 mm pads and 3.70 × 1.20 mm B4 copper. Component B4 is 2.316
+    × 1.20 mm. Ground B4, add thermal vias per AN5657 figure 3 and review paste coverage and via filling for
+    the actual board.
+  board_evidence: Rank 113. Two board placements agree after reflection for the back face. A2 A6 A7 C6 grounded,
+    C5 open. Check C2 RSVD6 pull-up and A1 reset bias.
+  assembly: Maintain optical exclusion zones and laser safety per ST. Check pull-ups, decoupling and firmware
+    loading. Remove protective liner before use.

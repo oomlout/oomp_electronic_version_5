@@ -1,0 +1,82 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: ideal_diode
+taxonomy_5: qfn_10
+taxonomy_14: texas_instruments
+taxonomy_15: lm73100rpwr
+manufacturer: Texas Instruments
+part_number_manufacturer: LM73100RPWR
+name_readable_override: Texas Instruments LM73100RPWR 23 V 5.5 A protected ideal diode, QFN-10
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM73100RPWR/C3210761
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/lm7310.pdf
+datasheet_note: TI LM73100 Chinese edition with English pin table p. 3, marking p. 46, RPW0010A package, land
+  pattern and stencil pp. 49–51.
+part_number_jlcpcb: C3210761
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr
+  machine_solder: OOMP_Custom:electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: EN/UVLO
+    type: input
+  pin_2:
+    number: '2'
+    name: OVLO
+    type: input
+  pin_3:
+    number: '3'
+    name: PG
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: PGTH
+    type: input
+  pin_5:
+    number: '5'
+    name: IN
+    type: power_in
+  pin_6:
+    number: '6'
+    name: OUT
+    type: power_out
+  pin_7:
+    number: '7'
+    name: DVDT
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: IMON
+    type: output
+  pin_10:
+    number: '10'
+    name: DNC
+    type: no_connect
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 1
+  lead_pitch: 0.45
+electrical:
+  input_voltage: 2.7 to 23 V
+  current: 5.5 A subject to thermal limits
+  on_resistance: 28.4 mΩ typical
+  power_good: Open drain
+drawing_handoff:
+  package_reference: TI RPW0010A, two central full-length power contacts.
+  dimensions: 2 × 2 mm, 1 mm maximum. Side pitch 0.45 mm at centre, then 0.475 mm.
+  orientation: Index upper left by EN. IN left of OUT. Leave pin 10 disconnected.
+  marking: TI package addendum p. 46 gives 2AEH. Alignment illustrative. No lot characters.
+  model_reference: RPW0010A at maximum height. Corner returns, wide power rails and inset index. Lead radii
+    and pin chamfer simplified.
+  land_pattern: TI p. 50, L-shaped corner lands. 0.30 × 2.40 mm power lands on 0.5 mm centres. Square corners.
+    Stencil requires separate review.
+  board_evidence: Rank 204 Adafruit U1 nets agree. Board uses simple corner rectangles, narrower 0.28 mm power
+    lands and 0.225 mm inner signal widths. Do not substitute that layout for TI copper.
+  assembly: Before fabrication apply p. 51 split power paste and adjusted outer apertures. Default paste follows
+    copper. Verify thermal relief, current path and DNC isolation.

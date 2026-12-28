@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: dip_8
+taxonomy_14: microchip
+taxonomy_15: attiny25_20pu
+name_readable_override: Microchip ATtiny25-20PU 2 KB AVR, PDIP-8
+manufacturer: Microchip
+part_number_manufacturer: ATTINY25-20PU
+part_number_jlcpcb: C1527377
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATTINY2520PU/C1527377
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589033312442585088-C1527377.pdf
+datasheet_note: Atmel 2586QS AVR summary, August 2013, pp. 2, 11, 14. JLC C1527377 photo 3.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny25-20P
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{RESET}/PB5
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: XTAL1/PB3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: XTAL2/PB4
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: AREF/PB0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PB1
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PB2
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 7.874
+  width: 9.27
+  height: 6.98
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 2.7 to 5.5 V, check speed grade
+  flash: 2 KB
+  clock: 20 MHz maximum at suitable supply
+drawing_handoff:
+  package_reference: 8P3 PDIP through-hole, industrial grade.
+  dimensions: KiCad envelope includes tails, 7.62 mm rows at 2.54 pitch.
+  orientation: Notch left and pin 1 lower left when reading.
+  marking: C1527377 photo shows 20U next to Atmel logo over TINY25. Omit logo and production line.
+  model_reference: KiCad PDIP-8 with type aligned to the notched end.
+  land_pattern: KiCad standard DIP-8. Compare lead tolerance against finished drill.
+  board_evidence: Rank 244 Adafruit Brain Machine Kit 0.8128 mm drills, 7.62 mm rows and PB0/1/2 ISP. PU chosen
+    from p. 11 for truncated -20P.
+  assembly: Verify socket, supply, fuses and firmware. Confirm lead clearance in the original holes.

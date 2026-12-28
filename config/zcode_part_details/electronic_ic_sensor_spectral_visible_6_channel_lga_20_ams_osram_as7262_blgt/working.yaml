@@ -1,0 +1,120 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: spectral_visible_6_channel
+taxonomy_5: lga_20
+taxonomy_14: ams_osram
+taxonomy_15: as7262_blgt
+manufacturer: ams OSRAM
+part_number_manufacturer: AS7262-BLGT
+name_readable_override: ams OSRAM AS7262-BLGT six-channel visible spectral sensor
+product_url: https://jlcpcb.com/partdetail/OSRAM_OptoSemicon-AS7262BLGT/C17340280
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590908812352307200-C17340280.pdf
+datasheet_note: ams OSRAM AS7262 v4-00, 30 November 2022, PDF pp. 4–7, 36, 37, 42.
+part_number_jlcpcb: C17340280
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as7262_blgt
+  machine_solder: OOMP_Custom:electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as7262_blgt
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NF
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: ~{RES}
+    type: input
+  pin_3:
+    number: '3'
+    name: SCK
+    type: output
+  pin_4:
+    number: '4'
+    name: MOSI
+    type: output
+  pin_5:
+    number: '5'
+    name: MISO
+    type: input
+  pin_6:
+    number: '6'
+    name: ~{CS_EE}
+    type: output
+  pin_7:
+    number: '7'
+    name: ~{CS_SD}
+    type: output
+  pin_8:
+    number: '8'
+    name: I2C_ENB
+    type: input
+  pin_9:
+    number: '9'
+    name: NF
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: NF
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: RX/SCL_S
+    type: input
+  pin_12:
+    number: '12'
+    name: TX/SDA_S
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: ~{INT}
+    type: output
+  pin_14:
+    number: '14'
+    name: VDD2
+    type: power_in
+  pin_15:
+    number: '15'
+    name: LED_DRV
+    type: open_collector
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VDD1
+    type: power_in
+  pin_18:
+    number: '18'
+    name: LED_IND
+    type: open_collector
+  pin_19:
+    number: '19'
+    name: NF
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: NF
+    type: no_connect
+dimensions_mm:
+  length: 4.7
+  width: 4.5
+  height: 2.5
+  lead_pitch: 0.65
+  aperture_diameter: 0.75
+electrical:
+  supply_voltage: I²C 2.7–3.6 V, UART 2.97–3.6 V
+  temperature: −40 to +85 °C
+  interface: I²C or UART, SPI master for external program memory
+drawing_handoff:
+  package_reference: 20-pin LGA. BLGT 13-inch reel.
+  dimensions: Fig. 34, aperture 0.75 mm at X +0.01 Y +0.388 in top view, 4.70 × 4.50 × 2.50.
+  orientation: Corner index above pin 1. Aperture displaced toward pins 16–20.
+  marking: Fig. 34 bottom view and Fig. 39 fix AS7262 on underside. Modelled on substrate only. XXXXX trace
+    code omitted. Top photo https://cdn-shop.adafruit.com/970x728/3779-07.jpg has no legible text.
+  model_reference: Dark cap, recessed optical opening, index and underside legend. Window colour, cap detail
+    and type approximate.
+  land_pattern: Fig. 35, 0.30 × 1.10 on 0.65 pitch. Opposed centres 4.40 across X, 4.60 across Y.
+  board_evidence: Rank 249 Adafruit AS7262 board matches Fig. 35, 3.3 V and SPI flash. Rank 230 AT25SF041-SSHD-B
+    explicitly supported by note 1 on PDF p. 42.
+  assembly: Program verified flash before use. Leave NF pins floating, review optical clearance and LED currents.

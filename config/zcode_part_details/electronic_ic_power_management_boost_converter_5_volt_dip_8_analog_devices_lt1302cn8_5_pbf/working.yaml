@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_5_volt
+taxonomy_5: dip_8
+taxonomy_14: analog_devices
+taxonomy_15: lt1302cn8_5_pbf
+name_readable_override: Linear Technology LT1302CN8-5#PBF fixed 5 V boost converter, DIP-8
+manufacturer: Analog Devices
+part_number_manufacturer: LT1302CN8-5#PBF
+part_number_jlcpcb: C663368
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-LT1302CN8_5PBF/C663368
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589802892405207040-C663368.pdf
+datasheet_note: Linear Technology LT1302/LT1302-5. N8 order p. 2 and pin functions p. 4. Lead-free packaging
+  suffix per Analog Devices C663368 listing. Adafruit Minty Boost parts list links to asset 11493.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_5_volt_dip_8_analog_devices_lt1302cn8_5_pbf
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VC
+    type: passive
+  pin_3:
+    number: '3'
+    name: SHDN
+    type: input
+  pin_4:
+    number: '4'
+    name: SENSE
+    type: input
+  pin_5:
+    number: '5'
+    name: IT
+    type: passive
+  pin_6:
+    number: '6'
+    name: VIN
+    type: power_in
+  pin_7:
+    number: '7'
+    name: SW
+    type: output
+  pin_8:
+    number: '8'
+    name: PGND
+    type: power_in
+dimensions_mm:
+  length: 7.874
+  width: 9.27
+  height: 6.98
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  output_voltage: 5 V fixed
+  input_voltage: 2.2 to 8 V specified IC input range, boost requires input below output
+  temperature: 0 to +70 °C
+drawing_handoff:
+  package_reference: Linear Technology N8 8-lead PDIP.
+  dimensions: KiCad DIP-8 envelope including legs, 7.62 mm row spacing and 2.54 mm pitch.
+  orientation: KiCad top view, pin 1 upper left. Sense 4 goes to the regulated output.
+  marking: https://learn.adafruit.com/assets/11493 shows LT1302 over CN8-5 with index lower left when read.
+    Rotate clockwise for KiCad. Omit logo and trace. Page 2 codes 1302 and 13025 refer to S8 only.
+  model_reference: KiCad standard DIP-8 with fixed DIP text confirmed by Adafruit. Generic mould and pins.
+  land_pattern: KiCad default DIP-8_W7.62mm. Compare socket and lead clearance against 0.8128 mm legacy holes.
+  board_evidence: 'Rank 159. https://learn.adafruit.com/minty-boost/parts-list specifies LT1302CN8-5 for v2
+    and v3. Both IC1 pin 4 nets go directly to +5 V. Pin 2 appears open on v2. Verify compensation before use.
+    #PBF order is a catalogue choice.'
+  assembly: Use the fixed 5 V order. Review VC network, IT, Schottky diode and inductor. Pins 1 and 8 have
+    distinct signal and switching returns.

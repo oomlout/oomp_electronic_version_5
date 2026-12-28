@@ -1,0 +1,96 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_boost_converter
+taxonomy_5: vqfn_hr_15
+taxonomy_14: texas_instruments
+taxonomy_15: tps63070rnmr
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS63070RNMR
+name_readable_override: Texas Instruments TPS63070RNMR adjustable buck-boost converter, VQFN-HR-15
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS63070RNMR/C109322
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps63070
+datasheet_note: TI ZHCSFB9B, Chinese edition of SLVSC58. Order, connections and marking pp. 3, 34. RNM0015A
+  outline, board layout and stencil pp. 38–40.
+part_number_jlcpcb: C109322
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: PS/SYNC
+    type: input
+  pin_2:
+    number: '2'
+    name: PG
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: VAUX
+    type: power_out
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: FB
+    type: input
+  pin_6:
+    number: '6'
+    name: FB2
+    type: open_collector
+  pin_78:
+    number: '78'
+    name: VOUT
+    type: power_out
+  pin_9:
+    number: '9'
+    name: L2
+    type: passive
+  pin_10:
+    number: '10'
+    name: PGND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: L1
+    type: passive
+  pin_1213:
+    number: '1213'
+    name: VIN
+    type: power_in
+  pin_14:
+    number: '14'
+    name: EN
+    type: input
+  pin_15:
+    number: '15'
+    name: VSEL
+    type: input
+dimensions_mm:
+  length: 2.5
+  width: 3.0
+  height: 0.9
+  lead_pitch: 0.5
+electrical:
+  input_voltage: 2 to 16 V
+  output_voltage: 2.5 to 9 V adjustable
+  switch_current: 3.6 A typical, not load rating
+  junction_temperature: -40 to 125 °C
+drawing_handoff:
+  package_reference: RNM 15 terminals with two common power pairs, 13 continuous lands.
+  dimensions: 2.50 × 3.00 mm, height 0.8 to 1.0 mm and 0.50 mm pitch.
+  orientation: Pin 1 PS/SYNC upper left and pin 15 VSEL above it. L1 above L2.
+  marking: TI table 5 and order addendum p. 34 specify 3070 for the adjustable device without discharge. Font
+    and placement illustrative.
+  model_reference: TI RNM0015A nominal outline with paired VIN and VOUT metal and three long power terminals.
+    End radii simplified.
+  land_pattern: TI pp. 39–40. Pins 7 and 8 share land 78, pins 12 and 13 share 1213. Use 0.05 mm copper overhang
+    on mask-defined 7 through 13, split paste on L1, L2 and PGND. Check square corner approximation, mask web
+    and stencil with fab.
+  board_evidence: Rank 111. Both boards combine 7/8 and 12/13 and use the same 13 pad positions. Review legacy
+    FB2 and VSEL strapped low. Enable pin 14 is active high despite active-low label on a historical net.
+  assembly: Keep switching paths short and respect L1/L2 ordering. Decouple VAUX without external load. Confirm
+    PS/SYNC state, FB divider, grounding and thermal layout.

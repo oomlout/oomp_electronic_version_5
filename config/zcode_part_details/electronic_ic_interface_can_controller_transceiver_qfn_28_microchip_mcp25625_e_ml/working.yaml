@@ -1,0 +1,156 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: can_controller_transceiver
+taxonomy_5: qfn_28
+taxonomy_14: microchip
+taxonomy_15: mcp25625_e_ml
+name_readable_override: Microchip MCP25625-E/ML SPI CAN controller with transceiver, QFN-28
+manufacturer: Microchip
+part_number_manufacturer: MCP25625-E/ML
+part_number_jlcpcb: C481365
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP25625_EML/C481365
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893114316963840-C481365.pdf
+datasheet_note: Microchip DS20005282C. Features p. 1, table 1-1 p. 4, QFN marking p. 79, C04-105C pp. 80–81.
+kicad:
+  symbol: Interface_CAN_LIN:MCP25625x-x-ML
+  machine_solder: Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: ~{RESET}
+    type: input
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: TxCAN
+    type: output
+  pin_5:
+    number: '5'
+    name: RxCAN
+    type: input
+  pin_6:
+    number: '6'
+    name: CLKOUT
+    type: output
+  pin_7:
+    number: '7'
+    name: ~{Tx0RTS}
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{Tx1RTS}
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{Tx2RTS}
+    type: input
+  pin_10:
+    number: '10'
+    name: RXD
+    type: output
+  pin_11:
+    number: '11'
+    name: VIO
+    type: power_in
+  pin_12:
+    number: '12'
+    name: CANL
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: CANH
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: STBY
+    type: input
+  pin_16:
+    number: '16'
+    name: TXD
+    type: input
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: VSS
+    type: power_in
+  pin_19:
+    number: '19'
+    name: VDDA
+    type: power_in
+  pin_20:
+    number: '20'
+    name: OSC2
+    type: output
+  pin_21:
+    number: '21'
+    name: OSC1
+    type: input
+  pin_22:
+    number: '22'
+    name: GND
+    type: power_in
+  pin_23:
+    number: '23'
+    name: ~{Rx1BF}
+    type: output
+  pin_24:
+    number: '24'
+    name: ~{Rx0BF}
+    type: output
+  pin_25:
+    number: '25'
+    name: ~{INT}
+    type: output
+  pin_26:
+    number: '26'
+    name: SCK
+    type: input
+  pin_27:
+    number: '27'
+    name: SI
+    type: input
+  pin_28:
+    number: '28'
+    name: SO
+    type: output
+  pin_29:
+    number: '29'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 6
+  width: 6
+  height: 0.9
+  lead_pitch: 0.65
+  exposed_pad: 3.7
+electrical:
+  supply_voltage: VDD and VIO 2.7 to 5.5 V
+  transceiver_supply: VDDA 4.5 to 5.5 V
+  interface: SPI up to 10 MHz, CAN 2.0B to 1 Mb/s
+  temperature: -40 to 125 °C
+drawing_handoff:
+  package_reference: ML 28 lead QFN with exposed pad 29, E extended temperature.
+  dimensions: 6 × 6 × 0.90 mm nominal, pitch 0.65 mm. Exposed pad 3.70 nominal, 3.65 to 4.20 mm limits.
+  orientation: Top view, active-low chip select at upper left. CANL on 12 and CANH on 13.
+  marking: QFN marked example on p. 79. MCP25625 above E/ML. Exclude Pb-free designator, date, lot and logo.
+  model_reference: C04-105C nominal values, simplified lead tips, underside index chamfer and dot.
+  land_pattern: KiCad 4.25 mm EP land accommodates the 4.20 mm maximum pad. Review paste coverage and ground
+    connection with assembly house.
+  board_evidence: Rank 107. Both boards tie VDD and VIO to 3.3 V, VDDA to 5 V. They connect 4 to 16 and 5 to
+    10 externally. Legacy EXP is 3.70 mm grounded with no paste in that pad record. Check stencil separately.
+  assembly: Preserve external TxCAN to TXD and RxCAN to RXD. Check standby state, crystal load, bus termination,
+    EP29 and local decouplers.

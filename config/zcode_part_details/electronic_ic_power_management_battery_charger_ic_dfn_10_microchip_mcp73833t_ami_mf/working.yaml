@@ -1,0 +1,90 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_charger_ic
+taxonomy_5: dfn_10
+taxonomy_14: microchip
+taxonomy_15: mcp73833t_ami_mf
+name_readable_override: Microchip MCP73833T-AMI/MF single-cell 4.20 V Li-ion charger with power-good output
+manufacturer: Microchip
+part_number_manufacturer: MCP73833T-AMI/MF
+part_number_jlcpcb: C340160
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP73833T_AMIMF/C340160
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883609881358336-C340160.pdf
+datasheet_note: Microchip DS22005B. Specifications pp. 1–4, pin functions p. 11, fixed legend p. 23, C04-063B
+  p. 24, AMI selection p. 29. T denotes tape and reel.
+kicad:
+  symbol: Battery_Management:MCP73833-xxx-MF
+  machine_solder: Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.58x2.35mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VDD
+    type: passive
+  pin_3:
+    number: '3'
+    name: STAT1
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: STAT2
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: VSS
+    type: power_in
+  pin_6:
+    number: '6'
+    name: PROG
+    type: input
+  pin_7:
+    number: '7'
+    name: PG (active low)
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: THERM
+    type: passive
+  pin_9:
+    number: '9'
+    name: VBAT
+    type: power_out
+  pin_10:
+    number: '10'
+    name: VBAT
+    type: passive
+  pin_11:
+    number: '11'
+    name: EP (VSS)
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 0.9
+  pitch: 0.5
+  exposed_pad_width: 1.58
+  exposed_pad_length: 2.35
+electrical:
+  input_voltage: 4.50 to 6 V
+  regulation: 4.20 V
+  charge_current: Up to 1 A subject to thermal regulation. Set via PROG resistor.
+  option: AMI, 10% preconditioning, threshold 71.5%, termination 7.5%, recharge 96.5%, timer 0 h
+drawing_handoff:
+  package_reference: MF 10-lead DFN with exposed pad. Pin 7 is PG, not the MCP73834 timer input.
+  dimensions: 3 × 3 mm, 0.80 to 1.00 mm high, 0.50 mm pitch. Terminals 0.25 × 0.40 mm nominal. Centre pad 1.58
+    × 2.35 mm nominal.
+  orientation: Rotate the p. 23 top view clockwise so pin 1 moves from lower left to upper left. Pins 1 through
+    5 then descend the left edge.
+  marking: AAAA first line on p. 23, also visible in the C340160 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821379302386012160-C340160/C340160-%E7%99%BD.jpg.
+    Omit YYWW and NNN. Character size and dot illustrative.
+  model_reference: Nominal MF drawing, p. 24. Use the exact exposed pad dimensions. KiCad STEP variants with
+    different centre pads are unsuitable.
+  land_pattern: KiCad 0.825 × 0.25 mm signal pads on 2.875 mm rows. EP 11 connects to VSS.
+  board_evidence: Rank 41. All six have paired supply and battery contacts. Two Adafruit layouts have a 2.35
+    × 1.58 centre land named GND but no recorded net. Trace that connection before assignment. Four SparkFun
+    layouts have grounded 1.70 × 2.50 lands. Check orientation, layer, AMI option and thermal design separately.
+  assembly: Bypass VDD and VBAT with at least 1 µF each. Connect exposed pad to VSS. Check THERM divider and
+    PROG resistor. An open PROG disables charging.

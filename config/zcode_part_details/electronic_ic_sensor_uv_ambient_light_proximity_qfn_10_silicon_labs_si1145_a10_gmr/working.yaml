@@ -1,0 +1,82 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: uv_ambient_light_proximity
+taxonomy_5: qfn_10
+taxonomy_14: silicon_labs
+taxonomy_15: si1145_a10_gmr
+manufacturer: Silicon Labs
+part_number_manufacturer: SI1145-A10-GMR
+name_readable_override: Silicon Labs Si1145-A10-GMR UV index, ambient light and proximity sensor, QFN-10
+product_url: https://jlcpcb.com/partdetail/21880205-SI1145_A10GMR/C20540972
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8604397617803501568-C20540972.pdf
+datasheet_note: Silicon Labs Si1145/46/47 Rev. 1.41. Table 1, pins and ordering pp. 60–61, Figs. 19–21 and
+  Tables 17–18 pp. 62–65.
+part_number_jlcpcb: C20540972
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: INT
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: DNC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: CVDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: CVDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: LED1
+    type: open_collector
+  pin_10:
+    number: '10'
+    name: DNC
+    type: no_connect
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.65
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.71 to 3.6 V
+  temperature: -40 to +85 °C
+  interface: I²C 0x60, open drain interrupt, one LED sink
+drawing_handoff:
+  package_reference: Clear QFN-10 with four lands at each side and one at each end.
+  dimensions: 2 mm square. Height 0.55–0.75 mm. Contact 0.25 × 0.35 mm nominal.
+  orientation: SDA upper left. The pin 1 indication on the clear package is near the bottom edge on the right
+    in Fig. 19.
+  marking: Top view of the optical die in Fig. 19 shows no text. Use the leadframe index. No verified lot legend.
+  model_reference: Optical cutaway with nominal case, die, photodiodes and illustrative gold wire paths. No
+    optically accurate encapsulation.
+  land_pattern: Fig. 21. NSMD 0.30 × 0.80 mm, opposed centres 1.90 mm. Do not apply the apparent 60 mm mask
+    typo in Table 18. Review mask expansion with fabricator.
+  board_evidence: Rank 161. Both patterns use the same centres with 0.26 mm lands. Both tie 6 and 7 to 3.3
+    V and omit 5 and 10. LED1 used only on one.
+  assembly: EOL. Leave 5 and 10 open. Tie 6 and 7 directly to VDD for Si1145. Check unused LED1 and INT high
+    at power-up.

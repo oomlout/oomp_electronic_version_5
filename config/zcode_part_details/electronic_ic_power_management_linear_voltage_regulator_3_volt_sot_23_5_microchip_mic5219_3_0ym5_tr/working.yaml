@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: microchip
+taxonomy_15: mic5219_3_0ym5_tr
+name_readable_override: Microchip MIC5219-3.0YM5-TR 3.0 V low-noise LDO, 500 mA peak, SOT-23-5
+manufacturer: Microchip Technology
+part_number_manufacturer: MIC5219-3.0YM5-TR
+part_number_jlcpcb: C145375
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MIC5219_3_0YM5TR/C145375
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586199851297726464-C145375.pdf
+datasheet_note: Micrel M0371-061809 June 2009. Order and code p. 2, pins p. 3, operating conditions p. 4, application
+  pp. 9–11 and M5 drawing p. 13.
+kicad:
+  symbol: Regulator_Linear:MIC5219-3.0YM5
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: BYP
+    type: passive
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 1.45
+  overall_width_across_leads: 2.8
+  lead_pitch: 0.95
+electrical:
+  supply_voltage: 2.5 to 12 V operating range, allow dropout above 3.0 V for regulation
+  output_voltage: 3.0 V fixed
+  peak_current: 500 mA start-up subject to thermal limits
+  junction_temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: Micrel M5 lead-free fixed 3.0 V. Microchip tape and reel.
+  dimensions: 2.90 × 1.60 mm body, 2.80 mm span. Maximum overall height 1.45 mm.
+  orientation: Read with two leads below and IN 1 upper right as in p. 13. Turn counterclockwise into KiCad
+    orientation.
+  marking: LG30 per p. 2 and C145375 photo. No production codes.
+  model_reference: KiCad SOT-23-5 scaled in Z to maximum M5 height.
+  land_pattern: KiCad lands 1.325 × 0.60 mm on 2.275 mm row centres. Eagle uses 0.55 × 1.2 mm on 2.6002 mm
+    row centres. Check heel and toe.
+  board_evidence: Rank 180. Both 5 V inputs and PWRCTL enables agree. 3V-GPS and 3V-PIC are fixed 3 V. Pin
+    4 bypass, not ADJ.
+  assembly: Review heat at 5 V input, 2 V drop. Verify bypass and output ESR per p. 9. Minimum 2.2 µF with
+    470 pF bypass. Do not assume continuous 500 mA.

@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: msop_8
+taxonomy_14: microchip
+taxonomy_15: mcp9808_e_ms
+name_readable_override: Microchip MCP9808-E/MS digital temperature sensor, I²C, MSOP-8
+manufacturer: Microchip
+part_number_manufacturer: MCP9808-E/MS
+part_number_jlcpcb: C94847
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP9808_EMS/C94847
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588882201370890240-C94847.pdf
+datasheet_note: Microchip MCP9808, DS25095A_CN. Supply and accuracy p. 1, MSOP example p. 37. JLCPCB C94847
+  photograph confirms the fixed prefix.
+kicad:
+  symbol: Sensor_Temperature:MCP9808_MSOP
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: A2
+    type: input
+  pin_6:
+    number: '6'
+    name: A1
+    type: input
+  pin_7:
+    number: '7'
+    name: A0
+    type: input
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 4.9
+  width: 3
+  height: 0.95
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  temperature: -40 to +125 °C
+  accuracy: ±0.5 °C maximum from -20 to +100 °C
+  interface: I²C / SMBus
+drawing_handoff:
+  package_reference: MS, 8-lead MSOP. Exclude exposed-pad DFN.
+  orientation: SDA pin 1 beside index. Pins count counterclockwise.
+  dimensions: 3 × 3 mm body on 0.65 mm pitch. KiCad nominal lead span 4.90 mm.
+  marking: MSOP example p. 37 and JLCPCB C94847 photo 3 show 9808E on the first line, dot lower left. Exclude
+    logo, date and trace.
+  model_reference: KiCad MSOP-8 nominal body and lead span. Dot and lettering size illustrative.
+  land_pattern: KiCad 1.625 × 0.40 lands on 4.225 mm row spacing.
+  board_evidence: Rank 142. Both have SDA, SCL, ALERT and A2/A1/A0 in MS order. Legacy rows 4.4 mm apart, 1.4
+    mm lands. Verify VDD and alert pull-up.
+  assembly: Check I²C address straps and avoid nearby heat sources.

@@ -1,0 +1,70 @@
+taxonomy_2: connector
+taxonomy_3: nano_sim
+taxonomy_4: surface_mount
+taxonomy_5: 6_pin
+taxonomy_14: wurth_elektronik
+taxonomy_15: '693043020611'
+manufacturer: Würth Elektronik
+part_number_manufacturer: '693043020611'
+name_readable_override: Würth Elektronik WR-CRD 693043020611 push-pull nano SIM socket
+product_url: https://www.we-online.com/components/products/datasheet/693043020611.pdf
+datasheet_url: https://www.we-online.com/components/products/datasheet/693043020611.pdf?srsltid=AY6E9607fKAr92EiO4h6rj2dpcUmGCJZRanptJ9LZD_l61lYloS14Goj
+datasheet_note: WR-CRD 693043020611 Rev 002.002 pp. 1-2 body, land pattern and pinout. Verify SIM logic voltage
+  independently of connector rating.
+kicad:
+  symbol: Connector:SIM_Card
+  machine_solder: OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: passive
+  pin_2:
+    number: '2'
+    name: RST
+    type: passive
+  pin_3:
+    number: '3'
+    name: CLK
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_6:
+    number: '6'
+    name: VPP
+    type: passive
+  pin_7:
+    number: '7'
+    name: I/O
+    type: passive
+dimensions_mm:
+  length: 9.4
+  width: 12.5
+  height: 1.2
+  lead_pitch: 1.27
+  lead_width: 0.3
+electrical:
+  rated_current: 1 A
+  working_voltage: 15 VAC connector rating
+  contact_resistance: 100 milliohms max
+  durability: 1500 mating cycles
+  temperature: -25 to +85 C
+  material: Black LCP UL94 V-0, gold flash copper alloy, nickel plated stainless shield
+drawing_handoff:
+  package_reference: Six contacts, push and pull, no card detect. Six independent unnumbered anchor lands.
+  dimensions: 9.4 ±0.2 by 12.5 ±0.2, height 1.2 +0.10/-0.15. Tail pitch 1.27 mm.
+  orientation: Component side. Entry at positive Y, contacts toward PCB. Tail order left to right C7, C3, C2,
+    C6, C1, C5. Clipped corner toward rear left as on cover.
+  marking: P. 1 cover shows the clipped SIM pictogram only. No literal. C labels are callouts.
+  model_reference: Pp. 1-2. Nickel cover with recessed card symbol, slot, notches, black carrier and gold contacts.
+    Internal spring forms illustrative.
+  land_pattern: P. 1 drawing. Signal row at -6.25 mm. Six 0.65 x 1.30 pads on 1.27 centres. Four 0.48 x 1.80
+    anchors and two 1.03 x 1.00 anchors. No holes.
+  board_evidence: CONN-14097 three sites. Source left anchor X -4.69 versus -4.67 nominal within 0.05 tolerance.
+    VSIM 1, reset 2, clock 3, ground 5, open 6, data 7. MNT1 through 6 float. Two original schematics and boards
+    available.
+  assembly: Confirm actual BOM, entry clearance and VPP handling. Do not map a push-push socket or add detect
+    pins.

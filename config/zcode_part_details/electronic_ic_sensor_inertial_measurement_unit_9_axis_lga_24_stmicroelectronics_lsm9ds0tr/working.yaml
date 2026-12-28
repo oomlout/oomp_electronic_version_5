@@ -1,0 +1,146 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: inertial_measurement_unit_9_axis
+taxonomy_5: lga_24
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm9ds0tr
+manufacturer: STMicroelectronics
+part_number_manufacturer: LSM9DS0TR
+name_readable_override: ST LSM9DS0TR nine-axis accelerometer, gyroscope and magnetometer LGA-24
+product_url: https://learn.sparkfun.com/tutorials/lsm9ds0-hookup-guide/all
+datasheet_url: https://cdn.sparkfun.com/assets/f/6/1/f/0/LSM9DS0.pdf
+datasheet_note: ST DocID024763 Rev 2 August 2013. TR tape and reel p. 1, pins pp. 11–12, operating limits table
+  5, mechanical table 133 and figure 21 pp. 71–72.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_inertial_measurement_unit_9_axis_lga_24_stmicroelectronics_lsm9ds0tr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_inertial_measurement_unit_9_axis_lga_24_stmicroelectronics_lsm9ds0tr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: RES_NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: RES_GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: RES_GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: RES_GND
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: C1_XM
+    type: passive
+  pin_8:
+    number: '8'
+    name: SETC_XM
+    type: passive
+  pin_9:
+    number: '9'
+    name: SETP_XM
+    type: passive
+  pin_10:
+    number: '10'
+    name: DEN_G
+    type: input
+  pin_11:
+    number: '11'
+    name: INT_G
+    type: output
+  pin_12:
+    number: '12'
+    name: DRDY_G
+    type: output
+  pin_13:
+    number: '13'
+    name: INT1_XM
+    type: output
+  pin_14:
+    number: '14'
+    name: INT2_XM
+    type: output
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VDD
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VDD_IO
+    type: power_in
+  pin_19:
+    number: '19'
+    name: CS_G
+    type: input
+  pin_20:
+    number: '20'
+    name: CS_XM
+    type: input
+  pin_21:
+    number: '21'
+    name: SCL/SPC
+    type: input
+  pin_22:
+    number: '22'
+    name: SDO_G/SA0_G
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: SDO_XM/SA0_XM
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 1.0
+  maximum_height: 1.07
+  lead_pitch: 0.5
+electrical:
+  interface: I²C or SPI
+  supply_voltage: 2.4 to 3.6 V
+  io_supply: 1.71 V to VDD + 0.1 V
+  operating_temperature: −40 to +85 °C
+  resolution: 16 bit
+  acceleration: ±2/4/6/8/16 g
+  angular_rate: ±245/500/2000 °/s
+  magnetic_field: ±2/4/8/12 gauss
+drawing_handoff:
+  package_reference: Plastic LGA-24. TR is the reel order. LSM9DS0 is the tray order.
+  dimensions: 4 × 4 × 1 mm nominal. 0.50 mm pitch, contacts 0.35 × 0.20 mm nominal, no exposed centre pad.
+  orientation: Index at top left. Pin 1 at left, pins 1–6 downwards. Reflect the bottom view in figure 2 for
+    the top-side footprint.
+  marking: 9S0 first line observed on SparkFun boards. Omit the two variable lines. Compare https://cdn.sparkfun.com/assets/7/f/7/9/1/top-view-pinout.jpg
+    and https://cdn.sparkfun.com/r/600-600/assets/parts/9/3/1/9/12636-01.jpg with dot upper left. No reel-specific
+    legend established.
+  model_reference: Nominal body and 24 inset contacts per figure 21. Base split, ink, corner radii and index
+    size illustrative.
+  land_pattern: Derived from terminal centres and two TR board patterns, 0.40 × 0.21 mm at ±1.725 mm. Confirm
+    stencil and solder overlap before fabrication.
+  board_evidence: Guide 62. Two TR references place pin 1 lower left, requiring 90° counterclockwise rotation.
+    Two tray values use longer 0.29 × 0.70 lands at ±1.875 and pin 1 upper left. Confirm BOM and overlap. One
+    board separates 1.8 V I/O and 3.3 V supply. Check floating DEN_G and CS straps.
+  assembly: Leave 1 open and ground 2–6. Fit C1_XM and SETC_XM to SETP_XM capacitors per application circuit.
+    Check both CS and SA0 straps and separate I/O supply.

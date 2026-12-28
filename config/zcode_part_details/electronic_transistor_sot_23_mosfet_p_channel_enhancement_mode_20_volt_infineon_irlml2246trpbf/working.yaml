@@ -1,0 +1,56 @@
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 20_volt
+taxonomy_14: infineon
+taxonomy_15: irlml2246trpbf
+name_readable_override: Infineon IRLML2246TRPBF P-channel enhancement MOSFET, −20 V, Micro3 SOT-23
+manufacturer: Infineon
+part_number_manufacturer: IRLML2246TRPBF
+part_number_jlcpcb: C127272
+product_url: https://jlcpcb.com/partdetail/InfineonTechnologies-IRLML2246TRPBF/C127272
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586187269761863680-C127272.pdf
+datasheet_note: International Rectifier PD-97630A IRLML2246TRPbF, Infineon order. Pinout and ratings pp. 1–2,
+  outline and marking code table p. 8.
+kicad:
+  symbol: Transistor_FET:Q_PMOS_GSD
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 2.92
+  width: 1.3
+  height: 1.0
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.42
+electrical:
+  drain_source_voltage: −20 V
+  gate_source_voltage: ±12 V
+  continuous_drain_current: −2.6 A at −10 V gate bias and 25 °C per test PCB
+  on_resistance: 135 mΩ max at −4.5 V, 236 mΩ max at −2.5 V
+  junction_temperature: −55 to 150 °C
+drawing_handoff:
+  package_reference: Micro3 SOT-23 / TO-236AB tape and reel.
+  dimensions: Body 2.80–3.04 × 1.20–1.40, span 2.10–2.64, height 0.89–1.12 mm, pitch 0.95 mm.
+  orientation: KiCad G1 upper left, S2 lower left, D3 right. The p. 8 legend has two pins below when upright.
+  marking: Page 8. Device code Y. Omit variable week, year and lot fields, process indicators and vendor logo.
+    Text centred illustratively.
+  model_reference: KiCad SOT-23 at 2.50 × 3.00 within outline tolerance, scaled to 1.00 mm high. Index illustrative.
+  land_pattern: Check overlap against p. 8. Guide outer spacing about 1.93 mm with the centre lead on the opposite
+    edge.
+  board_evidence: Rank 87. All three legacy symbols use D1 S2 G3. Remap by function to D3 S2 G1, with old pad
+    1 the isolated lead. Check orientation, body diode and gate drive on every board. Never map by pad number
+    alone.

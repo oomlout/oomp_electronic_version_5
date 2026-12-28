@@ -1,0 +1,57 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_proximity
+taxonomy_5: heimdall_4
+taxonomy_14: vishay
+taxonomy_15: tssp77038tr
+manufacturer: Vishay
+part_number_manufacturer: TSSP77038TR
+name_readable_override: Vishay TSSP77038TR 38 kHz side-view infrared proximity receiver
+product_url: https://jlcpcb.com/partdetail/VishayIntertech-TSSP77038TR/C499566
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588936041885536256-C499566.pdf
+datasheet_note: Vishay 82470 Rev. 2.3 pp. 1, 5. Heimdall drawing 6.550-5297.01-4 issue 4.
+part_number_jlcpcb: C499566
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_proximity_heimdall_4_vishay_tssp77038tr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_proximity_heimdall_4_vishay_tssp77038tr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 6.6
+  width: 3.2
+  height: 3
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.5 to 5.5 V
+  carrier_frequency: 38 kHz
+  application: Presence sensing with modulated IR
+drawing_handoff:
+  package_reference: TR side-view reel. TT has a different mounting orientation.
+  dimensions: 6.6 mm nominal width plus mould residue allowance to 6.8 mm. 3 mm height, 3.2 mm depth. Lenses
+    3.4 mm apart.
+  orientation: Looking into lenses from front, GND VS OUT GND left to right. Pin one on left, optical axis
+    toward edge of PCB.
+  marking: Vishay p. 5 designates a marking area without a fixed code. Omit unresolved legend.
+  model_reference: Dark IR resin, twin R1.3 segments and folded terminals. Mould taper and lens truncation
+    approximate.
+  land_pattern: Vishay side-view reference 0.8 × 1.8 at 1.27 pitch, pad 1 to left looking at lenses.
+  board_evidence: Rank 248 Adafruit X1 uses VEML7700 pattern with GND SIGNAL VIN GND, 0.7 × 1.6 lands. Mapped
+    in reverse order 4,3,2,1 from the Vishay front view. A 180 degree turn swaps the optical face.
+  assembly: Hold orientation pending physical confirmation. Verify VS and OUT by net, edge and viewing direction.
+    Do not populate by legacy numbering alone.

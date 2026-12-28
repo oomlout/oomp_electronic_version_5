@@ -1,0 +1,128 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_i2c_spi_uart
+taxonomy_5: vqfn_20
+taxonomy_14: microchip
+taxonomy_15: mcp2222_i_reb
+manufacturer: Microchip Technology
+part_number_manufacturer: MCP2222-I/REB
+name_readable_override: Microchip MCP2222-I/REB USB to I²C, SPI and UART bridge with GPIO, VQFN-20
+product_url: https://www.adafruit.com/product/6559
+datasheet_url: https://cdn-shop.adafruit.com/product-files/6559/P6559+-MCP2222-Data-Sheet-DS40002695.pdf
+datasheet_note: Microchip MCP2222 DS40002695A. Pins and supply pp. 7–8, ordering and marking pp. 95–96, REB
+  drawing and PCB pp. 100–102. Adafruit product 6559.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_usb_to_i2c_spi_uart_vqfn_20_microchip_mcp2222_i_reb
+  machine_solder: OOMP_Custom:electronic_ic_interface_usb_to_i2c_spi_uart_vqfn_20_microchip_mcp2222_i_reb
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: MOSI
+    type: output
+  pin_2:
+    number: '2'
+    name: MISO
+    type: input
+  pin_3:
+    number: '3'
+    name: SCK
+    type: output
+  pin_4:
+    number: '4'
+    name: VBUS
+    type: input
+  pin_5:
+    number: '5'
+    name: VUSB
+    type: passive
+  pin_6:
+    number: '6'
+    name: DM
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: DP
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: IO2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: TX
+    type: output
+  pin_10:
+    number: '10'
+    name: RX
+    type: input
+  pin_11:
+    number: '11'
+    name: IO1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: IO0
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: GND
+    type: power_in
+  pin_15:
+    number: '15'
+    name: ~RST
+    type: input
+  pin_16:
+    number: '16'
+    name: IO5
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: IO4
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: IO3
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: SDA
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: SCL
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.85
+  lead_pitch: 0.4
+electrical:
+  bus: USB 2.0 full speed, 12 Mbit/s
+  supply: 3.3 V or 5 V, select VUSB connection to match supply
+  interfaces: SPI, UART, I²C and six multiplexed GPIO
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: REB industrial VQFN, tube order in Table 9-1.
+  dimensions: 3 mm square, nominal 0.85 mm high, 0.40 mm pitch. Exposed metal 1.70 mm square with pin-one chamfer.
+  orientation: Pin 1 MOSI at upper left in top view. Numbers advance down left edge.
+  marking: Illustrative MCP2222 from Microchip Direct MCP2222-I/REB artwork
+    https://media.microchip.com/assets/6/9/2/6/37822b2e6bd976b158a9509775e4.xl.png .
+    Use only the model text. Orientation illustrative. Keep the 20-pad geometry from the drawing.
+    Section 9.2.2 covers line wrapping. Adafruit 6559-05.jpg does not establish a production legend.
+  model_reference: Microchip C04-21380 Rev A. Nominal lands and thickness, illustrative dot and edge radii.
+  land_pattern: Microchip p. 102, 0.8 × 0.2 mm contacts at 3.0 mm span and 1.8 mm square centre land. Engineering
+    choice of four 0.72 mm square paste apertures on 0.88 mm centres. Review stencil and optional vias before
+    assembly.
+  board_evidence: Rank 188 Adafruit IC1 names MCP2222-I/REB. Pin map and peripheral pad centres agree. EP on
+    GND mapped to pad 21. Check separate mask and paste layers on original artwork.
+  assembly: Ground EP. At 3.3 V supply VUSB externally. At 5 V bypass the internal regulator at VUSB. Confirm
+    logic levels follow VDD.

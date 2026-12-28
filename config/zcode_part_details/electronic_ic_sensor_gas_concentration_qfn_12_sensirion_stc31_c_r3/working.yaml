@@ -1,0 +1,95 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_concentration
+taxonomy_5: qfn_12
+taxonomy_14: sensirion
+taxonomy_15: stc31_c_r3
+manufacturer: Sensirion
+part_number_manufacturer: STC31-C-R3
+name_readable_override: Sensirion STC31-C-R3 thermal conductivity CO₂ sensor
+product_url: https://jlcpcb.com/partdetail/Sensirion-STC31_CR3/C22396918
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603187421219463168-C22396918.pdf
+datasheet_note: Sensirion STC31-C v3.1 June 2024 pp. 18–20 outline, lands and pins, p. 21 revision notice.
+part_number_jlcpcb: C22396918
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_concentration_qfn_12_sensirion_stc31_c_r3
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_concentration_qfn_12_sensirion_stc31_c_r3
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VSS
+    type: power_in
+  pin_2:
+    number: '2'
+    name: DNC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: ADDR
+    type: input
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: VSS
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: SDA
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: DNC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: DNC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: VSS
+    type: power_in
+  pin_12:
+    number: '12'
+    name: DNC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3
+  width: 3.5
+  height: 1
+  lead_pitch: 0.8
+  aperture_diameter: 0.8
+electrical:
+  supply: 2.7 to 5.5 V
+  interface: I²C
+  signal: Thermal conductivity, check carrier gas and compensation settings
+drawing_handoff:
+  package_reference: STC31-C-R3 12 contacts plus exposed pad
+  dimensions: 3 × 3.5 × 1 mm nominal. Pitch 0.80 mm.
+  orientation: Reflect bottom-view pin diagram left to right. Pin 1 upper left on left edge. Port above legend.
+  marking: Revision C text from p. 21. Figure 1 shows version and serial on line two. Keep C only. Original
+    A version differs.
+  model_reference: Nominal envelope and lands. Aperture depth, surface finish and legend placement illustrative.
+    No internal die geometry.
+  land_pattern: Figure 2 example. Row centres 3.05 × 3.55 mm, lands 0.55 × 0.30 mm. EP 1.80 × 2.30 mm. Review
+    full paste aperture for assembly.
+  board_evidence: Rank 127. Both 3.3 V designs leave 2, 8, 10 and 12 open. One grounds DIEPAD (13), one leaves
+    it open. Legacy 0.50 × 0.30 mm lands at ±1.40 and ±1.65 mm, one pattern offset. Check alignment. STC31
+    label does not prove revision C.
+  assembly: Keep DNC open. Connect internally floating EP to ground as recommended. Confirm ADDR, supply bypass,
+    compensation and measurement mode for C.

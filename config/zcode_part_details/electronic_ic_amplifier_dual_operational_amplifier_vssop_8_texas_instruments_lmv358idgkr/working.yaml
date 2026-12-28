@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: dual_operational_amplifier
+taxonomy_5: vssop_8
+taxonomy_14: texas_instruments
+taxonomy_15: lmv358idgkr
+name_readable_override: Texas Instruments LMV358IDGKR dual low-voltage operational amplifier, VSSOP-8
+manufacturer: Texas Instruments
+part_number_manufacturer: LMV358IDGKR
+part_number_jlcpcb: C105242
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LMV358IDGKR/C105242
+datasheet_url: https://www.ti.com/cn/lit/gpn/lmv358
+datasheet_note: Texas Instruments LMV3xx. LMV358 dual pin diagram and specifications. PDF p. 25 exact order
+  and alternate markings, pp. 50–52 DGK0008A.
+kicad:
+  symbol: Amplifier_Operational:LMV358
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: OUT1
+    type: output
+  pin_2:
+    number: '2'
+    name: IN1-
+    type: input
+  pin_3:
+    number: '3'
+    name: IN1+
+    type: input
+  pin_4:
+    number: '4'
+    name: V-
+    type: power_in
+  pin_5:
+    number: '5'
+    name: IN2+
+    type: input
+  pin_6:
+    number: '6'
+    name: IN2-
+    type: input
+  pin_7:
+    number: '7'
+    name: OUT2
+    type: output
+  pin_8:
+    number: '8'
+    name: V+
+    type: power_in
+dimensions_mm:
+  length: 3
+  width: 4.9
+  body_width: 3
+  height: 0.95
+  maximum_height: 1.1
+  lead_pitch: 0.65
+electrical:
+  supply: 2.7 to 5.5 V
+  outputs: Two amplifiers, rail-to-rail output
+  temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: DGK0008A VSSOP-8. Keep separate from LMV358A and SOIC versions.
+  dimensions: 3 × 3 mm nominal body, 4.75–5.05 mm span, 1.10 mm maximum height, 0.65 mm pitch.
+  orientation: Top view output 1 upper left. Rotate lettering clockwise from the JLC view with index lower
+    left.
+  marking: R5R is visible on JLC C105242 sample and listed on p. 25. R5B and R5Q are also valid. Suppress production
+    line.
+  model_reference: KiCad 3 mm MSOP-8 illustration at 0.95 mm height. Reserve 1.10 mm. Index and lettering approximate.
+  land_pattern: KiCad 1.625 × 0.40 mm at ±2.1125 mm, legacy 1.20 × 0.30 mm at ±2.113 mm. Check mask and toe.
+  board_evidence: Rank 137. Both use gate control at OUT1, DTR translation at OUT2, ground 4 and +5 V on 8.
+    Verify input common-mode range and switching behaviour.
+  assembly: Use local bypassing. Confirm both input ranges and saturation recovery before relying on comparator-like
+    operation.

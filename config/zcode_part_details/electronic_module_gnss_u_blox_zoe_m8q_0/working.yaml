@@ -1,0 +1,246 @@
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_14: u_blox
+taxonomy_15: zoe_m8q_0
+name_readable_override: u-blox ZOE-M8Q-0 miniature GNSS receiver, type ZOE-M8Q-0-10, 3 V
+manufacturer: u-blox
+part_number_manufacturer: ZOE-M8Q-0
+product_url: https://www.u-blox.com/en/product/zoe-m8-series
+datasheet_url: https://content.u-blox.com/sites/default/files/ZOE-M8_DataSheet_UBX-16008094.pdf
+datasheet_note: u-blox UBX-16008094 R10 pp. 2, 17–21, 24, 29–30. ZOE-M8Q-0-10 type, ZOE-M8Q-0 ordering code.
+  Check end of life.
+kicad:
+  symbol: RF_GPS:ZOE-M8Q
+  machine_solder: RF_GPS:ublox_ZOE_M8
+pins:
+  pin_A1:
+    number: A1
+    name: GND
+    type: power_in
+  pin_A2:
+    number: A2
+    name: SDA/~{SPI_CS}
+    type: bidirectional
+  pin_A3:
+    number: A3
+    name: GND
+    type: passive
+  pin_A4:
+    number: A4
+    name: RF_IN
+    type: input
+  pin_A5:
+    number: A5
+    name: GND
+    type: passive
+  pin_A6:
+    number: A6
+    name: Reserved
+    type: no_connect
+  pin_A7:
+    number: A7
+    name: GND
+    type: passive
+  pin_A8:
+    number: A8
+    name: GND
+    type: passive
+  pin_A9:
+    number: A9
+    name: GND
+    type: passive
+  pin_B1:
+    number: B1
+    name: SCL/SPI_CLK
+    type: input
+  pin_B9:
+    number: B9
+    name: GND
+    type: passive
+  pin_C1:
+    number: C1
+    name: SQI_D1
+    type: input
+  pin_C3:
+    number: C3
+    name: TIMEPULSE
+    type: output
+  pin_C4:
+    number: C4
+    name: ~{SAFEBOOT}
+    type: input
+  pin_C5:
+    number: C5
+    name: LNA_EN
+    type: output
+  pin_C6:
+    number: C6
+    name: PIO15
+    type: bidirectional
+  pin_C7:
+    number: C7
+    name: GND
+    type: passive
+  pin_C9:
+    number: C9
+    name: GND
+    type: passive
+  pin_D1:
+    number: D1
+    name: SQI_D0
+    type: bidirectional
+  pin_D3:
+    number: D3
+    name: ~{SQI_CS}
+    type: bidirectional
+  pin_D4:
+    number: D4
+    name: D_SEL
+    type: input
+  pin_D6:
+    number: D6
+    name: GND
+    type: passive
+  pin_D9:
+    number: D9
+    name: GND
+    type: passive
+  pin_E1:
+    number: E1
+    name: SQI_CLK
+    type: bidirectional
+  pin_E3:
+    number: E3
+    name: SQI_D2
+    type: bidirectional
+  pin_E7:
+    number: E7
+    name: GND
+    type: passive
+  pin_E9:
+    number: E9
+    name: Reserved
+    type: no_connect
+  pin_F1:
+    number: F1
+    name: Reserved
+    type: no_connect
+  pin_F3:
+    number: F3
+    name: SQI_D3
+    type: bidirectional
+  pin_F4:
+    number: F4
+    name: Reserved
+    type: no_connect
+  pin_F6:
+    number: F6
+    name: PIO14
+    type: bidirectional
+  pin_F7:
+    number: F7
+    name: GND
+    type: passive
+  pin_F9:
+    number: F9
+    name: Reserved
+    type: no_connect
+  pin_G1:
+    number: G1
+    name: V_CORE
+    type: power_in
+  pin_G3:
+    number: G3
+    name: GND
+    type: passive
+  pin_G4:
+    number: G4
+    name: PIO13/EXTINT
+    type: input
+  pin_G5:
+    number: G5
+    name: Reserved
+    type: no_connect
+  pin_G6:
+    number: G6
+    name: GND
+    type: passive
+  pin_G7:
+    number: G7
+    name: GND
+    type: passive
+  pin_G9:
+    number: G9
+    name: Reserved
+    type: no_connect
+  pin_H1:
+    number: H1
+    name: V_DCDC_OUT
+    type: power_out
+  pin_H9:
+    number: H9
+    name: V_BCKP
+    type: power_in
+  pin_J1:
+    number: J1
+    name: VCC
+    type: power_in
+  pin_J2:
+    number: J2
+    name: VCC
+    type: passive
+  pin_J3:
+    number: J3
+    name: GND
+    type: passive
+  pin_J4:
+    number: J4
+    name: RXD/SPI_MOSI
+    type: input
+  pin_J5:
+    number: J5
+    name: TXD/SPI_MISO
+    type: output
+  pin_J6:
+    number: J6
+    name: ~{RESET}
+    type: input
+  pin_J7:
+    number: J7
+    name: RTC_I
+    type: input
+  pin_J8:
+    number: J8
+    name: RTC_O
+    type: output
+  pin_J9:
+    number: J9
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 4.5
+  width: 4.5
+  height: 1.0
+  pitch: 0.5
+  land_diameter: 0.27
+electrical:
+  supply: 2.7 to 3.6 V
+  backup: 1.4 to 3.6 V
+  core: 1.4 to 3.6 V
+  temperature: -40 to +85 C
+  function: Concurrent GNSS with TCXO, ROM, SAW and LNA. UART and DDC or SPI. External RF input.
+drawing_handoff:
+  package_reference: S-LGA51, 1000 per reel. Exclude M8G 1.8 V with supply input on H1.
+  dimensions: Fig. 5. 4.5 mm square, 1.0 ±0.1 high, 51 round 0.27 terminals on 0.5 pitch.
+  orientation: A1 upper left viewed from top. Antenna A4. J1 and J2 VCC, H1 regulator output, G1 core. No row
+    I.
+  marking: Pp. 2, 29–30. Type 010 and ZOEM8Q following M8G example in Fig. 7. New double ring at A1. Omit revision,
+    lot, date and other production codes. Verify against stock.
+  model_reference: Fig. 5. Planar underside with 51 contacts, dark mould with substrate. Ring and line spacing
+    approximate.
+  land_pattern: RF_GPS:ublox_ZOE_M8. Eagle numeric pins mapped by coordinate to A1–J9. All 51 match after (−0.004,+0.004)
+    translation. Source diameter 0.25 vs KiCad 0.27.
+  board_evidence: Both IC-14251 source values explicitly identify type -0-10. RF 4=A4, external converter 26/27=H1/G1,
+    backup 16=H9. SQI straps 29/31/46/47 grounded. Check flash configuration against integration manual.
+  assembly: Verify strap configuration, D_SEL, converter, backup supply, RF matching and stencil. No G variant
+    substitution.

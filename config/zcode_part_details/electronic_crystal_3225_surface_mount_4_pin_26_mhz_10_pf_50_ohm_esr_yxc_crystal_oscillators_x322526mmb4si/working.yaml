@@ -1,0 +1,63 @@
+taxonomy_2: crystal
+taxonomy_3: '3225'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 26_mhz
+taxonomy_7: 10_pf
+taxonomy_8: 50_ohm_esr
+taxonomy_14: yxc_crystal_oscillators
+taxonomy_15: x322526mmb4si
+name_readable_override: YXC Crystal Oscillators X322526MMB4SI 26 MHz 10 pF 3225 quartz crystal
+manufacturer: YXC Crystal Oscillators
+part_number_manufacturer: X322526MMB4SI
+part_number_jlcpcb: C15192
+product_url: https://jlcpcb.com/partdetail/YXC_CrystalOscillators-X322526MMB4SI/C15192
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756945128164737024-C15192.pdf
+datasheet_note: YXC YSX321SL p. 1. Family limits, ESR table, package, grounding and land pattern. Exact X322526MMB4SI
+  frequency, 10 pF load and ±10/20 ppm selection from JLCPCB C15192.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: CASE
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: CASE
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 2.5
+  height: 0.7
+electrical:
+  frequency: 26 MHz fundamental
+  load_capacitance: 10 pF
+  esr: 50 Ω maximum
+  operating_temperature: −40 to +85 °C
+  drive_level: 100 µW typical, 10–200 µW family range
+  shunt_capacitance: 3 pF maximum
+  tolerance: ±10 ppm at 25 °C, ±20 ppm stability
+drawing_handoff:
+  package_reference: 3225 four-pad passive crystal. Do not fit a powered oscillator.
+  dimensions: 3.2 × 2.5 mm ±0.10 mm. Height 0.7 ±0.10 mm.
+  orientation: Top view pin 1 lower left, 3 upper right. Ground pads 2 and 4 per the top view.
+  marking: Illustrative frequency only, 26 MHz. Datasheet shows the marking area. The exact inscription cannot
+    be established from C15192 gallery photo 3. Omit logo, date and batch.
+  model_reference: KiCad 3225 display geometry. Height scaled from 0.64 to 0.7 mm. Seam, colours and print
+    placement illustrative. The 3225 underside omits separate pads.
+  land_pattern: KiCad and manufacturer both specify 1.40 × 1.20 mm pads on 2.20 × 1.70 mm centres.
+  board_evidence: Rank 40. All 6 legacy footprints use 1.20 × 1.10 mm on 2.35 × 1.75 mm centres. Both case
+    pads grounded. Load and exact order are catalogue choices. No historical MPN established. Check XTAL-12454
+    and ESP board requirements.
+  assembly: Check effective load including stray capacitance, frequency error, ESR margin, drive and case grounding
+    for each board.

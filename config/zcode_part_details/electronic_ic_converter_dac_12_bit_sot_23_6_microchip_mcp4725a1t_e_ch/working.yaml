@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: dac_12_bit
+taxonomy_5: sot_23_6
+taxonomy_14: microchip
+taxonomy_15: mcp4725a1t_e_ch
+name_readable_override: Microchip MCP4725A1T-E/CH 12-bit I²C DAC with EEPROM, SOT-23-6
+manufacturer: Microchip
+part_number_manufacturer: MCP4725A1T-E/CH
+part_number_jlcpcb: C61423
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP4725A1T_ECH/C61423
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586201471419895808-C61423.pdf
+datasheet_note: Microchip DS22039D pp. 1, 13 specifications and pins, p. 43 marking table, p. 44 six-lead drawing.
+kicad:
+  symbol: Analog_DAC:MCP4725xxx-xCH
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: VOUT
+    type: output
+  pin_2:
+    number: '2'
+    name: VSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDA
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: A0
+    type: input
+dimensions_mm:
+  length: 2.9
+  width: 2.8
+  height: 0.95
+  lead_pitch: 0.95
+  maximum_height: 1.45
+electrical:
+  supply: 2.7 to 5.5 V
+  resolution: 12 bits
+  interface: I²C, 7-bit 0x62 or 0x63 via A0
+  reference: VDD
+drawing_handoff:
+  package_reference: Microchip CH 6-lead SOT-23.
+  dimensions: Length 2.70–3.10 mm, span 2.20–3.20 mm, height 0.90–1.45 mm. Lead pitch 0.95 mm.
+  orientation: KiCad pin 1 VOUT upper left, rotate top legend 90° from the three-leads-down view.
+  marking: AP per A1 row. Omit NN traceability characters. AJ25 illustrates a different address option.
+  model_reference: KiCad low-profile TSOT-23-6 geometry within the CH envelope. Height 0.95 mm illustrated,
+    reserve 1.45 mm.
+  land_pattern: KiCad 1.325 × 0.60 mm contacts at ±1.1375 mm. Check toe extension against the original board.
+  board_evidence: Rank 129. Both specify A1T-E/CH with SDA on 4 and SCL on 5. Rotated legacy footprint uses
+    1.20 × 0.55 mm at ±1.30 mm.
+  assembly: Decouple VDD, set A0 and verify the I²C pull-ups, EEPROM defaults and rail-dependent output range.

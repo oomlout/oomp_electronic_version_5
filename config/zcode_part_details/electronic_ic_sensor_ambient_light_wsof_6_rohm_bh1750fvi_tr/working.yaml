@@ -1,0 +1,60 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: wsof_6
+taxonomy_14: rohm
+taxonomy_15: bh1750fvi_tr
+manufacturer: ROHM
+part_number_manufacturer: BH1750FVI-TR
+name_readable_override: ROHM BH1750FVI-TR ambient light sensor, WSOF-6
+product_url: https://jlcpcb.com/partdetail/ROHMSemicon-BH1750FVITR/C78960
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881948710481920-C78960.pdf
+datasheet_note: ROHM BH1750FVI Rev. D. Pins p. 13, WSOF6I and marking p. 14.
+part_number_jlcpcb: C78960
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_wsof_6_rohm_bh1750fvi_tr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_wsof_6_rohm_bh1750fvi_tr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: ADDR
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDA
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: DVI
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+dimensions_mm:
+  length: 3
+  width: 1.6
+  height: 0.75
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.4 to 3.6 V
+  reference_voltage: 1.65 V to VCC
+  interface: I²C
+drawing_handoff:
+  package_reference: WSOF6I moulded optical package.
+  dimensions: 3 × 1.6 × 0.75 mm display envelope.
+  orientation: Rotate the p. 14 top view clockwise. Pin 1 now upper left.
+  marking: Two A characters by the pin 1 end per ROHM p. 14 and JLCPCB C78960 image 4. Exclude lot symbols.
+  model_reference: Smoked optical resin with six small lead ends. Simplified lead frame and gloss.
+  land_pattern: Breakout uses 0.55 × 0.25 mm PCB lands with centres at ±1.375.
+  board_evidence: Rank 286. ADDR strapped high, DVI on separate RC node. Verify exact ordering suffix.
+  assembly: Check DVI reset timing. Keep top optically clear.

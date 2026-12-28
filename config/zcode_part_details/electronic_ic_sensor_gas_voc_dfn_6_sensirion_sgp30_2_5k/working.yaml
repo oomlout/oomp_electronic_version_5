@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_voc
+taxonomy_5: dfn_6
+taxonomy_14: sensirion
+taxonomy_15: sgp30_2_5k
+manufacturer: Sensirion
+part_number_manufacturer: SGP30-2.5k
+name_readable_override: Sensirion SGP30-2.5k air quality sensor, TVOC and CO₂ equivalent
+product_url: https://jlcpcb.com/partdetail/Sensirion-SGP30_25k/C514454
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886857249656832-C514454.pdf
+datasheet_note: Sensirion SGP30 v0.92 April 2019 pp. 5–6 electrical and pins, pp. 13–14 figures 11–13.
+part_number_jlcpcb: C514454
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp30_2_5k
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp30_2_5k
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: R
+    type: passive
+  pin_5:
+    number: '5'
+    name: VDDH
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SCL
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: EP
+    type: power_in
+dimensions_mm:
+  length: 2.45
+  width: 2.45
+  height: 0.9
+  lead_pitch: 0.8
+  aperture_diameter: 1.6
+electrical:
+  supply: 1.62 to 1.98 V for VDD and VDDH, 2.16 V absolute maximum
+  interface: I²C
+  signal: TVOC and equivalent CO₂ derived from gas signals
+drawing_handoff:
+  package_reference: SGP30-2.5k 6 contacts plus exposed pad
+  dimensions: 2.45 × 2.45 × 0.9 mm nominal. Pitch 0.80 mm.
+  orientation: Keyhole points toward pin 1 at upper left.
+  marking: Figure 11, S and GP above 3 and 0, no tracking line. JLC C514454 photograph confirms keyed port.
+  model_reference: Nominal envelope and lands. Aperture depth, surface finish and legend placement illustrative.
+    No internal die geometry.
+  land_pattern: NSMD. Opposing row centres 2.5 mm, contacts 0.55 × 0.40 mm. EP 1.25 × 1.70 mm with 0.30 mm
+    chamfer and 1.05 × 1.50 mm stencil. Figure 13 shifts signal paste 0.10 mm outwards.
+  board_evidence: Rank 125. SparkFun uses 1.8 V. Adafruit pin 5 net labelled 3.3V is U1 pad 5 output (MCP-1.8V),
+    feeding SENSOR_VDD through R1. Verify the fitted regulator. P$7 or DIEPAD maps to 7. Legacy exposed lands
+    1.05 × 1.50 and 0.6096 × 0.3048 mm are smaller.
+  assembly: Ground 2, 4 and EP. Use the specified filter on VDD and protect the opening from wash and coating.
+    Do not connect to a true 3.3 V rail.

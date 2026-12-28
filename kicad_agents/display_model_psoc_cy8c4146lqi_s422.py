@@ -1,0 +1,36 @@
+"""Infineon 002-00122 Rev. *P, figure 10. Pin one upper left."""
+PART = "electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422"
+PACKAGE = "psoc_cy8c4146lqi_s422"
+BOUNDS = [5, 5, 0.55]
+PAGE = 52
+MARKING = dict(policy="verified_literal", text="CY8C414\n6LQI-S42\n2", physical_aspect=True,
+               maximum_width_mm=3.45, maximum_height_mm=2.22)
+INK = ("plastic", [.45, .43, .39], .47)
+MATERIALS = {
+    "coating": ("plastic", [.019, .018, .022], .46),
+    "termination": ("metal", [.74, .72, .68], .31),
+    "pin_indicator": INK,
+}
+
+
+def solids():
+    import cadquery as cq
+
+    def box(x, y, z, w, d, h):
+        return cq.Workplane("XY", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))
+
+    size, _, height = BOUNDS
+    side, pitch, width, length = 8, 0.5, 0.25, 0.4
+    body = box(0, 0, .02, size, size, height-.02).edges("|Z").fillet(.043).edges(">Z").fillet(.035)
+    for i in range(side):
+        u = (i - (side-1)/2)*pitch
+        for sign in (-1, 1):
+            v = sign*(size-length)/2
+            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):
+                land = box(x, y, 0, w, d, .15).edges("|Z").fillet(.017)
+                body = body.cut(land)
+                yield "termination", land.val()
+    yield "termination", box(0, 0, 0, 3.5, 3.5, .02).edges("|Z").fillet(.03).val()
+    dot = cq.Workplane("XY", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)
+    yield "coating", body.cut(dot).val()
+    yield "pin_indicator", dot.val()

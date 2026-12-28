@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_dac
+taxonomy_5: ssop_16
+taxonomy_14: nxp
+taxonomy_15: uda1334ats
+name_readable_override: NXP UDA1334ATS stereo I²S DAC with PLL, SSOP-16
+manufacturer: NXP Semiconductors
+part_number_manufacturer: UDA1334ATS
+product_url: https://learn.adafruit.com/adafruit-i2s-stereo-decoder-uda1334a/downloads
+datasheet_url: https://cdn-shop.adafruit.com/product-files/3678/UDA1334ATS.pdf
+datasheet_note: NXP UDA1334ATS product specification, 31 July 2000. Electrical limits pp. 3–4 and package p.
+  17. Adafruit 3678-09 board photo for legend.
+kicad:
+  symbol: Audio:UDA1334ATS
+  machine_solder: Package_SO:SSOP-16_4.4x5.2mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: BCK
+    type: input
+  pin_2:
+    number: '2'
+    name: WS
+    type: input
+  pin_3:
+    number: '3'
+    name: DATAI
+    type: input
+  pin_4:
+    number: '4'
+    name: VDDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VSSD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SYSCLK/PLL1
+    type: input
+  pin_7:
+    number: '7'
+    name: SFOR1
+    type: input
+  pin_8:
+    number: '8'
+    name: MUTE
+    type: input
+  pin_9:
+    number: '9'
+    name: DEEM/CLKOUT
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PLL0
+    type: input
+  pin_11:
+    number: '11'
+    name: SFOR0
+    type: input
+  pin_12:
+    number: '12'
+    name: VREF(DAC)
+    type: passive
+  pin_13:
+    number: '13'
+    name: VDDA
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VOUTL
+    type: output
+  pin_15:
+    number: '15'
+    name: VSSA
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VOUTR
+    type: output
+dimensions_mm:
+  length: 6.5
+  width: 5.2
+  height: 1.4
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.4 to 3.6 V analog and digital
+  temperature: -40 to +85 °C
+  sample_rate: 16 to 100 kHz in asynchronous mode
+  interface: I²S and LSB-justified
+drawing_handoff:
+  package_reference: SOT369, SSOP-16, 0.65 mm pitch.
+  orientation: BCK pin 1 upper left in KiCad, leads left and right.
+  dimensions: 4.4 × 5.2 mm nominal body, 6.2–6.6 mm overall width. STEP span 6.5 mm.
+  marking: https://cdn-shop.adafruit.com/970x728/3678-09.jpg shows 1334A running downward on the right of the
+    dot with pin one upper left. Omit NXP logo and variable rows. Page 17 gives orientation only.
+  model_reference: KiCad SSOP, lead shapes and index nominal. Legend from photographed assembly.
+  land_pattern: KiCad 1 × 0.40 mm pads, 5.8 mm rows. Verify toe and heel against SOT369.
+  board_evidence: Rank 144. Both have 3.3 V on pin 4, analog rail on 13, AGND on 15, L/R outputs 14/16. Existing
+    lands 1.75 mm long on 5.84 mm rows. Check mode straps.
+  assembly: Confirm supply filtering, SYSCLK/PLL and format selection. Check lifecycle.

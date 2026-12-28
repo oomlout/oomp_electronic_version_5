@@ -1,0 +1,67 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: overvoltage_protection
+taxonomy_5: sot_23_6
+taxonomy_14: maxim
+taxonomy_15: max4866leut_t
+name_readable_override: Maxim MAX4866LEUT-T 5.8 V overvoltage and reverse polarity controller, SOT-23-6
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX4866LEUT-T
+product_url: https://www.analog.com/en/products/max4866l.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4864L-MAX4867.pdf
+datasheet_note: Maxim 19-3582 Rev 2 May 2010, MAX4866LEUT-T and ABVQ on p. 1, SOT-23 pinout p. 6. Legacy tape
+  order as printed.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_overvoltage_protection_sot_23_6_maxim_max4866leut_t
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: FLAG
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: GATEN
+    type: output
+  pin_5:
+    number: '5'
+    name: GATEP
+    type: output
+  pin_6:
+    number: '6'
+    name: EN_N
+    type: input
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1.25
+  maximum_height: 1.45
+  body_width: 1.625
+  lead_pitch: 0.95
+electrical:
+  overvoltage_threshold: 5.80 V nominal
+  temperature: -40 to +85 °C
+  protection: ±28 V with suitable external MOSFETs
+  startup_delay: 50 ms typical
+drawing_handoff:
+  package_reference: EUT SOT-23-6. L suffix required by this ordering table. Do not use the ELT µDFN code.
+  orientation: Pin 1 IN beside index. Pin 1 lower left when reading per 21-0058 note 5.
+  dimensions: U6-1 per p. 10. Drawing 21-0058 Rev I, pp. 11-12 of the reference PDF. Nominal 2.90 mm length,
+    2.80 mm overall span and 1.25 mm height. See queue/next_300/evidence/147/outline.json.
+  marking: ABVQ for MAX4866LEUT-T per p. 1. Exclude date, lot and finish symbols. Do not infer the order from
+    the indistinct Bonnet photo.
+  model_reference: KiCad SOT-23-6 adjusted to the nominal 1.25 mm height of outline 21-0058. Preserve 2.80 mm lead span, 2.90 mm length and 0.95 mm pitch.
+  outline_source: https://www.analog.com/media/en/technical-documentation/data-sheets/max5383-max5385.pdf
+  land_pattern: Standard KiCad six-pin SOT-23. Compare source lands 0.55 × 1.20 mm on 2.60 mm rows.
+  board_evidence: Rank 147. Both IC3 records say MAX4866T. GATEN 4, GATEP 5, active-low EN 6, no net on FLAG
+    3. Chosen 5.8 V candidate for the 5 V application. Neither the L suffix nor trip point is proven on the
+    boards.
+  assembly: Verify MOSFET polarity and ratings, EN bias and original BOM trip voltage before substitution.

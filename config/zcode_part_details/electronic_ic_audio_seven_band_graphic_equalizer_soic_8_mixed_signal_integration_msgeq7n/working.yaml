@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: seven_band_graphic_equalizer
+taxonomy_5: soic_8
+taxonomy_14: mixed_signal_integration
+taxonomy_15: msgeq7n
+name_readable_override: Mixed Signal Integration MSGEQ7N seven-band graphic equalizer, narrow SOIC-8
+manufacturer: Mixed Signal Integration
+part_number_manufacturer: MSGEQ7N
+product_url: https://learn.sparkfun.com/tutorials/spectrum-shield-hookup-guide-v2
+datasheet_url: https://www.sparkfun.com/datasheets/Components/General/MSGEQ7.pdf
+datasheet_note: Mixed Signal Integration Seven Band Graphic Equalizer Data Sheet 9/2004. MSGEQ7N ordering information
+  p. 2, pins p. 3 and timing p. 4. SparkFun hookup guide v2 photograph MSGEQ7_ICs.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: STROBE
+    type: input
+  pin_5:
+    number: '5'
+    name: IN
+    type: input
+  pin_6:
+    number: '6'
+    name: GND_REF
+    type: output
+  pin_7:
+    number: '7'
+    name: RESET
+    type: input
+  pin_8:
+    number: '8'
+    name: CKIN
+    type: input
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  bands: 63, 160, 400, 1000, 2500, 6250 and 16000 Hz nominal
+  interface: RESET and STROBE with multiplexed analogue output
+  temperature: 0 to +70 °C
+drawing_handoff:
+  package_reference: MSGEQ7N is the 150 mil SOIC. MSGEQ7P is a DIP.
+  dimensions: Nominal narrow SOIC-8 envelope from KiCad. Manufacturer gives package family and width class
+    only. Confirm remaining dimensions against supplied units.
+  orientation: VDD 1 upper left. Text upright with the circular pin index at bottom left.
+  marking: MSGEQ7 first line in SparkFun Spectrum Shield Hookup Guide v2 MSGEQ7_ICs.jpg. Omit both tracking
+    lines. N is an order suffix.
+  model_reference: KiCad SOIC-8, 3.9 × 4.9 mm body. Nominal height and profile for display.
+  land_pattern: KiCad 1.27 mm pitch, 1.95 × 0.6 mm lands at ±2.475. Check supplied lead reach against existing
+    2.2098 × 0.6096 mm pads at ±2.6162.
+  board_evidence: Rank 175. Spectrum Shield U2 and U3 share STROBE and RESET. Pin 3 feeds ANALOG0 and ANALOG1
+    respectively. VSS is pin 2. Pin 6 CG is a generated midpoint reference.
+  assembly: Keep pin 6 separate from VSS. Verify reference bypass and oscillator RC. Respect 36 µs minimum
+    settling under p. 4 load conditions.

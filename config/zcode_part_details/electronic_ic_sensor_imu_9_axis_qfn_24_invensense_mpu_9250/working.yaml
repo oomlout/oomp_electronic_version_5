@@ -1,0 +1,137 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_9_axis
+taxonomy_5: qfn_24
+taxonomy_14: invensense
+taxonomy_15: mpu_9250
+manufacturer: InvenSense
+part_number_manufacturer: MPU-9250
+name_readable_override: InvenSense MPU-9250 nine-axis inertial sensor, 3 mm QFN-24
+product_url: https://jlcpcb.com/partdetail/TDKInvenSense-MPU9250/C71459
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588858417984753664-C71459.pdf
+datasheet_note: InvenSense PS-MPU-9250A-01 Rev 1.1. Table 9 p. 19, package pp. 38–39, marking p. 40.
+part_number_jlcpcb: C71459
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9250
+  machine_solder: OOMP_Custom:electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9250
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: RESV_VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: AUX_CL
+    type: output
+  pin_8:
+    number: '8'
+    name: VDDIO
+    type: power_in
+  pin_9:
+    number: '9'
+    name: AD0/SDO
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: REGOUT
+    type: passive
+  pin_11:
+    number: '11'
+    name: FSYNC
+    type: input
+  pin_12:
+    number: '12'
+    name: INT
+    type: output
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: RESV_DNC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: RESV_GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: AUX_DA
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: nCS
+    type: input
+  pin_23:
+    number: '23'
+    name: SCL/SCLK
+    type: input
+  pin_24:
+    number: '24'
+    name: SDA/SDI
+    type: bidirectional
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 1
+  lead_pitch: 0.4
+electrical:
+  supply: VDD 2.4 to 3.6 V, VDDIO 1.71 V to VDD
+  interface: I2C or SPI
+  channels: Three axes each of acceleration, angular rate and magnetic field
+drawing_handoff:
+  package_reference: 24-lead QFN. No separate electrical centre pin in table 9.
+  dimensions: 3 × 3 × 1 mm, 0.4 mm pitch. Exposed metal 1.70 × 1.54 mm.
+  orientation: Pin 1 upper left when viewed from above with MP92 upright.
+  marking: MP92 per p. 40 and JLC C71459 view 3. Omit changing trace lines. Font and line position illustrative.
+    https://rs.jlcpcb.com/smt-static/inner/image/component/8821199693996593152-C71459/C71459-%E7%99%BD.jpg
+  model_reference: Nominal QFN with exposed underside metal. Dot, lead corners and marking layout illustrative.
+  land_pattern: First guide pattern. 0.25 mm wide lands, 0.60 mm long except 0.495 mm at corners. No centre
+    copper or paste. Confirm MEMS mounting with AN-IVS-0002A-00 before fabrication.
+  board_evidence: Rank 115. Both tie 1 to VDDIO and 20 to ground. First uses FSYNC and AD0 low. Second includes
+    grounded CENTER and auxiliary copper shapes. Do not assume those features are interchangeable with this
+    footprint.
+  assembly: Keep 19 open. Check regulator bypass, orientation, magnetic interference, stress and centre connection
+    against the build-specific design.

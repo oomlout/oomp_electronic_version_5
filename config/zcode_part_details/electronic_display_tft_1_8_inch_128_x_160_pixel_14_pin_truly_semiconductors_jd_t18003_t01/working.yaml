@@ -1,0 +1,105 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_8_inch
+taxonomy_5: 128_x_160_pixel
+taxonomy_6: 14_pin
+taxonomy_14: truly_semiconductors
+taxonomy_15: jd_t18003_t01
+manufacturer: Truly Semiconductors
+part_number_manufacturer: JD-T18003-T01
+name_readable_override: Truly JD-T18003-T01 1.8 inch 128 × 160 SPI TFT LCD with 14-way integral flex
+product_url: https://cdn-shop.adafruit.com/datasheets/JD-T1800.pdf
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/JD-T1800.pdf
+datasheet_note: Truly Semiconductors JD-T18003-T01 Rev 1.0 via Adafruit. Cover p. 1, specifications pp. 2–3,
+  pins p. 4 and drawing p. 5. Exact suffix from cover only. Board abbreviation does not establish the fitted
+  controller revision.
+kicad:
+  symbol: OOMP_Custom:electronic_display_tft_1_8_inch_128_x_160_pixel_14_pin_truly_semiconductors_jd_t18003_t01
+  machine_solder: OOMP_Custom:electronic_display_tft_1_8_inch_128_x_160_pixel_14_pin_truly_semiconductors_jd_t18003_t01
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: LEDK
+    type: passive
+  pin_4:
+    number: '4'
+    name: LEDA
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: RESET
+    type: input
+  pin_7:
+    number: '7'
+    name: RS
+    type: input
+  pin_8:
+    number: '8'
+    name: SDA
+    type: input
+  pin_9:
+    number: '9'
+    name: SCL
+    type: input
+  pin_10:
+    number: '10'
+    name: VCC
+    type: power_in
+  pin_11:
+    number: '11'
+    name: VCC
+    type: power_in
+  pin_12:
+    number: '12'
+    name: CS
+    type: input
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 34.0
+  width: 58.08
+  height: 2.65
+  panel_width: 34.0
+  panel_height: 45.83
+  active_width: 28.03
+  active_height: 35.04
+  lead_pitch: 0.8
+electrical:
+  driver: ST7735B per page 2, serial
+  supply_voltage: 2.8 to 3.3 V per electrical table, despite pin table listing 3.4 V
+  backlight: White LED, 3.0 V per pin table, verify current limit.
+drawing_handoff:
+  package_reference: 128 × 160 portrait TFT. Integral solder flex, no detachable connector.
+  dimensions: 34.00 × 45.83 × 2.65 mm panel. 12.25 mm extension estimated from p. 5 for display only. 14 fingers
+    on 0.80 pitch. Flex hole spacing 20.45 mm.
+  orientation: Panel face up, unfolded flex below, pin 1 right. KiCad lands normalized to front, mirror for
+    rear placement.
+  land_pattern: Two rear Eagle layouts without cream. Rotate lands from Eagle into 0.50 × 2.00 vertical contacts.
+    NPTH diameter 0.60, X −12.80/+7.65, 3.80 from pad row. Flex holes R0.50, edge setback 4.00. Verify longitudinal
+    registration.
+  board_evidence: Rank 343. Four sets 1/14 open, 2/5/13 GND, 3 K, 4 A, 6–9 control/data/clock, 10/11 supply,
+    12 select. Three MR90 with same hole offsets including one with paste. Exclude R270 with −7.65/+12.80 offsets.
+  marking: Display off. Drawing p. 5 labels and factory codes omitted.
+  model_reference: Unfolded illustration. Flex profile, end plating, folds, rear components and LCD stack approximate.
+    Do not use model for fit.
+  assembly: Hold until folded sample, controller suffix, aperture choice and backlight current verified. No
+    paste in selected manual pattern.

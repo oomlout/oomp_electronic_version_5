@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_and_digital_to_analog
+taxonomy_5: soic_16_wide
+taxonomy_14: nxp
+taxonomy_15: pcf8591t_2_512
+name_readable_override: NXP PCF8591T/2,512 8-bit I²C four-input ADC and single-output DAC, SO16
+manufacturer: NXP Semiconductors
+part_number_manufacturer: PCF8591T/2,512
+product_url: https://uk.farnell.com/nxp/pcf8591t-2-512/adc-dac-8bit-i2c-16soic/dp/2296062
+datasheet_url: https://www.nxp.com/docs/en/data-sheet/PCF8591.pdf
+datasheet_note: NXP PCF8591 Rev. 7, 27 June 2013. PCF8591T/2,512 per project and Farnell 2296062. Order and
+  pins pp. 2–4, SOT162-1 p. 22. Family sheet and body photo from C8366 alternate packing.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_and_digital_to_analog_soic_16_wide_nxp_pcf8591t_2_512
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: AIN0
+    type: input
+  pin_2:
+    number: '2'
+    name: AIN1
+    type: input
+  pin_3:
+    number: '3'
+    name: AIN2
+    type: input
+  pin_4:
+    number: '4'
+    name: AIN3
+    type: input
+  pin_5:
+    number: '5'
+    name: A0
+    type: input
+  pin_6:
+    number: '6'
+    name: A1
+    type: input
+  pin_7:
+    number: '7'
+    name: A2
+    type: input
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+  pin_11:
+    number: '11'
+    name: OSC
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: EXT
+    type: input
+  pin_13:
+    number: '13'
+    name: AGND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VREF
+    type: input
+  pin_15:
+    number: '15'
+    name: AOUT
+    type: output
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 10.3
+  width: 10.3
+  height: 2.65
+  body_width: 7.5
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.5 to 6.0 V
+  resolution: 8 bits
+  channels: 4 analog inputs, 1 analog output
+  interface: I²C with three hardware address pins
+drawing_handoff:
+  package_reference: SOT162-1, wide SO16. Retain the exact ,512 order from the board.
+  dimensions: 7.5 × 10.3 mm body, 1.27 mm pitch, span 10.00–10.65 mm, height 2.65 mm maximum.
+  orientation: Pin 1 AIN0 at upper left in top view. Reading view has notch left.
+  marking: PCF8591T top line in C8366 photo of PCF8591T/2,518. Same body type with different packing. Use the
+    common type line only. Exact ,512 lot appearance unconfirmed.
+  model_reference: KiCad wide SOIC-16 with height adjusted to 2.65 mm. Dot represents the index, photo shows
+    an end notch.
+  land_pattern: KiCad SOIC-16W. 2.05 × 0.6 mm lands at ±4.65 mm, pitch 1.27 mm.
+  board_evidence: Rank 193 specifies PCF8591T/2,512. Original lands 2.2 × 0.6 mm at ±4.6 mm, same pitch and
+    pin assignment. C8366 is a document source only.
+  assembly: Check VREF and AGND connections, address selection and local oscillator mode. Observe analog input
+    limits.

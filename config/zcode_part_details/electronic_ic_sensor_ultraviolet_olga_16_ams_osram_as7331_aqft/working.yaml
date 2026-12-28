@@ -1,0 +1,107 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ultraviolet
+taxonomy_5: olga_16
+taxonomy_14: ams_osram
+taxonomy_15: as7331_aqft
+manufacturer: ams OSRAM
+part_number_manufacturer: AS7331-AQFT
+name_readable_override: ams OSRAM AS7331-AQFT UVA, UVB and UVC digital sensor, OLGA-16
+product_url: https://learn.adafruit.com/adafruit-as7331-uv-uva-uvb-uvc-sensor/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/142/836/original/AS7331_DS001047_4-00.pdf?1772724111
+datasheet_note: ams OSRAM AS7331 DS001047 v4-00. AS7331-AQFT order PDF p. 7, pins pp. 8–9, operation p. 11,
+  Fig. 59 outline PDF p. 65.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ultraviolet_olga_16_ams_osram_as7331_aqft
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ultraviolet_olga_16_ams_osram_as7331_aqft
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VSSA
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VSSA
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VDDA
+    type: power_in
+  pin_4:
+    number: '4'
+    name: REXT
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: VSSA
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VSSA
+    type: power_in
+  pin_7:
+    number: '7'
+    name: A1
+    type: input
+  pin_8:
+    number: '8'
+    name: SYN
+    type: input
+  pin_9:
+    number: '9'
+    name: READY
+    type: output
+  pin_10:
+    number: '10'
+    name: VDDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: VSSD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: SDA
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: SCL
+    type: input
+  pin_14:
+    number: '14'
+    name: A0
+    type: input
+  pin_15:
+    number: '15'
+    name: VSSA
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VSSA
+    type: power_in
+dimensions_mm:
+  length: 2.6
+  width: 3.65
+  height: 1.09
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.7 to 3.6 V analog and digital
+  interface: I²C, A0 and A1 address inputs, SYN and READY
+  reference_resistor: 3.3 MΩ ±1%, ≤50 ppm/K
+  channels: UVA, UVB, UVC
+drawing_handoff:
+  package_reference: OLGA16 optical package. AQFT reel of 5000.
+  dimensions: 2.60 × 3.65 × 1.09 mm, 0.95 mm aperture over 0.68 mm square sensor.
+  orientation: Top view index upper left. Pin 1 on top row. Pin numbers progress clockwise.
+  marking: Order table calls the device AS7331. Figure 59 labels the five visible characters as trace code.
+    Adafruit https://cdn-shop.adafruit.com/970x728/6476-04.jpg shows index and faint trace only. Do not substitute
+    AS7331 or copy the trace.
+  model_reference: Metallic lid, green carrier and three optical regions per Fig. 59 and breakout photo. Filter
+    colours, cavity depth and index finish illustrative.
+  land_pattern: Adafruit breakout U2 pads 0.35 × 0.44 mm on 0.50 mm pitch with outer rows at ±1.57 mm and ±1.045
+    mm. Compare with 0.30 mm nominal package contacts.
+  board_evidence: Rank 207 Adafruit U2 agrees with Fig. 3, all 16 pads. Check REXT tolerance and UV transmission
+    through any enclosure.
+  assembly: Keep the aperture clean and unobscured. Verify paste, mask clearances and optical path. Do not
+    touch the filter.

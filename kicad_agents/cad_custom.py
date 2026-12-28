@@ -91,7 +91,9 @@ def separate(a, b):
 
 def pin_one_dot(mark, sign, body, contacts, boxes):
     """Validate a filled dot in the drawing view, including its 0.10 mm stroke."""
-    require(isinstance(mark, dict) and set(mark) == {'layer', 'dot'}, 'Expected pin_one layer and dot')
+    require(isinstance(mark, dict) and set(mark) - {'pad'} == {'layer', 'dot'}, 'Expected pin_one layer and dot')
+    origin = mark.get('pad', '1')
+    require(origin in ('1', 'A1'), 'Expected pin 1 or BGA ball A1')
     layer = mark['layer']
     require(layer in ('F.Fab', 'F.SilkS'), 'Use F.Fab or F.SilkS')
     x, y, diameter = map(number, mark['dot'])
@@ -99,9 +101,9 @@ def pin_one_dot(mark, sign, body, contacts, boxes):
     require(diameter > .10, 'Pin-one dot must be larger than its stroke')
     box = bounds(x, y, diameter, diameter)
     distances = [(math.hypot(x-u, y-v), n) for n, u, v in contacts]
-    first = [distance for distance, n in distances if n == '1']
-    require(len(first) == 1 and all(first[0] + 1e-6 < d for d, n in distances if n != '1'),
-            'Pin-one mark must identify a unique nearest pad 1')
+    first = [distance for distance, n in distances if n == origin]
+    require(len(first) == 1 and all(first[0] + 1e-6 < d for d, n in distances if n != origin),
+            f'Pin-one mark must identify a unique nearest pad {origin}')
     if layer == 'F.SilkS':
         keepout = bounds(x, y, diameter + .4, diameter + .4)
         require(separate(box, body) and all(separate(keepout, b) for b in boxes),
@@ -118,8 +120,8 @@ def footprint(spec):
     """Explicit front copper, PTH, NPTH, oval slots, common terminals and EP paste windows."""
     data = spec['footprint']
     require(not set(data) - {'view', 'body', 'margin', 'pads', 'common', 'thermal',
-                             'anchors', 'pin_one', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes',
-                             'evidence'}, 'Unknown footprint field')
+                             'anchors', 'pin_one', 'contact_disc', 'smd_extensions', 'smd_triangles', 'smd_no_paste', 'smd_defined', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes', 'paste_outset_x', 'paste_offset_y',
+                             'front_copper_keepout', 'edge_mirror_pin', 'castellated_stencil', 'evidence'}, 'Unknown footprint field')
     evidence = data.get('evidence', spec['evidence'])
     require(isinstance(evidence, str) and evidence.strip(), 'Missing footprint evidence')
     view = data['view']
@@ -133,32 +135,97 @@ def footprint(spec):
             ['layer', sx.q('F.Cu')], ['descr', sx.q(evidence)]]
     used, boxes, contacts, plated = Counter(), [], [], False
     thermal = data.get('thermal')
+    # An exposed circular PCB contact under a coin cell must never receive paste.
+    disc = pin_id(data['contact_disc']) if 'contact_disc' in data else None
+    if disc is not None:
+        require(not thermal and 'smd_corner_radius' not in data, 'Incompatible contact disc options')
     radius = number(data['smd_corner_radius']) if 'smd_corner_radius' in data else None
     mask_margin = number(data['smd_mask_margin']) if 'smd_mask_margin' in data else None
     require(radius is None or radius > 0, 'Corner radius must be positive')
     require(mask_margin is None or mask_margin >= 0, 'Mask margin must be nonnegative')
     # Some modules specify different reductions per axis. A KiCad pad margin
-    # would reduce both axes equally. Match each land to a centred aperture.
+    # would reduce both axes equally. A fifth value optionally shifts the
+    # stencil in local X for a particular land size, measured from its centre.
     apertures = {}
+    paste_dx = {}
     used_sizes = set()
     if 'smd_paste_sizes' in data:
         sizes = data['smd_paste_sizes']
         require(isinstance(sizes, list) and sizes and radius is None,
                 'Expected paste sizes for rectangular SMD lands')
         for size in sizes:
-            require(isinstance(size, list) and len(size) == 4, 'Expected copper and paste width and height')
-            cw, ch, pw, ph = map(number, size)
+            require(isinstance(size, list) and len(size) in (4, 5),
+                    'Expected copper and paste width and height, optionally followed by X offset')
+            cw, ch, pw, ph = map(number, size[:4])
             require(0 < pw <= cw and 0 < ph <= ch and (cw, ch) not in apertures,
                     'Duplicate copper size or invalid paste aperture')
             apertures[cw, ch] = pw, ph
+            if len(size) == 5:
+                dx = number(size[4])
+                require('paste_outset_x' not in data and abs(dx) <= (cw - pw) / 2 + 1e-9,
+                        'X offset must keep paste inside copper and cannot combine with paste outset')
+                paste_dx[cw, ch] = dx
+    outset = number(data.get('paste_outset_x', 0))
+    require('paste_outset_x' not in data or (outset > 0 and apertures), 'Expected positive paste shift and aperture sizes')
+    # A single-row connector can reference the toe edge instead of the pad centre.
+    shift_y = number(data.get('paste_offset_y', 0))
+    if 'paste_offset_y' in data:
+        require(shift_y != 0 and not outset and apertures and all(
+            abs(shift_y) <= (h - ph) / 2 + 1e-9 for (_, h), (_, ph) in apertures.items()),
+            'Expected a vertical paste shift contained within each pad')
+    chamfer = 0
     if thermal is not None:
-        require(set(thermal) - {'mask_margin', 'mask_opening'} == {'number', 'drawing_pin', 'net', 'windows', 'coverage_percent'}
+        if 'top_left_cut' in thermal:
+            chamfer = number(thermal['top_left_cut'])
+            require(chamfer > 0 and 'mask_opening' not in thermal and len(thermal['windows']) == 1,
+                    'Chamfered EP needs one centred paste aperture')
+        require(set(thermal) - {'mask_margin', 'mask_opening', 'top_left_cut'} == {'number', 'drawing_pin', 'net', 'windows', 'coverage_percent'}
                 and thermal['net'].strip() and thermal['windows'], 'Incomplete thermal mapping')
         require(not {'mask_margin', 'mask_opening'} <= thermal.keys(), 'Choose one EP mask definition')
         if 'mask_margin' in thermal:
             require(number(thermal['mask_margin']) >= 0, 'EP mask margin must be nonnegative')
         ep = pin_id(thermal['number'])
         pin_id(thermal['drawing_pin'])
+    # Extra rectangles form a single connected SMD pad, e.g. a shared power drain.
+    # Coordinates use the same drawing frame as the base rectangle, before reflection.
+    extensions = data.get('smd_extensions', {})
+    require(isinstance(extensions, dict), 'Expected a mapping of pads to extensions')
+    # A hand-soldered flex can have mask openings but no stencil apertures.
+    # On a straddle connector, only the common shell terminals wrap the edge.
+    mirror = pin_id(data['edge_mirror_pin']) if 'edge_mirror_pin' in data else None
+    if mirror:
+        require(view == 'top' and set(data) <= {'view', 'body', 'margin', 'pads', 'common',
+                'smd_no_paste', 'edge_mirror_pin', 'evidence'}
+                and all(len(row) == 5 for row in data['pads']),
+                'Expected plain top-view rectangular edge lands')
+    no_paste = data.get('smd_no_paste', [])
+    require(isinstance(no_paste, list), 'Expected list of stencil exclusions')
+    dry = {pin_id(k) for k in no_paste}
+    require(len(dry) == len(no_paste) and disc not in dry and not (thermal and ep in dry)
+            and not (dry and apertures), 'Conflicting stencil exclusions')
+    triangles = data.get('smd_triangles', {})
+    require(isinstance(triangles, dict), 'Expected triangle pad mapping')
+    triangular = {pin_id(k): v for k, v in triangles.items()}
+    require(len(triangular) == len(triangles), 'Repeated triangle pad')
+    tabs = {pin_id(k): v for k, v in extensions.items()}
+    require(len(tabs) == len(extensions), 'Repeated extension pad number')
+    # Mask-defined power lands can coexist with ordinary signal leads (TI RNM).
+    defined = data.get('smd_defined', {})
+    require(isinstance(defined, dict), 'Expected a mapping of mask-defined pads')
+    power = {pin_id(k): v for k, v in defined.items()}
+    require(len(power) == len(defined), 'Repeated mask-defined pad')
+    require(not (dry & set(power)), 'Mask-defined pad has its own paste settings')
+    # Two touching paste rectangles per castellation. The join lies on the
+    # module edge, with a narrower aperture beneath the carrier.
+    stepped = 'castellated_stencil' in data
+    if stepped:
+        stencil = data['castellated_stencil']
+        require(isinstance(stencil, list) and len(stencil) == 3 and
+                not set(data) - {'view', 'body', 'margin', 'pads', 'pin_one', 'evidence',
+                                 'castellated_stencil'} and body[0] == -body[2],
+                'Expected a centred castellated module with [inner length, inner height, outer length]')
+        inner, narrow, outer = map(number, stencil)
+        require(min(inner, narrow, outer) > 0, 'Invalid castellated aperture')
     for row in data['pads']:
         # SMD may append "oval". Drilled pads append both finished hole dimensions.
         require(isinstance(row, list) and len(row) in (5, 6, 7), 'Invalid pad row')
@@ -169,6 +236,12 @@ def footprint(spec):
         x, y, w, h, *hole = map(number, values)
         x *= sign
         box = bounds(x, y, w, h)
+        if stepped:
+            edge = body[2]
+            require(len(row) == 5 and 0 < abs(x) - w/2 <= edge - inner and narrow < h
+                    and edge < abs(x) + w/2 <= edge + outer <= edge + w
+                    and body[1] <= y - h/2 < y + h/2 <= body[3],
+                    'Check castellated pad and stencil against module edge')
         require(all(separate(box, b) for b in boxes), 'Touching or overlapping pad bounds')
         boxes.append(box)
         n = '' if n == '' else pin_id(n)
@@ -176,6 +249,7 @@ def footprint(spec):
             used[n] += 1
             contacts.append((n, x, y))
         if hole:
+            require(n not in dry, 'Only SMD terminals can exclude paste')
             dx, dy = hole
             require(min(hole) > 0 and ((w > dx and h > dy) if n else (w == dx and h == dy)),
                     'Missing annulus or incorrect NPTH size')
@@ -190,13 +264,27 @@ def footprint(spec):
                     'Oval needs unequal axes and cannot be an exposed pad')
             kind, shape, drill = 'smd', 'oval' if oval else 'rect', ''
             layers = '"F.Cu" "F.Mask"'
-            if apertures and not (thermal and n == ep):
+            if n == disc:
+                require(w == h and not oval, 'Contact disc requires a circular land')
+                shape = 'circle'
+            elif stepped:
+                for centre, pw, ph in ((edge - inner/2, inner, narrow), (edge + outer/2, outer, h)):
+                    px = round(math.copysign(centre, x), 9)
+                    root.append(sx.parse(f'(pad "" smd rect (at {px} {y}) (size {pw} {ph}) (layers "F.Paste"))'))
+            elif apertures and not (thermal and n == ep):
                 require(not oval and (w, h) in apertures, 'Missing rectangular SMD paste size')
                 used_sizes.add((w, h))
                 pw, ph = apertures[w, h]
-                root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {pw} {ph}) (layers "F.Paste"))'))
+                require(not outset or (abs(x) > w/2 and outset < pw/2 and pw == w),
+                        'Paste shift requires lateral full-width apertures')
+                px = round(x + math.copysign(outset, x), 9) if outset else x
+                if (w, h) in paste_dx:
+                    px = round(x + sign * paste_dx[w, h], 9)
+                py = round(y + shift_y, 9) if shift_y else y
+                root.append(sx.parse(f'(pad "" smd rect (at {px} {py}) (size {pw} {ph}) (layers "F.Paste"))'))
             elif not thermal or n != ep:
-                layers += ' "F.Paste"'
+                if n not in dry:
+                    layers += ' "F.Paste"'
             else:
                 # A solder-mask-defined PowerPAD may have different setbacks on each axis.
                 # Keep exactly one numbered copper pad. Measure coverage on exposed metal.
@@ -208,6 +296,11 @@ def footprint(spec):
                     layers = '"F.Cu"'
                     root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {mw} {mh}) (layers "F.Mask"))'))
                     box = bounds(x, y, mw, mh)
+                exposed_area = mw*mh
+                if chamfer:
+                    require(chamfer <= min(w, h)/2, 'EP chamfer too large')
+                    corner_name = 'top_left' if sign == 1 else 'top_right'
+                    exposed_area -= chamfer**2 / 2
                 windows = []
                 area = 0
                 for window in thermal['windows']:
@@ -222,9 +315,18 @@ def footprint(spec):
                     area += a*b - ((4-math.pi)*corner[0]**2 if corner else 0)
                     shape_paste = 'roundrect' if corner else 'rect'
                     ratio = f' (roundrect_rratio {corner[0]/min(a,b):.9g})' if corner else ''
+                    if chamfer:
+                        require(not corner and (u, v) == (x, y), 'Expected a centred chamfered aperture')
+                        # Match the normal clearance on the diagonal to the straight edges.
+                        delta = (w-a)/2
+                        cut = chamfer - (2-math.sqrt(2))*delta
+                        require(abs(h-b-2*delta) < 1e-6 and 0 < cut <= min(a, b)/2, 'Check EP stencil inset')
+                        area -= cut**2 / 2
+                        shape_paste = 'roundrect'
+                        ratio = f' (roundrect_rratio 0) (chamfer_ratio {cut/min(a,b):.9g}) (chamfer {corner_name})'
                     root.append(sx.parse(f'(pad "" smd {shape_paste} (at {u} {v}) (size {a} {b}) '
                                          f'(layers "F.Paste"){ratio})'))
-                require(abs(100*area/(mw*mh) - number(thermal['coverage_percent'])) <= .1, 'Check EP paste coverage')
+                require(abs(100*area/exposed_area - number(thermal['coverage_percent'])) <= .1, 'Check EP paste coverage')
         require(not (thermal and n == ep and hole), 'EP must be an SMD pad')
         extra = ''
         if not hole and radius is not None and not (thermal and n == ep):
@@ -232,10 +334,89 @@ def footprint(spec):
                     'Corner radius requires a compatible rectangular SMD pad')
             shape = 'roundrect'
             extra += f' (roundrect_rratio {radius/min(w, h):.9g})'
+        if chamfer and n == ep:
+            shape = 'roundrect'
+            extra = f' (roundrect_rratio 0) (chamfer_ratio {chamfer/min(w,h):.9g}) (chamfer {corner_name})'
+        if n in power:
+            settings = power[n]
+            require(shape == 'rect' and not hole and 'F.Paste' in layers and isinstance(settings, dict)
+                    and set(settings) in ({'inset'}, {'inset', 'windows'}), 'Invalid mask-defined pad')
+            inset = number(settings['inset'])
+            require(0 < 2*inset < min(w, h), 'Invalid mask inset')
+            if 'windows' in settings:
+                require(n not in tabs and isinstance(settings['windows'], list) and settings['windows'],
+                        'Expected paste windows on a rectangular land')
+                layers = '"F.Cu" "F.Mask"'
+                prior = []
+                for window in settings['windows']:
+                    require(isinstance(window, list) and len(window) == 4, 'Expected rectangular paste window')
+                    u, v, a, b = map(number, window)
+                    u *= sign
+                    rect = bounds(u, v, a, b)
+                    require(abs(u-x)+a/2 <= w/2-inset+1e-7 and abs(v-y)+b/2 <= h/2-inset+1e-7
+                            and all(separate(rect, other) for other in prior), 'Invalid power pad paste window')
+                    prior.append(rect)
+                    root.append(sx.parse(f'(pad "" smd rect (at {u} {v}) (size {a} {b}) (layers "F.Paste"))'))
+            else:
+                extra += f' (solder_paste_margin {-inset:g})'
+        if n in triangular:
+            # Absolute right-angle vertex and signed lengths of its X and Y legs.
+            tri = triangular[n]
+            require(shape == 'rect' and not hole and n not in power and 'F.Paste' in layers
+                    and isinstance(tri, list) and len(tri) == 4, 'Invalid triangle pad')
+            tx, ty, dx, dy = map(number, tri)
+            tx, dx = sign*tx, sign*dx
+            require(abs(dx) > 1e-6 and abs(dy) > 1e-6, 'Degenerate triangle pad')
+            for u in box[::2]:
+                for v in box[1::2]:
+                    a, b = (u-tx)/dx, (v-ty)/dy
+                    require(a >= 0 and b >= 0 and a+b <= 1, 'Anchor outside triangle')
+            envelope = bounds(tx+dx/2, ty+dy/2, abs(dx), abs(dy))
+            require(all(separate(envelope, b) for b in boxes if b is not box),
+                    'Triangle touches another land')
+            boxes.append(envelope)
+            shape = 'custom'
+            points = ' '.join(f'(xy {u-x:.9g} {v-y:.9g})'
+                              for u, v in [(tx, ty), (tx+dx, ty), (tx, ty+dy)])
+            extra += (' (options (clearance outline) (anchor rect))'
+                      f' (primitives (gr_poly (pts {points}) (width 0) (fill yes)))')
+        if n in tabs:
+            require(shape == 'rect' and not hole and 'F.Paste' in layers
+                    and isinstance(tabs[n], list) and tabs[n], 'Expected a plain SMD anchor with extensions')
+            shape = 'custom'
+            primitives = []
+            for tab in tabs[n]:
+                require(isinstance(tab, list) and len(tab) == 4, 'Invalid extension rectangle')
+                tx, ty, tw, th = map(number, tab)
+                if n in power:
+                    require(min(tw, th) > 2*inset, 'Mask inset hides extension')
+                rect = bounds(sign*tx, ty, tw, th)
+                require(all(min(box[i+2], rect[i+2]) > max(box[i], rect[i]) + 1e-6 for i in (0, 1)),
+                        'Extension must overlap the anchor')
+                require(all(separate(rect, b) for b in boxes if b is not box), 'Extension touches another land')
+                boxes.append(rect)
+                primitives.append(f'(gr_rect (start {rect[0]-x:.9g} {rect[1]-y:.9g}) '
+                                  f'(end {rect[2]-x:.9g} {rect[3]-y:.9g}) (width 0) (fill yes))')
+            extra += ' (options (clearance outline) (anchor rect)) (primitives ' + ' '.join(primitives) + ')'
         mask = thermal.get('mask_margin', mask_margin) if thermal and n == ep else mask_margin
+        if n in power:
+            mask = -inset
         if not hole and mask is not None and 'F.Mask' in layers:
             extra += f' (solder_mask_margin {mask:g})'
         root.append(sx.parse(f'(pad "{n}" {kind} {shape} (at {x} {y}) (size {w} {h}) {drill} (layers {layers}){extra})'))
+        if n == mirror:
+            root.append(sx.parse(f'(pad "{n}" smd rect (at {x} {y}) (size {w} {h}) (layers "B.Cu" "B.Mask"))'))
+            used[n] += 1
+    if mirror:
+        require(used[mirror] >= 2 and len(used) > 1 and set(used) == dry,
+                'Expected common edge contacts and stencil-free terminals')
+    if disc is not None:
+        require(used[disc] == 1 and any(pin_id(p[0]) == disc for p in data['pads'] if len(p) == 5),
+                'Expected one undrilled contact disc')
+    require(all(used[n] == 1 for n in dry if n != mirror), 'Expected one SMD terminal per stencil exclusion')
+    require(all(used[n] == 1 for n in triangular), 'Triangle needs one unique anchor')
+    require(all(used[n] == 1 for n in tabs), 'Extensions need one uniquely numbered anchor')
+    require(all(used[n] == 1 for n in power), 'Mask-defined pads must be unique')
     require(used_sizes == set(apertures), 'Unused SMD paste size')
     require(used and {n: c for n, c in used.items() if c > 1} ==
             {pin_id(k): v for k, v in data.get('common', {}).items()}, 'Declare exact shared pad counts')
@@ -251,6 +432,21 @@ def footprint(spec):
         boxes.append(box)
         root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {w} {h}) '
                              '(layers "F.Cu" "F.Mask" "F.Paste"))'))
+    if 'front_copper_keepout' in data:
+        area = data['front_copper_keepout']
+        require(isinstance(area, list) and len(area) == 4, 'Expected keepout [x, y, width, height]')
+        x, y, w, h = map(number, area)
+        rect = bounds(sign*x, y, w, h)
+        x1, y1, x2, y2 = rect
+        require(body[0] <= x1 and body[1] <= y1 and x2 <= body[2] and y2 <= body[3],
+                'Keepout outside package')
+        require(all(separate(rect, b) for b in boxes), 'Keepout touches a contact')
+        root.append(sx.parse(
+            '(zone (net 0) (net_name "") (layer "F.Cu") (hatch edge 0.5) '
+            '(connect_pads (clearance 0)) (min_thickness 0.1) '
+            '(keepout (tracks not_allowed) (vias not_allowed) (pads not_allowed) '
+            '(copperpour not_allowed) (footprints allowed)) '
+            f'(polygon (pts (xy {x1} {y1}) (xy {x2} {y1}) (xy {x2} {y2}) (xy {x1} {y2}))))'))
     if 'pin_one' in data:
         dot, extent = pin_one_dot(data['pin_one'], sign, body, contacts, boxes)
         root.append(dot)
@@ -259,7 +455,10 @@ def footprint(spec):
     all_boxes = [body] + boxes
     courtyard = [round(fn(b[i] for b in all_boxes) + delta, 6)
                  for i, (fn, delta) in enumerate([(min, -margin)]*2 + [(max, margin)]*2)]
-    for layer, line, (x1, y1, x2, y2) in [('F.Fab', .1, body), ('F.CrtYd', .05, courtyard)]:
+    outline = [('F.Fab', .1, body), ('F.CrtYd', .05, courtyard)]
+    if mirror:
+        outline.append(('B.CrtYd', .05, courtyard))
+    for layer, line, (x1, y1, x2, y2) in outline:
         root.append(sx.parse(f'(fp_rect (start {x1} {y1}) (end {x2} {y2}) '
                              f'(stroke (width {line} ) (type solid)) (fill no) (layer "{layer}"))'))
     for field, value, y in [('Reference', 'REF**', courtyard[1]-1), ('Value', spec['id'], courtyard[3]+1)]:

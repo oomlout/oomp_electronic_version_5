@@ -1,0 +1,87 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: dual_sp3t
+taxonomy_5: qfn_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: stg3856qtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: STG3856QTR
+name_readable_override: STMicroelectronics STG3856QTR dual SP3T analog switch, QFN12L
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STG3856QTR/C2970639
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838694782689280-C2970639.pdf
+datasheet_note: ST Doc ID 11932 Rev 3. Order p. 1, pin map and truth table p. 2, geometry and footprint pp.
+  9–10.
+part_number_jlcpcb: C2970639
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr
+  machine_solder: OOMP_Custom:electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: 1S1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: 1S2
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: 1S3
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: D1
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: D2
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: 2S3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: 2S2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: 2S1
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: 2IN
+    type: input
+  pin_11:
+    number: '11'
+    name: VCC
+    type: power_in
+  pin_12:
+    number: '12'
+    name: 1IN
+    type: input
+dimensions_mm:
+  length: 1.4
+  width: 2.2
+  height: 0.55
+  lead_pitch: 0.4
+electrical:
+  supply_voltage: 1.65 to 4.3 V
+  temperature: -40 to 85 °C
+  selection: 1IN and 2IN, 00 isolate, 01 S1, 10 S2, 11 S3
+drawing_handoff:
+  package_reference: QFN12L without exposed pad.
+  dimensions: 1.4 × 2.2 × 0.55 mm nominal, pitch 0.40 mm. Height maximum 0.60 mm.
+  orientation: Marked face up, 1S1 at upper left, 1IN on top edge closest to 1S1.
+  marking: JLC C2970639 thumbnail 3 shows an index and a legend resembling 856. Final glyph ambiguous and no
+    code in table 1. Show index only pending confirmation.
+  model_reference: ST figures 4 and 5, simplified lead ends and pin dot.
+  land_pattern: Figure 5. 0.45 × 0.25 lands, outer spans 1.50 × 2.30 mm. Check stencil before manufacture.
+  board_evidence: Rank 103. Both 3.3 V legacy UART layouts route processor TX to D1 and RX to D2. Legacy P1
+    to P12 pads are longer at 0.60 mm. Check DFU controls separately, pin 10 differs.
+  assembly: Decouple VCC, verify logic levels and signal swing, and check select states during reset.

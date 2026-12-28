@@ -1,0 +1,49 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_323
+taxonomy_14: toshiba
+taxonomy_15: cus05s40_h3f_t
+name_readable_override: Toshiba CUS05S40,H3F(T Schottky diode, 40 V 500 mA, USC SOD-323
+manufacturer: Toshiba
+part_number_manufacturer: CUS05S40,H3F(T
+product_url: https://uk.farnell.com/toshiba/cus05s40-h3f-t/schottky-diode-40v-0-5a-sod-323/dp/4415808?gross_price=true
+datasheet_url: https://www.farnell.com/datasheets/4249095.pdf
+datasheet_note: Toshiba CUS05S40 Rev. 2.0 dated 2014-04-07. USC circuit p. 1, limits and marking p. 2, pattern
+  p. 3 and outline p. 5. Order CUS05S40,H3F(T exactly as listed by Farnell 4415808.
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: Diode_SMD:D_SOD-323
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 1.7
+  width: 1.25
+  height: 0.9
+  overall_length: 2.5
+electrical:
+  peak_reverse_voltage: 40 V
+  average_rectified_current: 500 mA with specified FR4 copper area
+  nonrepetitive_peak: 5 A at 10 ms
+  junction_temperature: 125 °C maximum
+  forward_voltage: 0.60 V max at 500 mA pulse
+  reverse_current: 50 µA maximum at 40 V pulse and 25 °C
+drawing_handoff:
+  package_reference: Toshiba USC, formed leads. Do not infer flat leads from the historical footprint name.
+  dimensions: 1.70 × 1.25 × 0.90 mm nominal. 2.50 ±0.20 mm overall. Nominal terminal width 0.30 mm.
+  orientation: Cathode band left at pin 1 K, anode right at pin 2. Rotate to match physical board polarity.
+  marking: Toshiba Fig. 6.1 p. 2 verifies 7A with the cathode stripe on the left. Omit production codes. Board
+    identification is tentative.
+  model_reference: KiCad SOD-323 STEP, nominal USC height. Bend geometry and typeface approximate.
+  land_pattern: Toshiba Fig. 8.1 p. 3 recommends 0.8 × 0.9 mm on 2.3 mm centres. Board SOD-323F lands are 0.80
+    × 1.00 after rotation on 2.00 mm centres.
+  board_evidence: Rank 184. D1 and D3 read approximately 7A in https://cdn-shop.adafruit.com/970x728/2157-10.jpg
+    . CUS530 in Eagle is unresolved. Candidate only. Map A to 2 (COM0 or VDDIO), C to 1 (N$1 or V+).
+  assembly: Hold for BOM, terminal overlap, leakage and forward drop checks. The 500 mA figure uses 645 mm²
+    copper. Review thermal derating on the small backpack.

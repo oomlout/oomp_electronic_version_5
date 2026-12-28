@@ -10,7 +10,11 @@ from functools import lru_cache
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2] / "oomp_electronic_project_version_5"
-GUIDE = json.loads((HERE / "oomp_next_300_full.json").read_bytes())
+
+
+@lru_cache(None)
+def read_guide(path):
+    return json.loads(path.read_bytes())
 
 
 def digest(path):
@@ -37,10 +41,10 @@ def geometry(pads):
 
 
 @lru_cache(None)
-def load_board(name):
+def load_board(name, guide_path=HERE / "oomp_next_300_full.json"):
     if not re.fullmatch(r"[a-z0-9_]+", name):
         raise ValueError(name)
-    board = GUIDE["evidence"][name]
+    board = read_guide(guide_path)["evidence"][name]
     data = PROJECT / "parts" / name
     normalized = data / "oomp_normalized"
     eagle = board["format"] == "eagle"
@@ -69,15 +73,16 @@ def load_board(name):
     return (*hashes, pcb_status, elements, parts)
 
 
-def review():
+def review(guide_path=HERE / "oomp_next_300_full.json", first=1):
+    guide = read_guide(guide_path)
     seen = set()
-    for rank, row in enumerate(GUIDE["components"], 1):
+    for rank, row in enumerate(guide["components"], first):
         if rank != row["rank"]:
             raise ValueError("Rank order changed")
         for board, refs in row["where_used"].items():
-            brd, sch, pcb, elements, parts = load_board(board)
+            brd, sch, pcb, elements, parts = load_board(board, guide_path)
             for ref in refs:
-                e = GUIDE["evidence"][board]["references"][ref]
+                e = guide["evidence"][board]["references"][ref]
                 if e["rank"] != rank or (board, ref) in seen:
                     raise ValueError((rank, board, ref))
                 seen.add((board, ref))
@@ -98,7 +103,7 @@ def review():
                 yield dict(rank=rank, board=board, reference=ref, board_hash=brd, schematic_hash=sch,
                            converted_hash=pcb, eagle_identity=status, assembly=assembly,
                            layout=geometry(e["pads"]), net_conflicts=e.get("net_conflicts"))
-    if len(seen) != GUIDE["summary"]["distinct_placements"]:
+    if len(seen) != guide["summary"]["distinct_placements"]:
         raise ValueError(len(seen))
 
 

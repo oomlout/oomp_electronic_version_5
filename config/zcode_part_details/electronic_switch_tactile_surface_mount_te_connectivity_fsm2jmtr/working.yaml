@@ -1,0 +1,56 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_14: te_connectivity
+taxonomy_15: fsm2jmtr
+manufacturer: TE Connectivity
+part_number_manufacturer: FSM2JMTR
+name_readable_override: TE Connectivity Alcoswitch FSM2JMTR 147873-1 normally open tactile switch, 5 mm high
+product_url: https://www.digikey.co.uk/en/products/detail/te-connectivity-alcoswitch-switches/FSM2JMTR/1201456?srsltid=AY6E961TVAG3qt6yYeOWJS9wgyPwuPRcw2StmQMvaKfBqBc1N0FwBeBG
+datasheet_url: https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=147873&DocType=Customer+Drawing&DocLang=English
+datasheet_note: TE drawing C-147873 Rev K3, sheet 1. Alcoswitch FSM2JMTR = 147873-1. Silver finish, DIM A 5.0
+  mm.
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: OOMP_Custom:electronic_switch_tactile_surface_mount_te_connectivity_fsm2jmtr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 6.8
+  width: 3.5
+  height: 5
+  body_length: 6
+  body_height: 3.5
+  actuator_length: 3
+  actuation_travel: 0.25
+electrical:
+  contact_rating: 50 mA at 24 V DC max, 10 µA at 1 V DC min
+  initial_contact_resistance: 100 mΩ max
+  operating_force: 180 ±50 gf
+  temperature: -35 to +85 °C
+  configuration: SPST normally open momentary
+drawing_handoff:
+  package_reference: Two-terminal top actuated SMD switch. 147873-1 silver version. Exclude shorter and obsolete
+    variants.
+  dimensions: 6.0 × 3.5 mm body with R0.5 corners, 6.8 mm total terminal span. 5 mm free height, 3.0 mm actuator
+    length with R0.2 edges.
+  orientation: Contacts left and right, black actuator upwards. No electrical polarity.
+  marking: No marking on TE drawing or button tops visible in Adafruit FunHouse front photograph https://cdn-shop.adafruit.com/970x728/4985-08.jpg
+    . Leave button blank.
+  model_reference: TE drawing materials. Glass-filled brown PPS housing, stainless cover, black PPS actuator
+    and silver terminals. Underbody and clip bends illustrative.
+  land_pattern: TE C-147873 solder land dimensions 7.6 mm outside, 2.0 gap, 2.2 wide. Use 2.80 × 2.20 mm at
+    ±2.40 mm.
+  board_evidence: Rank 167 FunHouse SW2, SW5, SW6, SW7. Source 2 × 1.5 mm at ±4.0 mm gives 6 mm gap, only 0.4
+    mm nominal overlap per terminal. Photo confirms general style only. Verify fitted variant and solder joints
+    before reuse.
+  assembly: Review hold for original land pattern. Recheck terminal overlap, 5 mm height, press clearance and
+    reset versus logic button nets.

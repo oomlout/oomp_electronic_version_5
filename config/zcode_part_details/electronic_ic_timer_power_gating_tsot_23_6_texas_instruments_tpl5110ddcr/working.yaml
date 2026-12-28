@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: timer
+taxonomy_4: power_gating
+taxonomy_5: tsot_23_6
+taxonomy_14: texas_instruments
+taxonomy_15: tpl5110ddcr
+name_readable_override: Texas Instruments TPL5110DDCR nanopower system timer, TSOT-23-6
+manufacturer: Texas Instruments
+part_number_manufacturer: TPL5110DDCR
+part_number_jlcpcb: C2651358
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPL5110DDCR/C2651358
+datasheet_url: https://www.ti.com/cn/lit/gpn/tpl5110
+datasheet_note: TI ZHCSEK5A, Chinese version of SNAS650. Pin functions p. 3, order addendum p. 20 and DDC0006A
+  pp. 24–26.
+kicad:
+  symbol: Timer:TPL5110
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: DELAY/M_DRV
+    type: input
+  pin_4:
+    number: '4'
+    name: DONE
+    type: input
+  pin_5:
+    number: '5'
+    name: DRV
+    type: output
+  pin_6:
+    number: '6'
+    name: EN/ONE_SHOT
+    type: input
+dimensions_mm:
+  length: 2.9
+  width: 2.8
+  height: 0.95
+  lead_pitch: 0.95
+electrical:
+  supply: 1.8 to 5.5 V
+  interval: 100 ms to 7200 s
+  output: Active-low gate driver
+  temperature: -40 to 105 °C
+drawing_handoff:
+  package_reference: DDC six-pin thin SOT-23. Confirm TPL5110 active-low driver.
+  dimensions: 2.90 × 1.60 mm nominal body, 2.80 mm span. Height range 0.7 to 1.1 mm, 0.95 mm pitch.
+  orientation: VDD upper left. Turn 90° counterclockwise for VDD at lower left.
+  marking: ZALX from DDCR row p. 20 and JLC C2651358 view 3. No trace codes.
+  model_reference: KiCad TSOT-23-6, 0.95 mm high. Dot and print position illustrative.
+  land_pattern: KiCad 2.275 mm row spacing, 1.325 × 0.60 mm lands. Compare legacy 2.60 and 2.7502 mm centres
+    with TI 2.7 mm example.
+  board_evidence: Rank 120. Both tie pin 6 to VDD for timer mode. Pin 5 EN net on the first board is DRV, not
+    the timer mode input.
+  assembly: Review delay resistor and manual override. Check active-low gate polarity and DONE pulse.

@@ -1,0 +1,76 @@
+taxonomy_2: ic
+taxonomy_3: optocoupler
+taxonomy_4: single_high_gain
+taxonomy_5: smdip_8
+taxonomy_14: onsemi
+taxonomy_15: 6n138sm
+manufacturer: onsemi
+part_number_manufacturer: 6N138SM
+name_readable_override: onsemi 6N138SM single split Darlington optocoupler, SMDIP-8
+product_url: https://www.onsemi.com/products/standard-products/optocouplers/phototransistors/6n138m
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/hcpl2731m-d.pdf
+datasheet_note: onsemi HCPL2731M/D. Marking p.1, schematic p.2, ratings pp.3–4, ordering p.11, mechanical p.14.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_optocoupler_single_high_gain_smdip_8_onsemi_6n138sm
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_single_high_gain_smdip_8_onsemi_6n138sm
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+  pin_3:
+    number: '3'
+    name: K
+    type: passive
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VO
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: VB
+    type: passive
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 10.2
+  width: 9.655
+  height: 4.46
+  body_width: 6.6
+  body_height: 3.81
+  standoff: 0.65
+  pitch: 2.54
+electrical:
+  supply: 5 V characterization, 7 V absolute maximum
+  ctr: 300% min at IF 1.6 mA, VO 0.4 V, VCC 4.5 V, 0 to 70 C
+  input_current: 20 mA maximum average
+  operating_temperature: -40 to +100 C
+drawing_handoff:
+  package_reference: 6N138SM gull-wing 709AC tube. 6N138M is through-hole and 6N138SDM reel. No V option.
+  dimensions: Body 9.40–9.91 x 6.35–6.86 x 3.68–3.94, lead span 10.30 max and seated height 5.08 max.
+  orientation: Pin 1 upper left in KiCad. Turn marking diagram clockwise. 2 anode, 3 cathode, 7 base access,
+    6 open collector output.
+  marking: 6N138 only per p.1 and pin dimple. No V, date or assembly code.
+  model_reference: 709AC p.14. Illustrative stand-off, bends and ink colour. KiCad SMDIP-8 W9.53 body length
+    9.27 below minimum.
+  land_pattern: P.14 recommended 1.52 x 1.78 on 2.54 pitch. Centre rows 9.015 from 10.54 outer and 7.49 inner
+    spans. No holes.
+  board_evidence: Rank 364 IC-09482. Three 8-SMD sites, identical 1.30 x 1.40 lands, 9.54 rows with 0.07 stagger.
+    1,4,7 open, 2/3 MIDI input, 5 ground, 6 receiver, 8 VCC once and 3.3 V twice. Reject literal 6N138M.
+  assembly: Confirm lead overlap, isolation, pull-up, supply and switching at MIDI rates. 3.3 V boards outside
+    cited CTR test. Tube order is a candidate only.

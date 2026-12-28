@@ -1,0 +1,84 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_magnetometer
+taxonomy_5: lga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm303agrtr
+name_readable_override: STMicroelectronics LSM303AGRTR six-axis accelerometer and magnetometer, LGA-12
+manufacturer: STMicroelectronics
+part_number_manufacturer: LSM303AGRTR
+part_number_jlcpcb: C126671
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LSM303AGRTR/C126671
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886841982660608-C126671.pdf
+datasheet_note: ST DocID027765 Rev. 5, preliminary. Pins pp. 11–12, Fig. 17 p. 66.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_lga_12_stmicroelectronics_lsm303agrtr
+  machine_solder: Package_LGA:LGA-12_2x2mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: SCL/SPC
+    type: input
+  pin_2:
+    number: '2'
+    name: CS_XL
+    type: input
+  pin_3:
+    number: '3'
+    name: CS_MAG
+    type: input
+  pin_4:
+    number: '4'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: C1
+    type: passive
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: INT_MAG/DRDY
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDDIO
+    type: power_in
+  pin_11:
+    number: '11'
+    name: INT2_XL
+    type: output
+  pin_12:
+    number: '12'
+    name: INT1_XL
+    type: output
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.71 to 3.6 V
+  acceleration: ±2, ±4, ±8 or ±16 g
+  magnetic_range: ±50 gauss nominal
+drawing_handoff:
+  package_reference: ST 12-lead land grid array.
+  dimensions: 2 × 2 × 1 mm. Four contacts on each side and two at each end.
+  orientation: SCL upper left next to index, count down left edge in top view.
+  marking: Drawing shows circular index. No defensible fixed legend in the saved sheet, so leave text unresolved.
+  model_reference: ST mechanical view with nominal terminals, representative substrate and top finish.
+  land_pattern: KiCad LGA-12 with 0.5 mm spacing. Historical board lands at 0.275 × 0.25 mm are smaller.
+  board_evidence: Rank 259. CS_XL and CS_MAG on 2 and 3. INT2_XL and INT1_XL on 11 and 12. Do not interchange
+    with LIS2MDL.
+  assembly: Verify sensing axes, bypassing and C1. Review stencil separately from lead dimensions.

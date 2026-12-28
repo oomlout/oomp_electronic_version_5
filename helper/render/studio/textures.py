@@ -22,6 +22,56 @@ def find_font(filename):
     raise FileNotFoundError('Marking font not found. Set OOMP_MARKING_FONT explicitly; do not silently substitute.')
 
 
+def marking_regions(marking, text, bounds_mm):
+    """Check disjoint top-view text boxes. Model +Y points toward the top of the mask."""
+    if (not text or any(marking.get(k) for k in ('rotation_degrees', 'offset_x_mm', 'offset_y_mm',
+                                                  'underline', 'underline_prefix'))
+            or marking.get('underline_character') is not None):
+        raise ValueError('Positioned legends require plain upright text')
+    boxes, labels = [], []
+    for label, x, y, w, h in marking['text_regions_mm']:
+        if (not isinstance(label, str) or not label.strip() or '\n' in label
+                or not all(type(v) in (float, int) and math.isfinite(v) for v in (x, y, w, h))
+                or not 0 < w <= marking['maximum_width_mm'] or not 0 < h <= marking['maximum_height_mm']
+                or 2*abs(x)+w > bounds_mm[0] or 2*abs(y)+h > bounds_mm[1]):
+            raise ValueError('Invalid marking region')
+        if any(2*abs(x-u) < w+a and 2*abs(y-v) < h+b for u, v, a, b in boxes):
+            raise ValueError('Overlapping marking regions')
+        boxes.append((x, y, w, h))
+        labels.append(label)
+    if ''.join(labels) != text.replace('\n', ''):
+        raise ValueError('Marking regions must reproduce the reviewed literal')
+    return list(zip(labels, boxes))
+
+
+def draw_regions(mask, font, marking, text, bounds_mm):
+    from PIL import Image, ImageDraw
+    px, py = mask.width / bounds_mm[0], mask.height / bounds_mm[1]
+    for label, (x, y, w, h) in marking_regions(marking, text, bounds_mm):
+        left, top, right, bottom = font.getbbox(label)
+        glyph = Image.new('L', (right-left, bottom-top))
+        ImageDraw.Draw(glyph).text((-left, -top), label, font=font, fill=255)
+        scale = min(w/glyph.width, h/glyph.height)
+        glyph = glyph.resize((max(1, round(glyph.width*scale*px)), max(1, round(glyph.height*scale*py))),
+                             Image.Resampling.LANCZOS)
+        mask.paste(glyph, (round((mask.width-glyph.width)/2 + x*px),
+                           round((mask.height-glyph.height)/2 - y*py)))
+
+
+def marking_origin(marking, bounds_mm, mask_size, glyph_size):
+    """Place the rotated glyph in package coordinates. +Y is toward the top."""
+    dx, dy = (marking.get('offset_' + axis + '_mm', 0) for axis in 'xy')
+    if any(type(v) not in (int, float) or not math.isfinite(v) for v in (dx, dy)):
+        raise ValueError('Marking offset must be a finite number of millimetres')
+    width, height = mask_size
+    w, h = glyph_size
+    x = (width - w) // 2 + round(dx * width / bounds_mm[0])
+    y = (height - h) // 2 - round(dy * height / bounds_mm[1])
+    if x < 0 or x + w > width or y < 0 or y + h > height:
+        raise ValueError('Marking offset places text outside the package')
+    return x, y
+
+
 def create_textures(marking, text, bounds_mm, folder):
     """Planar top projection with a separately shaded ink mask and subtle microtexture."""
     import numpy as np
@@ -32,6 +82,11 @@ def create_textures(marking, text, bounds_mm, folder):
     if text:
         font_path = find_font(marking['font_file'])
         font = ImageFont.truetype(str(font_path), 350)
+    if 'text_regions_mm' in marking:
+        if not text:
+            raise ValueError('Missing legend for positioned marking')
+        draw_regions(mask, font, marking, text, bounds_mm)
+    elif text:
         box = ImageDraw.Draw(mask).multiline_textbbox((0, 0), text, font=font, align='center')
         left, top = math.floor(box[0]), math.floor(box[1])
         right, bottom = math.ceil(box[2]), math.ceil(box[3])
@@ -102,14 +157,7 @@ def create_textures(marking, text, bounds_mm, folder):
             glyph = glyph.resize((round(glyph.width * scale), round(glyph.height * scale)), Image.Resampling.LANCZOS)
         if rotation == 180:
             glyph = glyph.transpose(Image.Transpose.ROTATE_180)
-        offset = marking.get('offset_x_mm', 0)
-        if isinstance(offset, bool) or not isinstance(offset, (int, float)) or not math.isfinite(offset):
-            raise ValueError('Marking offset must be a finite number of millimetres')
-        x = (width - glyph.width) // 2 + round(offset * width / bounds_mm[0])
-        y = (height - glyph.height) // 2
-        if x < 0 or x + glyph.width > width or y < 0 or y + glyph.height > height:
-            raise ValueError('Marking offset places text outside the package')
-        mask.paste(glyph, (x, y))
+        mask.paste(glyph, marking_origin(marking, bounds_mm, mask.size, glyph.size))
     mask.save(folder / 'marking.png')
     rng = np.random.default_rng(19)
     noise = np.clip(rng.normal(127, 25, (512, 1024)), 0, 255).astype('uint8')

@@ -1,0 +1,86 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_boost_converter_3_3_volt
+taxonomy_5: wson_10
+taxonomy_14: texas_instruments
+taxonomy_15: tps63031dskr
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS63031DSKR
+name_readable_override: Texas Instruments TPS63031DSKR fixed 3.3 V synchronous buck-boost converter, WSON-10
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS63031DSKR/C15516
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps63031
+datasheet_note: TI SLVS696D. Application p. 1. DSK pins and fixed output p. 3. Marking p. 19, DSK0010A pp.
+  24–26.
+part_number_jlcpcb: C15516
+kicad:
+  symbol: Regulator_Switching:TPS63031DSK
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_boost_converter_3_3_volt_wson_10_texas_instruments_tps63031dskr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VOUT
+    type: power_out
+  pin_2:
+    number: '2'
+    name: L2
+    type: input
+  pin_3:
+    number: '3'
+    name: PGND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: L1
+    type: input
+  pin_5:
+    number: '5'
+    name: VIN
+    type: power_in
+  pin_6:
+    number: '6'
+    name: EN
+    type: input
+  pin_7:
+    number: '7'
+    name: PS/SYNC
+    type: input
+  pin_8:
+    number: '8'
+    name: VINA
+    type: passive
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: FB
+    type: input
+  pin_11:
+    number: '11'
+    name: PGND
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.5
+  height: 0.75
+  lead_pitch: 0.5
+electrical:
+  input_voltage: 1.8 to 5.5 V
+  output_voltage: 3.3 V fixed
+  interface: EN and PS/SYNC. Logic high on PS/SYNC disables power save.
+drawing_handoff:
+  package_reference: DSK0010A exposed PGND. WSON called VSON in main text.
+  dimensions: 2.5 mm square body × 0.75 nominal height. 1.2 × 2.0 mm exposed pad.
+  orientation: VOUT pin 1 upper left, reading orientation has the dot at bottom left.
+  marking: CEF from exact TPS63031DSKR p. 19 and C15516 photo. Omit variable lower lines. Do not use the conflicting
+    adjustable-device code on p. 3 for part identification.
+  model_reference: Drawing dimensions, nominal lands and exposed pad. The installed KiCad STEP has uncoloured
+    faces, so this model defines body and metal directly.
+  land_pattern: TI p. 25 and matching project lands. 0.6 × 0.25 at ±1.15 mm. Two 1.13 × 0.89 mm paste windows
+    per p. 26 with illustrative ±0.55 mm centres on 0.125 mm stencil. Review vias.
+  board_evidence: Rank 187. U3 has 11 ground and pin 10 FB tied to +3V3 with pin 1. PS/SYNC tied to VSYS. Legacy
+    centre pad on paste layer. Check actual stencil against split recommendation.
+  assembly: Use short switching loops. Connect pad 11 to PGND. Check VIN transient, inductor and current at
+    minimum supply before relying on output current.

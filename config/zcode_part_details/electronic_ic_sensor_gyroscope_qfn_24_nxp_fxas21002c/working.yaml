@@ -1,0 +1,132 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope
+taxonomy_5: qfn_24
+taxonomy_14: nxp
+taxonomy_15: fxas21002c
+manufacturer: NXP
+part_number_manufacturer: FXAS21002C
+name_readable_override: NXP FXAS21002C three-axis digital gyroscope, QFN-24
+product_url: https://learn.adafruit.com/nxp-precision-9dof-breakout/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/040/671/original/FXAS21002.pdf?1491475056
+datasheet_note: Freescale FXAS21002C Rev. 2.1. Table 1 p. 5, Fig. 24 p. 51 and marking p. 52.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gyroscope_qfn_24_nxp_fxas21002c
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gyroscope_qfn_24_nxp_fxas21002c
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND1
+    type: power_in
+  pin_2:
+    number: '2'
+    name: INT2/PWR_CTRL
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: INT1
+    type: output
+  pin_4:
+    number: '4'
+    name: RST_B
+    type: input
+  pin_5:
+    number: '5'
+    name: GND2
+    type: power_in
+  pin_6:
+    number: '6'
+    name: RSVD_GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: RSVD_GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: I2C_B/SPI
+    type: input
+  pin_9:
+    number: '9'
+    name: RSVD_GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: RSVD_GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: SCL/SCLK
+    type: input
+  pin_12:
+    number: '12'
+    name: SDA/MOSI
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: SA0/MISO
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: GND3
+    type: power_in
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VREGD
+    type: passive
+  pin_17:
+    number: '17'
+    name: SPI_CS_B
+    type: input
+  pin_18:
+    number: '18'
+    name: VDDIO
+    type: power_in
+  pin_19:
+    number: '19'
+    name: GND4
+    type: power_in
+  pin_20:
+    number: '20'
+    name: RSVD_GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: RSVD_GND
+    type: power_in
+  pin_22:
+    number: '22'
+    name: RSVD_GND
+    type: power_in
+  pin_23:
+    number: '23'
+    name: RSVD_GND
+    type: power_in
+  pin_24:
+    number: '24'
+    name: RSVD_GND
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 1
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.95 to 3.6 V
+  angular_rate: ±250 to ±2000 °/s
+  interface: I²C or SPI
+drawing_handoff:
+  package_reference: Freescale case 2209-01.
+  dimensions: 4 mm square, 1 mm height. 7 pads per side and 5 on each end.
+  orientation: Index upper left with longest contact rows vertical. Count down the left edge.
+  marking: Section 8.1 fixed Freescale code 263 over F2102 with dot lower left. Omit variable ALYW.
+  model_reference: Drawing-based QFN. Lead ends and mould finish simplified.
+  land_pattern: Fig. 24 copper 0.8 × 0.30 mm at ±1.775 mm. Apply vendor mask and aperture guidance separately.
+  board_evidence: Rank 250 Adafruit 9-axis board, 7 by 5 layout. Original 0.8 × 0.275 mm at 0.5 mm pitch. Interface
+    pin 8 grounded for I²C.
+  assembly: Keep copper clear below package, check local stress, sensor axes and stencil openings.

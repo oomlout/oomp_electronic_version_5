@@ -1,0 +1,61 @@
+taxonomy_2: transistor
+taxonomy_3: sot_363
+taxonomy_4: mosfet
+taxonomy_5: dual_n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 60_volt
+taxonomy_14: nexperia
+taxonomy_15: bss138bksh
+name_readable_override: Nexperia BSS138BKSH dual 60 V N-channel MOSFET, SOT363
+manufacturer: Nexperia
+part_number_manufacturer: BSS138BKSH
+part_number_jlcpcb: C549758
+product_url: https://jlcpcb.com/partdetail/Nexperia-BSS138BKSH/C549758
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588885352945209344-C549758.pdf
+datasheet_note: Nexperia BSS138BKS Rev. 1, Tables 2 to 4 p. 2 and package p. 12. Packing suffix per C549758.
+kicad:
+  symbol: OOMP_Custom:electronic_transistor_sot_363_mosfet_dual_n_channel_enhancement_mode_60_volt_nexperia_bss138bksh
+  machine_solder: Package_TO_SOT_SMD:SOT-363_SC-70-6
+pins:
+  pin_1:
+    number: '1'
+    name: S1
+    type: passive
+  pin_2:
+    number: '2'
+    name: G1
+    type: input
+  pin_3:
+    number: '3'
+    name: D2
+    type: passive
+  pin_4:
+    number: '4'
+    name: S2
+    type: passive
+  pin_5:
+    number: '5'
+    name: G2
+    type: input
+  pin_6:
+    number: '6'
+    name: D1
+    type: passive
+dimensions_mm:
+  length: 2.1
+  width: 2
+  height: 0.95
+  lead_pitch: 0.65
+electrical:
+  drain_source_voltage: 60 V
+  drain_current: 320 mA per transistor under datasheet conditions
+drawing_handoff:
+  package_reference: SC-88 SOT363, TSSOP6.
+  dimensions: Body 2.0 × 1.25 mm, 2.1 mm lead span.
+  orientation: Source 1 at lower left when read. Pin 3 is drain 2.
+  marking: LG% per Table 4 and C549758. Only LG is fixed, omit factory code.
+  model_reference: Nominal KiCad SOT363. Height adjusted to 0.95 mm.
+  land_pattern: SC-70-6 at 0.65 mm pitch.
+  board_evidence: Rank 255 BH1750. SCL uses 1/2/6, SDA uses 4/5/3. Legacy centres at 0.75 mm pitch differ from
+    0.65 mm nominal.
+  assembly: Review outer lead overlap on original PCB and confirm pull-ups on each side.

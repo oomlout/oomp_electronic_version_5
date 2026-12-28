@@ -1,0 +1,68 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: stmicroelectronics
+taxonomy_15: stlq015m33r
+name_readable_override: STMicroelectronics STLQ015M33R 3.3 V 150 mA fixed LDO, SOT-23-5
+manufacturer: STMicroelectronics
+part_number_manufacturer: STLQ015M33R
+part_number_jlcpcb: C136154
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STLQ015M33R/C136154
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586199115650764800-C136154.pdf
+datasheet_note: ST DocID17285 Rev 6 September 2016. Pin table p. 4, electrical p. 7, outline and footprint
+  pp. 12–13, order and marking table 7 p. 15.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_stmicroelectronics_stlq015m33r
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 2.95
+  width: 2.8
+  height: 1.45
+  body_width: 1.6
+  lead_pitch: 0.95
+  maximum_height: 1.45
+electrical:
+  input_voltage: 1.5 to 5.5 V, allow dropout above 3.3 V
+  output_voltage: 3.3 V fixed
+  output_current: 150 mA
+  enable: Active high
+  operating_temperature: −40 to +125 °C
+  quiescent_current: 1 µA typical at no load
+drawing_handoff:
+  package_reference: Five-lead SOT-23. No exposed pad. See package drawing in the saved datasheet.
+  dimensions: 2.95 × 1.60 mm nominal mould, 2.80 lead span. Display height set to 1.45 mm maximum.
+  orientation: KiCad top view. IN upper left, GND middle left, EN lower left, NC lower right and OUT upper
+    right. Rotate 90° counterclockwise for guide pin 1 at bottom left.
+  marking: 1533 per order table PDF p. 15, fixed device identifier only. Omit date and lot. Position and font
+    illustrative.
+  model_reference: KiCad SOT-23-5 STEP with length and height adjusted to the package limit. Mould and lead
+    details illustrative.
+  land_pattern: KiCad 0.95 pitch, 1.325 × 0.60 pads on 2.275 row centres. Check solder overlap against original
+    1.20 × 0.55 lands on 2.60 centres.
+  board_evidence: Guide 69. Three V_BATT sources drive V_BKCP or ZED_BACKUP. Check battery minimum voltage
+    as the output may fall out of regulation. Pin 3 tied to input and pin 4 open. Confirm order suffix and
+    capacitor values against BOM.
+  assembly: Fit local 1 µF input and output ceramics. Confirm backup rail requirements, dropout at minimum
+    battery voltage and reverse current.

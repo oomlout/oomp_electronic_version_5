@@ -1,0 +1,103 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_14_inch
+taxonomy_5: 135_x_240_pixel
+taxonomy_6: 13_pin
+taxonomy_14: zhongjingyuan
+taxonomy_15: zjy114ips
+manufacturer: Zhongjingyuan Technology
+part_number_manufacturer: ZJY114IPS
+name_readable_override: Zhongjingyuan ZJY114IPS 1.14 inch 135 × 240 RGB SPI TFT LCD with 13-way wrap-under
+  flex
+product_url: https://learn.adafruit.com/adafruit-1-14-240x135-color-tft-breakout/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/082/881/original/C13930-001_1.14__ZJY114IPS_datasheet.pdf?1571860941
+datasheet_note: Zhongjingyuan ZJY114IPS Rev A via Adafruit 1.14 inch TFT downloads. Cover and drawing p. 5
+  govern identification. Page 4 mentions LH114T-IG01, not confirmed as an alias. Pins p. 6, electrical p. 7.
+kicad:
+  symbol: OOMP_Custom:electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips
+  machine_solder: OOMP_Custom:electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: RS
+    type: input
+  pin_6:
+    number: '6'
+    name: ~{RESET}
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{CS}
+    type: input
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: LEDK
+    type: passive
+  pin_12:
+    number: '12'
+    name: LEDA
+    type: passive
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 17.6
+  width: 46.85
+  height: 1.6
+  panel_width: 17.6
+  panel_height: 31
+  active_width: 14.864
+  active_height: 24.912
+  lead_pitch: 0.7
+electrical:
+  driver: ST7789V, 4-wire SPI
+  supply_voltage: VDD 2.4–3.3 V, interface 1.65–3.3 V
+  backlight: One white LED, 2.9 to 3.1 V, 20 mA listed. Use current limiting.
+  temperature: -20 to +70 °C
+drawing_handoff:
+  package_reference: 135 columns by 240 rows, sold as 240 × 135 landscape. TFT with integral flex, no separate
+    socket.
+  dimensions: Panel 17.60 × 31.00 × 1.60 mm. Flat flex extends 15.85 mm, width 12.40 at end, 0.13 thick. Two
+    Ø1 holes 10.40 apart.
+  orientation: Viewing face up, tail below, pin 1 on right. Rear view pin 1 on left. KiCad master normalized
+    to front. Flip for source rear assemblies.
+  land_pattern: Adafruit Eagle pattern, no paste. Thirteen 0.35 × 1.70 mm lands, pitch 0.70. NPTH centres 3.70
+    from row vs 3.15 nominal on 1.70 finger side. Check 0.55 setback difference and 0.02 lateral offset.
+  board_evidence: Rank 331. Five rear placements MR90 or MR270. 1,2,9 open. SPI on 3–7, 8/13 ground, 10 supply,
+    11 LEDK and 12 LEDA confirmed. All suppress paste. Backlight and logic supplies may differ.
+  marking: Mechanical drawing p. 5. Display off, leave blank. Omit diagram annotations, removable film, unconfirmed
+    flex lot and factory codes.
+  model_reference: Unfolded display with front and rear contacts per p. 5. Neck, layer stack and frame illustrative.
+    Folded clearance requires separate verification.
+  assembly: Hold for physical fold and registration check and manufacturer confirmation of cover code. Check
+    LED driver and 3.3 V tolerance. No stencil on tail.

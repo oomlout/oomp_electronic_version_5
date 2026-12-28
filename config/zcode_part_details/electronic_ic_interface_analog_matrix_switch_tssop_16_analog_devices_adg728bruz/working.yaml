@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: analog_matrix_switch
+taxonomy_5: tssop_16
+taxonomy_14: analog_devices
+taxonomy_15: adg728bruz
+name_readable_override: Analog Devices ADG728BRUZ 8-to-1 analog matrix switch, TSSOP-16
+manufacturer: Analog Devices
+part_number_manufacturer: ADG728BRUZ
+part_number_jlcpcb: C207483
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADG728BRUZ/C207483
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883516678918144-C207483.pdf
+datasheet_note: Analog Devices ADG728/729 Rev. C, RU-16 and BRUZ order p. 13.
+kicad:
+  symbol: Analog_Switch:ADG728
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: RESET
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: S1
+    type: passive
+  pin_5:
+    number: '5'
+    name: S2
+    type: passive
+  pin_6:
+    number: '6'
+    name: S3
+    type: passive
+  pin_7:
+    number: '7'
+    name: S4
+    type: passive
+  pin_8:
+    number: '8'
+    name: D
+    type: passive
+  pin_9:
+    number: '9'
+    name: S8
+    type: passive
+  pin_10:
+    number: '10'
+    name: S7
+    type: passive
+  pin_11:
+    number: '11'
+    name: S6
+    type: passive
+  pin_12:
+    number: '12'
+    name: S5
+    type: passive
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: GND
+    type: power_in
+  pin_15:
+    number: '15'
+    name: A1
+    type: input
+  pin_16:
+    number: '16'
+    name: A0
+    type: input
+dimensions_mm:
+  length: 6.4
+  width: 5
+  height: 1.1
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  interface: I²C
+  configuration: eight independent switches to one common drain
+drawing_handoff:
+  package_reference: TSSOP-16_4.4x5mm_P0.65mm. RU-16, standard 16-lead TSSOP.
+  dimensions: 4.4 × 5 mm body, 0.65 mm pitch. Display span 6.4 mm and height 1.1 mm.
+  orientation: SCL at pin 1 by the index. Count counterclockwise in top view.
+  marking: 'C207483 original photo 3 clearly shows ADG728 then BRUZ, dot lower left. Omit logo and # trace
+    line.'
+  model_reference: KiCad TSSOP-16_4.4x5mm_P0.65mm nominal envelope. Index detail and placement of any lettering
+    illustrative.
+  land_pattern: RU-16, standard 16-lead TSSOP.
+  board_evidence: Rank 281. Board has D on pad 8 and one bank of eight switches. Legacy land rows 5.836 mm
+    apart.
+  assembly: Verify A1/A0 and active-low reset. Keep analog signals inside supply rails.

@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: spectral_14_channel
+taxonomy_5: olga_8
+taxonomy_14: ams_osram
+taxonomy_15: as7343_dlgm
+name_readable_override: ams OSRAM AS7343-DLGM 14-channel spectral sensor, OLGA-8
+manufacturer: ams OSRAM
+part_number_manufacturer: AS7343-DLGM
+part_number_jlcpcb: C19085986
+product_url: https://jlcpcb.com/partdetail/AMS-AS7343DLGM/C19085986
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8555630678418829312-C19085986.pdf
+datasheet_note: ams OSRAM DS001046 v5-00, order PDF p. 6, pins pp. 7–8, electrical p. 10, figure 67 PDF p.
+  52.
+kicad:
+  symbol: Sensor_Optical:AS7343xDLG
+  machine_solder: Package_LGA:AMS_OLGA-8_2x3.1mm_P0.8mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: LDR
+    type: passive
+  pin_5:
+    number: '5'
+    name: PGND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GPIO
+    type: input
+  pin_7:
+    number: '7'
+    name: INT
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 2
+  width: 3.1
+  height: 1
+  lead_pitch: 0.8
+electrical:
+  supply: 1.7 to 1.98 V
+  interface: I2C, 7-bit address 0x39
+  temperature: -30 to 85 °C
+drawing_handoff:
+  package_reference: DLGM 500 pieces per reel. The second footprint name AS7341 refers to shared physical geometry.
+  dimensions: 2 × 3.10 × 1.0 mm, 0.80 mm lead pitch. Diameter 0.90 mm optical opening centred 0.609 mm toward
+    pin 1 end.
+  orientation: VDD upper left. Pin 1 has a chamfered underside land. Opening toward pins 1 and 8.
+  marking: JLC C19085986 view 3 shows AM and SQR, with no definition of fixed characters in figure 67. Adafruit
+    https://cdn-shop.adafruit.com/970x728/6477-05.jpg confirms aperture but text is unclear. Leave legend pending
+    independent confirmation.
+  model_reference: Figure 67 nominal external geometry. Optical depth, reflectance and layer thicknesses illustrative.
+  land_pattern: KiCad OLGA-8 pads 0.575 × 0.488 mm centred at ±0.638 mm. First board differs by 0.003 mm each
+    side.
+  board_evidence: Rank 122. Both boards ground pins 3 and 5, route pin 4 to LED drive and use low-voltage bus
+    nets. Verify pull-ups against the 1.8 V domain.
+  assembly: Keep window clean and unobstructed. Review LED current, pull-ups and aperture alignment.

@@ -1,0 +1,110 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer
+taxonomy_5: qfn_16
+taxonomy_14: melexis
+taxonomy_15: mlx90393slw_aba_011_re
+name_readable_override: Melexis MLX90393SLW-ABA-011-RE 3-axis magnetic sensor, 0x0C–0x0F, QFN-16
+manufacturer: Melexis
+part_number_manufacturer: MLX90393SLW-ABA-011-RE
+part_number_jlcpcb: C2649492
+product_url: https://jlcpcb.com/partdetail/Melexis-MLX90393SLW_ABA_011RE/C2649492
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893334676901888-C2649492.pdf
+datasheet_note: Melexis 3901090393 Rev 007. Ordering p. 5, pin table p. 8, dimensions and marking pp. 37–38.
+  JLCPCB C2649492.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_magnetometer_qfn_16_melexis_mlx90393slw_aba_011_re
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: INT
+    type: output
+  pin_2:
+    number: '2'
+    name: SENB/CS
+    type: input
+  pin_3:
+    number: '3'
+    name: SCL/SCLK
+    type: input
+  pin_4:
+    number: '4'
+    name: NC
+    type: passive
+  pin_5:
+    number: '5'
+    name: SDA/MOSI
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: MISO
+    type: output
+  pin_7:
+    number: '7'
+    name: INT/TRIG
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VDD_IO
+    type: power_in
+  pin_9:
+    number: '9'
+    name: NC
+    type: passive
+  pin_10:
+    number: '10'
+    name: NC
+    type: passive
+  pin_11:
+    number: '11'
+    name: A1
+    type: input
+  pin_12:
+    number: '12'
+    name: A0
+    type: input
+  pin_13:
+    number: '13'
+    name: VSS
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: passive
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: NC
+    type: passive
+  pin_17:
+    number: '17'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.9
+  lead_pitch: 0.5
+  exposed_pad: 1.675
+electrical:
+  supply_voltage: 2.2 to 3.6 V
+  temperature: -20 to +85 °C
+  interface: I²C 0x0C through 0x0F or SPI
+drawing_handoff:
+  package_reference: LW QFN, S temperature range. ABA-011 has 00011xx 7-bit addressing.
+  orientation: Pin 1 INT. In marking view pin 1 is lower left. Check axis rotation against Fig. 26.
+  dimensions: 3 × 3 × 0.90 mm nominal. EP range 1.55–1.80 mm.
+  marking: Fig. 27 and C2649492 photo 3 show 393A, denoting the part and sampled die revision. Omit both lot
+    and date lines. Verify other die revisions.
+  model_reference: Nominal QFN dimensions and index, simplified EP corner and feet. Not for field alignment.
+  land_pattern: KiCad 1.70 mm centre land, confirm stencilling and EP isolation. No EP net specified in Table
+    3.
+  board_evidence: Rank 148. Both U1s use 3.3 V, 1.5 mm floating centre copper and address straps. Option chosen
+    for 0x0C. Adafruit guide also tries 0x18, requiring ABA-014. Confirm address and temperature grade on actual
+    unit. https://learn.adafruit.com/mlx90393-wide-range-3-axis-magnetometer
+  assembly: Check SENB and address lines, local magnetic interference and orientation. Pins 4,9,10,14,16 are
+    NC, grounding recommended on p. 8.

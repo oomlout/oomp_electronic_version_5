@@ -1,0 +1,76 @@
+taxonomy_2: connector
+taxonomy_3: audio_jack
+taxonomy_4: 3_5_mm
+taxonomy_5: trs
+taxonomy_6: dual_switch
+taxonomy_7: right_angle
+taxonomy_14: same_sky
+taxonomy_15: sj2_3593d_smt_tr
+manufacturer: Same Sky
+part_number_manufacturer: SJ2-3593D-SMT-TR
+name_readable_override: Same Sky SJ2-3593D-SMT-TR 3.5 mm dual-switch stereo TRS jack
+product_url: https://www.sameskydevices.com/product/interconnect/connectors/audio-connectors/jacks/sj2-3593d-smt-tr
+datasheet_url: https://www.sameskydevices.com/product/resource/sj2-359x-smt.pdf
+datasheet_note: Same Sky SJ2-359X-SMT 09/12/2024 p. 1 ordering and ratings, p. 2 SJ2-3593D-SMT diagram and
+  dimensions. SJ2-3593D-SMT-TR is the three-conductor dual-switch reel variant.
+kicad:
+  symbol: Connector_Audio:AudioJack3_SwitchTR
+  machine_solder: OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr
+  hand_solder: ''
+pins:
+  pin_T:
+    number: T
+    name: Tip
+    type: passive
+  pin_TN:
+    number: TN
+    name: Tip_NC
+    type: passive
+  pin_R:
+    number: R
+    name: Ring
+    type: passive
+  pin_RN:
+    number: RN
+    name: Ring_NC
+    type: passive
+  pin_S:
+    number: S
+    name: Sleeve
+    type: passive
+dimensions_mm:
+  length: 18.8
+  width: 8.1
+  height: 6
+  body_length: 14.5
+  body_width: 6
+  body_height: 5
+  locator_projection: 1
+  locator_diameter: 1.5
+  locator_pitch: 7
+  axis_height: 2.5
+electrical:
+  rated_input_voltage: 12 V DC typical
+  rated_input_current: 1 A maximum
+  contact_resistance: 50 milliohms maximum to plug, 30 milliohms maximum closed circuit
+  life: 5000 cycles
+  operating_temperature: -25 to +85 C
+  housing: Black PA9T UL94V-0
+  terminals: 0.20 mm copper alloy, silver over nickel
+drawing_handoff:
+  package_reference: 3.5 mm TRS, 14 mm mating plug shaft. Two switched contacts. Distinguish the tip-only B
+    version.
+  dimensions: Overall 18.80 x 8.10 mm. Body 14.50 x 6.00 x 5.00 mm plus 2.50 mm collar and 1.00 mm locators.
+    Display height includes locators.
+  orientation: Top view with opening to left. S=1 sleeve, T=2 tip, R=3 ring, TN=10 tip switch, RN=11 ring switch.
+    Insertion opens T-TN and R-RN.
+  marking: No fixed legend established on p. 1 family photo or p. 2 drawing. Omit drawing numbers and lot codes.
+  model_reference: Same Sky p. 2 D outline with black PA9T, silver tabs, circular collar and two posts. Spring
+    bends, housing windows and internal bore illustrative.
+  land_pattern: P. 2 top view. Measured from body front, X positions RN 1.50, R 4.30, S 2.40, T 11.80, TN 15.50.
+    Land gap 4.40. Two 1.80 mm NPTH at X 3.50 and 10.50. Installed KiCad pattern uses 1.70 mm drills and larger
+    lands.
+  board_evidence: Rank 305. Candidate for 23 TRS sites. Seven mm locator pitch agrees but originals use 2 mm
+    holes and different lands. Source CONN-10353 does not prove this manufacturer. TRRS has an additional ring.
+  assembly: HOLD ASSEMBLY. Check actuator break contacts, plug reach, board edge, locator fit and solder overlap.
+    Sleeve may carry a signal. Do not force it to ground.

@@ -1,0 +1,59 @@
+taxonomy_2: crystal
+taxonomy_3: '2520'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 24_mhz
+taxonomy_7: 10_pf
+taxonomy_8: 60_ohm_esr
+taxonomy_14: raltron
+taxonomy_15: r2520_24_000_10_1010_tr_ns4
+name_readable_override: Raltron R2520 24 MHz 10 pF 60 Ω fundamental crystal
+manufacturer: Raltron
+part_number_manufacturer: R2520-24.000-10-1010-TR-NS4
+product_url: https://www.raltron.com/product/R2520/
+datasheet_url: https://www.raltron.com/webproducts/specs/CRYSTAL/R2520-24.000-10-1010-TR-NS4.pdf
+datasheet_note: Raltron R2520-24.000-10-1010-TR-NS4 p. 1 limits, terminals and lands, p. 2 profile, p. 3 marking.
+  Rev B, 17 February 2021.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.0
+  height: 0.65
+electrical:
+  frequency: 24 MHz fundamental
+  load: 10 pF
+  esr: 60 Ω maximum
+  drive: 200 µW maximum
+  shunt: 3.5 pF maximum
+  tolerance: ±10 ppm at 25 °C
+  stability: ±10 ppm from -10 to +60 °C
+drawing_handoff:
+  package_reference: Four-terminal 2520 SMD crystal, 3,000 per reel.
+  dimensions: 2.5 ±0.2 × 2.0 ±0.2 mm, 0.65 maximum height.
+  orientation: Top view 1 bottom left, 3 top right. Ceramic chamfer can vary. Ground the case on 2 and 4.
+  marking: Page 3 fixed first line R24.000. Omit the production and date row. Page 1 photograph is illustrative.
+  model_reference: KiCad 2520-4 scaled to the 0.65 mm height limit. Lid bevels approximate.
+  land_pattern: Page 1 recommends 1.0 × 0.9 mm at 1.8 × 1.4 pitch. KiCad 1.15 × 1.0 at 1.75 × 1.4. Review paste
+    and copper.
+  board_evidence: Rank 384. Both layouts with N$10 on 1 and N$9 on 3 use smaller 0.9 × 0.75 lands at 1.65 ×
+    1.25 and leave 2 and 4 open. Redesign for case grounding.
+  assembly: Verify drive, start-up margin, stray capacitance and both load capacitors. No board assignment.

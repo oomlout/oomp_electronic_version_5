@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: hlga_6
+taxonomy_14: stmicroelectronics
+taxonomy_15: hts221tr
+manufacturer: STMicroelectronics
+part_number_manufacturer: HTS221TR
+name_readable_override: STMicroelectronics HTS221TR relative humidity and temperature sensor, HLGA-6
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-HTS221TR/C91142
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588894346866909184-C91142.pdf
+datasheet_note: ST DocID026333 Rev 4, Fig. 11 and Table 20 p. 29.
+part_number_jlcpcb: C91142
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_hlga_6_stmicroelectronics_hts221tr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_humidity_temperature_hlga_6_stmicroelectronics_hts221tr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL/SCK
+    type: input
+  pin_3:
+    number: '3'
+    name: DRDY
+    type: output
+  pin_4:
+    number: '4'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: CS
+    type: input
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.9
+  lead_pitch: 1
+electrical:
+  supply_voltage: 1.7 to 3.6 V
+  interface: I²C or SPI
+  humidity_range: 0 to 100 % RH
+  output_rate: 1 to 12.5 Hz
+drawing_handoff:
+  package_reference: Six-land humidity sensor with exposed sensing area.
+  dimensions: 2 mm square with 0.9 mm nominal height.
+  orientation: VDD is uppermost on the left, viewed from above. Follow bottom-view numbering mirrored to top
+    view.
+  marking: Drawing identifies pin 1 but provides no verified fixed text. Omit unknown lettering.
+  model_reference: Vented cap with offset opening and representative sensing surface. Internal construction
+    approximate.
+  land_pattern: Six pads at ±0.75 mm offset. 1 mm separation along each side.
+  board_evidence: Rank 295. Adafruit HTS221 pin 3 DRDY and 6 CS, 0.30 × 0.35 mm outer lands.
+  assembly: Leave sensing window open. Avoid flux, coatings and washing.

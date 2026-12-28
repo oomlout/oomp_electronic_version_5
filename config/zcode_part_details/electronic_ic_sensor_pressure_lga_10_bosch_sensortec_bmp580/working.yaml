@@ -1,0 +1,79 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: lga_10
+taxonomy_14: bosch_sensortec
+taxonomy_15: bmp580
+manufacturer: Bosch Sensortec
+part_number_manufacturer: BMP580
+name_readable_override: Bosch Sensortec BMP580 absolute pressure sensor, 10-pin LGA
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BMP580/C22391138
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590916537744646144-C22391138.pdf
+datasheet_note: Bosch BST-BMP580-DS004-02, pins p. 46, Figs. 24–26 and Tables 29–30 pp. 67–69. Confidential
+  footer, check redistribution rights.
+part_number_jlcpcb: C22391138
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_lga_10_bosch_sensortec_bmp580
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_lga_10_bosch_sensortec_bmp580
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCK
+    type: input
+  pin_3:
+    number: '3'
+    name: VSS
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDI
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SDO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CSB
+    type: input
+  pin_7:
+    number: '7'
+    name: INT
+    type: output
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.8
+  port_diameter: 0.25
+electrical:
+  pressure_range: 30 to 125 kPa
+  temperature: -40 to +85 °C
+  interface: I²C, SPI or I3C
+drawing_handoff:
+  package_reference: Bosch metal-lid LGA.
+  dimensions: 2 × 2 × 0.8 mm, offset top port.
+  orientation: VDDIO at upper left side in Fig. 24 orientation. Pressure opening at top right.
+  marking: Table 29 mass production code A. Omit C/P supply identifier and variable trace line. Retain lid
+    dot.
+  model_reference: Metal lid over substrate. Recess and port interior illustrative.
+  land_pattern: Fig. 25 mirrored to top, 0.5 mm pitch. Follow Bosch p. 68 using contact sizes as lands.
+  board_evidence: Rank 288 breakout uses BMP388 footprint name. Rotating board land pattern puts pin 1 at left.
+    Check small variations in contact offset. Confirm actual sensor revision.
+  assembly: Protect opening against debris and coatings. Connect all grounds.

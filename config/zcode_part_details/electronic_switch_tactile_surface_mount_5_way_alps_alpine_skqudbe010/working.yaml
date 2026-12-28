@@ -1,0 +1,72 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_5: 5_way
+taxonomy_14: alps_alpine
+taxonomy_15: skqudbe010
+manufacturer: Alps Alpine
+part_number_manufacturer: SKQUDBE010
+name_readable_override: Alps Alpine SKQUDBE010 10 mm four-direction switch with centre push, surface mount
+product_url: https://docs.rs-online.com/6087/0900766b80bf4173.pdf
+datasheet_url: https://docs.rs-online.com/6087/0900766b80bf4173.pdf
+datasheet_note: ALPS SKQUDBE010 via RS, p. 1 ratings and photo, p. 2 mechanical, circuit and lands. Family
+  table p. 1 via Farnell 2006161 excludes SKQUBAE010 for centre push.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_tactile_surface_mount_5_way_alps_alpine_skqudbe010
+  machine_solder: OOMP_Custom:electronic_switch_tactile_surface_mount_5_way_alps_alpine_skqudbe010
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: A_UP
+    type: passive
+  pin_2:
+    number: '2'
+    name: B_LEFT
+    type: passive
+  pin_3:
+    number: '3'
+    name: C_DOWN
+    type: passive
+  pin_4:
+    number: '4'
+    name: COMMON
+    type: passive
+  pin_5:
+    number: '5'
+    name: D_RIGHT
+    type: passive
+  pin_6:
+    number: '6'
+    name: CENTER
+    type: passive
+dimensions_mm:
+  length: 10.7
+  width: 10.0
+  height: 8.6
+  body_length: 10.0
+  stem_width: 3.2
+  boss_diameter: 5.95
+electrical:
+  configuration: Four directions plus centre, common 4
+  rating: 50 mA at 12 V DC maximum, 10 µA at 1 V DC minimum
+  operating_force: 1.57 N directional, 3.14 N centre
+  travel: 0.4 mm directional, 0.2 mm centre
+  contact_resistance: 500 milliohms maximum initial
+  operating_temperature: -30 to +85 C
+  life: 100000 cycles per direction and centre at 5 mA 5 V DC
+drawing_handoff:
+  package_reference: SKQU series drawing 4, six SMT contacts. Verify availability before specifying.
+  dimensions: 10 mm square, 10.70 across leads, 8.60 high. 3.20 square stem rising 2.80 above 5.95 diameter
+    boss.
+  orientation: Mounting face view. Pin 1 top left. Centre row 0.45 below centre. 1/2/3/5 up/left/down/right.
+    Pin 4 common, 6 push.
+  marking: No text visible on p. 1 photo. Recess on stem, no diagram labels.
+  model_reference: Pp. 1-2. Estimated rivets, stem recesses and corner radii. Silver cover and dark stem per
+    photograph.
+  land_pattern: P. 2. Pads 1.40 x 1.50 outer, 1.40 x 1.30 middle at ±5.10. 6.50 outer row spacing. No holes.
+  board_evidence: Rank 341. Four 6-pin centre-click schematics with asymmetric middle row and pin 4 grounded.
+    Source 1.50 x 1.40 at ±5.20. Footprint name SKQUBAE010 identifies a four-direction-only order. Value NAVSWITCHSKQUABAUE010
+    unresolved.
+  assembly: Candidate only. Confirm centre switch, exact height, stock, pin order and toe allowance before
+    assigning. Reject SKQUBAE010 where centre press required.

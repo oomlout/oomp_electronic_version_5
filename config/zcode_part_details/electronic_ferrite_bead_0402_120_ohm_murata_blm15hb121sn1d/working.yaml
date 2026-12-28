@@ -1,0 +1,48 @@
+taxonomy_2: ferrite_bead
+taxonomy_3: '0402'
+taxonomy_4: 120_ohm
+taxonomy_14: murata
+taxonomy_15: blm15hb121sn1d
+manufacturer: Murata
+part_number_manufacturer: BLM15HB121SN1D
+name_readable_override: Murata BLM15HB121SN1D 0402 high-speed signal ferrite bead, 120 ohm at 100 MHz, 300
+  mA
+product_url: https://www.digikey.co.uk/en/products/detail/murata-electronics/BLM15HB121SN1D/1016159
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8879/ENFA0024.pdf
+datasheet_note: Murata JENF243A_0024P-01 reference specification via DigiKey. P. 1 BLM15HB121SN1D row, p. 2
+  drawing and no marking, p. 7 reflow lands.
+kicad:
+  symbol: Device:FerriteBead
+  machine_solder: OOMP_Custom:electronic_ferrite_bead_0402_120_ohm_murata_blm15hb121sn1d
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 1.0
+  width: 0.5
+  height: 0.5
+  termination_length: 0.25
+electrical:
+  impedance: 120 ohm +/-25% at 100 MHz, 500 ohm +/-40% at 1 GHz
+  rated_current: 300 mA
+  dc_resistance: 0.70 ohm max initial, 0.80 ohm max after testing
+  operating_temperature: -55 to +125 C
+drawing_handoff:
+  package_reference: BLM15HB, 0402 inch (1005 metric), D tape.
+  dimensions: 1.00 x 0.50 x 0.50 mm, each +/-0.05. Ends 0.25 +/-0.10 mm.
+  orientation: Nonpolar. Pad 1 left, 2 right.
+  marking: Section 6 explicitly specifies no marking.
+  model_reference: Drawing-based chip with 0.25 mm wraparound ends. Ferrite colour and corner radii illustrative.
+  land_pattern: Section 12.1. Two 0.40 x 0.50 mm lands, 0.40 mm inner gap, 1.20 mm outer span. KiCad generic
+    L_0402 uses larger pads.
+  board_evidence: Rank 309. Eight 0402 records name this order and eight 0402-TIGHT records only give NDUC-14206.
+    Both sets use larger lands.
+  assembly: Verify BOM and current on each rail or signal. Do not substitute a resistor or another impedance
+    curve.

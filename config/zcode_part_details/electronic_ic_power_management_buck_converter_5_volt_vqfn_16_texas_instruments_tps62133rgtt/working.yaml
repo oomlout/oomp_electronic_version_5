@@ -1,0 +1,104 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_5_volt
+taxonomy_5: vqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: tps62133rgtt
+name_readable_override: TI TPS62133RGTT 5 V 3 A step-down converter
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS62133RGTT
+part_number_jlcpcb: C2070960
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62133RGTT/C2070960
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps62132
+datasheet_note: TI TPS6213x, pin functions p. 3, order addendum p. 33 and RGT0016C pp. 40–42.
+kicad:
+  symbol: Regulator_Switching:TPS62133
+  machine_solder: Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm
+pins:
+  pin_1:
+    number: '1'
+    name: SW
+    type: output
+  pin_2:
+    number: '2'
+    name: SW
+    type: passive
+  pin_3:
+    number: '3'
+    name: SW
+    type: passive
+  pin_4:
+    number: '4'
+    name: PG
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: FB
+    type: input
+  pin_6:
+    number: '6'
+    name: AGND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: FSW
+    type: input
+  pin_8:
+    number: '8'
+    name: DEF
+    type: input
+  pin_9:
+    number: '9'
+    name: SS/TR
+    type: input
+  pin_10:
+    number: '10'
+    name: AVIN
+    type: power_in
+  pin_11:
+    number: '11'
+    name: PVIN
+    type: passive
+  pin_12:
+    number: '12'
+    name: PVIN
+    type: passive
+  pin_13:
+    number: '13'
+    name: EN
+    type: input
+  pin_14:
+    number: '14'
+    name: VOS
+    type: input
+  pin_15:
+    number: '15'
+    name: PGND
+    type: passive
+  pin_16:
+    number: '16'
+    name: PGND
+    type: passive
+  pin_17:
+    number: '17'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.9
+  lead_pitch: 0.5
+electrical:
+  input_voltage: 3–17 V, allow headroom above output
+  output_voltage: 5 V nominal
+  output_current: 3 A subject to thermal and inductor limits
+drawing_handoff:
+  package_reference: RGT0016C VQFN, 250 on small reel.
+  dimensions: 3 × 3 × 0.9, 1.68 square paddle, pitch 0.5.
+  orientation: Pin 1 SW upper left in reading view.
+  marking: p. 33 and original C2070960 photo confirm QVZ. Exclude remaining trace lines.
+  model_reference: RGT outline, side metallisation and font approximate.
+  land_pattern: KiCad 0.825 × 0.25 at ±1.4625 versus p. 41 0.60 × 0.24 at ±1.40. Match EP to ground.
+  board_evidence: Rank 242 SparkFun IOIO OTG uses 0.85 × 0.28, EXT 1.68 square grounded, FB grounded, VOS to
+    5 V and EN to VIN.
+  assembly: Check thermal vias, switch loop and fixed-output FB strap. Maintain quiet sense return.

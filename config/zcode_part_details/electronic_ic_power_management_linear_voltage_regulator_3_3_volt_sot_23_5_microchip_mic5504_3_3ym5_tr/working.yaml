@@ -1,0 +1,59 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: microchip
+taxonomy_15: mic5504_3_3ym5_tr
+name_readable_override: Micrel MIC5504 3.3 V 300 mA regulator
+manufacturer: Microchip Technology
+part_number_manufacturer: MIC5504-3.3YM5-TR
+part_number_jlcpcb: C88419
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MIC5504_3_3YM5TR/C88419
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586199732968427520-C88419.pdf
+datasheet_note: Micrel MIC5501/2/3/4 Rev 2.3, April 20 2015
+kicad:
+  symbol: Regulator_Linear:MIC5504-3.3YM5
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1.1
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 2.5 to 5.5 V, allow headroom
+  output_voltage: 3.3 V
+  output_current: 300 mA
+  enable: Active high, internal pull-down, output auto-discharge
+drawing_handoff:
+  package_reference: Micrel p. 14 M5
+  dimensions: 2.9 × 1.6 mm moulding, 2.8 mm lead span, 1.10 mm nominal height.
+  orientation: Top view, VIN pin 1, three leads above text in reading view.
+  marking: p. 2 WXS confirmed in the C88419 package photograph. Omit variable codes.
+  model_reference: KiCad SOT-23-5 scaled in height to M5 nominal.
+  land_pattern: KiCad 1.325 × 0.60 mm at ±1.1375 versus Micrel p. 14 example 1.00 × 0.66 mm at ±1.30 mm.
+  board_evidence: Rank 233 Adafruit TinyFPGA JTAG programmer 0.95 × 0.45 mm lands at ±1.30 mm. Pins 1 and 3
+    on +5V. Pin 4 tied to +3.3 V with pin 5 despite being NC. Micrel explicitly says no internal connection.
+  assembly: Review NC net before substitution. Do not rely on pad 4 carrying current. Verify copper dissipation
+    and 1 µF output bypass.

@@ -1,0 +1,65 @@
+taxonomy_2: crystal
+taxonomy_3: '2520'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 12_mhz
+taxonomy_7: 12_pf
+taxonomy_8: 120_ohm_esr
+taxonomy_14: yajingxin
+taxonomy_15: txm12m0004252fbceo00t
+name_readable_override: Shenzhen Yajingxin Electron TXM12M0004252FBCEO00T 12 MHz 12 pF 2520 quartz crystal
+manufacturer: Shenzhen Yajingxin Electron
+part_number_manufacturer: TXM12M0004252FBCEO00T
+part_number_jlcpcb: C284155
+product_url: https://jlcpcb.com/partdetail/Yajingxin-TXM12M0004252FBCEO00T/C284155
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893432885989376-C284155.pdf
+datasheet_note: Shenzhen Yajingxin Electron TXM12M0004252FBCEO00T product specification. Exact ratings and
+  top view on p. 2, reflow p. 3, reliability p. 4.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: CASE
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: CASE
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.0
+  height: 0.65
+electrical:
+  frequency: 12 MHz fundamental
+  load_capacitance: 12 pF
+  esr: 120 Ω maximum
+  operating_temperature: −40 to +85 °C
+  drive_level: 100 µW
+  shunt_capacitance: 5 pF maximum
+  tolerance: ±10 ppm at 25 °C, ±30 ppm stability
+drawing_handoff:
+  package_reference: 2520 four-pad passive crystal. Do not fit a powered oscillator.
+  dimensions: 2.50 × 2.00 mm ±0.10 mm. Height 0.65 mm maximum.
+  orientation: Top view pin 1 lower left, 3 upper right. Drawing shows no resonator connection on 2 and 4 and
+    does not specify grounding. Verify before using the KiCad case ground convention.
+  marking: Illustrative frequency only, 12 MHz. Datasheet shows the marking area. The exact inscription cannot
+    be established from C284155 gallery photo 3. Omit logo, date and batch.
+  model_reference: KiCad 2520 display geometry. Height scaled from 0.83 to 0.65 mm. Seam, colours and print
+    placement illustrative.
+  land_pattern: Manufacturer recommends 1.00 × 0.90 mm pads on 1.70 × 1.30 mm centres. KiCad uses 1.15 × 1.00
+    mm pads on 1.75 × 1.40 mm centres.
+  board_evidence: Rank 27. All 11 legacy footprints use 0.90 × 0.75 mm on 1.65 × 1.25 mm centres. Case pads
+    open. Check case connection before reuse. 12 pF explicitly specified, actual manufacturer unknown. Check
+    RP2040 oscillator margin at 120 Ω ESR.
+  assembly: Check effective load including stray capacitance, frequency error, ESR margin, drive and case grounding
+    for each board.

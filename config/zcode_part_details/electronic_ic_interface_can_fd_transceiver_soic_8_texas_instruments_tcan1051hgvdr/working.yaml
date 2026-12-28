@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: can_fd_transceiver
+taxonomy_5: soic_8
+taxonomy_14: texas_instruments
+taxonomy_15: tcan1051hgvdr
+name_readable_override: TI TCAN1051HGVDR CAN FD transceiver with logic supply, SOIC-8
+manufacturer: Texas Instruments
+part_number_manufacturer: TCAN1051HGVDR
+part_number_jlcpcb: C124013
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TCAN1051HGVDR/C124013
+datasheet_url: https://www.ti.com/cn/lit/gpn/tcan1051hgv
+datasheet_note: Texas Instruments TCAN1051 HGV, Chinese edition, pin functions p. 5, order marking p. 32.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_can_fd_transceiver_soic_8_texas_instruments_tcan1051hgvdr
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: TXD
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: RXD
+    type: output
+  pin_5:
+    number: '5'
+    name: VIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: CANL
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: CANH
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: S
+    type: input
+dimensions_mm:
+  length: 6
+  width: 4.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 4.5 to 5.5 V
+  interface: CAN FD with VIO for logic levels
+  silent_mode: S high disables driver
+drawing_handoff:
+  package_reference: HGV in D SOIC, 2500 per reel. VIO on pin 5.
+  dimensions: Nominal 4.9 × 3.9 mm moulding and 1.27 mm pitch. Library envelope includes leads and maximum
+    height.
+  orientation: Pin 1 TXD, left index stripe and leads down in reading view.
+  marking: TI package addendum p. 32 and JLC C124013 photo show 1051V. Exclude production lines and logo.
+  model_reference: KiCad narrow SOIC-8, simplified index and lettering.
+  land_pattern: KiCad 1.95 × 0.60 mm at ±2.475 mm, 1.27 mm pitch.
+  board_evidence: Rank 247 Adafruit Feather M4 CAN 2.2 × 0.6 mm pads at ±2.6. TX, RX, +5 V, +3.3 V VIO and
+    S match.
+  assembly: Check VCC and VIO bypass, termination and S idle state. Non-V orders lack the required logic supply.

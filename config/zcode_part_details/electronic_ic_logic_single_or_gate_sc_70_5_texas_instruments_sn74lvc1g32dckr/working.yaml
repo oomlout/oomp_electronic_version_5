@@ -1,0 +1,61 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_or_gate
+taxonomy_5: sc_70_5
+taxonomy_14: texas_instruments
+taxonomy_15: sn74lvc1g32dckr
+name_readable_override: Texas Instruments SN74LVC1G32DCKR two-input OR gate, SC70-5
+manufacturer: Texas Instruments
+part_number_manufacturer: SN74LVC1G32DCKR
+part_number_jlcpcb: C7840
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74LVC1G32DCKR/C7840
+datasheet_url: https://www.ti.com/cn/lit/gpn/sn74lvc1g32
+datasheet_note: TI SN74LVC1G32, Chinese edition. SC70 pinout and ratings, package option PDF p. 20, DCK0005A
+  pp. 38–40.
+kicad:
+  symbol: 74xGxx:74LVC1G32
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: input
+  pin_2:
+    number: '2'
+    name: B
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: output
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2
+  width: 1.25
+  height: 1.1
+  overall_width_across_leads: 2.1
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 1.65 to 5.5 V
+  inputs: 5.5 V tolerant
+  temperature: -40 to +125 °C per order table
+drawing_handoff:
+  package_reference: TI SC70 DCK0005A, five leads.
+  dimensions: Nominal 2.0 × 1.25 mm body. Lead span 2.1 mm nominal, height 1.1 mm max.
+  orientation: Read with three pins along the bottom. Rotate clockwise to KiCad pin 1 upper left.
+  model_reference: KiCad SOT-353, DCK span and maximum height. Index details illustrative.
+  land_pattern: KiCad 1.025 × 0.35 mm pads at 1.675 mm row centres. TI example uses 0.95 × 0.40 mm at 2.20
+    mm centres. Verify heel and toe allowance.
+  marking: CG5 in TI order table and visible on C7840 photograph. Other fixed marks allowed. Omit secondary
+    identifiers.
+  board_evidence: Rank 196, U2 bottom layer. Mirrored positions on B.Cu with A on RVR-5V, B on USB-5V, supply
+    on PI-5V. Board 0.42 × 0.70 mm on 1.90 mm centres.
+  assembly: Respect bottom placement. Check behaviour when PI-5V is off and either input is present. This gate
+    combines logic indications only.

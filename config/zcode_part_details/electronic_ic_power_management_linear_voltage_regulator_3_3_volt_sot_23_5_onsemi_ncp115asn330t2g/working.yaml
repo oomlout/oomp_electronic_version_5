@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: onsemi
+taxonomy_15: ncp115asn330t2g
+name_readable_override: onsemi NCP115ASN330T2G 3.3 V 300 mA LDO with active discharge, TSOP-5
+manufacturer: onsemi
+part_number_manufacturer: NCP115ASN330T2G
+part_number_jlcpcb: C603505
+product_url: https://jlcpcb.com/partdetail/onsemi-NCP115ASN330T2G/C603505
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588914659897958401-C603505.pdf
+datasheet_note: onsemi NCP115/D Rev. 4 pp. 1–2 specifications and pins, p. 16 TSOP-5 order and marking, p.
+  17 case 483.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_onsemi_ncp115asn330t2g
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+dimensions_mm:
+  length: 3
+  width: 2.75
+  body_width: 1.5
+  height: 1
+  lead_pitch: 0.95
+electrical:
+  supply: 1.7–5.5 V input range, allow headroom over VOUT
+  output_voltage: 3.3 V
+  output_current: 300 mA subject to dropout and thermal limits
+  enable: Active high, active discharge when off
+drawing_handoff:
+  package_reference: SN TSOP-5 case 483. A version, normal slew rate.
+  dimensions: 3 × 1.5 mm body, span 2.5–3.0 mm, height 0.90–1.10 mm, pitch 0.95 mm.
+  orientation: KiCad top view IN upper left. Turn legend 90° from three leads below.
+  marking: QAK per p. 16 for both T1G and T2G. Use the table to resolve the rounded first letter in JLC C603505.
+    Omit assembly, date and optional-position Pb-free dot.
+  model_reference: KiCad SOT-23-5 scaled to case 483 length 3 mm and height 1 mm. Lead form and index illustrative.
+  land_pattern: KiCad 1.325 × 0.60 mm at ±1.1375 mm. Case 483 example 1 × 0.70 mm at ±1.20 mm. Verify solder
+    fillet.
+  board_evidence: Rank 131. Both boards tie IN and EN to VBUS, NC4 open and OUT5 to +3V3. Legacy pads 1.56
+    × 0.65 mm at ±1.35 mm. Base name omits reel option.
+  assembly: Check VBUS maximum and thermal dissipation. Use local ceramic input and output capacitors with
+    at least 1 µF effective on OUT.
