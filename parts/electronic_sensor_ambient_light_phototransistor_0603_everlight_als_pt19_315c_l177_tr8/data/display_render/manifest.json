@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "als_pt19",
+    "represented_manufacturer": "Everlight",
+    "represented_mpn": "ALS-PT19-315C/L177/TR8",
+    "model": {
+      "relative_path": "kicad_agents/display_model_everlight_als_pt19.py",
+      "sha256": "1bf3ef65b3fdf6a4a65df8234297ea992e05cd3f11a86a5ead56506d5173615f",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/2748/2748%20datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source; display only",
+      "expected_bounds_mm": [
+        1.7,
+        0.8,
+        0.6
+      ],
+      "dimension_tolerance_mm": 0.01,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "required_adapter": {
+        "module": "display_render_everlight_als_pt19",
+        "sha256": "31a6e08931df4f9d90274afb7448fb65e7896ca0035776f56824157a102a7ba2"
+      }
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8/datsheet.pdf",
+        "sha256": "b77ded604258044f56ce6b64d3ac42fb93bfc5f43429d7e9b418ba9b10e1698d",
+        "document": "Everlight ALS-PT19-315C/L177/TR8 datasheet pp. 1\u20132",
+        "source_record": "config/zcode_part_details/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8/research/capture.yaml"
+      },
+      "appearance_status": "Drawing shows green paint on two narrow top bands and a collector mark underneath. No printed text is shown. The precise width and finish of the marks are illustrative."
+    },
+    "appearance_status": "Drawing-based sensor; collector pad extends inwards on the underside as in the Everlight drawing. Pad detail, optical internals, paint and finishes illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "20e28e46a1e6d4eb7d1f214140e975a9c96fc4aaab076e3cf439cca28f85e070",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a6a3df76a983002e725a9e4b09bd21c51dc09aba8adaec955fd92ab944d1db6f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_everlight_als_pt19.py",
+    "sha256": "1bf3ef65b3fdf6a4a65df8234297ea992e05cd3f11a86a5ead56506d5173615f",
+    "actual_bounds_mm": [
+      1.7,
+      0.8,
+      0.6
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 420,
+    "source_header": "Procedural display-only geometry; see kicad_agents/display_model_everlight_als_pt19.py",
+    "generator_sha256": "1bf3ef65b3fdf6a4a65df8234297ea992e05cd3f11a86a5ead56506d5173615f",
+    "adapter_sha256": "31a6e08931df4f9d90274afb7448fb65e7896ca0035776f56824157a102a7ba2"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b77ded604258044f56ce6b64d3ac42fb93bfc5f43429d7e9b418ba9b10e1698d"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.94,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.56,
+            0.18
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.28
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.72,
+            0.7,
+            0.64
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.48
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.34,
+            0.025
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomp-display-7px1rhnh\\marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.82,
+              0.82,
+              0.78
+            ]
+          },
+          "roughness": 0.14,
+          "spec_trans": 0.8,
+          "eta": 1.5
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 1.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "21c0c5eba892dc94a64ec4fc5d021e963a95133113a21eee417c3141001fe7ce",
+      "bytes": 179051
+    },
+    "preview.webp": {
+      "sha256": "508a438e4c842bc0aa7c6b9e0aed69074ab3ffd288e27c7ebb35c00908c994e4",
+      "bytes": 5244
+    }
+  }
+}
