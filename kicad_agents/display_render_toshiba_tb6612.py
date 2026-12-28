@@ -1,7 +1,7 @@
-"""Prototype TB6612 studio adapter; not registered for catalogue use.
+"""TB6612 studio adapter for the reviewed exact order.
 
-Finish and indicator size are illustrative; The retained Toshiba sample shows the TB6612FNG identifier
-product mark and its relationship to the vent and pin one.
+Finish, typography and indicator size are illustrative. A retained supplier
+sample shows the identifier and its relationship to the pin-one index.
 """
 import argparse
 import copy

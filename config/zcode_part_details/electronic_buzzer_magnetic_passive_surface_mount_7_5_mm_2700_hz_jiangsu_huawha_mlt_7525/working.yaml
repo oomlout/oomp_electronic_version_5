@@ -1,0 +1,60 @@
+taxonomy_2: buzzer
+taxonomy_3: magnetic
+taxonomy_4: passive
+taxonomy_5: surface_mount
+taxonomy_6: 7_5_mm
+taxonomy_7: 2700_hz
+taxonomy_8: jiangsu_huawha
+taxonomy_9: mlt_7525
+manufacturer: Jiangsu HUAWHA
+part_number_manufacturer: MLT-7525
+name_readable_override: Jiangsu HUAWHA MLT-7525 7.5 mm passive magnetic sounder, 2700 Hz
+product_url: https://jlcpcb.com/partdetail/Jiangsu_HuanengElec-MLT7525/C95299
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893135333675008-C95299.pdf
+datasheet_note: Jiangsu HUAWHA Electronics MLT-7525, 2021-03-18. Electrical and acoustic drive test p. 2. Mechanical
+  views, polarity, port, solder pattern and response p. 4. Distributor lists Jiangsu Huaneng Elec.
+part_number_jlcpcb: C95299
+kicad:
+  symbol: Device:Buzzer
+  machine_solder: OOMP_Custom:electronic_buzzer_magnetic_passive_surface_mount_7_5_mm_2700_hz_jiangsu_huawha_mlt_7525
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 7.5
+  width: 7.5
+  height: 2.5
+  terminal_thickness: 0.15
+electrical:
+  type: Externally driven magnetic transducer
+  drive: 3.6 V zero-to-peak rated, 2.5–4.5 V operating
+  frequency: 2700 Hz square wave, 50% duty
+  coil_resistance: 16 ±3 Ω
+  current: 95 mA maximum at rated test conditions
+  sound_pressure: 80 dB minimum at 10 cm, rated drive
+  operating_temperature: −20 to +70 °C
+drawing_handoff:
+  package_reference: 7.5 mm square surface mount black LCP magnetic sounder. External oscillator and output
+    driver required.
+  dimensions: 7.5 ±0.2 mm square, 2.5 ±0.2 mm high, terminal thickness 0.15 ±0.05 mm.
+  orientation: Top view as in p. 4 outline. Side port points left. Lower right positive, upper right negative,
+    two unconnected terminals on left.
+  marking: Moulded circled plus and left-facing outline triangle cut into the lid per p. 4. No printed legend
+    added. Checked C95299 thumbnail 3.
+  model_reference: Chamfered black case, recessed side port and corner pads per p. 4. Cut depths, radii, sound
+    port and glyph dimensions illustrative.
+  land_pattern: Solder pattern rotated 180° to match the top outline. Rectangular 1.78 × 1.15 mm lands on 7.59
+    × 5.96 mm centres derived from 9.37/5.81 and 7.11/4.81 extents. Left pair isolated. Confirm stencil and
+    diagonal details in the drawing.
+  board_evidence: Rank 26. Candidate only. The eleven legacy layouts have 5.6 mm electrical row spacing, a
+    diagonal anchor and different land extents. Memento is mirrored. PyBadge SP1 positive pad connects to SPKR−.
+    Check polarity, coil load and driver individually. Original manufacturer and drive rating unknown.
+  assembly: Do not use constant DC or assume direct GPIO drive. Verify 50% duty, 2700 Hz, peak voltage, current
+    capability, flyback protection and side clearance.

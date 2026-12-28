@@ -18,7 +18,7 @@ Find this part by its short code **`9I0Y4V`** or the three words **vibrant venue
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.64 mm for display. "R050". Figure 6. PE2512 2 W decimal marking. Typography and placement are illustrative. Variable codes are omitted.
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 0.64 mm for display. "R050". Figure 6. PE2512 2 W decimal marking. Typography and placement are illustrative. Variable codes are omitted. Yageo PE_L V.13 p. 3 shows an overbar; specialist adapter required.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_2512_6332Metric.step)
 
@@ -34,7 +34,7 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 ## Drawing and model handoff
 
 - **dimensions** — 6.35 &#x00D7; 3.18 &#x00D7; 0.64 mm nominal, maximum height 0.89 mm.
-- **marking** — "R050". Figure 6. PE2512 2 W decimal marking.
+- **marking** — "R050" with an overbar. Figure 6. PE2512 2 W decimal marking for 5&#x2013;100 milliohms.
 - **marking source** — datsheet.pdf p. 3
 - **model reference** — KiCad Resistor_SMD:R_2512_6332Metric.
 - **package reference** — YAGEO PE2512FKF7W0R05L imperial 2512

@@ -8,11 +8,35 @@ Find this part by its short code **`6PWDUH`** or the three words **age eager fin
 
 
 
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Knowles SPH0641LM4H-1 digital bottom port MEMS microphone on the millimetre mat](data/display_render/mat.png) | ![Knowles SPH0641LM4H-1 digital bottom port MEMS microphone studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Draft nominal 3.50 x 2.65 x 0.98 mm microphone with bottom port. Cap finish, pad thickness and index are illustrative; bottom projection requires visual recheck. Page 9 identifies S for production, with orientation mark below-left of upright marking. Omit unique eight-digit job code; font and position illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588941139445080064-C497724.pdf)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+
+
+
 
 ## Drawing and model handoff
 
 - **dimensions** — 3.50 &#x00D7; 2.65 &#x00D7; 0.98 mm, all &#x00B1;0.10 mm. Acoustic port diameter 0.325 &#x00B1;0.05 mm.
 - **land pattern** — Four 0.725 &#x00D7; 0.522 mm lands on 1.675 mm centres, 0.822 mm within each column. Ground ring OD 1.625 ID 1.025 mm. Aperture 0.6&#x2013;1.0 mm. Sample PCB uses 0.8 mm.
+- **marking** — "S". SiSonic production identifier. Preserve pin 1 dot. Omit the eight-digit job ID. E and P denote samples.
+- **marking source** — datsheet.pdf p. 9
 - **model reference** — Do not cover the port. The KiCad LU variant provides compatible signal names only.
 - **open questions** — KiCad Knowles_LGA-5_3.5x2.65mm uses a 0.5 mm aperture below the LM minimum. Requires a separate reviewed land pattern.
 - **orientation** — Top view dot at pin 1 DATA. Bottom view pin 1 is upper right. Ground pad 3 surrounds the port. Pin 2 SELECT must be strapped.
@@ -137,6 +161,8 @@ Knowles SPH0641LM4H-1 Rev D, 2018. Timing p. 5. Mechanical specifications, pin t
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -147,6 +173,8 @@ Knowles SPH0641LM4H-1 Rev D, 2018. Timing p. 5. Mechanical specifications, pin t
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |

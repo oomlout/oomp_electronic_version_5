@@ -95,9 +95,93 @@ def _ads1015_logo_args(part_id, staging):
     return [part_id, '--output', str(staging)]
 
 
+def _aw9523_logo_args(part_id, staging):
+    if part_id != 'electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr':
+        raise ValueError('AW9523 logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _ft232rl_logo_args(part_id, staging):
+    if part_id != 'electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel':
+        raise ValueError('FT232RL logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _ft231xs_logo_args(part_id, staging):
+    if part_id != 'electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r':
+        raise ValueError('FT231XS logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _avx_taj_logo_args(part_id, staging):
+    if part_id != 'electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj':
+        raise ValueError('AVX TAJ logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _b340a_logo_args(part_id, staging):
+    if part_id != 'electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f':
+        raise ValueError('B340A logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
 def _bme280_args(part_id, staging):
     if part_id != 'electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280':
         raise ValueError('BME280 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _bme680_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_gas_humidity_pressure_temperature_lga_8_bosch_sensortec_bme680':
+        raise ValueError('BME680 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _lc709203_args(part_id, staging):
+    if part_id != 'electronic_ic_power_management_battery_fuel_gauge_wlcsp_9_onsemi_lc709203fxe_01mh':
+        raise ValueError('LC709203 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _mmc5983_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_three_axis_magnetometer_lga_16_memsic_mmc5983ma':
+        raise ValueError('MMC5983 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _ens160_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_air_quality_lga_9_sciosense_ens160_bglm':
+        raise ValueError('ENS160 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _amg8833_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_infrared_thermal_array_smd_14_panasonic_amg8833':
+        raise ValueError('AMG8833 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _tb6612_args(part_id, staging):
+    if part_id != 'electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el':
+        raise ValueError('TB6612 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _als_pt19_args(part_id, staging):
+    if part_id != 'electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8':
+        raise ValueError('ALS-PT19 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _ap63357_args(part_id, staging):
+    if part_id != 'electronic_ic_power_management_buck_converter_adjustable_v_dfn3020_13_diodes_incorporated_ap63357dv_7':
+        raise ValueError('AP63357 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _bmp085_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_barometric_pressure_lcc_8_bosch_sensortec_bmp085':
+        raise ValueError('BMP085 adapter has not been approved for this part')
     return ['--output', str(staging)]
 
 
@@ -119,10 +203,58 @@ def _bmi270_args(part_id, staging):
     return ['--output', str(staging)]
 
 
+def _bno055_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_absolute_orientation_lga_28_bosch_sensortec_bno055':
+        raise ValueError('BNO055 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _bno080_args(part_id, staging):
+    if part_id != 'electronic_ic_sensor_absolute_orientation_lga_28_ceva_bno080':
+        raise ValueError('BNO080 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _pca9685_logo_args(part_id, staging):
+    if part_id != 'electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118':
+        raise ValueError('PCA9685 logo adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _dmg3415_args(part_id, staging):
+    if part_id != 'electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7':
+        raise ValueError('DMG3415 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _ics43434_args(part_id, staging):
+    if part_id != 'electronic_sensor_microphone_digital_i2s_bottom_port_lga_6_invensense_ics_43434':
+        raise ValueError('ICS-43434 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
+def _sph0641_args(part_id, staging):
+    if part_id != 'electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1':
+        raise ValueError('SPH0641 adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
 def _bmp384_args(part_id, staging):
     if part_id != 'electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp384':
         raise ValueError('BMP384 adapter has not been approved for this part')
     return ['--output', str(staging)]
+
+
+def _74hc4050d_sample_args(part_id, staging):
+    if part_id != 'electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653':
+        raise ValueError('74HC4050D sample adapter has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _murata_lqg18hn_args(part_id, staging):
+    if part_id != 'electronic_inductor_0603_39_nano_henry':
+        raise ValueError('Murata LQG18HN adapter has not been approved for this part')
+    return ['--part', part_id, '--recipes', str(ROOT / 'source_file/display_render/recipes.json'), '--output', str(staging)]
 
 
 def _tdk_mlg1005s_args(part_id, staging):
@@ -166,6 +298,27 @@ def _sunlord_8n2_args(part_id, staging):
 
 
 REGISTRY = {
+    'display_render_knowles_sph0641': _sph0641_args,
+    'display_render_invensense_ics43434': _ics43434_args,
+    'display_render_pca9685_nxp_logo': _pca9685_logo_args,
+    'display_render_diodes_x2_dfn2015_3': _dmg3415_args,
+    'display_render_74hc4050d_sample_symbol': _74hc4050d_sample_args,
+    'display_render_murata_lqg18hn': _murata_lqg18hn_args,
+    'display_render_ft232rl_logo': _ft232rl_logo_args,
+    'display_render_ft231xs_logo': _ft231xs_logo_args,
+    'display_render_avx_taj_logo': _avx_taj_logo_args,
+    'display_render_diodes_b340a_logo': _b340a_logo_args,
+    'display_render_bosch_bme680': _bme680_args,
+    'display_render_bosch_bmp085': _bmp085_args,
+    'display_render_onsemi_lc709203': _lc709203_args,
+    'display_render_memsic_mmc5983': _mmc5983_args,
+    'display_render_sciosense_ens160': _ens160_args,
+    'display_render_panasonic_amg8833': _amg8833_args,
+    'display_render_toshiba_tb6612': _tb6612_args,
+    'display_render_everlight_als_pt19': _als_pt19_args,
+    'display_render_diodes_ap63357': _ap63357_args,
+    'display_render_bosch_bno055_marking': _bno055_args,
+    'display_render_ceva_bno080_marking': _bno080_args,
     'display_render_dark_index': _dark_index_args,
     'display_render_mmun2133_microdot': _mmun2133_args,
     'display_render_24lc02_plain_index': _24lc02_args,
@@ -177,6 +330,7 @@ REGISTRY = {
     'display_render_microchip_23k_symbols': _microchip_23k_symbols_args,
     'display_render_yageo_pe_bar': _yageo_pe_bar_args,
     'display_render_ads1015_ti_logo': _ads1015_logo_args,
+    'display_render_aw9523_logo': _aw9523_logo_args,
     'display_render_bosch_bme280': _bme280_args,
     'display_render_bosch_bmp280': _bmp280_args,
     'display_render_bosch_bmp384': _bmp384_args,
@@ -196,6 +350,16 @@ def digest(path):
 
 
 def validate_bundle(part_id, recipe, folder):
+    """Validate a specialist bundle, including its required adapter."""
+    _validate_bundle(part_id, recipe, folder, specialist=True)
+
+
+def validate_standard_bundle(part_id, recipe, folder):
+    """Validate an independently rendered standard bundle without an adapter."""
+    _validate_bundle(part_id, recipe, folder, specialist=False)
+
+
+def _validate_bundle(part_id, recipe, folder, *, specialist):
     """Check recipe, evidence, source, geometry, both views and hashes."""
     from kicad_agents.display_render import locate_model
     from kicad_agents.display_render_studio import studio_for_recipe
@@ -208,8 +372,11 @@ def validate_bundle(part_id, recipe, folder):
     folder = Path(folder)
     manifest = json.loads((folder / 'manifest.json').read_bytes())
     requirement = required_adapter(recipe)
-    if requirement is None or not adapter_provenance_valid(recipe, manifest, source_available):
-        raise ValueError('Specialist adapter source or manifest does not match recipe')
+    if specialist:
+        if requirement is None or not adapter_provenance_valid(recipe, manifest, source_available):
+            raise ValueError('Specialist adapter source or manifest does not match recipe')
+    elif requirement is not None or manifest.get('model', {}).get('adapter_sha256'):
+        raise ValueError('Standard bundle cannot have a specialist adapter')
     if manifest.get('part_id') != part_id or manifest.get('purpose') != 'display_only':
         raise ValueError('Wrong part or render purpose')
     recipe_hash = hashlib.sha256(json.dumps(recipe, sort_keys=True).encode()).hexdigest()

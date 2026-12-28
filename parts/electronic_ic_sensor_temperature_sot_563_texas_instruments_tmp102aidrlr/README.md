@@ -18,7 +18,7 @@ Find this part by its short code **`35T3B`** or the three words **extra club sca
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad SOT-563 model is 1.6 x 1.6 mm in plan; its 0.63 mm height scaled to 0.55 mm to stay within TI DRL package maximum 0.6 mm. Finish illustrative. Fixed code CBZ; font and placement illustrative. Orientation based on TI pin diagram p. 3; pending image check. Variable codes omitted.
+KiCad SOT-563 model is 1.6 x 1.6 mm in plan; its 0.63 mm height scaled to 0.55 mm to stay within TI DRL package maximum 0.6 mm. Finish illustrative. CBZ and pin-end line follow the TI diagram; font, line dimensions and finish are illustrative. The retained KiCad recessed index is illustrative and its exact appearance is unverified. Variable production codes omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-563.step)
 

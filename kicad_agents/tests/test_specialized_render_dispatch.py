@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -7,6 +8,64 @@ from kicad_agents import specialized_render_dispatch as dispatch
 
 
 class SpecialistDispatchTests(unittest.TestCase):
+    def test_standard_validation_rejects_unexpected_adapter(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            (folder / 'manifest.json').write_text(json.dumps({'model': {'adapter_sha256': 'unexpected'}}))
+            with self.assertRaisesRegex(ValueError, 'cannot have a specialist adapter'):
+                dispatch.validate_standard_bundle('part', {'model': {}}, folder)
+
+    def test_specialist_validation_still_requires_adapter(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            (folder / 'manifest.json').write_text(json.dumps({'model': {}}))
+            with self.assertRaisesRegex(ValueError, 'Specialist adapter'):
+                dispatch.validate_bundle('part', {'model': {}}, folder)
+
+    def test_74hc4050d_sample_adapter_is_restricted_to_reviewed_part(self):
+        part = 'electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653'
+        builder = dispatch.REGISTRY['display_render_74hc4050d_sample_symbol']
+        self.assertEqual(builder(part, Path('staging')), [part, '--output', 'staging'])
+        with self.assertRaisesRegex(ValueError, 'not been approved'):
+            builder('another_part', Path('staging'))
+
+    def test_murata_lqg18hn_adapter_is_restricted_to_reviewed_part(self):
+        part = 'electronic_inductor_0603_39_nano_henry'
+        builder = dispatch.REGISTRY['display_render_murata_lqg18hn']
+        self.assertEqual(builder(part, Path('staging')), [
+            '--part', part, '--recipes', str(dispatch.ROOT / 'source_file/display_render/recipes.json'),
+            '--output', 'staging'])
+        with self.assertRaisesRegex(ValueError, 'not been approved'):
+            builder('another_part', Path('staging'))
+
+    def test_ft232rl_logo_adapter_is_restricted_to_reviewed_part(self):
+        part = 'electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel'
+        builder = dispatch.REGISTRY['display_render_ft232rl_logo']
+        self.assertEqual(builder(part, Path('staging')), [part, '--output', 'staging'])
+        with self.assertRaisesRegex(ValueError, 'not been approved'):
+            builder('another_part', Path('staging'))
+
+    def test_bme680_adapter_is_restricted_to_reviewed_part(self):
+        part = 'electronic_ic_sensor_gas_humidity_pressure_temperature_lga_8_bosch_sensortec_bme680'
+        builder = dispatch.REGISTRY['display_render_bosch_bme680']
+        self.assertEqual(builder(part, Path('staging')), ['--output', 'staging'])
+        with self.assertRaisesRegex(ValueError, 'not been approved'):
+            builder('another_part', Path('staging'))
+
+    def test_bno080_adapter_is_restricted_to_reviewed_part(self):
+        part = 'electronic_ic_sensor_absolute_orientation_lga_28_ceva_bno080'
+        builder = dispatch.REGISTRY['display_render_ceva_bno080_marking']
+        self.assertEqual(builder(part, Path('staging')), ['--output', 'staging'])
+        with self.assertRaisesRegex(ValueError, 'not been approved'):
+            builder('another_part', Path('staging'))
+
+    def test_bno055_adapter_is_restricted_to_reviewed_part(self):
+        part = 'electronic_ic_sensor_absolute_orientation_lga_28_bosch_sensortec_bno055'
+        builder = dispatch.REGISTRY['display_render_bosch_bno055_marking']
+        self.assertEqual(builder(part, Path('staging')), ['--output', 'staging'])
+        with self.assertRaisesRegex(ValueError, 'not been approved'):
+            builder('another_part', Path('staging'))
+
     def test_unregistered_module_is_never_executed(self):
         recipe = {'model': {'required_adapter': {'module': 'display_render_unknown', 'sha256': 'a' * 64}}}
         with patch.object(dispatch.subprocess, 'run') as run:

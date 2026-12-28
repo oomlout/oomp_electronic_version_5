@@ -18,7 +18,7 @@ Find this part by its short code **`PTLLZC`** or the three words **bar awkward e
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. The materials and finish are illustrative. 6J plus date code. Typography and placement are illustrative. Variable codes are omitted.
+KiCad package illustration. The materials and finish are illustrative. 6J and Pb-free dot; date code omitted. Font, dot size, and finish are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step)
 

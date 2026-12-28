@@ -1,7 +1,7 @@
 # Electronic / Inductor / 0402
 
 [Up one level](../README.md)
-This category contains 8 parts in total.
+This category contains 9 parts in total.
 
 
 ## Parts
@@ -13,6 +13,7 @@ This category contains 8 parts in total.
 - [Inductor SDCL1005C4N7STDF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_4_7_nano_henry) — `electronic_inductor_0402_4_7_nano_henry`
 - [Inductor SDCL1005C6N8JTDF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_6_8_nano_henry) — `electronic_inductor_0402_6_8_nano_henry`
 - [Inductor SDCL1005C8N2JTDF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_8_2_nano_henry) — `electronic_inductor_0402_8_2_nano_henry`
+- [Inductor SDCL1005CR15JTDF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_150_nano_henry) — `electronic_inductor_0402_150_nano_henry`
 - [TDK MLG1005S3N9BT000 3.9 nH multilayer inductor](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_3_9_nano_henry) — `electronic_inductor_0402_3_9_nano_henry`
 
 ---

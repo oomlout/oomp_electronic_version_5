@@ -33,7 +33,11 @@
         1.0,
         1.0,
         0.9684684684684683
-      ]
+      ],
+      "required_adapter": {
+        "module": "display_render_diodes_b340a_logo",
+        "sha256": "bee9c9bbd99c230218d0b1dbaad00a37f840578e07a04010940c315ddf74a267"
+      }
     },
     "represented_manufacturer": "Diodes Incorporated",
     "represented_mpn": "B340A-13-F",
@@ -46,13 +50,13 @@
       "policy": "illustrative_literal",
       "evidence": {
         "source_record": "config/zcode_part_details/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f/working.yaml",
-        "rule": "B3x0A type code. Retain cathode indicator and omit trace fields.",
+        "rule": "Page 1 shows the manufacturer code mark above B3x0A and the cathode band; omit variable date code.",
         "file": "config/zcode_part_details/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f/datsheet.pdf",
         "sha256": "4eec579d89a9abbe71ac6bec7f94f6e9c19f86a9c033eef78952acbdf96cf66e",
         "document": "B340A-13-F datasheet",
         "page": 1
       },
-      "appearance_status": "\"B340A\". B3x0A type code. Retain cathode indicator and omit trace fields. Typography and placement are illustrative. Variable codes are omitted."
+      "appearance_status": "B340A and the manufacturer code mark follow the page 1 drawing relative to the cathode band; symbol size, placement, ink, font and finish are illustrative. Variable date code omitted."
     },
     "appearance_status": "KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 2.15 mm for display.",
     "output": {
@@ -61,7 +65,7 @@
       "samples": 256
     }
   },
-  "input_fingerprint": "306965801d2d5239d77c80d2f505c515c844ee3f3ea9d986c01c55577cd6ada0",
+  "input_fingerprint": "9fd35ec576086e58eba82d909b6c382262f3366148696f6d735c73cd6597640c",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -71,7 +75,7 @@
     "Pillow": "13.0.0",
     "opencv-python-headless": "5.1.0.95"
   },
-  "recipe_sha256": "93d3da2964970f08738e45140aeacb469d1a40ff339ee020d0ddf08716396de8",
+  "recipe_sha256": "cb85cb4c628ce9e24be20da283f1581e994dff917b981cd6ae56484e32d4b0d5",
   "model": {
     "relative_path": "Diode_SMD.3dshapes/D_SMA.step",
     "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
@@ -96,7 +100,12 @@
       1.0,
       1.0,
       0.9684684684684683
-    ]
+    ],
+    "adapter_sha256": "bee9c9bbd99c230218d0b1dbaad00a37f840578e07a04010940c315ddf74a267",
+    "marking_symbol_sha256": {
+      "logo": "dca51f4d8e5fc7d192e85b2434808fcf4a53d44ce3be2ba7576826fe45d3c9d3"
+    },
+    "material_note": "Diodes B340A datasheet p. 1 code mark; ink and placement illustrative; date code omitted."
   },
   "marking": {
     "text": "B340A",
@@ -190,7 +199,7 @@
   },
   "render": {
     "variant": "scalar_rgb",
-    "seconds": 284.42,
+    "seconds": 400.38,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -282,12 +291,12 @@
   "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
   "artifacts": {
     "render.png": {
-      "sha256": "30878b1af7d55a0823994b6975ec78e18794a0452a1951b079ed99a0bd76d095",
-      "bytes": 196964
+      "sha256": "dda759142f47744f36baa161b49b76dfe02aa4eae55672d5c2483d8fe29020fb",
+      "bytes": 203621
     },
     "preview.webp": {
-      "sha256": "d63004fa4d7441c2ed05d79600293695de1ef403f9cebd020ec7488e696cf2fa",
-      "bytes": 6282
+      "sha256": "9ea450457994fc34fd57f272633a1201fa260f036dfb9fc862a02287539f93bd",
+      "bytes": 6468
     }
   }
 }

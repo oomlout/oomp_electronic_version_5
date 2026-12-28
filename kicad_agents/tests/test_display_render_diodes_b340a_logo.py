@@ -5,9 +5,16 @@ from types import SimpleNamespace
 
 from PIL import Image
 from kicad_agents import display_render_diodes_b340a_logo as adapter, mat_package
+from kicad_agents.specialized_render_dispatch import _b340a_logo_args
 
 
 class B340ALogoTests(unittest.TestCase):
+    def test_dispatch_is_limited_to_exact_order(self):
+        output = Path('tmp') / 'output'
+        self.assertEqual(_b340a_logo_args(adapter.PART, output), [adapter.PART, '--output', str(output)])
+        with self.assertRaises(ValueError):
+            _b340a_logo_args('another_part', output)
+
     def test_logo_is_pinned_and_extends_texture(self):
         marking = {'font_file': 'arialbd.ttf', 'maximum_width_mm': 1.45,
                    'maximum_height_mm': .5, 'offset_x_mm': .45}

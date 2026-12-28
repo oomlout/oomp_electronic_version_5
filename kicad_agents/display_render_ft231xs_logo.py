@@ -1,6 +1,6 @@
 """Stage the FT231XS package with its datasheet top-side manufacturer logo.
 
-The production-dependent date, revision and lot fields is deliberately omitted. Typeface, ink,
+The production-dependent date, revision and lot fields are deliberately omitted. Typeface, ink,
 and placement are illustrative; the symbol comes from the saved datasheet.
 """
 import argparse
@@ -63,12 +63,10 @@ def main():
         renderer.generate(args.part, output=args.output, pixels=args.pixels, samples=args.samples, force=True)
     path = Path(args.output) / 'manifest.json'
     manifest = json.loads(path.read_text(encoding='utf8'))
-    manifest['recipe']['marking']['appearance_status'] = ('FTDI Fig. 9.2 shows FT231XS and the FTDI logo relative to pin 1. Font and exact placement are illustrative; variable date, lot and revision fields are omitted.')
-    manifest['recipe_sha256'] = hashlib.sha256(json.dumps(manifest['recipe'], sort_keys=True).encode()).hexdigest()
     manifest['model']['adapter_sha256'] = digest
     manifest['model']['marking_symbol_sha256'] = {'logo': LOGO_SHA256}
     manifest['model']['material_note'] = 'FTDI FT231X datasheet p. 37 logo (mask extracted from the FT232RL datasheet); ink and placement illustrative; production field omitted.'
-    manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + manifest['recipe_sha256'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
+    manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
     path.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf8')
 
 

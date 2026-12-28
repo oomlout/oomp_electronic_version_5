@@ -1,0 +1,50 @@
+taxonomy_2: standoff
+taxonomy_3: m2_5
+taxonomy_4: surface_mount
+taxonomy_5: 2_5_mm_height
+taxonomy_6: tin
+taxonomy_7: wurth_elektronik
+taxonomy_8: 9774025151r
+name_readable_override: Würth Elektronik 9774025151R M2.5 2.5 mm reflow standoff
+manufacturer: Würth Elektronik
+part_number_manufacturer: 9774025151R
+product_url: https://www.sparkfun.com/sparkfun-micromod-diy-carrier-kit-5-pack.html
+datasheet_url: https://cdn.sparkfun.com/assets/f/d/2/b/e/MicroMod_Reflowable_Standoff.pdf
+datasheet_note: Würth Elektronik 9774025151R WA-SMSI rev 1.0, 2015-03-11, p. 1 views A–E. SparkFun MicroMod
+  carrier kit standoff drawing. Height above board 2.50 mm.
+kicad:
+  symbol: Mechanical:MountingHole_Pad
+  machine_solder: Mounting_Wuerth:Mounting_Wuerth_WA-SMSI-M2.5_H2.5mm_9774025151
+pins:
+  pin_1:
+    number: '1'
+    name: PAD
+    type: passive
+dimensions_mm:
+  length: 5.1
+  width: 5.1
+  height: 3.9
+  body_height: 2.5
+  pilot_diameter: 3.5
+  pilot_height: 1.4
+  hole_diameter: 3.7
+  land_diameter: 6
+electrical:
+  function: Mechanical mounting with conductive solder pad
+  material: 11SMnPb30 steel, tin plated
+  thread: M2.5 internal
+  tightening_torque: 0.35 N·m
+drawing_handoff:
+  package_reference: Reel order R, internal thread. Exclude the 1.5 mm spacer.
+  dimensions: 5.10 mm diameter body, 2.50 mm above PCB, 1.40 mm pilot below. Overall height 3.90 mm.
+  orientation: Pilot enters non-plated hole. Pad 1 is the annular copper land. No polarity.
+  marking: No permanent legend specified in view A. Show the installed tin finish without the temporary pick-up
+    film.
+  model_reference: Exact KiCad WA-SMSI 9774025151 STEP in mm, simplified bore without thread detail. Uniform
+    tin finish.
+  land_pattern: Würth p. 1 B and C. Ø6 mm land around Ø3.70 mm NPTH, segmented paste, 150 µm stencil. KiCad
+    uses pad 1 around a separate NPTH.
+  board_evidence: Rank 15. All 18 HW-14899 candidates have 6 mm pad 1 on GND with a 3.8 mm plated hole. Confirm
+    plating, paste and boss clearance before substitution. The kit drawing identifies the candidate, not every
+    historical BOM.
+  assembly: Remove Kapton after placement and soldering. Verify torque and available insertion depth.

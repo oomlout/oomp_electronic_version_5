@@ -1,7 +1,7 @@
 """Prototype AP63357 studio adapter; not registered for catalogue use.
 
 Finish and indicator size are illustrative; Diodes p. 27 specifies the J5
-product mark and its relationship to the vent and pin one.
+product mark and its relationship to the pin-one indicator.
 """
 import argparse
 import copy

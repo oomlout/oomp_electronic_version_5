@@ -1,0 +1,64 @@
+taxonomy_2: transistor
+taxonomy_3: sot_416fl
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 20_volt
+taxonomy_8: 200_milliamp
+taxonomy_9: rohm
+taxonomy_10: re1c002untcl
+manufacturer: ROHM
+part_number_manufacturer: RE1C002UNTCL
+name_readable_override: ROHM RE1C002UNTCL 20 V 200 mA N-channel MOSFET in SOT-416FL
+product_url: https://www.rohm.com/products/mosfets/small-signal/single-nch/re1c002un-product
+datasheet_url: https://fscdn.rohm.com/en/products/databook/datasheet/discrete/transistor/mosfet/re1c002untcl-e.pdf
+datasheet_note: ROHM RE1C002UN Rev.001, 2016-06-24. TCL tape, pin assignments, marking and ratings p. 1. Electrical
+  limits p. 2. EMT3F drawing p. 10.
+procurement_notes: Use the TCL suffix documented on the ROHM page. Do not substitute the TL listing without
+  confirming packaging.
+kicad:
+  symbol: Transistor_FET:Q_NMOS_GSD
+  machine_solder: OOMP_Custom:electronic_transistor_sot_416fl_mosfet_n_channel_enhancement_mode_20_volt_200_milliamp_rohm_re1c002untcl
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: passive
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 1.6
+  height: 0.75
+  body_width: 0.86
+  terminal_pitch: 0.5
+  outer_lead_spacing: 1.0
+electrical:
+  drain_source_voltage: 20 V
+  continuous_drain_current: ±200 mA
+  gate_source_voltage: ±8 V
+  gate_threshold: 0.3 to 1.0 V at 1 mA
+  power_dissipation: 150 mW under p. 2 mounting conditions
+  on_resistance: 1.2 Ω maximum at 2.5 V and 200 mA, 4.8 Ω maximum at 1.2 V and 20 mA
+  maximum_junction_temperature: 150 °C
+drawing_handoff:
+  package_reference: EMT3F, SC-89, SOT-416FL. Flat leads. 3000 per 180 mm reel.
+  dimensions: Body 1.50 to 1.70 × 0.76 to 0.96 mm, lead span 1.50 to 1.70 mm, total height 0.65 to 0.85 mm.
+  orientation: Top view. Gate 1 lower left, source 2 lower right, drain 3 opposite. See p. 1 for the gate protection
+    circuit.
+  marking: QR per p. 1. Text confirmed, placement, font and rotation illustrative. Omit variable identifiers.
+  model_reference: Midpoint dimensions from p. 10. Flat terminals, mould draft and corner radii are approximate.
+  land_pattern: Engineering choice based on the common guide layout. Three 0.46 × 0.65 mm lands on rows 1.15
+    mm apart. Page 10 shows terminal position areas only, not solder lands.
+  board_evidence: Guide rank 9. Of 33 references, 28 explicitly show G/S/D and five lack pin names. Three have
+    a mirrored local layout. TRANS-14399 and RE1C00UNTL are not verified equivalents of the manufacturer TCL
+    ordering code.
+  assembly: Check stencil, rotation and side before assembly. Do not use the 1 V threshold as full enhancement
+    or infer an 8 MHz switching rating.

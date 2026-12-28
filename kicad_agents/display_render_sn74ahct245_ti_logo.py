@@ -12,13 +12,13 @@ from unittest.mock import patch
 
 from PIL import Image, ImageChops
 from kicad_agents import display_render as renderer
-from kicad_agents.display_render_dark_index import DARK_INDEX, darken_scene
+from kicad_agents.display_render_ads1015_dark_index import DARK_INDEX, darken_scene
 
 PART = 'electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr'
-LOGO = renderer.ROOT / 'source_file/display_render/evidence' / PART / 'datasheet_p1_ti_logo_mask.png'
+LOGO = renderer.ROOT / 'source_file/display_render/evidence/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr/datasheet_p1_ti_logo_mask.png'
 LOGO_SHA256 = '5e14449d06e355735e31018741b4a7513fd1c2608c0a2ee9071f013853c483c0'
-DARK_SOURCE = renderer.ROOT / 'kicad_agents/display_render_dark_index.py'
-DARK_SHA256 = 'c4691a4f71e813ce3f3d2b47d5b29b8a87b70b7235a7d79cc05e25eaf42136c1'
+DARK_SOURCE = renderer.ROOT / 'kicad_agents/display_render_ads1015_dark_index.py'
+DARK_SHA256 = 'b6caddf6580e49409189f236abc030675501924d9a12a48ec686f9d6092b2725'
 MAT_TEXTURE_HOOK = True
 original_textures = renderer.create_textures
 
@@ -34,11 +34,19 @@ def create_textures(marking, text, bounds_mm, folder):
     box = mask.getbbox()
     if not box:
         raise ValueError('Code mask missing')
+    # Make room for the sample's logo below the fixed code.
+    shift = round((box[3] - box[1]) * 0.9)
+    moved = Image.new('L', mask.size, 0)
+    moved.paste(mask, (0, -shift))
+    mask = moved
+    box = mask.getbbox()
+    if not box:
+        raise ValueError('Shifted code mask missing')
     logo = Image.open(LOGO).convert('L')
     target = max(1, round((box[3] - box[1]) * .8))
     logo.thumbnail((target, target), Image.Resampling.LANCZOS)
-    # The supplier sample puts the logo below-left of the readable code.
-    xy = (box[0] - round(logo.width * .2), box[3] + round(logo.height * .28))
+    # The sample places the symbol below-left of the code, above the pin-one recess.
+    xy = (box[0], box[3] + round(logo.height * .35))
     if xy[0] < 0 or xy[1] < 0 or xy[0] + logo.width > mask.width or xy[1] + logo.height > mask.height:
         raise ValueError('TI symbol extends outside the package texture')
     layer = Image.new('L', mask.size, 0)
@@ -53,11 +61,13 @@ def main():
     parser.add_argument('--output', required=True)
     parser.add_argument('--pixels', type=int)
     parser.add_argument('--samples', type=int)
+    parser.add_argument('--recipes', type=Path, required=True)
     args = parser.parse_args()
     if not Path(args.output).resolve().is_relative_to((renderer.ROOT / 'tmp/candidates').resolve()):
         raise ValueError('Prototype output must remain staged')
     if renderer.digest(DARK_SOURCE) != DARK_SHA256:
         raise ValueError('Dark index helper changed')
+    renderer.RECIPES = args.recipes
     import mitsuba as mi
     adapter_hash = renderer.digest(__file__)
     original_scene, original_load = renderer.render_scene, mi.load_dict
@@ -78,7 +88,7 @@ def main():
     manifest['model']['adapter_sha256'] = adapter_hash
     manifest['model']['marking_symbol_sha256'] = {'logo': LOGO_SHA256}
     manifest['model']['dark_index_source_sha256'] = DARK_SHA256
-    manifest['model']['material_note'] = 'TI symbol from datasheet p. 1; size, finish and flat index are illustrative.'
+    manifest['model']['material_note'] = 'TI symbol from a saved TI datasheet, layout from the exact-order supplier photo; size, finish and flat index are illustrative.'
     manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + adapter_hash + LOGO_SHA256 + DARK_SHA256).encode('ascii')).hexdigest()
     path.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf8')
 

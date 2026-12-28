@@ -1,6 +1,6 @@
 # Diodes Incorporated B340A-13-F 40 V 3 A Schottky rectifier
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/schottky/sma/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`IQADPQ`** or the three words **ask protect draw**.
 
@@ -18,7 +18,7 @@ Find this part by its short code **`IQADPQ`** or the three words **ask protect d
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 2.15 mm for display. "B340A". B3x0A type code. Retain cathode indicator and omit trace fields. Typography and placement are illustrative. Variable codes are omitted.
+KiCad package illustration. Materials and finish are illustrative. Model height adjusted to 2.15 mm for display. B340A and the manufacturer code mark follow the page 1 drawing relative to the cathode band; symbol size, placement, ink, font and finish are illustrative. Variable date code omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SMA.step)
 
@@ -196,6 +196,8 @@ Diodes Incorporated DS30891 Rev. 17-2, September 2015. Pages 1&#x2013;2 explain 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f)
 
 
+
+[Browse this category](../../navigation/electronic/diode/schottky/sma/diodes_incorporated/README.md)
 
 
 ---

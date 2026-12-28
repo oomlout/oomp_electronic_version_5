@@ -43,7 +43,10 @@ def create_textures(marking, text, bounds_mm, folder):
     if not box:
         raise ValueError('Code mask missing')
     symbol = Image.open(SYMBOL).convert('L')
-    target = max(1, round(min((box[2] - box[0]) * .25, (box[3] - box[1]) * 1.45)))
+    # In the retained photograph the symbol spans roughly two text heights.
+    # Keep its width below one quarter of the code width so it remains near
+    # the beginning of the identifier, as on the photographed package.
+    target = max(1, round(min((box[2] - box[0]) * .25, (box[3] - box[1]) * 2.0)))
     symbol.thumbnail((target, target), Image.Resampling.LANCZOS)
     # The photographed symbol sits below and near the left of the fixed code.
     xy = (box[0], box[3] + round(symbol.height * .16))

@@ -18,7 +18,7 @@ Find this part by its short code **`29SVOA`** or the three words **demand togeth
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad 0603 nominal 1.6 x 0.8 x 0.45 mm matches the PE0603 50 m&#x03A9; dimensional envelope in datasheet p. 5; materials and terminations are illustrative. 50 follows the manufacturer PE0603 milliohm marking examples; font, ink and position are illustrative.
+KiCad 0603 nominal 1.6 x 0.8 x 0.45 mm matches the PE0603 50 m&#x03A9; dimensional envelope in datasheet p. 5; materials and terminations are illustrative. 50 follows the manufacturer PE0603 milliohm marking examples; font, ink and position are illustrative. Yageo PE_L V.13 p. 3 shows an overbar; specialist adapter required.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Resistor_SMD.3dshapes/R_0603_1608Metric.step)
 

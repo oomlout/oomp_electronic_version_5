@@ -282,6 +282,22 @@ def cad_python():
     return sys.executable
 
 _REVIEWED_LED_RENDERERS = {
+    'electronic_buzzer_magnetic_passive_surface_mount_7_5_mm_2700_hz_jiangsu_huawha_mlt_7525': 'display_render_mlt_7525',
+    'electronic_module_bluetooth_low_energy_sparkfun_wrl_15484': 'display_render_artemis_wrl_15484',
+    'electronic_crystal_5032_surface_mount_4_pin_12_mhz_18_pf_70_ohm_esr_abracon_abm3b_12_000mhz_b2_t': 'display_render_abracon_abm3b_12_000',
+    'electronic_crystal_5032_surface_mount_4_pin_12_288_mhz_18_pf_70_ohm_esr_abracon_abm3b_12_288mhz_b2_t': 'display_render_abracon_abm3b_12_288',
+    'electronic_crystal_5032_surface_mount_4_pin_16_mhz_18_pf_50_ohm_esr_abracon_abm3b_16_000mhz_b2_t': 'display_render_abracon_abm3b_16_000',
+    'electronic_connector_m_2_0_5_mm_pitch_surface_mount_67_pin_right_angle_key_e_4_2_mm_height_gold_te_connectivity_2199230_4': 'display_render_te_2199230_4',
+    'electronic_led_2020_rgb_ws2812b_worldsemi_ws2812b_2020_v6': 'display_render_ws2812b_2020_v6',
+    'electronic_connector_fpc_0_5_mm_pitch_surface_mount_18_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_18ph20': 'display_render_xunpu_fpc_05f_18ph20',
+    'electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m': 'display_render_nr4018t100m',
+    'electronic_inductor_1008_10_micro_henry_sunlord_mpl2520s100mwt': 'display_render_mpl2520s100mwt',
+    'electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10103594_0001lf': 'display_render_amphenol_10103594',
+    'electronic_transistor_sot_416fl_mosfet_n_channel_enhancement_mode_20_volt_200_milliamp_rohm_re1c002untcl': 'display_render_re1c002untcl',
+    'electronic_crystal_3213_surface_mount_3_pin_ceramic_resonator_16_mhz_15_pf_murata_electronics_cstce16m0v53_r0': 'display_render_cstce16m0v53',
+    'electronic_connector_mini_usb_surface_mount_5_pin_right_angle_wurth_elektronik_65100516121': 'display_render_wurth_65100516121',
+    'electronic_connector_header_1_27_mm_pitch_through_hole_dual_row_10_pin_samtec_ftsh_105_01_l_d': 'display_render_ftsh_105_01_l_d',
+    'electronic_led_2121_rgb_common_anode_meihua_mhpa2121urgbdt': 'display_render_mhpa2121urgbdt',
     'electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15': 'display_render_sk6805_ec15',
     'electronic_led_2020_rgb_apa102_led_color_apa102_2020': 'display_render_apa102_2020',
 }

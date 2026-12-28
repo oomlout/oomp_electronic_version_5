@@ -33,7 +33,11 @@
         1.0,
         1.0,
         0.8888888888888888
-      ]
+      ],
+      "required_adapter": {
+        "module": "display_render_avx_taj_logo",
+        "sha256": "eb2c96f27782cac342310a4506a3d70b93c761819d81b2708f03dd953fbe515c"
+      }
     },
     "represented_manufacturer": "KYOCERA AVX",
     "represented_mpn": "TAJA106K016RNJ",
@@ -43,18 +47,18 @@
       "capacitance_code": "106",
       "rated_voltage_v": "16",
       "font_file": "arialbd.ttf",
-      "maximum_width_mm": 1.25,
-      "maximum_height_mm": 0.55,
-      "offset_x_mm": 0.45,
+      "maximum_width_mm": 1.05,
+      "maximum_height_mm": 0.45,
+      "offset_x_mm": 0.6,
       "evidence": {
         "file": "config/zcode_part_details/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj/datsheet.pdf",
         "sha256": "dd60ace79c228051cac79d64cd8b377fded1f0d84cc241a5d9c2299ceb603c6a",
         "page": 1,
         "document": "Intake part datasheet",
-        "rule": "TAJ Rev 3 pp. 1\u20132. Illustrative 106 C marking and positive stripe. Lot ID and logo omitted. Finish, lettering and placement may differ.",
+        "rule": "TAJ Rev 3 pp. 1\u20132: case A uses an anode stripe and a manufacturer mark before the capacitance and voltage codes; omit variable ID.",
         "source_record": "config/zcode_part_details/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj/working.yaml"
       },
-      "appearance_status": "TAJ Rev 3 pp. 1\u20132. Illustrative 106 C marking and positive stripe. Lot ID and logo omitted. Finish, lettering and placement may differ."
+      "appearance_status": "106 C, manufacturer mark and anode stripe follow the TAJ diagram. Font, ink and placement are illustrative; variable production ID omitted."
     },
     "appearance_status": "Generic KiCad Kemet A-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode.",
     "output": {
@@ -63,7 +67,7 @@
       "thumbnail_pixels": 512
     }
   },
-  "input_fingerprint": "101f61c90512d08165cc025c48d20e7ba94d3fb9b32a7837484eb834f7966d11",
+  "input_fingerprint": "edbf6427e2f3c019bc4107ff5f16696342b09d717fcddcd054b2b96d95716c60",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -73,7 +77,7 @@
     "Pillow": "13.0.0",
     "opencv-python-headless": "5.1.0.95"
   },
-  "recipe_sha256": "250d6c0e410818ac58f90b595c44f5a7505d80399a6e4943edcdc0fca8e63963",
+  "recipe_sha256": "07d180393cf0f3a4f1001e58be3fe59fd15489ee2cc9e2c887f47a30750cd9df",
   "model": {
     "relative_path": "Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
     "sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0",
@@ -98,7 +102,12 @@
       1.0,
       1.0,
       0.8888888888888888
-    ]
+    ],
+    "adapter_sha256": "eb2c96f27782cac342310a4506a3d70b93c761819d81b2708f03dd953fbe515c",
+    "marking_symbol_sha256": {
+      "logo": "86a92873d292f76c740bc027b03f698e2fa1e8d44e6c5f601f0a492da835bb72"
+    },
+    "material_note": "AVX TAJ datasheet p. 1 logo; ink and placement illustrative; production ID omitted."
   },
   "marking": {
     "text": "106 C",
@@ -192,7 +201,7 @@
   },
   "render": {
     "variant": "scalar_rgb",
-    "seconds": 364.63,
+    "seconds": 405.62,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -281,15 +290,15 @@
       "strength": 3.0
     }
   },
-  "renderer_source_sha256": "507cfa4d0df2ac24cb766df7a1bbf0fc009213697fe3a0e1fa6e4d5301132700",
+  "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
   "artifacts": {
     "render.png": {
-      "sha256": "b44068006e7d010d30edf073916886d4b66bb5d1b38448db23f56c9dff12d72e",
-      "bytes": 173559
+      "sha256": "8528c8d8afdd3a92296459cb1cde0575ec64ad3cc174681d9f2cc8447df6aa3a",
+      "bytes": 174196
     },
     "preview.webp": {
-      "sha256": "794a310b12f7e5700c5867538ffed92322924ca76738ebee379d40e9a707575a",
-      "bytes": 7092
+      "sha256": "ae9cbdb91ffb8bc86bc0f8631985bcf6f743d5e641aa0751f3324a2cb6151ee6",
+      "bytes": 7036
     }
   }
 }

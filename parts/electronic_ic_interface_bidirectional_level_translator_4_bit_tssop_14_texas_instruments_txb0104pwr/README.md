@@ -6,9 +6,27 @@ Find this part by its short code **`8TIRZ`** or the three words **tilt give trou
 
 
 
-![Texas Instruments TXB0104PWR four-bit bidirectional level translator provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Texas Instruments TXB0104PWR four-bit bidirectional level translator on the millimetre mat](data/display_render/mat.png) | ![Texas Instruments TXB0104PWR four-bit bidirectional level translator studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+KiCad TSSOP-14 nominal 6.4 x 5.0 x 1.0 mm model; TI PW0014A drawing allows 1.2 mm maximum height. Finish is illustrative. Installed KiCad 10.99 model reviewed against TI PW0014A datasheet p. 52: 6.4 x 5.0 x 1.2 mm envelope; colour roles retained. TI specifies YE04; typeface and placement are illustrative. A retained supplier photo supports the pin-one relationship; variable production codes and logo are omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body 5 &#x00D7; 4.4 mm, nominal lead span 6.4 mm, height 1.2 mm maximum and pitch 0.65 mm.
 - **land pattern** — TI example lands 1.50 &#x00D7; 0.45 mm at 5.80 mm row spacing.
-- **marking** — YE04 per TI packaging table.
+- **marking** — "YE04". PW package. Do not copy the SOIC marking.
+- **marking source** — datsheet.pdf p. 29
 - **model reference** — KiCad TSSOP-14_4.4x5mm_P0.65mm.
 - **orientation** — Pin 1 VCCA at index. 6 and 9 NC, 7 ground, 8 OE, 14 VCCB.
 - **package reference** — PW0014A
@@ -150,6 +169,8 @@ TI TXB0104 SCES650K March 2025. Table 4-1, packaging addendum p. 29 and PW0014A 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -166,6 +187,8 @@ TI TXB0104 SCES650K March 2025. Table 4-1, packaging addendum p. 29 and PW0014A 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

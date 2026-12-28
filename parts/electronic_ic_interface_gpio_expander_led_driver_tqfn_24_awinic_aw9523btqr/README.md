@@ -18,7 +18,7 @@ Find this part by its short code **`97JH6`** or the three words **ugly depart re
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. The materials and finish are illustrative. Fixed AW9523B type code from Awinic p. 1; the manufacturer logo and variable production code are omitted. Typography and finish are illustrative.
+KiCad package illustration. The materials and finish are illustrative. Fixed AWINIC logo and AW9523B from the manufacturer top-side mask, p. 1; variable production code omitted. Typeface, ink and placement are illustrative.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step)
 

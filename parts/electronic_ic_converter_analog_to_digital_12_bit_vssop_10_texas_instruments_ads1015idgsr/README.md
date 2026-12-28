@@ -18,7 +18,7 @@ Find this part by its short code **`7DB2F`** or the three words **rude acquire s
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad 3 x 3 mm body, 4.9 mm span, 1.1 mm high; TI DGS0010A VSSOP-10: body 2.9&#x2013;3.1 mm square, 4.75&#x2013;5.05 mm lead span, height max 1.1 mm. Finish and placement illustrative. Fixed manufacturer code; exact typeface and orientation relative to pin one are illustrative. Variable production fields omitted.
+KiCad 3 x 3 mm body, 4.9 mm span, 1.1 mm high; TI DGS0010A VSSOP-10: body 2.9&#x2013;3.1 mm square, 4.75&#x2013;5.05 mm lead span, height max 1.1 mm. Finish and placement illustrative. BRPI, TI symbol and dark pin-one index follow the datasheet and retained supplier sample; exact typography, symbol size and finish are illustrative. Variable production fields are omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step)
 

@@ -28,7 +28,11 @@
         "coating",
         "termination",
         "pin_indicator"
-      ]
+      ],
+      "required_adapter": {
+        "module": "display_render_ads1015_ti_logo",
+        "sha256": "f133f0ea72c83e192be3e22aa331b60e9120ee42379f92729130417f5504d63d"
+      }
     },
     "represented_manufacturer": "Texas Instruments",
     "represented_mpn": "ADS1015IDGSR",
@@ -45,9 +49,11 @@
         "document": "ADS1015IDGSR manufacturer datasheet",
         "page": 39,
         "source_record": "config/zcode_part_details/electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr/working.yaml",
-        "rule": "Fixed top code BRPI; omit production-variable fields. Datasheet p. 47 specifies package outline. Relative text/index orientation not established."
+        "rule": "TI datasheet p. 39 specifies fixed top code BRPI; the retained exact-order supplier photograph supports the TI symbol and dark pin-one index relative to that code. Omit variable production fields. Datasheet p. 47 specifies the package outline.",
+        "sample_photo_file": "source_file/display_render/evidence/electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr/jlcpcb_sample_photo.jpg",
+        "sample_photo_sha256": "09779bd8c90ad68fd43ce1e1cf0191a0e2374a28607cb219c4d20b1cdf4a3663"
       },
-      "appearance_status": "Fixed manufacturer code; exact typeface and orientation relative to pin one are illustrative. Variable production fields omitted."
+      "appearance_status": "BRPI, TI symbol and dark pin-one index follow the datasheet and retained supplier sample; exact typography, symbol size and finish are illustrative. Variable production fields are omitted."
     },
     "appearance_status": "KiCad 3 x 3 mm body, 4.9 mm span, 1.1 mm high; TI DGS0010A VSSOP-10: body 2.9\u20133.1 mm square, 4.75\u20135.05 mm lead span, height max 1.1 mm. Finish and placement illustrative.",
     "output": {
@@ -56,7 +62,7 @@
       "thumbnail_pixels": 512
     }
   },
-  "input_fingerprint": "278ccf0cd04bc9a396f1b2559fe9cb5c53de6623cfdd7732d59e785d0f656c5e",
+  "input_fingerprint": "6efcbc285556a3b0910cdaf255c83ff718ef46359d9d38a296ad0763d8f818b8",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -66,7 +72,7 @@
     "Pillow": "13.0.0",
     "opencv-python-headless": "5.1.0.95"
   },
-  "recipe_sha256": "6480b9d2e8959b71c2185dd18274025de40a254a4177839259de8702a43ff758",
+  "recipe_sha256": "83eb06ceb2c3ec93b18bc9a4457cf1e864ebc2fcf3a3d806adb6a59fcefb84c8",
   "model": {
     "relative_path": "Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step",
     "sha256": "b8f88eac3ce221c2ccb0b5048f9ad49c2ef4af148f8ae50c4e232e357683f547",
@@ -81,7 +87,13 @@
       "0.691,0.664,0.598": 1
     },
     "triangle_count": 6704,
-    "source_header": "ISO-10303-21;\nHEADER;\n/* MSOP-10_3x3mm_P0.5mm.step 3D STEP model for use in ECAD systems\n * Copyright (C) 2026, KiCAD\n *\n * This work is licensed under the\n * [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode),\n * with the following exception:\n *\n * To the extent that the creation of electronic designs that use 'Licensed Material' can be\n * considered to be 'Adapted Material', then the copyright holder waives article 3 of the license\n * with respect to these designs and any generated files which use data provided as part of the\n * 'Licensed Material'.\n *\n * You are free to use the library data in your own projects without the obligation to share your\n * project files under this or any other license agreement. However, if you wish to distribute\n * these libraries, or parts thereof (including in modified form) as a collection then the exception\n * above does not apply. Please refer to\n * https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LICENSE.md for further clarification\n * of the exception.\n *\n * Disclaimer of Warranties and Limitation of Liability.\n * These libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n * USE 3D CAD DATA AT YOUR OWN RISK\n * DO NOT RELY UPON ANY INFORMATION FOUND HERE WITHOUT INDEPENDENT VERIFICATION.\n */\n\n"
+    "source_header": "ISO-10303-21;\nHEADER;\n/* MSOP-10_3x3mm_P0.5mm.step 3D STEP model for use in ECAD systems\n * Copyright (C) 2026, KiCAD\n *\n * This work is licensed under the\n * [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode),\n * with the following exception:\n *\n * To the extent that the creation of electronic designs that use 'Licensed Material' can be\n * considered to be 'Adapted Material', then the copyright holder waives article 3 of the license\n * with respect to these designs and any generated files which use data provided as part of the\n * 'Licensed Material'.\n *\n * You are free to use the library data in your own projects without the obligation to share your\n * project files under this or any other license agreement. However, if you wish to distribute\n * these libraries, or parts thereof (including in modified form) as a collection then the exception\n * above does not apply. Please refer to\n * https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LICENSE.md for further clarification\n * of the exception.\n *\n * Disclaimer of Warranties and Limitation of Liability.\n * These libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n * USE 3D CAD DATA AT YOUR OWN RISK\n * DO NOT RELY UPON ANY INFORMATION FOUND HERE WITHOUT INDEPENDENT VERIFICATION.\n */\n\n",
+    "adapter_sha256": "f133f0ea72c83e192be3e22aa331b60e9120ee42379f92729130417f5504d63d",
+    "marking_symbol_sha256": {
+      "logo": "5e14449d06e355735e31018741b4a7513fd1c2608c0a2ee9071f013853c483c0"
+    },
+    "dark_index_source_sha256": "b6caddf6580e49409189f236abc030675501924d9a12a48ec686f9d6092b2725",
+    "material_note": "TI symbol from a saved TI datasheet, layout from the exact-order supplier photo; size, finish and flat index are illustrative."
   },
   "marking": {
     "text": "BRPI",
@@ -175,7 +187,7 @@
   },
   "render": {
     "variant": "scalar_rgb",
-    "seconds": 248.98,
+    "seconds": 742.19,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -211,9 +223,9 @@
         "diffuse_reflectance": {
           "type": "rgb",
           "value": [
-            0.48,
-            0.47,
-            0.44
+            0.006,
+            0.007,
+            0.008
           ]
         },
         "alpha": 0.4,
@@ -267,12 +279,12 @@
   "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
   "artifacts": {
     "render.png": {
-      "sha256": "1cf40181de639dacca61c62b6d2d0996ddf327fffa56744220df3e4a5cc13d8b",
-      "bytes": 248602
+      "sha256": "203e2a750cd0aa401673bcfdbdd944eefc26f34f9096b9f8b034cb0286d04912",
+      "bytes": 255356
     },
     "preview.webp": {
-      "sha256": "84e4452aa78233c562760983d6c2e3f97e46b5b1cd6783976aabc9d15181b5cb",
-      "bytes": 7380
+      "sha256": "deaad18ba6ca431a80b4a4ba9eb3faf849526fdc44de2c68d4eb71e8159b580c",
+      "bytes": 7600
     }
   }
 }

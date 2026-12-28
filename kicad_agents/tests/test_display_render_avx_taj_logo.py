@@ -5,12 +5,19 @@ from types import SimpleNamespace
 
 from PIL import Image
 from kicad_agents import display_render_avx_taj_logo as adapter, mat_package
+from kicad_agents.specialized_render_dispatch import _avx_taj_logo_args
 
 
-class TajLogoTests(unittest.TestCase):
+class AvxTajLogoTests(unittest.TestCase):
+    def test_dispatch_is_limited_to_exact_order(self):
+        output = Path('tmp') / 'output'
+        self.assertEqual(_avx_taj_logo_args(adapter.PART, output), [adapter.PART, '--output', str(output)])
+        with self.assertRaises(ValueError):
+            _avx_taj_logo_args('another_part', output)
+
     def test_logo_is_pinned_and_extends_texture(self):
         marking = {'font_file': 'arialbd.ttf', 'maximum_width_mm': 1.05,
-                   'maximum_height_mm': .45, 'offset_x_mm': .60}
+                   'maximum_height_mm': .45, 'offset_x_mm': .6}
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             adapter.original_textures(marking, '106 C', [3.2, 1.6, 1.6], folder)

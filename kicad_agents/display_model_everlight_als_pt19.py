@@ -29,10 +29,10 @@ def build():
     for x in (-.70, .70):
         metal = cq.Workplane('XY').box(.30, .8, .018).translate((x, 0, .009))
         if x < 0:
-            # The underside drawing shows an inset in the collector pad. Its
-            # detailed depth and appearance are not specified.
-            notch = cq.Workplane('XY').box(.16, .30, .03).translate((x, 0, .005))
-            metal = metal.cut(notch)
+            # The collector mark is an inward extension of the underside pad
+            # in the datasheet bottom view; its exact dimensions are not given.
+            tab = cq.Workplane('XY').box(.20, .30, .018).translate((-.50, 0, .009))
+            metal = metal.union(tab)
         add('termination', metal.val())
         # Both narrow bands share the green-paint hatch in the top-view drawing.
         add('pin_indicator', cq.Workplane('XY').box(.12, .8, .002).translate((x, 0, .101)).val())

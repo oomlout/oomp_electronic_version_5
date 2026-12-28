@@ -28,7 +28,11 @@
         "coating",
         "termination",
         "pin_indicator"
-      ]
+      ],
+      "required_adapter": {
+        "module": "display_render_pca9685_nxp_logo",
+        "sha256": "721a6d3efd06efba0ef7719c0fa68e199f6e84f04f890656b8e1f42ba46381b5"
+      }
     },
     "represented_manufacturer": "NXP Semiconductors",
     "represented_mpn": "PCA9685PW,118",
@@ -37,17 +41,19 @@
       "text": "PCA9685PW",
       "font_file": "arialbd.ttf",
       "rotation_degrees": 270,
-      "maximum_width_mm": 6.0,
-      "maximum_height_mm": 0.9,
+      "maximum_width_mm": 4.5,
+      "maximum_height_mm": 0.68,
       "evidence": {
         "file": "config/zcode_part_details/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118/datsheet.pdf",
         "sha256": "237d47f339cac4c3a0d56a5f0b4d3c93df71e3eb43f36ac57ea4ff38e6b2e585",
         "page": 4,
         "source_record": "config/zcode_part_details/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118/working.yaml",
         "document": "NXP PCA9685 datasheet",
-        "rule": "NXP Table 1 specifies PCA9685PW topside mark for PCA9685PW,118. Retained JLCPCB sample supports pin-one relationship; sample-specific rows omitted."
+        "rule": "NXP Table 1 specifies PCA9685PW topside mark for PCA9685PW,118. Retained JLCPCB sample supports pin-one relationship; sample-specific rows omitted.",
+        "sample_photo_file": "source_file/display_render/evidence/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118/jlcpcb_sample_photo.jpg",
+        "sample_photo_sha256": "29538dd3d2db16b45d4ddfe30c508102a7cedc347ea45df044a046568949d31f"
       },
-      "appearance_status": "NXP specifies PCA9685PW; a low-resolution retained sample supports pin-one relationship. Exact font and placement are illustrative; logo and production details omitted."
+      "appearance_status": "NXP specifies PCA9685PW; the retained supplier sample supports the NXP logo and pin-one relationship. Typeface, precise placement and index finish are illustrative; variable production rows are omitted."
     },
     "appearance_status": "KiCad TSSOP-28 nominal 6.4 x 9.7 x 1.1 mm, consistent with NXP SOT361-1 p. 44. Materials are illustrative.",
     "output": {
@@ -56,7 +62,7 @@
       "thumbnail_pixels": 512
     }
   },
-  "input_fingerprint": "4c7dd427eb8703a44ffc7e204e439e683be0155b032482866b4f7f578f92cfa5",
+  "input_fingerprint": "742b74e5d411868e97cb125e500257b99ed9f0fa7adbfa7bfdf0eed5ce656b58",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -66,7 +72,7 @@
     "Pillow": "13.0.0",
     "opencv-python-headless": "5.1.0.95"
   },
-  "recipe_sha256": "a71804d62e322c61fbf3703217219dc45003c5f805959cc5e509bfc0a6192e56",
+  "recipe_sha256": "72b951bf4d08d74218e7e59e800e3ce63311367c7c3fc660b0281bcdfd914a3f",
   "model": {
     "relative_path": "Package_SO.3dshapes/TSSOP-28_4.4x9.7mm_P0.65mm.step",
     "sha256": "0da3bcc5863b5b295ec337129525942b8ff4242bfc7462229dc96d0b183b0508",
@@ -81,7 +87,12 @@
       "0.691,0.664,0.598": 1
     },
     "triangle_count": 17512,
-    "source_header": "ISO-10303-21;\nHEADER;\n/* TSSOP-28_4.4x9.7mm_P0.65mm.step 3D STEP model for use in ECAD systems\n * Copyright (C) 2025, KiCAD\n *\n * This work is licensed under the\n * [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode),\n * with the following exception:\n *\n * To the extent that the creation of electronic designs that use 'Licensed Material' can be\n * considered to be 'Adapted Material', then the copyright holder waives article 3 of the license\n * with respect to these designs and any generated files which use data provided as part of the\n * 'Licensed Material'.\n *\n * You are free to use the library data in your own projects without the obligation to share your\n * project files under this or any other license agreement. However, if you wish to distribute\n * these libraries, or parts thereof (including in modified form) as a collection then the exception\n * above does not apply. Please refer to\n * https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LICENSE.md for further clarification\n * of the exception.\n *\n * Disclaimer of Warranties and Limitation of Liability.\n * These libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n * USE 3D CAD DATA AT YOUR OWN RISK\n * DO NOT RELY UPON ANY INFORMATION FOUND HERE WITHOUT INDEPENDENT VERIFICATION.\n */\n\n"
+    "source_header": "ISO-10303-21;\nHEADER;\n/* TSSOP-28_4.4x9.7mm_P0.65mm.step 3D STEP model for use in ECAD systems\n * Copyright (C) 2025, KiCAD\n *\n * This work is licensed under the\n * [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode),\n * with the following exception:\n *\n * To the extent that the creation of electronic designs that use 'Licensed Material' can be\n * considered to be 'Adapted Material', then the copyright holder waives article 3 of the license\n * with respect to these designs and any generated files which use data provided as part of the\n * 'Licensed Material'.\n *\n * You are free to use the library data in your own projects without the obligation to share your\n * project files under this or any other license agreement. However, if you wish to distribute\n * these libraries, or parts thereof (including in modified form) as a collection then the exception\n * above does not apply. Please refer to\n * https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/LICENSE.md for further clarification\n * of the exception.\n *\n * Disclaimer of Warranties and Limitation of Liability.\n * These libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n * USE 3D CAD DATA AT YOUR OWN RISK\n * DO NOT RELY UPON ANY INFORMATION FOUND HERE WITHOUT INDEPENDENT VERIFICATION.\n */\n\n",
+    "adapter_sha256": "721a6d3efd06efba0ef7719c0fa68e199f6e84f04f890656b8e1f42ba46381b5",
+    "logo_sha256": "2543edc79f1a869e264b1a25509b5123c5e11f60053f5381a313f5fc353135e9",
+    "sample_photo_sha256": "29538dd3d2db16b45d4ddfe30c508102a7cedc347ea45df044a046568949d31f",
+    "dark_index_source_sha256": "c4691a4f71e813ce3f3d2b47d5b29b8a87b70b7235a7d79cc05e25eaf42136c1",
+    "material_note": "Sample-guided NXP logo placement and flat dark index; layout and finish illustrative."
   },
   "marking": {
     "text": "PCA9685PW",
@@ -175,7 +186,7 @@
   },
   "render": {
     "variant": "scalar_rgb",
-    "seconds": 239.67,
+    "seconds": 403.36,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -211,9 +222,9 @@
         "diffuse_reflectance": {
           "type": "rgb",
           "value": [
-            0.48,
-            0.47,
-            0.44
+            0.006,
+            0.007,
+            0.008
           ]
         },
         "alpha": 0.4,
@@ -267,12 +278,12 @@
   "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
   "artifacts": {
     "render.png": {
-      "sha256": "3edd5afba7be6fb5ebcbe124405e48692ab7b7e47aef33b14eea997495584ee6",
-      "bytes": 316452
+      "sha256": "e908f70f1fb49fdc8335787332057b51691db73e3c3923986eda2eff75f8733c",
+      "bytes": 308008
     },
     "preview.webp": {
-      "sha256": "80f6e649659e6cb4d1e8b6906461e81c8c212df3fd45e5cf19368f5cf858b40c",
-      "bytes": 9314
+      "sha256": "1ffbe7360657e55dd3cc8a3f443fbf89cd4bc70d1bf946279c376f4a677e5522",
+      "bytes": 8956
     }
   }
 }

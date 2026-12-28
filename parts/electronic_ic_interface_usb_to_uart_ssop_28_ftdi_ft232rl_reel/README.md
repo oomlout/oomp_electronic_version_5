@@ -1,6 +1,6 @@
 # FTDI FT232RL-REEL USB to UART bridge
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/usb_to_uart/ssop_28/ftdi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6KDNI`** or the three words **portion domain minimum**.
 
@@ -18,7 +18,7 @@ Find this part by its short code **`6KDNI`** or the three words **portion domain
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. The materials and finish are illustrative. Model height adjusted to 2 mm for display. Fig. 6 shows FTDI and FT232RL. Lot and date are variable. Typography and placement are illustrative. Variable codes are omitted.
+KiCad package illustration. The materials and finish are illustrative. Model height adjusted to 2 mm for display. FTDI logo is taken from the saved datasheet p. 12. Placement, ink and other typography are illustrative; variable codes omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-28_5.3x10.2mm_P0.65mm.step)
 
@@ -224,6 +224,8 @@ FTDI FT232R USB UART IC, datasheet version 1.04. Pages 1&#x2013;2 give package a
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel)
 
 
+
+[Browse this category](../../navigation/electronic/ic/interface/usb_to_uart/ssop_28/ftdi/README.md)
 
 
 ---

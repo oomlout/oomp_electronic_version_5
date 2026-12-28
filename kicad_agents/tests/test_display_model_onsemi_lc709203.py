@@ -20,3 +20,13 @@ def test_pin_one_is_upper_left():
     points = np.asarray(groups['pin_indicator']['vertices'])
     assert np.all(points[:, 0] < 0)
     assert np.all(points[:, 1] > 0)
+
+
+def test_dispatch_only_accepts_exact_order():
+    from pathlib import Path
+    import pytest
+    from kicad_agents.specialized_render_dispatch import _lc709203_args
+    part = 'electronic_ic_power_management_battery_fuel_gauge_wlcsp_9_onsemi_lc709203fxe_01mh'
+    assert _lc709203_args(part, Path('tmp')) == ['--output', 'tmp']
+    with pytest.raises(ValueError):
+        _lc709203_args('other', Path('tmp'))

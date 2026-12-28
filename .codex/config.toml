@@ -13,21 +13,16 @@ sandbox = "mxc"
 
 [features]
 apps = false
-browser_use = false
+browser_use = true
 computer_use = false
 
-# This project hosts the local Qwen intake workflow; web access is routed
-# through search_tool_robo. These settings are project-wide for any model.
-[plugins."browser@openai-bundled"]
-enabled = false
+# Local Qwen uses search_tool_robo. Inherit the user's Browser plugin and
+# node_repl settings so Codex can also use the in-app browser.
 
 [plugins."unified-computer-use@openai-bundled"]
 enabled = false
 
 [plugins."computer-use@openai-bundled"]
-enabled = false
-
-[mcp_servers.node_repl]
 enabled = false
 
 [mcp_servers.search_tool_robo]

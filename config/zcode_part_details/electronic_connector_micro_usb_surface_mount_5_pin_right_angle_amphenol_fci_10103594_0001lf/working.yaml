@@ -1,0 +1,81 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_7: amphenol_fci
+taxonomy_8: 10103594_0001lf
+manufacturer: Amphenol FCI
+part_number_manufacturer: 10103594-0001LF
+name_readable_override: Amphenol FCI 10103594-0001LF right-angle Micro USB Type B receptacle with shell tabs
+product_url: https://jlcpcb.com/partdetail/AmphenolICC-101035940001LF/C428495
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588905180670119936-C428495.pdf
+datasheet_note: FCI drawing 10103594 Rev A, released 2010, sheet 1. Micro-USB B-type receptacle. Product numbering
+  10103594 – 0001 LF, material table, front and bottom views, recommended PCB pattern.
+part_number_jlcpcb: C428495
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10103594_0001lf
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: passive
+  pin_2:
+    number: '2'
+    name: D-
+    type: passive
+  pin_3:
+    number: '3'
+    name: D+
+    type: passive
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHIELD
+    type: passive
+dimensions_mm:
+  length: 8.04
+  width: 5.94
+  height: 2.99
+  shell_width: 7.5
+  shell_depth: 5.0
+  shell_height: 2.45
+  terminal_pitch: 0.65
+  front_slot_spacing: 5.45
+  rear_slot_spacing: 4.85
+electrical:
+  interface: Micro USB Type B receptacle
+  contacts: Copper alloy, gold over nickel
+  housing: Black thermoplastic
+  shield: Stainless steel, tin over nickel
+  ratings: Current and voltage limits are not specified on this drawing. Verify in the product specification
+    before use.
+drawing_handoff:
+  package_reference: Hybrid mounting. Five SMT contacts, shell feet and four tabs entering plated slots.
+  dimensions: 7.50 × 5.00 mm shell. Reference width 8.04 mm across lips. Approximate overall depth 5.94 mm
+    including tails. Overall height 2.99 mm reference, shell 2.45 mm.
+  orientation: Mating face towards the lower PCB edge. Front view terminal 1 left, terminal 5 right. Connect
+    each metal shell land to SH. Pin 5 remains separate.
+  marking: The manufacturer drawing shows spring cutouts and the shaped mouth. No fixed legend specified. Omit
+    lettering and drawing callouts. Production appearance unverified.
+  model_reference: Nickel-tone metal shield, black tongue, gold contacts. Spring slots, entry flares and tab
+    profiles approximate. The exact KiCad STEP reference is missing locally.
+  land_pattern: FCI sheet 1 with engineering adjustments. Signal pads 0.40 × 1.75 mm on 0.65 mm centres. Four
+    plated slots 0.65 × 1.05 and 0.70 × 1.20 on 4.85 and 5.45 mm centres. Reduced non-overlapping SH lands
+    replace the contiguous side copper. The stock KiCad master separates centre shell pads 6 from SH. Check
+    copper, paste and retention before fabrication.
+  board_evidence: Guide rank 8. Seven named FCI values, eleven generic. All 18 have five signal names. Seven
+    layouts use clusters of drills and eleven require milling inspection. CONN-13711 is an internal code. 4UCON
+    20329 has 7.2 mm shell slots and separate locators. The RocketScream schematic-only interface does not
+    establish a physical replacement.
+  assembly: Board edge at Y +2.76 mm from footprint origin. Verify tab slots, solder fillets, overhang and
+    PCB routing against FCI Rev A. Do not infer a chassis bond or approve the legacy milling.

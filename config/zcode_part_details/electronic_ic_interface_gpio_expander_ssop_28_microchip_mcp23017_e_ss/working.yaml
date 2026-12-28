@@ -1,0 +1,155 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: gpio_expander
+taxonomy_5: ssop_28
+taxonomy_14: microchip
+taxonomy_15: mcp23017_e_ss
+manufacturer: Microchip
+part_number_manufacturer: MCP23017-E/SS
+product_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588940865410228224-C639770.pdf#page=38
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588940865410228224-C639770.pdf
+datasheet_note: Microchip DS20001952D pp. 1 and 11 for SSOP pins and port restrictions, p. 26 for the mark,
+  pp. 34–36 for package and land pattern, p. 38 for the exact order. Family document reused from the QFN version.
+procurement_notes: E temperature range, SS package. No distributor code assigned. Do not substitute the ML
+  package or use its pin numbering.
+dimensions_mm:
+  length: 10.2
+  width: 5.3
+  maximum_height: 2.0
+  lead_pitch: 0.65
+  overall_width_across_leads: 7.8
+electrical:
+  supply_voltage: 1.8 to 5.5 V
+  interface: I²C up to 1.7 MHz subject to supply
+  operating_temperature: −40 to +125 °C
+  port_restriction: GPB7 and GPA7 are outputs only per revision D
+pins:
+  pin_1:
+    number: '1'
+    name: GPB0
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: GPB1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: GPB2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GPB3
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GPB4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: GPB5
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: GPB6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: GPB7
+    type: output
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VSS
+    type: power_in
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: SCL
+    type: input
+  pin_13:
+    number: '13'
+    name: SDA
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: A0
+    type: input
+  pin_16:
+    number: '16'
+    name: A1
+    type: input
+  pin_17:
+    number: '17'
+    name: A2
+    type: input
+  pin_18:
+    number: '18'
+    name: RESET
+    type: input
+  pin_19:
+    number: '19'
+    name: INTB
+    type: output
+  pin_20:
+    number: '20'
+    name: INTA
+    type: output
+  pin_21:
+    number: '21'
+    name: GPA0
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: GPA1
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: GPA2
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: GPA3
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: GPA4
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: GPA5
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: GPA6
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: GPA7
+    type: output
+kicad:
+  symbol: Interface_Expansion:MCP23017x-x-SS
+  machine_solder: Package_SO:SSOP-28_5.3x10.2mm_P0.65mm
+drawing_handoff:
+  package_reference: DS20001952D SSOP, C04-073 Rev C, pp. 34–35.
+  dimensions: Body 10.20 × 5.30 mm nominal, 7.80 mm lead span, 2.00 mm maximum height. Pitch 0.65 mm.
+  orientation: Top view with pin 1 by the index dot. Number down the left row when the package long axis is
+    vertical. Pins 11 and 14 are NC. Pin 12 is the I²C clock, labelled SCK in the KiCad symbol.
+  marking: Page 26 shows MCP23017 over E/SS, with pin 1 at bottom left. Omit the optional finish symbol, logo
+    and variable trace code.
+  marking_source: datsheet.pdf p. 26, 28-lead SSOP example.
+  land_pattern: Page 36 gives 7.00 mm between rows, 0.45 × 1.85 mm maximum pads. KiCad uses 7.00 mm and 0.40
+    × 1.90 mm. Review the extra 0.05 mm length for assembly.
+  board_evidence: Both IC1 references have 26 matching signal names and no net on 11 or 14. They use 7.25 mm
+    rows and 0.40 × 1.50 mm pads. Board assignment and assembly remain open.
+  model_reference: KiCad SSOP-28_5.3x10.2mm_P0.65mm. Scale 2.10 mm STEP height to the documented 2.00 mm maximum.
+name_readable_override: Microchip MCP23017-E/SS 16-bit I²C GPIO expander

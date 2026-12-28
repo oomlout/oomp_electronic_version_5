@@ -1,7 +1,7 @@
 """Stage AP3429A with its datasheet-derived manufacturer logo.
 
-The small source image was extracted from the p. 9 top-view marking diagram;
-its size and finish in this display render are illustrative. The KiCad index
+The logo is taken from the clearer AP3012 p. 7 legend and matches the AP3429
+p. 9 marking diagram. Its size and finish are illustrative. The KiCad index
 spot still requires an exact-order photograph. Prototype output stays staged.
 """
 import argparse
@@ -14,8 +14,8 @@ from PIL import Image, ImageChops
 from kicad_agents import display_render as renderer
 
 PART = 'electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1'
-LOGO = renderer.ROOT / 'source_file/display_render/evidence' / PART / 'datasheet_p9_logo_mask.png'
-LOGO_SHA256 = '28d79087056431234331a3557825b268542ebb118828b293cbaed0f4ca3f66aa'
+LOGO = renderer.ROOT / 'source_file/display_render/evidence/diodes_ap3012_legend_logo/logo_mask.png'
+LOGO_SHA256 = 'b5431214a9a7d493c205b0f9be378a80b01f72cf8e68b1973d341d8259de78c3'
 MAT_TEXTURE_HOOK = True
 original_textures = renderer.create_textures
 
@@ -64,7 +64,7 @@ def main():
     manifest = json.loads(path.read_text(encoding='utf8'))
     manifest['model']['adapter_sha256'] = digest
     manifest['model']['logo_mask_sha256'] = LOGO_SHA256
-    manifest['model']['material_note'] = 'Logo extracted from datasheet p. 9; size and finish illustrative. Index spot unverified.'
+    manifest['model']['material_note'] = 'Logo extracted from AP3012 datasheet p. 7 legend; AP3429 p. 9 shows the same symbol. Size and finish illustrative; index spot unverified.'
     manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
     path.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf8')
 

@@ -34,6 +34,15 @@ For `documented` codes read the cited PDF page, counting from one in the local `
 
 Set `$id` to one full register ID. Use a single worker. Make sure no other batch process is running. Run each command separately and check its exit status.
 
+For a new component, perform the definition check and normal population before
+installing staged images into `parts/<id>/data/display_render`. An otherwise
+empty `parts/<id>` directory with only renders has no `working.yaml` ownership
+record: the definition check will correctly stop with “belongs to another
+source”. Do not create that directory ahead of population. If this has already
+happened, preserve the staged files, verify the render manifest ID and the
+exact component definition, and restore source ownership before retrying; do
+not bypass the ownership check or overwrite an existing `working.yaml`.
+
 ```powershell
 $env:OOMP_RENDER_BACKEND = 'scalar'
 $env:OOMP_DETAILED_RENDER_PYTHON = (Resolve-Path 'tmp/intake_render_env/Scripts/python.exe').Path

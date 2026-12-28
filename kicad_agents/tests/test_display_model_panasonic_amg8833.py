@@ -11,7 +11,14 @@ def test_grid_eye_envelope_and_roles():
     contacts = np.asarray(groups['termination']['vertices'])
     centres = np.unique(np.round(contacts[:, 0], 2))
     assert len(centres) == 14  # two edges for each of seven contacts per row
-    assert contacts[:, 1].min() == -4 and contacts[:, 1].max() == 4
+    assert np.isclose(contacts[:, 1].min(), -4)
+    assert np.isclose(contacts[:, 1].max(), 4)
+    # Terminations reach the top of the 1.5 mm base at both exposed sides.
+    for y in (-4, 4):
+        side = contacts[np.isclose(contacts[:, 1], y)]
+        assert np.isclose(side[:, 2].min(), 0)
+        assert np.isclose(side[:, 2].max(), 1.5)
+        assert len(np.unique(np.round(side[:, 0], 2))) == 14
 
 
 def test_lens_is_offset_to_right_of_package_centre():

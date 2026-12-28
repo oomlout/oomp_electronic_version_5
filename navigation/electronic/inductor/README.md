@@ -1,7 +1,7 @@
 # Electronic / Inductor
 
 [Up one level](../README.md)
-This category contains 24 parts in total.
+This category contains 31 parts in total.
 
 ## Categories
 

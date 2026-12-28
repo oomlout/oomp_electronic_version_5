@@ -54,18 +54,17 @@ def main():
     args = parser.parse_args()
     if not Path(args.output).resolve().is_relative_to((renderer.ROOT / 'tmp/candidates').resolve()):
         raise ValueError('Prototype output must stay in tmp/candidates')
-    renderer.RECIPES = renderer.ROOT / 'tmp/candidates/taj_logo_draft_recipe.json'
     digest = renderer.digest(__file__)
     with patch.object(renderer, 'create_textures', create_textures):
         renderer.generate(args.part, output=args.output, pixels=args.pixels, samples=args.samples, force=True)
+    if renderer.digest(__file__) != digest or renderer.digest(LOGO) != LOGO_SHA256:
+        raise RuntimeError('Adapter or source-derived logo changed during rendering')
     path = Path(args.output) / 'manifest.json'
     manifest = json.loads(path.read_text(encoding='utf8'))
-    manifest['recipe']['marking']['appearance_status'] = ('AVX TAJ datasheet p. 1 shows a manufacturer triangle, 106 C and anode band. Font and placement are illustrative; variable production ID omitted.')
-    manifest['recipe_sha256'] = hashlib.sha256(json.dumps(manifest['recipe'], sort_keys=True).encode()).hexdigest()
     manifest['model']['adapter_sha256'] = digest
     manifest['model']['marking_symbol_sha256'] = {'logo': LOGO_SHA256}
     manifest['model']['material_note'] = 'AVX TAJ datasheet p. 1 logo; ink and placement illustrative; production ID omitted.'
-    manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + manifest['recipe_sha256'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
+    manifest['input_fingerprint'] = hashlib.sha256((manifest['input_fingerprint'] + digest + LOGO_SHA256).encode('ascii')).hexdigest()
     path.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf8')
 
 

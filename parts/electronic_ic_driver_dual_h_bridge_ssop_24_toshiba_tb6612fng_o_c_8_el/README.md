@@ -6,9 +6,27 @@ Find this part by its short code **`6R668`** or the three words **public useless
 
 
 
-![Toshiba TB6612FNG dual DC motor driver provisional KiCad model](data/intake_render/mat.png)
 
-Provisional illustration from the selected KiCad model. The text is a scene label, not a verified package marking. [Studio close-up](data/intake_render/render.png) · [Open Blender scene](data/intake_render/scene.blend) · [Render provenance](data/intake_render/manifest.json)
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Toshiba TB6612FNG dual DC motor driver on the millimetre mat](data/display_render/mat.png) | ![Toshiba TB6612FNG dual DC motor driver studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Display-only Toshiba SSOP24 nominal 7.8 x 5.6 mm body, 7.6 mm lead span and 0.65 mm pitch. Lead section, finish and index size illustrative. The photographed sample shows TB and 6612FNG; sample trace characters omitted. Typeface and location illustrative; manufacturer sample layout may vary.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881773250297856-C88224.pdf)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -17,7 +35,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body 7.80 &#x00D7; 5.60 mm, 7.60 mm lead span, 1.60 mm maximum height and 0.65 mm pitch.
 - **land pattern** — Source SSOP24 has 0.40 &#x00D7; 1.25 mm pads at 7.25 mm row spacing. KiCad default is a generic SSOP-24. Verify toe and heel before fabrication.
-- **marking** — Retain index. No fixed print layout verified.
+- **marking** — "TB\n6612FNG". JLCPCB sample only. Retain index. Omit sample trace row. Exact layout may vary.
+- **marking source** — https://rs.jlcpcb.com/smt-static/inner/image/component/8821346819427393536-C88224-front.jpg
 - **model reference** — KiCad nominal body 8.2 &#x00D7; 5.3 mm differs from Toshiba. Use manufacturer limits for clearances.
 - **orientation** — Pin 1 AO1 at index. Wire both contacts of each motor output and ground pair. Pin 24 VM1. Standby is active low.
 - **package reference** — Toshiba SSOP24-P-300-0.65A.
@@ -161,6 +180,8 @@ Toshiba TB6612FNG, 1 October 2014. Pin table on p. 2 and operating limits on p. 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -177,6 +198,8 @@ Toshiba TB6612FNG, 1 October 2014. Pin table on p. 2 and operating limits on p. 
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |

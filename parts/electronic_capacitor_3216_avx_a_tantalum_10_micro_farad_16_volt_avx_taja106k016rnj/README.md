@@ -1,6 +1,6 @@
 # KYOCERA AVX TAJA106K016RNJ 10 &#x00B5;F 16 V &#x00B1;10% tantalum capacitor
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/10_micro_farad/16_volt/avx/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`60FYIX`** or the three words **old rent power**.
 
@@ -18,7 +18,7 @@ Find this part by its short code **`60FYIX`** or the three words **old rent powe
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-Generic KiCad Kemet A-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. TAJ Rev 3 pp. 1&#x2013;2. Illustrative 106 C marking and positive stripe. Lot ID and logo omitted. Finish, lettering and placement may differ.
+Generic KiCad Kemet A-case model scaled to the TAJ nominal height; yellow body, polarity stripe, shape and metal finish are illustrative. Stripe indicates the positive anode. 106 C, manufacturer mark and anode stripe follow the TAJ diagram. Font, ink and placement are illustrative; variable production ID omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step)
 
@@ -197,6 +197,8 @@ KYOCERA AVX TAJ, TDS-PTNO-0024 Rev 3. PDF p. 1 case A, polarity, ratings and ord
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj)
 
 
+
+[Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/10_micro_farad/16_volt/avx/README.md)
 
 
 ---

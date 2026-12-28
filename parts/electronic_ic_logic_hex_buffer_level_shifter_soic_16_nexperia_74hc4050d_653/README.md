@@ -18,7 +18,7 @@ Find this part by its short code **`8SJ0E`** or the three words **throw rigid sa
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad package illustration. Materials and finish are illustrative. "74HC4050D". JLCPCB sample only. SO16 sample. Omit lot and plant codes. Typography and placement are illustrative. Variable codes are omitted.
+KiCad package illustration. Materials and finish are illustrative. One supplier sample shows stable type code and dark recessed-looking pin-one mark below-left. Typeface and finish illustrative; lot and trace fields omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
 

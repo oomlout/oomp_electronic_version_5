@@ -1,0 +1,65 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: microchip
+taxonomy_15: mic5219_3_3ym5_tr
+name_readable_override: Microchip MIC5219-3.3YM5-TR 3.3 V fixed low-dropout regulator, 500 mA peak
+manufacturer: Microchip
+part_number_manufacturer: MIC5219-3.3YM5-TR
+part_number_jlcpcb: C29613
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MIC5219_3_3YM5TR/C29613
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586199085103648768-C29613.pdf
+datasheet_note: Micrel MIC5219 M0371-061809 June 2009. Lead-free M5 marking table p. 2, pinout and ratings
+  pp. 3–4, capacitor and thermal guidance pp. 9–11, M5 drawing p. 13. Microchip order suffix from C29613.
+kicad:
+  symbol: Regulator_Linear:MIC5219-3.3YM5
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: BYP
+    type: input
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 1.1
+  lead_span: 2.8
+  terminal_pitch: 0.95
+electrical:
+  output_voltage: 3.3 V fixed
+  peak_current: 500 mA, subject to thermal and duty-cycle limits
+  input_voltage: 2.5 to 12 V device range. Allow dropout above the 3.3 V rail.
+  enable: Active high, low or open disables the output
+  junction_temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: Lead-free YM5 fixed-output part, SOT-23-5. No exposed pad or external feedback divider.
+  dimensions: Body 2.90 × 1.60 mm, lead span 2.80 mm, pitch 0.95 mm. Nominal overall height 1.10 mm.
+  orientation: Page 2 top view with IN upper right and EN upper left. Rotate text 90° counterclockwise to put
+    pin 1 at upper left with the three leads down the left side.
+  marking: LG33 with only the LG prefix underlined, Pb-free column p. 2. Omit production codes. Typeface illustrative.
+  land_pattern: KiCad SOT-23-5, 0.60 × 1.325 mm pads on 2.275 mm rows. No exposed pad. Confirm solder process
+    with assembler.
+  model_reference: KiCad SOT-23-5 model. Scale overall height to the M5 nominal 1.10 mm. Use the lead-free
+    legend rather than the adjustable LGAA example.
+  board_evidence: Guide rank 11. 15 SOT23-5 layouts on 0.95 mm pitch and 2.6002 mm rows. EN follows IN on 14,
+    PWRCTL on one. Pin 4 is open on 13, N$70 or N$26 on two. Check bypass components, output nets and VREG-09872
+    procurement before assigning.
+  assembly: Check output stability and thermal limits. At 3.3 V use at least 1 µF output with BYP open or 2.2
+    µF with 470 pF bypass. Never assume continuous 500 mA in this package.

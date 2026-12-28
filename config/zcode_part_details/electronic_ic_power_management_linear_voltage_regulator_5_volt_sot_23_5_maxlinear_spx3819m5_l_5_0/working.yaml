@@ -1,0 +1,60 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: sot_23_5
+taxonomy_14: maxlinear
+taxonomy_15: spx3819m5_l_5_0
+manufacturer: MaxLinear
+part_number_manufacturer: SPX3819M5-L-5-0
+product_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586173745958019072-C9055.pdf#page=4
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586173745958019072-C9055.pdf
+datasheet_note: Exar SPX3819 Rev. 2.0.2, May 2014. Operating limits p. 2, pin functions p. 3, exact ordering
+  code and marking p. 4, M5 drawing p. 11. Family document reused from the 3.3 V version.
+procurement_notes: Bulk. The /TR option has separate packaging. See the family ordering table. No distributor
+  stock number assigned. Board population remains unverified.
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  maximum_height: 1.45
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.8
+electrical:
+  input_voltage: 2.5 to 16 V, allow dropout margin
+  output_voltage: 5.0 V fixed
+  output_current: 500 mA subject to thermal limits
+  enable: Active high. Low or open disables output.
+  junction_temperature: -40 to +125 °C operating
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: BP
+    type: input
+  pin_5:
+    number: '5'
+    name: OUT
+    type: power_out
+kicad:
+  symbol: Regulator_Linear:SPX3819M5-L-5-0
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+drawing_handoff:
+  marking: SPX3819M5-L-5-0 uses M3WW on p. 4. Show only M3. Omit the variable production week WW.
+  marking_source: datsheet.pdf p. 4
+  package_reference: M5 SOT-23-5.
+  dimensions: Body 2.9 × 1.6 mm. Height up to 1.45 mm. Pitch 0.95 mm. Typical lead span 2.8 mm.
+  orientation: Top view with pins 1 to 3 down the left. Fixed version uses pin 4 for bypass. No exposed pad.
+  land_pattern: Exar p. 11 recommends 0.69 × 0.99 mm lands on 2.59 mm rows. KiCad default uses 0.60 × 1.325
+    mm on 2.275 mm rows. Both use 0.95 mm pitch. Check process requirements before fabrication.
+  model_reference: Package_TO_SOT_SMD:SOT-23-5. Limit display height to 1.45 mm using the reviewed 3.3 V scene.
+name_readable_override: MaxLinear SPX3819M5-L-5-0 5.0 V 500 mA linear regulator

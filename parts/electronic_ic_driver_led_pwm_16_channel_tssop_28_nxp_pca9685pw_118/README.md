@@ -1,6 +1,6 @@
 # NXP PCA9685PW,118 16-channel 12-bit I&#x00B2;C PWM LED controller
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/led_pwm_16_channel/tssop_28/nxp/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`27XJ4`** or the three words **decline despair best**.
 
@@ -18,7 +18,7 @@ Find this part by its short code **`27XJ4`** or the three words **decline despai
 <details>
 <summary>Model sources, markings and limitations</summary>
 
-KiCad TSSOP-28 nominal 6.4 x 9.7 x 1.1 mm, consistent with NXP SOT361-1 p. 44. Materials are illustrative. NXP specifies PCA9685PW; a low-resolution retained sample supports pin-one relationship. Exact font and placement are illustrative; logo and production details omitted.
+KiCad TSSOP-28 nominal 6.4 x 9.7 x 1.1 mm, consistent with NXP SOT361-1 p. 44. Materials are illustrative. NXP specifies PCA9685PW; the retained supplier sample supports the NXP logo and pin-one relationship. Typeface, precise placement and index finish are illustrative; variable production rows are omitted.
 
 [Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-28_4.4x9.7mm_P0.65mm.step)
 
@@ -226,6 +226,8 @@ NXP PCA9685 Rev. 4, 16 April 2015. Features on p. 1, orders and marking on p. 4,
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118)
 
 
+
+[Browse this category](../../navigation/electronic/ic/driver/led_pwm_16_channel/tssop_28/nxp/README.md)
 
 
 ---
