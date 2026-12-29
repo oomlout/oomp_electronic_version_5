@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_tft_1_54_inch_240_x_240_pixel_22_pin_qin_tang_sheng_shi_qt154h2201",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "qt154h2201",
+    "represented_manufacturer": "Shenzhen Qin Tang Sheng Shi",
+    "represented_mpn": "QT154H2201",
+    "model": {
+      "relative_path": "kicad_agents/display_model_qt154h2201.py",
+      "sha256": "573b9ebb96ad2d3be0303b141817b69364ee2209069c25b6b81a3ef6f23f65f0",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/4421/4421_specs.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        31.52,
+        60.1,
+        1.72
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "lens",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_tft_1_54_inch_240_x_240_pixel_22_pin_qin_tang_sheng_shi_qt154h2201/datsheet.pdf",
+        "sha256": "39932fd678d484945f1094a09a0276b58bcee076965df75c088cb2db0b41b551",
+        "document": "\u6df1\u5733\u79e6\u5510\u76db\u4e16\u79d1\u6280\u6709\u9650\u516c\u53f8 QT154H2201 V1.0 via Adafruit 4421. Specs p. 3, pins p. 4, power pp. 5 and 7. Dimensions, contact side, SPI and MCU connections p. 14.",
+        "page": 14,
+        "source_record": "config/zcode_part_details/electronic_display_tft_1_54_inch_240_x_240_pixel_22_pin_qin_tang_sheng_shi_qt154h2201/working.yaml",
+        "rule": "No front legend in https://cdn-shop.adafruit.com/970x728/4421-02.jpg. Rear https://cdn-shop.adafruit.com/970x728/4421-01.jpg has a different apparent flex prefix, contact numbers, backlight codes and date. Do not transfer them to the QT panel."
+      },
+      "appearance_status": "No front legend in https://cdn-shop.adafruit.com/970x728/4421-02.jpg. Rear https://cdn-shop.adafruit.com/970x728/4421-01.jpg has a different apparent flex prefix, contact numbers, backlight codes and date. Do not transfer them to the QT panel."
+    },
+    "appearance_status": "Unfolded, front up, unpowered. Panel outline and active area position from p. 14. Flex taper, 11.50 mm assumed width, copper routes, layers and finish illustrative. No claim of connector fit.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "lens",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0fe164040328d7a7e83e9a4ff899f93166caef1513ac207696b0dd5a222a8f74",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "9265385bc97930bd8e2368fd01a271db9785109f264cb0fc86370e908e9c8b29",
+  "model": {
+    "relative_path": "kicad_agents/display_model_qt154h2201.py",
+    "sha256": "573b9ebb96ad2d3be0303b141817b69364ee2209069c25b6b81a3ef6f23f65f0",
+    "actual_bounds_mm": [
+      31.52,
+      60.1,
+      1.72
+    ],
+    "source_face_colours": {
+      "ceramic": 2,
+      "coating": 2,
+      "lens": 1,
+      "pin_indicator": 1,
+      "termination": 44
+    },
+    "triangle_count": 12168,
+    "source_header": "\"\"\"QT154H2201 unlit with unfolded flex. Illustration only. See width conflict.\"\"\"\nPART = \"electronic_display_tft_1_54_inch_240_x_240_pixel_22_pin_qin_tang_sheng_shi_qt154h2201\"\nPACKAGE = \"qt154h2201\"\nBOUNDS = [31.52, 60.10, 1.72]\nPAGE = 14\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.78, .78, .76], .44),\n    \"coating\": (\"plastic\", [.002, .002, .003], .17),\n    \"lens\": (\"plastic\", [.005, .007, .010], .10),\n    \"termination\": (\"metal\", [.83, .47, .15], .32),\n    \"pin_indicator\": (\"plastic\", [.51, .17, .009], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    def flat(points, z, height):\n        return cq.Workplane(\"XY\", origin=(0,0,z)).polyline(points).close().extrude(height)\n\n    yield \"ceramic\", box(0,12.50,0,31.52,35.10,1.18).edges(\"|Z\").fillet(.27).val()\n    bezel = box(0,12.50,1.18,31.12,34.66,.54).edges(\"|Z\").fillet(.24).edges(\">Z\").fillet(.09)\n    window = box(0,13.95,1.66,28.32,28.32,.10)\n    yield \"coating\", bezel.cut(window).val()\n    yield \"lens\", box(0,13.95,1.66,28.32,28.32,.056).val()\n    # 11.50 is illustrative. 10.01 in the drawing is less than the contact span.\n    outline = [(-10.55,-5.05),(10.55,-5.05),(5.75,-15.10),(5.75,-30.05),\n               (-5.75,-30.05),(-5.75,-15.10),(-7.12,-15.10),(-7.12,-12.25)]\n    flex = flat(outline, .52, .14)\n    lead = [(-12.1,-5.05),(-10.80,-5.05),(-10.80,-8.12),(-8.80,-8.12),\n            (-7.,-9.),(-7.,-10.4),(-9.,-9.38),(-12.1,-9.38)]\n    yield \"pin_indicator\", flex.union(flat(lead,.52,.14)).edges(\"|Z\").fillet(.18).val()\n    yield \"coating\", box(0,-28.30,.66,11.50,3.50,.14).val()\n    yield \"ceramic\", box(0,-27.92,.80,11.50,.12,.008).val()\n    for i in range(22):\n        x = 5.25 - i*.50\n        yield \"termination\", box(x,-28.30,.50,.30,3.50,.02).val()\n        a = x*1.80\n        trace = [(x-.035,-26.54),(x+.035,-26.54),(x+.035,-14.4),\n                 (a+.035,-6.3),(a+.035,-5.1),(a-.035,-5.1),\n                 (a-.035,-6.3),(x-.035,-14.4)]\n        yield \"termination\", flat(trace,.66,.008).val()\n",
+    "generator_sha256": "573b9ebb96ad2d3be0303b141817b69364ee2209069c25b6b81a3ef6f23f65f0",
+    "adapter_sha256": "377ce46393ca991bec1da503b0ad5a538e08aef7dd7925ec09e94e797d762628"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "39932fd678d484945f1094a09a0276b58bcee076965df75c088cb2db0b41b551"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.43,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.005,
+            0.007,
+            0.01
+          ]
+        },
+        "alpha": 0.1,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 60.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "lens",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f3c1560bf46157842db1932c395d44db2d9fb948a827f0b12f6e93dafc81ae11",
+      "bytes": 198099
+    },
+    "preview.webp": {
+      "sha256": "7819ff598da29e4ed7606f507da170b61983dd10eae9158f89974df80d191018",
+      "bytes": 5254
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "hr861153c",
+    "represented_manufacturer": "HanRun",
+    "represented_mpn": "HR861153C",
+    "model": {
+      "relative_path": "kicad_agents/display_model_hr861153c.py",
+      "sha256": "cb93d26597d71a7e36ddf5811864d57ff9ff21d2699b06a7a5bba80f792a0cc7",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/2094541381a18a5bff6454bf5ebc1136.pdf?productCode=C19724782",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        17.98,
+        21.6,
+        18.26
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "gold",
+        "yellow",
+        "green"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "HanRun\nHR861153C",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c/datsheet.pdf",
+        "sha256": "f9fd1e86b5bbf8bd0254f9bf3ca52c271860f294b5fbcc10ae4b85e852f3d406",
+        "document": "HanRun HR861153C Rev 00 pp. 1-2. P8 NC internally, physically absent per p. 2. LCSC C19724782 listing confirms marking.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c/working.yaml",
+        "rule": "HanRun and HR861153C on shield per p. 2 top view and https://assets.lcsc.com/images/lcsc/900x900/20240116_HANRUN-Zhongshan-HanRun-Elec-HR861153C_C19724782_front.jpg (plain type, omit date and agency marks)."
+      },
+      "appearance_status": "HanRun and HR861153C on shield per p. 2 top view and https://assets.lcsc.com/images/lcsc/900x900/20240116_HANRUN-Zhongshan-HanRun-Elec-HR861153C_C19724782_front.jpg (plain type, omit date and agency marks).",
+      "physical_aspect": true,
+      "maximum_width_mm": 11.7,
+      "maximum_height_mm": 4.75,
+      "offset_y_mm": 4.85
+    },
+    "appearance_status": "Drawing p. 2. Display entry at -Y. Interpret depth and body height at maximum, tail length at minimum, post shapes and spring profiles approximate.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "gold",
+      "yellow",
+      "green"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "348e04d9bd407ba40724b72cb3e4530c110510c893a33099d9106a2c343bff0f",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "48c114d671bafd2c913b15a3490f4d201317a7067ca056eb7f21d847ce1ed73b",
+  "model": {
+    "relative_path": "kicad_agents/display_model_hr861153c.py",
+    "sha256": "cb93d26597d71a7e36ddf5811864d57ff9ff21d2699b06a7a5bba80f792a0cc7",
+    "actual_bounds_mm": [
+      17.98,
+      21.6,
+      18.26
+    ],
+    "source_face_colours": {
+      "yellow": 1,
+      "ceramic": 3,
+      "termination": 21,
+      "green": 1,
+      "coating": 1,
+      "gold": 8
+    },
+    "triangle_count": 8024,
+    "source_header": "\"\"\"HanRun HR861153C Rev 00 p. 2. Port at -Y. Shield springs illustrative.\"\"\"\nPART = \"electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c\"\nPACKAGE = \"hr861153c\"\nPAGE = 2\nBOUNDS = [17.98, 21.6, 18.26]\nMARKING = dict(policy=\"verified_literal\", text=\"HanRun\\nHR861153C\", physical_aspect=True,\n               maximum_width_mm=11.7, maximum_height_mm=4.75, offset_y_mm=4.85)\nINK = (\"metal\", [.78, .64, .39], .45)\nMATERIALS = {\"coating\": (\"metal\", [.54, .54, .53], .39),\n             \"ceramic\": (\"plastic\", [.012, .012, .014], .39),\n             \"termination\": (\"metal\", [.58, .57, .51], .35),\n             \"gold\": (\"metal\", [.88, .52, .11], .28),\n             \"yellow\": (\"plastic\", [.96, .76, .033], .24),\n             \"green\": (\"plastic\", [.07, .44, .042], .24)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    shield = box(0, 0, 0, 16, 21.6, 13.95).edges(\"|Y\").fillet(.27)\n    shield = shield.cut(box(0, -.3, -.1, 15.48, 21.84, 13.78))\n    insert = box(0, -.04, .09, 15.46, 21.12, 13.58)\n    for z, w, h in ((3.72, 12.13, 8.57), (2.24, 6.8, 1.60), (1., 4.4, 1.3)):\n        insert = insert.cut(box(0, -4.7, z, w, 13.5, h))\n    for side, colour in ((-1, \"yellow\"), (1, \"green\")):\n        x = side*5.65\n        insert = insert.cut(box(x, -10., 1., 2.94, 2.1, 2.20))\n        yield colour, box(x, -9.89, 1.04, 2.86, 1.79, 2.12).edges(\"|Y\").fillet(.19).val()\n        peg = cq.Workplane(\"XY\", origin=(side*5.715, .12, 0)).circle(1.54).extrude(-3.05)\n        yield \"ceramic\", peg.edges(\"<Z\").chamfer(.34).cut(box(side*5.715, .12, -3.2, .54, 4., 2.8)).val()\n        yield \"termination\", box(side*7.745, 3.17, -3.05, .32, 1.26, 3.05).val()\n        shield = shield.cut(box(side*3, -7.95, 13.55, 2.24, 5.95, .65))\n        leaf = [(-10.8, 13.67), (-7., 14.93), (-5.1, 14.7), (-5.1, 14.97),\n                (-7., 15.21), (-10.8, 13.95)]\n        yield \"termination\", cq.Workplane(\"YZ\", origin=(side*3-1., 0, 0)).polyline(leaf).close().extrude(2.).val()\n        spring = [(side*x, y) for x, y in [(8., -10.8), (8.99, -7.35), (8.66, -5.75),\n                                           (8.43, -5.75), (8.74, -7.35), (7.76, -10.75)]]\n        for z in (2.9, 8.25):\n            shield = shield.cut(box(side*7.88, -8.12, z-.10, .5, 5.54, 2.76))\n            yield \"termination\", cq.Workplane(\"XY\", origin=(0, 0, z)).polyline(spring).close().extrude(2.55).val()\n        for offset in (4.085, 6.625):\n            yield \"termination\", box(side*offset, -3.96, -3.05, .47, .45, 3.14).val()\n    yield \"coating\", shield.val()\n    yield \"ceramic\", insert.val()\n    for i in range(8):\n        wire = cq.Solid.makeCylinder(.2, 10.40, ((i-3.5)*1.016, -8., 12.1), (0, 10.25, -1.75))\n        yield \"gold\", wire\n    for n in range(1, 11):\n        if n != 8:\n            yield \"termination\", box((n-5.5)*1.27, 9.01 if n%2 else 6.47, -3.05, .43, .36, 3.14).val()\n",
+    "generator_sha256": "cb93d26597d71a7e36ddf5811864d57ff9ff21d2699b06a7a5bba80f792a0cc7",
+    "adapter_sha256": "2089f77ff69e7e0dfd319dca6aa89157e2cebad86f34cb2493ef2d40f839d6b9"
+  },
+  "marking": {
+    "text": "HanRun\nHR861153C",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f9fd1e86b5bbf8bd0254f9bf3ca52c271860f294b5fbcc10ae4b85e852f3d406"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.78,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.54,
+              0.54,
+              0.53
+            ]
+          },
+          "roughness": 0.39,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.78,
+              0.64,
+              0.39
+            ]
+          },
+          "roughness": 0.45,
+          "metallic": 1.0
+        }
+      },
+      "gold": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.88,
+            0.52,
+            0.11
+          ]
+        },
+        "roughness": 0.28,
+        "metallic": 1.0
+      },
+      "yellow": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.96,
+            0.76,
+            0.033
+          ]
+        },
+        "alpha": 0.24,
+        "int_ior": 1.52
+      },
+      "green": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.07,
+            0.44,
+            0.042
+          ]
+        },
+        "alpha": 0.24,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 21.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "yellow",
+      "ceramic",
+      "termination",
+      "green",
+      "coating",
+      "gold"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "fde5eee887a7d16f95439af65b246ee70a67adee47c3216fc42e0d3f3e856b86",
+      "bytes": 223550
+    },
+    "preview.webp": {
+      "sha256": "5ab398713efe190e1046389d4f51f853eede66c0b075c10f8e7451d401d783f0",
+      "bytes": 6424
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_capacitor_array_4_x_0603_33_pico_farad_8_pin_kyocera_avx_w3a45a330kat2a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "capacitor_array",
+    "package": "w3a45a330kat2a",
+    "represented_manufacturer": "KYOCERA AVX",
+    "represented_mpn": "W3A45A330KAT2A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_w3a45a330kat2a.py",
+      "sha256": "a80438e57983ccba19e41db264fee1777d516a3e025cc4d3b1ddbbdafaf79096",
+      "source_url": "https://datasheets.kyocera-avx.com/CapArray.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.2,
+        1.6,
+        1.35
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_capacitor_array_4_x_0603_33_pico_farad_8_pin_kyocera_avx_w3a45a330kat2a/datsheet.pdf",
+        "sha256": "e7e2204619914ccd81f43def95669438de825cca667d4de0a78c82539723a0b3",
+        "document": "KYOCERA AVX Capacitor Array pp. 2\u20133, 6. Exact DigiKey listing. Four elements, commercial Ni/Sn, 7 inch reel.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_capacitor_array_4_x_0603_33_pico_farad_8_pin_kyocera_avx_w3a45a330kat2a/working.yaml",
+        "rule": "Page 2 shows plain ceramic with no printed code. Family illustration only. Omit text."
+      },
+      "appearance_status": "Page 2 shows plain ceramic with no printed code. Family illustration only. Omit text."
+    },
+    "appearance_status": "Family photograph and p. 6 drawing. Illustrative ceramic shade, maximum height, simplified metallization.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "793bc9eb49ac59732474e4d529d5ff75eed74f7bae40777e75ddd113d01057e1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "8865a8a8547be2bf3b97db3586d5860864037365a468d19849a6783e6cbb1017",
+  "model": {
+    "relative_path": "kicad_agents/display_model_w3a45a330kat2a.py",
+    "sha256": "a80438e57983ccba19e41db264fee1777d516a3e025cc4d3b1ddbbdafaf79096",
+    "actual_bounds_mm": [
+      3.2,
+      1.5999999999999999,
+      1.35
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 8
+    },
+    "triangle_count": 151108,
+    "source_header": "\"\"\"KYOCERA AVX four-element 0612 capacitor array, drawing p. 6.\"\"\"\nPART = \"electronic_capacitor_array_4_x_0603_33_pico_farad_8_pin_kyocera_avx_w3a45a330kat2a\"\nPACKAGE = \"w3a45a330kat2a\"\nBOUNDS = [3.2, 1.6, 1.35]\nPAGE = 2\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.51, .31, .16], .46),\n    \"termination\": (\"metal\", [.73, .72, .71], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    blank = cq.Workplane(\"XY\", origin=(0, 0, .675))\n    yield \"ceramic\", blank.box(3.20, 1.56, 1.31).edges().fillet(.045).val()\n    for x in (-1.14, -.38, .38, 1.14):\n        for sign in (-1, 1):\n            cap = blank.transformed(offset=(x, sign*.71, 0)).box(.41, .18, 1.35)\n            yield \"termination\", cap.edges(\"|X\").fillet(.042).edges(\"not |X\").fillet(.011).val()\n",
+    "generator_sha256": "a80438e57983ccba19e41db264fee1777d516a3e025cc4d3b1ddbbdafaf79096",
+    "adapter_sha256": "269e504f1ebac79dde593d859e7d61bb81dac2751314fa1698a7655e7a48d596"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e7e2204619914ccd81f43def95669438de825cca667d4de0a78c82539723a0b3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.42,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 3.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "38d5896b1cdd66f1a10df255383389497ff488074842646682ac3b5ec10dd276",
+      "bytes": 143640
+    },
+    "preview.webp": {
+      "sha256": "b2ef1e2fb7da348a49bb99d2868f8a65c15b0c5c04b155cb66e6e4cd2618617e",
+      "bytes": 5222
+    }
+  }
+}

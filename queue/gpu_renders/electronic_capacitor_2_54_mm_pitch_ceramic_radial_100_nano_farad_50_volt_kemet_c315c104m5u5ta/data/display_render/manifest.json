@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_capacitor_2_54_mm_pitch_ceramic_radial_100_nano_farad_50_volt_kemet_c315c104m5u5ta",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "capacitor",
+    "package": "kemet_c315c104m5u5ta",
+    "represented_manufacturer": "KEMET",
+    "represented_mpn": "C315C104M5U5TA",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kemet_c315c104m5u5ta.py",
+      "sha256": "31b7c7f5dee23e2b7bb37f54569fe1a29a46c8748c5b63b2dde604294cb9dcc7",
+      "source_url": "https://www.farnell.com/datasheets/2122507.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.81,
+        10.14,
+        2.54
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_capacitor_2_54_mm_pitch_ceramic_radial_100_nano_farad_50_volt_kemet_c315c104m5u5ta/datsheet.pdf",
+        "sha256": "58f22de9184a2ca4070491ed5ee571f4c4c09a462cb44ee778717181d32b0701",
+        "document": "KEMET C315C104M5U5TA via Farnell p. 1, bulk packaging. Wire leads, tin finish. Exact sheet gives dimensional limits.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_capacitor_2_54_mm_pitch_ceramic_radial_100_nano_farad_50_volt_kemet_c315c104m5u5ta/working.yaml",
+        "rule": "Unresolved. Order sheet p. 1 has no marking key. Leave blank provisionally until a Z5U C315 marking table or verified photograph is available."
+      },
+      "appearance_status": "Unresolved. Order sheet p. 1 has no marking key. Leave blank provisionally until a Z5U C315 marking table or verified photograph is available."
+    },
+    "appearance_status": "Conformal dipped body at maximum dimensions and minimum lead length. Amber finish, corner radii and meniscus illustrative. Different from the generic KiCad box.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0122730972332016463260fb1e0f4bb4932e7088c973d9e2ee31737104996f06",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "fcb38976d2b3682edbbac69124edf9d95e8ccc3fd9e12201d83bad80d3316430",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kemet_c315c104m5u5ta.py",
+    "sha256": "31b7c7f5dee23e2b7bb37f54569fe1a29a46c8748c5b63b2dde604294cb9dcc7",
+    "actual_bounds_mm": [
+      3.8100000000000005,
+      10.14,
+      2.54
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 2
+    },
+    "triangle_count": 31908,
+    "source_header": "\"\"\"KEMET C315, display laid on back with the leads pointing down the frame.\"\"\"\nPART = \"electronic_capacitor_2_54_mm_pitch_ceramic_radial_100_nano_farad_50_volt_kemet_c315c104m5u5ta\"\nPACKAGE = \"kemet_c315c104m5u5ta\"\nBOUNDS = [3.81, 10.14, 2.54]\nPAGE = 1\nMATERIALS = {\n    \"coating\": (\"plastic\", [.66, .32, .079], .32),\n    \"termination\": (\"metal\", [.72, .72, .71], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\").box(3.81, 3.14, 2.54).edges(\"|Z\").fillet(.44)\n    body = body.edges(\"not |Z\").fillet(.38).translate((0, 3.50, 1.27))\n    # Small meniscus at the bottom of the conformal dip.\n    dip = cq.Workplane(\"XY\").center(0, -3.98).circle(6.0).extrude(2.6)\n    yield \"coating\", body.cut(dip).val()\n    for x in (-1.27, 1.27):\n        pin = cq.Workplane(\"XZ\", origin=(x, 1.93, 1.27)).circle(.255).extrude(7.)\n        yield \"termination\", pin.edges(\"<Y\").fillet(.025).val()\n",
+    "generator_sha256": "31b7c7f5dee23e2b7bb37f54569fe1a29a46c8748c5b63b2dde604294cb9dcc7",
+    "adapter_sha256": "704ef2619b9ac667230c5280e18b566690c5a7de849bf58c426bc197db2c9c4e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "58f22de9184a2ca4070491ed5ee571f4c4c09a462cb44ee778717181d32b0701"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 10.14,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f5740a17a06b9dd50f4229ad90719015c9123487a4159839211d49e9ae5aa842",
+      "bytes": 152074
+    },
+    "preview.webp": {
+      "sha256": "1b303298626dc88c305a7e56eaa4b531b640f212930d98b0d6b98e4178bc07d6",
+      "bytes": 4832
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "er_oled0_66_1b",
+    "represented_manufacturer": "EastRising",
+    "represented_mpn": "ER-OLED0.66-1B",
+    "model": {
+      "relative_path": "kicad_agents/display_model_er_oled0_66_1b.py",
+      "sha256": "161db85a65813cc45fc370a3043c8cf5b8fba578d5fc4d0b5997ad5024f0cf1c",
+      "source_url": "https://www.buydisplay.com/download/manual/ER-OLED0.66-1_Series_Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        18.55,
+        27.9,
+        1.45
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "lens",
+        "termination",
+        "flex"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b/datsheet.pdf",
+        "sha256": "7ecc5f74dad22ef238287e06b240b8fc79bcdf9025d5304ebe7da12a0a2ef72f",
+        "document": "EastRising ER-OLED0.66-1 Rev 1.0. Blue order p. 2, outline p. 5, pin map pp. 5\u20137, driver circuit pp. 8\u20139, voltage table p. 11.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b/working.yaml",
+        "rule": "Page 5 front face has no fixed legend. Omit diagram labels, removable film and flex production codes."
+      },
+      "appearance_status": "Page 5 front face has no fixed legend. Omit diagram labels, removable film and flex production codes."
+    },
+    "appearance_status": "Flat glass, polarizer, dark active area, amber flex and underside fingers. Illustrative neck, colour and layers. No fold or PCB clearance inferred.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "lens",
+      "termination",
+      "flex"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "930913729a128e4107bffbd5a86ebfd7767bbe6652e81677f0631fee4f0a43cc",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "22e8a266cc5563514918f0db9b3e5411e584f09c48c9e16d42f9d031d3fb2937",
+  "model": {
+    "relative_path": "kicad_agents/display_model_er_oled0_66_1b.py",
+    "sha256": "161db85a65813cc45fc370a3043c8cf5b8fba578d5fc4d0b5997ad5024f0cf1c",
+    "actual_bounds_mm": [
+      18.55,
+      27.9,
+      1.45
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "coating": 2,
+      "lens": 1,
+      "flex": 1,
+      "termination": 28
+    },
+    "triangle_count": 3844,
+    "source_header": "\"\"\"ER-OLED0.66-1B. Flat, off, viewing side up. PDF p. 5.\"\"\"\nPART = \"electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b\"\nPACKAGE = \"er_oled0_66_1b\"\nBOUNDS = [18.55, 27.9, 1.45]\nPAGE = 5\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.024, .032, .037], .22),\n    \"coating\": (\"plastic\", [.006, .007, .009], .19),\n    \"lens\": (\"plastic\", [.009, .015, .022], .09),\n    \"termination\": (\"metal\", [.79, .48, .16], .30),\n    \"flex\": (\"plastic\", [.47, .15, .018], .35),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"ceramic\", box(0, 4.90, 0, 18.46, 18.10, .65).edges(\"|Z\").fillet(.06).val()\n    cover = box(0, 6.82, .65, 18.46, 14.26, .60)\n    yield \"coating\", cover.edges(\">Z\").fillet(.05).val()\n    polarizer = box(0, 6.82, 1.25, 17.46, 13.26, .20)\n    window = box(0, 6.82, 1.38, 13.42, 10.06, .12)\n    yield \"coating\", polarizer.cut(window).val()\n    yield \"lens\", box(0, 6.82, 1.38, 13.42, 10.06, .069).val()\n    flex = box(0, -11.45, .65, 18.55, 5, .08)\n    flex = flex.union(box(0, -6.6, .65, 11.3, 5.4, .08))\n    flex = flex.union(box(0, -2.25, .65, 15, 3.6, .08))\n    for x in (-8.375, 8.375):\n        flex = flex.cut(cq.Workplane(\"XY\", origin=(x, -9.85, .60)).circle(.40).extrude(.2))\n    yield \"flex\", flex.edges(\"|Z\").fillet(.12).val()\n    for i in range(28):\n        yield \"termination\", box((i-13.5)*.65, -13.20, .63, .32, 1.5, .02).val()\n",
+    "generator_sha256": "161db85a65813cc45fc370a3043c8cf5b8fba578d5fc4d0b5997ad5024f0cf1c",
+    "adapter_sha256": "cf80de4c4b0eef5972f595a50b84008f6ca6144d5f4cbc712f005b980cf5a37e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "7ecc5f74dad22ef238287e06b240b8fc79bcdf9025d5304ebe7da12a0a2ef72f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.42,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.015,
+            0.022
+          ]
+        },
+        "alpha": 0.09,
+        "int_ior": 1.52
+      },
+      "flex": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.47,
+            0.15,
+            0.018
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 27.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "lens",
+      "flex",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5493e4a0f3275c7bc57b4c383bc0f8e2f423de004c8cad55fcd6e889ff2a3781",
+      "bytes": 200368
+    },
+    "preview.webp": {
+      "sha256": "4c10ed12e126e4b88c52d216532588a5d07bbae6dc720ea7a19cbc30d01ec737",
+      "bytes": 6108
+    }
+  }
+}

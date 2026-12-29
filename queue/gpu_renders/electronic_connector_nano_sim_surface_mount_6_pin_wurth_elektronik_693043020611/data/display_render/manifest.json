@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "wr_crd_nano_sim",
+    "represented_manufacturer": "W\u00fcrth Elektronik",
+    "represented_mpn": "693043020611",
+    "model": {
+      "relative_path": "kicad_agents/display_model_we_693043020611.py",
+      "sha256": "ae338b9c702fb8c3b8d53b450f31907e19f182724bb6c2c4436e07ba5af6fc67",
+      "source_url": "https://www.we-online.com/components/products/datasheet/693043020611.pdf?srsltid=AY6E9607fKAr92EiO4h6rj2dpcUmGCJZRanptJ9LZD_l61lYloS14Goj",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        9.4,
+        12.5,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "shell",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611/datsheet.pdf",
+        "sha256": "7c73369aec1dc9cc60747c971016a01cb66788186d6cb7b1fd4734858cf3d0d4",
+        "document": "WR-CRD 693043020611 Rev 002.002 pp. 1-2 body, land pattern and pinout. Verify SIM logic voltage independently of connector rating.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611/working.yaml",
+        "rule": "P. 1 cover shows the clipped SIM pictogram only. No literal. C labels are callouts."
+      },
+      "appearance_status": "P. 1 cover shows the clipped SIM pictogram only. No literal. C labels are callouts."
+    },
+    "appearance_status": "Pp. 1-2. Nickel cover with recessed card symbol, slot, notches, black carrier and gold contacts. Internal spring forms illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "shell",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "3f2c0169e0a0ce40be35e7c2eed944b8b6842002df26259e00419088fba0e96c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1928614828be3eb4da06ef8067946541b2841f34f48c6b18db3dbd44e00d1e2f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_we_693043020611.py",
+    "sha256": "ae338b9c702fb8c3b8d53b450f31907e19f182724bb6c2c4436e07ba5af6fc67",
+    "actual_bounds_mm": [
+      9.4,
+      12.5,
+      1.2000000000000002
+    ],
+    "source_face_colours": {
+      "shell": 9,
+      "coating": 3,
+      "termination": 12
+    },
+    "triangle_count": 18538,
+    "source_header": "\"\"\"W\u00fcrth WR-CRD 693043020611, pp. 1-2. Simplified contacts, top card outline.\"\"\"\nPART = \"electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611\"\nPACKAGE = \"wr_crd_nano_sim\"\nPAGE = 1\nBOUNDS = [9.4, 12.5, 1.2]\nMATERIALS = {\"coating\": (\"plastic\", [.015, .016, .018], .51),\n             \"shell\": (\"metal\", [.58, .57, .55], .34),\n             \"termination\": (\"metal\", [.94, .61, .15], .29)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    base = box(0, .45, .04, 9.05, 11.60, .24)\n    lid = box(0, 0, 1.08, 9.4, 12.50, .12)\n    for y, r in ((-7.50, 3.70), (8.90, 4.)):\n        lid = lid.cut(cq.Workplane(\"XY\", origin=(0, y, 1.)).circle(r).extrude(.4))\n    slot = cq.Workplane(\"XY\", origin=(-3.44, -2., 1.)).slot2D(5.2, .74, 90)\n    lid = lid.cut(slot.extrude(.3))\n    shape = [(-.78, 2.20), (-.18, 1.60), (.78, 1.60), (.78, 3.8), (-.78, 3.8)]\n    stamp = cq.Workplane(\"XY\", origin=(0, 0, 1.16)).polyline(shape).close()\n    lid = lid.cut(stamp.extrude(.10))\n    yield \"shell\", lid.edges(\">Z\").fillet(.015).val()\n    for side in (-1, 1):\n        yield \"shell\", box(4.61*side, 0, .10, .18, 12.5, .98).val()\n        yield \"coating\", box(4.38*side, .4, .28, .28, 11.7, .80).val()\n        for y in (-5.35, .17, 5.7):\n            yield \"shell\", box(side*4.55, y, 0, .30, 1., .10).val()\n    for x in (-2.54, 0, 2.54):\n        for y in (-2.1, 4.95):\n            base = base.cut(box(x, y, 0, 1.58, 2.6, .4))\n            spring = cq.Workplane(\"YZ\", origin=(x-.28, y, 0))\n            profile = [(-1.3, .12), (.6, .36), (1.28, .22), (1.28, .30), (.6, .45), (-1.3, .20)]\n            yield \"termination\", spring.polyline(profile).close().extrude(.56).val()\n    yield \"coating\", base.val()\n    for i in range(6):\n        yield \"termination\", box((i-2.5)*1.27, -5.8, 0, .30, .90, .12).val()\n",
+    "generator_sha256": "ae338b9c702fb8c3b8d53b450f31907e19f182724bb6c2c4436e07ba5af6fc67",
+    "adapter_sha256": "f226b973bbadb33df9c19078fad382025ba5c4178003000083f8c8ae2ee3d702"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "7c73369aec1dc9cc60747c971016a01cb66788186d6cb7b1fd4734858cf3d0d4"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.46,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "shell": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.58,
+            0.57,
+            0.55
+          ]
+        },
+        "roughness": 0.34,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 12.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "shell",
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "9727241c518bcbb2dc92b1a3c402a31a1176afe4c7073fd2b2977e33409100b3",
+      "bytes": 175771
+    },
+    "preview.webp": {
+      "sha256": "9af32a9c7cebb370f0038cb7fc13e437d54557889e127f786ea7105442752728",
+      "bytes": 5338
+    }
+  }
+}

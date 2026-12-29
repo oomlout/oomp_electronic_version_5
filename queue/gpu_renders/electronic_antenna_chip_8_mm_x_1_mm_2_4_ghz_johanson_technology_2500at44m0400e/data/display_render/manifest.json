@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "antenna",
+    "package": "2500at44m0400e",
+    "represented_manufacturer": "Johanson Technology",
+    "represented_mpn": "2500AT44M0400E",
+    "model": {
+      "relative_path": "kicad_agents/display_model_2500at44m0400e.py",
+      "sha256": "8dc7d2124de6619f37d12ebd779a9847b3a6ec7b1f576bbc2e9ebcf2bbfd8199",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590384135148900352-C3285026.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        8,
+        1,
+        1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "feed_band"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e/datsheet.pdf",
+        "sha256": "4b55824953cbfa908e03d4fcad85d8bd9e6d1457370e34066e2ea4052940015f",
+        "document": "Johanson 2500AT44M0400 v1.2, May 24 2013. Pages 1\u20132 terminal diagram, photograph and layout 1. Packing table gives E example but says suffix T. JLC C3285026 lists E.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e/working.yaml",
+        "rule": "Brown 1 mm band beside the feed terminal per p. 1 diagram and photo. Modelled directly. No text shown."
+      },
+      "appearance_status": "Brown 1 mm band beside the feed terminal per p. 1 diagram and photo. Modelled directly. No text shown."
+    },
+    "appearance_status": "Nominal ceramic with two wraparound terminations and top stripe. Colours and radii illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "feed_band"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "93411781dee010a97492a7d80b1f5a7f2946769dced522a4b42b4803153ee6a5",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "481d423d15b8e35e3f62876d3e9189a0d5211d6374262b564b137e586ba8cac6",
+  "model": {
+    "relative_path": "kicad_agents/display_model_2500at44m0400e.py",
+    "sha256": "8dc7d2124de6619f37d12ebd779a9847b3a6ec7b1f576bbc2e9ebcf2bbfd8199",
+    "actual_bounds_mm": [
+      8.0,
+      1.0,
+      1.0
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "ceramic": 1,
+      "feed_band": 1
+    },
+    "triangle_count": 25824,
+    "source_header": "\"\"\"Johanson 2500AT44M0400 layout 1, feed on left.\"\"\"\nPART = \"electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e\"\nPACKAGE = \"2500at44m0400e\"\nBOUNDS = [8, 1, 1]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.82, .79, .72], .34),\n    \"termination\": (\"metal\", [.68, .67, .64], .29),\n    \"feed_band\": (\"plastic\", [.24, .056, .019], .45),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    body = box(0, .024, 7.94, .96, .952).edges().fillet(.034)\n    for sign in (-1, 1):\n        end = box(sign*3.75, 0, .50, 1, 1).edges().fillet(.036)\n        body = body.cut(end)\n        yield \"termination\", end.val()\n    band = box(-2.99, .972, 1, .90, .009).edges(\"|Z\").fillet(.012)\n    yield \"ceramic\", body.cut(band).val()\n    yield \"feed_band\", band.val()\n",
+    "generator_sha256": "8dc7d2124de6619f37d12ebd779a9847b3a6ec7b1f576bbc2e9ebcf2bbfd8199",
+    "adapter_sha256": "fa9dea96ed2da1b2c48b6cc1d77011bd82659551116bdc3f4a5b363eecd729ea"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "4b55824953cbfa908e03d4fcad85d8bd9e6d1457370e34066e2ea4052940015f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.03,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "feed_band": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.24,
+            0.056,
+            0.019
+          ]
+        },
+        "alpha": 0.45,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 8.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "feed_band"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "522d002574619010ebfc269bf6a9f3ac66a61255137b19809460cf16c05399e9",
+      "bytes": 83843
+    },
+    "preview.webp": {
+      "sha256": "1827a44b30fcc34ba65ec82c4b8c078004374769bdb70985823942dcb4ad6413",
+      "bytes": 2780
+    }
+  }
+}

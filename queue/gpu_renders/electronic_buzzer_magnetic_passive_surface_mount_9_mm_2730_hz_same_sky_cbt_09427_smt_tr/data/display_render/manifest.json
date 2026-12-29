@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "buzzer",
+    "package": "cbt_09427_smt_tr",
+    "represented_manufacturer": "Same Sky",
+    "represented_mpn": "CBT-09427-SMT-TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_cbt_09427_smt_tr.py",
+      "sha256": "c45b0e7a68f4e7d6f64c49c5485f4b1318bca7f324b0a3f111d81a7e6af5c4ce",
+      "source_url": "https://www.sameskydevices.com/product/resource/cbt-09427-smt-tr.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        10.5,
+        10.5,
+        2.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "pin_indicator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr/datsheet.pdf",
+        "sha256": "5c1c59b8f4c4227b8ea67b1586fc847a96e78dd4248fcd0d59673fa75d478071",
+        "document": "Same Sky CBT-09427-SMT-TR 2024-12-17 pp. 1-2. Photo, ratings, mechanical and PCB views. Same Sky recommends this for discontinued https://www.sameskydevices.com/product/discontinued/audio/buzzers/audio-transducers/ccv-084b16-smt .",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr/working.yaml",
+        "rule": "P. 1 photo and p. 2 top view show circled plus near positive lead. Model as fixed geometry. Omit date fields, 01 and 19 are examples."
+      },
+      "appearance_status": "P. 1 photo and p. 2 top view show circled plus near positive lead. Model as fixed geometry. Omit date fields, 01 and 19 are examples."
+    },
+    "appearance_status": "Pp. 1-2. Dark LCP housing, gold contacts and rectangular side opening. Aperture depth, mould radii and plus ink approximate. Height 2.90 mm includes posts.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a1aa52976dbcd40477b4a095c7948fca14ddef3f8725b6537f0113e47decee97",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "52c18dbe354e2330bf463aa98206e9bf68e98808705ebbd59e1b05b70c027749",
+  "model": {
+    "relative_path": "kicad_agents/display_model_cbt_09427_smt_tr.py",
+    "sha256": "c45b0e7a68f4e7d6f64c49c5485f4b1318bca7f324b0a3f111d81a7e6af5c4ce",
+    "actual_bounds_mm": [
+      10.5,
+      10.49982568680422,
+      2.9
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "coating": 1,
+      "ceramic": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 33592,
+    "source_header": "\"\"\"Same Sky CBT-09427-SMT-TR. Drawing p. 2, port toward +Y, positive at -X.\"\"\"\nPART = \"electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr\"\nPACKAGE = \"cbt_09427_smt_tr\"\nBOUNDS = [10.5, 10.5, 2.90]\nPAGE = 2\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.026, .026, .032], .50),\n    \"coating\": (\"plastic\", [.005, .005, .008], .57),\n    \"pin_indicator\": (\"plastic\", [.59, .57, .54], .46),\n    \"termination\": (\"metal\", [.81, .62, .33], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    base = cq.Workplane(\"XY\")\n    body = base.circle(4.5).extrude(2.5).union(block(0, 4.4, 0, 5.2, 3.2, 2.5))\n    body = body.edges(\"|Z\").fillet(.12).edges(\">Z\").fillet(.065)\n    body = body.cut(block(0, 5.28, 1.31, 4.1, 1.8, .85))\n    for x in (-3.95, 3.95):\n        tab = block(x, 0, 0, 2.6, 1.5, .15)\n        body = body.cut(tab)\n        yield \"termination\", tab.edges(\"|Z\").fillet(.055).val()\n    for x, y in [(3.94, 2.275), (-2.275, -3.94)]:\n        boss = base.center(x, y).circle(.35).extrude(2.76).translate((0, 0, -.4))\n        body = body.union(boss.edges(\"<Z\").fillet(.055))\n    yield \"coating\", block(0, 4.39, 1.31, 4.1, .02, .85).val()\n    # The circled plus is fixed. The example week and year are lot-dependent.\n    ring = base.center(-2.88, 0).circle(.73).circle(.63).extrude(.004).translate((0, 0, 2.5))\n    cross = block(-2.88, 0, 2.5, 1.27, .16, .004).union(block(-2.88, 0, 2.5, .16, 1.27, .004))\n    ink = ring.union(cross).translate((0, 0, -.004))\n    yield \"ceramic\", body.cut(ink).val()\n    yield \"pin_indicator\", ink.val()\n",
+    "generator_sha256": "c45b0e7a68f4e7d6f64c49c5485f4b1318bca7f324b0a3f111d81a7e6af5c4ce",
+    "adapter_sha256": "12cf1280a6ba61f02858b268dadb54d0b4c349301e19bd7d9a7e46ba9e8b1751"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5c1c59b8f4c4227b8ea67b1586fc847a96e78dd4248fcd0d59673fa75d478071"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.49,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 10.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "cbd8e491537a5a7c93fdd825bb002e6c6b61f73e3dbed13b52469e7569bcfcd9",
+      "bytes": 142983
+    },
+    "preview.webp": {
+      "sha256": "cd076ac8599b4031d9fb04c8528bad2937bc5b3136731fc2125f172b510d06b0",
+      "bytes": 3968
+    }
+  }
+}

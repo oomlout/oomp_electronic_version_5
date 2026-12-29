@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_battery_coin_cell_4_8_mm_seiko_instruments_ms421r_iv03e",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "battery",
+    "package": "ms421r_iv03e",
+    "represented_manufacturer": "Seiko Instruments",
+    "represented_mpn": "MS421R IV03E",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ms421r_iv03e.py",
+      "sha256": "7192259633cf25bc591d7d6e92f5d4542e8227df9f969a7bb5bf57ed0c3a0f82",
+      "source_url": "https://media.digikey.com/pdf/Data%20Sheets/Seiko%20Instruments%20PDFs/MS421R_MS621R_DS.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.8,
+        4.8,
+        2.46
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "can",
+        "termination",
+        "weld",
+        "gasket"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_battery_coin_cell_4_8_mm_seiko_instruments_ms421r_iv03e/datsheet.pdf",
+        "sha256": "cb60886ce18b5fa80b2e1da46aa5b84813920ef4f0df289f374a4c12c5fc4825",
+        "document": "Seiko MS421R preliminary leaflet 20190605 p. 2 via Eagle. Current SII MS421R product page, IV03E terminal drawing and labelled product photo govern tab geometry and final ratings.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_battery_coin_cell_4_8_mm_seiko_instruments_ms421r_iv03e/working.yaml",
+        "rule": "Preliminary p. 2 tab diagram and labelled MS421R IV03E photograph on SII page. Three strap welds, no legible fixed text. Polarity annotations belong to drawing."
+      },
+      "appearance_status": "Preliminary p. 2 tab diagram and labelled MS421R IV03E photograph on SII page. Three strap welds, no legible fixed text. Polarity annotations belong to drawing."
+    },
+    "appearance_status": "Illustration from SII terminal drawing. Can rim, weld depth, insulator, bends and hidden negative tab approximated.",
+    "disable_bump_for": [
+      "can",
+      "termination",
+      "weld",
+      "gasket"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "10ce0a1c6cc950c33d5f20e4761ac0bd59a1da38bdd07cb150819bf51427e42c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "5284258c2304ff65c1906576e886cd0d235b6753c98cfbe83e7c19f3c8e4104d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ms421r_iv03e.py",
+    "sha256": "7192259633cf25bc591d7d6e92f5d4542e8227df9f969a7bb5bf57ed0c3a0f82",
+    "actual_bounds_mm": [
+      4.8,
+      4.8,
+      2.46
+    ],
+    "source_face_colours": {
+      "can": 2,
+      "gasket": 1,
+      "termination": 3,
+      "weld": 3
+    },
+    "triangle_count": 21208,
+    "source_header": "\"\"\"Seiko MS421R IV03E. Upper-right positive strap in top view.\"\"\"\nPART = \"electronic_battery_coin_cell_4_8_mm_seiko_instruments_ms421r_iv03e\"\nPACKAGE = \"ms421r_iv03e\"\nPAGE = 2\nBOUNDS = [4.8, 4.8, 2.46]\nMATERIALS = {\n    \"can\": (\"metal\", [.61, .60, .59], .26),\n    \"termination\": (\"metal\", [.74, .74, .73], .35),\n    \"weld\": (\"metal\", [.29, .27, .26], .42),\n    \"gasket\": (\"plastic\", [.048, .050, .055], .41),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def disc(z, radius, h):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).circle(radius).extrude(h)\n\n    yield \"can\", disc(.26, 2.40, 2.10).edges().fillet(.16).val()\n    yield \"gasket\", disc(.18, 2.04, .10).val()\n    yield \"can\", disc(.10, 1.83, .08).val()\n    # Negative tab folded under cell. Positive tab bridges over the top.\n    neg = [(-1.1, -2.4), (2.4, -2.4), (2.4, -1.4), (.65, .35), (-1.1, .35)]\n    yield \"termination\", cq.Workplane(\"XY\").polyline(neg).close().extrude(.1).val()\n    top = cq.Workplane(\"XY\", origin=(.30, 0, 2.36)).box(4.4, 1.78, .1, centered=(True, True, False))\n    top = top.edges(\"|Z\").fillet(.15)\n    for x, y in [(-.93, -.49), (-.93, .49), (.55, 0)]:\n        dent = cq.Workplane(\"XY\", origin=(x, y, 2.427)).circle(.21).extrude(.05)\n        top = top.cut(dent)\n        yield \"weld\", dent.val().rotate((0, 0, 0), (0, 0, 1), 45).translate((0, 0, -.025))\n    side = cq.Workplane(\"XY\", origin=(2.45, 0, .05)).box(.1, 1.78, 2.36, centered=(True, True, False))\n    yield \"termination\", top.union(side).val().rotate((0, 0, 0), (0, 0, 1), 45)\n    foot = [(1.0, 2.4), (2.4, 1.0), (2.4, 2.4)]\n    yield \"termination\", cq.Workplane(\"XY\").polyline(foot).close().extrude(.1).val()\n",
+    "generator_sha256": "7192259633cf25bc591d7d6e92f5d4542e8227df9f969a7bb5bf57ed0c3a0f82",
+    "adapter_sha256": "0a67d269cb5bbd855bd869981fc000f1fe71329158b70dc2b66bd424b7685aa1"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cb60886ce18b5fa80b2e1da46aa5b84813920ef4f0df289f374a4c12c5fc4825"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "can": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.6,
+            0.59
+          ]
+        },
+        "roughness": 0.26,
+        "metallic": 1.0
+      },
+      "weld": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.29,
+            0.27,
+            0.26
+          ]
+        },
+        "roughness": 0.42,
+        "metallic": 1.0
+      },
+      "gasket": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.048,
+            0.05,
+            0.055
+          ]
+        },
+        "alpha": 0.41,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "can",
+      "gasket",
+      "termination",
+      "weld"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1bb15575dae9c7f783bed988b95be3b2c73040d3bb74a5c75d25931324a1b8ef",
+      "bytes": 182607
+    },
+    "preview.webp": {
+      "sha256": "41f1587f3e08fca34d99bf0c8d8f97392495396a8f3290cff6a9f79c7187dcf4",
+      "bytes": 4772
+    }
+  }
+}

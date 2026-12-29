@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "nppn101bfld_rc",
+    "represented_manufacturer": "Sullins",
+    "represented_mpn": "NPPN101BFLD-RC",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nppn101bfld_rc.py",
+      "sha256": "34c478a7b80accbe52d0ddfe719a8a1a524617c497cd32ab22be7102e66f5e64",
+      "source_url": "https://cdn.sparkfun.com/assets/4/d/3/d/a/xbee-socket-dimensional-drawing-PRT-10030.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        20.5,
+        4.0,
+        4.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc/datsheet.pdf",
+        "sha256": "b1a1d5387306e331e7182e1e9cbb62c45c3791aa2db4f0d3b927c833ff739d16",
+        "document": "Sullins 10489 Rev F, p. 1. NPPN101BFLD-RC, 10 contacts, style D. Exact order verified at https://www.digikey.co.uk/en/products/detail/sullins-connector-solutions/NPPN101BFLD-RC/810025. The older family sheet https://cdn.sparkfun.com/assets/a/0/2/5/a/xbee-socket-datasheet-PRT-10030.pdf lists 1 A and 20 mm. Use the order drawing for this specific socket.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc/working.yaml",
+        "rule": "No printed legend on the visible surfaces of the DigiKey order photograph https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/001/143/254/NPPN101BFLD-RC_sml%28200x200%29.jpg or the SparkFun 10030-04.jpg socket. Do not print the SKU or a pin index."
+      },
+      "appearance_status": "No printed legend on the visible surfaces of the DigiKey order photograph https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/001/143/254/NPPN101BFLD-RC_sml%28200x200%29.jpg or the SparkFun 10030-04.jpg socket. Do not print the SKU or a pin index."
+    },
+    "appearance_status": "Drawing 10489 outer dimensions, 10 openings and gold contacts. Throats, spring form and transition under housing illustrative. Generic library STEP differs in length, height and span.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e16934d91a58b11d59cf0b0baec28bed836307d1ba2e57830c5d3fc84187629d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d92cbfd19701f90ba5ac3f78ef1f15dbc34f6eff1c9a8d6717521cd3c260d0a2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nppn101bfld_rc.py",
+    "sha256": "34c478a7b80accbe52d0ddfe719a8a1a524617c497cd32ab22be7102e66f5e64",
+    "actual_bounds_mm": [
+      20.5,
+      4.0,
+      4.600000000000001
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 30
+    },
+    "triangle_count": 98092,
+    "source_header": "\"\"\"Sullins 10489 Rev F. View D with the first foot toward the near edge.\"\"\"\nPART = \"electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc\"\nPACKAGE = \"nppn101bfld_rc\"\nBOUNDS = [20.50, 4., 4.60]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.017, .018, .020], .43),\n    \"termination\": (\"metal\", [.89, .56, .17], .26),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    centres = [(-9. + 2*i, 0.) for i in range(10)]\n    body = cq.Workplane(\"XY\", origin=(0, 0, .20)).box(20.50, 2.40, 4.40, centered=(True, True, False))\n    body = body.edges(\"|Z\").fillet(.055).edges(\">Z\").fillet(.035)\n    body = body.faces(\">Z\").workplane().pushPoints(centres).rect(.72, .72).cutBlind(-3.89)\n    mouths = body.faces(\">Z\").edges().filter(lambda e: abs(e.Length() - .72) < .001)\n    yield \"ceramic\", mouths.chamfer(.20).val()\n    for i, (x, _) in enumerate(centres):\n        side = -1 if i % 2 == 0 else 1\n        foot = (cq.Workplane(\"XY\", origin=(x, side*1.14, 0))\n                .box(.50, 1.72, .20, centered=(True, True, False))\n                .edges(\"|Z\").fillet(.085).edges(\">Z\").fillet(.025))\n        yield \"termination\", foot.val()\n        for sign in (-1, 1):\n            spring = (cq.Workplane(\"YZ\", origin=(x-.23, 0, 0))\n                      .polyline([(sign*y, z) for y,z in\n                                 [(.35,.71), (.22,2.10), (.31,2.48), (.35,2.48), (.29,2.10), (.36,.71)]])\n                      .close().extrude(.46))\n            yield \"termination\", spring.val()\n",
+    "generator_sha256": "34c478a7b80accbe52d0ddfe719a8a1a524617c497cd32ab22be7102e66f5e64",
+    "adapter_sha256": "28ca7189911b958404a6d19da651cfe67d3bf947893ed96e57b3eb1b936b400e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b1a1d5387306e331e7182e1e9cbb62c45c3791aa2db4f0d3b927c833ff739d16"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.71,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 20.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "691ca309a0c708277b189150f3350f0b4f3d8c28322fb6de1283700b03d7615e",
+      "bytes": 145847
+    },
+    "preview.webp": {
+      "sha256": "5f3d1d41a5ae6098dcfaf72f7a2d6d443286432e7bd8426e1a54599e01335c9e",
+      "bytes": 4248
+    }
+  }
+}

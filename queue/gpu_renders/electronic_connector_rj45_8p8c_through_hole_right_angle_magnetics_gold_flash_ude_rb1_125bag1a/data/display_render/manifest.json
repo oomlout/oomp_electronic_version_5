@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "rb1_125bag1a",
+    "represented_manufacturer": "UDE",
+    "represented_mpn": "RB1-125BAG1A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rb1_125bag1a.py",
+      "sha256": "137b7c65ebbc70428b2534d1f9ee7f6fc007062bded74f6d7357ebdec0af2d4e",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588905900237066240-C910370.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        17.75,
+        21.78,
+        17.7
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator",
+        "green",
+        "yellow"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "UDE",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a/datsheet.pdf",
+        "sha256": "e264a6f2a2e96b63ff5eba92ecea72d053c388abfc4bf3f5814910d6ee826167",
+        "document": "UDE specification RB1111-00, 2009-08-27. PDF pp. 1\u20133 order, views and layout, pp. 5\u20136 finish and ratings, pp. 7\u20138 schematic and transformer tests. C910370 hosted under WIZNET with UDE drawing.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a/working.yaml",
+        "rule": "UDE on shield, PDF p. 2 top view. Rotate 90 degrees CCW to bring entry to bottom. Simplified lettering. Omit back part/date field and unverified reseller text."
+      },
+      "appearance_status": "UDE on shield, PDF p. 2 top view. Rotate 90 degrees CCW to bring entry to bottom. Simplified lettering. Omit back part/date field and unverified reseller text.",
+      "physical_aspect": true,
+      "maximum_width_mm": 10.0,
+      "maximum_height_mm": 3.25,
+      "rotation_degrees": 90
+    },
+    "appearance_status": "Drawing PDF p. 2. Recessed opening, eight fingers, unlit LED windows, split posts and spring strips. Simplified latch, lettering, tabs and spring curvature. Internal windings omitted.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator",
+      "green",
+      "yellow"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a6ae620420857ff940a1d0b4d1bb6f4808fdbff93b4d3477b52aa87162bf1981",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b956be469661130c39faa00b97503c2d245cf7740e5c40231649f1dbb151e580",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rb1_125bag1a.py",
+    "sha256": "137b7c65ebbc70428b2534d1f9ee7f6fc007062bded74f6d7357ebdec0af2d4e",
+    "actual_bounds_mm": [
+      17.75,
+      21.78,
+      17.7
+    ],
+    "source_face_colours": {
+      "green": 1,
+      "termination": 20,
+      "ceramic": 3,
+      "yellow": 1,
+      "coating": 1,
+      "pin_indicator": 8
+    },
+    "triangle_count": 5264,
+    "source_header": "\"\"\"UDE RB1111-00 p. 1. Plug faces -Y. Both shell stakes share SH.\"\"\"\nPART = \"electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a\"\nPACKAGE = \"rb1_125bag1a\"\nBOUNDS = [17.75, 21.78, 17.70]\nPAGE = 2\nMARKING = dict(policy=\"verified_literal\", text=\"UDE\", physical_aspect=True,\n               maximum_width_mm=10., maximum_height_mm=3.25, rotation_degrees=90)\nINK = (\"metal\", [.34, .34, .33], .37)\nMATERIALS = {\n    \"coating\": (\"metal\", [.57, .56, .54], .25),\n    \"ceramic\": (\"plastic\", [.010, .012, .014], .38),\n    \"termination\": (\"metal\", [.68, .66, .62], .32),\n    \"pin_indicator\": (\"metal\", [.85, .54, .15], .18),\n    \"green\": (\"lens\", [.047, .33, .078], .18),\n    \"yellow\": (\"lens\", [.78, .43, .039], .18),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # 3.35 mm board lock below PCB and 0.35 mm housing standoff.\n    case = box(0, 0, 3.7, 15.75, 21.78, 13.).edges(\"|Y\").fillet(.24)\n    pocket = box(0, -.26, 3.90, 15.35, 21.90, 12.60)\n    shell = case.cut(pocket)\n    liner = box(0, -.10, 3.9, 15.35, 21.58, 12.6)\n    for width, bottom, top in ((11.80, 7.15, 14.35), (6.6, 5.7, 7.3), (4.2, 4.25, 5.9)):\n        liner = liner.cut(box(0, -4.48, bottom, width, 13.15, top-bottom))\n    for sign, colour in ((-1, \"green\"), (1, \"yellow\")):\n        lamp = box(sign*5.15, -9.89, 4.45, 3.1, 2., 2.2).edges(\"|Y\").fillet(.14)\n        liner = liner.cut(lamp)\n        yield colour, lamp.val()\n        # Spring strips, simplified arc and return.\n        strip = (cq.Workplane(\"YZ\", origin=(-.53, 0, 0)).moveTo(-10.87, 0)\n                 .threePointArc((-7.87, 1.), (-4.87, 0)).lineTo(-4.87, -.18)\n                 .threePointArc((-7.87, .82), (-10.87, -.18)).close().extrude(1.06))\n        yield \"termination\", strip.translate((sign*4., 0, 16.70)).val()\n        for z in (7., 12.2):\n            spring = strip.rotate((0, 0, 0), (0, 1, 0), sign*90)\n            yield \"termination\", spring.translate((sign*7.875, 0, z)).val()\n        yield \"termination\", box(sign*7.775, 3.05, 0, .2, 1.20, 3.7).val()\n        lock = cq.Workplane(\"XY\", origin=(sign*5.715, 0, 0)).circle(1.575).extrude(3.9)\n        yield \"ceramic\", lock.cut(box(sign*5.715, 0, 0, .55, 4., 3.1)).val()\n        for x, y in ((3.785, -3.38 if sign < 0 else -4.90), (6.325, -4.90 if sign < 0 else -3.38)):\n            yield \"termination\", box(sign*x, y, .15, .5, .30, 3.75).val()\n    yield \"coating\", shell.val()\n    yield \"ceramic\", liner.val()\n    for n in range(8):\n        x = (n-3.5)*1.02\n        finger = (cq.Workplane(\"YZ\", origin=(x-.225, 0, 0))\n                  .polyline([(-9.8, 14.35), (-3., 11.85), (-3., 12.17), (-8.95, 14.35)])\n                  .close().extrude(.45))\n        yield \"pin_indicator\", finger.val()\n        yield \"termination\", box((n-3.5)*1.27, 8.89 if n%2 else 6.35, .15, .45, .35, 3.75).val()\n",
+    "generator_sha256": "137b7c65ebbc70428b2534d1f9ee7f6fc007062bded74f6d7357ebdec0af2d4e",
+    "adapter_sha256": "a4e4b1c42db67b9c34467e1bd19ad0f769719c947bf146f45b72c8141111f05e"
+  },
+  "marking": {
+    "text": "UDE",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e264a6f2a2e96b63ff5eba92ecea72d053c388abfc4bf3f5814910d6ee826167"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.73,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.57,
+              0.56,
+              0.54
+            ]
+          },
+          "roughness": 0.25,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.34,
+              0.34,
+              0.33
+            ]
+          },
+          "roughness": 0.37,
+          "metallic": 1.0
+        }
+      },
+      "green": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.047,
+            0.33,
+            0.078
+          ]
+        },
+        "roughness": 0.18,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "yellow": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.43,
+            0.039
+          ]
+        },
+        "roughness": 0.18,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      }
+    },
+    "normalized_unit_mm": 21.78,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "green",
+      "termination",
+      "ceramic",
+      "yellow",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1a4cc4468bff264d4d3fafc67f730490f7b784bd999c9e3690ab041623ea444d",
+      "bytes": 199101
+    },
+    "preview.webp": {
+      "sha256": "1f27657f2f9344e3f58d8f16a8c04854e02294118d7756bc064cdf9cab9c585c",
+      "bytes": 5828
+    }
+  }
+}

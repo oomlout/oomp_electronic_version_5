@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_top_contact_stuffer_te_connectivity_4_1734839_0",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "te_4_1734839_0",
+    "represented_manufacturer": "TE Connectivity",
+    "represented_mpn": "4-1734839-0",
+    "model": {
+      "relative_path": "kicad_agents/display_model_te_4_1734839_0.py",
+      "sha256": "8cb63cf84dc62c8acc1d2bd52e82a9f53e816ac9805237b472b3774836f238ca",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589039602950942720-C590939.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        25.43,
+        5.1,
+        2.05
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "resin",
+        "stuffer",
+        "termination",
+        "anchor"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_top_contact_stuffer_te_connectivity_4_1734839_0/datsheet.pdf",
+        "sha256": "f75a9c6c03b6b023ced9709ee4e137d4b0e3865034414429d4d4233afc4a4e92",
+        "document": "TE 4-1734839-0 pp. 1\u20133 via JLC C590939. Pending obsolescence in the captured sheet. Natural LCP, gold flash on phosphor bronze. Check lifecycle and drawing 1734839 before procurement.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_top_contact_stuffer_te_connectivity_4_1734839_0/working.yaml",
+        "rule": "No circuit identification feature on p. 1. No printed text assumed. Mould details unknown."
+      },
+      "appearance_status": "No circuit identification feature on p. 1. No printed text assumed. Mould details unknown."
+    },
+    "appearance_status": "Closed stuffer display approximation. Internal beams, retention hardware and actuator shade illustrative. No flex or panel included.",
+    "disable_bump_for": [
+      "resin",
+      "stuffer",
+      "termination",
+      "anchor"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "708745ab6d79bea89cb85382376e1f88aa9cc9edb96c1da0028fe471b3e4aa7c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "83bddc1d3caa43653b0da19689f160ad2d511fa8bebec1c5881c55ee1e713924",
+  "model": {
+    "relative_path": "kicad_agents/display_model_te_4_1734839_0.py",
+    "sha256": "8cb63cf84dc62c8acc1d2bd52e82a9f53e816ac9805237b472b3774836f238ca",
+    "actual_bounds_mm": [
+      25.43,
+      5.1,
+      2.05
+    ],
+    "source_face_colours": {
+      "resin": 1,
+      "stuffer": 4,
+      "anchor": 6,
+      "termination": 120
+    },
+    "triangle_count": 77756,
+    "source_header": "\"\"\"Closed 40-way stuffer. TE product dimensions with the KiCad fabrication outline.\"\"\"\nPART = \"electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_top_contact_stuffer_te_connectivity_4_1734839_0\"\nPACKAGE = \"te_4_1734839_0\"\nBOUNDS = [25.43, 5.1, 2.05]\nPAGE = 1\nMATERIALS = {\n    \"resin\": (\"plastic\", [.84, .78, .65], .43),\n    \"stuffer\": (\"plastic\", [.92, .89, .81], .34),\n    \"termination\": (\"metal\", [.92, .63, .24], .29),\n    \"anchor\": (\"metal\", [.62, .6, .57], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # Rear termination row at +Y, entry at -Y. The slot accepts a 0.30 mm flex.\n    body = box(0, .45, .15, 24.12, 2.8, 1.90).edges().fillet(.055)\n    body = body.cut(box(0, -.56, .6, 20.7, 2.86, 1.21))\n    yield \"resin\", body.val()\n    yield \"stuffer\", box(0, -1.75, .19, 25.43, 1.60, .53).edges().fillet(.05).val()\n    yield \"stuffer\", box(0, -1.75, 1.19, 25.43, 1.60, .77).edges().fillet(.065).val()\n    for side in (-1, 1):\n        yield \"stuffer\", box(side*11.57, -1.76, .72, 2.04, 1.57, .47).val()\n        yield \"anchor\", box(side*11.42, .61, 0, 1.05, 2.55, .15).val()\n        yield \"anchor\", box(side*12.125, .52, .08, .13, 2.28, 1.02).val()\n        yield \"anchor\", box(side*11.95, .52, .06, .4, 2.28, .09).val()\n    for i in range(40):\n        x = (i - 19.5)*.5\n        yield \"termination\", box(x, 2, 0, .18, 1.1, .15).edges(\"|X\").fillet(.028).val()\n        yield \"termination\", box(x, 1.92, .15, .18, .25, 1.2).val()\n        yield \"termination\", box(x, -.11, 1.095, .19, 2.04, .26).edges(\"|X\").fillet(.06).val()\n",
+    "generator_sha256": "8cb63cf84dc62c8acc1d2bd52e82a9f53e816ac9805237b472b3774836f238ca",
+    "adapter_sha256": "8ef26df8cd2515dcfdf1690b9c592d1a1ab724e83aceb468eb4c6b4b152b2e69"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f75a9c6c03b6b023ced9709ee4e137d4b0e3865034414429d4d4233afc4a4e92"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.75,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "resin": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.84,
+            0.78,
+            0.65
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "stuffer": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.92,
+            0.89,
+            0.81
+          ]
+        },
+        "alpha": 0.34,
+        "int_ior": 1.52
+      },
+      "anchor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.62,
+            0.6,
+            0.57
+          ]
+        },
+        "roughness": 0.3,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 25.43,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "resin",
+      "stuffer",
+      "anchor",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "3c4fe907e6d311edf9e96d1cc9b4b1bbd88739c4755e7e742579c04699c2012d",
+      "bytes": 84556
+    },
+    "preview.webp": {
+      "sha256": "ec57365a4612dce1f8903562688ec66e4116b0c5aff9bd1341df8ac03d322822",
+      "bytes": 2676
+    }
+  }
+}

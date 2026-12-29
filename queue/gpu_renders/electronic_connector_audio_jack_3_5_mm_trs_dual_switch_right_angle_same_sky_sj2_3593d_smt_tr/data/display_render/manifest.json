@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "sj2_3593d_smt_tr",
+    "represented_manufacturer": "Same Sky",
+    "represented_mpn": "SJ2-3593D-SMT-TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sj2_3593d.py",
+      "sha256": "11702e75bf6767346cea50d0b4b76490a3c57520502bf8914aae49404271b454",
+      "source_url": "https://www.sameskydevices.com/product/resource/sj2-359x-smt.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        18.8,
+        8.1,
+        6.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr/datsheet.pdf",
+        "sha256": "6aa234cbf7d8d3c8141bf2298498bac68cef528639fa5509f5a093645f67f2ad",
+        "document": "Same Sky SJ2-359X-SMT 09/12/2024 p. 1 ordering and ratings, p. 2 SJ2-3593D-SMT diagram and dimensions. SJ2-3593D-SMT-TR is the three-conductor dual-switch reel variant.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr/working.yaml",
+        "rule": "No fixed legend established on p. 1 family photo or p. 2 drawing. Omit drawing numbers and lot codes."
+      },
+      "appearance_status": "No fixed legend established on p. 1 family photo or p. 2 drawing. Omit drawing numbers and lot codes."
+    },
+    "appearance_status": "Same Sky p. 2 D outline with black PA9T, silver tabs, circular collar and two posts. Spring bends, housing windows and internal bore illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "dc12bcc451604f0664c3dc309913a6e5999372e103c9d9f974566d74ac6acfbe",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ff8588d1007eb2dd4c110a584b451d3701c368298e51268a60ca023f900ad955",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sj2_3593d.py",
+    "sha256": "11702e75bf6767346cea50d0b4b76490a3c57520502bf8914aae49404271b454",
+    "actual_bounds_mm": [
+      18.8,
+      8.1,
+      6.0
+    ],
+    "source_face_colours": {
+      "termination": 18,
+      "ceramic": 3
+    },
+    "triangle_count": 14208,
+    "source_header": "\"\"\"Same Sky SJ2-3593D-SMT-TR, p. 2. Entrance faces -X, ring on +Y.\"\"\"\nPART = \"electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr\"\nPACKAGE = \"sj2_3593d_smt_tr\"\nBOUNDS = [18.8, 8.1, 6.0]\nPAGE = 2\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.011, .012, .014], .28),\n    \"termination\": (\"metal\", [.74, .74, .71], .22),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x - 6.9, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def axial(x, r, length):\n        return cq.Workplane(\"YZ\", origin=(x - 6.9, 0, 2.5)).circle(r).extrude(length)\n\n    body = box(7.25, 0, .05, 14.5, 6., 4.95).edges(\"|Z\").fillet(.09)\n    body = body.union(box(.44, 0, .05, .88, 6.20, 4.95))\n    body = body.union(axial(-2.5, 2.5, 2.52).edges(\"<X\").fillet(.18))\n    body = body.cut(axial(-2.6, 1.8, 14.35)).cut(axial(-2.6, 2.05, .27))\n    for x, y, w in ((1.5, 1, .86), (4.3, 1, .97), (2.4, -1, 1.), (11.8, -1, 1.50)):\n        body = body.cut(box(x, 2.70*y, .54, w+.35, 1.45, 4.55))\n        yield \"termination\", box(x, y*3.04, 0, w, 2.02, .20).val()\n        yield \"termination\", box(x, y*2.36, .08, w, .20, 4.60).val()\n        yield \"termination\", box(x, y*1.99, 4.52, w, .92, .18).val()\n        yield \"termination\", box(x, y*1.98, 2.14, w, .64, .65).edges(\"|X\").fillet(.13).val()\n    yield \"ceramic\", body.val()\n    yield \"termination\", box(15.3, .80, 0, 2., 1.48, .20).val()\n    yield \"termination\", box(14.63, .80, .13, .26, 1.48, 1.9).val()\n    for x in (3.5, 10.5):\n        peg = cq.Workplane(\"XY\", origin=(x-6.9, 0, -1.)).circle(.75).extrude(1.12)\n        yield \"ceramic\", peg.edges(\"<Z\").chamfer(.18).val()\n",
+    "generator_sha256": "11702e75bf6767346cea50d0b4b76490a3c57520502bf8914aae49404271b454",
+    "adapter_sha256": "129f98db2484141dd7f14828a262e0f707941dfe634b112f8525ea00eeec4262"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6aa234cbf7d8d3c8141bf2298498bac68cef528639fa5509f5a093645f67f2ad"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.52,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 18.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "8d28879a6175515b9ffa8aad31bec586b10f49ec12ada594149e104bb795ddd6",
+      "bytes": 181032
+    },
+    "preview.webp": {
+      "sha256": "6c8c2e6af5504e03c4e541329369e5e008374c15a169c597fa1fc85f32f9bd51",
+      "bytes": 4330
+    }
+  }
+}
