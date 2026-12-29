@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "nr4018",
+    "represented_manufacturer": "Taiyo Yuden",
+    "represented_mpn": "NR4018T100M",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nr4018t100m.py",
+      "sha256": "77774422dea5aecdf6a147d676b7f792bd816ef1c24c043addb08e440d26194b",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893757949284353-C89154.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.0,
+        4.0,
+        1.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m/datsheet.pdf",
+        "sha256": "433026db37d85d5d3f6c38f53e0cc769b1bbb988060f12d4432f720e6cb69761",
+        "document": "Taiyo Yuden 2021 catalogue. NR 4018 dimensions and lands p. 52 (PDF 3). NR 4018T 100M electrical table and current definitions p. 60 (PDF 11). Typical specification, obtain approval sheet before production.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m/working.yaml",
+        "rule": "No readable legend on C89154 top view or p. 52 outline. Leave the visible ferrite plain. No assumption that all production lots are unmarked."
+      },
+      "appearance_status": "No readable legend on C89154 top view or p. 52 outline. Leave the visible ferrite plain. No assumption that all production lots are unmarked."
+    },
+    "appearance_status": "Drawing-based shielded package at maximum height. Stepped corners, terminal profile, ferrite and resin appearance are approximations.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "badd9b7302e71d89c0aaf1aafe5b4c5a781126f9bf6acd70fe39a294e98c4d81",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "31ca51277bff1c7b78afc99c4d8693831e2ac2d1b3e3c3465b361437853cd6c9",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nr4018t100m.py",
+    "sha256": "77774422dea5aecdf6a147d676b7f792bd816ef1c24c043addb08e440d26194b",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      1.7999999999999994
+    ],
+    "source_face_colours": {
+      "ceramic": 2,
+      "coating": 1,
+      "termination": 2
+    },
+    "triangle_count": 55396,
+    "source_header": "\"\"\"Taiyo Yuden NR 4018, 2021 catalogue p. 52. Display at maximum height.\"\"\"\nPART = \"electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m\"\nPACKAGE = \"nr4018\"\nBOUNDS = [4., 4., 1.8]\nPAGE = 3\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.12, .12, .13], .48),\n    \"coating\": (\"plastic\", [.050, .047, .049], .39),\n    \"termination\": (\"metal\", [.64, .62, .60], .25),\n}\n\n\ndef solids():\n    import cadquery as cq\n    # Rotate the catalogue view so the two electrodes are left and right.\n    profile = [(-2, -1.39), (-1.75, -1.68), (-1.75, -1.89), (-1.64, -2),\n               (1.64, -2), (1.75, -1.89), (1.75, -1.68), (2, -1.39),\n               (2, 1.39), (1.75, 1.68), (1.75, 1.89), (1.64, 2),\n               (-1.64, 2), (-1.75, 1.89), (-1.75, 1.68), (-2, 1.39)]\n    for z in (.10, 1.37):\n        yield \"ceramic\", (cq.Workplane(\"XY\", origin=(0, 0, z)).polyline(profile).close()\n                          .extrude(.43).edges().fillet(.034).val())\n    yield \"coating\", (cq.Workplane(\"XY\", origin=(0, 0, .53)).rect(3.86, 3.82)\n                      .extrude(.84).edges(\"|Z\").fillet(.72).val())\n    for side in (-1, 1):\n        yield \"termination\", (cq.Workplane(\"XY\").box(1.10, 3.30, .10)\n                              .edges(\"|Z\").fillet(.11).translate((side * 1.25, 0, .05)).val())\n",
+    "generator_sha256": "77774422dea5aecdf6a147d676b7f792bd816ef1c24c043addb08e440d26194b",
+    "adapter_sha256": "cc97daad8291f9a319b7e96d2d7e15edb27b8c8c92edeb87e796c12a60171cd3"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "433026db37d85d5d3f6c38f53e0cc769b1bbb988060f12d4432f720e6cb69761"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.76,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0496113e7668608f37a1ed34f0f3bb008f8825f45375801b8a6b08df89f1e13b",
+      "bytes": 181946
+    },
+    "preview.webp": {
+      "sha256": "39babd85249dce12deeefd5e49181ec91f4ec98de15e1ecb574f69dbb91c1794",
+      "bytes": 4520
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_slide_spdt_through_hole_shou_han_ss12d07vg5_087",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "ss12d07vg5_087",
+    "represented_manufacturer": "SHOU HAN",
+    "represented_mpn": "SS12D07VG5 087",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ss12d07vg5_087.py",
+      "sha256": "854c8a2cf3201ea8451d45c02aecf3751ceddc2e121b8ca88512aef869353b93",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756350549354921984-C2939727.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        8.7,
+        4.4,
+        12.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "housing",
+        "steel",
+        "actuator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_slide_spdt_through_hole_shou_han_ss12d07vg5_087/datsheet.pdf",
+        "sha256": "bb68a8d89c7c74b84361179718aa42bc0a3102a30d94b2eb1b760d68ac170bce",
+        "document": "SHOU HAN drawing HR-DR-SS12D07-00 dated 2020-06-17 p. 1, order SS-12D07VG5 087 p. 2, rating p. 3. JLC C2939727.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_slide_spdt_through_hole_shou_han_ss12d07vg5_087/working.yaml",
+        "rule": "Drawing and C2939727 photo show plain steel and black knob with central V notch. No text modelled."
+      },
+      "appearance_status": "Drawing and C2939727 photo show plain steel and black knob with central V notch. No text modelled."
+    },
+    "appearance_status": "Nickel-plated steel, slotted POM knob and silver-plated brass contacts. Left detent. Retention clip and housing folds simplified.",
+    "disable_bump_for": [
+      "housing",
+      "steel",
+      "actuator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "5e84203f3676a064f1775bcf0cac46b51f77f60be68a6b8b33fa24ef5a801070",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b858f9e17ab526d4e2cd3c2c91dadf1f34606c09a3313b45bd81bdb4ca364460",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ss12d07vg5_087.py",
+    "sha256": "854c8a2cf3201ea8451d45c02aecf3751ceddc2e121b8ca88512aef869353b93",
+    "actual_bounds_mm": [
+      8.700000000000001,
+      4.4,
+      12.3
+    ],
+    "source_face_colours": {
+      "termination": 3,
+      "housing": 1,
+      "steel": 1,
+      "actuator": 2
+    },
+    "triangle_count": 8944,
+    "source_header": "\"\"\"Shou Han HR-DR-SS12D07-00. Left detent, terminal tips at z=0.\"\"\"\nPART = \"electronic_switch_slide_spdt_through_hole_shou_han_ss12d07vg5_087\"\nPACKAGE = \"ss12d07vg5_087\"\nBOUNDS = [8.7, 4.4, 12.3]\nPAGE = 1\nMATERIALS = {\n    \"housing\": (\"plastic\", [.25, .096, .035], .47),\n    \"steel\": (\"metal\", [.65, .63, .59], .29),\n    \"actuator\": (\"plastic\", [.014, .012, .015], .49),\n    \"termination\": (\"metal\", [.81, .79, .74], .24),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-2., 0., 2.):\n        yield \"termination\", box(x, 0, 0, .5, .3, 3.33).edges(\"|Y and <Z\").fillet(.20).val()\n    yield \"housing\", box(0, 0, 3.33, 7.9, 3.95, 1.33).val()\n    shell = box(0, 0, 4.66, 8.70, 4.40, 2.64).edges(\"|Z\").fillet(.18)\n    shell = shell.edges(\">Z\").fillet(.16).cut(box(0, 0, 6.75, 4.12, 2.23, .9))\n    for s in (-1, 1):\n        wall = box(s*4.15, 0, 2.6, .40, 4.40, 2.06)\n        clip = cq.Workplane(\"YZ\", origin=(s*4.15-.2, 0, 0)).polyline([\n            (-.45, 2.6), (-.60, 1.1), (-.22, .10), (.22, .10), (.60, 1.1), (.45, 2.6)\n        ]).close().extrude(.40)\n        shell = shell.union(wall).union(clip)\n    yield \"steel\", shell.val()\n    yield \"actuator\", box(0, 0, 6.75, 4.06, 2.18, .21).val()\n    knob = box(-1, 0, 6.96, 2, 2, 5.34).edges(\"|Z\").fillet(.07)\n    groove = cq.Workplane(\"XZ\", origin=(0, 1.1, 0)).polyline([\n        (-1.55, 12.4), (-.45, 12.4), (-1, 11.85)\n    ]).close().extrude(2.2)\n    yield \"actuator\", knob.cut(groove).val()\n",
+    "generator_sha256": "854c8a2cf3201ea8451d45c02aecf3751ceddc2e121b8ca88512aef869353b93",
+    "adapter_sha256": "46d4f1350ba3cc4e1b35c05830f14787c3f5ff91b3ecb3f50c1b42075b85eaec"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bb68a8d89c7c74b84361179718aa42bc0a3102a30d94b2eb1b760d68ac170bce"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.14,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.25,
+            0.096,
+            0.035
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      },
+      "steel": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.63,
+            0.59
+          ]
+        },
+        "roughness": 0.29,
+        "metallic": 1.0
+      },
+      "actuator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.014,
+            0.012,
+            0.015
+          ]
+        },
+        "alpha": 0.49,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 12.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "housing",
+      "steel",
+      "actuator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "aa1bd4218af4069d0e932145af5822656d30f09953c35c226970f728923d0db8",
+      "bytes": 163094
+    },
+    "preview.webp": {
+      "sha256": "e5a33f649cb91432559d2e1aba7e04bdad61923af8509bcfba90e9cfb75d4c45",
+      "bytes": 4990
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_slide_spdt_through_hole_e_switch_eg1218",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "eg1218",
+    "represented_manufacturer": "E-Switch",
+    "represented_mpn": "EG1218",
+    "model": {
+      "relative_path": "kicad_agents/display_model_eg1218.py",
+      "sha256": "29c3f063986544de179523610c715c736ab40910140c51130bba9e7aab1ab47e",
+      "source_url": "https://cdn.sparkfun.com/assets/8/b/a/3/c/P040040c.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        11.6,
+        4.0,
+        12.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "housing",
+        "steel",
+        "actuator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_slide_spdt_through_hole_e_switch_eg1218/datsheet.pdf",
+        "sha256": "6c37bfe07e73df4e8979b3e54627cd9af9a37e748d328211cb47ed06b10b8c10",
+        "document": "E-Switch EG1218 P040040 rev C, 30 October 2007, p. 1 via SparkFun COM-00102. Revised terminal length. Silver plated copper alloy contacts.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_slide_spdt_through_hole_e_switch_eg1218/working.yaml",
+        "rule": "No fixed case text established. Omit diagram labels, pin numbers and title block logo."
+      },
+      "appearance_status": "No fixed case text established. Omit diagram labels, pin numbers and title block logo."
+    },
+    "appearance_status": "P040040 display geometry at left detent, formed end tabs. Slot clearance, base colour and corner treatment illustrative.",
+    "disable_bump_for": [
+      "housing",
+      "steel",
+      "actuator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1c8cef1716474194924a1f55269fb4b0e8a9885f2bd8741ddcae693a8e48a5e9",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b64289615e20d9d214a457741aae3f07795452510fce85d09536d2f1bc2794bd",
+  "model": {
+    "relative_path": "kicad_agents/display_model_eg1218.py",
+    "sha256": "29c3f063986544de179523610c715c736ab40910140c51130bba9e7aab1ab47e",
+    "actual_bounds_mm": [
+      11.600000000000001,
+      4.0,
+      12.1
+    ],
+    "source_face_colours": {
+      "termination": 3,
+      "housing": 1,
+      "steel": 1,
+      "actuator": 1
+    },
+    "triangle_count": 14922,
+    "source_header": "\"\"\"E-Switch P040040 Rev C. Left detent. Display only.\"\"\"\nPART = \"electronic_switch_slide_spdt_through_hole_e_switch_eg1218\"\nPACKAGE = \"eg1218\"\nBOUNDS = [11.60, 4., 12.1]\nPAGE = 1\nMATERIALS = {\n    \"housing\": (\"plastic\", [.22, .087, .036], .5),\n    \"steel\": (\"metal\", [.68, .67, .62], .31),\n    \"actuator\": (\"plastic\", [.015, .016, .017], .41),\n    \"termination\": (\"metal\", [.83, .82, .78], .28),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-2.5, 0., 2.5):\n        yield \"termination\", box(x, 0, 0, .60, .50, 5.12).edges(\"|Y and <Z\").fillet(.28).val()\n    base = box(0, 0, 5.12, 11.1, 3.95, .57)\n    for sign in (-1, 1):\n        base = base.union(box(sign*4.6, 0, 4.7, 1.72, 3.95, .43))\n    yield \"housing\", base.edges(\"|Z\").fillet(.055).val()\n    case = box(0, 0, 5.69, 11.60, 4., 4.41).edges(\"|Z\").fillet(.105).edges(\">Z\").fillet(.12)\n    case = case.cut(box(0, 0, 9.74, 4.62, 2.10, .5))\n    for sign in (-1, 1):\n        case = case.union(box(sign*5.675, 0, 5.08, .25, 3.54, .68))\n    yield \"steel\", case.val()\n    lever = box(-1.25, 0, 9.75, 2., 2., 2.35).edges(\"|Z\").fillet(.06).edges(\">Z\").fillet(.05)\n    yield \"actuator\", lever.union(box(0, 0, 9.74, 4.61, 2.09, .12)).val()\n",
+    "generator_sha256": "29c3f063986544de179523610c715c736ab40910140c51130bba9e7aab1ab47e",
+    "adapter_sha256": "8619a3dce18fcf423abaf088fdb017ec4f367ab2badab4b304c965dc008fd015"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6c37bfe07e73df4e8979b3e54627cd9af9a37e748d328211cb47ed06b10b8c10"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.5,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.22,
+            0.087,
+            0.036
+          ]
+        },
+        "alpha": 0.5,
+        "int_ior": 1.52
+      },
+      "steel": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.68,
+            0.67,
+            0.62
+          ]
+        },
+        "roughness": 0.31,
+        "metallic": 1.0
+      },
+      "actuator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.016,
+            0.017
+          ]
+        },
+        "alpha": 0.41,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 12.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "housing",
+      "steel",
+      "actuator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a6a78ff7a3afd84b6abc74614e0d98a05726119994379afa2e3226e23be71fd4",
+      "bytes": 149116
+    },
+    "preview.webp": {
+      "sha256": "8a09cc1194cffb40a991cd6e788869e471ebee999b842379b00b9b1a875e0a94",
+      "bytes": 4912
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_pressure_cclga_7_stmicroelectronics_lps28dfwtr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lps28dfwtr",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "LPS28DFWTR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_lps28dfwtr.py",
+      "sha256": "aa607786e111b4c5cea9f73e35e912e37a2976cd9bb927835f26419c53532664",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589784713004560384-C3263277.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.8,
+        2.8,
+        1.95
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "housing",
+        "termination",
+        "gel"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_pressure_cclga_7_stmicroelectronics_lps28dfwtr/datsheet.pdf",
+        "sha256": "631a019392e090ee06e3afe2f84a0ed11e4c41af217ebbdd665427e13ea2b237",
+        "document": "ST DS13317 Rev 1. Features p. 1, pin table p. 3, outline figure 19 on p. 42.",
+        "page": 42,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_pressure_cclga_7_stmicroelectronics_lps28dfwtr/working.yaml",
+        "rule": "Figure 19 and JLC C3263277 photo 3 show the open pressure port without a readable top legend. Keep port clear. Index chamfer below."
+      },
+      "appearance_status": "Figure 19 and JLC C3263277 photo 3 show the open pressure port without a readable top legend. Keep port clear. Index chamfer below."
+    },
+    "appearance_status": "ST figure 19 seal envelope and aperture. Transition radii, gel surface depth, metal finish and ceramic colour illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "housing",
+      "termination",
+      "gel"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1818d8efda3ba426897448b241faa6eee6f62f757f78d67e196a42fa5606aab2",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "408cfa54f4851743e730ca4152bc7fbfd7dbe19121cbfacddfed5634ca7bf63e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_lps28dfwtr.py",
+    "sha256": "aa607786e111b4c5cea9f73e35e912e37a2976cd9bb927835f26419c53532664",
+    "actual_bounds_mm": [
+      2.8,
+      2.8,
+      1.95
+    ],
+    "source_face_colours": {
+      "termination": 7,
+      "ceramic": 1,
+      "housing": 1,
+      "gel": 1
+    },
+    "triangle_count": 19788,
+    "source_header": "\"\"\"ST LPS28DFW, DS13317 figure 19. Nominal sealing neck and through port.\"\"\"\nPART = \"electronic_ic_sensor_pressure_cclga_7_stmicroelectronics_lps28dfwtr\"\nPACKAGE = \"lps28dfwtr\"\nBOUNDS = [2.8, 2.8, 1.95]\nPAGE = 42\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.116, .117, .134], .48),\n    \"housing\": (\"metal\", [.72, .735, .76], .22),\n    \"termination\": (\"metal\", [.72, .53, .21], .31),\n    \"gel\": (\"plastic\", [.021, .018, .026], .24),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def plane(z):\n        return cq.Workplane(\"XY\", origin=(0, 0, z))\n\n    def disc(z, r, h):\n        return plane(z).circle(r).extrude(h)\n\n    def ring(z, r, h):\n        return plane(z).circle(r).circle(.79).extrude(h)\n\n    for x, y, w, d in [(-1.125, 0, .35, 1.40), (1.125, 0, .35, 1.40), (0, 0, .9, .9)] + [\n            (x, y, .90, .35) for x in (-.575, .575) for y in (-1.125, 1.125)]:\n        pad = plane(0).center(x, y).rect(w, d).extrude(.02)\n        if x == -1.125:\n            pad = pad.edges(\"|Z and >X and >Y\").chamfer(.125)\n        yield \"termination\", pad.val()\n    yield \"ceramic\", plane(.02).rect(2.8, 2.8).extrude(.23).edges(\"|Z\").fillet(.044).val()\n    plate = plane(.25).rect(2.54, 2.54).extrude(.26).edges(\"|Z\").fillet(.4)\n    lid = plate.cut(disc(.24, .79, .30)).union(ring(.51, 1.27, .19))\n    lid = lid.union(ring(.70, .94, .875)).union(ring(1.575, 1.175, .375))\n    yield \"housing\", lid.edges(\">Z\").fillet(.049).val()\n    yield \"gel\", disc(.25, .79, .47).val()\n",
+    "generator_sha256": "aa607786e111b4c5cea9f73e35e912e37a2976cd9bb927835f26419c53532664",
+    "adapter_sha256": "fd7c115f004dc5922be4861ce81e3deb846bf20d8568faefd56af0b8a1b16d7c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "631a019392e090ee06e3afe2f84a0ed11e4c41af217ebbdd665427e13ea2b237"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.62,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.72,
+            0.735,
+            0.76
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      },
+      "gel": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.021,
+            0.018,
+            0.026
+          ]
+        },
+        "alpha": 0.24,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 2.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "housing",
+      "gel"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "776c52daf75d3bc6ba15d6786cc4e0ad99da7f00eb0894697c965015cd2c218c",
+      "bytes": 302403
+    },
+    "preview.webp": {
+      "sha256": "6b7ff71dfbede9665e9fed47bccf49c8dd707e13c0b10fc36911b43791dc7748",
+      "bytes": 6578
+    }
+  }
+}

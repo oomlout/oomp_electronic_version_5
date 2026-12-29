@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_potentiometer_trimmer_3_mm_10000_ohm_bourns_3303w_4_103e",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "potentiometer",
+    "package": "bourns_3303w_4_103e",
+    "represented_manufacturer": "Bourns",
+    "represented_mpn": "3303W-4-103E",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bourns_3303w_4_103e.py",
+      "sha256": "2086fc6b09520768f57b1f5a1a09a27a9441a8075994db68a3d3e8753e21a220",
+      "source_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/365/3303.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        3.5,
+        1.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "lens",
+        "ceramic",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "14",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_potentiometer_trimmer_3_mm_10000_ohm_bourns_3303w_4_103e/datsheet.pdf",
+        "sha256": "30ce2971c9a1a458b84a4775c7bc2ab79dbd96e354ed2a9be8491af65badc902",
+        "document": "Bourns 3303 Rev 09/03, p. 1 right column 3303W,X-4, circuit, ordering and suggested PWB layout. Page 2 resistance and marking table. Shared datasheet downloaded through DigiKey 3303W-3-103E. Use the -4 column only.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_potentiometer_trimmer_3_mm_10000_ohm_bourns_3303w_4_103e/working.yaml",
+        "rule": "Bourns p. 2 assigns code 14 to 10 k\u03a9. The -4 drawing on p. 1 places 1 at upper left and 4 at upper right. Letterforms and placement approximate. No suffix or date printed."
+      },
+      "appearance_status": "Bourns p. 2 assigns code 14 to 10 k\u03a9. The -4 drawing on p. 1 places 1 at upper left and 4 at upper right. Letterforms and placement approximate. No suffix or date printed.",
+      "maximum_width_mm": 0.38,
+      "maximum_height_mm": 0.27,
+      "physical_aspect": true
+    },
+    "appearance_status": "Drawing-based low-profile ceramic base with metal rotor. Series photograph https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/300/339/042/3303W%20SERIES_sml.jpg supports colours only. Rotor relief, wiper bend and thicknesses illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "lens",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1cdbca63a78e3a58cafc90ac4b7818c66eb453fd5c7513c7ed6f76365662e757",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ac028f89e2d48940c10b93600b5b3a6f69cb9c387173d5cd46080fea1ca0fc15",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bourns_3303w_4_103e.py",
+    "sha256": "2086fc6b09520768f57b1f5a1a09a27a9441a8075994db68a3d3e8753e21a220",
+    "actual_bounds_mm": [
+      3.0,
+      3.5,
+      1.3
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 3,
+      "ceramic": 1,
+      "lens": 1,
+      "pin_indicator": 2
+    },
+    "triangle_count": 11576,
+    "source_header": "\"\"\"Bourns 3303W-4. Single slot facing up, wiper contact at the back.\"\"\"\nPART = \"electronic_potentiometer_trimmer_3_mm_10000_ohm_bourns_3303w_4_103e\"\nPACKAGE = \"bourns_3303w_4_103e\"\nBOUNDS = [3., 3.50, 1.30]\nPAGE = 2\nMARKING = dict(policy=\"verified_literal\", text=\"14\", maximum_width_mm=.38,\n               maximum_height_mm=.27, physical_aspect=True)\nINK = (\"plastic\", [.013, .011, .009], .48)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.76, .72, .63], .52),\n    \"termination\": (\"metal\", [.68, .66, .63], .31),\n    \"lens\": (\"metal\", [.50, .48, .46], .26),\n    \"ceramic\": (\"plastic\", [.054, .039, .028], .58),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, a, b, c):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(a,b,c,centered=(True,True,False))\n\n    def wheel(z, radius, depth):\n        return cq.Workplane(\"XY\", origin=(0,0,z)).circle(radius).extrude(depth)\n\n    # The central texture lies entirely below the solid hub. The visible digits\n    # are split across opposite corners as in the 3303W-4 top view on p. 1.\n    base = box(0,-.20,.07,3.,3.10,.57).edges(\"|Z\").chamfer(.19)\n    yield \"coating\", base.val()\n    for side in (-1, 1):\n        yield \"termination\", box(side*.835,-1.275,0,.85,.95,.07).edges(\"|Z\").fillet(.045).val()\n    tail = box(0,.95,0,1.45,1.60,.07).edges(\"|Z\").fillet(.06)\n    yield \"termination\", tail.union(box(0,1.52,.07,.72,.36,.48)).val()\n    yield \"ceramic\", wheel(.64,1.34,.13).val()\n    rotor = wheel(.77,1.28,.53).edges(\">Z\").fillet(.06)\n    rotor = rotor.cut(box(0,0,1.04,1.90,.50,.42)).cut(wheel(.96,.35,.42))\n    rotor = rotor.cut(wheel(1.17,1.12,.20).cut(wheel(1.15,.79,.33)).intersect(box(0,.88,1.16,1.36,.88,.25)))\n    yield \"lens\", rotor.val()\n    one = [(-.092,.045),(-.015,.145),(.04,.145),(.04,-.145),(-.015,-.145),(-.015,.062),(-.066,.007)]\n    four = [(-.113,-.075),(-.113,-.022),(.009,.145),(.073,.145),(.073,-.028),\n            (.107,-.028),(.107,-.075),(.073,-.075),(.073,-.145),(.017,-.145),(.017,-.075)]\n    for x, shape in zip((-1.18,1.18), (one, four)):\n        ink = cq.Workplane(\"XY\", origin=(x,1.04,.64)).polyline(shape).close().extrude(.006)\n        if x > 0:\n            counter = cq.Workplane(\"XY\", origin=(x,1.04,.63)).polyline(\n                [(-.056,-.028),(.017,.071),(.017,-.028)]).close().extrude(.025)\n            ink = ink.cut(counter)\n        yield \"pin_indicator\", ink.val()\n",
+    "generator_sha256": "2086fc6b09520768f57b1f5a1a09a27a9441a8075994db68a3d3e8753e21a220",
+    "adapter_sha256": "30a6112341e5b42ee4247f36ae315bb1258b590ac86df82f081ad04ece8cae09"
+  },
+  "marking": {
+    "text": "14",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "30ce2971c9a1a458b84a4775c7bc2ab79dbd96e354ed2a9be8491af65badc902"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.61,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.76,
+              0.72,
+              0.63
+            ]
+          },
+          "alpha": 0.52,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.013,
+              0.011,
+              0.009
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.5,
+            0.48,
+            0.46
+          ]
+        },
+        "roughness": 0.26,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 3.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "ceramic",
+      "lens",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "02d038c7b7b6a7bd79783cb7f1c6c23a31aea5ad266826be6fc38b28c58d24be",
+      "bytes": 187522
+    },
+    "preview.webp": {
+      "sha256": "945357bf2bcae2bca91fe980cde53bc61258085b7755b3031c3d895a622362ca",
+      "bytes": 5632
+    }
+  }
+}

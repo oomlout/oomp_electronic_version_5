@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_30_volt_infineon_irlb8721pbf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "transistor",
+    "package": "irlb8721pbf",
+    "represented_manufacturer": "Infineon",
+    "represented_mpn": "IRLB8721PBF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_irlb8721pbf.py",
+      "sha256": "18e8375473bbc7143f405e6e19f415528e06c325a852ccaee6e1b13d338f7a08",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588889841064939520-C153222.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        10.16,
+        29.1,
+        4.45
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "coating"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "IRLB8721",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_30_volt_infineon_irlb8721pbf/datsheet.pdf",
+        "sha256": "efa4902a699cf1de1ce3c9e5f60c79093d7f47129053fa727720db677cf08d4f",
+        "document": "International Rectifier IRLB8721PbF 4/22/09. Ratings and lead order p. 1, TO-220AB and marking p. 8.",
+        "page": 8,
+        "source_record": "config/zcode_part_details/electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_30_volt_infineon_irlb8721pbf/working.yaml",
+        "rule": "Fixed IRLB8721 per JLCPCB C153222 photo. No production line or logo."
+      },
+      "appearance_status": "Fixed IRLB8721 per JLCPCB C153222 photo. No production line or logo.",
+      "physical_aspect": true,
+      "maximum_width_mm": 6.85,
+      "maximum_height_mm": 1.16,
+      "offset_y_mm": 4.86
+    },
+    "appearance_status": "Horizontal display of straight stock from IR outline p. 8. Nominal thicknesses and lead transitions.",
+    "disable_bump_for": [
+      "termination",
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "cfd53eca340f4104b953b905cd089ac13d9fa543cbcbd1fadfdc0f78960a197d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "aa80c5ccc6223c44c89111085f27805cd86507ffb13721b271994732cd63ecc3",
+  "model": {
+    "relative_path": "kicad_agents/display_model_irlb8721pbf.py",
+    "sha256": "18e8375473bbc7143f405e6e19f415528e06c325a852ccaee6e1b13d338f7a08",
+    "actual_bounds_mm": [
+      10.16,
+      29.1,
+      4.45
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "coating": 1
+    },
+    "triangle_count": 5792,
+    "source_header": "\"\"\"IRLB8721PBF Nominal display model in millimetres.\"\"\"\nPART = \"electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_30_volt_infineon_irlb8721pbf\"\nPACKAGE = \"irlb8721pbf\"\nBOUNDS = [10.16, 29.1, 4.45]\nPAGE = 8\nMARKING = dict(policy=\"verified_literal\", text=\"IRLB8721\", physical_aspect=True,\n               maximum_width_mm=6.85,maximum_height_mm=1.16,offset_y_mm=4.86)\nINK = (\"plastic\", [.47, .46, .42], .44)\nMATERIALS = {\n    \"termination\": (\"metal\", [.74, .71, .67], .32),\n    \"coating\": (\"plastic\", [.021, .019, .025], .38),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    tab = box(0, 6.8, 0, 10.16, 15.5, 1.2).edges(\"|Z\").fillet(.22)\n    hole = cq.Workplane(\"XY\", origin=(0, 11.60, 0)).circle(1.90).extrude(1.2)\n    yield \"termination\", tab.cut(hole).val()\n    case = box(0, 3.40, 1.2, 10.16, 8.70, 3.25).edges(\"|Z\").fillet(.22)\n    yield \"coating\", case.edges(\">Z\").chamfer(.18).val()\n    for x in (-2.54, 0, 2.54):\n        neck = box(x, -2.85, 2.18, 1.46, 3.8, .5)\n        tail = box(x, -9.65, 2.18, .83, 9.80, .5)\n        yield \"termination\", neck.union(tail).edges(\"|Z\").fillet(.08).val()\n",
+    "generator_sha256": "18e8375473bbc7143f405e6e19f415528e06c325a852ccaee6e1b13d338f7a08",
+    "adapter_sha256": "405c524e0b1d2a89435f27f943fcd7afdccb2d840633329f422d9546659b0b99"
+  },
+  "marking": {
+    "text": "IRLB8721",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "efa4902a699cf1de1ce3c9e5f60c79093d7f47129053fa727720db677cf08d4f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.5,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.019,
+              0.025
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.47,
+              0.46,
+              0.42
+            ]
+          },
+          "alpha": 0.44,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 29.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c3e8e15ebfee1b27c7a66506a867985968912584249f82c571cf1ebaf176e9b3",
+      "bytes": 163738
+    },
+    "preview.webp": {
+      "sha256": "7a44e5ee0059dbd5d5745a962c820c56b8963986d82f874d820938a6e346a773",
+      "bytes": 4860
+    }
+  }
+}

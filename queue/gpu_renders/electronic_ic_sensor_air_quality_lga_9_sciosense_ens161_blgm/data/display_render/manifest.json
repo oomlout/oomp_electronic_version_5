@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_air_quality_lga_9_sciosense_ens161_blgm",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ens161_blgm",
+    "represented_manufacturer": "ScioSense",
+    "represented_mpn": "ENS161-BLGM",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ens161_blgm.py",
+      "sha256": "5cc15bc22e80261ec4a84538211eaf96095223e5b0424aa7b0ccf203f4277065",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/6431/ENS161-Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3,
+        3,
+        0.83
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "161",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_air_quality_lga_9_sciosense_ens161_blgm/datsheet.pdf",
+        "sha256": "ffbcea406c6143abd2b42f1da270842e811452ce6094dd15d9d2722154cc11dc",
+        "document": "ScioSense SC-001855-DS-6 v1.1, pins p. 5, supply p. 7, mechanical pp. 41\u201342, ENS161-BLGM and mark p. 43.",
+        "page": 43,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_air_quality_lga_9_sciosense_ens161_blgm/working.yaml",
+        "rule": "Fig. 20 specifies 161 over variable XXXX. Omit second line."
+      },
+      "appearance_status": "Fig. 20 specifies 161 over variable XXXX. Omit second line.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.03,
+      "maximum_height_mm": 0.43,
+      "offset_x_mm": -0.18,
+      "offset_y_mm": 0.04
+    },
+    "appearance_status": "Metal cover with 0.30 mm opening, rim and lettering per Figs. 18\u201320. Finish representative.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "26da8a16241d093283c10e5d6bb6b6ea2e98d69eab450f6aedee6d73e2d9dbab",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b7b5dc24c63f1de3f9e38b028d266aade2f7618a5bf5a204978001d8c4d9aaf7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ens161_blgm.py",
+    "sha256": "5cc15bc22e80261ec4a84538211eaf96095223e5b0424aa7b0ccf203f4277065",
+    "actual_bounds_mm": [
+      3.0,
+      3.0,
+      0.83
+    ],
+    "source_face_colours": {
+      "termination": 9,
+      "substrate": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 8860,
+    "source_header": "\"\"\"ENS161-BLGM Nominal display model in millimetres.\"\"\"\nPART = \"electronic_ic_sensor_air_quality_lga_9_sciosense_ens161_blgm\"\nPACKAGE = \"ens161_blgm\"\nBOUNDS = [3, 3, 0.83]\nPAGE = 43\nINK = (\"plastic\", [.036, .033, .029], .47)\nMARKING = dict(policy=\"verified_literal\", text=\"161\", physical_aspect=True,\n               maximum_width_mm=1.03, maximum_height_mm=0.43,\n               offset_x_mm=-0.18, offset_y_mm=0.04)\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.035, .033, .029], .43),\n    \"termination\": (\"metal\", [.74, .66, .51], .32),\n    \"coating\": (\"metal\", [.72, .70, .66], .27),\n    \"pin_indicator\": (\"metal\", [.85, .65, .31], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-1.05, 0, 1.05):\n        for y in (-1.05, 0, 1.05):\n            yield \"termination\", box(x, y, 0, .7, .7, .025).val()\n    yield \"substrate\", box(0, 0, .025, 3, 3, .11).val()\n    lid = box(0, 0, .135, 2.7, 2.7, .695).edges(\"|Z\").fillet(.24)\n    lid = lid.edges(\">Z\").fillet(.16)\n    opening = cq.Workplane(\"XY\", origin=(-.7, .7, 0)).circle(.15).extrude(1)\n    yield \"coating\", lid.cut(opening).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-1.34, 1.34, .135)).circle(.058).extrude(.006).val()\n",
+    "generator_sha256": "5cc15bc22e80261ec4a84538211eaf96095223e5b0424aa7b0ccf203f4277065",
+    "adapter_sha256": "effba341e673158a3cf9fa543a5c44872b4892d28bb41b2dfa4f860e36fb5e46"
+  },
+  "marking": {
+    "text": "161",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ffbcea406c6143abd2b42f1da270842e811452ce6094dd15d9d2722154cc11dc"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.57,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.72,
+              0.7,
+              0.66
+            ]
+          },
+          "roughness": 0.27,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.036,
+              0.033,
+              0.029
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.035,
+            0.033,
+            0.029
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "197ce4e40493a87476ac87b66d66b47e7edb2b6a278baebb7f4eba237dbd1dfd",
+      "bytes": 193497
+    },
+    "preview.webp": {
+      "sha256": "2a1c7a8d25dc9b14b8c9384f21b0ef12a6d605a39dc88438f6e9db199c4e52cd",
+      "bytes": 5272
+    }
+  }
+}

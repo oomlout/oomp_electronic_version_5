@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lm7805ct_nopb",
+    "represented_manufacturer": "Texas Instruments",
+    "represented_mpn": "LM7805CT/NOPB",
+    "model": {
+      "relative_path": "kicad_agents/display_model_lm7805ct_nopb.py",
+      "sha256": "e3e4d0ab2d75f492aa99c2d00a85867f0a98c4348153b975d0530e759212f02b",
+      "source_url": "https://www.ti.com/cn/lit/gpn/lm7800",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        28.7,
+        10.16,
+        4.57
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "LM340T5\n7805 P+",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb/datsheet.pdf",
+        "sha256": "49391342cf3b05f89ae94607257ef03f678ae9f1a3bdd388252adb8b00da043d",
+        "document": "TI SNOSBT0L, LM340 and LM7805. Pinout p. 3, limits and 5 V tests pp. 4\u20136, order and marking p. 23, NDE0003B mechanical drawing p. 28.",
+        "page": 23,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb/working.yaml",
+        "rule": "TI tube order p. 23 gives LM340T5 over 7805 P+. Omit factory and date. Text position illustrative."
+      },
+      "appearance_status": "TI tube order p. 23 gives LM340T5 over 7805 P+. Omit factory and date. Text position illustrative.",
+      "physical_aspect": true,
+      "maximum_width_mm": 6.8,
+      "maximum_height_mm": 3.6,
+      "offset_x_mm": -3.68,
+      "rotation_degrees": 90
+    },
+    "appearance_status": "Package at rest, dimensioned from NDE0003B with unbent leads. Hole centre to tips 25.91 mm. Mould taper, rear step and index approximate. Do not use this pose to infer mounted height.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "4e2ed98715474b54805c74a75c31bd77a571d70e101cbbfaa142ef28853c9a09",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "386d0c779c4f6b87c2f706b23f9c2f165eb37ccbca0b502ba053c612c5db2e46",
+  "model": {
+    "relative_path": "kicad_agents/display_model_lm7805ct_nopb.py",
+    "sha256": "e3e4d0ab2d75f492aa99c2d00a85867f0a98c4348153b975d0530e759212f02b",
+    "actual_bounds_mm": [
+      28.7,
+      10.16,
+      4.57
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 2172,
+    "source_header": "\"\"\"TI NDE0003B. Free package lying on the grounded tab with straight leads.\"\"\"\nPART = \"electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb\"\nPACKAGE = \"lm7805ct_nopb\"\nBOUNDS = [28.7, 10.16, 4.57]\nPAGE = 23\nMARKING = dict(policy=\"verified_literal\", text=\"LM340T5\\n7805 P+\", physical_aspect=True,\n               maximum_width_mm=6.8, maximum_height_mm=3.6, offset_x_mm=-3.68, rotation_degrees=90)\nINK = (\"plastic\", [.49, .46, .44], .42)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": (\"plastic\", [.009, .008, .010], .55),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def rect(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    tab = rect(6.95, 0, 0, 13.9, 10.16, 1.27).edges(\"|Z\").fillet(.13)\n    hole = cq.Workplane(\"XY\", origin=(2.79, 0, -.05)).circle(1.92).extrude(1.37)\n    yield \"termination\", tab.cut(hole).val()\n    body = (rect(10.67, 0, 1.27, 8.64, 10.16, 3.3).edges(\">Z\").chamfer(.21)\n            .union(rect(14.445, 0, .10, 1.09, 10.16, 1.17)))\n    dot = cq.Workplane(\"XY\", origin=(13.06, -2.82, 4.49)).circle(.61).extrude(.08)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n    for y in (-2.54, 0, 2.54):\n        shoulder = rect(16.83, y, 2.48, 3.68, 1.31, .38)\n        lead = rect(23.685, y, 2.48, 10.03, .81, .38).edges(\">X and |Z\").chamfer(.18)\n        yield \"termination\", shoulder.union(lead).val()\n",
+    "generator_sha256": "e3e4d0ab2d75f492aa99c2d00a85867f0a98c4348153b975d0530e759212f02b",
+    "adapter_sha256": "6de4db6d016729822478d13e9d99199029e4b047445da7947df51dbca93e7e60"
+  },
+  "marking": {
+    "text": "LM340T5\n7805 P+",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "49391342cf3b05f89ae94607257ef03f678ae9f1a3bdd388252adb8b00da043d"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.49,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.49,
+              0.46,
+              0.44
+            ]
+          },
+          "alpha": 0.42,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 28.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1de8c2fa473d52a533e6d9297d62df205e6edcb39f806af799d8cd2d4e6536ef",
+      "bytes": 142737
+    },
+    "preview.webp": {
+      "sha256": "c6693f6a49eedbde163dcc8047632911e9fcba77812efaca7f437aeeb6ffb931",
+      "bytes": 4448
+    }
+  }
+}

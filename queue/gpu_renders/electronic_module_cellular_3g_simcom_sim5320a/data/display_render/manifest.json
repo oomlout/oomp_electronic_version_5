@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_cellular_3g_simcom_sim5320a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "sim5320a",
+    "represented_manufacturer": "SIMCom",
+    "represented_mpn": "SIM5320A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sim5320a.py",
+      "sha256": "9424c4f7168fe4b65230e1a8a03c72d56e7d05f9714fe278944bd199a1d76856",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588899242672852992-C126251.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        30,
+        30,
+        2.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "shield",
+        "stripe"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "SIM5320A",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_cellular_3g_simcom_sim5320a/datsheet.pdf",
+        "sha256": "1ebf3acb6e357ceba0c606a1becd901c629d2fa510a528697db52d9e6aae22c7",
+        "document": "SIMCom SIM5320 Hardware Design V1.07 pp. 10, 14\u201319. Confirm redistribution rights for the confidential-marked manual before publication.",
+        "page": 18,
+        "source_record": "config/zcode_part_details/electronic_module_cellular_3g_simcom_sim5320a/working.yaml",
+        "rule": "Adafruit https://cdn-shop.adafruit.com/970x728/2687-07.jpg shows SIM5320A at upper right of paper label. Omit serial, IMEI, barcodes, certification and variable revision fields."
+      },
+      "appearance_status": "Adafruit https://cdn-shop.adafruit.com/970x728/2687-07.jpg shows SIM5320A at upper right of paper label. Omit serial, IMEI, barcodes, certification and variable revision fields.",
+      "physical_aspect": true,
+      "maximum_width_mm": 10.2,
+      "maximum_height_mm": 2.1,
+      "offset_x_mm": 4.0,
+      "offset_y_mm": 6.7
+    },
+    "appearance_status": "SIMCom Figs. 4\u20136 and Adafruit photo. Green laminate, simplified edge plating, chamfered shield, two-tone label. Internal vias and details illustrative.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "shield",
+      "stripe"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "93d60b10680b03f2e958da68a387292d4ee720513071e5c32133ee708d62e48e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d575181e899b6430a36b805d49d24e0c7a8a6d7cb9589c058a40840cb6b50577",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sim5320a.py",
+    "sha256": "9424c4f7168fe4b65230e1a8a03c72d56e7d05f9714fe278944bd199a1d76856",
+    "actual_bounds_mm": [
+      30.0,
+      30.0,
+      2.9
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "termination": 160,
+      "shield": 1,
+      "coating": 1,
+      "stripe": 1
+    },
+    "triangle_count": 10850,
+    "source_header": "\"\"\"SIM5320A Nominal display model in millimetres.\"\"\"\nPART = \"electronic_module_cellular_3g_simcom_sim5320a\"\nPACKAGE = \"sim5320a\"\nBOUNDS = [30, 30, 2.9]\nPAGE = 18\nMARKING = dict(policy=\"verified_literal\", text=\"SIM5320A\", physical_aspect=True,\n               maximum_width_mm=10.2, maximum_height_mm=2.1, offset_x_mm=4.0, offset_y_mm=6.7)\nINK = (\"plastic\", [.027,.024,.030], .45)\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.022, .138, .044], .43),\n    \"termination\": (\"metal\", [.74, .66, .51], .32),\n    \"coating\": (\"plastic\", [.88, .87, .82], .45),\n    \"shield\": (\"metal\", [.66, .65, .62], .34),\n    \"stripe\": (\"plastic\", [.63, .018, .032], .41),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"substrate\", box(0, 0, .03, 30, 30, 1.17).edges(\"|Z\").fillet(.25).val()\n    for s in (-1, 1):\n        for i in range(20):\n            v = i - 9.5\n            for x, y, w, d in ((s*14.60,v,.8,.6), (v,s*14.60,.6,.8)):\n                yield \"termination\", box(x, y, 0, w, d, .03).val()\n                yield \"termination\", box(x, y, 1.2, w, d, .018).val()\n    outline = [(-14.17,-14.17),(14.17,-14.17),(14.17,14.17),(-12.6,14.17),(-14.17,12.6)]\n    shield = cq.Workplane(\"XY\", origin=(0,0,1.2)).polyline(outline).close().extrude(1.66)\n    yield \"shield\", shield.edges(\"|Z\").fillet(.37).edges(\">Z\").fillet(.22).val()\n    label = box(0, 0, 2.86, 21.6, 21.6, .04)\n    banner = box(0, 10.35, 2.88, 21.6, .9, .02).union(box(-7,7.35,2.88,7.6,5.1,.02))\n    yield \"coating\", label.cut(banner).val()\n    yield \"stripe\", banner.val()\n",
+    "generator_sha256": "9424c4f7168fe4b65230e1a8a03c72d56e7d05f9714fe278944bd199a1d76856",
+    "adapter_sha256": "a4df9913b0fd2dfcccb957afef05ca6a3074e5329db633f48d1e29e52c645608"
+  },
+  "marking": {
+    "text": "SIM5320A",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1ebf3acb6e357ceba0c606a1becd901c629d2fa510a528697db52d9e6aae22c7"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.88,
+              0.87,
+              0.82
+            ]
+          },
+          "alpha": 0.45,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.027,
+              0.024,
+              0.03
+            ]
+          },
+          "alpha": 0.45,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.138,
+            0.044
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "shield": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.66,
+            0.65,
+            0.62
+          ]
+        },
+        "roughness": 0.34,
+        "metallic": 1.0
+      },
+      "stripe": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.63,
+            0.018,
+            0.032
+          ]
+        },
+        "alpha": 0.41,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 30.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "termination",
+      "shield",
+      "coating",
+      "stripe"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d3a5086b149f7dd719984c66668637f869e66f7d1d8bdf3debfc2b2041424872",
+      "bytes": 218919
+    },
+    "preview.webp": {
+      "sha256": "4b218e6e11512b6b0ed5e4492e05a85dc29711484a044d96b2c7de1e29e90724",
+      "bytes": 8454
+    }
+  }
+}

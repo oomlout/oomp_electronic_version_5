@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ir_remote_receiver_belobog_8_vishay_tsop57238tt1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "tsop57238tt1",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "TSOP57238TT1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tsop57238tt1.py",
+      "sha256": "168c1a4065938f73ac9676c78c901c11643c0ba695139495f7a5f20231e5c406",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588899962243723264-C141539.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.95,
+        3.95,
+        0.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator",
+        "sensor"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "528",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ir_remote_receiver_belobog_8_vishay_tsop57238tt1/datsheet.pdf",
+        "sha256": "3a039462c149a53cd62207e323d5051fca13534761c5359a0f56cd7fe5c84690",
+        "document": "Vishay 82434 Rev. 2.2, p. 1 and p. 6, drawing 6.550-5315.01-4. Top view TT1 order. See C141539 product photograph.",
+        "page": 6,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ir_remote_receiver_belobog_8_vishay_tsop57238tt1/working.yaml",
+        "rule": "C141539 sample lower line reads 528. Use this sample only. Fixed status unconfirmed. Omit upper trace line and generic drawing example."
+      },
+      "appearance_status": "C141539 sample lower line reads 528. Use this sample only. Fixed status unconfirmed. Omit upper trace line and generic drawing example.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.24,
+      "maximum_height_mm": 0.46,
+      "offset_x_mm": 0.98,
+      "offset_y_mm": -1.51
+    },
+    "appearance_status": "Eight contacts and optically effective area from Vishay. Window shown as a change of gloss, lead frame simplified.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator",
+      "sensor"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "9fee8b3f3e9f8f0ba4b6cdd164cf2190a2edd54dc8d1d4b4fa9ac2b823da5245",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "8495eb65fddae1567adf42f2d02b0683b303fa8e036a94fc5aef795aca825c73",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tsop57238tt1.py",
+    "sha256": "168c1a4065938f73ac9676c78c901c11643c0ba695139495f7a5f20231e5c406",
+    "actual_bounds_mm": [
+      3.95,
+      3.95,
+      0.8
+    ],
+    "source_face_colours": {
+      "termination": 8,
+      "sensor": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 18204,
+    "source_header": "\"\"\"Vishay Belobog 6.550-5315.01-4. Pin one lower left.\"\"\"\nPART = \"electronic_ic_sensor_ir_remote_receiver_belobog_8_vishay_tsop57238tt1\"\nPACKAGE = \"tsop57238tt1\"\nBOUNDS = [3.95, 3.95, 0.8]\nPAGE = 6\nMARKING = dict(policy=\"verified_literal\", text=\"528\", physical_aspect=True,\n               maximum_width_mm=1.24, maximum_height_mm=.46,\n               offset_x_mm=.98, offset_y_mm=-1.51)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n    \"sensor\": (\"plastic\", [.014, .015, .021], .19),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, depth, height = BOUNDS\n    body = box(0, 0, .02, size, depth, height-.02).edges(\"|Z\").fillet(.036).edges(\">Z\").fillet(.025)\n    lands = [(x, -1.70, .35, .55) for x in (-1.5, -.75, 0, .75, 1.5)]\n    lands += [(x, 1.70, .35, .55) for x in (-1.5, 0, 1.5)]\n    for x, y, w, d in lands:\n        land = box(x, y, 0, w, d, .15).edges(\"|Z\").fillet(.017)\n        body = body.cut(land)\n        yield \"termination\", land.val()\n    window = box(0, .775, height-.01, 3.4, 1.90, .01).edges(\"|Z\").fillet(.21)\n    body = body.cut(window)\n    yield \"sensor\", window.val()\n    dot = cq.Workplane(\"XY\", origin=(-1.50, -1.55, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "168c1a4065938f73ac9676c78c901c11643c0ba695139495f7a5f20231e5c406",
+    "adapter_sha256": "f0e62e43d1fb75b10dcc421a0b315bd90ef5cbf2f9dc011a703ce1fd2790db74"
+  },
+  "marking": {
+    "text": "528",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3a039462c149a53cd62207e323d5051fca13534761c5359a0f56cd7fe5c84690"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.51,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      },
+      "sensor": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.014,
+            0.015,
+            0.021
+          ]
+        },
+        "alpha": 0.19,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.95,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "sensor",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5f6ff03d79865092b325e3265e7c3694357f86a9cea306675dc82f3b4f1aa0ea",
+      "bytes": 173643
+    },
+    "preview.webp": {
+      "sha256": "115ec8b3dd95e960d38fc6265a62028dd5becbd8611a1c2215ffcc6f0b40b4f5",
+      "bytes": 5230
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9250",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "mpu_9250",
+    "represented_manufacturer": "InvenSense",
+    "represented_mpn": "MPU-9250",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mpu_9250.py",
+      "sha256": "63308589847d612d347dc188b156c63050fe5fed6c270751d0c931ae83a3bbbc",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588858417984753664-C71459.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3,
+        3,
+        1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MP92",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9250/datsheet.pdf",
+        "sha256": "fb38e76cd5f3b223d5c93046d690bd843c34a9c77f70c04f0052c12436855db9",
+        "document": "InvenSense PS-MPU-9250A-01 Rev 1.1. Table 9 p. 19, package pp. 38\u201339, marking p. 40.",
+        "page": 40,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9250/working.yaml",
+        "rule": "MP92 per p. 40 and JLC C71459 view 3. Omit changing trace lines. Font and line position illustrative. https://rs.jlcpcb.com/smt-static/inner/image/component/8821199693996593152-C71459/C71459-%E7%99%BD.jpg"
+      },
+      "appearance_status": "MP92 per p. 40 and JLC C71459 view 3. Omit changing trace lines. Font and line position illustrative. https://rs.jlcpcb.com/smt-static/inner/image/component/8821199693996593152-C71459/C71459-%E7%99%BD.jpg",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.58,
+      "maximum_height_mm": 0.44,
+      "offset_x_mm": 0.12
+    },
+    "appearance_status": "Nominal QFN with exposed underside metal. Dot, lead corners and marking layout illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "eafee5c862d3e836a4298aa1d317bcb8c07d958a698ab597046b54c4e9fc36e0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "49ba1a20e8c6fe2a2b3a6c785aeddb0758178b0e8e88126dd0110e193eb896fa",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mpu_9250.py",
+    "sha256": "63308589847d612d347dc188b156c63050fe5fed6c270751d0c931ae83a3bbbc",
+    "actual_bounds_mm": [
+      3.0,
+      3.0,
+      1.0
+    ],
+    "source_face_colours": {
+      "termination": 25,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 34508,
+    "source_header": "\"\"\"PS-MPU-9250A-01 pp. 38\u201340. Pin one upper left.\"\"\"\nPART = \"electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9250\"\nPACKAGE = \"mpu_9250\"\nBOUNDS = [3, 3, 1]\nPAGE = 40\nMARKING = dict(policy=\"verified_literal\", text=\"MP92\", physical_aspect=True,\n               maximum_width_mm=1.58, maximum_height_mm=.44, offset_x_mm=.12)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 6, 0.4, 0.2, 0.3\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .15).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 1.70, 1.54, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "63308589847d612d347dc188b156c63050fe5fed6c270751d0c931ae83a3bbbc",
+    "adapter_sha256": "5a0a42d3acaae2af72387262d9789f251be9e7e65bccae465f00a0ce89c0ae66"
+  },
+  "marking": {
+    "text": "MP92",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "fb38e76cd5f3b223d5c93046d690bd843c34a9c77f70c04f0052c12436855db9"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.39,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5bb52e7852b546af072de1d91665451d5bdb0796beaf676bf8285902998646f1",
+      "bytes": 183753
+    },
+    "preview.webp": {
+      "sha256": "8b2ac677f0694319eb3cae02caa4fe3d2b215d82371560ebf79e5e1b2ada3d55",
+      "bytes": 5970
+    }
+  }
+}

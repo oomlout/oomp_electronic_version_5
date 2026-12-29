@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_1008_3_3_micro_henry_murata_dfe252012f_3r3m_p2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "dfe252012f_3r3m_p2",
+    "represented_manufacturer": "Murata",
+    "represented_mpn": "DFE252012F-3R3M=P2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_dfe252012f_3r3m_p2.py",
+      "sha256": "fb33c614c1dd68472ed9521f3c0f94611e256370f68532e284ab88d60bb0f6e8",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838690513563648-C2041573.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.5,
+        2,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_1008_3_3_micro_henry_murata_dfe252012f_3r3m_p2/datsheet.pdf",
+        "sha256": "6175add0e7dc8af340ee6cb7e0e6740226cc12a5de93c05f8ba1015b0503251f",
+        "document": "Murata DFE252012F metal alloy series p. 1. Use 3R3M=P2 row, not a different core suffix. Flat winding, reflow, 3000 pieces per reel.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_inductor_1008_3_3_micro_henry_murata_dfe252012f_3r3m_p2/working.yaml",
+        "rule": "Face appears plain at https://rs.jlcpcb.com/smt-static/inner/image/component/8822118438809993216-C2041573/C2041573-%E7%99%BD.jpg and in the p. 1 illustration. No text applied."
+      },
+      "appearance_status": "Face appears plain at https://rs.jlcpcb.com/smt-static/inner/image/component/8822118438809993216-C2041573/C2041573-%E7%99%BD.jpg and in the p. 1 illustration. No text applied."
+    },
+    "appearance_status": "0.6 mm end caps with moulded centre. Metal wrap, corner radii and surface finish approximate.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1b620edc0ba86180a41c4a486d707fbb4cc474c73daf5ed9da3728f72ffe7268",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "8b06ff2f4475ad0616b5380b5b0e6b22b0272f5a0d8f418e8653af689a0a1410",
+  "model": {
+    "relative_path": "kicad_agents/display_model_dfe252012f_3r3m_p2.py",
+    "sha256": "fb33c614c1dd68472ed9521f3c0f94611e256370f68532e284ab88d60bb0f6e8",
+    "actual_bounds_mm": [
+      2.5,
+      2.0,
+      1.2
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 2
+    },
+    "triangle_count": 18468,
+    "source_header": "\"\"\"Murata DFE252012F-3R3M=P2 outline for catalogue display. Millimetres, mounting face down.\"\"\"\nPART = \"electronic_inductor_1008_3_3_micro_henry_murata_dfe252012f_3r3m_p2\"\nPACKAGE = \"dfe252012f_3r3m_p2\"\nBOUNDS = [2.5,2,1.2]\nPAGE = 1\nMATERIALS = {\n    \"coating\": (\"plastic\", [.060, .056, .060], .58),\n    \"termination\": (\"metal\", [.74, .72, .68], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"coating\", box(0, 0, .025, 1.30, 1.96, 1.15).edges(\"|X\").fillet(.06).val()\n    for side in (-1, 1):\n        end = box(side*.95, 0, 0, .6, 2., 1.2).edges(\"|X\").fillet(.08)\n        yield \"termination\", end.edges(\">X\" if side > 0 else \"<X\").fillet(.035).val()\n",
+    "generator_sha256": "fb33c614c1dd68472ed9521f3c0f94611e256370f68532e284ab88d60bb0f6e8",
+    "adapter_sha256": "48a87cdce749661ad3c3a62f663d69e73bee1a5eb6a1ef1135116d1e53f8f801"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6175add0e7dc8af340ee6cb7e0e6740226cc12a5de93c05f8ba1015b0503251f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.49,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 2.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a950d7e90b72c6a5a9eae432f5d8ed2d68a69bcb1cfeffdfe150bf9e2dc4c74c",
+      "bytes": 145973
+    },
+    "preview.webp": {
+      "sha256": "ad17cab87c2e00216af00b0cb1f15ec0db76371609519b61b752410f3bed6e99",
+      "bytes": 4272
+    }
+  }
+}

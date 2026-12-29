@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_pressure_humidity_temperature_qfn_8_te_connectivity_ms860702ba01_50",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ms860702ba01_50",
+    "represented_manufacturer": "TE Connectivity",
+    "represented_mpn": "MS860702BA01-50",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ms860702ba01_50.py",
+      "sha256": "caf1e19ddddacdb0fe1b52403026d19ff02bd34c03fedb2f0915bc2dabe0c0ed",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589871397834162176-C5334082.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3,
+        5,
+        0.95
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "pin_indicator",
+        "cavity"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MEAS\n8607",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_pressure_humidity_temperature_qfn_8_te_connectivity_ms860702ba01_50/datsheet.pdf",
+        "sha256": "6c1aef6371c6afd0d382f3c81ea83629ad2a25dbd68323c4bc8c023205c33289",
+        "document": "TE Sensor Solutions MS8607-02BA01 June 2017. Performance pp. 1\u20132, pin and package p. 19, pad layout p. 20, order p. 22 and C5334082 photograph.",
+        "page": 19,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_pressure_humidity_temperature_qfn_8_te_connectivity_ms860702ba01_50/working.yaml",
+        "rule": "C5334082 photo shows MEAS and a type line beginning 8607. Use only these clear fixed characters. Omit unclear suffix and trace line. Verify print direction on samples."
+      },
+      "appearance_status": "C5334082 photo shows MEAS and a type line beginning 8607. Use only these clear fixed characters. Omit unclear suffix and trace line. Verify print direction on samples.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.21,
+      "maximum_height_mm": 0.61,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.24
+    },
+    "appearance_status": "Green carrier, stepped metal lid, two ports and impressed index. Lid rounding and internal recesses illustrative.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "pin_indicator",
+      "cavity"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "fcefffab82f4f8d50c7b3db3aca6ed2b44c7abeb886e26e705fe22bff43dacaa",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "83ad6a47ca13e187e47be51ebe31988dd72d8cca4a6cf31e543c04be0aac937e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ms860702ba01_50.py",
+    "sha256": "caf1e19ddddacdb0fe1b52403026d19ff02bd34c03fedb2f0915bc2dabe0c0ed",
+    "actual_bounds_mm": [
+      3.0,
+      5.0,
+      0.9500000000000001
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "termination": 12,
+      "cavity": 2,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 12668,
+    "source_header": "\"\"\"TE MS8607, June 2017 p. 19. Top view, pin one upper left.\"\"\"\nPART = \"electronic_ic_sensor_pressure_humidity_temperature_qfn_8_te_connectivity_ms860702ba01_50\"\nPACKAGE = \"ms860702ba01_50\"\nBOUNDS = [3, 5, .95]\nPAGE = 19\nMARKING = dict(policy=\"verified_literal\", text=\"MEAS\\n8607\", physical_aspect=True,\n               maximum_width_mm=1.21, maximum_height_mm=.61,\n               rotation_degrees=270, offset_x_mm=.24)\nINK = (\"metal\", [.31, .29, .27], .54)\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.09, .29, .12], .43),\n    \"termination\": (\"metal\", [.85, .65, .28], .27),\n    \"coating\": (\"metal\", [.67, .65, .61], .39),\n    \"pin_indicator\": (\"metal\", [.42, .41, .40], .51),\n    \"cavity\": (\"plastic\", [.009, .008, .009], .55),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"substrate\", box(0, 0, .018, 3, 5, .282).val()\n    for sign in (-1, 1):\n        for i in range(4):\n            yield \"termination\", box(sign*1.025, (i-1.5)*1.25, 0, .9, .5, .018).val()\n        for end in (-1, 1):\n            yield \"termination\", box(sign*1.36, end*2.36, .30, .20, .20, .01).val()\n    lid = box(0, 0, .30, 2.7, 4.7, .14).edges(\"|Z\").fillet(.39)\n    cover = box(0, 0, .44, 2.46, 4.46, .51).edges(\"|Z\").fillet(.37).edges(\">Z\").fillet(.10)\n    lid = lid.union(cover)\n    for sign in (-1, 1):\n        bore = cq.Workplane(\"XY\", origin=(sign*.65, sign*1.65, .44)).circle(.25)\n        lid = lid.cut(bore.extrude(.55))\n        yield \"cavity\", cq.Workplane(\"XY\", origin=(sign*.65, sign*1.65, .44)).circle(.25).extrude(.32).val()\n    mark = cq.Workplane(\"XY\", origin=(-.32, 1.06, .93)).circle(.18).extrude(.02)\n    yield \"coating\", lid.cut(mark).val()\n    yield \"pin_indicator\", mark.val()\n",
+    "generator_sha256": "caf1e19ddddacdb0fe1b52403026d19ff02bd34c03fedb2f0915bc2dabe0c0ed",
+    "adapter_sha256": "3e043b956cd9b58420cdabdccd08557572b5d096f0abd34b7b382a61a429eb63"
+  },
+  "marking": {
+    "text": "MEAS\n8607",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6c1aef6371c6afd0d382f3c81ea83629ad2a25dbd68323c4bc8c023205c33289"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.67,
+              0.65,
+              0.61
+            ]
+          },
+          "roughness": 0.39,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.31,
+              0.29,
+              0.27
+            ]
+          },
+          "roughness": 0.54,
+          "metallic": 1.0
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.09,
+            0.29,
+            0.12
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "cavity": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.008,
+            0.009
+          ]
+        },
+        "alpha": 0.55,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "termination",
+      "cavity",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "60097d888ee517116c48e96f15aa3848a446c4c0ec1fdd9f66b27dfcbbf1fe26",
+      "bytes": 209054
+    },
+    "preview.webp": {
+      "sha256": "e772481b05b7e9e137f96f7141c706229dc62b52d10abb2cf8b30ca0e37f3583",
+      "bytes": 7080
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "hdc1008ypar",
+    "represented_manufacturer": "Texas Instruments",
+    "represented_mpn": "HDC1008YPAR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_hdc1008ypar.py",
+      "sha256": "0545a50b2bcd58ce0ee99b537b8b540af697013263abe46c245254a0e8895b23",
+      "source_url": "https://www.ti.com/cn/lit/gpn/hdc1008",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        1.59,
+        2.04,
+        0.675
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "GK",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar/datsheet.pdf",
+        "sha256": "c0baf4de2b559ce363552ae884084beb3bd743f8f82875d97711b2d7cd24db59",
+        "document": "TI ZHCSCW0A. HDC1008 family PDF from YPAT listing, YPAR confirmed in order table p. 23. Pins p. 3, YPA pp. 26\u201327. Ignore distributor HDC1010 link.",
+        "page": 23,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar/working.yaml",
+        "rule": "GK per TI order table. Orientation schematic. Omit lot codes."
+      },
+      "appearance_status": "GK per TI order table. Orientation schematic. Omit lot codes.",
+      "physical_aspect": true,
+      "maximum_width_mm": 0.68,
+      "maximum_height_mm": 0.38
+    },
+    "appearance_status": "Nominal die and cut spheres, underside sensing film omitted.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d827477802340174f933c0b0b713f60f7a81e486ae0bb1f9973c3bb32b15141b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2ba7426dba7b895a70e40b37b06ba47b5eb21deadcbeec35309e43edd8792868",
+  "model": {
+    "relative_path": "kicad_agents/display_model_hdc1008ypar.py",
+    "sha256": "0545a50b2bcd58ce0ee99b537b8b540af697013263abe46c245254a0e8895b23",
+    "actual_bounds_mm": [
+      1.59,
+      2.04,
+      0.675
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 8
+    },
+    "triangle_count": 45740,
+    "source_header": "\"\"\"HDC1008YPAR Nominal display model in millimetres.\"\"\"\nPART = \"electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar\"\nPACKAGE = \"hdc1008ypar\"\nBOUNDS = [1.59, 2.04, 0.675]\nPAGE = 23\nMARKING = dict(policy=\"verified_literal\", text=\"GK\", physical_aspect=True,\n               maximum_width_mm=.68, maximum_height_mm=.38)\nINK = (\"plastic\", [.48, .47, .43], .44)\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.035, .033, .029], .43),\n    \"termination\": (\"metal\", [.74, .66, .51], .32),\n    \"coating\": (\"plastic\", [.021, .019, .025], .38),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    w, d, h = BOUNDS\n    base = 0.24\n    r = 0.16\n    yield \"substrate\", box(0, 0, base, w, d, .065).val()\n    body = box(0, 0, base+.065, w, d, h-base-.065).edges(\"|Z\").fillet(.022)\n    index = cq.Workplane(\"XY\", origin=(-w*.37, d*.37, h-.006)).circle(w*.042).extrude(.006)\n    yield \"coating\", body.cut(index).val()\n    yield \"pin_indicator\", index.val()\n    ball = cq.Workplane(\"XY\", origin=(0, 0, r)).sphere(r)\n    cap = ball.intersect(box(0, 0, 0, r*3, r*3, base)).val()\n    for x, y in [(x, y) for x in (-.5, .5) for y in (-.75, -.25, .25, .75)]:\n        yield \"termination\", cap.translate((x, y, 0))\n",
+    "generator_sha256": "0545a50b2bcd58ce0ee99b537b8b540af697013263abe46c245254a0e8895b23",
+    "adapter_sha256": "f9902a651a862f5fdf8d4759a2d124ec0469c66e59bb1b263445029cbded50a1"
+  },
+  "marking": {
+    "text": "GK",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c0baf4de2b559ce363552ae884084beb3bd743f8f82875d97711b2d7cd24db59"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.62,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.019,
+              0.025
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.48,
+              0.47,
+              0.43
+            ]
+          },
+          "alpha": 0.44,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.035,
+            0.033,
+            0.029
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 2.04,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5fc25a17bdcfda072e83e6e4035eb457d029ae2857c6ea1ca97db160fc817247",
+      "bytes": 177068
+    },
+    "preview.webp": {
+      "sha256": "f16969c46fc0877b358e71db6610d48af2820215b34eddec690858526074e9c0",
+      "bytes": 4962
+    }
+  }
+}

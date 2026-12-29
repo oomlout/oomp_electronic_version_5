@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "everlight_45_21",
+    "represented_manufacturer": "Everlight",
+    "represented_mpn": "45-21/LK2C-B38452C4CB2/2T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_everlight_45_21.py",
+      "sha256": "d362742eb17dd2f0b1ee464d1f121533267511c3ee7fced8433b62c8d59373da",
+      "source_url": "https://datasheet.sisoog.com/45-21-LK2C-B45562C4CB2-2T/file/7a657573/datasheet/41dd58e20a417ca108864eaae6f5d863ff481f06.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        2.0,
+        1.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "phosphor",
+        "lens"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t/datsheet.pdf",
+        "sha256": "bf3848c3cd5058d33a22710628d3655b9831a9a432951779da0ae6d65fa7dc15",
+        "document": "Everlight 45-21/XK2C family issue V2, 19 Oct 2011. Mirror URL names another bin. Exact order listed on p.3. Ratings and bins pp.4\u20135, drawing p.11, 2000 per reel p.13.",
+        "page": 11,
+        "source_record": "config/zcode_part_details/electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t/working.yaml",
+        "rule": "Cathode corner only. No lettering in drawing. Do not print the bin or order."
+      },
+      "appearance_status": "Cathode corner only. No lettering in drawing. Do not print the bin or order."
+    },
+    "appearance_status": "Unlit. Resin and phosphor tone, lens recess and contact bends illustrative. No optical simulation.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "phosphor",
+      "lens"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "3102ad7d9aff7ea218cd6faa04ea59c329273ee9e46f6ad32e4c452a3248a7d8",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ce0c97d071e0e8c13cab1662a9d452cabc6095210f87c65815c630fc90f61921",
+  "model": {
+    "relative_path": "kicad_agents/display_model_everlight_45_21.py",
+    "sha256": "d362742eb17dd2f0b1ee464d1f121533267511c3ee7fced8433b62c8d59373da",
+    "actual_bounds_mm": [
+      3.0,
+      2.0,
+      1.3
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "phosphor": 1,
+      "lens": 1,
+      "termination": 2
+    },
+    "triangle_count": 12804,
+    "source_header": "\"\"\"Everlight 45-21, unpowered top view, clipped cathode corner lower right.\"\"\"\nPART = \"electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t\"\nPACKAGE = \"everlight_45_21\"\nBOUNDS = [3., 2., 1.3]\nPAGE = 11\nMATERIALS = {\"ceramic\": (\"plastic\", [.84, .82, .75], .37),\n             \"termination\": (\"metal\", [.77, .75, .69], .29),\n             \"phosphor\": (\"plastic\", [.92, .66, .105], .43),\n             \"lens\": (\"lens\", [.99, .91, .66], .15)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    case = slab(.18, 2.70, 2, 1.12)\n    key = cq.Workplane(\"XY\", origin=(0, 0, 1.18)).polyline(\n        [(1.02, -1.05), (1.45, -1.05), (1.45, -.62)]).close().extrude(.15)\n    cavity = slab(.93, 2.38, 1.72, .42).edges(\"|Z\").fillet(.38)\n    yield \"ceramic\", case.cut(cavity).cut(key).edges(\"|Z\").fillet(.018).val()\n    yield \"phosphor\", slab(.93, 2.38, 1.72, .22).edges(\"|Z\").fillet(.38).val()\n    yield \"lens\", slab(1.15, 2.38, 1.72, .143).edges(\"|Z\").fillet(.38).edges(\">Z\").fillet(.045).val()\n    for side in (1, -1):\n        foot = [(side*x, z) for x, z in ((.77, 0), (1.50, 0), (1.50, .73),\n                                         (1.35, .73), (1.35, .18), (.77, .18))]\n        clip = cq.Workplane(\"XZ\", origin=(0, .7, 0)).polyline(foot).close().extrude(1.4)\n        yield \"termination\", clip.edges(\"|Y\").fillet(.065).cut(slab(.63, 3.2, .54, .25)).val()\n",
+    "generator_sha256": "d362742eb17dd2f0b1ee464d1f121533267511c3ee7fced8433b62c8d59373da",
+    "adapter_sha256": "932aff18327d7b27c68207b74cf0676145cb1ab80882f4916b6a3c5e2f1136b8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bf3848c3cd5058d33a22710628d3655b9831a9a432951779da0ae6d65fa7dc15"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "phosphor": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.92,
+            0.66,
+            0.105
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.99,
+            0.91,
+            0.66
+          ]
+        },
+        "roughness": 0.15,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "phosphor",
+      "lens",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f0cb63accb055cb010fed45907b3f57ede326047dcab966c5bb80510a962029e",
+      "bytes": 107739
+    },
+    "preview.webp": {
+      "sha256": "020ca67e61b366716a9c4d7030c34baa871382384d0cd3a3d282736592bfab9b",
+      "bytes": 3234
+    }
+  }
+}

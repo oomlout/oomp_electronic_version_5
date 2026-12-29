@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_keyboard_mx_compatible_linear_red_kailh_cpg1511f01s04_1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "kailh_cpg1511f01s04_1",
+    "represented_manufacturer": "Kailh",
+    "represented_mpn": "CPG1511F01S04-1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kailh_cpg1511f01s04_1.py",
+      "sha256": "5e2337922a1cbb5e0e9b38323bc0f58e4ff9eb34e1ee2f73dfebad75b2ca402f",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/4952/4952_CPG1511F01S04-1-BOX_Red.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.6,
+        13.95,
+        18.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "coating",
+        "lens",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "Kailh",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_keyboard_mx_compatible_linear_red_kailh_cpg1511f01s04_1/datsheet.pdf",
+        "sha256": "c7f5997550a943622de4f6d6ffaf050e026280ac850ca327586cb9db04ceae82",
+        "document": "Kailh CPG1511F01S04-1 drawing Rev B, PDF p. 1. KH-PS1706-10 Rev B ratings p. 4, force p. 11. Use the Kailh drawing linked by Adafruit 4952. Ignore the separate Cherry Silent Red PDF.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_keyboard_mx_compatible_linear_red_kailh_cpg1511f01s04_1/working.yaml",
+        "rule": "Moulded Kailh on clear lid opposite LED opening per p. 1 and https://cdn-shop.adafruit.com/970x728/4952-03.jpg. Simulate pale relief on the clear cover. Omit tooling marks and part number."
+      },
+      "appearance_status": "Moulded Kailh on clear lid opposite LED opening per p. 1 and https://cdn-shop.adafruit.com/970x728/4952-03.jpg. Simulate pale relief on the clear cover. Omit tooling marks and part number.",
+      "maximum_width_mm": 5.7,
+      "maximum_height_mm": 0.93,
+      "rotation_degrees": 90,
+      "offset_x_mm": 4.36
+    },
+    "appearance_status": "Approximation from p. 1 and Adafruit top and underside https://cdn-shop.adafruit.com/970x728/4952-02.jpg. White base, clear cover, red shrouded cross. Photo and red drawing title take precedence over inconsistent green slider materials row. Housing slope, latch, internal details and lettering relief illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "coating",
+      "lens",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "41d41500834b21c01e794eccd44644289e86b864806784f4f149f1076937f643",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ae5dad59e2ddd95552cdae3eae547486adbc50ffdcd8d34d345fbba224ea318b",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kailh_cpg1511f01s04_1.py",
+    "sha256": "5e2337922a1cbb5e0e9b38323bc0f58e4ff9eb34e1ee2f73dfebad75b2ca402f",
+    "actual_bounds_mm": [
+      15.6,
+      13.95,
+      18.3
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "ceramic": 2,
+      "coating": 1,
+      "lens": 2,
+      "pin_indicator": 1
+    },
+    "triangle_count": 39880,
+    "source_header": "\"\"\"Kailh BOX Red, switch unpressed. X positive toward the two terminals.\"\"\"\nPART = \"electronic_switch_keyboard_mx_compatible_linear_red_kailh_cpg1511f01s04_1\"\nPACKAGE = \"kailh_cpg1511f01s04_1\"\nBOUNDS = [15.60, 13.95, 18.30]\nPAGE = 1\nMARKING = dict(policy=\"verified_literal\", text=\"Kailh\", maximum_width_mm=5.70,\n               maximum_height_mm=.93, rotation_degrees=90, offset_x_mm=4.36)\nINK = (\"lens\", [.85, .84, .81], .35)\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.79, .79, .77], .41),\n    \"termination\": (\"metal\", [.87, .64, .31], .25),\n    \"coating\": (\"lens\", [.66, .67, .67], .15),\n    \"lens\": (\"lens\", [.69, .70, .72], .17),\n    \"pin_indicator\": (\"plastic\", [.72, .025, .009], .28),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    def rounded(w, r, z, h):\n        return box(0,0,z,w,w,h).edges(\"|Z\").fillet(r)\n\n    # PCB at 3.30 mm. Pin 1 is at the right, nearest the viewer.\n    for x, y, width, z in ((5.08, -2.54, .74, .45), (2.54, 3.81, .86, 0)):\n        yield \"termination\", box(x,y,z,.20,width,3.8-z).edges(\"<Z\").chamfer(.085).val()\n    yield \"ceramic\", cq.Workplane(\"XY\", origin=(0,0,1.90)).circle(1.925).extrude(1.40).edges(\"<Z\").fillet(.13).val()\n    well = box(-5.53,0,3,1.84,8.65,12)\n    base = rounded(13.95,.45,3.30,4.82).cut(well)\n    for side in (-1, 1):\n        base = base.cut(box(0,6.85*side,4.05,8.35,.76,4.22))\n        latch = box(side*7.20,0,6.44,.47,4.18,1.63).edges(\"|Y\").fillet(.15)\n        base = base.union(latch)\n    yield \"ceramic\", base.val()\n    lip = box(0,0,8.12,15.60,13.95,.93).edges(\"|Z\").fillet(.37)\n    shell = (cq.Workplane(\"XY\", origin=(0,0,9.05)).rect(15.48,13.88)\n             .workplane(offset=5.45).rect(10.45,10.34).loft().edges(\">Z\").fillet(.24))\n    opening = rounded(7.42,.44,8.01,7.)\n    cover = lip.union(shell).cut(opening).cut(well)\n    yield \"coating\", cover.val()\n    for side in (-1,1):\n        clip = box(0,side*6.64,4.60,7.60,.52,3.52).cut(box(0,side*6.64,5.39,5.24,.85,1.95))\n        yield \"lens\", clip.edges(\"|Y\").fillet(.14).val()\n    stem = rounded(6.84,.46,8.12,10.18).cut(rounded(6.12,1.05,14.37,4.30))\n    key = box(0,0,14.37,4.,1.10,3.93).union(box(0,0,14.37,1.30,4.,3.93))\n    yield \"pin_indicator\", stem.union(key).edges(\">Z\").fillet(.075).val()\n",
+    "generator_sha256": "5e2337922a1cbb5e0e9b38323bc0f58e4ff9eb34e1ee2f73dfebad75b2ca402f",
+    "adapter_sha256": "9a916b6485af7da40dc8dcfe9286b868038fcecd6729c988cdc6f09751df1886"
+  },
+  "marking": {
+    "text": "Kailh",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c7f5997550a943622de4f6d6ffaf050e026280ac850ca327586cb9db04ceae82"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.02,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.66,
+              0.67,
+              0.67
+            ]
+          },
+          "roughness": 0.15,
+          "eta": 1.5,
+          "spec_trans": 0.24
+        },
+        "ink": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.85,
+              0.84,
+              0.81
+            ]
+          },
+          "roughness": 0.35,
+          "eta": 1.5,
+          "spec_trans": 0.24
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.69,
+            0.7,
+            0.72
+          ]
+        },
+        "roughness": 0.17,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      }
+    },
+    "normalized_unit_mm": 18.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "lens",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "180f2ae318a23e33638c29723367ba4f9b1b710db3acd5c5cecbd997bdfc6696",
+      "bytes": 170575
+    },
+    "preview.webp": {
+      "sha256": "26da8e3353d811486271994b2576b531411ea07e905f4b081063a3af50c4d299",
+      "bytes": 5324
+    }
+  }
+}

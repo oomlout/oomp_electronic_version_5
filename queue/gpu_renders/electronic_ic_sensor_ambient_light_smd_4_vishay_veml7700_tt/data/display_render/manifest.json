@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "veml7700_tt",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "VEML7700-TT",
+    "model": {
+      "relative_path": "kicad_agents/display_model_veml7700_tt.py",
+      "sha256": "25ea772594e1fed726c87fe108661a7ed72696f17f0e4255701ff798942fc517",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589835238357426176-C504893.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.6,
+        3.0,
+        2.35
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "resin",
+        "termination",
+        "sensor",
+        "wire"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt/datsheet.pdf",
+        "sha256": "3bb1ace34f6fbf99203f847c0c928ee9d7e101ac10342d3234038713ba959244",
+        "document": "Vishay 84286 Rev 1.4. Pin labels, product photo and TR vs TT table p. 1. Outline and top-view pads p. 8, TT reel p. 10. Shared sheet from TR listing. TT order verified on Farnell 2627812.",
+        "page": 8,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt/working.yaml",
+        "rule": "Page 8 labels a marking area but gives no code. No legible text on the light-facing surface on p. 1. Leave legend unresolved."
+      },
+      "appearance_status": "Page 8 labels a marking area but gives no code. No legible text on the light-facing surface on p. 1. Leave legend unresolved."
+    },
+    "appearance_status": "Optical cutaway based on p. 1 photo and p. 8 dimensions. Resin, leadframe, die and bond wires illustrative. No optical simulation.",
+    "disable_bump_for": [
+      "resin",
+      "termination",
+      "sensor",
+      "wire"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e243132f4a1b1850f0093fafe756ebea2628c0993b662d8b5c345c4898a08224",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ab650afd09b0b44c93c210ed02107dd2f3f4bdfe215fbb6aacbcc3c1120326f2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_veml7700_tt.py",
+    "sha256": "25ea772594e1fed726c87fe108661a7ed72696f17f0e4255701ff798942fc517",
+    "actual_bounds_mm": [
+      6.6,
+      3.0000000000000004,
+      2.3499999999999996
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "resin": 1,
+      "sensor": 1,
+      "wire": 3
+    },
+    "triangle_count": 211086,
+    "source_header": "\"\"\"Vishay 84286 p. 8. Top view with an optical cutaway to expose the sensor.\"\"\"\nPART = \"electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt\"\nPACKAGE = \"veml7700_tt\"\nBOUNDS = [6.6, 3.0, 2.35]\nPAGE = 8\nMATERIALS = {\n    \"resin\": (\"lens\", [.65, .63, .59], .17),\n    \"termination\": (\"metal\", [.71, .68, .65], .26),\n    \"sensor\": (\"metal\", [.21, .15, .33], .22),\n    \"wire\": (\"metal\", [.90, .61, .17], .26),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    resin = box(0, 0, .30, 6.6, 3, 2.05).edges().chamfer(.12)\n    resin = resin.cut(box(0, .22, 1.17, 5.84, 2.09, 1.55).edges(\"|Z\").fillet(.21))\n    for i in range(4):\n        x = (i-1.5)*1.27\n        lead = box(x, -.96, 0, .50, 1.08, .17)\n        lead = lead.union(box(x, -1.39, .17, .50, .17, 1.18))\n        lead = lead.union(box(x, -1.075, 1.18, .50, .64, .17))\n        lead = lead.union(box(x, .14, 1.18, .80 if i!=2 else 1.38, 1.8, .17))\n        resin = resin.cut(lead)\n        yield \"termination\", lead.val()\n    yield \"resin\", resin.val()\n    yield \"sensor\", box(.15, .45, 1.35, 1.01, .98, .14).edges(\"|Z\").fillet(.025).val()\n    for x, u in ((-1.905, -.29), (-.635, -.22), (1.905, .54)):\n        y = .56 if x != -.635 else .14\n        path = cq.Workplane(\"XZ\", origin=(0, y, 0)).moveTo(x, 1.35).threePointArc(((x+u)/2, 1.69), (u, 1.49))\n        yield \"wire\", cq.Workplane(\"XY\", origin=(x, y, 1.35)).circle(.012).sweep(path).val()\n",
+    "generator_sha256": "25ea772594e1fed726c87fe108661a7ed72696f17f0e4255701ff798942fc517",
+    "adapter_sha256": "076eb6a0bb7c6a903834f20a238eab6313666c5cb962260ed51a4818a88c4d90"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3bb1ace34f6fbf99203f847c0c928ee9d7e101ac10342d3234038713ba959244"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.94,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "resin": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.63,
+            0.59
+          ]
+        },
+        "roughness": 0.17,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "sensor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.21,
+            0.15,
+            0.33
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      },
+      "wire": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.9,
+            0.61,
+            0.17
+          ]
+        },
+        "roughness": 0.26,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 6.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "resin",
+      "sensor",
+      "wire"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e3b385098a2ee6bc2b4ebbd053ebaa0c6ea58790fc578649ed4027e46a899d83",
+      "bytes": 161107
+    },
+    "preview.webp": {
+      "sha256": "ea7e76d8498d3068c8ca9aa76b5c21069ba9f2382040cf9b384d72c8bd8b84db",
+      "bytes": 4664
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_4_mm_x_4_mm_2_2_micro_henry_vishay_dale_ifsc1515aher2r2m01",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "ifsc_1515ah_01",
+    "represented_manufacturer": "Vishay Dale",
+    "represented_mpn": "IFSC1515AHER2R2M01",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ifsc1515ah.py",
+      "sha256": "55832642d0de304fc650e07e1e7f3cd0b0117a92a221a791890cb64f48b3e6a7",
+      "source_url": "https://www.vishay.com/docs/34295/ifsc-1515ah-01.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.0,
+        4.0,
+        1.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "core",
+        "shield",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_2_2_micro_henry_vishay_dale_ifsc1515aher2r2m01/datsheet.pdf",
+        "sha256": "173c8a15abaf23b3e5c73261470ed3f58902709928d1f054e11f8cfc36b46d38",
+        "document": "Vishay Dale 34295, 13 August 2026. IFSC-1515AH-01 photo and exact 2R2 row p. 1. Terminals and PCB pattern p. 2.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_2_2_micro_henry_vishay_dale_ifsc1515aher2r2m01/working.yaml",
+        "rule": "Family photo p. 1 blank. Drawing p. 2 shows example 100, not confirmed for 2.2 \u00b5H. No exact literal established. Omit text pending photo."
+      },
+      "appearance_status": "Family photo p. 1 blank. Drawing p. 2 shows example 100, not confirmed for 2.2 \u00b5H. No exact literal established. Omit text pending photo."
+    },
+    "appearance_status": "Pp. 1-2. KiCad footprint names a STEP absent locally. Display estimate of clipped top, epoxy waist and cutouts. Height at maximum.",
+    "disable_bump_for": [
+      "core",
+      "shield",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "62f6c05f6ace3a44286d98c7da1704cd76f9445945f23bfd4a45404d8d750922",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1047bc3fd9f2b5a56799caa2410e4e3f6adbaf0b3c959443aabf87faa8e55ed2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ifsc1515ah.py",
+    "sha256": "55832642d0de304fc650e07e1e7f3cd0b0117a92a221a791890cb64f48b3e6a7",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      1.7999999999999998
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "core": 2,
+      "shield": 1
+    },
+    "triangle_count": 55228,
+    "source_header": "\"\"\"Vishay 34295, pp. 1-2. Illustrative shield texture and winding exits.\"\"\"\nPART = \"electronic_inductor_4_mm_x_4_mm_2_2_micro_henry_vishay_dale_ifsc1515aher2r2m01\"\nPACKAGE = \"ifsc_1515ah_01\"\nPAGE = 2\nBOUNDS = [4., 4., 1.8]\nMATERIALS = {\"core\": (\"plastic\", [.021, .024, .028], .49),\n             \"shield\": (\"plastic\", [.013, .014, .016], .59),\n             \"termination\": (\"metal\", [.57, .55, .51], .42)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    base = slab(.08, 4, 4, .32).edges(\"|Z\").fillet(.12)\n    for x in (-1.45, 1.45):\n        for y in (-2.17, 2.17):\n            base = base.cut(cq.Workplane(\"XY\", origin=(x, y, 0)).circle(.35).extrude(.5))\n        pad = slab(0, 1.1, 3., .08).edges(\"|Z\").fillet(.06)\n        yield \"termination\", pad.translate((x, 0, 0)).val()\n    yield \"core\", base.edges(\">Z\").fillet(.025).val()\n    centre = slab(.4, 3.83, 3.83, 1.04).edges(\"|Z\").fillet(.74)\n    yield \"shield\", centre.edges(\"#Z\").fillet(.12).val()\n    top = slab(1.44, 4, 4, .36).edges(\"|Z\").chamfer(.80)\n    yield \"core\", top.edges().fillet(.055).val()\n",
+    "generator_sha256": "55832642d0de304fc650e07e1e7f3cd0b0117a92a221a791890cb64f48b3e6a7",
+    "adapter_sha256": "da36092025790b9b80b386b261e6a65e8d2c6e4eb10f0ad7d05825a456398ced"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "173c8a15abaf23b3e5c73261470ed3f58902709928d1f054e11f8cfc36b46d38"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.35,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "core": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.021,
+            0.024,
+            0.028
+          ]
+        },
+        "alpha": 0.49,
+        "int_ior": 1.52
+      },
+      "shield": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.013,
+            0.014,
+            0.016
+          ]
+        },
+        "alpha": 0.59,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "core",
+      "shield"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "3266b1c7bacb43763920740eaf12230abfa27911a70c8ab315db33951d02a0d0",
+      "bytes": 209841
+    },
+    "preview.webp": {
+      "sha256": "13e88335498cfd10e80b294149ac74ef34950ddc0fed3aafc8c7ebc8e5a3c1bc",
+      "bytes": 4834
+    }
+  }
+}

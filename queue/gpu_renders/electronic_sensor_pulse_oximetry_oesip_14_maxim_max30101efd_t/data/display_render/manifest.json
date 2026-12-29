@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "max30101efd_t",
+    "represented_manufacturer": "Maxim",
+    "represented_mpn": "MAX30101EFD+T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max30101efd_t.py",
+      "sha256": "f330e3bfd567a52fb020ca6437c27b8ff114e7513155fa0ef14511f74b2652c8",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918858824757248-C2859066.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.3,
+        5.6,
+        1.55
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator",
+        "lens"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t/datsheet.pdf",
+        "sha256": "e9495ece9210f573a998c8545a5e210f3cfc8f841526c1bc588d689e28a5e9a0",
+        "document": "Maxim 19-8453 Rev. 3 June 2020. Dimensions p. 1, power p. 2, pins p. 9, order p. 31. F143A5+1 drawing 21-1048 Rev F https://mds.analog.com/api/public/content/olga_21-1048.pdf",
+        "page": 9,
+        "source_record": "config/zcode_part_details/electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t/working.yaml",
+        "rule": "No visible top legend on https://rs.jlcpcb.com/smt-static/inner/image/component/8821985997618151424-C2859066/C2859066-%E7%99%BD.jpg or drawing 21-1048. The MAX30101 label on p. 9 identifies the pin diagram. Show only the underside index."
+      },
+      "appearance_status": "No visible top legend on https://rs.jlcpcb.com/smt-static/inner/image/component/8821985997618151424-C2859066/C2859066-%E7%99%BD.jpg or drawing 21-1048. The MAX30101 label on p. 9 identifies the pin diagram. Show only the underside index."
+    },
+    "appearance_status": "21-1048 nominal package, apertures and contacts. Internal detector, emitter geometry, index finish and glass transmission illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator",
+      "lens"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "03fd794fd38b7afb919f64031d5d806508253834e6bb1c9b4d9b965e7bf83dc4",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "78dbeda4901edc9d68324c6a7ff51f4eec328998b1766b9cfa5a6f9a1830d2e1",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max30101efd_t.py",
+    "sha256": "f330e3bfd567a52fb020ca6437c27b8ff114e7513155fa0ef14511f74b2652c8",
+    "actual_bounds_mm": [
+      3.3,
+      5.6,
+      1.55
+    ],
+    "source_face_colours": {
+      "termination": 21,
+      "ceramic": 2,
+      "coating": 1,
+      "pin_indicator": 4,
+      "lens": 1
+    },
+    "triangle_count": 4996,
+    "source_header": "\"\"\"MAX30101EFD+T, Maxim drawing 21-1048 Rev F, detector toward +Y.\"\"\"\nPART = \"electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t\"\nPACKAGE = \"max30101efd_t\"\nBOUNDS = [3.3, 5.6, 1.55]\nPAGE = 9\nMATERIALS = {\n    \"coating\": (\"plastic\", [.025, .027, .034], .35),\n    \"ceramic\": (\"plastic\", [.072, .074, .083], .38),\n    \"termination\": (\"metal\", [.79, .61, .28], .24),\n    \"pin_indicator\": (\"metal\", [.10, .052, .024], .22),\n    \"lens\": (\"lens\", [.069, .070, .080], .10),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-1.2, 1.2):\n        for i in range(-3, 4):\n            yield \"termination\", box(x, i*.8, 0, .70, .30, .018).val()\n    base = box(0, 0, .018, 3.3, 5.6, .282)\n    index = cq.Workplane(\"XY\", origin=(-.45, 2.2, 0)).circle(.125).extrude(.025)\n    yield \"ceramic\", base.cut(index).val()\n    yield \"termination\", index.intersect(base).val()\n\n    body = box(0, 0, .3, 3.3, 5.6, 1.).edges(\"|Z\").fillet(.045)\n    rim = box(0, 0, 1.3, 3.1, 5.4, .05).edges(\"|Z\").fillet(.25)\n    for y, d in ((.822, 2.75), (-1.64, 1.094)):\n        opening = box(0, y, 1.06, 1.97, d, .32).edges(\"|Z\").fillet(.29)\n        body, rim = body.cut(opening), rim.cut(opening)\n    yield \"coating\", body.val()\n    yield \"ceramic\", rim.val()\n    yield \"pin_indicator\", box(0, .92, 1.06, 1.40, 1.95, .04).val()\n    for x in (-.43, 0, .43):\n        yield \"termination\", box(x, -1.64, 1.06, .32, .34, .045).val()\n        yield \"pin_indicator\", box(x, -1.64, 1.105, .24, .26, .024).val()\n        yield \"termination\", box(x, .35, 1.10, .09, .08, .016).val()\n    yield \"lens\", box(0, 0, 1.35, 3.1, 5.4, .20).edges(\"|Z\").fillet(.25).val()\n",
+    "generator_sha256": "f330e3bfd567a52fb020ca6437c27b8ff114e7513155fa0ef14511f74b2652c8",
+    "adapter_sha256": "2e7519378ad077af67d5482e959b88faa7ccf92088eddcd6979f438b202a4dd8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e9495ece9210f573a998c8545a5e210f3cfc8f841526c1bc588d689e28a5e9a0"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.069,
+            0.07,
+            0.08
+          ]
+        },
+        "roughness": 0.1,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      }
+    },
+    "normalized_unit_mm": 5.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "pin_indicator",
+      "lens"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "9c4482e7c5bc7fd8494ae7b5ee9969e9b2943812ba8fb09eb51cad7e817547bd",
+      "bytes": 181550
+    },
+    "preview.webp": {
+      "sha256": "4ca52638cfc08195293927ed0c106ce614923eac46573091f0c1d7f66b5ccf06",
+      "bytes": 4878
+    }
+  }
+}

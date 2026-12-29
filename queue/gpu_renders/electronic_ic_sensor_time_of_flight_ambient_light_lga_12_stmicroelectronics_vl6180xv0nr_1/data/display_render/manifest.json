@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "vl6180xv0nr_1",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "VL6180XV0NR/1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vl6180xv0nr_1.py",
+      "sha256": "1db5b8cf111a12e09c355355313cb650a40b685f0e8dd398a5111f44da2f738c",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893536427118592-C2688732.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.8,
+        4.8,
+        1.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "coating",
+        "termination",
+        "detector",
+        "emitter",
+        "recess",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1/datsheet.pdf",
+        "sha256": "87e1b09668160d714276cdb093a41e7bf18120c81c25888a309e8fcfdc6a6724",
+        "document": "ST DocID026171 Rev 7, pinout pp. 9\u201310, ratings p. 46, outline pp. 78\u201379 and marking and order p. 81.",
+        "page": 81,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1/working.yaml",
+        "rule": "Underside only. Fig. 40 shows VL6180X and a small triangular index near 1. Omit the entire lot, week and ROM revision line. C2688732 top photo shows no printed text."
+      },
+      "appearance_status": "Underside only. Fig. 40 shows VL6180X and a small triangular index near 1. Omit the entire lot, week and ROM revision line. C2688732 top photo shows no printed text."
+    },
+    "appearance_status": "Figs. 37\u201340. Fixed underside ID modelled in solid lettering. Recess depths, gate, vent and lens colours illustrative.",
+    "disable_bump_for": [
+      "substrate",
+      "coating",
+      "termination",
+      "detector",
+      "emitter",
+      "recess",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "6b0c973be38e69727db153244302eb82645ebc6971199b6c6a17d398aebc0cfa",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "9a10f5b473ba5b2c7f2e0b677da63863883737f8e9b0830c45fb549b06b88334",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vl6180xv0nr_1.py",
+    "sha256": "1db5b8cf111a12e09c355355313cb650a40b685f0e8dd398a5111f44da2f738c",
+    "actual_bounds_mm": [
+      2.8,
+      4.8,
+      1.0
+    ],
+    "source_face_colours": {
+      "termination": 12,
+      "substrate": 1,
+      "legend": 8,
+      "emitter": 1,
+      "detector": 2,
+      "recess": 2,
+      "coating": 1
+    },
+    "triangle_count": 18964,
+    "source_header": "\"\"\"ST DocID026171 Rev 7 figures 37\u201340. Top view with pin one at upper left.\"\"\"\nPART = \"electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1\"\nPACKAGE = \"vl6180xv0nr_1\"\nBOUNDS = [2.8, 4.8, 1.]\nPAGE = 81\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.022, .080, .059], .4),\n    \"coating\": (\"plastic\", [.017, .019, .024], .52),\n    \"termination\": (\"metal\", [.85, .65, .36], .32),\n    \"detector\": (\"metal\", [.23, .092, .19], .2),\n    \"emitter\": (\"metal\", [.21, .073, .054], .22),\n    \"recess\": (\"plastic\", [.004, .004, .005], .43),\n    \"legend\": (\"plastic\", [.46, .51, .42], .5),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for sign in (-1, 1):\n        for i in range(6):\n            yield \"termination\", box(sign*1.05, 1.875-.75*i, 0, .7, .55, .018).val()\n    yield \"substrate\", box(0, 0, .018, 2.8, 4.8, .302).val()\n    plane = cq.Plane(origin=(.19, 0, .018), xDir=(0, 1, 0), normal=(0, 0, -1))\n    word = cq.Workplane(plane).text(\"VL6180X\", .40, .003, font=\"Arial\", combine=False)\n    letters = word.val().Solids()\n    if len(letters) != 7:\n        raise ValueError(\"Check underside VL6180X font\")\n    for letter in letters:\n        yield \"legend\", letter\n    triangle = cq.Workplane(\"XY\", origin=(0, 0, .018)).polyline(\n        [(-.53, 2.18), (-.53, 2.01), (-.36, 2.18)]).close().extrude(-.003)\n    yield \"legend\", triangle.val()\n    body = box(0, 0, .32, 2.8, 4.8, .68).edges(\"|Z\").fillet(.019).edges(\">Z\").fillet(.015)\n    for x, y, r, role in ((0, 1.8, .25, \"emitter\"), (0, -.76, .4, \"detector\"),\n                          (0, -1.52, .15, \"detector\"), (0, .29, .21, \"recess\"),\n                          (-.91, .08, .068, \"recess\")):\n        base = cq.Workplane(\"XY\", origin=(x, y, .86))\n        body = body.cut(base.circle(r).extrude(.17))\n        yield role, base.circle(r).extrude(.064).val()\n    yield \"coating\", body.val()\n",
+    "generator_sha256": "1db5b8cf111a12e09c355355313cb650a40b685f0e8dd398a5111f44da2f738c",
+    "adapter_sha256": "c565fe245304ffc39ff25308fc4969f5c8bea2bba5398d679c67e86b1752f3bb"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "87e1b09668160d714276cdb093a41e7bf18120c81c25888a309e8fcfdc6a6724"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.08,
+            0.059
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      },
+      "detector": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.23,
+            0.092,
+            0.19
+          ]
+        },
+        "roughness": 0.2,
+        "metallic": 1.0
+      },
+      "emitter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.21,
+            0.073,
+            0.054
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      },
+      "recess": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.004,
+            0.004,
+            0.005
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.46,
+            0.51,
+            0.42
+          ]
+        },
+        "alpha": 0.5,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "legend",
+      "emitter",
+      "detector",
+      "recess",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0c078cb2cb69030f66cead151089d7851480e8763776a21af99bfa959ef3010a",
+      "bytes": 173087
+    },
+    "preview.webp": {
+      "sha256": "cef6e2cc1de0896baa169fe16f6c60730d0fb425e08e8c38fa4315d44f64a1bb",
+      "bytes": 5338
+    }
+  }
+}

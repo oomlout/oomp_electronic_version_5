@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_low_dropout_regulator_to_263_5_maxlinear_spx29302t5_l_tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "spx29302t5_l_tr",
+    "represented_manufacturer": "MaxLinear",
+    "represented_mpn": "SPX29302T5-L/TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_spx29302t5_l_tr.py",
+      "sha256": "10095e037462fe8620bc84af896fb875d116788160a1b9a317529fc667a4abc2",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586173718208909313-C9013.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        10,
+        15,
+        4.42
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "29302T5",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_low_dropout_regulator_to_263_5_maxlinear_spx29302t5_l_tr/datsheet.pdf",
+        "sha256": "2c39cf8e9906cc9864cd7b8c55821f48901ac8aeea8831c6268b74910e8c8e22",
+        "document": "Exar SPX29300/01/02 Rev. 2.2.0, Fig. 3 p. 4, order p. 5 and five-lead BA pp. 8\u20139. MaxLinear listing C9013.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_low_dropout_regulator_to_263_5_maxlinear_spx29302t5_l_tr/working.yaml",
+        "rule": "C9013 views 1 and 3 show Sipex branding and a faint 29302T5 line consistent with Fig. 3 SPX29302T5. Use the common 29302T5 portion only. Omit logo, uncertain prefix and trace data."
+      },
+      "appearance_status": "C9013 views 1 and 3 show Sipex branding and a faint 29302T5 line consistent with Fig. 3 SPX29302T5. Use the common 29302T5 portion only. Omit logo, uncertain prefix and trace data.",
+      "physical_aspect": true,
+      "maximum_width_mm": 6.4,
+      "maximum_height_mm": 1.3,
+      "offset_y_mm": 1.72
+    },
+    "appearance_status": "Drawing-based D\u00b2PAK, leads toward reader. Approximate bends, draft and mould dimple from C9013.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "798321e1263f79cac917ecb3b97a9c952ef0cfa6e309fddd52845d398322fd18",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f09615cb191bb367c510e0735c338ba4e40bb2d32a0668ae7078fb1f39287812",
+  "model": {
+    "relative_path": "kicad_agents/display_model_spx29302t5_l_tr.py",
+    "sha256": "10095e037462fe8620bc84af896fb875d116788160a1b9a317529fc667a4abc2",
+    "actual_bounds_mm": [
+      10.0,
+      15.0,
+      4.42
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 6
+    },
+    "triangle_count": 6274,
+    "source_header": "\"\"\"Exar 136-00091-01, five-terminal TO-263 BA. Leads toward -Y.\"\"\"\nPART = \"electronic_ic_power_management_low_dropout_regulator_to_263_5_maxlinear_spx29302t5_l_tr\"\nPACKAGE = \"spx29302t5_l_tr\"\nBOUNDS = [10, 15, 4.42]\nPAGE = 4\nMARKING = dict(policy=\"verified_literal\", text=\"29302T5\", physical_aspect=True,\n               maximum_width_mm=6.4, maximum_height_mm=1.3, offset_y_mm=1.72)\nINK = (\"plastic\", [.137, .133, .12], .54)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.018, .016, .019], .49),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 1.875, .10)).rect(9.7, 8.95)\n            .workplane(offset=2.26).rect(10, 9.25)\n            .workplane(offset=2.06).rect(9.67, 8.92).loft(ruled=True))\n    tab = cq.Workplane(\"XY\", origin=(0, 3.65, 0)).box(9.4, 7.70, 1.28, centered=(True, True, False))\n    tab = tab.edges(\"|Z\").fillet(.24)\n    pit = cq.Workplane(\"XY\", origin=(0, -1.07, 4.30)).circle(.65).extrude(.14)\n    yield \"coating\", body.cut(tab).cut(pit).val()\n    yield \"termination\", tab.val()\n    for i in range(-2, 3):\n        lead = (cq.Workplane(\"YZ\", origin=(1.7*i-.38, 0, 0))\n                .polyline([(-2.75, 2.64), (-4.82, 2.64), (-5.24, .52), (-7.5, .52),\n                           (-7.5, 0), (-4.79, 0), (-4.37, 2.12), (-2.75, 2.12)])\n                .close().extrude(.76).edges(\"|X\").fillet(.18))\n        yield \"termination\", lead.val()\n",
+    "generator_sha256": "10095e037462fe8620bc84af896fb875d116788160a1b9a317529fc667a4abc2",
+    "adapter_sha256": "29b6c50e501473388cea935f131e148223f74ac73005458d0d060bed241d7713"
+  },
+  "marking": {
+    "text": "29302T5",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2c39cf8e9906cc9864cd7b8c55821f48901ac8aeea8831c6268b74910e8c8e22"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.6,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.016,
+              0.019
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.137,
+              0.133,
+              0.12
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 15.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5d2f4f0614e6681d8cd76a30459ce4c62faa61d49a46cfc5ab656b75b0b397eb",
+      "bytes": 244721
+    },
+    "preview.webp": {
+      "sha256": "542e41653a1e145e7f439c915835de0a41dae435b7f25f658ce0e3a6ae013adf",
+      "bytes": 6952
+    }
+  }
+}

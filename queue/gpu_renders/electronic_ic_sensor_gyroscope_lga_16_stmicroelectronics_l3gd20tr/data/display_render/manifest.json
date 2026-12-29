@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_gyroscope_lga_16_stmicroelectronics_l3gd20tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "l3gd20tr",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "L3GD20TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_l3gd20tr.py",
+      "sha256": "c22945a71b68c2859252d81f4f5c25c7e6ccc6744898db53b0df0bdb696b84d2",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881954854326273-C116866.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4,
+        4,
+        1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "AGD2",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_gyroscope_lga_16_stmicroelectronics_l3gd20tr/datsheet.pdf",
+        "sha256": "40bd2de33fcae783d18928e27c54cfab45496bb8786359f31878f43c11e21d1e",
+        "document": "ST DocID022116 Rev 2 pp. 7\u201310, Fig. 21 p. 42, JLCPCB C116866 photo.",
+        "page": 42,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_gyroscope_lga_16_stmicroelectronics_l3gd20tr/working.yaml",
+        "rule": "C116866 top photograph shows AGD2 alongside the upper-left dot. Omit the two trace lines. Fig. 21 confirms index."
+      },
+      "appearance_status": "C116866 top photograph shows AGD2 alongside the upper-left dot. Omit the two trace lines. Fig. 21 confirms index.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.36,
+      "maximum_height_mm": 0.47,
+      "offset_x_mm": 0.36,
+      "offset_y_mm": 1.02
+    },
+    "appearance_status": "Nominal 16-contact moulded package from Fig. 21. Face lettering from product image.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "8d9e6e5275cbd5f9dc02d0cfc567e9a34bebdee1598d22030d4b0720abb5324f",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d49cf69a30b0b4b4fc4605f34674fcbb73a4bc7b941ed7986b86d0d83266f620",
+  "model": {
+    "relative_path": "kicad_agents/display_model_l3gd20tr.py",
+    "sha256": "c22945a71b68c2859252d81f4f5c25c7e6ccc6744898db53b0df0bdb696b84d2",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      1.0
+    ],
+    "source_face_colours": {
+      "termination": 16,
+      "ceramic": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 4694,
+    "source_header": "\"\"\"ST DocID022116 Rev 2, Fig. 21. Top view, pin one at upper left.\"\"\"\nPART = \"electronic_ic_sensor_gyroscope_lga_16_stmicroelectronics_l3gd20tr\"\nPACKAGE = \"l3gd20tr\"\nBOUNDS = [4, 4, 1]\nPAGE = 42\nMARKING = dict(policy=\"verified_literal\", text=\"AGD2\", physical_aspect=True,\n               maximum_width_mm=2.36, maximum_height_mm=.47, offset_x_mm=.36, offset_y_mm=1.02)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.017, .019, .023], .47),\n    \"ceramic\": (\"plastic\", [.033, .032, .039], .42),\n    \"termination\": (\"metal\", [.74, .63, .45], .34),\n    \"pin_indicator\": (\"plastic\", [.43, .42, .38], .44),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    w, d, h = BOUNDS\n    for sign in (-1, 1):\n        for i in range(4):\n            y = (i - 1.5)*0.65\n            yield \"termination\", box(sign*1.75, y, 0, 0.4, 0.3, .015).val()\n        for i in range(4):\n            x = (i - 1.5)*0.65\n            yield \"termination\", box(x, sign*1.75, 0, 0.3, 0.4, .015).val()\n    yield \"ceramic\", box(0, 0, .015, w, d, .185).edges(\"|Z\").fillet(.023).val()\n    body = box(0, 0, .20, w, d, h-.2).edges(\"|Z\").fillet(.023).edges(\">Z\").fillet(.025)\n    dot = cq.Workplane(\"XY\", origin=(-w*.366, d*.37, h-.01)).circle(.15).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "c22945a71b68c2859252d81f4f5c25c7e6ccc6744898db53b0df0bdb696b84d2",
+    "adapter_sha256": "61b259a50bb4306f1b15f435ce38c2a11ddfd2c01844f100b894c2c31f749faf"
+  },
+  "marking": {
+    "text": "AGD2",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "40bd2de33fcae783d18928e27c54cfab45496bb8786359f31878f43c11e21d1e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.017,
+              0.019,
+              0.023
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "7b36c1943e26a71294baed6cc8636ed2d042ae19c92469196b87e40077c7b53a",
+      "bytes": 161891
+    },
+    "preview.webp": {
+      "sha256": "8f13402517beb1cad143c3b25ea7024a384cb1a1835ad06b557dcd484df492dd",
+      "bytes": 5176
+    }
+  }
+}

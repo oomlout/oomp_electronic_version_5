@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_driver_led_matrix_qfn_60_issi_is31fl3741_qfls4_tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "is31fl3741_qfls4_tr",
+    "represented_manufacturer": "ISSI",
+    "represented_mpn": "IS31FL3741-QFLS4-TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_is31fl3741_qfls4_tr.py",
+      "sha256": "463995492a895708d935d2fe0e6c313887e80d4140d929886bebd8c3f6d48445",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893296865521665-C2678817.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7,
+        7,
+        0.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "3741",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_driver_led_matrix_qfn_60_issi_is31fl3741_qfls4_tr/datsheet.pdf",
+        "sha256": "5682c58cee48d4659970a4437b665204ecc22ad5fc78cbb494bfd10477b2a972",
+        "document": "ISSI preliminary Rev 0B, 2017. Pin functions p. 3, order p. 4 and QFN drawing and land pattern pp. 20\u201321. Adafruit 5201 front photo for marking.",
+        "page": 20,
+        "source_record": "config/zcode_part_details/electronic_ic_driver_led_matrix_qfn_60_issi_is31fl3741_qfls4_tr/working.yaml",
+        "rule": "https://cdn-shop.adafruit.com/970x728/5201-09.jpg shows 3741 with a trailing glyph and a separate trace line. Use only 3741 with index at lower left when read. Suffix and lot omitted. Page 20 confirms index."
+      },
+      "appearance_status": "https://cdn-shop.adafruit.com/970x728/5201-09.jpg shows 3741 with a trailing glyph and a separate trace line. Use only 3741 with index at lower left when read. Suffix and lot omitted. Page 20 confirms index.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.6,
+      "maximum_height_mm": 0.74,
+      "rotation_degrees": 270
+    },
+    "appearance_status": "Nominal Rev 0B drawing, simplified terminal shapes, etched dot and central paddle. Legend limited to photographed family digits.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e72b45bde695c7400ed5803512355301b04ccd0efecf95a4249cef86d0b9b72e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "bc634a8c06d7ef7b4950c8b989a7db77f0c90204c082a214cc68f3491570ceba",
+  "model": {
+    "relative_path": "kicad_agents/display_model_is31fl3741_qfls4_tr.py",
+    "sha256": "463995492a895708d935d2fe0e6c313887e80d4140d929886bebd8c3f6d48445",
+    "actual_bounds_mm": [
+      7.0,
+      7.0,
+      0.75
+    ],
+    "source_face_colours": {
+      "termination": 61,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 72380,
+    "source_header": "\"\"\"ISSI Rev 0B p. 20. Pin one upper left.\"\"\"\nPART = \"electronic_ic_driver_led_matrix_qfn_60_issi_is31fl3741_qfls4_tr\"\nPACKAGE = \"is31fl3741_qfls4_tr\"\nBOUNDS = [7, 7, 0.75]\nPAGE = 20\nMARKING = dict(policy=\"verified_literal\", text=\"3741\", physical_aspect=True,\n               maximum_width_mm=2.60, maximum_height_mm=.74, rotation_degrees=270)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 15, 0.4, 0.2, 0.4\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .15).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 5.25, 5.25, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "463995492a895708d935d2fe0e6c313887e80d4140d929886bebd8c3f6d48445",
+    "adapter_sha256": "2fafd63020b00193493d39599acd941d288724541a7a55f5cc30aabc7195a16a"
+  },
+  "marking": {
+    "text": "3741",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5682c58cee48d4659970a4437b665204ecc22ad5fc78cbb494bfd10477b2a972"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 7.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "744f4e923c08db09d7909edb508ec775442271d16d2a4cd101e5b7c5c6665c3f",
+      "bytes": 156824
+    },
+    "preview.webp": {
+      "sha256": "10fe90cb0b2c2efb1e131f3bf7e17b758b3ba812094a181d5f9ac1e5ca88065e",
+      "bytes": 4942
+    }
+  }
+}

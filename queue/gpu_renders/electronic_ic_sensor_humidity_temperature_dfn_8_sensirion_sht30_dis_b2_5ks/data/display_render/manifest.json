@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_humidity_temperature_dfn_8_sensirion_sht30_dis_b2_5ks",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "sht30_dis_b2_5ks",
+    "represented_manufacturer": "Sensirion",
+    "represented_mpn": "SHT30-DIS-B2.5KS",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sht30_dis_b2_5ks.py",
+      "sha256": "355d6d27ad18d15587467cfacb9880e279a8f9af9adbcc4e32e69c9def684e21",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586192474855919616-C77361.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.5,
+        2.5,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "sensor",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "SHT30\nDI",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_8_sensirion_sht30_dis_b2_5ks/datsheet.pdf",
+        "sha256": "f070eae771851d304c5e6b98d2afafac06f6dd606ff5a6a91359386494a12d0c",
+        "document": "Sensirion SHT3x-DIS Feb 2019 v6. Supply p. 6, pins p. 8, marking and dimensions pp. 16\u201318.",
+        "page": 16,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_8_sensirion_sht30_dis_b2_5ks/working.yaml",
+        "rule": "\u00a75.1 Fig. 13. SHT30 followed by DI at the start of line two. Omit year and tracking characters."
+      },
+      "appearance_status": "\u00a75.1 Fig. 13. SHT30 followed by DI at the start of line two. Omit year and tracking characters.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.45,
+      "maximum_height_mm": 0.72,
+      "text_regions_mm": [
+        [
+          "SHT30",
+          0.105,
+          0.933,
+          1.44,
+          0.252
+        ],
+        [
+          "DI",
+          -0.595,
+          -0.94,
+          0.49,
+          0.25
+        ]
+      ]
+    },
+    "appearance_status": "Open moulding and inset sensor. Port depth, die appearance and ink tone illustrative. Two text regions avoid the port.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "sensor",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "111a729b5d869acc4b10374789ea85010900f8bd367c996559d774b43aba3abd",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c310e623216403df81779503c6f82fc4bd5fcafe4fe1368b0f249a5e9adb86e7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sht30_dis_b2_5ks.py",
+    "sha256": "355d6d27ad18d15587467cfacb9880e279a8f9af9adbcc4e32e69c9def684e21",
+    "actual_bounds_mm": [
+      2.5,
+      2.5,
+      0.9
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "sensor": 1,
+      "pin_indicator": 1,
+      "termination": 9
+    },
+    "triangle_count": 20212,
+    "source_header": "\"\"\"Sensirion SHT30-DIS-B2.5KS open cavity, fixed portions of the two laser lines.\"\"\"\nPART = \"electronic_ic_sensor_humidity_temperature_dfn_8_sensirion_sht30_dis_b2_5ks\"\nPACKAGE = \"sht30_dis_b2_5ks\"\nBOUNDS = [2.5, 2.5, .9]\nPAGE = 16\nMARKING = dict(policy=\"verified_literal\", text=\"SHT30\\nDI\", physical_aspect=True,\n               maximum_width_mm=1.45, maximum_height_mm=.72,\n               text_regions_mm=[[\"SHT30\", .105, .933, 1.44, .252], [\"DI\", -.595, -.94, .49, .25]])\nINK = (\"plastic\", [.55, .56, .53], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.027, .028, .029], .48),\n    \"termination\": (\"metal\", [.79, .64, .34], .35),\n    \"sensor\": (\"metal\", [.101, .053, .035], .22),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    w, d, h = BOUNDS\n    radius = .640\n    body = box(0, 0, .012, w, d, h-.012).edges(\"|Z\").fillet(.028)\n    hole = cq.Workplane(\"XY\", origin=(0, 0, h*.53)).circle(radius).extrude(h)\n    yield \"coating\", body.cut(hole).edges(\">Z\").fillet(.013).val()\n    yield \"sensor\", box(0, 0, h*.53, 1.3*radius, 1.2*radius, .018).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-.909, .933, h-.003)).circle(.12).extrude(.003).val()\n    for sign in (-1, 1):\n        for y in (-.75, -.25, .25, .75):\n            contact = box(sign*1.075, y, 0, .35, .25, .20)\n            yield \"termination\", contact.edges(\"|Z\").edges(\"<X\" if sign > 0 else \">X\").fillet(.07).val()\n    centre = box(0, 0, 0, 1.1, 1.8, .065).edges(\"|Z\").edges(\"<X\").edges(\">Y\").chamfer(.3)\n    yield \"termination\", centre.val()\n",
+    "generator_sha256": "355d6d27ad18d15587467cfacb9880e279a8f9af9adbcc4e32e69c9def684e21",
+    "adapter_sha256": "6cf3d83e8a9aa6c2ae791a180296f1a58eb162ca0cfcf0d00502c0ba4d1076c3"
+  },
+  "marking": {
+    "text": "SHT30\nDI",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f070eae771851d304c5e6b98d2afafac06f6dd606ff5a6a91359386494a12d0c"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.61,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.027,
+              0.028,
+              0.029
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.55,
+              0.56,
+              0.53
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      },
+      "sensor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.101,
+            0.053,
+            0.035
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 2.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "sensor",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0cb86f98a792eee0693deea47d42d06d9a8bbf88eb23f451dea2908da612086f",
+      "bytes": 208015
+    },
+    "preview.webp": {
+      "sha256": "0b85f079587d37ac04e958b13729a34b261f8afea11a2374ed2d215a2353d6e7",
+      "bytes": 6274
+    }
+  }
+}

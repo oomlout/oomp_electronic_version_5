@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ambient_light_dfn_6_ams_tsl25911fn",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "tsl25911fn",
+    "represented_manufacturer": "ams",
+    "represented_mpn": "TSL25911FN",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tsl25911fn.py",
+      "sha256": "bdfba4973babed101ca536642c04ba5d4fd767c9a449b465d4200b48af19db96",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589040534396944384-C176812.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2,
+        2.4,
+        0.65
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "detector",
+        "rim",
+        "die"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ambient_light_dfn_6_ams_tsl25911fn/datsheet.pdf",
+        "sha256": "b105e853e345447b611291bacfea904937450d85dc70c79a814a95647774c343",
+        "document": "ams TSL2591 v2-04. Pins PDF p. 5, conditions p. 7, land pattern and Fig. 18 pp. 24\u201325.",
+        "page": 25,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ambient_light_dfn_6_ams_tsl25911fn/working.yaml",
+        "rule": "C176812 product image and Fig. 18 show clear compound over die and contacts. No visible printed top legend. Show the indexed lead frame."
+      },
+      "appearance_status": "C176812 product image and Fig. 18 show clear compound over die and contacts. No visible printed top legend. Show the indexed lead frame."
+    },
+    "appearance_status": "Optical cutaway. Top left tab and six plated lands, open rim in place of clear compound. Die and amber tones illustrative, array location from Fig. 18.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "detector",
+      "rim",
+      "die"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "06b3c8459d8ea2ec89b230cf47f5c3cfa80cc5c063daca6d98e4e27fc266f5a5",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "69d4d64e3232730a457d4ea0bf02c651b47919292e9d026503f75f2c79e8c43e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tsl25911fn.py",
+    "sha256": "bdfba4973babed101ca536642c04ba5d4fd767c9a449b465d4200b48af19db96",
+    "actual_bounds_mm": [
+      2.0,
+      2.4000000000000004,
+      0.65
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "rim": 1,
+      "die": 1,
+      "detector": 1,
+      "termination": 12
+    },
+    "triangle_count": 10728,
+    "source_header": "\"\"\"ams Fig. 18. Open cutaway through the clear moulding. Pin one upper left.\"\"\"\nPART = \"electronic_ic_sensor_ambient_light_dfn_6_ams_tsl25911fn\"\nPACKAGE = \"tsl25911fn\"\nBOUNDS = [2, 2.4, .65]\nPAGE = 25\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.37, .21, .049], .29),\n    \"termination\": (\"metal\", [.83, .49, .11], .25),\n    \"detector\": (\"metal\", [.18, .057, .023], .21),\n    \"rim\": (\"plastic\", [.65, .38, .095], .17),\n    \"die\": (\"metal\", [.056, .037, .026], .27),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, h, d):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, h, d, centered=(True, True, False))\n\n    yield \"substrate\", block(0, 0, .097, 2, 2.4, .065).val()\n    outer = block(0, 0, .162, 2, 2.4, .488).edges(\"|Z\").fillet(.027)\n    yield \"rim\", outer.cut(block(0, 0, .16, 1.88, 2.28, .51)).edges(\">Z\").fillet(.012).val()\n    yield \"die\", block(0, 0, .162, 1.10, 1.83, .182).val()\n    yield \"detector\", block(0, -.37, .344, .802, .716, .011).val()\n    for sign in (-1, 1):\n        for y in (-.65, 0, .65):\n            land = block(sign*.625, y, 0, .75, .30, .097)\n            if not (sign < 0 and y > 0):\n                land = land.edges(\"|Z\").edges(\"<X\" if sign > 0 else \">X\").fillet(.148)\n            yield \"termination\", land.val()\n            tab = block(sign*.745, y, .162, .39, .37, .06)\n            if sign < 0 and y > 0:\n                tab = tab.edges(\"|Z\").edges(\">X\").edges(\">Y\").chamfer(.085)\n            yield \"termination\", tab.val()\n",
+    "generator_sha256": "bdfba4973babed101ca536642c04ba5d4fd767c9a449b465d4200b48af19db96",
+    "adapter_sha256": "55a890105ae8fbe06043cbe84e1f3d462eb5db4486371e611f8b834cc839977f"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b105e853e345447b611291bacfea904937450d85dc70c79a814a95647774c343"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.61,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.37,
+            0.21,
+            0.049
+          ]
+        },
+        "alpha": 0.29,
+        "int_ior": 1.52
+      },
+      "detector": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.18,
+            0.057,
+            0.023
+          ]
+        },
+        "roughness": 0.21,
+        "metallic": 1.0
+      },
+      "rim": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.38,
+            0.095
+          ]
+        },
+        "alpha": 0.17,
+        "int_ior": 1.52
+      },
+      "die": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.056,
+            0.037,
+            0.026
+          ]
+        },
+        "roughness": 0.27,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 2.4000000000000004,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "rim",
+      "die",
+      "detector",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "70be9c04de8b56e415fba70819d70e32813296cfc654be9361259d4ab1d23fe4",
+      "bytes": 291263
+    },
+    "preview.webp": {
+      "sha256": "ee7313e58f725fb80c929ec248ddcd02aba00f463b8b0702c9e4151a83b2bdcf",
+      "bytes": 9248
+    }
+  }
+}

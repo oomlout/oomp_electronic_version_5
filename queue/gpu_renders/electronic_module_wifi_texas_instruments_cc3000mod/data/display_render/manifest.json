@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_texas_instruments_cc3000mod",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "cc3000mod",
+    "represented_manufacturer": "Texas Instruments",
+    "represented_mpn": "CC3000MOD",
+    "model": {
+      "relative_path": "kicad_agents/display_model_cc3000mod.py",
+      "sha256": "15e9e113fb0305f9c8c2c9e71f508fbbbe8e0178b7e9c89f34501596f7311219",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600677871526420480-C5611772.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        16.3,
+        13.5,
+        2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "CC3000MOD",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_texas_instruments_cc3000mod/datsheet.pdf",
+        "sha256": "46391a69c743fb67d7e05b082fbf8543f80f4be0b6cfd99853a519bff2361ee4",
+        "document": "TI SWRS126 Nov 2012. Fig. 2 and table 1 pp. 3\u20134, mechanical outline p. 10, marking and tray order p. 11. Package addendum 2015 NRND.",
+        "page": 11,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_texas_instruments_cc3000mod/working.yaml",
+        "rule": "TI Fig. 8 CC3000MOD on the shield. Omit logo and YYWWSSF. Adafruit 1469-02 shows an alternate regulatory legend. No certification claims."
+      },
+      "appearance_status": "TI Fig. 8 CC3000MOD on the shield. Omit logo and YYWWSSF. Adafruit 1469-02 shows an alternate regulatory legend. No certification claims.",
+      "physical_aspect": true,
+      "maximum_width_mm": 8.3,
+      "maximum_height_mm": 1.08,
+      "text_regions_mm": [
+        [
+          "CC3000MOD",
+          0,
+          1.38,
+          8.3,
+          1.08
+        ]
+      ]
+    },
+    "appearance_status": "Fig. 7 envelope and Fig. 2 lands. Illustrative shield radius, substrate thickness and index. Display rotated counterclockwise from the footprint.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "218a8d0f7d271c868fcbce840e088b5345c8701df04177cb2c3f414e88a61ace",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "63949fcf0e3ecb8a3bc67ccdcb3faa9a71f064184fc3180b6f09a44ab6407db2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_cc3000mod.py",
+    "sha256": "15e9e113fb0305f9c8c2c9e71f508fbbbe8e0178b7e9c89f34501596f7311219",
+    "actual_bounds_mm": [
+      16.3,
+      13.5,
+      2.0
+    ],
+    "source_face_colours": {
+      "termination": 46,
+      "ceramic": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 33364,
+    "source_header": "\"\"\"TI SWRS126 figures 2, 7 and 8. Display in the orientation of the printed legend.\"\"\"\nPART = \"electronic_module_wifi_texas_instruments_cc3000mod\"\nPACKAGE = \"cc3000mod\"\nBOUNDS = [16.3, 13.5, 2]\nPAGE = 11\nMARKING = dict(policy=\"verified_literal\", text=\"CC3000MOD\", physical_aspect=True,\n               maximum_width_mm=8.3, maximum_height_mm=1.08,\n               text_regions_mm=[[\"CC3000MOD\", 0, 1.38, 8.30, 1.08]])\nINK = (\"plastic\", [.099, .081, .065], .55)\nMATERIALS = {\n    \"coating\": (\"metal\", [.69, .64, .55], .37),\n    \"ceramic\": (\"plastic\", [.018, .073, .036], .38),\n    \"termination\": (\"metal\", [.92, .61, .18], .29),\n    \"pin_indicator\": INK,\n}\n\n\ndef lands():\n    \"\"\"Figure 2, KiCad axes with Y down.\"\"\"\n    for sign in (1, -1):\n        for i in range(10):\n            yield (1 if sign == 1 else 19)+i, -5.85*sign, round((i-4.5)*1.2*sign, 2), 1.2, .7\n        for i in range(8):\n            yield (11 if sign == 1 else 29)+i, round((i-3.5)*1.2*sign, 2), 7.25*sign, .7, 1.2\n        for i in range(3):\n            yield (37 if sign == 1 else 40)+i, -2.15*sign, (i-1)*3.6, 2.4, 1.9\n        yield 43 if sign == 1 else 45, -5.85*sign, -7.25*sign, 1.2, 1.2\n        yield 44 if sign == 1 else 46, -5.85*sign, 7.25*sign, 1.2, 1.2\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for _, x, y, w, h in lands():\n        yield \"termination\", box(y, x, 0, h, w, .04).edges(\"|Z\").fillet(.06).val()\n    yield \"ceramic\", box(0, 0, .04, 16.3, 13.5, .63).edges(\"|Z\").fillet(.06).val()\n    rim = box(0, 0, .67, 15.93, 13.05, 1.33).edges(\"|Z\").fillet(.32).edges(\">Z\").fillet(.19)\n    index = cq.Workplane(\"XY\", origin=(-4.6, -3.15, 1.991)).circle(.48).extrude(.009)\n    yield \"coating\", rim.cut(index).val()\n    yield \"pin_indicator\", index.val()\n",
+    "generator_sha256": "15e9e113fb0305f9c8c2c9e71f508fbbbe8e0178b7e9c89f34501596f7311219",
+    "adapter_sha256": "54d0984757fed24b3c2e41025894aeb8428130ea6e8449613b0801b9bf9168a7"
+  },
+  "marking": {
+    "text": "CC3000MOD",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "46391a69c743fb67d7e05b082fbf8543f80f4be0b6cfd99853a519bff2361ee4"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.68,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.69,
+              0.64,
+              0.55
+            ]
+          },
+          "roughness": 0.37,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.099,
+              0.081,
+              0.065
+            ]
+          },
+          "alpha": 0.55,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 16.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "06a6c32bba2b346ac08d92b0bc1a65ec368f53f7b8863de763fc997114b4ec03",
+      "bytes": 172609
+    },
+    "preview.webp": {
+      "sha256": "426418248c91d8d2a726db8c2fe513cb7df3dc81c96639e475ada30aaec1af08",
+      "bytes": 5838
+    }
+  }
+}

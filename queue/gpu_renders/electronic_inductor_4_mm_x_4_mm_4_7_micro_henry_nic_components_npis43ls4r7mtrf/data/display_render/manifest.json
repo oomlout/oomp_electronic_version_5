@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "npis43ls",
+    "represented_manufacturer": "NIC Components",
+    "represented_mpn": "NPIS43LS4R7MTRF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_npis43ls.py",
+      "sha256": "bbcaac2ab5fa142c271ceca9aa6fe79433a9c8f6815c50367dbbd60733876afe",
+      "source_url": "https://www.wts-electronic.de/download/nic-npis_ls-power_inductors.pdf?id=241",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.0,
+        4.0,
+        3.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "shield",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "4R7",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf/datsheet.pdf",
+        "sha256": "470e20a8f820e3ce1e074fea4e40e046ebf2685a6897fc9ee8fde53eaaa0ac96",
+        "document": "NIC NPIS LS series via WTS. Characteristics and case drawing p. 1, order p. 7, packing p. 12.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf/working.yaml",
+        "rule": "4R7 on p. 1 family photo consistent with exact p. 7 row. Case size of photographed unit unspecified. Placement illustrative."
+      },
+      "appearance_status": "4R7 on p. 1 family photo consistent with exact p. 7 row. Case size of photographed unit unspecified. Placement illustrative.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.44,
+      "maximum_height_mm": 1.05
+    },
+    "appearance_status": "Case 43 drawing and photo p. 1. Height at maximum. Waist, notches and dark contrast estimated.",
+    "disable_bump_for": [
+      "coating",
+      "shield",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f3a9ee86df89586d41f7e5f512ec5f4417ef0c15d6043588eedf7a8b18903c4e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "07bcb88656bd2527750674751bed3443f2951f5aa92a5971082ed4495e4cc2b1",
+  "model": {
+    "relative_path": "kicad_agents/display_model_npis43ls.py",
+    "sha256": "bbcaac2ab5fa142c271ceca9aa6fe79433a9c8f6815c50367dbbd60733876afe",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      3.0
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "coating": 2,
+      "shield": 1
+    },
+    "triangle_count": 23036,
+    "source_header": "\"\"\"NIC NPIS LS p. 1 case 43, family photo. Waist profile estimated.\"\"\"\nPART = \"electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf\"\nPACKAGE = \"npis43ls\"\nPAGE = 1\nBOUNDS = [4., 4., 3.]\nMARKING = dict(policy=\"verified_literal\", text=\"4R7\", physical_aspect=True,\n               maximum_width_mm=2.44, maximum_height_mm=1.05)\nINK = (\"plastic\", [.006, .006, .007], .60)\nMATERIALS = {\"coating\": (\"plastic\", [.035, .034, .037], .52),\n             \"shield\": (\"plastic\", [.015, .015, .017], .52),\n             \"termination\": (\"metal\", [.55, .53, .50], .44)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-1.525, 1.525):\n        yield \"termination\", slab(0, .95, 2.1, .10).edges(\"|Z\").fillet(.09).translate((x, 0, 0)).val()\n    for z in (.10, 2.50):\n        a = slab(z, 4, 4, .50).edges(\"|Z\").chamfer(.7)\n        for x in (-2., 2.):\n            for y in (-1.34, 1.34):\n                a = a.cut(cq.Workplane(\"XY\", origin=(x, y, z)).circle(.26).extrude(.55))\n        yield \"coating\", a.edges(\"#Z\").fillet(.035).val()\n    yield \"shield\", slab(.60, 3.65, 3.65, 1.90).edges(\"|Z\").fillet(1.12).edges(\"#Z\").fillet(.17).val()\n",
+    "generator_sha256": "bbcaac2ab5fa142c271ceca9aa6fe79433a9c8f6815c50367dbbd60733876afe",
+    "adapter_sha256": "9f86c6e03219dfab659e77d87e79ad312bcf45edae8a98ff67f4fff309b8b853"
+  },
+  "marking": {
+    "text": "4R7",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "470e20a8f820e3ce1e074fea4e40e046ebf2685a6897fc9ee8fde53eaaa0ac96"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.66,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.035,
+              0.034,
+              0.037
+            ]
+          },
+          "alpha": 0.52,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.006,
+              0.006,
+              0.007
+            ]
+          },
+          "alpha": 0.6,
+          "int_ior": 1.52
+        }
+      },
+      "shield": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.015,
+            0.017
+          ]
+        },
+        "alpha": 0.52,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "shield"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5780b30a5172872b04db362af0efcf4771bf1eec0264e6a94ce839d4a25257db",
+      "bytes": 199682
+    },
+    "preview.webp": {
+      "sha256": "be453a62211f7e3436fe103e1d67161c86982d2b40053282a0480b0a0b00745e",
+      "bytes": 4690
+    }
+  }
+}

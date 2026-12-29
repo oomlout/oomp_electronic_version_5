@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_tactile_surface_mount_te_connectivity_fsm2jmtr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "fsm2jmtr",
+    "represented_manufacturer": "TE Connectivity",
+    "represented_mpn": "FSM2JMTR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_fsm2jmtr.py",
+      "sha256": "bc6e615653f306a0ff12b0db1ef6d1e80509b54b0f69beca5ec3d277636a0b37",
+      "source_url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=147873&DocType=Customer+Drawing&DocLang=English",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.8,
+        3.5,
+        5.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "housing",
+        "steel",
+        "actuator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_tactile_surface_mount_te_connectivity_fsm2jmtr/datsheet.pdf",
+        "sha256": "264f5b0f7f767487f52ca8b47248ba420428a1aaca9cad8632a63188700295da",
+        "document": "TE drawing C-147873 Rev K3, sheet 1. Alcoswitch FSM2JMTR = 147873-1. Silver finish, DIM A 5.0 mm.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_tactile_surface_mount_te_connectivity_fsm2jmtr/working.yaml",
+        "rule": "No marking on TE drawing or button tops visible in Adafruit FunHouse front photograph https://cdn-shop.adafruit.com/970x728/4985-08.jpg . Leave button blank."
+      },
+      "appearance_status": "No marking on TE drawing or button tops visible in Adafruit FunHouse front photograph https://cdn-shop.adafruit.com/970x728/4985-08.jpg . Leave button blank."
+    },
+    "appearance_status": "TE drawing materials. Glass-filled brown PPS housing, stainless cover, black PPS actuator and silver terminals. Underbody and clip bends illustrative.",
+    "disable_bump_for": [
+      "housing",
+      "steel",
+      "actuator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b77306bf137bcc5629123b6938739a7bc49f4b203b6c5592f666483ecc8d7c07",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a5c6d696cf02a14eb4a00240e4470d45280454e9479324e23a32ec266625c4c2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_fsm2jmtr.py",
+    "sha256": "bc6e615653f306a0ff12b0db1ef6d1e80509b54b0f69beca5ec3d277636a0b37",
+    "actual_bounds_mm": [
+      6.800000000000001,
+      3.5,
+      5.0
+    ],
+    "source_face_colours": {
+      "housing": 3,
+      "termination": 2,
+      "steel": 1,
+      "actuator": 1
+    },
+    "triangle_count": 52404,
+    "source_header": "\"\"\"TE Alcoswitch FSM2JMTR, silver finish 147873-1, released position.\"\"\"\nPART = \"electronic_switch_tactile_surface_mount_te_connectivity_fsm2jmtr\"\nPACKAGE = \"fsm2jmtr\"\nBOUNDS = [6.8, 3.5, 5.]\nPAGE = 1\nMATERIALS = {\n    \"housing\": (\"plastic\", [.068, .031, .014], .46),\n    \"steel\": (\"metal\", [.65, .64, .62], .33),\n    \"actuator\": (\"plastic\", [.012, .012, .013], .51),\n    \"termination\": (\"metal\", [.86, .83, .78], .27),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    shell = box(0, 0, .07, 6, 3.5, 3.23).edges(\"|Z\").fillet(.50)\n    shell = shell.cut(box(0, 0, -.05, 6.2, 2.36, .47))\n    yield \"housing\", shell.val()\n    cap = box(0, 0, 3.30, 6, 3.5, .20).edges(\"|Z\").fillet(.50)\n    cap = cap.cut(box(0, 0, 3.20, 3.21, 1.80, .5).edges(\"|Z\").fillet(.24))\n    for s in (-1, 1):\n        cap = cap.cut(box(2.89*s, 0, 3.2, 1.21, 2.1, .59).edges(\"|Z\").fillet(.24))\n        tab = box(2.65*s, 0, 3.3, .70, 2.08, .58).edges(\"|Z\").fillet(.22)\n        yield \"housing\", tab.edges(\">Z\").fillet(.08).val()\n        leg = box(s*2.35, 0, 0, 2.1, 1, .18)\n        leg = leg.union(box(s*3.31, 0, 0, .18, 1, 1.20))\n        leg = leg.union(box(s*3.12, 0, 1.02, .56, 1, .18))\n        yield \"termination\", leg.edges(\"|Y\").edges(\">X\" if s > 0 else \"<X\").fillet(.147).val()\n    yield \"steel\", cap.edges(\">Z\").fillet(.023).val()\n    yield \"actuator\", box(0, 0, 3.24, 3, 1.50, 1.76).edges(\"|Z\").fillet(.20).edges(\">Z\").fillet(.20).val()\n",
+    "generator_sha256": "bc6e615653f306a0ff12b0db1ef6d1e80509b54b0f69beca5ec3d277636a0b37",
+    "adapter_sha256": "fc1bc831b14c015dcfb17c0c034f2c72d3f8fc7ad3602cfd20c1c00155390c6e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "264f5b0f7f767487f52ca8b47248ba420428a1aaca9cad8632a63188700295da"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.77,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.068,
+            0.031,
+            0.014
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "steel": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.64,
+            0.62
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      },
+      "actuator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.012,
+            0.013
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 6.800000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "housing",
+      "termination",
+      "steel",
+      "actuator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "224006b8779e8788e839040485deabc853ea024552d1873320a38a9c0bb88aad",
+      "bytes": 254773
+    },
+    "preview.webp": {
+      "sha256": "bb2f28112f3fb5838b5fd81fd743e0f1a03f74e76fcb3e47319fa7449fe291a9",
+      "bytes": 6106
+    }
+  }
+}

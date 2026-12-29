@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "st_lsm6dsoxtr",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "LSM6DSOXTR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_st_lsm6dsoxtr.py",
+      "sha256": "a312fc1e12f513b8d12e27f11f69694984ee72499efd0ba98a15baf1eef38fc6",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588904583804018688-C481766.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        2.5,
+        0.83
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "S4",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr/datsheet.pdf",
+        "sha256": "b9609fb50f6c8eea20c7a0ee88354ecd318f4a0552e93224e7bc69adad1eb957",
+        "document": "ST DS12814 Rev 3, ordering and ranges p. 1, pinout and modes pp. 7\u20139, electrical table 3 p. 13, package figure 28 p. 175. Fixed S4 from ST technical moderator as cited in marking.",
+        "page": 175,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr/working.yaml",
+        "rule": "S4 confirmed by ST technical moderator Peter Bensch, 25 February 2026, https://community.st.com/mems-sensors-48/help-with-top-marking-code-for-lsm6dsoxtr-163185. JLC C481766 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821924900256727040-C481766/C481766-%E7%99%BD.jpg supports top-left dot but text alignment and size are illustrative. Omit matrix and YWW date."
+      },
+      "appearance_status": "S4 confirmed by ST technical moderator Peter Bensch, 25 February 2026, https://community.st.com/mems-sensors-48/help-with-top-marking-code-for-lsm6dsoxtr-163185. JLC C481766 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821924900256727040-C481766/C481766-%E7%99%BD.jpg supports top-left dot but text alignment and size are illustrative. Omit matrix and YWW date.",
+      "maximum_width_mm": 0.61,
+      "maximum_height_mm": 0.32,
+      "physical_aspect": true,
+      "offset_x_mm": -0.48
+    },
+    "appearance_status": "Figure 28 nominal geometry, including pin-one terminal bevel. Layer split and finishes illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "5279d0c67e169332c9250ab6b1bf2ab99462028db350c0eb6f31f4bc1dae0215",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3682558bbdb4a60859b5d04b772628c8fa7a85268f082f53ad23272fc1818a7c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_st_lsm6dsoxtr.py",
+    "sha256": "a312fc1e12f513b8d12e27f11f69694984ee72499efd0ba98a15baf1eef38fc6",
+    "actual_bounds_mm": [
+      3.0,
+      2.5,
+      0.8300000000000001
+    ],
+    "source_face_colours": {
+      "termination": 14,
+      "ceramic": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 4526,
+    "source_header": "\"\"\"ST DS12814 Rev 3 figure 28, LGA-14L with top-view pin 1 at upper left.\"\"\"\nPART = \"electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr\"\nPACKAGE = \"st_lsm6dsoxtr\"\nBOUNDS = [3., 2.5, .83]\nPAGE = 175\nMARKING = dict(policy=\"verified_literal\", text=\"S4\", maximum_width_mm=.61,\n               maximum_height_mm=.32, physical_aspect=True, offset_x_mm=-.48)\nINK = (\"plastic\", [.44, .43, .37], .48)\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.046, .044, .039], .44),\n    \"coating\": (\"plastic\", [.018, .020, .024], .46),\n    \"termination\": (\"metal\", [.72, .63, .43], .34),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True, True, False))\n\n    for sign in (-1, 1):\n        for y in (-.75, -.25, .25, .75):\n            land = box(1.1625*sign,y,0,.475,.25,.015)\n            if sign == -1 and y == .75:\n                land = land.edges(\"|Z and >X and <Y\").chamfer(.075)\n            yield \"termination\", land.val()\n        for x in (-.5, 0., .5):\n            yield \"termination\", box(x,sign*.9125,0,.25,.475,.015).val()\n    yield \"ceramic\", box(0,0,.015,3.,2.5,.135).edges(\"|Z\").fillet(.022).val()\n    body = box(0,0,.15,3.,2.5,.68).edges(\"|Z\").fillet(.022).edges(\">Z\").fillet(.026)\n    index = cq.Workplane(\"XY\", origin=(-1.12,.93,.822)).circle(.125).extrude(.008)\n    yield \"coating\", body.cut(index).val()\n    yield \"pin_indicator\", index.val()\n",
+    "generator_sha256": "a312fc1e12f513b8d12e27f11f69694984ee72499efd0ba98a15baf1eef38fc6",
+    "adapter_sha256": "4cd7da1c2a4dc637ff9d95ba49310a8ce09a45e2d8cd23b2baf4b324eb7cd879"
+  },
+  "marking": {
+    "text": "S4",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b9609fb50f6c8eea20c7a0ee88354ecd318f4a0552e93224e7bc69adad1eb957"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.82,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.02,
+              0.024
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.44,
+              0.43,
+              0.37
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "2e4426cabd7c512b85ff06f7bd5452b5d50c8f0214c9111e0614fe228f341a41",
+      "bytes": 151871
+    },
+    "preview.webp": {
+      "sha256": "482de83eff7a2a395a3b22afebc9d0b1a7c96b83bcca5aac84b58a1e64581c33",
+      "bytes": 4664
+    }
+  }
+}
