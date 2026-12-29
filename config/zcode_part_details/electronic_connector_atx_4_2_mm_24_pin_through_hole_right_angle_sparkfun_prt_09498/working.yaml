@@ -1,0 +1,146 @@
+taxonomy_2: connector
+taxonomy_3: atx
+taxonomy_4: 4_2_mm
+taxonomy_5: 24_pin
+taxonomy_6: through_hole
+taxonomy_7: right_angle
+taxonomy_14: sparkfun
+taxonomy_15: prt_09498
+name_readable_override: SparkFun PRT-09498 24-pin ATX right-angle power header, 4.2 mm pitch
+manufacturer: SparkFun
+part_number_manufacturer: PRT-09498
+product_url: https://www.sparkfun.com/atx-power-supply-connector-right-angle.html
+datasheet_url: https://cdn.sparkfun.com/assets/0/c/6/1/e/ATX-RA.pdf
+datasheet_note: SparkFun PRT-09498 retail order. Linked 4UCON 07821 Rev A0, file 272, 24 position row. Do not
+  infer Molex manufacture from series or KiCad footprint.
+kicad:
+  symbol: Connector:ATX-24
+  machine_solder: Connector_Molex:Molex_Mini-Fit_Jr_5569-24A2_2x12_P4.20mm_Horizontal
+pins:
+  pin_1:
+    number: '1'
+    name: +3.3V
+    type: passive
+  pin_2:
+    number: '2'
+    name: +3.3V
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: +5V
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_6:
+    number: '6'
+    name: +5V
+    type: passive
+  pin_7:
+    number: '7'
+    name: GND
+    type: passive
+  pin_8:
+    number: '8'
+    name: PWR_OK
+    type: passive
+  pin_9:
+    number: '9'
+    name: +5VSB
+    type: passive
+  pin_10:
+    number: '10'
+    name: +12V
+    type: passive
+  pin_11:
+    number: '11'
+    name: +12V
+    type: passive
+  pin_12:
+    number: '12'
+    name: +3.3V
+    type: passive
+  pin_13:
+    number: '13'
+    name: +3.3V
+    type: passive
+  pin_14:
+    number: '14'
+    name: -12V
+    type: passive
+  pin_15:
+    number: '15'
+    name: GND
+    type: passive
+  pin_16:
+    number: '16'
+    name: PS_ON#
+    type: passive
+  pin_17:
+    number: '17'
+    name: GND
+    type: passive
+  pin_18:
+    number: '18'
+    name: GND
+    type: passive
+  pin_19:
+    number: '19'
+    name: GND
+    type: passive
+  pin_20:
+    number: '20'
+    name: NC
+    type: passive
+  pin_21:
+    number: '21'
+    name: +5V
+    type: passive
+  pin_22:
+    number: '22'
+    name: +5V
+    type: passive
+  pin_23:
+    number: '23'
+    name: +5V
+    type: passive
+  pin_24:
+    number: '24'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 51.8
+  width: 20.0
+  height: 14.8
+  body_height: 10.0
+  pitch: 4.2
+  row_pitch: 5.5
+  tail_length: 3.5
+electrical:
+  contacts: 24
+  contact_material: Tin plated brass
+  housing: Nylon 66
+  temperature: -40 to +105 C
+  ratings: Drawing gives 9 A per circuit maximum and 600 V RMS. Apply load, wire, thermal and PCB derating.
+    Do not infer an ATX assembly rating.
+drawing_handoff:
+  package_reference: Right-angle 2 x 12 through-hole. Drawing shows snap posts. Both SparkFun photos appear
+    pegless. Confirm shipped version.
+  dimensions: A 51.8 B 46.2 depth 20.0 body 10.0 tail 3.5. Latch rise estimated 1.3 from elevation.
+  orientation: PCB top in KiCad with mating face toward -Y on screen. Pin 1 at left in plan, right when facing
+    contacts with latch up. Drawing unnumbered, numbering follows ATX and both boards.
+  marking: No fixed lettering identified in drawing or photos 09498-01 and 09498-02. Leave plain.
+  model_reference: 07821 elevation, white nylon per SparkFun photos. Pegged drawing version. Cavity keys, contact
+    section, latch, snap profile and internal details illustrative. No installed STEP.
+  land_pattern: KiCad A2 matching geometry. 1.8 drills 4.2 pitch, 5.5 rows, 3.0 NPTH posts on 46.2 centres
+    7.30 toward mating face. Exclude A1 flange.
+  board_evidence: Both give pin 1 at +23.1 and second row 5.5 behind after 180 degree turn. Drill and post
+    positions agree within rounding. Source round 2.9 pads vs KiCad 2.7 x 3.7. J1 uses parallel rails. J2 leaves
+    multiple rail pins separate.
+  assembly: Confirm keying, posts, pin 1, NC 20 and rail continuity on actual supply. KiCad symbol stacks rails.
+    Do not replace J2 isolated contacts with stacked pins without circuit review.

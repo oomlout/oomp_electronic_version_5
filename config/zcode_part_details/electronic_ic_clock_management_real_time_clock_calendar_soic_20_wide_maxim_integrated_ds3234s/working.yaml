@@ -1,0 +1,125 @@
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: real_time_clock_calendar
+taxonomy_5: soic_20_wide
+taxonomy_14: maxim_integrated
+taxonomy_15: ds3234s
+name_readable_override: Maxim DS3234S# SPI real-time clock with crystal and SRAM wide SOIC-20
+manufacturer: Maxim Integrated
+part_number_manufacturer: DS3234S#
+part_number_jlcpcb: C1520453
+product_url: https://www.lcsc.com/product-detail/C1520453.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/DS3234.pdf
+datasheet_note: Maxim DS3234 Rev 4 pp. 1–2, 8, 17, 20 via ADI. ADI 21-0042 Rev Q and 90-0108 saved under queue/301_600/evidence/600/.
+  LCSC C1520453 order and photo.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_clock_management_real_time_clock_calendar_soic_20_wide_maxim_integrated_ds3234s
+  machine_solder: Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: NC_GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: 32kHz
+    type: output
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: ~{INT}/SQW
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: ~{RST}
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: NC_GND
+    type: passive
+  pin_8:
+    number: '8'
+    name: NC_GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: NC_GND
+    type: passive
+  pin_10:
+    number: '10'
+    name: NC_GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: NC_GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: NC_GND
+    type: passive
+  pin_13:
+    number: '13'
+    name: NC_GND
+    type: passive
+  pin_14:
+    number: '14'
+    name: NC_GND
+    type: passive
+  pin_15:
+    number: '15'
+    name: GND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VBAT
+    type: power_in
+  pin_17:
+    number: '17'
+    name: DIN
+    type: input
+  pin_18:
+    number: '18'
+    name: SCLK
+    type: input
+  pin_19:
+    number: '19'
+    name: DOUT
+    type: tri_state
+  pin_20:
+    number: '20'
+    name: SCLK
+    type: input
+dimensions_mm:
+  length: 12.8
+  width: 7.5
+  overall_width_across_leads: 10.3
+  height: 2.65
+  lead_pitch: 1.27
+electrical:
+  supply: 2.0–5.5 V VCC, 2.0–3.8 V VBAT
+  temperature: 0 to 70 °C
+  interface: SPI, integrated crystal, 256 bytes of battery-backed SRAM
+drawing_handoff:
+  package_reference: DS3234S# commercial order p. 1. W20#H2 p. 20. Board value alone does not select temperature
+    grade. Check if industrial SN is required.
+  dimensions: ADI 21-0042 variation C. Body 12.60–13.00 × 7.40–7.60, 10.00–10.65 lead span, 2.35–2.65 height,
+    pitch 1.27.
+  orientation: Pin 1 CS at upper left by notch in KiCad, lower left in board footprint. Pins 18 and 20 SCLK
+    connected internally. Pins 2 and 7–14 NC_GND must be grounded per p. 8.
+  marking: 'Top mark DS3234S per p. 1 and LCSC C1520453 photo with pin 1 at lower left. Place fixed text on
+    first line. Omit separate # near index and production codes.'
+  model_reference: KiCad wide SOIC-20, 12.8 mm long, model with pin-one dot as proxy for photographed end notch.
+    Scale height from 2.75 to 2.65 maximum. No XY scaling.
+  land_pattern: 90-0108 specifies 2.00 × 0.60 lands, centres 9.30. KiCad 2.05 × 0.60 at 9.30. Check solder
+    coverage on shorter board lands.
+  board_evidence: SparkFun DeadOn RTC U1. Board 1.98 × 0.53 at 9.37. 1 SS, 2 and 7–15 grounded, 3 and 6 open,
+    4 VCC, 5 INT/SQW, 16 VBATT, 17 MOSI, 18 and 20 SCLK, 19 MISO. Matches p. 8.
+  assembly: Ground all nine NC_GND pins and pin 15. Connect both clock inputs to SCLK. Bypass VCC with 0.1–1
+    µF. Use pull-up for INT/SQW if used, no external pull-up for RST. Check backup cell polarity.

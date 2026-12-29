@@ -4,22 +4,21 @@ import json
 from pathlib import Path
 import sys
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT))
+from check_scenes import HERE, ROOT, catalogue_record, REUSED
 
 import zcode_part_details as definitions
-from check_scenes import catalogue_record, REUSED
 import yaml
 from kicad_agents import cad_custom
 from kicad_agents import kicad_sexpr as sx
 from kicad_agents.kicad_library_agent import Masters
 
 
-def check(ranks, install=False):
+def check(ranks, install=False, orders=None, recipes=None):
     masters = Masters()
-    orders = json.loads((HERE / 'orders.json').read_bytes())
-    recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_bytes())
+    if orders is None:
+        orders = json.loads((HERE / 'orders.json').read_bytes())
+    if recipes is None:
+        recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_bytes())
     for rank in ranks or orders:
         for suffix, (order, _, _) in orders[str(rank)].items():
             key, = [k for k, r in recipes.items() if r.get('represented_mpn') == order]
@@ -48,6 +47,11 @@ def check(ranks, install=False):
             if fp:
                 doc = sx.parse(masters.footprint_path(fp).read_text(encoding='utf8'))
                 pads = {str(pad[1]) for pad in sx.children(doc, 'pad') if pad[1]}
+                if ref == '489':
+                    tabs = [pad for pad in sx.children(doc, 'pad') if pad[1] == "MP"]
+                    if len(tabs) != 2 or pins != set('123456'):
+                        raise ValueError('Check top-entry JST SH mounting tabs')
+                    pads.remove('MP')
                 if pads != pins:
                     raise ValueError(f'{key} check pins {pins ^ pads}')
             print(rank, order, 'CAD checked' if fp else 'symbol only')

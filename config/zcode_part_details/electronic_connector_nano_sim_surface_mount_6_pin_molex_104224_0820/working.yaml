@@ -1,0 +1,92 @@
+taxonomy_2: connector
+taxonomy_3: nano_sim
+taxonomy_4: surface_mount
+taxonomy_5: 6_pin
+taxonomy_14: molex
+taxonomy_15: '104224_0820'
+name_readable_override: Molex 104224-0820 push-pull nano-SIM socket, six contacts, 1.11 mm height
+manufacturer: Molex
+part_number_manufacturer: 104224-0820
+product_url: https://www.molex.com/en-us/products/part-detail/1042240820
+datasheet_url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104224/1042240820_sd.pdf?inline
+datasheet_note: Molex SD-104224-001 p1 order 104224-0820, no switch. Ratings from PS-104224-001 pp1–2 in queue/601_1100/evidence/788/specification.pdf.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820
+  machine_solder: OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820
+pins:
+  pin_S1:
+    number: S1
+    name: VCC
+    type: passive
+  pin_S2:
+    number: S2
+    name: RST
+    type: passive
+  pin_S3:
+    number: S3
+    name: CLK
+    type: passive
+  pin_S4:
+    number: S4
+    name: GND
+    type: passive
+  pin_S5:
+    number: S5
+    name: VPP
+    type: passive
+  pin_S6:
+    number: S6
+    name: IO
+    type: passive
+  pin_G1:
+    number: G1
+    name: SHIELD
+    type: passive
+  pin_G2:
+    number: G2
+    name: SHIELD
+    type: passive
+  pin_G3:
+    number: G3
+    name: SHIELD
+    type: passive
+  pin_G4:
+    number: G4
+    name: SHIELD
+    type: passive
+dimensions_mm:
+  length: 10.35
+  width: 12.55
+  height: 1.11
+  shell_width: 9.75
+  shell_length: 12.3
+  tail_pitch: 1.2
+  card_contact_pitch: 2.54
+  rear_tab_pitch: 3.64
+electrical:
+  contacts: 6
+  voltage_max_v: 10
+  current_max_a: 0.5
+  temperature_c: −25 to +85
+  contact_resistance_max_milliohm: 100
+  insulation_resistance_min_megohm: 1000
+  contact_material: Copper alloy, gold over palladium on nickel, gold tails
+  shell: Nickel plated stainless steel
+  housing: Natural high temperature thermoplastic UL94V-0
+  card_detect: false
+drawing_handoff:
+  package_reference: SD-104224-001 p1, 104224-0820. PS-104224-001 p1 confirms push-pull format.
+  dimensions: Shell 9.75 × 12.30, 1.11 high. Include two 0.30 side projections and 0.25 rear projection. Contact
+    pitch 2.54, tail pitch 1.20.
+  orientation: Component side, insertion at bottom. Front to rear on right S1 S2 S4, on left S3 S5 S6. SIM
+    C1 C2 C3 C5 C6 C7 map to S1–S6.
+  marking: P1 top view moulded or stamped lowercase molex at rear right. Reproduce text only. S and G references
+    are drawing callouts.
+  model_reference: P1 and DigiKey 7785572 photo.jpg. Nickel cover, natural insulator and gold springs. Slot
+    profiles, contact curvature, shell folds and text font illustrative.
+  land_pattern: P1 all 12 lands. Four grounded G tabs, rear two isolated anchors. Conservative front copper
+    exclusion spans all six no-pattern windows at X 0 and ±2.54. Keep solder resist over contact area.
+  board_evidence: SparkFun nRF9160 Thing Plus J6 MR90 underside CONN-15682 gives exact Molex 104224-0820. All
+    twelve EAGLE lands agree. S1–S6 SIM_VCC, SIM_RST, SIM_CLK, GND, VPP, SIM_IO. G1–G4 GND, R1/R2 isolated.
+  assembly: Keep rear anchors free of signal and ground. Front face extends 0.10 ±0.05 beyond board outline
+    per p1. Preserve card access, check mask and routing before substitution.

@@ -1,0 +1,78 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: i2c_bus_buffer
+taxonomy_5: vssop_8
+taxonomy_14: texas_instruments
+taxonomy_15: tca4307dgkr
+name_readable_override: Texas Instruments TCA4307DGKR hot-swappable I²C and SMBus buffer with stuck bus recovery,
+  VSSOP-8
+manufacturer: Texas Instruments
+part_number_manufacturer: TCA4307DGKR
+part_number_jlcpcb: C880333
+product_url: https://www.lcsc.com/product-detail/C880333.html
+datasheet_url: https://www.ti.com/lit/ds/symlink/tca4307.pdf
+datasheet_note: TI SCPS270B pp. 1, 3, 19, 22–24 and LCSC C880333 front photo in queue/301_600/evidence/586/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_i2c_bus_buffer_vssop_8_texas_instruments_tca4307dgkr
+  machine_solder: Package_SO:VSSOP-8_3x3mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: SCLOUT
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SCLIN
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: READY
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: SDAIN
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SDAOUT
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.1
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.3 to 5.5 V
+  interface: Bidirectional I²C and SMBus hot swap with stuck bus recovery
+  ready: Open drain, 10 kΩ pull-up to VCC
+  temperature: −40 to 125 °C
+drawing_handoff:
+  package_reference: TI TCA4307DGKR, DGK0008A VSSOP-8 large reel. Adafruit footprint named TSSOP8. Lead centres
+    identify DGK over the unrelated DRG SON option. Packing unconfirmed on board.
+  dimensions: TI p. 22. 2.9–3.1 square, 4.75–5.05 span, height 1.10 max, pitch 0.65. No centre pad.
+  orientation: EN pin 1 upper left in Fig. 4-1. SCLIN and SDAIN are the backplane side. SCLOUT and SDAOUT are
+    the card side.
+  marking: TI addendum PDF p. 19 confirms 4307. C880333 lower row with pin-one dot at lower left as read. Omit
+    the TI and trace row.
+  model_reference: KiCad VSSOP-8 4.90 × 3.00, measured 1.35 height reduced to TI maximum 1.10 for display.
+    Pin width 0.32 and foot 0.544 within p. 22 limits.
+  land_pattern: TI p. 23 example lands 1.40 × 0.45 on 4.40 row centres. KiCad 1.625 × 0.50 on 4.225 centres.
+    Verify solder mask and stencil.
+  board_evidence: Adafruit TCA4307 IC1 TSSOP8. EN, SCL_OUT, SCL_IN, GND, READY, SDA_IN, SDA_OUT, VCC match
+    pins 1–8. Existing 1.20 × 0.3048 pads on 4.40 centres narrower and shorter than TI example.
+  assembly: Check toe coverage, pullups on both bus segments and READY, EN high for normal operation, local
+    decoupling and bus voltage compatibility.

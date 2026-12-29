@@ -1,0 +1,52 @@
+taxonomy_2: led
+taxonomy_3: 5_mm
+taxonomy_4: infrared
+taxonomy_5: 940nm
+taxonomy_6: blue_gray
+taxonomy_14: vishay
+taxonomy_15: tsal6100
+name_readable_override: Vishay TSAL6100 940 nm 5 mm infrared emitter, ±10° half intensity
+manufacturer: Vishay
+part_number_manufacturer: TSAL6100
+product_url: https://www.vishay.com/docs/81009/tsal6100.pdf
+datasheet_url: https://www.vishay.com/docs/81009/tsal6100.pdf
+datasheet_note: Vishay Semiconductors 81009 Rev 1.8 pp. 1, 2 and 4. TSAL6100 bulk T-1¾. Exclude TSAL6100UL.
+kicad:
+  symbol: Device:LED
+  machine_solder: LED_THT:LED_D5.0mm
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 5.4
+  width: 5.8
+  height: 35.2
+  body_diameter: 5.0
+  flange_diameter: 5.8
+  body_height: 8.7
+  pitch: 2.54
+electrical:
+  function: GaAlAs MQW infrared emitter, peak 940 nm, ±10° half intensity
+  forward_voltage: 1.35 V typical, 1.6 V max at 100 mA 20 ms 25 C
+  absolute_maximum: 100 mA forward, 5 V reverse, 160 mW at 25 C. Derate with temperature.
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: 5 mm through-hole, blue-gray moulding, long anode. Drawing 6.544-5259.08-4.
+  dimensions: Body 8.7 ±0.3 high, 5.0 ±0.15 diameter, flange 5.8 ±0.15 diameter. Full 35.2 ±0.55 including
+    leads. Width across flat estimated 5.4.
+  orientation: KiCad top flat and short lead at left K pad 1, longer A pad 2 at right. Rotated 180 degrees
+    from p. 4.
+  marking: No literal text on lens. Cathode identified by flange flat and lead at least 1 mm shorter.
+  model_reference: Vishay p. 4 spherical R2.49 cap, blue-gray lens and full leads. Flat depth, die, frame and
+    lead shoulders approximate. Shown unpowered.
+  land_pattern: KiCad LED_D5.0mm pitch 2.54, pads 1.8 drill 0.9. Both boards pitch 2.54, pads 1.8796 drill
+    0.8128. Check finished drill with 0.5 square leads and tolerance.
+  board_evidence: Both SparkFun DIO-12058 sites explicitly TSAL6100. Rotate 180 degrees, K maps to 1 COMMON
+    and A to 2 individual N$7 or N$12.
+  assembly: Verify hole clearance, polarity, current limiting, aiming, spacing from receiver and infrared exposure.

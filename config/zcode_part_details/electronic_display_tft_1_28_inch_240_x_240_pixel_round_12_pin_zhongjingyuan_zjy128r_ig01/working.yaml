@@ -1,0 +1,101 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_28_inch
+taxonomy_5: 240_x_240_pixel
+taxonomy_6: round
+taxonomy_7: 12_pin
+taxonomy_14: zhongjingyuan
+taxonomy_15: zjy128r_ig01
+manufacturer: Zhongjingyuan Technology
+part_number_manufacturer: ZJY128R-IG01
+name_readable_override: Zhongjingyuan ZJY128R-IG01 1.28 inch round 240 × 240 SPI TFT with twelve solder fingers
+product_url: https://www.elecrow.com/1-28-inch-round-lcd-module-gc9a01-240x240-lcd-display.html
+datasheet_url: https://www.elecrow.com/download/1.28_inch_round_LCD_datasheet.pdf
+datasheet_note: Zhongjingyuan ZJY128R-IG01 PDF cover and p4 title block rev A 20190710, terminals pp4–5 and
+  ratings p6. P3 prose LH128R-IG01 conflicts. Elecrow DIS12824L lists 13 pins. Both drawings and pin table
+  show 12. Adafruit 6178 original drawing queue/301_600/evidence/494/source_photo.png agrees with pinout but
+  lists 20 mA. Verify actual supply.
+kicad:
+  symbol: OOMP_Custom:electronic_display_tft_1_28_inch_240_x_240_pixel_round_12_pin_zhongjingyuan_zjy128r_ig01
+  machine_solder: OOMP_Custom:electronic_display_tft_1_28_inch_240_x_240_pixel_round_12_pin_zhongjingyuan_zjy128r_ig01
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: LEDK
+    type: passive
+  pin_3:
+    number: '3'
+    name: LEDA
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: D/C
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: SCL
+    type: input
+  pin_10:
+    number: '10'
+    name: SDA
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: ~{RESET}
+    type: input
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 35.6
+  width: 50.34
+  height: 1.5
+  panel_width: 35.6
+  panel_height: 38.1
+  active_diameter: 32.4
+  flex_projection: 12.24
+  pitch: 0.7
+electrical:
+  driver: GC9A01, four-wire SPI
+  supply: VDD 2.5–3.3 V, VDDIO 1.65–3.3 V. Only common VDD exposed in p5 table.
+  backlight: Two parallel LEDs, 2.9–3.1 V, 40 mA typical, 60 mA maximum per p6
+  temperature: -20 to +70 C
+drawing_handoff:
+  package_reference: Bare round panel with 12 solder fingers. Do not assume Adafruit or Elecrow inventory revision.
+  dimensions: 35.6 × 38.1 × 1.5 mm. 32.4 circular active area. Unfolded flex 12.24 projection, 11.4 terminal
+    width and 0.13 stack. Front fingers 2.0, rear 1.7 mm.
+  orientation: Front glass toward viewer, unfolded flex down, pin 1 right. Fold behind glass. Two 1 mm locating
+    holes spaced 10 mm.
+  marking: Unpowered display. No fixed flex legend verified. Omit photo codes, fixture graphics and protective
+    film.
+  model_reference: P4 front. Nominal circle, lower ledge and flex. Neck, tab taper and optical layers estimated.
+    Flex shown flat.
+  land_pattern: Board-derived wrap-under 12 lands 0.40 × 2.00 at 0.70 pitch, row 9.50 below active centre.
+    Two 1 mm tooling holes at ±5,13.5. No paste. Rectangular envelope covers lower ledge. Confirm fold allowance
+    and alignment before use.
+  board_evidence: Adafruit 6178 DISP1. Pins and nets agree including grounds 1,5,6,12 and 3V3 pins 3 and 4.
+    Flex drill pitch and row agree. LED current differs.
+  assembly: Confirm ordered panel, LED current limit, contact side, bend, mounting and clearance. Page 4 shows
+    0.5 mm maximum local protrusion folded.

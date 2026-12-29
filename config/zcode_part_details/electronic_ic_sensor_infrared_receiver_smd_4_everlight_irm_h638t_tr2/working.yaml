@@ -1,0 +1,70 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_receiver
+taxonomy_5: smd_4
+taxonomy_14: everlight
+taxonomy_15: irm_h638t_tr2
+name_readable_override: Everlight IRM-H638T/TR2 38 kHz top-view infrared remote receiver
+manufacturer: Everlight
+part_number_manufacturer: IRM-H638T/TR2
+part_number_jlcpcb: C91447
+product_url: https://www.lcsc.com/product-detail/C91447.html
+datasheet_url: https://www.everlighteurope.com/custom/files/datasheets/DMO-0000008.pdf
+datasheet_note: Everlight DMO-0000008 rev 3 pp. 1–3, 6–7. Exact order on p. 2, package and solder pads on p.
+  6. LCSC C91447 front and overhead images under queue/601_1100/evidence/618/.
+kicad:
+  symbol: Interface_Optical:IRM-H6xxT
+  machine_solder: OptoDevice:Everlight_IRM-H6xxT
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: Vcc
+    type: power_in
+dimensions_mm:
+  length: 7.0
+  width: 5.0
+  height: 4.0
+  body_length: 4.0
+  body_height: 2.5
+  pitch: 2.54
+  lead_width: 0.5
+  lead_thickness: 0.2
+  lens_radius: 1.5
+  lens_offset: 0.88
+electrical:
+  carrier_frequency_khz: 38
+  supply_voltage_v: 2.7–5.5
+  supply_current: 0.4 mA typical, 0.7 mA maximum at 3 V without signal
+  peak_wavelength_nm: 940
+  half_angle_deg: 45
+  operating_temperature: −20 to +80 °C
+  protocols: NEC, RC5, Sony 12-bit and others per p. 7. No continuous code.
+drawing_handoff:
+  package_reference: Everlight IRM-H6xxT top-facing epoxy receiver. H638T/TR2 is the 38 kHz entry on p. 2.
+    Do not substitute a side-view variant.
+  dimensions: Rotate p. 6 into KiCad frame. Body 4 × 5 ±0.2, base height 2.5 ±0.2, overall height 4 ±0.3, span
+    7 ±0.3. Lens 3.4 × 3 ref, centre 3.38 from bottom. Feet 0.50 ±0.1 wide.
+  orientation: Lens toward top in KiCad. Pin 1 upper left, 2 lower left, 3 lower right, 4 upper right per p.
+    1. Rotate clockwise 90° to align with EAGLE local coordinates.
+  marking: C91447 images show differing four-character legends on the flat strip below the lens. No invariant
+    order marking established. Omit changing codes.
+  model_reference: Dark glossy IR-filter epoxy, offset lens and formed leads per p. 6 and C91447 photos. Dome
+    curvature, mould draft and lead radii illustrative. Installed KiCad lacks the referenced STEP.
+  land_pattern: KiCad default roundrect 1.50 × 1.10 centred at X ±3.15 Y ±1.27. Matches p. 6 suggestions with
+    4.80 and 1.44 inner gaps.
+  board_evidence: Five Adafruit O1 sites use IRM-H6XXT with GND/GND/OUT/supply. All use 0.7 × 1.4 pads centred
+    at X ±1.27 Y ±2.90, smaller and closer together. No exact suffix in board values.
+  assembly: Verify 38 kHz protocol, optical access, RC supply filter near Vcc per p. 2 and paste coverage before
+    substitution. Check pin 1 and corrected orientation.

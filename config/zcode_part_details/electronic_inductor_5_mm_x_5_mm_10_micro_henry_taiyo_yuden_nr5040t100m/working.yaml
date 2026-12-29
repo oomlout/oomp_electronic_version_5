@@ -1,0 +1,52 @@
+taxonomy_2: inductor
+taxonomy_3: 5_mm_x_5_mm
+taxonomy_4: 10_micro_henry
+taxonomy_14: taiyo_yuden
+taxonomy_15: nr5040t100m
+name_readable_override: Taiyo Yuden NR5040T100M 10 µH shielded power inductor, 4.9 × 4.9 mm
+manufacturer: Taiyo Yuden
+part_number_manufacturer: NR5040T100M
+part_number_jlcpcb: C223066
+product_url: https://www.lcsc.com/product-detail/C223066.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/af24f6a47538a3f1f3d04cda44f31232.pdf?productCode=C223066
+datasheet_note: Taiyo Yuden general electronics catalogue via LCSC C223066, PDF pp. 4 and 11 (printed 53 and
+  60). NR 5040T 100M row, height note 7. Candidate based on package and value. No confirmed populated order.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m
+pins:
+  pin_1:
+    number: '1'
+    name: '~'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '~'
+    type: passive
+dimensions_mm:
+  length: 4.9
+  width: 4.9
+  height: 4.1
+  maximum_height: 4.1
+  terminal_width: 3.3
+  terminal_depth: 1.2
+electrical:
+  inductance: 10 µH ±20% at 100 kHz
+  dc_resistance: 56 mΩ ±30%
+  self_resonant_frequency: 18 MHz min
+  saturation_current: 2.3 A at 20 °C, catalogue Idc1, 30% criterion
+  temperature_rise_current: 2.1 A at 40 °C rise from 20 °C
+drawing_handoff:
+  package_reference: NR5040 shielded two-terminal SMD, p.4 drawing and p.11 electrical row.
+  dimensions: 4.9 ±0.2 square, 4.1 high max for 1R5–100. Lands on part 1.2 × 3.3 ±0.2.
+  orientation: Nonpolar. Orient terminal pair left and right, number from left. Legend orientation to winding
+    illustrative.
+  marking: LCSC C223066 front shows 100 with broad underline. No extra text.
+  model_reference: Use maximum height. Dark top and bottom ferrite plates with chamfered corners, recessed
+    winding and bright contacts. Plate split, winding profile and fillets illustrative.
+  land_pattern: PDF p.4 specifies two 1.50 × 4.00 lands on 3.60 centres. Existing pads are 1.80 × 4.00 at same
+    centres.
+  board_evidence: Adafruit 3.5 inch resistive breakout and PyPortal L1. Original P$1 to +5V and P$2 to U3 FAN5333BSX
+    pin 1 and MBR0540 anode on N$3 and N$6 respectively. Both specify 10 µH NR5040.
+  assembly: Check actual fitted order and availability, paste width, peak switch current, RMS heating and display
+    clearance. Do not assume NRS variant.

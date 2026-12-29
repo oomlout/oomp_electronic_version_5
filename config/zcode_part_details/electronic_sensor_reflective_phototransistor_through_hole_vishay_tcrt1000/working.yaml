@@ -1,0 +1,71 @@
+taxonomy_2: sensor
+taxonomy_3: reflective
+taxonomy_4: phototransistor
+taxonomy_5: through_hole
+taxonomy_14: vishay
+taxonomy_15: tcrt1000
+manufacturer: Vishay
+part_number_manufacturer: TCRT1000
+name_readable_override: Vishay TCRT1000 950 nm reflective sensor with phototransistor and straight leads
+product_url: https://www.vishay.com/en/product/83752/
+datasheet_url: https://www.vishay.com/docs/83752/tcrt1000.pdf
+datasheet_note: Vishay 83752 pp. 1–2 and 5, upper drawing 6.544-5162.01-4. TCRT1000 bulk with straight leads.
+  Exclude bent TCRT1010 and TCRT5000.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000
+  machine_solder: OOMP_Custom:electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: ANODE
+    type: passive
+  pin_2:
+    number: '2'
+    name: CATHODE
+    type: passive
+  pin_3:
+    number: '3'
+    name: EMITTER
+    type: passive
+  pin_4:
+    number: '4'
+    name: COLLECTOR
+    type: passive
+dimensions_mm:
+  length: 7.0
+  width: 16.0
+  height: 2.5
+  body_length: 7.0
+  body_height: 4.0
+  body_depth: 2.5
+  lead_width: 0.5
+  lead_thickness: 0.3
+  outer_span: 5.08
+  inner_span: 2.54
+  drill: 0.8
+electrical:
+  peak_distance: 1 mm
+  range: 0.2–4 mm at over 20% relative output
+  emitter: 950 nm, 100 mA absolute maximum, reverse 5 V max
+  detector: VCEO 32 V, IC 50 mA absolute maxima
+  dissipation: 270 mW total max at 25 C
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: Unformed straight four-lead sensor with stops at 6.1 from top. Assign 1–4 locally to A
+    K E C in drawing order.
+  dimensions: Body 7 x 4 x 2.5, overall 16 including full leads. Display laid on back. Aperture centres 2.54
+    apart and 1.8 from top.
+  orientation: Face toward viewer with leads down, left to right A K E C. With upright leads into board, sensing
+    face points toward positive KiCad Y.
+  marking: Vishay p. 1 depicts the optical face with two dark windows and no legend. Do not print electrode
+    labels or part number.
+  model_reference: P. 5 straight leads. Windows, stop tab contours, radii, lead depth and finish approximate.
+    Body and uncut lead envelope nominal.
+  land_pattern: Lead positions ±2.54 and ±1.27. Chosen 0.8 finished holes and 1.10 x 1.95 lands for 0.50 x
+    0.30 leads, 0.583 diagonal. Verify annulus, drill and standoff with assembler.
+  board_evidence: Adafruit OP1 LEDA through R2 100 ohm, LEDC and EMIT grounded, COL to SIGNAL and R4. Outer
+    holes match. Inner ±1.17 off by 0.10 each. Original 0.60 drills leave insufficient nominal clearance for
+    this offset. Rework before use.
+  assembly: Use corrected pitch. Verify actual lead fit, stop height, face direction, target gap and LED resistor
+    dissipation. Solder 2 mm from case at 260 C for at most 5 s.

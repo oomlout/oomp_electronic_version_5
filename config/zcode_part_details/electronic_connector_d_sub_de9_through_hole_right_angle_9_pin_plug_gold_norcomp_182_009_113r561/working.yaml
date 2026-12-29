@@ -1,0 +1,103 @@
+taxonomy_2: connector
+taxonomy_3: d_sub
+taxonomy_4: de9
+taxonomy_5: through_hole
+taxonomy_6: right_angle
+taxonomy_7: 9_pin
+taxonomy_8: plug
+taxonomy_9: gold
+taxonomy_14: norcomp
+taxonomy_15: 182_009_113r561
+name_readable_override: NorComp 182-009-113R561 right-angle DE9 male plug with board locks and 4-40 screwlocks
+manufacturer: NorComp
+part_number_manufacturer: 182-009-113R561
+product_url: https://www.digikey.com/en/products/detail/norcomp-inc/182-009-113R561/1765734
+datasheet_url: https://content.norcomp.net/rohspdfs/Connectors/18Y/182/182-yyy-113Ryy1.pdf
+datasheet_note: NorComp 182-YYY-113RYY1 rev 16 p1 row 009 and p2 option 56. See queue/601_1100/evidence/787
+  for product and assembly photos and plating PCN 032726 pp1–2.
+kicad:
+  symbol: Connector:DE9_Pins_MountingHoles
+  machine_solder: OOMP_Custom:electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_plug_gold_norcomp_182_009_113r561
+pins:
+  pin_1:
+    number: '1'
+    name: Pin_1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Pin_2
+    type: passive
+  pin_3:
+    number: '3'
+    name: Pin_3
+    type: passive
+  pin_4:
+    number: '4'
+    name: Pin_4
+    type: passive
+  pin_5:
+    number: '5'
+    name: Pin_5
+    type: passive
+  pin_6:
+    number: '6'
+    name: Pin_6
+    type: passive
+  pin_7:
+    number: '7'
+    name: Pin_7
+    type: passive
+  pin_8:
+    number: '8'
+    name: Pin_8
+    type: passive
+  pin_9:
+    number: '9'
+    name: Pin_9
+    type: passive
+  pin_SH:
+    number: SH
+    name: Shell
+    type: passive
+dimensions_mm:
+  length: 30.8
+  width: 18.5
+  height: 15.73
+  body_height: 12.55
+  contact_pitch: 2.77
+  row_spacing: 2.84
+  mount_pitch: 24.99
+  tail_length: 3.18
+  tail_square: 0.64
+  mating_projection: 6.0
+  flange_offset: 9.5
+  shield_width: 16.92
+electrical:
+  contacts: 9
+  current_max_a: 5
+  working_voltage_v: 250
+  withstand_voltage_vac_rms: 1000
+  contact_resistance_max_milliohm: 15
+  insulation_resistance_min_megohm: 1000
+  contact_material: Brass, gold flash mating area and tin tails per rev 16. Older stock may have gold flash
+    tails.
+  housing: Black PA9T UL94V-0
+  shell: Nickel-plated steel
+  operating_temperature_c: −55 to +105
+drawing_handoff:
+  package_reference: 182-YYY-113RYY1 rev 16 pp1–2, row 009, option 56, selective plating 1. The example illustration
+    has 25 pins.
+  dimensions: 30.80 × 18.50 × 12.55 above PCB. Square 0.64 tails project 3.18 below seat. Face 9.50 ahead of
+    lock axis with further 6.00 shield projection.
+  orientation: From mating face wide edge up, pins 1–5 left to right over 6–9. From PCB top with mating end
+    down, pin 1 is at upper left.
+  marking: No legible fixed marking in DigiKey 1765734 photo. Omit text. Pin 1 dot on fabrication layer only.
+  model_reference: P1 outline, p2 lock style, photo.jpg. Black insulator, nickel shell, 4-40 threaded hex standoffs,
+    gold contacts. D radii, flange thickness, lock springs and rear moulding illustrative. Threads omitted.
+  land_pattern: P1 recommended PCB pattern, 2.77 staggered pitch, 2.84 row spacing. Ø1.19 plated signals, Ø3.20
+    shell locks at ±12.495. Pad diameters chosen for annular rings.
+  board_evidence: SparkFun CAN Bus Shield DEV-13262 X1 CONN-09904. Assembly 13262-01 shows a male plug despite
+    generic PRT-00429 socket reference. Rotate footprint 180 degrees. SJ4/SJ5/SJ6 route CANH/GND/CANL to 3/2/5
+    or 7/3/2. Pin 9 fused via F1. Pins 1, 4, 6, 8 and shell mounts open.
+  assembly: Candidate only. Verify original Ø1.016 holes against 0.905 nominal tail diagonal and Ø3.302 holes
+    for lock retention. Flange overhang 0.61 nominal at 8.89 edge setback. Check enclosure and cable fit.

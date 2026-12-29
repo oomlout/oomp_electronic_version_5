@@ -1,0 +1,85 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_8
+taxonomy_14: sensirion
+taxonomy_15: sht31_dis_b2_5ks
+name_readable_override: Sensirion SHT31-DIS-B2.5KS digital relative humidity and temperature sensor
+manufacturer: Sensirion
+part_number_manufacturer: SHT31-DIS-B2.5KS
+product_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586192474855919616-C77361.pdf#page=19
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586192474855919616-C77361.pdf
+datasheet_note: Sensirion SHT3x-DIS v6, February 2019 pp. 1–3, 6, 8–9 and 16–19. Family PDF reused from rank
+  162.
+kicad:
+  symbol: Sensor_Humidity:SHT31-DIS
+  machine_solder: Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: ADDR
+    type: input
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: output
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: nRESET
+    type: input
+  pin_7:
+    number: '7'
+    name: R
+    type: passive
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VSS
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.5
+  height: 0.9
+  maximum_height: 1.0
+  lead_pitch: 0.5
+  exposed_pad_width: 1.1
+  exposed_pad_length: 1.8
+electrical:
+  supply_voltage: 2.15 to 5.5 V
+  interface: I²C up to 1 MHz, 0x44 or 0x45
+  humidity: 0 to 100 %RH, ±2 %RH typical per Fig. 3
+  temperature: −40 to +125 °C, ±0.2 °C typical from 0 to 90 °C
+drawing_handoff:
+  package_reference: Open-cavity DFN-8. Table 23 order 1-101386-01, 2500 per reel. U1 names SHT31-DIS only.
+    Reel size selected for catalogue.
+  dimensions: Fig. 14. Body 2.5 ±0.1 square, height 0.9 ±0.1. Pitch 0.5, die pad 1.1 × 1.8 with 0.3 × 45° cut.
+    Cavity envelope 1.5 maximum including displacement.
+  orientation: Top view with pin 1 SDA and laser dot at upper left. Die pad chamfer points to pin 1. EAGLE
+    U1 unrotated.
+  marking: Fig. 13 and §5.1. SHT31 on the top line and DI at the start of the bottom line. Omit variable year
+    and three tracking characters.
+  model_reference: Shared SHT3x-DIS open-cavity package from Fig. 14. Port size and depth, silicon, finish
+    and laser contrast illustrative.
+  land_pattern: KiCad copper matches Fig. 15 with 0.55 × 0.25 lands on 2.35 row centres and chamfered 1.0 ×
+    1.7 centre. Check I/O paste offset of 0.1 outward per side, absent from stock footprint. Host lands 0.60
+    × 0.25 on 2.30 centres.
+  board_evidence: Adafruit SHT31 Breakout U1. R1/R2 pull SCL/SDA high, R3 pulls ADDR low for 0x44 and R4 pulls
+    nRESET high, all 10 kΩ. ALERT goes to JP2. R, VSS and THERMAL (KiCad 9) grounded. C1 is 10 µF.
+  assembly: Ground R and solder the die pad to VSS. Keep port clean and place 100 nF close to VDD per §3.1.
+    SDA and SCL require pull-ups. KiCad labels SCL input but the sensor supports clock stretching. Leave unused
+    ALERT open.

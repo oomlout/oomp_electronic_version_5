@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: authentication_i2c
+taxonomy_5: soic_8
+taxonomy_14: atmel
+taxonomy_15: atsha204_sh_da_t
+name_readable_override: Atmel ATSHA204-SH-DA-T I²C authentication device, SOIC-8
+manufacturer: Atmel
+part_number_manufacturer: ATSHA204-SH-DA-T
+product_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590902793538514944-C5877802.pdf#page=72
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590902793538514944-C5877802.pdf
+datasheet_note: Atmel 8740H July 2014 ATSHA204 pp. 1–2, 31, 66–67, 72. Reused verified family PDF from rank
+  135 in the previous batch. Page 72 lists SOIC I²C in reel and tube options.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_controller_authentication_i2c_soic_8_atmel_atsha204_sh_da_t
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 6.0
+  width: 4.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: 2.0–5.5 V
+  interface: I²C
+  temperature: -40 to +85 °C
+drawing_handoff:
+  package_reference: SH 8S1 narrow SOIC, DA I²C, T tape and reel. Original ATSHA204. Separate from single-wire
+    SOT-23 and ATSHA204A.
+  dimensions: 8S1 rev G. Body length 4.80–5.05, width 3.81–3.99, span 5.79–6.20, height 1.35–1.75.
+  orientation: Index at pin 1 NC. Rotate p. 67 top view counterclockwise to match KiCad with pin one upper
+    left.
+  marking: Ordering note 1 p. 72 specifies variable lot number only. Omit trace text. Retain index dot.
+  model_reference: KiCad narrow SOIC-8. Nominal outline and maximum height. No fixed printed code.
+  land_pattern: 1.27 pitch. Rotate original by a quarter turn. KiCad 1.95 × 0.60 on 4.95 centres. Source 2.2098
+    × 0.6096 on 5.2324 centres.
+  board_evidence: SparkFun Crypto Shield U8 IC-11981. NC pads 1/2/3/7 open, 4 GND, 5 SDA R4, 6 SCL R5, 8 3.3V.
+    Shared I²C connection selects DA. Packing unspecified.
+  assembly: Confirm original revision, packing and bus address compatibility on the shared 3.3 V bus. Keep
+    NC pins open. Do not substitute single-wire parts.

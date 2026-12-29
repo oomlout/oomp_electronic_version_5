@@ -1,0 +1,116 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lfcsp_16_ep
+taxonomy_14: analog_devices
+taxonomy_15: adxl337bcpz_rl
+name_readable_override: Analog Devices ADXL337BCPZ-RL three-axis ±3 g analog accelerometer LFCSP-16
+manufacturer: Analog Devices
+part_number_manufacturer: ADXL337BCPZ-RL
+part_number_jlcpcb: C662327
+product_url: https://www.analog.com/en/products/adxl337.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL337.pdf
+datasheet_note: Analog Devices ADXL337 Rev. 0 pp. 3, 5 and 12–14, Figs. 2, 23, 26 and 27. Exact part photograph
+  in queue/301_600/evidence/570/photo.jpg from LCSC C662327.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_lfcsp_16_ep_analog_devices_adxl337bcpz_rl
+  machine_solder: OOMP_Custom:electronic_ic_sensor_accelerometer_lfcsp_16_ep_analog_devices_adxl337bcpz_rl
+pins:
+  pin_1:
+    number: '1'
+    name: RES
+    type: passive
+  pin_2:
+    number: '2'
+    name: ST
+    type: input
+  pin_3:
+    number: '3'
+    name: RES
+    type: passive
+  pin_4:
+    number: '4'
+    name: YOUT
+    type: output
+  pin_5:
+    number: '5'
+    name: XOUT
+    type: output
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: VS
+    type: power_in
+  pin_15:
+    number: '15'
+    name: VS
+    type: power_in
+  pin_16:
+    number: '16'
+    name: ZOUT
+    type: output
+  pin_17:
+    number: '17'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.45
+  lead_pitch: 0.5
+  exposed_pad_side: 1.6
+electrical:
+  supply: 1.8–3.6 V, 300 µA typical at 3 V
+  interface: Three analog outputs, ratiometric, 300 mV/g typical at 3 V
+  range: ±3 g minimum per axis
+  bandwidth: Unfiltered X/Y 1600 Hz, Z 550 Hz typical. Output capacitors set bandwidth.
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: CP-16-28, LFCSP_LQ. ADXL337BCPZ-RL chosen from p. 14. SparkFun gives the base name only
+    and does not establish reel size.
+  dimensions: 3.00 ±0.10 square, 1.45 ±0.05 high, pitch 0.50. Nominal 0.40 × 0.25 terminations, 1.60 square
+    EP, 0.152 reference lead frame thickness, seating gap 0.02 nominal, all mm.
+  orientation: Top view with pin 1 at upper left, +X down towards 6/7, +Y right towards 10/11 and +Z out of
+    page.
+  marking: LCSC C662327 shows Y3U in the first row right of the upper-left dot. Use that photographed legend
+    only. Omit the lower numeric line. The datasheet does not decode the top code.
+  model_reference: CP-16-28 Fig. 27 at nominal height, keyed underside and printed index. Fillets and ink placement
+    illustrative.
+  land_pattern: ADXL337 Fig. 26 and SparkFun agree on 0.50 mm pitch, 0.40 × 0.25 mm outer lands and 1.60 square
+    centre. Use the stated maximum land sizes with rectangular ends. The KiCad 1.6 EP master uses longer 0.875
+    mm lands.
+  board_evidence: SparkFun ADXL337 breakout U1 LFCSP_LQ-16. 2 ST, 4 Y, 5 X, 6/7 GND, 14/15 3.3V and 16 Z. Reserved
+    pins 1/3 open, 8–13 NC. Unconnected EXP maps to 17. All 17 centres match.
+  assembly: Solder the isolated exposed pad for mechanical integrity. Keep RES open or grounded and NC open.
+    Check paste and reflow against Fig. 25, output filters and sensor axes before assembly.

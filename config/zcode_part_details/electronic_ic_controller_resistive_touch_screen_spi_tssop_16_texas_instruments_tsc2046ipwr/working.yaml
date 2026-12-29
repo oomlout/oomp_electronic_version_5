@@ -1,0 +1,108 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: resistive_touch_screen_spi
+taxonomy_5: tssop_16
+taxonomy_14: texas_instruments
+taxonomy_15: tsc2046ipwr
+name_readable_override: Texas Instruments TSC2046IPWR SPI four-wire resistive touchscreen controller TSSOP-16
+manufacturer: Texas Instruments
+part_number_manufacturer: TSC2046IPWR
+product_url: https://www.ti.com/product/TSC2046/part-details/TSC2046IPWR
+datasheet_url: https://www.ti.com/lit/gpn/TSC2046
+datasheet_note: TI SBAS265G pp. 1–2, 5, 22 and 27–29. Adafruit 5767-05 in queue/301_600/evidence/550/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_controller_resistive_touch_screen_spi_tssop_16_texas_instruments_tsc2046ipwr
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: X+
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: Y+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: X-
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: Y-
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VBAT
+    type: input
+  pin_8:
+    number: '8'
+    name: AUX
+    type: input
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: IOVDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: DCLK
+    type: input
+  pin_15:
+    number: '15'
+    name: ~{CS}
+    type: input
+  pin_14:
+    number: '14'
+    name: DIN
+    type: input
+  pin_13:
+    number: '13'
+    name: BUSY
+    type: output
+  pin_12:
+    number: '12'
+    name: DOUT
+    type: output
+  pin_11:
+    number: '11'
+    name: ~{PENIRQ}
+    type: output
+  pin_9:
+    number: '9'
+    name: VREF
+    type: bidirectional
+dimensions_mm:
+  length: 5.0
+  width: 4.4
+  height: 1.1
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  lead_pitch: 0.65
+electrical:
+  supply: 2.2–5.25 V
+  digital_supply: 1.5–5.25 V
+  temperature: −40 to +85 °C
+  reference: Internal 2.5 V
+  battery_monitor: 0–6 V
+drawing_handoff:
+  package_reference: PW0016A. IPWR 2500 reel selected. Same package marking as tube. Excludes E version and
+    RGV.
+  dimensions: Body 5.0 × 4.4 ±0.1, 6.4 ±0.2 lead span. Height 1.2 maximum.
+  orientation: Pin 1 VCC lower left with upright lettering per Adafruit 5767-05, upper left with vertical KiCad
+    footprint.
+  marking: TI p. 22 and Adafruit 5767-05 photo show TSC above 2046I. Retain fixed part lines only. Omit brand
+    and trace row.
+  model_reference: KiCad TSSOP-16 at 1.1 mm. Letterforms and dimple approximate.
+  land_pattern: TI example 1.5 × 0.45 at 5.8 row centres. KiCad 1.475 × 0.40 at 5.725 vs Adafruit 0.9906 ×
+    0.3048 at 5.8356. Check mask and toe.
+  board_evidence: Adafruit 5767 IC1 VDD on 1 and 10, four electrodes in order X+ Y+ X- Y- on 2–5, 11 interrupt,
+    12 MISO, 13 BUSY, 14 MOSI, 15 CS and 16 SCK. Reel not specified by board.
+  assembly: Check 4-wire overlay order, VBAT sense limit and digital supply levels. Avoid back-driving internal
+    reference. Decouple both supplies.

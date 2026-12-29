@@ -1,0 +1,67 @@
+taxonomy_2: crystal
+taxonomy_3: '5032'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 11_2896_mhz
+taxonomy_7: 12_pf
+taxonomy_8: 100_ohm_esr
+taxonomy_14: txc
+taxonomy_15: 7b_11_2896maae_t
+name_readable_override: TXC 7B-11.2896MAAE-T 11.2896 MHz 12 pF 5032 quartz crystal
+manufacturer: TXC
+part_number_manufacturer: 7B-11.2896MAAE-T
+part_number_jlcpcb: C19335161
+product_url: https://www.digikey.com/en/products/detail/txc-corporation/7B-11-2896MAAE-T/3674292
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/TXC/7B_Series.pdf
+datasheet_note: TXC 7B series p. 7 (PDF p. 1), DigiKey 887-2353-1 listed in both Tsunami board files. See queue/601_1100/evidence/683/reference.jpg
+  for exact order data.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: OOMP_Custom:electronic_crystal_5032_surface_mount_4_pin_11_2896_mhz_12_pf_100_ohm_esr_txc_7b_11_2896maae_t
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 3.2
+  height: 0.9
+  pad_length: 1.2
+  pad_width: 0.9
+electrical:
+  frequency: 11.2896 MHz fundamental
+  load_capacitance: 12 pF
+  shunt_capacitance: 5 pF maximum
+  esr: 100 Ω per DigiKey exact order
+  drive_level: 1 to 200 µW, 100 µW typical per series
+  tolerance: ±30 ppm at 25 °C, ±30 ppm stability
+  operating_temperature: −20 to +70 °C per order
+drawing_handoff:
+  package_reference: TXC 7B passive seam-sealed crystal. Ignore oscillator wording in legacy package label.
+  dimensions: 5.0 × 3.2 × 0.9 mm, each ±0.15 mm. Underside gaps 2.6 × 1.4, nominal pads 1.2 × 0.9.
+  orientation: Top view pin 1 lower left, 3 upper right active. Pins 2 and 4 to local ground. Underside drawing
+    shows clipped corner on pad 4.
+  marking: No exact lid legend verified. DigiKey shows generic blank 7B5 series and TXC shows an unrelated
+    24.0 example. Omit text and square.
+  model_reference: TXC PDF p. 1 case, inset lid, castellations, gold seam and four pads. Lid inset, seal thickness
+    and bevel approximate.
+  land_pattern: TXC suggested layout. Four 2.00 × 1.20 pads on 3.70 × 2.20 centres. KiCad generic 5032 has
+    different centres.
+  board_evidence: Tsunami and Qwiic Tsunami Y1 both specify this order and XTAL-13463. U3 pins 98/99 connect
+    to 1/3, 2 and 4 grounded. Existing pads 1.90 × 1.10 on 3.70 × 2.30.
+  assembly: Confirm startup and drive. C7 and C9 each 12 pF yield 6 pF before stray capacitance. Verify 12
+    pF effective load. Series ESR table leaves 11–12 MHz gap. Confirm 100 Ω order spec, temperature range and
+    availability before assembly.

@@ -1,0 +1,122 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: digital_to_analog_1_channel_8_bit
+taxonomy_5: tssop_20
+taxonomy_14: analog_devices
+taxonomy_15: ad5330bruz
+name_readable_override: Analog Devices AD5330BRUZ single 8-bit parallel DAC, TSSOP-20
+manufacturer: Analog Devices
+part_number_manufacturer: AD5330BRUZ
+part_number_jlcpcb: C207670
+product_url: https://www.analog.com/en/products/ad5330.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/AD5330_5331_5340_5341.pdf
+datasheet_note: ADI AD5330/AD5331/AD5340/AD5341 Rev. A pp. 7, 17, 24–25. C207670 front photo in queue/301_600/evidence/593/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_digital_to_analog_1_channel_8_bit_tssop_20_analog_devices_ad5330bruz
+  machine_solder: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: BUF
+    type: input
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: VREF
+    type: input
+  pin_4:
+    number: '4'
+    name: VOUT
+    type: output
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: ~{CS}
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{WR}
+    type: input
+  pin_8:
+    number: '8'
+    name: GAIN
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{CLR}
+    type: input
+  pin_10:
+    number: '10'
+    name: ~{LDAC}
+    type: input
+  pin_11:
+    number: '11'
+    name: ~{PD}
+    type: input
+  pin_12:
+    number: '12'
+    name: VDD
+    type: power_in
+  pin_13:
+    number: '13'
+    name: DB0
+    type: input
+  pin_14:
+    number: '14'
+    name: DB1
+    type: input
+  pin_15:
+    number: '15'
+    name: DB2
+    type: input
+  pin_16:
+    number: '16'
+    name: DB3
+    type: input
+  pin_17:
+    number: '17'
+    name: DB4
+    type: input
+  pin_18:
+    number: '18'
+    name: DB5
+    type: input
+  pin_19:
+    number: '19'
+    name: DB6
+    type: input
+  pin_20:
+    number: '20'
+    name: DB7
+    type: input
+dimensions_mm:
+  length: 6.5
+  width: 4.4
+  height: 1.2
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.5 to 5.5 V
+  interface: 8-bit parallel data, active-low CS, WR, CLR, LDAC and PD
+  output: One buffered voltage output, selectable gain of one or two
+  temperature: −40 to 105 °C
+drawing_handoff:
+  package_reference: ADI AD5330BRUZ RU-20 per p. 25. Select lead-free base order, historical packing unspecified.
+  dimensions: Fig. 48. 6.40–6.60 × 4.30–4.50 body, 6.40 span, 1.20 high maximum, pitch 0.65.
+  orientation: Fig. 4 top. BUF upper left, NC 2, DB7 opposite BUF, LDAC lower left.
+  marking: C207670 photo.jpg shows AD5330 over BRUZ read with pin-one dot lower left. Omit logo and production
+    line.
+  model_reference: KiCad TSSOP-20 MO-153 AC with 6.40 span, 6.50 length and 1.20 maximum display height.
+  land_pattern: KiCad 1.475 × 0.40 pads on 5.725 row centres. Use nominal 0.65 pitch.
+  board_evidence: SparkFun breakout U1. Pin 2 open, 3 and 12 VCC, 4 VOUT, 5 ground. Control pins 1 and 6–11
+    and data DB0–7 on 13–20 match Table 5. Board lands 1.00 × 0.40 mostly on 5.842 centres at pitch 0.6604.
+    Centring leaves 0.0468 mm end offset per side.
+  assembly: Check alignment and toe margin before board reuse. Decouple 10 µF and 0.1 µF. With VREF at VDD
+    use unity gain for full usable span and verify BUF configuration.

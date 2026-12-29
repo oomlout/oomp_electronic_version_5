@@ -1,0 +1,97 @@
+taxonomy_2: connector
+taxonomy_3: micro_sd
+taxonomy_4: surface_mount
+taxonomy_5: 8_pin
+taxonomy_6: push_push_card_detect
+taxonomy_14: 4ucon_technology
+taxonomy_15: '15882'
+name_readable_override: 4UCON 15882 push-push microSD socket with card detect
+manufacturer: 4UCON Technology
+part_number_manufacturer: '15882'
+product_url: https://www.sparkfun.com/microsd-socket-for-transflash.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/General/15882.pdf
+datasheet_note: 4UCON 15882 Rev A1, file 724, via SparkFun PRT-00127. Sheet 1 outline, ratings and materials,
+  sheet 2 card travel, circuit and recommended PCB, sheet 3 packing. Photo and listing archived under queue/601_1100/evidence/603/.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_4ucon_technology_15882
+  machine_solder: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_4ucon_technology_15882
+pins:
+  pin_1:
+    number: '1'
+    name: DAT2
+    type: passive
+  pin_2:
+    number: '2'
+    name: CD/DAT3
+    type: passive
+  pin_3:
+    number: '3'
+    name: CMD
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: passive
+  pin_5:
+    number: '5'
+    name: CLK
+    type: passive
+  pin_6:
+    number: '6'
+    name: VSS
+    type: passive
+  pin_7:
+    number: '7'
+    name: DAT0
+    type: passive
+  pin_8:
+    number: '8'
+    name: DAT1
+    type: passive
+  pin_9:
+    number: '9'
+    name: CD9
+    type: passive
+  pin_10:
+    number: '10'
+    name: CD10
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHIELD
+    type: passive
+dimensions_mm:
+  length: 14.05
+  width: 15.25
+  height: 1.85
+  pitch: 1.1
+  card_push_out: 5.3
+  card_lock_position: 1.6
+  card_push_in: 0.6
+electrical:
+  contact_current_a: 0.5
+  contact_resistance: 100 mΩ maximum
+  operating_temperature: −25 to 85 °C
+  durability: 10,000 cycles
+  detect: CD connected to ground without card, opens on insertion. Check pins 9 and 10 against shell on sample.
+drawing_handoff:
+  package_reference: 4UCON drawing number 15882, SparkFun PRT-00127. Internal contacts with push-push ejector.
+    Existing generic external-pin part and Hirose DM3D-SF push-pull have different geometry.
+  dimensions: 14.05 across mouth × 15.25 deep × 1.85 high. Zero standoff. Eight 1.1 pitch signal lands, two
+    detect and two ground lands.
+  orientation: Sheet 2 PCB view with card entry at top (negative KiCad Y), pin 1 leftmost signal, 9 right and
+    10 left at rear. SH repeated at mouth. Retain both detect terminals. Drawing shows closed to ground empty,
+    open inserted.
+  marking: No fixed top text on sheet 1 or PRT-00127 listing photo. Keep plain metal shell. Underside and production
+    marks unverified.
+  model_reference: Sheet 1 and product photo. Steel cover, two inspection windows, formed springs, black LCP
+    and selective gold. Mouth relief, folds, latch and interior illustrative. No moving mechanism.
+  land_pattern: Sheet 2. Ground centres separated 13.15 and staggered 1.00. Pin 1 at 4.65 from left ground.
+    0.8 × 1.5 lands staggered by 0.20. CD 1.8 × 1.4 on 5.70 centres. Use left ground as registration datum.
+    Body offset estimated from board outline, check before fabrication.
+  board_evidence: 22 sites with two CONN code spellings. Two cite PRT-00127. Same pad sizes, mirrored or translated
+    coordinates. Board pin 1 offset 4.66 vs 4.65, CS at 10.30 vs 10.50 from rear board datum. CD1 maps to 9,
+    CD2 to 10. Some sites tie detect to ground or leave shell floating. Legacy libraries warn against old socket.
+    No automatic replacement.
+  assembly: Hold assembly for switch continuity, shell grounding, pin 2 overlap and board edge clearance. Check
+    card positions 5.30 out, 1.60 locked and 0.60 pushed. Confirm installed revision and access before assigning.

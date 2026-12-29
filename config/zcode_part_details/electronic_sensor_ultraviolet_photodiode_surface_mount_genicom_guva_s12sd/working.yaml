@@ -1,0 +1,54 @@
+taxonomy_2: sensor
+taxonomy_3: ultraviolet
+taxonomy_4: photodiode
+taxonomy_5: surface_mount
+taxonomy_14: genicom
+taxonomy_15: guva_s12sd
+manufacturer: Genicom
+part_number_manufacturer: GUVA-S12SD
+name_readable_override: Genicom GUVA-S12SD GaN Schottky UV photodiode
+product_url: https://www.lcsc.com/product-detail/C7200747.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f8798a33492508c70f88be8fd2e8561a.pdf?productCode=C7200747
+datasheet_note: Genicom GenUV GUVA-S12SD p. 1 via LCSC C7200747. Adafruit 1918-05, EOC GenUV and Roithner 2011
+  sheets in queue/301_600/evidence/543/.
+kicad:
+  symbol: Device:D_Photo
+  machine_solder: OOMP_Custom:electronic_sensor_ultraviolet_photodiode_surface_mount_genicom_guva_s12sd
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 2.8
+  width: 3.5
+  height: 1.9
+  lead_pitch: 3.0
+  aperture_diameter: 2.4
+  aperture_depth: 0.85
+  termination_width: 2.2
+electrical:
+  wavelength: 240–370 nm at 10% response
+  active_area: 0.076 mm²
+  photocurrent: 113 nA typical under 1 mW/cm² UVA, 21 nA typical at 1 UVI
+  responsivity: 0.14 A/W at 350 nm, zero bias
+  maximum: 1 mA forward, 5 V reverse
+  temperature: −30 to +85 °C
+drawing_handoff:
+  package_reference: Two-terminal GaN UV photodiode. Use GenUV drawing and 21 nA per UVI. Older Roithner sheet
+    lists 1.8 mm height, 26 nA per UVI and responsivity at 300 nm.
+  dimensions: 2.8 +0.10/−0 × 3.5 ±0.15, height 1.90 ±0.05. Ø2.4 ±0.05 recess. Nominal contact width 2.2.
+  orientation: Top view bevel at upper right identifies cathode. Assign 1 K above, 2 A below for Device:D_Photo.
+  marking: GenUV drawing and photo 1918-05 support the moulded 45 degree cathode corner. No printed text visible.
+  model_reference: p. 1 optical recess. Clear fill omitted for visibility. Reflector, bond wire and die aspect
+    representative.
+  land_pattern: p. 1 lands 2.3 × 1.3 with 1.7 gap. Matches source after rotation, K to 1 and A to 2.
+  board_evidence: Adafruit GUVA breakout U2 rotated R90. A grounded. K joins U1.4 and R1.1/C2.2 at N$2. Do
+    not map by pad list order.
+  assembly: Confirm bevel and light path. Prevent flux contamination. Protect from ESD. Verify calibration
+    against actual sensor revision.

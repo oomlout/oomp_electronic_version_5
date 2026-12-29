@@ -1,0 +1,158 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_pic
+taxonomy_5: soic_28_wide
+taxonomy_14: microchip
+taxonomy_15: pic18f2553_i_so
+name_readable_override: Microchip PIC18F2553-I/SO USB PIC18 microcontroller with 12-bit ADC SOIC-28 wide
+manufacturer: Microchip
+part_number_manufacturer: PIC18F2553-I/SO
+product_url: https://www.microchip.com/en-us/product/PIC18F2553
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39887c.pdf
+datasheet_note: Microchip DS39887C pp. 4, 7–8, 37, 45. In queue/301_600/evidence/534/ see family.pdf DS39632E
+  §17.2.2.8, package.pdf C04-052C pp. 1–3 and photo.jpg SparkFun DEV-00762.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8_bit_pic_soic_28_wide_microchip_pic18f2553_i_so
+  machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{MCLR}/VPP/RE3
+    type: input
+  pin_2:
+    number: '2'
+    name: RA0/AN0
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: RA1/AN1
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: RA2/AN2/VREF-/CVREF
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: RA3/AN3/VREF+
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: RA4/T0CKI/C1OUT/RCV
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: RA5/AN4/~{SS}/HLVDIN/C2OUT
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: OSC1/CLKI
+    type: input
+  pin_10:
+    number: '10'
+    name: OSC2/CLKO/RA6
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: RC0/T1OSO/T13CKI
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: RC1/T1OSI/CCP2/UOE
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: RC2/CCP1
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: VUSB
+    type: passive
+  pin_28:
+    number: '28'
+    name: RB7/KBI3/PGD
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: RB6/KBI2/PGC
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: RB5/KBI1/PGM
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: RB4/AN11/KBI0
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: RB3/AN9/CCP2/VPO
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: RB2/AN8/INT2/VMO
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: RB1/AN10/INT1/SCK/SCL
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: RB0/AN12/INT0/FLT0/SDI/SDA
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: VDD
+    type: power_in
+  pin_19:
+    number: '19'
+    name: VSS
+    type: power_in
+  pin_18:
+    number: '18'
+    name: RC7/RX/DT/SDO
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: RC6/TX/CK
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: RC5/D+/VP
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: RC4/D-/VM
+    type: bidirectional
+dimensions_mm:
+  length: 17.9
+  width: 7.5
+  height: 2.65
+  maximum_height: 2.65
+  lead_pitch: 1.27
+  overall_width_across_leads: 10.3
+electrical:
+  supply: 4.2–5.5 V
+  temperature: −40 to +85 °C
+  flash: 32768 bytes
+  ram: 2048 bytes
+  clock: Up to 48 MHz
+  adc: 12-bit
+drawing_handoff:
+  package_reference: Select industrial SO per DEV-00762 photo and README. Order without T selected. Exclude
+    PIC18F2455 with 24 KiB and 10-bit ADC despite library name.
+  dimensions: Microchip 28 SO, 17.90 × 7.50 body, 10.30 lead envelope. Height 2.65 maximum.
+  orientation: Pin 1 at upper left in vertical view, lower left with marking upright. See 00762-01.
+  marking: SparkFun DEV-00762 photo clearly shows PIC18F2553-I/SO in one line. DS39887C p. 45 decodes suffix.
+    Omit e3, logo and trace code.
+  model_reference: KiCad 28W 17.9 with Z scaled from 2.75 to maximum 2.65. Dimple and font illustrative.
+  land_pattern: Microchip C04-2052A 2.00 × 0.60 at 9.40 centres. KiCad 2.05 × 0.60 at 9.30. U2 rotated 90°
+    clockwise with 1.524 × 0.762 at +4.953 and −4.826. Review heel and toe.
+  board_evidence: SparkFun U2 pins correspond by net. RA4 on pin 6 has no AN4 despite symbol. AN4 is RA5. Q1
+    24 MHz, RC0–2 SL1/SL2/CS1, VUSB C1, 15/16 D−/D+, 17/18 TX/RX, VSS 8/19, USB VBUS 20, RB0–5 and ICSP 1/27/28.
+    Verify actual assembly.
+  assembly: Verify silicon, USB firmware, VREGEN and C1 before assembly. DS39632E p. 170 requires 220 nF ±20%
+    on VUSB with regulator enabled. Host shows 100 nF only. Do not assume 2455 firmware or ADC setup.

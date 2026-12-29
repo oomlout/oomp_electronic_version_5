@@ -1,0 +1,170 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_avr
+taxonomy_5: tqfp_32_7_mm_x_7_mm
+taxonomy_14: microchip
+taxonomy_15: at90usb162_16au
+name_readable_override: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32
+manufacturer: Microchip
+part_number_manufacturer: AT90USB162-16AU
+part_number_jlcpcb: C618722
+product_url: https://www.lcsc.com/product-detail/C618722.html
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/doc7707.pdf
+datasheet_note: Atmel 7707F pp. 1–3, 187, 294 and 296. Microchip product AT90USB162. See LCSC C618722 photo
+  in queue/301_600/evidence/526/photo.jpg.
+kicad:
+  symbol: MCU_Microchip_AVR:AT90USB162-16A
+  machine_solder: Package_QFP:TQFP-32_7x7mm_P0.8mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: input
+  pin_2:
+    number: '2'
+    name: PC0/XTAL2
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: PC2
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PD0
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PD1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: PD2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: PD3
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PD4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PD5
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PD6
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: ~{HWB}/PD7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PB0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PB1
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PB2
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: PB3
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: PB4
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: PB5
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: PB6
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: PB7
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: PC7
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: PC6
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: PC1/~{RESET}
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: PC5
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: PC4
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: UCAP
+    type: passive
+  pin_28:
+    number: '28'
+    name: UGND
+    type: power_in
+  pin_29:
+    number: '29'
+    name: D+
+    type: bidirectional
+  pin_30:
+    number: '30'
+    name: D-
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: UVCC
+    type: power_in
+  pin_32:
+    number: '32'
+    name: AVCC
+    type: power_in
+dimensions_mm:
+  length: 7.0
+  width: 7.0
+  height: 1.1
+  maximum_height: 1.2
+  overall_width_across_leads: 9.0
+  lead_pitch: 0.8
+electrical:
+  supply: 2.7 to 5.5 V
+  clock: 16 MHz from 4.5 V, 8 MHz from 2.7 V
+  flash: 16 KB
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: AU TQFP32, 32 perimeter leads without paddle. Exclude MU QFN.
+  dimensions: 7 × 7 body, 9 × 9 tip envelope. 1.00 nominal mould plus standoff. 1.20 maximum total.
+  orientation: Package dimple near XTAL1 upper left with horizontal text per C618722.
+  marking: Product marking table p. 294 and LCSC photograph show 90USB162 over 16AU. Omit logo and lot string.
+  model_reference: KiCad TQFP32 nominal. Index depth, font and finish illustrative.
+  land_pattern: 0.8 pitch. KiCad 1.475 × 0.55 at 8.325 centres vs host 1.27 × 0.508 at 8.5852. Review solder
+    fillets.
+  board_evidence: Adafruit USB LCD IC2 value AT90USB162 on ATMEGA32U2 symbol. 16 MHz crystal, 4/31/32 +5V,
+    3/28 grounded, 13 HWB low, 29/30 D+/D− via R2/R1. Verify populated IC and firmware.
+  assembly: Hold board substitution. UCAP 27 goes to C1 10 µF and U$1 pin 2 on +3V3. P. 187 specifies 1 µF
+    ±10%. Check header loads, capacitance, HWB fuse and bootloader.

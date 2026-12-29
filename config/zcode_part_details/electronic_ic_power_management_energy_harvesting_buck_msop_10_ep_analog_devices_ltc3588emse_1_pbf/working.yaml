@@ -1,0 +1,95 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: energy_harvesting_buck
+taxonomy_5: msop_10_ep
+taxonomy_14: analog_devices
+taxonomy_15: ltc3588emse_1_pbf
+name_readable_override: Analog Devices LTC3588EMSE-1#PBF piezoelectric energy harvesting buck regulator MSOP-10
+  EP
+manufacturer: Analog Devices
+part_number_manufacturer: LTC3588EMSE-1#PBF
+part_number_jlcpcb: C107865
+product_url: https://www.analog.com/en/products/ltc3588-1.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/35881fc.pdf
+datasheet_note: Linear Technology LTC3588-1 Rev. C pp. 1–3, 7–10 and 18 via Analog Devices. SparkFun energy_harvester-v12
+  schematic and LCSC C107865 photo in queue/301_600/evidence/576/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_energy_harvesting_buck_msop_10_ep_analog_devices_ltc3588emse_1_pbf
+  machine_solder: Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm
+pins:
+  pin_1:
+    number: '1'
+    name: PZ1
+    type: passive
+  pin_2:
+    number: '2'
+    name: PZ2
+    type: passive
+  pin_3:
+    number: '3'
+    name: CAP
+    type: passive
+  pin_4:
+    number: '4'
+    name: VIN
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SW
+    type: output
+  pin_6:
+    number: '6'
+    name: VOUT
+    type: input
+  pin_7:
+    number: '7'
+    name: VIN2
+    type: passive
+  pin_8:
+    number: '8'
+    name: D1
+    type: input
+  pin_9:
+    number: '9'
+    name: D0
+    type: input
+  pin_10:
+    number: '10'
+    name: PGOOD
+    type: output
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  overall_width_across_leads: 4.9
+  height: 0.95
+  maximum_height: 1.1
+  lead_pitch: 0.5
+electrical:
+  input: Piezo AC bridge PZ1/PZ2 or DC via VIN. 2.7–20 V operating range subject to UVLO and shunt current.
+    Low impedance VIN absolute maximum 18 V.
+  output: Selectable 1.8, 2.5, 3.3 or 3.6 V. Up to 100 mA when source energy permits.
+  control: D1/D0 select voltage. PGOOD is a status output high above 92% of target.
+  temperature: E grade guaranteed 0 to 85 °C junction per note 2. See datasheet for extended limits.
+drawing_handoff:
+  package_reference: 'LTC3588-1 MSE exposed pad. SparkFun links 35881fc.pdf for this board. Selected E grade
+    #PBF as an exact catalogue option. Board name and marking do not distinguish temperature grade or packing.'
+  dimensions: 05-08-1664 Rev I on p. 18. Body 3.00 ±0.102 square, 4.90 ±0.152 span, height 1.10 maximum, 0.50
+    pitch, 0.17–0.27 lead width, 1.68 × 1.88 EP in KiCad orientation.
+  orientation: Top view with pin 1 PZ1 upper left on p. 2 and in KiCad. Pin 1 is lower left on the board footprint.
+    Ground via pad 11.
+  marking: LTFKX per order table p. 2 and C107865 front. First line along lead rows, lower-left index when
+    read. Omit manufacturing line and e3. The I grade has the same top code.
+  model_reference: KiCad MSOP-10 STEP with 1.68 × 1.88 exposed pad. Nominal display height 0.95 within the
+    maximum. Thermal vias and stencil are board details.
+  land_pattern: KiCad uses 0.30 × 1.45 lands on 4.30 centres. MSE drawing suggests 0.305 × 0.889 on 0.50 pitch
+    with at least 5.10 overall span. EP matches drawing. Check paste and thermal vias.
+  board_evidence: SparkFun Energy Harvester U1 MSOP-10-GNDPAD. 1/2 PZ1/PZ2, 3 N$2, 4 VIN, 5 N$6, 6 VCC sense,
+    7 VIN2, 8/9 D1/D0 and 10 EN. GND maps to 11. Host pads 0.305 × 0.889 on 4.219 centres, central ground 2.794
+    × 2.083 in board orientation. Check larger centre copper.
+  assembly: Solder EP to ground with thermal vias. EN is driven by PGOOD. Do not drive it externally. Fit 1
+    µF CAP–VIN, 4.7 µF VIN2–GND and 10 µH or larger SW–VOUT. Verify external VIN storage capacitor, shunt limits
+    and D0/D1 straps.

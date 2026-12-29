@@ -1,0 +1,109 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: 4_channel_i2c_switch
+taxonomy_5: tssop_16
+taxonomy_14: nxp
+taxonomy_15: pca9546apw_118
+name_readable_override: NXP PCA9546APW,118 four-channel I²C switch with reset, TSSOP-16
+manufacturer: NXP
+part_number_manufacturer: PCA9546APW,118
+part_number_jlcpcb: C149507
+product_url: https://www.lcsc.com/product-detail/C149507.html
+datasheet_url: https://www.nxp.com/docs/en/data-sheet/PCA9546A.pdf
+datasheet_note: NXP PCA9546A Rev. 6 pp.1–5, 18 and 24. Ordering option and marking p.2, distributor C149507.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_4_channel_i2c_switch_tssop_16_nxp_pca9546apw_118
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: A0
+    type: input
+  pin_2:
+    number: '2'
+    name: A1
+    type: input
+  pin_3:
+    number: '3'
+    name: ~{RESET}
+    type: input
+  pin_4:
+    number: '4'
+    name: SD0
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SC0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SD1
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SC1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: SD2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SC2
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: SD3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: SC3
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: A2
+    type: input
+  pin_14:
+    number: '14'
+    name: SCL
+    type: input
+  pin_15:
+    number: '15'
+    name: SDA
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 4.4
+  height: 1.1
+  maximum_height: 1.1
+  lead_pitch: 0.65
+  overall_width_across_leads: 6.4
+electrical:
+  supply_voltage: 2.3 to 5.5 V
+  i2c_address: 0x70 to 0x77 selected by A2:A0
+  i2c_clock_max_khz: 400
+  temperature: −40 to +85 °C
+  function: Bidirectional switches. Any combination of four channels. Power-up or active low reset deselects
+    all channels.
+drawing_handoff:
+  package_reference: NXP SOT403-1 TSSOP16. PCA9546APW,118 reel, tables 1 and 2.
+  dimensions: Body 4.4 × 5 nominal, pitch 0.65, lead span 6.4 ±0.2, maximum height 1.1.
+  orientation: Pin 1 A0 lower left as drawn p.18. Rotate clockwise to KiCad pad 1 at upper left. No exposed
+    pad.
+  marking: PA9546A from Table 1 and C149507 first line. Rotate clockwise with package. Omit production codes.
+  model_reference: KiCad TSSOP16 STEP as reviewed for Nexperia shift register. Typeface and placement approximate.
+  land_pattern: KiCad 1.475 × 0.4 lands on 5.725 rows. Compare NXP reflow pattern p.24 before production. EAGLE
+    uses 0.3048 × 0.9906 on 5.8356 rows at same pitch.
+  board_evidence: Adafruit breakout U2 VCC and STEMMA QT U3 VCCIO both match all 16 functions including reset
+    and A2 at 13. Input bus INPUTSCL/SDA or SCL_IO/SDA_IO on 14/15. Four downstream SD/SC pairs on 4–7 and
+    9–12.
+  assembly: Proposed NXP order for XCA9546A PW sites. Check VCCIO ≥2.3 V, bus pull-ups on each segment, address
+    straps and reset level before substitution.

@@ -1,0 +1,112 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lga_16
+taxonomy_14: analog_devices
+taxonomy_15: adxl362bccz_rl7
+name_readable_override: Analog Devices ADXL362BCCZ-RL7 micropower three-axis SPI accelerometer LGA-16
+manufacturer: Analog Devices
+part_number_manufacturer: ADXL362BCCZ-RL7
+part_number_jlcpcb: C192252
+product_url: https://www.analog.com/en/products/adxl362.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adxl362.pdf
+datasheet_note: Analog Devices ADXL362 Rev. G pp. 1, 4, 6–7, 45–47, Figs. 4, 51–54. LCSC C192252 photo in queue/301_600/evidence/571/photo.jpg.
+  Original Wake on Shake EAGLE board and schematic U1.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_lga_16_analog_devices_adxl362bccz_rl7
+  machine_solder: Sensor_Motion:Analog_LGA-16_3.25x3mm_P0.5mm_LayoutBorder3x5y
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: RES
+    type: passive
+  pin_4:
+    number: '4'
+    name: SCLK
+    type: input
+  pin_5:
+    number: '5'
+    name: RES
+    type: passive
+  pin_6:
+    number: '6'
+    name: MOSI
+    type: input
+  pin_7:
+    number: '7'
+    name: MISO
+    type: output
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: INT2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: RES
+    type: passive
+  pin_11:
+    number: '11'
+    name: INT1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VS
+    type: power_in
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.25
+  width: 3.0
+  height: 1.06
+  lead_pitch: 0.5
+electrical:
+  supply: VS 1.6–3.5 V, VDDIO 1.6 V to VS
+  interface: SPI, 12-bit acceleration, two multifunction interrupts
+  range: ±2, ±4 or ±8 g
+  current: 1.8 µA typical at 100 Hz and 2 V
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: CC-16-4, 1500-piece reel per p. 47. Source U1 identifies ADXL362 without packing suffix.
+  dimensions: Fig. 54. Body 3.25 × 3.00, each ±0.10 mm. Height 1.06 nominal, 1.00–1.14. Five contacts on each
+    short edge, 0.475 × 0.25, and three on each long edge, 0.25 × 0.35. Pitch 0.50 mm.
+  orientation: Top view pin 1 at upper left. Positive X towards pin 15, positive Y towards pin 3, positive
+    Z outward (Figs. 51–52).
+  marking: C192252 exact order front photograph. Horizontal 362B to the right of the index dot in the first
+    line. Omit both lower production lines.
+  model_reference: CC-16-4 top orientation with asymmetric land lengths per Fig. 54. Thin substrate, finish
+    and index position illustrative.
+  land_pattern: KiCad Analog LGA matches Fig. 53, land sizes 0.925 × 0.30 and 0.30 × 0.80 mm, overall 3.50
+    × 3.35. SparkFun uses 0.9524 and 0.8508 mm lengths, centres further out by 0.1387 and 0.127 mm respectively.
+  board_evidence: Wake on Shake U1. Original board and schematic hashes match. ADXL362-1:1 is the EAGLE package.
+    Converted board missing. P$1 and P$14 to 3.3V, P$12/13/16 GND, P$4 SCK, P$8 N$7, P$11 INT1. Net MISO connects
+    ATtiny2313A PB6/DO to P$6 MOSI. Net MOSI connects PB5/DI to P$7 MISO. The signal directions agree for USI
+    controller mode.
+  assembly: Review existing land overlap and confirm USI mode and programming header sharing before assembly.
+    Do not swap 6 and 7 by net name. Ground all three GND pads. Leave NC open, RES open or grounded. Check
+    sensor axes and reflow profile p. 6.

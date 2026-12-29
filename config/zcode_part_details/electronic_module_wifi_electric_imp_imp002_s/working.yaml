@@ -1,0 +1,186 @@
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_14: electric_imp
+taxonomy_15: imp002_s
+manufacturer: Electric Imp
+part_number_manufacturer: imp002-s
+name_readable_override: Electric Imp imp002-s Wi-Fi module with integrated antenna
+product_url: https://www.sparkfun.com/products/12958
+datasheet_url: https://developer.electricimp.com/sites/default/files/attachments/hardware/datasheets/imp002_specification.pdf
+datasheet_note: Electric Imp imp002 specification pp. 2, 4-5, 8, 10-11, 14 and 17. BOB-12958 fitted unit https://cdn.sparkfun.com//assets/parts/9/8/9/0/12958-01.jpg
+  saved in queue/301_600/evidence/481/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_module_wifi_electric_imp_imp002_s
+  machine_solder: OOMP_Custom:electronic_module_wifi_electric_imp_imp002_s
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: OPTO_BIAS
+    type: output
+  pin_3:
+    number: '3'
+    name: LED_GREEN
+    type: output
+  pin_4:
+    number: '4'
+    name: LED_RED
+    type: output
+  pin_5:
+    number: '5'
+    name: POWER_EN
+    type: output
+  pin_6:
+    number: '6'
+    name: OPTO_IN
+    type: input
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: PIN_A
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: PIN_B
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PIN_C
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PIN_D
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PIN_E
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: PIN_9
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PIN_1
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PIN_2
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: GND
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VDD
+    type: power_in
+  pin_19:
+    number: '19'
+    name: PIN_5
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: PIN_6
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: PIN_7
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: PIN_8
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: GND
+    type: power_in
+  pin_24:
+    number: '24'
+    name: GND
+    type: power_in
+  pin_25:
+    number: '25'
+    name: GND
+    type: power_in
+  pin_26:
+    number: '26'
+    name: GND
+    type: power_in
+  pin_27:
+    number: '27'
+    name: GND
+    type: power_in
+  pin_28:
+    number: '28'
+    name: GND
+    type: power_in
+  pin_29:
+    number: '29'
+    name: GND
+    type: power_in
+  pin_30:
+    number: '30'
+    name: GND
+    type: power_in
+  pin_31:
+    number: '31'
+    name: GND
+    type: power_in
+  pin_32:
+    number: '32'
+    name: GND
+    type: power_in
+  pin_33:
+    number: '33'
+    name: VDD
+    type: power_in
+  pin_34:
+    number: '34'
+    name: VDDA
+    type: power_in
+  pin_35:
+    number: '35'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 25.0
+  width: 31.0
+  height: 1.7
+  pitch: 1.7
+  pcb_thickness: 0.4
+  shield_length: 22.36
+  shield_width: 17.72
+electrical:
+  supply: 1.8 to 3.6 V, Wi-Fi needs at least 2.5 V
+  temperature: -20 to +55 C
+  wireless: 2.4 GHz Wi-Fi
+  antenna: Integrated
+drawing_handoff:
+  package_reference: 35 castellation imp002-s, integrated antenna seen on BOB-12958. Exclude external antenna
+    imp002-c.
+  dimensions: 25 x 31 mm, 1.70 +0.30/-0.10 high. PCB 0.4 ±0.05. Shield 22.36 x 17.72.
+  orientation: Top view, integrated antenna north, pin 1 top left. Text reads towards antenna.
+  marking: 'BOB-12958 photo shows electric imp and MODEL: IMP002 on white label. Omit logo, MAC, codes and
+    approval marks. Page 11 establishes shield placement only.'
+  model_reference: Pages 10-11. Substrate and shield, castellation centres, white label. Slot radii, label
+    and shield offsets, colours, antenna and passive details approximate.
+  land_pattern: P. 14, 3 x 1 mm side lands at pitch 1.7. 24 mm between column centres with 1 mm toe beyond
+    each board edge. Bottom centres at y +15. Only the in-body 25 x 8 portion of RF clearance is encoded on
+    outer copper.
+  board_evidence: BOB-12958 U1 IC-12130. VDD 18/33 3.3 V, VDDA 34 through SJ1, Q2 and LED nets agree. Stock
+    side lands are 0.5 mm farther out on each side. Review overlap before reuse.
+  assembly: Keep 45 x 18 mm clear of FR4 and copper on every layer, centred across module with south edge 8
+    mm into antenna end. No exposed copper or vias in 9.4 x 9.2 region p. 14. Stitch ground between 1 and 35.
+    Bias VDDA and check LED shunt per p. 5.

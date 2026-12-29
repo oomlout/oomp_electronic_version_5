@@ -1,0 +1,107 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: tflga_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: h3lis331dltr
+name_readable_override: ST H3LIS331DLTR digital three-axis high-g accelerometer, TFLGA-16
+manufacturer: STMicroelectronics
+part_number_manufacturer: H3LIS331DLTR
+product_url: https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-h3lis331dl.html
+datasheet_url: https://www.st.com/resource/en/datasheet/h3lis331dl.pdf
+datasheet_note: ST DS9012 Rev 5 July 2024 pp. 1, 3, 11, 27. Order H3LIS331DLTR on tape and reel. Ignore stale
+  SparkFun library link to LIS331HH.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_tflga_16_stmicroelectronics_h3lis331dltr
+  machine_solder: Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y
+pins:
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_1:
+    number: '1'
+    name: VDD_IO
+    type: power_in
+  pin_15:
+    number: '15'
+    name: RES_VDD
+    type: passive
+  pin_4:
+    number: '4'
+    name: SCL/SPC
+    type: input
+  pin_6:
+    number: '6'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SDO/SA0
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: CS
+    type: input
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: INT1
+    type: output
+  pin_9:
+    number: '9'
+    name: INT2
+    type: output
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: RES_GND
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.0
+  height_max: 1.0
+  pitch: 0.5
+electrical:
+  supply: 2.16–3.6 V
+  interface: I2C or SPI
+  temperature: -40 to +85 C
+  measurement_ranges: ±100, ±200 or ±400 g
+  output_rate: 0.5 Hz to 1 kHz
+drawing_handoff:
+  package_reference: TFLGA-16L, 5 pads on each vertical side and 3 on each horizontal side.
+  dimensions: Fig. 12 body 3.00 ±0.15 square, 1.00 mm maximum height, 0.50 pitch. No EP.
+  orientation: Pin 1 upper left. Rotate SparkFun 14480-02 clockwise 90 degrees for upright H3D3.
+  marking: H3D3 centre line per SparkFun SEN-14480 photo 14480-02 and ST confirmation https://community.st.com/mems-sensors-48/part-marking-h3lis331dl-134660
+    . Dot per Fig. 12. Omit traceability codes.
+  model_reference: KiCad LGA 3x5 layout. Scale height from 1.025 to 1.00 mm upper limit. Tip and index geometry
+    illustrative.
+  land_pattern: KiCad 0.55 x 0.35 at radius 1.225. SparkFun 0.70 x 0.28 at radius 1.40. Pitch and numbering
+    agree. Review TN0018 and stencil before release.
+  board_evidence: SparkFun IC-13786 supplies 1/14/15 at 3.3 V, grounds 5/10/12/13/16, leaves 2/3 open. Serial
+    pins 4/6/7/8 and interrupts 9/11 agree. Confirm reel.
+  assembly: Tie 10 to GND and 15 to VDD. Leave 2, 3 and indicator isolated. Check TN0018 stencil, stress isolation,
+    bypass, CS high for I2C and SA0.

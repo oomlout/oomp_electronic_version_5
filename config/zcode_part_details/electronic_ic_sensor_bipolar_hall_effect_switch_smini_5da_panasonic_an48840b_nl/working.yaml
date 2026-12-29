@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: bipolar_hall_effect_switch
+taxonomy_5: smini_5da
+taxonomy_14: panasonic
+taxonomy_15: an48840b_nl
+name_readable_override: Panasonic AN48840B-NL bipolar Hall switch, SMINI-5DA
+manufacturer: Panasonic
+part_number_manufacturer: AN48840B-NL
+product_url: https://www.digikey.at/en/products/detail/panasonic-industry/AN48840B-NL/1017731
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1037/AN48840B.pdf
+datasheet_note: Panasonic SPC00018BEB March 2009 pp.1–3. Obsolete -NL ordering code from DigiKey. SparkFun
+  hookup guide links matching AN48840B sheet pp.36–39. Both sheets recommend 2.5–3.5 V only.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_bipolar_hall_effect_switch_smini_5da_panasonic_an48840b_nl
+  machine_solder: OOMP_Custom:electronic_ic_sensor_bipolar_hall_effect_switch_smini_5da_panasonic_an48840b_nl
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: OUT
+    type: output
+dimensions_mm:
+  length: 2.0
+  width: 2.1
+  height: 0.8
+  body_width: 1.65
+  lead_pitch: 0.65
+  lead_width: 0.22
+  lead_length: 0.32
+  hall_element_depth: 0.31
+electrical:
+  supply_min_v: 2.5
+  supply_max_v: 3.5
+  absolute_maximum_supply_v: 5
+  average_supply_current_typ_ua_at_3v: 56
+  sampling_period_typ_us_at_3v: 670
+  output: Push-pull CMOS, south field switches low, north field switches high
+  thresholds: 0.5 to 6 mT operate, −6 to −0.5 mT release at 2.5 or 3 V, 25 °C per p.2
+drawing_handoff:
+  package_reference: Panasonic SMINI-5DA flat leads, p.1 outline, p.3 active area. SparkFun SC70 library name
+    is generic.
+  dimensions: 2.00 × 1.65 moulding, 2.10 across flat leads, 0.80 nominal height. 0.65 pitch. Sensing depth
+    0.31 reference.
+  orientation: Pin 1 lower left viewed from above. Pin 4 supply upper right, 5 OUT upper left. Leave 1 and
+    3 isolated.
+  marking: DigiKey representative SMINI image has no legible legend. No verified device code. Blank illustrative
+    top only.
+  model_reference: Drawing-based flat pads and tapered encapsulation. Nominal height, simplified terminal roots
+    and mould draft.
+  land_pattern: Use inspected SparkFun pattern with 0.40 × 0.75 lands at y ±0.825. Nominal contact from 0.73
+    to 1.05 fits inside 0.45 to 1.2. Manufacturer page gives outline only.
+  board_evidence: Blackberry Trackballer U1–4 IC-09214 all match. Pin 5 UP, DWN, LFT, RHT respectively, 4 VCC,
+    2 GND. SparkFun links AN48840B but also suggests 5 V. Exact as-built suffix and rail unconfirmed.
+  assembly: Candidate only for 2.5–3.5 V. Do not run at the guide’s 5 V example or 5.25 V limit. Verify actual
+    sensor revision, logic levels and magnet gap. Avoid excessive screw torque.

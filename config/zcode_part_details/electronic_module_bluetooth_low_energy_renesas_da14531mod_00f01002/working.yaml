@@ -1,0 +1,104 @@
+taxonomy_2: module
+taxonomy_3: bluetooth_low_energy
+taxonomy_14: renesas
+taxonomy_15: da14531mod_00f01002
+manufacturer: Renesas
+part_number_manufacturer: DA14531MOD-00F01002
+name_readable_override: Renesas Dialog SmartBond TINY BLE 5.1 module with PCB antenna
+product_url: https://www.renesas.com/en/products/da14531mod
+datasheet_url: https://www.mouser.com/datasheet/2/698/REN_DA14531MOD_3v3_DST_20220925_1-3075708.pdf
+datasheet_note: Renesas DA14531MOD v3.3 pp. 1, 7–10, 13–14, 17, 23. Table 14 production reel of 1000 chosen.
+  Packing cannot be inferred from SparkFun design.
+kicad:
+  symbol: OOMP_Custom:electronic_module_bluetooth_low_energy_renesas_da14531mod_00f01002
+  machine_solder: OOMP_Custom:electronic_module_bluetooth_low_energy_renesas_da14531mod_00f01002
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC_GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: P0_6
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VBAT
+    type: power_in
+  pin_8:
+    number: '8'
+    name: P0_11
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: P0_10/SWDIO
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: P0_2/SWCLK
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: P0_0/RST
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: P0_7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: P0_5/RxTx
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: P0_9
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: P0_8
+    type: bidirectional
+dimensions_mm:
+  length: 12.5
+  width: 14.5
+  height: 2.8
+  pitch: 1.5
+electrical:
+  supply: 1.8 to 3.6 V
+  temperature: -40 to +85 C
+  core: 16 MHz Cortex-M0+
+  memory: 128 KB Flash, 48 KB RAM
+  moisture: MSL 3
+drawing_handoff:
+  package_reference: 16 castellated contacts, integrated antenna, production reel.
+  dimensions: Fig. 3 body 12.50 x 14.50 ±0.15 mm, 2.80 ±0.25 high. Shield 10.30 x 8.90 x 2.00.
+  orientation: Antenna at top, J1 upper left, J6–11 along bottom. Read text left to right.
+  marking: Fig. 5 fixed DA14531MOD-00F0100 prefix only. Omit yyww, logo and regulatory IDs.
+  model_reference: Figs. 3 and 5. Via diameter, upper plating, shield bends and registration illustrative.
+    Antenna under plain solder mask.
+  land_pattern: Fig. 4 with rectangular ends as on SparkFun U2. J1 shortened 0.90 relative to other 2 x 1 lands.
+    9.5 inside spacing. Check paste and toe rounding before fabrication.
+  board_evidence: SparkFun RA6M5 U2 IC-20782. 1–4,6,11 grounded. 5 RX_RA6, 7 3.3V, 8 reset RA6, 9–10 SWD, 12
+    BLE_RST, 13 CTS_RA6, 14 TX_RA6, 15 BOOT/MD, 16 RTS_RA6. Antenna overhang 4.35.
+  assembly: Ground internally NC J1 externally. Verify pin mux, boot and reset. Overhang antenna, allow 4 mm
+    clearance and exclude traces, planes and vias on all layers per p. 17. Only front copper keepout automated.

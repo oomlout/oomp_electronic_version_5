@@ -1,0 +1,73 @@
+taxonomy_2: switch
+taxonomy_3: navigation
+taxonomy_4: surface_mount
+taxonomy_5: 3_way
+taxonomy_14: on_shine
+taxonomy_15: il_1305
+name_readable_override: On Shine IL-1305 three-way surface-mount navigation switch with push select
+manufacturer: On Shine Enterprise
+part_number_manufacturer: IL-1305
+part_number_sparkfun: COM-08184
+product_url: https://www.sparkfun.com/surface-mount-navigation-switch.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/Switches/LEVER8184.pdf
+datasheet_note: On Shine Enterprise IL-1305 p1, drawing I-L15-AD-01A-A in SparkFun COM-08184 sheet. Full arc
+  paddle and three rear contacts in photos 08184-2 and -3. Reject provisional KPL-1305A and six-terminal IL-1512.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305
+  machine_solder: OOMP_Custom:electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305
+pins:
+  pin_1:
+    number: '1'
+    name: CCW
+    type: passive
+  pin_T:
+    number: T
+    name: Push
+    type: passive
+  pin_2:
+    number: '2'
+    name: CW
+    type: passive
+  pin_C:
+    number: C
+    name: Common
+    type: passive
+  pin_NC:
+    number: NC
+    name: Isolated
+    type: no_connect
+dimensions_mm:
+  length: 14.9
+  width: 11.8
+  height: 2.9
+  base_width: 11.8
+  body_height: 2.3
+  post_length: 0.6
+  post_diameter: 1.0
+  actuator_thickness: 1.8
+  actuator_radius: 7.7
+  pitch: 2.5
+electrical:
+  current_rating_ma: 10
+  voltage_rating_vdc: 5
+  life_cycles: 100000
+  lever_force_gf: 70 ±50
+  push_force_gf: 200 ±100
+  push_travel_min_mm: 0.9
+drawing_handoff:
+  package_reference: On Shine IL-1305 p1 lever switch with push. CCW closes 1 to C and CW closes 2 to C. Inward
+    press closes T to C.
+  dimensions: Base 11.8 wide. Neutral paddle span approximately 14.9 mm, overall depth 11.8. Seating height
+    2.3 plus 0.6 posts. Outer radius 7.7, actuator thickness 1.8.
+  orientation: Lever toward top, 1/T/2 left to right along bottom. C right. Left side land isolated per source
+    board. Confirm case continuity before connection.
+  marking: SparkFun photos 08184-2 and -3 show stamped ribs and moulded grip only. No legible text or logo.
+    Leave unlettered.
+  model_reference: IL-1305 p1 and both product views. Black arc lever and lower case, silver cap. Approximate
+    serrations, latches, cap ribs and internal pivot.
+  land_pattern: P1 land pattern. Two Ø1.1 NPTH 5 apart, origin midway. Three 1.9 × 1.8 lands on 2.5 pitch at
+    Y3.8 and 1.6 × 1.5 lands at X ±5.4 Y−0.95. Top view Y down.
+  board_evidence: MP3 Trigger S1 SWCH-08301. Original EAGLE device names COM-08184. All five lands and both
+    holes match. 1 SW1, T SW2, 2 SW3, C GND. Left pad NC has no symbol connection.
+  assembly: Use drawing limit 10 mA at 5 V DC. SparkFun 1.2 VA claim conflicts. Confirm isolated land, clearance
+    through ±25° and push travel at enclosure edge.

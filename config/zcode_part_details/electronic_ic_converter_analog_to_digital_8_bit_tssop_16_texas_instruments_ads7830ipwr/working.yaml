@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_8_bit
+taxonomy_5: tssop_16
+taxonomy_14: texas_instruments
+taxonomy_15: ads7830ipwr
+name_readable_override: Texas Instruments ADS7830IPWR 8-channel 8-bit I2C SAR ADC TSSOP-16
+manufacturer: Texas Instruments
+part_number_manufacturer: ADS7830IPWR
+product_url: https://www.ti.com/product/ADS7830/part-details/ADS7830IPWR
+datasheet_url: https://www.ti.com/lit/ds/symlink/ads7830.pdf
+datasheet_note: TI SBAS302C pp. 1–6, 20 and 24–26. Adafruit 5836 photo https://cdn-shop.adafruit.com/970x728/5836-01.jpg
+  in queue/301_600/evidence/522/photo.jpg.
+kicad:
+  symbol: Analog_DAC:ADS7830
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: CH0
+    type: input
+  pin_2:
+    number: '2'
+    name: CH1
+    type: input
+  pin_3:
+    number: '3'
+    name: CH2
+    type: input
+  pin_4:
+    number: '4'
+    name: CH3
+    type: input
+  pin_5:
+    number: '5'
+    name: CH4
+    type: input
+  pin_6:
+    number: '6'
+    name: CH5
+    type: input
+  pin_7:
+    number: '7'
+    name: CH6
+    type: input
+  pin_8:
+    number: '8'
+    name: CH7
+    type: input
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: REFin/REFout
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: COM
+    type: input
+  pin_12:
+    number: '12'
+    name: A0
+    type: input
+  pin_13:
+    number: '13'
+    name: A1
+    type: input
+  pin_14:
+    number: '14'
+    name: SCL
+    type: input
+  pin_15:
+    number: '15'
+    name: SDA
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 4.4
+  height: 1.1
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  lead_pitch: 0.65
+electrical:
+  supply: Specified performance 2.7–3.6 V or 4.75–5.25 V
+  temperature: −40 to +85 °C
+  inputs: 8 single-ended or 4 differential
+  sample_rate: 70 kSPS
+  reference: 2.5 V internal or external
+drawing_handoff:
+  package_reference: TI PW0016A. Large reel selected. IPWT uses same package. KiCad stores this ADC in Analog_DAC.
+  dimensions: Body 5.0 × 4.4 ±0.1, 6.4 ±0.2 lead span. Height 1.2 maximum.
+  orientation: Pin 1 CH0 at lower left for readable text. KiCad vertical with 1 upper left.
+  marking: TI addendum p. 20 ADS above 7830I. Faint Adafruit image supports orientation. Omit trace and logo.
+  model_reference: KiCad TSSOP-16 1.1 mm high within PW outline. Index and typeface approximate.
+  land_pattern: TI example 1.5 × 0.45 at 5.8 row centres. KiCad 1.475 × 0.40 at 5.725 vs shorter Adafruit 0.9906
+    × 0.3048 at 5.8356. Check toe and mask.
+  board_evidence: Adafruit 5836 IC1. 1–8 board A0–A7 analog, 9 GND, 10 C1 and SJ1, 11 COM via SJ4, 12/13 digital
+    ADDR0/1, 14/15 SCL/SDA, 16 AVDD. Reel unconfirmed.
+  assembly: Check COM and REF jumpers before enabling internal reference. Do not drive REF externally with
+    internal reference active. Confirm pull-ups and address.

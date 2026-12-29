@@ -1,0 +1,56 @@
+taxonomy_2: resistor
+taxonomy_3: quarter_watt_through_hole
+taxonomy_4: 2000000_ohm
+taxonomy_14: yageo
+taxonomy_15: cfr_25jb_52_2m
+name_readable_override: Yageo CFR-25JB-52-2M 2 MΩ ±5% ¼ W axial carbon film resistor
+manufacturer: YAGEO
+part_number_manufacturer: CFR-25JB-52-2M
+part_number_jlcpcb: C1367399
+product_url: https://www.lcsc.com/product-detail/C1367399.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f0f3a83063ebf64abe482cdf33f1844a.pdf?productCode=C1367399
+datasheet_note: Yageo CFR V.3 pp. 2–4 and 14 via LCSC C1367399. See queue/601_1100/evidence/658/ for the listing
+  and SparkFun Gram Piano assembly guide illustration.
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 6.3
+  width: 2.4
+  diameter: 2.4
+  lead_pitch: 10.16
+  lead_diameter: 0.55
+  lead_length: 28.0
+electrical:
+  resistance_ohm: 2000000
+  tolerance_percent: 5
+  rated_power_w: 0.25
+  maximum_working_voltage_v: 250
+  derating: 0.25 W at 70 °C, linear to zero at 155 °C. Limit applied voltage to the lower of 250 V and the
+    derated power limit.
+drawing_handoff:
+  package_reference: Yageo CFR-25JB-52-2M, axial bulk 2 MΩ ±5%, 0.25 W at 70 °C. Supplier selection only. Gram
+    Piano kit manufacturer and tolerance unspecified.
+  dimensions: 6.3 ±0.5 long, Ø2.4 ±0.2 body, Ø0.55 ±0.05 leads 28 ±2 long before forming. 52 is a forming code,
+    not the PCB pitch.
+  orientation: Nonpolar. Pin 1 at left, read from red toward separated gold tolerance band.
+  marking: Yageo p. 14 four-band code red / black / green / gold gives 20 × 100000 Ω ±5%. SparkFun diagram
+    shows tan with corresponding value bands. No exact unit photo at LCSC. Existing studio body palette and
+    band spacing illustrative.
+  model_reference: KiCad DIN0207 horizontal STEP with Ø2.50 body, Ø0.60 wire and 10.16 pitch within component
+    tolerances. Body spans x=1.93 to 8.23. Leads clipped 3 mm below board surface for display.
+  land_pattern: 10.16 pitch. KiCad Ø1.60 lands with Ø0.80 holes versus source Ø1.8796 and Ø0.90. Retain original
+    holes.
+  board_evidence: Gram Piano R1, R3–R9 and R17–R21, AXIAL-0.4 PTH-1/4W. P$1 common D2, P$2 individual touch
+    inputs. SparkFun assembly guide confirms thirteen 2 MΩ resistors.
+  assembly: Verify sensing threshold and leakage after cleaning. Form leads with shoulder clearance for 10.16
+    mm pitch. Check actual kit tolerance before procurement.

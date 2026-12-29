@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope_3_axis
+taxonomy_5: lga_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: l3g4200dtr
+name_readable_override: STMicroelectronics L3G4200DTR digital three-axis gyroscope LGA-16
+manufacturer: STMicroelectronics
+part_number_manufacturer: L3G4200DTR
+product_url: https://www.digikey.com/en/products/detail/stmicroelectronics/L3G4200DTR/2529336
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/Gyros/3-Axis/CD00265057.pdf
+datasheet_note: ST 17116 Rev 3 preliminary pp. 1, 7–8, 11, 20–21 and 40. SparkFun SEN-10612 photo.jpg and ST
+  Community topic 18070 reference.jpg in queue/301_600/evidence/556/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gyroscope_3_axis_lga_16_stmicroelectronics_l3g4200dtr
+  machine_solder: Package_LGA:LGA-16_4x4mm_P0.65mm_LayoutBorder4x4y
+pins:
+  pin_1:
+    number: '1'
+    name: VDD_IO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL/SPC
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SDO/SA0
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: ~{CS}
+    type: input
+  pin_6:
+    number: '6'
+    name: DRDY/INT2
+    type: output
+  pin_7:
+    number: '7'
+    name: INT1
+    type: output
+  pin_14:
+    number: '14'
+    name: PLLFILT
+    type: passive
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: RES_VDD
+    type: passive
+  pin_8:
+    number: '8'
+    name: RES_GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: RES_GND
+    type: passive
+  pin_10:
+    number: '10'
+    name: RES_GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: RES_GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: RES_GND
+    type: passive
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 1.025
+  maximum_height: 1.1
+  lead_pitch: 0.65
+electrical:
+  supply: 2.4–3.6 V
+  io_supply: 1.71 V to VDD+0.1 V
+  interface: SPI or I2C
+  range: ±250, ±500 or ±2000 degrees per second
+drawing_handoff:
+  package_reference: Tape and reel option for L3G4200D. Exclude DH and L3GD20. Source is preliminary.
+  dimensions: 4 ±0.15 square, 1.10 max height. 0.65 pitch and 1.95 end-to-end pad centre distance.
+  orientation: Pin 1 upper left with writing upright. U1 rotated R90 in EAGLE.
+  marking: SparkFun README photo 10612-02 shows AGD8. ST Community reply agrees. Omit two variable lines. p.
+    40 establishes index only.
+  model_reference: KiCad border LGA-16 at 1.025 mm. Terminal shapes, dot and font illustrative.
+  land_pattern: Stock KiCad 0.55 × 0.40 at ±1.70. SparkFun 1.0 × 0.40 at ±1.85. Both 0.65 pitch. Verify pad
+    overlap, paste and MEMS assembly before use.
+  board_evidence: SEN-10612 U1. 8–13 ground, 1/15/16 VCC. Pin 14 C3 10 nF to ground plus C4 470 nF in series
+    with R1 10k to ground. 6 INT2, 7 INT1. Packing unconfirmed.
+  assembly: Tie 8–12 to ground and 15 to VDD. Check PLL parts and select mode and address before use. Confirm
+    stress relief and MEMS layout.

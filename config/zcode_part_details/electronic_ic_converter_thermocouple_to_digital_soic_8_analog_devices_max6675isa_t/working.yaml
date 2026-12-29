@@ -1,0 +1,78 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: thermocouple_to_digital
+taxonomy_5: soic_8
+taxonomy_14: analog_devices
+taxonomy_15: max6675isa_t
+name_readable_override: Analog Devices MAX6675ISA+T Type K thermocouple converter SOIC-8
+manufacturer: Analog Devices
+part_number_manufacturer: MAX6675ISA+T
+part_number_jlcpcb: C16030
+product_url: https://www.lcsc.com/product-detail/C16030.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6675.pdf
+datasheet_note: Maxim MAX6675 Rev 3 pp. 1–2, 4–7 via ADI. LCSC C16030 exact order and photo. ADI package 21-0041
+  and land 90-0096 saved under queue/301_600/evidence/452/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_thermocouple_to_digital_soic_8_analog_devices_max6675isa_t
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: T-
+    type: input
+  pin_3:
+    number: '3'
+    name: T+
+    type: input
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SCK
+    type: input
+  pin_6:
+    number: '6'
+    name: ~{CS}
+    type: input
+  pin_7:
+    number: '7'
+    name: SO
+    type: tri_state
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  overall_width_across_leads: 6.0
+  height: 1.75
+  lead_pitch: 1.27
+electrical:
+  supply: 3.0–5.5 V
+  temperature: −20 to 85 °C ambient. Type K positive range 0 to 1023.75 °C.
+  resolution: 12 bits at 0.25 °C per count
+  interface: Read-only SPI compatible, active low chip select. Open thermocouple detection.
+drawing_handoff:
+  package_reference: MAX6675ISA in S8+2 as listed on pp. 1 and 7. Exact +T reel order selected via LCSC. Board
+    value does not establish packing.
+  dimensions: ADI 21-0041 Rev V variation A, 8 leads. 3.80–4.00 × 4.80–5.00 body, 5.80–6.20 span, 1.35–1.75
+    height, 1.27 pitch.
+  orientation: Pin 1 GND at upper left in KiCad and p. 1, lower left in board footprint. T− is pin 2, T+ pin
+    3. Pin 8 NC.
+  marking: C16030 front shows MAX6675 above ISA with pin 1 at lower left. Use both fixed lines. Omit plus sign
+    by index and variable production digits. Approximate line alignment.
+  model_reference: KiCad narrow SOIC-8 STEP at maximum height. Pin index on the GND corner.
+  land_pattern: ADI 90-0096 for S8+2 uses 1.98 × 0.53 pads on 4.93 centres. KiCad 1.95 × 0.60 on 4.95 centres.
+    Check board heel overlap separately.
+  board_evidence: Adafruit MAX6675 IC1 SO08. 1 and 2 GND, 3 N$1, 4 VSS (JP2 pin 2 and C2), 5 CSK, 6 CS, 7 DO,
+    8 open. Board 0.6604 × 2.032 on 6.1468 centres leaves a 4.1148 gap versus 2.95 recommended. Review short
+    heel coverage before assembly.
+  assembly: Confirm VSS is positive 3.0–5.5 V despite the net name. Bypass with 0.1 µF. Ground T− for open
+    detection. Check Type K polarity, keep cold junction away from thermal gradients and leave NC open.

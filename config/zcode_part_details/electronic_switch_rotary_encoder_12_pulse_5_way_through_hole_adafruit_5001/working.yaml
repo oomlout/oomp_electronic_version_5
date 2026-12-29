@@ -1,0 +1,87 @@
+taxonomy_2: switch
+taxonomy_3: rotary_encoder
+taxonomy_4: 12_pulse
+taxonomy_5: 5_way
+taxonomy_6: through_hole
+taxonomy_14: adafruit
+taxonomy_15: '5001'
+name_readable_override: Adafruit 5001 ANO rotary navigation encoder, 12 pulses, 24 detents, five buttons
+manufacturer: Adafruit
+part_number_manufacturer: '5001'
+product_url: https://www.adafruit.com/product/5001
+datasheet_note: Adafruit 5001 ANO series https://cdn-shop.adafruit.com/product-files/5001/ANO+Encoder.jpg and
+  Adafruit pinouts guide, saved under queue/601_1100/evidence/721/. Seller SKU. Original factory order unspecified.
+  JPEG drawing only.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_rotary_encoder_12_pulse_5_way_through_hole_adafruit_5001
+  machine_solder: OOMP_Custom:electronic_switch_rotary_encoder_12_pulse_5_way_through_hole_adafruit_5001
+pins:
+  pin_A:
+    number: A
+    name: ENC_A
+    type: passive
+  pin_B:
+    number: B
+    name: ENC_B
+    type: passive
+  pin_COM_A:
+    number: COM_A
+    name: COM_A
+    type: passive
+  pin_COM_B:
+    number: COM_B
+    name: COM_B
+    type: passive
+  pin_S1:
+    number: S1
+    name: Centre
+    type: passive
+  pin_S2:
+    number: S2
+    name: Down
+    type: passive
+  pin_S3:
+    number: S3
+    name: Right
+    type: passive
+  pin_S4:
+    number: S4
+    name: Up
+    type: passive
+  pin_S5:
+    number: S5
+    name: Left
+    type: passive
+dimensions_mm:
+  length: 34.4
+  width: 34.4
+  height: 9.5
+  body_height: 6.0
+  lead_length: 3.5
+  bezel_diameter: 32.0
+  scroll_wheel_diameter: 22.9
+  button_diameter: 8.1
+electrical:
+  pulses_per_revolution: 12
+  detents: 24
+  rated_current_ma: 1
+  rated_voltage_v_dc: 10
+  contact_resistance_initial_max_milliohm: 300
+  operating_temperature: 0 to 40 °C, no icing
+drawing_handoff:
+  package_reference: 5001 ANO series. Bare scroll wheel assembly. Display includes all nine electrical terminals.
+  dimensions: Ø34.4 flange, Ø32 outer ring, Ø22.9 wheel, Ø8.1 centre, 6 high with 3.50 pins. Default tolerance
+    ±0.4. Verify actuator clearance.
+  orientation: Guide assigns S1 centre and S2–5 down, right, up, left. COMA serves A, B and S1, COMB the four
+    directions. Guide clarifies the missing B connection in the diagram. Key orientation by S1 and COM_B.
+  marking: Four directional triangle recesses and sixteen dimples per 5001-04. No printed text on face. The
+    dimples are independent of detent count.
+  model_reference: Glossy black controls and metal leads per 5001-00, 03 and 04. Approximate flange, grooves,
+    backing and contact offsets. Actuator motion omitted.
+  land_pattern: OOMP_Custom:electronic_switch_rotary_encoder_12_pulse_5_way_through_hole_adafruit_5001 retains
+    both X1 board patterns. Nine Ø1.40 plated holes with Ø2.54 lands, four Ø4 clearances at radius 15, two
+    Ø1.60 locators on 9 pitch. ANO drawing rounded coordinates differ up to 0.02 and labels only eight Ø1.4.
+  board_evidence: Both Adafruit ANO X1 sites have identical electrical centres. Breakout exports both commons,
+    I2C grounds both. Six unplated drills agree despite differing EAGLE clearance diameters.
+  assembly: Keep commons separate. Verify delivered switch direction, A/B phase and continuity, ninth hole
+    clearance and seating with the original 45 degree board orientation.

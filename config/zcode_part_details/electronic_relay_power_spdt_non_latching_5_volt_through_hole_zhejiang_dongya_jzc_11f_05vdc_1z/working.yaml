@@ -1,0 +1,68 @@
+taxonomy_2: relay
+taxonomy_3: power
+taxonomy_4: spdt
+taxonomy_5: non_latching
+taxonomy_6: 5_volt
+taxonomy_7: through_hole
+taxonomy_14: zhejiang_dongya
+taxonomy_15: jzc_11f_05vdc_1z
+manufacturer: Zhejiang Dongya
+part_number_manufacturer: JZC-11F-05VDC-1Z
+name_readable_override: Zhejiang Dongya JZC-11F-05VDC-1Z miniature SPDT power relay, 5 V coil
+product_url: https://www.sparkfun.com/relay-spdt-sealed.html
+datasheet_url: https://cdn.sparkfun.com/assets/f/4/7/b/0/DS-00100-Relay_SPDT_Sealed.pdf
+datasheet_note: Zhejiang Dongya Electronic Dec 20 2010. Order p. 1, specifications p. 2, bottom views p. 3.
+  Use the linked JZC sheet, not the archived Omron G5SB family PDF under the same SparkFun SKU.
+part_number_sparkfun: COM-00100
+kicad:
+  symbol: OOMP_Custom:electronic_relay_power_spdt_non_latching_5_volt_through_hole_zhejiang_dongya_jzc_11f_05vdc_1z
+  machine_solder: OOMP_Custom:electronic_relay_power_spdt_non_latching_5_volt_through_hole_zhejiang_dongya_jzc_11f_05vdc_1z
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: COIL2
+    type: passive
+  pin_2:
+    number: '2'
+    name: NC
+    type: passive
+  pin_3:
+    number: '3'
+    name: 'NO'
+    type: passive
+  pin_4:
+    number: '4'
+    name: COM
+    type: passive
+  pin_5:
+    number: '5'
+    name: COIL1
+    type: passive
+dimensions_mm:
+  length: 18.5
+  width: 10.4
+  height: 19.3
+  body_height: 15.5
+  terminal_length: 3.8
+  row_pitch: 7.6
+electrical:
+  coil: 5 VDC, 90 mA, 450 mW, 56 ohms ±10% at 20 C
+  contacts: 1Z, SPDT silver alloy
+  rating: Resistive 5 A at 250 VAC or 30 VDC. Contact rating only.
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: Five through-hole blades. SPDT, nonpolarized coil. No suppression diode shown.
+  dimensions: Maximum 18.5 x 10.4 x 15.5, terminals 3.8 ±0.1 below seating face. Lead section 0.3 x 0.8.
+  orientation: Mirrored bottom drawing to PCB top. Coil left, common near lower edge. Numbering follows SparkFun
+    with NO 3 farthest from coil and NC 2 nearest.
+  marking: Side only, solid ink from SparkFun 00100-01c.jpg. JZC-11F, 005-1Z, 5VDC and T:85°C 220/250V AC5A.
+    No logos or approvals. Top left plain.
+  model_reference: Drawing p. 3 and SparkFun COM-00100 photographs. Black cap with white side print, approximate
+    seam, terminal centring and lettering.
+  land_pattern: Five 1.3 drills. 7.6 between rows. Coil to COM 12.7, to NO 15.24, to NC 11.2. Drawing gives
+    1.5 ±0.1 between NC and COM along length.
+  board_evidence: K1–K4 explicitly COM-00100, COMP-09533. All 5 to 5V, 1 switched, 2 NC, 3 NO, 4 COM. Existing
+    NC offset 1.778 vs 1.5, outside drawing tolerance. Review fit.
+  assembly: Verify actual relay and drill fit. Check driver current and flyback. Independently check contact
+    load, clearances, creepage, enclosure and fusing.

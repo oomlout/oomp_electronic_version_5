@@ -1,0 +1,83 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: mono_class_d_amplifier
+taxonomy_5: vson_8_ep_3x3
+taxonomy_14: texas_instruments
+taxonomy_15: tpa2005d1drbr
+name_readable_override: Texas Instruments TPA2005D1DRBR mono filter-free Class D audio amplifier, VSON-8
+manufacturer: Texas Instruments
+part_number_manufacturer: TPA2005D1DRBR
+part_number_jlcpcb: C88033
+product_url: https://www.ti.com/product/TPA2005D1
+datasheet_url: https://www.ti.com/lit/gpn/TPA2005D1
+datasheet_note: TI SLOS369G, pinout and operation pp.3–4, DRBR ordering and marking p.30, DRB0008A pp.36–38.
+  Exact photo LCSC C88033.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_mono_class_d_amplifier_vson_8_ep_3x3_texas_instruments_tpa2005d1drbr
+  machine_solder: Package_DFN_QFN:Texas_DRB0008A
+pins:
+  pin_1:
+    number: '1'
+    name: ~{SHUTDOWN}
+    type: input
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: IN+
+    type: input
+  pin_4:
+    number: '4'
+    name: IN-
+    type: input
+  pin_5:
+    number: '5'
+    name: VO+
+    type: output
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VO-
+    type: output
+  pin_9:
+    number: '9'
+    name: EP_GND
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.0
+  pitch: 0.65
+  exposed_pad_length: 1.5
+  exposed_pad_width: 1.75
+electrical:
+  supply_min_v: 2.5
+  supply_max_v: 5.5
+  operating_temperature: −40 to +85 °C
+  output: Differential bridge, mono 1.4 W into 8 ohms at 5 V and 10% THD+N
+  shutdown: active low
+drawing_handoff:
+  package_reference: DRB0008A 8-pin VSON with exposed conductive pad 9 and four integral ground tabs, p.36.
+  dimensions: Nominal 3 × 3 mm, 1.00 max height. 0.65 pitch. Ground slug 1.50 × 1.75. Tab width 0.23.
+  orientation: Pin 1 upper left, count down left side. 2 NC, 3 and 4 differential inputs, 5 and 8 bridge outputs.
+    Centre and all four side tabs connect to ground per p.3.
+  marking: BIQ per DRBR row on p.30 and C88033 top view. Rotate clockwise from readable dot lower left. Exclude
+    TI, date and assembly codes.
+  model_reference: Drawing p.36 at max height. Approximate exposed copper depth, edge radii and index recess.
+    Exact KiCad DRB0008A STEP absent locally.
+  land_pattern: KiCad Texas_DRB0008A. Eight 0.60 × 0.31 pads at 2.8 row centres per p.37, centre and four spokes
+    all pad 9 with thermal vias. Provide isolated land and trace for 2 per p.3.
+  board_evidence: Both SparkFun U1s use DRB rotated relative to TI. 10–13 are EP ground extensions. Qwiic MP3
+    Trigger ties 9 to ground. Mono Audio Amp breakout shows no explicit net on 9 despite grounded extensions.
+    Check actual copper and paste. Pin 2 unused on both.
+  assembly: Verify thermal path and via treatment. Do not ground either speaker output. Check gain resistors
+    and enable polarity. DRBR selected as active reel order for DRB.

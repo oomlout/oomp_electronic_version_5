@@ -1,0 +1,103 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: serial_in_parallel_out_shift_register
+taxonomy_5: soic_16
+taxonomy_14: texas_instruments
+taxonomy_15: tpic6c596dr
+name_readable_override: Texas Instruments TPIC6C596DR power logic 8-bit shift register, SOIC-16
+manufacturer: Texas Instruments
+part_number_manufacturer: TPIC6C596DR
+product_url: https://www.ti.com/product/TPIC6C596
+datasheet_url: https://www.ti.com/lit/ds/symlink/tpic6c596.pdf
+datasheet_note: TI SLIS093D pp. 1, 3–4, 21 and 27. D package, NiPdAu large reel 2500, addendum 10 Nov 2025.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_logic_serial_in_parallel_out_shift_register_soic_16_texas_instruments_tpic6c596dr
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SER_IN
+    type: input
+  pin_15:
+    number: '15'
+    name: SRCK
+    type: input
+  pin_10:
+    number: '10'
+    name: RCK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{CLR}
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{G}
+    type: input
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: DRAIN0
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: DRAIN1
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: DRAIN2
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: DRAIN3
+    type: open_collector
+  pin_11:
+    number: '11'
+    name: DRAIN4
+    type: open_collector
+  pin_12:
+    number: '12'
+    name: DRAIN5
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: DRAIN6
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: DRAIN7
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: SER_OUT
+    type: output
+dimensions_mm:
+  length: 6.0
+  width: 9.9
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: 4.5–5.5 V
+  drain_current: 100 mA continuous per drain at 25 C case, subject to thermal limits
+  case_temperature: -40 to +125 C
+  input_high: 0.85 VCC minimum
+drawing_handoff:
+  package_reference: D SOIC narrow 16, 4040047-6/M.
+  dimensions: 3.8–4.0 x 9.8–10.0 body, span 5.8–6.2, 1.75 maximum height.
+  orientation: P. 27 pin 1 lower left on long edge. Rotate to pin 1 upper left. Text placement illustrative.
+  marking: P. 21 DR row TPIC6C596. Omit variable codes.
+  model_reference: KiCad narrow SOIC-16, illustrative lead form and index.
+  land_pattern: KiCad 1.95 x 0.60 at 4.95 row spacing vs board 1.20 x 0.60 at 5.60. Both 1.27 pitch. Review
+    toe and heel.
+  board_evidence: SparkFun Large Digit Driver U1 IC-12522 SO016 rotates to match. 1 and 7 5V, 2 SER_IN, 3–6
+    and 11–14 drains 0–7, 8 and 16 GND, 9 SER_OUT, 10 LATCH, 15 CLOCK. Reel unspecified.
+  assembly: Check drain dissipation and inductive transients. At 5 V supply logic high minimum 4.25 V. Use
+    compatible logic levels.

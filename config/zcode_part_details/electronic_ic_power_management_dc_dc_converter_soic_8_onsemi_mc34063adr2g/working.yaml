@@ -1,0 +1,72 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: dc_dc_converter
+taxonomy_5: soic_8
+taxonomy_14: onsemi
+taxonomy_15: mc34063adr2g
+name_readable_override: onsemi MC34063ADR2G buck, boost or inverting converter SOIC-8
+manufacturer: onsemi
+part_number_manufacturer: MC34063ADR2G
+product_url: https://www.onsemi.com/products/power-management/dc-dc-power-conversion/converters/mc34063a
+datasheet_url: https://www.onsemi.com/pdf/datasheet/mc34063a-d.pdf
+datasheet_note: onsemi MC34063A/D Rev. 27 pp. 1–2, 12 and 15.
+kicad:
+  symbol: Regulator_Switching:MC34063AD
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: SwC
+    type: passive
+  pin_2:
+    number: '2'
+    name: SwE
+    type: passive
+  pin_3:
+    number: '3'
+    name: TC
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: Vfb
+    type: input
+  pin_6:
+    number: '6'
+    name: Vin
+    type: power_in
+  pin_7:
+    number: '7'
+    name: Ipk
+    type: input
+  pin_8:
+    number: '8'
+    name: DC
+    type: passive
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  height: 1.75
+  maximum_height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6.0
+electrical:
+  input: 3 to 40 V
+  switch_current: 1.5 A maximum switch current, load current depends on circuit
+  topologies: Buck, boost, inverting
+drawing_handoff:
+  package_reference: D suffix SOIC-8 case 751-07, R2G Pb-free reel. No paddle. DIP-8 AP1G catalogue record
+    incompatible.
+  dimensions: Body 4.8–5.0 × 3.8–4.0, height 1.35–1.75, span 5.8–6.2.
+  orientation: SwC pin 1 lower left with code horizontal. Rotate to match KiCad pad 1 upper left.
+  marking: P. 1 upper SOIC diagram 3x063 with x=4. Use 34063, omit variable fields and optional Pb-free symbol.
+  model_reference: KiCad SOIC-8 at maximum height. Pin index, typeface and finish illustrative.
+  land_pattern: Pitch 1.27. KiCad 1.95 × 0.60 at 4.95 centres vs rotated board 2.2098 × 0.6096 at 5.2324. Check
+    toe and mask.
+  board_evidence: Color LCD Shield U1 MC34063SMD. Binary EAGLE board. Normalized 2/4 GND, 6 5V, 1 SWC, 3 TC,
+    5 COMP, 7 SEN, 8 DVR. Verify original assembly supplier and revision.
+  assembly: Review current sense, feedback ratio, catch diode and power loop. Do not infer output rating from
+    switch limit.

@@ -1,0 +1,173 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_5_inch
+taxonomy_5: 128_x_128_pixel
+taxonomy_6: rgb
+taxonomy_7: 30_pin
+taxonomy_14: univision
+taxonomy_15: ug_2828gdedf11
+name_readable_override: Univision Technology UG-2828GDEDF11 1.5 inch 128 × 128 RGB OLED with 30-way flex
+manufacturer: Univision Technology
+part_number_manufacturer: UG-2828GDEDF11
+product_url: https://learn.adafruit.com/adafruit-1-5-color-oled-breakout-board/downloads-and-links
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/UG-2828GDEDF11.pdf
+datasheet_note: Univision Technology preliminary SAS1-D038-A. PDF p. 7 mechanical drawing and numbering, pp.
+  8–10 interface, p. 13 DC operating limits.
+kicad:
+  symbol: Connector_Generic:Conn_01x30
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC(GND)
+    type: passive
+  pin_2:
+    number: '2'
+    name: VCC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCOMH
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDDIO
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VSL
+    type: passive
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: D7
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: D6
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: D5
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: D4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: D3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: D2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: D1/SDIN
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: D0/SCLK
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: E/RD
+    type: input
+  pin_16:
+    number: '16'
+    name: R/W
+    type: input
+  pin_17:
+    number: '17'
+    name: BS0
+    type: input
+  pin_18:
+    number: '18'
+    name: BS1
+    type: input
+  pin_19:
+    number: '19'
+    name: ~{CS}
+    type: input
+  pin_20:
+    number: '20'
+    name: D/C
+    type: input
+  pin_21:
+    number: '21'
+    name: ~{RES}
+    type: input
+  pin_22:
+    number: '22'
+    name: IREF
+    type: passive
+  pin_23:
+    number: '23'
+    name: GPIO1
+    type: passive
+  pin_24:
+    number: '24'
+    name: GPIO0
+    type: passive
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: VDD
+    type: power_out
+  pin_27:
+    number: '27'
+    name: VCI
+    type: power_in
+  pin_28:
+    number: '28'
+    name: VSS
+    type: power_in
+  pin_29:
+    number: '29'
+    name: NC
+    type: no_connect
+  pin_30:
+    number: '30'
+    name: NC(GND)
+    type: passive
+dimensions_mm:
+  length: 33.8
+  width: 48.35
+  height: 1.6
+  panel_length: 34
+  active_width: 26.855
+  active_length: 26.864
+  flex_width: 15.5
+  pitch: 0.5
+  finger_width: 0.3
+  finger_length: 3.0
+  tail_thickness: 0.3
+electrical:
+  display: SSD1351 RGB passive matrix, parallel or 3/4-wire SPI
+  vci: 2.4–3.5 V
+  vdd: Internal 2.5 V regulator. Bypass 26 to VSS.
+  vddio: 1.65 V to VCI
+  vcc: 12.5–13.5 V display rail, 13 V nominal
+drawing_handoff:
+  package_reference: Bare 128 × 128 panel. The Omron XF2M-3015-1A socket is separate.
+  dimensions: 33.8 × 34 × 1.60 mm panel, 14.35 mm flat flex extension. Tail stiffener 4 mm. 1.95 mm assembled
+    maximum with protective layers.
+  orientation: Panel front, tail down, 1 left. Board connector P$1 at right meets 30. Map socket i to panel
+    31 minus i. Verify exposed contacts before assembly.
+  marking: PDF p. 7 front has no fixed legend shown. Screen off. Omit protective film, drawing annotations
+    and variable trace codes.
+  model_reference: Unfolded flex, nominal polarizer and glass, approximate shoulder relief and adhesive. No
+    socket, cover or transport film.
+  land_pattern: Module symbol only. The 30 × 0.25 by 1.10 lands on 0.5 pitch and two hold-downs belong to the
+    board connector.
+  board_evidence: Rank 389 1.5 inch 128 × 128 board only. Reject the 1.27 inch board despite its copied value.
+    Reversing all 30 contacts gives panel 2 on 13V, 4 and 27 on 3.3 V, 13 MOSI, 14 SCK and 28 ground.
+  assembly: 13 V matches nominal. Check supply sequencing and actual panel revision. Confirm straps, memory
+    window, pin direction and folded clearance.

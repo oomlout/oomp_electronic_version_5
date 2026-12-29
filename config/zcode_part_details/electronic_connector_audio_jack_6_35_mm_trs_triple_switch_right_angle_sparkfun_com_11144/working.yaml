@@ -1,0 +1,78 @@
+taxonomy_2: connector
+taxonomy_3: audio_jack
+taxonomy_4: 6_35_mm
+taxonomy_5: trs
+taxonomy_6: triple_switch
+taxonomy_7: right_angle
+taxonomy_14: sparkfun
+taxonomy_15: com_11144
+name_readable_override: SparkFun COM-11144 6.35 mm right-angle stereo jack with three switched contacts
+manufacturer: SparkFun
+part_number_manufacturer: COM-11144
+product_url: https://www.sparkfun.com/audio-jack-1-4-stereo-right-angle.html
+datasheet_note: SparkFun listing, photos and linked JP-611 / JP-611A layout https://cdn.sparkfun.com/datasheets/Components/General/JP-611%20DD.jpg
+  saved under queue/601_1100/evidence/667/. JPEG drawing only. Use seller order COM-11144. Black nose matches
+  JP-611 appearance, factory suffix unconfirmed.
+kicad:
+  symbol: Connector_Audio:AudioJack3_Switch
+  machine_solder: OOMP_Custom:electronic_connector_audio_jack_6_35_mm_trs_triple_switch_right_angle_sparkfun_com_11144
+pins:
+  pin_S:
+    number: S
+    name: Sleeve
+    type: passive
+  pin_SN:
+    number: SN
+    name: Sleeve_NC
+    type: passive
+  pin_R:
+    number: R
+    name: Ring
+    type: passive
+  pin_RN:
+    number: RN
+    name: Ring_NC
+    type: passive
+  pin_T:
+    number: T
+    name: Tip
+    type: passive
+  pin_TN:
+    number: TN
+    name: Tip_NC
+    type: passive
+dimensions_mm:
+  length: 33.0
+  width: 15.5
+  height: 16.1
+  body_length: 21.0
+  body_height: 12.8
+  tail_length: 3.3
+  barrel_length: 9.0
+  rear_projection: 3.0
+  panel_hole: 11.0
+  lead_pitch: 6.3
+  row_pitch: 11.3
+electrical:
+  interface: 6.35 mm TRS socket
+  switching: Normally closed tip, ring and sleeve contacts open with plug insertion
+  shell: No independent shield pad
+  contact_ratings: Not specified by SparkFun listing or drawing
+drawing_handoff:
+  package_reference: Horizontal through-hole three-pole jack, switched sleeve, ring and tip. Plastic threaded
+    nose, washer and nut. JP-611 layout top view.
+  dimensions: 21 mm core plus 3 mm rear boss and 9 mm M11 × 1 nose, width 15.5. Body height 2 × 6.4 and tails
+    3.3 mm from low-resolution print. Confirm before enclosure work.
+  orientation: Socket opens toward negative X. Nose axis Y = 0. Row midpoint at +1.30 in KiCad. Lower row sleeve,
+    ring, tip from front to rear per EAGLE mapping. Opposite row normals.
+  marking: No fixed legend visible on the black frame in SparkFun product photos. Omit text.
+  model_reference: Based on JP-611 profile and SparkFun photographs. Loose hardware omitted. Spring shapes, thread rings,
+    ribs and locating posts approximate.
+  land_pattern: OOMP_Custom:electronic_connector_audio_jack_6_35_mm_trs_triple_switch_right_angle_sparkfun_com_11144.
+    Six plated 1.50 × 0.80 slots per top view. X 4.2, 10.5 and 16.8 with 11.3 row spacing. Two 2.0 NPTH at
+    X 7.4. Peg Y positions from board because drawing spacing is unclear.
+  board_evidence: TRS breakout JP1 uses COM-11144 with all normals routed. Proto Pedal JP2 and JP17 use CONN-12339
+    with SF_ID COM-11144 and normals open. All three use 1.6 round drills and 2.2 post holes at Y −4.0 and
+    +6.6. EAGLE explicitly warns footprint unproven.
+  assembly: Hold for sample continuity and fit. Verify tab sizes, contact handedness, peg offset, 11 mm panel
+    bore, PCB edge, nut and jack spacing. CONN-12339 alias unresolved.

@@ -1,0 +1,63 @@
+taxonomy_2: switch
+taxonomy_3: dip
+taxonomy_4: through_hole
+taxonomy_5: 2_position
+taxonomy_6: low_profile
+taxonomy_14: cts
+taxonomy_15: 209_2lpst
+name_readable_override: CTS 209-2LPST two-position low-profile SPST DIP switch with top tape seal
+manufacturer: CTS
+part_number_manufacturer: 209-2LPST
+product_url: https://www.ctscorp.com/Product-Series/209.htm
+datasheet_url: https://www.ctscorp.com/Files/DataSheets/Switches/DIP-Switches/CTS-Switches-DIP-209-210-Series-Datasheet.pdf
+datasheet_note: CTS Series 209/210 Rev E pp. 1–3. 209 gold, 2 positions, LP flush, S bottom seal, T top tape.
+  Blank shipping state ON, auto-insertable. DigiKey 117896.
+kicad:
+  symbol: Switch:SW_DIP_x02
+  machine_solder: Button_Switch_THT:SW_DIP_SPSTx02_Slide_6.7x6.64mm_W7.62mm_P2.54mm_LowProfile
+pins:
+  pin_1:
+    number: '1'
+    name: SW1_A
+    type: passive
+  pin_2:
+    number: '2'
+    name: SW2_A
+    type: passive
+  pin_3:
+    number: '3'
+    name: SW2_B
+    type: passive
+  pin_4:
+    number: '4'
+    name: SW1_B
+    type: passive
+dimensions_mm:
+  length: 6.55
+  width: 6.7
+  height: 7.78
+  installed_height_max: 4.58
+  pitch: 2.54
+  row_pitch: 7.62
+  terminal_length: 3.2
+electrical:
+  contacts: Two independent SPST, gold plated beryllium copper
+  actuation: 2000 cycles at 100 mA 20 V DC or 0.1 mA 5 V DC
+  initial_contact_resistance: 25 milliohms max
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: 209-2LPST only. No F or D suffix. Exclude 210 flash gold and piano mechanism.
+  dimensions: 6.55 ±0.30 x 6.70 ±0.25 mm moulding. 4.58 max seated plus 3.2 terminals. Use 7.62 PCB row spacing
+    with preformed leads.
+  orientation: Readable ON at top. 1 and 2 below sliders from left, 4 and 3 above. Rotate clockwise to KiCad
+    pin 1 upper left.
+  marking: ON, CTS and position numbers per series p. 3. Two-position arrangement inferred. Omit date code.
+    No tape in display.
+  model_reference: KiCad CTS-referenced STEP. Illustrate installed switch with short tails, 6.64 width within
+    tolerance and 6.0 total height including 2.0 below board. Not a full lead length model.
+  land_pattern: Page 3 four 0.8 drills on 2.54 by 7.62. Source 1.4096 diameter and library 1.60. Pin functions
+    1–4 and 2–3.
+  board_evidence: All three Stepoko sites explicitly name 209-2LPST. After quarter turn all holes agree. 3
+    and 4 on 5V, 1 and 2 individual. No original pin names.
+  assembly: Check setting before power and verify switch logic. Confirm top tape removal and adequate land
+    clearance.

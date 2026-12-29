@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_and_gate
+taxonomy_5: sc_70_5
+taxonomy_14: nexperia
+taxonomy_15: 74ahct1g08gw_125
+name_readable_override: Nexperia 74AHCT1G08GW,125 single two-input AND gate, TTL thresholds, SC-70-5
+manufacturer: Nexperia
+part_number_manufacturer: 74AHCT1G08GW,125
+product_url: https://www.nexperia.com/product/74AHCT1G08GW
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74AHC_AHCT1G08.pdf
+datasheet_note: Nexperia 74AHC_AHCT1G08 Rev. 10.1 pp. 2–4, 7. Exact order also verified at https://www.lcsc.com/product-detail/74-Series_NXP_74AHCT1G08GW_74AHCT1G08GW_C12493.html
+  .
+kicad:
+  symbol: 74xGxx:74AHCT1G08
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_1:
+    number: '1'
+    name: B
+    type: input
+  pin_2:
+    number: '2'
+    name: A
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: output
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2.1
+  width: 2.0
+  height: 1.1
+  body_width: 1.25
+  lead_pitch: 0.65
+electrical:
+  function: Y = A AND B. Only HH produces H. LL, LH, HL produce L.
+  supply: 4.5 to 5.5 V
+  input: 0–5.5 V. VIH ≥ 2.0 V, VIL ≤ 0.8 V. Transition time per volt ≤ 20 ns/V.
+  temperature: -40 to +125 °C
+drawing_handoff:
+  package_reference: TSSOP5 SOT353-1 SC-88A. GW,125 from LCSC C12493 and Nexperia product page. Exclude GV,
+    GZ, AHC and TI DCK codes.
+  dimensions: Fig. 6. Nominal body 2.00 × 1.25, span 2.10. Height 1.10 max.
+  orientation: Pin 1 B upper left on KiCad STEP, lower left with text readable. Rotate text clockwise 90°.
+  marking: CE per Table 2 row 74AHCT1G08GW. Omit lot codes. AE identifies the AHC variant.
+  model_reference: KiCad SC-70-5, nominal span and body, max height. Illustrative typeface.
+  land_pattern: After quarter turn 0.65 pitch. Original 0.40 × 0.70 and row spacing 1.70. KiCad 0.35 × 1.025
+    and 1.675. Check solder toe overlap.
+  board_evidence: Adafruit CH55x reboot tool IC3. 1 B TAR_D-, 2 A TAR_D+, 3 GND, 4 Y N$4 to R4, 5 +5V. DCK
+    in the generic library name conflicts with the verified LCSC manufacturer code.
+  assembly: Verify actual loading and logic swing on both target data lines, fitted part and short source land
+    overlap.
+part_number_lcsc: C12493

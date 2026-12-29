@@ -1,0 +1,77 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: bidirectional_i2c_level_translator
+taxonomy_5: vssop_8
+taxonomy_14: texas_instruments
+taxonomy_15: tca9406dcur
+name_readable_override: Texas Instruments TCA9406DCUR bidirectional two-bit I2C and SMBus level translator,
+  VSSOP-8
+manufacturer: Texas Instruments
+part_number_manufacturer: TCA9406DCUR
+product_url: https://www.ti.com/product/TCA9406/part-details/TCA9406DCUR
+datasheet_url: https://www.ti.com/lit/ds/symlink/tca9406.pdf?ts=1798449497021
+datasheet_note: TI SCPS221G pp. 5, 7, 25, 32–34. 10-Nov-2025 option addendum DCUR 3000 large reel. Package
+  finish NiPdAu or Sn per lot.
+kicad:
+  symbol: Interface:TCA9406DC
+  machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDA_B
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCCA
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDA_A
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SCL_A
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: OE
+    type: input
+  pin_7:
+    number: '7'
+    name: VCCB
+    type: power_in
+  pin_8:
+    number: '8'
+    name: SCL_B
+    type: bidirectional
+dimensions_mm:
+  length: 3.1
+  width: 2.0
+  height: 0.85
+  body_width: 2.3
+  height_max: 0.9
+  lead_pitch: 0.5
+electrical:
+  vcca: 1.65–3.6 V
+  vccb: 2.3–5.5 V
+  temperature: -40 to +85 C
+  interface: 1 MHz I2C or SMBus
+  enable: Active high, referenced to VCCA
+  moisture: MSL 1
+drawing_handoff:
+  package_reference: DCU0008A VSSOP, exclude DCT and YZP. PCA9306DCUR has different pin positions.
+  dimensions: Body 2.30 x 2.00 mm, 3.00–3.20 span, height 0.60–0.90. STEP height 0.85.
+  orientation: Index top left in pin view. Rotate lettering 270 degrees as illustrative VSSOP alignment.
+  marking: P. 25 lists (F9, NF9R) and NZ below. Use the NF9R fragment only. Line association of NZ is unclear.
+    Confirm lot before matching a physical device.
+  model_reference: KiCad DCU-sized VSSOP-8. Index dot and lead bends illustrative.
+  land_pattern: DCU0008A p. 33 example 0.85 x 0.30 at 3.10 row spacing. KiCad 1.25 x 0.35 at 2.80 spacing.
+    Check paste and bridging.
+  board_evidence: LTE Cat M1 shield U4 IC-14098. 1/8 SDA/SCL Qwiic, 4/5 cellular, 3/6 1.8 V, 7 IOREF, 2 ground.
+    0.75 x 0.25 lands at 3.30 spacing. Reel unconfirmed.
+  assembly: Keep VCCA at or below VCCB. Board enables through 1.8 V. Verify IOREF and attached Qwiic voltage
+    limits, pull-ups, bypass and rise times.

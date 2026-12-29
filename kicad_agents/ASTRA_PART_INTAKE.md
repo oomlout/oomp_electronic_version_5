@@ -1,5 +1,7 @@
 # Astra catalogue intake
 
+When the assignment is preparation only for a ranked JSON queue, follow [ranked preparation](RANKED_PREPARATION.md). That path uses saved evidence and the in-app browser, checks geometry without rendering and defers publication. The image and publication instructions below apply to a full build.
+
 For `--requests`, follow [the request inbox workflow](../REQUEST_PART.md#electronics-maintainer-only).
 Use each JSON request as the assignment and progress record. Apply the component
 checks below. Skip ranked selection, family expansion and the historical ledger.

@@ -1,0 +1,109 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: enhanced_8051
+taxonomy_5: sop_16
+taxonomy_14: wch
+taxonomy_15: ch549g
+name_readable_override: WCH CH549G enhanced 8051 USB microcontroller, SOP-16
+manufacturer: WCH
+part_number_manufacturer: CH549G
+part_number_jlcpcb: C7463184
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH549G/C7463184
+datasheet_url: https://www.wch-ic.com/download/file?id=262
+datasheet_note: WCH CH549 V1H pp. 1-5, 85-86 and 89 section 18.3. CH549G SOP16. JLCPCB C7463184 listing and
+  magnified sample in queue/301_600/evidence/480/product.jpg and photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch549g
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+pins:
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: V33
+    type: passive
+  pin_14:
+    number: '14'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: P5.7/RST
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: P5.1/DP
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: P5.0/DM
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: P3.0/RXD
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: P3.1/TXD
+    type: bidirectional
+  pin_1:
+    number: '1'
+    name: P1.1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: P1.4/UCC1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: P1.5/UCC2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: P1.6/VBUS
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: P1.7
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: P3.4/T0
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: P2.2/PWM3/INT0
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P2.4/PWM1/T2/CAP1
+    type: bidirectional
+dimensions_mm:
+  length: 6.0
+  width: 10.0
+  height: 1.8
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  memory: 64 KB flash, 256 bytes iRAM plus 2 KB xRAM
+  supply: 3.7 to 6.5 V with V33 bypassed only, or V33 tied to VDD at 3.0 to 3.6 V with USB enabled
+  interface: USB host/device, Type-C CC and PD, UART and SPI
+  bypass: 0.1 uF on VDD and on V33 at 5 V
+drawing_handoff:
+  package_reference: WCH G order 150 mil SOP16. Exclude CH548G and CH552G despite common pitch.
+  dimensions: P. 89 body 3.9 x 10, span 6.0, height 1.8, lead width 0.45 mm.
+  orientation: Pin 1 upper left. Rotate JLCPCB overhead sample clockwise for dot at upper left and legend along
+    right side.
+  marking: JLCPCB C7463184 sample photo.jpg shows CH549G after WCH logo. Retain fixed code only. Omit logo
+    and trace line. P. 89 establishes package orientation.
+  model_reference: KiCad SOIC-16 body 9.9 rather than 10 mm to retain lead pitch. Height scaled to WCH side
+    view. Lettering size and relief approximate.
+  land_pattern: 0.60 x 1.95 on 4.95 spacing in KiCad. Source 0.6604 x 1.524 on 5.6388. 1.27 pitch both. Check
+    heel and courtyard.
+  board_evidence: CH549 Type C Power Delivery U2 uses CH549G pin map including P1.1, P2.2 and P2.4 on 1,10,11.
+    12 DP, 13 DM, 14 GND, 15 +5V, 16 C2 only. Conflicting source C111292 identifies CH552G. Do not apply as
+    an alias or substitution.
+  assembly: Reject the board stock code C111292. Check installed processor, 5 V supply and V33 capacitor before
+    use. V33 must not power external loads. Verify PD firmware and CC protection.

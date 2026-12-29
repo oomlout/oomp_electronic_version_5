@@ -1,0 +1,56 @@
+taxonomy_2: fuse
+taxonomy_3: '2920'
+taxonomy_4: resettable
+taxonomy_5: 5_amp
+taxonomy_6: 30_volt
+taxonomy_14: lute
+taxonomy_15: 2920l500_30gr
+manufacturer: LUTE
+part_number_manufacturer: 2920L500/30GR
+name_readable_override: LUTE 2920L500/30GR 2920 resettable PPTC fuse, 30 V, 5 A hold, 10 A trip
+product_url: https://www.lcsc.com/product-detail/C19078763.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f4e38c8d3b6e7825ddd9cb8db7fe2aef.pdf?productCode=C19078763
+datasheet_note: LUTE 2920L Series Rev 2020 pp. 2–5 and 7–8. LCSC C19078763 photo saved in queue/301_600/evidence/512/photo.jpg.
+part_number_jlcpcb: C19078763
+kicad:
+  symbol: Device:Polyfuse
+  machine_solder: OOMP_Custom:electronic_fuse_2920_resettable_5_amp_30_volt_lute_2920l500_30gr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 7.36
+  width: 5.12
+  height: 1.3
+  maximum_length: 7.98
+  maximum_width: 5.44
+  maximum_height: 1.6
+electrical:
+  hold: 5.00 A at 25 °C, 3.32 A at 60 °C
+  trip: 10 A, 5 s maximum at 25 A under specified conditions
+  voltage: 30 V DC maximum
+  fault_current: 40 A maximum
+  resistance: 0.005 Ω minimum, R1max 0.031 Ω
+drawing_handoff:
+  package_reference: LUTE 2920L500/30GR. Exclude lower voltage variants with the same 500 marking and other
+    2920L series manufacturers.
+  dimensions: Pp. 3–4 range 6.73–7.98 × 4.80–5.44 × 1.00–1.60 mm. Rounded midpoints for display. D 0.60 and
+    E 0.30 minimum.
+  orientation: Nonpolar. Orient long axis horizontally with marking upright. PTC1 pad 1 on 24 V side.
+  marking: P. 2 specifies 500, supported by LCSC photo. Omit stylized logo above digits. Mark cannot distinguish
+    voltage.
+  model_reference: Illustrative midpoint stack, not maximum envelope. Dark laminate, warm lettering and notched
+    tin-colour end contacts from C19078763. Layer count, notch shape and metal coverage approximate.
+  land_pattern: LUTE p. 3 two 2.00 × 5.30 lands, 4.60 gap. Body envelope uses maximum extents. Adafruit uses
+    2.00 × 5.20 with same centres, within ±0.10.
+  board_evidence: Sparkle Motion WLED Friend PTC1 exact order. Series from +24V to N$13. Check source fault
+    capability, thermal rise, load and supply transients before use.
+  assembly: Check 40 A fault limit, ambient derating and 30 V DC ceiling. Allow free expansion, maximum recommended
+    paste thickness 0.25 mm.

@@ -1,0 +1,108 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: decade_counter_divider
+taxonomy_5: dip_16
+taxonomy_14: texas_instruments
+taxonomy_15: cd4017be
+name_readable_override: Texas Instruments CD4017BE CMOS decade counter with ten decoded outputs, DIP-16
+manufacturer: Texas Instruments
+part_number_manufacturer: CD4017BE
+product_url: https://www.ti.com/product/CD4017B/part-details/CD4017BE
+datasheet_url: https://www.ti.com/lit/gpn/CD4017B
+datasheet_note: Texas Instruments SCHS027C p. 1, package option addendum 18-Dec-2026 p. 7 and N package drawing
+  p. 18.
+kicad:
+  symbol: 4xxx:4017
+  machine_solder: Package_DIP:DIP-16_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: Q5
+    type: output
+  pin_2:
+    number: '2'
+    name: Q1
+    type: output
+  pin_3:
+    number: '3'
+    name: Q0
+    type: output
+  pin_4:
+    number: '4'
+    name: Q2
+    type: output
+  pin_5:
+    number: '5'
+    name: Q6
+    type: output
+  pin_6:
+    number: '6'
+    name: Q7
+    type: output
+  pin_7:
+    number: '7'
+    name: Q3
+    type: output
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: Q8
+    type: output
+  pin_10:
+    number: '10'
+    name: Q4
+    type: output
+  pin_11:
+    number: '11'
+    name: Q9
+    type: output
+  pin_12:
+    number: '12'
+    name: CARRY_OUT
+    type: output
+  pin_13:
+    number: '13'
+    name: CLOCK_INHIBIT
+    type: input
+  pin_14:
+    number: '14'
+    name: CLOCK
+    type: input
+  pin_15:
+    number: '15'
+    name: RESET
+    type: input
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 7.874
+  width: 19.177
+  height: 6.98
+  body_width: 6.35
+  maximum_seated_height: 5.08
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply: 3 to 18 V recommended
+  function: Modulo ten. Rising edge with inhibit low. Asynchronous active high reset.
+  temperature: -55 to +125 C
+  packaging: 25 per tube, NiPdAu
+drawing_handoff:
+  package_reference: 16-pin plastic DIP N MS-001 BB. CD4022B has only eight outputs. Exclude ceramic J.
+  dimensions: Body 18.92 to 19.69 by 6.10 to 6.60 mm. Seated height 5.08 maximum. Display bounds include leads.
+  orientation: Top view, notch up, pin 1 upper left. Text rotation illustrative.
+  marking: CD4017BE per p. 7. Shared with .A and E4 variants. Omit trace lines and logo.
+  model_reference: KiCad DIP-16 default with notch, formed for 7.62 row spacing. Total display height includes
+    tails.
+  land_pattern: 2.54 pitch. KiCad 7.62 rows, 0.80 drills and 1.60 pads. DIL16-KIT uses 8.382 rows, 0.8636 drills
+    and 1.905 pads. Allow lead forming and review socket fit.
+  board_evidence: SparkPunk IC6 CD4017. Q0-Q9 to STEP1-10, carry unused, inhibit grounded, clock on CLK-IN,
+    reset at R3 D1 D2 C10. Search for source DigiKey 296-2037-5-ND indicates CD4017BE listing 67253. Stock
+    field not independently readable, retain candidate status.
+  assembly: Confirm historic order and lead forming on kit. Pin 13 active high inhibit despite source ENA label.
+    Observe notch and supply orientation.

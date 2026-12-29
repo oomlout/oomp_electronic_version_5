@@ -1,0 +1,165 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: qfn_28
+taxonomy_14: silicon_labs
+taxonomy_15: cp2103_gm
+name_readable_override: Silicon Labs CP2103-GM USB to UART bridge with four GPIOs, QFN-28
+manufacturer: Silicon Labs
+part_number_manufacturer: CP2103-GM
+product_url: https://www.silabs.com/interface/usb-bridges/classic/device.cp2103
+datasheet_url: https://www.silabs.com/documents/public/data-sheets/CP2103.pdf
+datasheet_note: Silicon Labs CP2103 Rev. 1.0 pp. 1, 8–11, 16. QTE Technologies CP2103-GM product photo in queue/301_600/evidence/597/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm
+  machine_solder: OOMP_Custom:electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{RI}
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: D-
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: VIO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VDD
+    type: passive
+  pin_7:
+    number: '7'
+    name: REGIN
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VBUS
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{RST}
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: ~{SUSPEND}
+    type: output
+  pin_12:
+    number: '12'
+    name: SUSPEND
+    type: output
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: GPIO.3
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: GPIO.2
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: GPIO.1
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: GPIO.0
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: NC
+    type: no_connect
+  pin_21:
+    number: '21'
+    name: NC
+    type: no_connect
+  pin_22:
+    number: '22'
+    name: ~{CTS}
+    type: input
+  pin_23:
+    number: '23'
+    name: ~{RTS}
+    type: output
+  pin_24:
+    number: '24'
+    name: RXD
+    type: input
+  pin_25:
+    number: '25'
+    name: TXD
+    type: output
+  pin_26:
+    number: '26'
+    name: ~{DSR}
+    type: input
+  pin_27:
+    number: '27'
+    name: ~{DTR}
+    type: output
+  pin_28:
+    number: '28'
+    name: ~{DCD}
+    type: input
+  pin_29:
+    number: '29'
+    name: SGND
+    type: power_in
+  pin_30:
+    number: '30'
+    name: SGND
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.9
+  lead_pitch: 0.5
+  exposed_pad_length: 3.15
+  exposed_pad_width: 3.15
+electrical:
+  supply_voltage: VDD 3.0 to 3.6 V external or 3.3 V regulator output, VIO 1.8 V to VDD
+  interface: USB to UART with modem lines and 4 GPIOs
+  temperature: −40 to 85 °C
+drawing_handoff:
+  package_reference: CP2103-GM per p. 1. Use pin-one identifier option 1 from Fig. 3 for this SparkFun board.
+    Confirm underside option with supplier.
+  dimensions: 5 mm square QFN, height 0.80–1.00, pitch 0.50. Centre D2/E2 2.90–3.35. Additional SGND 0.435
+    square, inset 0.18 from both edges.
+  orientation: Fig. 2 upper left pin 1 RI. KiCad 29 centre SGND, 30 corner SGND. VDD passive for dual power
+    direction. NC left open.
+  marking: QTE photo.jpg shows SILABS above CP2103 with index at upper left. Omit variable lower rows. Datasheet
+    does not prescribe typography.
+  model_reference: Fig. 3 detail 1 with both ground lands. Nominal 0.55 × 0.25 leads. Index, edge finish and
+    mould radii illustrative.
+  land_pattern: Fig. 4 contacts 0.60 × 0.30 with 0.10 toe, nominal 3.15 centre, separate 0.435 corner. Four
+    1.25 mm square paste windows at 63% total coverage are a process proposal.
+  board_evidence: SparkFun CP2103 MLP28 U1. Pin 2, EXP and M grounded. 5/6 on 3.3 V, 7/8 VCC, 11 inverted suspend.
+    All GPIO and UART pins match Fig. 2. 1.0 × 0.30 lands on 5.00 centres. EXP 2.7 square below minimum device
+    paddle.
+  assembly: Review centre coverage, paste, supply decoupling and actual package option before assembly. Ground
+    pin 2 and both SGND lands. Avoid external drive of VDD when using REGIN.

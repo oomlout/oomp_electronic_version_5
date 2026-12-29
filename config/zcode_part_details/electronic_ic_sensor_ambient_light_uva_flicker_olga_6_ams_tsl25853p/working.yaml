@@ -1,0 +1,67 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light_uva_flicker
+taxonomy_5: olga_6
+taxonomy_14: ams
+taxonomy_15: tsl25853p
+name_readable_override: ams TSL25853P ambient light, UVA and flicker sensor, OLGA-6
+manufacturer: ams
+part_number_manufacturer: TSL25853P
+product_url: https://ams-osram.com/products/sensor-solutions/ambient-light-color-spectral-proximity-sensors/ams-tsl2585-light-sensor-with-uva-detection
+datasheet_url: https://look.ams-osram.com/m/7899f3742d5a3f00/original/TSL2585-Miniature-Ambient-Light-Sensor-with-UV-and-Light-Flicker-Detection.pdf
+datasheet_note: ams OSRAM DS001043 v5-00 PDF pp. 5–6, 9, 73–74, 79 (printed pages one lower). Manufacturer
+  image in queue/301_600/evidence/591/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_uva_flicker_olga_6_ams_tsl25853p
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_uva_flicker_olga_6_ams_tsl25853p
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VSYNC/GPIO
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: VSS
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: INT
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 2.0
+  width: 1.0
+  height: 0.35
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 1.7 to 1.98 V, 1.8 V typical
+  interface: I²C 0x39, VDD/IO 1.62 to 3.3 V, open-drain INT and VSYNC/GPIO
+  temperature: −30 to 85 °C free air
+drawing_handoff:
+  package_reference: TSL25853P 10000 per reel Fig. 100, Q65114A1301. Board does not specify reel quantity.
+    Exclude 1000-unit PM suffix.
+  dimensions: Fig. 95. 2.00 × 1.00 × 0.35 ±0.075 mm. Clear mould over die and six bond wires. ENEPIG copper
+    alloy lands, 0.07 mm pin 1 chamfer.
+  orientation: Figs. 3 and 95. Top view bonds left, photodiodes right, VDD upper right. Turn counterclockwise
+    90° for vertical footprint with optical end up and VDD upper left.
+  marking: Clear optical face without printed legend in Fig. 95 and ams photo.webp. Retain photodiode array
+    and underside pin-one bevel. Do not add lettering.
+  model_reference: Figs. 3 and 95 and product photo. Six spectral filters and wires illustrated. Clear cover
+    represented by a glossy perimeter to expose the die. Interior heights, pads, wire arcs and colours approximate.
+  land_pattern: Fig. 96 and Adafruit OLGA6_2X1. Lands 0.275 × 0.400, pitch 0.650, row centres 0.525. Use board
+    rectangular pad 1, not the suggested clipped corner. Mark pin 1 on silk.
+  board_evidence: Adafruit TSL2585 U2 matches both rows. Pin 1 1.8 V, 2 SYNC_3V, 3 GND, 4 SCL_2V, 5 INT_3V,
+    6 SDA_2V.
+  assembly: Check 1.8 V supply bypass, pullups and translation on all four signal pins. Keep optical area clear
+    and review pin-one orientation before reflow.

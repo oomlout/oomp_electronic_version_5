@@ -1,0 +1,63 @@
+taxonomy_2: capacitor
+taxonomy_3: 5_mm_diameter
+taxonomy_4: 5_8_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 22_micro_farad
+taxonomy_7: 35_volt
+taxonomy_14: panasonic
+taxonomy_15: eeefk1v220r
+name_readable_override: Panasonic EEEFK1V220R 22 µF 35 V FK series C case surface mount aluminum electrolytic
+  capacitor
+manufacturer: Panasonic
+part_number_manufacturer: EEEFK1V220R
+part_number_jlcpcb: C336199
+product_url: https://www.lcsc.com/product-detail/C336199.html
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+datasheet_note: Panasonic FK type V catalogue pp. 47 and 49. Case C, 35 V, 22 µF, R order on p. 49. Reused
+  the family PDF from rank 18. Exact LCSC C336199 photo in queue/601_1100/evidence/696/photo.jpg.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_SMD:CP_Elec_5x5.8
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  diameter: 5
+  height: 5.8
+  base_length: 5.3
+  base_width: 5.3
+  terminal_span_max: 6.5
+  lead_width: 0.65
+  terminal_gap: 1.5
+electrical:
+  capacitance: 22 µF ±20% at 120 Hz and 20 °C
+  voltage: 35 V DC
+  ripple_current: 160 mA RMS at 100 kHz and 105 °C
+  impedance: 0.70 Ω at 100 kHz and 20 °C. No separate ESR rating.
+  dissipation_factor: 0.12 at 120 Hz and 20 °C
+  temperature: −55 to +105 °C
+  endurance: 2000 hours at 105 °C
+drawing_handoff:
+  package_reference: SMD FK type V size C, 35 V 22 µF row.
+  dimensions: Diameter 5 ±0.5 mm, height 5.8 ±0.3 mm. Base 5.3 ±0.2 mm square, terminal span 6.5 mm maximum.
+  orientation: KiCad pad 1 positive left, 2 negative right. Rotate print example 180° to keep the negative
+    bar aligned with pad 2.
+  marking: P. 47 and C336199 photo show 22 above V FK and a lead-free dot. V codes 35 V. Omit the variable
+    lot line. Approximate black print and dot spacing.
+  model_reference: KiCad CP_Elec_5x5.8 native scale. Print on the flat metal top to the left of the negative
+    sector.
+  land_pattern: KiCad 3 × 1.6 lands at 4.4 mm centres. PANASONIC_C positive on right, rotate KiCad 180° locally.
+    Adafruit pads 2.6 × 1.4 on 4.10 centres. SparkFun 2.20 × 0.65 on 3.70 centres with midpoint (0.05, 0.20)
+    in KiCad axes.
+  board_evidence: Adafruit I2C 8-channel solenoid driver C4 V+ to GND R180. SparkFun DC-DC converter breakout
+    C2 VIN to GND R270. SparkFun package description says E but 5.2 mm outline and name indicate C. FK is a
+    candidate.
+  assembly: Verify polarity, solenoid transient margin, ripple and reflow group (1). Review C2 before use.
+    Its land width equals nominal terminal width with no allowance for tolerance. Confirm toe coverage and
+    centre offset.

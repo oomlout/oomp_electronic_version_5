@@ -1,0 +1,85 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: proximity_ambient_light
+taxonomy_5: vdfn_10
+taxonomy_14: vishay
+taxonomy_15: vcnl4020_gs08
+manufacturer: Vishay
+part_number_manufacturer: VCNL4020-GS08
+name_readable_override: Vishay VCNL4020 16-bit proximity and ambient light sensor with IR emitter
+product_url: https://www.vishay.com/en/product/83476/
+datasheet_url: https://www.vishay.com/docs/83476/vcnl4020.pdf
+datasheet_note: Vishay 83476 pp. 1–3, 5, 14. GS08 tape and reel MOQ 3300. GS18 is different packing.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08
+  machine_solder: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: IR_ANODE
+    type: passive
+  pin_2:
+    number: '2'
+    name: SDA
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: INT
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: IR_CATHODE
+    type: passive
+dimensions_mm:
+  length: 4.9
+  width: 2.4
+  height: 0.83
+  pitch: 0.685
+  row_spacing: 2.0
+electrical:
+  supply: VDD 2.5 to 3.6 V, IR anode 2.5 to 5 V
+  temperature: -25 to +85 C
+  interface: I2C 1.7–5 V high, interrupt open drain
+  resolution_bits: 16
+  moisture: MSL 4
+drawing_handoff:
+  package_reference: Asymmetric surface mount optics, 10 lands. VDFN-10 is source shorthand. No generic DFN
+    substitution.
+  dimensions: Drawing 6.550-5319, 4.90 x 2.40 x 0.83. Window centres 0.69, 2.03 and 4.15 from left.
+  orientation: Model as p. 14 with emitter left, pin 1 lower left, text below windows. Rotate clockwise for
+    footprint with pin 1 at upper left.
+  marking: VCNL42 only per p. 1 and https://cdn-shop.adafruit.com/970x728/5810-04.jpg . Remaining characters
+    vary. Omit them and the packing suffix.
+  model_reference: P. 14 and manufacturer photograph. Filter depth, corner radii, edge metal, leadframe outline
+    and ink placement approximate.
+  land_pattern: P. 14 proposed footprint rotated clockwise. Two rows 2.0 apart. Left centres -1.80 to +0.94
+    at 0.685. Right 6 to 10 at +1.83, +1.15, +0.15, -0.50, -1.665. Width 0.83 on 10 vs 0.40, depth 0.80.
+  board_evidence: Adafruit 5810 U1 exact MP field. All ten rotated pads match. 1 VCC, 5 regulated 3.3 V. Both
+    grounds grounded. NC 6 and 7 open. Cathode brought to JP2 only. I2C and INT pulled up.
+  assembly: Leave 6 and 7 unconnected and do not drive 10. Check VCC and pull-ups, optical isolation, clearances,
+    MSL4 handling and cover glass.

@@ -1,0 +1,68 @@
+taxonomy_2: ic
+taxonomy_3: optocoupler
+taxonomy_4: schmitt_trigger
+taxonomy_5: smdip_6
+taxonomy_14: onsemi
+taxonomy_15: h11l1sm
+manufacturer: onsemi
+part_number_manufacturer: H11L1SM
+name_readable_override: onsemi H11L1SM Schmitt trigger optocoupler SMDIP-6
+product_url: https://www.onsemi.com/products/standard-products/optocouplers/photo-buffers/h11l1m
+datasheet_url: https://www.onsemi.com/pdf/datasheet/h11l3m-d.pdf
+datasheet_note: onsemi H11L3M/D pp. 1, 3, 5 and 7. H11L1SM SMT tube of 50, distinct from SR2M reel, option
+  V, H11L1M DIP and other thresholds H11L2/3.
+kicad:
+  symbol: Isolator:H11L1
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: passive
+  pin_2:
+    number: '2'
+    name: K
+    type: passive
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: VO
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 9.17
+  width: 8.51
+  height: 4.0
+  body_width: 6.35
+  body_height: 3.4
+  pitch: 2.54
+  height_max: 4.8
+electrical:
+  supply_voltage: 3 to 15 V
+  threshold: On current up to 1.6 mA at 5 V, 270 ohm load and 25 C
+  isolation: 4170 VAC RMS one minute
+  output: Open collector, inverting
+drawing_handoff:
+  package_reference: Case 646BY SMT lead bend, six leads.
+  dimensions: 8.51 by 6.35 mould, 3.4 thick, standoff min 0.38, overall height max 4.8. Lead span 8.43 to 9.90.
+    Pitch 2.54.
+  orientation: Top view pin one upper left. Rotate p. 1 marking diagram clockwise 90 degrees.
+  marking: P. 1 fixed H11L1. Exclude logo, optional V, date and assembly data.
+  model_reference: Nominal 9.17 span and representative standoff 0.60 and lead bends. KiCad W9.53 STEP has
+    shorter body.
+  land_pattern: P. 7 recommended SMT pads 1.525 by 1.78 on 9.015 centres at pitch 2.54. Stock W9.53 differs.
+  board_evidence: Adafruit MIDI FeatherWing OK2 DIL6-SMD. 1 A N$33, 2 K IN_SINK, 3 NC open, 4 VO MIDI_RX, 5
+    GND, 6 VCC 3.3V. Source pads 1.78 by 1.52 before rotation, rows 9.29 apart.
+  assembly: Candidate only. Confirm transposed H11LMS1 device value and manufacturer. Check row spacing and
+    solder margins. Provide external pull-up at VO. Check isolation spacing separately.

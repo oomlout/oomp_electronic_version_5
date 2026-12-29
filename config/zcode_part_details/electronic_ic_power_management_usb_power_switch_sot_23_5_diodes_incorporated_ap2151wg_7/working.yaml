@@ -1,0 +1,61 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: usb_power_switch
+taxonomy_5: sot_23_5
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap2151wg_7
+name_readable_override: Diodes Incorporated AP2151WG-7 active-high USB power switch, 500 mA, SOT-23-5
+manufacturer: Diodes Incorporated
+part_number_manufacturer: AP2151WG-7
+product_url: https://www.diodes.com/part/view/AP2151
+datasheet_url: https://www.diodes.com/datasheet/download/AP2141-51.pdf
+datasheet_note: Diodes Incorporated AP2141/AP2151 DS31562 Rev. 10-2 Jan 2017 pp. 1-4, 12-13, 15-16. AP2151WG-7
+  from active-high single channel W package row.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_usb_power_switch_sot_23_5_diodes_incorporated_ap2151wg_7
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_5:
+    number: '5'
+    name: IN
+    type: power_in
+  pin_4:
+    number: '4'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_1:
+    number: '1'
+    name: OUT
+    type: power_out
+  pin_3:
+    number: '3'
+    name: ~{FLG}
+    type: open_collector
+dimensions_mm:
+  length: 2.8
+  width: 3.0
+  height: 1.1
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  input_voltage: 2.7 to 5.5 V
+  current: 500 mA recommended maximum continuous, 800 mA typical limit
+  enable: Active high
+  flag: Active low open drain
+  packaging: Green, 3000 per 7 inch reel
+drawing_handoff:
+  package_reference: SOT25 W single-channel. AP2141 is active low. Exclude six-pad FM despite same HS code.
+  dimensions: P. 15 span C 2.7-3.0, H 2.9-3.1, body width B 1.5-1.7, height K 1.0-1.3 mm.
+  orientation: P. 13 top with three pins below. Rotate clockwise for upper left pin 1.
+  marking: HS per p. 13 SOT25 table. Keep left-hand code only and omit year, week and green site character.
+  model_reference: KiCad SOT-23-5 scaled to nominal height and length. Index and bends illustrative.
+  land_pattern: Pitch 0.95. P. 16 suggests 0.8 x 0.55 at 2.4. KiCad 1.325 x 0.6 at 2.275. Source 1.2 x 0.55
+    at 2.6002. Check heel and stencil.
+  board_evidence: SparkFun Spectacle Director U1 IC-13587 AP2151W. OUT1 to VOUT C6 C7 J2, GND2, FLG3 to A4
+    and R2, EN4 to A3 and R1, IN5 V_USB from F1. Reel inferred from W row, historical assembly unknown.
+  assembly: Enable active high. Confirm fault pull-up supply, input bypass and output capacitance. Limit continuous
+    load to 0.5 A and verify hot-plug and thermal performance.

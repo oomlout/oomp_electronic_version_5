@@ -1,0 +1,60 @@
+taxonomy_2: battery_holder
+taxonomy_3: cr2032
+taxonomy_4: through_hole
+taxonomy_5: 2_leg
+taxonomy_14: keystone_electronics
+taxonomy_15: '3003'
+name_readable_override: Keystone 3003 low profile 20 mm through-hole CR2032 coin cell retainer
+manufacturer: Keystone Electronics
+part_number_manufacturer: '3003'
+product_url: https://www.digikey.com/en/products/detail/keystone-electronics/3003/227448
+datasheet_url: https://www.keyelco.com/userAssets/file/K75p10.pdf
+datasheet_note: Keystone K75 p. 10 Fig. 2, item 3003. Drawing 3003 rev N via DigiKey 36-3003-ND in queue/601_1100/evidence/695/drawing.pdf.
+  Exact clip candidate, neither board specifies the manufacturer.
+kicad:
+  symbol: Device:Battery_Cell
+  machine_solder: OOMP_Custom:electronic_battery_holder_cr2032_through_hole_2_leg_keystone_electronics_3003
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 22.61
+  width: 19.86
+  height: 6.73
+  above_board: 3.96
+  stock_thickness: 0.25
+  leg_pitch: 21.11
+  tab_width: 1.57
+  hole_diameter: 1.85
+  cell_diameter: 20.0
+  cell_thickness: 3.2
+electrical:
+  contacts: Positive through both legs. Negative via PCB land. No separate current rating established.
+  material: Tin-nickel plated phosphor bronze
+  cells: One BR2020, CR2020, CR2025, DL2025 or CR2032 per K75 p. 10
+  temperature: −45 to +130 °C for the retainer only
+drawing_handoff:
+  package_reference: Keystone 3003 Fig. 2 two-leg low-profile retainer. Cell sold separately. Exclude lower
+    3027.
+  dimensions: Rev N. Across spring legs 22.61 ±0.38 mm, depth 19.86, height 3.96 over PCB, total 6.73. Two
+    tabs 1.57 ±0.15 wide.
+  orientation: View from above with the insertion scallop at top and stop at bottom. Cell positive up against
+    clip. Both PTHs pin 1. Centre contact pin 2 negative.
+  marking: Through-cut plus near stop per rev N and DigiKey image, modelled as a physical aperture. No ink
+    or separate decal.
+  model_reference: Empty retainer, paired sprung tongues and bent snap feet per drawing. Curves, tongue deflection,
+    corner radii and plating appearance approximate.
+  land_pattern: Rev N holes Ø1.85 on 21.11 centres. Ø2.78 lands from kit size. Minimum 3.96 mm square negative
+    contact fits inside the Ø6.35 mm exposed circle. Keep disc free of paste.
+  board_evidence: LilyMini Proto BAT1 (BATT-11519) has Ø1.8542 holes at 21.1074, Ø6.35 ground disc, BATT3V
+    legs and bottom-only mask openings. TIMESQUARE BATT uses VCC legs, Ø2 holes at 21.336 and Ø10.16 ground
+    disc. Both layouts support positive up.
+  assembly: Confirm mask and no paste beneath cell, flush seating, insulation from positive annuli and cell
+    access. Standard footprint opens both sides of PTHs. Trial-fit TIMESQUARE to verify spring retention with
+    wider holes and pitch.

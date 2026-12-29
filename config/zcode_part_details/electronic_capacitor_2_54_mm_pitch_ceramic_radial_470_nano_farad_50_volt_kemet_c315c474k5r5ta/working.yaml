@@ -1,0 +1,60 @@
+taxonomy_2: capacitor
+taxonomy_3: 2_54_mm_pitch
+taxonomy_4: ceramic
+taxonomy_5: radial
+taxonomy_6: 470_nano_farad
+taxonomy_7: 50_volt
+taxonomy_14: kemet
+taxonomy_15: c315c474k5r5ta
+name_readable_override: KEMET C315C474K5R5TA 470 nF 50 V ±10% X7R radial ceramic capacitor
+manufacturer: KEMET
+part_number_manufacturer: C315C474K5R5TA
+product_url: https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125
+datasheet_url: https://yageogroup.com/content/datasheet/asset/file/KEM_C1050_GOLDMAX_X7R
+datasheet_note: Yageo KEMET Goldmax C1050_GOLDMAX_X7R dated 8/5/2025 pp.1–3,6,15. Exact order on DigiKey 3726125.
+  SparkPunk guide and assembly photo in queue/601_1100/evidence/776.
+kicad:
+  symbol: Device:C
+  machine_solder: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 3.81
+  width: 10.14
+  height: 2.54
+  body_height: 3.14
+  body_thickness: 2.54
+  body_length: 3.81
+  lead_diameter: 0.51
+  lead_pitch: 2.54
+  lead_length: 7.0
+electrical:
+  capacitance: 470 nF ±10%
+  voltage_dc_v: 50
+  dielectric: X7R
+  operating_temperature: −55 to +125 °C
+  polarity: Nonpolar
+  lead_finish: Matte tin
+  packaging: Bulk bag
+drawing_handoff:
+  package_reference: C315 straight radial, Goldmax 300 X7R. Order codes on p1 and capacitance table p6.
+  dimensions: P3 maximum body 3.81 × 3.14 × 2.54. 2.54 ±0.78 centres and Ø0.51 +0.10/−0.025 wires, 7 mm minimum
+    free length. Check seated height separately.
+  orientation: Nonpolar. Value side faces viewer with leads down. Mount upright.
+  marking: KEMET p15 C31X back shows rated capacitance code, 474 per p6. Front K5K per pp1,15 is hidden. No
+    lot code. SparkPunk guide independently specifies 474.
+  model_reference: Goldmax p3 outline and p15 yellow epoxy. Reuse C315 display geometry at maximum body, minimum
+    leads. Approximate dip and print. DigiKey stock image represents another dielectric.
+  land_pattern: KiCad rectangular 4.0 × 2.5 envelope, Ø0.8 at 2.5 pitch. Allow 2.54 thickness and check lead
+    spread. KIT board Ø1.016 on 2.794 centres gives nominal 0.127 shift per lead.
+  board_evidence: SparkPunk C4 CAP-09152 connects IC1 pins 8 and 12 and R4 to ground through 0.47 µF. SparkFun
+    kit specifies one 474 ceramic and a 9 V battery. Guide photo circles this site.
+  assembly: Candidate only. Original manufacturer and dielectric unknown. Check voltage dependence and tolerance
+    for oscillator timing, formed lead fit and bottom-only kit mask.

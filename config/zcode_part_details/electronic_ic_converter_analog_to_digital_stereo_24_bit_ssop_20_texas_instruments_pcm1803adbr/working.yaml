@@ -1,0 +1,126 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_stereo_24_bit
+taxonomy_5: ssop_20
+taxonomy_14: texas_instruments
+taxonomy_15: pcm1803adbr
+name_readable_override: Texas Instruments PCM1803ADBR 24-bit 96 kHz stereo audio ADC SSOP-20
+manufacturer: Texas Instruments
+part_number_manufacturer: PCM1803ADBR
+product_url: https://www.ti.com/product/PCM1803A/part-details/PCM1803ADBR
+datasheet_url: https://www.ti.com/lit/gpn/PCM1803A
+datasheet_note: TI SLES142B pp. 1, 3–4, 19–20, 22, 27–29 and SparkFun BOB-09365 README with image 09365-01
+  saved at queue/301_600/evidence/533/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_stereo_24_bit_ssop_20_texas_instruments_pcm1803adbr
+  machine_solder: Package_SO:SSOP-20_5.3x7.2mm_P0.65mm
+pins:
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+  pin_1:
+    number: '1'
+    name: VINL
+    type: input
+  pin_2:
+    number: '2'
+    name: VINR
+    type: input
+  pin_3:
+    number: '3'
+    name: VREF1
+    type: passive
+  pin_4:
+    number: '4'
+    name: VREF2
+    type: passive
+  pin_7:
+    number: '7'
+    name: ~{PDWN}
+    type: input
+  pin_8:
+    number: '8'
+    name: BYPAS
+    type: input
+  pin_9:
+    number: '9'
+    name: TEST
+    type: input
+  pin_6:
+    number: '6'
+    name: AGND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: SCKI
+    type: input
+  pin_10:
+    number: '10'
+    name: LRCK
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: BCK
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: DOUT
+    type: output
+  pin_16:
+    number: '16'
+    name: OSR
+    type: input
+  pin_17:
+    number: '17'
+    name: FMT0
+    type: input
+  pin_18:
+    number: '18'
+    name: FMT1
+    type: input
+  pin_19:
+    number: '19'
+    name: MODE0
+    type: input
+  pin_20:
+    number: '20'
+    name: MODE1
+    type: input
+  pin_13:
+    number: '13'
+    name: DGND
+    type: power_in
+dimensions_mm:
+  length: 7.2
+  width: 5.3
+  height: 2.0
+  maximum_height: 2.0
+  lead_pitch: 0.65
+  overall_width_across_leads: 7.8
+electrical:
+  supply: 4.5–5.5 V analog, 2.7–3.6 V digital
+  temperature: Recommended −25 to +85 °C, order addendum −40 to +85 °C
+  inputs: Stereo single-ended, 3 Vpp full scale
+  sample_rate: 32–96 kHz
+  clock: 8.192–49.152 MHz
+drawing_handoff:
+  package_reference: DB0020A NiPdAu reel 2000 selected. PCM1803ADB tube also listed. README specifies A revision
+    despite PCM1803SMD board library.
+  dimensions: Body 6.9–7.5 × 5.0–5.6, 7.4–8.2 lead span, 2 maximum height. Lead width 0.22–0.38.
+  orientation: Pin one VINL is upper left in vertical footprint and lower left with text upright, as on SparkFun
+    photo.
+  marking: PCM1803A per TI p. 22. Photo supports direction and line layout. Omit Burr-Brown logo and trace
+    row.
+  model_reference: KiCad SSOP-20 with height scaled from 2.1 to 2.0 to stay within DB maximum. Index and lettering
+    approximate.
+  land_pattern: DB example 1.85 × 0.45 at 7.0 centres. KiCad 1.90 × 0.40 at 7.0. SparkFun rotated 90° clockwise
+    relative to KiCad, 1.50 × 0.40 at 7.25. Review toe and heel.
+  board_evidence: BOB-09365 U3 matches VINL/R, VREF1 C13/14, VREF2 C11/12, 5 V and analog GND, PDWN and BPAS,
+    TEST to DGND, LRCK/BCK/DOUT, DGND and 3V3, SCKI U4.3, OSR GND, FMT0/1 and MD0/1. Carrier unconfirmed.
+  assembly: Tie TEST to DGND, verify SJ3 joins grounds within ±0.1 V. Check MODE and FMT straps, clock and
+    power-down state. Decouple both reference pins to AGND.

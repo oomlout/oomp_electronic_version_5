@@ -1,0 +1,54 @@
+taxonomy_2: sensor
+taxonomy_3: ambient_light
+taxonomy_4: phototransistor
+taxonomy_5: reverse_mount
+taxonomy_14: everlight
+taxonomy_15: pt26_21c_tr8
+manufacturer: Everlight
+part_number_manufacturer: PT26-21C/TR8
+name_readable_override: Everlight PT26-21C/TR8 reverse mount phototransistor
+product_url: https://www.lcsc.com/product-detail/C73930.html
+datasheet_url: https://everlightamericas.com/datasheets/DPT-0000247.pdf
+datasheet_note: Everlight DPT-0000247 Rev 6 pp. 1–3. PT26-21C/TR8 drawing and header control over inconsistent
+  B in prose. Adafruit badge photos in queue/301_600/evidence/523.
+part_number_jlcpcb: C73930
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8
+  machine_solder: OOMP_Custom:electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: E
+    type: passive
+  pin_2:
+    number: '2'
+    name: C
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 1.6
+  height: 1.9
+  substrate_thickness: 0.3
+  lens_diameter: 1.6
+  board_hole_diameter: 2.5
+electrical:
+  peak_response: 940 nm
+  photocurrent: 0.3 mA min, 2.6 mA typ at VCE 5 V and 1 mW/cm²
+  absolute_limits: VCEO 30 V, VECO 5 V, IC 20 mA, 75 mW
+  temperature: −25 to +85 °C
+drawing_handoff:
+  package_reference: Two-terminal reverse mount with clear dome. C73930 listing category is misleading. Check
+    ordered suffix before assembly.
+  dimensions: 3.2 × 1.6 × 1.9 overall, ±0.1 unless specified. Lens diameter 1.6. Carrier thickness 0.30.
+  orientation: Seen from solder side, emitter 1 left and collector 2 right. Dome faces down through unplated
+    hole.
+  marking: P. 2 collector mark and source_photo.png support green rear tab pointing toward 2. No lettering.
+  model_reference: Lens profile, green ink edges, wrap thickness and finishes illustrative. pinout.png confirms
+    sensor window.
+  land_pattern: P. 2 Ø2.5 NPTH. Pads 0.75 × 1.6 moved outward 0.10 each from ±1.625 for 0.10 nominal hole clearance.
+    Confirm pad overlap and drill tolerances with fabricator.
+  board_evidence: BLM badge U2 ALS-PT26-21C has 1 LIGHT, 2 +3V3. Board uses Ø2.4 with overlapping 1.5 × 1.6
+    lands and no automatic paste. Confirm populated order before linking.
+  assembly: Review aperture and reflow versus p. 2 and badge stencil. Avoid lens obstruction. Response peaks
+    in IR and requires calibration for lux.

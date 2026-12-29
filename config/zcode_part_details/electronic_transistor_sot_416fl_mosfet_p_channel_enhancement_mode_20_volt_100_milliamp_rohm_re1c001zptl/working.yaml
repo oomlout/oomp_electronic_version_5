@@ -1,0 +1,68 @@
+taxonomy_2: transistor
+taxonomy_3: sot_416fl
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 20_volt
+taxonomy_8: 100_milliamp
+taxonomy_14: rohm
+taxonomy_15: re1c001zptl
+name_readable_override: ROHM RE1C001ZPTL −20 V 100 mA P-channel MOSFET in SOT-416FL
+manufacturer: ROHM
+part_number_manufacturer: RE1C001ZPTL
+part_number_jlcpcb: C703629
+product_url: https://www.lcsc.com/product-detail/C703629.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/8a63636740c5b3aa33f280a5cc0dbecb.pdf?productCode=C703629
+datasheet_note: ROHM RE1C001ZP Rev.001 2016-07-27 via C703629. TL, RX, ratings and GSD p. 1, electrical limits
+  p. 2. P. 10 depicts different EMT3 gull wings. Use EMT3F package drawing in RE1C002UNTCL p. 10 (rank 9) for
+  illustration only. See queue/601_1100/evidence/646/ for DigiKey listing, photo and related EMT3 marking note.
+kicad:
+  symbol: Transistor_FET:Q_PMOS_GSD
+  machine_solder: OOMP_Custom:electronic_transistor_sot_416fl_mosfet_p_channel_enhancement_mode_20_volt_100_milliamp_rohm_re1c001zptl
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 1.6
+  height: 0.75
+  body_width: 0.86
+  terminal_pitch: 0.5
+  outer_lead_spacing: 1.0
+electrical:
+  drain_source_voltage: −20 V
+  gate_source_voltage: ±10 V
+  continuous_drain_current: ±100 mA at 25 °C
+  gate_threshold: −0.3 to −1.0 V at −100 µA
+  on_resistance: 3.8 Ω maximum at −4.5 V and −100 mA or 40 Ω at −1.2 V and −1 mA, pulsed
+  power_dissipation: 150 mW on reference lands at 25 °C
+  maximum_junction_temperature: 150 °C
+drawing_handoff:
+  package_reference: EMT3F, SC-89, SOT-416FL per p. 1 and exact DigiKey listing RE1C001ZPTLCT-ND. 3000 per
+    180 mm TL reel. Resolve inconsistent p. 10 EMT3 drawing with manufacturer before production.
+  dimensions: ROHM EMT3F package from RE1C002UN p. 10. Body 1.50–1.70 × 0.76–0.96 mm, span 1.50–1.70 mm, height
+    0.65–0.85 mm. No reliance on conflicting EMT3 outline for flat leads.
+  orientation: Top view paired leads below. Gate 1 lower left, source 2 lower right, drain 3 above. Gate protection
+    and body diode per p. 1.
+  marking: RX on p. 1 and C703629 photograph, paired leads down. Omit additional production marks. Related
+    EMT3 marking note shows production dots at right. Position, tone and lettering approximate.
+  model_reference: Reuse rank 9 ROHM EMT3F midpoint geometry for display. Flat leads based on exact product
+    photo and p. 1. Different transistor and electrical ratings.
+  land_pattern: Use RP2350 0.46 × 0.65 lands on rows 1.15 mm apart, paired gates and sources 1.0 apart. Engineering
+    selection. Terminal position diagrams are not stencil recommendations.
+  board_evidence: TRANS-15421 Q1 on three SparkFun boards. nRF9160 explicitly names order, RTC_INT gate and
+    VSYS source, 0.254 × 0.4826 lands on 1.4224 rows. RP2350 BAT_SW gate and 3.3 V source, original MR180 backside
+    explains mirrored Y. MicroMod SNO uses P1 and P2 tied to EXT_RESET, P3 RESET_N, 1.10 row spacing and 0.40/0.50
+    × 0.70 lands.
+  assembly: Review source and gate tie and body diode function on SNO. Check nRF9160 pad overlap, RP2350 board
+    side, stencil and the precise package before assembly. Do not assume full enhancement at threshold.

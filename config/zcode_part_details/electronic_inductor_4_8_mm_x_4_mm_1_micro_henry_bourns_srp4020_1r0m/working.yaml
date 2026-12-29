@@ -1,0 +1,54 @@
+taxonomy_2: inductor
+taxonomy_3: 4_8_mm_x_4_mm
+taxonomy_4: 1_micro_henry
+taxonomy_14: bourns
+taxonomy_15: srp4020_1r0m
+name_readable_override: Bourns SRP4020-1R0M 1 µH shielded flat-wire power inductor, 5 A (obsolete)
+manufacturer: Bourns
+part_number_manufacturer: SRP4020-1R0M
+product_url: https://www.digikey.com/en/products/detail/bourns-inc/SRP4020-1R0M/2424828
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/572/SRP4020.pdf
+datasheet_note: Bourns SRP4020 rev 04/10 pp. 1–3 and discontinuation IC1687 December 2016 via DigiKey. Original
+  variant for NDUC-12274.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_4_8_mm_x_4_mm_1_micro_henry_bourns_srp4020_1r0m
+pins:
+  pin_1:
+    number: '1'
+    name: '~'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '~'
+    type: passive
+dimensions_mm:
+  length: 4.8
+  width: 4.0
+  height: 2.0
+  body_length: 4.0
+  terminal_width: 0.6
+  terminal_length: 0.8
+electrical:
+  inductance: 1 µH ±20% at 100 kHz, 0.25 V
+  rms_current: 5 A for 40 °C rise
+  saturation_current: 6 A at 20% inductance drop
+  dcr: 21.6 mΩ max
+  operating_temperature: −55 to +125 °C including rise
+  lifecycle: Obsolete, last shipment deadline 2019-06-30
+drawing_handoff:
+  package_reference: Bourns SRP4020 moulded iron core, enamelled copper flat wire, Cu/Sn terminals. Original
+    version without TA.
+  dimensions: Core 4.0 ±0.2 mm square. Use 4.8 maximum over terminals and 2.0 max height. Terminal width 0.6
+    ±0.3, length 0.8 ±0.3 mm.
+  orientation: Nonpolar device. Top read left to right between end contacts, board P$1 left.
+  marking: SparkFun Pi Block annotated top photo shows 1R0 at L1, consistent with the 1R0 row and family marking
+    format. Low resolution. DigiKey photo and Bourns drawing show 2R2 as a family example only.
+  model_reference: Bourns p. 1 nominal body at maximum terminal span and height. Fold geometry, leg thickness,
+    print density and corners illustrative.
+  land_pattern: Bourns p. 1 recommended span 6.0 and gap 2.2 imply two 1.9 × 1.5 lands at ±2.05. Both EAGLE
+    packages use 1.5 × 1.9 rotated 90°.
+  board_evidence: NDUC-12274 L1. Edison Pi Block pad P$1 to U4.2 TPS62065 via N$19, P$2 to VSYS. Pioneer IoT
+    Shield P$1 to U5.2 TPS62065 via N$32, P$2 to VCC.
+  assembly: Obsolete. IC1687 names SRP4020TA-1R0M as a suggestion and specifically warns of form, fit and function
+    differences. Qualify separately. Check peak current, rise and switching loop.

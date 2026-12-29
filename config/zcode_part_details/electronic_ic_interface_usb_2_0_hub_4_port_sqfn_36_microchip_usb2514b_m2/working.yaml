@@ -1,0 +1,195 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_2_0_hub_4_port
+taxonomy_5: sqfn_36
+taxonomy_14: microchip
+taxonomy_15: usb2514b_m2
+name_readable_override: Microchip USB2514B/M2 four-port high-speed USB 2.0 hub controller, SQFN-36
+manufacturer: Microchip
+part_number_manufacturer: USB2514B/M2
+product_url: https://www.microchip.com/en-us/product/USB2514B
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf
+datasheet_note: Microchip DS00001692C p. 9 figure 3-3, pp. 10–16 pin functions, p. 46 marking, p. 48 SQFN package
+  and p. 55 order codes.
+kicad:
+  symbol: Interface_USB:USB2514B_Bi
+  machine_solder: Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: USBDM_DN1/PRT_DIS_M1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: USBDP_DN1/PRT_DIS_P1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: USBDM_DN2/PRT_DIS_M2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: USBDP_DN2/PRT_DIS_P2
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: VDDA33
+    type: power_in
+  pin_6:
+    number: '6'
+    name: USBDM_DN3/PRT_DIS_M3
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: USBDP_DN3/PRT_DIS_P3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: USBDM_DN4/PRT_DIS_M4
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: USBDP_DN4/PRT_DIS_P4
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: VDDA33
+    type: power_in
+  pin_11:
+    number: '11'
+    name: TEST
+    type: input
+  pin_12:
+    number: '12'
+    name: PRTPWR1/BC_EN1
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: OCS_N1
+    type: input
+  pin_14:
+    number: '14'
+    name: CRFILT
+    type: input
+  pin_15:
+    number: '15'
+    name: VDD33
+    type: power_in
+  pin_16:
+    number: '16'
+    name: PRTPWR2/BC_EN2
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: OCS_N2
+    type: input
+  pin_18:
+    number: '18'
+    name: PRTPWR3/BC_EN3
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: OCS_N3
+    type: input
+  pin_20:
+    number: '20'
+    name: PRTPWR4/BC_EN4
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: OCS_N4
+    type: input
+  pin_22:
+    number: '22'
+    name: SDA/SMBDATA/NON_REM1
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: VDD33
+    type: power_in
+  pin_24:
+    number: '24'
+    name: SCL/SMBCLK/CFG_SEL0
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: HS_IND/CFG_SEL1
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: RESET_N
+    type: input
+  pin_27:
+    number: '27'
+    name: VBUS_DET
+    type: input
+  pin_28:
+    number: '28'
+    name: SUSP_IND/LOCAL_PWR/NON_REM0
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: VDDA33
+    type: power_in
+  pin_30:
+    number: '30'
+    name: USBDM_UP
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: USBDP_UP
+    type: bidirectional
+  pin_32:
+    number: '32'
+    name: XTALOUT
+    type: output
+  pin_33:
+    number: '33'
+    name: XTALIN/CLKIN
+    type: input
+  pin_34:
+    number: '34'
+    name: PLLFILT
+    type: input
+  pin_35:
+    number: '35'
+    name: RBIAS
+    type: input
+  pin_36:
+    number: '36'
+    name: VDDA33
+    type: power_in
+  pin_37:
+    number: '37'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 6.0
+  width: 6.0
+  height: 0.9
+  lead_pitch: 0.5
+  exposed_pad_width: 3.7
+  exposed_pad_length: 3.7
+electrical:
+  supply: 3.3 V
+  temperature: 0 to +85 °C extended commercial
+  ports: 4
+  speed: USB 2.0 high-speed, full-speed, low-speed downstream
+  bias: 12.0 kΩ ±1% RBIAS to ground
+drawing_handoff:
+  package_reference: M2 tray, extended commercial. Exclude -I industrial and legacy AEZC. Source gives USB2514B
+    and IC-15827 without a packing suffix.
+  dimensions: 6 × 6 ±0.10, height 0.90 ±0.10, exposed pad 3.70 ±0.10. Terminals 0.25 × 0.60 nominal.
+  orientation: Figure 3-3 top, dot upper left by USBDM_DN1. Count down the left edge. KiCad 37 is VSS exposed
+    ground.
+  marking: Section 8.1 commercial, x=4, blank temperature suffix. USB2514B only. Omit logo, revision, internal,
+    plant, origin, week and trace codes.
+  model_reference: KiCad 6 mm 36-terminal QFN with 3.7 mm exposed pad. Display Z corrected from 0.77 to 0.90.
+    Fixed first line only.
+  land_pattern: Microchip p. 48 gives 0.28 × 0.90 at 2.75 mm from centre for 4.60 inner gap. KiCad 0.25 × 0.825
+    at 2.9375. Check heel overlap and stencil against manufacturer recommendation. EP 3.7 both.
+  board_evidence: RTK EVK U15 original EAGLE USB251XB variant _USB2514B. All 36 pads and EP mapped. LARA, ZED,
+    NEO on 1–3 respectively. Port 4 and OCS/power switches open. 11 and EP grounded. Verify fourth port disable,
+    local power and EEPROM configuration.
+  assembly: Verify M2 and temperature grade. Ground 37. Review pad overlap, strap pulls, 3.3 V bypass, RBIAS,
+    CRFILT and PLLFILT. Confirm unused ports disabled and port power protection.

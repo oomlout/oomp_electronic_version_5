@@ -1,0 +1,138 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: soic_24_300mil
+taxonomy_14: allegro_microsystems
+taxonomy_15: a3967slbtr_t
+name_readable_override: Allegro A3967SLBTR-T microstepping bipolar stepper motor driver wide SOIC-24
+manufacturer: Allegro MicroSystems
+part_number_manufacturer: A3967SLBTR-T
+product_url: https://www.allegromicro.com/en/Products/Motor-Drivers/Brush-DC-Motor-Drivers/A3967
+datasheet_url: https://www.allegromicro.com/-/media/files/datasheets/a3967-datasheet.pdf
+datasheet_note: Allegro A3967 pp. 1–3, 14–15. SparkFun ROB-12779 EasyDriver image 12779-01 in queue/301_600/evidence/551/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_stepper_motor_soic_24_300mil_allegro_microsystems_a3967slbtr_t
+  machine_solder: Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm
+pins:
+  pin_14:
+    number: '14'
+    name: VCC
+    type: power_in
+  pin_10:
+    number: '10'
+    name: STEP
+    type: input
+  pin_11:
+    number: '11'
+    name: DIR
+    type: input
+  pin_12:
+    number: '12'
+    name: MS1
+    type: input
+  pin_13:
+    number: '13'
+    name: MS2
+    type: input
+  pin_3:
+    number: '3'
+    name: ~{SLEEP}
+    type: input
+  pin_15:
+    number: '15'
+    name: ~{ENABLE}
+    type: input
+  pin_22:
+    number: '22'
+    name: ~{RESET}
+    type: input
+  pin_1:
+    number: '1'
+    name: REF
+    type: input
+  pin_24:
+    number: '24'
+    name: PFD
+    type: input
+  pin_23:
+    number: '23'
+    name: RC1
+    type: passive
+  pin_2:
+    number: '2'
+    name: RC2
+    type: passive
+  pin_20:
+    number: '20'
+    name: VBB1
+    type: power_in
+  pin_16:
+    number: '16'
+    name: OUT1A
+    type: output
+  pin_21:
+    number: '21'
+    name: OUT1B
+    type: output
+  pin_17:
+    number: '17'
+    name: SENSE1
+    type: passive
+  pin_5:
+    number: '5'
+    name: VBB2
+    type: power_in
+  pin_9:
+    number: '9'
+    name: OUT2A
+    type: output
+  pin_4:
+    number: '4'
+    name: OUT2B
+    type: output
+  pin_8:
+    number: '8'
+    name: SENSE2
+    type: passive
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 15.3
+  width: 7.5
+  height: 2.54
+  maximum_height: 2.64
+  overall_width_across_leads: 10.31
+  lead_pitch: 1.27
+electrical:
+  logic_supply: 3.0–5.5 V
+  motor_supply: 4.75–30 V
+  current: ±750 mA continuous maximum, thermally limited
+  temperature: −20 to +85 °C
+  microstepping: Full to 1/8 step
+drawing_handoff:
+  package_reference: LB 24-pin SOIC. Current selection guide specifies SLBTR-T reel for schematic A3967SLB.
+  dimensions: 15.20–15.40 × 7.40–7.60, height 2.44–2.64 and lead span 10.11–10.51.
+  orientation: Pin 1 lower left with horizontal printed line. Notch at left in photo. Vertical KiCad footprint
+    pin 1 upper left.
+  marking: SparkFun 12779-01 shows A3967SLBT on row one as per branding format p. 15. Omit logo, date and lot.
+  model_reference: KiCad SOIC-24W at maximum length, nominal Z. Index and lettering approximate.
+  land_pattern: Allegro p. 15 2.20 × 0.65 on 9.60 centres. Host 2.20 × 0.60 on 9.20 centres. KiCad 2.05 × 0.60
+    on 9.30 centres. Check toe and copper around thermal pins.
+  board_evidence: SparkFun EasyDriver IC1. V+ to 5 and 20, VCC to 14, 6/7/18/19 grounded, 8/17 sense. Motor
+    1 on 16/21 and 2 on 9/4. 15 ENABLE is active low.
+  assembly: Connect all four internally fused grounds to heat spreading copper. Check both current sense resistors,
+    VREF and thermal load before full-current operation.

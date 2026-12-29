@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_adjustable
+taxonomy_5: sot_23_5
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap2202k_adjtrg1
+name_readable_override: Diodes Incorporated AP2202K-ADJTRG1 adjustable low-noise linear regulator, 150 mA,
+  SOT-23-5
+manufacturer: Diodes Incorporated
+part_number_manufacturer: AP2202K-ADJTRG1
+product_url: https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/AP2202K-ADJTRG1?qs=x6A8l6qLYDCHGTWtscGpkA==
+datasheet_url: https://www.mouser.com/datasheet/2/115/AP2202-271458.pdf
+datasheet_note: Diodes DS38214 Rev. 3-2 January 2018 pp. 1–4, 21–23 and 25. Green 3000 tape and reel. Review
+  divider inconsistency on p. 2.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_23_5_diodes_incorporated_ap2202k_adjtrg1
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: ADJ
+    type: input
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1.45
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  input: 2.5–13.2 V subject to headroom
+  output_current: 150 mA
+  reference: 1.25 V typical per p. 2
+  junction_temperature: -40 to +125 C
+drawing_handoff:
+  package_reference: K package ADJ. Fixed outputs use BYP on pin 4. E1 is marked E2C.
+  dimensions: Body 1.5–1.7 x 2.82–3.0, span 2.65–3.10, height 1.45 maximum.
+  orientation: P. 22 three leads below text. Rotate 90 degrees clockwise for three on left. Omit logo.
+  marking: Pp. 21–22 G2C for adjustable G1. No lot details.
+  model_reference: KiCad SOT-23-5 height scaled to upper bound. Index and bends illustrative.
+  land_pattern: P. 25 lands 1.00 x 0.70 on 2.60 row centres. KiCad 1.325 x 0.60 at 2.275. BLE Mate2 1.20 x
+    0.55 at 2.6002. Pitch 0.95. Check heel.
+  board_evidence: BLE Mate2 U2 VREG-12189 VIN and EN V_UNREG, GND2, 4 N$3, 5 labelled 3.3V. Board and schematic
+    R6 16.2k upper and R7 26.7k lower give 2.01 V by normal 1.25 V feedback. P. 2 equation inverts drawn ratio
+    and yields 3.31 V. G1 unconfirmed.
+  assembly: Hold board substitution. Verify R6/R7 population and measure output unloaded before connecting
+    target. Check bias headroom, dissipation and output capacitance. Enable high.

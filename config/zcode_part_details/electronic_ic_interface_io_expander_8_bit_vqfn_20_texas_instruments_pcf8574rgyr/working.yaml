@@ -1,0 +1,127 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: io_expander_8_bit
+taxonomy_5: vqfn_20
+taxonomy_14: texas_instruments
+taxonomy_15: pcf8574rgyr
+name_readable_override: Texas Instruments PCF8574RGYR 8-bit I2C I/O expander VQFN-20
+manufacturer: Texas Instruments
+part_number_manufacturer: PCF8574RGYR
+product_url: https://www.ti.com/product/PCF8574/part-details/PCF8574RGYR
+datasheet_url: https://www.ti.com/lit/gpn/PCF8574
+datasheet_note: TI PCF8574 pp. 1, 3–6, 24, 30. Fig. 4-2 RGY. KiCad Texas RGY R-PVQFN-N20 geometry proxy.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_io_expander_8_bit_vqfn_20_texas_instruments_pcf8574rgyr
+  machine_solder: Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm
+pins:
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_4:
+    number: '4'
+    name: SDA
+    type: bidirectional
+  pin_1:
+    number: '1'
+    name: ~{INT}
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: A0
+    type: input
+  pin_7:
+    number: '7'
+    name: A1
+    type: input
+  pin_9:
+    number: '9'
+    name: A2
+    type: input
+  pin_15:
+    number: '15'
+    name: GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: EP
+    type: passive
+  pin_10:
+    number: '10'
+    name: P0
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: P2
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: P3
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: P4
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: P5
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: P6
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: P7
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 3.5
+  width: 4.5
+  height: 0.92
+  maximum_height: 1.0
+  lead_pitch: 0.5
+electrical:
+  supply: 2.5–6 V
+  temperature: −40 to +85 °C
+  interface: 100 kHz I2C
+  ports: 8 quasi-bidirectional lines
+  interrupt: Active low open drain
+drawing_handoff:
+  package_reference: RGY VQFN 20, NiPdAu reel of 3000. Exclude PCF8574A address variant and 16-pin RGT.
+  dimensions: 3.5 × 4.5, 0.5 pitch and 1 maximum height. Nominal 0.92 from KiCad model.
+  orientation: One at upper left on short top edge, two down left edge and twenty at upper right. Read direction
+    illustrative.
+  marking: TI p. 24 confirms PF574. Trace fields and logo omitted.
+  model_reference: Material-separated RGY geometry following KiCad STEP and TI generic package view. Index,
+    lead detail and 2.05 × 3.05 paddle representative.
+  land_pattern: KiCad 0.60 × 0.24, centres ±1.65 and ±2.15 vs board 0.85 × 0.28, ±1.725 and ±2.225. KiCad EP
+    2.05 × 3.05 with four 0.92 × 1.33 paste openings vs board 2.0 × 3.05 with four manual 0.6 × 1.0 windows.
+    RGY detail unavailable in TI sheet. Pages 32–34 are RGT.
+  board_evidence: Adafruit PCF8574-QT IC1 matches INT, SCL, SDA, VCC, A0–2, P0–7, GND and four NC. Board grounds
+    paddle numbered 21 by KiCad. Fig. 4-2 only assigns pins 1–20. Reel selected.
+  assembly: Check EP connection and dimensions with TI before production. Pin 15 is mandatory GND. Leave NC
+    open. Set address inputs. Provide pull-ups on I2C and interrupt.

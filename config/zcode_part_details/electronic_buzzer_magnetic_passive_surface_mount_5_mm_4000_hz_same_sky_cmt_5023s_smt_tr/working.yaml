@@ -1,0 +1,55 @@
+taxonomy_2: buzzer
+taxonomy_3: magnetic
+taxonomy_4: passive
+taxonomy_5: surface_mount
+taxonomy_6: 5_mm
+taxonomy_7: 4000_hz
+taxonomy_14: same_sky
+taxonomy_15: cmt_5023s_smt_tr
+name_readable_override: Same Sky CMT-5023S-SMT-TR passive magnetic buzzer, 5 mm SMT, 4 kHz
+manufacturer: Same Sky
+part_number_manufacturer: CMT-5023S-SMT-TR
+product_url: https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/CMT-5023S-SMT-TR/6012414
+datasheet_url: https://www.mouser.com/datasheet/2/670/cmt-5023s-smt-1310092.pdf
+datasheet_note: CUI Devices (now Same Sky) 2019-11-22 pp.1–2, DigiKey 6012414. Mechanical candidate only. Check
+  legacy pad overlap and reversed Circuit Playground connection.
+kicad:
+  symbol: Device:Buzzer
+  machine_solder: OOMP_Custom:electronic_buzzer_magnetic_passive_surface_mount_5_mm_4000_hz_same_sky_cmt_5023s_smt_tr
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 2.0
+  port_diameter: 0.8
+  terminal_width: 0.8
+  terminal_length: 1.5
+electrical:
+  drive: External 4 kHz square wave, 50% duty, 3 V zero to peak rated, 2 to 4 V operating
+  maximum_current_ma: 110
+  coil_resistance: 12 ±3 Ω
+  sound_pressure: 80 dBA minimum at rated drive, 10 cm
+  operating_temperature: −30 to +70 °C
+drawing_handoff:
+  package_reference: CMT-5023S-SMT-TR LCP case, tin terminals. Mechanical drawing p.2.
+  dimensions: 5 ±0.3 square, 2 ±0.1 high. Ø0.8 central sound port. Corner cut 1.4 at 45 degrees.
+  orientation: Top view port up, chamfer top right. Dot at positive lower left. Negative lower right and isolated
+    support upper left.
+  marking: Positive dot per p.2 and DigiKey photo. Omit variable week and year.
+  model_reference: Display model uses port, corner and termination layout from drawing. Seam, diaphragm, recess
+    depth and contact wraps approximate.
+  land_pattern: Page 2 top view 1.70 × 1.00 copper on 3.60 × 3.50 centres including unnumbered anchor. Legacy
+    lands 1.50 × 1.00 at X −2.6 and +2.5, Y +1.6 and −1.8 leave only partial toe overlap.
+  board_evidence: Adafruit CLUE SP1 positive at 3.3 V, negative switched by Q1 BSS138 with D6 clamp. Circuit
+    Playground SP1 value 8MM conflicts with 5 mm body and polarity is reversed with negative at 3.3 V and positive
+    switched by MMBT2222 Q1 with D4 clamp.
+  assembly: Candidate only. Resolve size and polarity before Circuit Playground use. Check all three joints
+    on both boards, transistor and clamp current, duty and port clearance.

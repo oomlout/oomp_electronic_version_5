@@ -1,0 +1,91 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_magnetometer
+taxonomy_5: lga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm303c
+name_readable_override: STMicroelectronics LSM303C three-axis accelerometer and three-axis magnetometer, LGA-12
+manufacturer: STMicroelectronics
+part_number_manufacturer: LSM303C
+product_url: https://www.st.com/en/mems-and-sensors/lsm303c.html
+datasheet_url: https://www.st.com/resource/en/datasheet/lsm303c.pdf
+datasheet_note: ST DocID024975 Rev 2 June 2014 pp. 1, 9-10, 50-51, tables 1, 2, 93 and figure 15.
+kicad:
+  symbol: Sensor_Motion:LSM303C
+  machine_solder: Package_LGA:LGA-12_2x2mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: SCL/SPC
+    type: input
+  pin_2:
+    number: '2'
+    name: CS_XL
+    type: input
+  pin_3:
+    number: '3'
+    name: CS_MAG
+    type: input
+  pin_4:
+    number: '4'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: C1
+    type: passive
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: INT_MAG
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDDIO
+    type: power_in
+  pin_11:
+    number: '11'
+    name: DRDY_MAG
+    type: output
+  pin_12:
+    number: '12'
+    name: INT_XL
+    type: output
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 1
+  lead_pitch: 0.5
+  land_length: 0.275
+  land_width: 0.25
+electrical:
+  supply: 1.9 to 3.6 V
+  temperature: -40 to +85 C
+  interface: I2C or 3-wire SPI
+  sensing: 16-bit, ±2/4/8 g and ±16 gauss
+  packaging: Tray
+drawing_handoff:
+  package_reference: ST 8487209_A LGA-12. LSM303C tray per table 1.
+  dimensions: 2 x 2 mm body, height 1.00 mm maximum. 0.5 pitch, 0.275 x 0.25 contacts.
+  orientation: Top view index at pin 1 SCL/SPC. Figure 2 pin mapping is bottom view. Use separate top-view
+    axis diagrams.
+  marking: Index only. BOB-13303 photo 13303-01.jpg in queue/301_600/evidence/469/photo.jpg shows print but
+    no confirmed fixed code. Omit all text pending evidence.
+  model_reference: KiCad LGA-12 2 x 2 at 0.5 pitch. Scale Z from 1.025 to 1.00 mm for maximum envelope.
+  land_pattern: KiCad 0.375 x 0.35 lands on 1.525 mm opposing centres. Check wetting, mask and stencil against
+    ST guidance.
+  board_evidence: SparkFun IC-12557 matches all 12 contacts including C1 on 5 and grounds 6 and 8. Source 1.50
+    mm row spacing differs by 0.025 mm. Packing unknown.
+  assembly: Check orientation against both sensor frames. Fit 100 nF at pin 5. Keep magnetic material clear
+    and review CS levels for interface selection.

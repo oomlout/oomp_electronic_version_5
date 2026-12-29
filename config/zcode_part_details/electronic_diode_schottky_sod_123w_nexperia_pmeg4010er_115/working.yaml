@@ -1,0 +1,49 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_123w
+taxonomy_14: nexperia
+taxonomy_15: pmeg4010er_115
+name_readable_override: Nexperia PMEG4010ER,115 40 V 1 A Schottky rectifier CFP3 SOD123W
+manufacturer: Nexperia
+part_number_manufacturer: PMEG4010ER,115
+part_number_jlcpcb: C179430
+product_url: https://www.lcsc.com/product-detail/C179430.html
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/PMEG4010ER.pdf
+datasheet_note: Nexperia PMEG4010ER 1 January 2023 pp. 1–3, 8–9. Order and photograph C179430 in queue/301_600/evidence/535/photo.jpg.
+kicad:
+  symbol: Diode:PMEG4010ER
+  machine_solder: Diode_SMD:Nexperia_CFP3_SOD-123W
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 3.5
+  width: 1.7
+  height: 1.0
+  body_length: 2.6
+  maximum_height: 1.1
+  terminal_width: 0.9
+electrical:
+  reverse_voltage: 40 V at 25 °C
+  average_forward_current: 1 A at 50% duty, 20 kHz, solder point up to 140 °C
+  forward_voltage: 490 mV max at 1 A and 25 °C
+  reverse_current: 50 µA max at 40 V and 25 °C
+drawing_handoff:
+  package_reference: CFP3 SOD123W clip-bond flat lead. Use ,115 order. Exclude Q grade and ETR.
+  dimensions: Length including terminals 3.3–3.7, body 2.4–2.8 × 1.5–1.9, height 0.9–1.1. Terminal width 0.75–1.05.
+  orientation: Pin 1 K on left when BD reads upright. Anode 2 right. Map EAGLE C to 1 and A to 2.
+  marking: Table 4 BD and LCSC C179430 four narrow cathode stripes. Omit vertical trace characters.
+  model_reference: Nominal dimensions from Fig. 14. Separate plated leads and tapered moulding. KiCad STEP
+    lacks face colours. Stripe pitch and lead overlap illustrative.
+  land_pattern: KiCad 1.2 square on 2.8 as Fig. 15. Review separate 1.1 square stencil openings and 0.1 foil.
+    Adafruit SOD-123FL 0.91 × 1.22 on 3.275 centres gives reduced heel overlap. Check before reuse.
+  board_evidence: Adafruit TPS61169 LED driver D2. A shares L1 and U3 switch node N$5. C connects +24V output.
+    Value PMEG4010ER, carrier unverified.
+  assembly: Check reverse transients and current at operating temperature, polarity and thermal path at cathode.
+    Verify solder coverage on host.

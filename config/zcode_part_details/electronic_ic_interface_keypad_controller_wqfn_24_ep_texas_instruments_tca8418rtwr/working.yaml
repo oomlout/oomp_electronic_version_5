@@ -1,0 +1,149 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: keypad_controller
+taxonomy_5: wqfn_24_ep
+taxonomy_14: texas_instruments
+taxonomy_15: tca8418rtwr
+name_readable_override: Texas Instruments TCA8418RTWR I²C keypad controller and 18-port GPIO expander, WQFN-24
+  EP
+manufacturer: Texas Instruments
+part_number_manufacturer: TCA8418RTWR
+part_number_jlcpcb: C138713
+product_url: https://www.lcsc.com/product-detail/C138713.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/41ff5feabb6ec12b5a8ab3b62a265759.pdf?productCode=C138713
+datasheet_note: TI SCPS215G via LCSC pp. 1, 3, 46, 50–52. C138713 front and TI E2E thread 723332 thermal pad
+  connection in queue/301_600/evidence/587/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_keypad_controller_wqfn_24_ep_texas_instruments_tca8418rtwr
+  machine_solder: Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm
+pins:
+  pin_1:
+    number: '1'
+    name: ROW7
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: ROW6
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ROW5
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ROW4
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: ROW3
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: ROW2
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: ROW1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: ROW0
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: COL0
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: COL1
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: COL2
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: COL3
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: COL4
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: COL5
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: COL6
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: COL7
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: COL8
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: COL9
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: GND
+    type: power_in
+  pin_20:
+    number: '20'
+    name: ~{RESET}
+    type: input
+  pin_21:
+    number: '21'
+    name: VCC
+    type: power_in
+  pin_22:
+    number: '22'
+    name: SDA
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: SCL
+    type: input
+  pin_24:
+    number: '24'
+    name: ~{INT}
+    type: open_collector
+  pin_25:
+    number: '25'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.8
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_width: 2.45
+  exposed_pad_length: 2.45
+electrical:
+  supply_voltage: 1.65 to 3.6 V
+  interface: I²C up to 1 MHz, open-drain active-low interrupt
+  matrix: Up to 8 rows and 10 columns using 18 GPIOs. 10-event FIFO.
+  temperature: −40 to 85 °C
+drawing_handoff:
+  package_reference: TCA8418RTWR large reel WQFN-24 RTW0024B. Adafruit board identifies TCA8418 and package,
+    packing unverified.
+  dimensions: TI p. 50. Body 4 ±0.15 mm square, height 0.80 max. Pitch 0.50, EP 2.45 ±0.10 square, 0.18–0.30
+    wide terminals.
+  orientation: Top view p. 3 ROW7 pin 1 upper left. ROW0 is 8, COL0–COL9 are 9–18, pin 24 INT. EP 25 passive,
+    ground permitted per TI E2E 723332 reference.jpg.
+  marking: TI addendum p. 46 PZ418. LCSC C138713 photo.jpg upper line with pin 1 upper left. Omit TI and lot
+    lines.
+  model_reference: RTW0024B drawing model. KiCad Texas RTW STEP with 2.70 EP does not match this case. Use
+    nominal terminals and maximum package height.
+  land_pattern: KiCad 0.875 × 0.30 on 3.875 centres, EP 2.45. TI p. 51 shows 0.60 × 0.24 on 3.80 centres, p.
+    52 stencil four 1.08 squares, KiCad four 0.99. Review paste coverage.
+  board_evidence: Adafruit IC1 QFN24_4MM_SMSC. R7–R0, C0–C9, GND, RST_3V, 3.3V, SDA_3V, SCL_3V, INT match.
+    THERM ground maps to passive 25. Host 0.80 × 0.28 on 4.00 centres, 2.50 square EP.
+  assembly: Verify thermal pad paste and clearance. Check active-low RESET and INT pullups and I²C pulls. Follow
+    TI p. 3 guidance on unused rows and columns.

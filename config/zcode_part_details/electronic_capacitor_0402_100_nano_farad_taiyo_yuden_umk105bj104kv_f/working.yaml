@@ -1,0 +1,53 @@
+taxonomy_2: capacitor
+taxonomy_3: '0402'
+taxonomy_4: 100_nano_farad
+taxonomy_14: taiyo_yuden
+taxonomy_15: umk105bj104kv_f
+name_readable_override: Taiyo Yuden UMK105BJ104KV-F 100 nF ±10% 50 V X5R ceramic capacitor, 0402
+manufacturer: Taiyo Yuden
+part_number_manufacturer: UMK105BJ104KV-F
+product_url: https://www.digikey.com/en/products/detail/taiyo-yuden/UMK105BJ104KV-F/4157222
+datasheet_url: https://www.farnell.com/datasheets/1791706.pdf
+datasheet_note: Taiyo Yuden 2014-01-23 UMK105BJ104KV-F reference sheet p. 1, 0.1 µF ±10%, X5R ±15%, 50 V, 0402
+  reflow and case dimensions. Page 2 shows typical electrical curves. Confirm current supply specification
+  before release.
+kicad:
+  symbol: Device:C
+  machine_solder: Capacitor_SMD:C_0402_1005Metric
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+dimensions_mm:
+  length: 1.0
+  width: 0.5
+  height: 0.5
+  maximum_height: 0.55
+  terminal_length: 0.25
+electrical:
+  capacitance: 100 nF
+  tolerance: ±10%
+  rated_voltage: 50 V DC
+  dielectric: X5R
+  operating_temperature: −55 to +85 °C
+  polarized: false
+drawing_handoff:
+  package_reference: Taiyo Yuden UMK105BJ104KV-F p. 1, 0402 imperial / 1005 metric MLCC.
+  dimensions: 1.00 × 0.50 × 0.50 mm, each ±0.05 mm. End length e 0.25 ±0.10 mm.
+  orientation: Nonpolar, terminal 1 at negative X in footprint view. Both terminals are interchangeable.
+  marking: Distributor 0402 illustration shows no print. The reference sheet gives no explicit marking rule.
+    Leave blank illustratively.
+  model_reference: KiCad C_0402_1005Metric.step, unscaled nominal body. Ceramic colour and termination appearance
+    illustrative.
+  land_pattern: KiCad reflow lands 0.56 × 0.62 mm at X ±0.48. EAGLE CAPC1005X55N uses 0.54 × 0.60 mm after
+    local rotation at X ±0.43. Retain original board lands.
+  board_evidence: SparkFun nRF9160 Thing Plus CAP-15083, 587-3499-1-ND. Queued C17 VSYS to GND on top and mirrored
+    C20 +3V3 to GND underneath. Neither excluded from Production. Same order also appears at C6, C14 and C16
+    outside this rank.
+  assembly: Preserve board side and local bypass paths. Check effective capacitance after X5R DC bias, temperature
+    and ageing losses.

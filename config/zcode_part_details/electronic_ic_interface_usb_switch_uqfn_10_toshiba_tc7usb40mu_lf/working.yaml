@@ -1,0 +1,82 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_switch
+taxonomy_5: uqfn_10
+taxonomy_14: toshiba
+taxonomy_15: tc7usb40mu_lf
+manufacturer: Toshiba
+part_number_manufacturer: TC7USB40MU,LF
+name_readable_override: Toshiba TC7USB40MU dual SPDT USB 2.0 switch, UQFN10B
+product_url: https://toshiba.semicon-storage.com/ap-en/semiconductor/product/general-purpose-logic-ics/detail.TC7USB40MU.html
+datasheet_url: https://www.mouser.com/datasheet/2/408/TC7USB40MU_datasheet_en_20240606-1082948.pdf
+datasheet_note: Toshiba TC7USB40MU 2024-06-06 Rev 5.0 pp. 1–3, 11. Product listing specifies TC7USB40MU,LF
+  and 3000 packing.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_usb_switch_uqfn_10_toshiba_tc7usb40mu_lf
+  machine_solder: OOMP_Custom:electronic_ic_interface_usb_switch_uqfn_10_toshiba_tc7usb40mu_lf
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: 1D+
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: 2D+
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: D-
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: 2D-
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: 1D-
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: ~{OE}
+    type: input
+  pin_9:
+    number: '9'
+    name: VCC
+    type: power_in
+  pin_10:
+    number: '10'
+    name: S
+    type: input
+dimensions_mm:
+  length: 1.4
+  width: 1.8
+  height: 0.48
+  lead_pitch: 0.4
+electrical:
+  supply: 2.3 to 4.3 V
+  temperature: -40 to +85 C
+  interface: USB 2.0, 480 Mbit/s
+  on_resistance: 4.5 ohm typical at VCC 3 V, VIS 0 V
+  on_capacitance: 5 pF typical at 3.3 V
+drawing_handoff:
+  package_reference: UQFN10B, no EP. Do not use generic UQFN10 or RSW artwork.
+  dimensions: P. 11 1.40 x 1.80 ±0.05 mm, 0.48 +0.02/-0.03 thick. Inset leads 0.20 wide, 0.475 sides and 0.325
+    ends.
+  orientation: Pin one upper left on left side, S top left on top edge. Read A upright below index.
+  marking: P. 2 section 5. Fixed A lower left only. Omit lot and internal control codes.
+  model_reference: P. 11 underside reflected vertically. Pin 1 bevel, dot size and terminal depth illustrative.
+  land_pattern: https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/semiconductor/design-development/package-detail/Pkg_paddim/UQFN10B_paddim.png
+    . 1.700 x 2.100 total extent. 0.225 wide by 0.713 sides or 0.563 ends at pitch 0.400.
+  board_evidence: SparkFun ESP32-S2 Thing Plus U5 IC-15600. J5 A6/B6 to 3 and A7/B7 to 5. CP210X 1/7, ESP32
+    2/6. 4/8 grounded, 9 3.3 V, 10 USB_SEL. Legacy 0.50 x 0.205 lands are shorter. Confirm LF packing.
+  assembly: Use manufacturer copper. Check differential routing, bypass, switch levels, OE low and S defined.
+    S low selects CP210X and high selects ESP32.

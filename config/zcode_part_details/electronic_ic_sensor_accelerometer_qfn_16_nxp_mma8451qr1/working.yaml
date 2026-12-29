@@ -1,0 +1,111 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: qfn_16
+taxonomy_14: nxp
+taxonomy_15: mma8451qr1
+name_readable_override: NXP MMA8451QR1 three-axis 14-bit digital accelerometer QFN-16
+manufacturer: NXP
+part_number_manufacturer: MMA8451QR1
+part_number_jlcpcb: C118083
+product_url: https://www.lcsc.com/product-detail/C118083.html
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/Freescale_MMA8451QR1.pdf
+datasheet_note: Freescale MMA8451Q Rev. 8 via Adafruit pp. 1, 5, 17 and 48–50. AN4077 Rev. 2 p. 7 and LCSC
+  C118083 photo in queue/301_600/evidence/584/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8451qr1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8451qr1
+pins:
+  pin_1:
+    number: '1'
+    name: VDDIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: BYP
+    type: passive
+  pin_3:
+    number: '3'
+    name: DNC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: SCL
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SA0
+    type: input
+  pin_8:
+    number: '8'
+    name: NC
+    type: passive
+  pin_9:
+    number: '9'
+    name: INT2
+    type: output
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: INT1
+    type: output
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: NC
+    type: passive
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: NC
+    type: passive
+  pin_16:
+    number: '16'
+    name: NC
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.0
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 1.95 to 3.6 V
+  io_supply: 1.62 to 3.6 V
+  interface: I²C up to 400 kHz, SA0 selects the low address bit
+  range: Selectable ±2, ±4 or ±8 g. Low noise mode limits dynamic range to 4 g.
+  temperature: −40 to 85 °C
+drawing_handoff:
+  package_reference: MMA8451QR1 tape and reel p. 1. NXP lists this order as no longer manufactured. Historical
+    BOM specifies MMA8451 only.
+  dimensions: QFN-16 case 2077-02, pp. 48–50. 3 × 3 mm, height 0.9–1.0, pitch 0.50. 5/3/5/3 terminal arrangement
+    without centre pad.
+  orientation: Top view pin 1 VDDIO upper left, pin 5 lower left. Check axes in Fig. 2. Bottom view M-M on
+    p. 48 is reflected.
+  marking: LCSC C118083 front photo.jpg shows 8451 in the middle row with index below left when reading. Omit
+    both trace rows. Outline p. 48 establishes pin 1 quadrant.
+  model_reference: Case 2077-02 model at 1 mm. Terminal length 0.467 mm, width 0.24, inset 0.10. Simplified
+    terminal ends, painted dot per product photo. KiCad ST LGA has shorter contacts.
+  land_pattern: AN4077 Rev. 2 p. 7 Figs. 5–6. NSMD 0.80 × 0.30 at 1.275 offset, 0.175 toe. Stencil 0.77 × 0.27.
+    Mask expansion 0.113 each side joins adjacent openings. Review web with fabricator.
+  board_evidence: Adafruit MMA8451 breakout U1, original ACCEL_MMA845X. VDD and VDDIO 3.3 V, BYP N$1, 3 open,
+    4/6 SCL/SDA 3.3 V, 7 SA0, 9/11 INT2/INT1, 5/10/12 ground. Original pads 0.65 × 0.25 at 1.2165 offset, smaller
+    than AN4077.
+  assembly: Check overlap and stencil before assembly. Pin 3 must float. Check BYP 0.1 µF, pullups and SA0.
+    Reflow, no top traces under body. Review 5 mm stress exclusion around lands per AN4077.

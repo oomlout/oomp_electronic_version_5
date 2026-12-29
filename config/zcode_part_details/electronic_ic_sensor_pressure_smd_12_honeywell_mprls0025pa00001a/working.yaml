@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: smd_12
+taxonomy_14: honeywell
+taxonomy_15: mprls0025pa00001a
+name_readable_override: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure sensor with long port
+manufacturer: Honeywell
+part_number_manufacturer: MPRLS0025PA00001A
+part_number_jlcpcb: C3257154
+product_url: https://www.lcsc.com/product-detail/C3257154.html
+datasheet_url: https://cdn.sparkfun.com/assets/2/e/8/0/9/honeywell-mpr-datasheet.pdf
+datasheet_note: Honeywell 32332628-F-EN via SparkFun. Order example p. 7, pads p. 12, I²C wiring p. 13 and
+  absolute long port p. 20. SparkFun guide names this order. Adafruit 3965 confirms MPRLS range and I²C address.
+  See queue/601_1100/evidence/698/guides.json.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+pins:
+  pin_1:
+    number: '1'
+    name: SS
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: SDA
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SCL
+    type: input
+  pin_4:
+    number: '4'
+    name: VO+
+    type: passive
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: VO-
+    type: passive
+  pin_7:
+    number: '7'
+    name: MISO
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: EOC
+    type: output
+  pin_9:
+    number: '9'
+    name: ~{RES}
+    type: input
+  pin_10:
+    number: '10'
+    name: VSS
+    type: power_in
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 5.8
+  base_thickness: 0.6
+  port_outer_diameter: 2.5
+  port_length: 3.7
+  lead_pitch: 1.27
+  terminal_size: 0.56
+electrical:
+  supply: 1.8–3.6 V DC, 3.3 V typical
+  range_absolute: 0–25 psi
+  interface: I²C address 0x18, transfer A maps full scale to 10–90% of 2^24 counts
+  resolution: 14 bits minimum for transfer A in 24-bit pressure word
+  temperature: −40 to +85 °C operating, 0 to +50 °C compensated
+  port: 304 stainless steel long port, silicone gel
+  bypass: 0.1 µF at VDD and optional 1 nF across VO+ and VO−
+drawing_handoff:
+  package_reference: MPRLS long port, 12 underside lands. Absolute version. Suffix 1A selects address 0x18
+    and transfer A. Exclude breakout suffix B.
+  dimensions: Fig. 10. Base 5 ±0.25 square, nominal overall 5.8. Port Ø2.50 ±0.08 with exposed length 3.70
+    ±0.08 mm. Drawing dimensions for reference.
+  orientation: Top view with pin 1 lower right at flat on shoulder. Pads 1–3 run right to left. Table 13 diagram
+    is viewed from below. SS and MISO left open on I²C, NC 5/11. Reset active low.
+  marking: No top printing seen on C3257154. Use physical flat per Fig. 10. Omit underside H, 1 and variable
+    date and lot legend from display views.
+  model_reference: Green carrier, steel port, two exposed gold features per C3257154. Bore, seam, finish, hole
+    depth and internal gel approximated. Use Fig. 10 flat for orientation.
+  land_pattern: Fig. 10 absolute pattern. Rows at ±2.10 on 1.27 pitch. Horizontal row pads 0.70 × 0.65 and
+    side pads 0.65 × 0.70. Omit gauge vent.
+  board_evidence: SparkFun MicroPressure U1 matches nominal array. SS and MISO are single-pad nets. Adafruit
+    U$18 local numbering rotated 180° with row offsets up to 0.059 mm and some differing land sizes. Both have
+    3.3 V, SDA 2, SCL 3, EOC 8, reset 9, 100 nF supply bypass and 1 nF between 4 and 6.
+  assembly: Both legacy boards add a Ø1 mm gauge vent. Review registration, solder mask and tubing clearance.
+    Verify Adafruit fitted suffix before assignment. Avoid port contamination and stress.

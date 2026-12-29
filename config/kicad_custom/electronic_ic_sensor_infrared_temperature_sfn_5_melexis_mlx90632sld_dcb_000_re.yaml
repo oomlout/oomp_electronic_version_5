@@ -1,0 +1,91 @@
+id: electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re
+evidence: Melexis 3901090632 Rev. 12 March 2023 via Mouser pp. 5, 8–9, 21, 45–47. DCB confirmed at https://www.adafruit.com/product/6403
+  . 000 inferred from 3V3 I2C. Adafruit 6403 U1 board variant. Five 0.75 x 0.25 lands radius 0.10. Paddle 2.00
+  x 2.30 with three 0.508 square apertures. Differs from Melexis Fig. 25, which specifies eight tented or plugged
+  0.20 vias and 0.25 square stencil windows. Vias not included.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - SDA
+    - bidirectional
+  - - 4
+    - SCL
+    - input
+  - - 5
+    - ADDR
+    - input
+  right:
+  - - 2
+    - VDD
+    - power_in
+  - - 3
+    - GND
+    - power_in
+  - - 6
+    - EXP
+    - passive
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 3.0
+  - 3.0
+  pads:
+  - - 1
+    - -1.37
+    - -1.0
+    - 0.75
+    - 0.25
+  - - 2
+    - -1.37
+    - -0.5
+    - 0.75
+    - 0.25
+  - - 3
+    - -1.37
+    - 0.0
+    - 0.75
+    - 0.25
+  - - 4
+    - -1.37
+    - 0.5
+    - 0.75
+    - 0.25
+  - - 5
+    - -1.37
+    - 1.0
+    - 0.75
+    - 0.25
+  - - 6
+    - 0.25
+    - 0
+    - 2.0
+    - 2.3
+  margin: 0.3
+  pin_one:
+    layer: F.SilkS
+    dot:
+    - -2.12
+    - -1.0
+    - 0.3
+  thermal:
+    number: 6
+    drawing_pin: EXP
+    net: EXP
+    coverage_percent: 16.83
+    windows:
+    - - 0.254
+      - -0.889
+      - 0.508
+      - 0.508
+    - - 0.254
+      - 0.889
+      - 0.508
+      - 0.508
+    - - 0.889
+      - 0
+      - 0.508
+      - 0.508
+  smd_corner_radius: 0.1

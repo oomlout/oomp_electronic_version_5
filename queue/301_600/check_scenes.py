@@ -3,19 +3,45 @@ import argparse
 from hashlib import sha256
 from importlib import import_module
 import json
+import os
 from pathlib import Path
 import sys
 
 import yaml
 
 HERE = Path(__file__).resolve().parent
+if os.environ.get("OOMP_RANKED_BATCH") == "601_1100":
+    HERE = HERE.parent / "601_1100"
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
 RECIPES = ROOT / "source_file/display_render/recipes.json"
 PARTS = {int(rank): variants for rank, variants in json.loads((HERE / 'orders.json').read_bytes()).items()}
 
 
-REUSED = {"345": "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq"}
+REUSED = {"345": "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq",
+          "489": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_6_pin_jst_bm06b_srss_tb",
+          "640": "electronic_diode_schottky_sod_323_infineon_bat60a"}
+
+
+def marking_evidence(ref, recipe, part):
+    marking = recipe["marking"]
+    ev = marking["evidence"]
+    if ref == "640":
+        # Legacy BAT60A recipe pins a review note covering both the package
+        # and marking. The physical code table is on the first PDF page.
+        digest = "86aba710f6c93de0927f27879d199188f6227d87f497f179ebf7b9d43be654a0"
+        pdf = ROOT / "parts_source" / REUSED[ref] / "datasheet.pdf"
+        if (ev["document"] != "Infineon BAT60A datasheet, pages 1 and 5"
+                or recipe["marking"]["text"] != "3" or sha256(pdf.read_bytes()).hexdigest() != digest
+                or sha256((HERE / "evidence" / ref / "datasheet.pdf").read_bytes()).hexdigest() != digest):
+            raise ValueError("Recheck BAT60A code and source PDF")
+        return dict(ev, page=1, url=part["product_url"], rule=recipe["marking"]["appearance_status"])
+    if ref == "489":
+        # This earlier recipe cites a review note and describes the page in prose.
+        if ev["document"] != "JST SH family drawing, page 3":
+            raise ValueError("Recheck JST top-entry page")
+        return dict(ev, page=3, url=part["product_url"], rule=marking["appearance_status"])
+    return ev
 
 
 def catalogue_record(ref, key):
@@ -36,29 +62,71 @@ def check_switch(recipes):
         renderer.generate(queue.PART, check=True, force=True)
 
 
-def variants(rank):
-    for suffix, values in PARTS[rank].items():
+def variants(rank, parts=PARTS):
+    for suffix, values in parts[rank].items():
         yield str(rank) + suffix, values
 
 
-def check(ranks):
+def check(ranks, parts=PARTS):
     from kicad_agents.display_render import generate
     from kicad_agents.intake_render import _REVIEWED_LED_RENDERERS
 
     recipes = json.loads(RECIPES.read_bytes())
-    for rank in ranks or sorted(PARTS):
-        for ref, (order, mark, page) in variants(rank):
+    for rank in ranks or sorted(parts):
+        for ref, (order, mark, page) in variants(rank, parts):
             key, = [k for k, r in recipes.items() if r.get("represented_mpn") == order]
             r = recipes[key]
             model = r["model"]
             record = catalogue_record(ref, key)
             p = yaml.safe_load((ROOT / record).read_bytes())
-            ev = r["marking"]["evidence"]
+            ev = marking_evidence(ref, r, p)
             if page is None:
                 file = record
                 meta = json.loads((HERE / "evidence" / ref / "listing.json").read_bytes())
-                if (not model.get("listing_bridge_sha256") or meta["source_url"] is not None
-                        or p.get("datasheet_url") or mark or ev["url"] != meta["listing"]):
+                if ref not in {"334", "403", "446"}:
+                    folder = HERE / "evidence" / ref
+                    capture = json.loads((folder / "product.json").read_bytes())
+                    if (capture["file"] != "product.jpg" or capture["url"] != meta["listing"]
+                            or sha256((folder / "product.jpg").read_bytes()).hexdigest() != capture["sha256"]):
+                        raise ValueError(f"Recheck product capture for {ref}")
+                if ref == "334":
+                    capture = meta["capture"]
+                    photo = HERE / "evidence" / ref / "listing.jpg"
+                    if (capture["file"] != photo.name or capture["source_url"] != meta["listing"]
+                            or sha256(photo.read_bytes()).hexdigest() != capture["sha256"]):
+                        raise ValueError(f"Recheck product listing capture for {ref}")
+                if ref in {"403", "446"}:
+                    pages = meta["screenshots"]["pages"]
+                    required = {5, 26, 123, 124, 125, *range(212, 217)} if ref == "403" else set(range(1, 9))
+                    if set(pages) != {str(k) for k in required}:
+                        raise ValueError(f"Recheck captured page coverage for {ref}")
+                    for k, capture in pages.items():
+                        photo = HERE / "evidence" / ref / f"source-{k}.jpg"
+                        if (capture["file"] != photo.name or f"/{k}/" not in capture["url"]
+                                or sha256(photo.read_bytes()).hexdigest() != capture["sha256"]):
+                            raise ValueError(f"Recheck captured page {k} for {ref}")
+                # A reviewed online drawing can support a stock KiCad STEP. Keep
+                # its evidence distinct from both a saved PDF and a bare listing.
+                online = meta.get("online_drawing")
+                if online and model.get("listing_bridge_sha256"):
+                    # For drawing-backed custom geometry the adapter itself also
+                    # verifies ONLINE_DRAWING and the exact reviewed footprint.
+                    if (not online.startswith("https://") or online not in p["datasheet_note"]
+                            or meta["document"] != ev["document"] or ev["document"] != p["datasheet_note"]
+                            or not p["kicad"]["machine_solder"] or mark
+                            or not model["relative_path"].endswith(".py")
+                            or ev["file"] != record.as_posix()):
+                        raise ValueError(f"Invalid custom drawing for {ref}")
+                elif online:
+                    if (not online.startswith("https://") or online != ev.get("drawing_url")
+                            or online not in p["datasheet_note"] or not model["relative_path"].endswith(".step")
+                            or ev["file"] != record.as_posix() or not p["kicad"]["machine_solder"]
+                            or mark and r["marking"]["policy"] != "illustrative_literal"):
+                        raise ValueError(f"Invalid online drawing for {ref}")
+                elif not model.get("listing_bridge_sha256") or mark:
+                    raise ValueError(f"Invalid listing model for {ref}")
+                if (meta["source_url"] is not None or p.get("datasheet_url")
+                        or ev["url"] != meta["listing"]):
                     raise ValueError(f"Invalid listing evidence for {ref}")
             else:
                 file = HERE / "evidence" / ref / "datasheet.pdf" if ref in REUSED else record.with_name("datsheet.pdf")
@@ -75,6 +143,48 @@ def check(ranks):
                     or page != ev["page"]
                     or mark != r["marking"]["text"] or (ref not in REUSED and p["drawing_handoff"]["marking"] != ev["rule"])):
                 raise ValueError(f"Recheck definition and drawing for {ref}")
+            # Auxiliary drawings for the same part can carry the only
+            # manufacturer marking key or the only dimensioned outline.
+            auxiliary = {"362": {"family": 25}, "421": {"family": 598},
+                         "443": {"family": 61}, "444": {"family": 61}, "464": {"family": 55},
+                         "417": {"brief": 8}, "470": {"early": 19},
+                         "405": {"marking": 1, "package": 1}, "411": {"package": 4, "family": 78}, "415": {"assembly": 15, "footprint": 1},
+                         "424": {"package": 1, "assembly": 8}, "431": {"drawing": 2}, "452": {"package": 2, "footprint": 3},
+                         "476": {"marking": 1, "package": 1}, "483": {"schematic": 1}, "484": {"summary": 2}, "489": {"receiver": 18},
+                         "500": {"package": 1}, "502": {"spec": 10}, "508": {"package": 4, "footprint": 1},
+                         "517": {"comparison": 14, "legacy": 47}, "518": {"package": 2},
+                         "520": {"package": 1}, "528": {"installation": 4}, "531": {"materials": 5},
+                         "534": {"package": 6, "family": 438}, "542": {"legacy": 5},
+                         "543": {"package": 2, "comparison": 1}, "552": {"package": 1}, "554": {"schematic": 1},
+                         "559": {"package": 1, "footprint": 1}, "560": {"package": 6, "footprint": 1},
+                         "584": {"AN4077": 9}, "599": {"package": 1},
+                         "600": {"package": 1, "footprint": 1}, "613": {"spec": 9},
+                         "626": {"footprint": 5, "package": 1},
+                         "631": {"footprint": 1, "spec": 6}, "633": {"footprint": 1},
+                         "639": {"footprint": 6, "catalogue": 1}, "646": {"marking": 2},
+                         "656": {"hardware": 64}, "665": {"guide": 115},
+                         "674": {"drawing": 6, "legacy": 9}, "680": {"assembly": 13},
+                         "689": {"package": 1, "marking": 2}, "691": {"discontinuation": 1},
+                         "695": {"drawing": 1}, "733": {"guide": 4}, "740": {"drawing": 1},
+                         "750": {"catalogue": 2, "footprint": 2}, "754": {"shield": 3},
+                         "764": {"drawing": 2}, "774": {"drawing": 2},
+                         "778": {"drawing": 2, "application": 21}, "779": {"comparison": 3},
+                         "780": {"marking": 1, "design": 2}, "781": {"package": 6},
+                         "785": {"comparison": 1},
+                         "786": {"marking": 6, "packaging": 3, "design": 6},
+                         "787": {"plating": 2},
+                         "788": {"specification": 10}}
+            if ref in auxiliary:
+                for stem, pages in auxiliary[ref].items():
+                    aux = HERE / "evidence" / ref / (stem + ".pdf")
+                    doc = json.loads(aux.with_suffix(".json").read_bytes())
+                    expected_heading = {("517", "legacy"): "LSM303DLHTR",
+                                        ("542", "legacy"): "BL-M15X881",
+                                        ("779", "comparison"): "802-30110-A/B",
+                                        ("785", "comparison"): "CS1,CSK-614,621"}.get((ref, stem), order)
+                    if (doc["heading"] != expected_heading or doc["listing"] != p["product_url"]
+                            or doc["pages"] != pages or sha256(aux.read_bytes()).hexdigest() != doc["sha256"]):
+                        raise ValueError(f"Recheck {stem} drawing for {ref}")
             if r["family"] == "radial_aluminum_capacitor":
                 from kicad_agents.display_render_radial import generate as check_radial
                 from math import pi
@@ -87,7 +197,14 @@ def check(ranks):
                 check_radial(key, check=True, force=True)
                 print(ref, key, "checked", flush=True)
                 continue
-            if mark:
+            if r["family"] == "axial_resistor":
+                from step_recipe import cfr25_bands
+                bands = cfr25_bands(p)
+                if (r["marking"]["bands"] != bands or mark != " / ".join(bands)
+                        or r["marking"]["body_span_mm"] != [1.93, 8.23]
+                        or model["expected_bounds_mm"] != [10.76, 2.5, 5.5]):
+                    raise ValueError(f"Recheck axial band code and span for {ref}")
+            elif mark:
                 marking = r["marking"]
                 scale = model.get("display_scale_xyz", [1, 1, 1])
                 x, y, _ = [a*b for a, b in zip(model["expected_bounds_mm"], scale, strict=True)]
@@ -117,4 +234,21 @@ def check(ranks):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ranks", type=int, nargs="*")
-    check(parser.parse_args().ranks)
+    parser.add_argument("--proposed", action="store_true", help="Read selected orders from stdin before registration")
+    parser.add_argument("--draft", type=Path, help="Temporary reviewed STEP recipe for proposed orders only")
+    args = parser.parse_args()
+    if args.draft:
+        if not args.proposed:
+            parser.error("A draft can only be used with proposed orders")
+        from kicad_agents import display_render
+        RECIPES = display_render.RECIPES = args.draft
+        if any(r["family"] == "radial_aluminum_capacitor" for r in json.loads(args.draft.read_bytes()).values()):
+            from kicad_agents import display_render_radial
+            display_render_radial.RECIPES = args.draft
+    if args.proposed:
+        pending = {int(k): v for k, v in json.load(sys.stdin).items()}
+        if not args.ranks or set(args.ranks) != set(pending) or not all(pending.values()):
+            parser.error("Supply one nonempty order group per selected rank")
+        check(args.ranks, pending)
+    else:
+        check(args.ranks)

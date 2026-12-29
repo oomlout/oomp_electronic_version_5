@@ -1,0 +1,61 @@
+taxonomy_2: capacitor
+taxonomy_3: 5_mm_diameter
+taxonomy_4: 11_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 1_micro_farad
+taxonomy_7: 50_volt
+taxonomy_14: nichicon
+taxonomy_15: ufg1h010mdm1td
+name_readable_override: Nichicon UFG1H010MDM1TD Fine Gold 1 µF 50 V radial electrolytic capacitor (obsolete)
+manufacturer: Nichicon
+part_number_manufacturer: UFG1H010MDM1TD
+product_url: https://www.digikey.com/en/products/detail/nichicon/UFG1H010MDM1TD/4317473
+datasheet_url: https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ufg.pdf
+datasheet_note: Nichicon CAT.8100L UFG pp. 1, 3. UFG1H010MDM base marked for discontinuation. Exact taped order
+  obsolete per DigiKey 4317473. See queue/601_1100/evidence/757/ for parts list and listing.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 5
+  width: 5
+  height: 13
+  body_height: 11
+  body_height_max: 12.5
+  diameter: 5
+  diameter_max: 5.5
+  lead_pitch: 2.5
+  lead_diameter: 0.6
+  display_tail: 2
+electrical:
+  capacitance: 1 µF ±20% at 120 Hz, 20 °C
+  voltage: 50 V
+  ripple: 9 mA RMS at 85 °C, 120 Hz
+  leakage: 3 µA maximum after one minute at rated voltage
+  dissipation_factor: 0.10 maximum at 120 Hz, 20 °C
+  temperature: −40 to +85 °C
+  endurance: 1000 hours at 85 °C
+drawing_handoff:
+  package_reference: UFG 5 × 11 mm PET sleeve. Legacy repair candidate only.
+  dimensions: Body Ø5 (+0.5 max), height 11 (+1.5 max). Ø0.6 leads. Exact distributor listing pitch 2.50, basic
+    straight drawing 2.0 ±0.5. Forming for taped suffix not dimensioned here.
+  orientation: KiCad 1 positive on left, 2 negative at stripe on right. Long lead positive before clipping.
+  marking: Black on gold per p. 1. Series photo confirms dark polarity stripe and Fine Gold script. Side rating
+    derived from p. 3, approximate typography. Omit variable production text.
+  model_reference: Illustrative gold sleeve and black side legend. Use distributor pitch and 2 mm trimmed leads.
+    No assertion about tape kink.
+  land_pattern: KiCad 1.6 lands and Ø0.8 drill, 2.5 pitch. Brain Machine E2,5-5 uses 1.6002 lands and Ø0.8128
+    drills at 2.54.
+  board_evidence: Adafruit Brain Machine Kit C1 positive N$1, C2 positive N$3, both negatives GND. Parts list
+    specifies generic 1.0 µF ≥6 V. Converted layout checked. Original binary not verified. Manufacturer unspecified.
+  assembly: Obsolete. Verify stock condition, leakage, lead forming and height before repair. Select a current
+    replacement for new builds. Confirm pad signs and audio bias.

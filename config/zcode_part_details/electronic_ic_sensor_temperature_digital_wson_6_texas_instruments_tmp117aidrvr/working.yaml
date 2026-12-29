@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature_digital
+taxonomy_5: wson_6
+taxonomy_14: texas_instruments
+taxonomy_15: tmp117aidrvr
+manufacturer: Texas Instruments
+part_number_manufacturer: TMP117AIDRVR
+name_readable_override: Texas Instruments TMP117AIDRVR high-accuracy digital temperature sensor WSON-6
+product_url: https://www.ti.com/product/TMP117/part-details/TMP117AIDRVR
+datasheet_url: https://www.ti.com/lit/gpn/TMP117
+datasheet_note: TI TMP117 SNOSD82D pp. 1, 4, 35–36, 40–42, 46. Adafruit 4821-07 in queue/301_600/evidence/538/photo.jpg.
+kicad:
+  symbol: Sensor_Temperature:TMP117xxDRV
+  machine_solder: OOMP_Custom:electronic_ic_sensor_temperature_digital_wson_6_texas_instruments_tmp117aidrvr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: ADD0
+    type: input
+  pin_5:
+    number: '5'
+    name: V+
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.8
+  maximum_height: 0.8
+  lead_pitch: 0.65
+  exposed_pad_width: 1.0
+  exposed_pad_length: 1.6
+electrical:
+  supply: 1.8–5.5 V full range, 1.7 V minimum up to 70 °C
+  temperature: −55 to +150 °C
+  accuracy: ±0.1 °C max at −20 to +50 °C
+  interface: I2C or SMBus
+drawing_handoff:
+  package_reference: DRV0006B NiPdAu large reel selected. Exclude YBG. Rigid board high-accuracy application.
+  dimensions: 2 × 2 ±0.1 with underside 1.0 × 1.6 ±0.1 exposed metal. 0.8 max height.
+  orientation: Pin 1 SCL upper left in footprint, lower left with upright text per Adafruit 4821-07. X1 rotated
+    180 degrees on board.
+  marking: TI p. 46 and Adafruit 4821-07 first row T117. Omit trace rows.
+  model_reference: KiCad WSON-6 including visible metal paddle. Scale Z to 0.8 max. 1.98 mm Y within tolerance.
+    Index and font approximate.
+  land_pattern: P. 41 exactly matches source 0.45 × 0.30 on 1.95 centres. Six lands only. Omit land 7, mask
+    opening and paste beneath thermal pad on rigid PCB per pp. 35–36. Generic KiCad default would solder this
+    paddle.
+  board_evidence: Adafruit X1. SCL, GND, INT via R3, ADDR to SJ1 and JP1, VCC and SDA all match. Confirm grade
+    and reel.
+  assembly: Keep underside paddle unsoldered. Fit 100 nF bypass close and isolate from heat-generating components.
+    Check address and pull-ups. Revisit thermal pad for flex boards.

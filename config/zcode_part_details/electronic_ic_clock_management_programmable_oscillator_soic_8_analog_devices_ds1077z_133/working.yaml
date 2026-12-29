@@ -1,0 +1,77 @@
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: programmable_oscillator
+taxonomy_5: soic_8
+taxonomy_14: analog_devices
+taxonomy_15: ds1077z_133
+name_readable_override: Analog Devices DS1077Z-133+ programmable dual-output oscillator SOIC-8
+manufacturer: Analog Devices
+part_number_manufacturer: DS1077Z-133+
+part_number_jlcpcb: C1520217
+product_url: https://www.lcsc.com/product-detail/C1520217.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/DS1077.pdf
+datasheet_note: Dallas DS1077 011006 via ADI pp. 1, 14–17. LCSC C1520217 and DigiKey exact order. SparkFun
+  BOB-09116 frequency range and Core Electronics board photo. ADI narrow SO outline 21-0041 saved under queue/301_600/evidence/452/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_clock_management_programmable_oscillator_soic_8_analog_devices_ds1077z_133
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: OUT1
+    type: tri_state
+  pin_2:
+    number: '2'
+    name: OUT0
+    type: tri_state
+  pin_3:
+    number: '3'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: CTRL0
+    type: input
+  pin_6:
+    number: '6'
+    name: CTRL1
+    type: input
+  pin_7:
+    number: '7'
+    name: SDA
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: SCL
+    type: input
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  overall_width_across_leads: 6.0
+  height: 1.75
+  lead_pitch: 1.27
+electrical:
+  supply: 4.75–5.25 V
+  temperature: −40 to 85 °C operation, 0 to 70 °C programming
+  frequency: 133.333 MHz master
+  interface: Two-wire serial control, two programmable outputs
+drawing_handoff:
+  package_reference: DS1077 p. 17 Z = 150 mil SO, 133 selects 133.333 MHz. LCSC C1520217 + order. DigiKey lists
+    obsolete. Check stock before specifying.
+  dimensions: ADI narrow SO proxy 21-0041 variation A, 8 leads. 3.80–4.00 × 4.80–5.00 body, 5.80–6.20 span,
+    1.35–1.75 height, 1.27 pitch. Verify drawing revision against stock.
+  orientation: DS1077 p. 1. Pin 1 OUT1 upper left in KiCad, lower left in board footprint. Pin 2 is OUT0.
+  marking: Core Electronics BOB-09116 source_photo.jpg shows DS1077 over 133 with + at left and index corner
+    lower left. Keep fixed device and frequency lines only. Omit separate lead-free indicator and production
+    line.
+  model_reference: KiCad narrow SOIC-8 STEP at maximum height. Pin index at OUT1.
+  land_pattern: KiCad nominal 1.95 × 0.60 pads on 4.95 centres. Review toe and heel against stock.
+  board_evidence: SparkFun U$1 SO08. Pins 1–8 OUT1, OUT2, VCC, GND, CTRL0, CTRL1, SDA, SCL. OUT2 is board alias
+    for OUT0. 0.6096 × 2.2098 pads on 5.2324 centres. BOB-09116 range 16.2 kHz to 133 MHz and board photo support
+    speed grade. Packing not encoded.
+  assembly: Verify 5 V supply, serial pull-ups, bypassing, EEPROM programming temperature and programmed divider
+    settings. Keep clock traces short.

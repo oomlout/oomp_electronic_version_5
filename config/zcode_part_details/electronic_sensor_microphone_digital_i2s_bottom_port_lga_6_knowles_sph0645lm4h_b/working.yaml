@@ -1,0 +1,71 @@
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: digital_i2s_bottom_port
+taxonomy_5: lga_6
+taxonomy_14: knowles
+taxonomy_15: sph0645lm4h_b
+name_readable_override: Knowles SPH0645LM4H-B bottom-port I2S MEMS microphone, LGA-6
+manufacturer: Knowles
+part_number_manufacturer: SPH0645LM4H-B
+product_url: https://www.adafruit.com/product/3421
+datasheet_url: https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF
+datasheet_note: Knowles SPH0645LM4H-B Rev B pp. 2, 8–11 via Adafruit 3421. Board photo https://cdn-shop.adafruit.com/970x728/3421-06.jpg
+  saved at queue/301_600/evidence/509/photo.jpg.
+kicad:
+  symbol: Sensor_Audio:SPH0645LM4H
+  machine_solder: Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: WS
+    type: passive
+  pin_2:
+    number: '2'
+    name: SELECT
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: BCLK
+    type: passive
+  pin_5:
+    number: '5'
+    name: VDD
+    type: passive
+  pin_6:
+    number: '6'
+    name: DATA
+    type: passive
+dimensions_mm:
+  length: 2.65
+  width: 3.5
+  height: 0.98
+  port_diameter: 0.325
+  port_offset: 0.71
+electrical:
+  supply: 1.62–3.6 V
+  temperature: 0 to +45 °C guaranteed, functional -40 to +100 °C
+  clock: 2.048–4.096 MHz
+  sensitivity: -26 dBFS typical at 94 dB SPL, 1 kHz
+  interface: I2S
+drawing_handoff:
+  package_reference: Rev B six-pad bottom port. Suffix 8 for 5900 per reel. Exclude five-pad PDM microphones
+    and SPK0415 in filename.
+  dimensions: 3.50 × 2.65 × 0.98 mm all ±0.10. Local X along 2.65 mm. Port Ø0.325 ±0.05 below centre at y =
+    -0.71 in model coordinates.
+  orientation: Lid up, WS pin 1 upper left by dot, DATA centre top, VDD upper right. Read marking with dot
+    at lower left. Mirror once on Adafruit back copper.
+  marking: Rev B p. 10 production S only, confirmed by Adafruit 3421 photo. Suppress eight job digits. Exclude
+    sample letters E and P.
+  model_reference: KiCad sensor STEP verifies external bounds and index. Drawing model adds five bottom lands,
+    ground annulus and metallic finish. Plating thickness, cap detail, index diameter and print location approximate.
+  land_pattern: Example p. 9 mirrored to PCB. KiCad 0.60 × 0.522, 0.822 row spacing, 0.50 NPTH inside GND ring.
+    Board 0.60 × 0.525, 0.85 spacing, 1.025 plated GND drill in 1.625 land. Confirm acoustic seal and paste
+    before assembly.
+  board_evidence: Adafruit 3421 IC1 six signal positions match I2S despite SPK0415 filename. WS/SELECT/GND/BCLK/VDD/DATA
+    on 1–6, data via N$1. Verify host rail, I2S timing and port clearance.
+  assembly: Keep underside sound path free. Check stencil segments, select strap and local 0.1 uF decoupling.
+    Avoid washing and direct vacuum on port.

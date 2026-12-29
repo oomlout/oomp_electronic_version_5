@@ -1,0 +1,150 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_avr_8_kb_flash
+taxonomy_5: vqfn_24
+taxonomy_14: microchip
+taxonomy_15: attiny817_mnr
+name_readable_override: Microchip ATtiny817-MNR 8-bit AVR microcontroller, 8 KB, VQFN-24
+manufacturer: Microchip
+part_number_manufacturer: ATtiny817-MNR
+product_url: https://www.microchip.com/en-us/product/attiny817
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny417-814-816-817-DataSheet-DS40002288A.pdf
+datasheet_note: Microchip DS40002288A pp. 18, 560–561 and 572–574. Adafruit 5233 board photograph reference.jpg
+  and DigiKey 6555817 representative underside photo.jpg under queue/601_1100/evidence/636/.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny817-M
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: PA2
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: PA3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: PA4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PA5
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PA6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: PA7
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: PB7
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PB6
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PB5
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PB4
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: PB3
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PB2
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PB1
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PB0
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: PC0
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: PC1
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: PC2
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: PC3
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: PC4
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: PC5
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: ~{RESET}/PA0
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: PA1
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.85
+  lead_pitch: 0.5
+  lead_width: 0.25
+  lead_length: 0.4
+  exposed_pad_width: 2.6
+  exposed_pad_length: 2.6
+electrical:
+  supply: 1.8–5.5 V, observe clock versus voltage limits
+  core: 8-bit AVR up to 20 MHz
+  flash_kb: 8
+  sram_bytes: 512
+  temperature: −40 to +105 °C
+drawing_handoff:
+  package_reference: VQFN-24 RLB (legacy ZHA). MNR reel grade per p. 560. Adafruit 5233 identifies ATtiny817.
+    ATTINY8X7-MU is a family label and cannot prove grade or packing on any board.
+  dimensions: 4 × 4 mm, 0.85 nominal height (0.80–0.90). Leads 0.25 × 0.40 on 0.50. Exposed pad 2.60 nominal,
+    2.45–2.75 allowed.
+  orientation: Pin 1 PA2 at upper left of left edge. Pin 4 VDD is KiCad VCC. Reset and UPDI share PA0 pin 23.
+    Tie centre 25 to ground per p. 18.
+  marking: AT817 below the logo in Adafruit 5233-07, rotated 90 degrees counterclockwise to place the index
+    at upper left. Keep AT817 only. Omit logo, country, date and lot rows. Grade not marked by this line.
+  model_reference: KiCad QFN-24, index at (−1.40, +1.40), leads 0.25 × 0.40 and 2.45 square metal underside
+    at lower tolerance. Scale only Z from 0.77 to 0.85 mm. EP corner treatment illustrative.
+  land_pattern: Microchip p. 574 lands 0.30 × 0.85 on 4.00 centres, centre up to 2.75. KiCad 0.25 × 0.825 on
+    3.875 centres, EP 2.60. Verify stencil before use.
+  board_evidence: ATtiny8x7 breakout, quad rotary encoder, arcade button 1x4 and NeoSlider share 3 GND, 4 VCC,
+    15 SDA, 16 SCL, 23 UPDI, THERM GND. Confirmed port order. Legacy lands 0.28 × 0.80 on 4.00 centres, THERM
+    only 1.778 square.
+  assembly: Verify firmware and exact MCU at each site, decoupling, speed versus VCC, bus pull-ups and UPDI
+    access. Review reduced legacy EP coverage, solder paste and grounding before substitution.

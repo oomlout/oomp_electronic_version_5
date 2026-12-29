@@ -1,0 +1,118 @@
+taxonomy_2: connector
+taxonomy_3: mikrobus
+taxonomy_4: 2_54_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: vertical
+taxonomy_7: 16_pin
+taxonomy_8: black
+taxonomy_14: mikroelektronika
+taxonomy_15: mikroe_5210
+name_readable_override: MikroE MIKROE-5210 black mikroBUS 16-contact SMT host socket, 10 pack
+manufacturer: MikroElektronika
+part_number_manufacturer: MIKROE-5210
+product_url: https://www.mikroe.com/socket-mikrobus-16-smd-black-10pcs
+datasheet_url: https://www.mikroe.com/brochure?ref=MIKROE-5210
+datasheet_note: MikroE brochure p. 1 and linked mikroBUS HOST SMD 8GEN_Black.step in SMD CAD ZIP. See queue/601_1100/evidence/688/sources.json.
+  Ignore separate TH drawing. Board purchasing alias not confirmed.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210
+  machine_solder: OOMP_Custom:electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210
+pins:
+  pin_1:
+    number: '1'
+    name: AN
+    type: passive
+  pin_2:
+    number: '2'
+    name: RST
+    type: passive
+  pin_3:
+    number: '3'
+    name: CS
+    type: passive
+  pin_4:
+    number: '4'
+    name: SCK
+    type: passive
+  pin_5:
+    number: '5'
+    name: CIPO
+    type: passive
+  pin_6:
+    number: '6'
+    name: COPI
+    type: passive
+  pin_7:
+    number: '7'
+    name: +3.3V
+    type: passive
+  pin_8:
+    number: '8'
+    name: GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: GND
+    type: passive
+  pin_10:
+    number: '10'
+    name: +5V
+    type: passive
+  pin_11:
+    number: '11'
+    name: SDA
+    type: passive
+  pin_12:
+    number: '12'
+    name: SCL
+    type: passive
+  pin_13:
+    number: '13'
+    name: TX
+    type: passive
+  pin_14:
+    number: '14'
+    name: RX
+    type: passive
+  pin_15:
+    number: '15'
+    name: INT
+    type: passive
+  pin_16:
+    number: '16'
+    name: PWM
+    type: passive
+dimensions_mm:
+  length: 27.46
+  width: 22.894
+  height: 12.2
+  body_width: 25.4
+  body_depth: 22.88
+  socket_face_height: 8.5
+  wall_height: 11.0
+  pitch: 2.54
+  row_spacing: 22.86
+  locating_diameter: 1.2
+electrical:
+  interface: Passive 16-contact mikroBUS host socket
+  supply_contacts: 7 +3.3V, 10 +5V, 8 and 9 GND
+  ratings: Current, voltage limits and mating cycles not specified in brochure
+drawing_handoff:
+  package_reference: MIKROE-5210, one bridged black socket per board. Pack contains ten complete sockets. Two
+    rows of eight with horizontal supports.
+  dimensions: SMD STEP shell 25.4 × 22.88 mm. Over toes 27.46, front print adds 0.014. Socket face 8.5 and
+    keyed wall 11 above moulding base. Feet extend 0.05 below base, pegs 1.20 below base. Check mated height.
+  orientation: Top view, front click emblem and pegs toward positive PCB Y. Pin 1 AN upper left, pin 8 GND
+    lower left, 9 GND lower right, 16 PWM upper right. Chamfer at 9.
+  marking: STEP outer walls identify AN RST CS SCK CIPO COPI +3.3V GND and GND +5V SDA SCL TX RX INT PWM. White
+    geometric legends, click text and connection motif as pictured. Stylized artwork approximate.
+  model_reference: Use SMD STEP measurements and brochure photo. Front wall profile, capture spring, ejector
+    relief and lettering simplified. 11.05 mm maximum nominal height above foot plane. No manufacturing tolerances
+    published.
+  land_pattern: Copy SparkFun MIKROBUS_SMD_BLACK copper. X −12.70 and +13.02, Y ±8.89 on 2.54 pitch. 2.70 ×
+    1.30 SMT. Source EAGLE holes Ø1.40 at X −11.9144 and +11.2856 Y 10.541. Ignore converted mask halos.
+  board_evidence: CONN-16267 MicroMod J7 and RP2040 J9. Both match printed order. Pin 10 VIN on J7 and V_USB
+    on J9, 7 is 3.3V. Keep two GND positions. STEP peg spacing about 23.19 vs board 23.20 mm.
+  assembly: Centre by pegs. Nominal STEP offset from EAGLE origin +0.191 X, +0.085 Y in KiCad. Toe centres
+    then −12.864 and +13.246, within lands. Verify peg tolerance, click module keepout, supply voltage and
+    UART routing before use.

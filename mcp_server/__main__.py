@@ -52,7 +52,7 @@ def main():
                 parser.error("port must be 1..65535")
             catalog()
             uvicorn.run(http_app(server, args.port), host=args.host, port=args.port,
-                        proxy_headers=False, ws="none")
+                        proxy_headers=False, ws="none", access_log=False)
             return
         if args.command == "list":
             result = schemas(server)

@@ -1,0 +1,91 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: haptic
+taxonomy_5: qfn_12
+taxonomy_14: renesas
+taxonomy_15: da7280_00fv2
+manufacturer: Renesas
+part_number_manufacturer: DA7280-00FV2
+name_readable_override: Renesas DA7280-00FV2 LRA and ERM haptic driver, QFN-12
+product_url: https://www.renesas.com/en/products/da7280/part-details/da7280-00fv2
+datasheet_url: https://cdn.sparkfun.com/assets/3/1/6/9/b/DA7280_haptic_driver_datasheet_COM-29759.pdf
+datasheet_note: Renesas DA7280 Rev 3.2, 2 March 2022, pp. 10–12, 77–80. Table 77 QFN 6000 per reel. Packing
+  unspecified by SparkFun. Exclude WLCSP.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2
+  machine_solder: OOMP_Custom:electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GPI_2
+    type: input
+  pin_2:
+    number: '2'
+    name: GPI_1
+    type: input
+  pin_3:
+    number: '3'
+    name: GPI_0/PWM
+    type: input
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: OUTP
+    type: output
+  pin_6:
+    number: '6'
+    name: GND_1
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GND_2
+    type: power_in
+  pin_8:
+    number: '8'
+    name: OUTN
+    type: output
+  pin_9:
+    number: '9'
+    name: VDDIO
+    type: power_in
+  pin_10:
+    number: '10'
+    name: SDA
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: SCL
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{IRQ}
+    type: open_collector
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 0.78
+  pitch: 0.65
+  lead_width: 0.3
+  lead_length: 0.5
+electrical:
+  interface: I2C, PWM and three trigger inputs
+  supply: VDD 2.8–5.5 V, VDDIO 1.35–5.5 V. Keep VDDIO ≤ VDD unless all GPIs grounded.
+  actuator: 4 to 50 Ω, resonance tracking 50 to 300 Hz
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: QFN12 MSL3. Fig. 40 shows no central exposed land. Connect ground pins 6 and 7 separately.
+  dimensions: 3.0 square, typical 0.78 high (0.72–0.84). Terminal 0.25–0.35 wide and 0.40–0.60 long.
+  orientation: Top view fig. 3. Pin one upper left GPI_2. Counterclockwise, 4 VDD lower left, 12 nIRQ on top.
+  marking: Pin 1 dot from figure 40. No verified fixed alphanumeric code.
+  model_reference: Figure 40 nominal envelope, schematic contact plating, dot and mould fillet. No equivalent
+    installed QFN with correct pitch and no EP.
+  land_pattern: SparkFun IC-15534 design, not a manufacturer recommendation. 0.25 × 0.50 at 0.65 pitch and
+    2.60 between rows. Narrow relative to 0.30 nominal terminals. Review fillets.
+  board_evidence: Qwiic U1 confirmed original hash. Corrected centre by 0.02, 0.03. P1–3 GPIs, 4 VDD, 5/8 N$5/N$6,
+    6/7 GND, 9 VDDIO, 10 SDA, 11 SCL, 12 active low INT.
+  assembly: Review stencil and end fillets. Place 100 nF close to 4 and 6. Provide low impedance ground via
+    and nIRQ pull-up to VDDIO. Check actuator impedance.

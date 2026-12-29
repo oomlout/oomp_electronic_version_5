@@ -1,0 +1,64 @@
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: through_hole
+taxonomy_5: 10_kilo_ohm
+taxonomy_14: suntan
+taxonomy_15: tsr_3386u_ey5_103_t
+name_readable_override: Suntan TSR-3386U-EY5-103-T 10 kΩ single-turn through-hole trimmer with knob
+manufacturer: Suntan
+part_number_manufacturer: TSR-3386U-EY5-103-T
+product_url: https://www.sparkfun.com/trimpot-10k-ohm-with-knob.html
+datasheet_url: https://cdn.sparkfun.com/assets/2/b/1/1/7/TSR-3386.pdf
+datasheet_note: Suntan TSR-3386 pp.1–2, SparkFun COM-09806. Constructed candidate from U row, 103 resistance
+  and knob -T order diagram on p.2. Confirm suffix with vendor. Photos under queue/601_1100/evidence/711/.
+kicad:
+  symbol: Device:R_Potentiometer_Trim
+  machine_solder: OOMP_Custom:electronic_potentiometer_trimmer_through_hole_10_kilo_ohm_suntan_tsr_3386u_ey5_103_t
+pins:
+  pin_1:
+    number: '1'
+    name: CCW
+    type: passive
+  pin_2:
+    number: '2'
+    name: Wiper
+    type: passive
+  pin_3:
+    number: '3'
+    name: CW
+    type: passive
+dimensions_mm:
+  length: 9.53
+  width: 9.53
+  height: 15.48
+  body_height: 4.83
+  above_board: 10.41
+  lead_extension: 5.07
+  lead_diameter: 0.51
+  pitch: 2.54
+  knob_diameter: 8.38
+electrical:
+  resistance_ohm: 10000
+  tolerance_percent: 10
+  power_rating: 0.5 W at 70 °C derating to zero at 125 °C
+  effective_travel: 300 ±10 degrees
+  operating_temperature: −55 to +125 °C
+  element: single turn cermet
+drawing_handoff:
+  package_reference: TSR-3386U in-line top adjust and finger knob -T. SparkFun references COM-09806 explicitly.
+    Adafruit gives only 3386.
+  dimensions: 9.53 square, 4.83 housing and 10.41 ±0.51 above board with knob. Common lead extension 5.07 ±0.89.
+    Photo shows possibly longer leads. Verify actual lot.
+  orientation: Bottom view p.2 U shows 3,2,1. From knob side 1 CCW left, 2 wiper, 3 CW right. Both boards put
+    supply on 1 and ground on 3. Increasing CW travel lowers wiper voltage.
+  marking: Blue ribbed knob with recessed arrow per COM-09806. No visible code in captured views. Omit unseen
+    side markings and variable codes.
+  model_reference: Model based on p.2 U and suffix T. Approximate taper, grip ridges, slot arrow and mould
+    ribs. SparkFun photo for blue finish.
+  land_pattern: Three 1 mm plated holes in 1.88 lands on 2.54 pitch at 4.78 from edge. Lead 0.51 ±0.05. Based
+    on U row and SparkFun 1.016 drill.
+  board_evidence: SparkFun Uh Oh battery indicator RADJ 3386U explicitly COM-09806, wiper VCUTOFF. MiniPOV4
+    TM2 wiper TRIMPOT, 0.9 drill, pin row 2.8575 below origin. Centred U candidate shifts body 2.8425 mm down
+    relative to TM2 outline when aligned to pins.
+  assembly: Check knob access, height, fitted style and rotation. Check TM2 shifted envelope against R1 and
+    enclosure before substitution. Verify initial cutoff before power up.

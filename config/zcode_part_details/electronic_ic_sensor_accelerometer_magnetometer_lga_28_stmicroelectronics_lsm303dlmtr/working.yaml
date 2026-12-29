@@ -1,0 +1,159 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_magnetometer
+taxonomy_5: lga_28
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm303dlmtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: LSM303DLMTR
+name_readable_override: STMicroelectronics LSM303DLMTR 3-axis accelerometer and 3-axis magnetometer LGA-28
+product_url: https://github.com/sparkfun/LSM303_Breakout
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/390/LSM303DLM.pdf
+datasheet_note: ST Doc ID 018725 Rev 1 preliminary pp. 1, 7–10, 15 and 36. SparkFun SEN-10888 README product.jpg,
+  DLH legacy.pdf and ST comparison.pdf pp. 4, 7–12 in queue/301_600/evidence/517/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_lga_28_stmicroelectronics_lsm303dlmtr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_lga_28_stmicroelectronics_lsm303dlmtr
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: RES_GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: RES_GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: SA0_A
+    type: input
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: RES_VDD
+    type: passive
+  pin_8:
+    number: '8'
+    name: RES
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: RES
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: RES
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: RES
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: SET2
+    type: passive
+  pin_13:
+    number: '13'
+    name: RES
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: RES
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: C1
+    type: passive
+  pin_16:
+    number: '16'
+    name: SET1
+    type: passive
+  pin_17:
+    number: '17'
+    name: RES_GND
+    type: passive
+  pin_18:
+    number: '18'
+    name: DRDY_M
+    type: output
+  pin_19:
+    number: '19'
+    name: SDA_M
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: SCL_M
+    type: input
+  pin_21:
+    number: '21'
+    name: NC
+    type: no_connect
+  pin_22:
+    number: '22'
+    name: VDD_IO
+    type: power_in
+  pin_23:
+    number: '23'
+    name: RES_VDD_IO
+    type: passive
+  pin_24:
+    number: '24'
+    name: SCL_A
+    type: input
+  pin_25:
+    number: '25'
+    name: SDA_A
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: INT1
+    type: output
+  pin_27:
+    number: '27'
+    name: INT2
+    type: output
+  pin_28:
+    number: '28'
+    name: RES_GND
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 1.0
+  maximum_height: 1.0
+  lead_pitch: 0.55
+  terminal_width: 0.3
+  terminal_length: 0.4
+electrical:
+  supply: 2.16–3.6 V, VDD_IO 1.71 V to VDD+0.1 V
+  interface: I2C 0x1E and 0x18 or 0x19
+  sensing: ±2/4/8 g and ±1.3 to ±8.1 gauss
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: ST 8192208_B tape and reel. Exclude 14-land DLHC. DLM is specifically identified by SparkFun
+    despite the earlier DLH name in CAD.
+  dimensions: 5 ±0.15 square, 1 maximum height. 0.30 × 0.40 contacts inset 0.10 at 0.55 pitch.
+  orientation: Top view pin 1 upper left, count down left edge. Mirror ST bottom drawing once.
+  marking: Only pin 1 index supported by p. 36. No verified fixed lettering from retired board photo. Omit
+    print pending evidence.
+  model_reference: Illustrative black moulded cap above substrate with index. Colour and edge radii provisional.
+    Maximum height.
+  land_pattern: SparkFun host copper 0.70 × 0.40 lands at ±2.30 and 0.55 pitch. All 28 centres agree with board.
+    Confirm mask web and paste before manufacture.
+  board_evidence: SparkFun SEN-10888 U1. Pins 5/21 tied to 1.8 V for DLH are internally disconnected on DLM.
+    1/2/3/17/28 ground, 6/7 3V3, 22/23 1V8, 12–16 C3 220 nF, 15 C4 4.7 µF. 4 SA0, 18 DRDY, 19/25 SDA and 20/24
+    SCL, 26/27 interrupts, remaining reserved pins open.
+  assembly: Verify actual revision, firmware magnetic register order and gain. No blanket DLH alias. Check
+    simultaneous supplies, capacitor ESR and magnetic clearance.

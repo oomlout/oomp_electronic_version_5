@@ -1,0 +1,71 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: balanced_line_driver
+taxonomy_5: soic_8
+taxonomy_14: that_corporation
+taxonomy_15: 1646s08_u
+name_readable_override: THAT 1646S08-U OutSmarts balanced line driver, SOIC-8
+manufacturer: THAT Corporation
+part_number_manufacturer: 1646S08-U
+product_url: https://thatcorp.com/that-1606-1646-balanced-line-driver-ics/
+datasheet_url: https://thatcorp.com/datashts/THAT_1606-1646_Datasheet.pdf
+datasheet_note: THAT 600078 Rev. 07 pp. 1–3 and 10–11. 1646S08-U SO8 only.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_balanced_line_driver_soic_8_that_corporation_1646s08_u
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_6:
+    number: '6'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: IN
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VEE
+    type: power_in
+  pin_8:
+    number: '8'
+    name: OUT+
+    type: output
+  pin_7:
+    number: '7'
+    name: SNS+
+    type: input
+  pin_2:
+    number: '2'
+    name: SNS-
+    type: input
+  pin_1:
+    number: '1'
+    name: OUT-
+    type: output
+dimensions_mm:
+  length: 6.0
+  width: 4.9
+  height: 1.65
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: ±4 to ±18 V
+  temperature: -40 to +85 C
+  gain: 6 dB typical balanced at 100 kohm per output, 5.3 dB at 600 ohm
+drawing_handoff:
+  package_reference: 1646S08-U. Exclude 1606, wide SO and plastic DIP.
+  dimensions: Fig. 9 body 3.81–3.99 x 4.78–5.00, span 5.84–6.20 and height 1.52–1.73.
+  orientation: Read with pin 1 lower left. Photo upside down. Rotate code clockwise for upper left STEP index.
+  marking: SparkFun https://www.sparkfun.com/media/catalog/product/1/4/14003-02.jpg shows 1646. Omit logo and
+    second line. PDF p. 10 establishes order.
+  model_reference: KiCad narrow SOIC-8 height adjusted to 1.65. Index style approximate.
+  land_pattern: KiCad 1.95 x 0.60 at 4.95 spacing vs rotated source SO08 2.2098 x 0.6096 at 5.2324. Both 1.27
+    pitch.
+  board_evidence: SparkFun THAT 1646 breakout IC1 IC-13473. C4 minus 1 plus 2, C3 minus 8 plus 7, negative
+    via L1 and positive via L2. 3 grounded, 4 from J1.4, 5 VNEG and 6 VCC. Packing unspecified.
+  assembly: Review dual rails and sense capacitor polarity. Check SO-8 dissipation with long cables and low
+    impedance loads per p. 10.

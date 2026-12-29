@@ -1,0 +1,103 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 0_9_inch
+taxonomy_5: 80_x_160_pixel
+taxonomy_6: 13_pin
+taxonomy_14: xinjing
+taxonomy_15: xj0_9tft_13pin
+manufacturer: Shenzhen Xinjing Technology
+part_number_manufacturer: XJ0.9TFT-13PIN
+name_readable_override: Xinjing XJ0.9TFT-13PIN 0.9 inch 80 × 160 SPI TFT LCD with 13-way solder flex
+product_url: https://learn.adafruit.com/adafruit-mini-tft-0-dot-96-inch-180x60-breakout/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/043/903/original/XJ0.9TFT-13PIN.pdf?1500009325
+datasheet_note: Shenzhen Xinjing XJ0.9TFT-13PIN via Adafruit Mini TFT downloads. PDF pp. 1–3 outline, 5–6 supply
+  and LED, 10 terminals. Pin 4 NC on drawing but LEDK2 in interface table. Leave isolated and confirm before
+  use.
+kicad:
+  symbol: OOMP_Custom:electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin
+  machine_solder: OOMP_Custom:electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: LEDA
+    type: passive
+  pin_3:
+    number: '3'
+    name: LEDK
+    type: passive
+  pin_4:
+    number: '4'
+    name: NC_or_LEDK2
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: ~{RESET}
+    type: input
+  pin_7:
+    number: '7'
+    name: D/C
+    type: input
+  pin_8:
+    number: '8'
+    name: SDA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: SCK
+    type: input
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: VDD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: ~{CS}
+    type: input
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 15.4
+  width: 39.5
+  height: 1.9
+  panel_width: 15.4
+  panel_height: 27
+  active_width: 11.52
+  active_height: 20.16
+  lead_pitch: 0.8
+electrical:
+  driver: ST7735S, 4-wire serial
+  supply_voltage: VCC 2.6–3.0 V, 2.8 V nominal
+  backlight: Vf 3.0 V typical at 20 mA. Limit current.
+  temperature: -20 to +70 °C
+drawing_handoff:
+  package_reference: Bare LCD with 13 solder fingers. PDF p. 2 calls it 0.9 inch. Adafruit sells the breakout
+    as 0.96 inch. Do not infer a later revision from that size.
+  dimensions: Panel 15.40 × 27.00 × 1.90 mm. Flat flex extends 12.50 mm, 15.00 wide at end. Two Ø0.80 flex
+    holes 12.60 apart.
+  orientation: Front, tail below, pin 1 on left. Flip footprint for rear assembly. Validate cable fold, exposed
+    contact side and clearance on sample.
+  land_pattern: Board-derived row 10 mm above bottom edge, 13 lands 0.40 × 1.20 mm on 0.80 pitch. Hand solder,
+    paste suppressed here. No locating pegs. Confirm fold and heel clearance.
+  board_evidence: Rank 387. Both boards match terminal order with pad 4 open. Original MR90 confirmed on one.
+    Source has paste. 3.3 V at 10 and 11 exceeds p. 5 recommended 3.0 V maximum. No direct assignment.
+  marking: Display off. No fixed text specified in outline. Omit diagram labels, protective film and unknown
+    flex codes.
+  model_reference: Unfolded panel per PDF p. 3. Neck shape, front contact length and frame stack illustrative.
+    Excludes film. Folded envelope requires physical review.
+  assembly: Resolve pin 4, supply voltage, logic levels and current limiting. Adafruit initialization changed
+    January 2023. Identify actual revision before using firmware or hardware.

@@ -1,0 +1,79 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: proximity_ambient_light
+taxonomy_5: qfn_8
+taxonomy_14: vishay
+taxonomy_15: vcnl4030x01_gs08
+manufacturer: Vishay
+part_number_manufacturer: VCNL4030X01-GS08
+name_readable_override: Vishay VCNL4030X01 16-bit proximity and ambient light sensor with IR emitter, 0x60
+product_url: https://www.vishay.com/en/product/84250/
+datasheet_url: https://www.vishay.com/docs/84250/vcnl4030x01.pdf
+datasheet_note: Vishay 84250 Rev 1.4 pp. 1–3, 9, 16–17. GS08 tape and reel MOQ 3300. Exclude GS18 and address
+  options 0x51, 0x40 and 0x41.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_qfn_8_vishay_vcnl4030x01_gs08
+  machine_solder: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_qfn_8_vishay_vcnl4030x01_gs08
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: IR_ANODE
+    type: passive
+  pin_5:
+    number: '5'
+    name: IR_CATHODE
+    type: passive
+  pin_6:
+    number: '6'
+    name: LDR
+    type: passive
+  pin_7:
+    number: '7'
+    name: INT
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 4.0
+  width: 2.36
+  height: 0.75
+  pitch: 1.05
+  row_spacing: 2.01
+electrical:
+  supply: VDD 2.5 to 3.6 V
+  temperature: -40 to +105 C
+  interface: I2C 1.8 to 5.5 V, 10 to 400 kHz, address 0x60
+  resolution_bits: 16
+  range: 0 to 300 mm
+  emitter: 200 mA pulse
+  moisture: MSL 3
+drawing_handoff:
+  package_reference: Optical 8-pad surface mount package. QFN-8 per source. Do not substitute a generic QFN.
+  dimensions: Drawing 6.550-5326.01-4. 4.00 x 2.36 x 0.75, emitter and sensor 2.41 apart, exposed internal
+    GND metal 1.95 x 1.03.
+  orientation: P. 17 top view with LED at left and pin 1 upper right. Rotate CCW 90 degrees to match footprint
+    pin 1 upper left.
+  marking: P. 1 package photograph shows two optics without a printed legend. Do not print order code or address.
+  model_reference: P. 17 top view windows and reflected underside. Aperture depths, internal die, edge radius
+    and underside tabs approximate.
+  land_pattern: Eight lands 0.65 x 0.75 on rows 2.01 apart with 1.05 pitch. Exposed rectangle tied to GND internally.
+    No ninth land or paste in recommended pattern.
+  board_evidence: Adafruit U1 MP exact. All eight positions and functions agree. 1 regulated 3.3 V, 4 VCC,
+    5 to 6 on N$3, 7 pulled to 3.3 V, I2C translated. Verify VCC before use.
+  assembly: Connect 5 and 6. Check LED supply and decoupling versus p. 16, MSL 3, cover glass and IR isolation.
+    Keep exposed ground clear of live metal.

@@ -1,0 +1,79 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: vertical
+taxonomy_7: plug
+taxonomy_14: hirose
+taxonomy_15: zx80_b_5sa_30
+name_readable_override: Hirose ZX80-B-5SA(30) vertical Micro-B USB plug with mounting flange
+manufacturer: Hirose Electric
+part_number_manufacturer: ZX80-B-5SA(30)
+product_url: https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/ZX80-B-5SA-30/5994709
+datasheet_url: https://www.hirose.com/product/download/?distributor=digikey&type=specSheet&lang=en&num=ZX80-B-5SA(30)
+datasheet_note: Hirose CL0242-0019-7-30. Specification ELC-126145-30-00 p1 gives ratings. Companion drawing
+  EDC-126145-30-00 pp1–2 gives dimensions, footprint and plating. https://www.hirose.com/api/v1/products/CL0242-0019-7-30/documents/drawing_2d/content?lang=EN
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: power_out
+  pin_2:
+    number: '2'
+    name: D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_out
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 20.55
+  width: 6.3
+  height: 14.15
+  height_above_pcb: 13.0
+  tab_projection: 1.15
+  contact_pitch: 0.65
+  mounting_hole_spacing: 16.55
+  flange_radius: 1.6
+electrical:
+  interface: USB 2.0 Micro-B plug
+  rated_voltage_vac: 30
+  power_mode: 1.8 A per pin 1 and 5, 0.5 A per pin 2 through 4
+  signal_only: 1 A per pin
+  mating_cycles: 10000
+  operating_temperature_c: -30 to +85
+drawing_handoff:
+  package_reference: Hirose drawing EDC-126145-30-00 p1, vertical cradle plug, flange, five SMT contacts and
+    four plated through slots. Tray version (30).
+  dimensions: Overall flange 20.55 × 6.30. Mating end 13.0 above datum plus tabs 1.15 below. Neck 8.55 wide
+    and shell projects 5.9 above neck.
+  orientation: Top view looking into plug, contacts along lower edge. Pin 1 left and 5 right. Mating axis normal
+    to PCB. Keep SH distinct from GND.
+  marking: Hirose p1 HRS and variable cavity mark face the board. No visible fixed legend on the exposed faces
+    of SparkFun BOB-10031 photo 10031-01a. Omit hidden tooling marks.
+  model_reference: Hirose p1 and SparkFun assembly photo. Approximate flange ribs, shell seams, retention springs,
+    contact bends and tongue. Hirose product image is a family montage.
+  land_pattern: P1 recommended pattern, Y down from mating centre. Five 0.40 × 2.20 lands at Y1.80, pitch 0.65.
+    SH columns X ±3.325 with 0.50 × 1.30 slots at Y−1.29 and 0.50 × 1.60 at Y1.86. Two Ø2.20 NPTH at X ±8.275
+    Y−0.37.
+  board_evidence: SparkFun USB Micro-B Plug Breakout JP2 R180 CONN-09900. EAGLE cites ZX80-B-5SA with unproven
+    flag. VCC, D−, D+, ID and GND match pins 1–5. Same SMT lands and flange centres. Original Ø3.30 mounting
+    holes and Ø1.016 round P$6–9 drills around X ±3.11 differ from drawing.
+  assembly: Candidate only. Check suffix and mounting hardware. Rework shell holes and confirm plated slot
+    support before substitution. Original P$6–9 are floating. Check continuity to shell, ground policy and
+    plug alignment.

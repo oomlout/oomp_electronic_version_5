@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: sequencer_3_channel
+taxonomy_5: sot_23_6
+taxonomy_14: texas_instruments
+taxonomy_15: lm3880mf_1ae_nopb
+name_readable_override: Texas Instruments LM3880MF-1AE/NOPB three-rail power sequencer, 2 ms, SOT-23-6
+manufacturer: Texas Instruments
+part_number_manufacturer: LM3880MF-1AE/NOPB
+product_url: https://www.ti.com/product/LM3880
+datasheet_url: https://www.ti.com/lit/gpn/LM3880
+datasheet_note: TI LM3880 pp. 1, 3, 5, 13, 21, 27-29. 1-Nov-2025 addendum. SparkFun LSM303C v10 schematic https://cdn.sparkfun.com/datasheets/Sensors/Magneto/LSM303C.pdf
+  archived in queue/301_600/evidence/483/schematic.pdf.
+kicad:
+  symbol: Power_Supervisor:LM3880
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: FLAG3
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: FLAG2
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: FLAG1
+    type: open_collector
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1.45
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  supply: 2.7 to 5.5 V
+  temperature: -40 to +125 C
+  outputs: Three open-drain flags
+  timing: 2 ms ±20% per step
+  packaging: 1000 on small reel, Sn, MSL 1
+drawing_handoff:
+  package_reference: DBV0006A. Sequence 1, AE selected by explicit 2 ms note on U2. MF small reel is a procurement
+    choice.
+  dimensions: P. 27 body 1.45–1.75 x 2.75–3.05, span 2.6–3.0, height 0.90–1.45 mm. Scene uses maximum height.
+  orientation: Pin 1 VCC at upper left. Legend follows long body axis, angle indicative.
+  marking: F25A per exact order entry p. 21. No assumed lot identifier. Code also used for other packing quantities.
+  model_reference: KiCad SOT-23-6 with illustrative bends and index. DBV0006A pp. 27-29.
+  land_pattern: P. 28 1.1 x 0.6 centres 2.6 at 0.95 pitch. Source 1.35 x 0.55 centres 2.7502. Check solder
+    fillet against KiCad default.
+  board_evidence: SparkFun LSM303C U2 IC-12558 pin 1 and EN to VCC, FLAG1 delays VDD relative to VDD_IO via
+    R1. Two flags unused. Schematic minimum 2.65 V below sequencer minimum.
+  assembly: Use at least 2.7 V at VCC. Verify sensor supply limits and FLAG1 pull-up load and rise time. Never
+    substitute default 30 ms variant.

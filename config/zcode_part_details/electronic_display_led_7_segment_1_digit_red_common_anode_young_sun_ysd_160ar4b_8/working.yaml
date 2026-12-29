@@ -1,0 +1,91 @@
+taxonomy_2: display
+taxonomy_3: led_7_segment
+taxonomy_4: 1_digit
+taxonomy_5: red
+taxonomy_6: common_anode
+taxonomy_14: young_sun
+taxonomy_15: ysd_160ar4b_8
+name_readable_override: Young Sun YSD-160AR4B-8 red common-anode seven-segment display, 15 mm digit
+manufacturer: China Young Sun LED Technology
+part_number_manufacturer: YSD-160AR4B-8
+product_url: https://www.sparkfun.com/7-segment-display-led-red.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/LED/YSD-160AR4B-8.pdf
+datasheet_note: Young Sun YSD-160AR4B-8 via SparkFun COM-08546. Ratings p. 1, mechanical and internal circuit
+  p. 2. Nominal one inch describes the package, not digit height.
+kicad:
+  symbol: OOMP_Custom:electronic_display_led_7_segment_1_digit_red_common_anode_young_sun_ysd_160ar4b_8
+  machine_solder: OOMP_Custom:electronic_display_led_7_segment_1_digit_red_common_anode_young_sun_ysd_160ar4b_8
+pins:
+  pin_1:
+    number: '1'
+    name: K_E
+    type: passive
+  pin_2:
+    number: '2'
+    name: K_D
+    type: passive
+  pin_3:
+    number: '3'
+    name: CA1
+    type: passive
+  pin_4:
+    number: '4'
+    name: K_C
+    type: passive
+  pin_5:
+    number: '5'
+    name: K_DP
+    type: passive
+  pin_6:
+    number: '6'
+    name: K_B
+    type: passive
+  pin_7:
+    number: '7'
+    name: K_A
+    type: passive
+  pin_8:
+    number: '8'
+    name: CA2
+    type: passive
+  pin_9:
+    number: '9'
+    name: K_F
+    type: passive
+  pin_10:
+    number: '10'
+    name: K_G
+    type: passive
+dimensions_mm:
+  length: 18.0
+  width: 25.0
+  height: 12.3
+  body_height: 8.3
+  digit_height: 15.0
+  lead_pitch: 2.54
+  lead_row_spacing: 20.0
+  lead_diameter: 0.5
+  illustrative_trimmed_lead: 4.0
+electrical:
+  configuration: Common anodes 3 and 8, active-low A–G plus right DP
+  colour: Red, 625–630 nm at 20 mA
+  forward_voltage: 1.8 to 2.2 V at 20 mA
+  max_forward_current_ma: 20
+  peak_current: 30 mA at 1/10 duty and 10 kHz
+  operating_temperature: −25 to +85 °C
+drawing_handoff:
+  package_reference: COM-08546, through-hole ten-pin single digit. Drawing p. 2.
+  dimensions: 18 × 25 × 8.30 mm housing, general tolerance ±0.2. Lead length unspecified. Epoxy may extend
+    1.5 mm down leads.
+  orientation: Face up with dots at bottom. Pin 1 lower left. Connect anodes 3 and 8. A–G cathodes 7/6/4/2/1/9/10,
+    right DP pin 5. Left dot decorative.
+  marking: COM-08546 photo 7SegmentRedLed-04-L shows YS on the lower side wall. Model as side geometry, no
+    extra legend on the viewing face.
+  model_reference: Page 2, 15 mm digit with 10° lean. White case and black face from photo. Segment bevels
+    and feet illustrative, show leads trimmed to 4 mm below feet.
+  land_pattern: Nominal 20.00 rows on 2.54 pitch. Ø0.50 leads in Ø1.00 drills, 1.8796 lands. Standard two-sided
+    mask for catalogue. Preserve original bottom-only EZ kit openings.
+  board_evidence: SparkFun Binary Blaster U$1 and U$6 identified via EAGLE deviceset COM-08546. G1/G2 are common
+    anodes on D1/D2 respectively. A–G shared, both DPs open. EZ rows 20.32 offset each lead 0.16 from nominal.
+  assembly: Test fit despite nominal 0.25 mm radial clearance. Bodies on 18.415 mm centres. Keep dots toward
+    lower edge. Check current limiting and digit driver ratings as nets run directly to MCU.

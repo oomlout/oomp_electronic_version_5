@@ -1,0 +1,117 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_24_bit
+taxonomy_5: wqfn_16
+taxonomy_14: texas_instruments
+taxonomy_15: ads122c04irter
+name_readable_override: Texas Instruments ADS122C04IRTER four-channel 24-bit delta-sigma ADC with I²C, WQFN-16
+manufacturer: Texas Instruments
+part_number_manufacturer: ADS122C04IRTER
+product_url: https://www.ti.com/product/es-mx/ADS122C04/part-details/ADS122C04IRTER
+datasheet_url: https://www.ti.com/ods/sysadd/oa/symlink/ads122c04_oa.pdf
+datasheet_note: TI ADS122C04 package option addendum 10-Nov-2025 p. 1, marking and order. TI QFND298F 4219118/A
+  RTE0016D pp. 1–3 saved as queue/301_600/evidence/411/package.pdf. Device specification SBAS751 section 5
+  reviewed online at https://www.ti.com/document-viewer/ADS122C04/datasheet#pin-configuration-and-functions-sbas7512461/SBAS7512461
+  . Device PDF including order table p. 66 in queue/301_600/evidence/411/family.pdf.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_analog_to_digital_24_bit_wqfn_16_texas_instruments_ads122c04irter
+  machine_solder: Package_DFN_QFN:Texas_RTE0016D_WQFN-16-1EP_3x3mm_P0.5mm_EP0.8x0.8mm
+pins:
+  pin_10:
+    number: '10'
+    name: AVDD
+    type: power_in
+  pin_9:
+    number: '9'
+    name: AIN0
+    type: input
+  pin_8:
+    number: '8'
+    name: AIN1
+    type: input
+  pin_5:
+    number: '5'
+    name: AIN2
+    type: input
+  pin_4:
+    number: '4'
+    name: AIN3
+    type: input
+  pin_7:
+    number: '7'
+    name: REFP
+    type: input
+  pin_6:
+    number: '6'
+    name: REFN
+    type: input
+  pin_3:
+    number: '3'
+    name: AVSS
+    type: power_in
+  pin_17:
+    number: '17'
+    name: EP_AVSS
+    type: passive
+  pin_11:
+    number: '11'
+    name: DVDD
+    type: power_in
+  pin_1:
+    number: '1'
+    name: ~{RESET}
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{DRDY}
+    type: output
+  pin_13:
+    number: '13'
+    name: SDA
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: SCL
+    type: input
+  pin_15:
+    number: '15'
+    name: A0
+    type: input
+  pin_16:
+    number: '16'
+    name: A1
+    type: input
+  pin_2:
+    number: '2'
+    name: DGND
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 0.75
+  lead_pitch: 0.5
+  exposed_pad_width: 0.8
+  exposed_pad_length: 0.8
+electrical:
+  supply: 2.3 to 5.5 V
+  temperature: -40 to +125 °C
+  samples_per_second: 2000
+  resolution_bits: 24
+  interface: I2C, two address inputs
+  inputs: Four single-ended or two differential
+drawing_handoff:
+  package_reference: RTE0016D WQFN 16 plus pad, 3000 per reel, NiPdAu. Exclude PW and alternate pack counts.
+  dimensions: 3.00 ±0.15 mm body, 0.70–0.80 tall. 0.8 ±0.1 exposed pad. 0.24 × 0.4 nominal leads, 0.5 pitch.
+  orientation: Top with dot upper left and reset on pin 1. Rotate board pattern clockwise by 90 degrees into
+    KiCad orientation. Bottom view reflected.
+  marking: 122C per package option addendum p. 1 ADS122C04IRTER. Placement illustrative. Omit logos and production
+    codes.
+  model_reference: TI RTE0016D display model, 0.8 mm exposed pad and pin-one chamfer. Rounded contact ends,
+    exposed tips, mould radius and dot illustrative.
+  land_pattern: TI layout p. 2 lands 0.24 × 0.60 at 1.4 from centre. KiCad RTE0016D lands 0.25 × 0.875 at 1.4375,
+    longer toes. Both 0.8 EP. Check stencil.
+  board_evidence: Adafruit IC1 WQFN16 references ADS7924. All 16 functions match including REF polarity. THERM
+    AGND maps to 17 AVSS. Perimeter 0.28 × 0.85 at 1.475. Original 1.65 square thermal pad exceeds 0.8 recommendation.
+    No automatic fit approval or reel confirmation.
+  assembly: Connect exposed pad 17 to AVSS. Recheck source solder coverage for 0.80 mm pad. Review analog and
+    digital return paths, reference polarity and bypass.

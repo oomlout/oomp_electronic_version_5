@@ -1,0 +1,57 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_14: omron
+taxonomy_15: b3s_1000
+name_readable_override: Omron B3S-1000 sealed 6 mm tactile switch, 1.57 N, ivory plunger
+manufacturer: Omron
+part_number_manufacturer: B3S-1000
+product_url: https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3S-1000/20686
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8947/B3S-Datasheet.pdf
+datasheet_note: Omron B3S Sealed Tactile Switch (SMT) pp. 1–2 via DigiKey 20686. Distributor now lists Aratas
+  (formerly Omron Components). Bag version without ground terminal.
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: Button_Switch_SMD:SW_SPST_B3S-1000
+pins:
+  pin_1:
+    number: '1'
+    name: Contact A
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact B
+    type: passive
+dimensions_mm:
+  length: 6
+  width: 6.6
+  height: 4.3
+  overall_length: 9
+  plunger_diameter: 3.3
+  lead_pitch: 4.5
+  lead_width: 0.7
+electrical:
+  contact_form: SPST-NO momentary, silver plated
+  operating_force: 1.57 N maximum
+  travel: 0.25 +0.2/−0.1 mm
+  rated_current: 1–50 mA resistive
+  rated_voltage: 3–24 V DC
+  minimum_load_reference: 10 µA at 1 V DC
+  durability: 500000 operations minimum
+  temperature: −25 to +70 °C without condensation or icing
+drawing_handoff:
+  package_reference: Omron B3S-1000, 6 mm sealed SMT family without the fifth grounding terminal.
+  dimensions: 6.0 × 6.6 housing, 9 across terminals, height 4.3 ±0.2, Ø3.3 plunger, terminal width 0.7, row
+    spacing 4.5.
+  orientation: Top view p. 2. Upper physical 4 and 3 common to KiCad 1, lower 2 and 1 common to KiCad 2. Normally
+    open between rows.
+  marking: No terminal numbers per p. 2 note. Photo shows plain ivory actuator. Omit underside branding and
+    unverified markings from top.
+  model_reference: Unscaled KiCad B3S-1000. Dark base, metal cover and feet, warm off-white rough plastic actuator
+    per model table p. 1.
+  land_pattern: KiCad and board both use 1.55 × 1.30 pads at x ±3.975 and y ±2.25. Matches 9.5 outer span and
+    6.4 inner gap on p. 2.
+  board_evidence: Electrolama NAND Cat SW1/SW2 call out B3S-1000 footprints. Both upper pairs VCC, lower pairs
+    R2 pad 1 and R4 pad 1 respectively. Schematic unavailable in intake. Force and packing not proven.
+  assembly: Check logic load and pull-down currents, travel, clearance and fit. No fifth terminal. Do not substitute
+    grounded B3S-1100 footprint.

@@ -1,0 +1,87 @@
+taxonomy_2: sensor
+taxonomy_3: gas
+taxonomy_4: metal_oxide
+taxonomy_5: surface_mount
+taxonomy_14: sgx_sensortech
+taxonomy_15: mics_5524
+manufacturer: SGX Sensortech
+part_number_manufacturer: MiCS-5524
+name_readable_override: SGX Sensortech MiCS-5524 reducing gas sensor
+product_url: https://www.adafruit.com/product/3199
+datasheet_url: https://sgxsensortech.com/content/uploads/2014/07/1084_Datasheet-MiCS-5524-rev-8.pdf
+datasheet_note: SGX Sensortech MiCS-5524 1084 Rev 8 pp. 2–5. Adafruit 3199-04 photo.jpg in queue/301_600/evidence/561/.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524
+  machine_solder: OOMP_Custom:electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524
+  hand_solder: ''
+pins:
+  pin_A:
+    number: A
+    name: NC
+    type: no_connect
+  pin_B:
+    number: B
+    name: NC
+    type: no_connect
+  pin_C:
+    number: C
+    name: Rh1
+    type: passive
+  pin_D:
+    number: D
+    name: Rs1
+    type: passive
+  pin_E:
+    number: E
+    name: NC
+    type: no_connect
+  pin_F:
+    number: F
+    name: Rh2
+    type: passive
+  pin_G:
+    number: G
+    name: Rs2
+    type: passive
+  pin_H:
+    number: H
+    name: NC
+    type: no_connect
+  pin_J:
+    number: J
+    name: NC
+    type: no_connect
+  pin_K:
+    number: K
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 7.0
+  width: 5.0
+  height: 1.5
+  side_pitch: 1.25
+  end_pitch: 2.54
+  terminal_width: 0.6
+electrical:
+  heater: 2.4 V, 32 mA, 76 mW typical, 88 mW max
+  supply: 4.9–5.1 V with 82 ohm heater ballast
+  sensing_layer: 8 mW max, load at least 820 ohm
+  resistance_in_air: 100–1500 kohm under note 1 conditions
+  temperature: −30 to +85 °C
+drawing_handoff:
+  package_reference: Single RED element. Use pp. 3–4 for C/F heater and D/G sensor. Generic p. 5 dual-heater
+    wording does not match this device.
+  dimensions: 7 × 5 nominal ceramic body, height 1.5 nominal. Pitch 1.25 on long sides, 2.54 across each end.
+    Check drawing tolerances before enclosure design.
+  orientation: Top view rotated 180 degrees from p. 3. Index at A upper right next to K. Compare optional underside
+    plating by A on p. 4. Board R90 puts A upper left.
+  marking: Photo 3199-04 and SGX show a plain perforated cap, six rows of three vents when vertical. White
+    dot on PCB is not package ink.
+  model_reference: 1084 p. 4. Vent spacing, lid finish, castellations and dark interior illustrative. Optional
+    underside dot omitted.
+  land_pattern: Adafruit U1 derived 0.6 × 2.0 on 1.25 or 2.54 centres. Width matches p. 4. No SGX stencil specified.
+    Check paste and toe extension before release.
+  board_evidence: U1 C via R1 82 ohm to ground. D drives AOUT with R2 10k to ground. F/G share switched 5 V.
+    K single-pad N$1 is isolated. A/B/E/H/J open.
+  assembly: Leave A/B/E/H/J/K open. Reflow in neutral atmosphere without flux vapours per p. 2. Protect sensing
+    surface and verify calibration. No gas-specific or safety rating inferred.

@@ -54,10 +54,17 @@ def load_board(name, guide_path=HERE / "oomp_next_300_full.json"):
     for ext in (("brd", "sch") if eagle else ("kicad_pcb", "kicad_sch")):
         key = "working." + ext
         local = base / (key if normalized.exists() else ("source_eagle." if eagle else "kicad_file.") + ext)
+        # In a source-only project checkout the generated parts tree may be
+        # absent. The source copy is usable under the same guide hash check.
+        if not local.is_file():
+            local = PROJECT / "config" / "part_details" / name / "original" / key
         actual = digest(local)
         hashes.append("match" if actual and actual == board["original_sha256"].get(key) else "different" if actual else "missing")
         paths.append(local)
     pcb = normalized / "original_converted/working.kicad_pcb" if normalized.exists() else base / "kicad_file.kicad_pcb"
+    if not pcb.is_file():
+        original = PROJECT / "config" / "part_details" / name
+        pcb = original / ("original_converted" if eagle else "original") / "working.kicad_pcb"
     converted = digest(pcb)
     pcb_status = "match" if converted and converted == board.get("pcb_sha256") else "different" if converted else "missing"
     elements, parts = {}, {}

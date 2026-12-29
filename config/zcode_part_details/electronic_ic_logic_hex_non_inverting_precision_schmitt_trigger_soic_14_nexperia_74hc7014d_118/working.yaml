@@ -1,0 +1,94 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: hex_non_inverting_precision_schmitt_trigger
+taxonomy_5: soic_14
+taxonomy_14: nexperia
+taxonomy_15: 74hc7014d_118
+name_readable_override: Nexperia 74HC7014D,118 hex non-inverting precision Schmitt trigger, SO14
+manufacturer: Nexperia
+part_number_manufacturer: 74HC7014D,118
+product_url: https://www.nexperia.com/product/74HC7014D
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74HC7014.pdf
+datasheet_note: Nexperia rev. 6 pp. 1–2 and 8. Manufacturer product ordering table 935059840118, 2500 per pack.
+kicad:
+  symbol: 74xx:74HC7014
+  machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: 1A
+    type: input
+  pin_2:
+    number: '2'
+    name: 1Y
+    type: output
+  pin_3:
+    number: '3'
+    name: 2A
+    type: input
+  pin_4:
+    number: '4'
+    name: 2Y
+    type: output
+  pin_5:
+    number: '5'
+    name: 3A
+    type: input
+  pin_6:
+    number: '6'
+    name: 3Y
+    type: output
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: 4Y
+    type: output
+  pin_9:
+    number: '9'
+    name: 4A
+    type: input
+  pin_10:
+    number: '10'
+    name: 5Y
+    type: output
+  pin_11:
+    number: '11'
+    name: 5A
+    type: input
+  pin_12:
+    number: '12'
+    name: 6Y
+    type: output
+  pin_13:
+    number: '13'
+    name: 6A
+    type: input
+  pin_14:
+    number: '14'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 6.0
+  width: 8.7
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: 2.0–6.0 V
+  temperature: -40 to +125 C
+  logic: Six non-inverting buffers with precision Schmitt inputs
+drawing_handoff:
+  package_reference: SOT108-1 SO14. Reject inverting 74HC14D and ordinary non-Schmitt buffers.
+  dimensions: Body 3.8–4.0 x 8.55–8.75. Span 5.8–6.2. 1.75 mm maximum height.
+  orientation: Pin 1 top left. Illustrative lettering along long axis.
+  marking: Nexperia product page ordering table 74HC7014D,118 specifies 74HC7014D. Omit logo and lot.
+  model_reference: KiCad SOIC-14 narrow. Height at drawing limit. Lead bends and index illustrative.
+  land_pattern: KiCad 1.95 x 0.60 at 4.95 row spacing. Stepoko rotated and offset -0.635 along X. Pitch agrees
+    but rows 6.6294 apart with 2.032 x 0.6604 lands. Check heel overlap before relying on board.
+  board_evidence: Stepoko U6 IC-12527. 1/3/5 limit inputs to 2/4/6, 9 probe to 8, 11 ESTOP to 10, 13 low and
+    12 open. 7 GND and 14 5V. Packing and assembly unknown.
+  assembly: Verify input protection, decoupling, stop polarity and solder land overlap. Populate all six units
+    plus supply unit in schematic.

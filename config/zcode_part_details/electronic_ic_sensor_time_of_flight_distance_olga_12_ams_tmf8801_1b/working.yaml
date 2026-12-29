@@ -1,0 +1,92 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_distance
+taxonomy_5: olga_12
+taxonomy_14: ams
+taxonomy_15: tmf8801_1b
+name_readable_override: ams TMF8801-1B time-of-flight distance sensor with VCSEL, OLGA-12
+manufacturer: ams
+part_number_manufacturer: TMF8801-1B
+product_url: https://ams-osram.com/products/sensor-solutions/direct-time-of-flight-sensors-dtof/ams-tmf8801-1d-time-of-flight-sensor
+datasheet_url: https://look.ams-osram.com/m/277d0c5095367cb7/original/TMF8801-DS000648%20Datasheet
+datasheet_note: ams DS000648 v10-00 PDF pp. 6–8, 10, 65–66 (printed 5–7, 9, 64–65). Manufacturer TMF8x01 product
+  image under queue/301_600/evidence/589/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_distance_olga_12_ams_tmf8801_1b
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_distance_olga_12_ams_tmf8801_1b
+pins:
+  pin_1:
+    number: '1'
+    name: VDDC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GNDC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GPIO0
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: INT
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EN
+    type: input
+  pin_10:
+    number: '10'
+    name: GPIO1
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: GNDV
+    type: power_in
+  pin_12:
+    number: '12'
+    name: VDDV
+    type: power_in
+dimensions_mm:
+  length: 3.6
+  width: 2.2
+  height: 1.0
+  lead_pitch: 0.6
+electrical:
+  supply_voltage: VDD, VDDC and VDDV 2.7 to 3.3 V, 3.0 V typical
+  interface: I²C and open-drain INT, active-high EN
+  temperature: −30 to 70 °C free air
+  range: Up to 2500 mm per general description, subject to target and ambient conditions
+drawing_handoff:
+  package_reference: TMF8801-1B 5000 per 13-inch reel, Q65114A1110 per ams OSRAM listing. Small-reel 1BM and
+    original board packing not inferred.
+  dimensions: Fig. 124. Optical module 3.60 × 2.20 × 1.00 ±0.10. 0.35 × 0.575 Au/Ni contacts at ±0.7375 centre
+    offset. TX −1.204, RX +0.742 along long axis.
+  orientation: Fig. 124 top view pin 1 lower left, TX on left. KiCad footprint rotated clockwise so pin 1 upper
+    left and TX at top. Keep optical paths clear.
+  marking: Ordering p. 6 and Fig. 124 note 5 specify five-digit tracecode only underneath. Blank top with recessed
+    pin-one index per ams product image photo.webp. Omit tracecode.
+  model_reference: DS000648 Fig. 124. Model truncated circular TX opening and 0.96 diameter RX opening. Lens
+    depth, substrate split, dimple and optical colours illustrative.
+  land_pattern: Fig. 123 lands 0.575 × 0.35, ±0.738 offset, pitch 0.60 with long axis vertical. KiCad AMS_OLGA12
+    for TMF882x uses 0.82 pitch and cannot substitute.
+  board_evidence: Adafruit TMF8801 U2 TMF880X. Copper matches Fig. 123 including rotation. 1/7/12 3.3 V, 2/8/11
+    ground, 3/10 GPIO0/1, 4 INT, 5/6 SCL/SDA, 9 EN. Board nominal at recommended maximum.
+  assembly: Check rail tolerance, 0.1 µF close to each supply and common grounds. Prevent GPIO backdrive, review
+    INT pullup, EN sequencing, firmware, optical stack and calibration.

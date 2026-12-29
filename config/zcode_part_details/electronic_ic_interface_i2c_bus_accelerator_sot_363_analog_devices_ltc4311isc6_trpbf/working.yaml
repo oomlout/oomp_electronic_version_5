@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: i2c_bus_accelerator
+taxonomy_5: sot_363
+taxonomy_14: analog_devices
+taxonomy_15: ltc4311isc6_trpbf
+name_readable_override: Analog Devices LTC4311ISC6#TRPBF dual active pull-up I2C and SMBus accelerator SC70-6
+manufacturer: Analog Devices
+part_number_manufacturer: LTC4311ISC6#TRPBF
+product_url: https://www.analog.com/en/products/ltc4311.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/4311fa.pdf
+datasheet_note: Linear Technology / Analog Devices LTC4311 4311fa pp. 1–2, 5 and 11. Adafruit 4756 https://cdn-shop.adafruit.com/970x728/4756-11.jpg
+  in queue/301_600/evidence/519/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_i2c_bus_accelerator_sot_363_analog_devices_ltc4311isc6_trpbf
+  machine_solder: Package_TO_SOT_SMD:SOT-363_SC-70-6
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: ENABLE
+    type: input
+  pin_6:
+    number: '6'
+    name: BUS1
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: BUS2
+    type: bidirectional
+dimensions_mm:
+  length: 2.0
+  width: 1.25
+  height: 1.0
+  maximum_height: 1.0
+  overall_width_across_leads: 2.1
+  lead_pitch: 0.65
+electrical:
+  supply: 1.6 to 5.5 V
+  temperature: −40 to +85 °C
+  enable: Drive above 1.5 V to run, below 0.4 V to disable
+drawing_handoff:
+  package_reference: SC6 SC70-6, industrial full reel selected. DFN has different pinout and LCNG.
+  dimensions: Use p. 11 outline, 1.80–2.20 × 1.15–1.35 body, 1.80–2.40 span, 1.00 maximum height. Ordering
+    table 2 × 2 is approximate.
+  orientation: KiCad pin 1 upper left, readable LCNF with VCC at lower left.
+  marking: P. 2 LCNF both SC70 grades. Adafruit 4756 confirms print and triangle below L. Omit triangle in
+    favour of model dot.
+  model_reference: KiCad SOT-363 resized to maximum 1.0 mm height. Lead bends and index illustrative.
+  land_pattern: P. 11 recommends 0.47 × 1.00 at 1.8 centres. KiCad 0.35 × 1.025 at 1.675 vs host 0.35 × 0.80
+    at 1.70. Check wetting.
+  board_evidence: Adafruit 4756 IC1. 1 VCC, 2/5 GND, 3 EN, 4 SDA, 6 SCL. No EP. LCNF confirms package but cannot
+    establish shipping format or industrial grade.
+  assembly: Ground both returns. Bypass VCC locally with at least 10 nF. Verify bus pull-ups and enable thresholds.
+    Check order label for grade.

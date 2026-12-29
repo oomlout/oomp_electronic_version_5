@@ -1,0 +1,163 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: io_expander_16_bit
+taxonomy_5: qfn_28
+taxonomy_14: semtech
+taxonomy_15: sx1509iultrt
+manufacturer: Semtech
+part_number_manufacturer: SX1509IULTRT
+name_readable_override: Semtech SX1509IULTRT 16-channel I2C GPIO expander with LED driver, QFN-UT-28
+product_url: https://www.sparkfun.com/sparkfun-16-output-i-o-expander-breakout-sx1509.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/BreakoutBoards/sx1509.pdf
+datasheet_note: Semtech SX1507/SX1508/SX1509 Rev 1 Oct 2009 pp. 1, 6, 8, 39. Original ordering code in SparkFun-linked
+  sheet. Board photo queue/301_600/evidence/486/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_io_expander_16_bit_qfn_28_semtech_sx1509iultrt
+  machine_solder: OOMP_Custom:electronic_ic_interface_io_expander_16_bit_qfn_28_semtech_sx1509iultrt
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: IO2
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: IO3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VCC1
+    type: power_in
+  pin_5:
+    number: '5'
+    name: IO4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: IO5
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: IO6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: IO7
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: ~{INT}
+    type: open_collector
+  pin_10:
+    number: '10'
+    name: ADDR1
+    type: input
+  pin_11:
+    number: '11'
+    name: OSCIO
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: VDDM
+    type: power_in
+  pin_13:
+    number: '13'
+    name: IO8
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: IO9
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: IO10
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: IO11
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: GND
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VCC2
+    type: power_in
+  pin_19:
+    number: '19'
+    name: IO12
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: IO13
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: IO14
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: IO15
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: ~{RESET}
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: SDA
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: SCL
+    type: input
+  pin_26:
+    number: '26'
+    name: ADDR0
+    type: input
+  pin_27:
+    number: '27'
+    name: IO0
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: IO1
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.55
+  lead_pitch: 0.4
+  lead_width: 0.2
+  lead_length: 0.4
+  exposed_pad_width: 2.65
+  exposed_pad_length: 2.65
+electrical:
+  supply: VDDM 1.425 to 3.6 V, VCC1 and VCC2 each 1.2 to 3.6 V
+  interface: I2C to 400 kHz
+  temperature: -40 to +85 C
+  gpio: 16
+drawing_handoff:
+  package_reference: Original SX1509 QFN-UT 28 plus ground pad. Actual fitted revision needs BOM confirmation.
+    Do not silently substitute SX1509B.
+  dimensions: 4 x 4 ±0.1, height 0.50 to 0.60 mm. Paddle 2.65 ±0.10 mm square.
+  orientation: Top view p. 6 and p. 39, pin 1 IO2 upper left. Paddle grounded.
+  marking: P. 39 laser index only. 13601-02 shows additional lines but association with original vs B revision
+    and fixed code unresolved. Suppress letters.
+  model_reference: P. 39 fig. 26 custom QFN-UT, grounded paddle and pin-one laser spot. Corner radii, thickness
+    and finish approximate.
+  land_pattern: P. 39 fig. 27 0.85 x 0.20 centres 3.95, pitch 0.40, EP 2.65 square. Local 29 for GND. Four
+    1 mm paste windows at 57 percent are provisional.
+  board_evidence: SparkFun BOB-13601 IC-11311 U1. All 29 lands and functions match. VDDM 3.3 V, VCC1 and VCC2
+    separate. EP, 3 and 17 grounded. Verify fitted revision.
+  assembly: Connect EP to system ground plane with thermal vias as required by fig. 27. Review via fill and
+    stencil. Check all three supplies, address straps and interrupt pull-up.

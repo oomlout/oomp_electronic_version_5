@@ -1,0 +1,78 @@
+taxonomy_2: connector
+taxonomy_3: usb_b
+taxonomy_4: through_hole
+taxonomy_5: 4_pin
+taxonomy_6: right_angle
+taxonomy_7: gold
+taxonomy_14: 4ucon
+taxonomy_15: '15765'
+name_readable_override: 4UCON 15765 USB Type-B horizontal through-hole receptacle, gold flash, white insulator
+manufacturer: 4UCON
+part_number_manufacturer: '15765'
+product_url: https://www.sparkfun.com/usb-female-type-b-connector.html
+datasheet_url: https://cdn.sparkfun.com/assets/b/4/6/e/d/USB_Female_Type_B_Connector.pdf
+datasheet_note: SparkFun PRT-00139 links 4UCON 15765 B1, file 020ML23804, 2022-12-23 p1. Product photos and
+  PDF provenance in queue/601_1100/evidence/784.
+kicad:
+  symbol: Connector:USB_B
+  machine_solder: Connector_USB:USB_B_OST_USB-B1HSxx_Horizontal
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: power_out
+  pin_2:
+    number: '2'
+    name: D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_out
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 14.6
+  width: 16.4
+  height: 14.0
+  body_width: 12.04
+  height_above_pcb: 10.85
+  tab_projection: 3.15
+  lead_projection: 3.1
+  contact_pitch: 2.5
+  row_spacing: 2.0
+  shield_spacing: 12.04
+electrical:
+  current_rating_a: 1.5
+  voltage_rating_v: 30
+  withstand_voltage_vac_1min: 500
+  contact_resistance_max_milliohm: 30
+  insulation_resistance_min_megohm: 1000
+  mating_cycles_min: 1500
+  operating_temperature_c: −55 to +85
+  housing: White PBT with 30% glass fibre, UL94V-0
+  contact_finish: Phosphor bronze, gold flash mating area and tin tails over nickel
+  shell: Nickel-plated brass front and nickel-plated steel back
+drawing_handoff:
+  package_reference: 4UCON 15765 B1 p1 via SparkFun PRT-00139. Right-angle USB Type-B receptacle.
+  dimensions: 12.04 wide × 16.40 deep × 10.85 above seat. Tails 3.10 below, spring stakes 3.15 below, 14.6
+    free span. Front projects 10.30 from stake row.
+  orientation: Looking into the mouth, pins 2 and 1 above 3 and 4. Pin 1 is VBUS. Both mounting stakes belong
+    to SH.
+  marking: The two SparkFun 00139 photographs show plain metal and white plastic. Pin numbers on the front
+    view are drawing references only.
+  model_reference: 4UCON p1 and SparkFun 00139-03 and -04. Nickel shell, white keyed tongue and gold contacts.
+    Stamping details, internal springs and folds approximate.
+  land_pattern: 4UCON p1 matches KiCad OST land geometry. 2 × 2.50 grid, Ø0.92. SH 12.04 apart and 2.71 forward
+    of near pair. KiCad Ø2.33 within Ø2.30 ±0.10. Fab envelope 16.50 × 12.10.
+  board_evidence: Stepoko JP5 R180. EAGLE USB-B-PTH explicitly maps PRT-00139 to CONN-08278. 1 VCC_USB, 2 D−,
+    3 D+, 4 GND. Both shell holes unconnected. Original pitch 1.9812 × 2.50, drills 0.9144 and 2.286 within
+    tolerance.
+  assembly: Face toward increasing board X. Nominal mouth at X154.52, approximately 4.66 beyond edge X149.86.
+    Verify case clearance and leave the shield isolated as routed.

@@ -1,0 +1,72 @@
+taxonomy_2: connector
+taxonomy_3: usb_a
+taxonomy_4: through_hole
+taxonomy_5: 4_pin
+taxonomy_6: right_angle
+taxonomy_7: gold
+taxonomy_14: shou_han
+taxonomy_15: af_10_0_hc6_3
+name_readable_override: SHOU HAN AF 10.0 HC6.3 short USB Type-A receptacle, right angle through hole
+manufacturer: SHOU HAN
+part_number_manufacturer: AF 10.0 HC6.3
+part_number_jlcpcb: C456017
+product_url: https://www.lcsc.com/product-detail/C456017.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/d8f5df2b196cdbe2164d9785cc185649.pdf?productCode=C456017
+datasheet_note: SHOU HAN C456017 drawing A/2 p. 1, exact order p. 2 and ratings p. 3. Candidate for Adafruit
+  USB_TYPE_A_THM_SHORT. No MPN on the board. Verify shell retention in round holes.
+kicad:
+  symbol: Connector:USB_A
+  machine_solder: OOMP_Custom:electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_shou_han_af_10_0_hc6_3
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: passive
+  pin_2:
+    number: '2'
+    name: D-
+    type: passive
+  pin_3:
+    number: '3'
+    name: D+
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 14.6
+  width: 10.0
+  height: 8.9
+  shell_width: 13.2
+  shell_depth: 10.0
+  above_board: 6.3
+  shield_pitch: 12.8
+  shield_span_vertical: 8.6
+electrical:
+  interface: USB Type A, 4 contacts with common shell
+  rated_voltage: 30 V DC connector rating, use USB VBUS levels
+  rated_current: 1.5 A
+  contact_resistance: 30 mΩ maximum
+  operating_temperature: −25 to +85 °C
+  materials: PBT, copper alloy contacts with gold/tin plating, 0.30 mm nickel-plated shell
+drawing_handoff:
+  package_reference: SHOU HAN USB-AF A/2, short 10 mm horizontal receptacle with two rear stakes.
+  dimensions: 13.20 ±0.10 shell width, 10.00 ±0.15 depth, 5.70 ±0.10 mouth height. Top to shield tip 8.60 ±0.15.
+    Overall 14.6 lip span and 8.9 including signal tails estimated from views.
+  orientation: Top board view, opening toward positive KiCad Y. VBUS at left looking into socket, then D−,
+    D+, GND. Black tongue high, contacts facing down.
+  marking: No fixed legend on drawing or visible in the C456017 views. Keep shell blank illustratively.
+  model_reference: Drawing p. 1 and C456017 front/back. Nominal metal thickness and body. Approximate ears,
+    beam cutouts, terminal lengths and moulding. Display use only.
+  land_pattern: Use p. 1 PCB centres. Signal holes X ±1 and ±3.5 at Y −1.5. Shield X ±6.4 at Y 0. Adopt source
+    Ø0.95 signal and Ø2 shell drills. Drawing shows Ø0.92 and shield slots of unspecified size. Verify stake
+    fit.
+  board_evidence: Adafruit Fruit Jam X2 and X5, USB_TYPE_A_THM_SHORT. VBUS, D−1/D+1 or D−2/D+2, GND. Both shield
+    tabs grounded. Board edge 3.81 mm in front of stakes. No exclusion in source schematic.
+  assembly: Check shell retention, plug seating and panel clearance on a sample. Allow about 4.7–4.9 mm overhang.
+    Side view rear-to-stake callout 1.33 differs from PCB row offset 1.50. Preserve board centres.

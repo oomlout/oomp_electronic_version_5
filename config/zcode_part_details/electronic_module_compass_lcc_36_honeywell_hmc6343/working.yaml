@@ -1,0 +1,190 @@
+taxonomy_2: module
+taxonomy_3: compass
+taxonomy_4: lcc_36
+taxonomy_14: honeywell
+taxonomy_15: hmc6343
+manufacturer: Honeywell
+part_number_manufacturer: HMC6343
+name_readable_override: Honeywell HMC6343 tilt-compensated three-axis digital compass LCC-36
+product_url: https://www.sparkfun.com/products/12916
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/Magneto/HMC6343.pdf
+datasheet_note: Honeywell HMC6343 pp. 2–6 and 13. SparkFun SEN-12916 photo.jpg and v13 schematic.pdf in queue/301_600/evidence/554/.
+kicad:
+  symbol: OOMP_Custom:electronic_module_compass_lcc_36_honeywell_hmc6343
+  machine_solder: OOMP_Custom:electronic_module_compass_lcc_36_honeywell_hmc6343
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: VDD1
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: VDD3
+    type: power_in
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: Z_OFF-
+    type: passive
+  pin_16:
+    number: '16'
+    name: Z_OFF+
+    type: passive
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: NC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: Y_OFF-
+    type: passive
+  pin_20:
+    number: '20'
+    name: Y_OFF+
+    type: passive
+  pin_21:
+    number: '21'
+    name: VDD2
+    type: power_in
+  pin_22:
+    number: '22'
+    name: CS
+    type: input
+  pin_23:
+    number: '23'
+    name: X_OFF-
+    type: passive
+  pin_24:
+    number: '24'
+    name: X_OFF+
+    type: passive
+  pin_25:
+    number: '25'
+    name: GND2
+    type: power_in
+  pin_26:
+    number: '26'
+    name: NC
+    type: no_connect
+  pin_27:
+    number: '27'
+    name: NC
+    type: no_connect
+  pin_28:
+    number: '28'
+    name: NC
+    type: no_connect
+  pin_29:
+    number: '29'
+    name: GND1
+    type: power_in
+  pin_30:
+    number: '30'
+    name: NC
+    type: no_connect
+  pin_31:
+    number: '31'
+    name: NC
+    type: no_connect
+  pin_32:
+    number: '32'
+    name: SCK/SCL
+    type: input
+  pin_33:
+    number: '33'
+    name: NC
+    type: no_connect
+  pin_34:
+    number: '34'
+    name: NC
+    type: no_connect
+  pin_35:
+    number: '35'
+    name: CS_CTRL
+    type: output
+  pin_36:
+    number: '36'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 9.0
+  width: 9.0
+  height: 1.87
+  minimum_height: 1.73
+  maximum_height: 2.02
+  lead_pitch: 0.8
+  terminal_width: 0.34
+  terminal_length: 0.57
+electrical:
+  supply: 2.7–3.6 V
+  interface: I2C, 7-bit 0x19 default
+  heading_resolution: 0.1 degree
+  power_up: Wait at least 500 ms
+drawing_handoff:
+  package_reference: Order HMC6343 in tubes per p. 13. A is the SparkFun EAGLE variant. Page 5 caption says
+    32 but photo shows nine contacts per side and pp. 3–4 number 1 through 36.
+  dimensions: 9 mm square at 0.8 pitch. Height 1.73–2.02. 0.34 × 0.57 contacts inset 0.10.
+  orientation: Pin 1 top left with print upright. Reflect lower-left pin 1 in underside photo vertically into
+    top view.
+  marking: SparkFun README hmc6343_angled.jpg shows HONEYWELL over HMC6343 with dot upper left. Omit four date
+    digits. PDF p. 5 underside only.
+  model_reference: Honeywell nominal outline and pad layout, illustrative substrate split, edge finish, index
+    and font.
+  land_pattern: Host LCC36 copper 1.0 × 0.42 centred ±4.4 at 0.8 pitch. p. 5 underside dimensions describe
+    terminals. 100 percent paste per stencil note.
+  board_evidence: SEN-12916 U1 pins 3/11/21 on 3V3, 25/29 ground, 32 and 36 SCL/SDA, 22 and 35 linked as p.
+    6. Pins 23/24 are X OFF on p. 3 and NC on p. 4. Leave open with other offset pins.
+  assembly: Keep magnetic parts and high current traces away. Bypass with 1 µF. Verify jumper-enabled 10k pull-ups
+    and calibrate after assembly.

@@ -1,0 +1,74 @@
+taxonomy_2: potentiometer
+taxonomy_3: joystick
+taxonomy_4: 18_mm
+taxonomy_5: 10000_ohm
+taxonomy_14: adafruit
+taxonomy_15: '2765'
+name_readable_override: Adafruit 2765 Mini 2-Axis Analog Thumbstick, dual 10 kΩ, through-hole
+manufacturer: Adafruit
+part_number_manufacturer: '2765'
+product_url: https://www.adafruit.com/product/2765
+datasheet_note: Adafruit item 2765 listing and diagram https://cdn-shop.adafruit.com/product-files/2765/P2765.jpg
+  saved as browser screenshots with two product photographs in queue/601_1100/evidence/620/. No local PDF or
+  manufacturer PCB layout. Drawing shows flat tails. Hole pattern from original boards.
+kicad:
+  symbol: OOMP_Custom:electronic_potentiometer_joystick_18_mm_10000_ohm_adafruit_2765
+  machine_solder: OOMP_Custom:electronic_potentiometer_joystick_18_mm_10000_ohm_adafruit_2765
+pins:
+  pin_X+:
+    number: X+
+    name: X_HIGH
+    type: passive
+  pin_X:
+    number: X
+    name: X_WIPER
+    type: passive
+  pin_X-:
+    number: X-
+    name: X_LOW
+    type: passive
+  pin_Y+:
+    number: Y+
+    name: Y_HIGH
+    type: passive
+  pin_Y:
+    number: Y
+    name: Y_WIPER
+    type: passive
+  pin_Y-:
+    number: Y-
+    name: Y_LOW
+    type: passive
+dimensions_mm:
+  length: 18.1
+  width: 18.225
+  height: 15.6
+  body_length: 17.7
+  body_width: 17.95
+  pitch: 2.0
+  terminal_projection: 3.6
+  listing_height: 12.0
+electrical:
+  resistance_per_axis_ohm: 10000
+  axes: 2
+  action: Self-centring sliding thumbstick
+  ratings: Power, voltage, travel and resistance tolerances unverified
+drawing_handoff:
+  package_reference: Adafruit stock number 2765, two independent potentiometers, six terminals and two locating
+    posts. No push switch. Original maker unknown.
+  dimensions: Diagram outer 17.70 × 17.95 and 3.6 free lead length. Listing 17.5 × 17.4 × 12 mm lacks height
+    datum. Illustrate 12 mm above board plus 3.6 below. Verify before enclosure design.
+  orientation: EAGLE top view with X terminals across top (low, wiper, high) and Y at right (high, wiper, low).
+    Diagram rotated to align. Peg pair upper left and lower right.
+  marking: Plain textured black cap per photo.jpg. B10K-1 visible underneath in reference.jpg is not a verified
+    top legend.
+  model_reference: Centred slider with textured disc, skirt, folded cover and pegs. Approximate vertical stack,
+    bends, cap and moulding from photos. Neutral envelope includes formed tails.
+  land_pattern: OOMP_Custom:electronic_potentiometer_joystick_18_mm_10000_ohm_adafruit_2765 from JOYSTICK_ANALOG_MINITHM.
+    Six Ø0.90 holes at 2.00 pitch on 9.00 offsets, 1.50 × 3.00 oval lands. Ø1.60 NPTH at ±6, ±6. Diagram confirms
+    4.0 span only.
+  board_evidence: All five match original footprint. Joy Bonnet and Joy FeatherWing R90, Mini Analog Thumbstick
+    and Mini I2C Gamepad unrotated, PyGamer MR90. JOYVERT on X at Joy Bonnet. Confirm physical direction per
+    application.
+  assembly: Hold for sample check of drill and peg fit, lead bend, polarity, height and slider sweep. Confirm
+    top versus bottom side and ADC voltage. No exact order in board fields.

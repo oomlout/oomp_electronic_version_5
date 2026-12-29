@@ -1,0 +1,54 @@
+taxonomy_2: inductor
+taxonomy_3: 5_mm_x_5_mm
+taxonomy_4: 1_micro_henry
+taxonomy_14: tdk
+taxonomy_15: vls5045ex_1r0n
+name_readable_override: TDK VLS5045EX-1R0N 1 µH shielded wound ferrite power inductor, 5 × 5 mm
+manufacturer: TDK
+part_number_manufacturer: VLS5045EX-1R0N
+part_number_jlcpcb: C404484
+product_url: https://www.lcsc.com/product-detail/C404484.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/e0c1c102c51cec3d6e5da72df382ac4d.pdf?productCode=C404484
+datasheet_note: TDK VLS5045EX 20230111 pp.1,3–4 via LCSC C404484. Proposed alternate for a 1 µH requirement.
+  TDK e531_vlc5045 p.1 saved with VLC5045T-6R8M starts at 1.5 µH. VLS5045EX is a distinct family.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_5_mm_x_5_mm_1_micro_henry_tdk_vls5045ex_1r0n
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 4.5
+  maximum_height: 4.5
+  terminal_width: 3.9
+  terminal_depth: 1.3
+electrical:
+  inductance: 1 µH ±30% at 100 kHz
+  dc_resistance: 15 mΩ ±30%
+  saturation_current: 8.90 A at 30% inductance drop per p.1
+  temperature_rise_current: 5.10 A typical at 40 °C rise
+  operating_temperature: −40 to +105 °C including self heating
+drawing_handoff:
+  package_reference: VLS5045EX shielded ferrite power inductor, TDK p.4.
+  dimensions: 5.0 ±0.3 square, 4.5 high max. Electrodes 1.3 × 3.9, each dimension ±0.2.
+  orientation: Nonpolar, terminals left and right. Orient dot at left with 1R0 reading bottom to top per TDK
+    family view.
+  marking: LCSC C404484 exact photo shows dark dot and 1R0. Do not copy 100 from p.4 or assume Adafruit photo
+    identifies this manufacturer.
+  model_reference: Dark winding between grey chamfered flanges per TDK drawing and C404484 photo. Coil turns,
+    exposed wire, contact wraps, bevels and ink positions illustrative.
+  land_pattern: TDK p.4 pads 1.50 × 4.00 at ±1.80, 2.10 gap. Both source boards use 2.00 × 5.00 at ±1.60. Nominal
+    terminals over copper, excess paste inward and at ends.
+  board_evidence: Adafruit TPS61023 L1 VIN to SW and BLM Badge L1 VBAT to SW, each to IC1 pin 5. Source name
+    TDK_VLC5045 describes the layout. Adafruit 4654 photo shows 1R0 on a different body. Original vendor unresolved.
+  assembly: Alternate only. Check actual height, footprint tolerances, paste and hot current. For each TPS61023
+    application recalculate peak and RMS at 0.7 µH before bias and temperature effects. See TPS61023DRLR p.14
+    for selection criteria.

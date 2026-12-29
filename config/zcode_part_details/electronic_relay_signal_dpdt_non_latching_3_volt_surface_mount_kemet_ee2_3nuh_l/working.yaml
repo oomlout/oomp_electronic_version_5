@@ -1,0 +1,75 @@
+taxonomy_2: relay
+taxonomy_3: signal
+taxonomy_4: dpdt
+taxonomy_5: non_latching
+taxonomy_6: 3_volt
+taxonomy_7: surface_mount
+taxonomy_14: kemet
+taxonomy_15: ee2_3nuh_l
+name_readable_override: KEMET EE2-3NUH-L 3 V non-latching DPDT signal relay, minimum-footprint SMD
+manufacturer: KEMET
+part_number_manufacturer: EE2-3NUH-L
+product_url: https://uk.farnell.com/kemet/ee2-3nuh-l/relay-signal-dpdt-250vac-220vdc/dp/2360801
+datasheet_note: YAGEO Group KEMET R7002_EC2_EE2 2026-07-15 pp. 1–4, 6, 8–9 and 16. Table 1 EE2-3(1)NUH-L with
+  (1) blank selects 3 V non-latching minimum footprint tape and reel.
+kicad:
+  symbol: Relay:EE2-3NUH
+  machine_solder: Relay_SMD:Relay_DPDT_Kemet_EE2_NUH
+pins:
+  pin_1:
+    number: '1'
+    name: COIL+
+    type: passive
+  pin_3:
+    number: '3'
+    name: NC2
+    type: passive
+  pin_4:
+    number: '4'
+    name: COM2
+    type: passive
+  pin_5:
+    number: '5'
+    name: NO2
+    type: passive
+  pin_8:
+    number: '8'
+    name: NO1
+    type: passive
+  pin_9:
+    number: '9'
+    name: COM1
+    type: passive
+  pin_10:
+    number: '10'
+    name: NC1
+    type: passive
+  pin_12:
+    number: '12'
+    name: COIL-
+    type: passive
+dimensions_mm:
+  length: 7.5
+  width: 15.0
+  height: 10.0
+  terminal_pitch: 2.54
+  row_pitch: 6.29
+electrical:
+  coil: 3 VDC 64.3 Ω ±10% at 20°C, 140 mW
+  contacts: 2 Form C, gold alloy over silver alloy
+  rating: 2 A at 30 VDC resistive. Observe load curves and independent power and voltage limits.
+drawing_handoff:
+  package_reference: EE2 NUH 8-terminal non-latching, -L reel. Ignore incorrect double-coil description on
+    KiCad eight-pad footprint. Exclude S, T, NU and NUX.
+  dimensions: 7.5 × 15 × 10 mm maxima per p. 2. Coil to NC gap 5.08 mm.
+  orientation: Pin 1 positive upper left on KiCad footprint, 12 negative. Rotate CCW to put 1 at lower left
+    and coil on left. See p. 3 bottom view.
+  marking: Illustrate EE2-3NUH using order code without tape suffix per pp. 1 and 4. Exact face text unverified.
+    Omit certification, date, logo and country.
+  model_reference: KiCad NUH STEP with coil end index. Lettering illustrative.
+  land_pattern: Page 6 NUH lands 1.11 × 2.00, row centres 6.29 mm, offsets 5.08/2.54/2.54. Matches KiCad.
+  board_evidence: Rank 385. Both layouts have 1 positive and 12 switched. 10/9/8 NC/COM/NO, 3/4/5 second pole
+    unused on FeatherWing. Lands 1.25 × 2.50, rows 6.30, first interval 5.13. No fitted order proved.
+  assembly: 3.3 V board candidate only after coil temperature, flyback and load review. VIN unspecified, leave
+    unassigned. Check clearance, contact derating and relay solder profile.
+datasheet_url: https://www.yageogroup.com/content/datasheet/asset/file/KEM_R7002_EC2_EE2

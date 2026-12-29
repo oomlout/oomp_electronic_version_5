@@ -1,0 +1,139 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: io_expander_16_bit
+taxonomy_5: soic_24_300mil
+taxonomy_14: texas_instruments
+taxonomy_15: pcf8575cdw
+name_readable_override: Texas Instruments PCF8575CDW 16-bit I²C port expander wide SOIC-24
+manufacturer: Texas Instruments
+part_number_manufacturer: PCF8575CDW
+product_url: https://www.ti.com/product/PCF8575C
+datasheet_url: https://www.ti.com/lit/gpn/PCF8575C
+datasheet_note: TI PCF8575C SCPS123F pp. 1, 3–5, 25, 38. SparkFun BOB-08130 photo queue/301_600/evidence/563/photo.jpg
+  shows the other device.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_io_expander_16_bit_soic_24_300mil_texas_instruments_pcf8575cdw
+  machine_solder: Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm
+pins:
+  pin_24:
+    number: '24'
+    name: VCC
+    type: power_in
+  pin_22:
+    number: '22'
+    name: SCL
+    type: input
+  pin_23:
+    number: '23'
+    name: SDA
+    type: bidirectional
+  pin_1:
+    number: '1'
+    name: ~{INT}
+    type: open_collector
+  pin_21:
+    number: '21'
+    name: A0
+    type: input
+  pin_2:
+    number: '2'
+    name: A1
+    type: input
+  pin_3:
+    number: '3'
+    name: A2
+    type: input
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: P00
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: P01
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: P02
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: P03
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: P04
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: P05
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: P06
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P07
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: P10
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: P11
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: P12
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: P13
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: P14
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: P15
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: P16
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: P17
+    type: bidirectional
+dimensions_mm:
+  length: 15.4
+  width: 7.5
+  height: 2.35
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 4.5–5.5 V
+  interface: I²C up to 400 kHz
+  temperature: −40 to +85 °C
+  ports: 16 open-drain I/O, high impedance at power-on
+drawing_handoff:
+  package_reference: DW 24 leads, NiPdAu, tube of 25 per TI addendum. Carrier selection for catalogue only.
+  dimensions: Body 15.20–15.60 × 7.40–7.60. Height 2.65 max. Span 9.97–10.63.
+  orientation: Pin 1 at upper left in the vertical footprint, lower left for the illustrated horizontal text.
+  marking: TI p. 25 specifies PCF8575C. Text placement illustrative. Exclude G4 and production codes from the
+    non-C photo.
+  model_reference: KiCad SOIC-24W stock body, display height 2.35 illustrative within the maximum. Pin index
+    and lettering approximate.
+  land_pattern: KiCad 2.05 × 0.60 on 9.30 row centres. Host 2.032 × 0.5842 on 10.16 centres, origin offset
+    by 0.635. Check toe and heel.
+  board_evidence: BOB-08130 U1 schematic specifies C. Photo 08130-01 reads PCF8575 without C. Address jumpers
+    to 21/2/3, INT 1, SDA 23, SCL 22. Host PO0–PO7 denote P00–P07.
+  assembly: HOLD ASSEMBLY. Confirm C variant, 5 V rail, logic levels and external pull-ups for high port levels
+    before fitting. The photographed PCF8575 has different port behaviour.

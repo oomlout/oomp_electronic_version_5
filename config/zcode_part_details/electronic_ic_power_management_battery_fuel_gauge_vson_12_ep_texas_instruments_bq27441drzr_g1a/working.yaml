@@ -1,0 +1,95 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_fuel_gauge
+taxonomy_5: vson_12_ep
+taxonomy_14: texas_instruments
+taxonomy_15: bq27441drzr_g1a
+name_readable_override: Texas Instruments BQ27441DRZR-G1A single-cell 4.2 V Li-ion fuel gauge, VSON-12
+manufacturer: Texas Instruments
+part_number_manufacturer: BQ27441DRZR-G1A
+product_url: https://www.ti.com/product/BQ27441-G1
+datasheet_url: https://www.ti.com/lit/ds/symlink/bq27441-g1.pdf
+datasheet_note: TI SLUSBH1C pp. 3–5, 21, 25–27. 10-Nov-2025 order table. DRZR large reel 3000.
+kicad:
+  symbol: Battery_Management:BQ27441DRZR-G1A
+  machine_solder: Package_SON:Texas_S-PDSO-N12
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: VSS
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_out
+  pin_6:
+    number: '6'
+    name: BAT
+    type: power_in
+  pin_7:
+    number: '7'
+    name: SRN
+    type: input
+  pin_8:
+    number: '8'
+    name: SRP
+    type: input
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: BIN
+    type: input
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: GPOUT
+    type: output
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.0
+  width: 2.5
+  height: 0.92
+  lead_pitch: 0.4
+  exposed_pad_length: 2.45
+  exposed_pad_width: 1.95
+electrical:
+  cell: LiCoO2 4.2 V maximum charge, CHEM_ID 0x0128, DM_CODE 0x48
+  pullup_voltage: 1.62–3.6 V
+  temperature: -40 to +85 C
+  sense: High side 10 mOhm 1%
+  finish: NiPdAu
+  moisture: MSL 2
+drawing_handoff:
+  package_reference: DRZ0012A. G1B 4.30–4.35 V is incompatible with G1A chemistry.
+  dimensions: 4.00 x 2.50 x 0.80–1.00 mm with 0.40 pitch. STEP 0.92.
+  orientation: SDA pin 1 upper left. Two lines upright for display. Check ink orientation on lot.
+  marking: Package option table p. 21 BQ27 over 441A only. No production codes.
+  model_reference: KiCad S-PDSO-N12. Pin dot and exposed terminal profiles illustrative.
+  land_pattern: KiCad per p. 26, 0.60 x 0.20 pads 3.80 apart. Ground 13 main 2.45 x 1.95 plus four tabs and
+    five vias. Source 0.85 x 0.20 at 3.95, 1.95 square EP plus four tabs grounded. Review stencil and vias.
+  board_evidence: https://www.sparkfun.com/sparkfun-battery-babysitter-lipo-battery-manager.html confirms G1A.
+    U2 SDA/SCL, GND3, 4/9/11 open, C4 0.47u on 5, BAT6 and SRP8 on battery side of R11 10mOhm, SRN7 charger
+    side, BIN10 TS, GPOUT12. Confirm assembly and reel.
+  assembly: Kelvin route R11. VDD5 internal regulator output only. Review JP13, TS sharing, pullups, BAT bypass
+    and fill, plug or tent vias under paste. Verify CHEM_ID.

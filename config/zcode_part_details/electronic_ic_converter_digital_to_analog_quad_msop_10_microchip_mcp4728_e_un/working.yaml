@@ -1,0 +1,84 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: digital_to_analog_quad
+taxonomy_5: msop_10
+taxonomy_14: microchip
+taxonomy_15: mcp4728_e_un
+name_readable_override: Microchip MCP4728-E/UN quad 12-bit DAC with EEPROM MSOP-10
+manufacturer: Microchip
+part_number_manufacturer: MCP4728-E/UN
+part_number_jlcpcb: C108207
+product_url: https://www.microchip.com/en-us/product/MCP4728
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22187E.pdf
+datasheet_note: Microchip DS22187E pp. 1, 21–22, 59–61 and 65. LCSC C108207 front in queue/301_600/evidence/580/.
+kicad:
+  symbol: Analog_DAC:MCP4728
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ~{LDAC}
+    type: input
+  pin_5:
+    number: '5'
+    name: RDY/~{BSY}
+    type: output
+  pin_6:
+    number: '6'
+    name: VOUTA
+    type: output
+  pin_7:
+    number: '7'
+    name: VOUTB
+    type: output
+  pin_8:
+    number: '8'
+    name: VOUTC
+    type: output
+  pin_9:
+    number: '9'
+    name: VOUTD
+    type: output
+  pin_10:
+    number: '10'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  overall_width_across_leads: 4.9
+  height: 1.1
+  lead_pitch: 0.5
+electrical:
+  supply: 2.7–5.5 V
+  interface: I²C with EEPROM address bits default 000 (7-bit address 0x60). RDY/BSY open-drain.
+  outputs: Four buffered 12-bit outputs. Internal 2.048 V reference with gain 1 or 2 or VDD reference. Allow
+    output headroom.
+  temperature: −40 to 125 °C
+drawing_handoff:
+  package_reference: MCP4728-E/UN default address option per p. 65. T packing has same marking. Explicit A0
+    and other factory address variants use other codes. Board does not prove packing.
+  dimensions: Microchip C04-021B p. 60. MSOP-10, 3 × 3 body, 4.90 lead span, 1.10 maximum height, 0.50 pitch,
+    0.15–0.33 wide leads.
+  orientation: Pin 1 VDD lower left on p. 60 and board, upper left in KiCad. Pin 10 VSS opposite pin 1.
+  marking: 4728UN confirmed by p. 59 and C108207. Top line with pin-one dot lower left. Exclude YWWNNN and
+    logo.
+  model_reference: KiCad MSOP-10 STEP at maximum height. No exposed pad.
+  land_pattern: Microchip p. 61 shows 0.30 × 1.40 contacts on 4.40 centres. KiCad 0.35 × 1.50 on 4.20 centres.
+    Same pitch.
+  board_evidence: Adafruit MCP4728 IC1 MSOP10. 1 VCC, 2 SCL, 3 SDA, 4 LDAC, 5 RDY, 6–9 VOUTA–D, 10 GND. Lands
+    0.25 × 1.00 on 4.2262 centres narrower and shorter than recommended. Check solder coverage.
+  assembly: Bypass VDD with 0.1 µF close to pin 1. Verify bus pull-ups, LDAC state, EEPROM address and analog
+    output loading. Pull RDY/BSY up when used despite generic output type in KiCad.

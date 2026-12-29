@@ -1,0 +1,59 @@
+taxonomy_2: led
+taxonomy_3: '3014'
+taxonomy_4: white
+taxonomy_5: 5700_kelvin
+taxonomy_14: lumileds
+taxonomy_15: l130_5780001400001
+name_readable_override: Lumileds LUXEON 3014 cool white LED, 5700 K, 80 CRI
+manufacturer: Lumileds
+part_number_manufacturer: L130-5780001400001
+product_url: https://www.digikey.com/en/products/detail/lumileds/L130-5780001400001/4754502
+datasheet_url: https://www.mouser.com/ds/2/602/DS208-541545.pdf
+datasheet_note: DS208 dated 20141216, PDF pp. 4–5, 7–8. AS7265X drawings cite DS208. Its 5700 K selection gives
+  this order. No explicit fitted MPN. See also Lumileds AB208 (queue/601_1100/evidence/680/assembly.pdf) pp.
+  3, 5.
+kicad:
+  symbol: Device:LED
+  machine_solder: OOMP_Custom:electronic_led_3014_white_5700_kelvin_lumileds_l130_5780001400001
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 3.1
+  width: 1.4
+  height: 0.75
+  body_length: 2.8
+  overall_length_max: 3.2
+  window_length: 2.48
+  window_width: 1.15
+electrical:
+  colour_temperature_kelvin: 5700
+  cri_min: 80
+  forward_current_test_ma: 60
+  forward_voltage: 2.8 to 3.3 V, 3.1 typical at 60 mA
+  luminous_flux: 22 lm minimum, 25 lm typical at 60 mA and 25 °C junction
+  dc_forward_current_max_ma: 100
+  junction_temperature_max_c: 100
+  msl: 3
+drawing_handoff:
+  package_reference: LUXEON 3014 white phosphor-converted emitter with copper alloy lead frame and silicone
+    window.
+  dimensions: DS208 Fig. 2. Moulding 2.80 × 1.40 mm, 0.75 ±0.08 mm high. 3.1 lead span before tip detail, 3.20
+    max overall. Optical centre at package centre.
+  orientation: Top view. AB208 Fig. 1 large heat-spreading terminal at right is K pin 1. Notch at lower right,
+    small pad left is A pin 2.
+  marking: Corner notch only per AB208. No printed legend on DigiKey family photo. Phosphor colour illustrative.
+  model_reference: Use DS208 Fig. 2 and AB208 Fig. 1. Nominalised terminal span, stubs, silicone profile, notch
+    and side relief. No internal die detail.
+  land_pattern: Replicate SparkFun D2 including layer 31. A 1 × 0.8 centred −1.2, K 1.9 × 0.8 centred +0.827.
+    Three 0.60 square paste windows at −1.2, +0.3, +1.3 mm.
+  board_evidence: Both Qwiic AS7265X D2 use SUPER_BRIGHT_SMD_LED_3014, DIO-13728, A on N$6 and C on LED_DRV.
+    Values 5700k and White, 60mA. Both reference Lumileds DS208.
+  assembly: Board-specific stencil. For new boards review AB208 Fig. 3 smaller mask openings, single cathode
+    aperture and heat spreading. Verify drive, junction temperature and exact order before production.

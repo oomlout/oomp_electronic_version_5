@@ -1,0 +1,59 @@
+taxonomy_2: crystal
+taxonomy_3: '2016'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 48_mhz
+taxonomy_7: 8_pf
+taxonomy_8: 40_ohm_esr
+taxonomy_14: ecs
+taxonomy_15: ecs_480_8_37b2_ces_tr
+name_readable_override: ECS ECX-1637B2 48 MHz 8 pF 40 Ω fundamental crystal, 2016
+manufacturer: ECS
+part_number_manufacturer: ECS-480-8-37B2-CES-TR
+product_url: https://ecsxtal.com/products/crystals/surface-mount-crystals/ecs-480-8-37b2-ces-tr/
+datasheet_url: https://ecsxtal.com/store/pdf/ECX-1637B2.pdf
+datasheet_note: ECS ECX-1637B2 Rev 2026 p. 1. Apply CES options from the exact order page. The sheet example
+  uses CKY.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 1.6
+  height: 0.45
+electrical:
+  frequency: 48 MHz fundamental
+  load: 8 pF
+  esr: 40 Ω maximum
+  drive: 200 µW maximum
+  shunt: 3 pF maximum
+  tolerance: ±10 ppm at 25 °C
+  stability: ±50 ppm from -40 to +125 °C
+drawing_handoff:
+  package_reference: Four-terminal 2016 metal-lidded ceramic SMD. 3k/reel.
+  dimensions: 2.0 ±0.1 × 1.6 ±0.1 mm, 0.45 ±0.05 high.
+  orientation: Top view 1 lower left. 1 and 3 interchangeable, lid on 2 and 4. Chamfer not electrically significant.
+  marking: No verified literal in the series illustration. Omit lid text pending exact photograph.
+  model_reference: KiCad 2016 scaled to nominal 0.45 thickness. Illustrative lid detail.
+  land_pattern: ECS 0.85 × 0.75 at 1.35 × 1.05 centres. KiCad 0.90 × 0.80 at 1.4 × 1.1 maintains inner gaps.
+    Review larger outer extent.
+  board_evidence: SparkFun MGM240P Y1 XTAL-16925 lands match ECS. Case 2/4 grounded. 1 N$22 to U3 PB14 and
+    3 N$23 to PB13. No order or load specified.
+  assembly: Confirm 8 pF effective load, tuning, drive and start margin at 48 MHz. Candidate only.

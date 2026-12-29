@@ -1,0 +1,90 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: thermocouple_converter_type_k
+taxonomy_5: tdfn_10
+taxonomy_14: analog_devices
+taxonomy_15: max31850katb_plus
+manufacturer: Analog Devices
+part_number_manufacturer: MAX31850KATB+
+name_readable_override: Analog Devices MAX31850KATB+ type K 1-Wire thermocouple converter TDFN-10
+product_url: https://www.analog.com/en/products/MAX31850.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31850-MAX31851.pdf
+datasheet_note: Maxim MAX31850/MAX31851 pp. 3, 8, 24. Maxim 21-0268 B via xDevs package.pdf, 90-0247 C footprint.pdf
+  and Adafruit 1727-06 photo.jpg in queue/301_600/evidence/559/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_thermocouple_converter_type_k_tdfn_10_analog_devices_max31850katb_plus
+  machine_solder: OOMP_Custom:electronic_ic_sensor_thermocouple_converter_type_k_tdfn_10_analog_devices_max31850katb_plus
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: T-
+    type: input
+  pin_3:
+    number: '3'
+    name: T+
+    type: input
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DQ
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: AD0
+    type: input
+  pin_7:
+    number: '7'
+    name: AD1
+    type: input
+  pin_8:
+    number: '8'
+    name: AD2
+    type: input
+  pin_9:
+    number: '9'
+    name: AD3
+    type: input
+  pin_10:
+    number: '10'
+    name: DNC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 4.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_width: 2.6
+  exposed_pad_length: 2.3
+electrical:
+  supply: 3.0–3.6 V
+  temperature: −40 to +125 °C ambient
+  thermocouple: K, −270 to +1372 °C measured range, see p. 3 for limits
+  interface: 1-Wire open drain, optional parasite power
+drawing_handoff:
+  package_reference: T1034N+1 lead-free K variant selected. Reel option electrically equivalent. Confirm packing
+    before purchase.
+  dimensions: 3 × 4 ±0.1, 0.75 ±0.05 height, 2.60 × 2.30 ±0.10 EP, 0.50 pitch per 21-0268.
+  orientation: Top view 1 lower left with plus upright. Pin 1 underside chamfer mirrored on bottom view. Photo
+    rotated 180 degrees for reading.
+  marking: Adafruit 1727-06 shows 1850K and lower left plus. Omit variable second line. Order table on p. 24.
+    Lettering and position approximate.
+  model_reference: Maxim TDFN-EP per 21-0268 B. Nominal pads and chamfer. Sidewall finish illustrative.
+  land_pattern: 90-0247 C rotated into top view. 0.30 × 0.79 at 3.84 centres with 2.60 × 2.30 EP. Four proposed
+    64% total paste windows. Adafruit 0.25 × 0.90 on 4.04 centres with 2.50 × 2.25 EP.
+  board_evidence: Adafruit 1727 U1 pins 1–9 GND, T−, T+, 3.3V, DATA, A0–A3. Pin 10 open, THERMAL to GND consistent
+    with p. 8. Photo confirms K.
+  assembly: Leave 10 open. EP11 ground or unconnected. Never ground T−. Keep junction area isothermal and check
+    stencil and pull-up.

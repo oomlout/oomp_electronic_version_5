@@ -1,0 +1,76 @@
+taxonomy_2: ic
+taxonomy_3: optocoupler
+taxonomy_4: zero_cross_triac_driver
+taxonomy_5: smdip_6
+taxonomy_14: lite_on
+taxonomy_15: moc3063s
+name_readable_override: Lite-On MOC3063S 600 V zero-cross optotriac driver, 5 mA trigger, SMDIP-6
+manufacturer: Lite-On
+part_number_manufacturer: MOC3063S
+product_url: https://www.digikey.com/en/products/detail/liteon/MOC3063S/3199531
+datasheet_url: https://optoelectronics.liteon.com/upload/download/ds70-2001-026/moc306x%20series%20201606.pdf
+datasheet_note: Lite-On MOC306X series PDF pp. 2–3 S surface mount option and marking, pp. 5–6 ratings, p.
+  11 recommended lands. DigiKey 3199531 photograph under queue/601_1100/evidence/624/ is representative.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: passive
+  pin_2:
+    number: '2'
+    name: K
+    type: passive
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: MAIN4
+    type: passive
+  pin_5:
+    number: '5'
+    name: SUBSTRATE
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: MAIN6
+    type: passive
+dimensions_mm:
+  length: 10.16
+  width: 7.3
+  height: 3.85
+  pitch: 2.54
+  body_width: 6.5
+  body_height: 3.5
+  standoff: 0.35
+electrical:
+  trigger_current: 5 mA maximum at 3 V main terminal voltage, 25 °C
+  forward_voltage: 1.2 V typical, 1.4 V maximum at 20 mA
+  off_state_voltage: 600 V peak
+  output_current: 100 mA RMS absolute maximum
+  zero_cross: Inhibit voltage 5 V typical, 20 V maximum at rated trigger current
+  isolation_test: 5000 V RMS for one minute
+  operating_temperature: −40 to +110 °C
+drawing_handoff:
+  package_reference: MOC3063S surface mount single-channel driver, distinct from M wide lead and TA reel suffixes.
+    Lead 5 substrate must remain open.
+  dimensions: 7.3 ±0.5 by 6.5 ±0.5 mould, 3.5 ±0.5 thick, standoff 0.35 ±0.25. 10.16 ±0.3 across feet. 1.2
+    wide by 1.0 long feet.
+  orientation: Clockwise 90° from PDF p. 3 §2.3. Pin 1 upper left with dot. Pin 2 cathode, 3 no connect, 4
+    and 6 main terminals, 5 substrate.
+  marking: Section 2.3 fixes MOC306 and rank box 3 for the 5 mA order. Omit year, week, factory, L logo and
+    optional VDE. DigiKey photo shows dot and Y only. Do not reproduce factory letter.
+  model_reference: Lite-On p. 3 S drawing, black case and tin finish per representative package photo. Simplified
+    shoulders, bends and printed index.
+  land_pattern: Page 11 rotated clockwise. Six 1.30 × 1.50 lands at 2.54 pitch on 9.00 row centres. Nominal
+    opposing land gap 7.70 mm. No missing physical leads.
+  board_evidence: EL Escudo Dos and EL Sequencer have eight sites each. DIP8SMD actually has six leads with
+    3 and 5 open on every site. EL_A–H on 1. Original 1.524 × 1.27 pads on 9.144 rows before clockwise rotation.
+    Opposing pad gap 7.874 mm there.
+  assembly: Verify exact maker, pin 5 isolation, LED current margin, zero-cross load and solder fillets. Recheck
+    actual creepage and clearance including traces, board surfaces and enclosure for each application. Isolation
+    test voltage is not a working voltage.

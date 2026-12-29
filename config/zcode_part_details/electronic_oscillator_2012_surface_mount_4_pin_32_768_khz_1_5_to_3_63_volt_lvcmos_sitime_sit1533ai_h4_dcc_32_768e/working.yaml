@@ -1,0 +1,64 @@
+taxonomy_2: oscillator
+taxonomy_3: '2012'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 32_768_khz
+taxonomy_7: 1_5_to_3_63_volt
+taxonomy_8: lvcmos
+taxonomy_14: sitime
+taxonomy_15: sit1533ai_h4_dcc_32_768e
+name_readable_override: SiTime SiT1533AI-H4-DCC-32.768E 32.768 kHz LVCMOS MEMS oscillator
+manufacturer: SiTime
+part_number_manufacturer: SIT1533AI-H4-DCC-32.768E
+part_number_jlcpcb: C367058
+product_url: https://www.lcsc.com/product-detail/C367058.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/329e8984f8dfa489ef867153b88f717c.pdf?productCode=C367058
+datasheet_note: SiT1533 rev 1.4 via LCSC C367058. Pages 1–2 supply and pins, p. 10 SiTime Only SPL and marking
+  note 7, p. 12 ordering. I industrial, H 2012, 4 100 ppm, DCC full swing, E 1000 per reel.
+kicad:
+  symbol: OOMP_Custom:electronic_oscillator_2012_surface_mount_4_pin_32_768_khz_1_5_to_3_63_volt_lvcmos_sitime_sit1533ai_h4_dcc_32_768e
+  machine_solder: OOMP_Custom:electronic_oscillator_2012_surface_mount_4_pin_32_768_khz_1_5_to_3_63_volt_lvcmos_sitime_sit1533ai_h4_dcc_32_768e
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: CLK_OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  width: 1.2
+  height: 0.55
+  outer_land_pitch: 1.6
+electrical:
+  frequency: 32.768 kHz
+  frequency_stability: 100 ppm over −40 to +85 °C
+  supply_voltage: 1.5 to 3.63 V industrial
+  output: LVCMOS, 48 to 52% duty cycle
+  connection: Leave 1 floating, no enable
+drawing_handoff:
+  package_reference: SiTime SiT1533 industrial active MEMS clock, four-terminal asymmetric 2.0 × 1.2 mm SMD.
+  dimensions: 2.00 × 1.20 × 0.55 mm nominal, ±0.05 on all axes. End electrodes 0.30 wide and 1.00 long, centre
+    electrodes 0.20 wide.
+  orientation: Top view dot at bottom left. NC left, GND bottom offset left, OUT right, VDD top offset right.
+    Mirror the terminal drawing left to right.
+  marking: Rev 1.4 p. 10 note 7 identifies origin and manufacturing lot. No verified fixed literal on C367058.
+    Keep corner dot only.
+  model_reference: Dark body per C367058 front. Bottom photo confirms four metal contacts. Simplify recesses
+    and terminal flanks. Pin 1 retains its key.
+  land_pattern: P. 10 SiTime Only SPL. End lands 0.40 × 1.40 centred X ±0.80, small lands 0.20 × 0.50 at (−0.10,
+    0.45) GND and (0.10, −0.45) VDD.
+  board_evidence: RED-V Red Five U4 and RED-V Thing Plus U6. Y1 lands match all four rotated dimensions. 1
+    open, 2 GND, 3 N$8 to FE310 pin 20 AON_PSD_LFALTCLK, 4 and AON_VDD_IO 3.3V. LFCLKSEL pin 21 grounded.
+  assembly: Verify DCC output swing, startup selection, stability and reel code against BOM. Do not treat XTAL-14578
+    as a confirmed suffix or connect pin 1.

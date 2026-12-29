@@ -1,0 +1,149 @@
+id: electronic_display_tft_1_28_inch_240_x_240_pixel_round_12_pin_zhongjingyuan_zjy128r_ig01
+evidence: Zhongjingyuan ZJY128R-IG01 PDF cover and p4 title block rev A 20190710, terminals pp4–5 and ratings
+  p6. P3 prose LH128R-IG01 conflicts. Elecrow DIS12824L lists 13 pins. Both drawings and pin table show 12.
+  Adafruit 6178 original drawing queue/301_600/evidence/494/source_photo.png agrees with pinout but lists 20
+  mA. Verify actual supply. Board-derived wrap-under 12 lands 0.40 × 2.00 at 0.70 pitch, row 9.50 below active
+  centre. Two 1 mm tooling holes at ±5,13.5. No paste. Rectangular envelope covers lower ledge. Confirm fold
+  allowance and alignment before use.
+symbol:
+  reference: DS
+  left:
+  - - 1
+    - GND
+    - power_in
+  - - 2
+    - LEDK
+    - passive
+  - - 3
+    - LEDA
+    - passive
+  - - 4
+    - VDD
+    - power_in
+  - - 5
+    - GND
+    - power_in
+  - - 6
+    - GND
+    - power_in
+  right:
+  - - 7
+    - D/C
+    - input
+  - - 8
+    - ~{CS}
+    - input
+  - - 9
+    - SCL
+    - input
+  - - 10
+    - SDA
+    - bidirectional
+  - - 11
+    - ~{RESET}
+    - input
+  - - 12
+    - GND
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 1.25
+  - 35.6
+  - 38.1
+  margin: 0.3
+  pads:
+  - - 1
+    - 3.85
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 2
+    - 3.15
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 3
+    - 2.45
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 4
+    - 1.75
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 5
+    - 1.05
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 6
+    - 0.35
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 7
+    - -0.35
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 8
+    - -1.05
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 9
+    - -1.75
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 10
+    - -2.45
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 11
+    - -3.15
+    - 9.5
+    - 0.4
+    - 2.0
+  - - 12
+    - -3.85
+    - 9.5
+    - 0.4
+    - 2.0
+  - - ''
+    - -5
+    - 13.5
+    - 1.0
+    - 1.0
+    - 1.0
+    - 1.0
+  - - ''
+    - 5
+    - 13.5
+    - 1.0
+    - 1.0
+    - 1.0
+    - 1.0
+  pin_one:
+    layer: F.Fab
+    dot:
+    - 3.85
+    - 8.0
+    - 0.3
+  smd_no_paste:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12

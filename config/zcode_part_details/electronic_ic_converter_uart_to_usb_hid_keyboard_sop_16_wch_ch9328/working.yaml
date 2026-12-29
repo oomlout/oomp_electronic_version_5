@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: uart_to_usb_hid_keyboard
+taxonomy_5: sop_16
+taxonomy_14: wch
+taxonomy_15: ch9328
+name_readable_override: WCH CH9328 UART to USB HID keyboard converter SOP-16
+manufacturer: WCH
+part_number_manufacturer: CH9328
+part_number_jlcpcb: C82452
+product_url: https://wch-ic.com/downloads/CH9328DS1_PDF.html
+datasheet_url: https://wch-ic.com/download/file?id=224
+datasheet_note: WCH CH9328 V1.6 pp. 1–5. LCSC C82452 reference.jpg and Adafruit 5973 photo.jpg saved in queue/301_600/evidence/516/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_converter_uart_to_usb_hid_keyboard_sop_16_wch_ch9328
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{RSTI}
+    type: input
+  pin_2:
+    number: '2'
+    name: TXD
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: RXD
+    type: input
+  pin_4:
+    number: '4'
+    name: T_LED
+    type: output
+  pin_5:
+    number: '5'
+    name: V3
+    type: passive
+  pin_6:
+    number: '6'
+    name: UD+
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: UD-
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: ~{ACT}
+    type: output
+  pin_15:
+    number: '15'
+    name: VCC
+    type: power_in
+  pin_14:
+    number: '14'
+    name: IO3
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: IO4
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: IO1
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: IO2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: XO
+    type: passive
+  pin_9:
+    number: '9'
+    name: XI
+    type: passive
+dimensions_mm:
+  length: 9.9
+  width: 3.9
+  height: 1.75
+  overall_width_across_leads: 6.0
+  lead_pitch: 1.27
+electrical:
+  supply: 3.0–5.3 V
+  interface: 12 Mbps full speed USB HID keyboard
+  uart: RX only, default 9600 baud
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: SOP16 150 mil order CH9328. SKINNY is the EAGLE package selection.
+  dimensions: WCH confirms 3.9 width and 1.27 pitch. Length, span and height illustrative from KiCad. Confirm
+    drawing before release.
+  orientation: Dot beside pin 1 lower left with long axis horizontal.
+  marking: LCSC C82452 shows CH9328 right of logo above trace line. Use fixed text only. Adafruit 5973 top
+    view has no legible code. P. 1 confirms order.
+  model_reference: KiCad SOIC16 generic narrow body. Confirm envelope and oscillator revision separately.
+  land_pattern: 0.60 × 1.95 at 4.95 row centres vs host 0.6604 × 1.524 at 5.588. Check heel and toe.
+  board_evidence: Adafruit 5973 IC2. 1 reset, 2 open, 3 RX, 4 R2, 5 C2/SJ1, 6/7 D+/D-, 8 GND, 9/10 open, 11–14
+    GP1/0/3/2, 15 +5V, 16 LED3 cathode. Reject pre-V1.4 requiring a crystal.
+  assembly: Use V1.4+ with integrated oscillator on this board. Check straps at power-up. At 5 V bypass V3
+    with 0.1 µF. Verify SJ1 load on V3 before using it as an external supply.

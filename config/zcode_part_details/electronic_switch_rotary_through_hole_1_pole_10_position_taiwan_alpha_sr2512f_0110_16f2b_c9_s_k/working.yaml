@@ -1,0 +1,94 @@
+taxonomy_2: switch
+taxonomy_3: rotary
+taxonomy_4: through_hole
+taxonomy_5: 1_pole
+taxonomy_6: 10_position
+taxonomy_14: taiwan_alpha
+taxonomy_15: sr2512f_0110_16f2b_c9_s_k
+manufacturer: Taiwan Alpha
+part_number_manufacturer: SR2512F-0110-16F2B-C9-S-K
+name_readable_override: Taiwan Alpha SR2512F-0110-16F2B-C9-S-K shorting 1P10T rotary switch with 16 mm shaft
+product_url: https://www.sparkfun.com/rotary-switch-10-position.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/Switches/SP14040026%20SPEC.pdf
+datasheet_note: Taiwan Alpha SP14040026 p. 1 identifies 16F2B. SLH-223 p. 2 gives L=16 and F=7, shorting timing,
+  mounting geometry and electrical ratings. SparkFun COM-13253.
+part_number_sparkfun: COM-13253
+kicad:
+  symbol: OOMP_Custom:electronic_switch_rotary_through_hole_1_pole_10_position_taiwan_alpha_sr2512f_0110_16f2b_c9_s_k
+  machine_solder: OOMP_Custom:electronic_switch_rotary_through_hole_1_pole_10_position_taiwan_alpha_sr2512f_0110_16f2b_c9_s_k
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+  pin_3:
+    number: '3'
+    name: '3'
+    type: passive
+  pin_4:
+    number: '4'
+    name: '4'
+    type: passive
+  pin_5:
+    number: '5'
+    name: '5'
+    type: passive
+  pin_6:
+    number: '6'
+    name: '6'
+    type: passive
+  pin_7:
+    number: '7'
+    name: '7'
+    type: passive
+  pin_8:
+    number: '8'
+    name: '8'
+    type: passive
+  pin_9:
+    number: '9'
+    name: '9'
+    type: passive
+  pin_10:
+    number: '10'
+    name: '10'
+    type: passive
+  pin_COMMON:
+    number: COMMON
+    name: COMMON
+    type: passive
+dimensions_mm:
+  length: 25.0
+  width: 31.0
+  height: 33.0
+  shaft_diameter: 6.35
+  shaft_length: 16.0
+  flat_length: 7.0
+  terminal_length: 4.5
+  pin_circle_diameter: 20.0
+electrical:
+  configuration: 1 pole 10 throws, shorting, 30 degree steps
+  rating: 0.3 A at 125 V AC
+  contact_resistance: 50 milliohm max
+  rotation_torque: 1.0 ±0.5 kgf cm
+drawing_handoff:
+  package_reference: Through-hole rotary selector, M9 x 0.75 bushing. Includes nut and washer. Exclude 20F
+    and 25F options.
+  dimensions: Wafer diameter 25 ±0.3 and 31 ±0.3 across tabs. Overall 17 ±0.5 plus 16 ±0.5. Shaft 6.35 ±0.05
+    with 7 flat. Bushing length 6.
+  orientation: Component side with common toward bottom. Ten throws clockwise from upper right. Labels follow
+    SparkFun kit convention. Drawing does not number throws.
+  marking: No fixed shaft text. Faint side stamp in photo 13253-01 omitted. Do not print part code.
+  model_reference: SLH-223 p. 2 with orange wafers and metal bracket from SparkFun 13253-01. Thread rings,
+    contacts, hardware, stop and shaft rotation illustrative.
+  land_pattern: 11 holes 1.4. Outer 10 on 20 diameter at 30 degree increments starting -45 degrees, common
+    5.5 below axis. 2.1 round pads from kit. Stop at right.
+  board_evidence: SparkFun explicitly links this selector to Decade Resistance Box. SWCH-12120 at all five
+    positions, matching common and throw coordinates. Retain COMMON and 1 through 10.
+  assembly: Check common, direction and endpoint continuity against dial before assembly. Shorting switch bridges
+    adjacent throws while moving. Confirm panel clearance and nut fit.

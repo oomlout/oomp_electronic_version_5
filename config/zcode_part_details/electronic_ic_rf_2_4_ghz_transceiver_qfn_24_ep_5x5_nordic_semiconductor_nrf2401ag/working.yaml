@@ -1,0 +1,148 @@
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: 2_4_ghz_transceiver
+taxonomy_5: qfn_24_ep_5x5
+taxonomy_14: nordic_semiconductor
+taxonomy_15: nrf2401ag
+name_readable_override: Nordic Semiconductor nRF2401AG 2.4 GHz GFSK transceiver, QFN-24
+manufacturer: Nordic Semiconductor
+part_number_manufacturer: NRF2401AG
+product_url: https://www.digikey.com/en/products/detail/nordic-semiconductor-asa/NRF2401AG/4691772
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/523/NRF2401A_Rev1.0_12-23-04.pdf
+datasheet_note: Nordic nRF2401A Rev 1.0 Dec 2004 pp.1–5, 33–35. Lead-free NRF2401AG per Table 2 and SparkFun
+  WRL-00152 and WRL-00153 board photos.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_rf_2_4_ghz_transceiver_qfn_24_ep_5x5_nordic_semiconductor_nrf2401ag
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_5x5mm_P0.65mm_EP3.6x3.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: CE
+    type: input
+  pin_2:
+    number: '2'
+    name: DR2
+    type: output
+  pin_3:
+    number: '3'
+    name: CLK2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: DOUT2
+    type: output
+  pin_5:
+    number: '5'
+    name: CS
+    type: input
+  pin_6:
+    number: '6'
+    name: DR1
+    type: output
+  pin_7:
+    number: '7'
+    name: CLK1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: DATA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: DVDD
+    type: power_out
+  pin_10:
+    number: '10'
+    name: VSS
+    type: power_in
+  pin_11:
+    number: '11'
+    name: XC2
+    type: output
+  pin_12:
+    number: '12'
+    name: XC1
+    type: input
+  pin_13:
+    number: '13'
+    name: VDD_PA
+    type: power_out
+  pin_14:
+    number: '14'
+    name: ANT1
+    type: passive
+  pin_15:
+    number: '15'
+    name: ANT2
+    type: passive
+  pin_16:
+    number: '16'
+    name: VSS_PA
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VDD
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VSS
+    type: power_in
+  pin_19:
+    number: '19'
+    name: IREF
+    type: input
+  pin_20:
+    number: '20'
+    name: VSS
+    type: power_in
+  pin_21:
+    number: '21'
+    name: VDD
+    type: power_in
+  pin_22:
+    number: '22'
+    name: VSS
+    type: power_in
+  pin_23:
+    number: '23'
+    name: PWR_UP
+    type: input
+  pin_24:
+    number: '24'
+    name: VDD
+    type: power_in
+  pin_25:
+    number: '25'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.9
+  maximum_height: 0.9
+  pitch: 0.65
+  exposed_pad_nominal: 3.57
+  exposed_pad_min: 3.47
+  exposed_pad_max: 3.67
+electrical:
+  supply_min_v: 1.9
+  supply_max_v: 3.6
+  temperature: −40 to +85 °C
+  radio: 2.4 GHz GFSK, up to 1 Mb/s, 0 dBm maximum output
+  interface: 3-wire synchronous, active-high CS for configuration
+  iref_resistor_kohm: 22
+drawing_handoff:
+  package_reference: Nordic NRF2401AG matt tin green punch QFN24 per Fig.3, Table 2.
+  dimensions: 5 × 5 mm, 0.65 pitch, 0.80–0.90 high, 3.57 ±0.10 exposed die attach. Leads 0.3 × 0.4 typical.
+  orientation: Follow Fig.2 top view, CE upper left, count down left. DVDD decoupling output, separate VSS_PA.
+    EP extra pad 25, passive pending layout review.
+  marking: WRL-00152 and WRL-00153 photos show NRF over 2401AG with index upper left. Omit separate B and final
+    trace line.
+  model_reference: Fig.3 at 0.90 max, 3.57 pad. KiCad STEP lacks face colours. Corner
+    profile and letter placement approximate.
+  land_pattern: Official pad 1 at −2.4375,−1.625, lands 0.825 × 0.25, segmented paste on 3.6 square pad 25.
+    Nordic Table 3 does not assign a net to the paddle.
+  board_evidence: SparkFun chip and trace antenna U1s agree on all numbered leads. CLK2, DR2 and DOUT2 unused.
+    PWR_UP tied high. EAGLE MLP-24 uses 0.6096 × 0.3048 copper at ±2.4008 and ground on 1 mm square pad 0.
+  assembly: Check paddle grounding and stencil separately before migrating either board. Review RF ground vias,
+    matching network, crystal load, supply and availability of legacy parts.

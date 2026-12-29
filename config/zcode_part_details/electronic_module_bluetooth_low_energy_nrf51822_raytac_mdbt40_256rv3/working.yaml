@@ -1,0 +1,211 @@
+taxonomy_2: module
+taxonomy_3: bluetooth_low_energy
+taxonomy_4: nrf51822
+taxonomy_14: raytac
+taxonomy_15: mdbt40_256rv3
+manufacturer: Raytac
+part_number_manufacturer: MDBT40-256RV3
+name_readable_override: Raytac MDBT40-256RV3 nRF51822 Bluetooth LE module with chip antenna
+product_url: https://www.raytac.com/product/ins.php?index_id=74
+datasheet_url: https://www.raytac.com/download/index.php?index_id=29
+datasheet_note: Raytac MDBT40 / MDBT40-P specification A17 pp. 5–6, 8–14, 16–17 and 19. Tray MD-240A1-S26,
+  reel MD-240A1-S26R. Product page saved at queue/301_600/evidence/317/product.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_module_bluetooth_low_energy_nrf51822_raytac_mdbt40_256rv3
+  machine_solder: OOMP_Custom:electronic_module_bluetooth_low_energy_nrf51822_raytac_mdbt40_256rv3
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: AVDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: P0.21
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: P0.22
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: P0.23
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: P0.24
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: P0.25
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: P0.26/AIN0/XL2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: P0.27/AIN1/XL1
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P0.28
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: P0.29
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+  pin_15:
+    number: '15'
+    name: DCC
+    type: passive
+  pin_16:
+    number: '16'
+    name: P0.30
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: P0.00/AREF0
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: P0.01/AIN2
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: P0.02/AIN3
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: P0.03/AIN4
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: P0.04/AIN5
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: P0.05/AIN6
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: P0.06/AIN7/AREF1
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: P0.07
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: GND
+    type: power_in
+  pin_26:
+    number: '26'
+    name: P0.08
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: P0.09
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: P0.10
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: P0.11
+    type: bidirectional
+  pin_30:
+    number: '30'
+    name: P0.12
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: P0.13
+    type: bidirectional
+  pin_32:
+    number: '32'
+    name: P0.14
+    type: bidirectional
+  pin_33:
+    number: '33'
+    name: P0.15
+    type: bidirectional
+  pin_34:
+    number: '34'
+    name: P0.16
+    type: bidirectional
+  pin_35:
+    number: '35'
+    name: SWDIO/RESET
+    type: bidirectional
+  pin_36:
+    number: '36'
+    name: SWCLK
+    type: input
+  pin_37:
+    number: '37'
+    name: P0.17
+    type: bidirectional
+  pin_38:
+    number: '38'
+    name: P0.18
+    type: bidirectional
+  pin_39:
+    number: '39'
+    name: P0.19
+    type: bidirectional
+  pin_40:
+    number: '40'
+    name: P0.20
+    type: bidirectional
+  pin_41:
+    number: '41'
+    name: DEC2
+    type: passive
+  pin_42:
+    number: '42'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 10.0
+  width: 18.0
+  height: 3.0
+  pitch: 0.7
+electrical:
+  supply: 1.8 to 3.6 V
+  memory: 256 KB flash, 32 KB RAM
+  antenna: Chip
+  wireless: 2.4 GHz Bluetooth LE
+drawing_handoff:
+  package_reference: MDBT40 chip antenna, RV3 32 KB. Exclude -P (PCB antenna) and 256V3 (16 KB).
+  dimensions: 10 x 18 x 3.0 mm, -0.30/+0.25 mm per p. 6. Allow for product listing 3.2 mm. Shield top 2.5 mm.
+  orientation: Antenna north, pin 1 upper left. Shield legend runs north to south, yellow dot at SE.
+  marking: A17 pp. 16-17 show the Raytac legend and single yellow dot on RV3 from date code 101 in 2021. Omit
+    certification graphics, associated final approval line and variable codes.
+  model_reference: P. 6 dimensions and pin positions, p. 16 photograph. Approximate plating, via, shield, antenna
+    details, colour and lettering placement.
+  land_pattern: A17 p. 9 top view. 42 lands 1.4 x 0.4 on 0.70 pitch. Side centres ±4.6, south row y +8.6. Gap
+    after 2. Outer copper keepout covers 10 x 4.798 mm, ending 0.002 mm shy of contacts.
+  board_evidence: Nine placements, two explicitly 32 KB, antenna and revision unspecified. Different 1.85 x
+    0.45 mm pads, 0.225 mm farther out, extra 0.90 mm hole at (2.2,-4.45) absent from recommended lands. Pin
+    16 P0.30 strapped low, do not drive high.
+  assembly: Extend full 10 x 4.8 mm antenna no-ground region as widely as possible on every layer at PCB edge.
+    Also clear 2 x 1.1 mm top ground area directly south of antenna at x +0.65 per p. 8. Check P0.30 strap,
+    regulator and low frequency clock wiring before fitting.

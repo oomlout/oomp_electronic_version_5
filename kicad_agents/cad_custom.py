@@ -93,7 +93,9 @@ def pin_one_dot(mark, sign, body, contacts, boxes):
     """Validate a filled dot in the drawing view, including its 0.10 mm stroke."""
     require(isinstance(mark, dict) and set(mark) - {'pad'} == {'layer', 'dot'}, 'Expected pin_one layer and dot')
     origin = mark.get('pad', '1')
-    require(origin in ('1', 'A1'), 'Expected pin 1 or BGA ball A1')
+    # Letter-indexed packages such as MiCS-5524 start at A and have no pad 1.
+    alphabetic = origin == 'A' and all(re.fullmatch('[A-Z]', n) for n, _, _ in contacts)
+    require(origin in ('1', 'A1') or alphabetic, 'Expected pin 1, ball A1 or lettered pad A')
     layer = mark['layer']
     require(layer in ('F.Fab', 'F.SilkS'), 'Use F.Fab or F.SilkS')
     x, y, diameter = map(number, mark['dot'])
@@ -116,14 +118,34 @@ def pin_one_dot(mark, sign, body, contacts, boxes):
                     f'(stroke (width 0.1) (type solid)) (fill yes) (layer "{layer}"))'), box
 
 
+def clear_of_cut(box, cut, other):
+    """A 45-degree chamfer must separate the entire opposing bounding box."""
+    if not cut:
+        return False
+    depth, corners = cut
+    for corner in corners:
+        x = box[0] - other[2] if corner.endswith('left') else other[0] - box[2]
+        y = box[1] - other[3] if corner.startswith('top') else other[1] - box[3]
+        if x + y + depth > 1e-6:
+            return True
+    return False
+
+
 def footprint(spec):
     """Explicit front copper, PTH, NPTH, oval slots, common terminals and EP paste windows."""
     data = spec['footprint']
     require(not set(data) - {'view', 'body', 'margin', 'pads', 'common', 'thermal',
-                             'anchors', 'pin_one', 'contact_disc', 'smd_extensions', 'smd_triangles', 'smd_no_paste', 'smd_defined', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes', 'paste_outset_x', 'paste_offset_y',
-                             'front_copper_keepout', 'edge_mirror_pin', 'castellated_stencil', 'evidence'}, 'Unknown footprint field')
+                             'anchors', 'pin_one', 'contact_disc', 'smd_extensions', 'smd_triangles', 'smd_chamfers', 'smd_no_paste', 'smd_defined', 'smd_paste_windows', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes', 'paste_outset_x', 'paste_offset_y',
+                             'round_body', 'front_copper_keepout', 'outer_copper_keepout', 'round_lga_paste', 'edge_mirror_pin', 'castellated_stencil', 'perimeter_stencil', 'lga_stencil', 'lga_inner_trim', 'evidence'}, 'Unknown footprint field')
     evidence = data.get('evidence', spec['evidence'])
     require(isinstance(evidence, str) and evidence.strip(), 'Missing footprint evidence')
+    round_lga = None
+    if 'round_lga_paste' in data:
+        round_lga = number(data['round_lga_paste'])
+        require(round_lga > 0 and not set(data) - {
+            'view', 'body', 'margin', 'pads', 'pin_one', 'round_lga_paste',
+            'outer_copper_keepout', 'front_copper_keepout', 'evidence'},
+            'Expected simple circular LGA lands and positive stencil diameter')
     view = data['view']
     require(view in ('top', 'bottom'), 'Use top or bottom view')
     sign = -1 if view == 'bottom' else 1
@@ -214,7 +236,15 @@ def footprint(spec):
     require(isinstance(defined, dict), 'Expected a mapping of mask-defined pads')
     power = {pin_id(k): v for k, v in defined.items()}
     require(len(power) == len(defined), 'Repeated mask-defined pad')
-    require(not (dry & set(power)), 'Mask-defined pad has its own paste settings')
+    # Some modules specify multiple apertures per ordinary copper land.
+    # Keep these distinct from mask-defined lands, which require an inset.
+    explicit = data.get('smd_paste_windows', {})
+    require(isinstance(explicit, dict), 'Expected a mapping of stencil windows')
+    stencil_pins = {pin_id(k): {'windows': v} for k, v in explicit.items()}
+    require(len(stencil_pins) == len(explicit) and not set(stencil_pins).intersection(power),
+            'Repeated stencil pad')
+    power.update(stencil_pins)
+    require(not (dry & set(power)), 'Pad has its own paste settings')
     # Two touching paste rectangles per castellation. The join lies on the
     # module edge, with a narrower aperture beneath the carrier.
     stepped = 'castellated_stencil' in data
@@ -226,25 +256,119 @@ def footprint(spec):
                 'Expected a centred castellated module with [inner length, inner height, outer length]')
         inner, narrow, outer = map(number, stencil)
         require(min(inner, narrow, outer) > 0, 'Invalid castellated aperture')
+    # ZTE section 6.1.4 references three different edges of each perimeter land.
+    perimeter = 'perimeter_stencil' in data
+    if perimeter:
+        stencil = data['perimeter_stencil']
+        require(isinstance(stencil, list) and len(stencil) == 3 and
+                not set(data) - {'view', 'body', 'margin', 'pads', 'pin_one', 'evidence',
+                                 'perimeter_stencil', 'front_copper_keepout'}
+                and body[0] == -body[2] and body[1] == -body[3],
+                'Expected centred module with [heel inset, side inset, toe extension]')
+        heel, side_inset, extension = map(number, stencil)
+        require(min(heel, side_inset, extension) > 0, 'Invalid perimeter stencil')
+    # Inset square LGA lands and the short axis of perimeter lands. Extend
+    # the long axis at the toe and inset the heel, toward the module edge.
+    lga = 'lga_stencil' in data
+    trim = data.get('lga_inner_trim', {})
+    if 'lga_inner_trim' in data:
+        require(lga and isinstance(trim, dict) and trim and all(type(n) is int and n > 0 for n in trim),
+                'Expected LGA inward-edge paste trim by pad number')
+        trim = {pin: number(amount) for pin, amount in trim.items()}
+    if lga:
+        stencil = data['lga_stencil']
+        require(isinstance(stencil, list) and len(stencil) == 2 and
+                not set(data) - {'view', 'body', 'margin', 'pads', 'pin_one', 'evidence',
+                                 'lga_stencil', 'lga_inner_trim'} and body[0] == -body[2] and body[1] == -body[3],
+                'Expected a centred LGA with [inset, toe extension]')
+        inset, toe = map(number, stencil)
+        require(0 < inset < toe, 'Invalid LGA paste allowance')
+    cuts, cut_boxes = {}, {}
+    if 'smd_chamfers' in data:
+        raw = data['smd_chamfers']
+        require(isinstance(raw, dict) and raw and view == 'top' and not set(data) - {
+            'view', 'body', 'margin', 'pads', 'pin_one', 'evidence', 'smd_chamfers'},
+            'Expected top-view chamfered lands with standard stencil')
+        for pin, params in raw.items():
+            key = pin_id(pin)
+            require(key not in cuts and isinstance(params, list) and len(params) >= 2,
+                    'Expected unique chamfer pad with depth and corners')
+            depth, *corners = params
+            require(all(c in ('top_left', 'top_right', 'bottom_left', 'bottom_right')
+                        for c in corners) and len(set(corners)) == len(corners),
+                    'Invalid or repeated chamfer corner')
+            cuts[key] = (number(depth), corners)
     for row in data['pads']:
-        # SMD may append "oval". Drilled pads append both finished hole dimensions.
+        # SMD may append "oval" or "circle". Drilled pads append both finished hole dimensions.
         require(isinstance(row, list) and len(row) in (5, 6, 7), 'Invalid pad row')
         n, *values = row
-        oval = len(row) == 6
-        if oval:
-            require(values.pop() == 'oval', 'Expected oval or two drill dimensions')
+        smd_shape = 'rect'
+        if len(row) == 6:
+            smd_shape = values.pop()
+            require(smd_shape in ('oval', 'circle'), 'Expected oval, circle or two drill dimensions')
+        oval = smd_shape == 'oval'
         x, y, w, h, *hole = map(number, values)
         x *= sign
         box = bounds(x, y, w, h)
+        if round_lga is not None:
+            require(len(row) == 5 and w == h and round_lga <= w,
+                    'Circular LGA aperture must fit a round SMD pad')
+        if perimeter:
+            vertical = h > w
+            axis, cross, length, width, edge, limit = (
+                (y, x, h, w, body[3], body[2]) if vertical else (x, y, w, h, body[2], body[3]))
+            require(len(row) == 5 and length > width > 2*side_inset
+                    and abs(cross) + width/2 <= limit and 0 < abs(axis) - length/2
+                    and abs(axis) - length/2 + heel < edge < abs(axis) + length/2
+                    and extension < length/2, 'Check perimeter land and aperture against module edge')
+            centre = abs(axis) + (heel + extension)/2
+            px, py = (x, math.copysign(centre, y)) if vertical else (math.copysign(centre, x), y)
+            along, across = length + extension - heel, width - 2*side_inset
+            pw, ph = (across, along) if vertical else (along, across)
+            px, py, pw, ph = (round(v, 9) for v in (px, py, pw, ph))
+            paste = bounds(px, py, pw, ph)
+            box = (min(box[0], paste[0]), min(box[1], paste[1]),
+                   max(box[2], paste[2]), max(box[3], paste[3]))
+        if lga:
+            require(len(row) == 5 and min(w, h) > 2*toe, 'Expected rectangular LGA lands')
+            px, py = x, y
+            pw, ph = w - 2*inset, h - 2*inset
+            if n in trim:
+                # LARA's four extra inner lands have less paste on the edge facing X=0.
+                extra = trim.pop(n)
+                require(w == h and abs(x) > w/2 and 0 < extra < pw/2,
+                        'Invalid inner LGA paste trim')
+                px += math.copysign(extra/2, x)
+                pw -= extra
+            elif w > h:
+                require(abs(x) > w/2, 'LGA land must face a side')
+                px += math.copysign((toe + inset)/2, x)
+                pw += toe + inset
+            elif w < h:
+                require(abs(y) > h/2, 'LGA land must face an end')
+                py += math.copysign((toe + inset)/2, y)
+                ph += toe + inset
+            px, py, pw, ph = (round(v, 9) for v in (px, py, pw, ph))
+            paste = bounds(px, py, pw, ph)
+            require(body[0] <= paste[0] and body[1] <= paste[1]
+                    and body[2] >= paste[2] and body[3] >= paste[3], 'LGA paste outside module')
+            box = (min(box[0], paste[0]), min(box[1], paste[1]),
+                   max(box[2], paste[2]), max(box[3], paste[3]))
         if stepped:
             edge = body[2]
             require(len(row) == 5 and 0 < abs(x) - w/2 <= edge - inner and narrow < h
                     and edge < abs(x) + w/2 <= edge + outer <= edge + w
                     and body[1] <= y - h/2 < y + h/2 <= body[3],
                     'Check castellated pad and stencil against module edge')
-        require(all(separate(box, b) for b in boxes), 'Touching or overlapping pad bounds')
-        boxes.append(box)
         n = '' if n == '' else pin_id(n)
+        land_cut = cuts.get(n)
+        if land_cut:
+            require(len(row) == 5 and 0 < land_cut[0] <= min(w, h)/2, 'Invalid SMD chamfer')
+            cut_boxes[box] = land_cut
+        require(all(separate(box, b) or clear_of_cut(box, land_cut, b) or
+                    clear_of_cut(b, cut_boxes.get(b), box) for b in boxes),
+                'Touching or overlapping pad bounds')
+        boxes.append(box)
         if n:
             used[n] += 1
             contacts.append((n, x, y))
@@ -262,11 +386,21 @@ def footprint(spec):
             require(n, 'Unnumbered copper pad')
             require(not oval or (w != h and not (thermal and n == ep)),
                     'Oval needs unequal axes and cannot be an exposed pad')
-            kind, shape, drill = 'smd', 'oval' if oval else 'rect', ''
+            if smd_shape == 'circle':
+                # Round inner lands alongside rectangular perimeter terminals.
+                require(w == h and not set(data) - {'view', 'body', 'margin', 'pads', 'pin_one', 'evidence'},
+                        'Circular SMD requires equal axes and standard paste')
+            kind, shape, drill = 'smd', smd_shape, ''
             layers = '"F.Cu" "F.Mask"'
-            if n == disc:
+            if round_lga is not None:
+                shape = 'circle'
+                root.append(sx.parse(f'(pad "" smd circle (at {x} {y}) '
+                                     f'(size {round_lga} {round_lga}) (layers "F.Paste"))'))
+            elif n == disc:
                 require(w == h and not oval, 'Contact disc requires a circular land')
                 shape = 'circle'
+            elif lga or perimeter:
+                root.append(sx.parse(f'(pad "" smd rect (at {px} {py}) (size {pw} {ph}) (layers "F.Paste"))'))
             elif stepped:
                 for centre, pw, ph in ((edge - inner/2, inner, narrow), (edge + outer/2, outer, h)):
                     px = round(math.copysign(centre, x), 9)
@@ -334,15 +468,21 @@ def footprint(spec):
                     'Corner radius requires a compatible rectangular SMD pad')
             shape = 'roundrect'
             extra += f' (roundrect_rratio {radius/min(w, h):.9g})'
+        if n in cuts:
+            depth, corners = cuts[n]
+            shape = 'roundrect'
+            extra = (f' (roundrect_rratio 0) (chamfer_ratio {depth/min(w,h):.9g})'
+                     f' (chamfer {" ".join(corners)})')
         if chamfer and n == ep:
             shape = 'roundrect'
             extra = f' (roundrect_rratio 0) (chamfer_ratio {chamfer/min(w,h):.9g}) (chamfer {corner_name})'
         if n in power:
             settings = power[n]
             require(shape == 'rect' and not hole and 'F.Paste' in layers and isinstance(settings, dict)
-                    and set(settings) in ({'inset'}, {'inset', 'windows'}), 'Invalid mask-defined pad')
-            inset = number(settings['inset'])
-            require(0 < 2*inset < min(w, h), 'Invalid mask inset')
+                    and (n in stencil_pins or set(settings) in ({'inset'}, {'inset', 'windows'})),
+                    'Invalid mask-defined pad')
+            inset = 0 if n in stencil_pins else number(settings['inset'])
+            require(n in stencil_pins or 0 < 2*inset < min(w, h), 'Invalid mask inset')
             if 'windows' in settings:
                 require(n not in tabs and isinstance(settings['windows'], list) and settings['windows'],
                         'Expected paste windows on a rectangular land')
@@ -399,7 +539,7 @@ def footprint(spec):
                                   f'(end {rect[2]-x:.9g} {rect[3]-y:.9g}) (width 0) (fill yes))')
             extra += ' (options (clearance outline) (anchor rect)) (primitives ' + ' '.join(primitives) + ')'
         mask = thermal.get('mask_margin', mask_margin) if thermal and n == ep else mask_margin
-        if n in power:
+        if n in power and n not in stencil_pins:
             mask = -inset
         if not hole and mask is not None and 'F.Mask' in layers:
             extra += f' (solder_mask_margin {mask:g})'
@@ -414,9 +554,11 @@ def footprint(spec):
         require(used[disc] == 1 and any(pin_id(p[0]) == disc for p in data['pads'] if len(p) == 5),
                 'Expected one undrilled contact disc')
     require(all(used[n] == 1 for n in dry if n != mirror), 'Expected one SMD terminal per stencil exclusion')
+    require(all(used[n] == 1 for n in cuts), 'Chamfer needs one unique pad')
     require(all(used[n] == 1 for n in triangular), 'Triangle needs one unique anchor')
     require(all(used[n] == 1 for n in tabs), 'Extensions need one uniquely numbered anchor')
     require(all(used[n] == 1 for n in power), 'Mask-defined pads must be unique')
+    require(not trim, 'Unknown inner LGA paste pad')
     require(used_sizes == set(apertures), 'Unused SMD paste size')
     require(used and {n: c for n, c in used.items() if c > 1} ==
             {pin_id(k): v for k, v in data.get('common', {}).items()}, 'Declare exact shared pad counts')
@@ -432,8 +574,12 @@ def footprint(spec):
         boxes.append(box)
         root.append(sx.parse(f'(pad "" smd rect (at {x} {y}) (size {w} {h}) '
                              '(layers "F.Cu" "F.Mask" "F.Paste"))'))
-    if 'front_copper_keepout' in data:
-        area = data['front_copper_keepout']
+    keepouts = set(data) & {'front_copper_keepout', 'outer_copper_keepout'}
+    require(len(keepouts) <= 1, 'Choose one copper keepout type')
+    if keepouts:
+        kind, = keepouts
+        area = data[kind]
+        zone_layers = '(layers "F.Cu" "B.Cu")' if kind == 'outer_copper_keepout' else '(layer "F.Cu")'
         require(isinstance(area, list) and len(area) == 4, 'Expected keepout [x, y, width, height]')
         x, y, w, h = map(number, area)
         rect = bounds(sign*x, y, w, h)
@@ -442,7 +588,7 @@ def footprint(spec):
                 'Keepout outside package')
         require(all(separate(rect, b) for b in boxes), 'Keepout touches a contact')
         root.append(sx.parse(
-            '(zone (net 0) (net_name "") (layer "F.Cu") (hatch edge 0.5) '
+            f'(zone (net 0) (net_name "") {zone_layers} (hatch edge 0.5) '
             '(connect_pads (clearance 0)) (min_thickness 0.1) '
             '(keepout (tracks not_allowed) (vias not_allowed) (pads not_allowed) '
             '(copperpour not_allowed) (footprints allowed)) '
@@ -455,7 +601,15 @@ def footprint(spec):
     all_boxes = [body] + boxes
     courtyard = [round(fn(b[i] for b in all_boxes) + delta, 6)
                  for i, (fn, delta) in enumerate([(min, -margin)]*2 + [(max, margin)]*2)]
-    outline = [('F.Fab', .1, body), ('F.CrtYd', .05, courtyard)]
+    outline = [('F.CrtYd', .05, courtyard)]
+    if 'round_body' in data:
+        require(data['round_body'] is True and body[0] == body[1] == -body[2] == -body[3],
+                'Round body requires a centred diameter in both axes')
+        # Keep the conservative rectangular courtyard including the polarity mark.
+        root.append(sx.parse(f'(fp_circle (center 0 0) (end {body[2]} 0) '
+                             '(stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))'))
+    else:
+        outline.insert(0, ('F.Fab', .1, body))
     if mirror:
         outline.append(('B.CrtYd', .05, courtyard))
     for layer, line, (x1, y1, x2, y2) in outline:
@@ -506,6 +660,13 @@ def preview(spec, worker=None):
     return render_footprint(find_kicad_cli(), dest, draft, 'draft', key, True)
 
 
+def check_thermal_pin(pin, net):
+    """An isolated solder land (e.g. MCP2221A ML pad 17) must stay no-connect."""
+    allowed = ('no_connect',) if net == 'NC' else ('power_in', 'passive')
+    require(sx.value(pin, 'name') == net and pin[1] in allowed,
+            'Check exposed pad net and electrical type')
+
+
 def check(key, selections, masters):
     """A custom source is local to one reviewed row. Validate electrical numbers before emitting assets."""
     custom = [selections.get(k) for k in KINDS if (selections.get(k) or '').startswith(LIB + ':')]
@@ -535,8 +696,7 @@ def check(key, selections, masters):
     thermal = spec.get('footprint', {}).get('thermal')
     if thermal:
         pin = pins[pin_id(thermal['number'])]
-        require(sx.value(pin, 'name') == thermal['net'] and pin[1] in ('power_in', 'passive'),
-                'Check exposed pad net and electrical type')
+        check_thermal_pin(pin, thermal['net'])
 
 
 if __name__ == '__main__':

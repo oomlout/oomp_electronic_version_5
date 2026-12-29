@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature_analog
+taxonomy_5: sc_70_5
+taxonomy_14: texas_instruments
+taxonomy_15: tmp235a4dckr
+name_readable_override: Texas Instruments TMP235A4DCKR analog temperature sensor SC70-5
+manufacturer: Texas Instruments
+part_number_manufacturer: TMP235A4DCKR
+product_url: https://www.ti.com/product/TMP235
+datasheet_url: https://www.ti.com/lit/gpn/TMP235
+datasheet_note: TI TMP235 SBOS857E pp. 3, 5, 8, 14 and 22–24. Adafruit 4686-08 archived as queue/301_600/evidence/539/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_temperature_analog_sc_70_5_texas_instruments_tmp235a4dckr
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: VOUT
+    type: output
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 2.0
+  width: 1.25
+  height: 1.1
+  maximum_height: 1.1
+  lead_pitch: 0.65
+  overall_width_across_leads: 2.1
+electrical:
+  supply: 2.3–5.5 V
+  temperature: −40 to +150 °C
+  accuracy: A4 ±2 °C max at 0–70 °C, ±5 °C over full range
+  gain: 10 mV/°C
+  output: 500 mV at 0 °C
+drawing_handoff:
+  package_reference: DCK0005A SC70-5. DCKR carrier per source, A4 grade selected from 19M. Exclude 19L A2 and
+    DBZ three-pin.
+  dimensions: Body 1.85–2.15 × 1.10–1.40, span 1.8–2.4 and maximum height 1.1.
+  orientation: Pin 1 NC upper left vertically, lower left with three leads below 19M. Adafruit photo turned
+    180°.
+  marking: P. 14 19M. Adafruit 4686-08 appears 19M with three pins below text. Omit extra trace symbol. Confirm
+    actual grade.
+  model_reference: KiCad SC-70-5 model at 1.1 mm maximum height. Lettering position approximate.
+  land_pattern: TI example 0.95 × 0.40 on 2.20 centres. KiCad 1.025 × 0.35 on 1.675. Adafruit 1.15 × 0.35 on
+    1.70. Review toe coverage at maximum span.
+  board_evidence: Adafruit 4686 X1. Pins 1 and 5 floating, 2 grounded, 3 SIGNAL to JP1 and X4, 4 VIN bypassed
+    by C1 1 µF. TMP235_DCKR does not encode accuracy.
+  assembly: Check 19M A4 grade on assembly. Leave NC pins open. Use a high-impedance ADC. Limit heating from
+    nearby LED and supply loads.

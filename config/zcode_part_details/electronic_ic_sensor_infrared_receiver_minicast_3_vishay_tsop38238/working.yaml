@@ -1,0 +1,67 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_receiver
+taxonomy_5: minicast_3
+taxonomy_14: vishay
+taxonomy_15: tsop38238
+name_readable_override: Vishay TSOP38238 38 kHz AGC2 infrared remote control receiver, Minicast
+manufacturer: Vishay
+part_number_manufacturer: TSOP38238
+product_url: https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/TSOP38238/1681362
+datasheet_url: https://www.vishay.com/docs/82491/tsop382.pdf
+datasheet_note: Vishay 82491 rev 2.1 pp2,3,7. See queue/601_1100/evidence/786 for Vishay 80121 p1 marking,
+  81638 p1 bulk ordering and PCN OPT-1308-2024 pp1,4 on the new receiver IC.
+kicad:
+  symbol: Interface_Optical:TSOP382xx
+  machine_solder: OptoDevice:Vishay_MINICAST-3Pin
+pins:
+  pin_1:
+    number: '1'
+    name: OUT
+    type: output
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: Vs
+    type: power_in
+dimensions_mm:
+  length: 5.93
+  width: 4.8
+  height: 13.35
+  body_width: 5
+  body_height: 6.95
+  untrimmed_height: 30.5
+  lead_pitch: 2.54
+  lead_width_max: 0.7
+  lead_thickness_max: 0.5
+  lead_shoulder_width_max: 0.85
+  lens_radius: 2.0
+  display_exposed_lead: 6.4
+electrical:
+  carrier_frequency_khz: 38
+  agc: AGC2, long burst
+  supply: 2.0 to 5.5 V per 2025 revision
+  current: 0.35 mA typical at 3.3 V in darkness
+  output: Active low, internal 30 kΩ pull-up
+  directivity: ±45° at half transmission distance
+  range: 30 m typical under TSAL6200 test conditions on p3
+drawing_handoff:
+  package_reference: Vishay 82491 pp2 and 7. TSOP38238 standard straight leads, bulk packaging per 81638. Retain
+    AGC2.
+  dimensions: 5 × 6.95 × 4.8 body with R2 lens. Full length 30.5 ±0.5. Display uses KiCad clipped length 13.35
+    including 3 below PCB, shoulder span 5.93.
+  orientation: Lens facing viewer, leads down. OUT left, GND middle, Vs right. Top view has lens toward bottom
+    of page.
+  marking: P7 locates marking on flat top. Vishay 80121 rev 3.7 p1 Minicast table TSOP38xxx gives V38xxx, hence
+    V38238. Set lower line toward lens, below 3.8 mm wide. Omit upper lot code.
+  model_reference: 82491 p7 and DigiKey photo. Dark molded lens and stepped tinned leads, simplified bends.
+    Display bounds checked against KiCad Vishay_MINICAST-3Pin STEP.
+  land_pattern: KiCad Minicast holes Ø0.90 on 2.54 pitch. Straight lead section 0.70 × 0.50 maximum before
+    the shoulder.
+  board_evidence: SparkFun ESP8266 IR Blaster U2 SEN-14114, EAGLE TSOP382 variant 38. 1 IR_IN to ESP-12S pad
+    7, 2 GND, 3 3.3 V. Lens toward negative EAGLE Y.
+  assembly: Check fit on source Ø0.762 drills against worst-case lead diagonal 0.86. Confirm lens clearance
+    and supply ripple near Wi-Fi. Test receiver revision per Vishay PCN OPT-1308-2024.

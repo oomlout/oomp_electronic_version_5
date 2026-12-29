@@ -1,0 +1,61 @@
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 5_4_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 10_micro_farad
+taxonomy_7: 25_volt
+taxonomy_14: panasonic
+taxonomy_15: eee1ea100np
+name_readable_override: Panasonic EEE-1EA100NP 10 µF 25 V bipolar S series D case surface mount aluminum electrolytic
+  capacitor
+manufacturer: Panasonic
+part_number_manufacturer: EEE-1EA100NP
+product_url: https://www.digikey.com/en/products/detail/panasonic-industry/EEE-1EA100NP/946209
+datasheet_url: https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1145.pdf
+datasheet_note: Panasonic S series ABA0000C1145 pp. 1, 2, 6. EEE1EA100NP bipolar row. DigiKey PCE4294TR-ND
+  listing and SparkFun BOB-14003 photograph in queue/601_1100/evidence/746/.
+kicad:
+  symbol: Device:C
+  machine_solder: OOMP_Custom:electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 7.8
+  width: 6.6
+  diameter: 6.3
+  height: 5.4
+  base_length: 6.6
+  base_width: 6.6
+  terminal_span_max: 7.8
+  lead_width: 0.65
+  terminal_gap: 1.8
+electrical:
+  capacitance: 10 µF ±20% at 120 Hz and 20 °C
+  voltage: 25 V DC
+  polarity: Bipolar
+  ripple_current: 28 mA RMS at 120 Hz and 85 °C
+  dissipation_factor: 0.28 at 120 Hz and 20 °C, no separate ESR rating
+  temperature: −40 to +85 °C
+  endurance: 2000 hours at 85 °C, 1000 per polarity
+drawing_handoff:
+  package_reference: S series standard size D, bipolar table p. 6. Manufacturer advises against new designs.
+  dimensions: Ø6.3 ±0.5, height 5.4 +0.1/−0.2, base 6.6 ±0.2 square. Terminal span 7.8 mm max.
+  orientation: No polarity. Drawing pad 1 on left, 2 on right. Rotate 180° for source numbering. No polarity
+    silk or negative sector.
+  marking: P. 1 explicitly omits the negative marking for bipolar parts. BOB-14003 reference.jpg confirms black
+    10 above 25 S and lead-free dot. Omit variable third line. Distributor family image alone lacks print.
+  model_reference: Standard can with rolled rim, black base and tin contacts. Shown at maximum terminal span.
+    Crimp profile, lettering position and base relief illustrative.
+  land_pattern: Panasonic p. 2 standard D row, two lands 3.2 × 1.6 with 1.8 gap, 5.0 centres. Source 3.0 ×
+    1.4 at 4.8 centres, same gap.
+  board_evidence: SparkFun THAT1646 breakout C3 N$14 to N$10 and C4 N$13 to N$11 both specify Panasonic 1ea100np
+    and PCE4294TR-ND. PANASONIC_D plus/minus pad labels only identify source pins 1/2.
+  assembly: Retain bipolar audio coupling. Verify ripple, peak voltage, actual land coverage and group (1)
+    reflow. Legacy replacement only.

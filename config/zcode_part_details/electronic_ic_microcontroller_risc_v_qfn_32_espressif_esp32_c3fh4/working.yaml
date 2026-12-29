@@ -1,0 +1,175 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: risc_v
+taxonomy_5: qfn_32
+taxonomy_14: espressif
+taxonomy_15: esp32_c3fh4
+name_readable_override: Espressif ESP32-C3FH4 RISC-V Wi-Fi and BLE MCU with 4 MB flash, QFN-32
+manufacturer: Espressif Systems
+part_number_manufacturer: ESP32-C3FH4
+product_url: https://docs.espressif.com/projects/esp-packaging/en/latest/esp32c3/index.html
+datasheet_url: https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf
+datasheet_note: Espressif ESP32-C3 series v2.5 pp. 12–14, 16–17, 55, 67. Product family marking reference on
+  p. 67 links to the ESP-Packaging guide.
+kicad:
+  symbol: MCU_Espressif:ESP32-C3
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: LNA_IN
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: VDD3P3
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VDD3P3
+    type: power_in
+  pin_4:
+    number: '4'
+    name: XTAL_32K_P
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: XTAL_32K_N
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: GPIO2
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: CHIP_EN
+    type: input
+  pin_8:
+    number: '8'
+    name: GPIO3
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: MTMS
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: MTDI
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: VDD3P3_RTC
+    type: power_in
+  pin_12:
+    number: '12'
+    name: MTCK
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: MTDO
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: GPIO8
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: GPIO9
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: GPIO10
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: VDD3P3_CPU
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VDD_SPI
+    type: power_out
+  pin_19:
+    number: '19'
+    name: SPIHD
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: SPIWP
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: SPICS0
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: SPICLK
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: SPID
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: SPIQ
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: GPIO18
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: GPIO19
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: U0RXD
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: U0TXD
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: XTAL_N
+    type: output
+  pin_30:
+    number: '30'
+    name: XTAL_P
+    type: input
+  pin_31:
+    number: '31'
+    name: VDDA
+    type: power_in
+  pin_32:
+    number: '32'
+    name: VDDA
+    type: power_in
+  pin_33:
+    number: '33'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.85
+  pitch: 0.5
+  exposed_pad: 3.7
+electrical:
+  supply: 3.0–3.6 V, allow 500 mA or more
+  flash: 4 MB in package
+  temperature: -40 to +105 C
+  cpu: 160 MHz single-core RISC-V
+  radio: 2.4 GHz Wi-Fi and BLE
+drawing_handoff:
+  package_reference: ESP32-C3FH4 with 22 bonded GPIOs. Do not substitute FH4AZ or FH4X with NC pins 19–24.
+  dimensions: Fig. 7-1. 5.00 ±0.05 square, height 0.85 ±0.05, EP 3.70 ±0.05 mm.
+  orientation: Pin 1 upper left, text upright as in Espressif marking diagram. Adafruit photo rotated 180 degrees.
+  marking: ESP32-C3 product line per https://cdn-shop.adafruit.com/970x728/5405-02.jpg and https://docs.espressif.com/projects/esp-packaging/en/latest/esp32c3/01-marking/index_chip.html
+    . Omit logo, date, optional FH4 flash field and tracking lines.
+  model_reference: KiCad QFN matches pitch, height and EP. Index, plating and text placement illustrative.
+  land_pattern: KiCad 0.8 x 0.25 pads at 2.45 radius, pitch 0.5, 3.70 square EP33. Original board uses 0.81
+    x 0.27 and 3.00 square EP. Review stencil, paste and thermal vias.
+  board_evidence: QT Py U2 MP and DigiKey agree. LNA1, 3.3 V rails, EN7, IO and boot straps, C11 on VDD_SPI,
+    19–24 unused externally, USB 25/26, UART 27/28, XTAL 29/30 and grounded EP agree. Smaller EP precludes
+    automatic layout match.
+  assembly: Ground pad 33. Reserve flash connections. Verify RF matching, boot levels on GPIO2/8/9, decoupling,
+    EN delay and USB routing.

@@ -9,6 +9,7 @@ from starlette.responses import PlainTextResponse
 
 from .catalog import HERE, catalog
 from .registry import invoke, read, schemas
+from .request_log import describe_mcp, log_requests, operation, outcome, resource_uri
 from .updates import monitor
 
 
@@ -18,6 +19,10 @@ def create_app(server):
     listing = schemas(server)
     names = {tool["name"] for tool in listing}
 
+    def log_entry():
+        # a2wsgi exposes the same request scope to Flask and the HTTP logger.
+        return request.environ.get("asgi.scope", {}).get("oomp.log", {})
+
     @app.get("/")
     def index():
         return render_template("index.html", count=len(catalog().records), tools=listing)
@@ -25,6 +30,7 @@ def create_app(server):
     @app.get("/health")
     def health():
         db = catalog()
+        log_entry()["outcome"] = f"{len(db.records)} components, {len(names)} tools"
         return jsonify(components=len(db.records), invalid=len(db.errors), tools=len(names),
                        status="ok" if db.records else "empty")
 
@@ -41,8 +47,11 @@ def create_app(server):
 
     @app.get("/api/resource")
     def resource():
+        uri = request.args.get("uri", "")
+        if label := resource_uri(uri):
+            log_entry()["action"] = "GET /api/resource " + label
         try:
-            item = read(server, request.args.get("uri", ""))
+            item = read(server, uri)
         except (ResourceError, ValueError):
             return jsonify(error="Resource unavailable"), 404
         return app.response_class(item.content, mimetype=item.mime_type,
@@ -52,8 +61,13 @@ def create_app(server):
     def call(name):
         if name not in names:
             return jsonify(error="Unknown tool"), 404
+        arguments = request.get_json(silent=True)
+        entry = log_entry()
+        entry["action"] = "POST /api/tools/" + operation(name, arguments)
         try:
-            return jsonify(invoke(server, name, request.get_json(silent=True)))
+            result = invoke(server, name, arguments)
+            entry["outcome"] = outcome(result)
+            return jsonify(result)
         except (ValueError, ToolError) as exc:
             return jsonify(error=str(exc)), 400
 
@@ -77,6 +91,7 @@ def valid_authority(scope, port):
 
 
 def http_app(server, port):
+    server.middleware.append(describe_mcp)
     # Delegate both SDK header checks to the shared ASGI guard below. The SDK's
     # static allowlist cannot follow changing interface addresses.
     app = server.streamable_http_app(
@@ -93,4 +108,4 @@ def http_app(server, port):
             return await PlainTextResponse("Forbidden", 403)(scope, receive, send)
         await app(scope, receive, send)
 
-    return guarded
+    return log_requests(guarded)

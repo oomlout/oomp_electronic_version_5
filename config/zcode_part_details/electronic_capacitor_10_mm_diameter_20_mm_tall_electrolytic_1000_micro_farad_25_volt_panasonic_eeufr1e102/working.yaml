@@ -1,0 +1,59 @@
+taxonomy_2: capacitor
+taxonomy_3: 10_mm_diameter
+taxonomy_4: 20_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 1000_micro_farad
+taxonomy_7: 25_volt
+taxonomy_14: panasonic
+taxonomy_15: eeufr1e102
+name_readable_override: Panasonic EEUFR1E102 FR-A 1000 µF 25 V radial aluminium electrolytic, 10 × 20 mm
+manufacturer: Panasonic
+part_number_manufacturer: EEUFR1E102
+part_number_jlcpcb: C407888
+product_url: https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1E102
+datasheet_url: https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf
+datasheet_note: Panasonic FR-A 1 September 2025 pp1 and 5. Straight leads, exclude 25 mm EEUFR1E102L and taped
+  options. LCSC C407888 front and back photos and SparkFun assembly guide in queue/601_1100/evidence/790.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_THT:CP_Radial_D10.0mm_P5.00mm
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 10.0
+  width: 10.0
+  diameter: 10.0
+  height: 20.0
+  lead_pitch: 5.0
+  lead_diameter: 0.6
+electrical:
+  capacitance: 1000 µF ±20% at 120 Hz and 20 °C
+  voltage: 25 V DC
+  temperature: −40 to +105 °C
+  ripple_current: 2180 mA RMS at 100 kHz and 105 °C
+  impedance: 0.020 Ω maximum at 100 kHz and 20 °C. ESR not separately specified.
+  endurance: 10000 hours at 105 °C
+  dissipation_factor: 0.16 maximum at 120 Hz and 20 °C including 0.02 increment for 1000 µF
+drawing_handoff:
+  package_reference: FR-A straight lead 25 V 1000 µF 10 × 20 mm row, p5. See p1 for tolerances and polarity.
+  dimensions: Diameter 10 ±0.5, height 20 ±2, lead diameter 0.60 ±0.05, pitch 5.0 ±0.5 mm.
+  orientation: KiCad pad 1 positive left, stripe above negative pad 2 at right. SparkFun local + pad on right,
+    mirrored on underside. Verify nets after flipping.
+  marking: C407888 photo.jpg shows 1000 µF over 25V repeated along sleeve with vent on left and leads on right.
+    Reference.jpg shows 105°C FR. Illustrate one value and voltage block only. Sleeve layout and rotation approximate.
+  model_reference: KiCad 10 mm radial body with straight section extended 10 mm and leads clipped to 2 mm.
+    Black sleeve, pale ink, silver negative stripe with minus signs. Vent and seam approximate.
+  land_pattern: KiCad 2 mm pads with Ø1.00 holes on 5.00 pitch. Kit pads Ø1.9304 with Ø0.90 drills and solder
+    mask for one-sided assembly. Preserve kit mask.
+  board_evidence: SparkFun SparkPunk Sequencer C9 CAP-09538, MR0. VCC on + and GND on −. Hookup guide specifies
+    1000 µF 25 V on reverse with soldering from front. 9 V battery supply. Fitted manufacturer unknown.
+  assembly: Candidate only. Check 22 mm maximum height below board, clearance around vent and battery holder,
+    actual ripple and peak supply. Maximum diameter 10.5 fits nominal 10.922 outline. Confirm stripe against
+    minus before soldering.

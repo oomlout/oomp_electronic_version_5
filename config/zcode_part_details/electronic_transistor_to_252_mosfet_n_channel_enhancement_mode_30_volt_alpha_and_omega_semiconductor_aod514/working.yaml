@@ -1,0 +1,58 @@
+taxonomy_2: transistor
+taxonomy_3: to_252
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_14: alpha_and_omega_semiconductor
+taxonomy_15: aod514
+manufacturer: Alpha & Omega Semiconductor
+part_number_manufacturer: AOD514
+name_readable_override: Alpha & Omega AOD514 30 V N-channel MOSFET, TO-252 DPAK
+product_url: https://www.aosmd.com/products/mosfets/low-voltage-mosfets-12v-30v/aod514
+datasheet_url: https://www.aosmd.com/sites/default/files/res/datasheets/AOD514.pdf
+datasheet_note: AOS AOD514 pp. 1-2. See separate AOS PD-01638 A and PO-00009 X in queue/301_600/evidence/476
+  for marking and package.
+kicad:
+  symbol: Transistor_FET:Q_NMOS_GDS
+  machine_solder: OOMP_Custom:electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod514
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: D
+    type: passive
+  pin_3:
+    number: '3'
+    name: S
+    type: passive
+dimensions_mm:
+  length: 10.033
+  width: 6.604
+  height: 2.286
+  lead_pitch: 2.286
+  body_length: 6.096
+electrical:
+  drain_source_voltage: 30 V
+  gate_source_voltage: ±20 V
+  continuous_drain_current: 46 A at case 25 C, VGS 10 V under datasheet conditions
+  on_resistance: 5.9 mΩ max at 10 V, 11.9 mΩ max at 4.5 V
+drawing_handoff:
+  package_reference: AOD514 TO252. Exclude AOI514 and AOY514 through-hole versions.
+  dimensions: PO-00009 X p. 1 nominal H 10.033, D 6.096, E 6.604, A 2.286 mm. Lead separation 4.572.
+  orientation: Rotate manufacturer top view clockwise. Gate upper left, source lower left, drain tab right.
+  marking: D514 on first line per PD-01638 A p. 1, queue/301_600/evidence/476/marking.pdf. Omit logo and production
+    line. AOD514L shares code.
+  model_reference: Nominal AOS drawing dimensions, short central drain stub. Illustrative relief, tab, bend
+    radii and text position.
+  land_pattern: PO-00009 X minimum copper. Gate and source 3.0 x 1.5 at 4.572 pitch. Tab connected to drain
+    2, 6.8 x 6.25 at 6.6 offset. Four stencil windows illustrative, confirm with fabricator.
+  board_evidence: Adafruit RGB Matrix Hat Q1 AOD514. Map Eagle 1 G N$6 from IC3.4 to 1, 2 S 5.0V to 3, 3 D
+    N$5 to 2. Source outer centres 4.56, copper 1.6 x 1.0, tab 6.2 x 5.4 at 7.30 offset. Below recommended
+    minimum.
+  assembly: Hold source board fit. Confirm thermal copper and gate drive. Do not transfer Eagle pad numbers
+    directly.

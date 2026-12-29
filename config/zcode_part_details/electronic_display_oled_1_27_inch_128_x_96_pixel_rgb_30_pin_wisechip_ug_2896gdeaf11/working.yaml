@@ -1,0 +1,174 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_27_inch
+taxonomy_5: 128_x_96_pixel
+taxonomy_6: rgb
+taxonomy_7: 30_pin
+taxonomy_14: wisechip
+taxonomy_15: ug_2896gdeaf11
+name_readable_override: WiseChip Semiconductor UG-2896GDEAF11 1.27 inch 128 × 96 RGB OLED with 30-way flex
+manufacturer: WiseChip Semiconductor
+part_number_manufacturer: UG-2896GDEAF11
+product_url: https://www.mctronic.net/wp-content/uploads/2024/08/SAS1-0H013-B-UG-2896GDEAF11-WiseChip.pdf
+datasheet_url: https://www.mctronic.net/wp-content/uploads/2024/08/SAS1-0H013-B-UG-2896GDEAF11-WiseChip.pdf
+datasheet_note: WiseChip Semiconductor preliminary SAS1-0H013-B. PDF p. 5 mechanical drawing and numbering,
+  pp. 6–8 interface, p. 10 DC operating limits.
+kicad:
+  symbol: Connector_Generic:Conn_01x30
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC(GND)
+    type: passive
+  pin_2:
+    number: '2'
+    name: VCC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCOMH
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDDIO
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VSL
+    type: passive
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: D7
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: D6
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: D5
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: D4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: D3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: D2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: D1/SDIN
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: D0/SCLK
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: E/RD
+    type: input
+  pin_16:
+    number: '16'
+    name: R/W
+    type: input
+  pin_17:
+    number: '17'
+    name: BS0
+    type: input
+  pin_18:
+    number: '18'
+    name: BS1
+    type: input
+  pin_19:
+    number: '19'
+    name: ~{CS}
+    type: input
+  pin_20:
+    number: '20'
+    name: D/C
+    type: input
+  pin_21:
+    number: '21'
+    name: ~{RES}
+    type: input
+  pin_22:
+    number: '22'
+    name: IREF
+    type: passive
+  pin_23:
+    number: '23'
+    name: GPIO1
+    type: passive
+  pin_24:
+    number: '24'
+    name: GPIO0
+    type: passive
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: VDD
+    type: power_out
+  pin_27:
+    number: '27'
+    name: VCI
+    type: power_in
+  pin_28:
+    number: '28'
+    name: VSS
+    type: power_in
+  pin_29:
+    number: '29'
+    name: NC
+    type: no_connect
+  pin_30:
+    number: '30'
+    name: NC(GND)
+    type: passive
+dimensions_mm:
+  length: 33.7
+  width: 41.25
+  height: 1.6
+  panel_length: 26.9
+  active_width: 25.708
+  active_length: 19.28
+  flex_width: 15.5
+  pitch: 0.5
+  finger_width: 0.3
+  finger_length: 3.0
+  tail_thickness: 0.3
+electrical:
+  display: SSD1351 RGB passive matrix, parallel or 3/4-wire SPI
+  vci: 2.4–3.5 V
+  vdd: Internal 2.5 V regulator. Bypass 26 to VSS.
+  vddio: 1.65 V to VCI
+  vcc: 11.5–12.5 V display rail, 12 V nominal
+drawing_handoff:
+  package_reference: Bare 128 × 96 panel. The Omron XF2M-3015-1A socket is separate.
+  dimensions: 33.7 × 26.9 × 1.60 mm panel, 14.35 mm flat flex extension. Tail stiffener 4 mm. 1.95 mm assembled
+    maximum with protective layers.
+  orientation: Panel front, tail down, 1 left. Board connector P$1 at right meets 30. Map socket i to panel
+    31 minus i. Verify exposed contacts before assembly.
+  marking: PDF p. 5 front has no fixed legend shown. Screen off. Omit protective film, drawing annotations
+    and variable trace codes.
+  model_reference: Unfolded flex, nominal polarizer and glass, approximate shoulder relief and adhesive. No
+    socket, cover or transport film.
+  land_pattern: Module symbol only. The 30 × 0.25 by 1.10 lands on 0.5 pitch and two hold-downs belong to the
+    board connector.
+  board_evidence: Rank 389 1.27 inch schematic and project name agree. Its UG-2828GDEDF11 value is inconsistent.
+    Reject the larger board. Reversing all 30 contacts gives panel 2 on 13V, 4 and 27 on 3.3 V, 13 MOSI, 14
+    SCK and 28 ground.
+  assembly: Do not fit to a 13 V supply. Measure the actual boost rail, change it if needed and resolve value
+    conflict. Confirm straps, memory window, pin direction and folded clearance.

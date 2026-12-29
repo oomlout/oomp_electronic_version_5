@@ -1,0 +1,57 @@
+taxonomy_2: capacitor
+taxonomy_3: 5_mm_diameter
+taxonomy_4: 11_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 220_micro_farad
+taxonomy_7: 6_3_volt
+taxonomy_14: panasonic
+taxonomy_15: eca_0jm221i
+name_readable_override: Panasonic ECA-0JM221I M-A 220 µF 6.3 V radial aluminium electrolytic, 5 × 11 mm, taped
+  2.5 mm pitch
+manufacturer: Panasonic
+part_number_manufacturer: ECA-0JM221I
+product_url: https://www.digikey.com/en/products/detail/panasonic-industry/ECA-0JM221I/268486
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2452/ECA-xxM%20Series%2CTypeA.pdf
+datasheet_note: Panasonic M type A October 2016. Page 1 drawing and ratings. Page 2 ECA0JM221 row and taped
+  i option. DigiKey lists ECA-0JM221I at 2.50 mm pitch.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  diameter: 5.0
+  height: 11.0
+  lead_pitch: 2.5
+  lead_diameter: 0.5
+electrical:
+  capacitance: 220 µF ±20% at 120 Hz, 20 °C
+  voltage: 6.3 V DC
+  temperature: −40 to +85 °C
+  ripple_current: 240 mA RMS at 120 Hz, 85 °C
+  endurance: 2000 hours at 85 °C
+  dissipation_factor: 0.28 maximum at 120 Hz, 20 °C
+drawing_handoff:
+  package_reference: Radial aluminium M type A. Taped I pitch 2.5 mm. Exclude the 2 mm straight and 5 mm B
+    variants.
+  dimensions: 5 mm diameter, 5.5 maximum. Body length 11 ±1 mm. Wire diameter 0.50 ±0.05 mm.
+  orientation: KiCad positive pin 1 left. Negative stripe above pin 2 right. Follow source placement rotation.
+  marking: Illustrative nominal value and voltage per p. 2. DigiKey uses ECA-0JM221 as a straight-lead family
+    photo, so exact sleeve text, orientation and finish are unresolved.
+  model_reference: Extend the straight section of the KiCad 5 mm sleeve by 6 mm. Preserve end details and 2
+    mm lead stubs. Forming is illustrative.
+  land_pattern: KiCad 1.60 mm pads, 0.80 mm drills, 2.50 mm pitch. EAGLE E2,5-5 pads 1.6002 mm, drills 0.8128
+    mm on 2.54 mm centres.
+  board_evidence: Adafruit Minty Boost v2 and v3. C3 from BATT+ to GND and C4 from +5V to GND. Both parts lists
+    specify generic 220 µF 6.3 V minimum (saved guide pp. 18, 23).
+  assembly: Verify peak battery and boost voltages against the 6.3 V rating. Check ripple, ESR, lead forming,
+    polarity and clearance inside tin before fitting.

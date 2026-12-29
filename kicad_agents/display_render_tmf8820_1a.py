@@ -1,6 +1,6 @@
-"""Exact online drawing-based studio entry point."""
+"""Exact drawing-based studio entry point."""
 from kicad_agents import display_model_tmf8820_1a as model
-from kicad_agents import display_listing_studio as studio
+from kicad_agents import display_drawing_studio as studio
 
 PART = model.PART
 

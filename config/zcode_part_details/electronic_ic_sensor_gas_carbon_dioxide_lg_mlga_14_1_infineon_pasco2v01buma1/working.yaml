@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_carbon_dioxide
+taxonomy_5: lg_mlga_14_1
+taxonomy_14: infineon
+taxonomy_15: pasco2v01buma1
+manufacturer: Infineon Technologies
+part_number_manufacturer: PASCO2V01BUMA1
+name_readable_override: Infineon XENSIV PASCO2V01BUMA1 photoacoustic CO2 sensor, 12 V, LG-MLGA-14-1
+product_url: https://www.infineon.com/part/PASCO2V01
+datasheet_url: https://www.infineon.com/assets/row/public/documents/30/49/infineon-pasco2v01-datasheet-en.pdf
+datasheet_note: Infineon PASCO2V01 V1.8 2025-09-26 pp. 5, 7, 34. AN213134 rev 1.30 pp. 3, 7–8 and LG-MLGA-14-1
+  footprint drawing saved under queue/301_600/evidence/415. Discontinued. Exact order cross-check https://www.digikey.com/en/products/detail/infineon-technologies/PASCO2V01BUMA1/16570758
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lg_mlga_14_1_infineon_pasco2v01buma1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lg_mlga_14_1_infineon_pasco2v01buma1
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD3V3
+    type: power_in
+  pin_2:
+    number: '2'
+    name: RX
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: SCL
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: TX/SDA
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: PWM_DIS
+    type: input
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: INT
+    type: output
+  pin_8:
+    number: '8'
+    name: PSEL
+    type: input
+  pin_9:
+    number: '9'
+    name: PWM
+    type: output
+  pin_10:
+    number: '10'
+    name: VDD12
+    type: power_in
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: MP12
+    type: passive
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: MP14
+    type: passive
+dimensions_mm:
+  length: 14.0
+  width: 13.8
+  height: 7.48
+  board_thickness: 1.14
+  land_pitch: 2.54
+electrical:
+  supply: Logic 3.0–3.6 V and IR emitter 10.8–13.2 V
+  temperature: 0 to +50 °C
+  co2: 0–32000 ppm functional, ±(30 ppm + 3% of reading) at 400–5000 ppm under specified conditions
+  interface: I2C, UART or PWM
+  humidity: 0–85% RH noncondensing
+drawing_handoff:
+  package_reference: LG-MLGA-14-1 only. See https://www.infineon.com/package/LG-MLGA-14-1 . Exclude V15 and
+    daughterboards.
+  dimensions: Figure 12 nominal 14 × 13.8 × 7.48 mm. Body height ±0.2 mm. Carrier 1.14 ±0.15. Package contact
+    pitch 2.53 ±0.1 versus PCB pattern 2.54.
+  orientation: Top view pin 1 lower left, 10 upper left, gold gas cell left, diffuser near 1. Mirror package
+    bottom view for PCB. Rotate AN213134 fig. 7 before comparison.
+  marking: AN213134 p. 3 Fig. 1 supports XENSIV™ PAS CO2 along PCB edge. Modelled directly as geometry. Omit
+    logo, matrix and other chamber codes. No overlay on gas cell.
+  model_reference: Infineon p. 34 Fig. 12 and AN213134 p. 3 Fig. 1. Photo-based gold cell, white port, board,
+    controller and driver. Lettering, component heights, leads and finishes illustrative. No matched installed
+    KiCad model.
+  land_pattern: LG-MLGA-14-1 footprint PDF. All 14 lands and 26 apertures per drawing. 0.05 nominal mask expansion
+    from SparkFun, small rounding differences on inner mask rectangles. Review clearances and tent vias. Leave
+    small unnumbered module pads open.
+  board_evidence: SparkFun Qwiic XENSIV U1 IC-19132 exact order. 3.3 V on 1, 12 V on 10. 2 RX, 3 SCL, 4 SDA/TX,
+    7 INT, 9 PWM. 5 and 8 use PWM and PSEL jumpers. 6 and 11–14 grounded as allowed. Check strap population.
+  assembly: AN213134 §3.4 solder all 14 pads. 11 and 13 must ground. 12 and 14 mechanically required, electrically
+    open or ground. MSL3, peak 245 °C. Keep diffusion port open. Review vent, light, vibration, heat, 12 V
+    filtering and jumper state.

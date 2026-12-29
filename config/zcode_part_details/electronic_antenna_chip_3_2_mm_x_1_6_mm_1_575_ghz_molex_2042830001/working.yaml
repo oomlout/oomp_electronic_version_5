@@ -1,0 +1,65 @@
+taxonomy_2: antenna
+taxonomy_3: chip
+taxonomy_4: 3_2_mm_x_1_6_mm
+taxonomy_5: 1_575_ghz
+taxonomy_14: molex
+taxonomy_15: '2042830001'
+name_readable_override: Molex 2042830001 low-profile ceramic GNSS chip antenna, 3.2 × 1.6 mm (obsolete)
+manufacturer: Molex
+part_number_manufacturer: '2042830001'
+product_url: https://uk.farnell.com/molex/204283-0001/omni-antenna-lin-1-597-1-607ghz/dp/2855754
+datasheet_url: https://www.farnell.com/datasheets/2603741.pdf
+datasheet_note: Molex 2042830001 sheet dated 2018-03-12. Obsolete 2020-01-31 per Molex PCN 508419, superseding
+  original status. See queue/601_1100/evidence/778 for Molex SD and AS, photos and lifecycle evidence.
+kicad:
+  symbol: OOMP_Custom:electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_molex_2042830001
+  machine_solder: OOMP_Custom:electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_molex_2042830001
+pins:
+  pin_FEED:
+    number: FEED
+    name: FEED
+    type: passive
+  pin_1:
+    number: '1'
+    name: GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 1.6
+  height: 1.1
+  terminal_length: 0.6
+  terminal_width: 0.5
+electrical:
+  lifecycle: Obsolete
+  impedance_ohm: 50
+  frequency_bands_mhz: 1556–1566, 1570–1580, 1597–1607
+  peak_gain_dbi: 1.5 at 1561 MHz, 2.0 at 1575 MHz, 1.6 at 1602 MHz
+  polarization: Linear
+  pattern: Omnidirectional
+  termination: Silver plating 3–8 µm
+drawing_handoff:
+  package_reference: Molex SD 2042830001 rev A pp1–2 and AS-2042830001 rev A pp2–3, 20. Low profile GNSS ceramic
+    antenna.
+  dimensions: 3.20 × 1.60 × 1.10. Four 0.60 × 0.50 end lands inset 0.10 from long edges.
+  orientation: PCB top with board edge below. FEED upper right, 1 lower right, 2 lower left, 3 upper left per
+    SparkFun. Device permits 180° rotation. Preserve PCB feed location.
+  marking: SD p1 and DigiKey photographs show two exposed silver radiator strips on dark ceramic with no text.
+    Retain metallization.
+  model_reference: SD p1 front, end and underside. Approximate radiator widths and end notch profile from drawing,
+    nominal 6 µm silver.
+  land_pattern: SD p2 and SparkFun Y4. Four 1.10 × 0.50 pads at ±1.45, ±0.55. Board-level clearance omitted
+    from lands. SD p2 and AS p2 figure show 4 × 6 from edge on both sides, AS p2 prose says 5 × 6.
+  board_evidence: SparkFun GNSS chip antenna evaluation board Y4 ANT-14306 variant 2042830001. FEED to N$5
+    via R1 0 ohm, remaining three GND. Centre 1.143 from edge, matching pads. Preserve original pour restrictions
+    and ground tabs.
+  assembly: Legacy design only. Verify all-layer clearance against reference layout, including feed and ground
+    tabs. Use 50 ohm line and tune adjacent L network with VNA in enclosure. AS measurements on 80 × 40 × 0.8
+    PCB.

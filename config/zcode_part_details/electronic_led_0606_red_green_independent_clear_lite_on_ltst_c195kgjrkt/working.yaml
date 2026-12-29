@@ -1,0 +1,60 @@
+taxonomy_2: led
+taxonomy_3: '0606'
+taxonomy_4: red_green
+taxonomy_5: independent
+taxonomy_6: clear
+taxonomy_14: lite_on
+taxonomy_15: ltst_c195kgjrkt
+manufacturer: Lite-On
+part_number_manufacturer: LTST-C195KGJRKT
+name_readable_override: Lite-On LTST-C195KGJRKT red and green dual LED, 0606 water clear
+product_url: https://www.alldatasheet.com/datasheet-pdf/pdf/205564/LITEON/LTST-C195KGJRKT.html
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C195KGJRKT.pdf
+datasheet_note: Original Lite-On six-page LTST-C195KGJRKT sheet pp. 1–3, 5. Exclude -MM and -2A. DigiKey-hosted
+  manufacturer PDF.
+kicad:
+  symbol: Device:LED_Dual_AAKK
+  machine_solder: OOMP_Custom:electronic_led_0606_red_green_independent_clear_lite_on_ltst_c195kgjrkt
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: A_GREEN
+    type: passive
+  pin_2:
+    number: '2'
+    name: A_RED
+    type: passive
+  pin_3:
+    number: '3'
+    name: K_GREEN
+    type: passive
+  pin_4:
+    number: '4'
+    name: K_RED
+    type: passive
+dimensions_mm:
+  length: 1.5
+  width: 1.6
+  height: 0.55
+  substrate_height: 0.18
+electrical:
+  dominant_wavelength: Green 571 nm, red 631 nm
+  intensity: 35 mcd green, 25 mcd red typical at 20 mA
+  forward_voltage: 2.0 V typical, 2.4 V max at 20 mA each
+  limits: 30 mA continuous per die at 25 C, derate 0.4 mA/C. 5 V reverse, 75 mW each
+  angle: 130 degrees typical
+drawing_handoff:
+  package_reference: 0606 4-pin water clear chip LED. Independent red and green channels.
+  dimensions: Body 1.50 × 1.60 × 0.55. Substrate 0.18 high, lens 1.10 deep. Castellation centres 0.80.
+  orientation: Looking down with cathode triangle pointing down. Right pair 1 to 3 short wavelength green.
+    Left 2 to 4 long wavelength red.
+  marking: Cathode triangle at edge between pins 3 and 4 per p. 1. No letters established. Indicator hue illustrative.
+  model_reference: Lite-On top, bottom and profile views. Unlit clear lens approximation with castellations,
+    two dies and illustrative bond wires. No installed exact STEP.
+  land_pattern: Page 5 1.50 × 2.30 overall, central gaps 0.20 and 0.60, giving 0.65 × 0.85 lands. Gaps and
+    offsets match original.
+  board_evidence: SparkFun imp002 D2 DIO-12140. P$1/2 to 3.3 V. Green cathode P$3 N$5 and red cathode P$4 N$4.
+    Exact number suffix, position and polarity correspondence.
+  assembly: Verify two sink paths with individual current limiting. Check cathode triangle and channel colour
+    before populating.

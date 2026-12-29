@@ -1,0 +1,86 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: i2c_address_translator
+taxonomy_5: dfn_10
+taxonomy_14: analog_devices
+taxonomy_15: ltc4316idd_pbf
+name_readable_override: Analog Devices LTC4316IDD#PBF single I2C address translator DFN-10
+manufacturer: Analog Devices
+part_number_manufacturer: LTC4316IDD#PBF
+product_url: https://www.analog.com/en/products/ltc4316.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/4316fa.pdf
+datasheet_note: Linear Technology / Analog Devices LTC4316 4316fa pp. 1–2, 5 and 13.
+kicad:
+  symbol: Interface_Expansion:LTC4316xDD
+  machine_solder: Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: XORH
+    type: input
+  pin_3:
+    number: '3'
+    name: XORL
+    type: input
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: ENABLE
+    type: input
+  pin_6:
+    number: '6'
+    name: READY
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: SDAIN
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: SDAOUT
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: SCLOUT
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCLIN
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_width: 1.65
+  exposed_pad_length: 2.38
+electrical:
+  temperature: −40 to +85 °C
+  interface: I2C, Fast Mode I2C or SMBus
+  configuration: XORH and XORL resistor dividers
+drawing_handoff:
+  package_reference: DD drawing 05-08-1699 Rev C. Industrial lead-free option selected. Board confirms DD family
+    only.
+  dimensions: 3 ±0.10 square, 0.75 ±0.05 height, pitch 0.5, 1.65 × 2.38 exposed pad.
+  orientation: Pin 1 upper left in top view. Host has pin 1 at lower left before component rotation.
+  marking: LGSW per p. 2 for both DD grades. Grade on shipping label only. Omit variable codes.
+  model_reference: Drawing-based DD with chamfered ground paddle and rounded lead ends. Top dot, finish, type
+    and alignment illustrative.
+  land_pattern: KiCad pads 0.85 × 0.25 on 2.90 centres. Drawing 0.70 × 0.25 on 2.85 centres. Compare toe and
+    stencil. Ground paddle 1.65 × 2.38 matches drawing. Host 0.80 × 0.25 on 3.0 centres with 1.58 × 2.35 centre.
+  board_evidence: Adafruit 5914 X1 marked LT4316_DD in EAGLE. README confirms LTC4316. All nets agree. Legacy
+    ~EN symbol polarity misleading. ENABLE high runs translator, low disconnects both buses. EP11 grounded.
+  assembly: EP11 ground or open. Check pull-ups on both buses and READY if used. Rising ENABLE resamples divider
+    values. Confirm grade before procurement.

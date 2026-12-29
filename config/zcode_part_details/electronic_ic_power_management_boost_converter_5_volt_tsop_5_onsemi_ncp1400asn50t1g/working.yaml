@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_5_volt
+taxonomy_5: tsop_5
+taxonomy_14: onsemi
+taxonomy_15: ncp1400asn50t1g
+name_readable_override: onsemi NCP1400ASN50T1G 5 V micropower boost regulator TSOP-5
+manufacturer: onsemi
+part_number_manufacturer: NCP1400ASN50T1G
+product_url: https://www.digikey.com/en/products/detail/onsemi/NCP1400ASN50T1G/920025
+datasheet_url: https://www.onsemi.com/pdf/datasheet/ncp1400a-d.pdf
+datasheet_note: onsemi NCP1400A/D Rev. 12 PDF pp. 2–5 and 17, obsolete. SparkFun DEV-11260 photo 11260-01 in
+  queue/301_600/evidence/546/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_5_volt_tsop_5_onsemi_ncp1400asn50t1g
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: CE
+    type: input
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: LX
+    type: open_collector
+  pin_2:
+    number: '2'
+    name: OUT
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 1.5
+  height: 1.0
+  maximum_height: 1.1
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.75
+electrical:
+  output: 5.0 V fixed
+  output_current: Up to 100 mA subject to input and external components
+  frequency: 180 kHz nominal
+  startup: 0.8 V per description, check load and temperature limits
+  lifecycle: Obsolete
+drawing_handoff:
+  package_reference: TSOP-5 SN case 483-02 issue K, 5 V Pb-free tape and reel. Explicitly exclude 3.3 V DAJ.
+  dimensions: 3.0 × 1.5 body. Span 2.5–3.0, height 0.9–1.1. Nominal 0.95 pitch.
+  orientation: CE pin 1 lower left with mark upright. Rotate text 270 degrees for 1 at upper left.
+  marking: PDF pp. 2–3 identify DAD for 5 V. Omit site, year, week and optional dots. DEV-11260 image insufficient
+    for production suffix.
+  model_reference: KiCad TSOT-23-5 scaled in Y and Z. 2.8 span, body width and bevel approximate.
+  land_pattern: p. 17 suggests 1 × 0.7 on 2.4 centres. KiCad 1.325 × 0.6 on 2.275. Host 1.20 × 0.55 on 2.60.
+    Check toe and heel against actual leads.
+  board_evidence: LilyPad LiPower U1 NCP1400-5V. CE and OUT to D2 cathode and 100MA PTC, 3 unused, 4 GND, 5
+    LX to 22 µH L1 and MBRA140 D2 anode. OUT senses and powers control. Confirm A revision.
+  assembly: Verify actual fitted part and current budget. SparkFun README 150 mA exceeds the IC headline 100
+    mA. Check input range, inductor saturation, CE startup, diode loss and fuse.

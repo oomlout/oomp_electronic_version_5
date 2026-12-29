@@ -1,0 +1,60 @@
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_14: sparkfun
+taxonomy_15: com_08720
+name_readable_override: SparkFun COM-08720 miniature SMD pushbutton, 5.2 mm square
+manufacturer: SparkFun
+part_number_manufacturer: COM-08720
+product_url: https://www.sparkfun.com/mini-pushbutton-switch-smd.html
+datasheet_url: https://cdn.sparkfun.com/assets/2/7/d/f/0/SMD-Button.pdf
+datasheet_note: SparkFun COM-08720 listing and photo. SparkFun EAGLE 5.2 mm library links SMD-Button.pdf, On
+  Shine Enterprise drawing p. 1 with circuit, land pattern and specifications. Supplier SKU used because operating
+  force option is unspecified.
+kicad:
+  symbol: Switch:SW_Push
+  machine_solder: OOMP_Custom:electronic_switch_tactile_surface_mount_sparkfun_com_08720
+pins:
+  pin_1:
+    number: '1'
+    name: Contact A
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact B
+    type: passive
+dimensions_mm:
+  length: 6.4
+  width: 5.2
+  height: 1.6
+  body_length: 5.2
+  body_height: 1.2
+  actuator_diameter: 2.2
+  lead_width: 0.5
+  lead_pitch: 3.7
+electrical:
+  contact_form: SPST normally open, momentary
+  rated_voltage: 12 V DC
+  rated_current: 50 mA maximum
+  operating_force: 160 ±30 gf or 250 ±50 gf per drawing, supplied option unconfirmed
+  travel: 0.25 ±0.1 mm
+  mechanical_life: 100,000 cycles minimum
+  contact_resistance: 100 mΩ maximum
+drawing_handoff:
+  package_reference: COM-08720 Mini Pushbutton Switch SMD. Vendor order identifies the sold item. Check current
+    revision and force before procurement.
+  dimensions: 5.2 square with 6.4 overall terminal span. 0.8 base, 1.2 cover, 1.6 total height. Ø2.2 actuator.
+    0.5 wide terminals at 3.7 pitch. Drawing general tolerance ±0.2 mm.
+  orientation: Top view. Drawing 1 and 2 common above, 3 and 4 common below. KiCad duplicates pad 1 above and
+    2 below. Compare connectivity by row.
+  marking: No top legend visible in SparkFun 08720-03-L or p. 1 outline. Leave the actuator blank. Underside
+    unverified.
+  model_reference: Drawing p. 1 with clipped cover, raised collar and four formed leads. Dark moulding, silver-coloured
+    cover and brass-coloured plunger from listing photo. Chamfers, folds and finish illustrative.
+  land_pattern: Drawing land extents 8.0 outside and 4.4 inside on X, 4.8 and 2.6 on Y. Four 1.8 × 1.1 pads
+    at X ±3.1, Y ±1.85.
+  board_evidence: 50 sites use horizontal common pairs. 46 SWCH-08247 include six explicit COM-08720 codes.
+    Four KiCad sites reference SWCH-14139 and 2.5 mm height. 40 sites use 5.588 and ten use 5.08 X centres,
+    all 3.81 Y. Both layouts differ from the drawing.
+  assembly: Hold SWCH-14139 for 2.5 mm height review. Verify actual stock, switch force and toe coverage, particularly
+    5.08 mm land centres. Check duplicate pad connectivity before replacing any footprint.

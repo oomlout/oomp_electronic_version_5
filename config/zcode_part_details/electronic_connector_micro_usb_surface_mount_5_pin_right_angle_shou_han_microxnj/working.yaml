@@ -1,0 +1,80 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_14: shou_han
+taxonomy_15: microxnj
+name_readable_override: SHOU HAN MicroXNJ right angle Micro-B USB 2.0 receptacle, SMT with four shield stakes
+manufacturer: SHOU HAN
+part_number_manufacturer: MicroXNJ
+part_number_jlcpcb: C404969
+product_url: https://www.lcsc.com/product-detail/C404969.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/0f7c26967406a0a8af9ec0be0f7db719.pdf?productCode=C404969
+datasheet_note: SHOU HAN MICRO XNJ A067 rev A, p.1 and approval pp.2–3 from LCSC C404969. PDF has cross-reference
+  warnings, all three sheets visually reviewed. SHOU_MICROXNJ073 is a legacy layout name.
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: power_out
+  pin_2:
+    number: '2'
+    name: D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_out
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 7.9
+  width: 5.95
+  height: 3.8
+  contact_pitch: 0.65
+  shell_width: 7.5
+  flared_height: 2.9
+  front_stake_pitch: 7.25
+  rear_stake_pitch: 4.85
+  stake_row_spacing: 2.68
+electrical:
+  voltage_max_v_dc: 30
+  current_per_contact_a: 1.8
+  contact_resistance_max_milliohm: 50
+  insulation_min_megohm: 100
+  durability_cycles_min: 2000
+  operating_temperature: −30 to +80 °C
+  plating: Gold at interface, tin tails and nickel plated brass shield
+drawing_handoff:
+  package_reference: SHOU HAN MICRO XNJ A067 A. Micro-B receptacle. LCP black and C5191 contacts.
+  dimensions: 7.50 shell, 7.90 flared width × 2.90 flared height. Top 5.7 to lip, side 5.30 ±0.20 to tails
+    from flare root. Display estimates 5.95 overall including tails and 3.80 from stakes to lip.
+  orientation: Mating side towards bottom of top view, VBUS at left then D−, D+, ID and GND. Six shield lands
+    common SH.
+  marking: C404969 front photograph and drawing show two top latch windows and no fixed text. Omit print.
+  model_reference: LCSC C404969 and A067. Folded bevelled mouth, rear plastic insert, gold contacts. Lip returns,
+    tongue, tabs, height above seat and stake reach approximated.
+  land_pattern: A067 CB layout. Five 0.40 × 1.60 lands on 0.65 pitch ending 4.00 behind front slots. Slots
+    on 7.25 centres, 1.10 long. Rear Ø0.70 on 4.85 centres 2.68 behind slots. Slot width 0.70, annuli and two
+    1.20 × 0.80 shell flats at ±1.60 and 1.40 forward estimated from scaled view.
+  board_evidence: Adafruit FTDI Friend CN1 and USB Host BFF X3 both specify C404969. D± pair, VBUS and GND
+    agree. ID open at CN1, grounded on X3. Six shell lands GND. Rear drills Ø0.8 on 4.875 centres, front Ø0.9
+    plus milling layer slots on 7.225 centres. Signal centres 3.125 and 2.925 behind front holes versus 3.20
+    nominal. Different base pads.
+  assembly: Confirm plated slot width, shield flat location, rear drill clearance, PCB edge and mask/paste
+    before release. Inspect both legacy milling layers and verify X3 solder overlap, especially its 0.275 mm
+    row offset. Verify VBUS direction per host or device.

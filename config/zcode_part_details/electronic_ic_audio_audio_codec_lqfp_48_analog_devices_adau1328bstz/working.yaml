@@ -1,0 +1,234 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: audio_codec
+taxonomy_5: lqfp_48
+taxonomy_14: analog_devices
+taxonomy_15: adau1328bstz
+name_readable_override: Analog Devices ADAU1328BSTZ 24-bit 2 ADC 8 DAC audio codec, LQFP-48
+manufacturer: Analog Devices
+part_number_manufacturer: ADAU1328BSTZ
+product_url: https://www.analog.com/en/products/adau1328.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADAU1328.pdf
+datasheet_note: Analog Devices ADAU1328 Rev. B pp. 1, 9–10, 13 and 31, ST-48 RoHS order. Channel count follows
+  title and ordering guide. P. 13 stereo wording is ambiguous.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_audio_codec_lqfp_48_analog_devices_adau1328bstz
+  machine_solder: Package_QFP:LQFP-48_7x7mm_P0.5mm
+pins:
+  pin_2:
+    number: '2'
+    name: MCLKI/XI
+    type: input
+  pin_3:
+    number: '3'
+    name: MCLKO/XO
+    type: output
+  pin_10:
+    number: '10'
+    name: ~{PD/RST}
+    type: input
+  pin_23:
+    number: '23'
+    name: CIN/ADR0
+    type: input
+  pin_24:
+    number: '24'
+    name: COUT/SDA
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: CCLK/SCL
+    type: input
+  pin_27:
+    number: '27'
+    name: CLATCH/ADR1
+    type: input
+  pin_11:
+    number: '11'
+    name: DSDATA4
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: DSDATA3
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: DSDATA2
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: DSDATA1
+    type: input
+  pin_17:
+    number: '17'
+    name: DBCLK
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: DLRCLK
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: ASDATA2
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: ASDATA1
+    type: output
+  pin_21:
+    number: '21'
+    name: ABCLK
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: ALRCLK
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: DVDD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: DGND
+    type: power_in
+  pin_25:
+    number: '25'
+    name: DGND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: AVDD
+    type: power_in
+  pin_33:
+    number: '33'
+    name: AVDD
+    type: power_in
+  pin_37:
+    number: '37'
+    name: AVDD
+    type: power_in
+  pin_48:
+    number: '48'
+    name: AVDD
+    type: power_in
+  pin_28:
+    number: '28'
+    name: OL1
+    type: output
+  pin_29:
+    number: '29'
+    name: OR1
+    type: output
+  pin_30:
+    number: '30'
+    name: OL2
+    type: output
+  pin_31:
+    number: '31'
+    name: OR2
+    type: output
+  pin_6:
+    number: '6'
+    name: OL3
+    type: output
+  pin_7:
+    number: '7'
+    name: OR3
+    type: output
+  pin_8:
+    number: '8'
+    name: OL4
+    type: output
+  pin_9:
+    number: '9'
+    name: OR4
+    type: output
+  pin_39:
+    number: '39'
+    name: ADC1LP
+    type: input
+  pin_40:
+    number: '40'
+    name: ADC1LN
+    type: input
+  pin_41:
+    number: '41'
+    name: ADC1RP
+    type: input
+  pin_42:
+    number: '42'
+    name: ADC1RN
+    type: input
+  pin_43:
+    number: '43'
+    name: ADC2LP
+    type: input
+  pin_44:
+    number: '44'
+    name: ADC2LN
+    type: input
+  pin_45:
+    number: '45'
+    name: ADC2RP
+    type: input
+  pin_46:
+    number: '46'
+    name: ADC2RN
+    type: input
+  pin_35:
+    number: '35'
+    name: FILTR
+    type: output
+  pin_38:
+    number: '38'
+    name: CM
+    type: output
+  pin_47:
+    number: '47'
+    name: LF
+    type: output
+  pin_1:
+    number: '1'
+    name: AGND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: AGND
+    type: power_in
+  pin_32:
+    number: '32'
+    name: AGND
+    type: power_in
+  pin_34:
+    number: '34'
+    name: AGND
+    type: power_in
+  pin_36:
+    number: '36'
+    name: AGND
+    type: power_in
+dimensions_mm:
+  length: 9.0
+  width: 9.0
+  height: 1.5
+  body_width: 7.0
+  lead_pitch: 0.5
+electrical:
+  supply: 3.3 V analog and digital
+  sample_rate: 8 to 192 kHz
+  temperature: -40 to +85 C
+  control: SPI
+drawing_handoff:
+  package_reference: ST-48 MS-026-BBC. Fig. 33.
+  dimensions: 6.8–7.2 square, 8.8–9.2 span, 1.60 maximum height. Model 1.50.
+  orientation: Pin 1 upper left, counterclockwise from top, Fig. 2.
+  marking: No marking guide. Lettering visible but unresolved at https://www.sparkfun.com/tsunami-super-wav-trigger-qwiic.html
+    WIG-18159 image 02. Suppress text pending evidence.
+  model_reference: KiCad LQFP-48 nominal body and lead form. Index illustrative.
+  land_pattern: KiCad 1.475 x 0.30 on 8.325 spacing vs board 1.143 x 0.254 on 8.50. Both 0.50 pitch. Review
+    solder clearance.
+  board_evidence: Tsunami Qwiic U7 IC-16007. All 48 pads agree with schematic and Table 9. MCLK2, TDMO16, TDMI20,
+    shared BCLK17/21 and LRCK18/22, SPI and eight analog outputs. 41/42 and 45/46 floating. Confirm ADC configuration.
+    Reel unspecified.
+  assembly: Review analog routing and ADC input selection. Bypass FILTR and CM to AGND. Return LF filter to
+    AVDD. Check shared TDM clock directions.

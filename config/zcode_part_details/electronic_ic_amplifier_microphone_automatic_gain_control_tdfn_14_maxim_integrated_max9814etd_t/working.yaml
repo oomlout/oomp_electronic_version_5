@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: microphone_automatic_gain_control
+taxonomy_5: tdfn_14
+taxonomy_14: maxim_integrated
+taxonomy_15: max9814etd_t
+name_readable_override: Maxim MAX9814ETD+T microphone amplifier with automatic gain control and electret bias,
+  TDFN-14
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX9814ETD+T
+part_number_jlcpcb: C41714
+product_url: https://www.analog.com/en/products/max9814.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX9814.pdf
+datasheet_note: ADI MAX9814 pp. 1, 7, 11–12. See queue/301_600/evidence/508 for 21-0137X p. 3 package.pdf,
+  90-0062D footprint.pdf, LCSC C41714 photo.jpg and Adafruit 1713 source_photo.jpg.
+kicad:
+  symbol: Amplifier_Audio:MAX9814
+  machine_solder: Package_DFN_QFN:TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm
+pins:
+  pin_1:
+    number: '1'
+    name: CT
+    type: passive
+  pin_2:
+    number: '2'
+    name: ~{SHDN}
+    type: passive
+  pin_3:
+    number: '3'
+    name: CG
+    type: passive
+  pin_4:
+    number: '4'
+    name: NC/GND
+    type: passive
+  pin_5:
+    number: '5'
+    name: VDD
+    type: passive
+  pin_6:
+    number: '6'
+    name: MICOUT
+    type: passive
+  pin_7:
+    number: '7'
+    name: GND
+    type: passive
+  pin_8:
+    number: '8'
+    name: MICIN
+    type: passive
+  pin_9:
+    number: '9'
+    name: A/R
+    type: passive
+  pin_10:
+    number: '10'
+    name: GAIN
+    type: passive
+  pin_11:
+    number: '11'
+    name: NC/GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: BIAS
+    type: passive
+  pin_13:
+    number: '13'
+    name: MICBIAS
+    type: passive
+  pin_14:
+    number: '14'
+    name: TH
+    type: passive
+  pin_15:
+    number: '15'
+    name: EP/GND
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 0.75
+  pitch: 0.4
+  paddle_width: 1.7
+  paddle_length: 2.3
+electrical:
+  supply: 2.7 to 5.5 V
+  temperature: -40 to +85 °C
+  gain: 40, 50 or 60 dB before compression
+  bias: 2 V electret supply
+drawing_handoff:
+  package_reference: T1433+2 TDFN-EP, 14 terminals with exposed ground. Tape and reel.
+  dimensions: Body 3.00 ±0.10 square, height 0.75 ±0.05. Paddle 1.70 × 2.30 ±0.10 per 21-0137X.
+  orientation: KiCad top pin 1 upper left. Read ADB vertically down right of the index, with plus at pin 1.
+  marking: LCSC C41714 top and Adafruit 1713 rear show ADB above different second rows. Use only ADB. P. 7
+    locates the plus at CT. Represent it with the KiCad index.
+  model_reference: KiCad DFN proxy 3 × 2.98 × 0.77 within case tolerances. Index shape, moulding and lettering
+    placement approximate.
+  land_pattern: 90-0062D cited by datasheet p.12 lists +1 and +3F, same critical dimensions as +2 per 21-0137X.
+    1.78 × 2.35 EP. TDFN library terminals 0.775 × 0.20 on 2.975 centres vs drawing and host 0.70 × 0.20 on
+    2.95. Host thermal pad only 1.27 × 2.35 without paste layer.
+  board_evidence: Adafruit 1713 U$1 symbol and nets agree including 2 tied high, 4/7/11 and P$THERMAL grounded,
+    6 output, 9 A/R and 10 GAIN. Verify assembly suffix and stencil before substitution.
+  assembly: Connect NC pins 4 and 11 to GND per p. 7. Ground and solder EP 15. Review paste, bias filtering
+    and gain straps.

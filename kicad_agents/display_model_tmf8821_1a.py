@@ -1,9 +1,8 @@
-"""DS000693 v7, Figure 153. VCSEL left and pin 1 lower left. No trace code."""
+"""DS000693 v8, Figure 153. VCSEL left and pin 1 lower left. No trace code."""
 PART = "electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8821_1a"
 MPN = "TMF8821-1A"
 PACKAGE = "ams_olga12"
-REVIEWED_FOOTPRINT = "Sensor_Distance:AMS_OLGA12"
-ONLINE_DRAWING = "https://www.scribd.com/document/888915203/TMF882X-DS000693-7-00"
+PAGE = 95
 BOUNDS = [4.6, 2., 1.4]
 MATERIALS = {"substrate": ("plastic", [.070, .056, .050], .48),
              "coating": ("plastic", [.021, .019, .021], .35),

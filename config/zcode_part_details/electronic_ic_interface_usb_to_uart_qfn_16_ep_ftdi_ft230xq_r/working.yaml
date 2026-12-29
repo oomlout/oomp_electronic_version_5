@@ -1,0 +1,110 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: qfn_16_ep
+taxonomy_14: ftdi
+taxonomy_15: ft230xq_r
+name_readable_override: FTDI FT230XQ-R USB to basic UART bridge, 3 Mbaud, QFN-16
+manufacturer: FTDI
+part_number_manufacturer: FT230XQ-R
+product_url: https://www.digikey.com/en/products/detail/ftdi-future-technology-devices-international-ltd/FT230XQ-R/3029142
+datasheet_url: https://www.mouser.com/datasheet/2/163/DS_FT230X-5395.pdf
+datasheet_note: FTDI FT_000566 v1.4 via Mouser pp. 1–2, 7–8, 16 and 37–38. QFN tape and reel 5000 selected.
+  DigiKey 768-1130-2-ND from source, distributor page challenge prevents independent SKU check.
+kicad:
+  symbol: Interface_USB:FT230XQ
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm
+pins:
+  pin_1:
+    number: '1'
+    name: VCCIO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: RXD
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: ~{CTS}
+    type: input
+  pin_5:
+    number: '5'
+    name: CBUS2
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: USBDP
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: USBDM
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: 3V3OUT
+    type: power_out
+  pin_9:
+    number: '9'
+    name: ~{RESET}
+    type: input
+  pin_10:
+    number: '10'
+    name: VCC
+    type: power_in
+  pin_11:
+    number: '11'
+    name: CBUS1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: CBUS0
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: CBUS3
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: TXD
+    type: output
+  pin_16:
+    number: '16'
+    name: ~{RTS}
+    type: output
+  pin_17:
+    number: '17'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.75
+  lead_pitch: 0.65
+  exposed_pad: 2.1
+electrical:
+  supply: 3.3 or 5 V nominal
+  io: 1.8–3.3 V nominal
+  temperature: -40 to +85 C
+  serial: up to 3 Mbaud
+  usb: USB 2.0 full speed
+drawing_handoff:
+  package_reference: QFN-16 WQFN 4x4. Exclude tray FT230XQ-T, SSOP and full-handshake FT231X.
+  dimensions: Fig. 9.3 4.0 square, height 0.70–0.80, paddle 2.00–2.15 square. 0.65 pitch.
+  orientation: Pin 1 VCCIO upper left. STEP dot at (-1.4,+1.4). Figure 9.4 read horizontally.
+  marking: P. 38 Fig. 9.4 FT230XQ below centre. Exclude logo, lot, date and revision.
+  model_reference: KiCad QFN16 4x4 0.75 high. EP 2.10. Index style approximate.
+  land_pattern: KiCad 0.85 x 0.30 at ±1.95 and 2.10 EP. Source 0.70 x 0.35 at ±1.725 with 1.00 TAB and custom
+    mask. Not interchangeable without layout review.
+  board_evidence: MicroMod SNO IC1 IC-15930. 1/8/10 tied to 3.3V per p. 7. 2 RX, 3/13 ground, 6/7 USB +/-,
+    11 RXLED, 15 TX. 4/5/9/12/14 open. DTR is RTS# pin 16 to C7. Reject automatic board match because TAB has
+    no net, p. 7 requires GND.
+  assembly: Ground EP17. Review bypass, USB routing, CBUS configuration and reset pulse from RTS. Recheck board
+    mask and paste. 3V3OUT must be driven with 3V3 when VCC is 3.3V.

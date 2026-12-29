@@ -1,0 +1,127 @@
+taxonomy_2: display
+taxonomy_3: lcd
+taxonomy_4: 16_x_2_character
+taxonomy_5: rgb_backlight
+taxonomy_6: 18_pin
+taxonomy_14: adafruit
+taxonomy_15: '398'
+name_readable_override: Adafruit 398 positive 16 x 2 character LCD with RGB backlight
+manufacturer: Adafruit
+part_number_manufacturer: '398'
+product_url: https://www.adafruit.com/product/398
+datasheet_note: Adafruit 398 listing and diagram https://cdn-shop.adafruit.com/datasheets/rgblcddimensions.gif
+  captured with both product views in queue/601_1100/evidence/651/. No module PDF published. The linked controller
+  manual does not specify this assembly.
+kicad:
+  symbol: OOMP_Custom:electronic_display_lcd_16_x_2_character_rgb_backlight_18_pin_adafruit_398
+  machine_solder: OOMP_Custom:electronic_display_lcd_16_x_2_character_rgb_backlight_18_pin_adafruit_398
+pins:
+  pin_1:
+    number: '1'
+    name: VSS
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VO
+    type: input
+  pin_4:
+    number: '4'
+    name: RS
+    type: input
+  pin_5:
+    number: '5'
+    name: RW
+    type: input
+  pin_6:
+    number: '6'
+    name: E
+    type: input
+  pin_7:
+    number: '7'
+    name: DB0
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: DB1
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: DB2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: DB3
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: DB4
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: DB5
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: DB6
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: DB7
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: LED+
+    type: passive
+  pin_16:
+    number: '16'
+    name: -RED
+    type: passive
+  pin_17:
+    number: '17'
+    name: -GREEN
+    type: passive
+  pin_18:
+    number: '18'
+    name: -BLUE
+    type: passive
+dimensions_mm:
+  length: 80.0
+  width: 36.0
+  height: 13.0
+  pcb_thickness: 1.6
+  bezel_length: 71.3
+  bezel_width: 26.3
+  window_length: 64.5
+  window_width: 16.4
+  mount_hole_pitch_x: 75.0
+  mount_hole_pitch_y: 31.0
+  module_hole_diameter: 2.5
+  pitch: 2.54
+electrical:
+  interface: HD44780-compatible parallel, 16 columns by 2 lines
+  backlight: Common anode, red green blue cathodes with individual onboard 200 Ω resistors per listing
+  logic: 5 V application
+  forward_voltage: Typical listing values R 2.2 V, G and B 3.4 V
+drawing_handoff:
+  package_reference: Adafruit 398. Positive character LCD module with two alternate 18-way rows. Separate header
+    and trimmer excluded.
+  dimensions: 80 × 36 mm PCB, 1.6 thick, 8.6 mm front projection. 13 mm maximum overall. Four module holes
+    Ø2.5 on 75 × 31.
+  orientation: View from front. Pin 1 upper left, 18 upper right of header. Use only the upper row. Diagram
+    text for 16 holes and 17 pitches is inconsistent. Both photos confirm two rows of 18, 1 at left.
+  marking: Unpowered LCD has no fixed display text. Front PCB endpoints 1 and 18, rear revision and component
+    labels omitted from this plain illustration.
+  model_reference: Diagram and 398-11/12 photos. Rear resin caps use remaining height allowance. Bezel, finish,
+    rings and pad shapes approximate. No supplied accessories modelled.
+  land_pattern: OOMP_Custom:electronic_display_lcd_16_x_2_character_rgb_backlight_18_pin_adafruit_398 follows
+    LCD1602-RGB. Host Ø1.0 PTH on 2.54 pitch from (-32,-15.5), four Ø2.8 NPTH centred (±37.5,±15.5). Check
+    copper clearance beneath bezel tabs.
+  board_evidence: Pi plate and both RGB shield revisions match VSS, +5 V at 2/15, VO pot, RS/RW/E on GPB7..5,
+    DB4..7 on GPB4..1, DB0..3 open and RGB on 16..18. Photo supports positive option. Board files do not specify
+    positive versus negative.
+  assembly: Verify actual row, header and spacer height, rear insulation, contrast and RGB current before assignment.
+    Use module hole diameter for hardware sizing. No automatic board replacement.

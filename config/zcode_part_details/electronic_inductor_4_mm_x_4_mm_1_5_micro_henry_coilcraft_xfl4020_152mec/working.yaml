@@ -1,0 +1,57 @@
+taxonomy_2: inductor
+taxonomy_3: 4_mm_x_4_mm
+taxonomy_4: 1_5_micro_henry
+taxonomy_14: coilcraft
+taxonomy_15: xfl4020_152mec
+name_readable_override: Coilcraft XFL4020-152MEC 1.5 µH shielded moulded power inductor, 20%
+manufacturer: Coilcraft
+part_number_manufacturer: XFL4020-152MEC
+part_number_jlcpcb: C3033018
+product_url: https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl4020/xfl4020-152/
+datasheet_url: https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf
+datasheet_note: Coilcraft document 745-1 through 745-3 revised 03/10/26. Manufacturer order page and LCSC C3033018.
+  Both boards identify series and value only. E tin-silver and C 7 inch reel selected.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_4_mm_x_4_mm_1_5_micro_henry_coilcraft_xfl4020_152mec
+pins:
+  pin_1:
+    number: '1'
+    name: '~'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '~'
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 2.1
+  terminal_width: 0.82
+  terminal_length: 3.25
+  terminal_gap: 1.57
+electrical:
+  inductance: 1.5 µH ±20% at 1 MHz, 0.1 Vrms, zero DC
+  dcr: 14.4 mΩ typ, 15.8 mΩ max
+  saturation_current: 4.1 / 4.4 / 4.6 A typical at 10 / 20 / 30% inductance drop
+  rms_current: 6.7 / 9.1 A typical at 20 / 40 °C rise
+  self_resonance: 59 MHz typ
+  operating_voltage: 20 V
+  ambient_temperature: −40 to +125 °C with 40 °C rise, 165 °C maximum part
+drawing_handoff:
+  package_reference: XFL4020, composite core, tin-silver over copper terminations. AEC-Q200.
+  dimensions: 4.0 ±0.3 mm square, 2.10 mm maximum before mounting. Terminal width 0.82 ±0.05, length 3.25 typical,
+    inside gap 1.57 ±0.25.
+  orientation: Use p. 3 top view with bar on right, board P$2. Nonpolar, but bar identifies short winding start
+    for high dv/dt. No manufacturer pin numbers.
+  marking: P. 3 marking key C over dash number and line above. C3033018 exact photograph confirms C over 152.
+    Geometry rotated 90° clockwise to match drawing. Manufacturer web image shows 472 as a family example.
+  model_reference: Use 745-3 nominal outline and maximum height. Terminal thickness and radii illustrative.
+    Allow up to 0.13 mm more after mounting per footnote.
+  land_pattern: Coilcraft p. 3 recommends 0.98 × 3.40 pads with 2.37 pitch. Board P$1 left to pad 1, P$2 right
+    to pad 2.
+  board_evidence: INDUC-13855. Buck-Boost N$1 and N$2, gator:bit N$2 and N$8, respectively U1 TPS63070 pads
+    11 and 9 on both. Original bars on right. EAGLE R90 rotates both lands. Centre is X 2.20 Y 1.80 in original
+    library.
+  assembly: Check orientation for switching noise since both nodes switch. Board pitch 2.40 differs by 0.03.
+    Check peak current against L vs I curve, separately from thermal rise.

@@ -1,0 +1,84 @@
+taxonomy_2: connector
+taxonomy_3: nano_sim
+taxonomy_4: surface_mount
+taxonomy_5: 6_pin
+taxonomy_6: push_push_card_detect
+taxonomy_14: mup
+taxonomy_15: mup_c7801_2
+name_readable_override: MUP-C7801-2 push-push nano-SIM socket, normally closed detect, no posts
+manufacturer: MUP Industrial
+part_number_manufacturer: MUP-C7801-2
+product_url: https://www.minyx.eu/drzak-pro-nanosim-kartu-push-push-6-1pin-c7801-2-bez-pozicovych-pinu
+datasheet_url: https://www.minyx.eu/data/files/1389-nas01-minyx-datassheety-helios-mup-foto-ds-a8371-c7801-2-datasheet.pdf
+datasheet_note: MUP-C7801-2 sample approval rev 1.1 dated May 31 2021 pp. 4–6, 8 via Minyx. Two A8371 photos
+  saved at queue/601_1100/evidence/672/. Candidate from MUP-C7801 family named in SparkFun package.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2
+  machine_solder: OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2
+pins:
+  pin_C1:
+    number: C1
+    name: VCC
+    type: passive
+  pin_C2:
+    number: C2
+    name: RST
+    type: passive
+  pin_C3:
+    number: C3
+    name: CLK
+    type: passive
+  pin_C5:
+    number: C5
+    name: GND
+    type: passive
+  pin_C6:
+    number: C6
+    name: VPP
+    type: passive
+  pin_C7:
+    number: C7
+    name: I/O
+    type: passive
+  pin_CD:
+    number: CD
+    name: Detect_NC
+    type: passive
+  pin_SH:
+    number: SH
+    name: Shield_GND
+    type: passive
+dimensions_mm:
+  length: 13.0
+  width: 14.45
+  height: 1.35
+  body_depth: 13.5
+  shell_width: 12.2
+  pitch: 1.27
+  terminal_projection: 0.95
+electrical:
+  interface: Nano SIM 12.30 × 8.80 × 0.67 mm, six contacts, push-push
+  detect: Normally closed CD to ground, opens when inserted
+  rating: 10 µA to 1 A, 50 V max connector rating only. Observe card supply limits.
+  contact_resistance: 150 mΩ max data, 500 mΩ max switch
+  durability_cycles_min: 1500
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: MUP-C7801-2, black thermoplastic, stainless shell and spring, phosphor bronze contacts,
+    no posts. Exclude push-pull and hinged styles.
+  dimensions: 13 mm across anchors, 12.20 mm shell, 13.50 mm deep plus 0.95 terminal projection, height 1.35
+    ±0.10 mm. Card projects 1.20 working, 4.10 ejected and 0.30 fully pressed.
+  orientation: Component view, card enters from bottom. Rear left to right C3 C7 C2 C6 C1 C5 CD. Four shell
+    GND tabs mapped to SH. No C4/C8.
+  marking: MUP logo shown in drawing but absent on Minyx A8371 top photo. Leave lid blank pending exact lot
+    confirmation.
+  model_reference: Drawing page 8 and photographs. Model empty socket, five inspection holes and stamped reliefs.
+    Side clips, ejector and contacts illustrative. Keep lid spring area free.
+  land_pattern: Page 8 top view. Six 0.75 × 1.13 lands on 1.27 pitch plus 0.65 × 1.13 CD at 0.95 from C5. Shell
+    tabs 0.58 × 2.10 on 13 × 12 centres. Conservative rectangle covers all seven no-pattern and no-via regions.
+  board_evidence: SparkFun SARA-R5 J9 and RTK EVK J2 both name ATOM-A03621 or MUP-C7801 in NANO_SIM_PP. Contacts
+    align within 0.005 mm in X. C6 unused on both. J9 grounds shell and routes SIM_DET. J2 leaves shell and
+    detect open. Two legacy locator drills unused by -2.
+  assembly: Alternate only. Verify no-post assembly retention, solder overlap on 0.65 × 1.23 legacy pads, shell
+    ground, NC sense, copper and via exclusions and card stroke. Legacy six restrict areas differ from p8.
+    Do not infer -2 from CONN-16272.

@@ -1,0 +1,103 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_3_inch
+taxonomy_5: 64_x_128_pixel
+taxonomy_6: white
+taxonomy_7: 13_pin
+taxonomy_14: zhongjingyuan
+taxonomy_15: zjy_6428tswog01
+manufacturer: Zhongjingyuan Technology
+part_number_manufacturer: ZJY-6428TSWOG01
+name_readable_override: Zhongjingyuan ZJY-6428TSWOG01 1.3 inch 64 × 128 white OLED with SH1107 and 13 solder
+  fingers
+product_url: https://learn.adafruit.com/adafruit-128x64-oled-featherwing/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/094/580/original/SH1107_datasheet.pdf?1599165309
+datasheet_note: ZhongJY Ver A PDF pp. 1–2 and 4–8 via Adafruit SH1107 link. Use cover and revision order code,
+  not drawing numbers QG-6428TSWOG01 and QG-2864TSWOG01.
+kicad:
+  symbol: OOMP_Custom:electronic_display_oled_1_3_inch_64_x_128_pixel_white_13_pin_zhongjingyuan_zjy_6428tswog01
+  machine_solder: OOMP_Custom:electronic_display_oled_1_3_inch_64_x_128_pixel_white_13_pin_zhongjingyuan_zjy_6428tswog01
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: VPP
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VCOMH
+    type: output
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: IM1
+    type: input
+  pin_6:
+    number: '6'
+    name: IREF
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{CS}
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{RES}
+    type: input
+  pin_9:
+    number: '9'
+    name: A0
+    type: input
+  pin_10:
+    number: '10'
+    name: D0/SCL
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: D1/SDA
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: VSS
+    type: power_in
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 17.1
+  width: 47.1
+  height: 1.43
+  panel_width: 17.1
+  panel_height: 35.8
+  flex_projection: 11.3
+  active_width: 14.7
+  active_height: 29.42
+  lead_pitch: 0.7
+  hole_pitch: 10.4
+electrical:
+  logic: 1.65 to 3.5 V
+  display: 8.5 to 9.5 V, nominal 9 V external
+  driver: SH1107, SPI or I2C
+  operating_temperature: -40 to +70 C
+  iref_max: 12.5 uA
+drawing_handoff:
+  package_reference: QT1107P11 flex. Host calls it QT1107P11A. White 64 × 128, landscape 128 × 64.
+  dimensions: P. 5 panel 17.10 × 35.80 × 1.43, overall 47.10 mm. Flex tip 12.4 wide, fingers 0.35 × 1.80 at
+    0.70 pitch. Use 0.23 pixel pitch from active dimensions, not conflicting 0.17 detail.
+  orientation: Unfolded front, tail down, 1 left. Solder-side master, 1 right. Flip onto rear for front display.
+  marking: No permanent front text established. Omit drawing labels, protective tab and lot marks.
+  model_reference: PDF p. 5 flat glass and holes. Film, COG, bonding stack, contact relief and bend radii simplified.
+  land_pattern: FeatherWing OLED1 rear hand-solder lands 0.35 × 3.00, pitch 0.70, y 12.52. Two 1 mm holes at
+    ±5.2 and y 15.90. Check bend and 3.38 mm centre offset against 3.10 nominal flex.
+  board_evidence: Pins 1/13 grounded vs NC. 2 named +12V vs 9 V nominal. 3 C6, 4/5/7 high for I2C, 6 R3 680K,
+    8 reset, 9 ADDR, 10 SCL, 11 SDA, 12 ground. No automatic assignment.
+  assembly: Check actual boost setpoint, panel revision, I2C CS state, reserved pads, fold and contact side
+    before use. Absolute maximum is not operating guidance.

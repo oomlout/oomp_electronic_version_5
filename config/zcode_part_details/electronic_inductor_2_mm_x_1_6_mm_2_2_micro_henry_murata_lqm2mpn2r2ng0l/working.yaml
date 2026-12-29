@@ -1,0 +1,53 @@
+taxonomy_2: inductor
+taxonomy_3: 2_mm_x_1_6_mm
+taxonomy_4: 2_2_micro_henry
+taxonomy_14: murata
+taxonomy_15: lqm2mpn2r2ng0l
+name_readable_override: Murata LQM2MPN2R2NG0L 2.2 µH ±30% shielded multilayer inductor, 0806
+manufacturer: Murata
+part_number_manufacturer: LQM2MPN2R2NG0L
+product_url: https://pim.murata.com/en-global/pim/details/?partNum=LQM2MPN2R2NG0%23
+datasheet_url: https://pim.murata.com/asset/pim4/inductor/JELF243B-0022_PDF_INDUCTOR
+datasheet_note: Murata JELF243B_0022R-01 p. 1 taped N tolerance order, p. 2 outline, marking and test conditions,
+  p. 6 land dimensions. Manufacturer inductance vs. DC bias chart saved as reference.png with DigiKey LQM2MP
+  family photo under queue/601_1100/evidence/628/.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_2_mm_x_1_6_mm_2_2_micro_henry_murata_lqm2mpn2r2ng0l
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 1.6
+  height: 0.9
+  termination_length: 0.5
+electrical:
+  inductance: 2.2 µH at 1 MHz, 1 mA
+  tolerance: ±30%
+  rated_current: 1.2 A through 85 °C, 0.9 A at 125 °C, 40 °C maximum rise
+  dc_resistance: 110 mΩ typical, 138 mΩ maximum
+  saturation_current: No guaranteed Isat given. See Murata DC bias curve.
+  self_resonant_frequency: 40 MHz minimum
+  operating_temperature: −55 to +125 °C
+drawing_handoff:
+  package_reference: Shielded 0806 (2016 metric) chip coil. L taped, N tolerance. M tolerance also meets the
+    nominal description. BOM suffix unresolved.
+  dimensions: 2.00 ±0.15 × 1.60 ±0.15 × 0.90 ±0.10 mm. End metallization 0.50 ±0.20 mm.
+  orientation: Nonpolar. Pin 1 at left, 2 at right in local top view, long axis X.
+  marking: Murata p. 2 section 6 explicitly specifies no marking. Keep surfaces clear.
+  model_reference: Reference drawing p. 2 and DigiKey series illustration. Dark central body, lighter wraparound
+    terminations. Edge radii and finish illustrative.
+  land_pattern: Section 12.1 p. 6. Two 0.80 × 1.80 mm lands on 1.60 centres. Gap 0.80, overall 2.40.
+  board_evidence: Four NDUC-14257 EAGLE devices specify Murata, 2.2 µH, 1.2 A, 110 mΩ, shielded. All original
+    pads rotated 90°, effective 0.80 × 1.80 on 1.80 centres. Gap 1.00, span 2.60. ZOE-M8Q L2 midpoint is −0.40
+    mm from local origin.
+  assembly: Verify original tolerance, pad overlap and converter ripple at peak current. The thermal rating
+    is separate from saturation. Murata typical curve shows about 0.5 µH at 1.2 A. Check ZOE-M8Q origin and
+    allow for application restrictions on p. 6.

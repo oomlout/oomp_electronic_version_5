@@ -1,0 +1,90 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight
+taxonomy_5: olga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l4cdv0dh_1
+manufacturer: STMicroelectronics
+part_number_manufacturer: VL53L4CDV0DH/1
+name_readable_override: ST VL53L4CDV0DH/1 time-of-flight proximity sensor, optical LGA12 with liner
+product_url: https://www.st.com/resource/en/datasheet/vl53l4cd.pdf
+datasheet_url: https://www.st.com/resource/en/datasheet/vl53l4cd.pdf
+datasheet_note: ST DS13812 Rev 8 pp. 3–5, 22–24, 27 and 32. V0DH/1 liner variant selected, packing unconfirmed
+  on board.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: AVDDVCSEL
+    type: power_in
+  pin_2:
+    number: '2'
+    name: AVSSVCSEL
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND2
+    type: power_in
+  pin_5:
+    number: '5'
+    name: XSHUT
+    type: input
+  pin_6:
+    number: '6'
+    name: GND3
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GPIO1
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: DNC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+  pin_11:
+    number: '11'
+    name: AVDD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: GND4
+    type: power_in
+dimensions_mm:
+  length: 4.4
+  width: 2.4
+  height: 1.0
+  pitch: 0.8
+electrical:
+  supply: 2.6–3.5 V
+  temperature: -30 to +85 C
+  interface: I2C up to 1 MHz
+  emitter: 940 nm
+drawing_handoff:
+  package_reference: Optical LGA12 with removable liner. Do not alias V9DH/1 or VL53L1X.
+  dimensions: 4.40 x 2.40 ±0.05, 1.00 +0.05/-0.10 high. RX and TX centres 3.00 apart.
+  orientation: Fig. 17 rotated 180 degrees. Larger TX aperture near upper left pin 1. Bottom view Fig. 19 reflected.
+  marking: P. 27 backside only. Silicon and internal tracking codes unspecified. No top lettering.
+  model_reference: Figs. 17–19 cap 8575850 without liner in service. Approximate internal lenses, edge relief
+    and substrate. Alternate cap DM00418317 equally valid. KiCad VL53L1x 4.9 x 2.5 x 1.57 too large.
+  land_pattern: SparkFun IC-16332 U1 rotated 180 degrees. 0.50 x 0.90 at ±1.00, ends 1.40 x 0.50 at ±2.05.
+    Stencil 0.50 x 0.60 at ±0.85 and 0.60 x 0.50 at ±1.65. Lands overlap 0.50 square terminals on 0.80 pitch.
+    Library description references older sensor.
+  board_evidence: SparkFun Qwiic VL53L4CD U1. 1/11 3.3V, 2/3/4/6/12 GND, 5 shutdown, 7 interrupt, 8 floating,
+    9 SDA and 10 SCL. Pin 8 DNC is mandatory.
+  assembly: Protect optics, remove liner after assembly, respect exclusion cones Fig. 21. Calibrate offset
+    and cover glass crosstalk. Review source stencil and decoupling.

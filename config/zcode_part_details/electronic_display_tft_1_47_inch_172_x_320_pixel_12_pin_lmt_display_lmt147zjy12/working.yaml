@@ -1,0 +1,93 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_47_inch
+taxonomy_5: 172_x_320_pixel
+taxonomy_6: 12_pin
+taxonomy_14: lmt_display
+taxonomy_15: lmt147zjy12
+name_readable_override: LMT Display LMT147ZJY12 1.47 inch 172 × 320 round-corner IPS TFT, SPI, 12 solder fingers
+manufacturer: LMT Display
+part_number_manufacturer: LMT147ZJY12
+product_url: https://lmtdisplay.com/tft-lcd-modules/lmt147zjy12/
+datasheet_note: LMT Display LMT147ZJY12 product page, panel specifications and 12-pin solder tail table. Saved
+  queue/301_600/evidence/491/product.jpg and source_photo.png. No dimensioned flex drawing linked.
+kicad:
+  symbol: Connector_Generic:Conn_01x12
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: LED-K
+    type: passive
+  pin_3:
+    number: '3'
+    name: LED-A
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: D/C
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: SCL
+    type: input
+  pin_10:
+    number: '10'
+    name: SDA
+    type: input
+  pin_11:
+    number: '11'
+    name: ~{RESET}
+    type: input
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 19.39
+  width: 49.48
+  height: 1.46
+  panel_width: 19.39
+  panel_height: 36.28
+  lead_pitch: 0.7
+  flex_projection_estimate: 13.2
+electrical:
+  driver: ST7789V3, 4-wire SPI
+  operating_temperature: -20 to +70 C
+  brightness: 350 cd/m² typical
+  ratings: VDD, logic and backlight limits unspecified on listing.
+drawing_handoff:
+  package_reference: 12-pin solder version. Exclude LMT147ZJY08 and Golden Morning T147B7-C08-12, both eight-pin
+    connector tails.
+  dimensions: Supplier panel 19.39 × 36.28 × 1.46 mm, 0.7 mm solder pitch. Flex extension estimated from front
+    photo. Active area 17.4 × 32.35 mm estimated from source assembly.
+  orientation: Face up, unfolded tail down. 12 at left per left photo. Check contact side when folded.
+  marking: No verified complete fixed flex legend. Omit flex text and show unpowered front.
+  model_reference: Supplier front photo, left option. Flex shape, holes, contact lengths, corner radii and
+    layer thicknesses estimated for display.
+  land_pattern: Symbol only. No land drawing. Board has 12 solder pads 0.4 × 2 at 0.7 mm pitch plus two holes.
+    Verify wrap and indexing.
+  board_evidence: Adafruit 5393 SPI display. All signals 1–12 agree with table, 3 and 4 tied +3V3. Outline
+    19.4 × 36.3 matches within rounding. Check supply, LED drive and controller revision.
+  assembly: Confirm supply and LED limits, flex fold, soldering side, holes and land dimensions with supplier
+    before fitting. Board identity unconfirmed.

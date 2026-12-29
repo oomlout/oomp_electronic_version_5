@@ -1,0 +1,109 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: hub_biometric
+taxonomy_5: wlp_16
+taxonomy_14: maxim_integrated
+taxonomy_15: max32664gwea_plus
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX32664GWEA+
+name_readable_override: Maxim MAX32664A biometric sensor hub for MAX30101, WLP16
+product_url: https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/MAX32664GWEA/9115326
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX32664.pdf
+datasheet_note: Analog Devices MAX32664 pp. 7, 12–13 and 31. Version A. Maxim outline 21-100241 Rev A and AN1891
+  tables 1–2 saved in queue/301_600/evidence/424/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus
+  machine_solder: OOMP_Custom:electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus
+  hand_solder: ''
+pins:
+  pin_A1:
+    number: A1
+    name: 32KOUT
+    type: output
+  pin_A2:
+    number: A2
+    name: 32KIN
+    type: input
+  pin_A3:
+    number: A3
+    name: VDD
+    type: power_in
+  pin_A4:
+    number: A4
+    name: VCORE
+    type: power_out
+  pin_B1:
+    number: B1
+    name: RSTN
+    type: input
+  pin_B2:
+    number: B2
+    name: VSS
+    type: power_in
+  pin_B3:
+    number: B3
+    name: SENSOR_SDA
+    type: bidirectional
+  pin_B4:
+    number: B4
+    name: SENSOR_SCL
+    type: output
+  pin_C1:
+    number: C1
+    name: DNC
+    type: no_connect
+  pin_C2:
+    number: C2
+    name: MFIO
+    type: bidirectional
+  pin_C3:
+    number: C3
+    name: ACCEL_INT
+    type: input
+  pin_C4:
+    number: C4
+    name: HR_INT
+    type: input
+  pin_D1:
+    number: D1
+    name: SLAVE_SCL
+    type: input
+  pin_D2:
+    number: D2
+    name: SLAVE_SDA
+    type: bidirectional
+  pin_D3:
+    number: D3
+    name: DNC
+    type: no_connect
+  pin_D4:
+    number: D4
+    name: DNC
+    type: no_connect
+dimensions_mm:
+  length: 1.572
+  width: 1.554
+  height: 0.64
+  pitch: 0.35
+  ball_diameter: 0.22
+  ball_height: 0.18
+electrical:
+  supply: 1.71 to 3.63 V, 1.8 V nominal
+  temperature: -40 to +105 C
+  interface: I2C host and sensor links, version A for MAX30101
+  clock: 32.768 kHz crystal
+drawing_handoff:
+  package_reference: W161K1+1 WLP 16. Exclude versions B/C/D and TQFN. Source does not distinguish tape packing.
+  dimensions: 21-100241 Rev A. E 1.572, D 1.554 ±0.025, height 0.64 ±0.05. Original 1.544 text incorrect. Nominal
+    bumps 0.22 diameter, height 0.18.
+  orientation: Top view plus at upper left A1, A4 upper right. Rows A to D down.
+  marking: Plus locator shown on p. 12 and 21-100241. AAAA on outline is an orientation example only. Actual
+    legend unresolved. Show locator only.
+  model_reference: 21-100241 Rev A. Truncated solder bumps. Black finish option and locator size illustrative.
+  land_pattern: AN1891 tables 1–2, NSMD 0.20 diameter at 0.35 pitch, 0.20 stencil. Check 0.035 radial mask
+    clearance with fabricator.
+  board_evidence: SparkFun U2 source 1–16 map to A1 A2 A3 A4 B4 C4 D4 D3 D2 D1 C1 B1 B2 B3 C3 C2. Every centre
+    matches after (+0.007,-0.007). U1 MAX30101, Y1 32.768 kHz, 1.8 V, two 1 uF capacitors. C1 D3 D4 correctly
+    open. C3 accelerometer input unused.
+  assembly: Verify firmware A, reset conditioning, optional accelerometer, boot MFIO and I2C pull-up rails.
+    VCORE bypass only. Leave C1 D3 D4 disconnected. Check 4 mil stencil and fanout with assembler.

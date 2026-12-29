@@ -1,0 +1,154 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: ssop_28
+taxonomy_14: cypress_semiconductor
+taxonomy_15: cy7c65213_28pvxi
+name_readable_override: Cypress CY7C65213-28PVXI USB to UART bridge, SSOP-28
+manufacturer: Cypress Semiconductor
+part_number_manufacturer: CY7C65213-28PVXI
+product_url: https://www.infineon.com/part/CY7C65213-28PVXI
+datasheet_url: https://www.infineon.com/assets/row/public/documents/30/49/infineon-cy7c65213-usb-uart-lp-bridge-controller-datasheet-en.pdf
+datasheet_note: Infineon / Cypress 001-81011 Rev. *P PDF pp. 13, 23–24, tables 11 and 14 plus figure 14.
+kicad:
+  symbol: Interface_USB:CY7C65213-28PVXI
+  machine_solder: Package_SO:SSOP-28_5.3x10.2mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: TXD
+    type: output
+  pin_2:
+    number: '2'
+    name: ~{DTR}
+    type: output
+  pin_3:
+    number: '3'
+    name: ~{RTS}
+    type: output
+  pin_4:
+    number: '4'
+    name: VCCIO
+    type: power_in
+  pin_5:
+    number: '5'
+    name: RXD
+    type: input
+  pin_6:
+    number: '6'
+    name: ~{RI}
+    type: input
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GPIO5
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: ~{DSR}
+    type: input
+  pin_10:
+    number: '10'
+    name: ~{DCD}
+    type: input
+  pin_11:
+    number: '11'
+    name: ~{CTS}
+    type: input
+  pin_12:
+    number: '12'
+    name: GPIO4
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: GPIO2
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: GPIO3
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: USBDP
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: USBDM
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: VCCD
+    type: power_out
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: ~{RESET}
+    type: input
+  pin_20:
+    number: '20'
+    name: VCC
+    type: power_in
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+  pin_22:
+    number: '22'
+    name: GPIO1
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: GPIO0
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: NC
+    type: no_connect
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: DNU
+    type: no_connect
+  pin_27:
+    number: '27'
+    name: GPIO6
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: GPIO7
+    type: bidirectional
+dimensions_mm:
+  length: 7.8
+  width: 10.2
+  height: 2.0
+  body_width: 5.3
+  lead_pitch: 0.65
+electrical:
+  vcc: 3.15–5.25 V
+  vccio: 1.71–5.5 V
+  interface: USB 2.0 full speed to UART
+  grade: Industrial, Pb-free
+drawing_handoff:
+  package_reference: Non-A PV SSOP 210 mil. Exclude 32LTXI QFN and check configuration before substituting
+    A.
+  dimensions: 51-85079 body 5.00–5.60 x 10.00–10.40, span 7.50–8.10, height max 2.00.
+  orientation: Dot upper left. SparkFun 13830-02 lettering along long axis, three lines visible.
+  marking: https://www.sparkfun.com/sparkfun-usb-uart-serial-breakout-cy7c65213.html photo 13830-02 and hookup
+    guide show faint legend. Exact fixed line not reliably legible. Leave lettering pending a clearer photo.
+  model_reference: KiCad SSOP 28. Scale Z to 2.00. Index size and bends illustrative.
+  land_pattern: KiCad 1.90 x 0.40 at 7.00 row centres. Board 1.397 x 0.348 at 7.312 pitch 0.65. Verify solder
+    overlap.
+  board_evidence: BOB-13830 U1 IC-12487. UART and USB pins match. 19 reset open allowed, 24/26 open and 25
+    single pad NC1. GPIO2 not necessarily TXDEN. GPIO6/7 J5 despite OSCI/OSCO names. Confirm configuration,
+    revision and packing.
+  assembly: C2 1uF at VCCD pin 17. Do not power external loads. Verify JP2 ties VCCD to VCCIO only for low-voltage
+    mode below 2 V. Check I/O jumper, USB routing and flash configuration.

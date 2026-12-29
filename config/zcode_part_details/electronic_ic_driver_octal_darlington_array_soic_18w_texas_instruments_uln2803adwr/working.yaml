@@ -1,0 +1,119 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: octal_darlington_array
+taxonomy_5: soic_18w
+taxonomy_14: texas_instruments
+taxonomy_15: uln2803adwr
+name_readable_override: Texas Instruments ULN2803ADWR octal Darlington low-side driver, wide SOIC-18
+manufacturer: Texas Instruments
+part_number_manufacturer: ULN2803ADWR
+part_number_jlcpcb: C9683
+product_url: https://www.lcsc.com/product-detail/C9683.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/7afb846474654789bbb70447aa9c4cdb.pdf?productCode=C9683
+datasheet_note: TI SLRS049H pp. 1, 3–5, 14, 19 and C9683 front image in queue/301_600/evidence/592/. Historical
+  datasheet from LCSC. Verify lifecycle before purchase.
+kicad:
+  symbol: Transistor_Array:ULN2803A
+  machine_solder: Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: I1
+    type: input
+  pin_2:
+    number: '2'
+    name: I2
+    type: input
+  pin_3:
+    number: '3'
+    name: I3
+    type: input
+  pin_4:
+    number: '4'
+    name: I4
+    type: input
+  pin_5:
+    number: '5'
+    name: I5
+    type: input
+  pin_6:
+    number: '6'
+    name: I6
+    type: input
+  pin_7:
+    number: '7'
+    name: I7
+    type: input
+  pin_8:
+    number: '8'
+    name: I8
+    type: input
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: COM
+    type: passive
+  pin_11:
+    number: '11'
+    name: O8
+    type: open_collector
+  pin_12:
+    number: '12'
+    name: O7
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: O6
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: O5
+    type: open_collector
+  pin_15:
+    number: '15'
+    name: O4
+    type: open_collector
+  pin_16:
+    number: '16'
+    name: O3
+    type: open_collector
+  pin_17:
+    number: '17'
+    name: O2
+    type: open_collector
+  pin_18:
+    number: '18'
+    name: O1
+    type: open_collector
+dimensions_mm:
+  length: 11.55
+  width: 7.5
+  height: 2.65
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  lead_pitch: 1.27
+electrical:
+  collector_emitter_voltage: 0 to 50 V
+  collector_current: 500 mA single output rating, derate for duty cycle and active outputs
+  interface: Eight 2.7 kΩ inputs for TTL or 5 V CMOS, high turns corresponding sink on
+  temperature: −40 to 85 °C
+drawing_handoff:
+  package_reference: TI DW 18-pin wide SOIC reel of 2000 per PDF p. 14. Selected for SO18L board. Manufacturer
+    and reel suffix not explicit in source design.
+  dimensions: TI DW p. 19. Body 11.35–11.75 × 7.40–7.60, span 9.97–10.63, height 2.65 max, pitch 1.27. Do not
+    use N package.
+  orientation: Top index pin 1 at upper left, GND 9 lower left. KiCad I1–8 correspond to TI 1B–8B. O8–1 are
+    collectors 8C–1C.
+  marking: Addendum p. 14 specifies ULN2803A. C9683 photo.jpg shows this middle row parallel to long side with
+    index at lower left when read. Omit logo, production string and G4 suffix.
+  model_reference: KiCad SOIC-18W measured 10.30 × 11.55 × 2.75. Scale display Z to 2.65 max. Foot 0.578 ×
+    0.41 and pin-one recess verified.
+  land_pattern: KiCad 2.05 × 0.60 on 9.30 row centres. Confirm stencil for chosen process. TI p. 19 outline,
+    no land pattern assumed.
+  board_evidence: SparkFun RG medium matrix ULN1 SO18L. ROW1–8 inputs on 1–8, 9 ground, 10 VCC, outputs ROW_8
+    through ROW_1 on 11–18. Existing 2.032 × 0.6604 pads at 9.8044 row spacing cover model feet.
+  assembly: COM is the clamp cathode. Check VCC and LED load path, logic drive voltage, per-row limiting, duty
+    and shared package dissipation.

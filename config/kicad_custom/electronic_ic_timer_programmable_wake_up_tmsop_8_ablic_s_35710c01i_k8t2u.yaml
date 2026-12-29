@@ -1,0 +1,31 @@
+id: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+evidence: ABLIC S-35710 Series Rev. 1.1_00 pp. 1, 3-6, 24, 29. Adafruit https://www.adafruit.com/product/5959
+  specifies open-drain output. See queue/301_600/evidence/485/reference.jpg and photo.jpg.
+symbol:
+  reference: U
+  left:
+  - - 8
+    - VDD
+    - power_in
+  - - 1
+    - ~{RST}
+    - input
+  - - 3
+    - XIN
+    - input
+  - - 2
+    - XOUT
+    - output
+  right:
+  - - 5
+    - INT
+    - open_collector
+  - - 6
+    - SDA
+    - bidirectional
+  - - 7
+    - SCL
+    - input
+  - - 4
+    - VSS
+    - power_in

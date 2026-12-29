@@ -13,7 +13,16 @@ import pytest
 from mcp import Client, StdioServerParameters
 
 from mcp_server.catalog import HERE
+from mcp_server.request_log import operation, resource_uri
 from mcp_server.web import valid_authority
+
+
+def test_request_details_are_bounded():
+    detail = operation("search_components", {"query": "a\r\nb\x1b" + "x" * 200, "token": "private"})
+    assert detail.isprintable() and detail.endswith("...") and len(detail) < 80
+    assert "private" not in detail
+    assert operation("resolve_bom", {"lines": [{"reference": "private"}]}) == "resolve_bom lines=1"
+    assert resource_uri("oomp://components/AX?token=private") == "oomp://components/AX"
 
 
 def test_lan_authority():
@@ -113,12 +122,15 @@ def test_cli(parts):
     assert bad.returncode and "error" in json.loads(bad.stderr)
 
 
-def test_http(parts):
+def test_http(parts, tmp_path):
     with socket.socket() as sock:
         sock.bind(("127.0.0.1", 0))
         port = sock.getsockname()[1]
     base = f"http://127.0.0.1:{port}"
-    proc = subprocess.Popen(command(parts) + ["serve", "--host", "127.0.0.1", "--port", str(port)], cwd=HERE.parent)
+    console = tmp_path / "console.log"
+    with console.open("wb") as output:
+        proc = subprocess.Popen(command(parts) + ["serve", "--host", "127.0.0.1", "--port", str(port)],
+                                cwd=HERE.parent, stderr=output, stdout=output)
     try:
         deadline = time.monotonic() + 45
         while True:
@@ -140,6 +152,8 @@ def test_http(parts):
         headers = {"Content-Type": "application/json", "Origin": base}
         req = Request(call, b'{"identifier":"AX"}', headers)
         assert json.load(urlopen(req))["component"]["id"] == "chip_a"
+        search = Request(base + "/api/tools/search_components", b'{"query":"chip","limit":1}', headers)
+        assert json.load(urlopen(search))["total"] == 2
         for req, status in [
             (Request(call, b"{", headers), 400),
             (Request(call, b"{}", headers), 400),
@@ -153,3 +167,12 @@ def test_http(parts):
     finally:
         proc.terminate()
         proc.wait(timeout=15)
+    log = console.read_text(errors="replace")
+    assert log.count("MCP tools/call get_component identifier=ax -> found AX  [200, ") == 1
+    assert "MCP tools/call search_components limit=-1 -> tool error  [200," in log
+    assert "MCP resources/read oomp://components/chip_a -> ok" in log
+    assert "MCP subscriptions/listen -> MCP error" not in log
+    assert "POST /api/tools/search_components query=chip limit=1 -> 1/2 matches" in log
+    assert "POST /api/tools/get_component -> error  [400," in log
+    assert "GET /mcp -> error  [403," in log
+    assert "DO NOT EXPOSE" not in log and "HTTP/1.1" not in log

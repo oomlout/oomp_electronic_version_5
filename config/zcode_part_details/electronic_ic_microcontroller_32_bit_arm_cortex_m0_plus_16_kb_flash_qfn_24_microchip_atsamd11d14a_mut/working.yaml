@@ -1,0 +1,142 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 32_bit_arm_cortex_m0_plus_16_kb_flash
+taxonomy_5: qfn_24
+taxonomy_14: microchip
+taxonomy_15: atsamd11d14a_mut
+name_readable_override: Microchip ATSAMD11D14A-MUT SAM D11 Arm Cortex-M0+ 16 KB flash QFN-24
+manufacturer: Microchip
+part_number_manufacturer: ATSAMD11D14A-MUT
+part_number_jlcpcb: C2053596
+product_url: https://www.microchip.com/en-us/product/ATSAMD11D14
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/Atmel-42363-SAM-D11_Datasheet.pdf
+datasheet_note: Atmel 42363H SAM D11 PDF pp. 1–2, 6, 10, 904. https://www.lcsc.com/product-detail/C2053596.html
+  exact order photo queue/301_600/evidence/521/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_32_bit_arm_cortex_m0_plus_16_kb_flash_qfn_24_microchip_atsamd11d14a_mut
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: PA02
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: PA03
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: PA04
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: PA05
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: PA06
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PA07
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PA08/XIN
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: PA09/XOUT
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: PA10
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PA11
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PA14
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PA15
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: EP
+    type: passive
+  pin_24:
+    number: '24'
+    name: VDD
+    type: power_in
+  pin_23:
+    number: '23'
+    name: GND
+    type: power_in
+  pin_22:
+    number: '22'
+    name: PA25/USB_DP
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: PA24/USB_DM
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: PA31/SWDIO
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: PA30/SWCLK
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: PA28/~{RESET}
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: PA27
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PA23
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PA22
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PA17
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: PA16
+    type: bidirectional
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.85
+  maximum_height: 0.9
+  lead_pitch: 0.5
+  exposed_pad_side: 2.6
+electrical:
+  core: Arm Cortex-M0+ up to 48 MHz
+  memory: 16 KB flash and 4 KB SRAM
+  supply: 1.62 to 3.63 V subject to clock limits
+drawing_handoff:
+  package_reference: MUT QFN-24 tape and reel. Exclude WLCSP20 UUT, SOIC20 and non-USB SAM D10.
+  dimensions: 4 × 4 mm, 0.80–0.90 high, 2.45–2.75 exposed pad.
+  orientation: Pin 1 upper left. PA02 starts the left edge.
+  marking: LCSC C2053596 photo shows Atmel above SAMD11U, dot at upper left. Plain text approximation. Omit
+    trace and origin lines. PDF p. 6 confirms the order, not the print.
+  model_reference: KiCad QFN-24 with 2.6 EP resized to 0.85 mm high. Typography and lead ends illustrative.
+  land_pattern: Pitch 0.50. KiCad 0.825 × 0.25 at ±1.9375 vs bottom-side SparkFun 0.90 × 0.30 at ±2.05. Pin
+    25 maps 2.10 square unassigned EP with no paste layer. Review vs nominal 2.60 paddle.
+  board_evidence: LilyMini ProtoSnap U1 QFN24. Viewed from component side. 1 and 5/6/11/12 sew taps, 4 button,
+    7/8 crystal, 17 green, 18 reset, 19/20 red and blue shared with SWD, 21/22 USB DM/DP, 23 ground, 24 VDD.
+    Other GPIO open. Grade unspecified. EP has no electrical assignment in pinout.
+  assembly: Confirm EP net and stencil, shared SWD and RGB LED loading, USB rail limits and crystal load capacitors.

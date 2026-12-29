@@ -1,0 +1,131 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: rtd_converter
+taxonomy_5: tqfn_20
+taxonomy_14: analog_devices
+taxonomy_15: max31865atp_plus
+manufacturer: Analog Devices
+part_number_manufacturer: MAX31865ATP+
+name_readable_override: Analog Devices MAX31865ATP+ platinum RTD to digital converter TQFN-20
+product_url: https://www.analog.com/en/products/max31865.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31865.pdf
+datasheet_note: Maxim MAX31865 pp. 1–2, 8, 25. ADI 21-0140 AM pp. 1–2 package.pdf, 90-0010 C footprint.pdf
+  and Adafruit 3328-10 photo.jpg and 3648-11 reference.jpg in queue/301_600/evidence/560/.
+kicad:
+  symbol: Sensor_Temperature:MAX31865xTP
+  machine_solder: OOMP_Custom:electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: BIAS
+    type: output
+  pin_2:
+    number: '2'
+    name: REFIN+
+    type: input
+  pin_3:
+    number: '3'
+    name: REFIN-
+    type: input
+  pin_4:
+    number: '4'
+    name: ISENSOR
+    type: passive
+  pin_5:
+    number: '5'
+    name: FORCE+
+    type: output
+  pin_6:
+    number: '6'
+    name: FORCE2
+    type: input
+  pin_7:
+    number: '7'
+    name: RTDIN+
+    type: input
+  pin_8:
+    number: '8'
+    name: RTDIN-
+    type: input
+  pin_9:
+    number: '9'
+    name: FORCE-
+    type: passive
+  pin_10:
+    number: '10'
+    name: GND2
+    type: power_in
+  pin_11:
+    number: '11'
+    name: SDI
+    type: input
+  pin_12:
+    number: '12'
+    name: SCLK
+    type: input
+  pin_13:
+    number: '13'
+    name: ~{CS}
+    type: input
+  pin_14:
+    number: '14'
+    name: SDO
+    type: output
+  pin_15:
+    number: '15'
+    name: DGND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: GND1
+    type: power_in
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: ~{DRDY}
+    type: output
+  pin_19:
+    number: '19'
+    name: DVDD
+    type: power_in
+  pin_20:
+    number: '20'
+    name: VDD
+    type: power_in
+  pin_21:
+    number: '21'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.65
+  exposed_pad_length: 3.25
+  exposed_pad_width: 3.25
+electrical:
+  supply: 3.0–3.6 V analog and digital
+  temperature: −40 to +125 °C
+  interface: SPI
+  sensor: 2, 3 or 4 wire platinum RTD
+  reference_resistance: 350 ohm to 10 kohm
+drawing_handoff:
+  package_reference: T2055+5 TQFN. Exclude AAP SSOP. ATP+ selected, confirm packaging.
+  dimensions: 5 square, height 0.75 ±0.05, EP 3.25 ±0.1 and code-specific L 0.40 ±0.10, pitch 0.65.
+  orientation: Top view pin 1 lower left on bottom row by plus. Adafruit photos rotated clockwise to read.
+  marking: M31865 and lower left plus from both photos. Exclude date, lot and country of origin. p. 25 ordering
+    table.
+  model_reference: Drawing-based T2055+5 in place of missing 3.25 EP STEP. Chamfer per p. 1, edges and lettering
+    illustrative.
+  land_pattern: Maxim 90-0010 C 0.95 × 0.35 on 4.68 centres, 3.25 square EP. Matches Adafruit copper despite
+    QFN20_4MM_0.65MM name. Stock KiCad 0.825 × 0.30 on 4.875 centres differs. Proposed four paste windows at
+    64% total.
+  board_evidence: Adafruit U1. R1 430 or 4300 ohm 0.1% bridges 1/2 to 3/4. FORCE2 via SJ1. Pin 17 open. DVDD
+    bypass C1 and VDD via FB1 bypass C2. 10, 15, 16 and PAD grounded.
+  assembly: Ground EP21 to GND1. Tie FORCE2 to FORCE+ for three wires or ground otherwise. Check jumper, R1
+    and stencil before assembly.

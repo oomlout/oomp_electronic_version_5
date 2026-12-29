@@ -1,0 +1,65 @@
+taxonomy_2: switch
+taxonomy_3: dip_switch
+taxonomy_4: surface_mount
+taxonomy_5: spst_2_position
+taxonomy_6: recessed_actuator
+taxonomy_14: omron
+taxonomy_15: a6s_2101_h
+name_readable_override: Omron A6S-2101-H two-position surface-mount SPST DIP switch, flat actuator
+manufacturer: Omron
+part_number_manufacturer: A6S-2101-H
+part_number_jlcpcb: C2733296
+product_url: https://www.lcsc.com/product-detail/C2733296.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/6d5a1994373706d4889fd6470d5f46f6.pdf?productCode=C2733296
+datasheet_note: Omron A6S-H p.1 standard flat tube order, pp.2–3 rating and mechanical diagram. C2733296. DigiKey
+  A6S-2101-H photo. Proposed fit for generic two-pole positions.
+kicad:
+  symbol: Switch:SW_DIP_x02
+  machine_solder: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_Omron_A6S-210x_W8.9mm_P2.54mm
+pins:
+  pin_1:
+    number: '1'
+    name: 1OFF
+    type: passive
+  pin_2:
+    number: '2'
+    name: 2OFF
+    type: passive
+  pin_3:
+    number: '3'
+    name: 2ON
+    type: passive
+  pin_4:
+    number: '4'
+    name: 1ON
+    type: passive
+dimensions_mm:
+  length: 9.8
+  width: 6.02
+  height: 3.7
+  body_length: 6.2
+  body_height: 3.0
+  minimum_clearance: 0.7
+  pitch: 2.54
+electrical:
+  contact_form: 2 independent latching SPST
+  rated_load: 25 mA at 24 V DC resistive
+  minimum_load: 10 µA at 3.5 V DC
+  initial_contact_resistance_max_milliohm: 200
+  electrical_life_cycles_min: 1000
+  operating_temperature: −20 to +70 °C
+drawing_handoff:
+  package_reference: A6S-2101-H, flat actuator without tape. Two poles in tube format. See A6S-H pp.1 and 3.
+  dimensions: 6.20 × 6.02 × 3.0 housing, minimum 0.70 standoff. Illustrate at 3.70 seated. 9.8 span, 1.10 lead
+    width on 2.54 centres. Check actual mounted maximum.
+  orientation: Rotate printed ON edge to right in KiCad. Pole 1 is top pair 1–4. Pole 2 is bottom pair 2–3.
+    Each OFF pad and ON pad are the ends of a single switch.
+  marking: ON and digits 1 and 2 reproduced as separate pale geometry per DigiKey image and p.3. Both slides
+    illustrated off.
+  model_reference: Omron p.3 custom flat sliders and formed leads. KiCad switch STEP 3.10 overall omits required
+    clearance under 3 mm housing. Approximate openings and actuator travel.
+  land_pattern: KiCad Omron A6S-210x 1.5 × 1.1 pads spaced 8.90, 2.54 pitch per p.3. Use standard Switch SW_DIP_x02.
+  board_evidence: Both Adafruit SW1s have 2.0 × 1.1 lands at 8.8 row centres, covering recommended copper.
+    LTC4316 grounds both OFF ends. STEMMA Piezo Driver ties OFF to VIN and ON to EN1/EN2. Align by pad names.
+  assembly: Candidate only. Verify housing clearance, sealed versus unsealed requirements, low-current contact
+    suitability and switch settings before use. Do not wash this version.

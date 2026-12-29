@@ -27,6 +27,12 @@ On the local network, double-click [action_start_server_mcp.bat](../action_start
 
 After setup, you can also double-click [start_server.bat](start_server.bat) on Windows. Keep the window open. Stop a foreground server with Ctrl+C. Restart after changing function code. Changes to generated parts are picked up automatically. To use another port append `--port 5710` to `serve` and change client URLs accordingly. On macOS or Linux use `mcp_server/.venv/bin/python` in place of the Windows interpreter.
 
+The server console summarizes each HTTP request with the client address, operation, selected arguments, outcome, HTTP status and elapsed time. A search shows the number returned and the total matches. A tool error can still have HTTP status 200. Search terms and identifiers are visible in the console. BOM requests show counts only.
+
+```text
+127.0.0.1  MCP tools/call search_components query=resistor limit=5 -> 5/42 matches  [200, 8 ms]
+```
+
 ### Troubleshoot access from another device
 
 Open `http://127.0.0.1:8899/health` on the server machine first. If it fails, check that the process is still running and start it if needed. Then open `http://<server-ip>:8899/health` from the other device using the current Wi-Fi IPv4 address. Use plain HTTP. A successful check on the server itself does not test inbound firewall rules.

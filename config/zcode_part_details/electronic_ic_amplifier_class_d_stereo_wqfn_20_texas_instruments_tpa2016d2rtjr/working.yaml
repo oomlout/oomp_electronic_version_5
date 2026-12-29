@@ -1,0 +1,128 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: class_d_stereo
+taxonomy_5: wqfn_20
+taxonomy_14: texas_instruments
+taxonomy_15: tpa2016d2rtjr
+name_readable_override: Texas Instruments TPA2016D2RTJR stereo class D audio amplifier with AGC, DRC and I²C
+manufacturer: Texas Instruments
+part_number_manufacturer: TPA2016D2RTJR
+product_url: https://www.ti.com/product/TPA2016D2
+datasheet_url: https://www.ti.com/lit/ds/symlink/tpa2016d2.pdf?ts=1798457235103
+datasheet_note: TI SLOS524E. RTJ p. 4, limits p. 5, layout p. 35, reel and marking p. 38, RTJ0020D pp. 47–49.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_amplifier_class_d_stereo_wqfn_20_texas_instruments_tpa2016d2rtjr
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: INL+
+    type: input
+  pin_2:
+    number: '2'
+    name: INL-
+    type: input
+  pin_15:
+    number: '15'
+    name: INR+
+    type: input
+  pin_14:
+    number: '14'
+    name: INR-
+    type: input
+  pin_17:
+    number: '17'
+    name: SCL
+    type: input
+  pin_19:
+    number: '19'
+    name: SDA
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: SDZ
+    type: input
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: AGND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: PGND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: AVDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: PVDDL
+    type: power_in
+  pin_5:
+    number: '5'
+    name: PVDDL
+    type: power_in
+  pin_11:
+    number: '11'
+    name: PVDDR
+    type: power_in
+  pin_12:
+    number: '12'
+    name: PVDDR
+    type: power_in
+  pin_6:
+    number: '6'
+    name: OUTL+
+    type: output
+  pin_7:
+    number: '7'
+    name: OUTL-
+    type: output
+  pin_10:
+    number: '10'
+    name: OUTR+
+    type: output
+  pin_9:
+    number: '9'
+    name: OUTR-
+    type: output
+  pin_21:
+    number: '21'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_width: 2.7
+  exposed_pad_length: 2.7
+electrical:
+  supply: 2.5–5.5 V, connect PVDDL, PVDDR and AVDD to same supply
+  power: Per channel at 5 V, 10% THD+N, 2.8 W into 4 Ω or 1.7 W into 8 Ω
+  temperature: -40 to +85 °C
+  gain: -28 to +30 dB
+  control: I²C optional, SDZ active low shutdown
+drawing_handoff:
+  package_reference: RTJ0020D WQFN 20 plus thermal pad, NiPdAu, 3000 per reel. Exclude YZH DSBGA.
+  dimensions: 4.0 ±0.1 square, 0.8 maximum, 2.7 ±0.1 thermal pad, 0.5 pitch.
+  orientation: Pin 1 INL+ upper left, pad 21 underneath. Terminals 16 and 20 blank on TI drawing and open on
+    both source boards.
+  marking: Page 38 RTJR fixed lines TPA above 2016D2. Omit production codes and logo. Location illustrative.
+  model_reference: KiCad WQFN-20 4 × 4 × 0.8 mm EP2.7. Use WQFN STEP explicitly as generic QFN footprint model
+    path is absent locally.
+  land_pattern: KiCad lands 0.80 × 0.25 centres ±1.95, TI example 0.60 × 0.24 centres ±1.90. 2.70 square exposed
+    pad 21. See p. 49 for stencil.
+  board_evidence: Rank 390. Both match the 20 signals and ground EP. P$21 2.50 and rows ±1.965, review smaller
+    thermal contact and AGND link. Rotated PAD 2.70 and rows ±2.10, review longer lands. 16 and 20 open, SDZ
+    18 and SDA 19.
+  assembly: Solder pad 21. Review ground connection, thermal path, NCs, paste coverage and decoupling. Do not
+    ground bridge outputs.

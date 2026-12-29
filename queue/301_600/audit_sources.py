@@ -34,7 +34,19 @@ def records():
 
 if __name__ == "__main__":
     items = records()
-    with (HERE / "references.csv").open("w", encoding="utf8", newline="") as stream:
+    output = HERE / "references.csv"
+    # Keep the earlier evidence intact if a partial checkout loses matches.
+    # Never present earlier hash checks as results of a new audit.
+    if output.exists():
+        with output.open(encoding="utf8", newline="") as stream:
+            previous = {(r["board"], r["reference"]): r for r in csv.DictReader(stream)}
+        lost = [(r["board"], r["reference"], col)
+                for r in items for col in ("board_hash", "schematic_hash", "converted_hash")
+                if previous[r["board"], r["reference"]][col] == "match" and r[col] != "match"]
+        if lost:
+            output = HERE / "references_current.csv"
+            print(f"Warning: {len(lost)} previous hash matches unavailable. Kept prior audit. See {output.name}")
+    with output.open("w", encoding="utf8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=items[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(items)

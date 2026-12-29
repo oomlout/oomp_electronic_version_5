@@ -1,0 +1,104 @@
+taxonomy_2: display
+taxonomy_3: led_bar_graph
+taxonomy_4: 12_segment
+taxonomy_5: red_green
+taxonomy_6: common_cathode
+taxonomy_14: lucky_light
+taxonomy_15: kwl_r1230cdugb
+manufacturer: Lucky Light
+part_number_manufacturer: KWL-R1230CDUGB
+name_readable_override: Lucky Light KWL-R1230CDUGB 12-segment common-cathode red and green LED bar graph
+product_url: https://www.adafruit.com/product/1719
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/KWL-R1230XDUGB.pdf
+datasheet_note: Lucky Light W123010A/BEG V.2 pp. 2–4. C common cathode. Adafruit 1719 and kit 1721. Exclude
+  A common anode.
+kicad:
+  symbol: OOMP_Custom:electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb
+  machine_solder: OOMP_Custom:electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: K_ABCD
+    type: passive
+  pin_2:
+    number: '2'
+    name: R_AEI
+    type: passive
+  pin_3:
+    number: '3'
+    name: R_BFJ
+    type: passive
+  pin_4:
+    number: '4'
+    name: R_CGK
+    type: passive
+  pin_5:
+    number: '5'
+    name: R_DHL
+    type: passive
+  pin_6:
+    number: '6'
+    name: K_EFGH
+    type: passive
+  pin_7:
+    number: '7'
+    name: K_IJKL
+    type: passive
+  pin_8:
+    number: '8'
+    name: K_IJKL
+    type: passive
+  pin_9:
+    number: '9'
+    name: K_EFGH
+    type: passive
+  pin_10:
+    number: '10'
+    name: G_DHL
+    type: passive
+  pin_11:
+    number: '11'
+    name: G_CGK
+    type: passive
+  pin_12:
+    number: '12'
+    name: G_BFJ
+    type: passive
+  pin_13:
+    number: '13'
+    name: G_AEI
+    type: passive
+  pin_14:
+    number: '14'
+    name: K_ABCD
+    type: passive
+dimensions_mm:
+  length: 30.4
+  width: 10.1
+  height: 14.3
+  body_height: 8.0
+  terminal_length: 6.3
+  pitch: 2.54
+  row_pitch: 7.42
+electrical:
+  configuration: Common cathode pairs 1/14 A-D, 6/9 E-H, 7/8 I-L. Red 2/3/4/5, yellow-green 13/12/11/10.
+  peak_wavelength: Red 660 nm and yellow-green 575 nm
+  forward_voltage: 20 mA red 1.8 V typ 2.4 max, green 2.2 V typ 2.8 max
+  absolute_maximum: 25 mA at 25 C, derate 0.4 mA/C above 25 C. 100 mA peak only 1/10 duty and 0.1 ms.
+drawing_handoff:
+  package_reference: 14 round leads and twelve bicolour bars A–L. Full part named by both reference values.
+  dimensions: Use drawing 30.4 x 10.1 x 8.0, leads 6.3 ±0.5 rather than rounded vendor listing 30 x 10 x 7.
+    Bars 1.74 wide.
+  orientation: Pin 1 lower left with side legend in front and chamfer by segment A. Pin 14 opposite pin 1.
+  marking: Side print Luckylight and KWL-R1230CDUGB per https://cdn-shop.adafruit.com/970x728/1719-04.jpg .
+    Omit third variable line. No text on top.
+  model_reference: Drawing p. 3 with black face and white diffusers as photographed, off. Window height, chamfer
+    and foot recess estimated.
+  land_pattern: Centre 14 holes on 2.54 by 7.42, diameter 0.5 leads. Use 0.8 drill and 1.68 land based on source,
+    confirm tolerance.
+  board_evidence: Both boards sites use common pins 1,6,7 and leave redundant common pins 14,9,8 open. Original
+    rotated clockwise, 7.20 rows with 0.10 stagger vs 7.42 aligned. BL-AR12Z3010 footprint name does not establish
+    equivalence.
+  assembly: Check row fit and clearance before placement. Maintain paired cathode nets, verify multiplex drive,
+    colour order and current limit each channel.

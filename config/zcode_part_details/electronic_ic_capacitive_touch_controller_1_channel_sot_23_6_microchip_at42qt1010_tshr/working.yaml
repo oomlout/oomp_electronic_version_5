@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: capacitive_touch_controller
+taxonomy_4: 1_channel
+taxonomy_5: sot_23_6
+taxonomy_14: microchip
+taxonomy_15: at42qt1010_tshr
+name_readable_override: Microchip AT42QT1010-TSHR single key momentary touch controller SOT-23-6
+manufacturer: Microchip
+part_number_manufacturer: AT42QT1010-TSHR
+product_url: https://www.microchip.com/en-us/product/AT42QT1010
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/40001946A.pdf
+datasheet_note: Microchip DS40001946A pp. 1–2, 5–6, 21, 23.
+kicad:
+  symbol: Sensor_Touch:AT42QT1010-TSHR
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: OUT
+    type: output
+  pin_2:
+    number: '2'
+    name: VSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: SNSK
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SNS
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SYNC
+    type: input
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 1.45
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  lead_pitch: 0.95
+electrical:
+  supply: 1.8 to 5.5 V
+  function: Single key QTouch momentary touch
+  mode_input: SYNC
+drawing_handoff:
+  package_reference: TSHR six leads, 6ST1 B. Exclude eight pad MAH package.
+  dimensions: Body 2.8–3.0 × 1.5–1.75, lead span 2.6–3.0. Model uses 1.45 maximum height.
+  orientation: OUT pin 1 lower left with code horizontal. KiCad pad 1 upper left.
+  marking: Section 5.7.1 shows 1010. Omit alternate sample legend, trace and date fields.
+  model_reference: KiCad SOT-23-6 scaled to maximum height. Ink position and index illustrative.
+  land_pattern: KiCad pads 1.325 × 0.60 on 2.275 row centres vs Adafruit 1.2 × 0.55 on 2.6. Same 0.95 pitch.
+    Review solder toe.
+  board_evidence: Adafruit AT42QT1010 breakout U1. Pins 1 OUT, 2 GND, 3/4 sense pair, 5 VDD. SYNC tied to VDD
+    selects Fast mode per p. 10. TSHR selected from §5.8.
+  assembly: SYNC tied to VDD selects Fast mode per p. 10. Keep high impedance sense traces short and clear
+    of switching nets.

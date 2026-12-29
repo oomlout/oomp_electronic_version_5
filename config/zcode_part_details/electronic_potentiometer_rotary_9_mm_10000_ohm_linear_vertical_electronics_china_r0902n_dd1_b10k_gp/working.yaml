@@ -1,0 +1,70 @@
+taxonomy_2: potentiometer
+taxonomy_3: rotary
+taxonomy_4: 9_mm
+taxonomy_5: 10000_ohm
+taxonomy_6: linear
+taxonomy_7: vertical
+taxonomy_14: electronics_china
+taxonomy_15: r0902n_dd1_b10k_gp
+name_readable_override: ECC R0902N-DD1-B10K-GP 10 kΩ linear vertical potentiometer, 30 mm D shaft
+manufacturer: Electronics China
+part_number_manufacturer: R0902N-DD1-B10K-GP
+product_url: https://www.sparkfun.com/rotary-potentiometer-linear-10k-ohm.html
+datasheet_url: https://cdn.sparkfun.com/assets/b/3/2/7/f/01_ECC-_R0901N_R0902N-Rotary_Potentiometers-2022-S.pdf
+datasheet_note: SparkFun COM-09288 Features & Specs names exact ECC model. 2022 R0901N/R0902N p2 and p4 cover
+  mechanical options. Earlier Panasonic EVUE/EVUF link does not identify this order.
+kicad:
+  symbol: OOMP_Custom:electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp
+  machine_solder: Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+pins:
+  pin_1:
+    number: '1'
+    name: End_1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Wiper
+    type: passive
+  pin_3:
+    number: '3'
+    name: End_3
+    type: passive
+  pin_MP:
+    number: MP
+    name: Frame
+    type: passive
+dimensions_mm:
+  length: 9.8
+  width: 12.75
+  height: 33.8
+  body_height: 6.8
+  shaft_diameter: 6.0
+  shaft_height_from_board: 30.0
+  flat_length: 12.0
+  across_flat: 4.5
+  pitch: 2.5
+  terminal_length: 3.1
+  tab_length: 3.8
+  mount_spacing: 8.8
+electrical:
+  resistance_ohm: 10000
+  taper: Linear (B10K)
+  rating_note: EAGLE calls for 0.05 W and ±20%. The ECC drawing does not state these limits. Confirm with supplier.
+drawing_handoff:
+  package_reference: R0902N-D D1 vertical snap-in. D selects the F type shaft with L30 and F12. R0902N collar
+    per p2. SparkFun SKU specifies B10K-GP.
+  dimensions: 9.8 wide × 6.8 mm body height, shaft top 30 ±0.5 above board, Ø6 with 4.5 mm remaining at flat.
+    Depth 12.75 approximate with leads. Snap legs 3.8 below board.
+  orientation: Leads along bottom in model, assumed 1,2,3 left to right. Wiper 2 per circuit p4. Rotate model
+    clockwise for KiCad. Outer ends and CW sense require sample confirmation.
+  marking: No text visible on COM-09288 top and side. Leave blank. Family underside photos p1 show markings
+    for other resistance values only.
+  model_reference: ECC 2022 p2 bottom option and p4 dimensions, SparkFun photo. Blue case and black D shaft.
+    Flat angle, snap spring profiles, bends and rivets approximate.
+  land_pattern: Three Ø1.0 at pitch 2.5. Tab centres ±4.4 derived from 10.6 outside minus 1.8 slot width, row
+    offset 7. Reuse KiCad RK09K geometry with oval MP drills in place of rectangular 1.8 × 2.1 openings.
+  board_evidence: 'Digital Load VR1 RES-09177 explicitly names COM-09288. POT-PTH-ALPS is a footprint name.
+    Current SKU identifies ECC, original supply unknown. Rotate KiCad 180°: P$1 VDDIOC to 1, P$2 N$15 to 2,
+    P$3 GND to 3. Both frame pads isolated.'
+  assembly: Hold assembly pending power and tolerance confirmation, wiper direction, clearance for 30 mm shaft
+    and snap retention in Ø2.0 board holes. Confirm two common MP tabs are safe on isolated pads.

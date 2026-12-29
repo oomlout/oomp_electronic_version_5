@@ -1,0 +1,64 @@
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: 4_mm
+taxonomy_5: 10000_ohm
+taxonomy_14: bourns
+taxonomy_15: 3314j_1_103e
+name_readable_override: Bourns 3314J-1-103E 10 kΩ single-turn cermet trimmer, top adjustment
+manufacturer: Bourns
+part_number_manufacturer: 3314J-1-103E
+part_number_jlcpcb: C36376
+product_url: https://www.lcsc.com/product-detail/C36376.html
+datasheet_url: https://www.bourns.com/docs/Product-Datasheets/3314.pdf
+datasheet_note: Bourns 3314 Rev 07/24 pp. 1–2, 4, 6. J hooks, -1 single slot, E embossed tape 500 per 7 inch
+  reel. Exclude cross slot -2, reverse markings and gull wing.
+kicad:
+  symbol: Device:R_Potentiometer
+  machine_solder: OOMP_Custom:electronic_potentiometer_trimmer_4_mm_10000_ohm_bourns_3314j_1_103e
+pins:
+  pin_1:
+    number: '1'
+    name: CCW
+    type: passive
+  pin_2:
+    number: '2'
+    name: Wiper
+    type: passive
+  pin_3:
+    number: '3'
+    name: CW
+    type: passive
+dimensions_mm:
+  length: 4.5
+  width: 5.0
+  height: 2.55
+  body_width: 4.5
+  lead_pitch: 2.35
+  slot_depth: 0.51
+electrical:
+  resistance_ohm: 10000
+  tolerance: ±20%
+  power: 0.25 W at 70 °C derate to zero at 125 °C
+  voltage: 300 V family ceiling subject to power rating. At 10 kΩ nominal and 0.25 W the full-track limit is
+    50 V.
+  temperature: −55 to +125 °C
+  temperature_coefficient: ±100 ppm/°C
+  adjustment: 210° electrical, 240° mechanical
+drawing_handoff:
+  package_reference: 3314J-1 standard top marking. MSL 1.
+  dimensions: 4.5 mm square housing, 5.0 over J leads, 2.55 tall. Terminal widths 0.80 and 1.30. Adjustment
+    slot 2.45 x 0.51 x 0.51.
+  orientation: P. 1 top view. Wiper 2 at top, 3 lower left, 1 lower right. Clockwise moves toward 3 per p.
+    4.
+  marking: Bourns p. 2 marking specification and p. 6 resistance table confirm 103 at 10 kΩ. LCSC C36376 adjustment-side
+    photo shows 103 lower left with wiper above. Exclude brand graphic and changing date characters.
+  model_reference: Drawing pp. 1–2. Single slot with circular recesses. KiCad 3314J STEP confirms 4.5 x 5 and
+    single slot, its wiper is at bottom. Formed leads, lid clips, materials and index marks illustrative. Light
+    housing and cream rotor from C36376 photos.
+  land_pattern: P. 1 pads centred at (1.15,2), (0,-2), (-1.15,2). Ends 1.30 x 2, wiper 2 square. KiCad Potentiometer_Bourns_3314J_Vertical
+    swaps ends after 180 degree rotation. Use custom.
+  board_evidence: Six Adafruit RTRIM3314J sites. Original EAGLE files all have pad 1 lower right, pad 3 lower
+    left and wiper 2 above. End centres ±1.20 instead of ±1.15, wiper Y −1.90 instead of −2.00. Pin 3 grounded
+    on A4988 and two LCD sites, pin 1 grounded on audio, STSPIN220 and TMC2209.
+  assembly: Check land overlap, clearance for adjustment, tolerance and the direction of increasing current
+    or contrast on each board. Verify safe motor current before energising. Single-slot E order is a candidate.

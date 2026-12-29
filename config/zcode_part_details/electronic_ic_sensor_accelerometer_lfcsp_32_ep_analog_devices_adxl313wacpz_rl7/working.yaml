@@ -1,0 +1,175 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lfcsp_32_ep
+taxonomy_14: analog_devices
+taxonomy_15: adxl313wacpz_rl7
+name_readable_override: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer, LFCSP-32
+manufacturer: Analog Devices
+part_number_manufacturer: ADXL313WACPZ-RL7
+product_url: https://www.analog.com/en/products/adxl313.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL313.pdf
+datasheet_note: Analog Devices ADXL313 Rev. D pp. 1, 6 and 29. CP-32-17, selected 1000-piece RL7 reel.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7
+  machine_solder: Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+pins:
+  pin_5:
+    number: '5'
+    name: VS
+    type: power_in
+  pin_31:
+    number: '31'
+    name: VDD_IO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: ~{CS}
+    type: input
+  pin_23:
+    number: '23'
+    name: SDO/ALT_ADDRESS
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: SDA/SDI/SDIO
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: SCL/SCLK
+    type: input
+  pin_20:
+    number: '20'
+    name: INT1
+    type: output
+  pin_21:
+    number: '21'
+    name: INT2
+    type: output
+  pin_2:
+    number: '2'
+    name: RESERVED
+    type: passive
+  pin_7:
+    number: '7'
+    name: RESERVED
+    type: no_connect
+  pin_22:
+    number: '22'
+    name: RESERVED
+    type: passive
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_33:
+    number: '33'
+    name: EP_GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: NC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: NC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: NC
+    type: no_connect
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_27:
+    number: '27'
+    name: NC
+    type: no_connect
+  pin_28:
+    number: '28'
+    name: NC
+    type: no_connect
+  pin_29:
+    number: '29'
+    name: NC
+    type: no_connect
+  pin_30:
+    number: '30'
+    name: NC
+    type: no_connect
+  pin_32:
+    number: '32'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 1.45
+  lead_pitch: 0.5
+  exposed_pad: 3.6
+electrical:
+  supply: 2.0–3.6 V
+  temperature: -40 to +105 C
+  interface: SPI or I2C
+  range: ±0.5, ±1, ±2 or ±4 g
+drawing_handoff:
+  package_reference: CP-32-17 thick quad. RL is a separate 4000-piece reel.
+  dimensions: Fig. 30 body 5.00 ±0.10 square, EP 3.60 ±0.10, height nominal 1.45 ±0.10. Ordering table lists
+    1.55 maximum.
+  orientation: SparkFun SEN-17241 image 03 rotated clockwise places the dot at top left. Read 313 horizontally.
+  marking: https://www.sparkfun.com/media/catalog/product/1/7/17241-SparkFun_3-Axis_Digital_Accelerometer_Breakout_-_ADXL313__Qwiic_03.jpg
+    . Use clear 313 line only. Omit prefix, logo and production codes. Fig. 30 shows index.
+  model_reference: Fig. 30 geometry. Omit small EP relief and approximate index. Stock KiCad STEP is only 0.81
+    high.
+  land_pattern: Fig. 31 and SparkFun copper 0.57 x 0.30 at ±2.385, EP 3.60. KiCad 0.875 x 0.25 at ±2.4375 and
+    3.60 EP. Same numbering and pitch, review stencil before changing pattern.
+  board_evidence: SparkFun SEN-17241 U1 IC-15318. 1/3/4/EP GND, VS and VDD_IO share N$3. 6 CS, 20/21 interrupts,
+    23/24/26 bus. Reserved positions open. Source 32 RESERVED correctly open under Rev D NC rule. EPAD maps
+    to 33. Reel unspecified.
+  assembly: Ground and solder EP. Leave 7 and NCs open. 2 open or VS, 22 open or GND. Review accelerometer
+    mounting stress, axis directions, VDDIO and SPI/I2C strapping.

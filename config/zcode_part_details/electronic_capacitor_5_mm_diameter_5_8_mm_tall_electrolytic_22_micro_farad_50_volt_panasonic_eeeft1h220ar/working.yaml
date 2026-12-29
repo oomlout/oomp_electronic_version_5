@@ -1,0 +1,60 @@
+taxonomy_2: capacitor
+taxonomy_3: 5_mm_diameter
+taxonomy_4: 5_8_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 22_micro_farad
+taxonomy_7: 50_volt
+taxonomy_14: panasonic
+taxonomy_15: eeeft1h220ar
+name_readable_override: Panasonic EEEFT1H220AR 22 µF 50 V FT series C case surface mount aluminum electrolytic
+  capacitor
+manufacturer: Panasonic
+part_number_manufacturer: EEEFT1H220AR
+part_number_jlcpcb: C336246
+product_url: https://www.lcsc.com/product-detail/C336246.html
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+datasheet_note: Panasonic FT type V catalogue pp. 55 and 56. Case C, 50 V, 22 µF, AR order on p. 56. Reused
+  the family PDF from rank 18. Exact LCSC C336246 photo in queue/601_1100/evidence/697/photo.jpg.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_SMD:CP_Elec_5x5.8
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  diameter: 5
+  height: 5.8
+  base_length: 5.3
+  base_width: 5.3
+  terminal_span_max: 6.5
+  lead_width: 0.65
+  terminal_gap: 1.5
+electrical:
+  capacitance: 22 µF ±20% at 120 Hz and 20 °C
+  voltage: 50 V DC
+  ripple_current: 165 mA RMS at 100 kHz and 105 °C
+  esr: 0.88 Ω at 100 kHz and 20 °C
+  dissipation_factor: 0.10 at 120 Hz and 20 °C
+  temperature: −55 to +105 °C
+  endurance: 2000 hours at 105 °C
+drawing_handoff:
+  package_reference: SMD FT type V size C, 50 V 22 µF row.
+  dimensions: Diameter 5 ±0.5 mm, height 5.8 ±0.3 mm. Base 5.3 ±0.2 mm square, terminal span 6.5 mm maximum.
+  orientation: KiCad pad 1 positive left, 2 negative right. Rotate print example 180° to keep the negative
+    bar aligned with pad 2.
+  marking: P. 55 and C336246 photo show 22 above H FT. H codes 50 V. Omit the variable lot line. Approximate
+    black print spacing.
+  model_reference: KiCad CP_Elec_5x5.8 native scale. Print on the flat metal top to the left of the negative
+    sector.
+  land_pattern: KiCad 3 × 1.6 lands at 4.4 mm centres. PANASONIC_C positive on right, rotate KiCad 180° locally.
+    Both boards have 2.60 × 1.40 pads on 4.10 centres. Check toe overlap.
+  board_evidence: Adafruit A4988 and TMC2209 C4 both connect VMOTOR to GND. EAGLE places both at R90 with a
+    separate ROT 180 attribute. Use the nets and physical pad positions for polarity. The fitted MPN is unknown.
+  assembly: Check motor regeneration peaks against 50 V, ripple heating and 6.1 mm height. FT high-temperature
+    reflow group (5). The standard FK 22 µF 50 V P part is a larger D case.

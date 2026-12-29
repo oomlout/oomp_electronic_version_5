@@ -1,0 +1,60 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_14: microchip
+taxonomy_15: mcp1824t_3302e_ot
+name_readable_override: Microchip MCP1824T-3302E/OT fixed 3.3 V 300 mA low-dropout regulator with power good
+manufacturer: Microchip
+part_number_manufacturer: MCP1824T-3302E/OT
+product_url: https://www.microchip.com/en-us/product/MCP1824
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1824-Data-Sheet-DS20002070.pdf
+datasheet_note: Microchip MCP1824/MCP1824S DS20002070B pp. 1–2, 17, 24–27, 37. OT Rev H, fixed 3.3 V.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mcp1824t_3302e_ot
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: ~{SHDN}
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: PWRGD
+    type: open_collector
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 1.45
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  lead_pitch: 0.95
+electrical:
+  input: 2.1 to 6.0 V device range. Allow dropout above 3.3 V.
+  output: 3.3 V fixed, 300 mA subject to thermal limits
+  dropout: 200 mV typical at 300 mA
+  power_good: Open drain, 92 percent typical threshold
+drawing_handoff:
+  package_reference: OT 5-lead SOT-23 fixed. Exclude ADJ with feedback at 4 and three-pin MCP1824S.
+  dimensions: 2.90 × 1.60 moulding, 2.80 span, 1.45 maximum height. C04-091-OT.
+  orientation: Pin 1 lower left with three leads down and readable code.
+  marking: P. 24 exact US prefix. Omit variable NN trace characters. UL25 illustrates another voltage.
+  model_reference: KiCad SOT-23-5 with height scaled to 1.45 mm. Lead bends and print placement illustrative.
+  land_pattern: 0.95 pitch. Microchip C04-2091-OT 1.10 × 0.60 at 2.80 row centres. Adafruit 1.20 × 0.55 at
+    2.6002 vs KiCad 1.325 × 0.60 at 2.275. Confirm toe fillets.
+  board_evidence: Sharp Memory Display U2 exact MPN. 1 and 3 VIN, 2 ground, 4 unused PWRGD, 5 3.3V. C4 input,
+    C3 and C5 output. No EP.
+  assembly: Allow input headroom. Provide 1 uF minimum effective output capacitance. Pull up open-drain PWRGD
+    if used. Verify dissipation at maximum input voltage.

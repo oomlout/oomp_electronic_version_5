@@ -1,0 +1,220 @@
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_14: espressif
+taxonomy_15: esp32_s2_wroom
+manufacturer: Espressif
+part_number_manufacturer: ESP32-S2-WROOM
+name_readable_override: Espressif ESP32-S2-WROOM 4 MB Wi-Fi module with PCB antenna (EOL)
+product_url: https://www.sparkfun.com/products/17743
+datasheet_url: https://documentation.espressif.com/esp32-s2-wroom_esp32-s2-wroom-i_datasheet_en.pdf
+datasheet_note: Espressif ESP32-S2-WROOM & WROOM-I v1.5 pp. 3, 9–11, 14, 23, 25. Table 1 EOL PCB antenna variant.
+  Only 4 MB. SparkFun 17743 upstream document.
+kicad:
+  symbol: OOMP_Custom:electronic_module_wifi_espressif_esp32_s2_wroom
+  machine_solder: OOMP_Custom:electronic_module_wifi_espressif_esp32_s2_wroom
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: 3V3
+    type: power_in
+  pin_3:
+    number: '3'
+    name: IO0
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: IO1
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: IO2
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: IO3
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: IO4
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: IO5
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: IO6
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: IO7
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: IO8
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: IO9
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: IO10
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: IO11
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: IO12
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: IO13
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: IO14
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: IO15
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: IO16
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: IO17
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: IO18
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: IO19
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: IO20
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: IO21
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: IO26
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: GND
+    type: power_in
+  pin_27:
+    number: '27'
+    name: IO33
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: IO34
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: IO35
+    type: bidirectional
+  pin_30:
+    number: '30'
+    name: IO36
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: IO37
+    type: bidirectional
+  pin_32:
+    number: '32'
+    name: IO38
+    type: bidirectional
+  pin_33:
+    number: '33'
+    name: IO39
+    type: bidirectional
+  pin_34:
+    number: '34'
+    name: IO40
+    type: bidirectional
+  pin_35:
+    number: '35'
+    name: IO41
+    type: bidirectional
+  pin_36:
+    number: '36'
+    name: IO42
+    type: bidirectional
+  pin_37:
+    number: '37'
+    name: TXD0/IO43
+    type: bidirectional
+  pin_38:
+    number: '38'
+    name: RXD0/IO44
+    type: bidirectional
+  pin_39:
+    number: '39'
+    name: IO45
+    type: bidirectional
+  pin_40:
+    number: '40'
+    name: IO46
+    type: input
+  pin_41:
+    number: '41'
+    name: EN
+    type: input
+  pin_42:
+    number: '42'
+    name: GND
+    type: power_in
+  pin_43:
+    number: '43'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 18.0
+  width: 31.0
+  height: 3.3
+  pitch: 1.5
+  pcb_thickness: 0.8
+  castellation_diameter: 0.55
+electrical:
+  supply: 3.0–3.6 V, supply capacity at least 500 mA
+  temperature: -40 to +85 C
+  radio: 2.4 GHz 802.11 b/g/n PCB antenna
+  flash: 4 MB external SPI
+  usb: GPIO19 D- and GPIO20 D+
+  lifecycle: End of life
+drawing_handoff:
+  package_reference: PCB antenna, 42 edge contacts. Number 43 assigned locally for nine exposed grounds. Exclude
+    WROOM-I and WROVER.
+  dimensions: Fig. 8, 18 x 31 ±0.2 mm, height 3.3 ±0.15. PCB 0.8. Cover 15.84 x 22.9.
+  orientation: Antenna up, pin 1 upper left below antenna, EN on 41. Exposed ground left of centre in top view.
+  marking: ESP32-S2-WROOM per https://cdn.sparkfun.com//assets/parts/1/6/8/6/2/17743-SparkFun_Thing_Plus_-_ESP32-S2_WROOM-01.jpg
+    . Omit lot, logo, approval marks and matrix.
+  model_reference: Fig. 8 stepped lid, antenna, plated castellations and ground array. Trace profile, RF passives,
+    finish and lettering placement approximate. No installed S2 WROOM STEP.
+  land_pattern: Fig. 10, 42 lands 0.9 x 1.5 at 1.5 pitch. Rows 17.5 apart. Nine 1 mm ground squares at 1.5
+    pitch. Top copper exclusion across 6.22 mm antenna section. WROVER footprint uses solid exposed pad and
+    different alignment.
+  board_evidence: U1 on SparkFun 17743 matches GPIO and USB, strapping, power and UART. GNDEP0–8 map to ground
+    43. Rotated original uses 16.49 row spacing, 1.1 ground squares and displaced array. Source library description
+    incorrectly says ESP-WROOM-32D. Redesign only.
+  assembly: EOL. Verify sourcing, EN timing, straps GPIO0/45/46, thermal vias and paste. Place antenna over
+    board edge or set all-layer antenna clearance per Espressif design guidance. Footprint only excludes front
+    copper.

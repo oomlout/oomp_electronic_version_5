@@ -1,0 +1,62 @@
+taxonomy_2: motor
+taxonomy_3: vibration_coin
+taxonomy_4: 10_mm
+taxonomy_5: 3_volt
+taxonomy_14: yuesui
+taxonomy_15: b1034_fl45_00_015
+name_readable_override: Yuesui B1034.FL45-00-015 3 V 10 mm coin vibration motor with adhesive and wire leads
+manufacturer: Zhejiang Yuesui Electron
+part_number_manufacturer: B1034.FL45-00-015
+product_url: https://www.sparkfun.com/vibration-motor.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Robotics/B1034.FL45-00-015.pdf
+datasheet_note: Yuesui specification dated 2016-01-12 pp.4–5 and outline p.12 via SparkFun ROB-08449. Both
+  EAGLE libraries cite ROB-08449. Use specified 2.3 V operating minimum over retailer 2 V summary.
+kicad:
+  symbol: Motor:Motor_DC
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 23.28
+  width: 30.35124
+  height: 3.55
+  diameter: 10.0
+  housing_height: 3.4
+  adhesive_thickness: 0.15
+  strain_relief: 2.0
+  lead_length: 45.0
+  strip_length: 6.0
+electrical:
+  motor: Single phase four-pole permanent magnet, coreless coil and commutator
+  rated_voltage_v: 3.0
+  operating_voltage: 2.3–3.6 V DC
+  starting_voltage_v: 2.0
+  rated_current_ma_max: 60
+  speed: 13000 ±3000 rpm
+  resistance: 33/65 Ω ±20% as printed, verify rotor position and lot
+  operating_temperature: −30 to +60 °C
+drawing_handoff:
+  package_reference: Yuesui Ø10 coin vibration motor, p.12 adhesive mount, AWG32 UL1571 insulated leads.
+  dimensions: Can Ø10 ±0.1 × 3.4 ±0.1, sticker 0.15, relief extends 2. Leads 45 ±2 including 6 ±1 stripped.
+    Overall length and width refer to illustrative bent display pose only.
+  orientation: With leads down the drawing and SparkFun photo show red left and blue right. Use conventional
+    red to 1 (+), blue to 2 (−). Confirm polarity before trimming, p.12 only assigns colours.
+  marking: SparkFun ROB-08449 shows a plain metal lid with centre indentation. No readable legend. Adhesive
+    liner omitted.
+  model_reference: Envelope per p.12. Show wires in nested U bends preserving nominal length. Relief, seam,
+    dimple, adhesive diameter, wire gauges including insulation and routing are illustrative. Moving mass fully
+    enclosed.
+  land_pattern: Symbol only. Adhesive mount plus soldered flying leads. Legacy VIBE-MOTOR-10MM-SMD pads are
+    board-specific wire terminations at x ±4.191, y +7.239, size 3.175 × 1.905.
+  board_evidence: LilyPad Vibe Board M1 P$1 right to N$1 via 33 Ω R1 from 5V, P$2 left ground. ProtoSnap LilyPad
+    M1 P$1 right N$10 via R6 33 Ω from D3, P$2 ground. D1 and D3 respectively across motor.
+  assembly: Verify lead dress and strain relief to reach opposite sides, clean adhesive area and allow vibration
+    clearance. Check actual motor voltage over load and supply range, diode direction and driver current. Starting
+    current unspecified, measure inrush before GPIO drive. No reflow.

@@ -1,0 +1,86 @@
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: power_splitter_combiner
+taxonomy_5: xx211
+taxonomy_14: mini_circuits
+taxonomy_15: bp2g1_plus
+name_readable_override: Mini-Circuits BP2G1+ 50 Ω 2-way 0° RF splitter/combiner, 1200–2000 MHz
+manufacturer: Mini-Circuits
+part_number_manufacturer: BP2G1+
+part_number_jlcpcb: C7459223
+product_url: https://www.lcsc.com/product-detail/C7459223.html
+datasheet_url: https://www.minicircuits.com/pdfs/BP2G1+.pdf
+datasheet_note: Mini-Circuits BP2G1+ datasheet, XX211 case drawing and PCN09-007. LCSC C7459223 photographs
+  have ambiguous BP2G text. Use full + order code from both schematics.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus
+  machine_solder: OOMP_Custom:electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: SUM
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+  pin_5:
+    number: '5'
+    name: PORT2
+    type: passive
+  pin_6:
+    number: '6'
+    name: GND
+    type: passive
+  pin_7:
+    number: '7'
+    name: GND
+    type: passive
+  pin_8:
+    number: '8'
+    name: PORT1
+    type: passive
+dimensions_mm:
+  length: 5.33
+  width: 6.35
+  height: 1.96
+  body_width: 4.14
+  lead_pitch: 1.27
+  lead_width: 0.43
+  foot_length: 0.76
+  lead_thickness: 0.23
+electrical:
+  impedance: 50 Ω
+  frequency: 1200 to 2000 MHz
+  isolation: 21 dB typ, 10 dB min
+  insertion_loss: 0.6 dB typ, 1.3 dB max above 3 dB
+  imbalance: 3° and 0.3 dB max
+  input_power: 1.5 W max as splitter
+  dissipation: 0.75 W max internal
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: Mini-Circuits XX211 plastic 8 lead gull wing, no EP. + RoHS version. Passive RF network,
+    no supply pin.
+  dimensions: Body 5.33 × 4.14 max. Overall height 1.96 max, lead span D 6.35 and E 5.59. Pitch 1.27, terminal
+    0.43 wide by 0.23 thick.
+  orientation: Top view pin 1 index lower left. Bottom row 1 to 4 left to right. Pin 2 common, pins 8 and 5
+    branches 1 and 2.
+  marking: PCN09-007 pp. 1–2 confirms change from ink to laser. LCSC photos show MCL and + with BP2G between.
+    BP2G+ is a separate order also listed in PCN. Show shared MCL and + only as geometry with moulded index.
+    Exact centre line unresolved.
+  model_reference: XX211 drawing sheet 2, model at maximum envelope. Approximate bend radii, plastic mould
+    draft and index size. Finish appearance illustrative. Datasheet photograph is generic.
+  land_pattern: Use XX211 N 0.76 × M 1.27, F pitch 1.27, P outer span 6.86, i.e. row centres ±2.795. Five grounds.
+    No centre pad.
+  board_evidence: IC-17198. GNSS Combo U7 and RTK EVK U14. ANT via C7 or C13 47 pF to pin 2. Pin 8 ANT_ZED
+    to U4.2 and pin 5 ANT_NEO to U1.11 or U5.11. Ground 1,3,4,6,7. Nets resolve missing U14 pin names.
+  assembly: Both XX21 board layouts use narrower 0.60 × 1.20 pads on ±2.80. Check fillets and 50 Ω launch.
+    Recompute line widths for board stackup. Confirm BP2G1+ by reel label before substitution.

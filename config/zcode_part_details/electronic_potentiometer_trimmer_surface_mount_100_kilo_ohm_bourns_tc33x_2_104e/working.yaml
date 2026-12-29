@@ -1,0 +1,59 @@
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: surface_mount
+taxonomy_5: 100_kilo_ohm
+taxonomy_14: bourns
+taxonomy_15: tc33x_2_104e
+name_readable_override: Bourns TC33X-2-104E 100 kΩ 3 mm SMT top-adjust trimmer with rotational stop
+manufacturer: Bourns
+part_number_manufacturer: TC33X-2-104E
+part_number_jlcpcb: C719186
+product_url: https://www.lcsc.com/product-detail/C719186.html
+datasheet_url: https://www.bourns.com/docs/Product-Datasheets/TC33.pdf
+datasheet_note: TC33 rev. 08/19 page 1 right column TC33X-2, page 2 resistance code and ordering. LCSC C719186
+  top and underside in queue/601_1100/evidence/668/.
+kicad:
+  symbol: Device:R_Potentiometer_Trim
+  machine_solder: Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical
+pins:
+  pin_1:
+    number: '1'
+    name: CCW
+    type: passive
+  pin_2:
+    number: '2'
+    name: Wiper
+    type: passive
+  pin_3:
+    number: '3'
+    name: CW
+    type: passive
+dimensions_mm:
+  length: 3.8
+  width: 3
+  height: 1.2
+  rotation_envelope_diameter: 3.6
+  slot_width: 0.5
+electrical:
+  resistance_ohm: 100000
+  tolerance_percent: 25
+  power_rating: 0.15 W at 70 °C, 50 V DC maximum
+  temperature_coefficient: ±250 ppm/°C
+  operating_temperature: −40 to +100 °C
+  adjustment_angle: 270° ±20°
+drawing_handoff:
+  package_reference: Bourns TC33X-2 rotational stop, code 104, E 2500 per 7 inch reel. Surface mount, top adjustment.
+  dimensions: Drawing p1 right. 3.0 × 3.8 mm plan, 1.2 mm nominal height, allow 3.6 mm diameter rotor sweep.
+    General tolerance ±0.3 mm.
+  orientation: Top view, 1 CCW lower left and 3 CW lower right in drawing, 2 wiper above. Rotate clockwise
+    90° into KiCad so 1 is upper left.
+  marking: Manufacturer specifies part marking code without a readable example. C719186 photos show no legible
+    legend on either face. Omit text pending evidence. 104 is an order code.
+  model_reference: Drawing and C719186 photos. Ceramic base, dark track, silver rotor with recessed cross and
+    central eyelet. Shown at a single setting. Rotor pressings, track, film thicknesses and clips illustrative.
+  land_pattern: TC33X-2 land drawing. Two 1.2 mm squares on 2 mm pitch and 1.6 × 1.5 mm wiper land with 1.9 mm 
+    between rows. Wiper inner edge 0.7 mm from centreline. KiCad TC33X rotated 90° CCW to match all three source sites.
+  board_evidence: MAX4466 VR1 ties 1 and 2. TPS65131 VR1 and VR2 leave 1 open and connect 2 to GND and FBN
+    respectively. All 3 use TC33X-2 pattern. Confirm exact order on 100K-only assembly.
+  assembly: Allow access for 1.7 mm cross tool. Verify stop, initial setting and wiper direction before applying
+    power. Reflow only, avoid aqueous cleaning and excessive force.

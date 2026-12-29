@@ -1,0 +1,76 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: triple_schmitt_trigger_inverter
+taxonomy_5: vssop_8
+taxonomy_14: nexperia
+taxonomy_15: 74lvc3g14dc_125
+name_readable_override: Nexperia 74LVC3G14DC,125 triple Schmitt-trigger inverter VSSOP-8
+manufacturer: Nexperia
+part_number_manufacturer: 74LVC3G14DC,125
+product_url: https://www.nexperia.com/product/74LVC3G14DC
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74LVC3G14.pdf
+datasheet_note: Nexperia 74LVC3G14 Rev. 18 pp. 2–4 and 11. Manufacturer DC,125 product listing. Adafruit 5888-14
+  archived in queue/301_600/evidence/540/photo.jpg.
+kicad:
+  symbol: 74xGxx:74LVC3G14
+  machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: 1A
+    type: input
+  pin_2:
+    number: '2'
+    name: 3Y
+    type: output
+  pin_3:
+    number: '3'
+    name: 2A
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: 2Y
+    type: output
+  pin_6:
+    number: '6'
+    name: 3A
+    type: input
+  pin_7:
+    number: '7'
+    name: 1Y
+    type: output
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  width: 2.3
+  height: 0.85
+  maximum_height: 0.85
+  lead_pitch: 0.5
+  overall_width_across_leads: 3.1
+electrical:
+  supply: 1.65–5.5 V
+  input: Schmitt, 0 to 5.5 V
+  logic: Three independent inverting buffers
+  temperature: −40 to +125 °C
+drawing_handoff:
+  package_reference: DC,125 SOT765-1. V14 shared with DP and GT. 0.5 pitch and gull wings rule out TSSOP and
+    leadless variants.
+  dimensions: 1.9–2.1 × 2.2–2.4 body. Overall width 3.0–3.2 and 0.85 maximum height.
+  orientation: Pin 1 at lower left with text upright per Table 2 and product photo. Pin 1 upper left on vertical
+    footprint.
+  marking: Nexperia p. 2 V14 verified on Adafruit 5888-14. Retain first row only. Omit two production rows.
+  model_reference: KiCad VSSOP-8 at maximum height. Letter shapes and index illustrative.
+  land_pattern: Host 0.65 × 0.25 on 2.9 centres. KiCad 1.25 × 0.35 on 2.8 centres, same 0.50 pitch. Review
+    heel and mask web.
+  board_evidence: Adafruit NeoRGB IC2. WS2811F channels 1/2/3 feed 1/3/6 with R6 pull-ups. Outputs 7/5/2 to
+    Q3/Q2/Q1 AO3406 gates. 4 ground and 8 +5 V. KiCad gate units 2 and 3 interchanged in display order. Confirm
+    packing.
+  assembly: Check LED gate loading and input thresholds. Bypass VCC near pin 8. Include power unit of multi-unit
+    symbol.

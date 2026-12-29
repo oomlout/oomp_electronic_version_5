@@ -1,0 +1,69 @@
+taxonomy_2: transistor
+taxonomy_3: hvmdip_4
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 100_volt
+taxonomy_14: vishay
+taxonomy_15: irfd110pbf
+name_readable_override: Vishay Siliconix IRFD110PBF 100 V N-channel power MOSFET HVMDIP-4
+manufacturer: Vishay
+part_number_manufacturer: IRFD110PBF
+product_url: https://www.vishay.com/en/product/91127/
+datasheet_url: https://www.vishay.com/docs/91127/sihfd110.pdf
+datasheet_note: Vishay 91127 Rev. D pp. 1–2. Package outline 91361 and marking sheet 91371 p. 1 saved under
+  queue/301_600/evidence/575/. DigiKey 812472 image is a generic package illustration.
+kicad:
+  symbol: OOMP_Custom:electronic_transistor_hvmdip_4_mosfet_n_channel_enhancement_mode_100_volt_vishay_irfd110pbf
+  machine_solder: Package_DIP:DIP-4_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: D
+    type: passive
+  pin_2:
+    number: '2'
+    name: D
+    type: passive
+  pin_3:
+    number: '3'
+    name: G
+    type: input
+  pin_4:
+    number: '4'
+    name: S
+    type: passive
+dimensions_mm:
+  length: 8.0
+  width: 4.9
+  height: 8.125
+  body_length: 6.195
+  body_height: 3.275
+  lead_pitch: 2.54
+  row_pitch: 7.62
+electrical:
+  drain_source_voltage: 100 V maximum
+  gate_source_voltage: ±20 V maximum
+  continuous_drain_current: 1.0 A at 25 °C ambient or 0.71 A at 100 °C ambient, VGS 10 V
+  on_resistance: 0.54 Ω maximum at VGS 10 V
+  junction_temperature: −55 to +175 °C
+drawing_handoff:
+  package_reference: Vishay HVMDIP. Lead-free IRFD110PbF per p. 1 ordering information. Host gives no manufacturer
+    or finish.
+  dimensions: 91361 drawing 5974. Mould 6.10–6.29 × 4.80–5.00 × 3.18–3.37 mm. Total height including leads
+    7.87–8.38 mm. Pitch 2.54 mm. Leads 0.51–0.60 × 0.33–0.43 mm. Free span E up to 10.79 mm.
+  orientation: Top view with joined drain on left. Use board numbering with 1/2 drain at upper/lower left,
+    3 gate lower right and 4 source upper right. Manufacturer p. 1 identifies terminals by function. Joined
+    lead frame identifies drain side.
+  marking: Vishay 91371 top marking example IRFD110 on first line. Use the example without the PbF suffix.
+    Omit logo, ESD symbol, lot, assembly and date codes. DigiKey generic image does not establish lettering.
+  model_reference: 91361 nominal midpoints with vertical formed leads on 7.62 mm centres, including the joined
+    drain strap. Free lead splay, mould detail and corner radii illustrative.
+  land_pattern: KiCad DIP-4 at 2.54 × 7.62 mm pitch, 0.80 mm finished holes. Compare with 0.738 mm maximum
+    pin diagonal. Check hole tolerances and formed leads. Provide thermal copper to both drains.
+  board_evidence: Adafruit Ice Tube Clock Q2 DIL04 has 0.8128 holes on matching centres. Both binary EAGLE
+    files contain IRFD110, DIL04 and SPKR1/2. Converted board missing. Intake gives pin 1 SPKR1 and pin 2 SPKR2
+    with 3 and 4 open. This is incompatible with the linked drains.
+  assembly: HOLD ASSEMBLY. Do not fit to Q2 without resolving the original BOM and intended speaker connection.
+    Joined drain legs would short SPKR1 to SPKR2. Confirm gate and source orientation plus lead forming before
+    use elsewhere.

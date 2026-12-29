@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: msop_8
+taxonomy_14: microchip
+taxonomy_15: mic5216_3_3ymm
+name_readable_override: Microchip MIC5216-3.3YMM 3.3 V fixed low-dropout regulator with error flag, MSOP-8
+manufacturer: Microchip
+part_number_manufacturer: MIC5216-3.3YMM
+product_url: https://www.digikey.com/en/products/detail/microchip-technology/MIC5216-3-3YMM/1030522
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/mic5216.pdf
+datasheet_note: Micrel M9999-032307 March 2007 pp. 1-4, 9-12. Pb-free 3.3 V MSOP-8 line p. 2.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_msop_8_microchip_mic5216_3_3ymm
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+pins:
+  pin_2:
+    number: '2'
+    name: IN
+    type: power_in
+  pin_1:
+    number: '1'
+    name: EN
+    type: input
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: power_out
+  pin_4:
+    number: '4'
+    name: ~{FLG}
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.9
+  width: 3.0
+  height: 1.02
+  body_width: 3.0
+  lead_pitch: 0.65
+electrical:
+  input_voltage: 2.5 to 12 V operating range, allow dropout above output
+  output_voltage: 3.3 V
+  current: 500 mA peak subject to thermal limits
+  junction_temperature: -40 to +125 C
+  enable: Active high
+  flag: Active low open collector
+drawing_handoff:
+  package_reference: MSOP-8 MM only. Pins 5 to 8 grounded. No exposed pad.
+  dimensions: 3.0 x 3.0 mm body, lead span 4.90 and height 1.02 nominal.
+  orientation: Rotate top view p. 12 clockwise 90 degrees for pin 1 upper left.
+  marking: P. 2 leaves both MSOP marking fields blank. LH33 applies only to SOT-23-5. SparkFun POWER.jpg lacks
+    legible text. Keep pin 1 index only until verified.
+  model_reference: KiCad MSOP-8 scaled to nominal 1.02 height. Pin index shape approximate.
+  land_pattern: KiCad 1.625 x 0.4 at row spacing 4.225. IOIO uses 1.1 x 0.4 at 4.50. Review solder and thermal
+    copper.
+  board_evidence: SparkFun IOIO-OTG U3 IC-09527. 5 V at EN and IN, output 3.3 V, flag open and 5-8 ground.
+    Confirm lead finish and packing.
+  assembly: Tie pins 5-8 to ground with adequate heatsinking. Check load transient, output capacitor ESR and
+    thermal limits. 500 mA is a peak rating.

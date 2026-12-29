@@ -1,0 +1,151 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_9_axis
+taxonomy_5: qfn_24
+taxonomy_14: invensense
+taxonomy_15: icm_20948
+name_readable_override: InvenSense ICM-20948 nine-axis inertial sensor, 3 mm QFN-24
+manufacturer: InvenSense
+part_number_manufacturer: ICM-20948
+part_number_jlcpcb: C726001
+product_url: https://www.lcsc.com/product-detail/C726001.html
+datasheet_url: https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000189-icm-20948-v1.5.pdf
+datasheet_note: TDK InvenSense DS-000189 rev 1.5. Ordering p. 1, pins and exposed pad pp. 19–20, dimensions
+  pp. 84–85, marking p. 86. LCSC C726001 top and underside photographs.
+kicad:
+  symbol: Sensor_Motion:ICM-20948
+  machine_solder: Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: AUX_CL
+    type: output
+  pin_8:
+    number: '8'
+    name: VDDIO
+    type: power_in
+  pin_9:
+    number: '9'
+    name: SDO/AD0
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: REGOUT
+    type: passive
+  pin_11:
+    number: '11'
+    name: FSYNC
+    type: input
+  pin_12:
+    number: '12'
+    name: INT1
+    type: output
+  pin_13:
+    number: '13'
+    name: VDD
+    type: power_in
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: RESV
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: GND
+    type: passive
+  pin_21:
+    number: '21'
+    name: AUX_DA
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: ~{CS}
+    type: input
+  pin_23:
+    number: '23'
+    name: SCL/SCLK
+    type: input
+  pin_24:
+    number: '24'
+    name: SDA/SDI
+    type: bidirectional
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.0
+  pitch: 0.4
+  terminal_width: 0.2
+  terminal_length: 0.3
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.54
+electrical:
+  supply_voltage: 1.71–3.6 V
+  io_supply_voltage: 1.71–1.95 V
+  interface: SPI to 7 MHz or I²C to 400 kHz
+  accelerometer_ranges: ±2, ±4, ±8, ±16 g
+  gyroscope_ranges: ±250, ±500, ±1000, ±2000 °/s
+  compass_range: ±4900 µT
+  operating_temperature: −40 to +85 °C, compass −30 to +85 °C
+drawing_handoff:
+  package_reference: ICM-20948 with no order suffix. The dagger in the ordering table denotes compliance. QFN-24
+    with exposed die pad.
+  dimensions: Table 24. 3.00 ±0.10 mm square, 1.00 ±0.05 high. Six 0.20 × 0.30 nominal terminals per side at
+    0.40 pitch. Exposed metal 1.70 × 1.54 mm.
+  orientation: Top view pin 1 upper left. Number down left edge, then counterclockwise. Original EAGLE orientations
+    R180 on Asset Tracker, Auto pHAT and Qwiic 9DoF, R0 on Watershed. Confirm sensor axes in firmware.
+  marking: Table 25, Fig. 15 and LCSC photo agree on I2948 with upper-left index. Preserve only the first line.
+    Omit lot and YYWW.
+  model_reference: Reuse the MPU-9250 display geometry after comparison with Fig. 14 and Table 24. Exposed
+    metal visible on underside. Edge radii and laser colour illustrative.
+  land_pattern: Official KiCad InvenSense footprint with centre keepout and 24 lands 0.55 × 0.20 at 0.40 pitch.
+    Do not solder the exposed pad per section 4.4. Leave pins 1–6, 14–17 and 19 open. Ground 18 and reserved
+    pin 20.
+  board_evidence: Four IC-14247 sites match pinout, 1.8 V VDD and VDDIO, grounded 18/20 and unused 19. Original
+    corner lands 0.495 mm long at 1.5525 radial offset, others 0.60 at 1.50, all 0.25 wide. Auto pHAT U7 and
+    Qwiic U2 route FSYNC to level translators.
+  assembly: Hold MicroMod Asset Tracker U13 and Watershed U6 for open FSYNC. Ground pin 11 if unused per table
+    10. Verify level shifting, REGOUT and supply 0.1 µF capacitors, startup nCS/SCLK, exposed pad clearance
+    and changed stencil before release.

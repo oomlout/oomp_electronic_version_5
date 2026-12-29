@@ -1,0 +1,93 @@
+taxonomy_2: connector
+taxonomy_3: micro_sd
+taxonomy_4: surface_mount
+taxonomy_5: 8_pin
+taxonomy_6: push_pull_card_detect
+taxonomy_14: molex
+taxonomy_15: '104031_0811'
+name_readable_override: Molex 104031-0811 push-pull microSD socket with card detect
+manufacturer: Molex
+part_number_manufacturer: 104031-0811
+part_number_jlcpcb: C585350
+product_url: https://www.molex.com/en-us/products/part-detail/1040310811
+datasheet_url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf?inline
+datasheet_note: Molex 1040310811 material number, 104031-0811 order per SD-104031-001 Rev B2 sheet 1. Sheet
+  2 packing. PS-104031-001 pp. 1–3 for ratings and tests, saved with C585350 photos under queue/601_1100/evidence/613/.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811
+  machine_solder: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811
+pins:
+  pin_1:
+    number: '1'
+    name: DAT2
+    type: passive
+  pin_2:
+    number: '2'
+    name: CD/DAT3
+    type: passive
+  pin_3:
+    number: '3'
+    name: CMD
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: passive
+  pin_5:
+    number: '5'
+    name: CLK
+    type: passive
+  pin_6:
+    number: '6'
+    name: VSS
+    type: passive
+  pin_7:
+    number: '7'
+    name: DAT0
+    type: passive
+  pin_8:
+    number: '8'
+    name: DAT1
+    type: passive
+  pin_9:
+    number: '9'
+    name: CD9
+    type: passive
+  pin_10:
+    number: '10'
+    name: CD10
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHIELD
+    type: passive
+dimensions_mm:
+  length: 11.95
+  width: 11.4
+  height: 1.42
+  pitch: 1.1
+  card_projection: 4.0
+electrical:
+  contact_current_a: 0.5
+  rated_voltage: 10 V AC RMS or DC connector limit. Use card supply limits.
+  contact_resistance: 100 mΩ maximum initial
+  operating_temperature: −25 to +85 °C including terminal rise
+  durability: 10000 insertions and withdrawals tested
+  detect: 9 to 10 open empty, closes with card inserted
+drawing_handoff:
+  package_reference: Normal type 1.42H with detect, black LCP housing and nickel-plated stainless shell. Push-pull
+    without eject mechanism.
+  dimensions: 11.95 ±0.15 across shell, 11.40 ±0.15 deep and 1.42 ±0.15 high. Card extends 4.0 ±0.2 from opening.
+    Pitch 1.1 mm.
+  orientation: Component side with entry below, T1 DAT2 at right, T8 DAT1 at left. Detect pair on right numbered
+    9 near mouth and 10 at rear by Adafruit convention. G1 to G4 use SH.
+  marking: Sheet 1 upper left molex wordmark represented by plain lowercase lettering. C585350 shows a different
+    dotted production print. Do not copy the variable date, line or tracking code.
+  model_reference: Sheet 1 and both C585350 views. Empty socket. Nickel cover, reliefs and gold contact springs.
+    Interior strokes, bends, slots and wordmark are illustrative.
+  land_pattern: Sheet 1 PCB layout tolerance ±0.05. Seven 0.85 × 1.10 contacts, narrower T8 0.75 × 1.10 at
+    X −4.545. Two 1.20 × 1.00 switch lands and four asymmetric shell pads. No post holes.
+  board_evidence: All six Adafruit MOLEX_104031-0811 layouts match all 14 lands. Terminal 10 and G1–G4 grounded.
+    Terminal 9 used on Metro RP2350 and both Pi Cowbell boards, otherwise open.
+  assembly: Verify insertion and finger clearance, card orientation, detect pull-up where used and shell ground.
+    Follow PS-104031-001 reflow guidance. Fitted stock unconfirmed.

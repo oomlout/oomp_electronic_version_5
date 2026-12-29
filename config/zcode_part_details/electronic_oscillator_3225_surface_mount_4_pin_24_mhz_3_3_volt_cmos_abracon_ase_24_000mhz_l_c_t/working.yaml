@@ -1,0 +1,66 @@
+taxonomy_2: oscillator
+taxonomy_3: '3225'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 24_mhz
+taxonomy_7: 3_3_volt
+taxonomy_8: cmos
+taxonomy_14: abracon
+taxonomy_15: ase_24_000mhz_l_c_t
+name_readable_override: Abracon ASE-24.000MHZ-L-C-T 24 MHz 3.3 V CMOS oscillator, ±50 ppm
+manufacturer: Abracon
+part_number_manufacturer: ASE-24.000MHZ-L-C-T
+part_number_jlcpcb: C5144844
+product_url: https://www.digikey.com/en/products/detail/abracon-llc/ASE-24-000MHZ-L-C-T/1236883
+datasheet_url: https://abracon.com/Oscillators/ASEseries.pdf
+datasheet_note: Abracon ASE series revised 2022-02-18 pp. 1–3, 5. L −40 to +85 °C, C ±50 ppm, T 1000 per reel.
+  Exact LCSC C5144844 front and back in queue/601_1100/evidence/676/reference.jpg and pinout.jpg.
+kicad:
+  symbol: Oscillator:ASE-xxxMHz
+  machine_solder: Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: Vdd
+    type: power_in
+dimensions_mm:
+  length: 3.2
+  width: 2.5
+  height: 1.2
+  pad_length: 0.9
+  pad_width: 0.65
+electrical:
+  frequency: 24 MHz
+  stability: ±50 ppm
+  supply_voltage: 3.135 to 3.465 V
+  supply_current: 4.4 mA typical, 13 mA maximum
+  output_load: 15 pF CMOS
+  enable: High or open runs, low stops and sets high impedance
+  startup: 2 ms maximum
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: ASE 3.3 V active crystal oscillator, 3225 4-SMD, metal lid. Option L-C-T.
+  dimensions: 3.2 × 2.5 mm, 1.2 maximum height. Pad spacing 2.10 × 1.65 mm.
+  orientation: Top view, dot at bottom left pin 1 EN, then GND lower right, OUT upper right and Vdd upper left.
+  marking: C5144844 front shows 24.0 above dot and AD2C. Use 24.0 only and pin-one dot position per p. 5. Omit
+    unverified lower code and generic DigiKey ATX-H11.
+  model_reference: Use p. 5 maximum height and C5144844 photos. Stepped silver lid and gold rim over dark notched
+    ceramic. Layer heights indicative.
+  land_pattern: KiCad ASE matches p. 5. Lands 1.30 × 1.10 mm at ±1.05, ±0.825. Board lands 0.90 × 0.65 copy
+    terminal size at matching centres.
+  board_evidence: WM8960 breakout and Top pHAT Y1 schematic specifies Abracon 3.3 V 24 MHz 50 ppm 15 pF. Both
+    tie EN and Vdd high, pin 2 GND, pin 3 N$11 to R10 or codec. Active clock confirmed.
+  assembly: Verify temperature and packaging suffix against purchase record, solder coverage on undersize lands,
+    output load and local 10 nF bypass on pins 2/4.

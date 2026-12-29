@@ -1,0 +1,158 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: qfn_28_ep
+taxonomy_14: allegro_microsystems
+taxonomy_15: a4983settr_t
+manufacturer: Allegro MicroSystems
+part_number_manufacturer: A4983SETTR-T
+name_readable_override: Allegro A4983SETTR-T bipolar stepper motor microstepping driver ET QFN-28
+product_url: https://www.allegromicro.com/en/Products/Motor-Drivers/Brush-DC-Motor-Drivers/A4983
+datasheet_url: https://www.allegromicro.com/-/media/files/datasheets/a4983-datasheet.pdf
+datasheet_note: Allegro A4983 pp. 1–2, 4, 15–16. SparkFun EiBotBoard 10025-01 archived as queue/301_600/evidence/541/photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_stepper_motor_qfn_28_ep_allegro_microsystems_a4983settr_t
+  machine_solder: OOMP_Custom:electronic_ic_driver_stepper_motor_qfn_28_ep_allegro_microsystems_a4983settr_t
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: OUT2B
+    type: output
+  pin_2:
+    number: '2'
+    name: ~{ENABLE}
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: CP1
+    type: passive
+  pin_5:
+    number: '5'
+    name: CP2
+    type: passive
+  pin_6:
+    number: '6'
+    name: VCP
+    type: passive
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VREG
+    type: power_out
+  pin_9:
+    number: '9'
+    name: MS1
+    type: input
+  pin_10:
+    number: '10'
+    name: MS2
+    type: input
+  pin_11:
+    number: '11'
+    name: MS3
+    type: input
+  pin_12:
+    number: '12'
+    name: ~{RESET}
+    type: input
+  pin_13:
+    number: '13'
+    name: ROSC
+    type: input
+  pin_14:
+    number: '14'
+    name: ~{SLEEP}
+    type: input
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: STEP
+    type: input
+  pin_17:
+    number: '17'
+    name: REF
+    type: input
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: DIR
+    type: input
+  pin_20:
+    number: '20'
+    name: NC
+    type: no_connect
+  pin_21:
+    number: '21'
+    name: OUT1B
+    type: output
+  pin_22:
+    number: '22'
+    name: VBB1
+    type: power_in
+  pin_23:
+    number: '23'
+    name: SENSE1
+    type: passive
+  pin_24:
+    number: '24'
+    name: OUT1A
+    type: output
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: OUT2A
+    type: output
+  pin_27:
+    number: '27'
+    name: SENSE2
+    type: passive
+  pin_28:
+    number: '28'
+    name: VBB2
+    type: power_in
+  pin_29:
+    number: '29'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.9
+  maximum_height: 1.0
+  lead_pitch: 0.5
+  exposed_pad: 3.15
+electrical:
+  logic_supply: 3–5.5 V
+  motor_supply: 8–35 V operating
+  output_current: Up to ±2 A with thermal and current limiting design
+  microstepping: Full to 1/16 step
+drawing_handoff:
+  package_reference: ET QFN. ALT1 is the EAGLE device variant, not the manufacturer suffix. Separate from A4988.
+  dimensions: 5 × 5 × 0.9 ±0.1 mm high with 3.15 square exposed paddle and 0.55 long terminations.
+  orientation: OUT2B upper left in top view with lettering upright per SparkFun 10025-01 and Allegro p. 16.
+  marking: p. 16 standard branding shows four part-number positions. Use 4983 only. Photo supports first line
+    placement but suffix unclear. Omit logo, date and lot.
+  model_reference: ET p. 16 nominal outline. Rounded contacts, dimple and paddle edges illustrative.
+  land_pattern: p. 16 matches A4988 ET land geometry. 1.15 × 0.30 at 4.8 centres. Grounded 29 with four proposed
+    1.26 square windows. Host lands shorter at 0.94 with 3.175 paddle.
+  board_evidence: EiBotBoard IC1 outputs 1/26 and 21/24, V+ 22/28, 3.3 V 15, GND 3/18/29, 7/20/25 isolated
+    PAD features U$9/U$11/U$10. STEP_1 16 DIR_1 19. Confirm assembly.
+  assembly: Tie pins 3 and 18 externally to paddle ground. Check stencil, thermal vias, current sense, REF
+    and ROSC before use. Keep NCs isolated.

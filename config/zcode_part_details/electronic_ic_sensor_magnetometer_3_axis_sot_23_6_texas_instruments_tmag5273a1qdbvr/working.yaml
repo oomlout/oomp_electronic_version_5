@@ -1,0 +1,68 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer_3_axis
+taxonomy_5: sot_23_6
+taxonomy_14: texas_instruments
+taxonomy_15: tmag5273a1qdbvr
+name_readable_override: Texas Instruments TMAG5273A1QDBVR three-axis Hall sensor, ±40 or ±80 mT, I2C, SOT-23-6
+manufacturer: Texas Instruments
+part_number_manufacturer: TMAG5273A1QDBVR
+product_url: https://www.ti.com/product/TMAG5273
+datasheet_url: https://www.ti.com/ods/sysadd/oa/symlink/tmag5273_oa.pdf
+datasheet_note: TI order and marking addendum, 13-Jan-2026 p. 1, reel 3000. Family data reviewed online at
+  https://www.ti.com/document-viewer/TMAG5273/datasheet SLYS045C sections 4, 5.3, 6.3.4. Full sheet including
+  table p. 57 in queue/301_600/evidence/443/family.pdf.
+kicad:
+  symbol: Sensor_Magnetic:TMAG5273x1QDBV
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: TEST
+    type: input
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: ~{INT}
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 2.8
+  width: 2.9
+  height: 1.45
+  body_width: 1.6
+  lead_pitch: 0.95
+electrical:
+  supply: 1.7–3.6 V
+  temperature: -40 to +125 C
+  interface: I2C address 0x35 at power up
+  range: ±40 or ±80 mT
+  moisture: MSL 3
+  finish: Sn
+drawing_handoff:
+  package_reference: TI DBV 6-pin SOT-23. Common package reference SN74LVC2G34DBVR pp. 30–32 DBV0006A. Check
+    latest TMAG-specific drawing before fabrication.
+  dimensions: Body 1.6 x 2.9 mm, 2.8 lead span, height at DBV maximum 1.45 mm.
+  orientation: Top view index by SCL. Letter baseline along long body axis is illustrative.
+  marking: TI option table 52A1 only. No production characters.
+  model_reference: KiCad SOT-23-6 with height scaled to 1.45. Hall die location not represented.
+  land_pattern: DBV0006A example 1.1 x 0.6 lands at 2.6 row spacing. KiCad 1.325 x 0.6 at 2.275 spacing. Review
+    heel and toe.
+  board_evidence: Adafruit TMAG5273 A1 IC2. SCL_3V, ground twice, 3.3 V, INT, SDA_3V. Rotated rows 2.6 apart,
+    1.2 x 0.55 lands. Reel and population unconfirmed.
+  assembly: Ground TEST pin 3. Check axis orientation and clearance to magnetic material. A2 has a different
+    range at the same address.

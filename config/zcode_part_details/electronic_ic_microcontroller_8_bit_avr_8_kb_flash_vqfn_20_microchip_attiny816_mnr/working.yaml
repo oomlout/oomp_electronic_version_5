@@ -1,0 +1,134 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_avr_8_kb_flash
+taxonomy_5: vqfn_20
+taxonomy_14: microchip
+taxonomy_15: attiny816_mnr
+name_readable_override: Microchip ATtiny816-MNR 8-bit AVR microcontroller, 8 KB, VQFN-20
+manufacturer: Microchip
+part_number_manufacturer: ATtiny816-MNR
+part_number_jlcpcb: C2052778
+product_url: https://www.microchip.com/en-us/product/attiny816
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny417-814-816-817-DataSheet-DS40002288A.pdf
+datasheet_note: Microchip DS40002288A pp. 17, 560, 569–571. Exact LCSC C2052778 marking and underside photos
+  at queue/601_1100/evidence/619/.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny816-M
+  machine_solder: Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: PA2
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: PA3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VDD
+    type: power_in
+  pin_5:
+    number: '5'
+    name: PA4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PA5
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PA6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: PA7
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: PB5
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PB4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PB3
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PB2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: PB1
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PB0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PC0
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PC1
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: PC2
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: PC3
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: PA0
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: PA1
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 0.85
+  lead_pitch: 0.4
+  lead_width: 0.2
+  lead_length: 0.4
+  exposed_pad_width: 1.7
+  exposed_pad_length: 1.7
+electrical:
+  supply: 1.8–5.5 V, observe clock versus voltage limits
+  core: 8-bit AVR up to 20 MHz
+  flash_kb: 8
+  sram_bytes: 512
+  temperature: −40 to +105 °C
+drawing_handoff:
+  package_reference: VQFN-20 REB (legacy ZCL), reel grade MNR per p. 560. Confirm 816 firmware target rather
+    than relying on the schematic family alias.
+  dimensions: 3 × 3 mm, 0.85 nominal height (0.80–0.90), standoff 0.035. Terminals 0.20 × 0.40, 0.40 pitch.
+    Exposed pad 1.70 nominal, 0.35 index chamfer.
+  orientation: Top view PA2 pin 1 on upper left edge next to index dot. Grounded centre pad has chamfer at
+    same corner. Map PAD to KiCad 21.
+  marking: AT816 on line 1 with index dot to its left per C2052778 front. Omit other grade and trace rows.
+    Index position may vary per p. 570.
+  model_reference: C04-21380A, photo of sawn underside. Drawing model uses nominal dimensions and clipped centre
+    pad. Corner terminals, mould radius and marking contrast illustrative.
+  land_pattern: C04-23380A centres 3.00, lands 0.20 × 0.80, centre up to 1.80. KiCad centres 2.90, corner relief
+    and 1.70 EP. Legacy pads 0.20 × 0.70 at 2.80 spacing with 1.60 EP.
+  board_evidence: Adafruit ANO X2, two ATtinyx16 breakout X1 sites, Mini I2C gamepad X1 and PC joystick X1
+    share GND 3 and PAD, VDD 4, SDA/SCL 13/14 and UPDI 19. Generic ATTINY8X6_QFN does not fix variant.
+  assembly: Confirm firmware size and peripherals, speed grade, bus voltage, corner clearances and stencil
+    fit. Ground exposed pad per p. 17, fill or tent thermal vias if used.

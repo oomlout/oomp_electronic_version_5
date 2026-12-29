@@ -1,0 +1,156 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: qfn_28_ep
+taxonomy_14: trinamic
+taxonomy_15: tmc2209_la
+name_readable_override: Trinamic TMC2209-LA two-phase stepper motor driver, STEP/DIR and UART, QFN-28
+manufacturer: Trinamic
+part_number_manufacturer: TMC2209-LA
+product_url: https://www.analog.com/en/products/TMC2209.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.08.pdf
+datasheet_note: Trinamic TMC2209 rev. 1.08 pp. 2, 9–10, 75 and 83–84. Tray order. Use operational limits in
+  section 20.1.
+kicad:
+  symbol: Driver_Motor:TMC2209-LA
+  machine_solder: Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: OB2
+    type: output
+  pin_2:
+    number: '2'
+    name: ENN
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: CPO
+    type: output
+  pin_5:
+    number: '5'
+    name: CPI
+    type: passive
+  pin_6:
+    number: '6'
+    name: VCP
+    type: passive
+  pin_7:
+    number: '7'
+    name: SPREAD
+    type: input
+  pin_8:
+    number: '8'
+    name: 5VOUT
+    type: power_out
+  pin_9:
+    number: '9'
+    name: MS1_AD0
+    type: input
+  pin_10:
+    number: '10'
+    name: MS2_AD1
+    type: input
+  pin_11:
+    number: '11'
+    name: DIAG
+    type: output
+  pin_12:
+    number: '12'
+    name: INDEX
+    type: output
+  pin_13:
+    number: '13'
+    name: CLK
+    type: input
+  pin_14:
+    number: '14'
+    name: PDN_UART
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: VCC_IO
+    type: power_in
+  pin_16:
+    number: '16'
+    name: STEP
+    type: input
+  pin_17:
+    number: '17'
+    name: VREF
+    type: input
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: DIR
+    type: input
+  pin_20:
+    number: '20'
+    name: STDBY
+    type: input
+  pin_21:
+    number: '21'
+    name: OA2
+    type: output
+  pin_22:
+    number: '22'
+    name: VS
+    type: power_in
+  pin_23:
+    number: '23'
+    name: BRA
+    type: passive
+  pin_24:
+    number: '24'
+    name: OA1
+    type: output
+  pin_25:
+    number: '25'
+    name: UNUSED
+    type: passive
+  pin_26:
+    number: '26'
+    name: OB1
+    type: output
+  pin_27:
+    number: '27'
+    name: BRB
+    type: passive
+  pin_28:
+    number: '28'
+    name: VS
+    type: power_in
+  pin_29:
+    number: '29'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.85
+  pitch: 0.5
+  exposed_pad: 3.7
+electrical:
+  supply: 5.5–29 V with internal regulator or 4.7–5.4 V bridged
+  io_supply: 3.0–5.25 V active
+  junction_temperature: -40 to +125 C
+  coil_current: 1.4 A RMS design guideline, 2.0 A RMS duty limited, 2.8 A peak
+drawing_handoff:
+  package_reference: QFN28 5 x 5 with larger thermal slug than TMC2208.
+  dimensions: 0.85 mm nominal height, 0.25 x 0.40 leads on 0.50 pitch, 3.70 square slug.
+  orientation: Top view pin 1 upper left. Lettering upright illustrative.
+  marking: Section 22.2 gives TMC2209-LA. Omit lot and logo.
+  model_reference: Drawing-based QFN with 28 contacts and ground slug. Index, radii and lead ends illustrative.
+  land_pattern: KiCad 0.80 x 0.25 lands at radius 2.45 and pad 29 = 3.70 square. Original 0.85 x 0.27 at radius
+    2.40 with THERMAL 3.35 square. Recheck copper, paste and vias.
+  board_evidence: Adafruit X1. Outputs 1/21/24/26, BRA/BRB 23/27, VMOTOR 22/28, VDD 15, pump 4–6, interface
+    and control agree. CLK low. Pin 25 grounded as permitted p. 10 despite KiCad NC. Assembly and tray unconfirmed.
+  assembly: Connect EP29 to GND plane with thermal vias. Review bypass and current sense loops, coil current
+    and duty cycle. KiCad NC25 may be left open.

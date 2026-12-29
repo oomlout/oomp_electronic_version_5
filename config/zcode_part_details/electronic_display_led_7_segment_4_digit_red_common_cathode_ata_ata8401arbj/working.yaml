@@ -1,0 +1,104 @@
+taxonomy_2: display
+taxonomy_3: led_7_segment
+taxonomy_4: 4_digit
+taxonomy_5: red
+taxonomy_6: common_cathode
+taxonomy_14: ata
+taxonomy_15: ata8401arbj
+name_readable_override: ATA8401ARBJ 20.4 mm red four-digit common-cathode 7-segment LED display
+manufacturer: Shenzhen Aiteai Technology (深圳市艾特艾科技有限公司)
+part_number_manufacturer: ATA8401ARBJ
+product_url: https://www.sparkfun.com/7-segment-display-20mm-red.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/LED/1LEDREDCC.pdf
+datasheet_note: ATA sample specification dated 2009-09-10 via SparkFun COM-11405. Rendered PDF pp.1–2 show
+  ATA8401ARBJ despite hidden trailing characters in text extraction. Ratings p.2 and outline and circuit p.3.
+  Exact drawing candidate for generic board references.
+kicad:
+  symbol: OOMP_Custom:electronic_display_led_7_segment_4_digit_red_common_cathode_ata_ata8401arbj
+  machine_solder: OOMP_Custom:electronic_display_led_7_segment_4_digit_red_common_cathode_ata_ata8401arbj
+pins:
+  pin_1:
+    number: '1'
+    name: E_A
+    type: passive
+  pin_2:
+    number: '2'
+    name: D_A
+    type: passive
+  pin_3:
+    number: '3'
+    name: DP_A
+    type: passive
+  pin_4:
+    number: '4'
+    name: C_A
+    type: passive
+  pin_5:
+    number: '5'
+    name: G_A
+    type: passive
+  pin_6:
+    number: '6'
+    name: DIG4_K
+    type: passive
+  pin_7:
+    number: '7'
+    name: B_A
+    type: passive
+  pin_8:
+    number: '8'
+    name: DIG3_K
+    type: passive
+  pin_9:
+    number: '9'
+    name: DIG2_K
+    type: passive
+  pin_10:
+    number: '10'
+    name: F_A
+    type: passive
+  pin_11:
+    number: '11'
+    name: A_A
+    type: passive
+  pin_12:
+    number: '12'
+    name: DIG1_K
+    type: passive
+dimensions_mm:
+  length: 71.6
+  width: 25.7
+  height: 21.5
+  body_height: 8.5
+  lead_extension: 13.0
+  lead_diameter: 0.5
+  row_spacing: 22.0
+  pitch: 2.54
+  digit_height: 20.4
+  digit_pitch: 17.96
+electrical:
+  configuration: 4 multiplexed common cathodes, shared A–G and decimal anodes
+  colour: Red
+  typical_peak_wavelength_nm: 638
+  typical_forward_voltage_v_at_10ma: 1.9
+  max_continuous_forward_current_ma: 20
+  operating_temperature: −20 to +65 °C
+  derating: Observe 60% working current guidance and derate above 25 °C per p.2
+drawing_handoff:
+  package_reference: ATA8401ARBJ 12-pin through-hole LED display. Mechanical outline and circuit p.3.
+  dimensions: 71.60 × 25.70 × 8.50 body with Ø0.50 leads projecting 13.00. 20.4 mm digits on 17.96 pitch with
+    8° lean.
+  orientation: Pin 1 lower left facing digits. Cathodes DIG1–4 on 12,9,8,6. A to G anodes at 11,7,4,2,1,10,5
+    and DP at 3.
+  marking: Four slanted digits with four decimal points. No colon. COM-11405 photos show a side stamp reading
+    ATA8041AB, different from ATA8401ARBJ on the drawing. Omit unresolved side print.
+  model_reference: Use p.3 dimensions. SparkFun photos for black face, diffusers and white shell only. Standoffs,
+    lens profiles, face thickness and edge breaks illustrative.
+  land_pattern: 2 × 6 on 2.54 pitch, nominal row spacing 22.00 per p.3. 1.88 land and 0.90 drill based on both
+    SparkFun board files.
+  board_evidence: OpenSegment U3 MR0 underneath, Q9–12 low-side MMBT2222 select cathodes, rows 21.59. Serial
+    7 Segment U$1 standard orientation rows 21.9964, direct MCU DIG lines and 100 Ω segment resistors. Both
+    pin sequences match.
+  assembly: Confirm order, colour and cathode drive before fitting. OpenSegment centres each row 0.205 mm inward,
+    exceeding nominal 0.20 radial play. Test fit or adjust drilling. Verify multiplex current and firmware
+    polarity for Serial 7 Segment.

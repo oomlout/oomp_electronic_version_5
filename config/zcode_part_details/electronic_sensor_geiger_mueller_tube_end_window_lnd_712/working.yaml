@@ -1,0 +1,56 @@
+taxonomy_2: sensor
+taxonomy_3: geiger_mueller_tube
+taxonomy_4: end_window
+taxonomy_14: lnd
+taxonomy_15: '712'
+manufacturer: LND
+part_number_manufacturer: '712'
+name_readable_override: LND 712 end-window alpha beta gamma Geiger-Mueller detector
+product_url: https://www.lndinc.com/products/geiger-mueller-tubes/712/
+datasheet_url: https://www.lndinc.com/wp-content/uploads/2017/04/LND_712_download.pdf
+datasheet_note: LND 712 official PDF pp. 1, 2 and 4. SparkFun Geiger Counter U$8 original as separate fixture
+  source.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_geiger_mueller_tube_end_window_lnd_712
+  machine_solder: OOMP_Custom:electronic_sensor_geiger_mueller_tube_end_window_lnd_712
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: ANODE
+    type: passive
+  pin_2:
+    number: '2'
+    name: CATHODE
+    type: passive
+dimensions_mm:
+  length: 49.2
+  width: 15.1
+  height: 15.1
+  effective_length: 38.1
+  window_diameter: 9.1
+  anode_end_length: 8.4
+electrical:
+  fill: Ne-Halogen
+  cathode: 446 stainless steel
+  window: Mica 1.5 to 2 mg/cm2
+  operating_voltage: 500 V nominal, 450 to 650 V range
+  recommended_anode_resistor: 10 Mohm
+  capacitance: 3 pF
+  minimum_dead_time: 90 us
+  temperature: -40 to +75 C
+drawing_handoff:
+  package_reference: LND 712 bare tube without separate contact clip. SparkFun host fixture only.
+  dimensions: Pp. 1-2 max 49.2 long x 15.1 dia mm including 8.4 anode end. Window opening 9.1.
+  orientation: Axis along X, anode pin left with side cathode lead. Mica window right. Fixture pad 1 anode,
+    pad 2 cathode.
+  marking: P. 4 photo shows a reflective shell. No fixed print established, leave legend off.
+  model_reference: Pp. 2 and 4 rolled lips and recessed mica. Insulator, leads, inset depths and surface finish
+    approximate. Separate clip excluded.
+  land_pattern: Host fixture only, not factory lead locations. SparkFun U$8 translated by -24.6 in X. 3.302
+    drill with 4.826 land at anode clip and 1.40 drill with 2.54 land at return wire, separation (13.462,-9.144)
+    mm.
+  board_evidence: SparkFun Geiger Counter U$8 GEIGER_TUBE LND712. VCC N$14 via R8.2 10M, GND N$3 to R14.1 and
+    R15.1. Host outline X 9.398 to 49.784 relative to the clip.
+  assembly: Manually verify clip and separate return wire, rigid support, insulation, HV clearance and fragile
+    mica clearance. No rigid through-board pins implied.

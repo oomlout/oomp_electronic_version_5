@@ -1,0 +1,67 @@
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_14: diodes_incorporated
+taxonomy_15: dmp3098l_7
+name_readable_override: Diodes Incorporated DMP3098L-7 −30 V P-channel enhancement-mode MOSFET in SOT-23
+manufacturer: Diodes Incorporated
+part_number_manufacturer: DMP3098L-7
+part_number_jlcpcb: C150492
+product_url: https://www.lcsc.com/product-detail/C150492.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/c3ceeef4bb0a4278a28fa988f82caca5.pdf?productCode=C150492
+datasheet_note: Diodes DS31447 Rev 8-2 October 2013 via LCSC C150492. Order and code p. 1, ratings and notes
+  p. 2, outline p. 4 and lands p. 5. Product photo in queue/601_1100/evidence/642/photo.jpg.
+kicad:
+  symbol: Transistor_FET:Q_PMOS_GSD
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  hand_solder: Package_TO_SOT_SMD:SOT-23_Handsoldering
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 2.9
+  width: 1.3
+  body_length_max: 3.0
+  body_width_max: 1.4
+  overall_width_across_leads: 2.4
+  overall_width_across_leads_max: 2.5
+  height: 1.025
+  maximum_height: 1.1
+  lead_pitch: 0.915
+electrical:
+  drain_source_voltage: −30 V
+  gate_source_voltage: ±20 V
+  continuous_drain_current: −3.8 A at 25 °C or −2.9 A at 70 °C with VGS −10 V under note 5 only (FR-4 with
+    2 oz 0.5 in² copper pads, t ≤5 s)
+  on_resistance: 70 mΩ maximum at −10 V gate and −3.8 A or 120 mΩ at −4.5 V and −3 A, pulsed
+  operating_junction_temperature: −55 to +150 °C
+drawing_handoff:
+  package_reference: DMP3098L-7 SOT23, 3000 pieces per reel per p. 1. The device name omits the reel suffix.
+  dimensions: Body length 2.8–3.0, width 1.2–1.4, overall span 2.3–2.5, K1 height 0.903–1.10, pin pitch 0.89–1.03
+    mm.
+  orientation: Viewed from top with paired leads below, gate 1 lower left, source 2 lower right and drain 3
+    above. Rotate KiCad footprint 90° counterclockwise into this view.
+  marking: P. 1 and C150492 photo show DMB left to right with paired leads down. Rotate text clockwise on native
+    STEP. Omit the variable YM date code and site bar. Typography approximate.
+  model_reference: KiCad SOT-23 at maximum X span 2.50 and Y length 3.00 mm. Adjust only Z from 1.20 to 1.025
+    mm for display. Generic lead and mould details.
+  land_pattern: KiCad 1.475 × 0.60 pads on 1.875 mm row centres and 1.9 mm pair spacing. P. 5 suggests 0.8
+    × 0.9 with C 2.0, Y 2.9 and E 1.35. Check E against p. 4 G before manufacturing.
+  board_evidence: All five MOSFET-P WIDE sites specify DMP3098L. Fruit Jam Q3 and both Metro RP2040 and RP2350
+    T2 use PWR_SWITCH gates. Fruit Jam and Metro RP2350 T1 use 5 V sources and N$5 gates. GSD aligns with 1.0
+    × 1.2 pads on 1.9 by 2.0 mm centres.
+  assembly: Review gate drive, body diode direction, thermal copper and pad coverage at each power path. Confirm
+    order suffix before purchasing.

@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_isolator
+taxonomy_5: soic_16_wide
+taxonomy_14: analog_devices
+taxonomy_15: adum4160brwz
+name_readable_override: Analog Devices ADuM4160BRWZ low and full speed USB isolator wide SOIC-16
+manufacturer: Analog Devices
+part_number_manufacturer: ADuM4160BRWZ
+product_url: https://www.analog.com/en/products/adum4160.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adum4160.pdf
+datasheet_note: ADI ADuM4160 Rev. E pp. 1, 5, 7, 9, 14. RW-16 drawing 03-27-2007-B and Adafruit 2107-11 in
+  queue/301_600/evidence/552/package.pdf and photo.jpg.
+kicad:
+  symbol: Interface_USB:ADUM4160
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS1
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND1
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VDD1
+    type: passive
+  pin_4:
+    number: '4'
+    name: PDEN
+    type: input
+  pin_5:
+    number: '5'
+    name: SPU
+    type: input
+  pin_6:
+    number: '6'
+    name: UD-
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: UD+
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: GND1
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND2
+    type: power_in
+  pin_10:
+    number: '10'
+    name: DD+
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: DD-
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PIN
+    type: input
+  pin_13:
+    number: '13'
+    name: SPD
+    type: input
+  pin_14:
+    number: '14'
+    name: VDD2
+    type: passive
+  pin_15:
+    number: '15'
+    name: GND2
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VBUS2
+    type: power_in
+dimensions_mm:
+  length: 10.3
+  width: 7.5
+  height: 2.5
+  maximum_height: 2.65
+  lead_pitch: 1.27
+  overall_width_across_leads: 10.3
+electrical:
+  supply: 4.5–5.5 V at VBUS or tie to VDD for 3.3 V supply per side
+  data_rate: 1.5 or 12 Mbit/s
+  temperature: −40 to +105 °C
+drawing_handoff:
+  package_reference: RW-16 confirmed by BRWZ print. Tube selected. Reel shares print. Exclude increased creepage
+    RI-16-2.
+  dimensions: Length 10.10–10.50 and width 7.40–7.60. Overall span 10.00–10.65. Height 2.35–2.65.
+  orientation: Pin 1 VBUS1 lower left with text upright, upper left in vertical footprint.
+  marking: Adafruit 2107-11 shows ADUM4160 over BRWZ. Omit brand graphic, certification, date and lot. ADI
+    p. 14 identifies order.
+  model_reference: KiCad wide SOIC-16 resized to 2.50 mm high. Dimple and font approximate.
+  land_pattern: KiCad 2.05 × 0.60 at 9.30 row centres vs host 2.032 × 0.6604 at 10.0584. Inner copper gap drops
+    from 8.0264 to 7.25 mm. Requalify creepage and clearance before use.
+  board_evidence: Adafruit 2107 U1. Separate VCC/GND and AVCC/AGND supplies. PDEN linked VDD1, PIN linked VDD2,
+    SPU and SPD speed straps. UD−/+ pins 6/7 and DD+/− pins 10/11.
+  assembly: Keep grounds isolated. Verify barrier spacing on every layer and bypass both domains. Strap both
+    sides for the same speed. No board isolation rating implied.

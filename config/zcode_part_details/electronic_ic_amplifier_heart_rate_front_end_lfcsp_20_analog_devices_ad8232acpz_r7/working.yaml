@@ -1,0 +1,129 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: heart_rate_front_end
+taxonomy_5: lfcsp_20
+taxonomy_14: analog_devices
+taxonomy_15: ad8232acpz_r7
+name_readable_override: Analog Devices AD8232ACPZ-R7 single-lead heart rate monitor front end, LFCSP-20
+manufacturer: Analog Devices
+part_number_manufacturer: AD8232ACPZ-R7
+part_number_jlcpcb: C43216
+product_url: https://www.analog.com/en/products/ad8232.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ad8232.pdf
+datasheet_note: ADI AD8232 Rev. D pp. 1, 7–8, 30–31. C43216 front in queue/301_600/evidence/594/.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_amplifier_heart_rate_front_end_lfcsp_20_analog_devices_ad8232acpz_r7
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: HPDRIVE
+    type: output
+  pin_2:
+    number: '2'
+    name: +IN
+    type: input
+  pin_3:
+    number: '3'
+    name: -IN
+    type: input
+  pin_4:
+    number: '4'
+    name: RLDFB
+    type: input
+  pin_5:
+    number: '5'
+    name: RLD
+    type: output
+  pin_6:
+    number: '6'
+    name: SW
+    type: passive
+  pin_7:
+    number: '7'
+    name: OPAMP+
+    type: input
+  pin_8:
+    number: '8'
+    name: REFOUT
+    type: output
+  pin_9:
+    number: '9'
+    name: OPAMP-
+    type: input
+  pin_10:
+    number: '10'
+    name: OUT
+    type: output
+  pin_11:
+    number: '11'
+    name: LOD-
+    type: output
+  pin_12:
+    number: '12'
+    name: LOD+
+    type: output
+  pin_13:
+    number: '13'
+    name: ~{SDN}
+    type: input
+  pin_14:
+    number: '14'
+    name: AC/~{DC}
+    type: input
+  pin_15:
+    number: '15'
+    name: FR
+    type: input
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_17:
+    number: '17'
+    name: +VS
+    type: power_in
+  pin_18:
+    number: '18'
+    name: REFIN
+    type: input
+  pin_19:
+    number: '19'
+    name: IAOUT
+    type: output
+  pin_20:
+    number: '20'
+    name: HPSENSE
+    type: input
+  pin_21:
+    number: '21'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.77
+  nominal_height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_length: 2.6
+  exposed_pad_width: 2.6
+electrical:
+  supply_voltage: 2.0 to 3.5 V
+  interface: Single-lead analog front end, instrumentation gain 100, AC or DC leads-off detection
+  temperature: −40 to 85 °C
+drawing_handoff:
+  package_reference: AD8232ACPZ-R7, CP-20-8 on p. 31. Excludes WLCSP. Board lacks reel suffix.
+  dimensions: Fig. 69. 4.00 square ±0.10, 0.70–0.80 high. EP 2.35–2.75 square, nominal 2.60. Leads 0.40 × 0.25
+    nominal.
+  orientation: Pin 1 HPDRIVE is top left. EP numbered 21 for KiCad, GND or open per p. 8.
+  marking: C43216 photo.jpg confirms ACPZ above AD8232 as read with index upper left. Omit remaining production
+    codes.
+  model_reference: KiCad QFN-20. Measured height 0.77 within ADI range. STEP paddle measures 2.45 square despite
+    filename, within Fig. 69 limits. Upper left index and 0.40 × 0.25 feet checked.
+  land_pattern: KiCad 0.825 × 0.25 lands on 3.875 centres and 2.50 square EP. Check solder coverage against
+    actual paddle.
+  board_evidence: SparkFun heart rate U1 has 0.50 × 0.25 pads at 3.70 row spacing, 2.50 square PAD grounded.
+    All 20 pins agree with p. 8 including LO−/+ as LOD−/+ at 11/12. FR and +VS 3.3 V, pin 16 GND.
+  assembly: Review short toes, EP stencil, analog filtering, input protection and isolation. No safety approval
+    for human connection inferred.

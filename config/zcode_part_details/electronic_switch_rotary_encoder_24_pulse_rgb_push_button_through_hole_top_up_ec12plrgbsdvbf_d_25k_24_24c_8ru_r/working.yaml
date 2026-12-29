@@ -1,0 +1,95 @@
+taxonomy_2: switch
+taxonomy_3: rotary_encoder
+taxonomy_4: 24_pulse
+taxonomy_5: rgb
+taxonomy_6: push_button
+taxonomy_7: through_hole
+taxonomy_14: top_up
+taxonomy_15: ec12plrgbsdvbf_d_25k_24_24c_8ru_r
+manufacturer: Top-Up Industry
+part_number_manufacturer: EC12PLRGBSDVBF-D-25K-24-24C-8RU(R)
+name_readable_override: Top-Up EC12PL RGB illuminated 24-pulse incremental encoder with push switch and knurled
+  shaft
+product_url: https://www.sparkfun.com/rotary-encoder-illuminated-rgb.html
+datasheet_url: https://cdn.sparkfun.com/assets/e/1/a/4/7/MD-15141-_Rotary_Encoder_-_Illuminated__RGB_.pdf
+datasheet_note: Top-Up EC12PSD-062 drawing B p. 1 and specification A pp. 1, 6, 9–10, SparkFun COM-15141. See
+  queue/301_600/evidence/502/spec.pdf and photo.jpg. Exclude older EC12PSD-017 61/08-6H.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r
+  machine_solder: OOMP_Custom:electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: K_RED
+    type: passive
+  pin_2:
+    number: '2'
+    name: K_GREEN
+    type: passive
+  pin_3:
+    number: '3'
+    name: SW
+    type: passive
+  pin_4:
+    number: '4'
+    name: K_BLUE
+    type: passive
+  pin_5:
+    number: '5'
+    name: ANODE/SW
+    type: passive
+  pin_A:
+    number: A
+    name: A
+    type: passive
+  pin_C:
+    number: C
+    name: COM
+    type: passive
+  pin_B:
+    number: B
+    name: B
+    type: passive
+  pin_M1:
+    number: M1
+    name: TAB1
+    type: passive
+  pin_M2:
+    number: M2
+    name: TAB2
+    type: passive
+dimensions_mm:
+  length: 14.0
+  width: 15.1
+  height: 28.4
+  body_width: 12.4
+  body_depth: 13.2
+  body_height: 7.8
+  shaft_diameter: 6.0
+  above_pcb: 25.3
+  pin_projection: 3.1
+  thread_pitch: 0.75
+electrical:
+  encoder: 5 V DC, 0.5 to 5 mA per phase, 10 mA max common
+  switch: Normally open, 5 V DC 10 mA resistive max
+  illumination: Common anode RGB. Verify LED operating current and individual forward voltages.
+  rotation: 24 pulses and 24 detents
+  temperature: -10 to +70 C
+drawing_handoff:
+  package_reference: 8RU(R) common anode. 6 mm knurled shaft, M9 × 0.75 bushing, 14 mm washer, 11 across flats
+    nut.
+  dimensions: Body 12.4 × 13.2 × 7.8 mm. 25.3 above PCB and 3.1 below. 14 × 15.1 display envelope includes
+    washer and approximate lead thickness.
+  orientation: Mounting side, pin 1 top left. 1–5 across top, A C B along bottom, shaft central.
+  marking: COM-15141 product photo has no readable fixed legend. Omit print, retain pin-one fabrication indicator
+    only on footprint.
+  model_reference: EC12PSD-062 and supplier photo. Nut and washer fitted. Simplified thread rings, spring tabs,
+    knurl count, opaque approximation to frosted clear shaft. LED off.
+  land_pattern: LilyPad host pattern, hand check before fabrication. Top 5 on 2.0 pitch at -7, lower 3 at 2.5
+    pitch and +7.5, all 1.1 drills. M1/M2 at ±5.55 use host 2.1 round plated holes. Drawing shows 2.0 × 2.1
+    rectangular openings at ±5.6. Round holes may foul clip corners.
+  board_evidence: S2 matches colour cathodes via R24/R25/R26 330 ohm, 3 to ROT-SW and R2, 5 to 3V3, A and B
+    to C24/C25, common ground. Tabs floating. Suffix and mounting fit unconfirmed.
+  assembly: Check clip fit on 1.5 mm PCB, panel clearance, LED currents, 3.3 V operation, switch polarity and
+    debounce. Keep M1 and M2 free of signal routing.

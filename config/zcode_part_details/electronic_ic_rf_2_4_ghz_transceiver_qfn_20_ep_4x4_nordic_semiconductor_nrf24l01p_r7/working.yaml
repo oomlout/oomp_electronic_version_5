@@ -1,0 +1,133 @@
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: 2_4_ghz_transceiver
+taxonomy_5: qfn_20_ep_4x4
+taxonomy_14: nordic_semiconductor
+taxonomy_15: nrf24l01p_r7
+name_readable_override: Nordic Semiconductor nRF24L01+ 2.4 GHz SPI transceiver, QFN-20
+manufacturer: Nordic Semiconductor
+part_number_manufacturer: NRF24L01P-R7
+part_number_jlcpcb: C2654638
+product_url: https://www.lcsc.com/product-detail/C2654638.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/1bd9792e1ea0c341e4e2d541860a077a.pdf?productCode=C2654638
+datasheet_note: Nordic nRF24L01+ Product Specification v1.0 pp.10–11, 65, 71–73 and listing C2654638. Both
+  SparkFun READMEs identify the plus version. Check EP before substitution.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_rf_2_4_ghz_transceiver_qfn_20_ep_4x4_nordic_semiconductor_nrf24l01p_r7
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: CE
+    type: input
+  pin_2:
+    number: '2'
+    name: ~{CSN}
+    type: input
+  pin_3:
+    number: '3'
+    name: SCK
+    type: input
+  pin_4:
+    number: '4'
+    name: MOSI
+    type: input
+  pin_5:
+    number: '5'
+    name: MISO
+    type: tri_state
+  pin_6:
+    number: '6'
+    name: ~{IRQ}
+    type: output
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: XC2
+    type: output
+  pin_10:
+    number: '10'
+    name: XC1
+    type: input
+  pin_11:
+    number: '11'
+    name: VDD_PA
+    type: power_out
+  pin_12:
+    number: '12'
+    name: ANT1
+    type: passive
+  pin_13:
+    number: '13'
+    name: ANT2
+    type: passive
+  pin_14:
+    number: '14'
+    name: VSS
+    type: power_in
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: IREF
+    type: input
+  pin_17:
+    number: '17'
+    name: VSS
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VDD
+    type: power_in
+  pin_19:
+    number: '19'
+    name: DVDD
+    type: power_out
+  pin_20:
+    number: '20'
+    name: VSS
+    type: power_in
+  pin_21:
+    number: '21'
+    name: EP
+    type: no_connect
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.85
+  maximum_height: 0.95
+  pitch: 0.5
+  exposed_pad_nominal: 2.6
+  exposed_pad_min: 2.5
+  exposed_pad_max: 2.7
+electrical:
+  supply_min_v: 1.9
+  supply_max_v: 3.6
+  interface: SPI, active low select and IRQ
+  radio: 2.4 GHz, 250 kb/s, 1 and 2 Mb/s
+  crystal_mhz: 16
+  iref_resistor_kohm: 22
+drawing_handoff:
+  package_reference: nRF24L01P-R7 in 1500 piece reel. Saw QFN20, 4 × 4, matt tin. Fig.39 and Table 30.
+  dimensions: 0.50 pitch, 0.25 × 0.40 nominal terminals. 0.85 nominal height, 2.60 ±0.10 square EP.
+  orientation: Top view CE upper left, count down left edge. VDD_PA feeds RF matching network, DVDD decoupling
+    only. EP is substrate ground. Leave isolated per p.65.
+  marking: Section 13.1 fixed nRF and 24L01+ lines at pin one upper left per C2654638. Use specification case.
+    Omit build, sample, year, week and lot.
+  model_reference: KiCad QFN20 STEP with 2.5 mm EP at lower dimensional limit. Adjust only Z to nominal 0.85.
+    Letter layout approximate.
+  land_pattern: Official 0.825 × 0.25 lands at ±1.9375. Pad 21 is isolated per Nordic recommendation. Review
+    paste and RF layout.
+  board_evidence: SparkFun WRL-00705 and WRL-00691 U1 all 20 functions agree including IQR on pin 6. Both ground
+    pad 0. RP-SMA uses 1 mm square copper, 0.50 pitch. PCB antenna ALT1 uses 2.5146 square, about 0.493 pitch.
+  assembly: Proposed reel only. Grounded board EP differs from p.65. Review solder, ground, antenna matching,
+    VCC and 16 MHz oscillator before any board use. Never renumber pad 0 automatically.

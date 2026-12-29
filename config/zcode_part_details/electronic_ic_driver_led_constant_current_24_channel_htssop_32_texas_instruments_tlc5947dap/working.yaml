@@ -1,0 +1,178 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_constant_current_24_channel
+taxonomy_5: htssop_32
+taxonomy_14: texas_instruments
+taxonomy_15: tlc5947dap
+manufacturer: Texas Instruments
+part_number_manufacturer: TLC5947DAP
+name_readable_override: Texas Instruments TLC5947DAP 24-channel 12-bit PWM LED current sink HTSSOP-32
+product_url: https://www.ti.com/product/TLC5947/part-details/TLC5947DAP
+datasheet_url: https://www.ti.com/lit/gpn/TLC5947
+datasheet_note: TI TLC5947 SBVS114B pp. 1, 3–5, 23, 36–38. DAP0032C 4223691/A.
+kicad:
+  symbol: Driver_LED:TLC5947DAP
+  machine_solder: OOMP_Custom:electronic_ic_driver_led_constant_current_24_channel_htssop_32_texas_instruments_tlc5947dap
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: BLANK
+    type: input
+  pin_3:
+    number: '3'
+    name: SCLK
+    type: input
+  pin_4:
+    number: '4'
+    name: SIN
+    type: input
+  pin_5:
+    number: '5'
+    name: OUT0
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: OUT1
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: OUT2
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: OUT3
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: OUT4
+    type: open_collector
+  pin_10:
+    number: '10'
+    name: OUT5
+    type: open_collector
+  pin_11:
+    number: '11'
+    name: OUT6
+    type: open_collector
+  pin_12:
+    number: '12'
+    name: OUT7
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: OUT8
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: OUT9
+    type: open_collector
+  pin_15:
+    number: '15'
+    name: OUT10
+    type: open_collector
+  pin_16:
+    number: '16'
+    name: OUT11
+    type: open_collector
+  pin_17:
+    number: '17'
+    name: OUT12
+    type: open_collector
+  pin_18:
+    number: '18'
+    name: OUT13
+    type: open_collector
+  pin_19:
+    number: '19'
+    name: OUT14
+    type: open_collector
+  pin_20:
+    number: '20'
+    name: OUT15
+    type: open_collector
+  pin_21:
+    number: '21'
+    name: OUT16
+    type: open_collector
+  pin_22:
+    number: '22'
+    name: OUT17
+    type: open_collector
+  pin_23:
+    number: '23'
+    name: OUT18
+    type: open_collector
+  pin_24:
+    number: '24'
+    name: OUT19
+    type: open_collector
+  pin_25:
+    number: '25'
+    name: OUT20
+    type: open_collector
+  pin_26:
+    number: '26'
+    name: OUT21
+    type: open_collector
+  pin_27:
+    number: '27'
+    name: OUT22
+    type: open_collector
+  pin_28:
+    number: '28'
+    name: OUT23
+    type: open_collector
+  pin_29:
+    number: '29'
+    name: SOUT
+    type: output
+  pin_30:
+    number: '30'
+    name: XLAT
+    type: input
+  pin_31:
+    number: '31'
+    name: IREF
+    type: passive
+  pin_32:
+    number: '32'
+    name: VCC
+    type: power_in
+  pin_33:
+    number: '33'
+    name: PowerPAD
+    type: passive
+dimensions_mm:
+  length: 11.0
+  width: 6.1
+  height: 1.1
+  maximum_height: 1.2
+  lead_pitch: 0.65
+  overall_width_across_leads: 8.1
+  exposed_pad_width: 2.75
+  exposed_pad_length: 3.45
+electrical:
+  supply: 3–5.5 V
+  led_supply: Up to 30 V
+  output_current: Up to 30 mA per channel subject to dissipation
+  temperature: −40 to +85 °C
+  pwm: 12-bit per channel
+drawing_handoff:
+  package_reference: DAP 32 with underside PowerPAD. Tube selected, DAPR reel also exists. Exclude RHB QFN.
+  dimensions: 6.0–6.2 × 10.9–11.1, 7.9–8.3 span. PowerPAD 2.46–3.04 × 3.16–3.74. Height 1.2 maximum.
+  orientation: Pin 1 GND upper left in vertical view. Text direction with 1 lower left illustrative.
+  marking: TI p. 23 TLC5947. Omit lot and factory codes.
+  model_reference: KiCad HTSSOP32 display proxy scaled to nominal 8.1 span and illustrative 1.1 height. Hidden
+    underside paddle differs. Use DAP0032C for PCB dimensions.
+  land_pattern: DAP0032C 1.50 × 0.45 on 7.50 centres, exposed 3.04 × 3.74 on 5.2 × 11 copper with full opening
+    for 0.125 stencil. Host 1.8 × 0.3, same centres, mask polygon 4.4 × 4.2 plus 0.127 stroke, paste 3.6 ×
+    2.4 before rotation. Stock KiCad mask 4.11 × 4.36 differs.
+  board_evidence: Adafruit IC1 matches. GND and EXP grounded, BLANK/SCLK/SIN, OUT0–23 go to JP2–9 pins 2/4/6
+    in sequence. SOUT/XLAT, IREF to 3.3k R1 and VCC match.
+  assembly: Solder EP to GND. Add board-specific thermal vias per p. 37 and review paste for foil thickness.
+    Verify R1 current and thermal dissipation before driving all channels.

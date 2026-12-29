@@ -1,0 +1,59 @@
+taxonomy_2: battery_holder
+taxonomy_3: aa
+taxonomy_4: through_hole
+taxonomy_5: single_clip
+taxonomy_14: sparkfun
+taxonomy_15: prt_07949
+name_readable_override: SparkFun PRT-07949 AA through-hole battery clip, one pole
+manufacturer: SparkFun
+part_number_manufacturer: PRT-07949
+product_url: https://www.sparkfun.com/battery-holder-1xaa-pth.html
+datasheet_url: https://cdn.sparkfun.com/datasheets/Prototyping/M60-2p9.pdf
+datasheet_note: SparkFun PRT-07949 listing and photograph, linked M60-2p9 p. 1 Fig. 2. Use two individually
+  sold clips. Local package.pdf Keystone 92 rev P and footprint.pdf p. 3 are dimensional references only. SparkFun
+  does not distinguish 92 from the heavier 2915.
+kicad:
+  symbol: Connector_Generic:Conn_01x01
+  machine_solder: OOMP_Custom:electronic_battery_holder_aa_through_hole_single_clip_sparkfun_prt_07949
+pins:
+  pin_1:
+    number: '1'
+    name: Contact
+    type: passive
+dimensions_mm:
+  length: 9.53
+  width: 13.8
+  height: 18.87
+  base_width: 9.37
+  above_board_height: 15.06
+  pitch: 7.62
+  lead_length: 3.81
+  lead_width: 1.57
+  material_thickness: 0.3
+  contact_height: 9.11
+  dimple_diameter: 4.75
+electrical:
+  contacts: 1
+  quantity_per_cell: 2
+  cell_size: AA
+  cell_diameter: 13.5–16.9 mm (clip family)
+drawing_handoff:
+  package_reference: One eared end contact. The linked family sheet and SparkFun image support the form. Confirm
+    spring gauge and exact Keystone order before release.
+  dimensions: Reference 92 drawing P in mm. Base 9.53 × 9.37, ear depth 6.35, rear plate 7.92 wide. Free height
+    15.06 ±0.38 and leads 3.81 ±0.38. Width over bowed ears estimated at 13.8. Total height nominal, ignoring
+    plate tilt.
+  orientation: Cell extends toward +X. Rotate the second clip 180°. Two legs of each clip share pin 1. Use
+    separate instances on positive and negative nets.
+  marking: Indistinct stamp in photo. Omit text. The KEYSTONE drawing legend does not establish stock markings.
+  model_reference: Illustrate tin nickel plated 0.30 mm spring steel per 92. Spring curvature, end bend, snap
+    profile and dimple depth approximate. Rev P hole Ø1.32 supersedes older Ø1.57 on family sheet.
+  land_pattern: 92 rev P pitch 7.62, finished holes Ø1.77–1.85. Use Ø1.82 nominal with Ø2.80 copper. For two
+    clips set inner holes 33.53 apart, centres 41.15. Check finished tolerances and reserve the full cell and
+    insertion envelope.
+  board_evidence: ADXL345 Eval BAT1 and BAT2 use pitch 7.62 and inner gap 35.052. Binary Blaster, Simon Tilts
+    and Simon Says KIT positions use 7.112 and gap 36.068. All use Ø1.8542 drill and 2.7813 copper. Converted
+    outer holes are PWR and GND, inner holes open. The metal clip joins each pair.
+  assembly: Hold all five pending preload, finished drill, cell clearance and solder access checks. KIT pitch
+    differs and top copper is masked. Confirm separate nets per end and two clips per cell. BATT-08316 is a
+    board reference only.

@@ -1,0 +1,70 @@
+taxonomy_2: connector
+taxonomy_3: terminal_block
+taxonomy_4: 5_mm
+taxonomy_5: through_hole
+taxonomy_6: 4_pin
+taxonomy_7: right_angle_latch
+taxonomy_14: howder
+taxonomy_15: ha_522_4p
+name_readable_override: HOWDER HA-522-4P, 4-pole 5 mm horizontal wire entry latch terminal block
+manufacturer: HOWDER
+part_number_manufacturer: HA-522-4P
+product_url: https://www.sparkfun.com/latch-terminals-5mm-pitch-4-pin.html
+datasheet_url: https://cdn.sparkfun.com/assets/e/c/2/4/1/DS-15900.pdf
+datasheet_note: HOWDER HA-522 drawing p.1, poles 2–24. SparkFun PRT-15900 selects 4 poles. Drawing specifies
+  green, distributor image shows black. Verify colour with supplier.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_terminal_block_5_mm_through_hole_4_pin_right_angle_latch_howder_ha_522_4p
+  machine_solder: OOMP_Custom:electronic_connector_terminal_block_5_mm_through_hole_4_pin_right_angle_latch_howder_ha_522_4p
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+  pin_3:
+    number: '3'
+    name: '3'
+    type: passive
+  pin_4:
+    number: '4'
+    name: '4'
+    type: passive
+dimensions_mm:
+  length: 20.2
+  width: 13.0
+  height: 22.1
+  body_height: 11.4
+  open_height_estimate: 18.6
+  tail_length: 3.5
+  tail_width: 1.2
+  tail_thickness: 0.5
+  pitch: 5.0
+  poles: 4
+electrical:
+  rated_current_a: 11
+  rated_voltage_ac_v: 250
+  wire_range_awg: 18–22
+  operating_temperature: −55 to +100 °C
+  contacts: Tin-plated brass
+  insulation: PBT housing and PA66 lever, UL94V-0
+drawing_handoff:
+  package_reference: HOWDER HA-522 family, 4 independent horizontal wire entries and upright latch levers per
+    supplier drawing.
+  dimensions: Length 5P + 0.2, span 5(P−1). Depth 13, case 11.4, tails 3.5, levers 3.1 wide. Lever open height
+    estimated 18.6 from side view, 22.1 overall with leads.
+  orientation: Viewed from wire entry left to right 1–4 by board convention. In plan wires enter from positive
+    KiCad Y. No keyed post.
+  marking: No top text visible. Faint recessed side marks unresolved and omitted.
+  model_reference: Black housing per SparkFun photo, white raised levers. Drawing nominally green. Lever travel,
+    wire mouths, contact springs and feet simplified for display.
+  land_pattern: Ø1.50 finished holes, 2.25 lands per board, 5 mm pitch. Nominal tail diagonal 1.30. Housing
+    front 6.30 from row, rear 6.70 by side view. Centred length despite drawing end inset 2.45 versus computed
+    2.60.
+  board_evidence: SparkFun ProDriver J4 controls, J5 mode and J7 motor outputs. CONN-14722 PRT-15900 and HA-522
+    in EAGLE. Four Ø1.50 holes, 15 mm span. Original silk depth 12.6 versus drawing 13.
+  assembly: Confirm pin 1 assignment, actual end clearances, tail fit and lever travel before use. Check board
+    current capability independently.

@@ -1,0 +1,60 @@
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 7_7_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 100_micro_farad
+taxonomy_7: 25_volt
+taxonomy_14: kemet
+taxonomy_15: edh107m025a9haa
+name_readable_override: KEMET EDH107M025A9HAA 100 µF 25 V EDH series 9H surface mount aluminium electrolytic
+  capacitor
+manufacturer: KEMET
+part_number_manufacturer: EDH107M025A9HAA
+product_url: https://www.tme.eu/en/details/edh107m025a9haa/smd-electrolytic-capacitors/kemet/
+datasheet_url: https://agelectronica.lat/pdfs/textos/E/EDH107M025A9HAA.PDF
+datasheet_note: KEMET A4049_EDH 16 November 2023 via AG Electrónica. Standard A, case 9H and AA tape per pp.
+  1–2 and 5. TME confirms exact order and case. Standard print format p. 14.
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_SMD:CP_Elec_6.3x7.7
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  diameter: 6.3
+  height: 7.7
+  base_length: 6.6
+  base_width: 6.6
+  terminal_span_max: 7.8
+  lead_width: 0.65
+  terminal_gap: 1.8
+electrical:
+  capacitance: 100 µF ±20% at 120 Hz and 20 °C
+  voltage: 25 V DC
+  surge_voltage: 32 V
+  ripple_current: 100 mA RMS at 120 Hz and 105 °C
+  leakage_current: 25 µA maximum at 20 °C after 2 minutes
+  dissipation_factor: 0.16 at 120 Hz and 20 °C. No separate ESR limit in rating row.
+  temperature: −40 to +105 °C
+  endurance: 2000 hours at 105 °C
+drawing_handoff:
+  package_reference: KEMET EDH surface mount aluminium electrolytic. Standard A grade. 9H case, not the larger
+    9M version.
+  dimensions: Page 2. Diameter 6.3 ±0.5 mm, height 7.7 ±0.3, base 6.6 ±0.2 square. Span 7.8 maximum.
+  orientation: KiCad positive pad 1 at left, negative pad 2 right. Rotate print 180° from p. 14 to follow dark
+    sector.
+  marking: Fixed fields 100 above 25 D per p. 14. Blank or A after D permitted for standard version. Omit variable
+    date code. TME generic illustration confirms stripe only.
+  model_reference: KiCad CP_Elec_6.3x7.7 at native scale. Black print on top clear of negative sector.
+  land_pattern: KiCad lands 3.5 × 1.6 on 5.4 mm centres. Original PANASONIC_D 3 × 1.4 on 4.8 centres with reversed
+    orientation.
+  board_evidence: SparkFun CAP-17222. PN field names EDH107M025A9HAA. MicroMod Blues Notecarrier C3/C4 and
+    XRP Controller Beta C3/C5 from VIN to GND, positive at X +2.4.
+  assembly: Rotate 180° in legacy coordinates. Verify toe coverage, 8 mm maximum height, VIN transients, effective
+    ripple and ESR demands and p. 16 reflow limits.

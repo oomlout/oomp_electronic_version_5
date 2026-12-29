@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity
+taxonomy_5: smd_3
+taxonomy_14: honeywell
+taxonomy_15: hih_4030_001
+manufacturer: Honeywell
+part_number_manufacturer: HIH-4030-001
+name_readable_override: Honeywell HIH-4030-001 analog humidity sensor, 3 leads and isolated tab
+product_url: https://www.digikey.com/en/products/detail/honeywell-sensing-and-productivity-solutions/HIH-4030-001/1886052
+datasheet_url: https://www.pololu.com/file/0J324/HIH-4030-datasheet.pdf
+datasheet_note: Honeywell HIH-4030/31 pp. 1–2, 5, 7 and 50022701-3-EN pp. 1, 3. See queue/301_600/evidence/528/installation.pdf
+  and SparkFun SEN-09569 photo.jpg.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_smd_3_honeywell_hih_4030_001
+  machine_solder: OOMP_Custom:electronic_ic_sensor_humidity_smd_3_honeywell_hih_4030_001
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: OUT
+    type: output
+  pin_3:
+    number: '3'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: TAB_NC
+    type: no_connect
+dimensions_mm:
+  length: 4.17
+  width: 12.91
+  height: 2.95
+  body_length: 8.59
+  body_width: 4.17
+  lead_pitch: 1.27
+  lead_width: 0.38
+  support_width: 2.27
+electrical:
+  supply: 4.0 to 5.8 V, 200 µA typical at 5 V
+  output: Vs × (0.0062 × RH percent + 0.16) typical at 25 °C
+  load: 80 kΩ minimum
+  response: 5 seconds typical in slow air
+drawing_handoff:
+  package_reference: Covered unfiltered 4030. Select -001 reel. -003 adds calibration data and 4031 has a filter.
+  dimensions: 4.17 × 8.59 mould ±0.05. Span 12.91 derived from body plus 1.78 and 2.54. Overall height 2.95.
+  orientation: Top view sensing port up with isolated tab at top, three leads below ordered −, OUT, +. Numbers
+    follow SEN-09569 with local 4 for NC.
+  marking: Photo shows faint moulded branding by leads. No readable fixed order code. Omit logo, tape and variable
+    markings.
+  model_reference: P. 5 Fig. 5 controls 5.7 port offset over apparent decimal error in installation Fig. 4.
+    Recess depth, internal sensor, bend profiles and lead thickness illustrative.
+  land_pattern: Installation Fig. 4 pads 0.51 × 1.78 at 1.27 pitch, clear gap 8.89 to isolated pad 2.54 × 2.29.
+    Use 10.925 row spacing.
+  board_evidence: SparkFun SEN-09569 U1 GND/OUT/VCC, NC open. Host 0.508 × 1.778 and 2.54 × 2.286, 10.922 centres
+    agree to rounding. Calibration paperwork unconfirmed.
+  assembly: Leave support electrically isolated. Leave protective tape on during soldering and remove afterward.
+    Keep sensor clear of contamination. Verify 5 V and ADC range.

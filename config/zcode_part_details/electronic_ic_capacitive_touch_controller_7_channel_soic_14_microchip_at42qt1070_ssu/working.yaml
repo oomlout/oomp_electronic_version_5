@@ -1,0 +1,96 @@
+taxonomy_2: ic
+taxonomy_3: capacitive_touch_controller
+taxonomy_4: 7_channel
+taxonomy_5: soic_14
+taxonomy_14: microchip
+taxonomy_15: at42qt1070_ssu
+name_readable_override: Microchip Atmel AT42QT1070-SSU 7-channel QTouch capacitive touch controller, SOIC-14
+manufacturer: Microchip
+part_number_manufacturer: AT42QT1070-SSU
+product_url: https://www.microchip.com/en-us/product/AT42QT1070
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-9596-AT42-QTouch-BSW-AT42QT1070_Datasheet.pdf
+datasheet_note: Atmel 9596C pp. 2, 4, 6, 22, 24, 26 and 28. Adafruit 1362 https://cdn-shop.adafruit.com/970x728/1362-10.jpg
+  saved as queue/301_600/evidence/505/photo.jpg.
+kicad:
+  symbol: Sensor_Touch:AT42QT1070-S
+  machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: MODE
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA/OUT0
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: ~{RESET}
+    type: input
+  pin_5:
+    number: '5'
+    name: ~{CHANGE}/OUT4
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: SCL/OUT3
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: OUT2/KEY6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: OUT1/KEY5
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: KEY4
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: KEY3
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: KEY2
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: KEY1
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: KEY0
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 6.0
+  width: 8.7
+  height: 1.75
+  body_width: 3.9
+  lead_pitch: 1.27
+electrical:
+  supply: 1.8 to 5.5 V
+  temperature: -40 to +85 C
+  channels: Up to seven I2C keys or four standalone keys plus fixed guard
+  load: 1 to 30 pF per key
+drawing_handoff:
+  package_reference: SSU SOIC 14S1 150 mil. Exclude 20-pin VQFN.
+  dimensions: 14S1 mould 3.80–4.00 × 8.55–8.75, overall span 5.80–6.20. Height 1.35–1.75. Pitch 1.27 mm.
+  orientation: Top with pin 1 at lower left of readable mark. Rotate to match KiCad index.
+  marking: P. 26 allows two legends. Adafruit 1362-10 shows ATMEL above QT1070 1R5. Retain this observed revision.
+    Omit origin, trace and date fields.
+  model_reference: KiCad SOIC-14, maximum height. Dot, lead bends and print positions illustrative.
+  land_pattern: 0.60 × 1.95 at 4.95 row centres vs Adafruit 0.60 × 2.20 at 5.20. Same pitch, rotated. No EP.
+  board_evidence: Adafruit IC1 standalone. 1, 2 and 4 high, 14 ground. 3 guard output, 5–8 outputs 4–1 sink
+    LEDs. 9–13 via R5–R1 to keys 4–0. Guard is not a fifth independent key.
+  assembly: Set MODE before power-up. Check pull-ups, LED current, bypass and sensor routing. Use guard behaviour
+    on KEY0.

@@ -1,0 +1,149 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_51_inch
+taxonomy_5: 128_x_56_pixel
+taxonomy_6: light_blue_transparent
+taxonomy_7: 24_pin
+taxonomy_14: wisechip
+taxonomy_15: ug_2856klbag01
+name_readable_override: WiseChip UG-2856KLBAG01 transparent 1.51 inch 128 × 56 light blue OLED with 24-way
+  flex
+manufacturer: WiseChip Semiconductor
+part_number_manufacturer: UG-2856KLBAG01
+product_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED/blob/master/Documentation/SAS1-1U001-A%20UG-2856KLBAG01.pdf
+datasheet_note: WiseChip SAS1-1U001-A rev A. PDF pp. 4–7 and 9 for UG-2856KLBAG01. Mechanical drawing, bus
+  selection and pins, section 3.2 DC limits. Original PDF downloaded from SparkFun via GitHub.
+kicad:
+  symbol: Connector_Generic:Conn_01x24
+  machine_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC(GND)
+    type: passive
+  pin_2:
+    number: '2'
+    name: VLSS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VSS
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: BS1
+    type: input
+  pin_7:
+    number: '7'
+    name: BS2
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{RES}
+    type: input
+  pin_10:
+    number: '10'
+    name: D/C
+    type: input
+  pin_11:
+    number: '11'
+    name: R/W
+    type: input
+  pin_12:
+    number: '12'
+    name: E/RD
+    type: input
+  pin_13:
+    number: '13'
+    name: D0/SCLK
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: D1/SDIN
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: D2
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: D3
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: D4
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: D5
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: D6
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: D7
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: IREF
+    type: passive
+  pin_22:
+    number: '22'
+    name: VCOMH
+    type: output
+  pin_23:
+    number: '23'
+    name: VCC
+    type: power_in
+  pin_24:
+    number: '24'
+    name: NC(GND)
+    type: passive
+dimensions_mm:
+  length: 42.04
+  width: 63.22
+  height: 1.25
+  panel_length: 27.22
+  active_width: 35.05
+  active_length: 15.32
+  flex_width: 12.5
+  pitch: 0.5
+  finger_width: 0.3
+  finger_length: 3.0
+  tail_thickness: 0.3
+electrical:
+  display: SSD1309 passive matrix, parallel, I2C or 4-wire SPI
+  vdd: 1.65 to 3.30 V, 2.8 V typical
+  vcc: 12 to 13 V, 12.5 V typical
+  iref: 10 uA maximum
+drawing_handoff:
+  package_reference: Transparent light blue panel, 4WSPI is a bus mode. CONN-14195 identifies a separate board
+    connector.
+  dimensions: 42.04 × 27.22 × 1.25 glass including driver end, 36 mm straight flex extension. 0.274 mm pixels.
+    Check protective film during assembly.
+  orientation: Front, tail down, segment 127 on left. Drawing shows contacts on one face. Verify finger side
+    and numbering against socket before folding.
+  marking: No fixed front legend in section 1.4. Omit drawing text, film labels and variable factory codes.
+  model_reference: Nominal flat glass and flex from pp. 1–2. Partial transmission, inactive matrix, adhesive,
+    perforations, contact face and edge relief illustrative. No socket or protective film.
+  land_pattern: Panel symbol only. 24 lands 0.30 by 0.80 on 0.50 mm pitch belong to FPC05024-42201.
+  board_evidence: U2 matches 1–24 by function. Ground supports 1/24 and 2/3. 4 open, 5 logic, 6 mode, 7 low,
+    8–10 control, 11/12 low, 13 clock and 14 data, 15 D2, 16–20 low. Check N$1 resistor on 21 and N$3 bypass
+    on 22. 23 display supply.
+  assembly: 3.3 V logic and 12 V display at opposite DC limits. Verify tolerances, reset, IREF, VCOMH, D2 and
+    BS1 straps, contact face and revision before assigning.
+datasheet_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED/blob/master/Documentation/SAS1-1U001-A%20UG-2856KLBAG01.pdf

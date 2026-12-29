@@ -1,0 +1,75 @@
+taxonomy_2: potentiometer
+taxonomy_3: rotary
+taxonomy_4: 9_mm
+taxonomy_5: 10000_ohm
+taxonomy_6: linear
+taxonomy_7: vertical
+taxonomy_14: alps_alpine
+taxonomy_15: rk09k1130d62
+name_readable_override: Alps Alpine RK09K 10 kΩ linear vertical potentiometer with 20 mm translucent knob
+manufacturer: Alps Alpine
+part_number_manufacturer: RK09K1130D62
+product_url: https://tech.alpsalpine.com/e/products/detail/RK09K1130D62/
+datasheet_url: https://tech.alpsalpine.com/cms.media/product_catalog_rv_02_rk09k_rk09d_en_26d4cb95ac.pdf
+datasheet_note: Alps Alpine RK09K/RK09D update 2510 p. 3 drawing 3 matches order-specific diagrams 722, 731
+  and C2 on product page. Current family table omits the D62 order. Do not substitute 0081 or 0A5R based on
+  dimensions.
+kicad:
+  symbol: OOMP_Custom:electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_alps_alpine_rk09k1130d62
+  machine_solder: Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+pins:
+  pin_3:
+    number: '3'
+    name: CW
+    type: passive
+  pin_1:
+    number: '1'
+    name: CCW
+    type: passive
+  pin_2:
+    number: '2'
+    name: WIPER
+    type: passive
+  pin_MP:
+    number: MP
+    name: FRAME
+    type: passive
+dimensions_mm:
+  length: 9.8
+  width: 12.75
+  height: 23.8
+  body_height: 6.8
+  shaft_diameter: 6.0
+  shaft_height_from_board: 20.0
+  knurl_length: 7.0
+  pitch: 2.5
+  terminal_length: 3.2
+  tab_length: 3.8
+  mount_spacing: 8.8
+electrical:
+  resistance_ohm: 10000
+  tolerance: ±20%
+  power: 0.05 W
+  maximum_voltage: 50 V AC or 20 V DC, subject to rated power
+  temperature: -10 to +70 C
+  taper: 1B linear
+  travel: 300° ±5°, 1–8 mN·m, no detent or switch
+drawing_handoff:
+  package_reference: RK09K1130D62 single vertical insulated knob, no collar. https://tech.alpsalpine.com/e/products/detail/RK09K1130D62/
+  dimensions: Frame 9.8 wide. LM1 20 mm above board, 7 mm ribbed section, Ø6 mm. Tabs extend 3.8 below board.
+    Approximate front-to-back envelope 12.75 includes terminals.
+  orientation: Model viewed with 1,2,3 left to right along bottom, pointer 40° left of down at CCW stop. Rotate
+    clockwise to KiCad 1 at top, leads on left.
+  marking: White index line only per https://tech.alpsalpine.com/cms.media/product_detail_main_rk09k1130d62_9415e51d4e.jpg
+    . No lettering visible on exposed face.
+  model_reference: Drawing 3 and https://tech.alpsalpine.com/cms.media/product_detail_fig_rk09k_d_722_en_2344e7e914.gif
+    . Rib count, bends, spring profile, mould details, translucency and pin sections approximate. No installed
+    STEP.
+  land_pattern: Mounting 731 https://tech.alpsalpine.com/cms.media/product_detail_fig_rk09k_d_731_en_ad0d08caa8.gif
+    . Three 1 mm drills at 2.5 pitch. Snap centres ±4.4 at 7 mm offset. Both MP. KiCad uses oval 2.1 x 1.8
+    drills rotated with part.
+  board_evidence: Neo Pot R1 exact value. All five centres match under rotation. 1 V-, 2 POT, 3 V+, MT1 and
+    MT2 grounded to shared MP. Source 2.1 round holes differ from drawing and KiCad. Confirm fit before PCB
+    release.
+  assembly: Check 1.8 x 2.1 rectangular snap openings against rounded KiCad slot ends and 2.1 round source
+    holes. Confirm spring insertion and grounding. Verify 20 mm shaft and 300 degree pointer clearance.

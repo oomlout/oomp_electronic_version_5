@@ -1,0 +1,98 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: optical_particle
+taxonomy_5: olga_14
+taxonomy_14: maxim_integrated
+taxonomy_15: max30105efd_plus_t
+name_readable_override: Maxim MAX30105EFD+T optical particle sensor, 14-pin OESIP
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX30105EFD+T
+product_url: https://www.analog.com/en/products/max30105.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX30105.pdf
+datasheet_note: Maxim MAX30105 Rev. 1 pp. 1, 9 and 32–34. F143A5MK+1 OESIP-14, lead-free tape and reel.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t
+  machine_solder: OptoDevice:Maxim_OLGA-14_3.3x5.6mm_P0.8mm
+pins:
+  pin_11:
+    number: '11'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: ~{INT}
+    type: open_collector
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: VLED+
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VLED+
+    type: power_in
+  pin_5:
+    number: '5'
+    name: R_DRV
+    type: passive
+  pin_6:
+    number: '6'
+    name: IR_DRV
+    type: passive
+  pin_7:
+    number: '7'
+    name: G_DRV
+    type: passive
+  pin_4:
+    number: '4'
+    name: PGND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 3.3
+  width: 5.6
+  height: 1.55
+  lead_pitch: 0.8
+electrical:
+  supply: 1.8 V nominal
+  led_supply: 5 V typical application
+  temperature: -40 to +85 C
+  interface: I2C
+  optics: red 660 nm, IR 880 nm, green 527 nm
+drawing_handoff:
+  package_reference: 21-1048 D. OLGA 14 optical module with glass.
+  dimensions: 3.30 x 5.60 x 1.55 nominal ±0.10 each. 1.97 wide sensor and LED windows, lengths 2.75 and 1.094
+    at +0.822 and -1.64 in model Y.
+  orientation: Pin 1 upper left, large sensor above LEDs from p. 9. Rotate SparkFun close-up counterclockwise.
+  marking: No visible top lettering in https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/7/7/MAX30105_Close_up.jpg
+    . Retain underside index area only.
+  model_reference: KiCad STEP missing. Drawing-based envelope, windows and underside lands. Approximate optical
+    internals, glass, colours and contacts from SEN-14045 close-up.
+  land_pattern: P. 34 90-0602 E. KiCad and source 0.75 x 0.35 at 2.40 row centres and 0.80 pitch. EAGLE has
+    14 separate 0.66 x 0.32 cream apertures vs full copper KiCad paste.
+  board_evidence: SparkFun SEN-14045 U2 IC-13510. 1/8/14 NC, 2/3 LV bus, 4/12 ground, 5–7 open, 9/10 5V, 11
+    1.8V and 13 active-low INT. Green driver pin 7. Do not substitute MAX30102.
+  assembly: Leave 5–7 externally open per p. 32. Solder NCs for stability. Check I2C and INT pullups, bypass
+    returns, optical clearance and stencil volume.

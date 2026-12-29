@@ -1,0 +1,52 @@
+taxonomy_2: diode
+taxonomy_3: zener
+taxonomy_4: sod_323
+taxonomy_14: onsemi
+taxonomy_15: mm3z12vt1g
+name_readable_override: onsemi MM3Z12VT1G 12 V Zener diode, SOD-323
+manufacturer: onsemi
+part_number_manufacturer: MM3Z12VT1G
+product_url: https://www.digikey.com/en/products/detail/onsemi/MM3Z12VT1G/1749009
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/mm3z2v4t1-d.pdf
+datasheet_note: onsemi MM3Z2V4T1/D Rev. 15. P. 1 thermal conditions, band and Pb-free dot, p. 3 MM3Z12VT1G
+  row, p. 7 case 477 issue L.
+kicad:
+  symbol: Device:D_Zener
+  machine_solder: OOMP_Custom:electronic_diode_zener_sod_323_onsemi_mm3z12vt1g
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 1.25
+  height: 0.9
+  body_length: 1.7
+  lead_width: 0.32
+electrical:
+  zener_voltage: 11.4 to 12.7 V, nominal 12 V at 5 mA and 25 °C
+  dynamic_impedance: 25 Ω max at 5 mA, 80 Ω max at 0.5 mA
+  reverse_leakage: 0.1 µA max at 8 V
+  forward_voltage: 0.9 V max at 10 mA
+  power: At 25 C on FR-4, 300 mW with 1 cm2 single-sided copper or 500 mW on 0.72 mm2 pad with 1 inch square
+    copper heat sink. Derate per p. 1.
+  capacitance: 130 pF max at zero bias, 1 MHz
+drawing_handoff:
+  package_reference: SOD-323, case 477 style 1. T1G Pb-free tape and reel.
+  dimensions: 1.70 x 1.25 mm nominal moulding, 2.50 mm span and 0.80 to 1.00 mm mounted height.
+  orientation: Top view. Band and pad 1 cathode at left, pad 2 anode at right.
+  marking: Pp. 1 and 3, 0N with leading zero. Use lower Pb-free dot, omit variable date code. Distributor image
+    is generic.
+  model_reference: KiCad D_SOD-323, cathode stripe at negative X. Scale 1.11 mm height to 0.90 mm for case
+    477. Ink size illustrative.
+  land_pattern: P. 7 soldering footprint. Two 0.630 x 0.830 mm lands on 2.230 mm centres.
+  board_evidence: SparkFun THAT1206 InGenius Breakout D1 and D4 specify MM3Z12VT1G and MM3Z12VT1GOSCT-ND. D1
+    K VNEG, A N$12. D4 K N$15, A VCC. Both C lands at negative X. Shared input protection nodes with BAV99
+    D2/D3.
+  assembly: Keep original polarity despite rail names. Legacy lands at 2.30 mm pitch differ by 0.035 mm per
+    side from the recommended pattern. Check transient power and copper area.
