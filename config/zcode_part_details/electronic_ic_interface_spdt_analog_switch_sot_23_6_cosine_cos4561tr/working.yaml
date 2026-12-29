@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: spdt_analog_switch
+taxonomy_5: sot_23_6
+taxonomy_14: cosine
+taxonomy_15: cos4561tr
+name_readable_override: Cosine COS4561TR high voltage SPDT analog switch
+manufacturer: Cosine
+part_number_manufacturer: COS4561TR
+product_url: https://www.lcsc.com/product-detail/C3035952.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/df080cc99d130d7549ed333e45b80fd6.pdf?productCode=C3035952
+datasheet_note: Cosine Nanoelectronics Rev 1.2 pp. 1–5, 7 §5.2. COS4561TR reel of 3000, LCSC C3035952.
+part_number_jlcpcb: C3035952
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_spdt_analog_switch_sot_23_6_cosine_cos4561tr
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: input
+  pin_2:
+    number: '2'
+    name: V+
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: passive
+  pin_5:
+    number: '5'
+    name: COM
+    type: passive
+  pin_6:
+    number: '6'
+    name: 'NO'
+    type: passive
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 1.15
+  maximum_height: 1.25
+  overall_width_across_leads: 2.8
+  lead_pitch: 0.95
+electrical:
+  supply: 3 to 16 V single rail
+  temperature: −40 to +85 °C ambient
+  function: Break-before-make SPDT. IN low connects NC to COM, high connects NO to COM.
+  resistance: 3.6 Ω typical at 12 V
+  current: ±20 mA continuous absolute maximum per terminal
+drawing_handoff:
+  package_reference: SOT23-6, COS4561 only.
+  dimensions: 2.82–3.02 × 1.5–1.7 body, 2.65–2.95 across leads. 1.05–1.25 high.
+  orientation: Pin 1 control upper left in KiCad. Rotate 90° CCW to drawing with dot lower left.
+  marking: C4561 above variable second line on C3035952 and listed on p. 2. Only show C4561.
+  model_reference: KiCad SOT-23-6 scaled to typical height and nominal 2.90 mm body length.
+  land_pattern: 0.95 pitch. KiCad pads 1.325 × 0.6 on 2.275 row spacing. Source 1.2 × 0.55 on 2.6.
+  board_evidence: Rank 943 Adafruit High Voltage UPDI Friend X3. 1 HVSIG, 2 and 4 +12 V, 3 ground, 5 UPDI,
+    6 RXD. NC means normally closed.
+  assembly: Check startup bias, pulse timing, target HV tolerance, RXD isolation and row spacing before use.

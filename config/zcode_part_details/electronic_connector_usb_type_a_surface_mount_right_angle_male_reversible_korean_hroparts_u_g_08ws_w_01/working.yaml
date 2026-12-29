@@ -1,0 +1,75 @@
+taxonomy_2: connector
+taxonomy_3: usb
+taxonomy_4: type_a
+taxonomy_5: surface_mount
+taxonomy_6: right_angle
+taxonomy_7: male
+taxonomy_8: reversible
+taxonomy_14: korean_hroparts
+taxonomy_15: u_g_08ws_w_01
+name_readable_override: HRO U-G-08WS-W-01 reversible right-angle USB Type-A plug
+manufacturer: Korean Hroparts
+part_number_manufacturer: U-G-08WS-W-01
+product_url: https://www.lcsc.com/product-detail/C840351.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/5957049e6f2a85313621353fe180eae1.pdf?productCode=C840351
+datasheet_note: HRO U-G-08WS-W-01 2020-07-10 p. 1. Reversible central tongue, male shell and two slots. Ignore
+  supplier RCPT label pending sample confirmation. Adafruit product 6001 shows the installed plug.
+part_number_jlcpcb: C840351
+kicad:
+  symbol: Connector:USB_A
+  machine_solder: OOMP_Custom:electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: passive
+  pin_2:
+    number: '2'
+    name: D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 12.0
+  width: 19.6
+  height: 5.3
+  shell_height: 4.5
+  body_depth: 18.0
+  shield_span: 11.7
+  shield_slot_width: 0.7
+  shield_slot_length: 1.75
+  contact_span: 7.0
+  edge_from_shield: 3.82
+electrical:
+  rating: 30 V DC, 1.5 A connector rating. Use USB bus limits in service.
+  contact_resistance: 50 mΩ maximum
+  insulation: 100 MΩ minimum
+  temperature: −20 to +60 °C
+  materials: Nylon insert, silver plated copper alloy contacts and nickel plated SPCC shell.
+drawing_handoff:
+  package_reference: Reversible Type-A plug with 4 SMT contacts and 2 plated slots. Drawing gives no numbered
+    pin map.
+  dimensions: 18 mm body plus 1.6 mm tails. 14.5 ±0.1 front section, mouth 4.50 high, overall 5.3 ±0.1 including
+    tabs. 12 mm width from board.
+  orientation: Mating end toward +Y in PCB top view. From left to right GND, D+, D−, VBUS. Keep shell SH independent.
+  marking: No repeatable legend on the C840351 red insert or shell. No logo on the Adafruit 6001 installed
+    photo.
+  model_reference: Red per both photos despite white/black on drawing. Central blade, opposed silver strips and punched steel shell. Estimate insert, latches,
+    shell gauge, strip shapes and rear closure.
+  land_pattern: Drawing PCB layout with 1.10 × 2.00 signal lands, X ±3.5 and ±1. Slots at ±5.85, Y +1.77, edge
+    another 3.82. Copper annuli estimated to leave clearance to contacts.
+  board_evidence: Rank 934. Adafruit 6001 X1 package USB_A-UG08WSW01 R180. 1 VBUS, 2 D−, 3 D+, 4 GND and independent
+    SHIELD at JP2. R270 lands 1.20 × 2.00, layer 46 windows 0.90 × 2.20 plus Ø0.80 pilot, edge guide Y 3.70
+    vs recommended 5.59 from signal row.
+  assembly: HOLD assembly. Verify sample gender, reversible continuity, pin mapping, shell datum, plated 0.70
+    × 1.75 slot tolerance, PCB setback and insert clearance. Preserve isolated shield.

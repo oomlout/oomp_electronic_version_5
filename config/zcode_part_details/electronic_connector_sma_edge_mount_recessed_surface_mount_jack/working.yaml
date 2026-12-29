@@ -1,0 +1,45 @@
+taxonomy_2: connector
+taxonomy_3: sma
+taxonomy_4: edge_mount
+taxonomy_5: recessed
+taxonomy_6: surface_mount
+taxonomy_7: jack
+name_readable_override: SMA recessed edge jack (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Verify polarity,
+  launch impedance, board thickness and copper clearance around both reliefs. Exclude straddle legs.
+dimensions_mm:
+  routed_width: 7.2
+  routed_depth: 7
+  relief_depth: 8
+  ground_land_spacing: 8.5
+  signal_offset: 8.1
+  estimated_block_width: 7
+kicad:
+  symbol: Connector:Conn_Coaxial
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 641, E1, E3, E4. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Route and land locations from board. Block height, thread profile and projection estimated. Nominal
+    0.062 inch board lead only.
+  orientation: Thread faces out over board edge. Centre socket assumed from family.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 641. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 641 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: CONN-15100 on five SparkFun sites. Original SMA-EDGE-SMD layer 46 routes 7.2 mm wide × 7
+    mm deep with two rounded reliefs reaching 8 mm. Two top shell lands 1.15 × 7 at X ±4.25, centre 0.9 × 2.2
+    at Y 8.1 inward. Check clearance to internal power copper around cut. GPS-17285 photo shows a recessed
+    metal block, library mentions 0.062 inch board. Neither WRL-00593 drawing nor WRL-23187 photo matches the
+    launch. Verify part number, socket polarity, thickness and routed geometry with vendor drawing. Do not
+    substitute straddle or reverse-polarity jack.
+  assembly: Hold assembly. Verify polarity, launch impedance, board thickness and copper clearance around both
+    reliefs. Exclude straddle legs.
+pins:
+  pin_1:
+    number: '1'
+    name: In
+    type: passive
+  pin_2:
+    number: '2'
+    name: Ext
+    type: passive

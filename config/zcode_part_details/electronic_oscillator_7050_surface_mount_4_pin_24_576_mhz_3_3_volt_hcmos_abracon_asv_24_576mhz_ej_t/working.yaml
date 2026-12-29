@@ -1,0 +1,71 @@
+taxonomy_2: oscillator
+taxonomy_3: '7050'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 24_576_mhz
+taxonomy_7: 3_3_volt
+taxonomy_8: hcmos
+taxonomy_14: abracon
+taxonomy_15: asv_24_576mhz_ej_t
+name_readable_override: Abracon ASV-24.576MHZ-EJ-T 24.576 MHz 3.3 V HCMOS oscillator, ±20 ppm
+manufacturer: Abracon
+part_number_manufacturer: ASV-24.576MHZ-EJ-T
+product_url: https://www.lcsc.com/product-detail/C1988904.html
+datasheet_url: https://abracon.com/Oscillators/ASV.pdf
+datasheet_note: Abracon ASV pp.1–4. Same 15–29.9 MHz current and start-up range as rank 828. E −20 to +70 °C,
+  J ±20 ppm. LCSC C1988904.
+part_number_jlcpcb: C1988904
+kicad:
+  symbol: Oscillator:ASV-xxxMHz
+  machine_solder: Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm
+pins:
+  pin_1:
+    number: '1'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: Vdd
+    type: power_in
+dimensions_mm:
+  length: 7
+  width: 5.08
+  height: 1.8
+  maximum_height: 1.8
+  pitch: 5.08
+  terminal_width: 1.4
+  terminal_height: 1.1
+electrical:
+  frequency: 24.576 MHz
+  stability: ±20 ppm
+  supply_voltage: 2.97 to 3.63 V
+  supply_current: 3.6 mA typical, 15 mA maximum
+  startup_max_ms: 4
+  output: HCMOS, high or open enables, low gives high impedance
+  load_pf: 15
+  operating_temperature: −20 to +70 °C
+  duty_cycle: 40 to 60% at half supply
+drawing_handoff:
+  package_reference: ASV 7 × 5.08 four-terminal seam-sealed oscillator. Selected order for four active corner
+    pads.
+  dimensions: 7 ±0.2 × 5.08 ±0.2, height 1.8 maximum. Pad width 1.4, height 1.1 and pitch 5.08 per bottom drawing.
+  orientation: Pin 1 at lower left on top, GND lower right, OUT upper right and supply upper left. Ground case
+    via pin 2.
+  marking: C1988904 exact photo with pin 1 lower left shows 24.576 over ASV followed by a variable code. Omit
+    suffix.
+  model_reference: KiCad ASV STEP 7 × 5.08 with 1.84 reduced to 1.80 by removing 0.04 from straight ceramic
+    section. Lead finish and seal colour approximate.
+  land_pattern: Official ASV 1.8 × 2 lands at ±2.54 and ±2 vs original ±2.54 and ±2.1. Centre NC0 and NC1 are
+    extra bare pads absent from ASV.
+  board_evidence: Rank 970 SparkFun PCM1803A breakout U4. 24.576MHz OSCILLATOR SMD6. 1 EN and 4 VCC on 3.3V,
+    2 DGND, 3 N$3 to U3 SCK. Unconnected centre lands. Vendor unknown.
+  assembly: Hold until centre pad isolation and no paste on NC0/NC1 verified. Check PCM1803A clock ratio, load
+    and local 10 nF bypass.

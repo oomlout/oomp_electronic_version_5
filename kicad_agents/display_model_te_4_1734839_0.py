@@ -4,8 +4,8 @@ PACKAGE = "te_4_1734839_0"
 BOUNDS = [25.43, 5.1, 2.05]
 PAGE = 1
 MATERIALS = {
-    "resin": ("plastic", [.84, .78, .65], .43),
-    "stuffer": ("plastic", [.92, .89, .81], .34),
+    "resin": ("plastic", [.54, .46, .32], .43),
+    "stuffer": ("plastic", [.76, .71, .61], .39),
     "termination": ("metal", [.92, .63, .24], .29),
     "anchor": ("metal", [.62, .6, .57], .30),
 }

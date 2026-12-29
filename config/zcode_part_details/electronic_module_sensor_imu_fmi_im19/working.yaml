@@ -1,0 +1,126 @@
+taxonomy_2: module
+taxonomy_3: sensor
+taxonomy_4: imu
+taxonomy_14: fmi
+taxonomy_15: im19
+name_readable_override: Feyman IM19 inertial module for GNSS tilt compensation
+manufacturer: Feyman (FMI)
+part_number_manufacturer: IM19
+product_url: https://www.sparkfun.com/sparkpnt-gnss-flex-module-lg290p-im19-imu.html
+datasheet_url: https://cdn.sparkfun.com/assets/6/c/c/a/0/IM19_Product_Integration_Guide_v1.4.1.pdf
+datasheet_note: FMI IM19 Product Integration Guide v1.4.1 pp. 3–5, linked by SparkFun U2 IC-26590. GPS-29469
+  provides a photo of the IM19 family only, not the module order.
+kicad:
+  symbol: OOMP_Custom:electronic_module_sensor_imu_fmi_im19
+  machine_solder: OOMP_Custom:electronic_module_sensor_imu_fmi_im19
+pins:
+  pin_1:
+    number: '1'
+    name: BOOT
+    type: input
+  pin_2:
+    number: '2'
+    name: ~{RESET}
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GPIO
+    type: output
+  pin_6:
+    number: '6'
+    name: 3V3
+    type: power_in
+  pin_7:
+    number: '7'
+    name: UART2_TX
+    type: output
+  pin_8:
+    number: '8'
+    name: UART2_RX
+    type: input
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: 3V3
+    type: power_in
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: UART3_RX
+    type: input
+  pin_14:
+    number: '14'
+    name: UART3_TX
+    type: output
+  pin_15:
+    number: '15'
+    name: 1PPS
+    type: input
+  pin_16:
+    number: '16'
+    name: UART1_TX
+    type: output
+  pin_17:
+    number: '17'
+    name: UART1_RX
+    type: input
+  pin_18:
+    number: '18'
+    name: GND
+    type: power_in
+  pin_19:
+    number: '19'
+    name: SWDIO
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: SWCLK
+    type: input
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 14.8
+  width: 18.4
+  height: 3.2
+  pitch: 1.27
+  centre_pad: 3.0
+electrical:
+  supply: 3.0–3.6 V, 130 mA typical, 140 mA max
+  ports: 3.3 V UART, GNSS on UART2 and 1PPS
+  acceleration: ±8 g
+  gyroscope: ±1000 °/s
+  reset: Low for 10 ms
+drawing_handoff:
+  package_reference: FMI guide section 2.4, 20 perimeter pads and exposed GND 21.
+  dimensions: 14.8 × 18.4 × 3.2 ±0.1 mm height. GND 21 at X +0.52 Y −1.52 from centre.
+  orientation: Top left BOOT, +X toward top and +Y right. Axis origin 4.68 mm from left, 3.48 mm from bottom.
+  marking: GPS-29469 product.jpg shows FMI and IM19 running downwards when pin one is upper left. Secondary
+    PN appears revision II. Omit revision, lot, serial and matrix.
+  model_reference: Parametric p. 5 with approximate metal cover, label, castellations and base per product
+    photo. Offset reference.png shows bare lands. Other side carries LG290P.
+  land_pattern: 1.60 × 0.80 lands and 3 × 3 GND. Approximate p. 5 lower-right keepout between centreline X
+    +0.52 and right pad edge X +6.60, Y +1.85 to +9.20. Check stencil on centre pad.
+  board_evidence: SparkFun IM19 U2. VCC 6/10 3.3 V. NC labels on 13/14 conflict with routed RXD3/TXD3. Follow
+    manufacturer UART3. Debug 19/20 reserved.
+  assembly: HOLD for assembly until module revision, UART3 and mechanical keepout confirmed. Mount without
+    stress away from convection, check GNSS PPS alignment.

@@ -4,7 +4,7 @@ PACKAGE = "tcs34725fn"
 BOUNDS = [2., 2.4, .65]
 PAGE = 30
 MATERIALS = {
-    "coating": ("lens", [.88, .84, .77], .09),
+    "coating": ("lens", [.94, .96, .98], .05),
     "ceramic": ("metal", [.32, .24, .15], .28),
     "termination": ("metal", [.74, .71, .64], .22),
     "pin_indicator": ("metal", [.065, .05, .13], .14),

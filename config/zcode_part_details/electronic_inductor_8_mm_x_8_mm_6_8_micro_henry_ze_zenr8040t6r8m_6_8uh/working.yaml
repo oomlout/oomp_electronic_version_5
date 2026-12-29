@@ -1,0 +1,53 @@
+taxonomy_2: inductor
+taxonomy_3: 8_mm_x_8_mm
+taxonomy_4: 6_8_micro_henry
+taxonomy_14: ze
+taxonomy_15: zenr8040t6r8m_6_8uh
+name_readable_override: ZE ZENR8040T6R8M-6.8uH 6.8 µH shielded power inductor, 8 × 8 mm
+manufacturer: ZE
+part_number_manufacturer: ZENR8040T6R8M-6.8uH
+product_url: https://www.lcsc.com/product-detail/C42428141.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/e09e5ab4d532ad7970fa051d76e25f4f.pdf?productCode=C42428141
+datasheet_note: Dongguan Zengyi ZENR8040 rev A dated 2023-10-10 pp.3–4. PDF has xref warnings but Fig.2 and
+  part table are legible. LCSC C42428141 photo and Adafruit 2030 assembly photo.
+part_number_jlcpcb: C42428141
+kicad:
+  symbol: Device:L
+  machine_solder: Inductor_SMD:L_APV_ANR8040
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 8
+  width: 8
+  height: 4.2
+  maximum_height: 4.2
+  terminal_length: 2
+  terminal_width: 6.3
+electrical:
+  inductance: 6.8 µH ±20%
+  dc_resistance: 24 mΩ typical, 31 mΩ maximum
+  rated_current: 3.60 A
+  saturation_current: 4.55 A
+drawing_handoff:
+  package_reference: ZE shielded wirewound inductor, nonpolar. Value and shape match Adafruit, original maker
+    not specified.
+  dimensions: 8 ±0.3 square, 4.2 maximum. Underside gap 4 ±0.3 and electrode width 6.3 ±0.3.
+  orientation: Rotate p.3 pattern a quarter turn for pad 1 left and 2 right. Nonpolar, winding start not identified
+    visually.
+  marking: C42428141 photograph and populated board both show 6R8. Upright between left and right terminals
+    per rotated Fig.2. Dot printing approximated.
+  model_reference: ZE stepped flanges and notched corners from photo and p.3. Approximate flange thickness,
+    radii and resin.
+  land_pattern: KiCad APV footprint matches p.3 lands 2.2 × 7.5 at ±3 with gap 3.8. Original lands 2 × 7.5
+    at ±2.8 extend 0.2 under body edge.
+  board_evidence: Rank 977 Adafruit PowerBoost 1000 Basic L1 6.8uH 8X8. P$1 VBAT, P$2 N$1 to U1 TPS61030RSAR
+    SW.
+  assembly: Verify thermal rise and current at minimum input against 3.6 A rated, 4.55 A saturation. Check
+    toe coverage on original pads.

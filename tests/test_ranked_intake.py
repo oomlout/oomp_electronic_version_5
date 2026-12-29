@@ -23,6 +23,21 @@ URL = "https://example.org/data.pdf"
 LISTING = "https://example.org/order"
 
 
+@pytest.mark.parametrize("order,digest", evidence._FOUR_UCON_PDFS.items())
+def test_legacy_4ucon_provenance_is_pinned(order, digest):
+    base = "http://www.4uconnector.com/online/"
+    listing = base + "SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=" + order
+    url = base + f"object/4udrawing/{order}.pdf"
+    check = evidence._check_pdf_sources
+    check(order, listing, url, digest)
+    for args in [(order, listing, url, "0" * 64), (order, listing + "&other", url, digest),
+                 ("00000", listing, url, digest), (order, listing, url + "?token=x", digest)]:
+        with pytest.raises(ValueError):
+            check(*args)
+    with pytest.raises(ValueError):
+        evidence._check_url(url)
+
+
 def test_pdf_repeat_and_reuse(tmp_path, drawing):
     stage = tmp_path / "one"
     first = evidence.stage_pdf(stage, drawing, "A", LISTING, URL)
@@ -244,6 +259,27 @@ def test_0402_mlcc_draft_uses_target_evidence_and_unscaled_geometry(monkeypatch)
             step_recipe.build({**draft, **bad}, recipes)
 
 
+def test_cus08f30_uses_usc_geometry_with_its_own_marking_and_evidence(monkeypatch):
+    monkeypatch.syspath_prepend(str(intake.ROOT / "queue/301_600"))
+    import step_recipe
+
+    key = "electronic_diode_schottky_sod_323_toshiba_cus08f30_h3f"
+    donor = "electronic_diode_schottky_sod_323_toshiba_cus520_h3f"
+    recipes = json.loads((intake.ROOT / "source_file/display_render/recipes.json").read_bytes())
+    draft = dict(id=key, template=donor, model="Diode_SMD.3dshapes/D_SOD-323.step", page=2,
+                 bounds_mm=[2.5, 1.25, .9], marking=dict(policy="verified_literal", text="HQ"))
+    target, recipe = step_recipe.build(draft, recipes)
+    assert (target, recipe) == (key, recipes[key])
+    assert recipe["model"] == recipes[donor]["model"]
+    assert recipe["marking"]["text"] == "HQ"
+    assert key in recipe["marking"]["evidence"]["file"]
+    assert recipe["represented_mpn"] == "CUS08F30,H3F"
+    for bad in [dict(page=1), dict(model="wrong.step"), dict(bounds_mm=[2.5, 1.25, 1.11]),
+                dict(marking=dict(policy="verified_literal", text="RA"))]:
+        with pytest.raises(ValueError):
+            step_recipe.build({**draft, **bad}, recipes)
+
+
 def test_mm3z_draft_preserves_cathode_and_checks_marking(monkeypatch):
     monkeypatch.syspath_prepend(str(intake.ROOT / "queue/301_600"))
     import step_recipe
@@ -343,6 +379,33 @@ def test_cfr25_axial_bands_match_value_order_and_tolerance(monkeypatch):
             step_recipe.cfr25_bands(dict(part, electrical={**part["electrical"], **change}))
     with pytest.raises(ValueError):
         step_recipe.cfr25_bands(dict(part, part_number_manufacturer="CFR-25JB-52-2M2"))
+
+
+def test_fds6630a_checks_all_eight_pins_and_case(monkeypatch):
+    monkeypatch.syspath_prepend(str(intake.ROOT / "queue/301_600"))
+    import step_recipe
+
+    key = "electronic_transistor_soic_8_mosfet_n_channel_enhancement_mode_30_volt_onsemi_fds6630a"
+    recipes = json.loads((intake.ROOT / "source_file/display_render/recipes.json").read_bytes())
+    template = "electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr"
+    draft = dict(id=key, template=template, model=recipes[template]["model"]["relative_path"],
+                 bounds_mm=[6., 4.9, 1.75], page=2, marking=dict(policy="verified_literal",
+                 text="FDS\n6630A", maximum_width_mm=2.90, maximum_height_mm=1.44,
+                 rotation_degrees=270, offset_x_mm=-.43))
+    assert step_recipe.build(draft, recipes)[1] == recipes[key]
+    for change in (dict(page=1), dict(bounds_mm=[6., 4.9, 1.6]), dict(model="other.step")):
+        with pytest.raises(ValueError, match="FDS6630A"):
+            step_recipe.build({**draft, **change}, recipes)
+    load_yaml = step_recipe.yaml.safe_load
+
+    def swapped(blob):
+        part = load_yaml(blob)
+        part["pins"]["pin_4"]["name"] = "S"
+        return part
+
+    monkeypatch.setattr(step_recipe.yaml, "safe_load", swapped)
+    with pytest.raises(ValueError, match="SSSGDDDD"):
+        step_recipe.build(draft, recipes)
 
 
 def test_sot23_mosfet_preserves_gsd_and_scales_only_height(monkeypatch):

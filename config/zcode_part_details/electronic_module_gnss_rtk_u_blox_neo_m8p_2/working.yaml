@@ -1,0 +1,136 @@
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_4: rtk
+taxonomy_14: u_blox
+taxonomy_15: neo_m8p_2
+name_readable_override: u-blox NEO-M8P-2 RTK GNSS base and rover module
+manufacturer: u-blox
+part_number_manufacturer: NEO-M8P-2
+product_url: https://www.lcsc.com/product-detail/C7009319.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/da41e7a5e1c0c3ad4141afda4070a8ca.pdf?productCode=C7009319
+datasheet_note: u-blox UBX-15016656 R11 pp. 16, 19–20, 22 and 27. GPS-15005 README identifies base-capable
+  -2 and SparkFun photo shows -2-11.
+part_number_jlcpcb: C7009319
+kicad:
+  symbol: RF_GPS:NEO-M8P
+  machine_solder: RF_GPS:ublox_NEO
+pins:
+  pin_1:
+    number: '1'
+    name: SAFEBOOT_N
+    type: input
+  pin_2:
+    number: '2'
+    name: D_SEL
+    type: input
+  pin_3:
+    number: '3'
+    name: TIMEPULSE
+    type: output
+  pin_4:
+    number: '4'
+    name: EXTINT
+    type: input
+  pin_5:
+    number: '5'
+    name: USB_DM
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: USB_DP
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: VDD_USB
+    type: power_in
+  pin_8:
+    number: '8'
+    name: RESET_N
+    type: input
+  pin_9:
+    number: '9'
+    name: VCC_RF
+    type: power_out
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: RF_IN
+    type: input
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: LNA_EN
+    type: output
+  pin_15:
+    number: '15'
+    name: RTK_STAT
+    type: output
+  pin_16:
+    number: '16'
+    name: GEOFENCE_STAT
+    type: output
+  pin_17:
+    number: '17'
+    name: RESERVED
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: SDA/SPI_CS_N
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: SCL/SPI_CLK
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: TXD/SPI_MISO
+    type: output
+  pin_21:
+    number: '21'
+    name: RXD/SPI_MOSI
+    type: input
+  pin_22:
+    number: '22'
+    name: V_BCKP
+    type: power_in
+  pin_23:
+    number: '23'
+    name: VCC
+    type: power_in
+  pin_24:
+    number: '24'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 16.0
+  width: 12.2
+  height: 2.4
+  pitch: 1.1
+  gap_pitch: 3.0
+electrical:
+  supply: 2.7–3.6 V, USB 3.0–3.6 V, backup 1.4–3.6 V
+  interfaces: UART and DDC when D_SEL high or open. SPI when low. USB and 1PPS.
+  antenna: 50 Ω RF input on 11. VCC_RF output on 9.
+drawing_handoff:
+  package_reference: NEO 24 castellations. Table 6 matches KiCad NEO-M8P.
+  dimensions: 16 × 12.2 × 2.4 mm nominal. Leave room for 0.5 mm depanel tabs on either side.
+  orientation: Pad one upper left in KiCad. Display turned CCW with dot at lower left.
+  marking: SparkFun GPS-15005 photo and p. 27 confirm NEO-M8P-2 across upper white label. Omit hardware revision
+    -11, tracking fields and matrix.
+  model_reference: Reuse NEO-M9N castellations per fig. 7. Approximate the white label by the flat cap finish.
+    Shield cutouts illustrative.
+  land_pattern: ublox_NEO 1.8 × 0.8, 1.1 pitch with 3.0 step at 7/8 and 17/18. Matches rotated SparkFun.
+  board_evidence: IC-14069 U1 rotated 180°. 7 and 23 on 3.3V, 22 BACKUP, 17 open. D_SEL on JP4. GPS-15005 explicitly
+    supports base mode.
+  assembly: Check antenna bias, impedance and clearance to tabs. Leave SAFEBOOT_N open normally. Confirm base
+    firmware.

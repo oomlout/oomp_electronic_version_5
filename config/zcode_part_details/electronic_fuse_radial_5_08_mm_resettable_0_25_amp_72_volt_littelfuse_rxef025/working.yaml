@@ -1,0 +1,64 @@
+taxonomy_2: fuse
+taxonomy_3: radial_5_08_mm
+taxonomy_4: resettable
+taxonomy_5: 0_25_amp
+taxonomy_6: 72_volt
+taxonomy_14: littelfuse
+taxonomy_15: rxef025
+name_readable_override: Littelfuse RXEF025 radial resettable PPTC fuse, 72 V, 250 mA hold, 500 mA trip
+manufacturer: Littelfuse
+part_number_manufacturer: RXEF025
+part_number_jlcpcb: C469011
+product_url: https://www.lcsc.com/product-detail/C469011.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/30941a3ef028dbef9ffe2db70ddcf939.pdf?productCode=C469011
+datasheet_note: Littelfuse RXEF 2018-10-22 pp. 2–3 ratings, p. 4 lead, p. 5 figures 2, 4 and 5, p. 7 X25 bag
+  order. LCSC C469011 front confirms kinks and code.
+kicad:
+  symbol: Device:Polyfuse
+  machine_solder: OOMP_Custom:electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 7.4
+  width: 3.0
+  height: 20.3
+  maximum_seated_height: 12.7
+  maximum_body_width: 7.4
+  maximum_thickness: 3.0
+  minimum_free_lead_length: 7.6
+  lead_diameter: 0.51
+  lead_pitch: 5.08
+  minimum_pitch: 4.3
+  maximum_pitch: 5.8
+  hole_diameter: 0.8
+electrical:
+  hold_current_a: 0.25
+  trip_current_a: 0.5
+  maximum_voltage_dc_v: 72
+  maximum_voltage_ac_rms_v: 72
+  maximum_fault_current_a: 40
+  maximum_trip_time: 2.5 s at 1.25 A
+  resistance: 1.25–1.95 Ω initial, 3.00 Ω R1max
+  typical_dissipation_w: 0.45
+  derating: 250 mA hold at 20 °C, 240 mA at 25 °C, 200 mA at 40 °C, 100 mA at 85 °C
+drawing_handoff:
+  package_reference: RXEF025 bag order, radial kinked leads per sheet p. 5 fig. 2 and C469011.
+  dimensions: Maximum envelope 7.4 × 3.0 and 12.7 above seating plane. Display adds 7.6 minimum free lead.
+    Pitch 4.3–5.8, wire Ø0.51.
+  orientation: Nonpolar. Pin 1 on left viewed from marked face.
+  marking: X25 per p. 7 in dark red on front face. Omit emblem and variable lower trace row.
+  model_reference: Ochre dipped disk with kinked tinned leads. Display at maximum outline. Curve, coating,
+    wire offsets and standoff shapes estimated from photo.
+  land_pattern: Reuse board Ø1.8796 lands and 0.8 finished holes at 5.08 pitch. Nominal wire clearance 0.29
+    diametral. Check actual kink seat and pitch before assembly.
+  board_evidence: SparkFun Fuse Breakout Board F2 RES-08490 72V/0.25A. P$1 VIN and P$2 VOUT at ±2.54. Silk
+    7.62 × 3.048 is close to maximum body. Compatible candidate, original maker unknown.
+  assembly: Fit only the intended fuse path. Parallel populated paths defeat individual protection. Verify
+    thermal clearance, derating and available fault current.

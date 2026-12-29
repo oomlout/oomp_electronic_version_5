@@ -1,0 +1,89 @@
+taxonomy_2: switch
+taxonomy_3: stomp
+taxonomy_4: 3pdt_latching
+taxonomy_5: through_hole
+taxonomy_14: taiwan_alpha
+taxonomy_15: sf17010f_0302_21r_l
+name_readable_override: Taiwan Alpha SF17010F-0302-21R-L latching 3PDT stomp switch
+manufacturer: Taiwan Alpha
+part_number_manufacturer: SF17010F-0302-21R-L
+product_url: https://www.sparkfun.com/stomp-switch.html
+datasheet_url: https://cdn.sparkfun.com/assets/3/a/9/c/4/DS-15133-Stomp_Switch.pdf
+datasheet_note: SparkFun COM-15133 explicitly identifies the Proto Pedal Kit switch. Alpha SP15010251 p. 1
+  exact order, p. 2 SLH-232-104 drawing and contacts, pp. 4–6 ratings and p. 7 panel assembly.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_stomp_3pdt_latching_through_hole_taiwan_alpha_sf17010f_0302_21r_l
+  machine_solder: OOMP_Custom:electronic_switch_stomp_3pdt_latching_through_hole_taiwan_alpha_sf17010f_0302_21r_l
+pins:
+  pin_1:
+    number: '1'
+    name: A_1
+    type: passive
+  pin_2:
+    number: '2'
+    name: A_COM
+    type: passive
+  pin_3:
+    number: '3'
+    name: A_3
+    type: passive
+  pin_4:
+    number: '4'
+    name: B_1
+    type: passive
+  pin_5:
+    number: '5'
+    name: B_COM
+    type: passive
+  pin_6:
+    number: '6'
+    name: B_3
+    type: passive
+  pin_7:
+    number: '7'
+    name: C_1
+    type: passive
+  pin_8:
+    number: '8'
+    name: C_COM
+    type: passive
+  pin_9:
+    number: '9'
+    name: C_3
+    type: passive
+dimensions_mm:
+  length: 19.6
+  width: 17.0
+  height: 41.2
+  above_board_height: 38.2
+  body_height: 16.7
+  lead_length: 3.0
+  pitch_x: 5.3
+  pitch_y: 4.8
+  hole_diameter: 1.2
+  bushing_diameter: 12.0
+  thread_pitch: 0.75
+  button_diameter: 10.0
+electrical:
+  action: Latching 3PDT, ON–ON
+  contact_rating: 1 A at 9 V DC
+  durability: 30000 cycles at rated load
+  operating_temperature: −10 to +70 °C
+  operating_force: 3.0 ±0.8 kgf initial
+drawing_handoff:
+  package_reference: Alpha SF17010F-0302-21R-L, vertical PCB terminals and M12 × 0.75 panel bushing.
+  dimensions: Body 19.6 × 17 × 16.7 mm. Head Ø10 × 5. Bushing projection 11.5. Overall 41.2 including 3 mm
+    terminals. Two 14 AF nuts, flat and spring washers supplied separately.
+  orientation: From above, local 1–3 down left, 4–6 down middle, 7–9 down right. Mechanically ganged, electrically separate commons 2, 5, 8 each
+    switch between their two throws. Numbering follows EAGLE, with no privileged starting state.
+  marking: SparkFun front and underside images show a side code 6H4, unresolved and omitted. Do not copy the
+    lot-specific appearance.
+  model_reference: Alpha p. 2 geometry with black moulding and bright metal from COM-15133 photos. Threads
+    represented by rings. Clip detail, plunger stem, standoffs and pin edge rounding illustrative. Loose hardware
+    excluded.
+  land_pattern: Nine Ø1.20 (+0.10/−0.00) finished holes on 5.30 × 4.80 mm centres per Alpha. Original Ø2.54
+    lands, same drill and pitch. Number P$1–P$9 mapped to 1–9.
+  board_evidence: SparkFun Proto Pedal S1 SWCH-13197. Pairs 1–2, 4–5, 7–8 ground FX_IN, bypass to output and
+    disconnect LED. Other state connects 2–3, 5–6, 8–9 for effect and LED.
+  assembly: Verify finished hole fit on physical leads before fabrication. Check actuator and nut clearance
+    against enclosure and washer stack p. 7. Test both latched states.

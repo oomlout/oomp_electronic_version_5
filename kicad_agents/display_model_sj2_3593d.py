@@ -3,6 +3,7 @@ PART = "electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_
 PACKAGE = "sj2_3593d_smt_tr"
 BOUNDS = [18.8, 8.1, 6.0]
 PAGE = 2
+STUDIO_TURN = True  # Entry at negative X.
 MATERIALS = {
     "ceramic": ("plastic", [.011, .012, .014], .28),
     "termination": ("metal", [.74, .74, .71], .22),

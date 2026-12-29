@@ -3,7 +3,7 @@ import hashlib
 import subprocess
 
 from kicad_agents import kicad_sexpr as sx
-from mcp_server.cad import assets
+from mcp_server.cad import manifest_assets
 from mcp_server.catalog import Identifier, catalog
 
 
@@ -29,12 +29,13 @@ def source_digest(masters, kind, reference):
 
 
 async def working(identifier: Identifier) -> dict:
-    """Look up the part's selected references in local KiCad masters and compare source revisions with the manifest."""
+    """Check source revisions against local KiCad masters. Footprint references identify OOMP placements."""
     return await asyncio.to_thread(lookup, identifier)
 
 
 def lookup(identifier):
-    result = assets(catalog(), identifier)
+    db = catalog()
+    result = manifest_assets(db, identifier)
     if result["status"] != "found":
         return result
     try:
@@ -46,11 +47,15 @@ def lookup(identifier):
     except (ImportError, OSError, ValueError, subprocess.SubprocessError):
         return {"status": "unavailable", "id": result["id"], "hint": "Check OOMP_KICAD_ROOT and kicad-cli.exe"}
     rows = []
+    refs = db.references(db.records[result["id"]])
     for kind in ("symbol", "machine_solder", "hand_solder"):
         ref = result["references"].get(kind)
+        if not ref and refs.get(kind):
+            sources = [a["source"] for a in result["assets"] if a["kind"] == kind]
+            ref = sources[0] if len(sources) == 1 else None
         if not ref:
             continue
-        row = {"kind": kind, "reference": ref}
+        row = {"kind": kind, "reference": refs.get(kind, "")}
         entries = [a for a in result["assets"] if a["kind"] == kind and a["source"] == ref]
         expected = entries[0]["source_sha256"] if len(entries) == 1 else None
         try:

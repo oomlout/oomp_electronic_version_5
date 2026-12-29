@@ -1,0 +1,178 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_3_inch
+taxonomy_5: 128_x_64_pixel
+taxonomy_6: white
+taxonomy_7: 30_pin
+taxonomy_14: univision_semicon
+taxonomy_15: ug_2864kswlg01
+name_readable_override: Univision UG-2864KSWLG01 1.3 inch 128 × 64 white SSD1306 OLED with 30-way solder tail
+manufacturer: Univision Semicon
+part_number_manufacturer: UG-2864KSWLG01
+part_number_jlcpcb: C113322
+product_url: https://www.lcsc.com/product-detail/C113322.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/419f9ba143caa97c7c17b2873dba3499.pdf?productCode=C113322
+datasheet_note: LCSC C113322 identifies UG (Univision Semicon). Futureway preliminary SAS1-09091-A, PDF pp.
+  5–8, 11. Drawing DMX2864SDGF91 A. Portability Shield U5 supplies folded land geometry. Verify power circuit
+  against production revision before assignment.
+kicad:
+  symbol: OOMP_Custom:electronic_display_oled_1_3_inch_128_x_64_pixel_white_30_pin_univision_semicon_ug_2864kswlg01
+  machine_solder: OOMP_Custom:electronic_display_oled_1_3_inch_128_x_64_pixel_white_30_pin_univision_semicon_ug_2864kswlg01
+pins:
+  pin_1:
+    number: '1'
+    name: NC(GND)
+    type: passive
+  pin_2:
+    number: '2'
+    name: C2P
+    type: passive
+  pin_3:
+    number: '3'
+    name: C2N
+    type: passive
+  pin_4:
+    number: '4'
+    name: C1P
+    type: passive
+  pin_5:
+    number: '5'
+    name: C1N
+    type: passive
+  pin_6:
+    number: '6'
+    name: VDDB/VBAT
+    type: power_in
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: BS0
+    type: input
+  pin_11:
+    number: '11'
+    name: BS1
+    type: input
+  pin_12:
+    number: '12'
+    name: BS2
+    type: input
+  pin_13:
+    number: '13'
+    name: ~{CS}
+    type: input
+  pin_14:
+    number: '14'
+    name: ~{RES}
+    type: input
+  pin_15:
+    number: '15'
+    name: D/~{C}
+    type: input
+  pin_16:
+    number: '16'
+    name: R/~{W}
+    type: input
+  pin_17:
+    number: '17'
+    name: E/~{RD}
+    type: input
+  pin_18:
+    number: '18'
+    name: D0
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: D1
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: D2
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: D3
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: D4
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: D5
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: D6
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: D7
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: IREF
+    type: passive
+  pin_27:
+    number: '27'
+    name: VCOMH
+    type: passive
+  pin_28:
+    number: '28'
+    name: VCC
+    type: power_in
+  pin_29:
+    number: '29'
+    name: VLSS
+    type: power_in
+  pin_30:
+    number: '30'
+    name: NC(GND)
+    type: passive
+dimensions_mm:
+  length: 34.5
+  width: 35.0
+  height: 1.45
+  panel_depth: 23.0
+  active_width: 29.42
+  active_height: 14.7
+  pixel_pitch: 0.23
+  tail_width: 22.0
+  tail_extension: 12.0
+  pitch: 0.7
+  contacts: 30
+electrical:
+  controller: SSD1306
+  display: 128 × 64 white PMOLED, 1/64 duty
+  interface: I2C, SPI 3 or 4 wire, 8-bit 6800 or 8080
+  logic_supply_v: 1.65–3.3
+  external_panel_supply_v: 11.5–12.5 per preliminary specification
+  logic_ground: Ground 1, 8, 29 and 30. Leave 7 open.
+drawing_handoff:
+  package_reference: Univision UG-2864KSWLG01, UT-0206-P05 tail. PDF p. 6 plan and folded side view. Bare panel,
+    no breakout or connector.
+  dimensions: Glass 34.50 × 23 × 1.45. 35 flat including tail. Active 29.42 × 14.70 inset 2.54 from left and
+    2.1 from top. Fingers 0.40 × 2 on 0.70 pitch.
+  orientation: Viewing face up and flat tail down, 1 left to 30 right. Fold behind glass with contact side
+    facing PCB. Pin 6 labelled VBAT on drawing and VDDB in table.
+  marking: C113322 viewing face blank under removable film. Rear label has variable trace codes. Omit sticker
+    and pull tab.
+  model_reference: Show flat unpowered panel and flex as supplied. Simplify glue, tracks and glass layers.
+    Folded placement differs from display bounds.
+  land_pattern: U5 folded layout on F.Cu. Pad 1 at (−10.15,1), 30 at (10.15,1). 0.35 × 0.75 lands. Ø0.80 tooling
+    at (±8,5.75). Reserve entire glass outline. Verify wetting and fold jig. Drawing 4.75 from finger end,
+    board 4.75 from pad centre.
+  board_evidence: Portability Shield U5 LCD-19994 names this PDF and STEP. BS0/1/2=010, D0 SCL, D1+D2 SDA,
+    390k IREF. C11 and C14 each 1 µF on pump pairs. VCC has C15 only.
+  assembly: Hold board substitution. Preliminary p. 7 floats pins 2–5 and requires external VCC. U5 uses charge
+    pump. Confirm stocked panel revision, drive firmware, supply and fold clearance before fitting.

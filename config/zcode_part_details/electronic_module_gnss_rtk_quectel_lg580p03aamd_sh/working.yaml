@@ -1,0 +1,237 @@
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_4: rtk
+taxonomy_14: quectel
+taxonomy_15: lg580p03aamd_sh
+name_readable_override: Quectel LG580P03AAMD-SH dual antenna GNSS RTK heading module
+manufacturer: Quectel
+part_number_manufacturer: LG580P03AAMD-SH
+product_url: https://www.sparkfun.com/sparkfun-quadband-gnss-rtk-with-heading-breakout-lg580p-qwiic.html
+datasheet_url: https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/quectel_lg580p03_hardware_design_v1-0.pdf
+datasheet_note: Quectel LG580P (03) released Hardware Design v1.0 PDF pp. 19–24, 40, 43–44, 51. Order read
+  from SparkFun GPS-28019 guide https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/img/hookup_guide/LG580P.png
+  rather than rev 03 family identifier.
+kicad:
+  symbol: OOMP_Custom:electronic_module_gnss_rtk_quectel_lg580p03aamd_sh
+  machine_solder: OOMP_Custom:electronic_module_gnss_rtk_quectel_lg580p03aamd_sh
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: RF_IN1
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: V_BCKP
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SPI_CS
+    type: input
+  pin_7:
+    number: '7'
+    name: SPI_MOSI
+    type: input
+  pin_8:
+    number: '8'
+    name: SPI_CLK
+    type: input
+  pin_9:
+    number: '9'
+    name: SPI_MISO
+    type: output
+  pin_10:
+    number: '10'
+    name: SPI_SDRY
+    type: output
+  pin_11:
+    number: '11'
+    name: HEADING_STAT
+    type: output
+  pin_12:
+    number: '12'
+    name: RESERVED
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: RESERVED
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: ERR_STAT
+    type: output
+  pin_15:
+    number: '15'
+    name: PVT_STAT
+    type: output
+  pin_16:
+    number: '16'
+    name: RTK_STAT
+    type: output
+  pin_17:
+    number: '17'
+    name: RXD1
+    type: input
+  pin_18:
+    number: '18'
+    name: TXD1
+    type: output
+  pin_19:
+    number: '19'
+    name: RXD2
+    type: input
+  pin_20:
+    number: '20'
+    name: TXD2
+    type: output
+  pin_21:
+    number: '21'
+    name: I2C_SCL
+    type: input
+  pin_22:
+    number: '22'
+    name: I2C_SDA
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: VCC
+    type: power_in
+  pin_24:
+    number: '24'
+    name: VCC
+    type: power_in
+  pin_25:
+    number: '25'
+    name: RESERVED
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: RESERVED
+    type: no_connect
+  pin_27:
+    number: '27'
+    name: TXD3
+    type: output
+  pin_28:
+    number: '28'
+    name: RXD3
+    type: input
+  pin_29:
+    number: '29'
+    name: RESERVED
+    type: no_connect
+  pin_30:
+    number: '30'
+    name: 1PPS
+    type: output
+  pin_31:
+    number: '31'
+    name: RESERVED
+    type: no_connect
+  pin_32:
+    number: '32'
+    name: EVENT
+    type: input
+  pin_33:
+    number: '33'
+    name: RESET_N
+    type: input
+  pin_34:
+    number: '34'
+    name: GND
+    type: power_in
+  pin_35:
+    number: '35'
+    name: GND
+    type: power_in
+  pin_36:
+    number: '36'
+    name: RF_IN2
+    type: input
+  pin_37:
+    number: '37'
+    name: GND
+    type: power_in
+  pin_38:
+    number: '38'
+    name: RESERVED
+    type: no_connect
+  pin_39:
+    number: '39'
+    name: RESERVED
+    type: no_connect
+  pin_40:
+    number: '40'
+    name: RESERVED
+    type: no_connect
+  pin_41:
+    number: '41'
+    name: GND
+    type: power_in
+  pin_42:
+    number: '42'
+    name: RESERVED
+    type: no_connect
+  pin_43:
+    number: '43'
+    name: GND
+    type: power_in
+  pin_44:
+    number: '44'
+    name: RESERVED
+    type: no_connect
+  pin_45:
+    number: '45'
+    name: GND
+    type: power_in
+  pin_46:
+    number: '46'
+    name: RESERVED
+    type: no_connect
+  pin_47:
+    number: '47'
+    name: RESERVED
+    type: no_connect
+  pin_48:
+    number: '48'
+    name: RESERVED
+    type: no_connect
+  pin_49:
+    number: '49'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 16.0
+  width: 21.0
+  height: 2.7
+  pitch: 1.27
+  ground_pitch: 2.1
+electrical:
+  supply: VCC 3.0–3.6 V. V_BCKP 2.0–3.6 V required for startup.
+  antenna: Master RF_IN1 and secondary RF_IN2 both 50 Ω
+  interface: Three UARTs and 1PPS. Verify starred SPI, I²C and EVENT support in fitted firmware.
+drawing_handoff:
+  package_reference: 83 land LGA. Ground array 49–83 represented by shared 49 as on source.
+  dimensions: 16 × 21 × 2.7 mm nominal ±0.2. Substrate 1 mm.
+  orientation: Dot upper left, RF_IN1 on left at 2. RF_IN2 on right at 36.
+  marking: LG580P upright above centre per SparkFun guide photo and fig. 27. Omit smaller order, traceability
+    and matrix fields.
+  model_reference: Fig. 20 dimensions with estimated shield margin and edge radii. Round inner corner pad near
+    pin 1.
+  land_pattern: Fig. 19 with 1.50 × 0.80 perimeter lands. Square 1 mm inner lands like SparkFun including round
+    contact position. Correct source x=4.1 to nominal 4.2. Keep 3 mm to adjacent parts.
+  board_evidence: SparkFun GPS-25039 U3, 23/24 at 3.3 V and 5 V_BCKP. Two antennas, shared pad 49. Schematic
+    ERR_STAT bar conflicts with released table 6 high on failure.
+  assembly: Confirm suffix against purchase record, status polarity and firmware. Verify backup startup, antenna
+    bias and impedance, keep reserved pins floating.

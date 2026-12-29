@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 from kicad_agents.cad_research import normalize
+from kicad_agents.ranked_references import STATUS, mappings, check_assignment
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -62,8 +63,16 @@ def load_jobs(folder):
         if actual != expected:
             raise ValueError("orders.json differs from progress.csv. Rebuild progress.py before resuming.")
         notes = json.loads((folder / "research.json").read_bytes())
-        for n, (_, p, _) in jobs.items():
-            if p["status"] != "scene prepared" and (str(n) in notes) != (p["status"] == "research"):
+        board_parts = mappings(folder)
+        if {str(n): p["catalogue_id"].split(" | ") for n, (_, p, _) in jobs.items()
+                if p["status"] == STATUS} != {k: list(v) for k, v in board_parts.items()}:
+            raise ValueError("board_parts.json differs from progress.csv")
+        for n, (component, p, _) in jobs.items():
+            if p["status"] == STATUS:
+                check_assignment(component, board_parts[str(n)])
+                if p["order"] or p["footprint"]:
+                    raise ValueError(f"Unexpected promotion of board reference {n}")
+            if p["status"] != "scene prepared" and (str(n) in notes) != (p["status"] in ("research", STATUS)):
                 raise ValueError(f"Rebuild progress.py before resuming rank {n}")
     return jobs
 
@@ -85,6 +94,9 @@ def summary(jobs):
         counts["multiple layouts"] += len({a["layout"] for a, _ in sites}) > 1
         for status in ("review", "unchecked"):
             counts["identity " + status] += sum(a["eagle_identity"] == status for a, _ in sites)
+        if row["status"] == STATUS:
+            counts["reference placements"] += len(sites)
+            counts["explicit assembly holds"] += 1
         if row["order"]:
             counts.update(row["policy"].split(" | "))
             counts["explicit assembly holds"] += bool(ASSEMBLY_HOLD.search(row["assembly"]))
@@ -122,6 +134,9 @@ def brief(job, folder, pads=False):
     if row["order"]:
         result.update(order=row["order"], policy=row["policy"], marking=row["marking"],
                       evidence_page=row["page"], assembly=row["assembly"], definition=row["definition"])
+    if row["status"] == STATUS:
+        result.update(board_parts=mappings(folder)[str(rank)], assembly=row["assembly"],
+                      definition=row["definition"], model=row["model"])
     captures = [p.name for p in (folder / "evidence").glob(f"{rank:03}*") if p.is_dir()]
     stage = folder.parents[1] / "tmp" / folder.name / f"{rank:03}"
     if captures or stage.exists():

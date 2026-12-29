@@ -1,0 +1,68 @@
+taxonomy_2: module
+taxonomy_3: dc_dc_converter
+taxonomy_4: 5_volt
+taxonomy_5: 200_milliamp
+taxonomy_14: recom_power
+taxonomy_15: rfb_0505s
+name_readable_override: RECOM RFB-0505S isolated 5 V to 5 V 200 mA DC/DC converter, SIP7
+manufacturer: RECOM Power
+part_number_manufacturer: RFB-0505S
+product_url: https://uk.farnell.com/recom-power/rfb-0505s/dc-dc-converter-5v-0-2a/dp/3255676
+datasheet_url: https://www.mouser.com/datasheet/2/468/RFB-1307740.pdf
+datasheet_note: RECOM RFB rev. 1/2018 pp. 1–2, 4. Drawing linked in SparkFun EAGLE package. Farnell 3255676
+  uses family artwork. TME exact photo confirms front lettering and pin index.
+kicad:
+  symbol: OOMP_Custom:electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s
+  machine_solder: OOMP_Custom:electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s
+pins:
+  pin_1:
+    number: '1'
+    name: +Vin
+    type: power_in
+  pin_2:
+    number: '2'
+    name: -Vin
+    type: power_in
+  pin_4:
+    number: '4'
+    name: -Vout
+    type: power_out
+  pin_6:
+    number: '6'
+    name: +Vout
+    type: power_out
+dimensions_mm:
+  length: 19.6
+  width: 6.0
+  body_height: 10.2
+  height: 14.3
+  lead_length: 4.1
+  lead_pitch: 2.54
+  lead_width: 0.51
+  lead_thickness: 0.25
+  drill: 1.0
+electrical:
+  input_voltage: 4.5 to 5.5 V DC
+  output_voltage: 5 V DC nominal, unregulated
+  output_current: 200 mA
+  power: 1 W
+  isolation: Functional, 1 kV DC test for 1 second
+  efficiency: 80% typical at full load
+  minimum_load: Below 10% specifications may not be met
+drawing_handoff:
+  package_reference: RECOM RFB single-output SIP7 with four fitted leads 1, 2, 4 and 6. Insulating case, epoxy
+    fill.
+  dimensions: 19.6 × 6.0 × 10.2 mm body including 0.50 feet. Leads 4.10 long from seating plane, 0.51 × 0.25.
+    Pin 1 at 2.0 from left and 1.27 from rear.
+  orientation: Front marking faces viewer with leads down. Left to right 1 +Vin, 2 −Vin, 4 −Vout, 6 +Vout.
+    Top view row above centre. Keep returns isolated.
+  marking: 'TME source_photo shows RFB-0505S above I/P: 5V and O/P: 5V 200mA. Model front lettering, DC symbols
+    and dot directly in geometry. Omit date, certification symbols and logo. Farnell image is generic.'
+  model_reference: RECOM p. 4 nominal case and four flat leads. SparkFun DEV-15110 photo confirms black case.
+    Potting depth, radii and printed typeface illustrative.
+  land_pattern: Top view p. 4 with 1.00 mm holes at 0, 2.54, 7.62 and 12.70 relative to pin 1. SparkFun matches
+    including row 1.73 mm above centre and 1.50 lands. Check isolation clearance.
+  board_evidence: SparkFun ESP32 Thing Plus DMX to LED Shield U6 IC-14143. 1/2 across 5V and GND with C1 4.7
+    µF. 4/6 GND-ISO and VCC-ISO with C2 100 nF. U1 pin 8 tied to VCC-ISO.
+  assembly: Hold assembly pending verification of U1 marked MAX3485CSA in design against unregulated 5 V output,
+    particularly at light load. Confirm installed transceiver and rail limits. Functional insulation only.

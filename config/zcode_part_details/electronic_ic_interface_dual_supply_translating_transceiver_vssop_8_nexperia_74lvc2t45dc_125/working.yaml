@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: dual_supply_translating_transceiver
+taxonomy_5: vssop_8
+taxonomy_14: nexperia
+taxonomy_15: 74lvc2t45dc_125
+name_readable_override: Nexperia 74LVC2T45DC,125 two-bit dual-supply translating transceiver, VSSOP8
+manufacturer: Nexperia
+part_number_manufacturer: 74LVC2T45DC,125
+part_number_jlcpcb: C730237
+product_url: https://www.lcsc.com/product-detail/C730237.html
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74LVC_LVCH2T45.pdf
+datasheet_note: Nexperia 74LVC_LVCH2T45 rev 14 pp. 2–6 and 26. Board identifies the LVC DC type. LCSC C730237
+  confirms the ,125 order and V45.
+kicad:
+  symbol: Logic_LevelTranslator:74LVC2T45DC
+  machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: VCCA
+    type: power_in
+  pin_2:
+    number: '2'
+    name: 1A
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: 2A
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DIR
+    type: input
+  pin_6:
+    number: '6'
+    name: 2B
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: 1B
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCCB
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  width: 2.3
+  overall_width_across_leads: 3.1
+  height: 0.85
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: Each rail 1.2 to 5.5 V
+  temperature: −40 to +125 °C
+  function: DIR high A to B, low B to A. Either supply at GND places both ports in high impedance.
+  inputs: DIR referenced to VCCA. At 1.8 V, VIH ≥1.17 V and VIL ≤0.63 V. At 3.3 V, VIH ≥2 V and VIL ≤0.8 V.
+drawing_handoff:
+  package_reference: DC SOT765-1 VSSOP8 per p. 26. Use LVC without H bus hold.
+  dimensions: Body 1.9–2.1 × 2.2–2.4, span 3.0–3.2, pitch 0.5 and maximum height 0.85.
+  orientation: Top view pin 1 upper left with leads at left and right. Pins 1–4 VCCA, 1A, 2A, GND. Pins 5–8
+    DIR, 2B, 1B, VCCB.
+  marking: V45 per p. 2 and photo. Dot lower left below text when leads run along top and bottom. Rotate clockwise
+    for KiCad. Omit trace codes.
+  model_reference: KiCad VSSOP-8 nominal width and length, maximum height. Text size approximate.
+  land_pattern: KiCad pad 1 at −1.4,−0.75, 1.25 × 0.35. Board at −1.475,−0.75, 0.55 × 0.30. Both 0.50 pitch.
+  board_evidence: SparkFun GNSS Mosaic-T U2 IC-19989. Pins 1 and 5 at 1.8 V. 2 and 3 share PPS_1V8. 4 GND,
+    6 to TP3, 7 PPS, 8 at 3.3 V. Original KiCad board confirms both outputs.
+  assembly: Review longer KiCad lands and nearby clearances before substitution. Direction fixed A to B. Keep
+    TP3 free of other drivers.

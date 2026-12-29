@@ -1,0 +1,85 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_32_megabit
+taxonomy_5: wson_8
+taxonomy_14: winbond
+taxonomy_15: w25q32jvzpiq
+name_readable_override: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+manufacturer: Winbond
+part_number_manufacturer: W25Q32JVZPIQ
+part_number_jlcpcb: C571260
+product_url: https://www.lcsc.com/product-detail/C571260.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/903fd4a673ec20666ddee330ce7a8214.pdf?productCode=C571260
+datasheet_note: Winbond W25Q32JV rev G PDF pp. 6, 70, 77–78. Ordering table and LCSC C571260 image agree on
+  25Q32JVIQ. ZP denotes the smaller WSON.
+kicad:
+  symbol: Memory_Flash:W25Q32JVZP
+  machine_solder: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: DO/IO_{1}
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ~{WP}/IO_{2}
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DI/IO_{0}
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: CLK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{HOLD}/~{RESET}/IO_{3}
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 4.98
+  nominal_length: 5.0
+  width: 6.0
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 1.27
+  exposed_pad_width: 3.4
+  exposed_pad_length: 4.3
+electrical:
+  density: 32 Mbit, 4 MiB
+  supply: 2.7 to 3.6 V
+  temperature: −40 to +85 °C
+  interface: Standard, dual and quad SPI. 256-byte pages, 4 KiB sectors.
+  quad_enable: IQ fixed QE=1 per rev G. Treat pads 3 and 7 as IO2 and IO3. Generic symbol aliases do not guarantee
+    WP or HOLD.
+  exposed_pad: Internally unconnected. Float or connect to GND. Avoid exposed vias beneath.
+drawing_handoff:
+  package_reference: ZP WSON-8 section 10.4. Do not infer ZP from marking alone as ZE uses the same print.
+  dimensions: 6 × 5 body ±0.10, height 0.70–0.80, pitch 1.27, EP 3.40 × 4.30 nominal.
+  orientation: Dot upper left at CS. Left edge pins 1–4. IO0 pin 5, IO1 pin 2. VCC 8 and GND 4.
+  marking: Winbond p. 77 (PDF 78) and C571260. Lowercase winbond over 25Q32JVIQ. Omit trace lines and approximate
+    wordmark with text.
+  model_reference: Official WSON-8 as for W25Q128JVPIM. Actual model spans 6 × 4.98 at nominal height. Dot
+    and print positions approximate.
+  land_pattern: KiCad 0.75 × 0.50 at X ±2.70, pitch 1.27. Source 0.8604 × 0.4026 at ±2.8178. Pad 9 source 3.4544
+    × 4.3434 vs 3.4 × 4.3.
+  board_evidence: nRF9160 Thing Plus U6. FLASH_CS/SO/WP/SI/SCK/HOLD to U1 pads 4/86/15/16/19/18 respectively.
+    GND 4, +3V3 8 and floating 9 per ZP note.
+  assembly: Review IQ fixed QE against firmware and pin states despite board net names. Verify timing, bypassing
+    and exposed pad stencil.

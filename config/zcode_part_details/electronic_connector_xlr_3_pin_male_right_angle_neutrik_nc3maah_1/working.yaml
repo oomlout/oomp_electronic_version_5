@@ -1,0 +1,69 @@
+taxonomy_2: connector
+taxonomy_3: xlr
+taxonomy_4: 3_pin
+taxonomy_5: male
+taxonomy_6: right_angle
+taxonomy_14: neutrik
+taxonomy_15: nc3maah_1
+name_readable_override: Neutrik NC3MAAH-1 3-pole male XLR chassis receptacle, horizontal PCB mount
+manufacturer: Neutrik
+part_number_manufacturer: NC3MAAH-1
+product_url: https://www.neutrik.com/en/product/nc3maah-1
+datasheet_url: https://www.neutrik.com/media/8343/download/nc3maah-1-3.pdf?v=1
+datasheet_note: Neutrik ST-NC3MAAH-1 index B, page 1. Manufacturer specifies pin 1 bonded directly to the mating
+  shell and front panel. Use the component side view for the PCB.
+kicad:
+  symbol: Connector_Audio:XLR3
+  machine_solder: Connector_Audio:Jack_XLR_Neutrik_NC3MAAH-1_Horizontal
+pins:
+  pin_1:
+    number: '1'
+    name: 1+G
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+  pin_3:
+    number: '3'
+    name: '3'
+    type: passive
+dimensions_mm:
+  length: 25.3
+  width: 21.2
+  height: 28.8
+  flange_height: 25.3
+  panel_opening_diameter_min: 22
+  mounting_hole_diameter_min: 3.2
+  mounting_spacing_x: 19.8
+  mounting_spacing_y: 19.8
+  behind_panel_depth: 18.5
+  nose_projection: 2.7
+  body_diameter: 21.9
+  estimated_pin_protrusion: 3.5
+electrical:
+  current_per_contact_a: 6
+  rated_voltage: <50 V
+  contact_resistance_max_mohm: 6
+  contacts: Brass CuZn35Pb2
+  shell: POM, PA 6.6 30% GR
+  operating_temperature: −30 to +80 °C
+  grounding: Pin 1 to front panel and mating connector shell
+drawing_handoff:
+  package_reference: Horizontal male A series, Neutrik ST-NC3MAAH-1 index B, single sheet. Pin 1 includes chassis
+    ground.
+  dimensions: Panel cutout rear view Ø22 minimum, two holes Ø3.2 minimum on opposite corners of a 19.8 square.
+    Flange 25.3 × 25.3, rear depth 18.5, projection 2.7. Estimated 3.5 below board included in display height.
+  orientation: Mating face with key at top. Pin 1 left, 2 right and 3 below. On PCB component view with panel
+    at top the three terminals run 2, 3, 1 from left to right.
+  marking: NEUTRIK and contact numbers in relief per face view. Plain type approximation, round logo omitted.
+  model_reference: Black barrel and gold coloured pins per product photo, facing −Y. Pin tips, bore, flange
+    transitions, retention spring, solder tails and peg lengths approximated for display.
+  land_pattern: KiCad horizontal master rotated 180 degrees for drawing view. From panel rear centreline with
+    Y into PCB, pin 1 (+3.81,17.78), 2 (−3.81,17.78), 3 (0,17.78). Ø1.2 for 3, Ø1.6 for 1, 2 and locators (−3.81,3.81),
+    (+3.81,8.89).
+  board_evidence: SparkFun ESP32 Thing Plus DMX to LED Shield J4 R270 CONN-14141. Original library names NC3MAAH-1.
+    Pin 1 GND-ISO, 2 B/D−, 3 A/D+. Original locator drills Ø1.8 vs Neutrik and KiCad Ø1.6, and smaller original
+    annular pads.
+  assembly: Verify panel bond to GND-ISO is intended. Check panel tolerances, peg fit, copper clearance and
+    assembly side before substituting the KiCad pattern.

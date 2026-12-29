@@ -1,0 +1,131 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_avr_8_kb_flash
+taxonomy_5: qfn_20
+taxonomy_14: microchip
+taxonomy_15: attiny841_mu
+name_readable_override: Microchip ATtiny841-MU 8-bit AVR microcontroller, 8 KB flash, QFN-20
+manufacturer: Microchip
+part_number_manufacturer: ATTINY841-MU
+part_number_jlcpcb: C614144
+product_url: https://www.digikey.com/en/products/detail/microchip-technology/ATTINY841-MU/4437434
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8495-8-bit-AVR-Microcontrollers-ATtiny441-ATtiny841_Datasheet.pdf
+datasheet_note: Atmel 8495H pp. 1–2, 354 and 356. U3 DigiKey field ATTINY841-MU-ND resolves 20M1, not the smaller
+  20M2. LCSC C614144 corroborates 4 mm package.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny841-M
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: PA4
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: PA3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: PA2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: PA1
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: AREF/PA0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VCC
+    type: power_in
+  pin_10:
+    number: '10'
+    name: NC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: XTAL1/PB0
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: XTAL2/PB1
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: ~{RESET}/PB3
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PB2
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PA7
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: PA6
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: NC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: NC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: NC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: PA5
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.77
+  nominal_height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_length: 2.6
+  exposed_pad_width: 2.6
+electrical:
+  supply_voltage: 1.7 to 5.5 V
+  speed: 2 MHz at 1.7 V, 4 MHz from 1.8 V, 10 MHz from 2.7 V, 16 MHz from 4.5 V
+  temperature: −40 to +85 °C
+  memory: 8 KB flash, 512 B SRAM, 512 B EEPROM
+drawing_handoff:
+  package_reference: Atmel 20M1 QFN/MLF drawing rev B, p. 356.
+  dimensions: 4 × 4, pitch 0.50, height 0.70–0.80, EP 2.60 square nominal (2.45–2.75).
+  orientation: Top view pin 1 PA4 at upper left on left edge, counterclockwise. DNC 6,7,10,17–19. EP 21 to
+    ground per fig. 1-2.
+  marking: DigiKey 20M1 illustration shows index dot only. C614144 has no photo. Production legend unresolved,
+    omit text.
+  model_reference: KiCad QFN-20 height 0.77 and 2.50 square EP inside package limits. Display only.
+  land_pattern: KiCad default 2.60 EP and 0.85 × 0.25 lands at ±1.925. Source 2.50 EP and 0.60 × 0.25 lands
+    at ±1.90.
+  board_evidence: SparkFun Dual Port Logging Shield U3 IC-16067. 1 SCL, 2 SDIO_EN, 3 RXD0, 4 TXD0, 5 MICROSD_PWR_EN,
+    8 GND, 9 VCC, 11 SPI_EN, 12 MICROSD_CLK/SCK, 13 reset, 14 V_USB_DIV_2, 15 3V3_DIV_2, 16 SDA, 20 AT_POCI.
+    PAD GND maps to 21.
+  assembly: Ground the exposed pad. Keep DNC open. Review stencil and clock versus supply. Use physical pad
+    numbers for Arduino names.

@@ -1,0 +1,210 @@
+taxonomy_2: module
+taxonomy_3: development_board
+taxonomy_4: esp32
+taxonomy_5: thing
+taxonomy_14: sparkfun
+taxonomy_15: dev_13907
+name_readable_override: SparkFun DEV-13907 ESP32 Thing WiFi and Bluetooth development board
+manufacturer: SparkFun
+part_number_manufacturer: DEV-13907
+product_url: https://www.sparkfun.com/sparkfun-esp32-thing.html
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-thing-schematic.pdf
+datasheet_note: SparkFun ESP32ThingV1a graphical sheet in queue/601_1100/evidence/933/graphical.pdf and esp32-thing v10 p. 1 schematic J1 and J2. Original ESP32 Thing EAGLE working.brd in
+  the SparkFun ESP32 Thing project gives outline, PCB legends and positions. Manufacturer listing confirms
+  4 MB flash and FT231X.
+kicad:
+  symbol: OOMP_Custom:electronic_module_development_board_esp32_thing_sparkfun_dev_13907
+  machine_solder: OOMP_Custom:electronic_module_development_board_esp32_thing_sparkfun_dev_13907
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VUSB
+    type: passive
+  pin_3:
+    number: '3'
+    name: VBAT
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: 3V3
+    type: passive
+  pin_6:
+    number: '6'
+    name: CHIP_PU
+    type: input
+  pin_7:
+    number: '7'
+    name: GPIO13
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: GPIO12
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: GPIO14
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GPIO27
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: GPIO26
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: GPIO25
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: GPIO35
+    type: input
+  pin_14:
+    number: '14'
+    name: GPIO34
+    type: input
+  pin_15:
+    number: '15'
+    name: GPIO33/XN
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: GPIO32/XP
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: GPIO39
+    type: input
+  pin_18:
+    number: '18'
+    name: GPIO38
+    type: input
+  pin_19:
+    number: '19'
+    name: GPIO37
+    type: input
+  pin_20:
+    number: '20'
+    name: GPIO36
+    type: input
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+  pin_22:
+    number: '22'
+    name: GPIO21
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: TX0
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: RX0
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: GPIO22
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: GPIO19
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: GPIO23
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: GPIO18
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: GPIO5
+    type: bidirectional
+  pin_30:
+    number: '30'
+    name: GPIO15
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: GPIO2
+    type: bidirectional
+  pin_32:
+    number: '32'
+    name: GPIO0
+    type: bidirectional
+  pin_33:
+    number: '33'
+    name: GPIO4
+    type: bidirectional
+  pin_34:
+    number: '34'
+    name: GPIO17
+    type: bidirectional
+  pin_35:
+    number: '35'
+    name: GPIO16
+    type: bidirectional
+  pin_36:
+    number: '36'
+    name: 3V3
+    type: passive
+  pin_37:
+    number: '37'
+    name: GND
+    type: power_in
+  pin_38:
+    number: '38'
+    name: VBAT
+    type: passive
+  pin_39:
+    number: '39'
+    name: VUSB
+    type: passive
+  pin_40:
+    number: '40'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 25.4
+  width: 59.928
+  pcb_length: 58.928
+  height: 6.6
+  header_pitch: 2.54
+  row_spacing: 22.86
+  lead_span: 48.26
+  board_drill: 1.016
+electrical:
+  power: 5 V USB raw input or single-cell LiPo, integral charger. 3.3 V logic.
+  controller: ESP32 up to 240 MHz, 4 MB SPI flash, FT231X USB serial.
+  gpio: GPIO34–39 input only. GPIO0 button, GPIO5 LED. Check crystal on GPIO32/33.
+drawing_handoff:
+  package_reference: Original red Thing with micro USB, two 20-way rows, trace antenna and JST. Excludes Thing
+    Plus and loose headers.
+  dimensions: PCB 25.40 × 58.928 mm, corners 0.635. PCB thickness 1.6, USB lip projection 1 and assembled 6.6
+    mm height estimated. Add header stack.
+  orientation: Top view, USB below and antenna above. Shield B1 pads 1–20 are J1.1–20 from lower left, 21–40
+    are J2.20–1 from upper right.
+  marking: White ESP32 Thing upright by antenna per front photo and EAGLE layer 21. Omit logo artwork, small
+    component legends and variable codes.
+  model_reference: Board placement from SparkFun EAGLE. Connector shells, buttons, IC details and passive population
+    simplified.
+  land_pattern: B1 drill Ø1.016, annuli Ø1.8796, 2.54 pitch on 22.86 centres. Allow space for cables. Antenna
+    keepout across every layer beyond last header pair requires manual review.
+  board_evidence: Rank 933. SparkFun ESP32 Power Control Shield B1 explicitly DEV-13907. All 40 agree with
+    J1/J2. VUSB 39 on 5V, 36 on 3.3V. FB2/4/6 use GPIO34/39/36. GPIO25/18/23/33/32/19 control outputs. GPIO5
+    common D1.
+  assembly: HOLD assembly. Verify populated Y2 on GPIO32/33 against CTRL5/4, GPIO5 LED and boot straps, 3.3
+    V feedback limits. Avoid backfeeding host USB via jumper and 5 V. Check socket height, header fit, antenna
+    clearance and revision.

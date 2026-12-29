@@ -1,0 +1,36 @@
+taxonomy_2: connector
+taxonomy_3: fpc
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: 40_pin
+taxonomy_7: right_angle
+taxonomy_8: wide_anchor
+name_readable_override: 40-way FPC socket, 22.8 mm anchor spacing (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Confirm latch
+  style, tail thickness and mating side. Compare the support polygons as well as mask openings.
+dimensions_mm:
+  width: 23.5
+  length: 4.9
+  contact_pitch: 0.5
+  contact_span: 19.5
+  anchor_spacing: 22.8
+  anchor_offset: 3.15
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 682, J3, J5. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Body, pitch and support centres from board. Height and latch shape estimated.
+  orientation: Mirrored board. Panel pin number equals 41 minus board pad. Check the folded tail.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 682. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 682 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: MicroMod carrier J5 and J3 on second board, CONN-14082. The Sparkle FPC05040-17204.pdf link
+    does not resolve. See evidence/682/reference.jpg and 4D panel.pdf pp. 4 and 10. Panel contacts run in reverse
+    order to EAGLE, panel pin = 41 − pad (SDI 2→39, LEDA 33→8, LEDK 34–37→7–4). Establish contact face after
+    folding. Both are mirrored with 40 lands 0.3 × 1.2 on 0.50 pitch, left 1. Body 23.5 × 4.9. Two layer 1
+    copper polygons 2 × 5.6, mask 2 × 2.2 at ±11.4 and 3.15 from signal row, paste 1.8 × 2.0. FH12 MP ±11.65
+    at 3.25 and rank 225 TE ±11.42 at 1.70 differ. Need socket drawing with anchor spans, tail thickness, latch
+    and contact side.
+  assembly: Hold assembly. Confirm latch style, tail thickness and mating side. Compare the support polygons
+    as well as mask openings.

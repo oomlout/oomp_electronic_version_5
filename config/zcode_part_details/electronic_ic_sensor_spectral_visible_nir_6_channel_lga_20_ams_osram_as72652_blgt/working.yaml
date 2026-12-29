@@ -1,0 +1,128 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: spectral_visible_nir_6_channel
+taxonomy_5: lga_20
+taxonomy_14: ams_osram
+taxonomy_15: as72652_blgt
+name_readable_override: ams OSRAM AS72652-BLGT six-channel spectral sensor, AS7265x companion
+manufacturer: ams OSRAM
+part_number_manufacturer: AS72652-BLGT
+product_url: https://www.sparkfun.com/sparkfun-triad-spectroscopy-sensor-as7265x-qwiic.html
+datasheet_url: https://cdn.sparkfun.com/assets/c/2/9/0/a/AS7265x_Datasheet.pdf
+datasheet_note: ams AS7265x v1-04 (2018-07-09), pp. 4–6, 8, 14–18, 49–50, 56. Figure 67 specifies AS72652-BLGT.
+  SparkFun link is the SEN-15050 board and family sheet, not a bare sensor. LCSC C2654923 lists the reel as
+  discontinued. Confirm before ordering.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_spectral_visible_nir_6_channel_lga_20_ams_osram_as72652_blgt
+  machine_solder: OOMP_Custom:electronic_ic_sensor_spectral_visible_nir_6_channel_lga_20_ams_osram_as72652_blgt
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: ~{RESN}
+    type: input
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: SCL_S
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SDA_S
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: ~{INT}
+    type: output
+  pin_14:
+    number: '14'
+    name: VDD2
+    type: power_in
+  pin_15:
+    number: '15'
+    name: LED_DRV
+    type: output
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VDD1
+    type: power_in
+  pin_18:
+    number: '18'
+    name: LED_IND
+    type: output
+  pin_19:
+    number: '19'
+    name: NC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 4.7
+  width: 4.5
+  height: 2.5
+  maximum_height: 2.7
+  lead_pitch: 0.65
+  aperture_diameter: 0.75
+electrical:
+  supply_voltage: VDD1 and VDD2 same source, 2.7 to 3.6 V I²C
+  interface: I²C companion to AS72651, requires master and programmed flash
+  channels: G–L, 560, 585, 645, 705, 900, 940 nm
+  temperature: -40 to +85 °C
+  led_current: Driver 12.5 to 100 mA, indicator 1 to 8 mA sinks
+drawing_handoff:
+  package_reference: 20-pin LGA, BLGT tape and reel of 2000. Pin map for firmware 11 and later.
+  dimensions: Fig. 61. 4.70 × 4.50 × 2.50 ±0.20 height, 0.75 ±0.05 aperture at X +0.010 Y +0.388 mm with Y
+    up.
+  orientation: Pin 1 upper left, counterclockwise. Pin-one triangle underneath. Top opening toward pins 16–20.
+    Signal directions per Figs. 4–5.
+  marking: Fig. 67 specifies AS7266. Print below aperture, pin one upper left per Fig. 61. Omit XXXXX. Model
+    the 2018 top-mark version shown on SEN-15050. The C2654923 front is blank and the back reads AS72652 instead.
+    Do not combine revisions or reproduce trace codes.
+  model_reference: Dark molded cap with recessed optical window and underside triangle. Lens depth, typeface
+    and finishes approximate. Use the AS7265x package, not AS7262 terminal dimensions.
+  land_pattern: Fig. 62 lands 0.55 radial × 0.40 at X ±2.025 and Y ±1.925 on 0.65 pitch. SparkFun uses 1.10
+    × 0.30 at X ±2.20 and Y +2.20/-2.30. KiCad AMS LGA-20 also has longer lands.
+  board_evidence: SparkFun IC-14128 U3 R60, 3.3 V. SCL_S/SDA_S on 9/10, LED_DRV1 on 15. Check reset 2 shared
+    with legacy U1 ADDR. Pins 5 and 7 wired to R1/R5 as MISO and CS_SD conflict with NC in Fig. 5.
+  assembly: Hold substitution. Verify hardware revision, firmware and routing against pp. 4–6, not the legacy
+    EAGLE symbol. Check LED currents and optical alignment. AS72651 needs supported programmed SPI flash.

@@ -1,0 +1,108 @@
+taxonomy_2: connector
+taxonomy_3: memory_card
+taxonomy_4: sd
+taxonomy_5: surface_mount
+taxonomy_6: 9_pin
+taxonomy_7: right_angle
+taxonomy_8: push_push
+taxonomy_14: 4ucon
+taxonomy_15: '19646'
+name_readable_override: 4UCON 19646 full-size SD push-push SMT socket with card detect and write protect
+manufacturer: 4UCON
+part_number_manufacturer: '19646'
+product_url: http://www.4uconnector.com/online/SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=19646
+datasheet_url: http://www.4uconnector.com/online/object/4udrawing/19646.pdf
+datasheet_note: 4UCON file 147, drawing 19646 A5 dated 2012-06-11. Archived PDF pp. 1–2. Product URL records
+  a zero-match search. Current 19608 is a separate drawing. Availability unverified.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_push_4ucon_19646
+  machine_solder: OOMP_Custom:electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_push_4ucon_19646
+pins:
+  pin_1:
+    number: '1'
+    name: CD/DAT3
+    type: passive
+  pin_2:
+    number: '2'
+    name: CMD
+    type: passive
+  pin_3:
+    number: '3'
+    name: VSS1
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: passive
+  pin_5:
+    number: '5'
+    name: CLK
+    type: passive
+  pin_6:
+    number: '6'
+    name: VSS2
+    type: passive
+  pin_7:
+    number: '7'
+    name: DAT0
+    type: passive
+  pin_8:
+    number: '8'
+    name: DAT1
+    type: passive
+  pin_9:
+    number: '9'
+    name: DAT2
+    type: passive
+  pin_CD:
+    number: CD
+    name: CARD_DETECT
+    type: passive
+  pin_WP:
+    number: WP
+    name: WRITE_PROTECT
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHELL
+    type: passive
+dimensions_mm:
+  length: 30.1
+  width: 30.24
+  height: 3.5
+  body_width: 28.5
+  body_depth: 28.8
+  installed_height: 2.8
+  tail_length: 1.44
+  post_depth: 0.7
+  post_spacing: 24.2
+  post_diameter: 1.4
+  pcb_hole_diameter: 1.55
+electrical:
+  voltage_rating: 100 V
+  current_rating_a: 0.5
+  insulation: 1000 MΩ minimum
+  contact_resistance: 80 mΩ maximum
+  withstand: 500 V AC
+  operating_temperature: −20 to +85 °C
+  life_cycles_min: 10000
+  contact_material: Phosphor bronze, gold flash over nickel contact, tin solder tails
+drawing_handoff:
+  package_reference: Normal push-push, zero standoff. Glass-filled high-temperature thermoplastic UL94V-0,
+    stainless steel shell with gold-plated solder tails. Separate CD and WP.
+  dimensions: 28.50 × 28.80, installed height 2.80 ±0.15, 0.70 below board. Lead projection 1.44 ±0.15. Ø1.40
+    locating posts. Allow 5.50 push, 6.80 lock and 11.80 eject projections. Card centre offset 0.23.
+  orientation: Sheet 2 component view, entry at +Y, contact 9 at right. S2 closes CD to 3 with card inserted.
+    S1 closes WP to shell with unlocked card. Both open without card. SD pin 1 CD/DAT3 is separate from mechanical
+    CD.
+  marking: No fixed marking specified. Omit document callouts, protective insert and variable print from the
+    display.
+  model_reference: Sheet 1 metal shell, curved opening and locating posts. 30.10 span assumes two 0.80 shell
+    projections. Contact bends, colour, shell cutouts and hidden mechanism illustrative.
+  land_pattern: Sheet 2 from mouth centre. Eleven 1.05 × 1.56 lands at Y −29.87 derived from limits 29.09 and
+    30.65. Shell centres (−14.8,−7.6) and (14.8,−8.8), Ø1.55 holes at X −12.22/+11.98 and Y −5.50.
+  board_evidence: Both SparkFun Electric Imp SD_1:1 sites explicitly call for 19646. Pin 6 is Imp ID (Breakout
+    U4 ID and Shield U1 N$2), not SD ground. CD used, WP open, shell grounded. Historical holes spaced 24.26
+    vs 24.20 and lands 0.90 × 1.80 (WP 1.10 × 1.80) differ from A5.
+  assembly: Hold for tolerance and paste review, Imp ID wiring and eject clearance. Keep the protecting card
+    inserted for soldering per sheet 2. Do not short Imp 6 to ground or substitute 19608.

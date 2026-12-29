@@ -3,6 +3,7 @@ PART = "electronic_connector_dc_power_jack_surface_mount_right_angle_adam_tech_a
 PACKAGE = "adc_028_1_pa10t"
 PAGE = 1
 BOUNDS = [14.70, 12.5, 12.2]
+STUDIO_TURN = True  # Entry at negative X.
 MATERIALS = {
     "ceramic": ("plastic", [.013, .013, .015], .27),
     "termination": ("metal", [.79, .78, .75], .20),

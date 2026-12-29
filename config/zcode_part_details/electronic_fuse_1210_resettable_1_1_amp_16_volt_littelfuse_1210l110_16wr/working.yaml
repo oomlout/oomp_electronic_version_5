@@ -1,0 +1,59 @@
+taxonomy_2: fuse
+taxonomy_3: '1210'
+taxonomy_4: resettable
+taxonomy_5: 1_1_amp
+taxonomy_6: 16_volt
+taxonomy_14: littelfuse
+taxonomy_15: 1210l110_16wr
+name_readable_override: Littelfuse 1210L110/16WR 1210 resettable PPTC fuse, 16 V, 1.1 A hold, 2.2 A trip
+manufacturer: Littelfuse
+part_number_manufacturer: 1210L110/16WR
+part_number_jlcpcb: C720185
+product_url: https://www.lcsc.com/product-detail/C720185.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/5e243142a23e2add574425c15b544e74.pdf?productCode=C720185
+datasheet_note: Littelfuse 1210L series 2019-06-17 pp. 1–2 ratings, HF and derating, p. 4 dimensions and pad
+  layout, p. 5 WR order. SparkFun ROB-16836 top image shows HF.
+kicad:
+  symbol: Device:Polyfuse
+  machine_solder: OOMP_Custom:electronic_fuse_1210_resettable_1_1_amp_16_volt_littelfuse_1210l110_16wr
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 2.5
+  height: 1.0
+  minimum_length: 3.0
+  maximum_length: 3.43
+  minimum_width: 2.35
+  maximum_width: 2.8
+  minimum_height: 0.75
+  maximum_height: 1.25
+electrical:
+  hold_current_a: 1.1
+  trip_current_a: 2.2
+  maximum_voltage_dc_v: 16
+  maximum_fault_current_a: 100
+  maximum_trip_time: 0.10 s at 8 A
+  resistance: 60 mΩ Rmin, 210 mΩ R1max
+  typical_dissipation_w: 0.6
+  derating: 1.10 A hold at 20 °C, 0.94 A at 40 °C and 0.58 A at 85 °C
+drawing_handoff:
+  package_reference: 1210L110/16WR. Littelfuse p. 4 castellated PPTC. Standard thickness. WR is a 3000-piece
+    reel.
+  dimensions: 3.00–3.43 × 2.35–2.80 × 0.75–1.25. Display uses 3.2 × 2.5 × 1.0. Termination bands 0.25–0.75.
+  orientation: Nonpolar. Terminal 1 left with HF upright.
+  marking: HF in white on dark grey per p. 1, C720185 and ProDriver board photo. K on p. 4 is the 1.5 A example.
+  model_reference: Dark top with silver end bands, half-round end cuts and layered sides. Notch radius and
+    laminate stack estimated.
+  land_pattern: PDF p. 4 recommends 1.0 × 2.5 lands at X ±1.5 with 2 mm gap. Allow maximum body envelope.
+  board_evidence: ProDriver F1 RES-15179 R0 between D1 cathode N$1 and R13 N$3. PTCBP spans the fuse. Board
+    uses 1 × 2.8 lands at identical centres. HF supports identity. Reel choice inferred.
+  assembly: Check bypass is open if protection required. Account for motor inrush, ambient derating and input
+    transients.

@@ -1,0 +1,105 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: i2c_gpio_expander_8_bit
+taxonomy_5: soic_16
+taxonomy_14: texas_instruments
+taxonomy_15: tca9534dwr
+name_readable_override: Texas Instruments TCA9534DWR 8-bit I²C GPIO expander, wide SOIC-16
+manufacturer: Texas Instruments
+part_number_manufacturer: TCA9534DWR
+product_url: https://www.lcsc.com/product-detail/C2870609.html
+datasheet_url: https://www.ti.com/lit/gpn/TCA9534
+datasheet_note: TI SCPS197D pp. 1, 4–5, 31, 36–37 and LCSC C2870609. R 2000-piece reel selected as a candidate.
+part_number_jlcpcb: C2870609
+kicad:
+  symbol: Interface_Expansion:TCA9534
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: A0
+    type: input
+  pin_2:
+    number: '2'
+    name: A1
+    type: input
+  pin_3:
+    number: '3'
+    name: A2
+    type: input
+  pin_4:
+    number: '4'
+    name: P0
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: P1
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: P2
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: P3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: P4
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: P5
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P6
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: P7
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: ~{INT}
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: SCL
+    type: input
+  pin_15:
+    number: '15'
+    name: SDA
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 10.3
+  width: 7.5
+  height: 2.65
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 1.65 to 5.5 V
+  temperature: −40 to +85 °C
+  interface: I²C or SMBus up to 400 kHz, addresses 0x20–0x27
+  gpio: 8 push-pull ports default to inputs, active low open-drain interrupt
+drawing_handoff:
+  package_reference: TI DW0016A, NiPdAu. Wide body 16 leads.
+  dimensions: Body 10.3 ±0.2 × 7.5 ±0.1. Span 9.97–10.63. Height 2.65 max. End pitch span 8.89.
+  orientation: 1 A0 upper left, 8 ground lower left, 16 VCC upper right (VDD on KiCad symbol).
+  marking: TI p. 31 TCA9534 visible across centre, pin 1 lower left on C2870609. Omit lot, logo and G4.
+  model_reference: KiCad SOIC-16W scaled vertically from 2.75 to 2.65. Pin dimple approximate.
+  land_pattern: 1.27 pitch, row spacing 9.3 throughout. TI 2.00 × 0.60, KiCad 2.05 × 0.60, SparkFun 1.397 ×
+    0.648.
+  board_evidence: SparkFun Qwiic GPIO IC-14889 U3. ADR0/1/2 on 1–3, P0–P7 to J5/J8/J1/J6. 13 INT to R6, 14/15
+    SCL/SDA, 16 to 3.3 V.
+  assembly: Check straps, pull-ups, total GPIO current and toe wetting on short lands. Confirm reel and non-A
+    address range.

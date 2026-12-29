@@ -15,7 +15,7 @@ def working(identifiers: Annotated[list[Identifier], Field(min_length=2, max_len
     for identifier in identifiers:
         record, error = db.resolve(identifier)
         columns.append({"identifier": identifier, **(error or {"status": "found", **summary(record)})})
-        details = {**record, **record["parameters"]} if record else {}
+        details = {**record, **record["parameters"], "kicad": db.references(record)} if record else {}
         for key in fields:
             rows[key].append(details.get(key))
     return {"units": UNITS, "columns": columns, "rows": rows}

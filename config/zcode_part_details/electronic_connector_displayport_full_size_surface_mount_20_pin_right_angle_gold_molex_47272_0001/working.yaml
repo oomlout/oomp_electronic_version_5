@@ -1,0 +1,139 @@
+taxonomy_2: connector
+taxonomy_3: displayport
+taxonomy_4: full_size
+taxonomy_5: surface_mount
+taxonomy_6: 20_pin
+taxonomy_7: right_angle
+taxonomy_8: gold
+taxonomy_14: molex
+taxonomy_15: '47272_0001'
+name_readable_override: Molex 47272-0001 full-size right-angle DisplayPort receptacle
+manufacturer: Molex
+part_number_manufacturer: '472720001'
+product_url: https://www.lcsc.com/product-detail/C587824.html
+datasheet_url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/472/47272/472720001_sd.pdf?inline
+datasheet_note: SD-47272-001 Rev E sheet 1 order 472720001 (0472720001), without cover or Mylar. Electrical
+  specification PS-47272-001 is separate.
+part_number_jlcpcb: C587824
+kicad:
+  symbol: OOMP_Custom:electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001
+  machine_solder: OOMP_Custom:electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001
+pins:
+  pin_1:
+    number: '1'
+    name: ML3-
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: ML3+
+    type: passive
+  pin_4:
+    number: '4'
+    name: ML2-
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_6:
+    number: '6'
+    name: ML2+
+    type: passive
+  pin_7:
+    number: '7'
+    name: ML1-
+    type: passive
+  pin_8:
+    number: '8'
+    name: GND
+    type: passive
+  pin_9:
+    number: '9'
+    name: ML1+
+    type: passive
+  pin_10:
+    number: '10'
+    name: ML0-
+    type: passive
+  pin_11:
+    number: '11'
+    name: GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: ML0+
+    type: passive
+  pin_13:
+    number: '13'
+    name: CONFIG1
+    type: passive
+  pin_14:
+    number: '14'
+    name: CONFIG2
+    type: passive
+  pin_15:
+    number: '15'
+    name: AUX+
+    type: passive
+  pin_16:
+    number: '16'
+    name: GND
+    type: passive
+  pin_17:
+    number: '17'
+    name: AUX-
+    type: passive
+  pin_18:
+    number: '18'
+    name: HPD
+    type: passive
+  pin_19:
+    number: '19'
+    name: RETURN
+    type: passive
+  pin_20:
+    number: '20'
+    name: DP_PWR
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHIELD
+    type: passive
+dimensions_mm:
+  length: 17.79
+  width: 14.89
+  height: 8.75
+  body_width: 16.9
+  body_depth: 14.39
+  body_height: 6.65
+  pitch: 0.5
+  mating_pitch: 1
+  board_thickness: 1.6
+electrical:
+  interface: DisplayPort, sink pin names per Qualia schematic
+  contacts: 20
+  finish: Brass, 0.76 µm gold mating, matte tin tails. Nickel plated stainless shield.
+  housing: Black 30% glass-filled LCP UL94V-0
+  ratings: Check PS-47272-001 before release
+drawing_handoff:
+  package_reference: SD-47272-001 E p1. Full size right angle, staggered mating face with straight SMT tail
+    row.
+  dimensions: 16.90 shell × 14.39 + 0.50 ref tails. Mouth flare to 17.79. 6.65 above PCB, feet 2.10 below.
+    PCB 1.60 ±0.15.
+  orientation: Mouth toward +Y. Top view tail 1 on right. Looking into socket 1 upper right, 2 lower right.
+    Pin functions for sink only.
+  marking: YYMMDDS format on shell drawing. C587824 photo shows date/lot trace near tails. No fixed lettering
+    reproduced.
+  model_reference: Parametric keyed nickel shell and gold contacts. Estimate relief, latch windows, insulator,
+    internal springs and lead bends.
+  land_pattern: Origin Ø1.4 NPTH. SMT 0.28 × 2.4, y −10.28, x +5.5 to −4. Four SH PTH slots x ±8.25. Drawing
+    dimensions 1.60 rear, 1.10 front between end centres plus Ø0.60 give overall 2.20 and 1.70. PCB edge Y
+    +3.28, lip +4.30.
+  board_evidence: Qualia X1 rank 947 R90 DISPLAYPORT_0472720001. Main lanes to X2, 13/14 grounded, 15/17 AUX,
+    18 HPD, 19 open, 20 DPP. Original unrouted P$2–5 use Ø0.7 drills, replace with slots.
+  assembly: Hold board for plated slots, shield bond, DP_PWR return and backfeed review. Confirm controlled
+    impedance and panel clearance.

@@ -17,6 +17,7 @@ from .engineering import parameters
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_PARTS = HERE.parent / "parts"
+FOOTPRINT_LIBRARIES = {"machine_solder": "OOMP_MachineSolder", "hand_solder": "OOMP_HandSolder"}
 CACHE_VERSION = 4
 LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 Limit = Annotated[int, Field(ge=1, le=50)]
@@ -113,6 +114,17 @@ def save_cache(path, root, entries):
             temp.unlink(missing_ok=True)
 
 
+def packaged_footprints(root):
+    """Only offer placement references that exist in the generated OOMP libraries."""
+    by_id = defaultdict(dict)
+    for kind, library in FOOTPRINT_LIBRARIES.items():
+        directory = root.parent / "kicad_libraries" / f"{library}.pretty"
+        for path in directory.glob("*.kicad_mod"):
+            if path.is_file() and not path.is_symlink():
+                by_id[path.stem][kind] = f"{library}:{path.stem}"
+    return by_id
+
+
 class Catalog:
     def __init__(self, root, cache=None, previous=None):
         self.revision = 1
@@ -123,6 +135,7 @@ class Catalog:
         self.text = {}
         if previous is None:
             previous = load_cache(cache, self.root) if cache else {}
+        footprints = packaged_footprints(self.root)
         current = {}
         for folder in sorted(self.root.iterdir()):
             path = folder / "working.yaml"
@@ -141,7 +154,8 @@ class Catalog:
                     record = old["record"]
                 else:
                     record = project(path)
-                current[folder.name] = {"signature": signature, "record": record}
+                current[folder.name] = {"signature": signature, "record": record,
+                                        "footprints": footprints.get(folder.name, {})}
             except (OSError, yaml.YAMLError, ValueError, TypeError, RecursionError) as exc:
                 self.errors.append(folder.name)
                 logging.warning("Skipped %s (%s)", folder.name, type(exc).__name__)
@@ -165,21 +179,34 @@ class Catalog:
         return None, {"status": "ambiguous" if ids else "not_found",
                       "total": len(ids), "candidates": ids[:20]}
 
+    def references(self, record):
+        """Keep source footprints private for provenance checks and reverse searches."""
+        refs = record.get("kicad", {}).copy()
+        available = self.entries[record["id"]]["footprints"]
+        for kind in FOOTPRINT_LIBRARIES:
+            refs[kind] = available.get(kind, "")
+        return refs
+
     def component(self, identifier):
         """Shared component projection for tools and URI reads."""
         record, error = self.resolve(identifier)
         if error:
             return error
         component = {k: v for k, v in record.items() if k not in {"pins", "lcsc_search"}}
+        component["kicad"] = self.references(record)
         component["source"] = f"parts/{record['id']}/working.yaml"
         return {"status": "found", "component": component}
 
     def search_cad(self, query, kinds, offset, limit):
         items = []
+        term = normalize(query)
         for record in self.records.values():
+            refs = self.references(record)
             for kind in kinds:
-                reference = record.get("kicad", {}).get(kind)
-                if isinstance(reference, str) and reference and normalize(query) in normalize(reference):
+                reference = refs.get(kind)
+                source = record.get("kicad", {}).get(kind, "")
+                if (isinstance(reference, str) and reference
+                        and (term in normalize(reference) or term in normalize(source))):
                     items.append({"id": record["id"], "kind": kind, "reference": reference})
         return page(items, offset, limit)
 

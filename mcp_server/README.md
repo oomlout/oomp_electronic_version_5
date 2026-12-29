@@ -125,7 +125,9 @@ The `read` command writes raw content to standard output. Use a binary-safe shel
 
 ## KiCad handoff
 
-Try `ATmega328P-AU`. The catalogue declares `MCU_Microchip_ATmega:ATmega328P-A` and `Package_QFP:TQFP-32_7x7mm_P0.8mm`. Ask your KiCad MCP client to search its installed libraries for those exact references and compare the datasheet and pin map. OOMP lists the recorded library identifiers and current local exports. Your KiCad client handles the design. A complete manifest can still record a missing hand-solder variant. Inspect issues and the existence flag on each asset. Existence alone does not certify the footprint.
+Try `ATmega328P-AU`. The machine footprint is `OOMP_MachineSolder:electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au`. The symbol remains `MCU_Microchip_ATmega:ATmega328P-A`. Use the exact footprint returned for the desired solder variant. An empty value indicates a missing packaged footprint. Check manifest issues and pin mapping before use.
+
+The server indexes `OOMP_MachineSolder.pretty` and `OOMP_HandSolder.pretty` in the `kicad_libraries` directory beside the parts root. Register them in KiCad under those nicknames without the `.pretty` suffix. Footprint search accepts upstream library terms for discovery. All placement references use the packaged OOMP names. The original source names stay internal for provenance checks. Changes to the set of packaged footprints appear after the next catalogue refresh.
 
 Run **verify_kicad** with `2LLNC` and `machine_solder`. The tool checks the selected exports against the manifest, parses files up to 4 MiB, compares numbered pads and symbol pins as sets and checks recorded pin numbers when available. Empty mechanical pads are ignored. Repeated pads can share a number. A match still requires manual review of pin functions, orientation, dimensions and electrical limits. Select `hand_solder` separately if needed.
 

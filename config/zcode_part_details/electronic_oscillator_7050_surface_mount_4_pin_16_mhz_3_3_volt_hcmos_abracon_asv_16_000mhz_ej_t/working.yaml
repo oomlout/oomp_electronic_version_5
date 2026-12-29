@@ -1,0 +1,70 @@
+taxonomy_2: oscillator
+taxonomy_3: '7050'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 16_mhz
+taxonomy_7: 3_3_volt
+taxonomy_8: hcmos
+taxonomy_14: abracon
+taxonomy_15: asv_16_000mhz_ej_t
+name_readable_override: Abracon ASV-16.000MHZ-EJ-T 16 MHz 3.3 V HCMOS oscillator, ±20 ppm
+manufacturer: Abracon
+part_number_manufacturer: ASV-16.000MHZ-EJ-T
+part_number_jlcpcb: C1987537
+product_url: https://www.digikey.com/en/products/detail/abracon-llc/ASV-16-000MHZ-EJ-T/675507
+datasheet_url: https://abracon.com/Oscillators/ASV.pdf
+datasheet_note: Abracon ASV revised 09.02.14 pp. 1–4 and exact DigiKey listing 675507. E temperature, J stability,
+  standard 15 pF load and T reel. Candidate for XTAL-11225.
+kicad:
+  symbol: Oscillator:ASV-xxxMHz
+  machine_solder: Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm
+pins:
+  pin_1:
+    number: '1'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: Vdd
+    type: power_in
+dimensions_mm:
+  length: 7
+  width: 5.08
+  height: 1.8
+  maximum_height: 1.8
+  pitch: 5.08
+  terminal_width: 1.4
+  terminal_height: 1.1
+electrical:
+  frequency: 16.000 MHz
+  stability: ±20 ppm
+  supply_voltage: 2.97 to 3.63 V
+  supply_current: 3.6 mA typical, 15 mA maximum
+  startup_max_ms: 4
+  output: HCMOS, high or open enables, low gives high impedance
+  load_pf: 15
+  operating_temperature: −20 to +70 °C
+  duty_cycle: 40 to 60% at half supply
+drawing_handoff:
+  package_reference: ASV 7 × 5.08 four-terminal seam-sealed oscillator. 3.3 V version. See drawing p. 4.
+  dimensions: 7 ±0.2 × 5.08 ±0.2, height 1.8 maximum. Pad width 1.4, height 1.1 and pitch 5.08 per bottom drawing.
+  orientation: Pin 1 at lower left on top, GND lower right, OUT upper right and supply upper left. Ground case
+    via pin 2.
+  marking: Index per p. 4 and KiCad lid. No fixed lettering verified. ASV in sheet header is illustrative,
+    DigiKey family image is representative.
+  model_reference: KiCad ASV STEP 7 × 5.08 with 1.84 reduced to 1.80 by removing 0.04 from straight ceramic
+    section. Lead finish and seal colour approximate.
+  land_pattern: Abracon p. 4 and official KiCad ASV footprint use 1.8 × 2.0 at ±2.54 and ±2.0. Original MiniGen
+    pads 2.0 × 1.8 at ±2.54 and ±2.1 relative to centre.
+  board_evidence: SparkFun MiniGen U1 XTAL-11225, 16MHz. U2 supplies VCC 3.3 V to pins 1 and 4, 2 GND, 3 MCLK
+    to AD9837 U3.5. Original deviceset generic 5×3 or 7×5 oscillator.
+  assembly: Candidate only. Confirm AD9837 speed grade, 15 pF output load and 16 MHz clock tolerance. Review
+    overlap on original lands and fit local 10 nF bypass per p. 4.

@@ -60,6 +60,8 @@ async def exercise(connection, parts=None, auto=False):
         response = await client.call_tool("get_component", {"identifier": "ax"})
         assert not response.is_error
         assert response.structured_content["component"]["id"] == "chip_a"
+        assert response.structured_content["component"]["kicad"]["hand_solder"] == "OOMP_HandSolder:chip_a"
+        assert "Package:SOIC" not in response.model_dump_json()
         assert (await client.call_tool("search_components", {"limit": -1})).is_error
         assert (await client.list_resources()).resources
         assert (await client.list_resource_templates()).resource_templates

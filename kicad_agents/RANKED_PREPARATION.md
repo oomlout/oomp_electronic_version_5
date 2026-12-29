@@ -6,6 +6,10 @@ Use this path when the assignment asks for catalogue and display preparation wit
 
 ## Start or resume
 
+See the [board reference review](../queue/board_references.md) for the 24 older holds. A `catalogue reference` has a local definition and an approximate display model. Its source board measurements, rejected alternatives and unresolved questions stay in `research.json` and the evidence folder. The per-batch `board_parts.json` maps catalogue IDs to designators. These rows count separately from prepared orders and retain their assembly holds. Use `--pads` for the per-board electrical connections. Never put an inferred manufacturer code into the order ledger.
+
+When exact evidence arrives, keep the original review under the rank's evidence folder. Remove that rank from both `board_parts.json` and `research.json` together, rebuild progress, then follow the usual order checks and recording steps. Keep the reference definition available for old links. Confirm the new placement coverage against the review, particularly for multi-colour and stacked assemblies.
+
 Continue through 301–600 before [601–1100](../queue/601_1100/README.md). The no-argument intake command advances when the first queue has no pending ranks. The summary defaults to 301–600. For the new queue use `--batch 601_1100` for the summary and every evidence command, and `queue/601_1100/run.py finish` for registration.
 
 ```powershell
@@ -60,6 +64,14 @@ Capture original photos with the browser where possible. The photo command write
 python -B -X utf8 -m kicad_agents.ranked_evidence $rank photo $imageFile --url $imageUrl --role photo
 python -B -X utf8 -m kicad_agents.ranked_evidence $rank photo $boardPhoto --url $boardUrl --role reference
 ```
+
+### 4UCON member drawings
+
+Search the exact five-digit number in the signed-in in-app browser. Allow slow pages to settle. Check the final URL and result row after navigation, including the contact count, switches and post option. Save the listing description without account details. Open the row's drawing and save the PDF from the loaded viewer assets. A download timeout may leave an incomplete file in Downloads.
+
+For discontinued items, record a zero-match search as such. At [712](../queue/601_1100/evidence/712/manufacturer.json) the old drawing link returned no file. The manufacturer's archive still served [19646.pdf](http://www.4uconnector.com/online/object/4udrawing/19646.pdf) under the same five-digit filename convention as the current catalogue. Read every title block and check the revision, dimensions and circuit. A similar current listing can be a different item. Keep it as rejected evidence with its own metadata.
+
+The legacy site served these drawings over HTTP. Keep the actual URLs and never store credentials or session identifiers. The offline importer accepts only the four reviewed HTTP listing and drawing pairs with their exact SHA-256 values. A matching hash checks that the saved bytes remain unchanged. It cannot authenticate the original server. Leave the general HTTPS requirement in place.
 
 ## Define and check one exact order
 

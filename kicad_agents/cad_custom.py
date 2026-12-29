@@ -95,6 +95,19 @@ def pin_one_dot(mark, sign, body, contacts, boxes):
     origin = mark.get('pad', '1')
     # Letter-indexed packages such as MiCS-5524 start at A and have no pad 1.
     alphabetic = origin == 'A' and all(re.fullmatch('[A-Z]', n) for n, _, _ in contacts)
+    if origin == 'vacant_A1':
+        # A111 has an index at the missing ball. Infer it only for the
+        # proximity check, never add a pad to the physical contact list.
+        grid = {n: (u, v) for n, u, v in contacts}
+        require(len(grid) == len(contacts) and 'A1' not in grid and
+                {'A2', 'B1', 'B2'} <= grid.keys(), 'Expected a vacant A1 corner')
+        u, v = grid['B1'][0], grid['A2'][1]
+        require(grid['B2'] == (grid['A2'][0], grid['B1'][1]) and
+                grid['A2'][0] > u and grid['B1'][1] > v and
+                all(a >= u and b >= v for a, b in grid.values()),
+                'Expected an upper-left rectangular A1 grid')
+        contacts = [*contacts, ('A1', u, v)]
+        origin = 'A1'
     require(origin in ('1', 'A1') or alphabetic, 'Expected pin 1, ball A1 or lettered pad A')
     layer = mark['layer']
     require(layer in ('F.Fab', 'F.SilkS'), 'Use F.Fab or F.SilkS')
@@ -131,12 +144,60 @@ def clear_of_cut(box, cut, other):
     return False
 
 
+def acoustic_port(data, root, boxes, contacts, used, body):
+    """MEMS ground annulus around a clear NPTH, with four segmented paste openings."""
+    port = data['acoustic_port']
+    require(data['view'] == 'top' and not set(data) - {
+        'view', 'body', 'margin', 'pads', 'pin_one', 'evidence', 'acoustic_port', 'smd_paste_sizes'}
+        and all(len(row) in (5, 6) for row in data['pads']),
+        'Acoustic port needs simple top-view SMD lands')
+    require(isinstance(port, dict) and set(port) - {'paste_inner', 'paste_axes'} == {
+        'ground', 'x', 'y', 'hole', 'inner', 'outer', 'paste_gap'}, 'Invalid acoustic port fields')
+    n = pin_id(port['ground'])
+    x, y, hole, inner, outer, gap = (number(port[k]) for k in
+                                    ('x', 'y', 'hole', 'inner', 'outer', 'paste_gap'))
+    require(n not in used and 0 < hole < inner < outer and 0 < gap < inner / math.sqrt(2),
+            'Invalid acoustic hole, ground ring or paste gap')
+    paste_inner = number(port.get('paste_inner', inner))
+    axes = port.get('paste_axes', 'diagonal')
+    require(inner <= paste_inner < outer and axes in ('diagonal', 'orthogonal'),
+            'Acoustic stencil must stay within the ground ring and specify supported gap axes')
+    box = bounds(x, y, outer, outer)
+    require(body[0] <= box[0] and body[1] <= box[1] and box[2] <= body[2] and box[3] <= body[3]
+            and all(separate(box, b) for b in boxes), 'Acoustic port outside body or overlapping a land')
+    boxes.append(box)
+    contacts.append((n, x, y))
+    used[n] += 1
+    radius, width = (outer + inner)/4, (outer - inner)/2
+    # Keep KiCad's custom pad anchor entirely inside the copper ring.
+    root.append(sx.parse(f'(pad "{n}" smd custom (at {x} {y + radius}) (size {width} {width}) '
+                         '(layers "F.Cu" "F.Mask") (zone_connect 0) '
+                         '(options (clearance outline) (anchor circle)) (primitives '
+                         f'(gr_circle (center 0 {-radius}) (end {radius} {-radius}) '
+                         f'(width {width}) (fill no))))'))
+    root.append(sx.parse(f'(pad "" np_thru_hole circle (at {x} {y}) (size {hole} {hole}) '
+                         f'(drill {hole}) (layers "*.Cu" "*.Mask"))'))
+    # Clip both arcs to the same straight slot edges, 24 chords per quadrant.
+    for quadrant in range(4):
+        points = []
+        for diameter, direction in ((outer, 1), (paste_inner, -1)):
+            span = math.pi/4 - math.asin(gap / diameter)
+            for i in range(-12, 13):
+                a = quadrant*math.pi/2 + direction*span*i/12
+                if axes == 'orthogonal':
+                    a += math.pi/4
+                px, py = x + diameter/2*math.cos(a), y + diameter/2*math.sin(a)
+                points.append(f'(xy {px:.6f} {py:.6f})')
+        root.append(sx.parse(f'(fp_poly (pts {" ".join(points)}) (stroke (width 0) (type solid)) '
+                             '(fill yes) (layer "F.Paste"))'))
+
+
 def footprint(spec):
     """Explicit front copper, PTH, NPTH, oval slots, common terminals and EP paste windows."""
     data = spec['footprint']
     require(not set(data) - {'view', 'body', 'margin', 'pads', 'common', 'thermal',
-                             'anchors', 'pin_one', 'contact_disc', 'smd_extensions', 'smd_triangles', 'smd_chamfers', 'smd_no_paste', 'smd_defined', 'smd_paste_windows', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes', 'paste_outset_x', 'paste_offset_y',
-                             'round_body', 'front_copper_keepout', 'outer_copper_keepout', 'round_lga_paste', 'edge_mirror_pin', 'castellated_stencil', 'perimeter_stencil', 'lga_stencil', 'lga_inner_trim', 'evidence'}, 'Unknown footprint field')
+                             'anchors', 'pin_one', 'contact_disc', 'acoustic_port', 'smd_extensions', 'smd_triangles', 'smd_chamfers', 'smd_no_paste', 'smd_defined', 'smd_paste_windows', 'smd_corner_radius', 'smd_mask_margin', 'smd_paste_sizes', 'paste_outset_x', 'paste_offset_y',
+                             'round_body', 'smd_rotation_degrees', 'front_copper_keepout', 'outer_copper_keepout', 'round_lga_paste', 'edge_mirror_pin', 'castellated_stencil', 'perimeter_stencil', 'lga_stencil', 'lga_inner_trim', 'evidence'}, 'Unknown footprint field')
     evidence = data.get('evidence', spec['evidence'])
     require(isinstance(evidence, str) and evidence.strip(), 'Missing footprint evidence')
     round_lga = None
@@ -174,7 +235,7 @@ def footprint(spec):
     if 'smd_paste_sizes' in data:
         sizes = data['smd_paste_sizes']
         require(isinstance(sizes, list) and sizes and radius is None,
-                'Expected paste sizes for rectangular SMD lands')
+                'Expected paste sizes for SMD lands')
         for size in sizes:
             require(isinstance(size, list) and len(size) in (4, 5),
                     'Expected copper and paste width and height, optionally followed by X offset')
@@ -298,6 +359,17 @@ def footprint(spec):
                         for c in corners) and len(set(corners)) == len(corners),
                     'Invalid or repeated chamfer corner')
             cuts[key] = (number(depth), corners)
+    rotations = {}
+    if 'smd_rotation_degrees' in data:
+        raw = data['smd_rotation_degrees']
+        require(isinstance(raw, dict) and raw and not set(data) - {
+            'view', 'body', 'margin', 'pads', 'round_body', 'pin_one', 'evidence',
+            'smd_rotation_degrees'}, 'Pad angles require simple SMD lands')
+        for pin, angle in raw.items():
+            key = pin_id(pin)
+            require(key not in rotations and 0 < abs(number(angle)) <= 180,
+                    'Expected a unique pad and a nonzero angle within ±180 degrees')
+            rotations[key] = sign * angle
     for row in data['pads']:
         # SMD may append "oval" or "circle". Drilled pads append both finished hole dimensions.
         require(isinstance(row, list) and len(row) in (5, 6, 7), 'Invalid pad row')
@@ -310,6 +382,17 @@ def footprint(spec):
         x, y, w, h, *hole = map(number, values)
         x *= sign
         box = bounds(x, y, w, h)
+        at_angle = ''
+        if rotations:
+            require(len(row) == 5, 'Pad rotation supports rectangular SMD lands only')
+            angle = rotations.get(str(n))
+            if angle is not None:
+                # KiCad angles are counterclockwise. Enclose every corner for
+                # conservative collision, polarity mark and courtyard checks.
+                a = math.radians(angle)
+                c, s = abs(math.cos(a)), abs(math.sin(a))
+                box = bounds(x, y, w*c + h*s, w*s + h*c)
+                at_angle = f' {angle}'
         if round_lga is not None:
             require(len(row) == 5 and w == h and round_lga <= w,
                     'Circular LGA aperture must fit a round SMD pad')
@@ -388,8 +471,9 @@ def footprint(spec):
                     'Oval needs unequal axes and cannot be an exposed pad')
             if smd_shape == 'circle':
                 # Round inner lands alongside rectangular perimeter terminals.
-                require(w == h and not set(data) - {'view', 'body', 'margin', 'pads', 'pin_one', 'evidence'},
-                        'Circular SMD requires equal axes and standard paste')
+                require(w == h and not set(data) - {'view', 'body', 'margin', 'pads', 'pin_one', 'evidence',
+                                                    'acoustic_port', 'smd_paste_sizes'},
+                        'Circular SMD requires equal axes and simple lands')
             kind, shape, drill = 'smd', smd_shape, ''
             layers = '"F.Cu" "F.Mask"'
             if round_lga is not None:
@@ -406,16 +490,18 @@ def footprint(spec):
                     px = round(math.copysign(centre, x), 9)
                     root.append(sx.parse(f'(pad "" smd rect (at {px} {y}) (size {pw} {ph}) (layers "F.Paste"))'))
             elif apertures and not (thermal and n == ep):
-                require(not oval and (w, h) in apertures, 'Missing rectangular SMD paste size')
+                require(not oval and (w, h) in apertures, 'Missing SMD paste size')
                 used_sizes.add((w, h))
                 pw, ph = apertures[w, h]
+                if smd_shape == 'circle':
+                    require(pw == ph and (w, h) not in paste_dx, 'Expected concentric circular paste')
                 require(not outset or (abs(x) > w/2 and outset < pw/2 and pw == w),
                         'Paste shift requires lateral full-width apertures')
                 px = round(x + math.copysign(outset, x), 9) if outset else x
                 if (w, h) in paste_dx:
                     px = round(x + sign * paste_dx[w, h], 9)
                 py = round(y + shift_y, 9) if shift_y else y
-                root.append(sx.parse(f'(pad "" smd rect (at {px} {py}) (size {pw} {ph}) (layers "F.Paste"))'))
+                root.append(sx.parse(f'(pad "" smd {smd_shape} (at {px} {py}) (size {pw} {ph}) (layers "F.Paste"))'))
             elif not thermal or n != ep:
                 if n not in dry:
                     layers += ' "F.Paste"'
@@ -543,10 +629,13 @@ def footprint(spec):
             mask = -inset
         if not hole and mask is not None and 'F.Mask' in layers:
             extra += f' (solder_mask_margin {mask:g})'
-        root.append(sx.parse(f'(pad "{n}" {kind} {shape} (at {x} {y}) (size {w} {h}) {drill} (layers {layers}){extra})'))
+        root.append(sx.parse(f'(pad "{n}" {kind} {shape} (at {x} {y}{at_angle}) (size {w} {h}) {drill} (layers {layers}){extra})'))
         if n == mirror:
             root.append(sx.parse(f'(pad "{n}" smd rect (at {x} {y}) (size {w} {h}) (layers "B.Cu" "B.Mask"))'))
             used[n] += 1
+    if 'acoustic_port' in data:
+        acoustic_port(data, root, boxes, contacts, used, body)
+    require(all(used[n] == 1 for n in rotations), 'Expected one land per rotated terminal')
     if mirror:
         require(used[mirror] >= 2 and len(used) > 1 and set(used) == dry,
                 'Expected common edge contacts and stencil-free terminals')
@@ -693,6 +782,9 @@ def check(key, selections, masters):
         fp = sx.parse(masters.footprint_path(source).read_text(encoding='utf8'))
         pads = {str(p[1]) for p in sx.children(fp, 'pad') if p[1]}
         require(pads == set(pins), f'{key}: unmatched numbers {pads ^ set(pins)}')
+    port = spec.get('footprint', {}).get('acoustic_port')
+    if port:
+        check_thermal_pin(pins[pin_id(port['ground'])], 'GND')
     thermal = spec.get('footprint', {}).get('thermal')
     if thermal:
         pin = pins[pin_id(thermal['number'])]

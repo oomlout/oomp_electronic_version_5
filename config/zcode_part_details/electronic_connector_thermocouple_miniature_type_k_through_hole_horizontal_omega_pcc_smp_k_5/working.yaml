@@ -1,0 +1,72 @@
+taxonomy_2: connector
+taxonomy_3: thermocouple
+taxonomy_4: miniature
+taxonomy_5: type_k
+taxonomy_6: through_hole_horizontal
+taxonomy_14: omega
+taxonomy_15: pcc_smp_k_5
+name_readable_override: Omega PCC-SMP-K miniature type K thermocouple socket, horizontal, with clip (pack of
+  5)
+manufacturer: OMEGA
+part_number_manufacturer: PCC-SMP-K-5
+product_url: https://www.digikey.pl/pl/products/detail/omega/PCC-SMP-K-5/25639954
+datasheet_url: https://www.farnell.com/datasheets/3252134.pdf
+datasheet_note: Omega PCC-OST-SMP pp. 1–2, horizontal PCC-SMP, K calibration, quantity 5. Standard mounting
+  bracket only. SparkFun CONN-13075 specifies family and calibration, not pack quantity.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5
+  machine_solder: OOMP_Custom:electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5
+pins:
+  pin_1:
+    number: '1'
+    name: K+
+    type: passive
+  pin_2:
+    number: '2'
+    name: K-
+    type: passive
+  pin_3:
+    number: '3'
+    name: CLIP1
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: CLIP2
+    type: no_connect
+dimensions_mm:
+  length: 16.248
+  width: 20.8
+  height: 10.6
+  body_width: 15.5
+  body_depth: 14.7
+  body_height: 6.3
+  tail_length: 4.3
+  clip_projection_below_board: 2.8
+  contact_hole_pitch: 13.716
+  clip_hole_pitch: 15.748
+  row_spacing: 13.462
+  drill: 1.778
+  mating_pitch: 7.9
+electrical:
+  calibration: K
+  contact_material: Thermocouple alloys for type K
+  shell_material: Glass-filled nylon
+  temperature_range: −29 to +180 °C
+  mates_with: SMPW series
+drawing_handoff:
+  package_reference: PCC-SMP regular miniature with standard bracket. One socket modelled per placement. Exclude
+    vertical V, closed end CE and transistor retainer R.
+  dimensions: Omega p. 2 left view. Housing 15.5 across × 14.7 deep × 6.3 high. Overall depth 20.8. Tails 4.3
+    below seating plane, bracket 2.8 below. Clip width in model includes estimated strip gauge.
+  orientation: Component side with mating face down the page. Right is K+ (1), left K− (2). The two solderable
+    bracket feet (3 left, 4 right) share one metal clip. Leave both electrically unused.
+  marking: Omega p. 1 and exact order photo show K at wide slot and + at narrow slot. Show both. Omit brand
+    artwork. Do not print a minus sign or lot codes.
+  model_reference: Horizontal p. 2. Model origin centred in depth. Slot widths, clip gauge, contact folds,
+    ink size and internal springs are illustrative.
+  land_pattern: Four original EAGLE Ø2.667 lands with Ø1.778 drills on 13.716 terminal and 15.748 clip centres,
+    row spacing 13.462. Equals the inch pattern on p. 2 to drawing precision. KiCad Y increases towards plug.
+  board_evidence: SparkFun SEN-16294 PCC J5 MR180. CONN-13075. + to MCP9600 pin 2 via N$4, − to pin 4 via N$5.
+    CLIP1/2 have no nets. Follow current sheet temperature rating despite older library text.
+  assembly: Mirror the entire footprint for underside placement as on this board. Check wide plug blade at
+    K−, access past board edge and clearance below tails. Solder both clip feet without connecting to a signal.

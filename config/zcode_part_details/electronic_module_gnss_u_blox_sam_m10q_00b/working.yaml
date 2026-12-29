@@ -1,0 +1,130 @@
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_14: u_blox
+taxonomy_15: sam_m10q_00b
+name_readable_override: u-blox SAM-M10Q-00B GNSS receiver with integrated patch antenna
+manufacturer: u-blox
+part_number_manufacturer: SAM-M10Q-00B
+product_url: https://www.u-blox.com/en/product/sam-m10q-module
+datasheet_url: https://content.u-blox.com/sites/default/files/documents/SAM-M10Q_DataSheet_UBX-22013293.pdf
+datasheet_note: u-blox UBX-22013293 R05 pp. 2, 9–11, 16 and 19. UBX-22020019 R01 pp. 60–61 Figs. 23–24 on ManualsLib,
+  archived in queue/601_1100/evidence/847 as reference.png and product.png.
+kicad:
+  symbol: OOMP_Custom:electronic_module_gnss_u_blox_sam_m10q_00b
+  machine_solder: OOMP_Custom:electronic_module_gnss_u_blox_sam_m10q_00b
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: V_IO
+    type: power_in
+  pin_3:
+    number: '3'
+    name: V_BCKP
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: TIMEPULSE
+    type: output
+  pin_8:
+    number: '8'
+    name: ~{SAFEBOOT}
+    type: input
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: SCL
+    type: input
+  pin_13:
+    number: '13'
+    name: TXD
+    type: output
+  pin_14:
+    number: '14'
+    name: RXD
+    type: input
+  pin_15:
+    number: '15'
+    name: GND
+    type: power_in
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VCC
+    type: power_in
+  pin_18:
+    number: '18'
+    name: ~{RESET}
+    type: input
+  pin_19:
+    number: '19'
+    name: EXTINT
+    type: input
+  pin_20:
+    number: '20'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 15.5
+  width: 15.5
+  height: 6.3
+  maximum_height: 6.8
+  maximum_span_with_tabs: 16.0
+  pitch: 1.9
+  antenna_side: 15.3
+  terminal_length: 1.7
+  terminal_width: 1.5
+electrical:
+  supply: VCC 2.7–3.6 V
+  io_supply: V_IO 2.7 V to VCC
+  backup: 1.65–3.6 V
+  operating_temperature: −40 to +85 °C
+  interfaces: UART, I²C, TIMEPULSE, EXTINT
+  antenna: Integrated GNSS patch, no external RF pin
+drawing_handoff:
+  package_reference: Professional grade SAM-M10Q-00B. R05 covers type SAM-M10Q-00B-01 ROM SPG 5.10. Board specifies
+    order only.
+  dimensions: 15.5 × 15.5 × 6.3 typical. Allow residual tabs out to 16.0 on A1, height to 6.8. Four rows of
+    five bottom pads. Outer contact centres 7.6 apart along each side.
+  orientation: Top view with readable text at bottom. Pin 1 upper left on left edge. Count down left, across
+    bottom, up right, then left across top. P. 16 is bottom view.
+  marking: SAM-M10Q on lower label per manufacturer photo and p. 9. Omit logo, product revision and machine-readable
+    codes. Exact production label unresolved.
+  model_reference: Fig. 4 envelope and manufacturer image. Ceramic finish, layer proportions, label radius
+    and underside components illustrative. Omit depanel tabs.
+  land_pattern: Manual Figs. 23–24. 1.80 × 1.50 copper at ±6.60, mask +0.05 per side. Four 0.72 × 0.58 paste
+    windows per land with 0.04 and 0.03 edge insets. Suggested 120 µm stencil. Rotate at top and bottom.
+  board_evidence: SparkFun SAM-M10Q U1 IC-17910 100PASTE variant. Original 2.75 × 1.60 lands at ±7.125 with
+    full paste. Main and IO 3.3 V, 3 BACKUP, 7 PPS, 8 active-low SAFE, 9/12 SDA/SCL and 13/14 TX/RX.
+  assembly: Review stencil change and tab clearance. Centre on 50 × 50 mm ground plane with ground vias where
+    possible. Assess sensitivity if smaller than 40 × 40. Keep patch sky-facing. Avoid pulling 8 low during
+    startup. Internally linked to 7 via 1 kΩ.

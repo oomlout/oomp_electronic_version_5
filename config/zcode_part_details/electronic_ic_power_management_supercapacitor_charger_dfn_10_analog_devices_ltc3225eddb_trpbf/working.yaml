@@ -1,0 +1,94 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: supercapacitor_charger
+taxonomy_5: dfn_10
+taxonomy_14: analog_devices
+taxonomy_15: ltc3225eddb_trpbf
+name_readable_override: Analog Devices LTC3225EDDB#TRPBF 150 mA dual supercapacitor charger, DDB DFN-10
+manufacturer: Analog Devices
+part_number_manufacturer: LTC3225EDDB#TRPBF
+part_number_jlcpcb: C462634
+product_url: https://www.lcsc.com/product-detail/C462634.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/3225fb.pdf
+datasheet_note: Linear Technology 3225fb pp. 2, 5–6, 8 and 12 from Analog Devices. Board LTC3225EDDB. Full
+  reel order and LCYR match C462634. The -1 voltage option carries LFFS.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_supercapacitor_charger_dfn_10_analog_devices_ltc3225eddb_trpbf
+  machine_solder: Package_DFN_QFN:DFN-10-1EP_2x3mm_P0.5mm_EP0.64x2.4mm
+pins:
+  pin_1:
+    number: '1'
+    name: C+
+    type: passive
+  pin_2:
+    number: '2'
+    name: C-
+    type: passive
+  pin_3:
+    number: '3'
+    name: CX
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ~{SHDN}
+    type: input
+  pin_5:
+    number: '5'
+    name: PGOOD
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: VSEL
+    type: input
+  pin_7:
+    number: '7'
+    name: PROG
+    type: passive
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VIN
+    type: power_in
+  pin_10:
+    number: '10'
+    name: COUT
+    type: power_out
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 2.98
+  nominal_length: 3.0
+  width: 2.0
+  height: 0.77
+  nominal_body_height: 0.75
+  maximum_height: 0.85
+  lead_pitch: 0.5
+  exposed_pad_width: 0.64
+  exposed_pad_length: 2.39
+electrical:
+  supply_voltage: VSEL high 3 to 5.5 V, low 2.8 to 5.5 V
+  temperature: −40 to +85 °C
+  output: 5.3 V typical with VSEL high, 4.8 V low. Internal feedback balances CX to COUT/2.
+  charging: Up to 150 mA. Matched capacitors give IOUT in A about 1800 divided by RPROG in ohms.
+  control: SHDN low disables. PGOOD open drain releases near regulation and in shutdown.
+drawing_handoff:
+  package_reference: DDB package p. 12, top pin map p. 2. Ten edge leads and ground pad 11.
+  dimensions: Body 3.00 ±0.10 × 2.00 ±0.10. Height 0.75 ±0.05 plus standoff 0–0.05. Pitch 0.50. EP 0.64 × 2.39.
+  orientation: Top view pin 1 C+ upper left and pin 10 COUT upper right. EP11 joins GND8.
+  marking: LCYR per p. 2 and C462634 closeup. Rotate label clockwise with pin-one bar at upper left. Omit variable
+    line.
+  model_reference: KiCad DDB-compatible DFN. Measured 2.00 × 2.98 × 0.77 within limits. Body length records
+    model value. Mark position approximate.
+  land_pattern: Recommended 0.70 × 0.25 on 1.85 rows as KiCad. EP length 2.40 vs drawing 2.39. Board lands
+    0.7112 × 0.254 on 1.8796 rows with rounded Y positions ±0.9906 and ±0.508. EP 0.635 × 2.3876.
+  board_evidence: Artemis Global Tracker U2. VIN and VSEL at 3.3 V for 5.3 V. C3 1 µF across 1–2. CX joins
+    C5 and C6. SHDN D27 with R5 pulldown, PGOOD D28 with R8 pullup. JP1 selects R7 30.1 kΩ about 60 mA or R6
+    12 kΩ about 150 mA.
+  assembly: Assembly hold pending review of C5 and C6 rated 1 F 2.7 V each against p. 2 maximum 2.75 V per
+    cell. Confirm effective local VIN bypass above 2.2 µF and JP1 setting. Solder pins 8 and 11 to low impedance
+    ground.

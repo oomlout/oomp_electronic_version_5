@@ -1,0 +1,96 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_refrigeration
+taxonomy_5: lga_12
+taxonomy_14: renesas
+taxonomy_15: zmod4450ai1v
+name_readable_override: Renesas ZMOD4450AI1V refrigeration air quality gas sensor, 12-LGA
+manufacturer: Renesas
+part_number_manufacturer: ZMOD4450AI1V
+product_url: https://www.lcsc.com/product-detail/C1019066.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/d6651500f3e98e9723b061f0a6c58aa9.pdf?productCode=C1019066
+datasheet_note: Renesas ZMOD4450 2020-12-07 pp. 4–6, 15, 22. Standard AI1 tray candidate C1019066. Renesas
+  lists ZMOD4450 as obsolete, see rank 904 reference capture.
+part_number_jlcpcb: C1019066
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_refrigeration_lga_12_renesas_zmod4450ai1v
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_refrigeration_lga_12_renesas_zmod4450ai1v
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: SDA
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: INT
+    type: output
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VSS
+    type: power_in
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: VSS
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDDH
+    type: power_in
+  pin_11:
+    number: '11'
+    name: ~{RES_N}
+    type: input
+  pin_12:
+    number: '12'
+    name: VDDIO
+    type: power_in
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 0.7
+  maximum_height: 0.77
+  short_pitch: 0.5
+  long_pitch: 1.0
+  inlet_diameter: 0.3
+electrical:
+  supply_voltage: 1.7 to 3.6 V
+  interface: I²C 0x32 seven-bit
+  interrupt: Push-pull high while measuring
+  reset: Active low
+  operating_temperature: 0 to 25 °C
+  supply_tracking: VDD and VDDH difference 0.4 V absolute maximum
+drawing_handoff:
+  package_reference: LGG12D1 PSC-4685-01 Rev 03. AI1 standard lid without membrane or sticker. Tray, MSL 3.
+  dimensions: 3 mm square, 0.63–0.77 mm high. 2.8 mm lid. Inlet Ø0.30 centred 0.70 from right, 0.75 from top.
+  orientation: Top p. 4. Pin 1 SCL near lower left along bottom edge, 2 SDA, 3 INT. 4 and 8 open. Bottom drawing
+    mirrored in X.
+  marking: Drawing p. 22 shows clipped pad 1 and vent, no lettering. No exact top photo on C1019066 or Renesas
+    product page. Leave print unresolved.
+  model_reference: Nominal p. 22 metal cap and inlet. Estimated wall and substrate thickness, finish and internal
+    shadow. No membrane.
+  land_pattern: SparkFun copper reproduced in top view, 0.50 × 0.25 radial pads at radius 1.30 on mixed 0.5/1
+    mm pitches. Compare 0.35 × 0.25 terminals centred about 1.225 from midline.
+  board_evidence: SparkFun IC-15106 U1. Pins 5/10/12 tied to 3.3 V, 6/7/9 to GND, 4/8 open. R3 pulls 11 high.
+    INT to J3.1.
+  assembly: Obsolete. Confirm actual fitted suffix and stock, assembly cleanliness, humidity protection and
+    firmware. AI1 is not the 0.9 mm waterproof AI3/4.

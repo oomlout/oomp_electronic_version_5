@@ -12,6 +12,12 @@ MATERIALS = {
 
 
 def solids():
+    # Present the socket opening toward both cameras.
+    for role, shape in _drawing_solids():
+        yield role, shape.rotate((0, 0, 0), (0, 0, 1), 180)
+
+
+def _drawing_solids():
     import cadquery as cq
 
     def box(x, y, z, w, d, h):

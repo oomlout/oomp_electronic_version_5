@@ -1,0 +1,65 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_and_gate
+taxonomy_5: sot_353_5
+taxonomy_14: diodes_incorporated
+taxonomy_15: 74lvc1g08se_7
+name_readable_override: Diodes Incorporated 74LVC1G08SE-7 single two-input AND gate, SOT353
+manufacturer: Diodes Incorporated
+part_number_manufacturer: 74LVC1G08SE-7
+part_number_jlcpcb: C460522
+product_url: https://www.lcsc.com/product-detail/C460522.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/1f1ea4df817dee0d8a6ced00858695e7.pdf?productCode=C460522
+datasheet_note: Diodes DS32199 rev 10-2 pp. 1–3, 7 and 9. The board calls out 74LVC1G08SE in SOT353. SE-7 is
+  the listed tape and reel order.
+kicad:
+  symbol: 74xGxx:74LVC1G08
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: input
+  pin_2:
+    number: '2'
+    name: B
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: Y
+    type: output
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  typical_length: 2.15
+  width: 1.3
+  overall_width_across_leads: 2.1
+  height: 1.1
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 1.65 to 5.5 V
+  temperature: −40 to +125 °C
+  function: Push-pull Y is high only when A and B are both high.
+  inputs: 5.5 V tolerant. At 3.0 to 3.6 V, VIH ≥2 V and VIL ≤0.8 V. At 4.5 to 5.5 V, VIH ≥0.7 VCC and VIL ≤0.3
+    VCC.
+drawing_handoff:
+  package_reference: SE SOT353 per p. 9. Five pins with three along the bottom in top view.
+  dimensions: Body 1.80–2.20 × 1.15–1.35, span 2.10 typical, pitch 0.65. A2 0.90–1.00 above 0–0.10 standoff.
+  orientation: Rotate drawing clockwise. 1 A, 2 B, 3 GND, 4 Y, 5 VCC. Map blank official logic symbol pin names
+    by number.
+  marking: Use UV per p. 7. Omit date and internal codes. C460522 photo shows three lower leads but text is
+    faint.
+  model_reference: KiCad STEP length 2.00 within limits and height 1.10 at maximum. Mark location approximate.
+  land_pattern: KiCad pad 1 at −0.8375,−0.65, 1.025 × 0.35. Diodes suggests 0.42 × 0.60 on 1.90 rows. Board
+    uses 0.42 × 0.70 on 1.90 rows before clockwise rotation. Pitch 0.65 throughout.
+  board_evidence: Serial Basic Breakout CH340G U4 IC-10841. Inputs 1 and 2 tied to RXI from J2 pin 5 and U2
+    pin 3. Y drives yellow D2 cathode via N$5. GND pin 3, JP1 selectable VCC pin 5.
+  assembly: Confirm RXI high threshold at selected VCC. 3.3 V high is below the guaranteed 3.5 V requirement
+    with 5 V VCC. Check land widths before substitution.

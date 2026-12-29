@@ -1,0 +1,73 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure_barometric
+taxonomy_5: lga_8
+taxonomy_14: epcos
+taxonomy_15: b39000t5400p810
+name_readable_override: EPCOS T5400 digital barometric pressure sensor, 300–1100 hPa, LGA-8
+manufacturer: EPCOS
+part_number_manufacturer: B39000T5400P810
+product_url: https://learn.sparkfun.com/tutorials/t5403-barometric-pressure-sensor-hookup-guide/all
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/2/0/5/T5400_1.pdf
+datasheet_note: EPCOS preliminary v1.5 pp. 1–2, 5–6, 9–10. SparkFun T5403 guide links T5400 sheet matching
+  Eagle U1 and its exact asymmetric pad pattern. No claim that T5403 is interchangeable.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SEL
+    type: input
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: EOC
+    type: output
+  pin_5:
+    number: '5'
+    name: ~{RST}/~{SS}
+    type: input
+  pin_6:
+    number: '6'
+    name: MISO
+    type: tri_state
+  pin_7:
+    number: '7'
+    name: SDA/MOSI
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: SCL/SCLK
+    type: input
+dimensions_mm:
+  length: 2.78
+  width: 2.23
+  height: 0.67
+  pitch: 0.71
+  inlet_diameter: 0.1
+electrical:
+  supply: 1.7–3.6 V including ripple
+  pressure: 300–1100 hPa
+  temperature: −30 to +85 °C
+  interface: SEL high for I²C, low for SPI
+drawing_handoff:
+  package_reference: T5400 B39000T5400P810 per p. 10. Ceramic bottom inlet.
+  dimensions: 2.78 × 2.23 × 0.67 mm typical. Ø0.1 underside port between columns 3 and 4.
+  orientation: Top view pin 1 lower left, uniquely extended VDD pad. Mirror bottom drawing vertically.
+  marking: EPCOS and T5400 illustrated on p. 2, tracking row omitted. SparkFun photo does not resolve text.
+    Actual print not confirmed.
+  model_reference: Parametric p. 2. Port X estimated +0.54, cap split, dot size and colour approximate.
+  land_pattern: SparkFun source and p. 2 coincide, pads 0.42 × 0.55 except 1 length 0.8 shifted inward 0.125
+    mm. Keep air access underneath.
+  board_evidence: SparkFun SEN-12039 IC-11772 U1 T5400. JP1 exposes SEL and EOC and both bus modes. R3 pulls
+    reset/select to VCC.
+  assembly: HOLD for assembly. Board sold as T5403. Verify actual silicon, source availability and firmware
+    before use. No immersion cleaning.

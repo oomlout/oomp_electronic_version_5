@@ -1,0 +1,217 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: ethernet_mac_phy
+taxonomy_5: lfcsp_40
+taxonomy_14: analog_devices
+taxonomy_15: adin1110bcpz
+name_readable_override: Analog Devices ADIN1110BCPZ single-pair 10BASE-T1L Ethernet MAC-PHY, LFCSP-40
+manufacturer: Analog Devices
+part_number_manufacturer: ADIN1110BCPZ
+part_number_jlcpcb: C7453646
+product_url: https://www.lcsc.com/product-detail/C7453646.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adin1110.pdf
+datasheet_note: Analog Devices ADIN1110 Rev C pp. 9–11 Table 8 and p. 108 Fig. 33. BCPZ order per C7453646.
+  Board photo identifies ADIN1110 only. CCPZ is a different temperature grade.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_ethernet_mac_phy_lfcsp_40_analog_devices_adin1110bcpz
+  machine_solder: Package_DFN_QFN:VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: SDI
+    type: input
+  pin_2:
+    number: '2'
+    name: SDO/SPI_CFG0
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: LED_0
+    type: output
+  pin_4:
+    number: '4'
+    name: LINK_ST
+    type: output
+  pin_5:
+    number: '5'
+    name: ~{RESET}
+    type: input
+  pin_6:
+    number: '6'
+    name: LED_1
+    type: output
+  pin_7:
+    number: '7'
+    name: CLK25_REF
+    type: output
+  pin_8:
+    number: '8'
+    name: XTAL_I/CLK_IN
+    type: input
+  pin_9:
+    number: '9'
+    name: XTAL_O
+    type: output
+  pin_10:
+    number: '10'
+    name: DNC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: DNC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: TXN
+    type: output
+  pin_13:
+    number: '13'
+    name: RXN
+    type: input
+  pin_14:
+    number: '14'
+    name: RXP
+    type: input
+  pin_15:
+    number: '15'
+    name: TXP
+    type: output
+  pin_16:
+    number: '16'
+    name: AVDD_H
+    type: power_in
+  pin_17:
+    number: '17'
+    name: AVDD_H
+    type: power_in
+  pin_18:
+    number: '18'
+    name: DNC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: CEXT_2
+    type: passive
+  pin_20:
+    number: '20'
+    name: CEXT_3
+    type: passive
+  pin_21:
+    number: '21'
+    name: DNC
+    type: no_connect
+  pin_22:
+    number: '22'
+    name: AVDD_L
+    type: power_in
+  pin_23:
+    number: '23'
+    name: DLDO_1P1
+    type: power_out
+  pin_24:
+    number: '24'
+    name: DVDD_1P1
+    type: power_in
+  pin_25:
+    number: '25'
+    name: ~{INT}
+    type: open_collector
+  pin_26:
+    number: '26'
+    name: TEST1
+    type: input
+  pin_27:
+    number: '27'
+    name: TEST2
+    type: no_connect
+  pin_28:
+    number: '28'
+    name: DNC
+    type: no_connect
+  pin_29:
+    number: '29'
+    name: ~{CS}
+    type: input
+  pin_30:
+    number: '30'
+    name: TS_TIMER/MS_SEL
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: ~{TX2P4_EN}
+    type: input
+  pin_32:
+    number: '32'
+    name: DNC
+    type: no_connect
+  pin_33:
+    number: '33'
+    name: ~{SWPD_EN}
+    type: input
+  pin_34:
+    number: '34'
+    name: DNC
+    type: no_connect
+  pin_35:
+    number: '35'
+    name: VDDIO
+    type: power_in
+  pin_36:
+    number: '36'
+    name: DNC
+    type: no_connect
+  pin_37:
+    number: '37'
+    name: SPI_CFG1
+    type: input
+  pin_38:
+    number: '38'
+    name: SCLK
+    type: input
+  pin_39:
+    number: '39'
+    name: DNC
+    type: no_connect
+  pin_40:
+    number: '40'
+    name: TS_CAPT
+    type: input
+  pin_41:
+    number: '41'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 6.0
+  width: 6.0
+  height: 0.75
+  maximum_height: 0.8
+  pitch: 0.5
+  terminal_width: 0.25
+  terminal_length: 0.4
+  exposed_pad_width: 3.5
+  exposed_pad_length: 3.5
+  standoff: 0.02
+electrical:
+  interface: SPI, 10BASE-T1L
+  avdd: 1.8 to 3.3 V, use 3.3 V for 2.4 Vpp
+  vddio: 1.8, 2.5 or 3.3 V
+  temperature: −40 to +85 °C
+  reset: Hold low for more than 10 µs
+  test: Pull TEST1 up to VDDIO via 1.5 kΩ. Leave TEST2 and all DNC open.
+drawing_handoff:
+  package_reference: CP-40-29 LFCSP-40 with exposed pad. Table 8 and Fig. 33.
+  dimensions: 6.00 ±0.10 square × 0.75 ±0.05 mm. EP 3.50 ±0.10 square. Leads 0.25 × 0.40 on 0.50 pitch, 0.203
+    thick ref.
+  orientation: SDI 1 upper left. Ten pins per side counterclockwise. Ground EP 41. Pin 31 low allows 1.0/2.4
+    Vpp, high 1.0 only. Pin 33 low enters software powerdown after reset.
+  marking: SparkFun COM-19038 U1 rotated 180 degrees. Only ADIN over 1110 legible with confidence. Omit grade,
+    suffix and production codes.
+  model_reference: Use CP-40-29 Fig. 33 for geometry. Matching KiCad VQFN footprint has no local STEP.
+  land_pattern: KiCad 0.85 × 0.25 at ±2.95 and EP 3.50. EAGLE 0.80 × 0.2846 at ±3.00 and EP 3.60. Ground EP
+    and check 4 × 4 thermal via array and paste.
+  board_evidence: SparkFun MicroMod single pair Ethernet COM-19038 U1 IC-16335 R180. Pads 1–40 match by number,
+    EP net GND. 3.3 V analog and I/O rails. R24 and R10 pull 25 and 26 up via 1.5 kΩ. TEST2 and DNC open. Y1
+    25 MHz C5/C6 10 pF. C18 0.1 µF on 19, C19 1 µF on 20. Pin 23 feeds 24 at 1.1 V with C11 0.68 µF and C15
+    0.1 µF.
+  assembly: Confirm B versus C temperature grade and packing before assignment. Verify straps, line termination,
+    reset and EP grounding.

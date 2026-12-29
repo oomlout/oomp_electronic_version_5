@@ -1,0 +1,84 @@
+id: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+evidence: TI DP83825I Rev. C pp. 3–5, 92, 96–98 and LCSC C783599. SparkFun specifies the I datasheet. RMQR
+  3000-piece reel candidate. TI p. 97 and SparkFun 0.45 long side copper centred at ±1.475, width 0.20/0.40.
+  KiCad RMQ 0.675 at ±1.5375. Matching corners 0.25 square at ±1.325. Check mask, paste windows and ground
+  vias.
+symbol:
+  reference: U
+  left:
+  - - 6
+    - VDDA3V3
+    - power_in
+  - - 19
+    - VDDIO
+    - power_in
+  - - 5
+    - ~{RST}
+    - input
+  - - 13
+    - XI/50MHzIn
+    - input
+  - - 12
+    - XO
+    - output
+  - - 14
+    - RBIAS
+    - passive
+  - - 7
+    - RD_M
+    - input
+  - - 8
+    - RD_P
+    - input
+  - - 10
+    - TD_M
+    - output
+  - - 11
+    - TD_P
+    - output
+  - - 9
+    - GND
+    - power_in
+  - - 21
+    - GND
+    - power_in
+  - - 25
+    - GND
+    - power_in
+  right:
+  - - 1
+    - TX_EN
+    - input
+  - - 23
+    - TX_D0
+    - input
+  - - 24
+    - TX_D1
+    - input
+  - - 17
+    - RX_D1
+    - bidirectional
+  - - 18
+    - RX_D0
+    - bidirectional
+  - - 20
+    - CRS_DV
+    - bidirectional
+  - - 22
+    - RX_ER
+    - bidirectional
+  - - 15
+    - MDIO
+    - bidirectional
+  - - 16
+    - MDC
+    - input
+  - - 2
+    - 50MHzOut/LED2
+    - bidirectional
+  - - 3
+    - INTR/~{PWRDN}
+    - bidirectional
+  - - 4
+    - LED0
+    - bidirectional

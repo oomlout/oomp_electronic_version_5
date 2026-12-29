@@ -26,7 +26,9 @@ def build():
     add('ceramic', body.val())
     for x in (-1.675,1.675):
         add('termination', cq.Workplane('XY').box(.15,2.4,.24).translate((x,0,.12)).val())
-    add('coating', cq.Workplane('XY').workplane(offset=1.38).circle(1.10).extrude(.47).val())
+    # Leave 0.01 mm between the glass and cavity floor to avoid coincident
+    # faces in the transmitted view. Keep the lens top at 1.85 mm.
+    add('coating', cq.Workplane('XY').workplane(offset=1.39).circle(1.10).extrude(.46).val())
     add('pin_indicator', cq.Workplane('XY').workplane(offset=1.878)
         .polyline([(1.10,-1.4),(1.60,-.9),(1.10,-.9)]).close().extrude(.002).val())
     vertices = np.asarray([v for g in groups.values() for v in g['vertices']])

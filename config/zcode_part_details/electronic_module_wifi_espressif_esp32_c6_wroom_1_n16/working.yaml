@@ -1,0 +1,165 @@
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_14: espressif
+taxonomy_15: esp32_c6_wroom_1_n16
+name_readable_override: Espressif ESP32-C6-WROOM-1-N16 Wi-Fi 6, Bluetooth LE and 802.15.4 module, 16 MB
+manufacturer: Espressif
+part_number_manufacturer: ESP32-C6-WROOM-1-N16
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c6.html
+datasheet_url: https://cdn.sparkfun.com/assets/e/e/4/2/1/ESP32-C6-WROOM-1-Datasheet.pdf
+datasheet_note: Espressif pre-release v0.6 pp. 4, 10–12, 15, 29–30 via SparkFun DEV-22924. SparkFun listing
+  and hookup guide explicitly specify N16. Espressif v1.2 pp. 4, 39, 41, 46 saved as comparison.pdf under evidence/854.
+  N16 removed from standard table in v1.0.
+kicad:
+  symbol: OOMP_Custom:electronic_module_wifi_espressif_esp32_c6_wroom_1_n16
+  machine_solder: OOMP_Custom:electronic_module_wifi_espressif_esp32_c6_wroom_1_n16
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: 3V3
+    type: power_in
+  pin_3:
+    number: '3'
+    name: EN
+    type: input
+  pin_4:
+    number: '4'
+    name: IO4
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: IO5
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: IO6
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: IO7
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: IO0
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: IO1
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: IO8
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: IO10
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: IO11
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: IO12/USB_D-
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: IO13/USB_D+
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: IO9
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: IO18
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: IO19
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: IO20
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: IO21
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: IO22
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: IO23
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: NC
+    type: no_connect
+  pin_23:
+    number: '23'
+    name: IO15
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: RXD0/IO17
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: TXD0/IO16
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: IO3
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: IO2
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: GND
+    type: power_in
+  pin_29:
+    number: '29'
+    name: EPAD
+    type: power_in
+dimensions_mm:
+  length: 18.0
+  width: 25.5
+  height: 3.1
+  maximum_height: 3.25
+  lead_pitch: 1.27
+  antenna_depth: 6.0
+  pcb_thickness: 0.8
+electrical:
+  supply_voltage: 3.0–3.6 V, nominal 3.3 V, supply capable of at least 500 mA
+  flash: 16 MB quad SPI per SparkFun and preliminary v0.6 Table 1
+  temperature: −40 to +85 °C per v0.6
+  antenna: Integrated PCB antenna
+  radio: 2.4 GHz Wi-Fi 6, Bluetooth LE, Zigbee and Thread
+drawing_handoff:
+  package_reference: SparkFun-specific N16 candidate. Confirm sourcing before purchase. Exclude 1U external
+    antenna, MINI and standard N4/N8 variants.
+  dimensions: 18 × 25.5. Use Fig. 8 height 3.10 ±0.15 confirmed by v1.2 over preliminary Table 1 value 3.2.
+    Allow preliminary ±0.25 plan dimensions. Shield 15.8 × 17.6.
+  orientation: Antenna up. 1 GND starts upper left. 14 USB D+ at lower left, 15 IO9 opposite, 28 GND upper
+    right. 22 NC. Nine ground lands share 29.
+  marking: DEV-22924 photograph shows ESP32-C6-WROOM-1 upright on shield. No N16 added. Omit brand, compliance,
+    trace and QR fields.
+  model_reference: Fig. 8 and assembled photo. Copper routing, lid finish, castellations and typography illustrative.
+    No RF design inferred.
+  land_pattern: Fig. 10 of v0.6 matches Fig. 11 of v1.2. Rows ±8.75 with 1.50 × 0.90 lands. EP 3 × 3 of 0.8
+    square at 1.25 pitch centred (−1.505, +0.46). Outer copper keepout 18 × 6 under antenna. Thermal vias left
+    to board designer.
+  board_evidence: SparkFun Thing Plus ESP32-C6 U1 IC-19032 NARROW uses ±8.25 rows. Pads 29–37 all ground match
+    EP 29. 6/7 SDA/SCL, 13/14 USB −/+, 15 BOOT, 16–19 CS/SCK/PICO/POCI, 22 open, 24/25 UART RX/TX.
+  assembly: Check 0.5 mm row shift per side before placement. Keep antenna clear on every layer and verify
+    board-edge position. Review EP vias and paste, EN bias and strap loads on GPIO4,5,8,9,15. Confirm supplied
+    flash size separately.

@@ -1,0 +1,241 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: radar_60_ghz
+taxonomy_5: fccsp_50
+taxonomy_14: acconeer
+taxonomy_15: a111_001_t_r
+name_readable_override: Acconeer A111-001-T&R 60 GHz pulsed coherent radar, fcCSP-50
+manufacturer: Acconeer
+part_number_manufacturer: A111-001-T&R
+product_url: https://www.sparkfun.com/sparkfun-pulsed-radar-breakout-a111.html
+datasheet_url: https://www.mouser.com/datasheet/2/1126/A111_datasheet-2933990.pdf?googsrc=ai-uk
+datasheet_note: A111 v2.9 pp. 5, 7–10, 22–23, 31–33. Reel option selected vs TY tray. SparkFun SEN-16826.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r
+  machine_solder: OOMP_Custom:electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r
+pins:
+  pin_A2:
+    number: A2
+    name: NC
+    type: no_connect
+  pin_A3:
+    number: A3
+    name: GND
+    type: power_in
+  pin_A4:
+    number: A4
+    name: GND
+    type: power_in
+  pin_A5:
+    number: A5
+    name: GND
+    type: power_in
+  pin_A6:
+    number: A6
+    name: GND
+    type: power_in
+  pin_A7:
+    number: A7
+    name: GND
+    type: power_in
+  pin_A8:
+    number: A8
+    name: GND
+    type: power_in
+  pin_A9:
+    number: A9
+    name: CTRL
+    type: bidirectional
+  pin_B1:
+    number: B1
+    name: NC
+    type: no_connect
+  pin_B2:
+    number: B2
+    name: GND
+    type: power_in
+  pin_B9:
+    number: B9
+    name: GND
+    type: power_in
+  pin_B10:
+    number: B10
+    name: GND
+    type: power_in
+  pin_C1:
+    number: C1
+    name: GND
+    type: power_in
+  pin_C2:
+    number: C2
+    name: VIO_1a
+    type: power_in
+  pin_C9:
+    number: C9
+    name: VIO_2a
+    type: power_in
+  pin_C10:
+    number: C10
+    name: GND
+    type: power_in
+  pin_D1:
+    number: D1
+    name: VIO_1b
+    type: power_in
+  pin_D2:
+    number: D2
+    name: GND
+    type: power_in
+  pin_D9:
+    number: D9
+    name: GND
+    type: power_in
+  pin_D10:
+    number: D10
+    name: VIO_2b
+    type: power_in
+  pin_E1:
+    number: E1
+    name: GND
+    type: power_in
+  pin_E2:
+    number: E2
+    name: GND
+    type: power_in
+  pin_E9:
+    number: E9
+    name: GND
+    type: power_in
+  pin_E10:
+    number: E10
+    name: GND
+    type: power_in
+  pin_F1:
+    number: F1
+    name: GND
+    type: power_in
+  pin_F2:
+    number: F2
+    name: GND
+    type: power_in
+  pin_F9:
+    number: F9
+    name: GND
+    type: power_in
+  pin_F10:
+    number: F10
+    name: ENABLE
+    type: input
+  pin_G1:
+    number: G1
+    name: GND
+    type: power_in
+  pin_G10:
+    number: G10
+    name: GND
+    type: power_in
+  pin_H1:
+    number: H1
+    name: GND
+    type: power_in
+  pin_H2:
+    number: H2
+    name: GND
+    type: power_in
+  pin_H9:
+    number: H9
+    name: GND
+    type: power_in
+  pin_H10:
+    number: H10
+    name: XOUT
+    type: output
+  pin_J1:
+    number: J1
+    name: VBIAS
+    type: power_in
+  pin_J2:
+    number: J2
+    name: ~{SPI_SS}
+    type: input
+  pin_J3:
+    number: J3
+    name: GND
+    type: power_in
+  pin_J5:
+    number: J5
+    name: GND
+    type: power_in
+  pin_J6:
+    number: J6
+    name: GND
+    type: power_in
+  pin_J8:
+    number: J8
+    name: GND
+    type: power_in
+  pin_J9:
+    number: J9
+    name: VIO_3a
+    type: power_in
+  pin_J10:
+    number: J10
+    name: XIN
+    type: input
+  pin_K2:
+    number: K2
+    name: SPI_CLK
+    type: input
+  pin_K3:
+    number: K3
+    name: SPI_MISO
+    type: output
+  pin_K4:
+    number: K4
+    name: GND
+    type: power_in
+  pin_K5:
+    number: K5
+    name: GND
+    type: power_in
+  pin_K6:
+    number: K6
+    name: SPI_MOSI
+    type: input
+  pin_K7:
+    number: K7
+    name: GND
+    type: power_in
+  pin_K8:
+    number: K8
+    name: INTERRUPT
+    type: output
+  pin_K9:
+    number: K9
+    name: VIO_3b
+    type: power_in
+dimensions_mm:
+  length: 5.2
+  width: 5.5
+  height: 0.88
+  pitch: 0.5
+  ball_diameter: 0.3
+electrical:
+  supply: 1.71–1.89 V on VIO rails, VIO_1 and VIO_2 must not exceed VIO_3
+  interface: SPI with mandatory interrupt
+  carrier: 60 GHz
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: Acconeer fcCSP50, 10 × 10 partially populated ball matrix, table 4.1.
+  dimensions: 5.20 × 5.50 × 0.88 nominal. Ø0.30 balls at 0.50 pitch.
+  orientation: Top view A at top, 1 left. Triangle at missing A1, nearest pads A2 and B1 both NC.
+  marking: Page 5 shows lower-case acconeer logo clockwise in board orientation. Illustrative plain lettering.
+    No XX product code or YYYY lot inferred from placeholders or board photo.
+  model_reference: Figures 11.2–4, 0.23 ball exposure within mechanical table range. Folded antenna silhouettes
+    and colours approximate.
+  land_pattern: All 50 Ø0.30 mm round source lands checked against top map. A9 is CTRL, validly tied to ground
+    on this board.
+  board_evidence: SparkFun U1 IC-14498, J1 tied to 1.8 V with J9/K9. H10/J10 at Y1. SPI, ENABLE and INTERRUPT
+    via U4.
+  assembly: Review uninterrupted top ground plane and enclosure radar window per section 9. MSL 3, maximum
+    two reflows.

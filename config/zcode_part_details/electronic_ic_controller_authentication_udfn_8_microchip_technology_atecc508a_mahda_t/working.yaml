@@ -1,0 +1,86 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: authentication
+taxonomy_5: udfn_8
+taxonomy_14: microchip_technology
+taxonomy_15: atecc508a_mahda_t
+name_readable_override: Microchip ATECC508A-MAHDA-T I²C authentication coprocessor, UDFN-8
+manufacturer: Microchip Technology
+part_number_manufacturer: ATECC508A-MAHDA-T
+part_number_jlcpcb: C145574
+product_url: https://www.lcsc.com/product-detail/C145574.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/93160104d1f5d927923f2e2fe51ec4a8.pdf?productCode=C616905
+datasheet_note: Microchip DS20005928A pp. 2, 11–12, 15, 19–21 and 26 from C616905 family PDF. Exact C145574
+  order with Atmel 8923BS pp. 9 and 11. MAHDA I²C, T large reel candidate. Reel size not established by the
+  board.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_controller_authentication_udfn_8_microchip_technology_atecc508a_mahda_t
+  machine_solder: Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SDA
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCL
+    type: input
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 3.0
+  height: 0.6
+  nominal_height: 0.55
+  maximum_height: 0.6
+  pitch: 0.5
+  exposed_pad_width: 1.3
+  exposed_pad_length: 1.5
+  terminal_width: 0.25
+  terminal_length: 0.4
+electrical:
+  supply_voltage: 2.0 to 5.5 V
+  operating_temperature: −40 to +85 °C
+  interface: I²C up to 1 MHz
+drawing_handoff:
+  package_reference: Microchip 8MA2 MAH UDFN, Q4B C04-21355 Rev A pp. 19–20. DA for I²C. CZ single wire is
+    incompatible.
+  dimensions: 3 × 2 mm in KiCad orientation. Pitch 0.50. Height 0.50–0.60. EP 1.20–1.40 across × 1.40–1.60
+    along row. Leads 0.25 × 0.40 nominal.
+  orientation: Top view Fig. 1. 1–4 down left, 5–8 up right. 1,2,3,7 NC. Drawing centre pad mapped as passive
+    9. Board P grounded, no independent electrical function assigned by table 1.
+  marking: Microchip p. 15 says all text is lot specific. C145574 shows dot and two lines of production text.
+    Retain pin-one feature only. Blank illustration does not mean unprinted.
+  model_reference: KiCad 3 × 2 DFN with 1.30 × 1.50 EP and 0.60 max height. Pin one at upper left.
+  land_pattern: Microchip p. 21 and SparkFun use 0.85 × 0.30 lands at ±1.45, optional 1.40 × 1.60 centre in
+    KiCad axes. KiCad 0.825 × 0.25 at ±1.4625 and smaller nominal EP. Check paste and wetting.
+  board_evidence: SparkFun ATECC508A Qwiic U1 IC-14661. Rotate original clockwise for KiCad. 4 GND, 5 SDA,
+    6 SCL, 8 3.3 V, P grounded. Exact wiring confirms I²C, reel option unrecorded.
+  assembly: Check exposed pad treatment and paste against board, keep NC open, verify bus pull-ups and device
+    provisioning before substitution.

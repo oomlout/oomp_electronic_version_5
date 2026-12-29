@@ -1,0 +1,161 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: risc_v_32_bit
+taxonomy_5: qfn_28_ep_4x4
+taxonomy_14: wch
+taxonomy_15: ch32v203g6u6
+name_readable_override: WCH CH32V203G6U6 RISC-V microcontroller, 32 KB zero-wait flash
+manufacturer: WCH
+part_number_manufacturer: CH32V203G6U6
+product_url: https://www.lcsc.com/product-detail/C5142280.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f35dfe12b06bb4ec437509801418cffd.pdf?productCode=C5142280
+datasheet_note: WCH CH32V203 v2.8 PDF pp. 7, 22, 28–30, 35, 58, 60. LCSC C5142280.
+part_number_jlcpcb: C5142280
+kicad:
+  symbol: MCU_WCH_RiscV:CH32V203GxUx
+  machine_solder: Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: BOOT0/PB8
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: OSC_IN/PD0
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: OSC_OUT/PD1
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ~{RST}
+    type: input
+  pin_5:
+    number: '5'
+    name: VDDA
+    type: power_in
+  pin_6:
+    number: '6'
+    name: PA0
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PA1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: PA2
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: PA3
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: PA4
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: PA5
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PA6
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: PA7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: PB0
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: PB1
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: VSS
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VDD
+    type: power_in
+  pin_18:
+    number: '18'
+    name: PA9
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: PA10/PA11/USB_DM
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: PA12/USB_DP
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: PA13/SWDIO
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: PA14/SWCLK
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: PA15
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: PB3
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: PB4
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: PB5
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: PB6
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: PB7
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.75
+  lead_pitch: 0.4
+  exposed_pad_width: 2.7
+  exposed_pad_length: 2.7
+electrical:
+  supply: 3.3 V nominal
+  core: QingKe V4B RISC-V up to 144 MHz
+  memory: 32 KB zero-wait flash and 10 KB SRAM
+  temperature: −40 to +85 °C
+  usb: USB FS device. PA10 and PA11 share physical pin 19. Avoid conflicting output enables.
+drawing_handoff:
+  package_reference: G6U6 QFN28. Ground pad 0 in diagram maps to KiCad 29 and THERMAL.
+  dimensions: Fig 5-3 4 ±0.1 square. EP 2.7 ±0.2. Lands on device 0.2 × 0.35. Show 0.75 height option, also
+    drawn 0.55.
+  orientation: Numbered counterclockwise from upper left on KiCad pattern. Rotate WCH mechanical top view clockwise
+    to match KiCad.
+  marking: CH32V203 over G6U6 as seen in C5142280, dot lower left in reading view. Omit lot and WCH logo.
+  model_reference: Drawing construction because installed KiCad 28-pin 4 mm STEP has a different EP. Approximate
+    end radii and dot.
+  land_pattern: KiCad 0.825 × 0.20 on centres ±1.9625, EP 2.7. Original 0.60 × 0.18 on ±2, EP 2.3. Review stencil
+    and solder volume.
+  board_evidence: Rank 942 Adafruit QT Py IC2. D− 19, D+ 20, SWD 21/22, SCL/SDA 27/28, VDD and VDDA 3V3, ground
+    16/29. 2–3 unused.
+  assembly: Check EP, ROT=270 assembly transform, BOOT0 pull-down, oscillator configuration and shared PA10/11
+    state for USB.

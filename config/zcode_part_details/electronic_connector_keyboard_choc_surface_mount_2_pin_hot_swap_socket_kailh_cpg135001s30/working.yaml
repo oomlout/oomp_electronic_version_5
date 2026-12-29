@@ -1,0 +1,58 @@
+taxonomy_2: connector
+taxonomy_3: keyboard_choc
+taxonomy_4: surface_mount
+taxonomy_5: 2_pin
+taxonomy_6: hot_swap_socket
+taxonomy_14: kailh
+taxonomy_15: cpg135001s30
+name_readable_override: Kailh CPG135001S30 Choc low-profile PG1350 hot-swap keyboard socket
+manufacturer: Kailh
+part_number_manufacturer: CPG135001S30
+product_url: https://www.lcsc.com/product-detail/C5333465.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/8bc9869b8e0e960a003e86530a848555.pdf?productCode=C5333465
+datasheet_note: Kailh CPG135001S30 LCSC C5333465. Outline and PCB layout p. 1. KH-PS-1702-35 Rev B pp. 4–6.
+  LCSC lists unavailable and not recommended for new designs.
+part_number_jlcpcb: C5333465
+kicad:
+  symbol: OOMP_Custom:electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30
+  machine_solder: OOMP_Custom:electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30
+pins:
+  pin_1:
+    number: '1'
+    name: Contact_1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Contact_2
+    type: passive
+dimensions_mm:
+  length: 13.15
+  width: 6.85
+  height: 3.05
+  body_length: 9.55
+  body_height: 1.8
+  contact_spacing_x: 5.0
+  contact_spacing_y: 2.2
+  boss_diameter: 2.9
+electrical:
+  rated_voltage: 12 V AC/DC maximum, 2 V DC minimum
+  rated_current: 10 mA AC/DC maximum, 10 µA DC minimum
+  mechanical_life: 100 cycles unloaded
+  contact_resistance: 100 mΩ maximum initial
+  operating_temperature: −10 to +60 °C
+drawing_handoff:
+  package_reference: PG1350 contact socket only. Do not use MX CPG151101S11. No key, diode, switch locating
+    holes or LED.
+  dimensions: 13.15 × 6.85 × 3.05 overall. Main outline 9.55, contact region 9.95. Boss Ø2.9, nominal projection
+    1.25.
+  orientation: Outer face toward observer. Contact 1 upper right to D1.A, 2 lower left to SWITCHA. Fit opposite
+    key.
+  marking: Kailh p. 1 confirmed on C5333465 photo. Moulded name reads bottom to top at centre.
+  model_reference: Adapted MX contact construction with Choc body and centres. Black nylon, tin solder area,
+    selective gold. Spring shape, mould relief and bends approximate.
+  land_pattern: P. 1 Ø3.00 NPTH, 5.00 × 2.20 offset. Lands 2.60 square, X centres ±6.075 inferred from 9.55
+    body plus half land per end.
+  board_evidence: Adafruit NeoKey Choc SW1 device CHOCSOCKET despite MX SOCKET value. Layer 16 MR0. Source
+    holes 5 × 2.10 apart, lands 2.55 × 2.50 at 11.75 X separation. Centre and ±5.5 post holes belong to switch.
+  assembly: HOLD assembly for 0.10 Y difference exceeding ±0.05 drawing tolerance, solder overlap, stock and
+    face. Retain switch post holes separately.

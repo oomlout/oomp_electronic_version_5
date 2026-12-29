@@ -3,6 +3,7 @@ PART = "electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_
 PACKAGE = "pj_202a"
 BOUNDS = [14.4, 9.35, 14.5]
 PAGE = 2
+STUDIO_TURN = True  # Entry at negative X.
 MATERIALS = {
     "ceramic": ("plastic", [.012, .012, .014], .26),
     "termination": ("metal", [.74, .75, .74], .18),

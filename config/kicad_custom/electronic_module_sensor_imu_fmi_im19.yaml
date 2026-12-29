@@ -1,0 +1,197 @@
+id: electronic_module_sensor_imu_fmi_im19
+evidence: FMI IM19 Product Integration Guide v1.4.1 pp. 3–5, linked by SparkFun U2 IC-26590. GPS-29469 provides
+  a photo of the IM19 family only, not the module order. 1.60 × 0.80 lands and 3 × 3 GND. Approximate p. 5
+  lower-right keepout between centreline X +0.52 and right pad edge X +6.60, Y +1.85 to +9.20. Check stencil
+  on centre pad.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - BOOT
+    - input
+  - - 2
+    - ~{RESET}
+    - input
+  - - 3
+    - GND
+    - power_in
+  - - 4
+    - GND
+    - power_in
+  - - 5
+    - GPIO
+    - output
+  - - 6
+    - 3V3
+    - power_in
+  - - 7
+    - UART2_TX
+    - output
+  - - 8
+    - UART2_RX
+    - input
+  - - 9
+    - GND
+    - power_in
+  - - 10
+    - 3V3
+    - power_in
+  right:
+  - - 11
+    - NC
+    - no_connect
+  - - 12
+    - NC
+    - no_connect
+  - - 13
+    - UART3_RX
+    - input
+  - - 14
+    - UART3_TX
+    - output
+  - - 15
+    - 1PPS
+    - input
+  - - 16
+    - UART1_TX
+    - output
+  - - 17
+    - UART1_RX
+    - input
+  - - 18
+    - GND
+    - power_in
+  - - 19
+    - SWDIO
+    - bidirectional
+  - - 20
+    - SWCLK
+    - input
+  - - 21
+    - GND
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 14.8
+  - 18.4
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -6.25
+    - -5.715
+    - 0.37
+  pads:
+  - - 1
+    - -7.4
+    - -5.715
+    - 1.6
+    - 0.8
+  - - 2
+    - -7.4
+    - -4.445
+    - 1.6
+    - 0.8
+  - - 3
+    - -7.4
+    - -3.175
+    - 1.6
+    - 0.8
+  - - 4
+    - -7.4
+    - -1.905
+    - 1.6
+    - 0.8
+  - - 5
+    - -7.4
+    - -0.635
+    - 1.6
+    - 0.8
+  - - 6
+    - -7.4
+    - 0.635
+    - 1.6
+    - 0.8
+  - - 7
+    - -7.4
+    - 1.905
+    - 1.6
+    - 0.8
+  - - 8
+    - -7.4
+    - 3.175
+    - 1.6
+    - 0.8
+  - - 9
+    - -7.4
+    - 4.445
+    - 1.6
+    - 0.8
+  - - 10
+    - -7.4
+    - 5.715
+    - 1.6
+    - 0.8
+  - - 11
+    - 7.4
+    - 5.715
+    - 1.6
+    - 0.8
+  - - 12
+    - 7.4
+    - 4.445
+    - 1.6
+    - 0.8
+  - - 13
+    - 7.4
+    - 3.175
+    - 1.6
+    - 0.8
+  - - 14
+    - 7.4
+    - 1.905
+    - 1.6
+    - 0.8
+  - - 15
+    - 7.4
+    - 0.635
+    - 1.6
+    - 0.8
+  - - 16
+    - 7.4
+    - -0.635
+    - 1.6
+    - 0.8
+  - - 17
+    - 7.4
+    - -1.905
+    - 1.6
+    - 0.8
+  - - 18
+    - 7.4
+    - -3.175
+    - 1.6
+    - 0.8
+  - - 19
+    - 7.4
+    - -4.445
+    - 1.6
+    - 0.8
+  - - 20
+    - 7.4
+    - -5.715
+    - 1.6
+    - 0.8
+  - - 21
+    - 0.52
+    - -1.52
+    - 3.0
+    - 3.0
+  front_copper_keepout:
+  - 3.55
+  - 5.52
+  - 6.06
+  - 7.34

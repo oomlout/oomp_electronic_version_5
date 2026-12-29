@@ -1,0 +1,112 @@
+taxonomy_2: display
+taxonomy_3: lcd
+taxonomy_4: 16_x_2_character
+taxonomy_5: green_backlight
+taxonomy_6: 16_pin
+taxonomy_14: sparkfun
+taxonomy_15: lcd_00255
+name_readable_override: SparkFun LCD-00255 black on green 16 × 2 character LCD, 5 V
+manufacturer: SparkFun
+part_number_manufacturer: LCD-00255
+product_url: https://www.sparkfun.com/basic-16x2-character-lcd-black-on-green-5v.html
+datasheet_url: https://cdn.sparkfun.com/assets/5/7/d/0/3/GDM1602K.pdf
+datasheet_note: SparkFun LCD-00255 links Xiamen Ocular GDM1602K sheet 1. Gallery 00255-03 shows ADM1602K-FSY-YBS.
+  Use the SparkFun SKU, underlying module revision varies.
+kicad:
+  symbol: Display_Character:WC1602A
+  machine_solder: Display:WC1602A
+pins:
+  pin_1:
+    number: '1'
+    name: VSS
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VO
+    type: input
+  pin_4:
+    number: '4'
+    name: RS
+    type: input
+  pin_5:
+    number: '5'
+    name: R/W
+    type: input
+  pin_6:
+    number: '6'
+    name: E
+    type: input
+  pin_7:
+    number: '7'
+    name: DB0
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: DB1
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: DB2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: DB3
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: DB4
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: DB5
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: DB6
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: DB7
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: A
+    type: passive
+  pin_16:
+    number: '16'
+    name: K
+    type: passive
+dimensions_mm:
+  length: 80
+  width: 36
+  height: 13.5
+  window_length: 64.5
+  window_width: 16.4
+  hole_spacing_x: 75
+  hole_spacing_y: 31
+  hole_diameter: 2.5
+  pitch: 2.54
+electrical:
+  supply: 5 V version. GDM reference 4.7–5.5 V, logic 1.5 mA typical, 4 mA maximum.
+  interface: HD44780 compatible parallel, 4 or 8 bits, VO contrast input.
+  backlight: GDM reference LED 4.2 V and 120 mA typical. Check installed module, jumper configuration and series
+    resistor before driving.
+drawing_handoff:
+  package_reference: LCD-00255 red PCB, LED backlight. GDM sheet 1 LED variant.
+  dimensions: 80 × 36. Overall 13.5 max. Viewing area 64.5 × 16.4. Four Ø2.5 holes on 75 × 31.
+  orientation: Looking at display, pin 1 upper left to 16 at right. KiCad origin pin 1. Check mounting face
+    for backpack.
+  marking: Blank front with unpowered glass per 00255-02. Exclude demonstration text, rear QC sticker, variable
+    date and rear logo.
+  model_reference: Adapt Adafruit 398 geometry with single row, red PCB and estimated rear encapsulation per
+    00255-03. No soldered header.
+  land_pattern: WC1602A for pin and pattern only. Pitch 2.54, pin 1 at 8 from left and 2.5 from top. Carrier
+    drills 1.2 vs source 1.016. Mounting holes 2.5 plated vs source 2.8 NPTH.
+  board_evidence: Rank 940 SparkFun Serial LCD Kit U1 LCD-00255. 5 V, RS PD2, RW PD3, E PD4. DB4–7 to PD5–7
+    and PB0. DB0–3 grounded. A via Q1, K to ground.
+  assembly: Verify 4-bit firmware and read cycles before grounding DB0–3. Confirm mounting insulation, screw
+    diameter, header length, pin orientation, backlight and contrast.

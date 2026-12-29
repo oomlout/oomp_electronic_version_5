@@ -2,8 +2,6 @@ taxonomy_2: switch
 taxonomy_3: slide
 taxonomy_4: surface_mount
 taxonomy_5: dpdt
-taxonomy_6: ck
-taxonomy_7: ayz0202agrl
 manufacturer: C&K
 part_number_manufacturer: AYZ0202AGRL
 part_number_jlcpcb: C19412894
@@ -15,11 +13,17 @@ procurement_notes: Tape and reel, standard AYZ0202AGRL. Distinguish AYZ0203 with
   pad layout.
 dimensions_mm:
   length: 7.2
-  width: 3.5
-  height: 2.5
+  width: 6.0
+  height: 3.0
   body_height: 1.5
   terminal_span: 6
   lead_pitch: 2.5
+  body_width: 3.5
+  installed_height: 2.5
+  locator_projection: 0.5
+  actuator_projection: 1.0
+  locator_pitch: 3.0
+  locator_diameter: 0.8
 electrical:
   contact_form: DPDT ON-ON
   rated_voltage: 12 V DC maximum
@@ -55,17 +59,23 @@ pins:
     type: passive
 kicad:
   symbol: Switch:SW_DPDT_x2
-  machine_solder: ''
+  machine_solder: OOMP_Custom:electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
 drawing_handoff:
   package_reference: AYZ0202AGRL, two positions, top actuation. See C&K J–47.
-  dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection. Six leads at 2.5 mm pitch. Slider moves
-    parallel to the long axis. Travel is not explicitly dimensioned.
+  dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection. Six leads at 2.5 mm pitch.
+    Slider moves parallel to the long axis. Travel is not explicitly dimensioned.
   orientation: Top view with terminals 1–3 above and 4–6 below. Position 1 connects 1–2 and 4–5. Position 2
     connects 2–3 and 5–6.
   land_pattern: Six 1.0 × 1.15 mm lands at X = −2.5, 0, 2.5 and Y = ±2.825 mm. Two 0.85 mm non-plated holes
     at X = ±1.5, Y = 0 mm. Outer span 6.8 mm and inner gap 4.5 mm.
   board_evidence: Both AYZ0202 and SWITCH_DPDT_SMD_AYZ0202 use this pitch and pattern in the available EAGLE
     examples.
-  open_questions: No matching installed KiCad footprint or model identified. Create and check a dedicated pattern
-    before PCB use.
+  marking: No legible case text on AYZ0202AGRL DigiKey photo or C&K p. 2. Show white slider and metal detents.
+    No inferred codes.
+  model_reference: 7.2 × 6 × 3 overall including tips and pegs. Metal retainer, white slider, black housing.
+    Detents, folds, stops and lever offset illustrative.
+  assembly: Check both poles, slider access, hole registration and state before applying power. Observe 100
+    mA and 12 V DC maxima.
 name_readable_override: C&K AYZ0202AGRL DPDT surface-mount slide switch
+taxonomy_14: ck
+taxonomy_15: ayz0202agrl

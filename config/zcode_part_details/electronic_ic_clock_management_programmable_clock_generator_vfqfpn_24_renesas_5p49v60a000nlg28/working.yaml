@@ -1,0 +1,153 @@
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: programmable_clock_generator
+taxonomy_5: vfqfpn_24
+taxonomy_14: renesas
+taxonomy_15: 5p49v60a000nlg28
+name_readable_override: Renesas IDT 5P49V60A000NLG28 VersaClock 6E programmable clock generator, 24-VFQFPN
+manufacturer: Renesas
+part_number_manufacturer: 5P49V60A000NLG28
+part_number_jlcpcb: C20350494
+product_url: https://www.digikey.com/en/products/detail/renesas-electronics-corporation/5P49V60A000NLG28/18160338
+datasheet_url: https://cdn.sparkfun.com/assets/d/a/9/7/1/IDT_5P49V60_Datasheet_20190308_Clock.pdf
+datasheet_note: IDT 5P49V60 dated March 8 2019 from SparkFun 15734, pp. 3–4, 25, 27–28. A000 reel candidate
+  listed obsolete by DigiKey. Confirm factory programming separately.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_clock_management_programmable_clock_generator_vfqfpn_24_renesas_5p49v60a000nlg28
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: CLKIN
+    type: input
+  pin_2:
+    number: '2'
+    name: CLKINB
+    type: input
+  pin_3:
+    number: '3'
+    name: XOUT
+    type: output
+  pin_4:
+    number: '4'
+    name: XIN/REF
+    type: input
+  pin_5:
+    number: '5'
+    name: VDDA
+    type: power_in
+  pin_6:
+    number: '6'
+    name: CLKSEL
+    type: input
+  pin_7:
+    number: '7'
+    name: SD/OE
+    type: input
+  pin_8:
+    number: '8'
+    name: SEL1/SDA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: SEL0/SCL
+    type: input
+  pin_10:
+    number: '10'
+    name: VDDO4
+    type: power_in
+  pin_11:
+    number: '11'
+    name: OUT4
+    type: output
+  pin_12:
+    number: '12'
+    name: OUT4B
+    type: output
+  pin_13:
+    number: '13'
+    name: OUT3B
+    type: output
+  pin_14:
+    number: '14'
+    name: OUT3
+    type: output
+  pin_15:
+    number: '15'
+    name: VDDO3
+    type: power_in
+  pin_16:
+    number: '16'
+    name: OUT2B
+    type: output
+  pin_17:
+    number: '17'
+    name: OUT2
+    type: output
+  pin_18:
+    number: '18'
+    name: VDDO2
+    type: power_in
+  pin_19:
+    number: '19'
+    name: OUT1B
+    type: output
+  pin_20:
+    number: '20'
+    name: OUT1
+    type: output
+  pin_21:
+    number: '21'
+    name: VDDO1
+    type: power_in
+  pin_22:
+    number: '22'
+    name: VDDD
+    type: power_in
+  pin_23:
+    number: '23'
+    name: VDDO0
+    type: power_in
+  pin_24:
+    number: '24'
+    name: OUT0_SEL_I2CB
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.9
+  pitch: 0.5
+  exposed_pad_length: 2.6
+  exposed_pad_width: 2.6
+  terminal_length: 0.4
+  terminal_width: 0.24
+electrical:
+  supply_voltage: 1.8, 2.5 or 3.3 V
+  operating_temperature: −40 to +105 °C
+  configuration: I²C or four banks of OTP
+  output_pairs: 4
+  outputs: LVDS, LVPECL, HCSL or LVCMOS plus reference output
+  status: Obsolete per DigiKey
+drawing_handoff:
+  package_reference: NLG24S3 wettable flank. PSC-4192-07 Rev 03 pp. 27–28. A silicon, dash 000, NLG28 reel
+    candidate.
+  dimensions: 4 × 4 mm at 0.5 pitch. Height 0.8–1.0 mm. EP 2.5–2.7 square, C0.35 at 1. Terminal width 0.18–0.30
+    and length 0.4 ±0.1.
+  orientation: Package top pin 1 upper left. 1–6 down left, 7–12 across bottom, 13–18 up right and 19–24 across
+    top right to left. Centre pad 25 GND. 8 returns data on reads. 24 is a strap then reference output.
+  marking: Page 25 V60A2. Rotate clockwise 90° from lower-left dot to upper-left index. Omit dash code line
+    pending board configuration confirmation and all production fields. BOB-15734 photos lack sufficient detail.
+  model_reference: KiCad 4 × 4 EP2.6 QFN native 0.77 height adapted to nominal 0.90 for display. Wettable steps
+    and pad chamfer illustrative.
+  land_pattern: IDT 0.55 × 0.25 lands at ±1.875 with 4.3 outer span, EP 2.6. Original EAGLE lands at −1.90
+    and +1.85. KiCad 0.825 × 0.25 at ±1.9375 with same pitch and EP size but longer toes. Check clearance and
+    paste.
+  board_evidence: SparkFun Clock Generator BOB-15734 U1 IC-14612 R270. Map P1–P24 by number and GND to 25.
+    VDD rails 3.3 V, CLKSEL grounded, Y1 16 MHz and C10/C12 12 pF, 8/9 on Qwiic and 24 on JP2.
+  assembly: Check factory OTP contents and revision before substituting. Keep VDDA and VDDD equal. Ground EP.
+    Confirm JP2 state, reference, bus address and output loading. Single-ended drive on XIN/REF limited to
+    1.2 V.

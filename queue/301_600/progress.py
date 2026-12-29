@@ -10,6 +10,7 @@ from pathlib import Path
 import yaml
 
 from check_scenes import HERE, ROOT, PARTS, RECIPES, variants, REUSED, catalogue_record, marking_evidence
+from kicad_agents.ranked_references import STATUS, mappings, reference_fields
 
 
 def placement_notes(folder, ref, key, part):
@@ -30,6 +31,9 @@ def placement_notes(folder, ref, key, part):
 def records(registry=PARTS, recipes=None):
     guide = json.loads((HERE / f"oomp_{HERE.name}_full.json").read_bytes())
     notes = json.loads((HERE / "research.json").read_bytes())
+    board_parts = mappings(HERE)
+    if not board_parts.keys() <= notes.keys() or board_parts.keys() & set(map(str, registry)):
+        raise ValueError("Board references require separate research notes and no exact order")
     orders = defaultdict(list)
     if recipes is None:
         recipes = json.loads(RECIPES.read_bytes())
@@ -49,6 +53,8 @@ def records(registry=PARTS, recipes=None):
                       symbol="", footprint="", model="", policy="", marking="", page="",
                       marking_notes="", board_review=note or row["verify"], assembly="", definition="",
                       datasheet="", sha256="", scene_xyz_mm="")
+        if str(i) in board_parts:
+            result.update(reference_fields(ROOT, row, board_parts[str(i)]))
         if i in registry:
             parts = []
             for ref, (order, mark, page) in variants(i, registry):
@@ -113,7 +119,7 @@ def research_sources(rows):
             if local.suffix.lower() not in {".pdf", ".png", ".jpg", ".gif", ".webp"}:
                 continue
             excluded = local.stem.startswith("rejected_")
-            if row["status"] != "research" and not excluded:
+            if row["status"] not in ("research", STATUS) and not excluded:
                 continue
             meta = json.loads(local.with_suffix(".json").read_bytes())
             if meta.get("file", local.name) != local.name:

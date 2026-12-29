@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: voltage_supervisor_2_4_volt
+taxonomy_5: sot_23_3
+taxonomy_14: rohm
+taxonomy_15: bd48k24g_tl
+name_readable_override: ROHM BD48K24G-TL 2.4 V active-low open-drain supervisor, SSOP3-1
+manufacturer: ROHM
+part_number_manufacturer: BD48K24G-TL
+part_number_jlcpcb: C6751900
+product_url: https://www.lcsc.com/product-detail/C6751900.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/a8cccac108ff0f2d4e3207bd4c0500cd.pdf?productCode=C6751900
+datasheet_note: ROHM BD48xxx/BD49xxx Rev.008 pp. 2–3, 5–6, 15. K and G select SSOP3 pin 1 ground, TL reel.
+  Use wide SOT-23 geometry.
+kicad:
+  symbol: Power_Management:BD48KxxG
+  machine_solder: Package_TO_SOT_SMD:SOT-23W
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VOUT
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 2.98
+  width: 2.9
+  height: 1.15
+  maximum_height: 1.25
+  nominal_body_length: 2.92
+  nominal_lead_span: 2.8
+  body_width: 1.6
+  lead_pitch: 1.9
+  lead_width: 0.4
+electrical:
+  threshold: 2.4 V typical falling, ±1% at 25 °C
+  output: N-channel open drain, active low
+  release_delay: 100 µs maximum at 100 pF and 100 kΩ
+  supply_current: 0.51 µA typical at 2.2 V
+  operating_temperature: −40 to +105 °C
+  supply_absolute_max_v: 10
+drawing_handoff:
+  package_reference: ROHM SSOP3-1. GND on pin 1. BD48L24G has a different pinout. See Rev.008 p. 2.
+  dimensions: Page 3 nominal 2.92 ±0.1 body length, 1.6 ±0.1 body width, 2.8 ±0.15 lead span, 1.25 max height,
+    paired leads 1.9 ±0.1 apart. Length and width fields give display envelope.
+  orientation: Reading view GND bottom left, VOUT bottom right, VDD above. Rotate clockwise 90° to KiCad with
+    pin 1 upper left.
+  marking: Page 5 Table 2, 2.4 V BD48K24 marking Ab with lowercase b. Page 2 shows marking to left of lot number.
+    Omit lot. SparkFun board photo is for context only.
+  model_reference: KiCad SOT-23W 2.90 across leads and 2.98 long are within tolerance. Display height 1.15,
+    lead profiles and KiCad index illustrative. Ordinary SOT-23 STEP span 2.5 too narrow.
+  land_pattern: KiCad SOT-23W pairs 1 and 2 at X −1.2 and Y ±0.95, 3 at X +1.2. Lands 1 × 0.7. Original SOT23-3
+    lands 0.8 × 0.9 at Y +1.0 and −1.1 in reading view.
+  board_evidence: SparkFun Artemis Global Tracker U8 IC-15065 specifies BD48K24G 2.4 V. 1 GND, 2 ARTEMIS_!RESET
+    to U7 and U4, 3 at 3.3 V. R26 100 kΩ pull-up, C29 1 nF to ground and C31 0.1 µF to RTS.
+  assembly: Check toe clearance and power-up reset including RTS coupling. Delay spec at 100 pF does not directly
+    apply to the populated board. Keep local input bypass and output pull-up.

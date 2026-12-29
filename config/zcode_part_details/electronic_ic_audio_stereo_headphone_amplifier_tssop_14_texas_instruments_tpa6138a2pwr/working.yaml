@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_headphone_amplifier
+taxonomy_5: tssop_14
+taxonomy_14: texas_instruments
+taxonomy_15: tpa6138a2pwr
+name_readable_override: Texas Instruments TPA6138A2PWR stereo headphone amplifier, TSSOP-14
+manufacturer: Texas Instruments
+part_number_manufacturer: TPA6138A2PWR
+part_number_jlcpcb: C183097
+product_url: https://www.lcsc.com/product-detail/C183097.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/60a0732ce0c87070e442fb26db427f35.pdf?productCode=C183097
+datasheet_note: TI SLOS704B pp. 1, 3–4, 16, 20–21. C183097 reel order, board specifies TPA6138A2 in TSSOP without
+  carrier. Pin labels from TI table.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_stereo_headphone_amplifier_tssop_14_texas_instruments_tpa6138a2pwr
+  machine_solder: Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: +INR
+    type: input
+  pin_2:
+    number: '2'
+    name: -INR
+    type: input
+  pin_3:
+    number: '3'
+    name: OUTR
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: ~{Mute}
+    type: input
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_out
+  pin_7:
+    number: '7'
+    name: CN
+    type: passive
+  pin_8:
+    number: '8'
+    name: CP
+    type: passive
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: UVP
+    type: input
+  pin_12:
+    number: '12'
+    name: OUTL
+    type: output
+  pin_13:
+    number: '13'
+    name: -INL
+    type: input
+  pin_14:
+    number: '14'
+    name: +INL
+    type: input
+dimensions_mm:
+  length: 5.0
+  width: 4.4
+  height: 1.2
+  maximum_height: 1.2
+  lead_pitch: 0.65
+  overall_width_across_leads: 6.4
+electrical:
+  supply_voltage: 3.0 to 3.6 V
+  load: 16 Ω minimum, 32 Ω nominal
+  output: 40 mW into 32 Ω at 3.3 V
+  mute: Active low
+  uvp: Internal pull-up. Leave open if unused.
+drawing_handoff:
+  package_reference: PW0014A 14-pin TSSOP. No EP. PWR large tape and reel, PW tube.
+  dimensions: 5.0 × 4.4 ±0.1 body, span 6.4 ±0.2, pitch 0.65, 1.2 mm max height.
+  orientation: Top view p. 3. +INR at upper left, +INL upper right. 3 OUTR and 12 OUTL. CN 7, CP 8. VSS 6 is
+    charge pump negative supply.
+  marking: TPA6138 per p. 16 and top line of C183097. Rotate photo clockwise with dot moving to upper left.
+    Suppress logo and two production lines.
+  model_reference: KiCad TSSOP-14 PW envelope, native height 1.2 per installed 2026 model. Index and typeface approximate.
+  land_pattern: TI 1.50 × 0.45 at ±2.90, KiCad 1.55 × 0.40 at ±2.875, SparkFun 1.60 × 0.35 at ±2.80. Left row
+    offset +0.05 along Y in EAGLE. Check stencil.
+  board_evidence: SparkFun Purpletooth Jamboree U3 IC-11779. TI 3 OUTR to L_OUT and JP13 ring, TI 12 OUTL to
+    R_OUT and JP13 tip. 9 at 3.3 V, 4/10 GND. C15 1 µF between 7/8, C16 1 µF from 6 to GND. 5 pulled high by
+    R27 with JP21 mute. 11 open per TI.
+  assembly: Verify end-to-end stereo routing and JP20 labels before reuse. Keep manufacturer pin numbering.
+    Check feedback networks and headphone load.

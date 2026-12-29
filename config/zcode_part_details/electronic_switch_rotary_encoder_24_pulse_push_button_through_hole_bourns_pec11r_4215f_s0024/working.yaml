@@ -1,0 +1,77 @@
+taxonomy_2: switch
+taxonomy_3: rotary_encoder
+taxonomy_4: 24_pulse
+taxonomy_5: push_button
+taxonomy_6: through_hole
+taxonomy_14: bourns
+taxonomy_15: pec11r_4215f_s0024
+name_readable_override: Bourns PEC11R-4215F-S0024 24-pulse encoder with push switch and 15 mm D shaft
+manufacturer: Bourns
+part_number_manufacturer: PEC11R-4215F-S0024
+product_url: https://www.lcsc.com/product-detail/C143790.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/d03351e7540e40c99d70acd6e8986132.pdf?productCode=C143790
+datasheet_note: Bourns PEC11R rev. 11/16 pp. 1–2. C143790. Candidate for generic PEC11 switch site, not established
+  as factory fit.
+part_number_jlcpcb: C143790
+kicad:
+  symbol: Device:RotaryEncoder_Switch_MP
+  machine_solder: OOMP_Custom:electronic_switch_rotary_encoder_24_pulse_push_button_through_hole_bourns_pec11r_4215f_s0024
+pins:
+  pin_A:
+    number: A
+    name: A
+    type: passive
+  pin_B:
+    number: B
+    name: B
+    type: passive
+  pin_C:
+    number: C
+    name: C
+    type: passive
+  pin_S1:
+    number: S1
+    name: S1
+    type: passive
+  pin_S2:
+    number: S2
+    name: S2
+    type: passive
+  pin_MP:
+    number: MP
+    name: MP
+    type: passive
+dimensions_mm:
+  length: 14
+  width: 15.1
+  height: 25.2
+  body_length: 12.5
+  body_width: 13.4
+  body_height: 6.5
+  shaft_length: 15
+  shaft_diameter: 6
+  flat_length: 7
+  bushing_length: 5
+  pitch: 2.5
+  tab_pitch: 13.2
+electrical:
+  output: 2-bit quadrature, 24 pulses and 24 detents per turn. 60 rpm max.
+  contact_rating: 10 mA at 5 V DC for encoder and resistive switch load
+  switch: Momentary SPST normally open, travel 0.5 ±0.3 mm
+  bounce: 2 ms maximum at 15 rpm under filter conditions
+  temperature: −40 to +85 °C storage, −30 to +70 °C operation
+drawing_handoff:
+  package_reference: PEC11R-4xxxF-Sxxxx p. 2. Metal shaft, top actuation.
+  dimensions: 12.5 × 13.4 body, 6.5 tall plus L15. M7 × 0.75 bushing LB5. Ø6 with 4.5 across flat for F7, 3.7
+    leads.
+  orientation: Top view switch 1 and 2 at y −7, A C B left to right at y +7.5. Common C. MP both side tabs.
+    Source R90.
+  marking: C143790 and Bourns p. 1 show no readable top legend. Leave metal plain. No claim for hidden surfaces.
+  model_reference: Estimated formed legs, shell folds, D orientation, circular thread ridges and terminal widths.
+    Loose washer and nut excluded.
+  land_pattern: Use Ø1.05 on 2.5 pitch and 5 switch span, tab slots 1.9 × 2.7 at ±6.6. Check radiused slot
+    ends against rectangular recommendation 1.8 × 2.6 +0.2.
+  board_evidence: Rank 959 Adafruit Rotary Trinkey SW1 PEC11. A ROT2 PA04, B ROT1 PA00, C and both tabs GND.
+    S1 3.3V, S2 SWITCH PA27.
+  assembly: Hold for source fit. Switch holes y −7.62 vs −7, encoder y +7.62 vs +7.5 and tabs ±6.35 vs ±6.6.
+    Check routing and ground continuity. Confirm knob, count, pull resistors, filtering and direction.

@@ -1,0 +1,65 @@
+taxonomy_2: battery_holder
+taxonomy_3: pp3
+taxonomy_4: through_hole
+taxonomy_5: leaf_contact
+taxonomy_14: memory_protection_devices
+taxonomy_15: bc9vpc
+name_readable_override: MPD BC9VPC PP3 9 V PCB battery holder with leaf contacts
+manufacturer: Memory Protection Devices
+part_number_manufacturer: BC9VPC
+product_url: https://www.digikey.com/en/products/detail/mpd-memory-protection-devices/BC9VPC/257747
+datasheet_url: https://www.batteryholders.com/uploads/parts/BC9VPC/datasheets/BC9VPC-datasheet.pdf
+datasheet_note: MPD BC9VPC Rev H p. 1 PCB layout. Use 12.95 mm pitch. Ø2.2 plated hole is a proposed allowance
+  for 0.66 × 1.91 terminal envelope, verify on a sample. SparkFun SparkPunk Sequencer guide and DigiKey photographs
+  saved.
+kicad:
+  symbol: Device:Battery_Cell
+  machine_solder: OOMP_Custom:electronic_battery_holder_pp3_through_hole_leaf_contact_memory_protection_devices_bc9vpc
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 55.12
+  width: 30.12
+  height: 26.54
+  above_board_height: 21.46
+  rear_wall_height: 19.43
+  pitch: 12.95
+  lead_length: 6.35
+  estimated_below_board: 5.08
+  mounting_hole_diameter: 2.29
+  counterbore_diameter: 4.57
+  counterbore_depth: 1.01
+electrical:
+  nominal_voltage_v: 9
+  battery: 1 × PP3
+  holder: Black high impact ABS UL94 V-0
+  contacts: Nickel plated phosphor bronze ABG-98
+  protection: Mechanical reverse polarity protection
+  estimated_mass_g: 10.45
+drawing_handoff:
+  package_reference: BC9VPC Rev H p. 1, 9 V PC assembly with two ABG-98 leaf contacts. Do not substitute the
+    BH9VPC snap model.
+  dimensions: 55.12 × 30.12, 21.46 above PCB, rear wall 19.43. Three Ø2.29 fixing holes counterbored Ø4.57
+    by 1.01 deep. Lead dimension 6.35 from raised underside. Estimate 5.08 below seating plane for display
+    only.
+  orientation: Look into empty cradle with leaf contacts on the right. Upper contact positive (1), lower negative
+    (2). Mirror for back mounting.
+  marking: M.P.D. BC9VPC with circled + and − in floor per drawing. Polarity embossing confirmed in SparkFun
+    guide. Text style approximated.
+  model_reference: Empty black open tray, raised feet, slotted side clips and two folded leaves per MPD and
+    photos. Foot profiles, spring curvature, wire thickness and relief approximated.
+  land_pattern: Top, Y down, X zero at single mounting hole and Y zero halfway between fixing rows. Paired
+    NPTH X −13.49 and +13.38 at Y −11.25, single at (0,11.25). Terminals X 25.67, Y −6.51 and +6.44. Round
+    Ø2.2 PTH and Ø3.1 copper selected for clearance, confirm fit.
+  board_evidence: SparkPunk Sequencer BAT1 MR90 BC9VPC_KIT BATT-10855. V+ to VBATT and V− to GND. Original
+    12.954 pitch, Ø2.032 leads and Ø2.286 fixing holes. Reverse side mounting and single bolt confirmed by
+    kit guide.
+  assembly: Check terminal fit, NPTH alignment and battery insertion clearance. Use recessed 2-56 hardware.
+    Kit has custom solder mask and backside mounting. Verify polarity and mirror before substitution.

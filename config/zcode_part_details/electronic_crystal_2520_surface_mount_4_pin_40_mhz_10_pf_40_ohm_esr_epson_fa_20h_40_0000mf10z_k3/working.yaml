@@ -1,0 +1,64 @@
+taxonomy_2: crystal
+taxonomy_3: '2520'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 40_mhz
+taxonomy_7: 10_pf
+taxonomy_8: 40_ohm_esr
+taxonomy_14: epson
+taxonomy_15: fa_20h_40_0000mf10z_k3
+name_readable_override: Epson FA-20H 40.0000MF10Z-K3 40 MHz 10 pF 2520 quartz crystal
+manufacturer: Epson
+part_number_manufacturer: FA-20H 40.0000MF10Z-K3
+product_url: https://www.digikey.com/en/products/detail/epson/FA-20H-40-0000MF10Z-K3/5175137
+datasheet_url: https://download.epsondevice.com/td/pdf/brief/FA-20H_en.pdf
+datasheet_note: Epson FA-20H brief p. 1 RF reference specifications, Table 1, terminal detail, internal connection
+  and recommended layout. Exact option from DigiKey 5175137 linked in the SparkFun schematic.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: OOMP_Custom:electronic_crystal_2520_surface_mount_4_pin_40_mhz_10_pf_40_ohm_esr_epson_fa_20h_40_0000mf10z_k3
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: CASE
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: CASE
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.0
+  height: 0.55
+  maximum_height: 0.55
+  pad_length: 0.8
+  pad_width: 0.65
+electrical:
+  frequency: 40 MHz fundamental
+  load_capacitance: 10 pF
+  esr: 40 Ω maximum
+  drive_level: 10 µW recommended, 100 µW maximum RF reference
+  tolerance: ±10 ppm at 25 °C, ±10 ppm stability
+  operating_temperature: −20 to +75 °C
+drawing_handoff:
+  package_reference: FA-20H 2520 four-terminal RF reference. Order-specific temperature range from DigiKey.
+  dimensions: 2.50 ±0.10 × 2.00 ±0.10 × 0.55 maximum mm. Pads 0.8 × 0.65 separated by 0.7 and 0.5.
+  orientation: Top view 1 lower left and 3 upper right. Pads 2 and 4 ground the cover. Pad 2 has the inner
+    chamfer C0.3 minimum.
+  marking: Epson family photo shows a different frequency. Generic distributor photo has no lettering. Leave
+    lid text unresolved until exact evidence is available.
+  model_reference: Use maximum height and drawing on p. 1. Pale cap, gold seam and dark ceramic from representative
+    listing. Edge relief and plating illustrative.
+  land_pattern: Custom lands reproduce Epson 1.20 × 1.10 on 1.70 × 1.40 centres and SparkFun geometry.
+  board_evidence: SparkFun MicroMod ESP32 Processor Y1 R180 XTAL-15127. Schematic example SER4045CT-ND. Pin
+    1 to U2.45 with C3 12 pF and pin 3 to U2.44 with C4 12 pF. Cover pads grounded.
+  assembly: Schematic example only. Confirm effective 10 pF including stray and input capacitance, startup
+    and drive. Keep both cover pads grounded.

@@ -22,7 +22,9 @@ def check_listing(folder, meta, recipe):
         raise ValueError("Expected a reviewed listing and separate drawing without a PDF page")
     for stem, field in (("product", "listing"), ("pinout", "online_drawing")):
         capture = json.loads((folder / (stem + ".json")).read_bytes())
-        if (capture["file"] != stem + ".jpg" or not meta[field].startswith("https://")
+        # Keep original manufacturer drawing bytes, including WebP diagrams.
+        allowed = {"product.jpg"} if stem == "product" else {"pinout.jpg", "pinout.webp", "pinout.png"}
+        if (capture["file"] not in allowed or not meta[field].startswith("https://")
                 or capture["url"] != meta[field]
                 or sha256((folder / capture["file"]).read_bytes()).hexdigest() != capture["sha256"]):
             raise ValueError(f"Recheck {stem} capture")

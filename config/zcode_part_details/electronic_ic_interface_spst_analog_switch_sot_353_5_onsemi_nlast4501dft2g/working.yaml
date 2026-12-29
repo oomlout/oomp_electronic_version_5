@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: spst_analog_switch
+taxonomy_5: sot_353_5
+taxonomy_14: onsemi
+taxonomy_15: nlast4501dft2g
+name_readable_override: onsemi NLAST4501DFT2G normally open SPST analog switch, SOT-353
+manufacturer: onsemi
+part_number_manufacturer: NLAST4501DFT2G
+product_url: https://www.digikey.com/en/products/detail/onsemi/NLAST4501DFT2G/921487
+datasheet_url: https://www.mouser.com/datasheet/2/308/NLAST4501_D-1813324.pdf
+datasheet_note: ON Semiconductor NLAST4501/D rev 4 pp. 1–3, 8 and case 419A-02 p. 9. Exact Pb-free DF order.
+  DigiKey 921487 lists it as obsolete.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_spst_analog_switch_sot_353_5_onsemi_nlast4501dft2g
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+pins:
+  pin_1:
+    number: '1'
+    name: COM
+    type: passive
+  pin_2:
+    number: '2'
+    name: 'NO'
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: ENABLE
+    type: input
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  width: 1.25
+  height: 1.1
+  maximum_height: 1.1
+  lead_pitch: 0.65
+  overall_width_across_leads: 2.1
+electrical:
+  supply_voltage: 2.0 to 5.5 V
+  analog_range: GND to VCC at COM and NO
+  enable: Low opens switch, high connects COM and NO. Input 0 to 5.5 V. At VCC 4.5–5.5 V, VIH ≥2.0 V, VIL ≤0.8
+    V.
+  temperature: −55 to +125 °C
+  lifecycle: Obsolete per DigiKey
+drawing_handoff:
+  package_reference: SC-88A / SC70-5 DF, case 419A-02. Exclude DT TSOP-5.
+  dimensions: Body 1.80–2.20 × 1.15–1.35, span 2.00–2.20, height 0.80–1.10. Pitch 0.65.
+  orientation: Top view p. 1 pin 1 COM upper left, clockwise rotation from marking diagram. Enable active high.
+  marking: A3 from device-specific DF diagram p. 1. Omit date, underbar and optional microdot. Distributor
+    image shows package only.
+  model_reference: KiCad SOT-353 STEP within package limits. Index, ink and position illustrative.
+  land_pattern: Case recommendation 0.50 × 0.40 at ±0.95. Source 0.70 × 0.42 at ±0.95 after rotation. Standard
+    KiCad 1.025 × 0.35 at ±0.8375, same pitch.
+  board_evidence: SparkFun MicroMod GNSS Function Board ZED-F9P U1 IC-16759. COM and VCC on V_USB, NO on ZED_USB_DET,
+    GND on 3, ENABLE from V_ZED.
+  assembly: Obsolete. Check supply sequencing, USB detect levels and solder mask before reuse. Verify any proposed
+    substitute separately.

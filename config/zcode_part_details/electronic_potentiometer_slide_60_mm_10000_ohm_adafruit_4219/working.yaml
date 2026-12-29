@@ -1,0 +1,79 @@
+taxonomy_2: potentiometer
+taxonomy_3: slide
+taxonomy_4: 60_mm
+taxonomy_5: 10000_ohm
+taxonomy_14: adafruit
+taxonomy_15: '4219'
+name_readable_override: Adafruit 4219 10 kΩ linear slide potentiometer, 60 mm travel with knob
+manufacturer: Adafruit
+part_number_manufacturer: '4219'
+product_url: https://www.adafruit.com/product/4219
+datasheet_url: https://cdn-shop.adafruit.com/product-files/4219/4219_C11375.pdf
+datasheet_note: Adafruit SKU 4219. C11375 supplier drawing p.1, series ratings p.2 and taper p.4. OEM unspecified.
+  Product page confirms 10 kΩ linear, 9.5 outer width and included cap. Compare NeoSlider 5295.
+kicad:
+  symbol: OOMP_Custom:electronic_potentiometer_slide_60_mm_10000_ohm_adafruit_4219
+  machine_solder: OOMP_Custom:electronic_potentiometer_slide_60_mm_10000_ohm_adafruit_4219
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: passive
+  pin_2:
+    number: '2'
+    name: WIPER
+    type: passive
+  pin_3:
+    number: '3'
+    name: E
+    type: passive
+  pin_MT1:
+    number: MT1
+    name: CASE1
+    type: passive
+  pin_MT2:
+    number: MT2
+    name: CASE2
+    type: passive
+  pin_MT3:
+    number: MT3
+    name: CASE3
+    type: passive
+  pin_MT4:
+    number: MT4
+    name: CASE4
+    type: passive
+dimensions_mm:
+  length: 75
+  width: 9.5
+  height: 26.2
+  body_height: 6.5
+  travel: 60
+  lever_height: 15
+  tail_length: 3.4
+  lead_span: 73.5
+  terminal_pitch: 3.5
+  tab_spacing: 8.5
+  mount_pitch: 71
+electrical:
+  resistance: 10 kΩ ±20%
+  taper: linear B
+  rated_power: 0.1 W series linear
+  cycles_min: 10000
+drawing_handoff:
+  package_reference: C11375 single linear slide. Metal cover, felt slot, metal shank and removable pointer
+    knob.
+  dimensions: 75 × 9 nominal (9.5 listing) × 6.5. Two M2×0.4 on 71. Shank 15 × 4, travel 60 per p.1 overrides
+    generic travel list p.2. Cap 11.2 × 7 × 9.3. Installed top estimated 22.8 above board.
+  orientation: Component face using source POT1 local axes before MR0. Left lower 1, left upper 2 wiper, right
+    lower 3. Check whether p.1 drill view is underside.
+  marking: Black knob with white pointer, no legible fixed marking in 4219 photos. 5295 appears stamped on
+    side but text unclear. Omit lettering.
+  model_reference: Model includes supplied cap at mid-travel. Approximate seating, felt, tab forming and leads
+    from drawing and four listing views. Bourns geometry does not establish the cap or tab orientation.
+  land_pattern: Custom source pattern, 3 × Ø1.2 on 73.5 × 3.5, 4 × Ø1.7 on 62.8 and 65.2 rows spaced 8.5. KiCad
+    PTA6043 has both rows and pin pair reflected in Y. Do not use interchangeably.
+  board_evidence: Rank 978 NeoSlider 5295 POT1 MR0, 1 GND, 2 AIN to IC1 PA01, 3 VCC, all MT GND. Value and
+    original order unspecified. 4219 is candidate only.
+  assembly: Hold for resistance, increasing direction and asymmetric tabs. Compare real underside against source
+    and p.1 before ordering or board release.

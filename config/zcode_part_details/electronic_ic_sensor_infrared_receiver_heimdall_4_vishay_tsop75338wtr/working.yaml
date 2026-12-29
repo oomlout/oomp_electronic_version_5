@@ -1,0 +1,66 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_receiver
+taxonomy_5: heimdall_4
+taxonomy_14: vishay
+taxonomy_15: tsop75338wtr
+name_readable_override: Vishay TSOP75338WTR 38 kHz AGC3 side-view infrared remote receiver
+manufacturer: Vishay
+part_number_manufacturer: TSOP75338WTR
+product_url: https://www.digikey.co.uk/en/products/detail/vishay-semiconductor-opto-division/TSOP75338WTR/4696168
+datasheet_url: https://www.vishay.com/docs/82497/tsop753w.pdf
+datasheet_note: Vishay 82497 Rev 2.4 pp. 2–3, 6–8, side-view package 6.550-5300.01-4. SparkFun Roshamglo Datasheets/IR_Receiver_tsop75338wtr.pdf
+  Rev 1.5 pp. 1, 6. Vishay 80121 Rev 3.7 p. 4 Heimdall identifies fixed legend.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 6.6
+  width: 2.35
+  height: 3.0
+  lead_pitch: 1.27
+  lead_width: 0.5
+  maximum_length_with_mould_residue: 6.8
+  sensitive_area_separation: 3.25
+  sensitive_area_height: 1.8
+electrical:
+  supply_voltage: 2.0–5.5 V per Rev 2.4. The archived Rev 1.5 gives 2.5–5.5 V.
+  current_dark_typ_ma_at_3v3: 0.35
+  frequency_khz: 38
+  signal: Demodulated active low, AGC3 short burst
+  transmission_distance: 16 m typical with test signal and TSAL6200 at 50 mA per Rev 2.4 p. 3. Do not assume
+    the distributor headline range.
+drawing_handoff:
+  package_reference: Heimdall without lens. WTR is side-view taped, 2300 per reel. WTT is top-view taped.
+  dimensions: Side mount 6.60 ±0.10 along row (6.80 incl. mould residue), 2.35 normal to window, 3.00 high.
+    Optical centres 3.25 apart, 1.80 above PCB.
+  orientation: Facing optical surface with leads down, 1 GND, 2 VS, 3 OUT, 4 GND from left to right. PCB top
+    view with optical face toward top edge has pin 1 on right. Display shows marked rear.
+  marking: Vishay 80121 p. 4 TSOP75xyyW → 75x* with x=3, 38 kHz code 8. Model 7538 as rear geometry only. Leave
+    cavity, customer and trace fields blank. No top text.
+  model_reference: Flat dark IR resin without domes. Silver folded terminals, rear legend. Mould taper, residue,
+    legend placement, finish and folds illustrative. Distributor image is family level.
+  land_pattern: Vishay p. 7 four 0.8 × 1.8 lands on 1.27 pitch. Original board offset retained, X ±1.905 /
+    ±0.635, Y +1.3. No pegs.
+  board_evidence: Roshamglo U1 SEN-13572. Library names TSOP75338WTR and SparkFun archives that PDF. Pads 1/4
+    GND, 2 on 3.3V, 3 via N$9 and JP4 to net 3 on ATTINY84A pin 2. Optical face towards local PCB edge at EAGLE
+    Y 57.15.
+  assembly: Keep window clear. Verify side orientation and pin 2 supply before power. Confirm JP4 continuity.
+    Observe 72 h open-bag reflow guidance at ≤30 °C and 60% RH.

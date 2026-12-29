@@ -1,0 +1,70 @@
+taxonomy_2: diplexer
+taxonomy_3: 0805
+taxonomy_4: 698_to_960_mhz
+taxonomy_5: 1710_to_2700_mhz
+taxonomy_14: tdk
+taxonomy_15: dpx202700dt_4162a1
+name_readable_override: TDK DPX202700DT-4162A1 698–960 MHz / 1710–2700 MHz multilayer diplexer
+manufacturer: TDK
+part_number_manufacturer: DPX202700DT-4162A1
+product_url: https://www.digikey.com/en/products/detail/tdk/DPX202700DT-4162A1/9925285
+datasheet_url: https://product.tdk.com/en/system/files?file=dam/doc/product/rf/rf/diplexer/catalog/rf_dpx_dpx202700dt-4162a1_en.pdf
+datasheet_note: TDK DPX202700DT-4162A1 July 2015 p. 2 top, side, bottom, terminal functions and recommended
+  layout. Electrical characteristics p. 3.
+kicad:
+  symbol: OOMP_Custom:electronic_diplexer_0805_698_to_960_mhz_1710_to_2700_mhz_tdk_dpx202700dt_4162a1
+  machine_solder: OOMP_Custom:electronic_diplexer_0805_698_to_960_mhz_1710_to_2700_mhz_tdk_dpx202700dt_4162a1
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: COMMON
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+  pin_4:
+    number: '4'
+    name: LOW
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: passive
+  pin_6:
+    number: '6'
+    name: HIGH
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 1.25
+  height: 0.9
+  maximum_height: 1.0
+  pitch: 0.65
+  termination_width: 0.3
+electrical:
+  impedance: 50 Ω nominal
+  low_band: 698–960 MHz
+  high_band: 1710–2700 MHz
+  insertion_loss: 0.4 dB maximum 698–746 MHz, 0.5 dB maximum elsewhere in the passbands at 25 ±5 °C
+  return_loss: 10.03 dB minimum in-band at 25 ±5 °C
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: TDK DPX 2012 metric, EIA 0805. Six wraparound contacts. Passive RF network.
+  dimensions: 2.00 ±0.15 × 1.25 ±0.15 × 0.90 ±0.10 mm. Nominal 0.30 wide contacts extending 0.20 on top and
+    bottom, 0.65 pitch.
+  orientation: Top view with square at left between 1 lower left and 6 upper left. Pin 2 common, 4 low, 6 high,
+    1/3/5 grounded.
+  marking: TDK p. 2 black rounded square at the left. Model the square directly. No text shown.
+  model_reference: TDK p. 2 geometry. Pale ceramic and silver plating based on distributor series image DPX162500DT-8028A1
+    only. Corner relief, square dimensions and finish illustrative.
+  land_pattern: Custom top lands 0.33 × 0.89 with 0.32 horizontal and 0.77 vertical gaps per p. 2. Original
+    0.3556 × 0.7366 at Y ±0.7874.
+  board_evidence: SparkFun expLoRaBLE Thing Plus U6 R90 IC-15465 specifies TDK full order. Pin 2 to J8 U.FL,
+    4 to C16 47 pF on LORA_RF, 6 to C17 10 pF on BT_RF. Grounds at 1, 3 and 5.
+  assembly: Preserve the pin map on rotation. Keep RF paths matched to 50 Ω and ground returns short. Review
+    pad changes and measure both passbands on the assembled board.

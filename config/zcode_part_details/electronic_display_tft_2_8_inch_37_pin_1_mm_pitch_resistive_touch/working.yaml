@@ -1,0 +1,32 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 2_8_inch
+taxonomy_5: 37_pin
+taxonomy_6: 1_mm_pitch
+taxonomy_7: resistive_touch
+name_readable_override: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Confirm controller
+  version, tail and connector. Exclude 50-way MI0283QT-11.
+dimensions_mm:
+  contact_pitch: 1
+  contact_span: 36
+  estimated_width: 50
+  estimated_length: 69
+  estimated_thickness: 3.2
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 713, CN1, CN2. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Contact span from board. Envelope estimated around a 2.8 inch 4:3 panel. Socket mounting holes
+    belong to the board.
+  orientation: Board 12 to 15 touch, 16 common anode, 17 to 20 LED cathodes. Verify flex face.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 713. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 713 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: Original Adafruit 2.8 TFT Breakout CN1 and Shield CN2 use a 37-way 1.00 mm interface. Pins
+    12–15 X+/Y+/X−/Y−, 16 common anode, 17–20 four cathodes, 23–30 eight data lines. Saved Adafruit 335 listing
+    identifies a breakout with ILI9325 or ILI9328 controller, no panel order or flex drawing. Verify original
+    37-way panel, contact side and tail dimensions. Exclude 50-pin 0.50 mm MI0283QT-11 at rank 700. Do not
+    assign socket lands to glass.
+  assembly: Hold assembly. Confirm controller version, tail and connector. Exclude 50-way MI0283QT-11.

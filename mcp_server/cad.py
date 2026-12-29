@@ -2,8 +2,8 @@ import json
 from pathlib import Path
 
 
-def assets(db, identifier):
-    """Check KiCad references against the current local manifest. Inspect issues before using assets."""
+def manifest_assets(db, identifier):
+    """Internal source data for integrity and installed-library checks."""
     record, error = db.resolve(identifier)
     if error:
         return error
@@ -49,3 +49,17 @@ def assets(db, identifier):
                                  "source_sha256": item.get("source_sha256"), "sha256": item.get("sha256"),
                                  "path": "parts/" + file.relative_to(db.root).as_posix() if present else None})
     return result
+
+
+def public_assets(db, result):
+    """Expose placement references separately from private source library identifiers."""
+    if result["status"] != "found":
+        return result
+    refs = db.references(db.records[result["id"]])
+    entries = []
+    for item in result["assets"]:
+        entry = item.copy()
+        if entry["kind"] != "symbol":
+            entry.pop("source")
+        entries.append(entry)
+    return {**result, "references": refs, "assets": entries}

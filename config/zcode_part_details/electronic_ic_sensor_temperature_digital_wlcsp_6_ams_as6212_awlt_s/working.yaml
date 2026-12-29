@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature_digital
+taxonomy_5: wlcsp_6
+taxonomy_14: ams
+taxonomy_15: as6212_awlt_s
+name_readable_override: ams AS6212-AWLT-S digital I²C temperature sensor, WLCSP-6
+manufacturer: ams
+part_number_manufacturer: AS6212-AWLT-S
+product_url: https://www.lcsc.com/product-detail/C3663708.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/50e2596aa68e9e0590563229e33fd95d.pdf?productCode=C3663708
+datasheet_note: ams DS000677 v4-00 PDF pp. 6–8, 10–11 and 34–35. S reel 500 vs L 5000, identical device. Selected
+  S for procurement.
+part_number_jlcpcb: C3663708
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_temperature_digital_wlcsp_6_ams_as6212_awlt_s
+  machine_solder: Package_CSP:WLCSP-6_1.46x1.1mm_Layout3x2_P0.4mm
+pins:
+  pin_A1:
+    number: A1
+    name: VSS
+    type: power_in
+  pin_A2:
+    number: A2
+    name: ALERT/ADD1
+    type: bidirectional
+  pin_A3:
+    number: A3
+    name: SCL
+    type: input
+  pin_B1:
+    number: B1
+    name: VDD
+    type: power_in
+  pin_B2:
+    number: B2
+    name: ADD0
+    type: input
+  pin_B3:
+    number: B3
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 1.49
+  width: 1.025
+  height: 0.6
+  pitch: 0.4
+  ball_diameter: 0.25
+electrical:
+  supply: 2.0–3.6 V from −40 to +125 °C. Minimum 1.71 V from 0 °C.
+  accuracy: ±0.2 °C from −10 to +65 °C
+  interface: I²C with external pull-ups, open drain SDA and ALERT
+drawing_handoff:
+  package_reference: WLCSP 3 columns by 2 rows, fig. 37 bottom view mirrored for PCB.
+  dimensions: 1.490 × 1.025 × 0.600 mm. 250 µm balls, 400 µm pitch.
+  orientation: Top left A1 dot at VSS, SCL top right, SDA lower right.
+  marking: Fig. 38 AS6212 upright on lower line. Omit trace code. LCSC image cannot resolve text.
+  model_reference: Parametric fig. 37 body and separate solder spheres in place of fused KiCad solid. Dot and
+    shade estimated.
+  land_pattern: KiCad matches all centres. Ø0.22 lands vs source 0.25, body outline differs by 0.03 × 0.075
+    mm. Check solder mask and paste.
+  board_evidence: SparkFun U2 IC-16171 B1 3.3V, A2 ALERT/ADD1, B2 ADD0 on strap jumpers. Source does not specify
+    reel.
+  assembly: Verify address links and bus pull-ups and keep away from board heat sources.

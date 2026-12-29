@@ -1,0 +1,68 @@
+taxonomy_2: antenna
+taxonomy_3: puck
+taxonomy_4: 16_mm_diameter
+taxonomy_5: 1_575_ghz
+taxonomy_14: te_connectivity
+taxonomy_15: '1513634_1'
+name_readable_override: TE Connectivity 1513634-1 1.575 GHz surface mount GPS puck antenna
+manufacturer: TE Connectivity
+part_number_manufacturer: 1513634-1
+product_url: https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1513634-1/2391029
+datasheet_url: https://github.com/sparkfun/GNSS_Chip_Antenna_Evaluation_Board/blob/master/Documents/TE%20GPS%20Puck%20Antenna%20ENG_DS_1513634_A.pdf
+datasheet_note: TE Connectivity 4-1773459-2 Rev 03-11 pp. 1–2 from SparkFun GNSS evaluation board Documents
+  archive. Dimensions, feed, ground, matching and clearance on p. 2. See captured board listing and distributor
+  photo.
+kicad:
+  symbol: OOMP_Custom:electronic_antenna_puck_16_mm_diameter_1_575_ghz_te_connectivity_1513634_1
+  machine_solder: OOMP_Custom:electronic_antenna_puck_16_mm_diameter_1_575_ghz_te_connectivity_1513634_1
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: passive
+  pin_S:
+    number: S
+    name: FEED
+    type: passive
+dimensions_mm:
+  length: 16.0
+  width: 16.0
+  diameter: 16.0
+  height: 6.05
+  maximum_height: 6.15
+  keepout: 6.0
+  minimum_ground_length_from_feed: 50.0
+electrical:
+  frequency: 1565–1585 MHz GPS
+  impedance: 50 Ω unbalanced
+  polarization: RHCP
+  peak_gain: 0 dBi
+  vswr: < 3:1
+  power_handling: 10 W CW
+drawing_handoff:
+  package_reference: 1513634-1 passive single-band GPS antenna. Use TE p. 2 and source TE_PUCK component-side
+    view.
+  dimensions: Diameter 16.00 ±0.10 mm, height 6.05 +0.10/−0.05 mm per dimensioned view. Allow 6 mm around and
+    above the housing.
+  orientation: Feed end down. Signal S lower right, ground 1 lower left and angled grounds 2 left and 3 right
+    above centre. Rotate p. 2 approximate top drawing clockwise 90 degrees.
+  marking: TE p. 2 PN:1513634-1 in the central area. Omit variable production line and logo. Position, typeface
+    and contrast illustrative.
+  model_reference: Use p. 1 photos for open underside, front slot and plated ring. Case relief, conductor shape,
+    contact contours and recesses for display only. No RF simulation.
+  land_pattern: TE p. 2 with SparkFun naming. Outer 2.50 squares rotated +60 and −60 degrees. 2.40 ground and
+    1.40 × 1.74 feed. Courtyard conservatively encloses the 6 mm lateral clearance. Provide PCB ground below.
+  board_evidence: SparkFun GNSS Chip Antenna Evaluation Board Y2 ANT-14308 TE_PUCK. FEED3 runs from S to J2
+    U.FL, all three grounds connected. Archive TE GPS Puck Antenna ENG_DS_1513634_A.pdf specifies 1513634-1.
+    Board restrict radius 14 mm.
+  assembly: TE suggests at least 50 mm ground length from feed and top layer ground. Preserve 6 mm overhead
+    and radial clearance. Route 50 Ω feed with surrounding ground vias. Optional series and shunt pads are
+    board features. Validate match with final enclosure and ground plane.

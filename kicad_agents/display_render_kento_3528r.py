@@ -28,6 +28,7 @@ def recipe():
         'schema_version': 1, 'family': 'led', 'package': 'kento_3528r',
         'represented_manufacturer': 'Hubei KENTO Elec', 'represented_mpn': '3528R' ,
         'model': {'relative_path': MODEL, 'sha256': renderer.digest(renderer.ROOT / MODEL),
+                  'required_adapter': {'module': 'display_render_kento_3528r', 'sha256': renderer.digest(__file__)},
                   'source_url': 'https://www.lcsc.com/product-detail/C2305.html',
                   'copyright': 'OOMP drawing-based display illustration', 'license': 'Project source; display only',
                   'expected_bounds_mm': [3.5, 2.8, 1.88], 'dimension_tolerance_mm': .01,

@@ -1,0 +1,54 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_4
+taxonomy_14: sensirion
+taxonomy_15: sht40_ad1b_r2
+name_readable_override: Sensirion SHT40-AD1B-R2 digital humidity and temperature sensor, I²C, DFN-4
+manufacturer: Sensirion
+part_number_manufacturer: SHT40-AD1B-R2
+product_url: https://www.sparkfun.com/sparkfun-co2-sensor-stcc4-sht40-qwiic.html
+datasheet_url: https://cdn.sparkfun.com/assets/1/b/a/1/c/SHT4X.pdf
+datasheet_note: SHT4x v6 pp. 1, 14–15 and 19–20 from SparkFun SEN-31536. Selected bare 0x44 option on 2500
+  reel, Sensirion 3.000.465. Board specifies SHT40 without suffix.
+kicad:
+  symbol: Sensor_Humidity:SHT4x
+  machine_solder: Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SCL
+    type: input
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 1.5
+  width: 1.5
+  height: 0.54
+  pitch: 0.8
+  port_diameter: 0.6
+electrical:
+  supply: 1.08–3.6 V
+  humidity: 0–100 %RH
+  temperature: −40 to +125 °C
+  interface: I²C 0x44
+drawing_handoff:
+  package_reference: Fig. 15 blank DFN with open cavity, no membrane or cover.
+  dimensions: 1.5 square × 0.54 mm with central Ø0.6 recess. 0.8 pitch.
+  orientation: Top left dot at SDA. Pin 3 at lower right.
+  marking: Fig. 18 SH40 above opening, AD1 at lower left. Omit second-line tracking characters.
+  model_reference: Drawing model using fig. 15. Cavity depth, inner diameter, edge rounding and colour estimated.
+  land_pattern: KiCad matches source at ±0.70, ±0.40 mm with 0.5 × 0.3 lands per fig. 17. No centre solder
+    or copper under sensor.
+  board_evidence: SparkFun SEN-31536 U3, SDA and SCL to U2 SDA_C and SCL_C. VDD 3.3 V, VSS GND.
+  assembly: Confirm companion bus 0x44 and bare option before ordering. Protect open cavity from contamination.

@@ -1,0 +1,77 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: lvds_driver
+taxonomy_5: soic_8
+taxonomy_14: onsemi
+taxonomy_15: fin1017mx
+name_readable_override: onsemi FIN1017MX 3.3 V single LVDS differential driver, SOIC-8
+manufacturer: onsemi
+part_number_manufacturer: FIN1017MX
+product_url: https://www.digikey.com/en/products/detail/onsemi/FIN1017MX/1056257
+datasheet_url: https://www.onsemi.com/pdf/datasheet/fin1017-d.pdf
+datasheet_note: onsemi FIN1017/D Rev. 3 pp. 1–2 and 6–7. FIN1017MX tape and reel, marked obsolete on p. 1 and
+  by DigiKey. DigiKey datasheet link labels another device, use the saved onsemi PDF.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_lvds_driver_soic_8_onsemi_fin1017mx
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: DIN
+    type: input
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: DOUT+
+    type: output
+  pin_8:
+    number: '8'
+    name: DOUT-
+    type: output
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  height: 1.75
+  maximum_height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6.0
+electrical:
+  supply_voltage: 3.0 to 3.6 V
+  temperature: −40 to +85 °C
+  input: LVTTL
+  output: LVDS, 350 mV typical differential swing
+  function: DIN high drives DOUT+ high and DOUT− low. Open input behaves as low.
+  status: Obsolete
+drawing_handoff:
+  package_reference: SOIC8 case 751EB issue A. MS-012 AA. No exposed pad.
+  dimensions: 4.90 × 3.90 ±0.10 body. Span 6.00 ±0.20. Pitch 1.27. Height 1.75 max.
+  orientation: Pin map p. 1. Pin 1 VCC upper left, 7 DOUT+ and 8 DOUT− at upper right. Leave 3, 5 and 6 open.
+  marking: Per marking diagram p. 1 use FIN over 1017 below variable line. Rotate clockwise from dot lower
+    left. DigiKey picture generic, omit plant, date and lot.
+  model_reference: KiCad narrow SOIC-8 model with dot and standard lead form. Check bevel option on actual
+    specimens.
+  land_pattern: Case 751EB recommends 1.75 × 0.65 at ±2.80, SparkFun 1.20 × 0.60 at ±2.80, KiCad 1.95 × 0.60
+    at ±2.475. Check stencil, toe extension and spacing.
+  board_evidence: SparkFun MicroMod ZED-F9P function board U9 IC-16701. 1 on 3.3 V, 2 PPS, 4 GND, 7/8 PPS_DIFF_P/N.
+    NC pads isolated. Rotate original clockwise for KiCad.
+  assembly: Check PPS differential polarity and receiver termination. Verify sourcing of obsolete part and
+    review alternate devices separately.

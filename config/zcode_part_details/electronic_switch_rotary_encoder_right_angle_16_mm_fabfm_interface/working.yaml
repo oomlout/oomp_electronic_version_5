@@ -1,0 +1,35 @@
+taxonomy_2: switch
+taxonomy_3: rotary_encoder
+taxonomy_4: right_angle
+taxonomy_5: 16_mm
+taxonomy_6: fabfm_interface
+name_readable_override: FabFM 16 mm right-angle quadrature encoder interface (board reference)
+procurement_notes: No manufacturer order verified. Confirm suffix, counts, contacts, pulse direction, shaft
+  flat, panel key and PCB fit before procurement.
+dimensions_mm:
+  body_width: 16
+  body_depth: 6.4
+  terminal_pitch: 5
+  tab_pitch: 14.4
+  bushing_length: 6.9
+  shaft_diameter: 6
+  estimated_shaft_length: 20
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 983, U2. See queue/601_1100/research.json.
+  dimensions: Source layer 51 shows 16 wide, 6.4 deep, bushing Ø7.46 × 6.9, shaft Ø6 shown broken. Estimate
+    20 projection from face, 8.5 axis height and 3.5 lead protrusion. Terminal Ø1.25, ears Ø2.1 offset 3.1
+    toward rear.
+  orientation: R90, local shaft toward +X. A at EAGLE y −5, B centre, C at +5. Black shaft per BOM. Anti-rotation
+    feature at six o’clock per drawing note.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 983. Approximate display only.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 983 --pads. No production footprint assigned.
+  board_evidence: SparkFun FabFM KIT-11043 U2 deviceset ENCODER-QUADRATURE describes Top-Up EC16PHBF-B-20F-24-24C-16Y.
+    No exact manufacturer drawing located. https://github.com/sparkfun/fabFM-Kit/wiki/BOM confirms black shaft.
+    Assembly guide omits nut and washer. Linked finished-PCB and 11043-09 images returned 502.
+  assembly: Hold assembly. Confirm suffix, counts, contacts, pulse direction, shaft flat, panel key and PCB
+    fit before procurement.
+electrical:
+  pinout: A to IC2 PD3 INT1, B to IC2 PD2 INT0, C GND. Both mounting ears unrouted. Ratings and detent count
+    unverified.

@@ -3,6 +3,7 @@ PART = "electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angl
 PACKAGE = "sta_2062_2p"
 BOUNDS = [13.10, 7.90, 4.50]
 PAGE = 2
+STUDIO_TURN = True  # Entry at negative X.
 MATERIALS = {
     "housing": ("plastic", [.77, .61, .44], .41),
     "release": ("plastic", [.82, .66, .48], .45),

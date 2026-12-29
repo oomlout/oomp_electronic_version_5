@@ -1,0 +1,38 @@
+taxonomy_2: display
+taxonomy_3: e_paper
+taxonomy_4: 2_9_inch
+taxonomy_5: 24_pin
+taxonomy_6: 0_5_mm_pitch
+taxonomy_7: capacitor_pin_4
+name_readable_override: 2.90 inch e-paper panel, 24-way flex, pin 4 connected (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Compare the FeatherWing
+  open pins 6, 7 and 19 to the other boards. Check the controller and actual pin 4 function before selecting
+  glass.
+dimensions_mm:
+  length: 79
+  width: 36.7
+  contact_pitch: 0.5
+  contact_span: 11.5
+  estimated_thickness: 1.1
+kicad: {}
+drawing_handoff:
+  package_reference: queue/301_600/oomp_301_600_full.json rank 365, EINK1, EINK2. See queue/301_600/research.json
+    and queue/board_references.md.
+  dimensions: Panel outline and socket pitch from board. Thickness, border and flex shape estimated. No resolution
+    or contact face implied.
+  orientation: Board pin 4 runs to a capacitor. Exclude panels requiring an open pin 4. Confirm flex side and
+    boost circuit.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 365. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 301_600 365 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: Three 79 x 36.70 EINK_290IN outlines, 66.90 active length, separate 24-way socket 0.50 pitch
+    with two floating supports. 4,5 have capacitors, FeatherWing leaves 6,7,19 open, others TSCL/TSDA and capacitor
+    on 19. https://learn.adafruit.com/adafruit-2-9-eink-display-breakouts-and-featherwings/downloads covers
+    IL0376F, UC8151D and SSD1680. https://www.good-display.com/product/389.html GDEY029T94 (296x128 SSD1680)
+    is only a lead. Manufacturer listing https://www.good-display.com/companyfile/1578.html saved. Archived
+    2021 revision 1.0 rejected_GDEY029T94.pdf p. 8 says pin 4 must be open, conflicting with N$9 or N$16 on
+    all three. The separate T01 touch model is unsuitable too. Need panel colour, revision, contact face and
+    boost circuit match before selection.
+  assembly: Hold assembly. Compare the FeatherWing open pins 6, 7 and 19 to the other boards. Check the controller
+    and actual pin 4 function before selecting glass.

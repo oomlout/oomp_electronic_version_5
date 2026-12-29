@@ -84,6 +84,39 @@ def cfr25_bands(part):
     return [colours[digits // 10], colours[digits % 10], colours[exponent], "gold"]
 
 
+def cus08f30_recipe(draft, recipes):
+    """Reuse the USC body and cathode stripe with the CUS08F30 print and lands."""
+    key = draft["id"]
+    template = "electronic_diode_schottky_sod_323_toshiba_cus520_h3f"
+    donor = recipes[template]
+    record = catalogue_record("", key)
+    part = yaml.safe_load((ROOT / record).read_bytes())
+    source = yaml.safe_load((ROOT / catalogue_record("", template)).read_bytes())
+    pdf = record.with_name("datsheet.pdf")
+    digest = sha256((ROOT / pdf).read_bytes()).hexdigest()
+    if (part["manufacturer"] != "Toshiba" or part["part_number_manufacturer"] != "CUS08F30,H3F"
+            or draft.get("template") != template or draft["page"] != 2
+            or digest != "7479e29438d026bd97f3174ead1538c7bfc356efd336db44f790ff141b780889"
+            or draft["marking"] != {"policy": "verified_literal", "text": "HQ"}):
+        raise ValueError("Check CUS08F30 order, drawing revision and fixed HQ code")
+    footprint = yaml.safe_load((ROOT / "config/kicad_custom" / (key + ".yaml")).read_bytes())["footprint"]
+    if (draft["model"] != donor["model"]["relative_path"] or draft["bounds_mm"] != [2.5, 1.25, .9]
+            or part["dimensions_mm"] != source["dimensions_mm"] or part["pins"] != source["pins"]
+            or part["kicad"]["symbol"] != "Device:D_Schottky"
+            or part["kicad"]["machine_solder"] != "OOMP_Custom:" + key or footprint["view"] != "top"
+            or footprint["pads"] != [[1, -1.15, 0, .8, .9], [2, 1.15, 0, .8, .9]]):
+        raise ValueError("Check CUS08F30 pin 1 cathode, envelope and Fig. 8.1 lands")
+    handoff = part["drawing_handoff"]
+    evidence = dict(file=pdf.as_posix(), source_record=record.as_posix(), sha256=digest,
+                    document=part["datasheet_note"], page=2, rule=handoff["marking"])
+    marking = dict(donor["marking"], text="HQ", evidence=evidence, appearance_status=handoff["marking"])
+    result = dict(donor, represented_mpn=part["part_number_manufacturer"], marking=marking,
+                  appearance_status=handoff["model_reference"])
+    if key in recipes and recipes[key] != result:
+        raise ValueError(f"Existing recipe differs for {key}. Review it separately.")
+    return key, result
+
+
 def mm3z_recipe(draft, recipes):
     """Use case 477 style 1 only, including the lower Pb-free dot in the same print revision."""
     key = draft["id"]
@@ -95,7 +128,7 @@ def mm3z_recipe(draft, recipes):
     digest = sha256((ROOT / pdf).read_bytes()).hexdigest()
     order = part["part_number_manufacturer"]
     # Reviewed rows in MM3Z2V4T1/D Rev. 15, p. 3. Never infer the code from voltage.
-    code = {"MM3Z12VT1G": "0N"}.get(order)
+    code = {"MM3Z12VT1G": "0N", "MM3Z5V6T1G": "0C"}.get(order)
     if (not code or part["manufacturer"] != "onsemi"
             or key != "electronic_diode_zener_sod_323_onsemi_" + order.lower()
             or draft.get("template") != template or draft["page"] != 3
@@ -131,18 +164,22 @@ def build(draft, recipes):
                           base | {"reviewed_step_sha256", "native_height_mm"}):
         raise ValueError("Supply id, model, bounds_mm, page, marking and either template or reviewed_step_sha256")
     key = draft["id"]
+    if key == "electronic_diode_schottky_sod_323_toshiba_cus08f30_h3f":
+        return cus08f30_recipe(draft, recipes)
     if key.startswith("electronic_diode_zener_sod_323_onsemi_mm3z"):
         return mm3z_recipe(draft, recipes)
     axial = key.startswith("electronic_resistor_quarter_watt_through_hole_")
     switch = key.startswith("electronic_switch_tactile_")
     capacitor = key.startswith("electronic_capacitor_")
     mosfet = key.startswith("electronic_transistor_sot_23_mosfet_")
-    if not re.fullmatch(r"electronic_(ic|switch_tactile|capacitor|transistor_sot_23_mosfet|resistor_quarter_watt_through_hole)_[a-z0-9_]+", key) or key == draft.get("template"):
-        raise ValueError("Choose a distinct IC, axial resistor, SOT-23 MOSFET, capacitor or tactile switch target and template")
+    fds6630a = key == "electronic_transistor_soic_8_mosfet_n_channel_enhancement_mode_30_volt_onsemi_fds6630a"
+    if (key == draft.get("template") or
+            not (fds6630a or re.fullmatch(r"electronic_(ic|switch_tactile|capacitor|transistor_sot_23_mosfet|resistor_quarter_watt_through_hole)_[a-z0-9_]+", key))):
+        raise ValueError("Choose a distinct IC, axial resistor, SOT-23 MOSFET, FDS6630A, capacitor or tactile switch target and template")
     record = catalogue_record("", key)
     part = yaml.safe_load((ROOT / record).read_bytes())
     footprint = part["kicad"]["machine_solder"]
-    category = "resistor" if axial else "switch" if switch else "capacitor" if capacitor else "transistor" if mosfet else "ic"
+    category = "resistor" if axial else "switch" if switch else "capacitor" if capacitor else "transistor" if mosfet or fds6630a else "ic"
     if part["taxonomy_2"] != category or not footprint:
         raise ValueError("Check the target category and footprint")
     tantalum = capacitor and part.get("taxonomy_4") == "tantalum"
@@ -159,6 +196,20 @@ def build(draft, recipes):
     if capacitor and not chip and (part["kicad"]["symbol"] != "Device:C_Polarized"
                       or [part["pins"][f"pin_{i}"]["name"] for i in (1, 2)] != ["+", "-"]):
         raise ValueError("Check polarized capacitor symbol and pin order")
+    if fds6630a:
+        # The SOIC STEP supplies the body only. Verify all eight electrical terminals separately.
+        if (part["part_number_manufacturer"] != "FDS6630A"
+                or part["kicad"]["symbol"] != "Transistor_FET:FDS6630A"
+                or footprint != "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+                or draft["model"] != "Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
+                or "template" not in draft or draft["bounds_mm"] != [6., 4.9, 1.75]
+                or draft["page"] != 2 or draft["marking"].get("text") != "FDS\n6630A"
+                or len(part["pins"]) != 8
+                or any((p.get("number"), p.get("name"), p.get("type")) !=
+                       (str(i), name, "input" if name == "G" else "passive")
+                       for i, name in enumerate("SSSGDDDD", 1)
+                       for p in [part["pins"].get(f"pin_{i}", {})])):
+            raise ValueError("Check FDS6630A case 751EB, SSSGDDDD pin order and stamp")
     if mosfet:
         symbol = {"p_channel": "Q_PMOS_GSD", "n_channel": "Q_NMOS_GSD"}.get(part["taxonomy_5"])
         if (not symbol or part["taxonomy_3"] != "sot_23" or part["taxonomy_4"] != "mosfet"
@@ -192,7 +243,7 @@ def build(draft, recipes):
         # These reviewed models have a body as tall as its diameter plus 2 mm lead stubs.
         diameter = part["dimensions_mm"]["diameter"]
         pitch = part["dimensions_mm"]["lead_pitch"]
-        if (diameter, pitch) not in {(5., 2.5), (6.3, 2.5), (10., 5.)}:
+        if (diameter, pitch) not in {(5., 2.5), (6.3, 2.5), (8., 3.5), (10., 5.)}:
             raise ValueError("Review the radial diameter and lead pitch")
         radial_name = f"CP_Radial_D{diameter:.1f}mm_P{pitch:.2f}mm"
         if ("template" not in draft
@@ -350,6 +401,8 @@ def build(draft, recipes):
     elif can:
         result["package"] = footprint.split(":")[1]
         result["disable_bump_for"] = ["coating"]
+    elif fds6630a:
+        result["package"] = stem
     elif mosfet:
         result["package"] = "sot_23_3"
     elif not (tantalum or chip) and result["package"] != stem:

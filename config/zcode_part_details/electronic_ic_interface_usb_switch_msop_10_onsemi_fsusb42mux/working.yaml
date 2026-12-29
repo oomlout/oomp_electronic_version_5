@@ -1,0 +1,84 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_switch
+taxonomy_5: msop_10
+taxonomy_14: onsemi
+taxonomy_15: fsusb42mux
+name_readable_override: onsemi FSUSB42MUX two-port high-speed USB 2.0 and UART switch, MSOP-10
+manufacturer: onsemi
+part_number_manufacturer: FSUSB42MUX
+part_number_jlcpcb: C11355
+product_url: https://www.lcsc.com/product-detail/C11355.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/0fbe41f97fbd44809eec0591ee45a6d9.pdf?productCode=C11355
+datasheet_note: Fairchild FSUSB42 Rev. 1.1.5 pp. 1–3 and 9. Exact onsemi order and photograph C11355. Pin functions
+  differ from FSUSB30MUX.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_usb_switch_msop_10_onsemi_fsusb42mux
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: VCC
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SEL
+    type: input
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: D-
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: HSD1-
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: HSD1+
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: HSD2-
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: HSD2+
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: ~{OE}
+    type: input
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.1
+  maximum_height: 1.1
+  lead_pitch: 0.5
+  overall_width_across_leads: 4.9
+electrical:
+  supply_voltage: 3.0 to 4.4 V
+  temperature: −40 to +85 °C
+  data_rate: 480 Mbps
+  function: OE high disconnects. OE low selects HSD1 for SEL low and HSD2 for SEL high.
+  switch_io_voltage: −0.5 to +4.5 V recommended
+drawing_handoff:
+  package_reference: MUA10A MSOP-10 per Fig. 17. UMX has a different package and pinout.
+  dimensions: 3 × 3 ±0.10 body, pitch 0.50, 4.90 span, height up to 1.10. No exposed pad.
+  orientation: MSOP column on p. 2, VCC first and OE last. Rotate photo with pin one at lower left clockwise
+    to match KiCad.
+  marking: FSUSB42 per p. 1. C11355 photo shows FSUSB above 42, dimple lower left. Omit logo and trace line.
+  model_reference: Reuse KiCad MSOP-10 as for CH340E. Font and offsets approximate.
+  land_pattern: Fig. 17 shows 1.40 min × 0.30 lands on rows 4.40 apart. KiCad 1.50 × 0.35 at 4.20, EAGLE 1.00
+    × 0.30 at 4.50. All 0.50 pitch.
+  board_evidence: SparkFun Digi XBee U6 IC-18702. VCC via R5 0 Ω to 3.3 V. OE grounded, SEL to S3 DIRECT_SELECT.
+    D± at J2. HSD1+ to D11/SDA and HSD1− open. HSD2± to direct USB-C via U3 protection.
+  assembly: Check switch control is driven in every position, differential routing and solder paste. Preserve
+    open HSD1− on this board.

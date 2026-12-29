@@ -3,7 +3,7 @@ PART = "electronic_connector_test_point_surface_mount_compact_silver_plated_keys
 PACKAGE = "keystone_5016"
 BOUNDS = [3.8, 2.8, 2.3]
 PAGE = 1
-MATERIALS = {"termination": ("metal", [.91, .89, .84], .235)}
+MATERIALS = {"termination": ("metal", [.48, .49, .51], .36)}
 
 
 def solids():

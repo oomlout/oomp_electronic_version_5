@@ -1,0 +1,99 @@
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: passive_infrared_detector
+taxonomy_5: soic_14
+taxonomy_14: onsemi
+taxonomy_15: ncs36000drg
+name_readable_override: onsemi NCS36000DRG passive infrared detector controller, SOIC-14
+manufacturer: onsemi
+part_number_manufacturer: NCS36000DRG
+product_url: https://www.onsemi.com/products/interfaces/infrared/photo-sensor/ncs36000
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/ncs36000-d.pdf
+datasheet_note: onsemi NCS36000/D rev. 5 pp. 1–5, 7, 9. Last Shipments reel candidate. OpenPIR specifies NCS36000,
+  no carrier. Older board marking layout differs.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_controller_passive_infrared_detector_soic_14_onsemi_ncs36000drg
+  machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: OP2_O
+    type: output
+  pin_2:
+    number: '2'
+    name: OP2_N
+    type: input
+  pin_3:
+    number: '3'
+    name: OP1_O
+    type: output
+  pin_4:
+    number: '4'
+    name: OP1_N
+    type: input
+  pin_5:
+    number: '5'
+    name: OP1_P
+    type: input
+  pin_6:
+    number: '6'
+    name: VREF
+    type: power_out
+  pin_7:
+    number: '7'
+    name: VSS
+    type: power_in
+  pin_8:
+    number: '8'
+    name: OUT
+    type: output
+  pin_9:
+    number: '9'
+    name: LED
+    type: output
+  pin_10:
+    number: '10'
+    name: ~{LED_EN}
+    type: input
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: MODE
+    type: input
+  pin_13:
+    number: '13'
+    name: OSC
+    type: passive
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 8.7
+  width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  overall_width_across_leads: 6.0
+electrical:
+  supply_voltage: 3.0 to 5.75 V
+  operating_temperature: −40 to +85 °C
+  reference: 2.7 V typical, external capacitor required
+  output: OUT and LED CMOS, 10 mA maximum each
+drawing_handoff:
+  package_reference: SOIC-14 NB case 751A-03 issue L. DRG 3000 reel. DG tube obsolete.
+  dimensions: 8.55–8.75 × 3.80–4.00 body, span 5.80–6.20, pitch 1.27, height 1.35–1.75 mm.
+  orientation: Top p. 1 with 1 OP2_O upper left and 14 VDD upper right. 6 VREF supplies sensor, 7 VSS ground,
+    10 active low, 11 NC.
+  marking: NCS36000G per p. 1, rotate clockwise from pin one lower left. Omit AWLYWW. SparkFun 13968-03 U1
+    shows NCS36000 with G on second line, an alternate historical layout.
+  model_reference: KiCad narrow SOIC14 at maximum height. Index and typeface approximate.
+  land_pattern: 1.27 pitch. KiCad 1.95 × 0.60 at ±2.475, case 1.18 × 0.58 at ±2.66, EAGLE 1.20 × 0.60 at ±2.80
+    after rotating to KiCad axes. Check toe and stencil.
+  board_evidence: SparkFun OpenPIR U1 IC-13432. VREF drives U2 drain with C6 100 nF. U2 source to 5. R2 560
+    kΩ and C2 10 nF first stage, R4 1 MΩ pot and C4 10 nF second. 1 A_OUT and 8 OUT to headers. 9 sinks via
+    R8, 10 SJ1, 11 open, 12 S1, 13 R6/R7/C7.
+  assembly: Check availability, bypass at 14, mode and LED enable straps and RC deglitch time before reuse.
+    Board photo cannot establish reel suffix.

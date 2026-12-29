@@ -1,0 +1,60 @@
+taxonomy_2: transistor
+taxonomy_3: sot_523
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 20_volt
+taxonomy_14: diodes_incorporated
+taxonomy_15: dmp21d0ut_7
+name_readable_override: Diodes Incorporated DMP21D0UT-7 P-channel enhancement-mode MOSFET
+manufacturer: Diodes Incorporated
+part_number_manufacturer: DMP21D0UT-7
+part_number_jlcpcb: C150733
+product_url: https://www.lcsc.com/product-detail/C150733.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/4f2e579644624200a22d8dd79f7c9a5f.pdf?productCode=C150733
+datasheet_note: Diodes DS35297 Rev 2-2 pp. 1, 2 and 6. Ordering code, marking, top view, maximum ratings and
+  SOT523 dimensions.
+kicad:
+  symbol: Transistor_FET:Q_PMOS_GSD
+  machine_solder: Package_TO_SOT_SMD:SOT-523
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 1.6
+  width: 1.6
+  body_width: 0.8
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 1.0
+  lead_width: 0.22
+  standoff: 0.05
+electrical:
+  drain_source_voltage: −20 V
+  gate_source_voltage: ±8 V
+  continuous_drain_current: −590 mA at 25 °C on minimum lands with 2 oz copper, −420 mA at 85 °C
+  on_resistance: 495 mΩ maximum at VGS −4.5 V and ID −590 mA
+  junction_temperature: −55 to +150 °C
+drawing_handoff:
+  package_reference: DS35297 SOT523, -7 reel. G/S/D numbering follows KiCad. Manufacturer names physical terminals
+    without numbers.
+  dimensions: 1.60 × 0.80 body, 1.60 overall span, 0.75 nominal height. 1.00 pitch on pair.
+  orientation: Top view with single drain up, gate lower left, source lower right. Rotate stock footprint counterclockwise
+    90° to match.
+  marking: PBC per p. 1 and C150733 photograph. Left of variable year and month, omit both.
+  model_reference: DS35297 p. 6 typical dimensions. Gull-wing bends and body bevels illustrative.
+  land_pattern: 0.40 × 0.51 lands on 1.00 pitch, 1.30 row separation. KiCad uses 1.29.
+  board_evidence: SparkFun MicroMod GNSS ZED-F9P Q1 TRANS-16700. EAGLE pads 1 D N$13, 2 S V_RF, 3 G ZED_ANT_OFF
+    physically match after rotation. Pair y +0.6, drain y −0.7. Centre footprint 0.05 mm toward drain.
+  assembly: Remap source board pads 1→3, 2→2 and 3→1 by function. Direct numeric replacement swaps gate and
+    drain. Verify antenna load current and negative gate drive.

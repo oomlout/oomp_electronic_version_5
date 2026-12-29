@@ -8,7 +8,10 @@ from mcp_server.catalog import catalog
 @pytest.fixture
 def parts(tmp_path, monkeypatch):
     root = tmp_path / "parts"
+    library = tmp_path / "kicad_libraries/OOMP_HandSolder.pretty"
+    library.mkdir(parents=True)
     for part, code in (("chip_a", "AX"), ("chip_b", "BX")):
+        (library / f"{part}.kicad_mod").write_text(f'(footprint "{part}")')
         folder = root / part
         folder.mkdir(parents=True)
         data = {"id": part, "md5_6_alpha_upper": code, "md5_6_alpha_legacy": "XX",

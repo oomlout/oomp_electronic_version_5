@@ -1,0 +1,68 @@
+taxonomy_2: crystal
+taxonomy_3: '2016'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 16_mhz
+taxonomy_7: 12_pf
+taxonomy_8: 100_ohm_esr
+taxonomy_14: yxc_crystal_oscillators
+taxonomy_15: x201616mob4si
+name_readable_override: YXC X201616MOB4SI 16 MHz 12 pF 2016 quartz crystal
+manufacturer: YXC Crystal Oscillators
+part_number_manufacturer: X201616MOB4SI
+part_number_jlcpcb: C2682778
+product_url: https://www.lcsc.com/product-detail/C2682778.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/03f32cc3dfdcdfc9fffa8449db791193.pdf?productCode=C2682778
+datasheet_note: YSX211SL p. 1 for mechanical outline, case connections, ESR and drive. Exact load, frequency
+  and tolerances from LCSC C2682778. Comparison to schematic example in queue/601_1100/evidence/835/guides.json.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: CASE
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: CASE
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 1.6
+  height: 0.45
+  maximum_height: 0.55
+electrical:
+  frequency: 16 MHz AT fundamental
+  load_capacitance: 12 pF
+  esr: 100 Ω maximum
+  shunt_capacitance: 3 pF maximum
+  drive_level: 100 µW typical, 10–200 µW family range
+  tolerance: ±10 ppm initial, ±20 ppm stability
+  aging: ±3 ppm/year maximum
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: YSX211SL 2016 passive four-terminal crystal. Exact load option per order listing.
+  dimensions: Use dimensioned 2.00 × 1.60 × 0.45, all ±0.10 mm. Summary line gives 2.05 × 1.65. Bottom pad
+    gaps 0.70 × 0.50.
+  orientation: Top view 1 lower left, 3 upper right. Ground 2 and 4. Bottom view inside corner clipped on 4.
+  marking: Drawing labels a marking area. LCSC lid lettering is obscured. Leave text out of illustration pending
+    a legible exact photo. Do not copy the family example.
+  model_reference: Rounded gold seal, pale reflective cap, dark ceramic. Lid radius, seal profile and terminal
+    outlines illustrative.
+  land_pattern: YSX211SL land pattern and KiCad 2016 both use 0.90 × 0.80 on 1.40 × 1.10 centres. Original
+    pads 0.75 × 0.70 on 1.35 × 1.00.
+  board_evidence: SparkFun Pro Micro v20 Y2 XTAL-14681. Pin 1 to ATmega32U4 U3.16 with C4 22 pF, 3 to U3.17
+    with C2 22 pF. Pads 2 and 4 open. Generic schematic 18 pF example 535-9122-1-ND is ABM3B 5 × 3.2 and does
+    not fit the 2016 layout.
+  assembly: Alternative only. Two 22 pF capacitors give 11 pF before strays. Measure parasitics and retune
+    for 12 pF. Verify frequency, startup margin, ESR and drive. Ground case pads on a revised layout. No automatic
+    substitution.

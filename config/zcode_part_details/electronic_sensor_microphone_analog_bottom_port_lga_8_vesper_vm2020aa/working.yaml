@@ -1,0 +1,72 @@
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: analog
+taxonomy_5: bottom_port
+taxonomy_6: lga_8
+taxonomy_14: vesper
+taxonomy_15: vm2020aa
+name_readable_override: Vesper VM2020AA differential piezoelectric MEMS microphone, bottom port
+manufacturer: Vesper
+part_number_manufacturer: VM2020AA
+product_url: https://www.sparkfun.com/sparkfun-analog-mems-microphone-breakout-vm2020.html
+datasheet_url: https://cdn.sparkfun.com/assets/5/6/9/4/b/VM2020_Datasheet-3.pdf
+datasheet_note: Vesper VM2020 R0.0.1 pp. 1, 3, 6–8. VM2020AA reel of 5000. SparkFun BOB-21537 assembly evidence.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa
+  machine_solder: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa
+pins:
+  pin_1:
+    number: '1'
+    name: VOUT-
+    type: output
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VDD
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VOUT+
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.76
+  width: 2.95
+  height: 1.3
+  port_diameter: 0.25
+  pcb_drill: 0.4572
+electrical:
+  supply: 1.6–3.6 V
+  output: Differential analog, pin 7 positive and 1 negative
+  overload: 152 dB SPL
+drawing_handoff:
+  package_reference: Bottom inlet 8 pad LGA with annular ground 8.
+  dimensions: 3.76 × 2.95 × 1.30 mm. Inlet centre 1.13 from left.
+  orientation: Top view OUT− upper right. Rotate p. 8 clockwise 90° for the footprint. Inlet under left end.
+  marking: P. 8 VM2020 below logo with index upper left when upright. No trace code. SparkFun shows lid colour
+    only.
+  model_reference: P. 6 bottom mirrored. Metal cap colour and bend, substrate split and index size estimated.
+  land_pattern: P. 6 Ø1.56/0.96 ground ring, paste ID 1.06 with 0.10 cross gaps. PCB drill Ø0.4572 per SparkFun
+    vs Ø0.25 package hole. Concentric reduced paste for round pads.
+  board_evidence: U1 IC-17514. OUT− to J1.4 and OUT+ J1.3. 6 to VCC with C4. Source 8 is offset anchor of ground
+    annulus, not standalone contact.
+  assembly: Keep NPTH open. Check gasket seal, mask expansion and differentiated signal polarity. Verify production
+    drawing before stencil release.

@@ -78,6 +78,30 @@ def test_bom(call):
             call("resolve_bom", lines=invalid)
 
 
+def test_only_packaged_footprints(parts, server, call):
+    expected = "OOMP_HandSolder:chip_a"
+    machine = parts.parent / "kicad_libraries/OOMP_MachineSolder.pretty"
+    machine.mkdir()
+    (machine / "chip_a.kicad_mod").write_text('(footprint "chip_a")')
+    component = call("get_component", identifier="AX")["component"]
+    refs = component["kicad"]
+    assert refs == {"symbol": "Device:Chip", "machine_solder": "OOMP_MachineSolder:chip_a",
+                    "hand_solder": expected}
+    assert json.loads(read(server, "oomp://components/AX").content)["component"] == component
+    assert call("compare_components", identifiers=["AX", "BX"])["rows"]["kicad"][0] == refs
+    assert call("get_kicad_assets", identifier="AX")["references"] == refs
+    for query in ("Package:SOIC", expected):
+        found = call("search_footprints", query=query, variant="hand_solder")
+        assert found["items"][0]["reference"] == expected
+        assert "Package:SOIC" not in json.dumps(found)
+    (machine / "chip_a.kicad_mod").unlink()
+    (parts.parent / "kicad_libraries/OOMP_HandSolder.pretty/chip_a.kicad_mod").unlink()
+    assert call("refresh_catalog")["updated"] == 1
+    refs = call("get_component", identifier="AX")["component"]["kicad"]
+    assert refs["hand_solder"] == refs["machine_solder"] == ""
+    assert call("search_footprints", query="Package:SOIC")["total"] == 1
+
+
 def test_exports(parts, call):
     def verify():
         return call("verify_kicad", identifier="AX", variant="hand_solder")
@@ -96,7 +120,12 @@ def test_exports(parts, call):
         manifest["assets"].append(dict(kind=kind, file=name, source=source, source_sha256="a"*64,
                                        sha256=hashlib.sha256(data.encode()).hexdigest()))
     (base / "manifest.json").write_text(json.dumps(manifest))
-    assert verify()["status"] == "matched"
+    checked = verify()
+    assert checked["status"] == "matched"
+    for result in (checked, call("get_kicad_assets", identifier="AX")):
+        assert "Package:SOIC" not in json.dumps(result)
+        assert result["references"]["hand_solder"] == "OOMP_HandSolder:chip_a"
+        assert "source" not in result["assets"][1]
     mod = base / "hand_solder/chip_a.kicad_mod"
     mod.write_text('(footprint "a" (version 2) (pad "2") (pad "A1"))')
     result = verify()
@@ -141,6 +170,8 @@ def test_master_revision(parts, call, monkeypatch):
     assert call("lookup_kicad_library", identifier="AX")["status"] == "matched"
     mod.write_bytes(b"changed")
     result = call("lookup_kicad_library", identifier="AX")
+    assert result["items"][1]["reference"] == "OOMP_HandSolder:chip_a"
+    assert "Package:SOIC" not in json.dumps(result)
     assert result["status"] == "needs_review"
     assert [row["status"] for row in result["items"]] == ["matched", "changed"]
     mod.unlink()

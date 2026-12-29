@@ -1,0 +1,49 @@
+taxonomy_2: inductor
+taxonomy_3: 0805
+taxonomy_4: 10_micro_henry
+taxonomy_14: tdk
+taxonomy_15: mlz2012m100wt000
+name_readable_override: TDK MLZ2012M100WT000 10 µH ±20% 0805 multilayer inductor
+manufacturer: TDK
+part_number_manufacturer: MLZ2012M100WT000
+product_url: https://www.digikey.com/en/products/detail/tdk/MLZ2012M100WT000/2465153
+datasheet_url: https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_decoupling_mlz2012_en.pdf
+datasheet_note: TDK MLZ2012 type 20250528 p. 2 W order and current criteria, p. 11 thick body and land pattern.
+  TDK exact page and differing distributor Isat in queue/601_1100/evidence/842/guides.json.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_0805_10_micro_henry_tdk_mlz2012m100wt000
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 2.0
+  width: 1.25
+  height: 1.25
+  maximum_height: 1.45
+  termination_length: 0.5
+electrical:
+  inductance: 10 µH at 2 MHz, 0.1 mA
+  tolerance: ±20%
+  dc_resistance: 470 mΩ typical, 611 mΩ maximum
+  saturation_current: 150 mA maximum at 50% inductance reduction per TDK
+  temperature_rise_current: 350 mA typical at 20 °C rise, ambient ≤105 °C
+  operating_temperature: −55 to +125 °C
+drawing_handoff:
+  package_reference: MLZ2012 large current W variant. Use t=1.25 mm drawing and the 10 µH W row.
+  dimensions: 2.00 ±0.20 × 1.25 ±0.20 × 1.25 ±0.20 mm. End length 0.50 ±0.30.
+  orientation: Nonpolar two-terminal inductor. Number left to right in component view.
+  marking: TDK p. 11 and DigiKey MLZ2012 series photo show no printing. Leave body plain.
+  model_reference: Dark ferrite body with full silver end caps from series photo. Rounding and finish illustrative.
+  land_pattern: TDK p. 11 lands 0.80 × 1.20 with 1.00 gap match SparkFun. Use these in place of wider generic
+    KiCad 0805 pads.
+  board_evidence: SparkFun Qwiic CO2 Sensor XENSIV PAS L1 NDUC-19198 PN MLZ2012M100WT000. Pin 1 to 3.3 V and
+    AP3012 U2.5. Pin 2 to U2.1 and D1 anode in the 12 V boost circuit.
+  assembly: Verify peak boost current under pulsed sensor load and at startup. Use TDK 150 mA Isat criterion
+    over DigiKey 200 mA. The 350 mA thermal figure cannot establish adequate inductance.

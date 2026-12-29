@@ -1,0 +1,95 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight
+taxonomy_5: olga_12
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l1cxv0fy_1
+name_readable_override: STMicroelectronics VL53L1CXV0FY/1 long-distance time-of-flight sensor, optical LGA-12
+manufacturer: STMicroelectronics
+part_number_manufacturer: VL53L1CXV0FY/1
+product_url: https://www.lcsc.com/product-detail/C190004.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/41a9cbfba8e851db4eb7624b914311e9.pdf?productCode=C190004
+datasheet_note: ST VL53L1X DocID031281 Rev 2 pp. 4–6, 23, 25–29, 33. LCSC C190004 both faces.
+part_number_jlcpcb: C190004
+kicad:
+  symbol: Sensor_Distance:VL53L1CXV0FY1
+  machine_solder: Sensor_Distance:ST_VL53L1x
+pins:
+  pin_1:
+    number: '1'
+    name: AVDDVCSEL
+    type: power_in
+  pin_2:
+    number: '2'
+    name: AVSSVCSEL
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND2
+    type: power_in
+  pin_5:
+    number: '5'
+    name: XSHUT
+    type: input
+  pin_6:
+    number: '6'
+    name: GND3
+    type: power_in
+  pin_7:
+    number: '7'
+    name: GPIO1
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: DNC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+  pin_11:
+    number: '11'
+    name: AVDD
+    type: power_in
+  pin_12:
+    number: '12'
+    name: GND4
+    type: power_in
+dimensions_mm:
+  length: 4.9
+  width: 2.5
+  height: 1.57
+  nominal_height: 1.56
+  maximum_height: 1.6
+  pitch: 0.8
+  optical_separation: 3.0
+electrical:
+  supply_voltage: 2.6 to 3.5 V, nominal 2.8 V
+  temperature: −20 to +85 °C
+  interface: I²C up to 400 kHz, default 0x29 seven-bit
+  interrupt: GPIO1 open drain
+  emitter: 940 nm Class 1 using recommended settings
+  range: Up to 4 m depending on target and lighting
+drawing_handoff:
+  package_reference: Optical LGA12 with removable liner, 3600 per reel. VL53L1X family.
+  dimensions: Cap 4.90 × 2.50 ±0.05. 1.56 ±0.04 high. 4.8 × 2.4 substrate. Optical centres 3.00 apart.
+  orientation: 1 AVDDVCSEL upper left in KiCad, emitter on left, receiver on right. ST p. 5 bottom view. 8
+    DNC.
+  marking: ST p. 29 and C190004 photographs. Backside silicon and tracking codes only. No top lettering. Omit
+    both underside lines.
+  model_reference: KiCad ST_VL53L1x STEP with liner removed, 1.57 including pads. Approximate optical reflections
+    and show lens openings through filters.
+  land_pattern: KiCad 0.5 square lands at y ±0.8 and ends x ±1.6. Original SparkFun extended lands y ±1.0,
+    ends x ±2.05 overlap terminals after 180° rotation. Review stencil.
+  board_evidence: SparkFun Qwiic distance U2 IC-13960. 1/11 3.3 V, 2/3/4/6/12 ground. XSHUT 5 to R2, INT 7
+    to R1. 8 isolated. 9/10 SDA/SCL.
+  assembly: Confirm API I/O mode for 3.3 V, pull-ups and rail sequence. Remove liner, protect optics, calibrate
+    cover glass, retain Class 1 settings.

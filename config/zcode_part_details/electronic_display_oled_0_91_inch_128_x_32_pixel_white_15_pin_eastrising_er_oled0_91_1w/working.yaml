@@ -1,0 +1,116 @@
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 0_91_inch
+taxonomy_5: 128_x_32_pixel
+taxonomy_6: white
+taxonomy_7: 15_pin
+taxonomy_14: eastrising
+taxonomy_15: er_oled0_91_1w
+name_readable_override: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way solder tail
+manufacturer: EastRising
+part_number_manufacturer: ER-OLED0.91-1W
+product_url: https://www.sparkfun.com/sparkfun-teensyview.html
+datasheet_url: https://cdn.sparkfun.com/assets/d/a/8/d/2/SparkFun_TeensyView_ER-OLED0.91-1_Datasheet.pdf
+datasheet_note: SparkFun TeensyView product 14048 specifies white, 128 × 32 and SSD1306 and links EastRising
+  Rev 1.0. White ordering p. 2, panel and pinout pp. 4–7, internal pump p. 9, voltages p. 11. WiseChip UG-2832TSWGG01
+  drawing rules out the legacy footprint name.
+kicad:
+  symbol: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+  machine_solder: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+pins:
+  pin_1:
+    number: '1'
+    name: C2P
+    type: passive
+  pin_2:
+    number: '2'
+    name: C2N
+    type: passive
+  pin_3:
+    number: '3'
+    name: C1P
+    type: passive
+  pin_4:
+    number: '4'
+    name: C1N
+    type: passive
+  pin_5:
+    number: '5'
+    name: VBAT
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{RES}
+    type: input
+  pin_10:
+    number: '10'
+    name: D/~{C}
+    type: input
+  pin_11:
+    number: '11'
+    name: SCLK
+    type: input
+  pin_12:
+    number: '12'
+    name: SDIN
+    type: input
+  pin_13:
+    number: '13'
+    name: IREF
+    type: passive
+  pin_14:
+    number: '14'
+    name: VCOMH
+    type: passive
+  pin_15:
+    number: '15'
+    name: VCC
+    type: passive
+dimensions_mm:
+  length: 46.3
+  width: 11.5
+  height: 1.45
+  panel_length: 30
+  active_width: 22.384
+  active_height: 5.584
+  pixel_pitch: 0.175
+  lead_pitch: 0.65
+  tail_length: 16.3
+  flex_thickness: 0.1
+electrical:
+  driver: SSD1306, four-wire SPI
+  resolution: 128 × 32 white, 1/32 duty
+  supply_voltage: VDD 1.65–3.3 V, VBAT 3.3–4.2 V, VCC 7–7.5 V generated or external
+  logic_input_high_min: 0.8 × VDD
+drawing_handoff:
+  package_reference: Bare white glass and solder flex, not the TeensyView PCB. Order 1W per SparkFun listing
+    and EastRising p. 2. No order suffix legible on the installed panel.
+  dimensions: Glass 30 × 11.50 × 1.45. Extended span 46.30. Active window 22.384 × 5.584 at X/Y offsets 2.10
+    mm from top left. Two Ø0.8 holes 9.25 apart.
+  orientation: Viewing face up with flex on right, fingers underneath, 1 at bottom. Master is viewed from solder
+    side. Mirror X onto PCB back to reproduce TeensyView. In top board coordinates the holes must be right
+    of the lands and pin 1 below pin 15.
+  marking: Show unpowered black display. Sample pixels on p. 2 are demo content. No verified fixed flex text
+    for this revision. SparkFun board photo shows plain copper tail.
+  model_reference: Unfolded panel per p. 5. Approximate glass layers, adhesive, neck transitions, traces and
+    finishes. Installed bend radius and folded envelope not specified.
+  land_pattern: Flex termination only. 15 paste-free 2.50 × 0.35 lands at 0.65 pitch. Two Ø0.8 NPTH 5.05 from
+    land centres vs 4.90 from finger centres. Recheck 0.15 mm offset and alignment tolerance.
+  board_evidence: TeensyView OLED1 LCD-13577. Actual bottom copper, holes, C2P through VCC and 32x128 value
+    match EastRising. Ignore OLED128X64SIDE and legacy package text. WiseChip comparison has 30 ways at 0.70
+    and holes 16 apart. C3/C4 are pump capacitors, R1 390k to IREF.
+  assembly: Verify tail side and pin 1 before hand soldering. Check glass placement separately. Pins 5 and
+    7 share the nominal 3.3 V rail at the touching limits of VBAT and VDD. Confirm tolerances and pump enable.
+    Pin 15 is the boosted rail, distinct from board VCC.

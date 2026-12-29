@@ -1,0 +1,630 @@
+id: electronic_module_wifi_particle_p1reel
+evidence: Particle P1 datasheet pp. 3–5, 13–15, 18–19, 23 and https://learn.sparkfun.com/tutorials/photon-redboard-hookup-guide/all
+  identify P1. USI shield code WM-N-BM-14-S. Legacy reel of 500, NRND at publication. Module now deprecated.
+  Particle p. 19 nominal 0.60 × 1.20 perimeter, 1.20 square grounds and isolated pads. ±0.02 drawing closure
+  rounded. Outer keepout covers central antenna area only. Extend across full 11 mm antenna end on ALL layers
+  except required isolated pads.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - GND
+    - power_in
+  - - 2
+    - VBAT_WL
+    - power_in
+  - - 3
+    - VBAT_WL
+    - power_in
+  - - 4
+    - GND
+    - power_in
+  - - 5
+    - VDDIO_3V3_WL
+    - power_in
+  - - 6
+    - GND
+    - power_in
+  - - 7
+    - WL_REG_ON
+    - input
+  - - 8
+    - NC
+    - no_connect
+  - - 9
+    - NC
+    - no_connect
+  - - 10
+    - NC
+    - no_connect
+  - - 11
+    - NC
+    - no_connect
+  - - 12
+    - NC
+    - no_connect
+  - - 13
+    - GND
+    - power_in
+  - - 14
+    - NC
+    - no_connect
+  - - 15
+    - GND
+    - power_in
+  - - 16
+    - WL_JTAG_TDI
+    - input
+  - - 17
+    - WL_JTAG_TCK
+    - input
+  - - 18
+    - WL_JTAG_TRSTN
+    - input
+  - - 19
+    - WL_JTAG_TMS
+    - input
+  - - 20
+    - WL_JTAG_TDO
+    - output
+  - - 21
+    - PA6/MISO
+    - bidirectional
+  - - 22
+    - PA5/SCK
+    - bidirectional
+  - - 23
+    - PA7/MOSI
+    - bidirectional
+  - - 24
+    - PA4/SS
+    - bidirectional
+  - - 25
+    - GND
+    - power_in
+  - - 26
+    - VDD_3V3
+    - power_in
+  - - 27
+    - VDD_3V3
+    - power_in
+  - - 28
+    - GND
+    - power_in
+  - - 29
+    - PA1/RTS2
+    - bidirectional
+  - - 30
+    - PA0/CTS2
+    - bidirectional
+  - - 31
+    - PA3/RX2
+    - bidirectional
+  - - 32
+    - PA2/TX2
+    - bidirectional
+  - - 33
+    - PA8/TESTMODE
+    - bidirectional
+  - - 34
+    - MICRO_RST_N
+    - input
+  - - 35
+    - PB6/SCL
+    - bidirectional
+  - - 36
+    - PB7/SDA
+    - bidirectional
+  - - 37
+    - GND
+    - power_in
+  - - 38
+    - VBAT_MICRO
+    - power_in
+  - - 39
+    - GND
+    - power_in
+  right:
+  - - 40
+    - PB0/P1S0
+    - bidirectional
+  - - 41
+    - PB1/P1S1
+    - bidirectional
+  - - 42
+    - PC0/P1S2
+    - bidirectional
+  - - 43
+    - PC3/A1
+    - bidirectional
+  - - 44
+    - PC4/P1S3
+    - bidirectional
+  - - 45
+    - PB5/D2
+    - bidirectional
+  - - 46
+    - PC7/SETUP
+    - bidirectional
+  - - 47
+    - PC13/P1S4
+    - bidirectional
+  - - 48
+    - PC1/P1S5
+    - bidirectional
+  - - 49
+    - PC2/A2
+    - bidirectional
+  - - 50
+    - PC5/A0
+    - bidirectional
+  - - 51
+    - PB4/D3
+    - bidirectional
+  - - 52
+    - PB3/D4
+    - bidirectional
+  - - 53
+    - PA15/D5
+    - bidirectional
+  - - 54
+    - PA13/D7
+    - bidirectional
+  - - 55
+    - PA14/D6
+    - bidirectional
+  - - 56
+    - BTCX_STATUS
+    - input
+  - - 57
+    - BTCX_RF_ACTIVE
+    - input
+  - - 58
+    - BTCX_TXCONF
+    - output
+  - - 59
+    - GND
+    - power_in
+  - - 60
+    - WL_SLEEP_CLK
+    - passive
+  - - 61
+    - PA12/USB_DP
+    - bidirectional
+  - - 62
+    - PA11/USB_DM
+    - bidirectional
+  - - 63
+    - PA10/RX
+    - bidirectional
+  - - 64
+    - PA9/TX
+    - bidirectional
+  - - 65
+    - GND
+    - power_in
+  - - 66
+    - GND
+    - power_in
+  - - 67
+    - GND
+    - power_in
+  - - 68
+    - GND
+    - power_in
+  - - 69
+    - GND
+    - power_in
+  - - 70
+    - GND
+    - power_in
+  - - 71
+    - GND
+    - power_in
+  - - 72
+    - GND
+    - power_in
+  - - 73
+    - GND
+    - power_in
+  - - 74
+    - PAD1
+    - no_connect
+  - - 75
+    - PAD2
+    - no_connect
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 20
+  - 28
+  margin: 0.5
+  pads:
+  - - 1
+    - -9.4
+    - -1.5
+    - 1.2
+    - 0.6
+  - - 2
+    - -9.4
+    - -0.5
+    - 1.2
+    - 0.6
+  - - 3
+    - -9.4
+    - 0.5
+    - 1.2
+    - 0.6
+  - - 4
+    - -9.4
+    - 1.5
+    - 1.2
+    - 0.6
+  - - 5
+    - -9.4
+    - 2.5
+    - 1.2
+    - 0.6
+  - - 6
+    - -9.4
+    - 3.5
+    - 1.2
+    - 0.6
+  - - 7
+    - -9.4
+    - 4.5
+    - 1.2
+    - 0.6
+  - - 8
+    - -9.4
+    - 5.5
+    - 1.2
+    - 0.6
+  - - 9
+    - -9.4
+    - 6.5
+    - 1.2
+    - 0.6
+  - - 10
+    - -9.4
+    - 7.5
+    - 1.2
+    - 0.6
+  - - 11
+    - -9.4
+    - 8.5
+    - 1.2
+    - 0.6
+  - - 12
+    - -9.4
+    - 9.5
+    - 1.2
+    - 0.6
+  - - 13
+    - -9.4
+    - 10.5
+    - 1.2
+    - 0.6
+  - - 14
+    - -9.4
+    - 11.5
+    - 1.2
+    - 0.6
+  - - 15
+    - -9.4
+    - 12.5
+    - 1.2
+    - 0.6
+  - - 16
+    - -8
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 17
+    - -7
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 18
+    - -6
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 19
+    - -5
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 20
+    - -4
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 21
+    - -3
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 22
+    - -2
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 23
+    - -1
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 24
+    - 0
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 25
+    - 1
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 26
+    - 2
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 27
+    - 3
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 28
+    - 4
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 29
+    - 5
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 30
+    - 6
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 31
+    - 7
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 32
+    - 8
+    - 13.4
+    - 0.6
+    - 1.2
+  - - 33
+    - 9.4
+    - 12.5
+    - 1.2
+    - 0.6
+  - - 34
+    - 9.4
+    - 11.5
+    - 1.2
+    - 0.6
+  - - 35
+    - 9.4
+    - 10.5
+    - 1.2
+    - 0.6
+  - - 36
+    - 9.4
+    - 9.5
+    - 1.2
+    - 0.6
+  - - 37
+    - 9.4
+    - 8.5
+    - 1.2
+    - 0.6
+  - - 38
+    - 9.4
+    - 7.5
+    - 1.2
+    - 0.6
+  - - 39
+    - 9.4
+    - 6.5
+    - 1.2
+    - 0.6
+  - - 40
+    - 9.4
+    - 5.5
+    - 1.2
+    - 0.6
+  - - 41
+    - 9.4
+    - 4.5
+    - 1.2
+    - 0.6
+  - - 42
+    - 9.4
+    - 3.5
+    - 1.2
+    - 0.6
+  - - 43
+    - 9.4
+    - 2.5
+    - 1.2
+    - 0.6
+  - - 44
+    - 9.4
+    - 1.5
+    - 1.2
+    - 0.6
+  - - 45
+    - 9.4
+    - 0.5
+    - 1.2
+    - 0.6
+  - - 46
+    - 9.4
+    - -0.5
+    - 1.2
+    - 0.6
+  - - 47
+    - 9.4
+    - -1.5
+    - 1.2
+    - 0.6
+  - - 48
+    - 8
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 49
+    - 7
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 50
+    - 6
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 51
+    - 5
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 52
+    - 4
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 53
+    - 3
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 54
+    - 2
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 55
+    - 1
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 56
+    - 0
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 57
+    - -1
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 58
+    - -2
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 59
+    - -3
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 60
+    - -4
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 61
+    - -5
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 62
+    - -6
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 63
+    - -7
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 64
+    - -8
+    - -2.3
+    - 0.6
+    - 1.2
+  - - 65
+    - -3.5
+    - 2.5
+    - 1.2
+    - 1.2
+  - - 66
+    - -3.5
+    - 5.5
+    - 1.2
+    - 1.2
+  - - 67
+    - -3.5
+    - 8.5
+    - 1.2
+    - 1.2
+  - - 68
+    - 0.0
+    - 2.5
+    - 1.2
+    - 1.2
+  - - 69
+    - 0.0
+    - 5.5
+    - 1.2
+    - 1.2
+  - - 70
+    - 0.0
+    - 8.5
+    - 1.2
+    - 1.2
+  - - 71
+    - 3.5
+    - 2.5
+    - 1.2
+    - 1.2
+  - - 72
+    - 3.5
+    - 5.5
+    - 1.2
+    - 1.2
+  - - 73
+    - 3.5
+    - 8.5
+    - 1.2
+    - 1.2
+  - - 74
+    - 9.12
+    - -13.12
+    - 1.2
+    - 1.2
+  - - 75
+    - -9.12
+    - -13.12
+    - 1.2
+    - 1.2
+  outer_copper_keepout:
+  - 0
+  - -8.5
+  - 16.9
+  - 11.0
+  pin_one:
+    layer: F.SilkS
+    dot:
+    - -10.5
+    - -1.5
+    - 0.35

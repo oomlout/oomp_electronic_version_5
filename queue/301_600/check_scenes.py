@@ -26,6 +26,27 @@ REUSED = {"345": "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq",
 def marking_evidence(ref, recipe, part):
     marking = recipe["marking"]
     ev = marking["evidence"]
+    if ref == "877":
+        # The original BME680 adapter describes the drawing and marking in prose.
+        if (recipe["represented_mpn"] != "BME680" or marking["text"] != "S"
+                or ev["document"] != "Bosch BST-BME680-DS001-00 pp. 43, 45: package and mass production type S"
+                or part["drawing_handoff"]["marking_source"] != "datsheet.pdf p. 45"):
+            raise ValueError("Recheck BME680 vent, pin one and production mark")
+        return dict(ev, page=45, rule=part["drawing_handoff"]["marking"])
+    if ref == "804":
+        # This adapter predates ranked intake. Its source record is the
+        # original browser capture next to the definition, not working.yaml.
+        folder = catalogue_record(ref, "electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8").parent
+        capture = folder / "research/capture.yaml"
+        meta = yaml.safe_load((ROOT / capture).read_bytes())
+        if (recipe["represented_mpn"] != "ALS-PT19-315C/L177/TR8"
+                or ev["document"] != "Everlight ALS-PT19-315C/L177/TR8 datasheet pp. 1–2"
+                or ev["source_record"] != capture.as_posix()
+                or ev["sha256"] != meta["sha256"]
+                or meta["source_url"] != part["datasheet_url"]
+                or meta["listing"] != part["product_url"]):
+            raise ValueError("Recheck ALS-PT19 pin orientation and drawing")
+        return dict(ev, page=2, rule=part["drawing_handoff"]["marking"])
     if ref == "640":
         # Legacy BAT60A recipe pins a review note covering both the package
         # and marking. The physical code table is on the first PDF page.
@@ -133,11 +154,12 @@ def check(ranks, parts=PARTS):
                 meta = json.loads((HERE / "evidence" / ref / "datasheet.json").read_bytes())
                 if not 1 <= page <= meta["pages"]:
                     raise ValueError(f"Invalid evidence page for {ref}")
+            source_record = record.parent / "research/capture.yaml" if ref == "804" else record
             if (meta["heading"] != order or p["part_number_manufacturer"] != order
                     or p["manufacturer"] != r["represented_manufacturer"]
                     or not p["taxonomy_14"] or not p["taxonomy_15"]
                     or p.get("datasheet_url") != meta["source_url"] or (ev.get("url") if ref in REUSED else p["product_url"]) != meta["listing"]
-                    or (ref not in REUSED and ev["file"] != file.as_posix()) or ev["source_record"] != record.as_posix()
+                    or (ref not in REUSED and ev["file"] != file.as_posix()) or ev["source_record"] != source_record.as_posix()
                     or (ref not in REUSED and ev["sha256"] != meta["sha256"])
                     or sha256((ROOT / ev["file"]).read_bytes()).hexdigest() != ev["sha256"] or sha256((ROOT / file).read_bytes()).hexdigest() != meta["sha256"]
                     or page != ev["page"]
@@ -175,7 +197,15 @@ def check(ranks, parts=PARTS):
                          "787": {"plating": 2},
                          "788": {"specification": 10},
                          "792": {"footprint": 4, "mating": 1, "specification": 8},
-                         "793": {"legacy": 11}}
+                         "793": {"legacy": 11},
+                         "802": {"modem": 80}, "805": {"comparison": 2},
+                         "806": {"legacy": 12, "marking": 6}, "807": {"comparison": 1},
+                         "820": {"footprint": 2}, "829": {"application": 25},
+                         "854": {"comparison": 47}, "857": {"package": 5, "footprint": 4},
+                         "859": {"integration": 72}, "860": {"integration": 64},
+                         "867": {"pcn": 5}, "874": {"revision": 43},
+                         "875": {"integration": 106}, "884": {"atmel": 14},
+                         "894": {"package": 1}}
             if ref in auxiliary:
                 for stem, pages in auxiliary[ref].items():
                     aux = HERE / "evidence" / ref / (stem + ".pdf")
@@ -183,7 +213,9 @@ def check(ranks, parts=PARTS):
                     expected_heading = {("517", "legacy"): "LSM303DLHTR",
                                         ("542", "legacy"): "BL-M15X881",
                                         ("779", "comparison"): "802-30110-A/B",
-                                        ("785", "comparison"): "CS1,CSK-614,621"}.get((ref, stem), order)
+                                        ("785", "comparison"): "CS1,CSK-614,621",
+                                        ("805", "comparison"): "SBH11-_BPC-D__-ST-BK (11091 Rev J)",
+                                        ("807", "comparison"): "UG-2832TSWGG01"}.get((ref, stem), order)
                     if (doc["heading"] != expected_heading or doc["listing"] != p["product_url"]
                             or doc["pages"] != pages or sha256(aux.read_bytes()).hexdigest() != doc["sha256"]):
                         raise ValueError(f"Recheck {stem} drawing for {ref}")
@@ -221,7 +253,27 @@ def check(ranks, parts=PARTS):
                         or w + 2 * abs(marking.get("offset_x_mm", 0)) > x
                         or h + 2 * abs(marking.get("offset_y_mm", 0)) > y):
                     raise ValueError(f"Rank {rank} marking exceeds the studio projection area")
-            if ref == "345":
+            if ref == "804":
+                from unittest.mock import patch
+                from kicad_agents import display_render_everlight_als_pt19 as sensor
+                if key != sensor.PART:
+                    raise ValueError("Recheck ALS-PT19 adapter")
+                with patch.object(sys, "argv", ["als_pt19", "--check", "--output",
+                                                str(ROOT / "tmp/candidates/als_pt19")]):
+                    sensor.main()
+            elif ref in {"838", "877"}:
+                from unittest.mock import patch
+                from kicad_agents.required_render_adapter import required_adapter
+                name, module = {"838": ("amg8833", "display_render_panasonic_amg8833"),
+                                "877": ("bme680", "display_render_bosch_bme680")}[ref]
+                sensor = import_module("kicad_agents." + module)
+                expected = (module, sha256(Path(sensor.__file__).read_bytes()).hexdigest())
+                if key != sensor.PART or required_adapter(r) != expected:
+                    raise ValueError(f"Recheck {name} adapter")
+                with patch.object(sys, "argv", [name, "--check", "--output",
+                                               str(ROOT / "tmp/candidates" / name)]):
+                    sensor.main()
+            elif ref == "345":
                 check_switch(recipes)
             elif "studio_bridge_sha256" in model:
                 adapter = import_module("kicad_agents." + _REVIEWED_LED_RENDERERS[key])

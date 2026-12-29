@@ -1,0 +1,85 @@
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_128_megabit
+taxonomy_5: wson_8
+taxonomy_14: macronix
+taxonomy_15: mx25l12833fzni_10g
+name_readable_override: Macronix MX25L12833FZNI-10G 128 Mbit serial NOR flash
+manufacturer: Macronix
+part_number_manufacturer: MX25L12833FZNI-10G
+product_url: https://www.digikey.com/en/products/detail/macronix/MX25L12833FZNI-10G/9808865
+datasheet_url: https://www.mxic.com.tw/Lists/Datasheet/Attachments/9273/MX25L12833F,%203V,%20128Mb,%20v1.1.pdf
+datasheet_note: Macronix PM2517 Rev 1.1 pp. 4, 6, 84–85, 88. ZN identifies 6 × 5 mm WSON. The unnumbered metal
+  pad under the device is represented by local pad 9.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g
+  machine_solder: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{CS}
+    type: input
+  pin_2:
+    number: '2'
+    name: SO/SIO1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: ~{WP}/SIO2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SI/SIO0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: SCLK
+    type: input
+  pin_7:
+    number: '7'
+    name: ~{RESET}/SIO3
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 6.0
+  width: 5.0
+  height: 0.75
+  maximum_height: 0.8
+  pitch: 1.27
+  exposed_pad_length: 3.4
+  exposed_pad_width: 4.0
+  lead_length: 0.6
+  lead_width: 0.4
+electrical:
+  capacity: 128 Mbit (16 MiB)
+  interface: SPI modes 0 and 3, dual and quad I/O, QPI
+  supply_voltage: 2.7–3.6 V
+  speed_grade: 104 MHz (-10)
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: Macronix ZN WSON-8 with exposed metal pad, PM2517 p. 88. Distinct from the larger Z2 package.
+  dimensions: 6.00 ±0.10 × 5.00 ±0.10 × 0.70–0.80 mm. EP 3.40 ±0.05 × 4.00 ±0.05. 1.27 pitch. Leads 0.60 ±0.05
+    × 0.35–0.48.
+  orientation: Top view with laser index at upper left by CS. Left row 1 through 4 down, right row 5 through
+    8 up. EP indexed corner beneath pin 1.
+  marking: Laser index per p. 88 only. Distributor underside image is representative. Top legend and variable
+    production markings unresolved.
+  model_reference: Custom display from p. 88 at midpoint height. Index size, edge radii, plating finish and
+    chamfer illustrative.
+  land_pattern: KiCad WSON 6 × 5 with 0.775 × 0.50 lands at X ±2.6625 and EP 9. Source has 0.85 × 0.50 lands
+    at X ±2.775 without EP.
+  board_evidence: SparkFun Thing Plus RA6M5 U5 MR180 IC-21738. PN omits package suffix. EAGLE device description
+    specifies MX25L12833FZNI-10G. Pins 1–8 QCS active low, QIO1, QIO2, GND, QIO0, QSPCLK, QIO3, 3.3 V.
+  assembly: Check mirrored orientation, routing clearance and paste before adopting EP. Leave EP floating or
+    tie only to GND. Avoid traces and vias under EP per p. 88.

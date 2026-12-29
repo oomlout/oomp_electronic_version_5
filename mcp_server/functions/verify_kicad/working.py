@@ -3,7 +3,7 @@ import re
 from typing import Literal
 
 from kicad_agents import kicad_sexpr as sx
-from mcp_server.cad import assets
+from mcp_server.cad import manifest_assets, public_assets
 from mcp_server.catalog import Identifier, catalog
 
 
@@ -54,7 +54,7 @@ def inspect_asset(db, result, kind):
 def working(identifier: Identifier, variant: Literal["machine_solder", "hand_solder"] = "machine_solder") -> dict:
     """Check exported KiCad hashes, sources, symbol pin numbers and numbered pads. Always review electrical behavior manually."""
     db = catalog()
-    result = assets(db, identifier)
+    result = manifest_assets(db, identifier)
     if result["status"] != "found":
         return result
     symbol, pins = inspect_asset(db, result, "symbol")
@@ -69,7 +69,7 @@ def working(identifier: Identifier, variant: Literal["machine_solder", "hand_sol
           and len({a["kind"] for a in result["assets"]}) == len(result["assets"])
           and "Unrecognized asset entry omitted" not in result["issues"]
           and all("error" not in c and all(c.values()) for c in checks.values()))
-    return {**result, "status": "matched" if ok else "needs_review", "checks": checks,
+    return {**public_assets(db, result), "status": "matched" if ok else "needs_review", "checks": checks,
             "pins_without_pads": sorted(pins - pads), "pads_without_pins": sorted(pads - pins),
             "catalog_only": sorted(recorded - pins) if recorded else None,
             "symbol_only": sorted(pins - recorded) if recorded else None,

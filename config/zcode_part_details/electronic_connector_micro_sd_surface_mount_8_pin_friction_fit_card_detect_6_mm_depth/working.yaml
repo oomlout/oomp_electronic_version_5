@@ -1,0 +1,34 @@
+taxonomy_2: connector
+taxonomy_3: micro_sd
+taxonomy_4: surface_mount
+taxonomy_5: 8_pin
+taxonomy_6: friction_fit
+taxonomy_7: card_detect
+taxonomy_8: 6_mm_depth
+name_readable_override: Shallow microSD friction socket with detect (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Check switch state,
+  common contact, shell clearance and card travel. Exclude push-push sockets.
+dimensions_mm:
+  width: 11.25
+  length: 6
+  shield_spacing_x: 10.2
+  shield_spacing_y: 4.45
+  land_width: 0.5
+  land_length: 1
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 766, J6. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Body outline and lands from MICROSD_ATOM. Height and internal leaf shapes estimated.
+  orientation: Underside of board. Detect pad 9 between 5 and 4. Four grounded shield lands.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 766. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 766 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: Thing Plus RP2350 J6 CONN-20948. SparkFun guide and assembled underside photo saved in evidence/766.
+    Friction-fit microSD, MR0 on board. No readable order on shell. EAGLE MICROSD_ATOM body 11.25 × 6.00, nine
+    0.5 × 1 rear pads including SD_DET 9 between 5 and 4 at X +0.20, shield lands 0.95 × 1.2 at ±5.1, ±2.225
+    all GND, no pegs. Need exact ATOM order, drawing, height and switch common/state. Exclude ATOM MR01A-01239
+    push-push, Molex 104031-0811 and Hirose DM3D-SF with different depth and switch lands.
+  assembly: Hold assembly. Check switch state, common contact, shell clearance and card travel. Exclude push-push
+    sockets.

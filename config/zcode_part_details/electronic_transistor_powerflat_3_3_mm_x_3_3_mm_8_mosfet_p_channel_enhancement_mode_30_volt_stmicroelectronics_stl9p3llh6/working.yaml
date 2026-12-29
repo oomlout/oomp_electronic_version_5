@@ -1,0 +1,75 @@
+taxonomy_2: transistor
+taxonomy_3: powerflat_3_3_mm_x_3_3_mm_8
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_14: stmicroelectronics
+taxonomy_15: stl9p3llh6
+name_readable_override: STMicroelectronics STL9P3LLH6 P-channel MOSFET, −30 V, PowerFLAT 3.3 × 3.3
+manufacturer: STMicroelectronics
+part_number_manufacturer: STL9P3LLH6
+part_number_jlcpcb: C2969828
+product_url: https://www.lcsc.com/product-detail/C2969828.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/ffe969fbe458778994b8959898ddaa09.pdf?productCode=C2969828
+datasheet_note: ST DS10145 Rev 3. Pin groups and marking on p. 1, ratings pp. 2–3, package and drain geometry
+  pp. 10–12. Drain fingers 5–8 form a single exposed terminal.
+kicad:
+  symbol: OOMP_Custom:electronic_transistor_powerflat_3_3_mm_x_3_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_stmicroelectronics_stl9p3llh6
+  machine_solder: OOMP_Custom:electronic_transistor_powerflat_3_3_mm_x_3_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_stmicroelectronics_stl9p3llh6
+pins:
+  pin_1:
+    number: '1'
+    name: S
+    type: passive
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: S
+    type: passive
+  pin_4:
+    number: '4'
+    name: G
+    type: input
+  pin_5:
+    number: '5'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 3.3
+  width: 3.3
+  height: 0.8
+  maximum_height: 0.9
+  body_length: 3
+  body_width: 3.15
+  lead_pitch: 0.65
+  lead_width: 0.3
+  lead_thickness: 0.15
+  drain_length: 1.7
+  drain_width: 2.25
+electrical:
+  drain_source_voltage: −30 V
+  gate_source_voltage: ±20 V
+  continuous_drain_current: −9 A at PCB 25 °C, −5.9 A at PCB 100 °C
+  on_resistance: 15 mΩ maximum at −10 V gate, 22.5 mΩ maximum at −4.5 V gate, both at −4.5 A
+  gate_charge: 24 nC typical at −15 V, −9 A, −4.5 V gate
+drawing_handoff:
+  package_reference: ST PowerFLAT 3.3 × 3.3, 8 lead positions, single contiguous exposed drain. One symbol
+    pin 5 represents physical terminals 5–8 including the exposed pad.
+  dimensions: Fig. 15 and table 7. D and E 3.3 nominal, 3.5 maximum. D1 3.15, E1 3.00. A 0.8. Fingers b 0.3
+    and L 0.45. Common drain D2 2.25 and E2 1.7.
+  orientation: Component side, dot at upper left. S 1/2/3 then G 4 down left. Drain 5 to 8 from bottom to top
+    on right. Turn fig. 16 clockwise by 90°.
+  marking: 9P3L per p. 1 and exact C2969828 front photograph. Upright under logo with dot upper left. Omit
+    logo and compliance artwork.
+  model_reference: Fig. 15 and exact photo. Nominal terminals and exposed slug. Body chamfer, mould taper and
+    index diameter illustrative.
+  land_pattern: Fig. 16. Four 0.75 × 0.40 lands at X −1.525 on 0.65 centres. Single drain 2.4 × 2.45 centred
+    at X 0.7 with two 0.40 × 0.53 ears at X 0. Full paste aperture requires stencil review.
+  board_evidence: SparkFun STUSB4500 Q1 TRANS-14715, variant -STL9P3LLH6. Sources on VIN, gate N$8 and drain
+    5@1/2/3 on VSNK. The three imported drain rectangles become one common shaped land.
+  assembly: Align source pin 1 and check gate location before reflow. Verify drain paste subdivision, heat
+    spreading and current rating at actual PCB temperature.

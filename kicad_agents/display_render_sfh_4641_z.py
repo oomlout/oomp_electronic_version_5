@@ -1,6 +1,6 @@
 """Exact drawing-based studio entry point."""
 from kicad_agents import display_model_sfh_4641_z as model
-from kicad_agents import display_drawing_studio as studio
+from kicad_agents import display_package_studio as studio
 
 PART = model.PART
 

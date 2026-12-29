@@ -43,14 +43,15 @@ def intake(tmp_path, monkeypatch):
                 sys.modules[name] = prior
 
 
-def test_manual_drawing_needs_two_matching_captures(intake):
+@pytest.mark.parametrize("suffix", [".jpg", ".webp", ".png"])
+def test_manual_drawing_needs_two_matching_captures(intake, suffix):
     folder = intake.HERE / "evidence" / "601"
     meta = dict(source_url=None, listing="https://example.org/item",
-                online_drawing="https://example.org/drawing.jpg")
+                online_drawing="https://example.org/drawing" + suffix)
     recipe = dict(model=dict(listing_bridge_sha256="bridge"),
                   marking=dict(policy="unmarked_illustration", evidence=dict(page=None)))
     for stem, field in (("product", "listing"), ("pinout", "online_drawing")):
-        name = stem + ".jpg"
+        name = stem + (suffix if stem == "pinout" else ".jpg")
         data = stem.encode()
         (folder / name).write_bytes(data)
         (folder / (stem + ".json")).write_text(json.dumps(dict(
@@ -60,7 +61,7 @@ def test_manual_drawing_needs_two_matching_captures(intake):
         intake.finish([("601", "X-1")], reviewed_listing=True)
     with pytest.raises(ValueError, match="pinout"):
         intake.check_listing(folder, {**meta, "online_drawing": "https://example.org/other"}, recipe)
-    (folder / "pinout.jpg").write_bytes(b"changed")
+    (folder / ("pinout" + suffix)).write_bytes(b"changed")
     with pytest.raises(ValueError, match="pinout"):
         intake.check_listing(folder, meta, recipe)
     with pytest.raises(ValueError, match="separate drawing"):

@@ -5,7 +5,7 @@ PAGE = 2
 BOUNDS = [17.98, 21.6, 18.26]
 MARKING = dict(policy="verified_literal", text="HanRun\nHR861153C", physical_aspect=True,
                maximum_width_mm=11.7, maximum_height_mm=4.75, offset_y_mm=4.85)
-INK = ("metal", [.78, .64, .39], .45)
+INK = ("metal", [.27, .15, .046], .56)
 MATERIALS = {"coating": ("metal", [.54, .54, .53], .39),
              "ceramic": ("plastic", [.012, .012, .014], .39),
              "termination": ("metal", [.58, .57, .51], .35),

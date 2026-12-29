@@ -1,0 +1,81 @@
+taxonomy_2: ic
+taxonomy_3: optocoupler
+taxonomy_4: dual_phototransistor
+taxonomy_5: soic_8
+taxonomy_14: vishay
+taxonomy_15: ild213t
+name_readable_override: Vishay ILD213T dual phototransistor optocoupler, tall SOIC-8
+manufacturer: Vishay
+part_number_manufacturer: ILD213T
+part_number_jlcpcb: C435834
+product_url: https://www.lcsc.com/product-detail/C435834.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/943ba57031b8f8d8b03588758f80a79c.pdf?productCode=C435834
+datasheet_note: Vishay 83647 rev 2.1 pp. 1–2, 6–7 and LCSC C435834. EAGLE device ILD213T plus variant -IDL213T.
+  Correct order ILD213T per Vishay ordering table and matching pinout.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_optocoupler_dual_phototransistor_soic_8_vishay_ild213t
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_dual_phototransistor_soic_8_vishay_ild213t
+pins:
+  pin_1:
+    number: '1'
+    name: A1
+    type: passive
+  pin_2:
+    number: '2'
+    name: K1
+    type: passive
+  pin_3:
+    number: '3'
+    name: A2
+    type: passive
+  pin_4:
+    number: '4'
+    name: K2
+    type: passive
+  pin_5:
+    number: '5'
+    name: E2
+    type: passive
+  pin_6:
+    number: '6'
+    name: C2
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: E1
+    type: passive
+  pin_8:
+    number: '8'
+    name: C1
+    type: open_collector
+dimensions_mm:
+  length: 6.1
+  width: 5.84
+  height: 3.32
+  body_width: 3.91
+  body_height: 3.17
+  standoff: 0.15
+  lead_pitch: 1.27
+  maximum_height: 3.52
+  maximum_body_length: 6.27
+electrical:
+  ctr: ≥100% at IF 10 mA and VCE 5 V at 25 °C
+  continuous_forward_current: 30 mA maximum per channel at 25 °C
+  collector_emitter_breakdown: 70 V
+  isolation_test: 4000 Vrms
+  temperature: −55 to +100 °C
+drawing_handoff:
+  package_reference: Vishay dual SOIC-8, document 83647 p. 6. T is tape and reel.
+  dimensions: 5.84 × 3.91 body, 6.10 lead span, 3.17 body height above 0.15 gap. Pitch 1.27.
+  orientation: Rotate top view clockwise. Pin 1 upper left. 1/2 and 3/4 are input anode/cathode pairs. 8/7
+    and 6/5 are corresponding collector/emitter pairs.
+  marking: C435834 photo D213 above trace line, index lower left before rotation. See p. 6 for format. Omit
+    lot line and T suffix.
+  model_reference: Vishay p. 6 and C435834. Tall mould with bevel. Lead bends, index, finish and typography
+    illustrative.
+  land_pattern: Recommended 1.14 × 0.91 lands at ±2.73, inner gap 4.32 and outside span 6.60. Source lands
+    1.20 × 0.60 at ±2.80 after rotation.
+  board_evidence: SparkFun Opto Isolator Breakout U1 IC-09076. 1 N$1, 2 GND, 3 N$2, 4 GND, 5 HV-GND, 6 OUT2N,
+    7 HV-GND, 8 OUT1N. Source C1/C2 input labels mean cathodes.
+  assembly: Keep isolation barrier and both returns separate. Verify creepage for actual working voltage, LED
+    current, output pull-ups and height. Do not substitute a standard short SOIC-8.

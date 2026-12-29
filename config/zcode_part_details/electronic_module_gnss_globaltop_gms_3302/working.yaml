@@ -1,0 +1,143 @@
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_14: globaltop
+taxonomy_15: gms_3302
+name_readable_override: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+manufacturer: GlobalTop
+part_number_manufacturer: GMS-3302
+product_url: https://www.sparkfun.com/sparkfun-gps-breakout-xa1110-qwiic.html
+datasheet_url: https://cdn.sparkfun.com/assets/parts/1/2/2/8/0/GlobalTop_Titan_X1_Datasheet.pdf
+datasheet_note: GlobalTop V0A pp. 1, 10–17. SparkFun GPS-14414 links this Titan X1 sheet, though the retail
+  board photograph shows XA1110. Select by source device and 24 lands.
+kicad:
+  symbol: OOMP_Custom:electronic_module_gnss_globaltop_gms_3302
+  machine_solder: OOMP_Custom:electronic_module_gnss_globaltop_gms_3302
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: EX_ANT
+    type: passive
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VCC
+    type: power_in
+  pin_8:
+    number: '8'
+    name: VBACKUP
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: WAKE_UP
+    type: input
+  pin_13:
+    number: '13'
+    name: SDA
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: SCL
+    type: input
+  pin_15:
+    number: '15'
+    name: MISO
+    type: output
+  pin_16:
+    number: '16'
+    name: INT
+    type: output
+  pin_17:
+    number: '17'
+    name: MOSI
+    type: input
+  pin_18:
+    number: '18'
+    name: CLK
+    type: input
+  pin_19:
+    number: '19'
+    name: TX0
+    type: output
+  pin_20:
+    number: '20'
+    name: RX0
+    type: input
+  pin_21:
+    number: '21'
+    name: 1PPS
+    type: output
+  pin_22:
+    number: '22'
+    name: ~{RESET}
+    type: input
+  pin_23:
+    number: '23'
+    name: ~{CS}
+    type: input
+  pin_24:
+    number: '24'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 12.5
+  width: 12.5
+  height: 6.8
+  tolerance: 0.2
+  lead_pitch: 1.2
+  antenna_width: 12.0
+  antenna_height: 4.0
+  pcb_thickness: 0.6
+electrical:
+  supply_voltage: 3.0 to 4.3 V, 3.3 V typical, ripple below 50 mVpp
+  backup_voltage: 2.0 to 4.3 V or open
+  interfaces: I2C, SPI and UART dependent on firmware, 1PPS output, active-low reset and chip select
+  antenna: GPS and GLONASS L1. EX_ANT accepts external active antenna RF and supplies bias from VCC. Detect
+    at 4 mA or above.
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: GMS-3302 tape-reel per cover, MT3333 receiver per p. 16.
+  dimensions: 12.5 × 12.5 × 6.8 mm ±0.2. 12 square antenna. Feed 6.7 from antenna right, 6 from top.
+  orientation: Patch up, pin 1 upper left on west edge, VCC 7 lower left on south edge, 24 top left on north
+    edge. Chamfer on lower right per Fig. 2.1.
+  marking: Cover artwork reads TITAN X1 near upper left. Illustrative placement only. Omit logo and matrix.
+    Retail board image reads XA1110 and cannot establish Titan production marking.
+  model_reference: Fig. 2.1 stack. Shield detail, castellation shape, glaze, electrode and solder fillet illustrative.
+  land_pattern: Fig. 2.2 top view. 24 lands 2 × 0.6 at ±6.25. Side rows 1.2 pitch. Top and bottom rows skip
+    centre. No centre pad. Keep copper clear of exposed underside feed pending review.
+  board_evidence: SparkFun Qwiic GPS Titan X1 U1 GPS-13693. All 24 pads agree. Pin 7 filtered 3.3 V via FB1,
+    pin 8 B1, 12 pulled low, 13/14 Qwiic, 16 INT, 19/20 via 470 Ω, 21 PPS, 22 pulled high. SPI pins 15/17/18/23
+    open.
+  assembly: Verify populated generation and I2C firmware. Review L1 from 3.3 V to J1 U.FL and pin 2 against
+    internal antenna bias before power. Check RF routing, battery charging, ground plane and antenna clearance.
+    No numerical antenna keepout established.

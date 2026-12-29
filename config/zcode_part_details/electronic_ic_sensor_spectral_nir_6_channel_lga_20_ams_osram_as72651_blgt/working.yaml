@@ -1,0 +1,127 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: spectral_nir_6_channel
+taxonomy_5: lga_20
+taxonomy_14: ams_osram
+taxonomy_15: as72651_blgt
+name_readable_override: ams OSRAM AS72651-BLGT six-channel spectral sensor, AS7265x master
+manufacturer: ams OSRAM
+part_number_manufacturer: AS72651-BLGT
+product_url: https://www.sparkfun.com/sparkfun-triad-spectroscopy-sensor-as7265x-qwiic.html
+datasheet_url: https://cdn.sparkfun.com/assets/c/2/9/0/a/AS7265x_Datasheet.pdf
+datasheet_note: ams AS7265x v1-04 (2018-07-09), pp. 4–6, 8, 14–18, 49–50, 56. Figure 67 specifies AS72651-BLGT.
+  SparkFun link is the SEN-15050 board and family sheet, not a bare sensor. LCSC other supplier listing C25468849,
+  check availability.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_spectral_nir_6_channel_lga_20_ams_osram_as72651_blgt
+  machine_solder: OOMP_Custom:electronic_ic_sensor_spectral_nir_6_channel_lga_20_ams_osram_as72651_blgt
+pins:
+  pin_1:
+    number: '1'
+    name: ~{SLV1_RESN}
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: ~{RESN}
+    type: input
+  pin_3:
+    number: '3'
+    name: SCK
+    type: output
+  pin_4:
+    number: '4'
+    name: MOSI
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: MISO
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: ~{CSN}
+    type: output
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: I2C_ENB
+    type: input
+  pin_9:
+    number: '9'
+    name: SCL_M
+    type: output
+  pin_10:
+    number: '10'
+    name: SDA_M
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: RX/SCL_S
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: TX/SDA_S
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: ~{INT}
+    type: output
+  pin_14:
+    number: '14'
+    name: VDD2
+    type: power_in
+  pin_15:
+    number: '15'
+    name: LED_DRV
+    type: output
+  pin_16:
+    number: '16'
+    name: GND
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VDD1
+    type: power_in
+  pin_18:
+    number: '18'
+    name: LED_IND
+    type: output
+  pin_19:
+    number: '19'
+    name: NC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: ~{SLV2_RESN}
+    type: output
+dimensions_mm:
+  length: 4.7
+  width: 4.5
+  height: 2.5
+  maximum_height: 2.7
+  lead_pitch: 0.65
+  aperture_diameter: 0.75
+electrical:
+  supply_voltage: VDD1 and VDD2 same source, 2.7 to 3.6 V I²C, 2.97 to 3.6 V UART
+  interface: I²C or UART host, SPI flash and I²C companions
+  channels: R–W, 610, 680, 730, 760, 810, 860 nm
+  temperature: -40 to +85 °C
+  led_current: Driver 12.5 to 100 mA, indicator 1 to 8 mA sinks
+drawing_handoff:
+  package_reference: 20-pin LGA, BLGT tape and reel of 2000. Pin map for firmware 11 and later.
+  dimensions: Fig. 61. 4.70 × 4.50 × 2.50 ±0.20 height, 0.75 ±0.05 aperture at X +0.010 Y +0.388 mm with Y
+    up.
+  orientation: Pin 1 upper left, counterclockwise. Pin-one triangle underneath. Top opening toward pins 16–20.
+    Signal directions per Figs. 4–5.
+  marking: Fig. 67 specifies AS7265. Print below aperture, pin one upper left per Fig. 61. Omit XXXXX. SEN-15050
+    shows placement, too small to verify all letters.
+  model_reference: Dark molded cap with recessed optical window and underside triangle. Lens depth, typeface
+    and finishes approximate. Use the AS7265x package, not AS7262 terminal dimensions.
+  land_pattern: Fig. 62 lands 0.55 radial × 0.40 at X ±2.025 and Y ±1.925 on 0.65 pitch. SparkFun uses 1.10
+    × 0.30 at X ±2.20 and Y +2.20/-2.30. KiCad AMS LGA-20 also has longer lands.
+  board_evidence: SparkFun IC-14127 U1 R270, pins 14/17 at 3.3 V and SPI to AT25SF041. Legacy 1/20 carry SDA_S/SCL_S
+    instead of resets. Pin 9 INT rather than SCL_M, 10 open rather than SDA_M, 13 RST-ADDR rather than INT.
+  assembly: Hold substitution. Verify hardware revision, firmware and routing against pp. 4–6, not the legacy
+    EAGLE symbol. Check LED currents and optical alignment. AS72651 needs supported programmed SPI flash.

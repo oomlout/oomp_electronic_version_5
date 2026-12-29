@@ -1,0 +1,34 @@
+taxonomy_2: connector
+taxonomy_3: usb
+taxonomy_4: type_a
+taxonomy_5: through_hole
+taxonomy_6: right_angle
+taxonomy_7: male
+taxonomy_8: 2_5_mm_setback
+name_readable_override: USB Type A plug, 2.5 mm contact setback (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Verify shell staking,
+  insertion depth and contact alignment. AM90 has a different setback.
+dimensions_mm:
+  shell_spacing: 11.6
+  shell_drill: 2.2
+  locator_spacing: 4.5
+  locator_drill: 1.1
+  contact_setback: 2.5
+  contact_drill: 0.9144
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 761, JP4. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Board drills and pitch from USB-A-H. Housing and tongue envelope estimated from Type A geometry.
+  orientation: Plug projects toward negative X. VBUS and GND outside the data pair.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 761. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 761 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: SparkFun WRL-11697 XBee Explorer Dongle JP4 CONN-08367 is a male plug per photo and guide,
+    despite jack title. Need exact drawing for Ø2.20 shell holes at ±5.80, Ø1.10 pegs at ±2.25 and Ø0.9144
+    signals at ±3.50 and ±1.127, 2.50 back from pegs. AM90 rank 701 places that row 2.00 back. Molex 0480370001,
+    Adam Tech USB-AP-S-RA and Assmann A-USB/2-A-LP also differ in spacing and shell slots. See evidence/761/excluded.
+    Do not substitute a receptacle.
+  assembly: Hold assembly. Verify shell staking, insertion depth and contact alignment. AM90 has a different
+    setback.

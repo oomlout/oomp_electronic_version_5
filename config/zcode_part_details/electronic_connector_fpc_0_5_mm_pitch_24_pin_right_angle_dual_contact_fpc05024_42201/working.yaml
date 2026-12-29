@@ -1,0 +1,135 @@
+taxonomy_2: connector
+taxonomy_3: fpc
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: 24_pin
+taxonomy_6: right_angle
+taxonomy_7: dual_contact
+taxonomy_8: fpc05024_42201
+name_readable_override: SparkFun Himax camera FPC05024-42201 dual-contact socket (board reference)
+procurement_notes: No manufacturer order verified. Check original dual-contact order, cable thickness, latch
+  and pad overlap. Verify 1.8 V IO interface and conflicts with audio PCLK and D1 trigger.
+dimensions_mm:
+  length: 2.9
+  width: 14
+  estimated_height: 1.2
+  pitch: 0.5
+  contact_count: 24
+  anchor_span: 13.5
+  anchor_length: 3.75
+  anchor_width: 1.1
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 972, J7. See queue/601_1100/research.json.
+  dimensions: Layer 51 body 14 × 2.9, height estimated 1.2. Lands 0.30 × 0.80, y +0.40 in EAGLE. Anchors at
+    ±6.75, y −1.0.
+  orientation: Local top view pin 1 upper right to 24 upper left, flex exits toward negative Y. J7 mounted
+    R180, FACEUP camera. Dark rear bar per guide.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 972. Approximate display only.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 972 --pads. No production footprint assigned.
+  board_evidence: SparkFun DEV-16400 J7 CAMERA-HIMAXFACEUP. EAGLE describes contacts both sides. Guide photo
+    highlights J7. Same package name in transparent OLED library cites CONN-14195 but different pad names.
+    Reject SparkFun COM-16305 Amphenol SFV bottom-only, p.3 outboard anchors 17.7 span and 1.5 signal lands.
+    ATOM FPC05024-43200 listed bottom only.
+  assembly: Hold assembly. Check original dual-contact order, cable thickness, latch and pad overlap. Verify
+    1.8 V IO interface and conflicts with audio PCLK and D1 trigger.
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: passive
+  pin_2:
+    number: '2'
+    name: NC
+    type: passive
+  pin_3:
+    number: '3'
+    name: SDA
+    type: passive
+  pin_4:
+    number: '4'
+    name: SCL
+    type: passive
+  pin_5:
+    number: '5'
+    name: D5
+    type: passive
+  pin_6:
+    number: '6'
+    name: D6
+    type: passive
+  pin_7:
+    number: '7'
+    name: INT
+    type: passive
+  pin_8:
+    number: '8'
+    name: PCLK
+    type: passive
+  pin_9:
+    number: '9'
+    name: LVLD
+    type: passive
+  pin_10:
+    number: '10'
+    name: GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: D0
+    type: passive
+  pin_12:
+    number: '12'
+    name: D7
+    type: passive
+  pin_13:
+    number: '13'
+    name: D4
+    type: passive
+  pin_14:
+    number: '14'
+    name: AVDD
+    type: passive
+  pin_15:
+    number: '15'
+    name: IOVDD
+    type: passive
+  pin_16:
+    number: '16'
+    name: D2
+    type: passive
+  pin_17:
+    number: '17'
+    name: MCLK
+    type: passive
+  pin_18:
+    number: '18'
+    name: TRIG
+    type: passive
+  pin_19:
+    number: '19'
+    name: FVLD
+    type: passive
+  pin_20:
+    number: '20'
+    name: D3
+    type: passive
+  pin_21:
+    number: '21'
+    name: AVDD
+    type: passive
+  pin_22:
+    number: '22'
+    name: D1
+    type: passive
+  pin_23:
+    number: '23'
+    name: GND
+    type: passive
+  pin_24:
+    number: '24'
+    name: NC
+    type: passive
+electrical:
+  pinout: Camera assignments per schematic only. 1,2,24 and mounting pads unconnected. 10,23 ground. 14,21
+    AVDD 3.3 V. 15 IOVDD 1.8 V. 8 shares I2S_SD, 18 shares D1. No socket ratings verified.

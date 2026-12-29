@@ -5,7 +5,7 @@ BOUNDS = [4.5, 3.5, 18.8]
 PAGE = 3
 MATERIALS = {
     "coating": ("plastic", [.019, .018, .022], .46),
-    "termination": ("metal", [.74, .72, .68], .31),
+    "termination": ("metal", [.39, .42, .46], .37),
     "legend": ("plastic", [.50, .49, .45], .50),
 }
 

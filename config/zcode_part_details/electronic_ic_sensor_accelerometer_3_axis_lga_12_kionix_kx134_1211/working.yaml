@@ -1,0 +1,88 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_3_axis
+taxonomy_5: lga_12
+taxonomy_14: kionix
+taxonomy_15: kx134_1211
+name_readable_override: Kionix KX134-1211 three-axis digital accelerometer, ±64 g, LGA-12
+manufacturer: Kionix
+part_number_manufacturer: KX134-1211
+product_url: https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-kx134-qwiic.html
+datasheet_url: https://cdn.sparkfun.com/assets/4/2/3/2/f/kx134-1211-e_SEN-17589.pdf
+datasheet_note: KX134-1211 rev 4.0, pp. 6, 12–14. SparkFun SEN-17589, IC-15486.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_3_axis_lga_12_kionix_kx134_1211
+  machine_solder: Package_LGA:Kionix_LGA-12_2x2mm_P0.5mm_LayoutBorder2x4y
+pins:
+  pin_1:
+    number: '1'
+    name: SDO/ADDR
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: SDI/SDA
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: IO_VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: TRIG
+    type: input
+  pin_5:
+    number: '5'
+    name: INT1
+    type: output
+  pin_6:
+    number: '6'
+    name: INT2
+    type: output
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: nCS
+    type: input
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: SCLK/SCL
+    type: input
+dimensions_mm:
+  length: 2
+  width: 2
+  height: 0.9
+  height_max: 1
+  pitch: 0.5
+electrical:
+  range_g: ±8, ±16, ±32 or ±64
+  supply: 1.7–3.6 V
+  io: 1.2–3.6 V, minimum 1.7 V for high speed I²C
+  interface: SPI or I²C
+drawing_handoff:
+  package_reference: 12-land 2 × 2 mm LGA, Kionix p. 13.
+  dimensions: 0.9 mm nominal height, 1 mm maximum, 0.5 pitch.
+  orientation: Index at top left pin 1, +X up, +Y left, +Z outward as on p. 14.
+  marking: SparkFun reference.jpg with 134 jumper bridged shows 34 next to dot. Rotate text clockwise for upper-left
+    dot. Omit upper trace line. Observed sample only.
+  model_reference: Parametric p. 13, underside lands and dot. Edge radius, finish and thickness of metallization
+    estimated.
+  land_pattern: KiCad Kionix LGA-12 has same numbering, pitches and centres as U1, terminal sizes per p. 13.
+    Check paste process.
+  board_evidence: SparkFun KX13X KX134 U1, IC-15486. Pins 3 and 7 at 3.3 V, 8 and 9 GND, 11 NC. Check nCS R2
+    and address strap.
+  assembly: Ground TRIG when unused. Keep nCS high in I²C mode and check J5 and interrupt routing.

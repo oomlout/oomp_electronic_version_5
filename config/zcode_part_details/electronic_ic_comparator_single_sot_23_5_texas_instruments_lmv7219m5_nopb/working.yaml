@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: comparator
+taxonomy_4: single
+taxonomy_5: sot_23_5
+taxonomy_14: texas_instruments
+taxonomy_15: lmv7219m5_nopb
+name_readable_override: Texas Instruments LMV7219M5/NOPB single high-speed comparator, SOT-23-5
+manufacturer: Texas Instruments
+part_number_manufacturer: LMV7219M5/NOPB
+part_number_jlcpcb: C10020
+product_url: https://www.lcsc.com/product-detail/C10020.html
+datasheet_url: https://www.ti.com/lit/ds/symlink/lmv7219.pdf
+datasheet_note: TI SNOS458I pp. 1, 3–6, 19, 26–27. Original value LMV7219M5 obsolete, choose active /NOPB small
+  reel candidate C10020. Confirm actual finish before purchase.
+kicad:
+  symbol: Comparator:LMV7219M5
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: OUT
+    type: output
+  pin_2:
+    number: '2'
+    name: V-
+    type: power_in
+  pin_3:
+    number: '3'
+    name: +IN
+    type: input
+  pin_4:
+    number: '4'
+    name: -IN
+    type: input
+  pin_5:
+    number: '5'
+    name: V+
+    type: power_in
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 1.45
+  maximum_height: 1.45
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.8
+electrical:
+  supply_voltage: 2.7 to 5 V
+  temperature: −40 to +85 °C
+  output: Rail-to-rail
+  propagation_delay: 7 ns typical at 5 V
+drawing_handoff:
+  package_reference: DBV0005A on pp. 26–27. M5 SOT-23-5. M7 SC-70 has a different outline.
+  dimensions: Body 2.90 × 1.60, span 2.60–3.00 mm, pitch 0.95, height 0.90–1.45 mm. No EP.
+  orientation: TI p. 3 matches KiCad LMV7219M5. Out at 1, V− at 2, positive input 3, negative 4, V+ 5.
+  marking: TI p. 19 and C10020 photograph show C14A with three leads below. Rotate clockwise. Same code for
+    old M5 so finish cannot be established from text.
+  model_reference: KiCad SOT-23-5 native 1.55 height scaled to TI 1.45 max on Z only.
+  land_pattern: TI 1.10 × 0.60 at ±1.30 vs SparkFun 1.20 × 0.55 at ±1.3001 and KiCad 1.325 × 0.60 at ±1.1375.
+    Verify heel and toe.
+  board_evidence: SparkFun GNSS mosaic-T U3 IC-23719. Original KiCad board supplies 3.3 V. R15/R16 1 kΩ bias
+    inputs from 1.8 V. R19 100 kΩ positive feedback, C11 1 nF to inverting input. R20 33 Ω on output.
+  assembly: Review input swing against common-mode range and confirm finish and reel choice. Pins 1–5 agree
+    with original KiCad nets.

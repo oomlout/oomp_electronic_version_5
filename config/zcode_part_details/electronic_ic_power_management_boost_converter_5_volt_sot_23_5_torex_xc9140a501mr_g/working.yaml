@@ -1,0 +1,63 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_5_volt
+taxonomy_5: sot_23_5
+taxonomy_14: torex
+taxonomy_15: xc9140a501mr_g
+name_readable_override: Torex XC9140A501MR-G 5 V synchronous PFM boost converter
+manufacturer: Torex
+part_number_manufacturer: XC9140A501MR-G
+product_url: https://www.lcsc.com/product-detail/C2468797.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/168ca78ec0b528bce31abf5b1c231bdf.pdf?productCode=C2468797
+datasheet_note: XC9140 pp. 1–3, 17–19, 27. Select 5 V A501 application from p. 18 for procurement. Source establishes
+  voltage and package, not shutdown or UVLO option.
+part_number_jlcpcb: C2468797
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_5_volt_sot_23_5_torex_xc9140a501mr_g
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+pins:
+  pin_1:
+    number: '1'
+    name: CE
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VBAT
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VOUT
+    type: power_out
+  pin_5:
+    number: '5'
+    name: LX
+    type: passive
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  overall_width_across_leads: 2.8
+  height: 1.2
+  maximum_height: 1.3
+  lead_pitch: 0.95
+electrical:
+  input: 0.9–5.5 V startup, 0.7–5.5 V hold. Use below 5 V to boost.
+  output: 5 V fixed ±2%, available current depends on input and inductor
+  enable: CE active high, A load disconnect with no automatic discharge, option 1 no UVLO
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: MR-G SOT-25. 3000 per reel.
+  dimensions: Torex MR family estimate 2.9 × 1.6 body, 2.8 span. 1.2 display height, 1.3 estimated upper limit.
+    Confirm outline.
+  orientation: CE lower left with three leads down. Rotate clockwise for KiCad pad one upper left.
+  marking: P. 27 and C2468797 photo confirm 4FP. 4 series, F 5 V and P high range A without UVLO. Omit two
+    lot characters.
+  model_reference: KiCad SOT-23-5 scaled in height for Torex SOT-25.
+  land_pattern: 0.95 pitch. KiCad 1.325 × 0.60 at ±1.1375 vs source 1.2 × 0.55 at ±1.3001. Check toe.
+  board_evidence: SparkFun alphanumeric U2 VREG-14648, CE and VBAT 3.3V, VOUT to 5V HT16K33 supply. LX to L1
+    4.7 µH.
+  assembly: Confirm A501 vs bypass or UVLO option. Verify 4.7 µH ripple, saturation and LED load before use.
+    P. 18 5 V curves use 10 µH.

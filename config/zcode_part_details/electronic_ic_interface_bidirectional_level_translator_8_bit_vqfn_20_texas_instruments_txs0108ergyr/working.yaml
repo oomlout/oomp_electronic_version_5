@@ -1,0 +1,134 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: bidirectional_level_translator_8_bit
+taxonomy_5: vqfn_20
+taxonomy_14: texas_instruments
+taxonomy_15: txs0108ergyr
+name_readable_override: Texas Instruments TXS0108ERGYR 8-bit bidirectional level translator, RGY VQFN-20
+manufacturer: Texas Instruments
+part_number_manufacturer: TXS0108ERGYR
+part_number_jlcpcb: C90706
+product_url: https://www.lcsc.com/product-detail/C90706.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/8be9c02798f4a0fe31dd861de84cdaae.pdf?productCode=C90706
+datasheet_note: TI SCES642L pp. 1, 3–4, 6, 24, 32 and C90706 photograph. Board identifies TXS0108E. RGY selected
+  by 2+8+2+8 topology. Tape and reel proposed.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_bidirectional_level_translator_8_bit_vqfn_20_texas_instruments_txs0108ergyr
+  machine_solder: Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm
+pins:
+  pin_1:
+    number: '1'
+    name: A1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: VCCA
+    type: power_in
+  pin_3:
+    number: '3'
+    name: A2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: A3
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: A4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: A5
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: A6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: A7
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: A8
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: OE
+    type: input
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: B8
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: B7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: B6
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: B5
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: B4
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: B3
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: B2
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: VCCB
+    type: power_in
+  pin_20:
+    number: '20'
+    name: B1
+    type: bidirectional
+  pin_21:
+    number: '21'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 3.5
+  width: 4.5
+  height: 0.92
+  maximum_height: 1.0
+  lead_pitch: 0.5
+  exposed_pad_width: 2.05
+  exposed_pad_length: 3.05
+electrical:
+  supply_voltage: VCCA 1.4–3.6 V, VCCB 1.65–5.5 V, VCCA ≤ VCCB
+  enable: OE low makes both ports high impedance. OE high enables bidirectional translation. VIH ≥0.65 VCCA
+    and VIL ≤0.35 VCCA.
+  levels: See p. 6. Low ≤0.15 V. High ≥local supply minus 0.4 V, tightened to minus 0.2 V for A at 1.4–1.95
+    V.
+  temperature: −40 to +85 °C
+  rates: Up to 110 Mbit/s push-pull, 1.2 Mbit/s open-drain
+drawing_handoff:
+  package_reference: 20-pin RGY VQFN, 3000-piece reel per TI p. 24. Different pad arrangement from RKS.
+  dimensions: 3.5 × 4.5, 1 maximum height, pitch 0.50 on long sides. Short side pitch 1.50. KiCad STEP height
+    0.92.
+  orientation: Rotate fig. 4-5 clockwise for KiCad. 1 A1 on short upper edge toward left, 2 VCCA on left edge,
+    20 B1 upper right. EP 21 grounded or open.
+  marking: YF08E per TI p. 24 and C90706 image. Dot lower left before clockwise rotation. Omit logo and lot
+    information.
+  model_reference: Reuse reviewed RGY20 geometry, checked against KiCad RGY STEP and generic view p. 32. EP
+    shape, ink and offsets illustrative.
+  land_pattern: KiCad 0.60 × 0.24 at ±1.65 and ±2.15. Source rotated gives 0.70 × 0.28 at ±1.80 and ±2.30.
+    Both have 2.05 × 3.05 EP. No detailed RGY land drawing in this revision.
+  board_evidence: SparkFun 8 Channel Level Shifter TXS0108E U1 IC-14343. A1–8 and B1–8 named one-to-one. 2
+    VCCA, 19 VCCB, 10 OE, 11 GND. EPAD on GND maps to 21.
+  assembly: Verify exact reel, paste and rail voltages. Use OE pull-down for power-up isolation and check loads
+    and external pull-ups. Keep pin 11 grounded separately.

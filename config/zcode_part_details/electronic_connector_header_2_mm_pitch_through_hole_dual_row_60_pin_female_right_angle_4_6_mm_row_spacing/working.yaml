@@ -1,0 +1,37 @@
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: 2_mm_pitch
+taxonomy_5: through_hole
+taxonomy_6: dual_row
+taxonomy_7: 60_pin
+taxonomy_8: female
+taxonomy_9: right_angle
+taxonomy_10: 4_6_mm_row_spacing
+name_readable_override: 60-way right-angle socket, 4.6 mm row spacing (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Verify mating
+  height and staggered tails. Ordinary 2 mm row spacing cannot fit.
+dimensions_mm:
+  contact_pitch: 2
+  row_spacing: 4.6
+  contact_span: 58
+  board_drill: 0.8
+  front_setback: 0.85
+  rear_setback: 5.45
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 767, JP4. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Board hole centres and edge distances measured. Estimated receptacle envelope and tail bends.
+    Brackets excluded.
+  orientation: Edge facing. Number rows 1 to 30 and 31 to 60. Bracket holes belong to separate brackets.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 767. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 767 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: Flying Jalapeno JP4, CONN-13106. SparkFun assembled photo and guide saved in evidence/767
+    confirm low-profile edge-facing female connector plus two separate green FJ brackets. Current board uses
+    2 × 30, 2.00 mm pitch, rows 4.60 mm apart at 0.85 and 5.45 mm from edge, Ø0.80 leads. Sequential rows 1–30
+    and 31–60. The Ø2.794 holes at ±33.655 are for the brackets. GitHub README mentions older 2/18 header.
+    Standard KiCad PinSocket_2x30_P2.00mm_Horizontal places rows 2 mm apart. Need exact split-tail drawing
+    and mating height before substitution.
+  assembly: Hold assembly. Verify mating height and staggered tails. Ordinary 2 mm row spacing cannot fit.

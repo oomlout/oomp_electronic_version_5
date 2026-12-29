@@ -1,0 +1,81 @@
+taxonomy_2: transistor
+taxonomy_3: soic_8
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_14: onsemi
+taxonomy_15: fds6630a
+name_readable_override: onsemi FDS6630A 30 V N-channel PowerTrench MOSFET, SOIC-8
+manufacturer: onsemi
+part_number_manufacturer: FDS6630A
+part_number_jlcpcb: C236905
+product_url: https://www.onsemi.com/products/discrete-power-modules/mosfets/small-signal-mosfets/fds6630a
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/fds6630a-d.pdf
+datasheet_note: onsemi FDS6630A-D, Fairchild Rev C1 pp. 2–3. Obsolete per onsemi. Case 751EB Issue A and C236905
+  photo in queue/601_1100/evidence/894/.
+kicad:
+  symbol: Transistor_FET:FDS6630A
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: S
+    type: passive
+  pin_2:
+    number: '2'
+    name: S
+    type: passive
+  pin_3:
+    number: '3'
+    name: S
+    type: passive
+  pin_4:
+    number: '4'
+    name: G
+    type: input
+  pin_5:
+    number: '5'
+    name: D
+    type: passive
+  pin_6:
+    number: '6'
+    name: D
+    type: passive
+  pin_7:
+    number: '7'
+    name: D
+    type: passive
+  pin_8:
+    number: '8'
+    name: D
+    type: passive
+dimensions_mm:
+  length: 4.9
+  width: 3.9
+  height: 1.75
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  lead_pitch: 1.27
+  lead_width: 0.42
+electrical:
+  vds: 30 V maximum
+  vgs: ±20 V maximum
+  drain_current: 6.5 A at 25 °C per note 1a, 40 A pulsed
+  on_resistance: 38 mΩ maximum at 10 V and 6.5 A. 53 mΩ maximum at 4.5 V and 5.5 A.
+  gate_charge: 5 nC typical at VGS 5 V
+  junction_temperature: −55 to +150 °C
+drawing_handoff:
+  package_reference: onsemi 751EB SOIC8 JEDEC MS-012 variation AA. Page 2 ordering table confirms FDS6630A.
+  dimensions: 4.90 ±0.10 × 3.90 ±0.10 mm. Span 6.00 ±0.20. Pitch 1.27. Model at max 1.75 height.
+  orientation: KiCad pin 1 upper left. Sources 1–3, gate 4, drains 5–8. Rotate case drawing clockwise. Source
+    board package pin 1 lower left before placement rotation.
+  marking: FDS over 6630A from LCSC C236905 with pin 1 lower left. Rotate clockwise. Fixed device marking per
+    p. 2. Omit logo and trace row.
+  model_reference: KiCad narrow SOIC-8. Chamfer, ink and index approximate. No exposed pad.
+  land_pattern: Case drawing 1.75 × 0.65 at ±2.80 vs KiCad 1.95 × 0.60 at ±2.475. Board 2.2098 × 0.6096 at
+    ±2.6162 with 1.27 pitch. Verify solder fillets.
+  board_evidence: SparkFun MOSFET Power Controller Q1 SO08 R90 IC-08089. All three sources GND, gate via R1
+    10 kΩ to TRIG+ with R2 1 MΩ pull-down. All four drains OUT−. Verify footprint rotation on transfer.
+  assembly: Obsolete order. Confirm drive voltage and switching speed through 10 kΩ. No guaranteed 3.3 V on-resistance.
+    Check copper area and load transient suppression.

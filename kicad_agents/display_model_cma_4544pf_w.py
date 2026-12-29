@@ -13,6 +13,12 @@ MATERIALS = {
 
 
 def solids():
+    # Present the offset pins toward both cameras.
+    for role, shape in _drawing_solids():
+        yield role, shape.rotate((0, 0, 0), (0, 0, 1), 180)
+
+
+def _drawing_solids():
     import cadquery as cq
 
     def disc(z, radius, height, x=0, y=0):

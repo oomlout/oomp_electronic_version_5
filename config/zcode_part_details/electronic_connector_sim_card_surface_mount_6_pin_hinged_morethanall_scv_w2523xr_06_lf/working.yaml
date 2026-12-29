@@ -1,0 +1,73 @@
+taxonomy_2: connector
+taxonomy_3: sim_card
+taxonomy_4: surface_mount
+taxonomy_5: 6_pin
+taxonomy_6: hinged
+taxonomy_14: morethanall
+taxonomy_15: scv_w2523xr_06_lf
+name_readable_override: Morethanall SCV-W2523XR-06-LF hinged Mini-SIM socket, six contacts without posts
+manufacturer: Morethanall
+part_number_manufacturer: SCV-W2523XR-06-LF
+product_url: https://www.sparkfun.com/sim-socket.html
+datasheet_url: https://www.morethanall.com/upload/products_pdf/144626051352e1f8ebd5c5c.pdf
+datasheet_note: Morethanall SCV-W2523XR-06-LF p. 1 linked by SparkFun PRT-00548. Pin designations and Y registration
+  from MG2639 JP4. Lid window count differs from stock photo.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_sim_card_surface_mount_6_pin_hinged_morethanall_scv_w2523xr_06_lf
+  machine_solder: OOMP_Custom:electronic_connector_sim_card_surface_mount_6_pin_hinged_morethanall_scv_w2523xr_06_lf
+pins:
+  pin_C1:
+    number: C1
+    name: VCC
+    type: passive
+  pin_C2:
+    number: C2
+    name: RST
+    type: passive
+  pin_C3:
+    number: C3
+    name: CLK
+    type: passive
+  pin_C5:
+    number: C5
+    name: GND
+    type: passive
+  pin_C6:
+    number: C6
+    name: VPP
+    type: passive
+  pin_C7:
+    number: C7
+    name: IO
+    type: passive
+dimensions_mm:
+  length: 29.7
+  width: 17.2
+  height: 2.3
+  pitch: 2.54
+  land_span: 27.2
+  land_row_spacing: 25.2
+  tail_width: 0.8
+electrical:
+  rated_current_a_max: 0.5
+  contact_resistance_mohm_max: 30
+  insulation_resistance_mohm_min: 1000
+  durability_cycles: 5000
+  operating_temperature: −25 to +85 °C
+  contact_finish: Phosphor bronze with gold over nickel at contact and tin at tail
+drawing_handoff:
+  package_reference: Morethanall SCV-W2523XR-06-LF p. 1 closed and open plan and PCB top view. Six contacts,
+    no posts.
+  dimensions: 29.70 × 17.20 × 2.30 closed. 0.80 tails, 2.54 pitch. Provide swing clearance beyond hinge.
+  orientation: Hinge left. Slide left to open and right to lock. C1 lower left, C5 lower right by SparkFun
+    convention. Check clipped corner and SIM seating.
+  marking: OPEN and LOCK with outward arrows clockwise as viewed with hinge left. Omit variable cavity numbers.
+    Moulded contrast approximate.
+  model_reference: Black PPS base and LCP cover. Two contact windows per manufacturer, one in PRT-00548 photo.
+    Approximate hinge, slot ends and spring profiles.
+  land_pattern: Top lands 2 × 1.2 at X ±12.60, Y 3.81, 1.27, −1.27. Nominal 27.20 outer span. C labels, Y origin
+    and estimated 1.25 body offset use board outline as drawing omits these references.
+  board_evidence: MG2639 Cellular Shield JP4 R180 CONN-08536 links PRT-00548. Source X ±12.61, same Y, no holes.
+    C1/C6 VSIM, C2 reset, C3 clock, C5 ground, C7 data.
+  assembly: Verify lid revision, pin convention, C6 supply tie and opening clearance. Do not substitute Amphenol
+    C707 from rank 617.

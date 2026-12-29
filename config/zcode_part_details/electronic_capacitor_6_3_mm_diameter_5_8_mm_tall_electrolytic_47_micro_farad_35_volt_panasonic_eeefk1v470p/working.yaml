@@ -1,0 +1,58 @@
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 5_8_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 47_micro_farad
+taxonomy_7: 35_volt
+taxonomy_14: panasonic
+taxonomy_15: eeefk1v470p
+name_readable_override: Panasonic EEEFK1V470P 47 µF 35 V FK series D case surface mount aluminum electrolytic
+  capacitor
+manufacturer: Panasonic
+part_number_manufacturer: EEEFK1V470P
+product_url: https://www.lcsc.com/product-detail/C178565.html
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+datasheet_note: Panasonic FK type V pp. 47 and 49. Exact order EEEFK1V470P. Ripple at 105 °C.
+part_number_jlcpcb: C178565
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_SMD:CP_Elec_6.3x5.8
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  diameter: 6.3
+  height: 5.8
+  base_length: 6.6
+  base_width: 6.6
+  terminal_span_max: 7.8
+  lead_width: 0.65
+  terminal_gap: 1.8
+electrical:
+  capacitance: 47 µF ±20% at 120 Hz and 20 °C
+  voltage: 35 V DC
+  ripple_current: 240 mA RMS at 100 kHz and 105 °C, 180 mA at 120 Hz with 0.75 factor
+  impedance: 0.36 Ω at 100 kHz and 20 °C. No separate ESR specification.
+  dissipation_factor: 0.12 at 120 Hz and 20 °C
+  temperature: −55 to +105 °C
+  endurance: 2000 hours at 105 °C
+drawing_handoff:
+  package_reference: Panasonic FK type V, D case, reflow group (1). Selected D as named. Existing Honor RVT1V470M0605
+    is a shorter alternative, not this Panasonic order.
+  dimensions: Can Ø6.3 ±0.5, height 5.8 ±0.3, base 6.6 ±0.2 square, span 7.8 max.
+  orientation: KiCad 1 positive left at chamfers, 2 negative right. Rotate text 180° with the negative sector.
+  marking: C178565 photo and Panasonic p. 47. Black 47 above V FK with lead-free dot, negative sector left
+    when reading. Omit variable third line.
+  model_reference: KiCad CP_Elec_6.3x5.8 STEP at native size. Dark negative sector and flat metal top.
+  land_pattern: KiCad 3.5 × 1.6 on 5.4 mm centres. Legacy board 3 × 1.4 on 4.7955 centres with positive right.
+    Check toe and fillet.
+  board_evidence: Rank 956. RedBoard Edge C5 47UF-35V PANASONIC_D. VIN positive right and GND left. Legacy
+    PCB only, generic description says package E but pad span and identifier indicate D. Fitted supplier unknown.
+  assembly: Confirm 6.1 mm height, D base clearance, ripple and VIN transients. Rotate KiCad footprint 180°
+    to preserve polarity. Confirm pad wetting before release.

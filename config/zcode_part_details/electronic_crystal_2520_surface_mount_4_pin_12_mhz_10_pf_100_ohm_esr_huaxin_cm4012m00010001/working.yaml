@@ -1,0 +1,59 @@
+taxonomy_2: crystal
+taxonomy_3: '2520'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 12_mhz
+taxonomy_7: 10_pf
+taxonomy_8: 100_ohm_esr
+taxonomy_14: huaxin
+taxonomy_15: cm4012m00010001
+name_readable_override: Huaxin CM4012M00010001 12 MHz 10 pF 2520 crystal, 100 Ω maximum
+manufacturer: Shenzhen Huaxin Electronics
+part_number_manufacturer: CM4012M00010001
+product_url: https://www.lcsc.com/product-detail/C7294610.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/133ae3e7e6321c0f44e8edf8dcdb4733.pdf?productCode=C7294610
+datasheet_note: Huaxin 2520-4P p. 4 specifies 100 Ω maximum despite C7294610 listing 60 Ω. Page 5 shows pinout
+  and two marking alternatives.
+part_number_jlcpcb: C7294610
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm
+pins:
+  pin_1:
+    name: XTAL1
+    type: passive
+    number: '1'
+  pin_2:
+    name: CASE
+    type: passive
+    number: '2'
+  pin_3:
+    name: XTAL2
+    type: passive
+    number: '3'
+  pin_4:
+    name: CASE
+    type: passive
+    number: '4'
+dimensions_mm:
+  length: 2.55
+  width: 2.05
+  height: 0.6
+electrical:
+  frequency_hz: 12000000
+  load_pf: 10
+  esr_max_ohm: 100
+  tolerance_ppm: 10
+  mode: Fundamental AT cut
+drawing_handoff:
+  package_reference: Huaxin 2520-4P, ceramic substrate and Kovar lid, p. 6.
+  dimensions: 2.55 × 2.05 ±0.1. Height 0.60 maximum.
+  orientation: Top pin 1 bottom left, 3 opposite. Connect case pins 2 and 4 to GND.
+  marking: Page 5 first fixed marking option 12.000 over H.C10. Alternate lower line MHZ possible. No date.
+  model_reference: Top seal, pad thickness and lid finish illustrative. Chamfer at pad 1.
+  land_pattern: Drawing 1.03 × 0.91 lands on 1.93 × 1.41 centres. KiCad generic 1.15 × 1 on 1.75 × 1.40 centres
+    covers the package pads. Check stencil.
+  board_evidence: Separate catalogue candidate only. Fruit Jam and Metro RP2350 require 50 Ω. Board pads 2
+    and 4 float. This part is specified to 100 Ω and requires case grounding.
+  assembly: Hold assembly. No substitution on either original board. Require a compliant ESR limit or oscillator
+    margin test and grounded case layout.

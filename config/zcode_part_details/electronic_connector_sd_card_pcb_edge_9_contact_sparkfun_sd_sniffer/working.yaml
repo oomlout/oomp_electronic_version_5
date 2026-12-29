@@ -1,0 +1,68 @@
+taxonomy_2: connector
+taxonomy_3: sd_card
+taxonomy_4: pcb_edge
+taxonomy_5: 9_contact
+taxonomy_6: sparkfun_sd_sniffer
+name_readable_override: SD Sniffer integral SD card edge, nine fingers (board reference)
+procurement_notes: No manufacturer order verified. Exclude U2 from BOM and stencil. Verify thickness, plating,
+  insertion and VSS2 link SJ1 before fabrication.
+dimensions_mm:
+  width: 24.13
+  length: 34.29
+  estimated_thickness: 1.6
+  chamfer: 3.81
+  contacts: 9
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 967, U2. See queue/601_1100/research.json.
+  dimensions: Layer 20 width 24.13 to shoulder at 34.29, corner 3.81. Thickness assumed 1.6, finish and mask
+    relief estimated.
+  orientation: MR270 on underside. Viewed from contact side, tip up, cut left. Order 9 1 2 3 4 5 6 7 8 from
+    left. No paste or placement.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 967. Approximate display only.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 967 --pads. No production footprint assigned.
+  board_evidence: SparkFun SD Sniffer TOL-11468 photos 02a/04a show a red PCB tongue, separate metal U1 socket
+    on top. Schematic U2 SD_MMC_CARDSD_PCB and original layer 20 confirm integral edge. No discrete U2 socket.
+    Finish unconfirmed.
+  assembly: Hold assembly. Exclude U2 from BOM and stencil. Verify thickness, plating, insertion and VSS2 link
+    SJ1 before fabrication.
+pins:
+  pin_1:
+    number: '1'
+    name: CD/DAT3
+    type: passive
+  pin_2:
+    number: '2'
+    name: CMD
+    type: passive
+  pin_3:
+    number: '3'
+    name: VSS1
+    type: passive
+  pin_4:
+    number: '4'
+    name: VDD
+    type: passive
+  pin_5:
+    number: '5'
+    name: CLK
+    type: passive
+  pin_6:
+    number: '6'
+    name: VSS2
+    type: passive
+  pin_7:
+    number: '7'
+    name: DAT0
+    type: passive
+  pin_8:
+    number: '8'
+    name: DAT1
+    type: passive
+  pin_9:
+    number: '9'
+    name: DAT2
+    type: passive
+electrical:
+  pinout: 1 D3, 2 CMD, 3 GND, 4 VCC, 5 CLK, 6 VSS2 via SJ1.2, 7 D0, 8 D1, 9 D2. All to U1 and JP4.

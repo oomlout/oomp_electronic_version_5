@@ -6,7 +6,7 @@ PAGE = 10
 MATERIALS = {
     "ceramic": ("plastic", [.72, .70, .62], .37),
     "termination": ("metal", [.79, .75, .68], .20),
-    "coating": ("lens", [.93, .91, .86], .10),
+    "coating": ("lens", [.94, .96, .98], .05),
     "pin_indicator": ("metal", [.085, .048, .055], .22),
 }
 

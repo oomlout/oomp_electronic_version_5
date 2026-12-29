@@ -6,7 +6,7 @@ PAGE = 2
 MATERIALS = {
     "substrate": ("plastic", [.79, .76, .69], .44),
     "termination": ("metal", [.74, .72, .68], .31),
-    "resin": ("lens", [.74, .75, .74], .10),
+    "resin": ("lens", [.94, .96, .98], .05),
     "collector_mark": ("plastic", [.015, .46, .052], .43),
     "sensor": ("metal", [.085, .041, .082], .26),
     "wire": ("metal", [.92, .64, .19], .22),

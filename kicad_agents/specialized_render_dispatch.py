@@ -303,7 +303,24 @@ def _sunlord_8n2_args(part_id, staging):
     return ['--part', part_id, '--output', str(staging)]
 
 
+def _led_10mm_args(part_id, staging):
+    if part_id not in {'electronic_led_10_mm' + suffix for suffix in (
+            '', '_blue_tint', '_clear', '_green', '_green_clear', '_green_tint',
+            '_red', '_red_clear', '_red_tint', '_tint', '_white', '_white_clear',
+            '_white_tint', '_yellow_tint')}:
+        raise ValueError('10 mm LED camera has not been approved for this part')
+    return [part_id, '--output', str(staging)]
+
+
+def _kento_3528r_args(part_id, staging):
+    if part_id != 'electronic_led_3528_red_clear_hubei_kento_elec_3528_r':
+        raise ValueError('Kento 3528R adapter has not been approved for this part')
+    return ['--output', str(staging)]
+
+
 REGISTRY = {
+    'display_render_led_10mm': _led_10mm_args,
+    'display_render_kento_3528r': _kento_3528r_args,
     'display_render_knowles_sph0641': _sph0641_args,
     'display_render_invensense_ics43434': _ics43434_args,
     'display_render_pca9685_nxp_logo': _pca9685_logo_args,

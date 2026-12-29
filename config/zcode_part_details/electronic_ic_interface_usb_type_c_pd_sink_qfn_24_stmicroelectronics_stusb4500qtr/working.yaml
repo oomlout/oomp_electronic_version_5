@@ -1,0 +1,148 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_type_c_pd_sink
+taxonomy_5: qfn_24
+taxonomy_14: stmicroelectronics
+taxonomy_15: stusb4500qtr
+name_readable_override: STMicroelectronics STUSB4500QTR USB Type-C Power Delivery sink controller, QFN-24
+manufacturer: STMicroelectronics
+part_number_manufacturer: STUSB4500QTR
+part_number_jlcpcb: C2678061
+product_url: https://www.lcsc.com/product-detail/C2678061.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/544b1f3e32c1f05aafa0220c5ab5d05f.pdf?productCode=C2678061
+datasheet_note: ST DS12499 Rev 5 pp. 1, 3–4 and 31–32. QTR QFN order confirmed by package and C2678061. BJR
+  uses WLCSP.
+kicad:
+  symbol: Interface_USB:STUSB4500QTR
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
+pins:
+  pin_1:
+    number: '1'
+    name: CC1DB
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: CC1
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: CC2
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: CC2DB
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: RESET
+    type: input
+  pin_7:
+    number: '7'
+    name: SCL
+    type: input
+  pin_8:
+    number: '8'
+    name: SDA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: DISCH
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: ATTACH
+    type: open_collector
+  pin_12:
+    number: '12'
+    name: ADDR0
+    type: input
+  pin_13:
+    number: '13'
+    name: ADDR1
+    type: input
+  pin_14:
+    number: '14'
+    name: POWER_OK3
+    type: open_collector
+  pin_15:
+    number: '15'
+    name: GPIO
+    type: open_collector
+  pin_16:
+    number: '16'
+    name: VBUS_EN_SNK
+    type: open_collector
+  pin_17:
+    number: '17'
+    name: A_B_SIDE
+    type: open_collector
+  pin_18:
+    number: '18'
+    name: VBUS_VS_DISCH
+    type: input
+  pin_19:
+    number: '19'
+    name: ALERT
+    type: open_collector
+  pin_20:
+    number: '20'
+    name: POWER_OK2
+    type: open_collector
+  pin_21:
+    number: '21'
+    name: VREG_1V2
+    type: power_out
+  pin_22:
+    number: '22'
+    name: VSYS
+    type: power_in
+  pin_23:
+    number: '23'
+    name: VREG_2V7
+    type: power_out
+  pin_24:
+    number: '24'
+    name: VDD
+    type: power_in
+  pin_25:
+    number: '25'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 0.9
+  maximum_height: 1.0
+  pitch: 0.5
+  exposed_pad_length: 2.7
+  exposed_pad_width: 2.7
+  terminal_length: 0.4
+  terminal_width: 0.25
+electrical:
+  vsys: 3.0 to 5.5 V
+  vdd: 4.1 to 22 V
+  profiles: Up to three configurable sink PDOs
+  temperature: −40 to +105 °C
+  reset: Active high
+drawing_handoff:
+  package_reference: QFN-24 EP top view Fig. 2. Package Fig. 11 and Table 23.
+  dimensions: 4 × 4 ±0.05 mm, height 0.80–1.00. Pitch 0.50. Pad width 0.25 nominal. EP 2.55–2.80 square.
+  orientation: CC1DB at upper left. 1–6 down left, 7–12 across bottom, 13–18 up right, 19–24 across top right
+    to left. EP 25 to GND. Pin 18 monitors and discharges VBUS despite KiCad input type.
+  marking: C2678061 photograph pin one upper left. 4500 central. Omit logo, e4 and trace code.
+  model_reference: KiCad 4 × 4 QFN EP2.7 with native height 0.77 adjusted to 0.90 nominal.
+  land_pattern: ST Fig. 12 and SparkFun 0.60 × 0.25 at ±1.90, 4.40 outer span. KiCad 0.825 × 0.25 at ±1.9625.
+    All 0.50 pitch and centre land 2.70 square. Check stencil.
+  board_evidence: SparkFun USB-C power delivery board U1 IC-14684. P$1–25 match KiCad by number. 1/2 and 4/5
+    paired for dead battery. 3, 11, 17 open. C2/C1 1 µF at 21/23. VSYS pin 22 on board VDD, chip VDD pin 24
+    on VIN. R7 and R3 1 kΩ discharge paths.
+  assembly: Verify VSYS rail and power sequencing, address jumpers, PD profile limits, MOSFET drive and discharge
+    component ratings. Ground exposed pad.

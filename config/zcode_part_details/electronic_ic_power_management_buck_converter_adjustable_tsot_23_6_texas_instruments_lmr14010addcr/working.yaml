@@ -1,0 +1,68 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_adjustable
+taxonomy_5: tsot_23_6
+taxonomy_14: texas_instruments
+taxonomy_15: lmr14010addcr
+name_readable_override: Texas Instruments LMR14010ADDCR adjustable 40 V 1 A buck converter, TSOT-23-6
+manufacturer: Texas Instruments
+part_number_manufacturer: LMR14010ADDCR
+part_number_jlcpcb: C388174
+product_url: https://www.lcsc.com/product-detail/C388174.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/ff4578797b3f875d481b1ef7e2140ba7.pdf?productCode=C388174
+datasheet_note: TI SLUSD87A pp. 3, 5, 8, 20 and 24–25. C388174 confirms large reel order and marking. SparkFun
+  specifies LMR14010A without reel size.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_tsot_23_6_texas_instruments_lmr14010addcr
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+pins:
+  pin_1:
+    number: '1'
+    name: CB
+    type: input
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: FB
+    type: input
+  pin_4:
+    number: '4'
+    name: ~{SHDN}
+    type: input
+  pin_5:
+    number: '5'
+    name: VIN
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SW
+    type: output
+dimensions_mm:
+  length: 2.9
+  width: 1.6
+  height: 0.95
+  maximum_height: 1.1
+  lead_pitch: 0.95
+  overall_width_across_leads: 2.8
+electrical:
+  input_voltage: 4 to 40 V
+  output_current: 1 A
+  feedback_reference: 0.765 V typical
+  switching_frequency: 700 kHz typical
+  enable: Float or drive high to run. Low disables, rising threshold 1.25 V typical.
+drawing_handoff:
+  package_reference: TI DDC0006A SOT-23-THIN p. 24. No thermal pad. R large reel, T smaller reel.
+  dimensions: Body 2.90 × 1.60, span 2.80 ±0.25, pitch 0.95, height 0.70 to 1.10 mm.
+  orientation: Top view CB upper left, SW upper right. SHDN active low at 4, see Table 4-1.
+  marking: 1N72 per p. 20 and C388174. Text reads with three leads below. Rotate clockwise for KiCad. Omit
+    logo.
+  model_reference: KiCad TSOT-23-6 like TI TPL5110DDCR. Native 0.95 height within limits.
+  land_pattern: TI p. 25 example 1.10 × 0.60 at ±1.35, original 1.35 × 0.55 at ±1.3751, KiCad 1.325 × 0.60
+    at ±1.1375. Check toe allowance.
+  board_evidence: SparkFun Qwiic Quad Relay U1 IC-15089. SHDN floats enabled. C2 100 nF CB to SW, L1 15 µH
+    to 5V_OUT. R5 12 kΩ above R6 2 kΩ predicts 5.355 V nominal from 0.765 V reference.
+  assembly: Check load tolerance on 5V_OUT, 5.18 to 5.53 V from reference spread alone. D6 marked 1 A 23 V
+    in design, verify reverse rating and transient margin before applying high VIN.

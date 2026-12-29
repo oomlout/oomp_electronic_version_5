@@ -1,0 +1,64 @@
+taxonomy_2: led
+taxonomy_3: 3215_side_view
+taxonomy_4: rgb
+taxonomy_5: b3dq3brg
+taxonomy_14: harvatek
+taxonomy_15: b3dq3brg_05c0001l3u1930
+name_readable_override: Harvatek B3DQ3BRG-05C0001L3U1930 side-emitting addressable RGB LED, 3.2 × 1.5 mm
+manufacturer: Harvatek
+part_number_manufacturer: B3DQ3BRG-05C0001L3U1930
+product_url: https://www.digikey.com/en/products/detail/harvatek-corporation/B3DQ3BRG-05C0001L3U1930/15930517
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2614/B3DQ3BRG-05C000113U1930.pdf
+datasheet_note: Harvatek preliminary 29 Dec 2021 pp. 4, 7–9 and 11. DigiKey links the PDF and explicitly lists
+  B3DQ3BRG-05C000113U1930 as an alias. See queue/601_1100/evidence/892/guides.json. Board rail is outside specification.
+kicad:
+  symbol: OOMP_Custom:electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930
+  machine_solder: OOMP_Custom:electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930
+pins:
+  pin_1:
+    number: '1'
+    name: VSS
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: DI
+    type: input
+  pin_4:
+    number: '4'
+    name: DO
+    type: output
+dimensions_mm:
+  length: 1.5
+  width: 3.2
+  height: 1.0
+  substrate_thickness: 0.48
+  lens_span: 2.0
+  lens_projection: 1.02
+electrical:
+  supply: 4.5–5.5 V
+  sink_current: 5 mA typical per channel
+  input: VIH ≥2.7 V, VIL ≤1.0 V
+  data: 800 kHz, 24-bit GRB MSB first. Allow ≥250 µs reset low per timing figure, longer than 200 µs in prose.
+  viewing_angle_degrees: 120
+  dominant_wavelength_nm: R 620, G 521, B 466
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: Harvatek outline and solder pattern p. 7. Side emitting when mounted per solder drawing.
+    Clear epoxy per p. 4.
+  dimensions: 3.20 × 1.50 × 1.00 mm ±0.10. Substrate 0.48 ref. Resin span 2.00, projection 1.02 inferred.
+  orientation: KiCad top, beam +X. 1 VSS lower left, 2 VDD upper left, 3 DI top, 4 DO bottom. Lens face has
+    mark at pin 4 per pp. 7 and 11, distinct from PCB pin 1 dot.
+  marking: Use the small pin 4 circle in the package and tape drawings. No verified lettering. DigiKey illustration
+    filename refers to a different device and is unsuitable as marking evidence.
+  model_reference: Clear curved lens with illustrative die sizes, contact wraps and finish per drawing. Display
+    only. X = 1.50 and Y = 3.20.
+  land_pattern: Harvatek p. 7 and board agree. VSS/VDD 0.55 × 0.60 at X −0.325 Y ±0.45. DI/DO 0.90 × 0.60 at
+    X 0 Y ∓1.40. Body centre X +0.51 from substrate centre.
+  board_evidence: SparkFun DataLogger IoT D6 R270 DIO-18471. Pad 1 GND, 2 switched 3.3 V, 3 via RGB jumper
+    to ESP26/RGBLED, 4 to TP1. Board gives series only.
+  assembly: Hold D6 assignment. 3.3V_SW falls below the 4.5 V minimum. Confirm exact fitted variant, rail,
+    DI and DO levels, orientation and optical clearance before assembly.

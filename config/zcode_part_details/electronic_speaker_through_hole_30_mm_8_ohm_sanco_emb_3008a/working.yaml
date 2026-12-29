@@ -1,0 +1,54 @@
+taxonomy_2: speaker
+taxonomy_3: through_hole
+taxonomy_4: 30_mm
+taxonomy_5: 8_ohm
+taxonomy_14: sanco
+taxonomy_15: emb_3008a
+name_readable_override: Sanco EMB-3008A 30 mm 8 ohm PCB speaker
+manufacturer: Sanco
+part_number_manufacturer: EMB-3008A
+product_url: https://www.sparkfun.com/catalog/product/view/id/130/s/speaker-pcb-mount/category/2/
+datasheet_url: https://cdn.sparkfun.com/datasheets/Components/General/PCBspeaker.pdf
+datasheet_note: Sanco Electronics EMB-3008A single sheet linked from retired SparkFun COM-11089. Confirm availability.
+kicad:
+  symbol: Device:Speaker
+  machine_solder: OOMP_Custom:electronic_speaker_through_hole_30_mm_8_ohm_sanco_emb_3008a
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  length: 29.7
+  width: 29.7
+  diameter: 29.7
+  height: 15.7
+  body_height: 12.7
+  lead_length: 3
+  pin_diameter: 1
+  pitch: 15
+electrical:
+  impedance: 8 Ω ±20%
+  power: 0.1 W nominal, 0.2 W maximum
+  resonance: 1200 ±150 Hz
+  frequency_range: Resonance to 10 kHz
+  sound_pressure: 80 ±3 dB at 0.1 W, 0.1 m averaged over 0.8, 1, 1.2 and 1.5 kHz
+  temperature: −20 to +60 °C
+drawing_handoff:
+  package_reference: Noryl housing with Mylar cone and 19 grille holes per p. 1.
+  dimensions: Ø29.7 ±0.5, body 12.7 ±0.5. Pitch 15 ±0.5. Pins Ø1 ±0.1 projecting 3 ±0.3.
+  orientation: Top view 1 positive left, 2 negative right, SP1 rotated 90° CCW.
+  marking: White + and − on underside in 11089-03, plus on left viewed from below with marks above pins. No
+    text on grille.
+  model_reference: Parametric EMB-3008A. Estimate hole sizes, cone, rear cover, rim and polarity strokes from
+    photos.
+  land_pattern: Source drill 1.143 on 15.24 centres. Use 1.30 finished holes on nominal 15 pitch with 2 mm
+    copper.
+  board_evidence: Rank 938 Gram Piano SP1 SANCO COM-11089. 1 to U3 PD5(T1), 2 GND. Source Ø29.21 silk undersizes
+    the body.
+  assembly: Hold for drill tolerance, case clearance and drive review. Direct MCU drive into 8 Ω risks overcurrent
+    and DC bias. Confirm current limiting and waveform before power.

@@ -1,0 +1,116 @@
+taxonomy_2: connector
+taxonomy_3: rj45
+taxonomy_4: 8p8c
+taxonomy_5: surface_mount
+taxonomy_6: recessed_shielded
+taxonomy_7: dual_led
+taxonomy_14: rch
+taxonomy_15: rc01812
+name_readable_override: RCH RC01812 recessed shielded RJ45 jack, 8P8C, green and yellow LEDs
+manufacturer: RCH
+part_number_manufacturer: RC01812
+part_number_jlcpcb: C708645
+product_url: https://www.lcsc.com/product-detail/C708645.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/1b2f0430de2f60f0c014ae2123719bdc.pdf?productCode=C708645
+datasheet_note: RCH RC01812 drawing dated 2022-06-10, p. 1. Recessed 4.2 mm. Recheck shield tabs and mill the
+  board opening separately. Original J2 uses flat shield pads where RCH depicts slots.
+kicad:
+  symbol: OOMP_Custom:electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812
+  machine_solder: OOMP_Custom:electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+  pin_3:
+    number: '3'
+    name: '3'
+    type: passive
+  pin_4:
+    number: '4'
+    name: '4'
+    type: passive
+  pin_5:
+    number: '5'
+    name: '5'
+    type: passive
+  pin_6:
+    number: '6'
+    name: '6'
+    type: passive
+  pin_7:
+    number: '7'
+    name: '7'
+    type: passive
+  pin_8:
+    number: '8'
+    name: '8'
+    type: passive
+  pin_9:
+    number: '9'
+    name: GREEN_K
+    type: passive
+  pin_10:
+    number: '10'
+    name: GREEN_A
+    type: passive
+  pin_11:
+    number: '11'
+    name: YELLOW_K
+    type: passive
+  pin_12:
+    number: '12'
+    name: YELLOW_A
+    type: passive
+  pin_SH:
+    number: SH
+    name: SHIELD
+    type: passive
+dimensions_mm:
+  length: 16.2
+  width: 16.8
+  height: 11.1
+  recess: 4.2
+  case_depth: 15.2
+  contact_pitch: 1.02
+  shield_pitch: 16
+  slot_width: 0.7
+  slot_length: 2.2
+  board_opening_width: 14
+  board_opening_depth: 9.5
+  corner_relief_radius: 1
+electrical:
+  contact_current_a: 1.5
+  contact_voltage_ac_v: 125
+  led_current_ma: 20
+  led_voltage_dc_v: 2
+  contact_resistance_max_mohm: 30
+  minimum_cycles: 750
+  insulation_resistance_min_mohm: 500
+  housing: Black LCP
+  shield: Nickel-plated copper alloy
+  contacts: Phosphor bronze
+  magnetics: None integrated
+drawing_handoff:
+  package_reference: RCH RC01812 straight-through 8P8C jack. Metal shield. Latch up. Horizontal entry. Mixed
+    SMT contacts and two slotted shield lands.
+  dimensions: Width 16.2 ±0.15, height 11.1 ±0.15, overall depth 16.8 ±0.2. Board plane 4.2 above base. Case
+    depth 15.2 ±0.15. See front, side and top views on sheet 1.
+  orientation: PCB top view with opening up the page. 1 to 8 left to right. Green 9 K and 10 A on left, yellow
+    11 K and 12 A on right. Facing the jack reverses left and right. SH is one common metal enclosure.
+  marking: Both views on C708645 show plain metal. Omit underside mould details and production codes. Yellow
+    at viewer left, green right facing the opening.
+  model_reference: Sheet 1 and both photos. Illustrative socket cavity, shield folds, spring bends and lens
+    detail. Display rotated 180° from PCB top view.
+  land_pattern: RCH PCB layout relative to SH row. Slots 0.7 × 2.2 at X ±8. Assumed plated with 1.2 × 2.8 copper.
+    Contacts span Y 7.24–9.35 and LEDs 5.1–8.4. Cutout belongs in board Edge.Cuts, absent from footprint.
+  board_evidence: SparkFun Teensy Ethernet Adapter J2 CONN-27020 specifies RC01812 and C708645. TX 1/2, RX
+    3/6, pairs 4/5 and 7/8 tied separately. SH, 9 and 11 grounded. Only 12 driven. Original board uses flat
+    shield pads and wider routed opening.
+  assembly: Fit check required before fabrication. Route 14 wide from board edge Y −5 to Y +4.5 with R1 outward
+    corner relief per p. 1. Verify finished shield slot size, annulus, clearance to relief, tab solder process
+    and opening against actual parts. Do not assume direct fit on original PCB.

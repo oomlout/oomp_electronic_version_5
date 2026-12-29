@@ -1,0 +1,60 @@
+taxonomy_2: connector
+taxonomy_3: dc_power_jack
+taxonomy_4: through_hole
+taxonomy_5: right_angle
+taxonomy_14: sofng
+taxonomy_15: dc_002_t13
+name_readable_override: SOFNG DC-002-T13 switched right-angle DC jack, 1.3 mm pin
+manufacturer: SOFNG
+part_number_manufacturer: DC-002-T13
+product_url: https://www.lcsc.com/product-detail/C55318107.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/9e1aca74969df5dafb4b04739e96b4db.pdf?productCode=C55318107
+datasheet_note: SOFNG DC-002 family p.1 T13 code (copper 1.3 mm). LCSC C55318107. Alternative DC-002-13A is
+  0.5 A, XKB drawing depicts 1.0 mm pin despite order. See lower_current and check_pin_diameter evidence.
+part_number_jlcpcb: C55318107
+kicad:
+  symbol: Connector:Barrel_Jack_Switch
+  machine_solder: OOMP_Custom:electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13
+pins:
+  pin_1:
+    number: '1'
+    name: Centre
+    type: passive
+  pin_2:
+    number: '2'
+    name: Sleeve
+    type: passive
+  pin_3:
+    number: '3'
+    name: Sleeve_NC
+    type: passive
+dimensions_mm:
+  length: 11.2
+  width: 5.45
+  height: 10.4
+  body_width: 5
+  body_height: 7.2
+  contact_diameter: 1.3
+  opening: 4.3
+  axis_height: 4.5
+  pin_length: 3.2
+electrical:
+  contact_rating: 1 A at 24 V DC
+  contact_resistance_max_milliohm: 50
+  operation: Sleeve to switch normally closed, opens on plug insertion
+drawing_handoff:
+  package_reference: SOFNG DC-002-T13 1.3 mm centre pin with switch. Do not infer mating plug OD from the 4.3
+    entrance.
+  dimensions: Body 11.2 × 5 × 7.2, axis 4.5 above PCB. Tabs 1 × 0.3 extend 3.2 below board, lateral tab centre
+    offset 2.8 gives 5.45 span.
+  orientation: KiCad top mouth left with C toward +Y. Schematic A centre = 1, B sleeve = 2, C sleeve break
+    = 3. Align to source by rotating mouth toward +Y.
+  marking: No legible fixed marking on visible black mould in C55318107 photo, omit text.
+  model_reference: Parametric DC-002 with inset pin, bowed contact and stepped shell. Approximate face step,
+    metal relief, depth and pin tip from photo.
+  land_pattern: P.1 PCB layout rotated 180°. From mouth A 10.8, B 6.3, C 8.5, offset 2.8. Use 1.6 × 0.8 plated
+    slots, short axis and copper estimated for 1 × 0.3 tabs.
+  board_evidence: Rank 981 Adafruit MCP73871 solar CN1 DCIN. Legacy binary Eagle DCJACK_1.3MM_PTH, identity
+    unverified. PWR to N$10, GND and GNDBREAK tied GND. Original Ø1.3 at 10.9, 6.0, 8.3 with 2.8 offset.
+  assembly: Hold. Check plug engagement and polarity, maximum charger plus load current vs 1 A, edge clearance
+    and sample fit. Centre spacing differs 0.4 from original. Re-layout for slots if needed.

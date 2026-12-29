@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter
+taxonomy_5: vqfn_hr_12
+taxonomy_14: texas_instruments
+taxonomy_15: lmr33630brnxr
+name_readable_override: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous buck converter,
+  VQFN-HR-12
+manufacturer: Texas Instruments
+part_number_manufacturer: LMR33630BRNXR
+part_number_jlcpcb: C2071384
+product_url: https://www.ti.com/product/LMR33630
+datasheet_url: https://www.ti.com/lit/gpn/LMR33630
+datasheet_note: TI SNVSAN3F pp. 4–6, 31, 41 and 51–53. RNX 12-terminal package. B frequency inferred for board
+  from Table 9-4. TI marking and C2071384 confirm the catalogue order only.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+  machine_solder: Package_DFN_QFN:Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm
+pins:
+  pin_1:
+    number: '1'
+    name: PGND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: NC
+    type: passive
+  pin_4:
+    number: '4'
+    name: BOOT
+    type: passive
+  pin_5:
+    number: '5'
+    name: VCC
+    type: power_out
+  pin_6:
+    number: '6'
+    name: AGND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: FB
+    type: input
+  pin_8:
+    number: '8'
+    name: PG
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: EN
+    type: input
+  pin_10:
+    number: '10'
+    name: VIN
+    type: power_in
+  pin_11:
+    number: '11'
+    name: PGND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: SW
+    type: power_out
+dimensions_mm:
+  length: 2.0
+  width: 3.0
+  height: 0.9
+  maximum_height: 1.0
+  terminal_width: 0.25
+  terminal_length: 0.4
+  sw_terminal_width: 0.25
+  sw_terminal_length: 1.625
+electrical:
+  input_voltage: 3.8 to 36 V
+  output_voltage: 1 to 24 V adjustable, subject to duty cycle
+  output_current: 3 A maximum with thermal and ripple limits
+  switching_frequency: 1.4 MHz nominal
+  enable: Active high. Do not float.
+  power_good: Open drain, high when pulled up and output good
+  temperature: −40 to +125 °C
+drawing_handoff:
+  package_reference: TI RNX0012C VQFN-HR per pp. 51–53. Also check RNX0012B pp. 48–50 for actual lot.
+  dimensions: 2.00 × 3.00 ±0.10 mm, height 0.8–1.0. Terminals 0.25 × 0.40 nominal. SW 0.25 × 1.625. Mixed 0.65
+    and 0.50 pitch.
+  orientation: PGND 1 top left. Pad 12 long SW at top centre. Per Table 6-1 NC 3 is internally open but MUST
+    connect to SW 12 on PCB, so 3 is passive. AGND 6 joins system ground.
+  marking: 33630B per p. 41 and C2071384 upper line. Rotate clockwise with index upper left. Omit TI and production
+    codes.
+  model_reference: RNX0012C outline p. 51. C2071384 reverse confirms long switch contact and rounded ends.
+    Wall metal and index illustrative. No local STEP.
+  land_pattern: KiCad RNX0012C has 12 numbered pads despite VQFN-14 in filename. TI and KiCad 0.60 × 0.25,
+    switch 0.25 × 1.825 at Y −0.7875. Separate KiCad stencil 0.23 × 1.71. EAGLE switch 0.25 × 1.824 at −0.788,
+    full paste.
+  board_evidence: QwiicBus MidPoint COM-18000 U3 VREG-15445. 1/6/11 GND, 2/9/10 VREG_IN. C9 100 nF to SW from
+    BOOT. 3 and 12 SW to L2 2.2 µH. FB via 100 kΩ and 43 kΩ gives about 3.33 V. PG via R3 100 kΩ to VCC with
+    C5 1 µF.
+  assembly: Confirm frequency and pack. L2 agrees with B in TI Table 9-4 but board image and library do not
+    establish suffix. Verify loop, switching current, paste, clearance and dissipation. Keep 12 off ground.

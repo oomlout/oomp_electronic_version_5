@@ -1,0 +1,57 @@
+taxonomy_2: crystal
+taxonomy_3: '3215'
+taxonomy_4: surface_mount
+taxonomy_5: 2_pin
+taxonomy_6: 32_768_khz
+taxonomy_7: 7_pf
+taxonomy_8: 80000_ohm_esr
+taxonomy_14: abracon
+taxonomy_15: abs07aig_32_768khz_7_t
+name_readable_override: Abracon ABS07AIG-32.768KHZ-7-T 32.768 kHz 7 pF tuning-fork crystal
+manufacturer: Abracon
+part_number_manufacturer: ABS07AIG-32.768KHZ-7-T
+product_url: https://www.digikey.com/en/products/detail/abracon-llc/ABS07AIG-32-768KHZ-7-T/5817550
+datasheet_url: https://abracon.com/datasheets/ABS07AIG.pdf
+datasheet_note: Abracon ABS07AIG Rev J May 2023 pp. 1–2 specifications and 7 pF option, p. 3 outline and recommended
+  layout, p. 5 carrier. Exact order per board MPN and DigiKey 535-13350-1-ND.
+kicad:
+  symbol: Device:Crystal
+  machine_solder: OOMP_Custom:electronic_crystal_3215_surface_mount_2_pin_32_768_khz_7_pf_80000_ohm_esr_abracon_abs07aig_32_768khz_7_t
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 1.5
+  height: 0.9
+  maximum_height: 0.9
+  pad_length: 0.75
+electrical:
+  frequency: 32.768 kHz tuning fork
+  load_capacitance: 7 pF
+  esr: 80 kΩ maximum across full range, 70 kΩ up to +105 °C
+  drive_level: 0.1 µW typical, 0.5 µW maximum
+  tolerance: ±20 ppm at 25 °C
+  aging: ±3 ppm first year at 25 ±3 °C
+  operating_temperature: −40 to +125 °C
+drawing_handoff:
+  package_reference: ABS07AIG seam-sealed AEC-Q200 ceramic tuning fork, -7 load and T 3000 piece reel.
+  dimensions: 3.20 ±0.15 × 1.50 ±0.15 × 0.90 maximum mm. Bottom terminations 0.75 long, four 0.1 edge offsets
+    and C0.25 internal corner.
+  orientation: Nonpolar. Number the left terminal 1 and right 2 on the top view. No case pads.
+  marking: Representative DigiKey graphic reads ABS07AIG. Rev J does not specify a production legend. No text
+    pending exact evidence.
+  model_reference: Use p. 3 maximum envelope, dark body, gold end pads and silver lid per listing. Relief and
+    plating illustrative.
+  land_pattern: Custom 1.0 × 1.8 lands at ±1.275 with 1.55 clear gap. Source XTAL320X150X90 uses 1.0922 × 1.905
+    on 2.4384 centres.
+  board_evidence: SparkFun nRF9160 Thing Plus Y1 XTAL-13062. Pin 1 to U8.2, pin 2 to U8.1 of PCF85063ATL/1.
+    No discrete load capacitors. Exact MPN specifies 7 pF despite generic 12.5 pF default.
+  assembly: Check RTC 7 pF load selection, effective capacitance and startup over the intended temperature
+    range. Keep oscillator traces short.

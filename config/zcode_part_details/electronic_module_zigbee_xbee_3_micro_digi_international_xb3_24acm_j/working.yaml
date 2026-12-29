@@ -1,0 +1,183 @@
+taxonomy_2: module
+taxonomy_3: zigbee
+taxonomy_4: xbee_3_micro
+taxonomy_14: digi_international
+taxonomy_15: xb3_24acm_j
+name_readable_override: Digi XBee 3 Micro XB3-24ACM-J chip antenna radio module
+manufacturer: Digi International
+part_number_manufacturer: XB3-24ACM-J
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-xbee3-micro-chip-antenna.html
+datasheet_url: https://www.digi.com/resources/documentation/digidocs/pdfs/90001543.pdf
+datasheet_note: Digi 90001543 W pp. 25–26, 35, 42–44, 53–55, 79 and 98. Order printed on SparkFun WRL-15454
+  board. Shared XBee3 Thing Plus U1, one of two possible populations.
+kicad:
+  symbol: OOMP_Custom:electronic_module_zigbee_xbee_3_micro_digi_international_xb3_24acm_j
+  machine_solder: OOMP_Custom:electronic_module_zigbee_xbee_3_micro_digi_international_xb3_24acm_j
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VCC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: DOUT/DIO13
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: DIN/~{CONFIG}/DIO14
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: DIO12
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: ~{RESET}
+    type: input
+  pin_7:
+    number: '7'
+    name: RSSI_PWM/DIO10
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: PWM1/DIO11/SDA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: ~{DTR}/SLEEP_RQ/DIO8
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: ~{SPI_ATTN}/BOOTMODE/DIO19
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: SPI_CLK/DIO18
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: ~{SPI_SSEL}/DIO17
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: SPI_MOSI/DIO16
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: SPI_MISO/DIO15
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: Reserved
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: Reserved
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: Reserved
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: Reserved
+    type: no_connect
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+  pin_22:
+    number: '22'
+    name: Reserved
+    type: no_connect
+  pin_23:
+    number: '23'
+    name: DIO4
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: ~{CTS}/DIO7
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: ON/~{SLEEP}/DIO9
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: ASSOCIATE/DIO5
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: ~{RTS}/DIO6
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: AD3/DIO3
+    type: bidirectional
+  pin_29:
+    number: '29'
+    name: AD2/DIO2
+    type: bidirectional
+  pin_30:
+    number: '30'
+    name: AD1/DIO1/SCL
+    type: bidirectional
+  pin_31:
+    number: '31'
+    name: AD0/DIO0
+    type: bidirectional
+  pin_32:
+    number: '32'
+    name: GND
+    type: power_in
+  pin_33:
+    number: '33'
+    name: RF_UNUSED
+    type: no_connect
+  pin_34:
+    number: '34'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 13.5636
+  width: 19.304
+  height: 2.2098
+  lead_pitch: 1.24968
+  pcb_thickness: 0.7874
+  nominal_family_height: 2.413
+electrical:
+  supply_voltage: 2.1 to 3.6 V
+  band: 2.4 to 2.4835 GHz
+  power: 8 dBm maximum 802.15.4 at 3.3 V, non-PRO
+  temperature: −40 to +85 °C
+  interfaces: UART, SPI and configurable DIO. Verify I2C and commissioning functions with installed firmware.
+drawing_handoff:
+  package_reference: Micro chip antenna per p. 35. Exclude PRO, RF pad and larger SMT versions.
+  dimensions: 0.534 × 0.760 inch module, pitch 0.0492 inch. Shield stack 0.087 inch. Family envelope p.25 is
+    0.095 inch. Display follows shield stack with lower chip antenna.
+  orientation: Component side, antenna north and pin 1 on west at y −5.84708. P11 boot mode must not be low
+    at reset. P17–20 and 22 reserved. P33 RF pad unused.
+  marking: XB3-24ACM-J visible on WRL-15454 top view. Read with antenna to left. Retain order only, omit device
+    ID, certification marks, revision, matrix and serial.
+  model_reference: Mechanical drawing p. 35. Antenna and castellations approximate. Label rotates clockwise
+    from horizontal with antenna north.
+  land_pattern: P98 micro lands 0.057 × 0.033 inch. Rectangular EAGLE copper and centred 1.229 × 0.671 paste
+    approximation. Source left paste offset 0.071 mm outward. Review against Digi stencil advice.
+  board_evidence: SparkFun XBee3 Thing Plus U1 WRL-14444/14467. All 34 P$ centres agree within 0.00004 mm.
+    P2 3.3 V, P3/4 D13/14, P8/30 D11/D1, P13–16 SCK/D17/MOSI/MISO. P17–20, 22 and 33 open. WRL-15454 confirms
+    chip antenna variant.
+  assembly: Keep antenna at board edge. Outer-layer exclusion inside module only. Extend clearance on all layers
+    per pp. 53–55 and keep metal away. Keep underside RF test pads isolated. Check paste, serial recovery signals,
+    firmware and antenna option before fitting.

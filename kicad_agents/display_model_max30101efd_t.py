@@ -8,7 +8,7 @@ MATERIALS = {
     "ceramic": ("plastic", [.072, .074, .083], .38),
     "termination": ("metal", [.79, .61, .28], .24),
     "pin_indicator": ("metal", [.10, .052, .024], .22),
-    "lens": ("lens", [.069, .070, .080], .10),
+    "lens": ("lens", [.60, .63, .70], .05),
 }
 
 

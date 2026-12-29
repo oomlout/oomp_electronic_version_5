@@ -50,8 +50,28 @@ def pdf_info(path):
     return data, sha256(data).hexdigest(), pages
 
 
-def stage_pdf(stage, path, order, listing, url=None, reuse=None, root=ROOT):
+# Reviewed local files from the legacy 4UCON member catalogue. HTTP cannot
+# authenticate a download. Pin both recorded URLs and the inspected bytes.
+# This exception is for offline provenance only, never for network requests.
+_FOUR_UCON_PDFS = {
+    "19269": "95bfa1b6cc48974d930924323caa0cddd3c14d024f75022bc7b14709fd417956",
+    "12969": "c278b4132429c61ad322e423156a5a010e8bc3f8c5c22232ccf06b6f9fa89fef",
+    "10956": "23ca05fa836ef0eb4ac29869c912ac62157e7819d2a4593d3f77ccad0520867a",
+    "19646": "36195702e97d18ceeda7dd55a6837b1dd22443f47a6e08dce92ac71525a1f11b",
+}
+
+
+def _check_pdf_sources(order, listing, url, digest):
+    base = "http://www.4uconnector.com/online/"
+    if (order in _FOUR_UCON_PDFS and digest == _FOUR_UCON_PDFS[order]
+            and listing == base + "SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=" + order
+            and url == base + f"object/4udrawing/{order}.pdf"):
+        return
     _check_url(listing)
+    _check_url(url)
+
+
+def stage_pdf(stage, path, order, listing, url=None, reuse=None, root=ROOT):
     if not order.strip() or bool(url) == bool(reuse):
         raise ValueError("Supply an order and either a browser PDF URL or a prior capture record")
     data, digest, pages = pdf_info(path)
@@ -64,7 +84,7 @@ def stage_pdf(stage, path, order, listing, url=None, reuse=None, root=ROOT):
     else:
         meta = dict(source_url=url, acquisition_method="Codex in-app Browser",
                     captured_utc=timestamp(path), original_filename=path.name)
-    _check_url(meta["source_url"])
+    _check_pdf_sources(order, listing, meta["source_url"], digest)
     meta.update(listing=listing, heading=order, sha256=digest, pages=pages)
     create_files({stage / "datsheet.pdf": data, stage / "capture.json": encoded(meta)})
     return meta
@@ -77,8 +97,7 @@ def attach_pdf(stage, evidence, definition):
     raw = (stage / "capture.json").read_bytes()
     meta = json.loads(raw)
     data, digest, pages = pdf_info(stage / "datsheet.pdf")
-    for field in ("listing", "source_url"):
-        _check_url(meta[field])
+    _check_pdf_sources(meta["heading"], meta["listing"], meta["source_url"], digest)
     if (meta["sha256"], meta["pages"], meta["heading"], meta["source_url"], meta["listing"]) != (
             digest, pages, part["part_number_manufacturer"], part["datasheet_url"], part["product_url"]):
         raise ValueError("Review the staged PDF, order code and both source URLs against the definition")

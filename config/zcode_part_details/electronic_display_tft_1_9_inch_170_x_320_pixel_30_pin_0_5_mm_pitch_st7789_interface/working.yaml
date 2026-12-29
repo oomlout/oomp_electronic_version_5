@@ -1,0 +1,39 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_9_inch
+taxonomy_5: 170_x_320_pixel
+taxonomy_6: 30_pin
+taxonomy_7: 0_5_mm_pitch
+taxonomy_8: st7789_interface
+name_readable_override: 1.9 inch 170 × 320 TFT, ST7789 interface (board reference)
+procurement_notes: No manufacturer order verified. Find a panel drawing matching the entire flex, confirm 26–29,
+  LED current and fold. Do not order the socket or breakout as the glass.
+dimensions_mm:
+  contact_pitch: 0.5
+  contact_span: 14.5
+  estimated_length: 50
+  estimated_width: 26
+  estimated_thickness: 2.4
+  window_width: 23
+  window_length: 43
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 936, TFT1. See queue/601_1100/research.json.
+  dimensions: EAGLE layer 21 shows 26 × 50 and 23 × 43 window. Thickness, radii, flat tail projection 9 mm
+    and termination details estimated.
+  orientation: Contact 1 left, 30 right in board package coordinates. Bottom-contact socket. Verify fold and
+    exposed face before connection.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 936. Approximate display only.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 936 --pads. No production footprint assigned.
+  board_evidence: Adafruit RP2040 Tester Brains TFT1, TFT_1.9IN_170X320_30P_SS R90. C262671 is JUSHUO AFC01-S30FCA-00
+    bottom contact socket only. Browser listing and photo saved. Socket PDF failed to download. Adafruit 5394
+    comparison photo is an assembled breakout, its guide links a controller sheet only. No verified glass order.
+    Pads 0.28 × 1.25, 0.5 pitch, grounded tabs at X −8.92 and 9.42. Four cathode resistors R6–9.
+  assembly: Hold assembly. Find a panel drawing matching the entire flex, confirm 26–29, LED current and fold.
+    Do not order the socket or breakout as the glass.
+electrical:
+  controller: ST7789 interface per design. 170 × 320 pixels.
+  pinout: 1 GND, 2 VDD 3.3 V, 3 IM2 and 4 IM1 high, 5 RESET active low, 6 CS active low, 7 D/C, 8 WR, 9 RD
+    grounded, 10 SDI, 11–18 D0–7 grounded, 19 SDO, 20 LEDA 3.3 V, 21–24 LEDK1–4, 25 GND, 26–29 unassigned,
+    30 GND.

@@ -1,0 +1,135 @@
+taxonomy_2: display
+taxonomy_3: e_ink
+taxonomy_4: 2_7_inch
+taxonomy_5: 264_x_176_pixel
+taxonomy_6: tri_colour
+taxonomy_7: 24_pin
+taxonomy_8: 0_5_mm_pitch
+taxonomy_9: ek79686_interface
+name_readable_override: 2.7 inch tri-colour E-Ink EK79686 interface for Adafruit EYESPI (board reference)
+procurement_notes: No manufacturer order verified. Confirm bare panel order, tail face, pin 4 VGL/NC and high
+  voltage network, waveform and EK79686 driver before substitution.
+dimensions_mm:
+  width: 45.8
+  length: 69.3
+  estimated_thickness: 1.1
+  contact_pitch: 0.5
+  contact_span: 11.5
+  window_width: 38.192
+  window_length: 58.288
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 974, EINK1. See queue/601_1100/research.json.
+  dimensions: Board layer 21 45.8 × 69.3. Layer 51 window 38.192 × 58.288. Estimate 1.1 thickness, 10 free
+    tail, 12.9 tongue. Glass border and fold approximate.
+  orientation: EINK1 MR90. Package pin 1 x +5.75 through 24 x −5.75. 24 contact 0.5 pitch flex folds behind
+    glass. Blank display, photo content is programmable.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 974. Approximate display only.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 974 --pads. No production footprint assigned.
+  board_evidence: Adafruit 4098 breakout product revision 2023-03-28 and 4098-05 photo identify EK79686 with
+    EYESPI replacing IL91874. Linked IL91874 sheet covers old version only. No panel order evidenced. C911127
+    GDEW027C44 lacks matching controller evidence. Board pads 0.275 × 1.25 for socket, two 3 × 2 anchors.
+  assembly: Hold assembly. Confirm bare panel order, tail face, pin 4 VGL/NC and high voltage network, waveform
+    and EK79686 driver before substitution.
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: passive
+  pin_2:
+    number: '2'
+    name: GDR
+    type: passive
+  pin_3:
+    number: '3'
+    name: RESE
+    type: passive
+  pin_4:
+    number: '4'
+    name: VGL/NC
+    type: passive
+  pin_5:
+    number: '5'
+    name: VSH2
+    type: passive
+  pin_6:
+    number: '6'
+    name: TSCL
+    type: passive
+  pin_7:
+    number: '7'
+    name: TSDA
+    type: passive
+  pin_8:
+    number: '8'
+    name: BSI
+    type: passive
+  pin_9:
+    number: '9'
+    name: BUSY
+    type: passive
+  pin_10:
+    number: '10'
+    name: RES#
+    type: passive
+  pin_11:
+    number: '11'
+    name: D/C#
+    type: passive
+  pin_12:
+    number: '12'
+    name: CS#
+    type: passive
+  pin_13:
+    number: '13'
+    name: SCK
+    type: passive
+  pin_14:
+    number: '14'
+    name: SDIO
+    type: passive
+  pin_15:
+    number: '15'
+    name: VDDIO
+    type: passive
+  pin_16:
+    number: '16'
+    name: VCI
+    type: passive
+  pin_17:
+    number: '17'
+    name: VSS
+    type: passive
+  pin_18:
+    number: '18'
+    name: VDD
+    type: passive
+  pin_19:
+    number: '19'
+    name: VPP
+    type: passive
+  pin_20:
+    number: '20'
+    name: VSH1
+    type: passive
+  pin_21:
+    number: '21'
+    name: VGH
+    type: passive
+  pin_22:
+    number: '22'
+    name: VSL
+    type: passive
+  pin_23:
+    number: '23'
+    name: VGL
+    type: passive
+  pin_24:
+    number: '24'
+    name: VCOM
+    type: passive
+electrical:
+  display: 264 × 176 black, red, white
+  interface: Board assignments. 8 and 17 grounded. 15 and 16 3.3V. 1,6,7 open. 2 Q5 gate, 3 source and sense.
+    9 BUSY, 10–14 SPI and control. Boost and storage capacitors on 4,5,18–24.

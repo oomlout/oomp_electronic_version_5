@@ -1,0 +1,52 @@
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_323
+taxonomy_14: toshiba
+taxonomy_15: cus08f30_h3f
+name_readable_override: Toshiba CUS08F30,H3F 30 V 800 mA USC Schottky diode
+manufacturer: Toshiba
+part_number_manufacturer: CUS08F30,H3F
+part_number_jlcpcb: C150183
+product_url: https://www.lcsc.com/product-detail/C150183.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/d7aa142ba93e4e75bdf2df5848aab3aa.pdf?productCode=C150183
+datasheet_note: Toshiba CUS08F30 Rev. 5.0 dated 2014-04-14, pp. 1–2 and 4. H3F suffix and package photograph
+  per LCSC C150183.
+kicad:
+  symbol: Device:D_Schottky
+  machine_solder: OOMP_Custom:electronic_diode_schottky_sod_323_toshiba_cus08f30_h3f
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 1.7
+  width: 1.25
+  height: 0.9
+  overall_length: 2.5
+electrical:
+  reverse_voltage: 30 V
+  average_forward_current: 800 mA under p. 1 board and pad conditions
+  nonrepetitive_peak: 5 A for 10 ms
+  forward_voltage: 0.22 V typical at 10 mA, 0.28 V typical at 100 mA, 0.40 V typical and 0.45 V maximum at
+    800 mA
+  reverse_leakage: 50 µA maximum at 30 V and 25 °C
+  capacitance: 170 pF typical at 0 V and 1 MHz
+  junction_temperature_max_c: 125
+drawing_handoff:
+  package_reference: USC, SC-76 or SOD-323. Toshiba p. 1 pinout and p. 4 mechanical drawing.
+  dimensions: 1.70 × 1.25 × 0.9 nominal with 2.5 ±0.2 over leads, 0.3 wide and 0.15 thick nominal.
+  orientation: Reading view with band at left. 1 K cathode on left, 2 A anode right.
+  marking: Figure 6.1 p. 2 and LCSC C150183 front agree on HQ and left cathode band. Omit extra dot and 504
+    on photographed unit, permanence unverified.
+  model_reference: KiCad SOD-323 at 0.9 mm height, same USC dimensions as CUS520. Lead bends approximate.
+  land_pattern: Toshiba p. 2 figure 8.1 and Roshamglo use 0.80 × 0.90 mm copper on 2.30 centres. Stock SOD-323
+    uses smaller pads at 2.10. Rotate to match cathode.
+  board_evidence: SparkFun Roshamglo D4 DIO-13570 specifies CUS08F30. C at +1.15 to VIN, USB 5V and AP2112
+    input. A at −1.15 to N$3 from battery switch S2. Map C to 1 and A to 2.
+  assembly: Board label 800mA/220mV combines different conditions. Use 450 mV maximum at 800 mA. Verify thermal
+    derating as Toshiba used 2 × 2 mm test lands, and battery backfeed leakage with USB attached.

@@ -1,0 +1,58 @@
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 7_7_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 22_micro_farad
+taxonomy_7: 63_volt
+taxonomy_14: panasonic
+taxonomy_15: eeefk1j220xp
+name_readable_override: Panasonic EEEFK1J220XP 22 µF 63 V FK series D8 case surface mount aluminum electrolytic
+  capacitor
+manufacturer: Panasonic
+part_number_manufacturer: EEEFK1J220XP
+product_url: https://www.lcsc.com/product-detail/C344075.html
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+datasheet_note: Panasonic FK type V pp. 47 and 49. Exact order EEEFK1J220XP. Ripple at 105 °C.
+part_number_jlcpcb: C344075
+kicad:
+  symbol: Device:C_Polarized
+  machine_solder: Capacitor_SMD:CP_Elec_6.3x7.7
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive
+dimensions_mm:
+  diameter: 6.3
+  height: 7.7
+  base_length: 6.6
+  base_width: 6.6
+  terminal_span_max: 7.8
+  lead_width: 0.65
+  terminal_gap: 1.8
+electrical:
+  capacitance: 22 µF ±20% at 120 Hz and 20 °C
+  voltage: 63 V DC
+  ripple_current: 120 mA RMS at 100 kHz and 105 °C, 90 mA at 120 Hz with 0.75 factor
+  impedance: 1.20 Ω at 100 kHz and 20 °C. No separate ESR specification.
+  dissipation_factor: 0.08 at 120 Hz and 20 °C
+  temperature: −55 to +105 °C
+  endurance: 2000 hours at 105 °C
+drawing_handoff:
+  package_reference: Panasonic FK type V, D8 case, reflow group (1). D8 preserves D base but taller. EEEFK1J220P
+    is 8 mm and does not fit.
+  dimensions: Can Ø6.3 ±0.5, height 7.7 ±0.3, base 6.6 ±0.2 square, span 7.8 max.
+  orientation: KiCad 1 positive left at chamfers, 2 negative right. Rotate text 180° with the negative sector.
+  marking: C344075 photo and Panasonic p. 47. Black 22 above J FK with lead-free dot, negative sector left
+    when reading. Omit variable third line.
+  model_reference: KiCad CP_Elec_6.3x7.7 STEP at native size. Dark negative sector and flat metal top.
+  land_pattern: KiCad pads 3.5 × 1.6 on 5.4 mm centres. EAGLE PANASONIC_D pads 3.556 × 1.40 on 5.308 mm centres,
+    positive at right in package coordinates.
+  board_evidence: Rank 954. Adafruit DRV8871 C2 22 µF/63 V from VMOTOR (+) to GND. Positive right before rotation.
+    FK selected, original unknown.
+  assembly: Check 8.0 mm height including tolerance, case clearance, regeneration transients, ripple heating
+    and polarity before assembly.

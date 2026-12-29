@@ -1,0 +1,128 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: dual_h_bridge_motor
+taxonomy_5: powerso_20
+taxonomy_14: stmicroelectronics
+taxonomy_15: l298p
+name_readable_override: ST L298P dual full-bridge motor driver, PowerSO20
+manufacturer: STMicroelectronics
+part_number_manufacturer: L298P
+product_url: https://www.sparkfun.com/sparkfun-ardumoto-motor-driver-shield.html
+datasheet_url: https://cdn.sparkfun.com/assets/7/1/d/6/c/Full-Bridge_Motor_Driver_Dual_-_L298N.pdf
+datasheet_note: ST L298 January 2000 pp. 1–3, 12. L298P per ordering table and SparkFun DEV-14129 component
+  photo, not through-hole L298N despite PDF filename.
+kicad:
+  symbol: Driver_Motor:L298P
+  machine_solder: Package_SO:HSOP-20-1EP_11.0x15.9mm_P1.27mm_SlugDown
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SENSE_A
+    type: passive
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: OUT1
+    type: output
+  pin_5:
+    number: '5'
+    name: OUT2
+    type: output
+  pin_6:
+    number: '6'
+    name: Vs
+    type: power_in
+  pin_7:
+    number: '7'
+    name: IN1
+    type: input
+  pin_8:
+    number: '8'
+    name: EnA
+    type: input
+  pin_9:
+    number: '9'
+    name: IN2
+    type: input
+  pin_10:
+    number: '10'
+    name: GND
+    type: power_in
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: Vss
+    type: power_in
+  pin_13:
+    number: '13'
+    name: IN3
+    type: input
+  pin_14:
+    number: '14'
+    name: EnB
+    type: input
+  pin_15:
+    number: '15'
+    name: IN4
+    type: input
+  pin_16:
+    number: '16'
+    name: OUT3
+    type: output
+  pin_17:
+    number: '17'
+    name: OUT4
+    type: output
+  pin_18:
+    number: '18'
+    name: NC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: SENSE_B
+    type: passive
+  pin_20:
+    number: '20'
+    name: GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: PAD
+    type: power_in
+dimensions_mm:
+  length: 14.2
+  width: 15.9
+  height: 3.6
+  body_width: 11.0
+  body_length: 15.9
+  pitch: 1.27
+electrical:
+  motor_supply: VIH + 2.5 V to 46 V
+  logic_supply: 4.5–7 V, nominal 5 V
+  current: 2 A DC maximum per bridge subject to dissipation
+  bypass: 100 nF non-inductive at each of Vs and Vss
+  protection: Overtemperature protection. External flyback diodes required for inductive loads.
+drawing_handoff:
+  package_reference: PowerSO20 slug down, MO-166. ST p. 12.
+  dimensions: 14.2 × 15.9 mm overall nominal, 11 mm moulded body width, 3.6 mm maximum height.
+  orientation: Rotate drawing clockwise to place chamfer and GND pin 1 top left, pad 21 beneath.
+  marking: DEV-14129 photo shows ST above L298P toward far side from pin 1 row. Read clockwise with pin 1 upper
+    left. Plain lettering only, no trace codes.
+  model_reference: Custom PowerSO20 drawing with end reliefs, mould marks and bent leads. Estimated bend profile
+    and notch depth. 36-pin slug-up STEP unsuitable.
+  land_pattern: KiCad ±6.85 centres vs ±6.731 on source, 1.7 × 0.7 lands vs 1.651 × 0.635. Large connected
+    21 land extends beyond smaller source PAD. Review GND copper and stencil coverage.
+  board_evidence: Ardumoto IC-09133 U2, pad 21 is source PAD on GND. VS VIN, VSS VCCIO, SENA/B via JP9/10,
+    external clamp diodes.
+  assembly: Check VCCIO is at least 4.5 V, current sense returns, thermal vias and clearance around extended
+    slug before layout release.

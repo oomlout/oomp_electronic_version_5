@@ -1,0 +1,70 @@
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_14: molex
+taxonomy_15: '105017_0001'
+name_readable_override: Molex 105017-0001 right-angle Micro-B USB receptacle
+manufacturer: Molex
+part_number_manufacturer: '1050170001'
+product_url: https://www.lcsc.com/product-detail/C136000.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/40af9a72f2575f943990d908e23172df.pdf?productCode=C136000
+datasheet_note: SD-105017-001 sheet 1 of 2, 105017-0001 (1050170001). Sheet 2 is a different order. See PS-105017-001
+  for electrical limits.
+part_number_jlcpcb: C136000
+kicad:
+  symbol: Connector:USB_B_Micro
+  machine_solder: Connector_USB:USB_Micro-B_Molex-105017-0001
+pins:
+  pin_1:
+    number: '1'
+    name: VBUS
+    type: power_out
+  pin_2:
+    number: '2'
+    name: D-
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: D+
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: ID
+    type: passive
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_out
+  pin_SH:
+    number: SH
+    name: Shield
+    type: passive
+dimensions_mm:
+  length: 8
+  width: 5.4
+  height: 3.25
+  contact_pitch: 0.65
+  shell_width: 7.5
+  shell_depth: 5
+  body_height: 2.45
+electrical:
+  interface: USB Micro-B, five contacts and common shield
+  finish: Gold flash over PdNi contact, gold flash tail, nickel underplate. Matte tin over nickel stainless
+    shell.
+  insulator: Black LCP UL94V-0
+drawing_handoff:
+  package_reference: Molex Micro USB bottom mount receptacle B type. SD-105017-001 E p1.
+  dimensions: 7.5 ±0.2 × 5 ±0.2, 8 overall reference width and 0.4 front lip. Height 2.45 ±0.15, stakes 0.6
+    ±0.13 below and mouth about 2.9 overall.
+  orientation: Top view interface at +Y, 1 VBUS on left, 5 GND right. Micro-B only. Expose ID separately.
+  marking: C136000 shell photo shows two variable numeric rows near rear. No fixed legend verified.
+  model_reference: KiCad references absent STEP. Parametric approximation of 0.3 shell, shoulders, formed latches,
+    flare and contact tongue. Estimate stake curves, lip height and rear insulator.
+  land_pattern: KiCad matches PDF row 0.4 × 1.35 at 0.65, SH rear Ø0.85 at ±2.5, front 0.60 × 1.30 plated slots
+    ±3.5 and support lands. Edge 1.45 forward of front stakes. Interface 0.70 beyond edge.
+  board_evidence: Rank 951 PicoDVI J1 board file only. 1 VBUS, 2 /USB_D-, 3 /USB_D+, 4 Net-(J1-Pad4), 5 GND.
+    All eight pad 6 entries map to SH GND. Original USB_OTG value, exact footprint. No schematic supplied.
+  assembly: Confirm ID net isolation, shell grounding, 0.7 overhang and connector orientation on the assembled
+    board. Check current limits before loading.

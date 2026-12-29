@@ -1,0 +1,56 @@
+taxonomy_2: inductor
+taxonomy_3: 13_mm_x_13_mm
+taxonomy_4: 27_micro_henry
+taxonomy_14: bourns
+taxonomy_15: sdr1307_270ml
+name_readable_override: Bourns SDR1307-270ML 27 µH unshielded drum power inductor, 13 mm
+manufacturer: Bourns
+part_number_manufacturer: SDR1307-270ML
+part_number_jlcpcb: C3221074
+product_url: https://www.lcsc.com/product-detail/C3221074.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/cfa549bd7d004b42aa88f48e2f5f84cd.pdf?productCode=C3221074
+datasheet_note: Bourns SDR1307 rev 03/18 p. 1, exact 270ML row. SparkFun SDR13-7-270ML variant, INDUCTOR_SDR1307
+  footprint and 27 µH value. C3221074 shows both faces.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_13_mm_x_13_mm_27_micro_henry_bourns_sdr1307_270ml
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 13.0
+  width: 13.0
+  diameter: 13.0
+  maximum_diameter: 13.5
+  height: 7.0
+  maximum_height: 7.3
+  land_gap: 4.5
+electrical:
+  inductance: 27 µH ±20% at 100 kHz
+  dc_resistance: 60 mΩ maximum
+  rated_current: 3.3 A RMS maximum for 40 °C maximum rise
+  saturation_current: 5.5 A typical at 10% inductance drop
+  self_resonance: 11 MHz minimum
+  temperature: −40 to +125 °C including self-heating
+drawing_handoff:
+  package_reference: Bourns SDR1307 nonpolar ferrite drum with enamelled copper and Ag/Ni/Sn terminals, p.
+    1.
+  dimensions: Use dimensioned 13 ±0.5 diameter and 7 ±0.3 height. Allow 13.5 despite 13 maximum in features.
+    Underside channel width 5 ref.
+  orientation: Assign 1 to top land in KiCad top view. Nonpolar. Display value horizontal between side notches
+    with dot to left.
+  marking: Dot and 270 directly visible on C3221074. The typical 101 on p. 1 is another value.
+  model_reference: P. 1 and exact front and back photos. Turn count, finish, notch radii, edge bevels, lettering
+    and angular relation to bottom contacts illustrative.
+  land_pattern: Bourns p. 1 reference 14 × 14 overall and 4.50 gap yield two 14 × 4.75 lands centred at ±4.625.
+    Use square outer corners as on source board. Terminal gap in package drawing is 5 ref.
+  board_evidence: SparkFun Stepoko L1 NDUC-12529 R270. P$1 to LM25011 U4 switch pin 9, D17 cathode and C7.
+    P$2 to 5V. Original centres ±4.6 with 14 × 4.75 lands yield 4.45 gap.
+  assembly: Check corner and paste coverage, 7.3 mm clearance, heating, peak switch current and coupling to
+    the unshielded winding.

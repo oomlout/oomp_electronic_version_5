@@ -1,0 +1,88 @@
+taxonomy_2: module
+taxonomy_3: sensor
+taxonomy_4: air_velocity
+taxonomy_14: renesas
+taxonomy_15: fs3000_1005
+name_readable_override: Renesas FS3000-1005 0–7.23 m/s I²C air velocity module
+manufacturer: Renesas
+part_number_manufacturer: FS3000-1005
+product_url: https://www.sparkfun.com/renesas-fs3000-1005-air-velocity-module-smd.html
+datasheet_url: https://cdn.sparkfun.com/assets/c/9/f/8/3/REN_FS3000_DST_20220531.pdf
+datasheet_note: Renesas R36DS0009EU0100 pp. 3–6, 8, 11–12. Exact low-range build SEN-18377 per SparkFun upstream
+  README. Same board also supports SEN-18768. SparkFun bare module SEN-29758.
+kicad:
+  symbol: OOMP_Custom:electronic_module_sensor_air_velocity_renesas_fs3000_1005
+  machine_solder: OOMP_Custom:electronic_module_sensor_air_velocity_renesas_fs3000_1005
+pins:
+  pin_1:
+    number: '1'
+    name: VREG
+    type: input
+  pin_2:
+    number: '2'
+    name: VIN
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SCL
+    type: input
+  pin_8:
+    number: '8'
+    name: TP1
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: TP2
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: VCM
+    type: output
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+dimensions_mm:
+  length: 9.0
+  width: 8.0
+  height: 4.0
+  pitch: 1.27
+  opening_width: 6.0
+electrical:
+  supply: Regulated 3.3 V
+  interface: I²C 0x28, 100/400 kHz
+  range: 0–7.23 m/s, 409–3686 counts, 12 bit
+  temperature: −20 to 85 °C
+drawing_handoff:
+  package_reference: Surface mount module with two open ends and ten signal lands plus two mechanical lands.
+  dimensions: 9 × 8 × 4 overall, 7.8 × 8 × 1.6 substrate. 7.6 cover depth.
+  orientation: Pin 1 top left. Flow from 1/10 edge toward 5/6 edge following triangle.
+  marking: SparkFun SEN-29758 photo, p. 11 index. Down triangle followed by 1005 above central dimple. Omit
+    lower numeric code.
+  model_reference: Based on p. 11 with estimated wall thickness, dimple and simplified internal duct and sensor.
+  land_pattern: SparkFun rectangular end lands 2 × 1.59 instead of p. 11 rounded inner corners. Keep these
+    electrically isolated as 11/12. Pitch 1.27 and 2.1 long ground match.
+  board_evidence: SparkFun U1 IC-16078 uses C3 between 8 and 9, C4 to VCM and C2 on VREG. Both 1005 and 1015
+    legends exist on PCB.
+  assembly: Hold for confirmation of SEN-18377 vs SEN-18768 and firmware transfer curve. Check end pad paste,
+    capacitor values, direction and duct clearance.

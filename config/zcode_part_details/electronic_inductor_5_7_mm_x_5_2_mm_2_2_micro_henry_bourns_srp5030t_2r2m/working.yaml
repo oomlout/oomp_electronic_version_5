@@ -1,0 +1,49 @@
+taxonomy_2: inductor
+taxonomy_3: 5_7_mm_x_5_2_mm
+taxonomy_4: 2_2_micro_henry
+taxonomy_14: bourns
+taxonomy_15: srp5030t_2r2m
+name_readable_override: Bourns SRP5030T-2R2M 2.2 µH 5.5 A shielded power inductor
+manufacturer: Bourns
+part_number_manufacturer: SRP5030T-2R2M
+part_number_jlcpcb: C1329375
+product_url: https://www.lcsc.com/product-detail/C1329375.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/944cd579a15d7dc0beb5896721112005.pdf?productCode=C1329375
+datasheet_note: Bourns SRP5030T p. 1, -2R2M row and dimensions. 35 mΩ max overrides LCSC 5.5 mΩ listing. SparkFun
+  schematic library gives 205 mΩ, identity inferred from footprint and other specifications.
+kicad:
+  symbol: Device:L
+  machine_solder: Inductor_SMD:L_Bourns_SRP5030T
+pins:
+  pin_1:
+    number: '1'
+    name: '~'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '~'
+    type: passive
+dimensions_mm:
+  length: 5.7
+  width: 5.2
+  height: 2.8
+  terminal_width: 1.5
+  terminal_length: 1.1
+electrical:
+  inductance: 2.2 µH ±20% at 100 kHz, 1 V
+  rms_current: 5.5 A at 40 °C typical rise
+  saturation_current: 9 A at 20% typical inductance loss
+  dcr: 35 mΩ maximum
+  operating_temperature: −40 to +125 °C including rise
+drawing_handoff:
+  package_reference: Bourns SRP5030T p. 1 shielded iron powder core with tin terminations.
+  dimensions: 5.7 ±0.3 over ends, width 5.2 ±0.2, height 2.8 ±0.2. Terminal 1.1 ±0.3 × 1.5 ±0.2.
+  orientation: Nonpolar. Terminal 1 on left in plan, 2 on right.
+  marking: 2R2 first line on both C1329375 and COM-18000 photos. Omit variable YYWW below.
+  model_reference: Grey moulded block, softened edges, recessed side tabs with narrow centre return and dark
+    value code.
+  land_pattern: Official KiCad lands 2 × 1.8 centred X ±2.25 match 6.5 outer and 2.5 inner spans on drawing.
+    Board has square corners.
+  board_evidence: QwiicBus MidPoint COM-18000 L2 NDUC-15453. P$1 SW to P$2 3.3V. 2R2 and date line visible.
+    Bourns, 5.5 A, case and pads agree. Library 205 mΩ conflicts. Original order unconfirmed.
+  assembly: Check actual BOM, peak ripple, heating and LMR33630 stability before substitution.

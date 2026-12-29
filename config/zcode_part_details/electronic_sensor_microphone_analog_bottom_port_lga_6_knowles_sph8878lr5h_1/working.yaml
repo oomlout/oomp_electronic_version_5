@@ -1,0 +1,72 @@
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: analog_bottom_port
+taxonomy_5: lga_6
+taxonomy_14: knowles
+taxonomy_15: sph8878lr5h_1
+name_readable_override: Knowles SPH8878LR5H-1 analog differential MEMS microphone, bottom port, LGA-6
+manufacturer: Knowles
+part_number_manufacturer: SPH8878LR5H-1
+product_url: https://www.sparkfun.com/sparkfun-analog-mems-microphone-breakout-sph8878lr5h-1.html
+datasheet_url: https://cdn.sparkfun.com/assets/0/5/8/b/1/SPH8878LR5H-1_Lovato_DS.pdf
+datasheet_note: Knowles SPH8878LR5H-1 Lovato rev A pp. 2–3, 6–7 via SparkFun BOB-19389. Photo shows metal lid.
+  Reel suffix -6 on p. 7 is separate from model.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1
+  machine_solder: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1
+pins:
+  pin_1:
+    number: '1'
+    name: OUT+
+    type: output
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: OUT-
+    type: output
+dimensions_mm:
+  length: 2.65
+  width: 3.5
+  height: 1.26
+  body_tolerance: 0.1
+  acoustic_port_diameter: 0.325
+  substrate_thickness: 0.25
+  pcb_sound_hole_diameter: 0.7
+electrical:
+  supply: Normal 2.3 to 3.6 V, low power 1.6 to 1.9 V
+  current: 250 µA typical at 2.75 V and 100 µA at 1.8 V
+  sensitivity: −38 dBV/Pa differential, −44 dBV/Pa single ended at 1 kHz
+  snr: 67 dBA typical in normal mode
+  output: Analog differential or single ended. AC couple with load ≥10 kΩ.
+drawing_handoff:
+  package_reference: Knowles Lovato LGA-6, analog bottom port. Use p. 6 land pattern in top view, not mirrored
+    underside.
+  dimensions: X 2.65, Y 3.50, H 1.26, each ±0.10. Port Ø0.325 ±0.05 centred 1.04 from lower edge. Substrate
+    0.25 thick.
+  orientation: Pin 1 OUT+ upper left, 5 VDD upper right, 6 OUT− between them. Ground 2, 4 and acoustic ring
+    3.
+  marking: Page 7 shows date, internal code, factory and job matrix. Omit traceability content. Pin-one indicator
+    only, approximate.
+  model_reference: Use p. 6 cap 2.432 × 3.282 and BOB-19389 photo for warm metal finish. Fillets, metallization
+    thickness and indicator stylised.
+  land_pattern: Port at 0,+0.71. Page 6 ring OD 1.625 ID 1.025, four paste sectors with 0.20 gaps. Ø0.70 NPTH
+    selected within 0.6–1.0. Pad 1 at −0.8175,−1.345 from example lands.
+  board_evidence: SparkFun breakout U3 IC-16576. Original origin at PCB port with Ø0.9 drill. 1 via C1 4.7
+    µF to amplifier path, 2/3/4 grounded, 5 VCC with C4 100 nF, 6 to OUT− test point. ±0.818 original columns.
+  assembly: Check annular clearance and stencil with fabricator. Keep port open, align enclosure and gasket.
+    Verify supply for microphone and amplifier separately. Do not wash or expose port to pressure.

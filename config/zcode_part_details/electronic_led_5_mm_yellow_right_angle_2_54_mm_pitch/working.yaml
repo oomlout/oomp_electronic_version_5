@@ -1,0 +1,46 @@
+taxonomy_2: led
+taxonomy_3: 5_mm
+taxonomy_4: yellow
+taxonomy_5: right_angle
+taxonomy_6: 2_54_mm_pitch
+name_readable_override: 5 mm yellow right-angle indicator (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order verified. Verify lead diagonal
+  and plating allowance for 0.60 mm drill. Exclude 0.50 mm square leads.
+dimensions_mm:
+  contact_pitch: 2.54
+  board_drill: 0.6
+  land_diameter: 1.2
+  estimated_width: 6.1
+  estimated_length: 9.02
+  estimated_lens_diameter: 4.83
+kicad:
+  symbol: Device:LED
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 734, D2. See queue/601_1100/research.json
+    and queue/board_references.md.
+  dimensions: Board pitch, drill and land measured. Approximate the housing and lens with the 550 series outline
+    only. Lead diameter illustrative.
+  orientation: RedBoard Edge D2 DIO-13843. Lens toward +Y. Pin 1 cathode at +1.27, pin 2 anode at -1.27.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 734. Approximate illustration only.
+  land_pattern: See ranked_intake --batch 601_1100 734 --pads for original board lands. No production footprint
+    assigned.
+  board_evidence: RedBoard Edge legacy_kicad/RedBoard_Edge.sch F4 D2 yellow DIO-13843 RXI, D3 green DIO-13847
+    TXO, D4 red DIO-13844 GND, D5 blue DIO-13890 GND. All K1 at +1.27, A2 at −1.27, lens towards +Y. Board
+    drills 0.60 mm, 1.2 lands. Dialight 550-xx07 p.1 matches cathode side, 6.1 × 9.02 body, 5.21 setback and
+    4.83 lens but specifies 1.02 or 1.22 holes, no blue option shown. Rank 675 green alternate WP1503CB/GD
+    0.50 square leads have 0.707 diagonal and cannot fit. Need BOM/production drill file or independent redesign
+    approval. Split by all four colours. See evidence/734/excluded/drawing.pdf.
+  assembly: Hold assembly. Verify lead diagonal and plating allowance for 0.60 mm drill. Exclude 0.50 mm square
+    leads.
+pins:
+  pin_1:
+    number: '1'
+    name: K
+    type: passive
+  pin_2:
+    number: '2'
+    name: A
+    type: passive
+electrical:
+  colour: yellow

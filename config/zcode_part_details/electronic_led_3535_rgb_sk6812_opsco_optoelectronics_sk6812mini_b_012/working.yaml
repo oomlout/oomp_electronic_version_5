@@ -1,0 +1,59 @@
+taxonomy_2: led
+taxonomy_3: '3535'
+taxonomy_4: rgb
+taxonomy_5: sk6812
+taxonomy_14: opsco_optoelectronics
+taxonomy_15: sk6812mini_b_012
+name_readable_override: OPSCO SK6812MINI-B-012 black-face 12 mA addressable RGB LED, 3.7 × 3.5 mm
+manufacturer: OPSCO Optoelectronics
+part_number_manufacturer: SK6812MINI-B-012
+part_number_jlcpcb: C5183448
+product_url: https://www.lcsc.com/product-detail/C5183448.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/548befcadb2d78c7835f9363d2f11b5b.pdf?productCode=C5183448
+datasheet_note: OPSCO SK6812MINI-B-012 B/1 pp. 4–9, LCSC C5183448 and exact Adafruit MPN. MINI-B is a top-emitting
+  part. MINI-E has external leads and WS2812B-Mini is a different order.
+kicad:
+  symbol: OOMP_Custom:electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012
+  machine_solder: OOMP_Custom:electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012
+pins:
+  pin_1:
+    number: '1'
+    name: DIN
+    type: input
+  pin_2:
+    number: '2'
+    name: VDD
+    type: power_in
+  pin_3:
+    number: '3'
+    name: DOUT
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 3.7
+  width: 3.5
+  height: 1.1
+  maximum_height: 1.2
+electrical:
+  supply_voltage: 3.7 to 5.5 V, 5 V typical
+  input: At 5 V, VIH ≥0.65 VDD and VIL ≤0.30 VDD
+  led_current: 12 mA typical per channel at VDD 5 V and VDS 1 V
+  temperature: −40 to +80 °C
+  protocol: 800 kbit/s, 24-bit GRB high bit first, low reset >200 µs
+drawing_handoff:
+  package_reference: OPSCO B/1 SAP 10201T6812A35009A0 pp. 4–5. Black PPA surface.
+  dimensions: 3.70 × 3.50 × 1.10, general tolerance ±0.10. Asymmetric underside terminals.
+  orientation: Top view p. 4, clipped black corner at bottom right 1 DIN. Upper right 2 VDD, upper left 3 DOUT,
+    lower left 4 GND.
+  marking: Black rim with chamfer beside DIN. No legend visible on top or underside in exact C5183448 photographs.
+  model_reference: Outline p. 4 and both photos. Lens finish, recessed dice, chamfer size and terminal contours
+    illustrative.
+  land_pattern: P. 5 top view 4.30 × 2.60 array. Upper pads 1.50 × 1.30 and 2.20 × 1.20. Lower pads 2.40 ×
+    0.80 and 1.30 × 0.90. Horizontal split 0.60. Vertical separation per side 0.50.
+  board_evidence: Adafruit Newxie Nine LED1 C5183448. Rotate 180° from datasheet top view for source. 1 NEOPIXEL,
+    2 3.3V, 3 open and 4 GND. Source has different full-pad widths and 0.85 heights.
+  assembly: Source 3.3 V is below the 3.7 V minimum. Do not assume guaranteed operation. Review supply, data
+    thresholds, local bypass and protection resistors. Check actual placement rotation before assembly.

@@ -1,7 +1,8 @@
-from mcp_server.cad import assets
+from mcp_server.cad import manifest_assets, public_assets
 from mcp_server.catalog import Identifier, catalog
 
 
 def working(identifier: Identifier) -> dict:
-    """Check KiCad references against the current local manifest. Inspect issues before using assets."""
-    return assets(catalog(), identifier)
+    """Return OOMP footprint references, the symbol and local exports. Inspect issues before use."""
+    db = catalog()
+    return public_assets(db, manifest_assets(db, identifier))
