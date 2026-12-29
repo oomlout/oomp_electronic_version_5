@@ -1,0 +1,67 @@
+taxonomy_2: led
+taxonomy_3: plcc_4
+taxonomy_4: rgb
+taxonomy_5: common_anode
+taxonomy_14: everlight
+taxonomy_15: 67_23_r6ghbhc_b01_2t
+name_readable_override: Everlight 67-23/R6GHBHC-B01/2T PLCC-4 common-anode RGB LED
+manufacturer: Everlight
+part_number_manufacturer: 67-23/R6GHBHC-B01/2T
+part_number_jlcpcb: C264607
+product_url: https://www.tme.eu/rs/en/details/6723_r6ghbhcb01_2t/smd-colour-leds/everlight/67-23-r6ghbhc-b01-2t/
+datasheet_url: https://www.tme.eu/Document/b7651ec451e1983d010f08a5839eb182/DSE-0001349.pdf
+datasheet_note: Everlight DSE-0001349 rev 6 pp. 1–3 and 9. Exact package reference from SparkFun EAGLE. The
+  2005 preliminary drawing shows a different window. Verify production revision.
+kicad:
+  symbol: OOMP_Custom:electronic_led_plcc_4_rgb_common_anode_everlight_67_23_r6ghbhc_b01_2t
+  machine_solder: OOMP_Custom:electronic_led_plcc_4_rgb_common_anode_everlight_67_23_r6ghbhc_b01_2t
+pins:
+  pin_1:
+    number: '1'
+    name: K_R
+    type: passive
+  pin_2:
+    number: '2'
+    name: K_G
+    type: passive
+  pin_3:
+    number: '3'
+    name: K_B
+    type: passive
+  pin_4:
+    number: '4'
+    name: A
+    type: passive
+dimensions_mm:
+  length: 3.5
+  width: 2.8
+  height: 1.9
+  mould_length: 3.2
+  top_width: 2.7
+  window_length: 2.64
+  window_width: 2.14
+  lead_width: 0.75
+  lead_pitch: 1.45
+  maximum_width: 3.0
+electrical:
+  configuration: Common anode with three individually driven cathodes, no onboard controller.
+  forward_voltage: At 10 mA per channel, R/G/B typically 2.0/3.5/3.5 V and maximum 2.4/3.9/3.9 V.
+  forward_current: 25 mA absolute maximum per die at 25 °C. Derate with temperature.
+  peak_wavelength_nm: 632 / 518 / 468 at 10 mA
+  viewing_angle_degrees: 120
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: Everlight DSE-0001349 rev 6 p.9, common anode, PLCC-4 white with clear window.
+  dimensions: Span 3.50 ±0.20, moulded top 3.20 × 2.70, end view 2.8 ±0.2, height 1.90 ±0.20. Rectangular window
+    2.64 × 2.14.
+  orientation: Rotate top and land views 180° for KiCad. Chamfer by pin 1 red upper left, 2 green lower left,
+    3 blue lower right, 4 common anode upper right.
+  marking: C264607 and p.1 show no printed top legend. Preserve moulded cathode corner.
+  model_reference: Use p.9 and C264607 window in place of preliminary p.2 circle. Clear resin, lead wraps,
+    reflector and die positions illustrative. Bond wires omitted.
+  land_pattern: Reflow lands 1.80 × 0.75, horizontal gap 1.60, vertical gap 0.70, centres ±1.70 by ±0.725.
+    Custom lands match board.
+  board_evidence: Tsunami Qwiic D4 DIO-12986 at R180. EAGLE references this order in footprint description.
+    Pin 1 through R55 220 Ω, 2 R53 100 Ω, 3 R54 100 Ω and 4 +3.3 V.
+  assembly: Confirm BOM and actual brightness at 3.3 V. Green and blue typical VF at 10 mA exceeds the supply.
+    Do not assume rated intensity or addressable control.

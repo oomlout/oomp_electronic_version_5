@@ -173,7 +173,9 @@ def check(ranks, parts=PARTS):
                          "785": {"comparison": 1},
                          "786": {"marking": 6, "packaging": 3, "design": 6},
                          "787": {"plating": 2},
-                         "788": {"specification": 10}}
+                         "788": {"specification": 10},
+                         "792": {"footprint": 4, "mating": 1, "specification": 8},
+                         "793": {"legacy": 11}}
             if ref in auxiliary:
                 for stem, pages in auxiliary[ref].items():
                     aux = HERE / "evidence" / ref / (stem + ".pdf")

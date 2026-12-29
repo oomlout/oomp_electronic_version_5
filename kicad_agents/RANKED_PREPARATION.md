@@ -28,7 +28,18 @@ python -B -X utf8 -m kicad_agents.ranked_intake 564 --step SOIC-8_3.9x4.9mm_P1.2
 
 ## Save local evidence
 
-Use the in-app browser for this queue. Follow the observed link to the document. Some distributor PDF links lead to an HTML viewer. Save the actual PDF through the browser and retain the listing and document URLs separately. A visible tab alone does not establish that bytes were saved. Use local files only with the importer below. It performs no requests. Supply accurate origin details. The importer can verify bytes and format but cannot independently attest which application downloaded a file.
+Use the in-app browser for this queue. Follow the observed link to the document. Some distributor PDF links lead to an HTML viewer. Save the actual PDF through the browser and retain the listing and document URLs separately. A visible tab alone does not establish that bytes were saved. Use local files only with the importer below. It performs no requests. Supply accurate origin details.
+
+For a GitHub document page such as rank 795, use the in-app browser’s **Download raw file** button. With browser automation, start the download listener before clicking the button. Inspect the current page for the exact accessible name first.
+
+```js
+await Promise.all([
+  page.playwright.waitForEvent("download", {timeout: 20000}),
+  page.playwright.getByRole("button", {name: "Download raw file", exact: true}).click()
+])
+```
+
+Check Downloads for the actual PDF, including any numbered copy. Verify the order on the title page and the complete page count before import. Preserve the GitHub document URL used for the download and the product listing separately. A screenshot of the preview can support a review but cannot replace the original file. The importer can verify bytes and format but cannot independently attest which application downloaded a file.
 
 If tab export or the browser asset bundle times out, return to the manufacturer's visible document list. Identify the exact datasheet row and its single PDF link. In the in-app browser, use the link locator's `downloadMedia({timeout: 120000})` and keep its returned path and the link's full URL. For rank 580 the MCP4728 Data Sheet row saved DS22187E this way. Check Downloads before retrying. Validate the local PDF, page count, document number and order before importing. A viewer URL, an HTML response or an empty download is insufficient.
 

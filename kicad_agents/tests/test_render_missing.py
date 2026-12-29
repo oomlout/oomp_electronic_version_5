@@ -1,0 +1,147 @@
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from kicad_agents import render_missing as runner
+
+
+class MissingRenders(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.recipe = {"family": "ic", "model": {"relative_path": "test.step"}}
+        self.key = "electronic_test"
+        self.output = self.root / runner.OUTPUT / self.key / runner.DISPLAY
+        self.add_part(self.key)
+
+    def add_part(self, key):
+        record = self.root / "config/zcode_part_details" / key / "working.yaml"
+        record.parent.mkdir(parents=True)
+        record.touch()
+
+    def bundle(self, folder):
+        folder.mkdir(parents=True)
+        for name in runner.ARTIFACTS:
+            (folder / name).write_bytes(b"image")
+        studio = {"part_id": self.key, "purpose": "display_only", "recipe": self.recipe,
+                  "recipe_sha256": hashlib.sha256(json.dumps(self.recipe, sort_keys=True).encode()).hexdigest(),
+                  "artifacts": {name: {"sha256": runner.digest(folder / name)}
+                                for name in ("render.png", "preview.webp")}}
+        (folder / "manifest.json").write_text(json.dumps(studio))
+        mat = {"part_id": self.key, "inputs": {"manifest.json": runner.digest(folder / "manifest.json")},
+               "artifacts": {name: runner.digest(folder / name) for name in ("mat.png", "mat_preview.webp")}}
+        (folder / "mat_manifest.json").write_text(json.dumps(mat))
+
+    def test_discovery_tracks_new_batches_split_variants_and_added_parts(self):
+        recipes = {self.key: self.recipe}
+        self.assertEqual(runner.discover(self.root, recipes)["pending"], [self.key])
+        path = self.root / "queue/another_batch/progress.csv"
+        path.parent.mkdir(parents=True)
+        path.write_text("status,catalogue_id\nscene prepared,electronic_test | electronic_variant\n"
+                        "research,electronic_hold\npending,electronic_wait\n")
+        self.add_part("electronic_new")
+        self.add_part("electronic_draft")
+        recipes.update(electronic_variant={}, electronic_new={})
+        groups = runner.discover(self.root, recipes)
+        self.assertEqual(groups["pending"], ["electronic_new", self.key, "electronic_variant"])
+        self.assertEqual(groups["no_recipe"], ["electronic_draft"])
+
+    def test_skips_completed_detects_damage_stale_and_protects_published(self):
+        def status(recipe):
+            return next(name for name, ids in runner.discover(self.root, {self.key: recipe}).items() if ids)
+
+        self.bundle(self.output)
+        self.assertEqual(status(self.recipe), "complete")
+        self.assertEqual(status({"family": "changed"}), "refresh")
+        (self.output / "mat.png").write_bytes(b"bad")
+        self.assertEqual(status(self.recipe), "refresh")
+        (self.output / "mat_manifest.json").unlink()
+        self.assertEqual(status(self.recipe), "refresh")
+        published = self.root / "parts" / self.key / runner.DISPLAY
+        published.mkdir(parents=True)
+        (published / "render.png").touch()
+        self.assertEqual(status(self.recipe), "published")
+
+    def test_install_only_generated_outputs_and_restore_if_move_fails(self):
+        staged, backup = self.root / "stage", self.root / "previous"
+        self.bundle(staged)
+        self.bundle(self.output)
+        extra = self.output / "notes.txt"
+        extra.touch()
+        with self.assertRaises(ValueError):
+            runner.install(staged, self.output, backup)
+        self.assertTrue(extra.exists())
+        extra.unlink()
+        rename = Path.rename
+
+        def fail_once(path, target):
+            if path == staged:
+                raise OSError("interrupted")
+            rename(path, target)
+
+        with patch.object(Path, "rename", fail_once), self.assertRaises(OSError):
+            runner.install(staged, self.output, backup)
+        self.assertTrue(runner.complete(self.output, self.key, self.recipe))
+        runner.install(staged, self.output, backup)
+        self.assertTrue(runner.complete(backup, self.key, self.recipe))
+        self.assertTrue(runner.complete(self.output, self.key, self.recipe))
+
+    def test_launch_starts_external_batch_and_dry_run_does_not(self):
+        recipes = self.root / runner.RECIPES
+        recipes.parent.mkdir(parents=True)
+        recipes.write_text(json.dumps({self.key: self.recipe}))
+        work = self.root / "external"
+        with (patch.object(runner, "ROOT", self.root), patch.object(runner, "WORK", work),
+              patch.object(runner, "environment", return_value=work / "python.exe"),
+              patch.dict(runner.os.environ, COMSPEC="cmd.exe"),
+              patch.object(runner.subprocess, "call", return_value=0) as start):
+            args = runner.argparse.Namespace(limit=None, preflight=False, dry_run=True)
+            runner.launch(args)
+            start.assert_not_called()
+            args.dry_run = False
+            runner.launch(args)
+            start.assert_called_once()
+            run = start.call_args.kwargs["cwd"]
+            self.assertEqual(run.parent, work)
+            self.assertEqual(runner.read(run / "queue.json"), [self.key])
+            self.assertEqual(start.call_args.args[0][-1], "run_queue.bat")
+            self.assertIn("--worker", (run / "run_queue.bat").read_text())
+            self.assertFalse(self.output.exists())
+
+    def test_checkout_on_another_drive_keeps_previous_outputs_in_run_folder(self):
+        staged, backup = self.root / "stage", self.root / "previous"
+        self.bundle(staged)
+        self.bundle(self.output)
+        (self.output / "mat.png").write_bytes(b"prior")
+        with patch.object(runner, "same_volume", return_value=False):
+            runner.install(staged, self.output, backup)
+        self.assertEqual((backup / "mat.png").read_bytes(), b"prior")
+        self.assertTrue(runner.complete(self.output, self.key, self.recipe))
+        self.assertEqual(list(self.output.parent.iterdir()), [self.output])
+
+    def test_worker_continues_after_failure(self):
+        keys = [self.key, "electronic_next"]
+        recipes = self.root / runner.RECIPES
+        recipes.parent.mkdir(parents=True)
+        recipes.write_text(json.dumps(dict.fromkeys(keys, self.recipe)))
+        (self.root / "queue.json").write_text(json.dumps(keys))
+        with (patch.object(runner, "ROOT", self.root), patch.object(runner, "blender_path", return_value="test"),
+              patch.object(runner, "process", side_effect=[ValueError("bad source"), "rendered"])):
+            self.assertEqual(runner.worker(self.root, False), 1)
+        rows = (self.root / "results.jsonl").read_text().splitlines()
+        self.assertEqual([json.loads(row)["status"] for row in rows], ["failed", "rendered"])
+
+    def test_routes_radial_standard_registered_and_rejects_unknown_drawing(self):
+        path = self.root / "out"
+        self.assertEqual(runner.studio_args(self.key, self.recipe, path), ["display_render", self.key, "--output", str(path)])
+        radial = dict(self.recipe, family=runner.RADIAL)
+        self.assertEqual(runner.studio_args(self.key, radial, path)[0], "display_render_radial")
+        drawing = {"model": {"relative_path": "kicad_agents/display_model_test.py"}}
+        with self.assertRaises(ValueError):
+            runner.studio_args(self.key, drawing, path)
+        with patch.dict(runner._REVIEWED_LED_RENDERERS, {self.key: "display_render_test"}):
+            self.assertEqual(runner.studio_args(self.key, drawing, path), ["display_render_test", "--output", str(path)])

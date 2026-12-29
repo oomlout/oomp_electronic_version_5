@@ -282,6 +282,12 @@ def cad_python():
     return sys.executable
 
 _REVIEWED_LED_RENDERERS = {
+    'electronic_display_oled_1_3_inch_128_x_64_pixel_white_30_pin_univision_semicon_ug_2864kswlg01': 'display_render_ug_2864kswlg01',
+    'electronic_connector_terminal_block_5_mm_through_hole_2_pin_right_angle_latch_howder_ha_522_2p': 'display_render_howder_ha_522_2p',
+    'electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_male_samtec_tsm_106_01_l_sv': 'display_render_samtec_tsm_106_01_l_sv',
+    'electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8': 'display_render_silsmart_jmf_4473bp3',
+    'electronic_led_plcc_4_rgb_common_anode_everlight_67_23_r6ghbhc_b01_2t': 'display_render_everlight_67_23',
+    'electronic_connector_ss4_0_4_mm_pitch_surface_mount_20_pin_socket_3_5_mm_samtec_ss4_10_3_50_l_d_k_tr': 'display_render_samtec_ss4_10_3_50',
     'electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6h_2101': 'display_render_a6h_2101',
     'electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820': 'display_render_molex_104224_0820',
     'electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_plug_gold_norcomp_182_009_113r561': 'display_render_norcomp_182_009_113r561',
