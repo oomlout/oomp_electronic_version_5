@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_8_bit_avr_radio_qfn_64_microchip_atmega128rfa1_zu](electronic_ic_microcontroller_8_bit_avr_radio_qfn_64_microchip_atmega128rfa1_zu.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_8_bit_avr_radio_qfn_64_microchip_atmega128rfa1_zu`. [License](../LICENSE.md).

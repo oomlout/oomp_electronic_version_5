@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0](electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0`. [License](../LICENSE.md).

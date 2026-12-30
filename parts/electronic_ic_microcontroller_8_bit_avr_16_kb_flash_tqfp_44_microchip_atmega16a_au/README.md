@@ -1,12 +1,32 @@
 # IC ATMEGA16A-AU TQFP 44
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/8_bit_avr_16_kb_flash/tqfp_44/microchip/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/8_bit_avr_16_kb_flash/tqfp_44/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`5W2TJ`** or the three words **notice surface symptom**.
 
 
 
-![IC ATMEGA16A-AU TQFP 44 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC ATMEGA16A-AU TQFP 44 on the millimetre mat](data/display_render/mat.png) | ![IC ATMEGA16A-AU TQFP 44 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Microchip identifies the orderable in a TQFP-44 package with 10 x 10 mm body and 0.8 mm pitch. KiCad model bounds include leads at 12 x 12 x 1.1 mm. Source lists 10 x 5 mm without a reference, differing from model dimensions. Not a verified mechanical model or footprint. MEGA16A is an illustrative identifier; the physical marking of ATMEGA16A-AU is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_QFP.3dshapes/TQFP-44_10x10mm_P0.8mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,9 @@ Find this part by its short code **`5W2TJ`** or the three words **notice surface
 | OOMP ID | `electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au` |
 | Type | IC |
 | Package / style | tqfp 44 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 10.0 &#x00D7; 10.0 mm |
+| Documented pins | 44 |
+
 
 
 
@@ -39,7 +61,7 @@ Find this part by its short code **`5W2TJ`** or the three words **notice surface
 | Measurement | Value |
 | --- | ---: |
 | Length | 10.0 mm |
-| Width | 5.0 mm |
+| Width | 10.0 mm |
 
 
 
@@ -53,6 +75,56 @@ Find this part by its short code **`5W2TJ`** or the three words **notice surface
 | JLCPCB | [`C5658`](https://jlcpcb.com/partdetail/MicrochipTech-ATMEGA16AAU/C5658) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | PB5 | signal |
+| 2 | PB6 | signal |
+| 3 | PB7 | signal |
+| 4 | RESET_N | signal |
+| 5 | VCC | power |
+| 6 | GND | gnd |
+| 7 | XTAL2 | signal |
+| 8 | XTAL1 | signal |
+| 9 | PD0 | signal |
+| 10 | PD1 | signal |
+| 11 | PD2 | signal |
+| 12 | PD3 | signal |
+| 13 | PD4 | signal |
+| 14 | PD5 | signal |
+| 15 | PD6 | signal |
+| 16 | PD7 | signal |
+| 17 | VCC | power |
+| 18 | GND | gnd |
+| 19 | PC0 | signal |
+| 20 | PC1 | signal |
+| 21 | PC2 | signal |
+| 22 | PC3 | signal |
+| 23 | PC4 | signal |
+| 24 | PC5 | signal |
+| 25 | PC6 | signal |
+| 26 | PC7 | signal |
+| 27 | AVCC | signal |
+| 28 | GND | gnd |
+| 29 | AREF | signal |
+| 30 | PA7 | signal |
+| 31 | PA6 | signal |
+| 32 | PA5 | signal |
+| 33 | PA4 | signal |
+| 34 | PA3 | signal |
+| 35 | PA2 | signal |
+| 36 | PA1 | signal |
+| 37 | PA0 | signal |
+| 38 | VCC | power |
+| 39 | GND | gnd |
+| 40 | PB0 | signal |
+| 41 | PB1 | signal |
+| 42 | PB2 | signal |
+| 43 | PB3 | signal |
+| 44 | PB4 | signal |
 
 
 
@@ -88,6 +160,8 @@ Find this part by its short code **`5W2TJ`** or the three words **notice surface
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -107,9 +181,22 @@ Find this part by its short code **`5W2TJ`** or the three words **notice surface
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
+| **Machine-solder footprint (3D view)** | <img src="data/kicad/kicad_footprint_machine_solder_3d.png" alt="Machine-solder footprint (3D view)" width="160"> | [PNG](data/kicad/kicad_footprint_machine_solder_3d.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_tqfp_44_microchip_atmega16a_au.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

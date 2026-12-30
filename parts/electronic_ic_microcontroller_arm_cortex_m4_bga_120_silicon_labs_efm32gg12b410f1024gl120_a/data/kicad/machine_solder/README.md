@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a](electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a`. [License](../LICENSE.md).

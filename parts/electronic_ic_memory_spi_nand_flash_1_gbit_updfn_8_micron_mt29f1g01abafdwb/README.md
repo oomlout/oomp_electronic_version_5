@@ -1,6 +1,6 @@
 # IC MT29F1G01ABAFDWB UPDFN 8
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/spi_nand_flash_1_gbit/updfn_8/micron/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3KHEE`** or the three words **fork scheme refuse**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`3KHEE`** or the three words **fork scheme re
 | Package / style | updfn 8 |
 | Nominal size | 8.0 &#x00D7; 6.0 mm |
 | Documented pins | 8 |
+
 
 
 
@@ -153,6 +154,8 @@ Find this part by its short code **`3KHEE`** or the three words **fork scheme re
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb)
 
 
+
+[Browse this category](../../navigation/electronic/ic/memory/spi_nand_flash_1_gbit/updfn_8/micron/README.md)
 
 
 ---

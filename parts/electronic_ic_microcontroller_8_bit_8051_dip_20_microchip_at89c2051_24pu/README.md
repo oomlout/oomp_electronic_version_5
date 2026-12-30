@@ -1,12 +1,32 @@
 # IC AT89C2051-24PU DIP 20
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/8_bit_8051/dip_20/microchip/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/8_bit_8051/dip_20/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`6TVI3`** or the three words **pyramid fiction stamp**.
 
 
 
-![IC AT89C2051-24PU DIP 20 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC AT89C2051-24PU DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC AT89C2051-24PU DIP 20 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad DIP-20 model; source lists 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint, conflicting with the approximately 25 mm model body length. Model total height includes projecting pins; this is not a verified mechanical model or PCB footprint. AT89C2051 is an illustrative family identifier; the exact complete physical marking is unconfirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-20_W7.62mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,9 @@ Find this part by its short code **`6TVI3`** or the three words **pyramid fictio
 | OOMP ID | `electronic_ic_microcontroller_8_bit_8051_dip_20_microchip_at89c2051_24pu` |
 | Type | IC |
 | Package / style | dip 20 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 26.924 &#x00D7; 7.112 mm |
+| Documented pins | 20 |
+
 
 
 
@@ -38,8 +60,8 @@ Find this part by its short code **`6TVI3`** or the three words **pyramid fictio
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 26.924 mm |
+| Width | 7.112 mm |
 
 
 
@@ -53,6 +75,32 @@ Find this part by its short code **`6TVI3`** or the three words **pyramid fictio
 | JLCPCB | [`C5363`](https://jlcpcb.com/partdetail/MicrochipTech-AT89C205124PU/C5363) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | RST/VPP | signal |
+| 2 | P3.0 | signal |
+| 3 | P3.1 | signal |
+| 4 | XTAL2 | signal |
+| 5 | XTAL1 | signal |
+| 6 | P3.2 | signal |
+| 7 | P3.3 | signal |
+| 8 | P3.4 | signal |
+| 9 | P3.5 | signal |
+| 10 | GND | gnd |
+| 11 | P3.7 | signal |
+| 12 | P1.0 | signal |
+| 13 | P1.1 | signal |
+| 14 | P1.2 | signal |
+| 15 | P1.3 | signal |
+| 16 | P1.4 | signal |
+| 17 | P1.5 | signal |
+| 18 | P1.6 | signal |
+| 19 | P1.7 | signal |
+| 20 | VCC | power |
 
 
 
@@ -88,6 +136,8 @@ Find this part by its short code **`6TVI3`** or the three words **pyramid fictio
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -122,6 +172,8 @@ Find this part by its short code **`6TVI3`** or the three words **pyramid fictio
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_microcontroller_8_bit_8051_dip_20_microchip_at89c2051_24pu.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

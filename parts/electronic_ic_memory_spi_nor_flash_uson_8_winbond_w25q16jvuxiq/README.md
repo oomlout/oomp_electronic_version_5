@@ -1,6 +1,6 @@
 # IC Memory SPI Nor Flash USON_8
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/spi_nor_flash/uson_8/winbond/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7VKGX`** or the three words **size adapt kiwi**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`7VKGX`** or the three words **size adapt kiw
 | Package / style | uson 8 |
 | Nominal size | 3.0 &#x00D7; 2.0 mm |
 | Documented pins | 8 |
+
 
 
 
@@ -147,6 +148,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq)
 
 
+
+[Browse this category](../../navigation/electronic/ic/memory/spi_nor_flash/uson_8/winbond/README.md)
 
 
 ---

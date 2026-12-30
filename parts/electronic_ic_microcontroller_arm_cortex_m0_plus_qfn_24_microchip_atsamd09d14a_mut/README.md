@@ -17,6 +17,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — Body 4 mm square, 0.80&#x2013;0.90 mm tall, 0.50 mm pin pitch. Central pad 2.45&#x2013;2.75 mm square.
 - **land pattern** — Use KiCad nominal 2.60 mm exposed pad geometry. Check centre connection separately.
+- **marking** — "SAMD09". JLCPCB sample only. First row only. Lower row unresolved.
+- **marking source** — https://rs.jlcpcb.com/smt-static/inner/image/component/8821988528796049408-C2052781/C2052781-%E6%AD%A3%E9%9D%A2.jpg
 - **model reference** — KiCad 4 mm QFN24 with 2.60 mm centre pad.
 - **open questions** — KiCad symbol and summary pinout both stop at 24. Confirm exposed pad connection from full hardware guidance before layout.
 - **orientation** — Laser mark by pad 1 PA02. Reset at 18, ground 23, supply 24.
@@ -50,6 +52,17 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | Supply voltage | 2.4 to 3.63 V |
 
 
+
+
+
+## Engineering drawings
+
+
+[![Microchip ATSAMD09D14A-MUT 16 KB Arm Cortex-M0+ microcontroller A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -179,6 +192,15 @@ Atmel 42414GS September 2016 summary pp. 1&#x2013;4 for memory, operating condit
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
 | **Mat** | <img src="data/intake_render/mat.png" alt="Mat" width="160"> | [PNG](data/intake_render/mat.png) |

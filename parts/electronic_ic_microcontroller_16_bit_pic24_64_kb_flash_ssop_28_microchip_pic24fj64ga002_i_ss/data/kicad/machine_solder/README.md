@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_16_bit_pic24_64_kb_flash_ssop_28_microchip_pic24fj64ga002_i_ss](electronic_ic_microcontroller_16_bit_pic24_64_kb_flash_ssop_28_microchip_pic24fj64ga002_i_ss.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_16_bit_pic24_64_kb_flash_ssop_28_microchip_pic24fj64ga002_i_ss`. [License](../LICENSE.md).

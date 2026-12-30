@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_logic_single_schmitt_trigger_inverter_udfn_6_onsemi_nc7sz14fhx](electronic_ic_logic_single_schmitt_trigger_inverter_udfn_6_onsemi_nc7sz14fhx.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_udfn_6_onsemi_nc7sz14fhx`. [License](../LICENSE.md).

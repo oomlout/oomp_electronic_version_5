@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg](electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg`. [License](../LICENSE.md).

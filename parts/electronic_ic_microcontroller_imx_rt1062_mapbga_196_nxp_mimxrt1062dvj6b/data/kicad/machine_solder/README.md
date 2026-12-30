@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_imx_rt1062_mapbga_196_nxp_mimxrt1062dvj6b](electronic_ic_microcontroller_imx_rt1062_mapbga_196_nxp_mimxrt1062dvj6b.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_imx_rt1062_mapbga_196_nxp_mimxrt1062dvj6b`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0](electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0`. [License](../LICENSE.md).

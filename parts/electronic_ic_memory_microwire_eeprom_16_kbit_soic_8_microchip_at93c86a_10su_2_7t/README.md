@@ -1,6 +1,6 @@
 # IC AT93C86A-10SU-2.7-T SOIC 8
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/memory/microwire_eeprom_16_kbit/soic_8/microchip/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`746YW`** or the three words **reopen bottom despair**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`746YW`** or the three words **reopen bottom 
 | Type | IC |
 | Package / style | soic 8 |
 | Nominal size | 4.9 &#x00D7; 3.9 mm |
+
 
 
 
@@ -140,6 +141,8 @@ Find this part by its short code **`746YW`** or the three words **reopen bottom 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_microwire_eeprom_16_kbit_soic_8_microchip_at93c86a_10su_2_7t)
 
 
+
+[Browse this category](../../navigation/electronic/ic/memory/microwire_eeprom_16_kbit/soic_8/microchip/README.md)
 
 
 ---

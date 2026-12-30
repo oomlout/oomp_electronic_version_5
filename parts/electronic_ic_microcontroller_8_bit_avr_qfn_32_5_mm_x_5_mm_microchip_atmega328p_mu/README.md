@@ -6,7 +6,27 @@ Find this part by its short code **`1J3KA`** or the three words **cheese soft re
 
 
 
-![IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Microchip specifies 5 x 5 mm QFN-32 with 0.5 mm pitch; manufacturer and orderable are inferred from the catalogue ID. KiCad model exposed pad is 3.3 mm, 0.05 mm above manufacturer maximum. The source package drawing has inconsistent 6.2 mm overall width and 0.625 mm pin spacing. Not a verified mechanical model or footprint. MEGA328P is an illustrative identifier; the physical marking is unverified. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,8 @@ Find this part by its short code **`1J3KA`** or the three words **cheese soft re
 | Type | IC |
 | Package / style | qfn 32 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
-| Documented pins | 32 |
+| Documented pins | 33 |
+
 
 
 
@@ -38,7 +59,7 @@ Find this part by its short code **`1J3KA`** or the three words **cheese soft re
 
 | Measurement | Value |
 | --- | ---: |
-| Height | 1.0 mm |
+| Height | 0.9 mm |
 | Length | 5.0 mm |
 | Width | 5.0 mm |
 
@@ -51,38 +72,39 @@ Find this part by its short code **`1J3KA`** or the three words **cheese soft re
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
-| 11 | 11 | signal |
-| 12 | 12 | signal |
-| 13 | 13 | signal |
-| 14 | 14 | signal |
-| 15 | 15 | signal |
-| 16 | 16 | signal |
-| 17 | 17 | signal |
-| 18 | 18 | signal |
-| 19 | 19 | signal |
-| 20 | 20 | signal |
-| 21 | 21 | signal |
-| 22 | 22 | signal |
-| 23 | 23 | signal |
-| 24 | 24 | signal |
-| 25 | 25 | signal |
-| 26 | 26 | signal |
-| 27 | 27 | signal |
-| 28 | 28 | signal |
-| 29 | 29 | signal |
-| 30 | 30 | signal |
-| 31 | 31 | signal |
-| 32 | 32 | signal |
+| 1 | PD3 | signal |
+| 2 | PD4 | signal |
+| 3 | GND | gnd |
+| 4 | VCC | power |
+| 5 | GND | gnd |
+| 6 | VCC | power |
+| 7 | PB6 | signal |
+| 8 | PB7 | signal |
+| 9 | PD5 | signal |
+| 10 | PD6 | signal |
+| 11 | PD7 | signal |
+| 12 | PB0 | signal |
+| 13 | PB1 | signal |
+| 14 | PB2 | signal |
+| 15 | PB3 | signal |
+| 16 | PB4 | signal |
+| 17 | PB5 | signal |
+| 18 | AVCC | signal |
+| 19 | ADC6 | signal |
+| 20 | AREF | signal |
+| 21 | GND | gnd |
+| 22 | ADC7 | signal |
+| 23 | PC0 | signal |
+| 24 | PC1 | signal |
+| 25 | PC2 | signal |
+| 26 | PC3 | signal |
+| 27 | PC4 | signal |
+| 28 | PC5 | signal |
+| 29 | PC6/RESET | signal |
+| 30 | PD0 | signal |
+| 31 | PD1 | signal |
+| 32 | PD2 | signal |
+| 33 | GND | gnd |
 
 
 
@@ -92,7 +114,7 @@ Find this part by its short code **`1J3KA`** or the three words **cheese soft re
 ## Datasheet
 
 
-[Online datasheet or drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS40002061B.pdf)
+[Online datasheet or drawing](https://ww1.microchip.com/downloads/cn/DeviceDoc/cn604759.pdf)
 
 This record has no local PDF. The link opens the external source.
 
@@ -127,6 +149,8 @@ This record has no local PDF. The link opens the external source.
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -146,9 +170,16 @@ This record has no local PDF. The link opens the external source.
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

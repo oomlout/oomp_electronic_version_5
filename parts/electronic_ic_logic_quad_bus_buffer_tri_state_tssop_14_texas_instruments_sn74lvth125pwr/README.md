@@ -35,6 +35,7 @@ Find this part by its short code **`5CCXR`** or the three words **material messa
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
