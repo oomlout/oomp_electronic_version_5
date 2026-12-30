@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_digital_potentiometer_tdfn_10_ep_maxim_integrated_ds1841n_plus](electronic_ic_interface_digital_potentiometer_tdfn_10_ep_maxim_integrated_ds1841n_plus.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_digital_potentiometer_tdfn_10_ep_maxim_integrated_ds1841n_plus`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr](electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr`. [License](../LICENSE.md).

@@ -6,7 +6,27 @@ Find this part by its short code **`52JQQ`** or the three words **limit process 
 
 
 
-![IC SL2.1A SOP 16 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SL2.1A SOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SL2.1A SOP 16 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad SOIC-16 model is 1.75 mm high. Catalogue lists 9.9 x 3.9 mm without height or footprint; manufacturer field is absent and CoreChips identity is inferred. Model height is unverified; not a verified mechanical model or PCB footprint. SL2.1A is an illustrative family identifier; the exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -21,6 +41,7 @@ Find this part by its short code **`52JQQ`** or the three words **limit process 
 | Package / style | sop 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 | Documented pins | 16 |
+
 
 
 
@@ -58,22 +79,22 @@ Find this part by its short code **`52JQQ`** or the three words **limit process 
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | dm4 | signal |
-| 2 | dp4 | signal |
-| 3 | dm3 | signal |
-| 4 | dp3 | signal |
-| 5 | dm2 | signal |
-| 6 | dp2 | signal |
-| 7 | dm1 | signal |
-| 8 | dp1 | signal |
-| 9 | udm | signal |
-| 10 | udp | signal |
-| 11 | vcc5 | power |
-| 12 | vss | gnd |
-| 13 | vdd33 | power |
-| 14 | vdd18 | power |
-| 15 | xout | signal |
-| 16 | xin | signal |
+| 1 | DM4 | signal |
+| 2 | DP4 | signal |
+| 3 | DM3 | signal |
+| 4 | DP3 | signal |
+| 5 | DM2 | signal |
+| 6 | DP2 | signal |
+| 7 | DM1 | signal |
+| 8 | DP1 | signal |
+| 9 | UDM | signal |
+| 10 | UDP | signal |
+| 11 | VCC5 | signal |
+| 12 | VSS | gnd |
+| 13 | VDD33 | signal |
+| 14 | VDD18 | signal |
+| 15 | XOUT | signal |
+| 16 | XIN | signal |
 
 
 
@@ -115,6 +136,8 @@ Find this part by its short code **`52JQQ`** or the three words **limit process 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -134,9 +157,16 @@ Find this part by its short code **`52JQQ`** or the three words **limit process 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_controller_usb_hub_controller_4_port_sop_16_corechips_sl21a.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

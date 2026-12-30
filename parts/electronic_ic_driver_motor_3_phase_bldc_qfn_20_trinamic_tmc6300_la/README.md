@@ -1,0 +1,208 @@
+# Trinamic TMC6300-LA three-phase BLDC motor driver, QFN-20
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/motor_3_phase_bldc/qfn_20/trinamic/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`5VULP`** or the three words **nothing miracle laundry**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Ground EP and pins 8, 9 and 14. Add thermal vias and short local bypass paths. Leave 19 open. Check sense resistor and PWM timing.
+- **board evidence** — Rank 118. Both use pin 11 for logic supply/standby, pins 16 and 20 on SENSE, 19 open and PAD grounded. ESP design names bridge outputs SENSE_W, SENSE_U and SENSE_V.
+- **dimensions** — 3 &#x00D7; 3 &#x00D7; 0.85 mm nominal. 0.40 mm pitch, 1.70 mm square exposed pad.
+- **land pattern** — KiCad VQFN-20 with 1.70 mm square pad and 0.40 mm pitch. Legacy boards use smaller 1.27 mm centre copper and 2.80 mm opposed row spacing. Review stencil and thermal escape.
+- **marking** — 6300 per p. 19 section 9.2 and JLC C5196961 view 3. Omit TMC logo and variable codes.
+- **model reference** — Nominal body, pad and standoff. Simplified lead frame, corners, dot and typeface.
+- **orientation** — W pin 1 upper left, U pin 15 upper right. Legend orientation illustrative.
+- **package reference** — LA 20-lead exposed-pad QFN. EP assigned KiCad pad 21.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Trinamic |
+| OOMP ID | `electronic_ic_driver_motor_3_phase_bldc_qfn_20_trinamic_tmc6300_la` |
+| Type | IC |
+| Package / style | qfn 20 |
+| Length &#x00D7; width | 3 &#x00D7; 3 mm |
+| Documented pins | 21 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Logic supply | 1.8 to 5 V |
+| Motor supply | 2 to 11 V |
+| Output | Up to 2 A peak, thermally limited |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Trinamic TMC6300-LA three-phase BLDC motor driver, QFN-20 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 0.85 mm |
+| Lead Pitch | 0.4 mm |
+| Length | 3 mm |
+| Width | 3 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `TMC6300-LA` |
+| JLCPCB | [`C5196961`](https://jlcpcb.com/partdetail/C5196961) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | W | output |
+| 2 | VCP | passive |
+| 3 | UH | input |
+| 4 | VH | input |
+| 5 | WH | input |
+| 6 | UL | input |
+| 7 | WL | input |
+| 8 | GND | power_in |
+| 9 | GND | power_in |
+| 10 | VL | input |
+| 11 | VIO/NSTDBY | power_in |
+| 12 | DIAG | output |
+| 13 | 1.8VOUT | power_out |
+| 14 | GND | power_in |
+| 15 | U | output |
+| 16 | BRUV | passive |
+| 17 | V | output |
+| 18 | VS | power_in |
+| 19 | NC | no_connect |
+| 20 | BRW | passive |
+| 21 | EP | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Trinamic TMC6300 Rev 1.07. Pinout p. 5, dimensions and package codes pp. 18&#x2013;19.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_motor_3_phase_bldc_qfn_20_trinamic_tmc6300_la)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `driver` |
+| 4 | `motor_3_phase_bldc` |
+| 5 | `qfn_20` |
+| 14 | `trinamic` |
+| 15 | `tmc6300_la` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_driver_motor_3_phase_bldc_qfn_20_trinamic_tmc6300_la.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_driver_motor_3_phase_bldc_qfn_20_trinamic_tmc6300_la.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_motor_3_phase_bldc_qfn_20_trinamic_tmc6300_la)
+
+
+
+[Browse this category](../../navigation/electronic/ic/driver/motor_3_phase_bldc/qfn_20/trinamic/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_stepper_motor_vfqfpn_16_stmicroelectronics_stspin220](electronic_ic_driver_stepper_motor_vfqfpn_16_stmicroelectronics_stspin220.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_stepper_motor_vfqfpn_16_stmicroelectronics_stspin220`. [License](../LICENSE.md).

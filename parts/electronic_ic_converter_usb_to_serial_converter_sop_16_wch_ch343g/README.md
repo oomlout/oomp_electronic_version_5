@@ -6,7 +6,27 @@ Find this part by its short code **`87VYZ`** or the three words **sport coast sw
 
 
 
-![IC Converter Usb To Serial Converter SOP_16 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC Converter Usb To Serial Converter SOP_16 on the millimetre mat](data/display_render/mat.png) | ![IC Converter Usb To Serial Converter SOP_16 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad SOIC-16 model is 1.75 mm high. Catalogue lists 10 x 4 x 1.75 mm without footprint; manufacturer and MPN are inferred from the catalogue ID. This is not a verified PCB footprint. CH343G is an illustrative family identifier; the exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -19,8 +39,9 @@ Find this part by its short code **`87VYZ`** or the three words **sport coast sw
 | OOMP ID | `electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g` |
 | Type | IC |
 | Package / style | sop 16 |
-| Nominal size | 10.0 &#x00D7; 4.0 mm |
+| Nominal size | 10.0 &#x00D7; 3.9 mm |
 | Documented pins | 16 |
+
 
 
 
@@ -38,9 +59,8 @@ Find this part by its short code **`87VYZ`** or the three words **sport coast sw
 
 | Measurement | Value |
 | --- | ---: |
-| Height | 1.75 mm |
 | Length | 10.0 mm |
-| Width | 4.0 mm |
+| Width | 3.9 mm |
 
 
 
@@ -51,22 +71,22 @@ Find this part by its short code **`87VYZ`** or the three words **sport coast sw
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
-| 11 | 11 | signal |
-| 12 | 12 | signal |
-| 13 | 13 | signal |
-| 14 | 14 | signal |
-| 15 | 15 | signal |
-| 16 | 16 | signal |
+| 1 | GND | gnd |
+| 2 | TXD | signal |
+| 3 | RXD | signal |
+| 4 | V3 | signal |
+| 5 | UD+ | signal |
+| 6 | UD- | signal |
+| 7 | VBUS | signal |
+| 8 | ACT# | signal |
+| 9 | DCD# | signal |
+| 10 | DTR#/TNOW | signal |
+| 11 | RTS# | signal |
+| 12 | DSR# | signal |
+| 13 | CTS# | signal |
+| 14 | RI# | signal |
+| 15 | VIO | signal |
+| 16 | VDD5 | signal |
 
 
 
@@ -111,6 +131,8 @@ This record has no local PDF. The link opens the external source.
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -130,9 +152,16 @@ This record has no local PDF. The link opens the external source.
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

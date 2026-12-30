@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_dual_h_bridge_wqfn_16_texas_instruments_drv8411arter](electronic_ic_driver_dual_h_bridge_wqfn_16_texas_instruments_drv8411arter.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_dual_h_bridge_wqfn_16_texas_instruments_drv8411arter`. [License](../LICENSE.md).

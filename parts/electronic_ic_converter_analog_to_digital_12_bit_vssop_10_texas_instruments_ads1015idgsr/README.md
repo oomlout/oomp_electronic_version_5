@@ -8,28 +8,6 @@ Find this part by its short code **`7DB2F`** or the three words **rude acquire s
 
 
 
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Texas Instruments ADS1015IDGSR 12-bit I&#x00B2;C ADC on the millimetre mat](data/display_render/mat.png) | ![Texas Instruments ADS1015IDGSR 12-bit I&#x00B2;C ADC studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad 3 x 3 mm body, 4.9 mm span, 1.1 mm high; TI DGS0010A VSSOP-10: body 2.9&#x2013;3.1 mm square, 4.75&#x2013;5.05 mm lead span, height max 1.1 mm. Finish and placement illustrative. BRPI, TI symbol and dark pin-one index follow the datasheet and retained supplier sample; exact typography, symbol size and finish are illustrative. Variable production fields are omitted.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
-
-
-
 
 ## Drawing and model handoff
 
@@ -69,6 +47,17 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Supply voltage | 2 to 5.5 V |
 
 
+
+
+
+## Engineering drawings
+
+
+[![Texas Instruments ADS1015IDGSR 12-bit I&#x00B2;C ADC A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -187,6 +176,15 @@ TI ADS101x pp. 1&#x2013;3 ADC features and ADS1015 DGS pinout, pp. 47&#x2013;49 
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Tssop-10 3x3mm p0.5mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/TSSOP-10_3x3mm_P0.5mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |

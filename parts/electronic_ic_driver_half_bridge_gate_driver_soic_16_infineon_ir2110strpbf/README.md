@@ -1,12 +1,32 @@
 # IC IR2110STRPBF SOIC 16
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/half_bridge_gate_driver/soic_16/infineon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/half_bridge_gate_driver/soic_16/infineon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`1KOMH`** or the three words **choose stem fog**.
 
 
 
-![IC IR2110STRPBF SOIC 16 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC IR2110STRPBF SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC IR2110STRPBF SOIC 16 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad SOIC-16W model scaled vertically from 2.75 mm to 2.5 mm, within Infineon 2.35&#x2013;2.65 mm range. Catalogue 9.9 x 3.9 mm conflicts with manufacturer wide body 10.1&#x2013;10.5 x 7.4&#x2013;7.6 mm; catalogue height and footprint are missing. Not a verified mechanical model or footprint. IR2110 is an illustrative partial identifier; exact physical marking is not confirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16W_7.5x10.3mm_P1.27mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,9 @@ Find this part by its short code **`1KOMH`** or the three words **choose stem fo
 | OOMP ID | `electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2110strpbf` |
 | Type | IC |
 | Package / style | soic 16 |
-| Nominal size | 9.9 &#x00D7; 3.9 mm |
+| Nominal size | 10.3 &#x00D7; 7.5 mm |
+| Documented pins | 16 |
+
 
 
 
@@ -38,8 +60,8 @@ Find this part by its short code **`1KOMH`** or the three words **choose stem fo
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 9.9 mm |
-| Width | 3.9 mm |
+| Length | 10.3 mm |
+| Width | 7.5 mm |
 
 
 
@@ -53,6 +75,28 @@ Find this part by its short code **`1KOMH`** or the three words **choose stem fo
 | JLCPCB | [`C2968`](https://jlcpcb.com/partdetail/InfineonTechnologies-IR2110STRPBF/C2968) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | LO | signal |
+| 2 | COM | signal |
+| 3 | VCC | power |
+| 4 | NC | no_connect |
+| 5 | NC | no_connect |
+| 6 | VS | signal |
+| 7 | VB | signal |
+| 8 | HO | signal |
+| 9 | NC | no_connect |
+| 10 | NC | no_connect |
+| 11 | VDD | power |
+| 12 | HIN | signal |
+| 13 | SD | signal |
+| 14 | LIN | signal |
+| 15 | VSS | gnd |
+| 16 | NC | no_connect |
 
 
 
@@ -88,6 +132,8 @@ Find this part by its short code **`1KOMH`** or the three words **choose stem fo
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -107,9 +153,16 @@ Find this part by its short code **`1KOMH`** or the three words **choose stem fo
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_driver_half_bridge_gate_driver_soic_16_infineon_ir2110strpbf.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

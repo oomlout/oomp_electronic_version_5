@@ -1,0 +1,202 @@
+# Diodes Incorporated PAM8904EGPR piezo sounder driver with charge pump W-QFN2020-12
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/piezo_sounder/wqfn_12_ep/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`7IOK3`** or the three words **scheme ozone you**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Verify MT ground permission, package height and differential polarity before release. Observe board warning against 3&#x00D7; at 4 V or above. Never ground either drive output.
+- **board evidence** — Adafruit X1 EN1/2 to SW1, DIN SIGNAL, CN1/CP1 C1, CN2/CP2 C2, VOUT C4, VIN/GND agree. 6 VO2 positive and 7 VO1 negative per p. 2, host labels reversed. No automatic substitution.
+- **dimensions** — 2.0 &#x00B1;0.05 square, 0.75 &#x00B1;0.05 height, 0.9 &#x00B1;0.05 square paddle. Package not 3 mm.
+- **land pattern** — p. 9 Type US 0.50 &#x00D7; 0.25 on 1.80 centres, 1.00 centre. Proposed 64% paste. Board 0.50 &#x00D7; 0.20 on 1.90 centres, grounded MT. No EP assignment on p. 2. Keep passive 13 pending confirmation.
+- **marking** — p. 6 BM shared by both 2 mm options. Omit variable YWX. Photo supports index but not text. Rules and typeface approximate.
+- **model reference** — Type US p. 8 nominal. Contact contours, underside index and laser mark finish illustrative.
+- **orientation** — Top view EN1 upper left per p. 1, BM horizontal. Source R90 puts index bottom left as in 5791-05.
+- **package reference** — GPR W-QFN Type US selected for 1.0 square centre and 0.50 land length. GPR-T Type UX is thinner with different lands. Verify actual order.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Diodes Incorporated |
+| OOMP ID | `electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr` |
+| Type | IC |
+| Package / style | wqfn 12 ep |
+| Length &#x00D7; width | 2.0 &#x00D7; 2.0 mm |
+| Documented pins | 13 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Charge pump | 100 kHz, 1&#x00D7;/2&#x00D7;/3&#x00D7;, VOUT absolute maximum 13.5 V |
+| Load | Up to 47 nF |
+| Supply | 1.5&#x2013;5.5 V, below 4.5 V for 3&#x00D7; per note 5 |
+| Temperature | &#x2212;40 to +85 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Diodes Incorporated PAM8904EGPR piezo sounder driver with charge pump W-QFN2020-12 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad | 0.9 mm |
+| Height | 0.75 mm |
+| Lead Pitch | 0.4 mm |
+| Length | 2.0 mm |
+| Maximum Height | 0.8 mm |
+| Width | 2.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `PAM8904EGPR` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | EN1 | input |
+| 2 | EN2 | input |
+| 3 | DIN | input |
+| 4 | CN1 | passive |
+| 5 | GND | power_in |
+| 6 | VO2 | output |
+| 7 | VO1 | output |
+| 8 | CN2 | passive |
+| 9 | CP1 | passive |
+| 10 | VOUT | power_out |
+| 11 | CP2 | passive |
+| 12 | VIN | power_in |
+| 13 | EP | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.diodes.com/part/view/PAM8904E)
+
+
+
+Diodes DS41667 Rev. 4-2 pp. 1&#x2013;6, 8&#x2013;9. Adafruit guide PAM8904E.pdf identical SHA256. Photo 5791-05 archived in queue/301_600/evidence/547/photo.jpg.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `driver` |
+| 4 | `piezo_sounder` |
+| 5 | `wqfn_12_ep` |
+| 14 | `diodes_incorporated` |
+| 15 | `pam8904egpr` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr)
+
+
+
+[Browse this category](../../navigation/electronic/ic/driver/piezo_sounder/wqfn_12_ep/diodes_incorporated/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_stepper_motor_htssop_28_texas_instruments_drv8811pwpr](electronic_ic_driver_stepper_motor_htssop_28_texas_instruments_drv8811pwpr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_stepper_motor_htssop_28_texas_instruments_drv8811pwpr`. [License](../LICENSE.md).

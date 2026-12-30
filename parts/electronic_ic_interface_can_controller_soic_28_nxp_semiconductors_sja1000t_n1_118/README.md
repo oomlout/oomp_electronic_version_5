@@ -1,6 +1,6 @@
 # IC SJA1000T/N1,118 SOIC 28
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/can_controller/soic_28/nxp_semiconductors/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/can_controller/soic_28/nxp_semiconductors/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`8Q22E`** or the three words **test police mix**.
 
@@ -20,7 +20,9 @@ Find this part by its short code **`8Q22E`** or the three words **test police mi
 | OOMP ID | `electronic_ic_interface_can_controller_soic_28_nxp_semiconductors_sja1000t_n1_118` |
 | Type | IC |
 | Package / style | soic 28 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 17.9 &#x00D7; 7.5 mm |
+| Documented pins | 28 |
+
 
 
 
@@ -38,8 +40,8 @@ Find this part by its short code **`8Q22E`** or the three words **test police mi
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 17.9 mm |
+| Width | 7.5 mm |
 
 
 
@@ -53,6 +55,40 @@ Find this part by its short code **`8Q22E`** or the three words **test police mi
 | JLCPCB | [`C6910`](https://jlcpcb.com/partdetail/NXPSemicon-SJA1000T_N1118/C6910) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | AD6 | signal |
+| 2 | AD7 | signal |
+| 3 | ALE_AS | signal |
+| 4 | CS_N | signal |
+| 5 | RD_N_E | signal |
+| 6 | WR_N_RD_WR | signal |
+| 7 | CLKOUT | signal |
+| 8 | VSS1 | signal |
+| 9 | XTAL1 | signal |
+| 10 | XTAL2 | signal |
+| 11 | MODE | signal |
+| 12 | VDD3 | signal |
+| 13 | TX0 | signal |
+| 14 | TX1 | signal |
+| 15 | VSS3 | signal |
+| 16 | INT_N | signal |
+| 17 | RST_N | signal |
+| 18 | VDD2 | signal |
+| 19 | RX0 | signal |
+| 20 | RX1 | signal |
+| 21 | VSS2 | signal |
+| 22 | VDD1 | signal |
+| 23 | AD0 | signal |
+| 24 | AD1 | signal |
+| 25 | AD2 | signal |
+| 26 | AD3 | signal |
+| 27 | AD4 | signal |
+| 28 | AD5 | signal |
 
 
 
@@ -107,9 +143,19 @@ Find this part by its short code **`8Q22E`** or the three words **test police mi
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_interface_can_controller_soic_28_nxp_semiconductors_sja1000t_n1_118.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_can_controller_soic_28_nxp_semiconductors_sja1000t_n1_118.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

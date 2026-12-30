@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_converter_digital_to_analog_esop_10_ep_guestgood_gp8403_tc50_ew](electronic_ic_converter_digital_to_analog_esop_10_ep_guestgood_gp8403_tc50_ew.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_converter_digital_to_analog_esop_10_ep_guestgood_gp8403_tc50_ew`. [License](../LICENSE.md).

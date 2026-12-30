@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_led_constant_current_24_channel_htssop_32_texas_instruments_tlc5947dap](electronic_ic_driver_led_constant_current_24_channel_htssop_32_texas_instruments_tlc5947dap.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_led_constant_current_24_channel_htssop_32_texas_instruments_tlc5947dap`. [License](../LICENSE.md).

@@ -1,6 +1,6 @@
 # IC EPM1270T144C5N TQFP 144
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/cpld/cpld_1270_macrocells/tqfp_144/intel_altera/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`3BDEV`** or the three words **female tag wealth**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`3BDEV`** or the three words **female tag wea
 | Type | IC |
 | Package / style | tqfp 144 |
 | Nominal size | 20.0 &#x00D7; 20.0 mm |
+
 
 
 
@@ -57,14 +58,11 @@ Find this part by its short code **`3BDEV`** or the three words **female tag wea
 
 
 
-
-
 ## Datasheet
 
+[View the datasheet](data/datasheet.pdf)
 
-[Online datasheet or drawing](https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579711451155648512-C5358.pdf) · [Product listing](https://jlcpcb.com/partdetail/IntelAltera-EPM1270T144C5N/C5358)
 
-This record has no local PDF. The link opens the external source.
 
 
 
@@ -132,6 +130,7 @@ This record has no local PDF. The link opens the external source.
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -144,6 +143,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_cpld_cpld_1270_macrocells_tqfp_144_intel_altera_epm1270t144c5n)
 
 
+
+[Browse this category](../../navigation/electronic/ic/cpld/cpld_1270_macrocells/tqfp_144/intel_altera/README.md)
 
 
 ---

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr](electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr`. [License](../LICENSE.md).

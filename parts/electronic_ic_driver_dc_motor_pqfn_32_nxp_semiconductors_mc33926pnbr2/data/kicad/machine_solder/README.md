@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_dc_motor_pqfn_32_nxp_semiconductors_mc33926pnbr2](electronic_ic_driver_dc_motor_pqfn_32_nxp_semiconductors_mc33926pnbr2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_dc_motor_pqfn_32_nxp_semiconductors_mc33926pnbr2`. [License](../LICENSE.md).

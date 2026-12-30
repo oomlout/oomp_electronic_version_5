@@ -1,6 +1,6 @@
 # IC CY2308SXI-1 SOIC 16
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/clock_management/zero_delay_clock_buffer/soic_16/infineon_cypress_semicon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/clock_management/zero_delay_clock_buffer/soic_16/infineon_cypress_semicon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`99MBH`** or the three words **unique ball layer**.
 
@@ -20,7 +20,9 @@ Find this part by its short code **`99MBH`** or the three words **unique ball la
 | OOMP ID | `electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1` |
 | Type | IC |
 | Package / style | soic 16 |
-| Nominal size | 9.9 &#x00D7; 3.9 mm |
+| Nominal size | 9.893 &#x00D7; 3.8985 mm |
+| Documented pins | 16 |
+
 
 
 
@@ -38,8 +40,9 @@ Find this part by its short code **`99MBH`** or the three words **unique ball la
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 9.9 mm |
-| Width | 3.9 mm |
+| Height | 1.727 mm |
+| Length | 9.893 mm |
+| Width | 3.8985 mm |
 
 
 
@@ -55,7 +58,38 @@ Find this part by its short code **`99MBH`** or the three words **unique ball la
 
 
 
+## Pins
 
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | REF | signal |
+| 2 | CLKA1 | signal |
+| 3 | CLKA2 | signal |
+| 4 | VDD | power |
+| 5 | GND | gnd |
+| 6 | CLKB1 | signal |
+| 7 | CLKB2 | signal |
+| 8 | S2 | signal |
+| 9 | S1 | signal |
+| 10 | CLKB3 | signal |
+| 11 | CLKB4 | signal |
+| 12 | GND | gnd |
+| 13 | VDD | power |
+| 14 | CLKA3 | signal |
+| 15 | CLKA4 | signal |
+| 16 | FBK | signal |
+
+
+
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://www.infineon.com/dgdl/Infineon-CY2308_3.3_V_Zero_Delay_Buffer-DataSheet-v21_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebcea4d2ec4) · [Product listing](https://jlcpcb.com/partdetail/Infineon_CypressSemicon-CY2308SXI1/C6572)
+
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -107,9 +141,19 @@ Find this part by its short code **`99MBH`** or the three words **unique ball la
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_clock_management_zero_delay_clock_buffer_soic_16_infineon_cypress_semicon_cy2308sxi_1.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

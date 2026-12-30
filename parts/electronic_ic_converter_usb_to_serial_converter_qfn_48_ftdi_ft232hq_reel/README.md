@@ -1,0 +1,237 @@
+# FTDI FT232HQ-REEL USB 2.0 Hi-Speed to UART, FIFO and MPSSE bridge, QFN-48
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_48/ftdi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`1W9BS`** or the three words **correct scrub climb**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Decouple VCCA and VCORE individually. VCCD is an output for 5 V VREGIN and an input for 3.3 V VREGIN. Filter VPHY and VPLL.
+- **board evidence** — Rank 152. Both Eagle boards ground THERMAL and TEST. Original 1.00 &#x00D7; 0.23 mm lands at 7.80 mm row span. Check VCC rail and EEPROM options.
+- **dimensions** — 8 mm square, 0.90 &#x00B1;0.10 mm high. Centre metal 6.20 &#x00B1;0.05 mm.
+- **land pattern** — KiCad QFN-48, EP 6.20 mm, 0.95 &#x00D7; 0.25 mm contacts. Connect EP to GND as directed under Fig. 8.1.
+- **marking** — Fig. 8.1 shows FT232HQ with dot lower left. Rotate the name clockwise with the dot. Omit stylized logo, lot and date/revision.
+- **model reference** — Fig. 8.1, simplified terminals, ground paddle and dot. Fixed part number only.
+- **orientation** — Top view normalized to pin 1 upper left. DM 6, DP 7.
+- **package reference** — FTDI QFN-48 with exposed ground connection numbered 49. KiCad FT232H symbol omits this connection.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | FTDI |
+| OOMP ID | `electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel` |
+| Type | IC |
+| Package / style | qfn 48 |
+| Length &#x00D7; width | 8 &#x00D7; 8 mm |
+| Documented pins | 49 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Interface | USB 2.0 Hi-Speed, MPSSE, UART and FIFO |
+| Vccio | 3.3 V |
+| Vregin | 3.3 or 5 V |
+
+
+
+
+
+## Engineering drawings
+
+
+[![FTDI FT232HQ-REEL USB 2.0 Hi-Speed to UART, FIFO and MPSSE bridge, QFN-48 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad | 6.2 mm |
+| Height | 0.9 mm |
+| Lead Pitch | 0.5 mm |
+| Length | 8 mm |
+| Width | 8 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `FT232HQ-REEL` |
+| JLCPCB | [`C82158`](https://jlcpcb.com/partdetail/C82158) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | OSCI | input |
+| 2 | OSCO | output |
+| 3 | VPHY | power_in |
+| 4 | AGND | power_in |
+| 5 | REF | passive |
+| 6 | DM | bidirectional |
+| 7 | DP | bidirectional |
+| 8 | VPLL | power_in |
+| 9 | AGND | power_in |
+| 10 | GND | power_in |
+| 11 | GND | power_in |
+| 12 | VCCIO | power_in |
+| 13 | ADBUS0 | bidirectional |
+| 14 | ADBUS1 | bidirectional |
+| 15 | ADBUS2 | bidirectional |
+| 16 | ADBUS3 | bidirectional |
+| 17 | ADBUS4 | bidirectional |
+| 18 | ADBUS5 | bidirectional |
+| 19 | ADBUS6 | bidirectional |
+| 20 | ADBUS7 | bidirectional |
+| 21 | ACBUS0 | bidirectional |
+| 22 | GND | power_in |
+| 23 | GND | power_in |
+| 24 | VCCIO | power_in |
+| 25 | ACBUS1 | bidirectional |
+| 26 | ACBUS2 | bidirectional |
+| 27 | ACBUS3 | bidirectional |
+| 28 | ACBUS4 | bidirectional |
+| 29 | ACBUS5 | bidirectional |
+| 30 | ACBUS6 | bidirectional |
+| 31 | ACBUS7 | bidirectional |
+| 32 | ACBUS8 | bidirectional |
+| 33 | ACBUS9 | bidirectional |
+| 34 | RESET# | input |
+| 35 | GND | power_in |
+| 36 | GND | power_in |
+| 37 | VCCA | power_out |
+| 38 | VCORE | power_out |
+| 39 | VCCD | passive |
+| 40 | VREGIN | power_in |
+| 41 | AGND | power_in |
+| 42 | TEST | input |
+| 43 | EEDATA | bidirectional |
+| 44 | EECLK | output |
+| 45 | EECS | output |
+| 46 | VCCIO | power_in |
+| 47 | GND | power_in |
+| 48 | GND | power_in |
+| 49 | EP | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+FTDI FT_000288 v1.82. Tables pp. 9&#x2013;11 and QFN top and bottom views Fig. 8.1 p. 59.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `converter` |
+| 4 | `usb_to_serial_converter` |
+| 5 | `qfn_48` |
+| 14 | `ftdi` |
+| 15 | `ft232hq_reel` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel)
+
+
+
+[Browse this category](../../navigation/electronic/ic/converter/usb_to_serial_converter/qfn_48/ftdi/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).
