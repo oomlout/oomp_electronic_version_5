@@ -6,7 +6,27 @@ Find this part by its short code **`75W3ER`** or the three words **resource shif
 
 
 
-![LED KT-0603R 0603 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED KT-0603R 0603 on the millimetre mat](data/display_render/mat.png) | ![LED KT-0603R 0603 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Drawing-based 1.6 x 0.8 x 0.6 mm red-emitting LED, unpowered with clear planar lens and green cathode corner. Internal square is illustrative; bond wire and exact terminal contours are omitted; materials and simplified base are illustrative, not manufacturer CAD. No printed code shown; the green corner marks the cathode.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8763907065041293312-C2286.pdf)
+
+Model credit: OOMP drawing-based display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -22,6 +42,7 @@ Find this part by its short code **`75W3ER`** or the three words **resource shif
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
 
 
 
@@ -104,6 +125,8 @@ Find this part by its short code **`75W3ER`** or the three words **resource shif
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -142,6 +165,8 @@ Find this part by its short code **`75W3ER`** or the three words **resource shif
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_0603_red_clear_hubei_kento_elec_kt_0603_r.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

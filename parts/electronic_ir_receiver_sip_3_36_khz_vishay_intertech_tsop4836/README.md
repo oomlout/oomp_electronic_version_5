@@ -1,6 +1,6 @@
 # Ir Receiver TSOP4836 SIP 3
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`7ZALWQ`** or the three words **smart desert awake**.
 
@@ -22,6 +22,7 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 | Package / style | sip 3 |
 | Nominal size | 6.0 &#x00D7; 5.6 mm |
 | Documented pins | 3 |
+
 
 
 
@@ -143,6 +144,8 @@ Find this part by its short code **`7ZALWQ`** or the three words **smart desert 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ir_receiver_sip_3_36_khz_vishay_intertech_tsop4836)
 
 
+
+[Browse this category](../../navigation/electronic/ir_receiver/sip_3/36_khz/vishay_intertech/README.md)
 
 
 ---

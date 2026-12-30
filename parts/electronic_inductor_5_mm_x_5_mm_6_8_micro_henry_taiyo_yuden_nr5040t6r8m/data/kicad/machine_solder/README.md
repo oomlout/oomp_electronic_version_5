@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_5_mm_x_5_mm_6_8_micro_henry_taiyo_yuden_nr5040t6r8m](electronic_inductor_5_mm_x_5_mm_6_8_micro_henry_taiyo_yuden_nr5040t6r8m.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_5_mm_x_5_mm_6_8_micro_henry_taiyo_yuden_nr5040t6r8m`. [License](../LICENSE.md).

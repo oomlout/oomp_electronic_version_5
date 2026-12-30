@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_13_mm_x_13_mm_27_micro_henry_bourns_sdr1307_270ml](electronic_inductor_13_mm_x_13_mm_27_micro_henry_bourns_sdr1307_270ml.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_13_mm_x_13_mm_27_micro_henry_bourns_sdr1307_270ml`. [License](../LICENSE.md).

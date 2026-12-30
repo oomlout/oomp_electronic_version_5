@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_2_mm_x_1_6_mm_2_2_micro_henry_murata_lqm2mpn2r2ng0l](electronic_inductor_2_mm_x_1_6_mm_2_2_micro_henry_murata_lqm2mpn2r2ng0l.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_2_mm_x_1_6_mm_2_2_micro_henry_murata_lqm2mpn2r2ng0l`. [License](../LICENSE.md).

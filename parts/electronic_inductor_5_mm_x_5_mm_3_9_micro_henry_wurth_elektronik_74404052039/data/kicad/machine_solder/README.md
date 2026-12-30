@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_5_mm_x_5_mm_3_9_micro_henry_wurth_elektronik_74404052039](electronic_inductor_5_mm_x_5_mm_3_9_micro_henry_wurth_elektronik_74404052039.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_5_mm_x_5_mm_3_9_micro_henry_wurth_elektronik_74404052039`. [License](../LICENSE.md).

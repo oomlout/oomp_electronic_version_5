@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_2_4_mm_x_2_4_mm_2_2_micro_henry_taiyo_yuden_nrh2412t2r2mngh](electronic_inductor_2_4_mm_x_2_4_mm_2_2_micro_henry_taiyo_yuden_nrh2412t2r2mngh.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_2_4_mm_x_2_4_mm_2_2_micro_henry_taiyo_yuden_nrh2412t2r2mngh`. [License](../LICENSE.md).

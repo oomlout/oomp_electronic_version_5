@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m](electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_4_mm_x_4_mm_10_micro_henry_taiyo_yuden_nr4018t100m`. [License](../LICENSE.md).

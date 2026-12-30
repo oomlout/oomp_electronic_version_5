@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf](electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_nic_components_npis43ls4r7mtrf`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_11_7_mm_x_3_5_mm_100_micro_henry_coilcraft_ma5532_aed](electronic_inductor_11_7_mm_x_3_5_mm_100_micro_henry_coilcraft_ma5532_aed.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_11_7_mm_x_3_5_mm_100_micro_henry_coilcraft_ma5532_aed`. [License](../LICENSE.md).

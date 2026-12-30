@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l](electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l`. [License](../LICENSE.md).

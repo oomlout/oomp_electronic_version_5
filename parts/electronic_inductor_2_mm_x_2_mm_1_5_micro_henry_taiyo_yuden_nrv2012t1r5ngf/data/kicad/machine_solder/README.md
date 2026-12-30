@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf](electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf`. [License](../LICENSE.md).

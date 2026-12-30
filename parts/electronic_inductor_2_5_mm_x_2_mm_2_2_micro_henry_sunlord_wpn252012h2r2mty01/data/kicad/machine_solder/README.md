@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sunlord_wpn252012h2r2mty01](electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sunlord_wpn252012h2r2mty01.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sunlord_wpn252012h2r2mty01`. [License](../LICENSE.md).

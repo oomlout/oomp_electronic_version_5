@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_4_mm_x_4_mm_1_5_micro_henry_coilcraft_xfl4020_152mec](electronic_inductor_4_mm_x_4_mm_1_5_micro_henry_coilcraft_xfl4020_152mec.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_4_mm_x_4_mm_1_5_micro_henry_coilcraft_xfl4020_152mec`. [License](../LICENSE.md).

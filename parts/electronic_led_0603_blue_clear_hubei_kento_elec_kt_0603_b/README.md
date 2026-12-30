@@ -35,6 +35,7 @@ Find this part by its short code **`8LEI1X`** or the three words **sword census 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

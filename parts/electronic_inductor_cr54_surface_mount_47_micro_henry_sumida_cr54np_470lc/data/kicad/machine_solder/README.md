@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_cr54_surface_mount_47_micro_henry_sumida_cr54np_470lc](electronic_inductor_cr54_surface_mount_47_micro_henry_sumida_cr54np_470lc.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_cr54_surface_mount_47_micro_henry_sumida_cr54np_470lc`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_0606_red_green_independent_clear_lite_on_ltst_c195kgjrkt](electronic_led_0606_red_green_independent_clear_lite_on_ltst_c195kgjrkt.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_0606_red_green_independent_clear_lite_on_ltst_c195kgjrkt`. [License](../LICENSE.md).

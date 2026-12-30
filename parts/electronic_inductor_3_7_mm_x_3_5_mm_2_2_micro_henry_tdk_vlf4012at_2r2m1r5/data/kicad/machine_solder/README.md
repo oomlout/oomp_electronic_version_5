@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5](electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5`. [License](../LICENSE.md).

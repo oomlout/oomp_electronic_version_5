@@ -1,6 +1,6 @@
 # Inductor 2 2 Micro Henry 0806
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/inductor/0806/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`QRGSRD`** or the three words **basic hockey deposit**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`QRGSRD`** or the three words **basic hockey 
 | Type | Inductor |
 | Package / style | 0806 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -114,6 +115,8 @@ Find this part by its short code **`QRGSRD`** or the three words **basic hockey 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0806_2_2_micro_henry)
 
 
+
+[Browse this category](../../navigation/electronic/inductor/0806/README.md)
 
 
 ---
