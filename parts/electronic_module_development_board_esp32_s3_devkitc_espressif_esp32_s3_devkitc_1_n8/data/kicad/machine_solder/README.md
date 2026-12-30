@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8](electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8.kicad_mod)
+
+Source: `OOMP_Custom:electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_5_mm_infrared_940nm_water_clear_everlight_ir333c_h0_l10](electronic_led_5_mm_infrared_940nm_water_clear_everlight_ir333c_h0_l10.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_5_mm_infrared_940nm_water_clear_everlight_ir333c_h0_l10`. [License](../LICENSE.md).

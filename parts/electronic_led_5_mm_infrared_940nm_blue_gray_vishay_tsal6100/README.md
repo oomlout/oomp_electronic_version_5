@@ -1,0 +1,194 @@
+# Vishay TSAL6100 940 nm 5 mm infrared emitter, &#x00B1;10&#x00B0; half intensity
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/5_mm/infrared/940nm/blue_gray/vishay/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`6O4U0V`** or the three words **priority phrase claim**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Verify hole clearance, polarity, current limiting, aiming, spacing from receiver and infrared exposure.
+- **board evidence** — Both SparkFun DIO-12058 sites explicitly TSAL6100. Rotate 180 degrees, K maps to 1 COMMON and A to 2 individual N$7 or N$12.
+- **dimensions** — Body 8.7 &#x00B1;0.3 high, 5.0 &#x00B1;0.15 diameter, flange 5.8 &#x00B1;0.15 diameter. Full 35.2 &#x00B1;0.55 including leads. Width across flat estimated 5.4.
+- **land pattern** — KiCad LED_D5.0mm pitch 2.54, pads 1.8 drill 0.9. Both boards pitch 2.54, pads 1.8796 drill 0.8128. Check finished drill with 0.5 square leads and tolerance.
+- **marking** — No literal text on lens. Cathode identified by flange flat and lead at least 1 mm shorter.
+- **model reference** — Vishay p. 4 spherical R2.49 cap, blue-gray lens and full leads. Flat depth, die, frame and lead shoulders approximate. Shown unpowered.
+- **orientation** — KiCad top flat and short lead at left K pad 1, longer A pad 2 at right. Rotated 180 degrees from p. 4.
+- **package reference** — 5 mm through-hole, blue-gray moulding, long anode. Drawing 6.544-5259.08-4.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Vishay |
+| OOMP ID | `electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100` |
+| Type | LED |
+| Package / style | 5 mm |
+| Length &#x00D7; width | 5.4 &#x00D7; 5.8 mm |
+| Documented pins | 2 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Absolute maximum | 100 mA forward, 5 V reverse, 160 mW at 25 C. Derate with temperature. |
+| Forward voltage | 1.35 V typical, 1.6 V max at 100 mA 20 ms 25 C |
+| Function | GaAlAs MQW infrared emitter, peak 940 nm, &#x00B1;10&#x00B0; half intensity |
+| Temperature | -40 to +85 C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Vishay TSAL6100 940 nm 5 mm infrared emitter, &#x00B1;10&#x00B0; half intensity A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Body Diameter | 5.0 mm |
+| Body Height | 8.7 mm |
+| Flange Diameter | 5.8 mm |
+| Height | 35.2 mm |
+| Length | 5.4 mm |
+| Pitch | 2.54 mm |
+| Width | 5.8 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `TSAL6100` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | K | passive |
+| 2 | A | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.vishay.com/docs/81009/tsal6100.pdf)
+
+
+
+Vishay Semiconductors 81009 Rev 1.8 pp. 1, 2 and 4. TSAL6100 bulk T-1&#x00BE;. Exclude TSAL6100UL.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `led` |
+| 3 | `5_mm` |
+| 4 | `infrared` |
+| 5 | `940nm` |
+| 6 | `blue_gray` |
+| 14 | `vishay` |
+| 15 | `tsal6100` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Led d5.0mm** | — | [STEP](data/kicad_models/LED_THT.3dshapes/LED_D5.0mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100)
+
+
+
+[Browse this category](../../navigation/electronic/led/5_mm/infrared/940nm/blue_gray/vishay/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

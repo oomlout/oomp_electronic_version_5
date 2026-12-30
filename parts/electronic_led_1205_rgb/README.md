@@ -1,6 +1,6 @@
 # LED RGB 1205
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1205/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`1A4R6B`** or the three words **camp route mass**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`1A4R6B`** or the three words **camp route ma
 | Package / style | 1205 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
 | Documented pins | 4 |
+
 
 
 
@@ -125,6 +126,8 @@ Find this part by its short code **`1A4R6B`** or the three words **camp route ma
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1205_rgb)
 
 
+
+[Browse this category](../../navigation/electronic/led/1205/README.md)
 
 
 ---

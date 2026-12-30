@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930](electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930`. [License](../LICENSE.md).

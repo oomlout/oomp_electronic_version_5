@@ -1,0 +1,199 @@
+# Renesas FS3000-1005 0&#x2013;7.23 m/s I&#x00B2;C air velocity module
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/module/sensor/air_velocity/renesas/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`2ZERUL`** or the three words **erase rough rack**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Hold for confirmation of SEN-18377 vs SEN-18768 and firmware transfer curve. Check end pad paste, capacitor values, direction and duct clearance.
+- **board evidence** — SparkFun U1 IC-16078 uses C3 between 8 and 9, C4 to VCM and C2 on VREG. Both 1005 and 1015 legends exist on PCB.
+- **dimensions** — 9 &#x00D7; 8 &#x00D7; 4 overall, 7.8 &#x00D7; 8 &#x00D7; 1.6 substrate. 7.6 cover depth.
+- **land pattern** — SparkFun rectangular end lands 2 &#x00D7; 1.59 instead of p. 11 rounded inner corners. Keep these electrically isolated as 11/12. Pitch 1.27 and 2.1 long ground match.
+- **marking** — SparkFun SEN-29758 photo, p. 11 index. Down triangle followed by 1005 above central dimple. Omit lower numeric code.
+- **model reference** — Based on p. 11 with estimated wall thickness, dimple and simplified internal duct and sensor.
+- **orientation** — Pin 1 top left. Flow from 1/10 edge toward 5/6 edge following triangle.
+- **package reference** — Surface mount module with two open ends and ten signal lands plus two mechanical lands.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Renesas |
+| OOMP ID | `electronic_module_sensor_air_velocity_renesas_fs3000_1005` |
+| Type | Module |
+| Package / style | sensor |
+| Length &#x00D7; width | 9.0 &#x00D7; 8.0 mm |
+| Documented pins | 12 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Interface | I&#x00B2;C 0x28, 100/400 kHz |
+| Range | 0&#x2013;7.23 m/s, 409&#x2013;3686 counts, 12 bit |
+| Supply | Regulated 3.3 V |
+| Temperature | &#x2212;20 to 85 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Renesas FS3000-1005 0&#x2013;7.23 m/s I&#x00B2;C air velocity module A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 4.0 mm |
+| Length | 9.0 mm |
+| Opening Width | 6.0 mm |
+| Pitch | 1.27 mm |
+| Width | 8.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `FS3000-1005` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | VREG | input |
+| 2 | VIN | power_in |
+| 3 | GND | power_in |
+| 4 | NC | no_connect |
+| 5 | NC | no_connect |
+| 6 | SDA | bidirectional |
+| 7 | SCL | input |
+| 8 | TP1 | bidirectional |
+| 9 | TP2 | bidirectional |
+| 10 | VCM | output |
+| 11 | NC | no_connect |
+| 12 | NC | no_connect |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.sparkfun.com/renesas-fs3000-1005-air-velocity-module-smd.html)
+
+
+
+Renesas R36DS0009EU0100 pp. 3&#x2013;6, 8, 11&#x2013;12. Exact low-range build SEN-18377 per SparkFun upstream README. Same board also supports SEN-18768. SparkFun bare module SEN-29758.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_sensor_air_velocity_renesas_fs3000_1005)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `module` |
+| 3 | `sensor` |
+| 4 | `air_velocity` |
+| 14 | `renesas` |
+| 15 | `fs3000_1005` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_module_sensor_air_velocity_renesas_fs3000_1005.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_module_sensor_air_velocity_renesas_fs3000_1005.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_sensor_air_velocity_renesas_fs3000_1005)
+
+
+
+[Browse this category](../../navigation/electronic/module/sensor/air_velocity/renesas/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

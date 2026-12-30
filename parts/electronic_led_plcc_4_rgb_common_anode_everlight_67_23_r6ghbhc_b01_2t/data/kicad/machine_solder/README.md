@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_plcc_4_rgb_common_anode_everlight_67_23_r6ghbhc_b01_2t](electronic_led_plcc_4_rgb_common_anode_everlight_67_23_r6ghbhc_b01_2t.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_plcc_4_rgb_common_anode_everlight_67_23_r6ghbhc_b01_2t`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_3535_rgb_independent_cree_led_clx6f_fkc_ck1n1d1bb7d3d3](electronic_led_3535_rgb_independent_cree_led_clx6f_fkc_ck1n1d1bb7d3d3.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_3535_rgb_independent_cree_led_clx6f_fkc_ck1n1d1bb7d3d3`. [License](../LICENSE.md).

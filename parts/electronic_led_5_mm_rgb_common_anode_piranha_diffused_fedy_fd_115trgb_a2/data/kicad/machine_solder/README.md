@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_5_mm_rgb_common_anode_piranha_diffused_fedy_fd_115trgb_a2](electronic_led_5_mm_rgb_common_anode_piranha_diffused_fedy_fd_115trgb_a2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_5_mm_rgb_common_anode_piranha_diffused_fedy_fd_115trgb_a2`. [License](../LICENSE.md).

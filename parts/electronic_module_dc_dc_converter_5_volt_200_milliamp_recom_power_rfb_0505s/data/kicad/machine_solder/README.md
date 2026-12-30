@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s](electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s.kicad_mod)
+
+Source: `OOMP_Custom:electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s`. [License](../LICENSE.md).

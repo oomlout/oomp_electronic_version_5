@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_module_lora_bluetooth_low_energy_northern_mechatronics_nm180100ltr](electronic_module_lora_bluetooth_low_energy_northern_mechatronics_nm180100ltr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_module_lora_bluetooth_low_energy_northern_mechatronics_nm180100ltr`. [License](../LICENSE.md).

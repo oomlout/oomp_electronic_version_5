@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3](electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3.kicad_mod)
+
+Source: `OOMP_Custom:electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3`. [License](../LICENSE.md).

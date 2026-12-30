@@ -1,12 +1,32 @@
 # LED SK6812MINI-E 3.2 x 2.8 mm reverse mount
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/3535/rgb/sk6812/opsco_optoelectronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`V0UIZY`** or the three words **bid raccoon rookie**.
 
 
 
-![LED SK6812MINI-E 3.2 x 2.8 mm reverse mount pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![LED SK6812MINI-E 3.2 x 2.8 mm reverse mount on the millimetre mat](data/display_render/mat.png) | ![LED SK6812MINI-E 3.2 x 2.8 mm reverse mount studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Photo-informed and drawing-based LED: body 3.2 x 2.8 x 1.78 mm and 5.88 mm lead span. The catalogue 3535 name and 3.5 mm source dimensions conflict with the listing. The -012 drawing is an approximate listed variant and its pin numbering conflicts with the catalogue; optical details and lead profiles are simplified; not manufacturing CAD. Chamfer at ground corner follows the linked manufacturer drawing.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.lcsc.com/product-detail/C5149201.html)
+
+Model credit: OOMP photo-informed display illustration. Project source; display only.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -22,6 +42,7 @@ Find this part by its short code **`V0UIZY`** or the three words **bid raccoon r
 | Package / style | 3535 |
 | Nominal size | 3.2 &#x00D7; 2.8 mm |
 | Documented pins | 4 |
+
 
 
 
@@ -106,6 +127,8 @@ Find this part by its short code **`V0UIZY`** or the three words **bid raccoon r
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -139,6 +162,8 @@ Find this part by its short code **`V0UIZY`** or the three words **bid raccoon r
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -152,6 +177,8 @@ Find this part by its short code **`V0UIZY`** or the three words **bid raccoon r
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e)
 
 
+
+[Browse this category](../../navigation/electronic/led/3535/rgb/sk6812/opsco_optoelectronics/README.md)
 
 
 ---

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t](electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_3020_white_3800_to_4500_kelvin_everlight_45_21_lk2c_b38452c4cb2_2t`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_side_looking_infrared_940nm_water_clear_lite_on_lte_302](electronic_led_side_looking_infrared_940nm_water_clear_lite_on_lte_302.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_side_looking_infrared_940nm_water_clear_lite_on_lte_302`. [License](../LICENSE.md).

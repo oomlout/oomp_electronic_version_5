@@ -1,6 +1,6 @@
 # LED IN-S126ATG 1206 BOTTOM
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/led/1206_bottom/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`2MVR4C`** or the three words **drum ginger alien**.
 
@@ -22,6 +22,7 @@ Find this part by its short code **`2MVR4C`** or the three words **drum ginger a
 | Package / style | 1206 bottom |
 | Nominal size | 3.2 &#x00D7; 1.5 mm |
 | Documented pins | 2 |
+
 
 
 
@@ -132,6 +133,8 @@ Find this part by its short code **`2MVR4C`** or the three words **drum ginger a
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_1206_bottom_green)
 
 
+
+[Browse this category](../../navigation/electronic/led/1206_bottom/README.md)
 
 
 ---

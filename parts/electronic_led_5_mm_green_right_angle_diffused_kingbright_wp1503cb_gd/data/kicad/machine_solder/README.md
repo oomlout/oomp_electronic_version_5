@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_5_mm_green_right_angle_diffused_kingbright_wp1503cb_gd](electronic_led_5_mm_green_right_angle_diffused_kingbright_wp1503cb_gd.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_5_mm_green_right_angle_diffused_kingbright_wp1503cb_gd`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012](electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012.kicad_mod)
+
+Source: `OOMP_Custom:electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012`. [License](../LICENSE.md).

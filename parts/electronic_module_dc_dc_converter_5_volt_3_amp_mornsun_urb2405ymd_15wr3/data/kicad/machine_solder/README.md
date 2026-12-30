@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3](electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3.kicad_mod)
+
+Source: `OOMP_Custom:electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3`. [License](../LICENSE.md).
