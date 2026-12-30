@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_3_mm_pitch_surface_mount_51_pin_right_angle_dual_contact_back_flip_molex_502250_5191](electronic_connector_fpc_0_3_mm_pitch_surface_mount_51_pin_right_angle_dual_contact_back_flip_molex_502250_5191.kicad_mod)
+
+Source: `Connector_FFC-FPC:Molex_502250-5191_2Rows-51Pins-1MP_P0.60mm_Horizontal`. [License](../LICENSE.md).

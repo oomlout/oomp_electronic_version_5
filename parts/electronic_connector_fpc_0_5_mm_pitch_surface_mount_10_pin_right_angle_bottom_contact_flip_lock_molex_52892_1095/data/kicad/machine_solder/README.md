@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_5_mm_pitch_surface_mount_10_pin_right_angle_bottom_contact_flip_lock_molex_52892_1095](electronic_connector_fpc_0_5_mm_pitch_surface_mount_10_pin_right_angle_bottom_contact_flip_lock_molex_52892_1095.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_10_pin_right_angle_bottom_contact_flip_lock_molex_52892_1095`. [License](../LICENSE.md).

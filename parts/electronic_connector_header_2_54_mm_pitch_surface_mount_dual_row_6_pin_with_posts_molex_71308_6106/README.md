@@ -1,0 +1,205 @@
+# Molex 71308-6106 C-Grid 2 &#x00D7; 3 vertical SMT pin header with short locating pegs
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/surface_mount/dual_row/6_pin/with_posts/molex/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`R4Z0VD`** or the three words **battle month admit**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Hold for original BOM, peg fit and paste review. Verify underside pin map on Pi AVR programmer and cable clearance on all sites before substitution.
+- **board evidence** — Five SparkFun 2X3_SMT_POSTS sites reference 4UCON 15881. &#x00D8;1.80 holes, 1 &#x00D7; 3.17 lands at Y &#x00B1;2.54 differ. Four R270 J2 sites use MISO/VCC/SCK/MOSI/RESET/GND. Pi AVR programmer J1 MR180 is mirrored in conversion.
+- **dimensions** — Six circuits A 7.62 &#x00B1;0.38, B 5.08, C 2.54. Housing 5.08 wide and 2.30 high, top 3.56 above PCB. Leads span 7.0 ref. Mating length 6.10 &#x00B1;0.25, pegs project 1.40 below board surface.
+- **land pattern** — 1.27 &#x00D7; 3.68 at Y &#x00B1;2.22, X &#x2212;2.54, 0, +2.54. Detail B inner corners clipped at 45 degrees by 0.635 (half width, drawing rounds to 0.64). &#x00D8;1.58 &#x00B1;0.05 NPTH at X &#x00B1;1.27.
+- **marking** — No verified fixed legend. DigiKey image shows a different population, use only as a finish and moulding guide.
+- **model reference** — Sheet 1 and six-position diagram on sheet 2. Pin section, bevels, post diameter, bends and breakaway grooves illustrative.
+- **orientation** — Component side, left to right odd pins on near row. Pin numbering follows front AVR sites. Unkeyed header, confirm programmer cable orientation.
+- **package reference** — 71308-6106, short pegs, exposed 6.10 mm mating pins, unshrouded. Sheet 8 controls selection over the generic family photograph.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Molex |
+| OOMP ID | `electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106` |
+| Type | Connector |
+| Package / style | header |
+| Length &#x00D7; width | 7.62 &#x00D7; 7.0 mm |
+| Documented pins | 6 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Contact finish | Bright tin 3.81 &#x00B5;m minimum over matte nickel |
+| Contact material | Copper alloy |
+| Insulator | Black UL 94V-0 LCP |
+| Product specification | PS-71308 |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Molex 71308-6106 C-Grid 2 &#x00D7; 3 vertical SMT pin header with short locating pegs A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Body Height | 2.3 mm |
+| Body Width | 5.08 mm |
+| Height | 11.06 mm |
+| Installed Height | 9.66 mm |
+| Length | 7.62 mm |
+| Mating Length | 6.1 mm |
+| Pcb Hole Diameter | 1.58 mm |
+| Peg Depth | 1.4 mm |
+| Peg Spacing | 2.54 mm |
+| Pitch | 2.54 mm |
+| Row Spacing | 2.54 mm |
+| Width | 7.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `71308-6106` |
+| JLCPCB | [`C21267327`](https://jlcpcb.com/partdetail/C21267327) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | Pin_1 | passive |
+| 2 | Pin_2 | passive |
+| 3 | Pin_3 | passive |
+| 4 | Pin_4 | passive |
+| 5 | Pin_5 | passive |
+| 6 | Pin_6 | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Molex 713080000-SD A13 pp. 1, 2 and 8. Six circuits, finish 124, tube without cap. DigiKey family image is illustrative only. Alternative to historic 4UCON 15881, pending fit and BOM review.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `header` |
+| 4 | `2_54_mm_pitch` |
+| 5 | `surface_mount` |
+| 6 | `dual_row` |
+| 7 | `6_pin` |
+| 8 | `with_posts` |
+| 14 | `molex` |
+| 15 | `71308_6106` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106)
+
+
+
+[Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/surface_mount/dual_row/6_pin/with_posts/molex/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

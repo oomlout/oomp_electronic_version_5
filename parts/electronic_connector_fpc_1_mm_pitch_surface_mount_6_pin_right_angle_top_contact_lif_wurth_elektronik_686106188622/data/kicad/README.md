@@ -1,0 +1,12 @@
+# KiCad assets: electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622
+
+- [Symbol](electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622.kicad_sym) — `OOMP_Custom:electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622`
+- [Machine Solder](machine_solder/electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622.kicad_mod) — `OOMP_Custom:electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `8RK4MF`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

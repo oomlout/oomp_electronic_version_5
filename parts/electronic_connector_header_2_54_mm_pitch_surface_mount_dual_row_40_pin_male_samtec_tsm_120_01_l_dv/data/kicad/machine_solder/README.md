@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_male_samtec_tsm_120_01_l_dv](electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_male_samtec_tsm_120_01_l_dv.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_male_samtec_tsm_120_01_l_dv`. [License](../LICENSE.md).

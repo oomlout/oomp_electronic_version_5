@@ -1,0 +1,12 @@
+# KiCad assets: electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50
+
+- [Symbol](electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50.kicad_sym) — `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50`
+- [Machine Solder](machine_solder/electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50.kicad_mod) — `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_6_pin_right_angle_dual_contact_back_flip_hirose_fh34srj_6s_0_5sh_50`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `47K4WN`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

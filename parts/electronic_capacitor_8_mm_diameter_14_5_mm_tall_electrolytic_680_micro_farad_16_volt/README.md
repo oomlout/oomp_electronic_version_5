@@ -1,6 +1,6 @@
 # Capacitor 680 uF 16 V Electrolytic 8 mm diameter x 14.5 mm tall
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/8_mm_diameter_14_5_mm_tall/electrolytic/680_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`8T11HG`** or the three words **ticket neither hub**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`8T11HG`** or the three words **ticket neithe
 | Type | Capacitor |
 | Package / style | 8 mm diameter 14 5 mm tall |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -116,6 +117,8 @@ Find this part by its short code **`8T11HG`** or the three words **ticket neithe
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt)
 
 
+
+[Browse this category](../../navigation/electronic/capacitor/8_mm_diameter_14_5_mm_tall/electrolytic/680_micro_farad/README.md)
 
 
 ---

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_bottom_entry_female_without_posts_4ucon_10956](electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_bottom_entry_female_without_posts_4ucon_10956.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_bottom_entry_female_without_posts_4ucon_10956`. [License](../LICENSE.md).

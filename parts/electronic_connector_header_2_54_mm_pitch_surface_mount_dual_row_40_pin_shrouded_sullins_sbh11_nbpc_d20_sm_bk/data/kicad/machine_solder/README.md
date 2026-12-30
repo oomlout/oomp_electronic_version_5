@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_shrouded_sullins_sbh11_nbpc_d20_sm_bk](electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_shrouded_sullins_sbh11_nbpc_d20_sm_bk.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_shrouded_sullins_sbh11_nbpc_d20_sm_bk`. [License](../LICENSE.md).

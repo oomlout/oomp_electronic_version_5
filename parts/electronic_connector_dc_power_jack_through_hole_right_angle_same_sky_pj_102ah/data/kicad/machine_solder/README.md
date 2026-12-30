@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_102ah](electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_102ah.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_102ah`. [License](../LICENSE.md).

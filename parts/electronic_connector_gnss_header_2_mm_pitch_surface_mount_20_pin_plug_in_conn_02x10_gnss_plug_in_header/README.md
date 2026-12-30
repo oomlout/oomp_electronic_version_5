@@ -1,6 +1,6 @@
 # Connector Gnss Header 2 mm pitch surface-mount 20 pin Plug In
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/gnss_header/2_mm_pitch/surface_mount/20_pin/plug_in/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`2DSTEJ`** or the three words **dial poverty recipe**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`2DSTEJ`** or the three words **dial poverty 
 | Package / style | gnss header |
 | Nominal size | 20.0 &#x00D7; 5.0 mm |
 | Documented pins | 20 |
+
 
 
 
@@ -148,6 +149,8 @@ Find this part by its short code **`2DSTEJ`** or the three words **dial poverty 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header)
 
 
+
+[Browse this category](../../navigation/electronic/connector/gnss_header/2_mm_pitch/surface_mount/20_pin/plug_in/README.md)
 
 
 ---

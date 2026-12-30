@@ -1,6 +1,6 @@
 # Connector Header 1.27 mm pitch surface-mount 10 pin Socket
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/surface_mount/10_pin/socket/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5AN0HD`** or the three words **marble scale lake**.
 
@@ -19,6 +19,7 @@ Find this part by its short code **`5AN0HD`** or the three words **marble scale 
 | OOMP ID | `electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd` |
 | Type | Connector |
 | Package / style | header |
+
 
 
 
@@ -112,6 +113,8 @@ Find this part by its short code **`5AN0HD`** or the three words **marble scale 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/surface_mount/10_pin/socket/README.md)
 
 
 ---

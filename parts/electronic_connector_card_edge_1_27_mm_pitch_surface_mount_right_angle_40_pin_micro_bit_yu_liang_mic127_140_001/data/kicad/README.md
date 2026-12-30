@@ -1,0 +1,12 @@
+# KiCad assets: electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001
+
+- [Symbol](electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001.kicad_sym) — `OOMP_Custom:electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001`
+- [Machine Solder](machine_solder/electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001.kicad_mod) — `OOMP_Custom:electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `IVJCQI`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

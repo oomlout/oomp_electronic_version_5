@@ -1,6 +1,6 @@
 # Connector Easyc 1.25 mm pitch Surface Mount Right Angle 4 pin JST
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/easyc/1_25_mm_pitch/surface_mount_right_angle/4_pin/jst/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`69JO9T`** or the three words **party mom federal**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`69JO9T`** or the three words **party mom fed
 | Type | Connector |
 | Package / style | easyc |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -130,6 +131,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf)
 
 
+
+[Browse this category](../../navigation/electronic/connector/easyc/1_25_mm_pitch/surface_mount_right_angle/4_pin/jst/README.md)
 
 
 ---

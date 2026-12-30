@@ -48,6 +48,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
+
 ## Connector details
 
 | Detail | Value |
@@ -106,7 +107,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.harwin.com/products/M20-1061000)
 
 
 

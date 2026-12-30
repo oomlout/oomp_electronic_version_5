@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_12_pin_socket_samtec_ssm_112_l_sv](electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_12_pin_socket_samtec_ssm_112_l_sv.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_12_pin_socket_samtec_ssm_112_l_sv`. [License](../LICENSE.md).

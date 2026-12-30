@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_plug_gold_norcomp_182_009_113r561](electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_plug_gold_norcomp_182_009_113r561.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_plug_gold_norcomp_182_009_113r561`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_4_pin_male_right_angle_sparkfun_prt_12638](electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_4_pin_male_right_angle_sparkfun_prt_12638.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_4_pin_male_right_angle_sparkfun_prt_12638`. [License](../LICENSE.md).

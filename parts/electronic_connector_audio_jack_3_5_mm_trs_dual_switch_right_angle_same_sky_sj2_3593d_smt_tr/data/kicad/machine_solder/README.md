@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr](electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_same_sky_sj2_3593d_smt_tr`. [License](../LICENSE.md).

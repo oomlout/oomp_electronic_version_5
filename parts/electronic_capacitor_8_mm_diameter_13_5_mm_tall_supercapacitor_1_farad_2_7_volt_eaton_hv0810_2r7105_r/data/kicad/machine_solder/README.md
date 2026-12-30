@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_8_mm_diameter_13_5_mm_tall_supercapacitor_1_farad_2_7_volt_eaton_hv0810_2r7105_r](electronic_capacitor_8_mm_diameter_13_5_mm_tall_supercapacitor_1_farad_2_7_volt_eaton_hv0810_2r7105_r.kicad_mod)
+
+Source: `Capacitor_THT:CP_Radial_D8.0mm_P3.50mm`. [License](../LICENSE.md).

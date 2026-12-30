@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001](electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001`. [License](../LICENSE.md).

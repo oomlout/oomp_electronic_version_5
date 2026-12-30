@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_top_contact_stuffer_jushuo_afc07_s24eca_00](electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_top_contact_stuffer_jushuo_afc07_s24eca_00.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_top_contact_stuffer_jushuo_afc07_s24eca_00`. [License](../LICENSE.md).

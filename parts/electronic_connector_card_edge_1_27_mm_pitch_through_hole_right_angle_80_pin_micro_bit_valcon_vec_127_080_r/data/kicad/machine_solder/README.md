@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r](electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r`. [License](../LICENSE.md).

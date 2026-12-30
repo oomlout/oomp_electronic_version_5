@@ -1,6 +1,6 @@
 # Connector Coin Cell Holder through-hole CR1220
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/coin_cell_holder/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`475VRT`** or the three words **high umbrella wash**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`475VRT`** or the three words **high umbrella
 | Type | Connector |
 | Package / style | coin cell holder |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`475VRT`** or the three words **high umbrella
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_coin_cell_holder_through_hole_cr1220)
 
 
+
+[Browse this category](../../navigation/electronic/connector/coin_cell_holder/through_hole/README.md)
 
 
 ---

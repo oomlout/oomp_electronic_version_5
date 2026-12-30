@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_socket_gold_multicomp_pro_8lcm009s_304b_xx](electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_socket_gold_multicomp_pro_8lcm009s_304b_xx.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_d_sub_de9_through_hole_right_angle_9_pin_socket_gold_multicomp_pro_8lcm009s_304b_xx`. [License](../LICENSE.md).

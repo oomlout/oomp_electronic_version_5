@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_array_4_x_0603_10_pico_farad_8_pin_kyocera_avx_w3a45a100kat2a](electronic_capacitor_array_4_x_0603_10_pico_farad_8_pin_kyocera_avx_w3a45a100kat2a.kicad_mod)
+
+Source: `OOMP_Custom:electronic_capacitor_array_4_x_0603_10_pico_farad_8_pin_kyocera_avx_w3a45a100kat2a`. [License](../LICENSE.md).

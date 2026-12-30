@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_40ph20](electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_40ph20.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_40ph20`. [License](../LICENSE.md).

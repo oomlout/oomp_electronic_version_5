@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_molex_47151_0001](electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_molex_47151_0001.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_molex_47151_0001`. [License](../LICENSE.md).

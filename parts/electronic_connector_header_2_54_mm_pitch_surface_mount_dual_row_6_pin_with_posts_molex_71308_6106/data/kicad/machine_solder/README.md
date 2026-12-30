@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106](electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106`. [License](../LICENSE.md).

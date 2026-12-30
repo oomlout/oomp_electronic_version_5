@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_socket_sparkfun_prt_11544](electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_socket_sparkfun_prt_11544.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_socket_sparkfun_prt_11544`. [License](../LICENSE.md).

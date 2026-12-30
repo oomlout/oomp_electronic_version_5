@@ -35,6 +35,7 @@ Find this part by its short code **`5Y1LBE`** or the three words **observe arres
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

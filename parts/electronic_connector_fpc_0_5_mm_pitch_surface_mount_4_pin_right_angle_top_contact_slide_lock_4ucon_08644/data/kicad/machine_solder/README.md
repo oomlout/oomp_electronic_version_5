@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644](electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644`. [License](../LICENSE.md).

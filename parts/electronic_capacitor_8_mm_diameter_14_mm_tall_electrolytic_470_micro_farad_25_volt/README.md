@@ -35,6 +35,7 @@ Find this part by its short code **`78VAWT`** or the three words **rifle rookie 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

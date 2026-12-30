@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_1_27_mm_pitch_through_hole_dual_row_10_pin_samtec_ftsh_105_01_l_d](electronic_connector_header_1_27_mm_pitch_through_hole_dual_row_10_pin_samtec_ftsh_105_01_l_d.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_1_27_mm_pitch_through_hole_dual_row_10_pin_samtec_ftsh_105_01_l_d`. [License](../LICENSE.md).

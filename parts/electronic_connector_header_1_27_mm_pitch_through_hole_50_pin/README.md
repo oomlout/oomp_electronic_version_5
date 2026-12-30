@@ -1,6 +1,6 @@
 # Connector Header 1.27-1*50PStraight pin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6T33XF`** or the three words **purpose subject float**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6T33XF`** or the three words **purpose subje
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 63.5 &#x00D7; 2.35 mm |
+
 
 
 
@@ -129,6 +130,8 @@ Find this part by its short code **`6T33XF`** or the three words **purpose subje
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_1_27_mm_pitch_through_hole_50_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/through_hole/README.md)
 
 
 ---

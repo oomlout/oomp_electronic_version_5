@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_audio_jack_6_35_mm_trs_triple_switch_right_angle_sparkfun_com_11144](electronic_connector_audio_jack_6_35_mm_trs_triple_switch_right_angle_sparkfun_com_11144.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_audio_jack_6_35_mm_trs_triple_switch_right_angle_sparkfun_com_11144`. [License](../LICENSE.md).

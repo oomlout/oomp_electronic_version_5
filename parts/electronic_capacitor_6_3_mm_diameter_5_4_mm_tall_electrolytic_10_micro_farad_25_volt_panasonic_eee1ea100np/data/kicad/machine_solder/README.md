@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np](electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np.kicad_mod)
+
+Source: `OOMP_Custom:electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np`. [License](../LICENSE.md).

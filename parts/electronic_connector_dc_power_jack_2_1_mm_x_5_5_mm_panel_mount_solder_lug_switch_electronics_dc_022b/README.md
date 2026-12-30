@@ -46,6 +46,7 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 
 
 
+
 ## Mechanical drawing
 
 ![2.1 &#x00D7; 5.5 mm Panel Mount DC Power Socket DC-022B mechanical drawing](data/mechanical_drawing.png)

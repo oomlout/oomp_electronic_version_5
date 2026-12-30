@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_100_micro_farad_16_volt_panasonic_eca_1cm101i](electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_100_micro_farad_16_volt_panasonic_eca_1cm101i.kicad_mod)
+
+Source: `Capacitor_THT:CP_Radial_D5.0mm_P2.50mm`. [License](../LICENSE.md).

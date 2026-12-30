@@ -1,12 +1,32 @@
 # Capacitor 4.7 uF 16 V Tantalum 3216 AVX A
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/4_7_micro_farad/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5TGQ3D`** or the three words **never warrior turn**.
 
 
 
-![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A on the millimetre mat](data/display_render/mat.png) | ![Capacitor 4.7 uF 16 V Tantalum 3216 AVX A studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative AVX TAJA475K016RNJ 4.7 uF / 16 V A-case example. The rejected Xiangyee CA45-B016K476T / C6387914 is listed as 47 uF, 16 V, 3528 B-case, conflicting with this item; do not treat it as interchangeable. The source procurement record is unresolved. Shape, marking, stripe and finish are illustrative. AVX example marking is illustrative; it does not depict the rejected Xiangyee supplier part.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step)
+
+Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,6 +40,7 @@ Find this part by its short code **`5TGQ3D`** or the three words **never warrior
 | Type | Capacitor |
 | Package / style | 3216 avx a |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
 
 
 
@@ -82,6 +103,8 @@ C6387914 is a 47 uF 3528 B-case capacitor. This entry requires 4.7 uF in a 3216 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -109,6 +132,8 @@ C6387914 is a 47 uF 3528 B-case capacitor. This entry requires 4.7 uF in a 3216 
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -121,6 +146,8 @@ C6387914 is a 47 uF 3528 B-case capacitor. This entry requires 4.7 uF in a 3216 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt)
 
 
+
+[Browse this category](../../navigation/electronic/capacitor/3216_avx_a/tantalum/4_7_micro_farad/README.md)
 
 
 ---

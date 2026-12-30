@@ -35,6 +35,7 @@ Find this part by its short code **`81S8UA`** or the three words **soft hazard s
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

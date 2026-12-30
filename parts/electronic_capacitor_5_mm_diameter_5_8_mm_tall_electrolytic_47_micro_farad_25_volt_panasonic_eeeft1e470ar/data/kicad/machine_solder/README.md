@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_5_mm_diameter_5_8_mm_tall_electrolytic_47_micro_farad_25_volt_panasonic_eeeft1e470ar](electronic_capacitor_5_mm_diameter_5_8_mm_tall_electrolytic_47_micro_farad_25_volt_panasonic_eeeft1e470ar.kicad_mod)
+
+Source: `Capacitor_SMD:CP_Elec_5x5.8`. [License](../LICENSE.md).

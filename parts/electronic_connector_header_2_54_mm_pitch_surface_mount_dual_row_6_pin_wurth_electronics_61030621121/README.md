@@ -1,6 +1,6 @@
 # Connector Header 61030621121
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/surface_mount/dual_row_6_pin/wurth_electronics/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6BH8BD`** or the three words **peanut more spirit**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6BH8BD`** or the three words **peanut more s
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 15.24 &#x00D7; 2.48 mm |
+
 
 
 
@@ -138,6 +139,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/surface_mount/dual_row_6_pin/wurth_electronics/README.md)
 
 
 ---

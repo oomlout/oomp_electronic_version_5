@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j](electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j`. [License](../LICENSE.md).

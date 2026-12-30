@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_card_edge_0_8_mm_pitch_surface_mount_right_angle_52_pin_mini_pcie_te_connectivity_2041119_2](electronic_connector_card_edge_0_8_mm_pitch_surface_mount_right_angle_52_pin_mini_pcie_te_connectivity_2041119_2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_card_edge_0_8_mm_pitch_surface_mount_right_angle_52_pin_mini_pcie_te_connectivity_2041119_2`. [License](../LICENSE.md).

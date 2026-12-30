@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_top_entry_female_without_posts_sullins_nppc202kfms_rc](electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_40_pin_top_entry_female_without_posts_sullins_nppc202kfms_rc.kicad_mod)
+
+Source: `Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical_SMD`. [License](../LICENSE.md).

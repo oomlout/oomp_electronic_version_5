@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_grove_2_mm_surface_mount_4_pin_vertical_boomele_hy_4p](electronic_connector_grove_2_mm_surface_mount_4_pin_vertical_boomele_hy_4p.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_grove_2_mm_surface_mount_4_pin_vertical_boomele_hy_4p`. [License](../LICENSE.md).

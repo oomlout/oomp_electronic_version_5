@@ -1,6 +1,6 @@
 # Connector Dc Power Jack DC003With head 1.0
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/dc_power_jack/through_hole/right_angle/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`2YYDTL`** or the three words **equip cause key**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`2YYDTL`** or the three words **equip cause k
 | Type | Connector |
 | Package / style | dc power jack |
 | Nominal size | 10.0 &#x00D7; 6.3 mm |
+
 
 
 
@@ -131,6 +132,8 @@ Find this part by its short code **`2YYDTL`** or the three words **equip cause k
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_through_hole_right_angle_boomele_boom_precision_elec_dc003_with_head_1_0)
 
 
+
+[Browse this category](../../navigation/electronic/connector/dc_power_jack/through_hole/right_angle/boomele_boom_precision_elec/README.md)
 
 
 ---

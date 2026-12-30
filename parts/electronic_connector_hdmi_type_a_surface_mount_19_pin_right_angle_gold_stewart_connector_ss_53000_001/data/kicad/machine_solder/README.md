@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001](electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001`. [License](../LICENSE.md).

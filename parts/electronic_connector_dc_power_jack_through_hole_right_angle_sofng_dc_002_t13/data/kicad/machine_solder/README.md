@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13](electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13`. [License](../LICENSE.md).

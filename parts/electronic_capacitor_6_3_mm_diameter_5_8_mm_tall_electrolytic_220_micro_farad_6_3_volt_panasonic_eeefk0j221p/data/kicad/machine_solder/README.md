@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_6_3_mm_diameter_5_8_mm_tall_electrolytic_220_micro_farad_6_3_volt_panasonic_eeefk0j221p](electronic_capacitor_6_3_mm_diameter_5_8_mm_tall_electrolytic_220_micro_farad_6_3_volt_panasonic_eeefk0j221p.kicad_mod)
+
+Source: `Capacitor_SMD:CP_Elec_6.3x5.8`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_1_27_mm_pitch_surface_mount_dual_row_10_pin_keyed_samtec_ftsh_105_01_f_dv_k](electronic_connector_header_1_27_mm_pitch_surface_mount_dual_row_10_pin_keyed_samtec_ftsh_105_01_f_dv_k.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_1_27_mm_pitch_surface_mount_dual_row_10_pin_keyed_samtec_ftsh_105_01_f_dv_k`. [License](../LICENSE.md).

@@ -35,6 +35,7 @@ Find this part by its short code **`7C1ERK`** or the three words **room simple s
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

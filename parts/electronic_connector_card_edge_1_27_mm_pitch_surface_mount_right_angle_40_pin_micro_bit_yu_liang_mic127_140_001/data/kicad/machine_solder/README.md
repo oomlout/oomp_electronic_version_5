@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001](electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001`. [License](../LICENSE.md).

@@ -48,6 +48,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
+
 ## Connector details
 
 | Detail | Value |

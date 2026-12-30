@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_surface_mount_4ucon_19269](electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_surface_mount_4ucon_19269.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_surface_mount_4ucon_19269`. [License](../LICENSE.md).

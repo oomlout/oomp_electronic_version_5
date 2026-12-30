@@ -1,0 +1,12 @@
+# KiCad assets: electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf
+
+- [Symbol](electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf.kicad_sym) — `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf`
+- [Machine Solder](machine_solder/electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf.kicad_mod) — `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `5E89ZX`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_kycon_stx_3100_5n](electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_kycon_stx_3100_5n.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_kycon_stx_3100_5n`. [License](../LICENSE.md).

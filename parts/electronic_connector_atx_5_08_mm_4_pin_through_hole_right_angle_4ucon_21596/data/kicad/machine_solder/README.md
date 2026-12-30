@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_atx_5_08_mm_4_pin_through_hole_right_angle_4ucon_21596](electronic_connector_atx_5_08_mm_4_pin_through_hole_right_angle_4ucon_21596.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_atx_5_08_mm_4_pin_through_hole_right_angle_4ucon_21596`. [License](../LICENSE.md).

@@ -34,6 +34,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 
 
+
 ## Connector details
 
 | Detail | Value |
@@ -116,7 +117,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.harwin.com/products/M20-1180042)
 
 
 

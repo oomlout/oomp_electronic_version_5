@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_1_micro_farad_50_volt_nichicon_ufg1h010mdm1td](electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_1_micro_farad_50_volt_nichicon_ufg1h010mdm1td.kicad_mod)
+
+Source: `Capacitor_THT:CP_Radial_D5.0mm_P2.50mm`. [License](../LICENSE.md).

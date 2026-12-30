@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_top_contact_stuffer_te_connectivity_4_1734839_0](electronic_connector_fpc_0_5_mm_pitch_surface_mount_40_pin_right_angle_top_contact_stuffer_te_connectivity_4_1734839_0.kicad_mod)
+
+Source: `Connector_FFC-FPC:TE_4-1734839-0_1x40-1MP_P0.5mm_Horizontal`. [License](../LICENSE.md).

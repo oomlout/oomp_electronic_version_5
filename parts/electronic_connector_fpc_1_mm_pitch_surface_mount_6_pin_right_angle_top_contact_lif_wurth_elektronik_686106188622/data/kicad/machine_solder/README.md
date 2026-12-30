@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622](electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_1_mm_pitch_surface_mount_6_pin_right_angle_top_contact_lif_wurth_elektronik_686106188622`. [License](../LICENSE.md).

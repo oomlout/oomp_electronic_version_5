@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_1_mm_pitch_surface_mount_4_pin_right_angle_dual_contact_non_zif_4ucon_12969](electronic_connector_fpc_1_mm_pitch_surface_mount_4_pin_right_angle_dual_contact_non_zif_4ucon_12969.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_1_mm_pitch_surface_mount_4_pin_right_angle_dual_contact_non_zif_4ucon_12969`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_6_8_mm_diameter_2_1_mm_tall_supercapacitor_220_milli_farad_3_3_volt_elna_dsk_3r3h224u_hl](electronic_capacitor_6_8_mm_diameter_2_1_mm_tall_supercapacitor_220_milli_farad_3_3_volt_elna_dsk_3r3h224u_hl.kicad_mod)
+
+Source: `OOMP_Custom:electronic_capacitor_6_8_mm_diameter_2_1_mm_tall_supercapacitor_220_milli_farad_3_3_volt_elna_dsk_3r3h224u_hl`. [License](../LICENSE.md).

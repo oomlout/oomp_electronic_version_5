@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_0_5_mm_pitch_surface_mount_22_pin_vertical_single_sided_slide_lock_cvilux_cf20221v0r0_nh](electronic_connector_fpc_0_5_mm_pitch_surface_mount_22_pin_vertical_single_sided_slide_lock_cvilux_cf20221v0r0_nh.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_22_pin_vertical_single_sided_slide_lock_cvilux_cf20221v0r0_nh`. [License](../LICENSE.md).

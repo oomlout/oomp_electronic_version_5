@@ -1,6 +1,6 @@
 # Connector Header 1.27-2*50PPin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6IYJAF`** or the three words **point click naive**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6IYJAF`** or the three words **point click n
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 254.0 &#x00D7; 2.48 mm |
+
 
 
 
@@ -129,6 +130,8 @@ Find this part by its short code **`6IYJAF`** or the three words **point click n
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_1_27_mm_pitch_through_hole_dual_row_100_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/1_27_mm_pitch/through_hole/README.md)
 
 
 ---
