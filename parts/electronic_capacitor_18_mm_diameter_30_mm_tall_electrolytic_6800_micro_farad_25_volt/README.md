@@ -35,6 +35,7 @@ Find this part by its short code **`1X8Z6F`** or the three words **course grain 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

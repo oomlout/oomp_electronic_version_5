@@ -35,6 +35,7 @@ Find this part by its short code **`59PI5F`** or the three words **mandate indic
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

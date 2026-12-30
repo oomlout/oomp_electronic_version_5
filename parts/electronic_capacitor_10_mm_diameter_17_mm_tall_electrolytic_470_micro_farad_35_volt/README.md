@@ -35,6 +35,7 @@ Find this part by its short code **`4HR77W`** or the three words **industry disp
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

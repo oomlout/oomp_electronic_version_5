@@ -35,6 +35,7 @@ Find this part by its short code **`97A52X`** or the three words **type scheme m
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

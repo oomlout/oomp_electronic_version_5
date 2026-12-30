@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_capacitor_10_mm_diameter_10_5_mm_tall_electrolytic_100_micro_farad_63_volt_nic_components_nace101m63v10x10_5tr13f](electronic_capacitor_10_mm_diameter_10_5_mm_tall_electrolytic_100_micro_farad_63_volt_nic_components_nace101m63v10x10_5tr13f.kicad_mod)
+
+Source: `Capacitor_SMD:CP_Elec_10x10.5`. [License](../LICENSE.md).
