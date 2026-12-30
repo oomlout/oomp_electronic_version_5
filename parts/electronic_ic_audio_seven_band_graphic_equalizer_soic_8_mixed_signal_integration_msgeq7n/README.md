@@ -1,0 +1,197 @@
+# Mixed Signal Integration MSGEQ7N seven-band graphic equalizer, narrow SOIC-8
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/audio/seven_band_graphic_equalizer/soic_8/mixed_signal_integration/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`9G16A`** or the three words **velvet nurse pistol**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Keep pin 6 separate from VSS. Verify reference bypass and oscillator RC. Respect 36 &#x00B5;s minimum settling under p. 4 load conditions.
+- **board evidence** — Rank 175. Spectrum Shield U2 and U3 share STROBE and RESET. Pin 3 feeds ANALOG0 and ANALOG1 respectively. VSS is pin 2. Pin 6 CG is a generated midpoint reference.
+- **dimensions** — Nominal narrow SOIC-8 envelope from KiCad. Manufacturer gives package family and width class only. Confirm remaining dimensions against supplied units.
+- **land pattern** — KiCad 1.27 mm pitch, 1.95 &#x00D7; 0.6 mm lands at &#x00B1;2.475. Check supplied lead reach against existing 2.2098 &#x00D7; 0.6096 mm pads at &#x00B1;2.6162.
+- **marking** — MSGEQ7 first line in SparkFun Spectrum Shield Hookup Guide v2 MSGEQ7_ICs.jpg. Omit both tracking lines. N is an order suffix.
+- **model reference** — KiCad SOIC-8, 3.9 &#x00D7; 4.9 mm body. Nominal height and profile for display.
+- **orientation** — VDD 1 upper left. Text upright with the circular pin index at bottom left.
+- **package reference** — MSGEQ7N is the 150 mil SOIC. MSGEQ7P is a DIP.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Mixed Signal Integration |
+| OOMP ID | `electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n` |
+| Type | IC |
+| Package / style | soic 8 |
+| Length &#x00D7; width | 4.9 &#x00D7; 3.9 mm |
+| Documented pins | 8 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Bands | 63, 160, 400, 1000, 2500, 6250 and 16000 Hz nominal |
+| Interface | RESET and STROBE with multiplexed analogue output |
+| Supply voltage | 2.7 to 5.5 V |
+| Temperature | 0 to +70 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Mixed Signal Integration MSGEQ7N seven-band graphic equalizer, narrow SOIC-8 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 1.75 mm |
+| Lead Pitch | 1.27 mm |
+| Length | 4.9 mm |
+| Overall Width Across Leads | 6 mm |
+| Width | 3.9 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `MSGEQ7N` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | VDD | power_in |
+| 2 | VSS | power_in |
+| 3 | OUT | output |
+| 4 | STROBE | input |
+| 5 | IN | input |
+| 6 | GND_REF | output |
+| 7 | RESET | input |
+| 8 | CKIN | input |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://learn.sparkfun.com/tutorials/spectrum-shield-hookup-guide-v2)
+
+
+
+Mixed Signal Integration Seven Band Graphic Equalizer Data Sheet 9/2004. MSGEQ7N ordering information p. 2, pins p. 3 and timing p. 4. SparkFun hookup guide v2 photograph MSGEQ7_ICs.jpg.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `audio` |
+| 4 | `seven_band_graphic_equalizer` |
+| 5 | `soic_8` |
+| 14 | `mixed_signal_integration` |
+| 15 | `msgeq7n` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Soic-8 3.9x4.9mm p1.27mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n)
+
+
+
+[Browse this category](../../navigation/electronic/ic/audio/seven_band_graphic_equalizer/soic_8/mixed_signal_integration/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

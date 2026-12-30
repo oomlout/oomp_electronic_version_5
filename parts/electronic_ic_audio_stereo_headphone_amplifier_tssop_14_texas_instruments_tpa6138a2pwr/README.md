@@ -1,0 +1,206 @@
+# Texas Instruments TPA6138A2PWR stereo headphone amplifier, TSSOP-14
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/audio/stereo_headphone_amplifier/tssop_14/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`4UKS4`** or the three words **labor east buyer**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Verify end-to-end stereo routing and JP20 labels before reuse. Keep manufacturer pin numbering. Check feedback networks and headphone load.
+- **board evidence** — SparkFun Purpletooth Jamboree U3 IC-11779. TI 3 OUTR to L_OUT and JP13 ring, TI 12 OUTL to R_OUT and JP13 tip. 9 at 3.3 V, 4/10 GND. C15 1 &#x00B5;F between 7/8, C16 1 &#x00B5;F from 6 to GND. 5 pulled high by R27 with JP21 mute. 11 open per TI.
+- **dimensions** — 5.0 &#x00D7; 4.4 &#x00B1;0.1 body, span 6.4 &#x00B1;0.2, pitch 0.65, 1.2 mm max height.
+- **land pattern** — TI 1.50 &#x00D7; 0.45 at &#x00B1;2.90, KiCad 1.55 &#x00D7; 0.40 at &#x00B1;2.875, SparkFun 1.60 &#x00D7; 0.35 at &#x00B1;2.80. Left row offset +0.05 along Y in EAGLE. Check stencil.
+- **marking** — TPA6138 per p. 16 and top line of C183097. Rotate photo clockwise with dot moving to upper left. Suppress logo and two production lines.
+- **model reference** — KiCad TSSOP-14 PW envelope, native height 1.2 per installed 2026 model. Index and typeface approximate.
+- **orientation** — Top view p. 3. +INR at upper left, +INL upper right. 3 OUTR and 12 OUTL. CN 7, CP 8. VSS 6 is charge pump negative supply.
+- **package reference** — PW0014A 14-pin TSSOP. No EP. PWR large tape and reel, PW tube.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Texas Instruments |
+| OOMP ID | `electronic_ic_audio_stereo_headphone_amplifier_tssop_14_texas_instruments_tpa6138a2pwr` |
+| Type | IC |
+| Package / style | tssop 14 |
+| Length &#x00D7; width | 5.0 &#x00D7; 4.4 mm |
+| Documented pins | 14 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Load | 16 &#x03A9; minimum, 32 &#x03A9; nominal |
+| Mute | Active low |
+| Output | 40 mW into 32 &#x03A9; at 3.3 V |
+| Supply voltage | 3.0 to 3.6 V |
+| Uvp | Internal pull-up. Leave open if unused. |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Texas Instruments TPA6138A2PWR stereo headphone amplifier, TSSOP-14 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 1.2 mm |
+| Lead Pitch | 0.65 mm |
+| Length | 5.0 mm |
+| Maximum Height | 1.2 mm |
+| Overall Width Across Leads | 6.4 mm |
+| Width | 4.4 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `TPA6138A2PWR` |
+| JLCPCB | [`C183097`](https://jlcpcb.com/partdetail/C183097) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | +INR | input |
+| 2 | -INR | input |
+| 3 | OUTR | output |
+| 4 | GND | power_in |
+| 5 | ~{Mute} | input |
+| 6 | VSS | power_out |
+| 7 | CN | passive |
+| 8 | CP | passive |
+| 9 | VDD | power_in |
+| 10 | GND | power_in |
+| 11 | UVP | input |
+| 12 | OUTL | output |
+| 13 | -INL | input |
+| 14 | +INL | input |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+TI SLOS704B pp. 1, 3&#x2013;4, 16, 20&#x2013;21. C183097 reel order, board specifies TPA6138A2 in TSSOP without carrier. Pin labels from TI table.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_audio_stereo_headphone_amplifier_tssop_14_texas_instruments_tpa6138a2pwr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `audio` |
+| 4 | `stereo_headphone_amplifier` |
+| 5 | `tssop_14` |
+| 14 | `texas_instruments` |
+| 15 | `tpa6138a2pwr` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_audio_stereo_headphone_amplifier_tssop_14_texas_instruments_tpa6138a2pwr.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_audio_stereo_headphone_amplifier_tssop_14_texas_instruments_tpa6138a2pwr.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Tssop-14 4.4x5mm p0.65mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_stereo_headphone_amplifier_tssop_14_texas_instruments_tpa6138a2pwr)
+
+
+
+[Browse this category](../../navigation/electronic/ic/audio/stereo_headphone_amplifier/tssop_14/texas_instruments/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).
