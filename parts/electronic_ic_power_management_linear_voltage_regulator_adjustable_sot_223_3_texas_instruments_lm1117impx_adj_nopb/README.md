@@ -1,32 +1,10 @@
 # Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_adjustable/sot_223_3/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`W37F`** or the three words **bitter scrub then**.
 
 
-
-
-
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator on the millimetre mat](data/display_render/mat.png) | ![Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad SOT-223 model has 7.0 x 6.5 x 1.7 mm overall bounds. Pin marker and appearance are illustrative; not a verified mechanical model or footprint. Marking text is documented; font, ink and placement are illustrative.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-223.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -67,6 +45,17 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Output voltage | 1.25 to 13.8 V adjustable |
 
 
+
+
+
+## Engineering drawings
+
+
+[![Texas Instruments LM1117IMPX-ADJ/NOPB 800 mA adjustable linear regulator A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -178,6 +167,15 @@ Texas Instruments SNOS412Q pp. 1, 3, and PDF p. 25 order table. LM1117IMPX-ADJ/N
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Sot-223** | — | [STEP](data/kicad_models/Package_TO_SOT_SMD.3dshapes/SOT-223.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
@@ -192,6 +190,8 @@ Texas Instruments SNOS412Q pp. 1, 3, and PDF p. 25 order table. LM1117IMPX-ADJ/N
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb)
 
 
+
+[Browse this category](../../navigation/electronic/ic/power_management/linear_voltage_regulator_adjustable/sot_223_3/texas_instruments/README.md)
 
 
 ---

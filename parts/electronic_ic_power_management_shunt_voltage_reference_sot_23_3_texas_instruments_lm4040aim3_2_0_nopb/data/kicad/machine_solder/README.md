@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_shunt_voltage_reference_sot_23_3_texas_instruments_lm4040aim3_2_0_nopb](electronic_ic_power_management_shunt_voltage_reference_sot_23_3_texas_instruments_lm4040aim3_2_0_nopb.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-23`. [License](../LICENSE.md).

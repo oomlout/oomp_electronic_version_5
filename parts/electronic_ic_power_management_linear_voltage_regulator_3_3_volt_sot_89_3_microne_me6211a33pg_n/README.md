@@ -44,6 +44,7 @@ For the P package, pin 1 is ground, pin 2 is input and pin 3 is output. Verify t
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

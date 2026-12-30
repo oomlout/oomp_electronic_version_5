@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_linear_voltage_regulator_adjustable_to_263_3_stmicroelectronics_ld1085d2m_r](electronic_ic_power_management_linear_voltage_regulator_adjustable_to_263_3_stmicroelectronics_ld1085d2m_r.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:TO-263-3_TabPin2`. [License](../LICENSE.md).

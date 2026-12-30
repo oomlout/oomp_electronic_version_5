@@ -8,28 +8,6 @@ Find this part by its short code **`48LPR`** or the three words **hole buyer wal
 
 
 
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Texas Instruments BQ25185DLHR single-cell linear charger on the millimetre mat](data/display_render/mat.png) | ![Texas Instruments BQ25185DLHR single-cell linear charger studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad package shape [2.2, 1.975, 0.8] mm, checked against TI outline p. 29; materials are illustrative. Documented fixed manufacturer code; typography, exact placement and orientation relative to pin one are illustrative. Production-specific characters omitted.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DFN_QFN.3dshapes/Texas_DLH0010A_WSON-10-1EP_2.2x2mm_P0.4mm_EP0.9x1.5mm.step)
-
-Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
-
-
-
 
 ## Drawing and model handoff
 
@@ -68,6 +46,17 @@ Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see origina
 | Input voltage | 3 to 18 V operating |
 
 
+
+
+
+## Engineering drawings
+
+
+[![Texas Instruments BQ25185DLHR single-cell linear charger A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -169,6 +158,12 @@ TI BQ25185 Chinese edition pp. 1 and 4. DLHR reel p. 28. DLH0010A pp. 29&#x2013;
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

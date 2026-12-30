@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z](electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z`. [License](../LICENSE.md).

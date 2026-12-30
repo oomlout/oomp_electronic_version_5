@@ -17,7 +17,8 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 
 - **dimensions** — 2.0&#x2013;2.2 &#x00D7; 1.1&#x2013;1.3 mm body, 1.5&#x2013;1.7 mm span, 0.6 mm maximum height, 0.5 mm pitch.
 - **land pattern** — Example 0.67 &#x00D7; 0.30 mm lands at 1.48 mm row spacing. Sample SOT583 uses 0.65 &#x00D7; 0.275 mm at 1.27 mm, check heel and toe.
-- **marking** — LM66 per packaging addendum.
+- **marking** — "LM66". Package option addendum for DRL.
+- **marking source** — datsheet.pdf p. 15
 - **model reference** — KiCad SOT-583-8. Do not substitute a generic SO8.
 - **open questions** — No installed exact symbol.
 - **orientation** — Pin 1 GND. Join 1 and 5 to ground, 2 and 7 to output. Low at pin 4 enables both paths.
@@ -50,6 +51,17 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | Operating temperature | &#x2212;40 to +125 &#x00B0;C |
 
 
+
+
+
+## Engineering drawings
+
+
+[![Texas Instruments LM66200DRLR dual ideal diode with automatic switchover A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -159,6 +171,15 @@ Texas Instruments LM66200 SLVSG04, November 2021. Ratings p. 1, pinout p. 3, ord
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Manifest** | — | [JSON](data/intake_render/manifest.json) |
 | **Mat** | <img src="data/intake_render/mat.png" alt="Mat" width="160"> | [PNG](data/intake_render/mat.png) |

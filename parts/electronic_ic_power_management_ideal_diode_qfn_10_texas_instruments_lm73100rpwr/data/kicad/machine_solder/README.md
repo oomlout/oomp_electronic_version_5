@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr](electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_single_cell_linear_battery_charger_qfn_20_microchip_technology_mcp73871_2aai_ml](electronic_ic_power_management_single_cell_linear_battery_charger_qfn_20_microchip_technology_mcp73871_2aai_ml.kicad_mod)
+
+Source: `Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm`. [License](../LICENSE.md).

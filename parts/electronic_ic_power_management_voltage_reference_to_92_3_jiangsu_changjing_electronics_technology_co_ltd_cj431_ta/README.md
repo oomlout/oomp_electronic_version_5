@@ -1,6 +1,6 @@
 # IC CJ431-TA TO 92 3
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/voltage_reference/to_92_3/jiangsu_changjing_electronics_technology_co_ltd/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`2Z8D9`** or the three words **era rib habit**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 | Type | IC |
 | Package / style | to 92 3 |
 | Nominal size | 4.7 &#x00D7; 3.7 mm |
+
 
 
 
@@ -135,6 +136,8 @@ Find this part by its short code **`2Z8D9`** or the three words **era rib habit*
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_voltage_reference_to_92_3_jiangsu_changjing_electronics_technology_co_ltd_cj431_ta)
 
 
+
+[Browse this category](../../navigation/electronic/ic/power_management/voltage_reference/to_92_3/jiangsu_changjing_electronics_technology_co_ltd/README.md)
 
 
 ---

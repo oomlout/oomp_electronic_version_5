@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_buck_boost_converter_3_3_volt_wson_10_texas_instruments_tps63031dskr](electronic_ic_power_management_buck_boost_converter_3_3_volt_wson_10_texas_instruments_tps63031dskr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_buck_boost_converter_3_3_volt_wson_10_texas_instruments_tps63031dskr`. [License](../LICENSE.md).

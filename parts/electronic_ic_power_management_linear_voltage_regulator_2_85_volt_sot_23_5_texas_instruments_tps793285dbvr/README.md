@@ -34,6 +34,7 @@ Find this part by its short code **`2QMA`** or the three words **acid old open**
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -34,6 +34,7 @@ Find this part by its short code **`15FDR`** or the three words **buddy valley t
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

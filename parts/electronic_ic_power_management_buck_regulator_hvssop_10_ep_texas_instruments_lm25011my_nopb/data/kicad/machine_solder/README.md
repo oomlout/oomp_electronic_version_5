@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_buck_regulator_hvssop_10_ep_texas_instruments_lm25011my_nopb](electronic_ic_power_management_buck_regulator_hvssop_10_ep_texas_instruments_lm25011my_nopb.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_buck_regulator_hvssop_10_ep_texas_instruments_lm25011my_nopb`. [License](../LICENSE.md).

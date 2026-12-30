@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr](electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr`. [License](../LICENSE.md).

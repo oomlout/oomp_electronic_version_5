@@ -1,12 +1,32 @@
 # IC VIPER12ADIP-E DIP 8
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/offline_switching_converter/dip_8/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/offline_switching_converter/dip_8/stmicroelectronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`2TJE5`** or the three words **embark enter fatigue**.
 
 
 
-![IC VIPER12ADIP-E DIP 8 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC VIPER12ADIP-E DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC VIPER12ADIP-E DIP 8 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad DIP-8 model. Source lists 10 x 5 mm without width reference, height or footprint. Total model height 6.98 mm includes projecting pins. Not a verified mechanical model or footprint. VIPER12A is an illustrative device identifier, not a manufacturer-verified physical marking. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-8_W7.62mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,9 @@ Find this part by its short code **`2TJE5`** or the three words **embark enter f
 | OOMP ID | `electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper12adipe` |
 | Type | IC |
 | Package / style | dip 8 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 9.27 &#x00D7; 6.35 mm |
+| Documented pins | 8 |
+
 
 
 
@@ -38,8 +60,8 @@ Find this part by its short code **`2TJE5`** or the three words **embark enter f
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 9.27 mm |
+| Width | 6.35 mm |
 
 
 
@@ -53,6 +75,20 @@ Find this part by its short code **`2TJE5`** or the three words **embark enter f
 | JLCPCB | [`C5317`](https://jlcpcb.com/partdetail/STMicroelectronics-VIPER12ADIPE/C5317) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | SOURCE | signal |
+| 2 | SOURCE | signal |
+| 3 | FB | signal |
+| 4 | VDD | power |
+| 5 | DRAIN | signal |
+| 6 | DRAIN | signal |
+| 7 | DRAIN | signal |
+| 8 | DRAIN | signal |
 
 
 
@@ -88,6 +124,8 @@ Find this part by its short code **`2TJE5`** or the three words **embark enter f
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -122,6 +160,8 @@ Find this part by its short code **`2TJE5`** or the three words **embark enter f
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_power_management_offline_switching_converter_dip_8_stmicroelectronics_viper12adipe.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

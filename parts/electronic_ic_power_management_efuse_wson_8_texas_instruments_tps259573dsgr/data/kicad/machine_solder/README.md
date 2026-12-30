@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr](electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr`. [License](../LICENSE.md).
