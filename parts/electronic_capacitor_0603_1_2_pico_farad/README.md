@@ -34,6 +34,7 @@ Find this part by its short code **`7FY7SY`** or the three words **salute averag
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

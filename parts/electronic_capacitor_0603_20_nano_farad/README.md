@@ -34,6 +34,7 @@ Find this part by its short code **`48VZUO`** or the three words **holiday save 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

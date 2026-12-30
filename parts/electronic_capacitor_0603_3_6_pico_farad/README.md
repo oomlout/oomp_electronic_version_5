@@ -34,6 +34,7 @@ Find this part by its short code **`51X2AW`** or the three words **light bench n
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -6,27 +6,7 @@ Find this part by its short code **`2XHHNC`** or the three words **enrich shock 
 
 
 
-
-
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Capacitor 33 nF 0402 on the millimetre mat](data/display_render/mat.png) | ![Capacitor 33 nF 0402 studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad nominal 1.0 x 0.5 x 0.5 mm MLCC matches the YAGEO package dimensions; ceramic colour and termination finish are illustrative. Visible sample top appears unmarked at available resolution; other lots and sides not established.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+![Capacitor 33 nF 0402 pinout](data/working_svg_square_pins.svg)
 
 
 

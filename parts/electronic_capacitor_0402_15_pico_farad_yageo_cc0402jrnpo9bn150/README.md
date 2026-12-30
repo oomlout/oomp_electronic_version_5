@@ -8,28 +8,6 @@ Find this part by its short code **`4PXCRR`** or the three words **addict tilt d
 
 
 
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Yageo CC0402JRNPO9BN150 15 pF &#x00B1;5% 50 V C0G ceramic capacitor, 0402 on the millimetre mat](data/display_render/mat.png) | ![Yageo CC0402JRNPO9BN150 15 pF &#x00B1;5% 50 V C0G ceramic capacitor, 0402 studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad C_0402_1005Metric.step, unscaled nominal body. Ceramic colour and termination appearance illustrative. DigiKey shows a blank generic 0402 body. No production legend specified on p. 1. Leave blank illustratively.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
-
-
-
 
 ## Drawing and model handoff
 

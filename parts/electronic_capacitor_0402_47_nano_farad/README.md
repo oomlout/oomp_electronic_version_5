@@ -6,27 +6,7 @@ Find this part by its short code **`2Y2QFH`** or the three words **entire cargo 
 
 
 
-
-
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Capacitor 47 nF 0402 on the millimetre mat](data/display_render/mat.png) | ![Capacitor 47 nF 0402 studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad 0402 package scaled to the nominal component height of 0.5 mm. Body colour and terminal finish are illustrative. KEMET C1002_X7R p. 2 defines TU as a seven-inch reel containing unmarked parts. Body colour and finish are illustrative.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
+![Capacitor 47 nF 0402 pinout](data/working_svg_square_pins.svg)
 
 
 

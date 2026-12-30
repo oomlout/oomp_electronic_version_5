@@ -8,28 +8,6 @@ Find this part by its short code **`229RBT`** or the three words **crumble you t
 
 
 
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Taiyo Yuden UMK105BJ104KV-F 100 nF &#x00B1;10% 50 V X5R ceramic capacitor, 0402 on the millimetre mat](data/display_render/mat.png) | ![Taiyo Yuden UMK105BJ104KV-F 100 nF &#x00B1;10% 50 V X5R ceramic capacitor, 0402 studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-KiCad C_0402_1005Metric.step, unscaled nominal body. Ceramic colour and termination appearance illustrative. Distributor 0402 illustration shows no print. The reference sheet gives no explicit marking rule. Leave blank illustratively.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step)
-
-Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
-
-
-
 
 ## Drawing and model handoff
 

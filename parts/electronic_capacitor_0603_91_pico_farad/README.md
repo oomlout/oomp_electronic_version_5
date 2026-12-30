@@ -34,6 +34,7 @@ Find this part by its short code **`467O3R`** or the three words **helmet little
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

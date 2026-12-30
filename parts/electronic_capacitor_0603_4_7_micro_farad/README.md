@@ -30,9 +30,10 @@ Ratings apply to CL10A475KA8NQNC from [LCSC C69335](https://www.lcsc.com/product
 | Property | Value |
 | --- | --- |
 | Capacitance | 4.7uF |
+| Dielectric | X5R |
 | Rated voltage | 25V |
 | Tolerance | &#x00B1;10% |
-| Dielectric | X5R |
+
 
 
 

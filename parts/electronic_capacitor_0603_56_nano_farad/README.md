@@ -34,6 +34,7 @@ Find this part by its short code **`1VBDPE`** or the three words **copper glass 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

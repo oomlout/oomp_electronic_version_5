@@ -34,6 +34,7 @@ Find this part by its short code **`54X7SB`** or the three words **lonely course
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

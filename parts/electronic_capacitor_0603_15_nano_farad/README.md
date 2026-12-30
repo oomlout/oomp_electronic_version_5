@@ -34,6 +34,7 @@ Find this part by its short code **`2S4GDI`** or the three words **elder detect 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
