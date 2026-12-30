@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_optocoupler_logic_output_optocoupler_smdip_8_lite_on_6n137s_ta1_l](electronic_ic_optocoupler_logic_output_optocoupler_smdip_8_lite_on_6n137s_ta1_l.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_optocoupler_logic_output_optocoupler_smdip_8_lite_on_6n137s_ta1_l`. [License](../LICENSE.md).

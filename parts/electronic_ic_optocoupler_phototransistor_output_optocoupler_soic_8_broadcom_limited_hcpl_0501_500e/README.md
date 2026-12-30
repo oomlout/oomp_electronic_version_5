@@ -1,6 +1,6 @@
 # IC HCPL-0501-500E SOIC 8
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/soic_8/broadcom_limited/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/soic_8/broadcom_limited/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3B9ML`** or the three words **female dumb happy**.
 
@@ -20,7 +20,9 @@ Find this part by its short code **`3B9ML`** or the three words **female dumb ha
 | OOMP ID | `electronic_ic_optocoupler_phototransistor_output_optocoupler_soic_8_broadcom_limited_hcpl_0501_500e` |
 | Type | IC |
 | Package / style | soic 8 |
-| Nominal size | 4.9 &#x00D7; 3.9 mm |
+| Nominal size | 5.08 &#x00D7; 3.937 mm |
+| Documented pins | 8 |
+
 
 
 
@@ -38,8 +40,9 @@ Find this part by its short code **`3B9ML`** or the three words **female dumb ha
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 4.9 mm |
-| Width | 3.9 mm |
+| Height | 3.175 mm |
+| Length | 5.08 mm |
+| Width | 3.937 mm |
 
 
 
@@ -53,6 +56,20 @@ Find this part by its short code **`3B9ML`** or the three words **female dumb ha
 | JLCPCB | [`C6673`](https://jlcpcb.com/partdetail/BroadcomLimited-HCPL_0501500E/C6673) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | NC | no_connect |
+| 2 | ANODE | signal |
+| 3 | CATHODE | signal |
+| 4 | NC | no_connect |
+| 5 | GND | gnd |
+| 6 | VO | signal |
+| 7 | VB | signal |
+| 8 | VCC | power |
 
 
 
@@ -108,6 +125,7 @@ Find this part by its short code **`3B9ML`** or the three words **female dumb ha
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_optocoupler_phototransistor_output_optocoupler_soic_8_broadcom_limited_hcpl_0501_500e.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
 | **Hand-solder footprint** | — | [KICAD_MOD](data/kicad/hand_solder/electronic_ic_optocoupler_phototransistor_output_optocoupler_soic_8_broadcom_limited_hcpl_0501_500e.kicad_mod) |
 | **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) · [STEP](data/kicad/kicad_footprint_machine_solder.step) |
@@ -115,6 +133,8 @@ Find this part by its short code **`3B9ML`** or the three words **female dumb ha
 | **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
 | **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
 | **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_optocoupler_phototransistor_output_optocoupler_soic_8_broadcom_limited_hcpl_0501_500e.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |

@@ -34,6 +34,7 @@ Find this part by its short code **`3JBVG`** or the three words **follow confirm
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -1,6 +1,6 @@
 # ESP-12S Wi-Fi module (16-contact reference)
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth/module_esp_12s/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`336PT`** or the three words **execute dignity jewel**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`336PT`** or the three words **execute dignit
 | Package / style | module esp 12s |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
 | Documented pins | 16 |
+
 
 
 
@@ -137,6 +138,7 @@ This record has no local PDF. The link opens the external source.
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Esp12s reference** | — | [PDF](data/esp12s_reference.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -149,6 +151,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s)
 
 
+
+[Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth/module_esp_12s/espressif/README.md)
 
 
 ---

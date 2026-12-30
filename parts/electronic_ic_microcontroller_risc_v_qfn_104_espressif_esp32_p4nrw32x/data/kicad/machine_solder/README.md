@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_risc_v_qfn_104_espressif_esp32_p4nrw32x](electronic_ic_microcontroller_risc_v_qfn_104_espressif_esp32_p4nrw32x.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_risc_v_qfn_104_espressif_esp32_p4nrw32x`. [License](../LICENSE.md).

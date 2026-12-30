@@ -30,9 +30,10 @@ Espressif ESP32-S3-WROOM-1 v1.8, PDF pages 3 and 27, table 6-2.
 
 | Property | Value |
 | --- | --- |
-| Recommended supply | 3.0&#x2013;3.6 V |
 | External supply capacity | At least 0.5 A |
 | Flash | 8 MB Quad SPI |
+| Recommended supply | 3.0&#x2013;3.6 V |
+
 
 
 

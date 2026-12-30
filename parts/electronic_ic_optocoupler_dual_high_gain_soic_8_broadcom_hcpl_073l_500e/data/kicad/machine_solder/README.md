@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e](electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e`. [License](../LICENSE.md).

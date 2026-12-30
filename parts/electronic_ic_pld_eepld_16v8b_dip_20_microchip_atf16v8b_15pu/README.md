@@ -1,12 +1,32 @@
 # IC ATF16V8B-15PU DIP 20
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/pld/eepld_16v8b/dip_20/microchip/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/pld/eepld_16v8b/dip_20/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`325EM`** or the three words **example finger quit**.
 
 
 
-![IC ATF16V8B-15PU DIP 20 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC ATF16V8B-15PU DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC ATF16V8B-15PU DIP 20 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad DIP-20 model; source lists 10 &#x00D7; 5 mm with unspecified width reference, no height or footprint, conflicting with the approximately 25 mm model body length. Model total height includes projecting pins; this is not a verified mechanical model or PCB footprint. ATF16V8B is an illustrative family identifier; the exact complete physical marking is unconfirmed. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_DIP.3dshapes/DIP-20_W7.62mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,9 @@ Find this part by its short code **`325EM`** or the three words **example finger
 | OOMP ID | `electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu` |
 | Type | IC |
 | Package / style | dip 20 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 26.162 &#x00D7; 6.35 mm |
+| Documented pins | 20 |
+
 
 
 
@@ -38,8 +60,9 @@ Find this part by its short code **`325EM`** or the three words **example finger
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 5.334 mm |
+| Length | 26.162 mm |
+| Width | 6.35 mm |
 
 
 
@@ -55,7 +78,42 @@ Find this part by its short code **`325EM`** or the three words **example finger
 
 
 
+## Pins
 
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | I/CLK | signal |
+| 2 | I1 | signal |
+| 3 | I2 | signal |
+| 4 | I3 | signal |
+| 5 | I4 | signal |
+| 6 | I5 | signal |
+| 7 | I6 | signal |
+| 8 | I7 | signal |
+| 9 | I8 | signal |
+| 10 | GND | gnd |
+| 11 | I9/OE | signal |
+| 12 | I/O | signal |
+| 13 | I/O | signal |
+| 14 | I/O | signal |
+| 15 | I/O | signal |
+| 16 | I/O | signal |
+| 17 | I/O | signal |
+| 18 | I/O | signal |
+| 19 | I/O | signal |
+| 20 | VCC | power |
+
+
+
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-0364-PLD-ATF16V8B-8BQ-8BQL-Datasheet.pdf) · [Product listing](https://jlcpcb.com/partdetail/MicrochipTech-ATF16V8B15PU/C6509)
+
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -88,6 +146,8 @@ Find this part by its short code **`325EM`** or the three words **example finger
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -122,6 +182,8 @@ Find this part by its short code **`325EM`** or the three words **example finger
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_pld_eepld_16v8b_dip_20_microchip_atf16v8b_15pu.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

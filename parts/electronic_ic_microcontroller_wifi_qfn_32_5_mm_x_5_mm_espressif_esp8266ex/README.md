@@ -1,0 +1,224 @@
+# Espressif ESP8266EX 2.4 GHz Wi-Fi microcontroller, QFN-32 with exposed ground pad
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi/qfn_32_5_mm_x_5_mm/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`3NX3C`** or the three words **fuel false comfort**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Hold for pad and thermal review, external flash, boot straps, RF and BOM confirmation. NRND for legacy designs.
+- **board evidence** — Rank 330. Five IC-12452 sites in QFN32 and QFN32-5X5MM, all EP grounded, pin 5 open, matching buses. Source lands 0.80 &#x00D7; 0.2846 on 5.00 rows and 3.15 square EP.
+- **dimensions** — Body 5.00 &#x00B1;0.05 mm square, height 0.80 to 0.90 nominal 0.85. Exposed metal 3.70 &#x00B1;0.05 mm square. Terminals 0.25 &#x00D7; 0.40 nominal.
+- **land pattern** — KiCad EP 3.70 square selected to match drawing instead of symbol default EP 3.45. Lands 0.80 &#x00D7; 0.25 on 4.90 row centres. Confirm stencil and ground vias.
+- **marking** — LCSC C77967 front image https://assets.lcsc.com/images/lcsc/900x900/20221231_Espressif-Systems-ESP8266EX_C77967_front.jpg shows ESP8266EX upright with dot upper left. Omit logo and two traceability lines. Page 27 establishes pin-one dot only.
+- **model reference** — KiCad QFN32 3.70 mm EP STEP, textual marking only. Generic corner dot and centred type illustrative.
+- **orientation** — Upper left pin one dot, VDDA. EP grounded. Leave VDD_RTC pin 5 unconnected. RES12K to ground via 12 k&#x03A9;.
+- **package reference** — QFN32 5 &#x00D7; 5 mm, exposed ground pad 33. Exclude ESP8285 with flash and ESP modules.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Espressif |
+| OOMP ID | `electronic_ic_microcontroller_wifi_qfn_32_5_mm_x_5_mm_espressif_esp8266ex` |
+| Type | IC |
+| Package / style | qfn 32 5 mm x 5 mm |
+| Length &#x00D7; width | 5.0 &#x00D7; 5.0 mm |
+| Documented pins | 33 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Cpu | 32-bit Tensilica L106 |
+| Flash | External SPI flash required |
+| Radio | 802.11 b/g/n HT20 2.4 GHz |
+| Supply | 2.5 to 3.6 V, VDDPST 1.8 to 3.6 V |
+| Temperature | -40 to +125 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Espressif ESP8266EX 2.4 GHz Wi-Fi microcontroller, QFN-32 with exposed ground pad A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad Length | 3.7 mm |
+| Exposed Pad Width | 3.7 mm |
+| Height | 0.85 mm |
+| Lead Pitch | 0.5 mm |
+| Length | 5.0 mm |
+| Width | 5.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `ESP8266EX` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | VDDA | power_in |
+| 2 | LNA | bidirectional |
+| 3 | VDD3P3 | power_in |
+| 4 | VDD3P3 | power_in |
+| 5 | VDD_RTC | no_connect |
+| 6 | TOUT | input |
+| 7 | CHIP_EN | input |
+| 8 | XPD_DCDC | bidirectional |
+| 9 | MTMS | bidirectional |
+| 10 | MTDI | bidirectional |
+| 11 | VDDPST | power_in |
+| 12 | MTCK | bidirectional |
+| 13 | MTDO | bidirectional |
+| 14 | GPIO2 | bidirectional |
+| 15 | GPIO0 | bidirectional |
+| 16 | GPIO4 | bidirectional |
+| 17 | VDDPST | power_in |
+| 18 | SDIO_DATA_2 | bidirectional |
+| 19 | SDIO_DATA_3 | bidirectional |
+| 20 | SDIO_CMD | bidirectional |
+| 21 | SDIO_CLK | bidirectional |
+| 22 | SDIO_DATA_0 | bidirectional |
+| 23 | SDIO_DATA_1 | bidirectional |
+| 24 | GPIO5 | bidirectional |
+| 25 | U0RXD | bidirectional |
+| 26 | U0TXD | bidirectional |
+| 27 | XTAL_OUT | bidirectional |
+| 28 | XTAL_IN | bidirectional |
+| 29 | VDDD | power_in |
+| 30 | VDDA | power_in |
+| 31 | RES12K | input |
+| 32 | ~EXT_RSTB | input |
+| 33 | GND | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.lcsc.com/product-detail/C77967.html)
+
+
+
+Espressif ESP8266EX v7.1 NRND, pp. 7, 9&#x2013;10 and 27. Marking from LCSC C77967 front photograph, not the package label in Figure 6-1.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_wifi_qfn_32_5_mm_x_5_mm_espressif_esp8266ex)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `wifi` |
+| 5 | `qfn_32_5_mm_x_5_mm` |
+| 14 | `espressif` |
+| 15 | `esp8266ex` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_microcontroller_wifi_qfn_32_5_mm_x_5_mm_espressif_esp8266ex.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_microcontroller_wifi_qfn_32_5_mm_x_5_mm_espressif_esp8266ex.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Qfn-32-1ep 5x5mm p0.5mm ep3.7x3.7mm** | — | [STEP](data/kicad_models/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_qfn_32_5_mm_x_5_mm_espressif_esp8266ex)
+
+
+
+[Browse this category](../../navigation/electronic/ic/microcontroller/wifi/qfn_32_5_mm_x_5_mm/espressif/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,6 +1,6 @@
 # IC BQ24070RHLR QFN 20 EP
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/battery_charger_ic/qfn_20_ep/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/battery_charger_ic/qfn_20_ep/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3QX56`** or the three words **gas heart question**.
 
@@ -20,7 +20,9 @@ Find this part by its short code **`3QX56`** or the three words **gas heart ques
 | OOMP ID | `electronic_ic_power_management_battery_charger_ic_qfn_20_ep_texas_instruments_bq24070rhlr` |
 | Type | IC |
 | Package / style | qfn 20 ep |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 4.5 &#x00D7; 3.5 mm |
+| Documented pins | 20 |
+
 
 
 
@@ -38,8 +40,8 @@ Find this part by its short code **`3QX56`** or the three words **gas heart ques
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 4.5 mm |
+| Width | 3.5 mm |
 
 
 
@@ -53,6 +55,32 @@ Find this part by its short code **`3QX56`** or the three words **gas heart ques
 | JLCPCB | [`C6514`](https://jlcpcb.com/partdetail/TexasInstruments-BQ24070RHLR/C6514) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | VREF | signal |
+| 2 | STAT1 | signal |
+| 3 | STAT2 | signal |
+| 4 | IN | signal |
+| 5 | BAT | signal |
+| 6 | BAT | signal |
+| 7 | ISET2 | signal |
+| 8 | MODE | signal |
+| 9 | CE | signal |
+| 10 | ISET1 | signal |
+| 11 | VSS | gnd |
+| 12 | TS | signal |
+| 13 | DPPM | signal |
+| 14 | TMR | signal |
+| 15 | OUT | signal |
+| 16 | OUT | signal |
+| 17 | OUT | signal |
+| 18 | PG | signal |
+| 19 | GND | gnd |
+| 20 | GND | gnd |
 
 
 

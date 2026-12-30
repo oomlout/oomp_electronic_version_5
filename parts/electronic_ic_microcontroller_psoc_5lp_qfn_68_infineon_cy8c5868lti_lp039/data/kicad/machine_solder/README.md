@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_psoc_5lp_qfn_68_infineon_cy8c5868lti_lp039](electronic_ic_microcontroller_psoc_5lp_qfn_68_infineon_cy8c5868lti_lp039.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_psoc_5lp_qfn_68_infineon_cy8c5868lti_lp039`. [License](../LICENSE.md).

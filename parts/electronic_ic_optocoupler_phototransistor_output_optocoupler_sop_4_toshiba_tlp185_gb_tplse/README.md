@@ -1,6 +1,6 @@
 # IC TLP185(GB-TPL,SE SOP 4
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/toshiba/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`506BS`** or the three words **leopard choose civil**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`506BS`** or the three words **leopard choose
 | Type | IC |
 | Package / style | sop 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`506BS`** or the three words **leopard choose
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_phototransistor_output_optocoupler_sop_4_toshiba_tlp185_gb_tplse)
 
 
+
+[Browse this category](../../navigation/electronic/ic/optocoupler/phototransistor_output_optocoupler/sop_4/toshiba/README.md)
 
 
 ---

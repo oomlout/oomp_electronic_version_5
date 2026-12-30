@@ -1,6 +1,6 @@
 # IC TLP701(TP,F) SOIC 6
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/optocoupler/gate_driver_optocoupler/soic_6/toshiba/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`35N1A`** or the three words **extend dad salad**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`35N1A`** or the three words **extend dad sal
 | Type | IC |
 | Package / style | soic 6 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`35N1A`** or the three words **extend dad sal
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_gate_driver_optocoupler_soic_6_toshiba_tlp701_tp_f)
 
 
+
+[Browse this category](../../navigation/electronic/ic/optocoupler/gate_driver_optocoupler/soic_6/toshiba/README.md)
 
 
 ---

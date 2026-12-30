@@ -1,6 +1,6 @@
 # ESP8285H16 Wi-Fi SoC 2 MB QFN-32 + EP
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth/qfn_33_5_mm_x_5_mm/espressif/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`6WQNQ`** or the three words **rain police post**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6WQNQ`** or the three words **rain police po
 | Package / style | qfn 33 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
 | Documented pins | 33 |
+
 
 
 
@@ -173,6 +174,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16)
 
 
+
+[Browse this category](../../navigation/electronic/ic/microcontroller/wifi_bluetooth/qfn_33_5_mm_x_5_mm/espressif/README.md)
 
 
 ---

@@ -40,6 +40,7 @@ ST STM32F103x8/xB, features and ordering information. C8 identifies the 48-pin, 
 
 
 
+
 ## Purchasing notes
 
 U2 lists C8734. The final x in STM32F103C8Tx is a placeholder. Confirm the temperature grade and packing suffix before assigning the order code.

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s](electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s`. [License](../LICENSE.md).
