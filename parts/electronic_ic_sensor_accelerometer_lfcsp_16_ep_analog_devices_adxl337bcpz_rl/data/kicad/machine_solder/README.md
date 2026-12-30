@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_accelerometer_lfcsp_16_ep_analog_devices_adxl337bcpz_rl](electronic_ic_sensor_accelerometer_lfcsp_16_ep_analog_devices_adxl337bcpz_rl.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_accelerometer_lfcsp_16_ep_analog_devices_adxl337bcpz_rl`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_accelerometer_lga_16_analog_devices_adxl362bccz_rl7](electronic_ic_sensor_accelerometer_lga_16_analog_devices_adxl362bccz_rl7.kicad_mod)
+
+Source: `Sensor_Motion:Analog_LGA-16_3.25x3mm_P0.5mm_LayoutBorder3x5y`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_accelerometer_magnetometer_qfn_16_nxp_fxos8700cqr1](electronic_ic_sensor_accelerometer_magnetometer_qfn_16_nxp_fxos8700cqr1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_qfn_16_nxp_fxos8700cqr1`. [License](../LICENSE.md).

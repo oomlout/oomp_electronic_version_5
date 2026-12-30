@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt](electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt`. [License](../LICENSE.md).

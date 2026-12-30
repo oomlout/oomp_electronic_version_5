@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_gas_carbon_dioxide_lg_mlga_14_1_infineon_pasco2v01buma1](electronic_ic_sensor_gas_carbon_dioxide_lg_mlga_14_1_infineon_pasco2v01buma1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lg_mlga_14_1_infineon_pasco2v01buma1`. [License](../LICENSE.md).

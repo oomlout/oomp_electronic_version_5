@@ -1,6 +1,6 @@
 # IC CC1020RSSR QFN 32 EP
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/rf/sub_ghz_rf_transceiver/qfn_32_ep/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/rf/sub_ghz_rf_transceiver/qfn_32_ep/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9L272`** or the three words **volcano depend minute**.
 
@@ -20,7 +20,9 @@ Find this part by its short code **`9L272`** or the three words **volcano depend
 | OOMP ID | `electronic_ic_rf_sub_ghz_rf_transceiver_qfn_32_ep_texas_instruments_cc1020rssr` |
 | Type | IC |
 | Package / style | qfn 32 ep |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 7.0 &#x00D7; 7.0 mm |
+| Documented pins | 33 |
+
 
 
 
@@ -38,8 +40,9 @@ Find this part by its short code **`9L272`** or the three words **volcano depend
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Height | 0.9 mm |
+| Length | 7.0 mm |
+| Width | 7.0 mm |
 
 
 
@@ -55,7 +58,55 @@ Find this part by its short code **`9L272`** or the three words **volcano depend
 
 
 
+## Pins
 
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | PCLK | signal |
+| 2 | PDI | signal |
+| 3 | PDO | signal |
+| 4 | DGND | gnd |
+| 5 | DVDD | power |
+| 6 | DGND | gnd |
+| 7 | DCLK | signal |
+| 8 | DIO | signal |
+| 9 | LOCK | signal |
+| 10 | XOSC_Q1 | signal |
+| 11 | XOSC_Q2 | signal |
+| 12 | AVDD | power |
+| 13 | AVDD | power |
+| 14 | LNA_EN | signal |
+| 15 | PA_EN | signal |
+| 16 | AVDD | power |
+| 17 | R_BIAS | signal |
+| 18 | AVDD | power |
+| 19 | RF_IN | signal |
+| 20 | AVDD | power |
+| 21 | RF_OUT | signal |
+| 22 | AVDD | power |
+| 23 | AVDD | power |
+| 24 | VC | signal |
+| 25 | AGND | gnd |
+| 26 | AD_REF | power |
+| 27 | AVDD | power |
+| 28 | CHP_OUT | signal |
+| 29 | AVDD | power |
+| 30 | DGND | gnd |
+| 31 | DVDD | power |
+| 32 | PSEL | signal |
+| 33 | AGND | gnd |
+
+
+
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://www.ti.com/lit/ds/symlink/cc1020.pdf) · [Product listing](https://jlcpcb.com/partdetail/TexasInstruments-CC1020RSSR/C6517)
+
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -107,9 +158,14 @@ Find this part by its short code **`9L272`** or the three words **volcano depend
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_rf_sub_ghz_rf_transceiver_qfn_32_ep_texas_instruments_cc1020rssr.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_accelerometer_magnetometer_lga_28_stmicroelectronics_lsm303dlmtr](electronic_ic_sensor_accelerometer_magnetometer_lga_28_stmicroelectronics_lsm303dlmtr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_accelerometer_magnetometer_lga_28_stmicroelectronics_lsm303dlmtr`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_bipolar_hall_effect_switch_smini_5da_panasonic_an48840b_nl](electronic_ic_sensor_bipolar_hall_effect_switch_smini_5da_panasonic_an48840b_nl.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_bipolar_hall_effect_switch_smini_5da_panasonic_an48840b_nl`. [License](../LICENSE.md).

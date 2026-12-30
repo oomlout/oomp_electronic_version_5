@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus](electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus`. [License](../LICENSE.md).
