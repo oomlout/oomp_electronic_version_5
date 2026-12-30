@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_usb_2_0_flash_card_reader_qfn_36_microchip_usb2241_aezg_04](electronic_ic_interface_usb_2_0_flash_card_reader_qfn_36_microchip_usb2241_aezg_04.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_usb_2_0_flash_card_reader_qfn_36_microchip_usb2241_aezg_04`. [License](../LICENSE.md).

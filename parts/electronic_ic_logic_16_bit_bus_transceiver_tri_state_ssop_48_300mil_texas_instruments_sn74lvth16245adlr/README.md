@@ -1,12 +1,32 @@
 # IC SN74LVTH16245ADLR SSOP 48 300MIL
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`621DK`** or the three words **open slim autumn**.
 
 
 
-![IC SN74LVTH16245ADLR SSOP 48 300MIL pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC SN74LVTH16245ADLR SSOP 48 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVTH16245ADLR SSOP 48 300MIL studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+TI identifies the orderable in the DL SSOP-48 package, approximately 15.88 x 10.35 mm overall. The KiCad model has 15.9 x 10.35 x 2.99 mm source bounds and 0.635 mm pitch. Its height is scaled to 2.70 mm for display because TI lists a 2.79 mm maximum. The catalogue lists 10 x 5 mm without specifying the measurement; that differs from TI overall package dimensions. Not a verified mechanical model or footprint. TI lists LVTH16245A as the device marking for SN74LVTH16245ADLR; typeface, placement, logo and variable manufacturing details are illustrative or omitted.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SSOP-48_7.5x15.9mm_P0.635mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -22,6 +42,7 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 | Package / style | ssop 48 300mil |
 | Nominal size | 15.88 &#x00D7; 7.49 mm |
 | Documented pins | 48 |
+
 
 
 
@@ -149,6 +170,8 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -182,6 +205,8 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
@@ -195,6 +220,8 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_bit_bus_transceiver_tri_state_ssop_48_300mil_texas_instruments_sn74lvth16245adlr)
 
 
+
+[Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_transceiver_tri_state/ssop_48_300mil/texas_instruments/README.md)
 
 
 ---

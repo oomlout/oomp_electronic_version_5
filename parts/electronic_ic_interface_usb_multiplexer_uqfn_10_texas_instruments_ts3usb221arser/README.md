@@ -1,0 +1,198 @@
+# Texas Instruments TS3USB221ARSER USB 2.0 1:2 differential switch, UQFN-10
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/usb_multiplexer/uqfn_10/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`15SRE`** or the three words **build attract receive**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Check active-low enable and both pair polarities. Match USB lengths, limit stubs and decouple VCC.
+- **board evidence** — Rank 105. Both boards route pin 9 to SELECT. One uses 3.3 V and the other places TXO and RXI on common pins 7 and 8. Verify VCC and UART logic levels there.
+- **dimensions** — 1.5 &#x00D7; 2.0 mm, height 0.5 to 0.6 mm, pitch 0.50 mm.
+- **land pattern** — KiCad Texas UQFN-10 with 0.55 mm long side lands on 0.5 mm pitch, wider corners. Review p. 25 against the older 0.58 mm side lands.
+- **marking** — TI p. 20 accepts LH7, LHH, LHO, LHR and LHV. JLC C128396 photo 3 shows LH7 with dot below left when read. Omit auxiliary strokes.
+- **model reference** — TI RSE0010A midpoints. Simplified index pad chamfer and lead ends.
+- **orientation** — Pin 1 at upper left, GND centered at bottom, VCC centered at top.
+- **package reference** — RSE0010A 10 terminal UQFN.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Texas Instruments |
+| OOMP ID | `electronic_ic_interface_usb_multiplexer_uqfn_10_texas_instruments_ts3usb221arser` |
+| Type | IC |
+| Package / style | uqfn 10 |
+| Length &#x00D7; width | 1.5 &#x00D7; 2 mm |
+| Documented pins | 10 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Data rate | 480 Mbps USB 2.0 |
+| Input voltage | 0 to 5.5 V on I/O, increased resistance over 3.6 V |
+| Supply voltage | 2.3 to 3.6 V recommended |
+| Temperature | -40 to 85 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Texas Instruments TS3USB221ARSER USB 2.0 1:2 differential switch, UQFN-10 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 0.55 mm |
+| Lead Pitch | 0.5 mm |
+| Length | 1.5 mm |
+| Width | 2 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `TS3USB221ARSER` |
+| JLCPCB | [`C128396`](https://jlcpcb.com/partdetail/C128396) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | 1D+ | bidirectional |
+| 2 | 1D- | bidirectional |
+| 3 | 2D+ | bidirectional |
+| 4 | 2D- | bidirectional |
+| 5 | GND | power_in |
+| 6 | ~{OE} | input |
+| 7 | D- | bidirectional |
+| 8 | D+ | bidirectional |
+| 9 | S | input |
+| 10 | VCC | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+TI SCDS277C. RSE pinout p. 3, table 5.3, order and marking PDF p. 20, RSE0010A pp. 24&#x2013;26.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_usb_multiplexer_uqfn_10_texas_instruments_ts3usb221arser)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `interface` |
+| 4 | `usb_multiplexer` |
+| 5 | `uqfn_10` |
+| 14 | `texas_instruments` |
+| 15 | `ts3usb221arser` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_interface_usb_multiplexer_uqfn_10_texas_instruments_ts3usb221arser.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_usb_multiplexer_uqfn_10_texas_instruments_ts3usb221arser.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_multiplexer_uqfn_10_texas_instruments_ts3usb221arser)
+
+
+
+[Browse this category](../../navigation/electronic/ic/interface/usb_multiplexer/uqfn_10/texas_instruments/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

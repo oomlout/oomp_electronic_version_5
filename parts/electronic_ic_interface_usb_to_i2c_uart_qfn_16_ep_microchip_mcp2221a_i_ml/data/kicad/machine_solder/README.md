@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_usb_to_i2c_uart_qfn_16_ep_microchip_mcp2221a_i_ml](electronic_ic_interface_usb_to_i2c_uart_qfn_16_ep_microchip_mcp2221a_i_ml.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_usb_to_i2c_uart_qfn_16_ep_microchip_mcp2221a_i_ml`. [License](../LICENSE.md).

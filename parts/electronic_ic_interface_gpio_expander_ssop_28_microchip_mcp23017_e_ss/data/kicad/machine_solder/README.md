@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_gpio_expander_ssop_28_microchip_mcp23017_e_ss](electronic_ic_interface_gpio_expander_ssop_28_microchip_mcp23017_e_ss.kicad_mod)
+
+Source: `Package_SO:SSOP-28_5.3x10.2mm_P0.65mm`. [License](../LICENSE.md).

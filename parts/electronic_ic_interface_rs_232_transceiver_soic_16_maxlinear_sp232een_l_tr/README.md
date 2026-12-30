@@ -1,6 +1,6 @@
 # IC SP232EEN-L/TR SOIC 16
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/rs_232_transceiver/soic_16/maxlinear/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/rs_232_transceiver/soic_16/maxlinear/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`31DFY`** or the three words **evidence tuna mammal**.
 
@@ -21,6 +21,8 @@ Find this part by its short code **`31DFY`** or the three words **evidence tuna 
 | Type | IC |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
+| Documented pins | 16 |
+
 
 
 
@@ -53,6 +55,28 @@ Find this part by its short code **`31DFY`** or the three words **evidence tuna 
 | JLCPCB | [`C7078`](https://jlcpcb.com/partdetail/MaxLinear-SP232EEN_LTR/C7078) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | C1_PLUS | signal |
+| 2 | V_PLUS | signal |
+| 3 | C1_MINUS | signal |
+| 4 | C2_PLUS | signal |
+| 5 | C2_MINUS | signal |
+| 6 | V_MINUS | signal |
+| 7 | T2OUT | signal |
+| 8 | R2IN | signal |
+| 9 | R2OUT | signal |
+| 10 | T2IN | signal |
+| 11 | T1IN | signal |
+| 12 | R1OUT | signal |
+| 13 | R1IN | signal |
+| 14 | T1OUT | signal |
+| 15 | GND | gnd |
+| 16 | VCC | power |
 
 
 
@@ -107,9 +131,14 @@ Find this part by its short code **`31DFY`** or the three words **evidence tuna 
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp232een_l_tr.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

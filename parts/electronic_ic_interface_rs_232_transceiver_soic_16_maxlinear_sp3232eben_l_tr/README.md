@@ -1,6 +1,6 @@
 # IC SP3232EBEN-L/TR SOIC 16
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/rs_232_transceiver/soic_16/maxlinear/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`91TGU`** or the three words **tree pet provide**.
 
@@ -22,6 +22,7 @@ Find this part by its short code **`91TGU`** or the three words **tree pet provi
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
 | Documented pins | 16 |
+
 
 
 
@@ -163,6 +164,8 @@ Find this part by its short code **`91TGU`** or the three words **tree pet provi
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_rs_232_transceiver_soic_16_maxlinear_sp3232eben_l_tr)
 
 
+
+[Browse this category](../../navigation/electronic/ic/interface/rs_232_transceiver/soic_16/maxlinear/README.md)
 
 
 ---

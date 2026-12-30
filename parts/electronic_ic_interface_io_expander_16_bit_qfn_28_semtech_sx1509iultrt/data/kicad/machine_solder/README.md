@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_io_expander_16_bit_qfn_28_semtech_sx1509iultrt](electronic_ic_interface_io_expander_16_bit_qfn_28_semtech_sx1509iultrt.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_io_expander_16_bit_qfn_28_semtech_sx1509iultrt`. [License](../LICENSE.md).

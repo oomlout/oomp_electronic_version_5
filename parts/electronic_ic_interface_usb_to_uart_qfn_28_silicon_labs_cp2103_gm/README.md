@@ -1,0 +1,218 @@
+# Silicon Labs CP2103-GM USB to UART bridge with four GPIOs, QFN-28
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/usb_to_uart/qfn_28/silicon_labs/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`ILX0`** or the three words **artwork wing differ**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Review centre coverage, paste, supply decoupling and actual package option before assembly. Ground pin 2 and both SGND lands. Avoid external drive of VDD when using REGIN.
+- **board evidence** — SparkFun CP2103 MLP28 U1. Pin 2, EXP and M grounded. 5/6 on 3.3 V, 7/8 VCC, 11 inverted suspend. All GPIO and UART pins match Fig. 2. 1.0 &#x00D7; 0.30 lands on 5.00 centres. EXP 2.7 square below minimum device paddle.
+- **dimensions** — 5 mm square QFN, height 0.80&#x2013;1.00, pitch 0.50. Centre D2/E2 2.90&#x2013;3.35. Additional SGND 0.435 square, inset 0.18 from both edges.
+- **land pattern** — Fig. 4 contacts 0.60 &#x00D7; 0.30 with 0.10 toe, nominal 3.15 centre, separate 0.435 corner. Four 1.25 mm square paste windows at 63% total coverage are a process proposal.
+- **marking** — QTE photo.jpg shows SILABS above CP2103 with index at upper left. Omit variable lower rows. Datasheet does not prescribe typography.
+- **model reference** — Fig. 3 detail 1 with both ground lands. Nominal 0.55 &#x00D7; 0.25 leads. Index, edge finish and mould radii illustrative.
+- **orientation** — Fig. 2 upper left pin 1 RI. KiCad 29 centre SGND, 30 corner SGND. VDD passive for dual power direction. NC left open.
+- **package reference** — CP2103-GM per p. 1. Use pin-one identifier option 1 from Fig. 3 for this SparkFun board. Confirm underside option with supplier.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Silicon Labs |
+| OOMP ID | `electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm` |
+| Type | IC |
+| Package / style | qfn 28 |
+| Length &#x00D7; width | 5.0 &#x00D7; 5.0 mm |
+| Documented pins | 30 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Interface | USB to UART with modem lines and 4 GPIOs |
+| Supply voltage | VDD 3.0 to 3.6 V external or 3.3 V regulator output, VIO 1.8 V to VDD |
+| Temperature | &#x2212;40 to 85 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Silicon Labs CP2103-GM USB to UART bridge with four GPIOs, QFN-28 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad Length | 3.15 mm |
+| Exposed Pad Width | 3.15 mm |
+| Height | 0.9 mm |
+| Lead Pitch | 0.5 mm |
+| Length | 5.0 mm |
+| Width | 5.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `CP2103-GM` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | ~{RI} | input |
+| 2 | GND | power_in |
+| 3 | D+ | bidirectional |
+| 4 | D- | bidirectional |
+| 5 | VIO | power_in |
+| 6 | VDD | passive |
+| 7 | REGIN | power_in |
+| 8 | VBUS | input |
+| 9 | ~{RST} | bidirectional |
+| 10 | NC | no_connect |
+| 11 | ~{SUSPEND} | output |
+| 12 | SUSPEND | output |
+| 13 | NC | no_connect |
+| 14 | NC | no_connect |
+| 15 | NC | no_connect |
+| 16 | GPIO.3 | bidirectional |
+| 17 | GPIO.2 | bidirectional |
+| 18 | GPIO.1 | bidirectional |
+| 19 | GPIO.0 | bidirectional |
+| 20 | NC | no_connect |
+| 21 | NC | no_connect |
+| 22 | ~{CTS} | input |
+| 23 | ~{RTS} | output |
+| 24 | RXD | input |
+| 25 | TXD | output |
+| 26 | ~{DSR} | input |
+| 27 | ~{DTR} | output |
+| 28 | ~{DCD} | input |
+| 29 | SGND | power_in |
+| 30 | SGND | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.silabs.com/interface/usb-bridges/classic/device.cp2103)
+
+
+
+Silicon Labs CP2103 Rev. 1.0 pp. 1, 8&#x2013;11, 16. QTE Technologies CP2103-GM product photo in queue/301_600/evidence/597/.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `interface` |
+| 4 | `usb_to_uart` |
+| 5 | `qfn_28` |
+| 14 | `silicon_labs` |
+| 15 | `cp2103_gm` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm)
+
+
+
+[Browse this category](../../navigation/electronic/ic/interface/usb_to_uart/qfn_28/silicon_labs/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

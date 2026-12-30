@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_usb_to_i2c_spi_uart_vqfn_20_microchip_mcp2222_i_reb](electronic_ic_interface_usb_to_i2c_spi_uart_vqfn_20_microchip_mcp2222_i_reb.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_usb_to_i2c_spi_uart_vqfn_20_microchip_mcp2222_i_reb`. [License](../LICENSE.md).

@@ -1,12 +1,32 @@
 # IC 74LCX16244MTDX TSSOP 48
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_buffer_tri_state/tssop_48/onsemi/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/16_bit_bus_buffer_tri_state/tssop_48/onsemi/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3ZIC9`** or the three words **great feel install**.
 
 
 
-![IC 74LCX16244MTDX TSSOP 48 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC 74LCX16244MTDX TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC 74LCX16244MTDX TSSOP 48 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad TSSOP-48 model is 1.0 mm high; manufacturer drawing maximum is 1.2 mm and body approximately 12.5 x 6.1 mm. Catalogue lists 10 x 5 mm without width reference, height or footprint. Not a verified mechanical model. onsemi lists LCX16244G as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/TSSOP-48_6.1x12.5mm_P0.5mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -20,7 +40,9 @@ Find this part by its short code **`3ZIC9`** or the three words **great feel ins
 | OOMP ID | `electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_onsemi_74lcx16244mtdx` |
 | Type | IC |
 | Package / style | tssop 48 |
-| Nominal size | 10.0 &#x00D7; 5.0 mm |
+| Nominal size | 12.5 &#x00D7; 6.1 mm |
+| Documented pins | 48 |
+
 
 
 
@@ -38,8 +60,8 @@ Find this part by its short code **`3ZIC9`** or the three words **great feel ins
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 10.0 mm |
-| Width | 5.0 mm |
+| Length | 12.5 mm |
+| Width | 6.1 mm |
 
 
 
@@ -53,6 +75,60 @@ Find this part by its short code **`3ZIC9`** or the three words **great feel ins
 | JLCPCB | [`C6013`](https://jlcpcb.com/partdetail/onsemi-74LCX16244MTDX/C6013) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | OE1_N | signal |
+| 2 | O0 | signal |
+| 3 | O1 | signal |
+| 4 | GND | gnd |
+| 5 | O2 | signal |
+| 6 | O3 | signal |
+| 7 | VCC | power |
+| 8 | O4 | signal |
+| 9 | O5 | signal |
+| 10 | GND | gnd |
+| 11 | O6 | signal |
+| 12 | O7 | signal |
+| 13 | O8 | signal |
+| 14 | O9 | signal |
+| 15 | GND | gnd |
+| 16 | O10 | signal |
+| 17 | O11 | signal |
+| 18 | VCC | power |
+| 19 | O12 | signal |
+| 20 | O13 | signal |
+| 21 | GND | gnd |
+| 22 | O14 | signal |
+| 23 | O15 | signal |
+| 24 | OE4_N | signal |
+| 25 | OE3_N | signal |
+| 26 | I15 | signal |
+| 27 | I14 | signal |
+| 28 | GND | gnd |
+| 29 | I13 | signal |
+| 30 | I12 | signal |
+| 31 | VCC | power |
+| 32 | I11 | signal |
+| 33 | I10 | signal |
+| 34 | GND | gnd |
+| 35 | I9 | signal |
+| 36 | I8 | signal |
+| 37 | I7 | signal |
+| 38 | I6 | signal |
+| 39 | GND | gnd |
+| 40 | I5 | signal |
+| 41 | I4 | signal |
+| 42 | VCC | power |
+| 43 | I3 | signal |
+| 44 | I2 | signal |
+| 45 | GND | gnd |
+| 46 | I1 | signal |
+| 47 | I0 | signal |
+| 48 | OE2_N | signal |
 
 
 
@@ -88,6 +164,8 @@ Find this part by its short code **`3ZIC9`** or the three words **great feel ins
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -107,9 +185,16 @@ Find this part by its short code **`3ZIC9`** or the three words **great feel ins
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_logic_16_bit_bus_buffer_tri_state_tssop_48_onsemi_74lcx16244mtdx.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
