@@ -35,6 +35,7 @@ Find this part by its short code **`2ASKV`** or the three words **depend maximum
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

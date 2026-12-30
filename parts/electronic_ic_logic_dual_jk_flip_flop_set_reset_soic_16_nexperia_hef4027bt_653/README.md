@@ -1,12 +1,32 @@
 # IC HEF4027BT,653 SOIC 16
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/dual_jk_flip_flop_set_reset/soic_16/nexperia/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/dual_jk_flip_flop_set_reset/soic_16/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`664G6`** or the three words **owner awake real**.
 
 
 
-![IC HEF4027BT,653 SOIC 16 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![IC HEF4027BT,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4027BT,653 SOIC 16 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Illustrative KiCad SOIC-16 model selected from Nexperia SOT109-1 package evidence. The catalogue omits package height and machine-solder footprint; Nexperia specifies 1.75 mm maximum height. This image is not a verified PCB footprint. Nexperia lists HEF4027BT as the package marking. Typeface, orientation, placement and variable lot/date details are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step)
+
+Model credit: 2025 KiCAD. CC-BY-SA-4.0 with KiCad library exception; see original STEP header.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -21,6 +41,8 @@ Find this part by its short code **`664G6`** or the three words **owner awake re
 | Type | IC |
 | Package / style | soic 16 |
 | Nominal size | 9.9 &#x00D7; 3.9 mm |
+| Documented pins | 16 |
+
 
 
 
@@ -53,6 +75,28 @@ Find this part by its short code **`664G6`** or the three words **owner awake re
 | JLCPCB | [`C6732`](https://jlcpcb.com/partdetail/Nexperia-HEF4027BT653/C6732) |
 
 
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | 2Q | signal |
+| 2 | 2Q_N | signal |
+| 3 | 2CP | signal |
+| 4 | 2CD | signal |
+| 5 | 2K | signal |
+| 6 | 2J | signal |
+| 7 | 2SD | signal |
+| 8 | VSS | gnd |
+| 9 | 1SD | signal |
+| 10 | 1J | signal |
+| 11 | 1K | signal |
+| 12 | 1CD | signal |
+| 13 | 1CP | signal |
+| 14 | 1Q_N | signal |
+| 15 | 1Q | signal |
+| 16 | VDD | power |
 
 
 
@@ -88,6 +132,8 @@ Find this part by its short code **`664G6`** or the three words **owner awake re
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -107,9 +153,25 @@ Find this part by its short code **`664G6`** or the three words **owner awake re
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_logic_dual_jk_flip_flop_set_reset_soic_16_nexperia_hef4027bt_653.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **KiCad symbol, unit 2** | <img src="data/kicad/kicad_symbol_unit_2.png" alt="KiCad symbol, unit 2" width="160"> | [SVG](data/kicad/kicad_symbol_unit_2.svg) · [PNG](data/kicad/kicad_symbol_unit_2.png) |
+| **KiCad symbol, unit 2 (square view)** | <img src="data/kicad/kicad_symbol_unit_2_square.png" alt="KiCad symbol, unit 2 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_2_square.svg) · [PNG](data/kicad/kicad_symbol_unit_2_square.png) |
+| **KiCad symbol, unit 3** | <img src="data/kicad/kicad_symbol_unit_3.png" alt="KiCad symbol, unit 3" width="160"> | [SVG](data/kicad/kicad_symbol_unit_3.svg) · [PNG](data/kicad/kicad_symbol_unit_3.png) |
+| **KiCad symbol, unit 3 (square view)** | <img src="data/kicad/kicad_symbol_unit_3_square.png" alt="KiCad symbol, unit 3 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_3_square.svg) · [PNG](data/kicad/kicad_symbol_unit_3_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_logic_dual_jk_flip_flop_set_reset_soic_16_nexperia_hef4027bt_653.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

@@ -35,6 +35,7 @@ Find this part by its short code **`42XE1`** or the three words **hammer slush e
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

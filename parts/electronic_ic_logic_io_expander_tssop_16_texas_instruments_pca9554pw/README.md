@@ -1,6 +1,6 @@
 # IC Logic Io Expander TSSOP_16
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/io_expander/tssop_16/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`6WHAM`** or the three words **rail cluster pyramid**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6WHAM`** or the three words **rail cluster p
 | Package / style | tssop 16 |
 | Nominal size | 5.0 &#x00D7; 4.4 mm |
 | Documented pins | 16 |
+
 
 
 
@@ -146,6 +147,8 @@ Find this part by its short code **`6WHAM`** or the three words **rail cluster p
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw)
 
 
+
+[Browse this category](../../navigation/electronic/ic/logic/io_expander/tssop_16/texas_instruments/README.md)
 
 
 ---

@@ -35,6 +35,7 @@ Find this part by its short code **`PAM2`** or the three words **bamboo average 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

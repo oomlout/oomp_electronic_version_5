@@ -35,6 +35,7 @@ Find this part by its short code **`2SJA9`** or the three words **elegant never 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
