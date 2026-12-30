@@ -1,0 +1,176 @@
+category: display
+category_name: Display
+datasheet_note: WiseChip SAS1-1U001-A rev A. PDF pp. 4–7 and 9 for UG-2856KLBAG01.
+  Mechanical drawing, bus selection and pins, section 3.2 DC limits. Original PDF
+  downloaded from SparkFun via GitHub.
+datasheet_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED/blob/master/Documentation/SAS1-1U001-A%20UG-2856KLBAG01.pdf
+dimensions_mm:
+  active_length: 15.32
+  active_width: 35.05
+  finger_length: 3.0
+  finger_width: 0.3
+  flex_width: 12.5
+  height: 1.25
+  length: 42.04
+  panel_length: 27.22
+  pitch: 0.5
+  tail_thickness: 0.3
+  width: 63.22
+distributors: []
+drawing_handoff:
+  assembly: 3.3 V logic and 12 V display at opposite DC limits. Verify tolerances,
+    reset, IREF, VCOMH, D2 and BS1 straps, contact face and revision before assigning.
+  board_evidence: U2 matches 1–24 by function. Ground supports 1/24 and 2/3. 4 open,
+    5 logic, 6 mode, 7 low, 8–10 control, 11/12 low, 13 clock and 14 data, 15 D2,
+    16–20 low. Check N$1 resistor on 21 and N$3 bypass on 22. 23 display supply.
+  dimensions: 42.04 × 27.22 × 1.25 glass including driver end, 36 mm straight flex
+    extension. 0.274 mm pixels. Check protective film during assembly.
+  land_pattern: Panel symbol only. 24 lands 0.30 by 0.80 on 0.50 mm pitch belong to
+    FPC05024-42201.
+  marking: No fixed front legend in section 1.4. Omit drawing text, film labels and
+    variable factory codes.
+  model_reference: Nominal flat glass and flex from pp. 1–2. Partial transmission,
+    inactive matrix, adhesive, perforations, contact face and edge relief illustrative.
+    No socket or protective film.
+  orientation: Front, tail down, segment 127 on left. Drawing shows contacts on one
+    face. Verify finger side and numbering against socket before folding.
+  package_reference: Transparent light blue panel, 4WSPI is a bus mode. CONN-14195
+    identifies a separate board connector.
+electrical:
+  display: SSD1309 passive matrix, parallel, I2C or 4-wire SPI
+  iref: 10 uA maximum
+  vcc: 12 to 13 V, 12.5 V typical
+  vdd: 1.65 to 3.30 V, 2.8 V typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector_Generic:Conn_01x24
+lcsc_search: UG-2856KLBAG01
+manufacturer: WiseChip Semiconductor
+manufacturers:
+- manufacturer: WiseChip Semiconductor
+  part_number: UG-2856KLBAG01
+name_proper: WiseChip UG-2856KLBAG01 transparent 1.51 inch 128 × 56 light blue OLED
+  with 24-way flex
+name_readable: WiseChip UG-2856KLBAG01 transparent 1.51 inch 128 × 56 light blue OLED
+  with 24-way flex
+name_readable_override: WiseChip UG-2856KLBAG01 transparent 1.51 inch 128 × 56 light
+  blue OLED with 24-way flex
+name_short: WiseChip UG-2856KLBAG01 transparent 1.51 inch 128 × 56 light blue OLED
+  with 24-way flex
+part_number_manufacturer: UG-2856KLBAG01
+pins:
+  pin_1:
+    name: NC(GND)
+    number: '1'
+    type: passive
+  pin_10:
+    name: D/C
+    number: '10'
+    type: input
+  pin_11:
+    name: R/W
+    number: '11'
+    type: input
+  pin_12:
+    name: E/RD
+    number: '12'
+    type: input
+  pin_13:
+    name: D0/SCLK
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: D1/SDIN
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: D2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: D3
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: D4
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: D5
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: D6
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: VLSS
+    number: '2'
+    type: power_in
+  pin_20:
+    name: D7
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IREF
+    number: '21'
+    type: passive
+  pin_22:
+    name: VCOMH
+    number: '22'
+    type: output
+  pin_23:
+    name: VCC
+    number: '23'
+    type: power_in
+  pin_24:
+    name: NC(GND)
+    number: '24'
+    type: passive
+  pin_3:
+    name: VSS
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: BS1
+    number: '6'
+    type: input
+  pin_7:
+    name: BS2
+    number: '7'
+    type: input
+  pin_8:
+    name: ~{CS}
+    number: '8'
+    type: input
+  pin_9:
+    name: ~{RES}
+    number: '9'
+    type: input
+product_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED/blob/master/Documentation/SAS1-1U001-A%20UG-2856KLBAG01.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wisechip
+taxonomy_15: ug_2856klbag01
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_51_inch
+taxonomy_5: 128_x_56_pixel
+taxonomy_6: light_blue_transparent
+taxonomy_7: 24_pin
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_1_51_inch_128_x_56_pixel_light_blue_transparent_24_pin_wisechip_ug_2856klbag01/working.yaml

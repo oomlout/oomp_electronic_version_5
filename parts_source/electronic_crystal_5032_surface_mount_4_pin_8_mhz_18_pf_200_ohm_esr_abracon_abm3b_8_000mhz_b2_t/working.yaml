@@ -1,0 +1,94 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Abracon ABM3B rev 2015-08-25 via C83312. Page 1 Table 1 ESR, p.2 options,
+  dimensions and case connections. See queue/601_1100/evidence/654/photo.jpg for lid
+  marking.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/bf1f64cbb03ce20e283305520bbf9eb6.pdf?productCode=C83312
+dimensions_mm:
+  height: 1.1
+  length: 5.0
+  pad_length: 1.2
+  pad_width: 0.8
+  width: 3.2
+distributors:
+- key: jlcpcb
+  part_number: C83312
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C83312
+drawing_handoff:
+  assembly: Hold assembly. Review case grounds and copper fit. Effective load before
+    parasitics is 11 pF on Fio and 9 pF on UBW32. Confirm load target, startup margin
+    at 200 Ω and drive before substitution.
+  board_evidence: Rank 654. Fio V3 Y2 ATmega32U4 pins 16/17 with 22 pF each. Both
+    UBW32 versions Q1 OSC1/2 with 18 pF each on C14/C15, verified in original EAGLE
+    and KiCad PCBs. Active 1 and 3, floating 2 and 4. Exact order unknown.
+  dimensions: 5.0 ±0.1 × 3.2 ±0.1 mm, maximum 1.1 high, pad size 1.2 × 0.8 nominal.
+  land_pattern: Use p.2 KiCad pattern, 1.80 × 1.20 lands on 4.00 × 2.40 centres. All
+    three legacy boards use 1.90 × 1.10 on 3.70 × 2.30 instead.
+  marking: C83312 exact order photograph in queue/601_1100/evidence/654/photo.jpg
+    shows 8.000 above ABM3B, corresponding to p.2. Omit variable trailing code. Typeface
+    and spacing illustrative.
+  model_reference: Same reviewed KiCad ABM3B STEP as rank 47. Colour boundaries at
+    0.02 and 0.80 mm. Standard height only.
+  orientation: Top view 1 lower left, 3 upper right. Pads 2 and 4 case ground. Bevel
+    at 1 or 4.
+  package_reference: ABM3B standard height and load, B temperature, 2 tolerance, T
+    reel.
+electrical:
+  drive_level: 10 µW typical, 100 µW maximum
+  esr: 200 Ω maximum
+  frequency: 8 MHz fundamental
+  load_capacitance: 18 pF
+  operating_temperature: −20 to +70 °C
+  shunt_capacitance: 7 pF max
+  tolerance: ±20 ppm at 25 °C, ±50 ppm stability
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Crystal:Crystal_SMD_Abracon_ABM3B-4Pin_5.0x3.2mm
+  symbol: Device:Crystal_GND24
+lcsc_search: 5032 8MHz
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: ABM3B-8.000MHZ-B2-T
+name_proper: Abracon ABM3B-8.000MHZ-B2-T 8 MHz 18 pF 5032 quartz crystal
+name_readable: Abracon ABM3B-8.000MHZ-B2-T 8 MHz 18 pF 5032 quartz crystal
+name_readable_override: Abracon ABM3B-8.000MHZ-B2-T 8 MHz 18 pF 5032 quartz crystal
+name_short: Abracon ABM3B-8.000MHZ-B2-T 8 MHz 18 pF 5032 quartz crystal
+part_number_jlcpcb: C83312
+part_number_manufacturer: ABM3B-8.000MHZ-B2-T
+pins:
+  pin_1:
+    name: XTAL1
+    number: '1'
+    type: passive
+  pin_2:
+    name: GND
+    number: '2'
+    type: passive
+  pin_3:
+    name: XTAL2
+    number: '3'
+    type: passive
+  pin_4:
+    name: GND
+    number: '4'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C83312.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: abm3b_8_000mhz_b2_t
+taxonomy_2: crystal
+taxonomy_3: '5032'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 8_mhz
+taxonomy_7: 18_pf
+taxonomy_8: 200_ohm_esr
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_5032_surface_mount_4_pin_8_mhz_18_pf_200_ohm_esr_abracon_abm3b_8_000mhz_b2_t/working.yaml

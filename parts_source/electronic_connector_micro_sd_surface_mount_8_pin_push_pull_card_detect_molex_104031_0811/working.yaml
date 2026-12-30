@@ -1,0 +1,124 @@
+category: connector
+category_name: Connector
+datasheet_note: Molex 1040310811 material number, 104031-0811 order per SD-104031-001
+  Rev B2 sheet 1. Sheet 2 packing. PS-104031-001 pp. 1–3 for ratings and tests, saved
+  with C585350 photos under queue/601_1100/evidence/613/.
+datasheet_url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf?inline
+dimensions_mm:
+  card_projection: 4.0
+  height: 1.42
+  length: 11.95
+  pitch: 1.1
+  width: 11.4
+distributors:
+- key: jlcpcb
+  part_number: C585350
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C585350
+drawing_handoff:
+  assembly: Verify insertion and finger clearance, card orientation, detect pull-up
+    where used and shell ground. Follow PS-104031-001 reflow guidance. Fitted stock
+    unconfirmed.
+  board_evidence: All six Adafruit MOLEX_104031-0811 layouts match all 14 lands. Terminal
+    10 and G1–G4 grounded. Terminal 9 used on Metro RP2350 and both Pi Cowbell boards,
+    otherwise open.
+  dimensions: 11.95 ±0.15 across shell, 11.40 ±0.15 deep and 1.42 ±0.15 high. Card
+    extends 4.0 ±0.2 from opening. Pitch 1.1 mm.
+  land_pattern: Sheet 1 PCB layout tolerance ±0.05. Seven 0.85 × 1.10 contacts, narrower
+    T8 0.75 × 1.10 at X −4.545. Two 1.20 × 1.00 switch lands and four asymmetric shell
+    pads. No post holes.
+  marking: Sheet 1 upper left molex wordmark represented by plain lowercase lettering.
+    C585350 shows a different dotted production print. Do not copy the variable date,
+    line or tracking code.
+  model_reference: Sheet 1 and both C585350 views. Empty socket. Nickel cover, reliefs
+    and gold contact springs. Interior strokes, bends, slots and wordmark are illustrative.
+  orientation: Component side with entry below, T1 DAT2 at right, T8 DAT1 at left.
+    Detect pair on right numbered 9 near mouth and 10 at rear by Adafruit convention.
+    G1 to G4 use SH.
+  package_reference: Normal type 1.42H with detect, black LCP housing and nickel-plated
+    stainless shell. Push-pull without eject mechanism.
+electrical:
+  contact_current_a: 0.5
+  contact_resistance: 100 mΩ maximum initial
+  detect: 9 to 10 open empty, closes with card inserted
+  durability: 10000 insertions and withdrawals tested
+  operating_temperature: −25 to +85 °C including terminal rise
+  rated_voltage: 10 V AC RMS or DC connector limit. Use card supply limits.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811
+  symbol: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811
+lcsc_search: 104031-0811
+manufacturer: Molex
+manufacturers:
+- manufacturer: Molex
+  part_number: 104031-0811
+name_proper: Molex 104031-0811 push-pull microSD socket with card detect
+name_readable: Molex 104031-0811 push-pull microSD socket with card detect
+name_readable_override: Molex 104031-0811 push-pull microSD socket with card detect
+name_short: Molex 104031-0811 push-pull microSD socket with card detect
+part_number_jlcpcb: C585350
+part_number_manufacturer: 104031-0811
+pins:
+  pin_1:
+    name: DAT2
+    number: '1'
+    type: passive
+  pin_10:
+    name: CD10
+    number: '10'
+    type: passive
+  pin_2:
+    name: CD/DAT3
+    number: '2'
+    type: passive
+  pin_3:
+    name: CMD
+    number: '3'
+    type: passive
+  pin_4:
+    name: VDD
+    number: '4'
+    type: passive
+  pin_5:
+    name: CLK
+    number: '5'
+    type: passive
+  pin_6:
+    name: VSS
+    number: '6'
+    type: passive
+  pin_7:
+    name: DAT0
+    number: '7'
+    type: passive
+  pin_8:
+    name: DAT1
+    number: '8'
+    type: passive
+  pin_9:
+    name: CD9
+    number: '9'
+    type: passive
+  pin_SH:
+    name: SHIELD
+    number: SH
+    type: passive
+product_url: https://www.molex.com/en-us/products/part-detail/1040310811
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: molex
+taxonomy_15: '104031_0811'
+taxonomy_2: connector
+taxonomy_3: micro_sd
+taxonomy_4: surface_mount
+taxonomy_5: 8_pin
+taxonomy_6: push_pull_card_detect
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811/working.yaml

@@ -1,0 +1,132 @@
+category: display
+category_name: Display
+datasheet_note: Lucky Light W123010A/BEG V.2 pp. 2–4. C common cathode. Adafruit 1719
+  and kit 1721. Exclude A common anode.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/KWL-R1230XDUGB.pdf
+dimensions_mm:
+  body_height: 8.0
+  height: 14.3
+  length: 30.4
+  pitch: 2.54
+  row_pitch: 7.42
+  terminal_length: 6.3
+  width: 10.1
+distributors: []
+drawing_handoff:
+  assembly: Check row fit and clearance before placement. Maintain paired cathode
+    nets, verify multiplex drive, colour order and current limit each channel.
+  board_evidence: Both boards sites use common pins 1,6,7 and leave redundant common
+    pins 14,9,8 open. Original rotated clockwise, 7.20 rows with 0.10 stagger vs 7.42
+    aligned. BL-AR12Z3010 footprint name does not establish equivalence.
+  dimensions: Use drawing 30.4 x 10.1 x 8.0, leads 6.3 ±0.5 rather than rounded vendor
+    listing 30 x 10 x 7. Bars 1.74 wide.
+  land_pattern: Centre 14 holes on 2.54 by 7.42, diameter 0.5 leads. Use 0.8 drill
+    and 1.68 land based on source, confirm tolerance.
+  marking: Side print Luckylight and KWL-R1230CDUGB per https://cdn-shop.adafruit.com/970x728/1719-04.jpg
+    . Omit third variable line. No text on top.
+  model_reference: Drawing p. 3 with black face and white diffusers as photographed,
+    off. Window height, chamfer and foot recess estimated.
+  orientation: Pin 1 lower left with side legend in front and chamfer by segment A.
+    Pin 14 opposite pin 1.
+  package_reference: 14 round leads and twelve bicolour bars A–L. Full part named
+    by both reference values.
+electrical:
+  absolute_maximum: 25 mA at 25 C, derate 0.4 mA/C above 25 C. 100 mA peak only 1/10
+    duty and 0.1 ms.
+  configuration: Common cathode pairs 1/14 A-D, 6/9 E-H, 7/8 I-L. Red 2/3/4/5, yellow-green
+    13/12/11/10.
+  forward_voltage: 20 mA red 1.8 V typ 2.4 max, green 2.2 V typ 2.8 max
+  peak_wavelength: Red 660 nm and yellow-green 575 nm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb
+  symbol: OOMP_Custom:electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb
+lcsc_search: KWL-R1230CDUGB
+manufacturer: Lucky Light
+manufacturers:
+- manufacturer: Lucky Light
+  part_number: KWL-R1230CDUGB
+name_proper: Lucky Light KWL-R1230CDUGB 12-segment common-cathode red and green LED
+  bar graph
+name_readable: Lucky Light KWL-R1230CDUGB 12-segment common-cathode red and green
+  LED bar graph
+name_readable_override: Lucky Light KWL-R1230CDUGB 12-segment common-cathode red and
+  green LED bar graph
+name_short: Lucky Light KWL-R1230CDUGB 12-segment common-cathode red and green LED
+  bar graph
+part_number_manufacturer: KWL-R1230CDUGB
+pins:
+  pin_1:
+    name: K_ABCD
+    number: '1'
+    type: passive
+  pin_10:
+    name: G_DHL
+    number: '10'
+    type: passive
+  pin_11:
+    name: G_CGK
+    number: '11'
+    type: passive
+  pin_12:
+    name: G_BFJ
+    number: '12'
+    type: passive
+  pin_13:
+    name: G_AEI
+    number: '13'
+    type: passive
+  pin_14:
+    name: K_ABCD
+    number: '14'
+    type: passive
+  pin_2:
+    name: R_AEI
+    number: '2'
+    type: passive
+  pin_3:
+    name: R_BFJ
+    number: '3'
+    type: passive
+  pin_4:
+    name: R_CGK
+    number: '4'
+    type: passive
+  pin_5:
+    name: R_DHL
+    number: '5'
+    type: passive
+  pin_6:
+    name: K_EFGH
+    number: '6'
+    type: passive
+  pin_7:
+    name: K_IJKL
+    number: '7'
+    type: passive
+  pin_8:
+    name: K_IJKL
+    number: '8'
+    type: passive
+  pin_9:
+    name: K_EFGH
+    number: '9'
+    type: passive
+product_url: https://www.adafruit.com/product/1719
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: lucky_light
+taxonomy_15: kwl_r1230cdugb
+taxonomy_2: display
+taxonomy_3: led_bar_graph
+taxonomy_4: 12_segment
+taxonomy_5: red_green
+taxonomy_6: common_cathode
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb/working.yaml

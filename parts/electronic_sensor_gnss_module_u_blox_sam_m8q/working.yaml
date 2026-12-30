@@ -38,10 +38,14 @@ bip_39_full_space: entire switch correct ready suspect trade tomorrow border wee
 bip_39_full_underscore: entire_switch_correct_ready_suspect_trade_tomorrow_border_weekend_journey_hobby_describe
 category: other
 category_name: Other
+datasheet_url: https://cdn.sparkfun.com/assets/4/e/b/9/f/SAM-M8Q_DataSheet__UBX-16012619_.pdf
+dimension_reference:
+  document: u-blox SAM-M8Q data sheet UBX-16012619 R04, sections 2 and 5
+  notes: 20-pin module, nominal 15.5 x 15.5 x 6.3 mm; maximum body width 15.9 mm.
 dimensions_mm:
+  height: 6.3
   length: 15.5
   width: 15.5
-  height: 6.3
 directory: parts/electronic_sensor_gnss_module_u_blox_sam_m8q
 distributors: []
 id: electronic_sensor_gnss_module_u_blox_sam_m8q
@@ -49,10 +53,11 @@ id_no_class: electronic_sensor_gnss_module_u_blox_sam_m8q
 id_no_size: electronic_sensor_gnss_module_u_blox_sam_m8q
 id_no_type: electronic_sensor_gnss_module_u_blox_sam_m8q
 kicad:
-  symbol: RF_GPS:SAM-M8Q
-  machine_solder: ''
-  hand_solder: ''
   allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: RF_GPS:SAM-M8Q
+kicad_symbol_variant: ublox_sam_m8q_partial
 lcsc_search: gnss module u blox sam m8q sensor
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_sam_m8q
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_sam_m8q
@@ -86,7 +91,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -200,15 +205,23 @@ oomlout_ai_roboclick_4:
     dict_data:
       category: other
       category_name: Other
+      datasheet_url: https://cdn.sparkfun.com/assets/4/e/b/9/f/SAM-M8Q_DataSheet__UBX-16012619_.pdf
+      dimension_reference:
+        document: u-blox SAM-M8Q data sheet UBX-16012619 R04, sections 2 and 5
+        notes: 20-pin module, nominal 15.5 x 15.5 x 6.3 mm; maximum body width 15.9
+          mm.
       dimensions_mm:
+        height: 6.3
         length: 15.5
         width: 15.5
       directory: parts\electronic_sensor_gnss_module_u_blox_sam_m8q
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: ''
         machine_solder: ''
-        symbol: ''
+        symbol: RF_GPS:SAM-M8Q
+      kicad_symbol_variant: ublox_sam_m8q_partial
       lcsc_search: gnss module u blox sam m8q sensor
       manufacturers: []
       name: electronic_sensor_gnss_module_u_blox_sam_m8q
@@ -226,7 +239,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -333,142 +346,6 @@ oomlout_ai_roboclick_4:
           contact sheet.
         file_test: ''
         retries_until_complete: 0
-      package_drawing:
-        body:
-        - 12.709999999999999
-        - 12.709999999999999
-        boxes:
-        - - 0
-          - 1.24
-          - 9.61
-          - 6.9750000000000005
-        overall:
-        - 15.5
-        - 15.5
-        pin_one:
-        - -7.15
-        - -7.15
-        pins:
-        - - '1'
-          - left
-          - -7.5
-          - -6.2
-          - 0.5
-          - 1.395
-        - - '2'
-          - left
-          - -7.5
-          - -3.1000000000000005
-          - 0.5
-          - 1.395
-        - - '3'
-          - left
-          - -7.5
-          - 0.0
-          - 0.5
-          - 1.395
-        - - '4'
-          - left
-          - -7.5
-          - 3.0999999999999996
-          - 0.5
-          - 1.395
-        - - '5'
-          - left
-          - -7.5
-          - 6.200000000000001
-          - 0.5
-          - 1.395
-        - - '6'
-          - bottom
-          - -6.2
-          - -7.5
-          - 1.395
-          - 0.5
-        - - '7'
-          - bottom
-          - -3.1000000000000005
-          - -7.5
-          - 1.395
-          - 0.5
-        - - '8'
-          - bottom
-          - 0.0
-          - -7.5
-          - 1.395
-          - 0.5
-        - - '9'
-          - bottom
-          - 3.0999999999999996
-          - -7.5
-          - 1.395
-          - 0.5
-        - - '10'
-          - bottom
-          - 6.200000000000001
-          - -7.5
-          - 1.395
-          - 0.5
-        - - '11'
-          - right
-          - 7.5
-          - -6.2
-          - 0.5
-          - 1.395
-        - - '12'
-          - right
-          - 7.5
-          - -3.1000000000000005
-          - 0.5
-          - 1.395
-        - - '13'
-          - right
-          - 7.5
-          - 0.0
-          - 0.5
-          - 1.395
-        - - '14'
-          - right
-          - 7.5
-          - 3.0999999999999996
-          - 0.5
-          - 1.395
-        - - '15'
-          - right
-          - 7.5
-          - 6.200000000000001
-          - 0.5
-          - 1.395
-        - - '16'
-          - top
-          - -6.2
-          - 7.5
-          - 1.395
-          - 0.5
-        - - '17'
-          - top
-          - -3.1000000000000005
-          - 7.5
-          - 1.395
-          - 0.5
-        - - '18'
-          - top
-          - 0.0
-          - 7.5
-          - 1.395
-          - 0.5
-        - - '19'
-          - top
-          - 3.0999999999999996
-          - 7.5
-          - 1.395
-          - 0.5
-        - - '20'
-          - top
-          - 6.200000000000001
-          - 7.5
-          - 1.395
-          - 0.5
       part_id: P1
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -546,66 +423,66 @@ oomlout_ai_roboclick_4:
         navigation_link: ../../navigation/electronic/sensor/gnss/module/u_blox/README.md
         oomp_id: electronic_sensor_gnss_module_u_blox_sam_m8q
         pins:
-        - name: '1'
+        - name: GND
           number: '1'
-          type: signal
-        - name: '2'
+          type: gnd
+        - name: VCC_IO
           number: '2'
-          type: signal
-        - name: '3'
+          type: power
+        - name: V_BCKP
           number: '3'
-          type: signal
-        - name: '4'
+          type: power
+        - name: GND
           number: '4'
-          type: signal
-        - name: '5'
+          type: gnd
+        - name: GND
           number: '5'
-          type: signal
-        - name: '6'
+          type: gnd
+        - name: GND
           number: '6'
-          type: signal
-        - name: '7'
+          type: gnd
+        - name: TIMEPULSE
           number: '7'
           type: signal
-        - name: '8'
+        - name: SAFEBOOT_N
           number: '8'
           type: signal
-        - name: '9'
+        - name: SDA
           number: '9'
           type: signal
-        - name: '10'
+        - name: GND
           number: '10'
-          type: signal
-        - name: '11'
+          type: gnd
+        - name: GND
           number: '11'
-          type: signal
-        - name: '12'
+          type: gnd
+        - name: SCL
           number: '12'
           type: signal
-        - name: '13'
+        - name: TXD
           number: '13'
           type: signal
-        - name: '14'
+        - name: RXD
           number: '14'
           type: signal
-        - name: '15'
+        - name: GND
           number: '15'
-          type: signal
-        - name: '16'
+          type: gnd
+        - name: GND
           number: '16'
-          type: signal
-        - name: '17'
+          type: gnd
+        - name: VCC
           number: '17'
-          type: signal
-        - name: '18'
+          type: power
+        - name: RESET_N
           number: '18'
           type: signal
-        - name: '19'
+        - name: EXTINT0
           number: '19'
           type: signal
-        - name: '20'
+        - name: GND
           number: '20'
-          type: signal
+          type: gnd
         quick_facts:
         - title: OOMP ID
           value: electronic_sensor_gnss_module_u_blox_sam_m8q
@@ -636,83 +513,83 @@ oomlout_ai_roboclick_4:
           value: sam_m8q
       pins:
         pin_1:
-          name: '1'
+          name: GND
           number: '1'
-          type: signal
+          type: gnd
         pin_10:
-          name: '10'
+          name: GND
           number: '10'
-          type: signal
+          type: gnd
         pin_11:
-          name: '11'
+          name: GND
           number: '11'
-          type: signal
+          type: gnd
         pin_12:
-          name: '12'
+          name: SCL
           number: '12'
           type: signal
         pin_13:
-          name: '13'
+          name: TXD
           number: '13'
           type: signal
         pin_14:
-          name: '14'
+          name: RXD
           number: '14'
           type: signal
         pin_15:
-          name: '15'
+          name: GND
           number: '15'
-          type: signal
+          type: gnd
         pin_16:
-          name: '16'
+          name: GND
           number: '16'
-          type: signal
+          type: gnd
         pin_17:
-          name: '17'
+          name: VCC
           number: '17'
-          type: signal
+          type: power
         pin_18:
-          name: '18'
+          name: RESET_N
           number: '18'
           type: signal
         pin_19:
-          name: '19'
+          name: EXTINT0
           number: '19'
           type: signal
         pin_2:
-          name: '2'
+          name: VCC_IO
           number: '2'
-          type: signal
+          type: power
         pin_20:
-          name: '20'
+          name: GND
           number: '20'
-          type: signal
+          type: gnd
         pin_3:
-          name: '3'
+          name: V_BCKP
           number: '3'
-          type: signal
+          type: power
         pin_4:
-          name: '4'
+          name: GND
           number: '4'
-          type: signal
+          type: gnd
         pin_5:
-          name: '5'
+          name: GND
           number: '5'
-          type: signal
+          type: gnd
         pin_6:
-          name: '6'
+          name: GND
           number: '6'
-          type: signal
+          type: gnd
         pin_7:
-          name: '7'
+          name: TIMEPULSE
           number: '7'
           type: signal
         pin_8:
-          name: '8'
+          name: SAFEBOOT_N
           number: '8'
           type: signal
         pin_9:
-          name: '9'
+          name: SDA
           number: '9'
           type: signal
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_gnss_module_u_blox_sam_m8q
@@ -1011,66 +888,66 @@ part_page:
   navigation_link: ../../navigation/electronic/sensor/gnss/module/u_blox/README.md
   oomp_id: electronic_sensor_gnss_module_u_blox_sam_m8q
   pins:
-  - name: '1'
+  - name: GND
     number: '1'
-    type: signal
-  - name: '2'
+    type: gnd
+  - name: VCC_IO
     number: '2'
-    type: signal
-  - name: '3'
+    type: power
+  - name: V_BCKP
     number: '3'
-    type: signal
-  - name: '4'
+    type: power
+  - name: GND
     number: '4'
-    type: signal
-  - name: '5'
+    type: gnd
+  - name: GND
     number: '5'
-    type: signal
-  - name: '6'
+    type: gnd
+  - name: GND
     number: '6'
-    type: signal
-  - name: '7'
+    type: gnd
+  - name: TIMEPULSE
     number: '7'
     type: signal
-  - name: '8'
+  - name: SAFEBOOT_N
     number: '8'
     type: signal
-  - name: '9'
+  - name: SDA
     number: '9'
     type: signal
-  - name: '10'
+  - name: GND
     number: '10'
-    type: signal
-  - name: '11'
+    type: gnd
+  - name: GND
     number: '11'
-    type: signal
-  - name: '12'
+    type: gnd
+  - name: SCL
     number: '12'
     type: signal
-  - name: '13'
+  - name: TXD
     number: '13'
     type: signal
-  - name: '14'
+  - name: RXD
     number: '14'
     type: signal
-  - name: '15'
+  - name: GND
     number: '15'
-    type: signal
-  - name: '16'
+    type: gnd
+  - name: GND
     number: '16'
-    type: signal
-  - name: '17'
+    type: gnd
+  - name: VCC
     number: '17'
-    type: signal
-  - name: '18'
+    type: power
+  - name: RESET_N
     number: '18'
     type: signal
-  - name: '19'
+  - name: EXTINT0
     number: '19'
     type: signal
-  - name: '20'
+  - name: GND
     number: '20'
-    type: signal
+    type: gnd
   quick_facts:
   - title: OOMP ID
     value: electronic_sensor_gnss_module_u_blox_sam_m8q
@@ -1101,85 +978,85 @@ part_page:
     value: sam_m8q
 pins:
   pin_1:
+    name: GND
     number: '1'
-    name: GND
     type: gnd
-  pin_2:
-    number: '2'
-    name: VCC_IO
-    type: power
-  pin_3:
-    number: '3'
-    name: V_BCKP
-    type: power
-  pin_4:
-    number: '4'
-    name: GND
-    type: gnd
-  pin_5:
-    number: '5'
-    name: GND
-    type: gnd
-  pin_6:
-    number: '6'
-    name: GND
-    type: gnd
-  pin_7:
-    number: '7'
-    name: TIMEPULSE
-    type: signal
-  pin_8:
-    number: '8'
-    name: SAFEBOOT_N
-    type: signal
-  pin_9:
-    number: '9'
-    name: SDA
-    type: signal
   pin_10:
-    number: '10'
     name: GND
+    number: '10'
     type: gnd
   pin_11:
-    number: '11'
     name: GND
+    number: '11'
     type: gnd
   pin_12:
-    number: '12'
     name: SCL
+    number: '12'
     type: signal
   pin_13:
-    number: '13'
     name: TXD
+    number: '13'
     type: signal
   pin_14:
-    number: '14'
     name: RXD
+    number: '14'
     type: signal
   pin_15:
-    number: '15'
     name: GND
+    number: '15'
     type: gnd
   pin_16:
-    number: '16'
     name: GND
+    number: '16'
     type: gnd
   pin_17:
-    number: '17'
     name: VCC
+    number: '17'
     type: power
   pin_18:
-    number: '18'
     name: RESET_N
+    number: '18'
     type: signal
   pin_19:
-    number: '19'
     name: EXTINT0
+    number: '19'
     type: signal
+  pin_2:
+    name: VCC_IO
+    number: '2'
+    type: power
   pin_20:
-    number: '20'
     name: GND
+    number: '20'
     type: gnd
+  pin_3:
+    name: V_BCKP
+    number: '3'
+    type: power
+  pin_4:
+    name: GND
+    number: '4'
+    type: gnd
+  pin_5:
+    name: GND
+    number: '5'
+    type: gnd
+  pin_6:
+    name: GND
+    number: '6'
+    type: gnd
+  pin_7:
+    name: TIMEPULSE
+    number: '7'
+    type: signal
+  pin_8:
+    name: SAFEBOOT_N
+    number: '8'
+    type: signal
+  pin_9:
+    name: SDA
+    number: '9'
+    type: signal
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_gnss_module_u_blox_sam_m8q
 regenerate_pngs: false
 svg_details:
@@ -1435,8 +1312,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-datasheet_url: https://cdn.sparkfun.com/assets/4/e/b/9/f/SAM-M8Q_DataSheet__UBX-16012619_.pdf
-dimension_reference:
-  document: u-blox SAM-M8Q data sheet UBX-16012619 R04, sections 2 and 5
-  notes: 20-pin module, nominal 15.5 x 15.5 x 6.3 mm; maximum body width 15.9 mm.
-kicad_symbol_variant: ublox_sam_m8q_partial

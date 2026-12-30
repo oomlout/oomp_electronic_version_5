@@ -1,0 +1,102 @@
+category: connector
+category_name: Connector
+datasheet_note: Omega PCC-OST-SMP pp. 1–2, horizontal PCC-SMP, K calibration, quantity
+  5. Standard mounting bracket only. SparkFun CONN-13075 specifies family and calibration,
+  not pack quantity.
+datasheet_url: https://www.farnell.com/datasheets/3252134.pdf
+dimensions_mm:
+  body_depth: 14.7
+  body_height: 6.3
+  body_width: 15.5
+  clip_hole_pitch: 15.748
+  clip_projection_below_board: 2.8
+  contact_hole_pitch: 13.716
+  drill: 1.778
+  height: 10.6
+  length: 16.248
+  mating_pitch: 7.9
+  row_spacing: 13.462
+  tail_length: 4.3
+  width: 20.8
+distributors: []
+drawing_handoff:
+  assembly: Mirror the entire footprint for underside placement as on this board.
+    Check wide plug blade at K−, access past board edge and clearance below tails.
+    Solder both clip feet without connecting to a signal.
+  board_evidence: SparkFun SEN-16294 PCC J5 MR180. CONN-13075. + to MCP9600 pin 2
+    via N$4, − to pin 4 via N$5. CLIP1/2 have no nets. Follow current sheet temperature
+    rating despite older library text.
+  dimensions: Omega p. 2 left view. Housing 15.5 across × 14.7 deep × 6.3 high. Overall
+    depth 20.8. Tails 4.3 below seating plane, bracket 2.8 below. Clip width in model
+    includes estimated strip gauge.
+  land_pattern: Four original EAGLE Ø2.667 lands with Ø1.778 drills on 13.716 terminal
+    and 15.748 clip centres, row spacing 13.462. Equals the inch pattern on p. 2 to
+    drawing precision. KiCad Y increases towards plug.
+  marking: Omega p. 1 and exact order photo show K at wide slot and + at narrow slot.
+    Show both. Omit brand artwork. Do not print a minus sign or lot codes.
+  model_reference: Horizontal p. 2. Model origin centred in depth. Slot widths, clip
+    gauge, contact folds, ink size and internal springs are illustrative.
+  orientation: Component side with mating face down the page. Right is K+ (1), left
+    K− (2). The two solderable bracket feet (3 left, 4 right) share one metal clip.
+    Leave both electrically unused.
+  package_reference: PCC-SMP regular miniature with standard bracket. One socket modelled
+    per placement. Exclude vertical V, closed end CE and transistor retainer R.
+electrical:
+  calibration: K
+  contact_material: Thermocouple alloys for type K
+  mates_with: SMPW series
+  shell_material: Glass-filled nylon
+  temperature_range: −29 to +180 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5
+  symbol: OOMP_Custom:electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5
+lcsc_search: PCC-SMP-K-5
+manufacturer: OMEGA
+manufacturers:
+- manufacturer: OMEGA
+  part_number: PCC-SMP-K-5
+name_proper: Omega PCC-SMP-K miniature type K thermocouple socket, horizontal, with
+  clip (pack of 5)
+name_readable: Omega PCC-SMP-K miniature type K thermocouple socket, horizontal, with
+  clip (pack of 5)
+name_readable_override: Omega PCC-SMP-K miniature type K thermocouple socket, horizontal,
+  with clip (pack of 5)
+name_short: Omega PCC-SMP-K miniature type K thermocouple socket, horizontal, with
+  clip (pack of 5)
+part_number_manufacturer: PCC-SMP-K-5
+pins:
+  pin_1:
+    name: K+
+    number: '1'
+    type: passive
+  pin_2:
+    name: K-
+    number: '2'
+    type: passive
+  pin_3:
+    name: CLIP1
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: CLIP2
+    number: '4'
+    type: no_connect
+product_url: https://www.digikey.pl/pl/products/detail/omega/PCC-SMP-K-5/25639954
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: omega
+taxonomy_15: pcc_smp_k_5
+taxonomy_2: connector
+taxonomy_3: thermocouple
+taxonomy_4: miniature
+taxonomy_5: type_k
+taxonomy_6: through_hole_horizontal
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5/working.yaml

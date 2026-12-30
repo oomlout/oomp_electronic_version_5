@@ -1,0 +1,131 @@
+category: display
+category_name: Display
+datasheet_note: Shenzhen Xinjing XJ0.9TFT-13PIN via Adafruit Mini TFT downloads. PDF
+  pp. 1–3 outline, 5–6 supply and LED, 10 terminals. Pin 4 NC on drawing but LEDK2
+  in interface table. Leave isolated and confirm before use.
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/043/903/original/XJ0.9TFT-13PIN.pdf?1500009325
+dimensions_mm:
+  active_height: 20.16
+  active_width: 11.52
+  height: 1.9
+  lead_pitch: 0.8
+  length: 15.4
+  panel_height: 27
+  panel_width: 15.4
+  width: 39.5
+distributors: []
+drawing_handoff:
+  assembly: Resolve pin 4, supply voltage, logic levels and current limiting. Adafruit
+    initialization changed January 2023. Identify actual revision before using firmware
+    or hardware.
+  board_evidence: Rank 387. Both boards match terminal order with pad 4 open. Original
+    MR90 confirmed on one. Source has paste. 3.3 V at 10 and 11 exceeds p. 5 recommended
+    3.0 V maximum. No direct assignment.
+  dimensions: Panel 15.40 × 27.00 × 1.90 mm. Flat flex extends 12.50 mm, 15.00 wide
+    at end. Two Ø0.80 flex holes 12.60 apart.
+  land_pattern: Board-derived row 10 mm above bottom edge, 13 lands 0.40 × 1.20 mm
+    on 0.80 pitch. Hand solder, paste suppressed here. No locating pegs. Confirm fold
+    and heel clearance.
+  marking: Display off. No fixed text specified in outline. Omit diagram labels, protective
+    film and unknown flex codes.
+  model_reference: Unfolded panel per PDF p. 3. Neck shape, front contact length and
+    frame stack illustrative. Excludes film. Folded envelope requires physical review.
+  orientation: Front, tail below, pin 1 on left. Flip footprint for rear assembly.
+    Validate cable fold, exposed contact side and clearance on sample.
+  package_reference: Bare LCD with 13 solder fingers. PDF p. 2 calls it 0.9 inch.
+    Adafruit sells the breakout as 0.96 inch. Do not infer a later revision from that
+    size.
+electrical:
+  backlight: Vf 3.0 V typical at 20 mA. Limit current.
+  driver: ST7735S, 4-wire serial
+  supply_voltage: VCC 2.6–3.0 V, 2.8 V nominal
+  temperature: -20 to +70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin
+  symbol: OOMP_Custom:electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin
+lcsc_search: XJ0.9TFT-13PIN
+manufacturer: Shenzhen Xinjing Technology
+manufacturers:
+- manufacturer: Shenzhen Xinjing Technology
+  part_number: XJ0.9TFT-13PIN
+name_proper: Xinjing XJ0.9TFT-13PIN 0.9 inch 80 × 160 SPI TFT LCD with 13-way solder
+  flex
+name_readable: Xinjing XJ0.9TFT-13PIN 0.9 inch 80 × 160 SPI TFT LCD with 13-way solder
+  flex
+name_readable_override: Xinjing XJ0.9TFT-13PIN 0.9 inch 80 × 160 SPI TFT LCD with
+  13-way solder flex
+name_short: Xinjing XJ0.9TFT-13PIN 0.9 inch 80 × 160 SPI TFT LCD with 13-way solder
+  flex
+part_number_manufacturer: XJ0.9TFT-13PIN
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: VDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: ~{CS}
+    number: '12'
+    type: input
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_2:
+    name: LEDA
+    number: '2'
+    type: passive
+  pin_3:
+    name: LEDK
+    number: '3'
+    type: passive
+  pin_4:
+    name: NC_or_LEDK2
+    number: '4'
+    type: passive
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: ~{RESET}
+    number: '6'
+    type: input
+  pin_7:
+    name: D/C
+    number: '7'
+    type: input
+  pin_8:
+    name: SDA
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: SCK
+    number: '9'
+    type: input
+product_url: https://learn.adafruit.com/adafruit-mini-tft-0-dot-96-inch-180x60-breakout/downloads
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: xinjing
+taxonomy_15: xj0_9tft_13pin
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 0_9_inch
+taxonomy_5: 80_x_160_pixel
+taxonomy_6: 13_pin
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin/working.yaml

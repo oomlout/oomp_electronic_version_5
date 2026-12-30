@@ -1,0 +1,129 @@
+category: display
+category_name: Display
+datasheet_note: Zhongjingyuan ZJY114IPS Rev A via Adafruit 1.14 inch TFT downloads.
+  Cover and drawing p. 5 govern identification. Page 4 mentions LH114T-IG01, not confirmed
+  as an alias. Pins p. 6, electrical p. 7.
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/082/881/original/C13930-001_1.14__ZJY114IPS_datasheet.pdf?1571860941
+dimensions_mm:
+  active_height: 24.912
+  active_width: 14.864
+  height: 1.6
+  lead_pitch: 0.7
+  length: 17.6
+  panel_height: 31
+  panel_width: 17.6
+  width: 46.85
+distributors: []
+drawing_handoff:
+  assembly: Hold for physical fold and registration check and manufacturer confirmation
+    of cover code. Check LED driver and 3.3 V tolerance. No stencil on tail.
+  board_evidence: Rank 331. Five rear placements MR90 or MR270. 1,2,9 open. SPI on
+    3–7, 8/13 ground, 10 supply, 11 LEDK and 12 LEDA confirmed. All suppress paste.
+    Backlight and logic supplies may differ.
+  dimensions: Panel 17.60 × 31.00 × 1.60 mm. Flat flex extends 15.85 mm, width 12.40
+    at end, 0.13 thick. Two Ø1 holes 10.40 apart.
+  land_pattern: Adafruit Eagle pattern, no paste. Thirteen 0.35 × 1.70 mm lands, pitch
+    0.70. NPTH centres 3.70 from row vs 3.15 nominal on 1.70 finger side. Check 0.55
+    setback difference and 0.02 lateral offset.
+  marking: Mechanical drawing p. 5. Display off, leave blank. Omit diagram annotations,
+    removable film, unconfirmed flex lot and factory codes.
+  model_reference: Unfolded display with front and rear contacts per p. 5. Neck, layer
+    stack and frame illustrative. Folded clearance requires separate verification.
+  orientation: Viewing face up, tail below, pin 1 on right. Rear view pin 1 on left.
+    KiCad master normalized to front. Flip for source rear assemblies.
+  package_reference: 135 columns by 240 rows, sold as 240 × 135 landscape. TFT with
+    integral flex, no separate socket.
+electrical:
+  backlight: One white LED, 2.9 to 3.1 V, 20 mA listed. Use current limiting.
+  driver: ST7789V, 4-wire SPI
+  supply_voltage: VDD 2.4–3.3 V, interface 1.65–3.3 V
+  temperature: -20 to +70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips
+  symbol: OOMP_Custom:electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips
+lcsc_search: ZJY114IPS
+manufacturer: Zhongjingyuan Technology
+manufacturers:
+- manufacturer: Zhongjingyuan Technology
+  part_number: ZJY114IPS
+name_proper: Zhongjingyuan ZJY114IPS 1.14 inch 135 × 240 RGB SPI TFT LCD with 13-way
+  wrap-under flex
+name_readable: Zhongjingyuan ZJY114IPS 1.14 inch 135 × 240 RGB SPI TFT LCD with 13-way
+  wrap-under flex
+name_readable_override: Zhongjingyuan ZJY114IPS 1.14 inch 135 × 240 RGB SPI TFT LCD
+  with 13-way wrap-under flex
+name_short: Zhongjingyuan ZJY114IPS 1.14 inch 135 × 240 RGB SPI TFT LCD with 13-way
+  wrap-under flex
+part_number_manufacturer: ZJY114IPS
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: LEDK
+    number: '11'
+    type: passive
+  pin_12:
+    name: LEDA
+    number: '12'
+    type: passive
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: RS
+    number: '5'
+    type: input
+  pin_6:
+    name: ~{RESET}
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{CS}
+    number: '7'
+    type: input
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
+product_url: https://learn.adafruit.com/adafruit-1-14-240x135-color-tft-breakout/downloads
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: zhongjingyuan
+taxonomy_15: zjy114ips
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_14_inch
+taxonomy_5: 135_x_240_pixel
+taxonomy_6: 13_pin
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips/working.yaml

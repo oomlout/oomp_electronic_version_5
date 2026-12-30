@@ -1,0 +1,98 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Abracon ABS25 revised 12.01.15, specifications and ordering p. 1,
+  outline, electrode arrangement, land pattern and reflow p. 2. Standard load and
+  tolerance options omitted in the ordering code.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588909544320090112-C179637.pdf
+dimensions_mm:
+  height: 2.5
+  lead_pitch: 5.5
+  length: 8.0
+  width: 3.8
+distributors:
+- key: jlcpcb
+  part_number: C179637
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C179637
+drawing_handoff:
+  assembly: Float 2 and 3. Check oscillator startup against 50 kΩ ESR, effective load
+    including strays and drive level. Do not ground the spare terminals.
+  board_evidence: Rank 45. All six match the p. 2 footprint exactly, with P$1 and
+    P$4 active and P$2 and P$3 open. Source values do not establish load capacitance.
+    Check the individual BNO055, Metro M0, RTC and logger circuits before substituting
+    this order.
+  dimensions: 8.0 × 3.8 × 2.5 mm maximum. Leads 0.50 mm wide on 5.50 mm centres.
+  land_pattern: KiCad ABS25, 1.30 × 1.90 mm lands on 5.50 × 3.20 mm centres after
+    rotation. Use a dedicated floating-pad symbol.
+  marking: Photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821946998165999616-C179637/C179637-%E7%99%BD.jpg
+    shows 32 prefix with bevel left. Use only those characters illustratively. Remaining
+    characters and their variability are undocumented. The ABS25 thumbnail on p. 2
+    is a family illustration.
+  model_reference: Page 2 maximum envelope and formed J leads. Taper, bevel length,
+    finish and bend radii illustrative. The referenced KiCad ABS25 STEP is unavailable
+    locally.
+  orientation: Top view bevel at left. Pin 1 lower left, 4 upper left, 2 lower right,
+    3 upper right. KiCad rotates the bevel to the top.
+  package_reference: Moulded four-terminal passive crystal. T is tape and reel. No
+    case-ground contacts.
+electrical:
+  drive_level: 1 µW maximum
+  esr: 50 kΩ maximum
+  frequency: 32.768 kHz
+  frequency_tolerance: ±20 ppm
+  load_capacitance: 12.5 pF
+  operating_temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Crystal:Crystal_SMD_Abracon_ABS25-4Pin_8.0x3.8mm
+  symbol: OOMP_Custom:electronic_crystal_8038_surface_mount_4_pin_32_768_khz_12_5_pf_50000_ohm_esr_abracon_abs25_32_768khz_t
+lcsc_search: 8038 32.768kHz
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: ABS25-32.768KHZ-T
+name_proper: Abracon ABS25-32.768KHZ-T 32.768 kHz 12.5 pF tuning-fork crystal, 8 ×
+  3.8 mm
+name_readable: Abracon ABS25-32.768KHZ-T 32.768 kHz 12.5 pF tuning-fork crystal, 8
+  × 3.8 mm
+name_readable_override: Abracon ABS25-32.768KHZ-T 32.768 kHz 12.5 pF tuning-fork crystal,
+  8 × 3.8 mm
+name_short: Abracon ABS25-32.768KHZ-T 32.768 kHz 12.5 pF tuning-fork crystal, 8 ×
+  3.8 mm
+part_number_jlcpcb: C179637
+part_number_manufacturer: ABS25-32.768KHZ-T
+pins:
+  pin_1:
+    name: XTAL1
+    number: '1'
+    type: passive
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: XTAL2
+    number: '4'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/AbraconLLC-ABS25_32_768KHZT/C179637
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: abs25_32_768khz_t
+taxonomy_2: crystal
+taxonomy_3: '8038'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 32_768_khz
+taxonomy_7: 12_5_pf
+taxonomy_8: 50000_ohm_esr
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_8038_surface_mount_4_pin_32_768_khz_12_5_pf_50000_ohm_esr_abracon_abs25_32_768khz_t/working.yaml

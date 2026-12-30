@@ -59,6 +59,8 @@ drawing_handoff:
     2.45–2.75 mm square.
   land_pattern: Use KiCad nominal 2.60 mm exposed pad geometry. Check centre connection
     separately.
+  marking: '"SAMD09". JLCPCB sample only. First row only. Lower row unresolved.'
+  marking_source: https://rs.jlcpcb.com/smt-static/inner/image/component/8821988528796049408-C2052781/C2052781-%E6%AD%A3%E9%9D%A2.jpg
   model_reference: KiCad 4 mm QFN24 with 2.60 mm centre pad.
   open_questions: KiCad symbol and summary pinout both stop at 24. Confirm exposed
     pad connection from full hardware guidance before layout.
@@ -137,6 +139,16 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -164,6 +176,8 @@ oomlout_ai_roboclick_3:
           pad 2.45–2.75 mm square.
         land_pattern: Use KiCad nominal 2.60 mm exposed pad geometry. Check centre
           connection separately.
+        marking: '"SAMD09". JLCPCB sample only. First row only. Lower row unresolved.'
+        marking_source: https://rs.jlcpcb.com/smt-static/inner/image/component/8821988528796049408-C2052781/C2052781-%E6%AD%A3%E9%9D%A2.jpg
         model_reference: KiCad 4 mm QFN24 with 2.60 mm centre pad.
         open_questions: KiCad symbol and summary pinout both stop at 24. Confirm exposed
           pad connection from full hardware guidance before layout.
@@ -214,6 +228,16 @@ oomlout_ai_roboclick_3:
           regenerate_pngs: false
           timeout: '600'
         description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C2052781
@@ -458,14 +482,18 @@ oomlout_ai_roboclick_3:
       zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut/working.yaml
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
       intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -491,7 +519,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -842,11 +870,3 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut/working.yaml
-intake_render:
-  status: placeholder
-  image: data/intake_render/render.png
-  preview: data/intake_render/preview.webp
-  provenance: data/intake_render/manifest.json
-  scene: data/intake_render/scene.blend
-  mat_image: data/intake_render/mat.png
-  mat_preview: data/intake_render/mat_preview.webp

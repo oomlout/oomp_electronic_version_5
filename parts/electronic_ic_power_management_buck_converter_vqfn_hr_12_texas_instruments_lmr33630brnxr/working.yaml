@@ -1,0 +1,736 @@
+bip_39_2_word_array:
+- discover
+- patch
+bip_39_2_word_no_space: discoverpatch
+bip_39_2_word_space: discover patch
+bip_39_2_word_underscore: discover_patch
+bip_39_3_word_array:
+- discover
+- patch
+- hat
+bip_39_3_word_no_space: discoverpatchhat
+bip_39_3_word_space: discover patch hat
+bip_39_3_word_underscore: discover_patch_hat
+bip_39_4_word_array:
+- discover
+- patch
+- hat
+- couch
+bip_39_4_word_no_space: discoverpatchhatcouch
+bip_39_4_word_space: discover patch hat couch
+bip_39_4_word_underscore: discover_patch_hat_couch
+bip_39_full_array:
+- discover
+- patch
+- hat
+- couch
+- stadium
+- sense
+- mind
+- pole
+- woman
+- spring
+- wild
+- exclude
+bip_39_full_no_space: discoverpatchhatcouchstadiumsensemindpolewomanspringwildexclude
+bip_39_full_space: discover patch hat couch stadium sense mind pole woman spring wild
+  exclude
+bip_39_full_underscore: discover_patch_hat_couch_stadium_sense_mind_pole_woman_spring_wild_exclude
+category: power_management
+category_name: Power management
+datasheet_note: TI SNVSAN3F pp. 4–6, 31, 41 and 51–53. RNX 12-terminal package. B
+  frequency inferred for board from Table 9-4. TI marking and C2071384 confirm the
+  catalogue order only.
+datasheet_url: https://www.ti.com/lit/gpn/LMR33630
+dimensions_mm:
+  height: 0.9
+  length: 2.0
+  maximum_height: 1.0
+  sw_terminal_length: 1.625
+  sw_terminal_width: 0.25
+  terminal_length: 0.4
+  terminal_width: 0.25
+  width: 3.0
+directory: parts/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+distributors:
+- key: jlcpcb
+  part_number: C2071384
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2071384
+drawing_handoff:
+  assembly: Confirm frequency and pack. L2 agrees with B in TI Table 9-4 but board
+    image and library do not establish suffix. Verify loop, switching current, paste,
+    clearance and dissipation. Keep 12 off ground.
+  board_evidence: QwiicBus MidPoint COM-18000 U3 VREG-15445. 1/6/11 GND, 2/9/10 VREG_IN.
+    C9 100 nF to SW from BOOT. 3 and 12 SW to L2 2.2 µH. FB via 100 kΩ and 43 kΩ gives
+    about 3.33 V. PG via R3 100 kΩ to VCC with C5 1 µF.
+  dimensions: 2.00 × 3.00 ±0.10 mm, height 0.8–1.0. Terminals 0.25 × 0.40 nominal.
+    SW 0.25 × 1.625. Mixed 0.65 and 0.50 pitch.
+  land_pattern: KiCad RNX0012C has 12 numbered pads despite VQFN-14 in filename. TI
+    and KiCad 0.60 × 0.25, switch 0.25 × 1.825 at Y −0.7875. Separate KiCad stencil
+    0.23 × 1.71. EAGLE switch 0.25 × 1.824 at −0.788, full paste.
+  marking: 33630B per p. 41 and C2071384 upper line. Rotate clockwise with index upper
+    left. Omit TI and production codes.
+  model_reference: RNX0012C outline p. 51. C2071384 reverse confirms long switch contact
+    and rounded ends. Wall metal and index illustrative. No local STEP.
+  orientation: PGND 1 top left. Pad 12 long SW at top centre. Per Table 6-1 NC 3 is
+    internally open but MUST connect to SW 12 on PCB, so 3 is passive. AGND 6 joins
+    system ground.
+  package_reference: TI RNX0012C VQFN-HR per pp. 51–53. Also check RNX0012B pp. 48–50
+    for actual lot.
+electrical:
+  enable: Active high. Do not float.
+  input_voltage: 3.8 to 36 V
+  output_current: 3 A maximum with thermal and ripple limits
+  output_voltage: 1 to 24 V adjustable, subject to duty cycle
+  power_good: Open drain, high when pulled up and output good
+  switching_frequency: 1.4 MHz nominal
+  temperature: −40 to +125 °C
+id: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+id_no_class: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+id_no_size: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+id_no_type: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+lcsc_search: LMR33630BRNXR
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LMR33630BRNXR
+md5: 3ef419a6187d3f87a33d3cfcfa67ec27
+md5_10: 3ef419a618
+md5_10_upper: 3EF419A618
+md5_5: 3ef41
+md5_5_upper: 3EF41
+md5_6: 3ef419
+md5_6_alpha: 2gffd
+md5_6_alpha_legacy: 2gffd
+md5_6_alpha_upper: 2GFFD
+md5_6_upper: 3EF419
+name: Electronic Ic Power Management Buck Converter Vqfn Hr 12 Texas Instruments Lmr33630Brnxr
+name_no_class: Electronic Ic Power Management Buck Converter Vqfn Hr 12 Texas Instruments
+  Lmr33630Brnxr
+name_no_size: Electronic Ic Power Management Buck Converter Vqfn Hr 12 Texas Instruments
+  Lmr33630Brnxr
+name_no_type: Electronic Ic Power Management Buck Converter Vqfn Hr 12 Texas Instruments
+  Lmr33630Brnxr
+name_proper: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous buck
+  converter, VQFN-HR-12
+name_readable: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous
+  buck converter, VQFN-HR-12
+name_readable_override: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous
+  buck converter, VQFN-HR-12
+name_short: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous buck
+  converter, VQFN-HR-12
+name_space: electronic ic power management buck converter vqfn hr 12 texas instruments
+  lmr33630brnxr
+name_upper: ELECTRONIC IC POWER MANAGEMENT BUCK CONVERTER VQFN HR 12 TEXAS INSTRUMENTS
+  LMR33630BRNXR
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: power_management
+      category_name: Power management
+      datasheet_note: TI SNVSAN3F pp. 4–6, 31, 41 and 51–53. RNX 12-terminal package.
+        B frequency inferred for board from Table 9-4. TI marking and C2071384 confirm
+        the catalogue order only.
+      datasheet_url: https://www.ti.com/lit/gpn/LMR33630
+      dimensions_mm:
+        height: 0.9
+        length: 2.0
+        maximum_height: 1.0
+        sw_terminal_length: 1.625
+        sw_terminal_width: 0.25
+        terminal_length: 0.4
+        terminal_width: 0.25
+        width: 3.0
+      directory: parts\electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+      distributors:
+      - key: jlcpcb
+        part_number: C2071384
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C2071384
+      drawing_handoff:
+        assembly: Confirm frequency and pack. L2 agrees with B in TI Table 9-4 but
+          board image and library do not establish suffix. Verify loop, switching
+          current, paste, clearance and dissipation. Keep 12 off ground.
+        board_evidence: QwiicBus MidPoint COM-18000 U3 VREG-15445. 1/6/11 GND, 2/9/10
+          VREG_IN. C9 100 nF to SW from BOOT. 3 and 12 SW to L2 2.2 µH. FB via 100
+          kΩ and 43 kΩ gives about 3.33 V. PG via R3 100 kΩ to VCC with C5 1 µF.
+        dimensions: 2.00 × 3.00 ±0.10 mm, height 0.8–1.0. Terminals 0.25 × 0.40 nominal.
+          SW 0.25 × 1.625. Mixed 0.65 and 0.50 pitch.
+        land_pattern: KiCad RNX0012C has 12 numbered pads despite VQFN-14 in filename.
+          TI and KiCad 0.60 × 0.25, switch 0.25 × 1.825 at Y −0.7875. Separate KiCad
+          stencil 0.23 × 1.71. EAGLE switch 0.25 × 1.824 at −0.788, full paste.
+        marking: 33630B per p. 41 and C2071384 upper line. Rotate clockwise with index
+          upper left. Omit TI and production codes.
+        model_reference: RNX0012C outline p. 51. C2071384 reverse confirms long switch
+          contact and rounded ends. Wall metal and index illustrative. No local STEP.
+        orientation: PGND 1 top left. Pad 12 long SW at top centre. Per Table 6-1
+          NC 3 is internally open but MUST connect to SW 12 on PCB, so 3 is passive.
+          AGND 6 joins system ground.
+        package_reference: TI RNX0012C VQFN-HR per pp. 51–53. Also check RNX0012B
+          pp. 48–50 for actual lot.
+      electrical:
+        enable: Active high. Do not float.
+        input_voltage: 3.8 to 36 V
+        output_current: 3 A maximum with thermal and ripple limits
+        output_voltage: 1 to 24 V adjustable, subject to duty cycle
+        power_good: Open drain, high when pulled up and output good
+        switching_frequency: 1.4 MHz nominal
+        temperature: −40 to +125 °C
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_DFN_QFN:Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm
+        symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+      lcsc_search: LMR33630BRNXR
+      manufacturer: Texas Instruments
+      manufacturers:
+      - manufacturer: Texas Instruments
+        part_number: LMR33630BRNXR
+      name: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+      name_proper: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous
+        buck converter, VQFN-HR-12
+      name_readable: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous
+        buck converter, VQFN-HR-12
+      name_readable_override: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable
+        synchronous buck converter, VQFN-HR-12
+      name_short: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous
+        buck converter, VQFN-HR-12
+      name_space: electronic ic power management buck converter vqfn hr 12 texas instruments
+        lmr33630brnxr
+      name_upper: ELECTRONIC IC POWER MANAGEMENT BUCK CONVERTER VQFN HR 12 TEXAS INSTRUMENTS
+        LMR33630BRNXR
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C2071384
+      part_number_manufacturer: LMR33630BRNXR
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: LMR33630BRNXR
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C2071384
+          value: C2071384
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/vqfn_hr_12/texas_instruments/README.md
+        oomp_id: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+        pins:
+        - name: PGND
+          number: '1'
+          type: power_in
+        - name: VIN
+          number: '2'
+          type: power_in
+        - name: NC
+          number: '3'
+          type: passive
+        - name: BOOT
+          number: '4'
+          type: passive
+        - name: VCC
+          number: '5'
+          type: power_out
+        - name: AGND
+          number: '6'
+          type: power_in
+        - name: FB
+          number: '7'
+          type: input
+        - name: PG
+          number: '8'
+          type: open_collector
+        - name: EN
+          number: '9'
+          type: input
+        - name: VIN
+          number: '10'
+          type: power_in
+        - name: PGND
+          number: '11'
+          type: power_in
+        - name: SW
+          number: '12'
+          type: power_out
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: vqfn hr 12
+        - title: Length × width
+          value: 2.0 × 3.0 mm
+        - title: Documented pins
+          value: 12
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+        summary: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous
+          buck converter, VQFN-HR-12 is an OOMP electronic ic definition. It uses
+          the vqfn hr 12 package or form factor. Its listed length and width are 2.0
+          × 3.0 mm. The definition includes 12 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: power_management
+        - level: 4
+          value: buck_converter
+        - level: 5
+          value: vqfn_hr_12
+        - level: 14
+          value: texas_instruments
+        - level: 15
+          value: lmr33630brnxr
+      pins:
+        pin_1:
+          name: PGND
+          number: '1'
+          type: power_in
+        pin_10:
+          name: VIN
+          number: '10'
+          type: power_in
+        pin_11:
+          name: PGND
+          number: '11'
+          type: power_in
+        pin_12:
+          name: SW
+          number: '12'
+          type: power_out
+        pin_2:
+          name: VIN
+          number: '2'
+          type: power_in
+        pin_3:
+          name: NC
+          number: '3'
+          type: passive
+        pin_4:
+          name: BOOT
+          number: '4'
+          type: passive
+        pin_5:
+          name: VCC
+          number: '5'
+          type: power_out
+        pin_6:
+          name: AGND
+          number: '6'
+          type: power_in
+        pin_7:
+          name: FB
+          number: '7'
+          type: input
+        pin_8:
+          name: PG
+          number: '8'
+          type: open_collector
+        pin_9:
+          name: EN
+          number: '9'
+          type: input
+      product_url: https://www.ti.com/product/LMR33630
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: texas_instruments
+      taxonomy_15: lmr33630brnxr
+      taxonomy_2: ic
+      taxonomy_3: power_management
+      taxonomy_4: buck_converter
+      taxonomy_5: vqfn_hr_12
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+part_number_jlcpcb: C2071384
+part_number_manufacturer: LMR33630BRNXR
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: LMR33630BRNXR
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C2071384
+    value: C2071384
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/power_management/buck_converter/vqfn_hr_12/texas_instruments/README.md
+  oomp_id: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+  pins:
+  - name: PGND
+    number: '1'
+    type: power_in
+  - name: VIN
+    number: '2'
+    type: power_in
+  - name: NC
+    number: '3'
+    type: passive
+  - name: BOOT
+    number: '4'
+    type: passive
+  - name: VCC
+    number: '5'
+    type: power_out
+  - name: AGND
+    number: '6'
+    type: power_in
+  - name: FB
+    number: '7'
+    type: input
+  - name: PG
+    number: '8'
+    type: open_collector
+  - name: EN
+    number: '9'
+    type: input
+  - name: VIN
+    number: '10'
+    type: power_in
+  - name: PGND
+    number: '11'
+    type: power_in
+  - name: SW
+    number: '12'
+    type: power_out
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: vqfn hr 12
+  - title: Length × width
+    value: 2.0 × 3.0 mm
+  - title: Documented pins
+    value: 12
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+  summary: Texas Instruments LMR33630BRNXR 3 A 1.4 MHz adjustable synchronous buck
+    converter, VQFN-HR-12 is an OOMP electronic ic definition. It uses the vqfn hr
+    12 package or form factor. Its listed length and width are 2.0 × 3.0 mm. The definition
+    includes 12 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: power_management
+  - level: 4
+    value: buck_converter
+  - level: 5
+    value: vqfn_hr_12
+  - level: 14
+    value: texas_instruments
+  - level: 15
+    value: lmr33630brnxr
+pins:
+  pin_1:
+    name: PGND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VIN
+    number: '10'
+    type: power_in
+  pin_11:
+    name: PGND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: SW
+    number: '12'
+    type: power_out
+  pin_2:
+    name: VIN
+    number: '2'
+    type: power_in
+  pin_3:
+    name: NC
+    number: '3'
+    type: passive
+  pin_4:
+    name: BOOT
+    number: '4'
+    type: passive
+  pin_5:
+    name: VCC
+    number: '5'
+    type: power_out
+  pin_6:
+    name: AGND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: FB
+    number: '7'
+    type: input
+  pin_8:
+    name: PG
+    number: '8'
+    type: open_collector
+  pin_9:
+    name: EN
+    number: '9'
+    type: input
+product_url: https://www.ti.com/product/LMR33630
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_14_capital: Texas Instruments
+taxonomy_14_first_letter: t
+taxonomy_14_first_letter_upper: T
+taxonomy_14_length_1: t
+taxonomy_14_length_2: te
+taxonomy_14_length_3: tex
+taxonomy_14_length_4: texa
+taxonomy_14_length_5: texas
+taxonomy_14_upper: TEXAS_INSTRUMENTS
+taxonomy_14_upper_length_1: T
+taxonomy_14_upper_length_2: TE
+taxonomy_14_upper_length_3: TEX
+taxonomy_14_upper_length_4: TEXA
+taxonomy_14_upper_length_5: TEXAS
+taxonomy_15: lmr33630brnxr
+taxonomy_15_capital: Lmr33630Brnxr
+taxonomy_15_first_letter: l
+taxonomy_15_first_letter_upper: L
+taxonomy_15_length_1: l
+taxonomy_15_length_2: lm
+taxonomy_15_length_3: lmr
+taxonomy_15_length_4: lmr3
+taxonomy_15_length_5: lmr33
+taxonomy_15_upper: LMR33630BRNXR
+taxonomy_15_upper_length_1: L
+taxonomy_15_upper_length_2: LM
+taxonomy_15_upper_length_3: LMR
+taxonomy_15_upper_length_4: LMR3
+taxonomy_15_upper_length_5: LMR33
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: power_management
+taxonomy_3_capital: Power Management
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER_MANAGEMENT
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: buck_converter
+taxonomy_4_capital: Buck Converter
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: bu
+taxonomy_4_length_3: buc
+taxonomy_4_length_4: buck
+taxonomy_4_length_5: buck_
+taxonomy_4_upper: BUCK_CONVERTER
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BU
+taxonomy_4_upper_length_3: BUC
+taxonomy_4_upper_length_4: BUCK
+taxonomy_4_upper_length_5: BUCK_
+taxonomy_5: vqfn_hr_12
+taxonomy_5_capital: Vqfn Hr 12
+taxonomy_5_first_letter: v
+taxonomy_5_first_letter_upper: V
+taxonomy_5_length_1: v
+taxonomy_5_length_2: vq
+taxonomy_5_length_3: vqf
+taxonomy_5_length_4: vqfn
+taxonomy_5_length_5: vqfn_
+taxonomy_5_upper: VQFN_HR_12
+taxonomy_5_upper_length_1: V
+taxonomy_5_upper_length_2: VQ
+taxonomy_5_upper_length_3: VQF
+taxonomy_5_upper_length_4: VQFN
+taxonomy_5_upper_length_5: VQFN_
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_vqfn_hr_12_texas_instruments_lmr33630brnxr/working.yaml

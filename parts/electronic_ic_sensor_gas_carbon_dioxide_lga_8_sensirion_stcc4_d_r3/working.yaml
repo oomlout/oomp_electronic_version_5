@@ -1,0 +1,649 @@
+bip_39_2_word_array:
+- paper
+- trigger
+bip_39_2_word_no_space: papertrigger
+bip_39_2_word_space: paper trigger
+bip_39_2_word_underscore: paper_trigger
+bip_39_3_word_array:
+- paper
+- trigger
+- napkin
+bip_39_3_word_no_space: papertriggernapkin
+bip_39_3_word_space: paper trigger napkin
+bip_39_3_word_underscore: paper_trigger_napkin
+bip_39_4_word_array:
+- paper
+- trigger
+- napkin
+- puzzle
+bip_39_4_word_no_space: papertriggernapkinpuzzle
+bip_39_4_word_space: paper trigger napkin puzzle
+bip_39_4_word_underscore: paper_trigger_napkin_puzzle
+bip_39_full_array:
+- paper
+- trigger
+- napkin
+- puzzle
+- catch
+- leaf
+- ability
+- hero
+- fence
+- lecture
+- derive
+- keen
+bip_39_full_no_space: papertriggernapkinpuzzlecatchleafabilityherofencelecturederivekeen
+bip_39_full_space: paper trigger napkin puzzle catch leaf ability hero fence lecture
+  derive keen
+bip_39_full_underscore: paper_trigger_napkin_puzzle_catch_leaf_ability_hero_fence_lecture_derive_keen
+category: ic
+category_name: IC
+datasheet_note: Sensirion STCC4 D1 June 2025 pp.3–5 and 15–17. Table 12 lists 3.000.976,
+  1500-piece reel. Current manufacturer PDF replaces legacy board URL.
+datasheet_url: https://sensirion.com/media/documents/6AED4B15/69295E41/CD_DS_STCC4_D1.pdf
+dimensions_mm:
+  height: 1.17
+  lead_pitch: 1.15
+  length: 3.0
+  maximum_height: 1.32
+  membrane_length: 1.6
+  membrane_width: 1.6
+  width: 4.0
+directory: parts/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+distributors: []
+drawing_handoff:
+  assembly: Keep membrane dry, intact and unobstructed. Use final IR or convection
+    reflow, no vapour phase or subsequent board wash. Verify ADDR, power-up, ripple
+    and compensation sensor wiring. Unused SHT4x bus pads must float.
+  board_evidence: Adafruit X1 drives SHT41 X2 via pins 2 and 8. SparkFun U2 drives
+    SHT40 U3 on matching nets, verified on PCB with schematic audit unchecked. Both
+    power 6 and 7 at 3.3 V. SparkFun matches recommended centres. Adafruit uses 0.80
+    lands shifted 0.025 outwards.
+  dimensions: 3 × 4 × 1.17 nominal. Substrate 0.23 and cap 0.85 reference. 1.6 square
+    membrane centred 0.50 toward pins 3–5. Bottom terminals 0.65 square.
+  land_pattern: Fig.4 NSMD 0.85 square lands, 2.05 row separation and 3.05 for 4/8.
+    Pin 1 upper-left corner clipped 0.26 at 45°. Tune mask for process.
+  marking: Use filled circle followed by STCC4 from Fig.5. Exclude batch line. Sensirion
+    oblique illustration shows membrane but does not resolve laser text.
+  model_reference: Display model per Fig.3. Approximate rolled rim, membrane thickness,
+    base colours and laser contrast. Preserve 1.17 nominal height.
+  orientation: SCL at upper left by dot, SDA_C and ADDR below, VSS bottom centre.
+    SCL_C at top centre. Keep sensing surface exposed.
+  package_reference: Metal cap LGA with protected opening. Fig.3 package and Fig.4
+    lands p.15.
+electrical:
+  accuracy: ±(100 ppm + 10% of reading) from 400 to 5000 ppm in continuous mode with
+    SHT4x compensation under Table 1 conditions
+  continuous_current_typ_ua: 950
+  i2c_address: 0x64 ADDR low, 0x65 ADDR high
+  logic: VDDIO 1.8 V to VDD applied at power-up
+  output_range_ppm: 380–32000
+  peak_current_max_ma: 4.2
+  supply_max_v: 5.5
+  supply_min_v: 2.7
+id: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+id_no_class: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+id_no_size: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+id_no_type: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+lcsc_search: STCC4-D-R3
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: STCC4-D-R3
+md5: 9ffd124bd77240fd400b5a550fe0edbc
+md5_10: 9ffd124bd7
+md5_10_upper: 9FFD124BD7
+md5_5: 9ffd1
+md5_5_upper: 9FFD1
+md5_6: 9ffd12
+md5_6_alpha: 68qaa
+md5_6_alpha_legacy: 68qaa
+md5_6_alpha_upper: 68QAA
+md5_6_upper: 9FFD12
+name: Electronic Ic Sensor Gas Carbon Dioxide Lga 8 Sensirion Stcc4 D R3
+name_no_class: Electronic Ic Sensor Gas Carbon Dioxide Lga 8 Sensirion Stcc4 D R3
+name_no_size: Electronic Ic Sensor Gas Carbon Dioxide Lga 8 Sensirion Stcc4 D R3
+name_no_type: Electronic Ic Sensor Gas Carbon Dioxide Lga 8 Sensirion Stcc4 D R3
+name_proper: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_readable: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_readable_override: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_short: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_space: electronic ic sensor gas carbon dioxide lga 8 sensirion stcc4 d r3
+name_upper: ELECTRONIC IC SENSOR GAS CARBON DIOXIDE LGA 8 SENSIRION STCC4 D R3
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: Sensirion STCC4 D1 June 2025 pp.3–5 and 15–17. Table 12 lists
+        3.000.976, 1500-piece reel. Current manufacturer PDF replaces legacy board
+        URL.
+      datasheet_url: https://sensirion.com/media/documents/6AED4B15/69295E41/CD_DS_STCC4_D1.pdf
+      dimensions_mm:
+        height: 1.17
+        lead_pitch: 1.15
+        length: 3.0
+        maximum_height: 1.32
+        membrane_length: 1.6
+        membrane_width: 1.6
+        width: 4.0
+      directory: parts\electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+      distributors: []
+      drawing_handoff:
+        assembly: Keep membrane dry, intact and unobstructed. Use final IR or convection
+          reflow, no vapour phase or subsequent board wash. Verify ADDR, power-up,
+          ripple and compensation sensor wiring. Unused SHT4x bus pads must float.
+        board_evidence: Adafruit X1 drives SHT41 X2 via pins 2 and 8. SparkFun U2
+          drives SHT40 U3 on matching nets, verified on PCB with schematic audit unchecked.
+          Both power 6 and 7 at 3.3 V. SparkFun matches recommended centres. Adafruit
+          uses 0.80 lands shifted 0.025 outwards.
+        dimensions: 3 × 4 × 1.17 nominal. Substrate 0.23 and cap 0.85 reference. 1.6
+          square membrane centred 0.50 toward pins 3–5. Bottom terminals 0.65 square.
+        land_pattern: Fig.4 NSMD 0.85 square lands, 2.05 row separation and 3.05 for
+          4/8. Pin 1 upper-left corner clipped 0.26 at 45°. Tune mask for process.
+        marking: Use filled circle followed by STCC4 from Fig.5. Exclude batch line.
+          Sensirion oblique illustration shows membrane but does not resolve laser
+          text.
+        model_reference: Display model per Fig.3. Approximate rolled rim, membrane
+          thickness, base colours and laser contrast. Preserve 1.17 nominal height.
+        orientation: SCL at upper left by dot, SDA_C and ADDR below, VSS bottom centre.
+          SCL_C at top centre. Keep sensing surface exposed.
+        package_reference: Metal cap LGA with protected opening. Fig.3 package and
+          Fig.4 lands p.15.
+      electrical:
+        accuracy: ±(100 ppm + 10% of reading) from 400 to 5000 ppm in continuous mode
+          with SHT4x compensation under Table 1 conditions
+        continuous_current_typ_ua: 950
+        i2c_address: 0x64 ADDR low, 0x65 ADDR high
+        logic: VDDIO 1.8 V to VDD applied at power-up
+        output_range_ppm: 380–32000
+        peak_current_max_ma: 4.2
+        supply_max_v: 5.5
+        supply_min_v: 2.7
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+        symbol: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+      lcsc_search: STCC4-D-R3
+      manufacturer: Sensirion
+      manufacturers:
+      - manufacturer: Sensirion
+        part_number: STCC4-D-R3
+      name: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+      name_proper: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+      name_readable: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+      name_readable_override: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+      name_short: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+      name_space: electronic ic sensor gas carbon dioxide lga 8 sensirion stcc4 d
+        r3
+      name_upper: ELECTRONIC IC SENSOR GAS CARBON DIOXIDE LGA 8 SENSIRION STCC4 D
+        R3
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: STCC4-D-R3
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: STCC4-D-R3
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/sensor/gas_carbon_dioxide/lga_8/sensirion/README.md
+        oomp_id: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+        pins:
+        - name: SCL
+          number: '1'
+          type: input
+        - name: SDA_C
+          number: '2'
+          type: bidirectional
+        - name: ADDR
+          number: '3'
+          type: input
+        - name: VSS
+          number: '4'
+          type: power_in
+        - name: SDA
+          number: '5'
+          type: bidirectional
+        - name: VDDIO
+          number: '6'
+          type: power_in
+        - name: VDD
+          number: '7'
+          type: power_in
+        - name: SCL_C
+          number: '8'
+          type: output
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: lga 8
+        - title: Length × width
+          value: 3.0 × 4.0 mm
+        - title: Documented pins
+          value: 8
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+        summary: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8 is an OOMP electronic
+          ic definition. It uses the lga 8 package or form factor. Its listed length
+          and width are 3.0 × 4.0 mm. The definition includes 8 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: sensor
+        - level: 4
+          value: gas_carbon_dioxide
+        - level: 5
+          value: lga_8
+        - level: 14
+          value: sensirion
+        - level: 15
+          value: stcc4_d_r3
+      pins:
+        pin_1:
+          name: SCL
+          number: '1'
+          type: input
+        pin_2:
+          name: SDA_C
+          number: '2'
+          type: bidirectional
+        pin_3:
+          name: ADDR
+          number: '3'
+          type: input
+        pin_4:
+          name: VSS
+          number: '4'
+          type: power_in
+        pin_5:
+          name: SDA
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: VDDIO
+          number: '6'
+          type: power_in
+        pin_7:
+          name: VDD
+          number: '7'
+          type: power_in
+        pin_8:
+          name: SCL_C
+          number: '8'
+          type: output
+      product_url: https://sensirion.com/products/catalog/STCC4
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: sensirion
+      taxonomy_15: stcc4_d_r3
+      taxonomy_2: ic
+      taxonomy_3: sensor
+      taxonomy_4: gas_carbon_dioxide
+      taxonomy_5: lga_8
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+part_number_manufacturer: STCC4-D-R3
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: STCC4-D-R3
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/sensor/gas_carbon_dioxide/lga_8/sensirion/README.md
+  oomp_id: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+  pins:
+  - name: SCL
+    number: '1'
+    type: input
+  - name: SDA_C
+    number: '2'
+    type: bidirectional
+  - name: ADDR
+    number: '3'
+    type: input
+  - name: VSS
+    number: '4'
+    type: power_in
+  - name: SDA
+    number: '5'
+    type: bidirectional
+  - name: VDDIO
+    number: '6'
+    type: power_in
+  - name: VDD
+    number: '7'
+    type: power_in
+  - name: SCL_C
+    number: '8'
+    type: output
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: lga 8
+  - title: Length × width
+    value: 3.0 × 4.0 mm
+  - title: Documented pins
+    value: 8
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+  summary: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8 is an OOMP electronic
+    ic definition. It uses the lga 8 package or form factor. Its listed length and
+    width are 3.0 × 4.0 mm. The definition includes 8 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: sensor
+  - level: 4
+    value: gas_carbon_dioxide
+  - level: 5
+    value: lga_8
+  - level: 14
+    value: sensirion
+  - level: 15
+    value: stcc4_d_r3
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_2:
+    name: SDA_C
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ADDR
+    number: '3'
+    type: input
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: VDDIO
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: SCL_C
+    number: '8'
+    type: output
+product_url: https://sensirion.com/products/catalog/STCC4
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_14_capital: Sensirion
+taxonomy_14_first_letter: s
+taxonomy_14_first_letter_upper: S
+taxonomy_14_length_1: s
+taxonomy_14_length_2: se
+taxonomy_14_length_3: sen
+taxonomy_14_length_4: sens
+taxonomy_14_length_5: sensi
+taxonomy_14_upper: SENSIRION
+taxonomy_14_upper_length_1: S
+taxonomy_14_upper_length_2: SE
+taxonomy_14_upper_length_3: SEN
+taxonomy_14_upper_length_4: SENS
+taxonomy_14_upper_length_5: SENSI
+taxonomy_15: stcc4_d_r3
+taxonomy_15_capital: Stcc4 D R3
+taxonomy_15_first_letter: s
+taxonomy_15_first_letter_upper: S
+taxonomy_15_length_1: s
+taxonomy_15_length_2: st
+taxonomy_15_length_3: stc
+taxonomy_15_length_4: stcc
+taxonomy_15_length_5: stcc4
+taxonomy_15_upper: STCC4_D_R3
+taxonomy_15_upper_length_1: S
+taxonomy_15_upper_length_2: ST
+taxonomy_15_upper_length_3: STC
+taxonomy_15_upper_length_4: STCC
+taxonomy_15_upper_length_5: STCC4
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: gas_carbon_dioxide
+taxonomy_4_capital: Gas Carbon Dioxide
+taxonomy_4_first_letter: g
+taxonomy_4_first_letter_upper: G
+taxonomy_4_length_1: g
+taxonomy_4_length_2: ga
+taxonomy_4_length_3: gas
+taxonomy_4_length_4: gas_
+taxonomy_4_length_5: gas_c
+taxonomy_4_upper: GAS_CARBON_DIOXIDE
+taxonomy_4_upper_length_1: G
+taxonomy_4_upper_length_2: GA
+taxonomy_4_upper_length_3: GAS
+taxonomy_4_upper_length_4: GAS_
+taxonomy_4_upper_length_5: GAS_C
+taxonomy_5: lga_8
+taxonomy_5_capital: Lga 8
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: lg
+taxonomy_5_length_3: lga
+taxonomy_5_length_4: lga_
+taxonomy_5_length_5: lga_8
+taxonomy_5_upper: LGA_8
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LG
+taxonomy_5_upper_length_3: LGA
+taxonomy_5_upper_length_4: LGA_
+taxonomy_5_upper_length_5: LGA_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3/working.yaml

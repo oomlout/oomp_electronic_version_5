@@ -1,0 +1,101 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Abracon AB26T revision 06.29.10 via C568378. Page 1 ratings, options
+  and outline. Page 2 forming precautions. DigiKey 675227 family image in queue/601_1100/evidence/647/photo.jpg.
+  Distinct from the vertical 50 kΩ YXC house choice.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/8be71f1297a4322247df0f8154a89171.pdf?productCode=C568378
+dimensions_mm:
+  body_length_max: 6.2
+  case_setback: 3.6
+  diameter_max: 2.1
+  formed_pitch: 2.54
+  height: 4.2
+  lead_length_min: 6.0
+  lead_pitch: 0.8
+  length: 2.8
+  trimmed_tail: 2.1
+  width: 9.93
+  wire_diameter: 0.26
+distributors:
+- key: jlcpcb
+  part_number: C568378
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C568378
+drawing_handoff:
+  assembly: Block Ice Tube assignment until original connectivity and upright mounting
+    are confirmed. For SparkFun verify 12.5 pF effective load, drive, ESR margin,
+    lead length and increased setback. P. 2 support leads while bending >1.5 mm from
+    seal (3 preferred). Never solder the case. Use rubber adhesive.
+  board_evidence: Three Ø0.8128 drill pairs at 2.54 pitch. Big Time Y1 feeds ATmega328P
+    pins 10/9 without separate caps. FreeSoC2 Y1 (XTAL-10112) uses P15.3/2 with unspecified
+    C24/C18. Ice Tube Q1 is vertical TC26V with +UB and one open pin in import. Binary
+    EAGLE original, unresolved. No site specifies load or maker.
+  dimensions: Envelope Ø2.1 × 6.2 mm maximum. Wire Ø0.26, spacing 0.8 and straight
+    length ≥6 mm. Display bounds 2.80 × 9.93 × 4.20 include formed leads.
+  land_pattern: Select Ø0.81 plated holes with 1.65 mm copper on 2.54 mm centres.
+    Set body back 3.60 for forming. Recheck space beyond source TC26H and TC26HEZ
+    outlines starting at 1.651 mm.
+  marking: No readable lettering in DigiKey family photo. AB26T on datasheet header
+    graphic alone cannot establish a fixed marking. Leave blank, opposite face unverified.
+  model_reference: P. 1 cylinder, DigiKey photo for seam and finish. Leads spread
+    after 1.6 mm straight, right angle 3.6 mm from body. Example requires about 7
+    mm wire for 2.1 mm trimmed tails. Check supplied length and board thickness.
+  orientation: Nonpolar. Hole 1 left, 2 right. Horizontal can toward negative Y in
+    KiCad top view.
+  package_reference: AB26T standard load, temperature and tolerance. Two unformed
+    leads, no separate case connection.
+electrical:
+  aging: ±3 ppm maximum first year at 25 °C
+  drive_level: 1 µW maximum
+  equivalent_series_resistance: 35 kΩ maximum
+  frequency: 32.768 kHz
+  frequency_tolerance: ±20 ppm at 25 °C
+  load_capacitance: 12.5 pF
+  operating_temperature: −10 to +60 °C
+  shunt_capacitance: 0.8 to 1.7 pF
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz
+  symbol: Device:Crystal
+lcsc_search: dt_26 32.768kHz
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: AB26T-32.768KHZ
+name_proper: Abracon AB26T-32.768KHZ 32.768 kHz 12.5 pF cylindrical watch crystal,
+  horizontal installation
+name_readable: Abracon AB26T-32.768KHZ 32.768 kHz 12.5 pF cylindrical watch crystal,
+  horizontal installation
+name_readable_override: Abracon AB26T-32.768KHZ 32.768 kHz 12.5 pF cylindrical watch
+  crystal, horizontal installation
+name_short: Abracon AB26T-32.768KHZ 32.768 kHz 12.5 pF cylindrical watch crystal,
+  horizontal installation
+part_number_jlcpcb: C568378
+part_number_manufacturer: AB26T-32.768KHZ
+pins:
+  pin_1:
+    name: XTAL1
+    number: '1'
+    type: passive
+  pin_2:
+    name: XTAL2
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C568378.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: ab26t_32_768khz
+taxonomy_2: crystal
+taxonomy_3: dt_26
+taxonomy_4: through_hole
+taxonomy_5: 2_pin
+taxonomy_6: 32_768_khz
+taxonomy_7: 12_5_pf
+taxonomy_8: 35000_ohm_esr
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz/working.yaml

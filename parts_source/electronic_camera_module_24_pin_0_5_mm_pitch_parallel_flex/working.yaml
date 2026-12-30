@@ -1,0 +1,59 @@
+category: other
+category_name: Other
+dimensions_mm:
+  contact_pitch: 0.5
+  contact_span: 11.5
+  estimated_head_height: 6
+  estimated_head_width: 8.5
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Match the actual flex, autofocus option and lens. The OV2640
+    library name conflicts with OV5640 documentation.
+  board_evidence: Reject CAMERA_OV2640 as an order. https://learn.adafruit.com/adafruit-memento-camera-board?view=all
+    and https://www.adafruit.com/product/5945 both specify OV5640 autofocus 72 degrees.
+    https://learn.adafruit.com/adafruit-ov5640-camera-breakout/downloads supplies
+    sensor documents only, several lens versions use this breakout. Three 24 x 0.50
+    mm sockets with grounded supports, slim differs. Pin 1 open MEMENTO, pin 24 open
+    PiCowbell. 2.8/1.5/3.3 V on pins 4/10/11. Need exact camera flex order and OEM
+    drawing, separately identify socket. No board, sensor or lens substitution.
+  dimensions: Pitch from board sockets. Camera head and flex length estimated for
+    illustration. Socket variants differ.
+  land_pattern: See ranked_intake --batch 301_600 360 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 360. Approximate illustration
+    only.
+  orientation: Check the flex contact side. Board pins 4, 10 and 11 carry 2.8, 1.5
+    and 3.3 V respectively.
+  package_reference: queue/301_600/oomp_301_600_full.json rank 360, X1, X2. See queue/301_600/research.json
+    and queue/board_references.md.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: module 24 pin 0 5 mm pitch parallel flex camera
+manufacturers: []
+name_proper: Parallel camera module, 24-way flex (board reference)
+name_readable: Parallel camera module, 24-way flex (board reference)
+name_readable_override: Parallel camera module, 24-way flex (board reference)
+name_short: Parallel camera module, 24-way flex (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Match the actual flex, autofocus option and lens. The OV2640 library name
+  conflicts with OV5640 documentation.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: camera
+taxonomy_3: module
+taxonomy_4: 24_pin
+taxonomy_5: 0_5_mm_pitch
+taxonomy_6: parallel_flex
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex/working.yaml

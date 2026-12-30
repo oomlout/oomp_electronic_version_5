@@ -1,0 +1,186 @@
+category: connector
+category_name: Connector
+datasheet_note: SFV-R p. 2 selection and family ratings. SFV24R-1STE1HLF, matte tin,
+  reel E1. Amphenol drawing 10171070 B pp. 1, 2, 5 and old board drawing 10112793
+  C p. 3 saved under queue/601_1100/evidence/674. Use the lower series current pending
+  a GS-12-645 check for the specific order.
+datasheet_url: https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_050mm_sfvr.pdf
+dimensions_mm:
+  body_depth: 4.2
+  body_length: 15.9
+  cable_thickness: 0.3
+  contact_span: 11.5
+  height: 1.8
+  insertion_depth: 2.7
+  lead_pitch: 0.5
+  length: 17.5
+  slider_travel: 1.5
+  width: 4.9
+distributors: []
+drawing_handoff:
+  assembly: Do not substitute by number. Verify all 24 nets and Himax flex orientation
+    before remapping. Check 0.30 mm stiffener, 1.5 mm slider clearance and isolated
+    plate solder coverage.
+  board_evidence: Artemis Dev Kit and SparkFun Edge J7 both cite SFV24R-1STE1HLF.
+    Legacy numbering is reversed at identical XY. Map J7 n to Amphenol 25−n. Board
+    GND 2/15 maps to 23/10, IOVDD 10 to 15. Board fixing plates use simplified steps.
+  dimensions: A 17.5, B 15.9, C 11.5, D 12.7 mm. Closed depth 4.2 plus 0.7 tails,
+    height 1.8 mm.
+  land_pattern: 10171070 p. 5. 24 lands 0.30 × 1.40 at 0.50. Two stepped plates 2.65
+    × 2.30 overall with 1.10 outside nose. No holes.
+  marking: No invariant text in exact DigiKey 609-4320-2-ND image or manufacturer
+    drawing. Leave mould marks off.
+  model_reference: Closed slider, exposed tin ears and contacts. Spring and latch
+    internals simplified. DigiKey photo confirms dark body and slider.
+  orientation: Component side, cable enters from below with conductors facing PCB.
+    First contact on left per both drawings. MP1/MP2 mechanical only, keep isolated.
+  package_reference: 10171070 B p. 2. 24-way bottom contact, black reinforced LCP
+    body, black PPS slider, tin contacts and fixing plates. Use drawing colours over
+    distributor attributes.
+electrical:
+  ambient_temperature: −55 to +105 °C
+  contact_material: Phosphor bronze with matte tin over nickel
+  contact_type: Bottom, sliding ZIF
+  rated_voltage: 50 V
+  series_current: 0.5 A per SFV-R family sheet
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf
+  symbol: OOMP_Custom:electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf
+lcsc_search: SFV24R-1STE1HLF
+manufacturer: Amphenol ICC (FCI)
+manufacturers:
+- manufacturer: Amphenol ICC (FCI)
+  part_number: SFV24R-1STE1HLF
+name_proper: Amphenol SFV24R-1STE1HLF 24-way 0.50 mm right-angle bottom-contact FPC/FFC
+  socket
+name_readable: Amphenol SFV24R-1STE1HLF 24-way 0.50 mm right-angle bottom-contact
+  FPC/FFC socket
+name_readable_override: Amphenol SFV24R-1STE1HLF 24-way 0.50 mm right-angle bottom-contact
+  FPC/FFC socket
+name_short: Amphenol SFV24R-1STE1HLF 24-way 0.50 mm right-angle bottom-contact FPC/FFC
+  socket
+part_number_manufacturer: SFV24R-1STE1HLF
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_10:
+    name: '10'
+    number: '10'
+    type: passive
+  pin_11:
+    name: '11'
+    number: '11'
+    type: passive
+  pin_12:
+    name: '12'
+    number: '12'
+    type: passive
+  pin_13:
+    name: '13'
+    number: '13'
+    type: passive
+  pin_14:
+    name: '14'
+    number: '14'
+    type: passive
+  pin_15:
+    name: '15'
+    number: '15'
+    type: passive
+  pin_16:
+    name: '16'
+    number: '16'
+    type: passive
+  pin_17:
+    name: '17'
+    number: '17'
+    type: passive
+  pin_18:
+    name: '18'
+    number: '18'
+    type: passive
+  pin_19:
+    name: '19'
+    number: '19'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+  pin_20:
+    name: '20'
+    number: '20'
+    type: passive
+  pin_21:
+    name: '21'
+    number: '21'
+    type: passive
+  pin_22:
+    name: '22'
+    number: '22'
+    type: passive
+  pin_23:
+    name: '23'
+    number: '23'
+    type: passive
+  pin_24:
+    name: '24'
+    number: '24'
+    type: passive
+  pin_3:
+    name: '3'
+    number: '3'
+    type: passive
+  pin_4:
+    name: '4'
+    number: '4'
+    type: passive
+  pin_5:
+    name: '5'
+    number: '5'
+    type: passive
+  pin_6:
+    name: '6'
+    number: '6'
+    type: passive
+  pin_7:
+    name: '7'
+    number: '7'
+    type: passive
+  pin_8:
+    name: '8'
+    number: '8'
+    type: passive
+  pin_9:
+    name: '9'
+    number: '9'
+    type: passive
+  pin_MP1:
+    name: Mount_L
+    number: MP1
+    type: passive
+  pin_MP2:
+    name: Mount_R
+    number: MP2
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/amphenol-cs-fci/SFV24R-1STE1HLF/2626741
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: amphenol
+taxonomy_15: sfv24r_1ste1hlf
+taxonomy_2: connector
+taxonomy_3: fpc
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: 24_pin
+taxonomy_7: right_angle
+taxonomy_8: bottom_contact
+taxonomy_9: slide_lock
+zcode_part_source: config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_24_pin_right_angle_bottom_contact_slide_lock_amphenol_sfv24r_1ste1hlf/working.yaml

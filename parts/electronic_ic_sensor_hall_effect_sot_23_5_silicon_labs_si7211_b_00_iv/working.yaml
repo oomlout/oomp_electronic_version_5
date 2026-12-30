@@ -42,6 +42,22 @@ dimensions_mm:
   length: 2.9
   width: 1.6
 directory: parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
+display_render:
+  description: The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm bounds; its 2.5 mm lead
+    span differs from the Silicon Labs 2.75 mm nominal drawing. Identity is inferred
+    from the catalogue ID. The source specifies a five-pin footprint, while the specific
+    Silicon Labs data sheet and current product selector specify three pins; a separate
+    Silicon Labs selector guide contradicts them with five pins. Not a verified mechanical
+    model or footprint. 7211 is an illustrative family identifier, not an established
+    production marking; the manufacturer specifies a manufacturing code. Typeface,
+    orientation, placement and variable lot/date details are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: '7211'
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 ic_dimensions_mm:
   body_length: 2.92
@@ -69,6 +85,11 @@ kicad_assembly_note: Schematic only. Soldered analog Hall breakout U1, Si7211-B-
   BOM. Logical VDD, OUT, GND only. Project reused a Si7201 symbol. Confirm analog
   transfer, axis and exact package. The legacy five-pin ID conflicts with the three-pad
   project and current selector.
+label_drawer_overrides:
+  details:
+  - Analog Hall sensor
+  package: ''
+  primary: Si7211-B-00-IV
 lcsc_search: sensor hall effect sot 23 5 silicon labs si7211 b 00 iv ic
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
@@ -98,6 +119,15 @@ name_upper: ELECTRONIC IC SENSOR HALL EFFECT SOT 23 5 SILICON LABS SI7211 B 00 I
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -106,7 +136,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -196,7 +226,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -210,7 +240,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -222,6 +252,23 @@ oomlout_ai_roboclick_4:
         length: 2.9
         width: 1.6
       directory: parts\electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
+      display_render:
+        description: The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm bounds; its 2.5
+          mm lead span differs from the Silicon Labs 2.75 mm nominal drawing. Identity
+          is inferred from the catalogue ID. The source specifies a five-pin footprint,
+          while the specific Silicon Labs data sheet and current product selector
+          specify three pins; a separate Silicon Labs selector guide contradicts them
+          with five pins. Not a verified mechanical model or footprint. 7211 is an
+          illustrative family identifier, not an established production marking; the
+          manufacturer specifies a manufacturing code. Typeface, orientation, placement
+          and variable lot/date details are illustrative.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: '7211'
+        model_credit: 2025 KiCAD
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors: []
       ic_dimensions_mm:
         body_length: 2.92
@@ -245,6 +292,11 @@ oomlout_ai_roboclick_4:
         BOM. Logical VDD, OUT, GND only. Project reused a Si7201 symbol. Confirm analog
         transfer, axis and exact package. The legacy five-pin ID conflicts with the
         three-pad project and current selector.
+      label_drawer_overrides:
+        details:
+        - Analog Hall sensor
+        package: ''
+        primary: Si7211-B-00-IV
       lcsc_search: sensor hall effect sot 23 5 silicon labs si7211 b 00 iv ic
       manufacturers: []
       name: electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv
@@ -259,6 +311,15 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -267,7 +328,7 @@ oomlout_ai_roboclick_4:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -358,7 +419,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -656,7 +717,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -682,7 +743,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -1070,8 +1131,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-label_drawer_overrides:
-  package: ''
-  primary: Si7211-B-00-IV
-  details:
-  - Analog Hall sensor

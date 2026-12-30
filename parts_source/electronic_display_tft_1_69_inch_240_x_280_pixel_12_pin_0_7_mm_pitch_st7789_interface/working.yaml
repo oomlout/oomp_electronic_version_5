@@ -1,0 +1,64 @@
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 0.7
+  contact_span: 7.7
+  corner_radius: 3.5
+  estimated_length: 37.5
+  estimated_thickness: 2.4
+  estimated_width: 30
+  window_length: 32.6
+  window_width: 28
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Match the 12 contacts, exposed face, two alignment holes,
+    controller variant and backlight current before selecting the panel.
+  board_evidence: Rank 948 Adafruit DISP1 TFT_1.69IN_240X280_12P. 12 direct solder
+    pads 0.4 × 2 on 0.7 pitch Y −9. Ø1 NPTH X ±5 Y −13. Adafruit 5206 identifies the
+    assembled ST7789 breakout, not the glass. Guide download page and breakout image
+    saved. Guide PDF capture failed. Controller data and generic 12-pin marketplace
+    displays do not establish tail identity.
+  dimensions: Source layer 21 30 × 37.5, layer 51 28 × 32.6 window. R3.5. Estimate
+    thickness 2.4 and free tail 11, fold radius and backlight not specified.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 948 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 948. Approximate display
+    only.
+  orientation: Bottom-side MR180. In package coordinates 1 at X +3.85, 12 at −3.85.
+    Do not mirror twice. Tail wraps under carrier.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 948, DISP1. See queue/601_1100/research.json.
+electrical:
+  controller: ST7789 family SPI per Adafruit 5206, 240 × 280
+  pinout: 1 GND, 2 LEDK via R5, 3 LEDA and 4 VDD +3V3, 5/6 GND, 7 D/C, 8 CS, 9 SCK,
+    10 MOSI, 11 RESET, 12 GND. Logic on 3.3 V side.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tft 1 69 inch 240 x 280 pixel 12 pin 0 7 mm pitch st7789 interface display
+manufacturers: []
+name_proper: 1.69 inch 240 × 280 rounded TFT, ST7789 interface (board reference)
+name_readable: 1.69 inch 240 × 280 rounded TFT, ST7789 interface (board reference)
+name_readable_override: 1.69 inch 240 × 280 rounded TFT, ST7789 interface (board reference)
+name_short: 1.69 inch 240 × 280 rounded TFT, ST7789 interface (board reference)
+procurement_notes: No manufacturer order verified. Match the 12 contacts, exposed
+  face, two alignment holes, controller variant and backlight current before selecting
+  the panel.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_69_inch
+taxonomy_5: 240_x_280_pixel
+taxonomy_6: 12_pin
+taxonomy_7: 0_7_mm_pitch
+taxonomy_8: st7789_interface
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_1_69_inch_240_x_280_pixel_12_pin_0_7_mm_pitch_st7789_interface/working.yaml

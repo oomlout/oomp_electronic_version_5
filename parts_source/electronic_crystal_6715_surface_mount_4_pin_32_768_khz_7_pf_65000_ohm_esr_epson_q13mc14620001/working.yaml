@@ -1,0 +1,91 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Seiko Epson Q13MC14620001xx pp.1–2, LCSC C3013800 base order. Packing
+  suffix xx required for factory order, e.g. 0X 9000 reel. Check p.3 redistribution
+  restrictions before publication.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/58c10ccd338c03eb153a8168fd847a97.pdf?productCode=C3013800
+dimensions_mm:
+  body_length: 6.7
+  height: 1.4
+  length: 6.9
+  maximum_length: 7
+  terminal_pitch: 0.9
+  width: 1.5
+distributors:
+- key: jlcpcb
+  part_number: C3013800
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3013800
+drawing_handoff:
+  assembly: Hold for oscillator frequency, CL (7 pF assumes 2.5 pF parasitic), ESR
+    startup margin and drive. Do not ground pads 2 or 3.
+  board_evidence: Rank 979 SparkFun Polar HRMI SEN-08661 Q1 R90. P$1 OSC C1, P$2 F32KIN
+    C2 at RMCM01. Two 9 pF caps imply 4.5 pF plus parasitics. 32kHz schematic shorthand.
+  dimensions: P.1 6.7 nominal, 7 max overall, W 1.5 H 1.4 max. Lead width 0.3 and
+    contact length 0.4.
+  land_pattern: KiCad MC146 matches recommended 1.2 × 0.6 lands with 5.1 gap and 0.9
+    pitch. Match source P$1→1, P$2→4, NC1→3, NC2→2.
+  marking: EA prefix upright with bevel left shared by C3013800 photograph and p.1
+    drawing. Omit differing final two characters and recess codes.
+  model_reference: KiCad STEP absent locally. Moulded slope, top recesses and metal
+    wrap based on p.1 and photo with depth and bevel estimated.
+  orientation: Top view beveled end left. Lower left pin 1 and upper left pin 4 active.
+    2 and 3 internally linked, both must float.
+  package_reference: MC-146 tuning fork resonator. Only pins 1 and 4 connect to the
+    crystal.
+electrical:
+  drive_max_microwatt: 1
+  esr_max_ohm: 65000
+  frequency: 32.768 kHz ±20 ppm at 25 °C, 0.1 µW
+  load_capacitance_pf: 7
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Crystal:Crystal_SMD_SeikoEpson_MC146-4Pin_6.7x1.5mm
+  symbol: OOMP_Custom:electronic_crystal_6715_surface_mount_4_pin_32_768_khz_7_pf_65000_ohm_esr_epson_q13mc14620001
+lcsc_search: 6715 32.768kHz
+manufacturer: Epson
+manufacturers:
+- manufacturer: Epson
+  part_number: Q13MC14620001
+name_proper: Epson Q13MC14620001 MC-146 32.768 kHz 7 pF crystal
+name_readable: Epson Q13MC14620001 MC-146 32.768 kHz 7 pF crystal
+name_readable_override: Epson Q13MC14620001 MC-146 32.768 kHz 7 pF crystal
+name_short: Epson Q13MC14620001 MC-146 32.768 kHz 7 pF crystal
+part_number_jlcpcb: C3013800
+part_number_manufacturer: Q13MC14620001
+pins:
+  pin_1:
+    name: XTAL1
+    number: '1'
+    type: passive
+  pin_2:
+    name: NC2
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC3
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: XTAL2
+    number: '4'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C3013800.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: epson
+taxonomy_15: q13mc14620001
+taxonomy_2: crystal
+taxonomy_3: '6715'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 32_768_khz
+taxonomy_7: 7_pf
+taxonomy_8: 65000_ohm_esr
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_6715_surface_mount_4_pin_32_768_khz_7_pf_65000_ohm_esr_epson_q13mc14620001/working.yaml

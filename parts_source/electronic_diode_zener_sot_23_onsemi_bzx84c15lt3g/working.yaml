@@ -1,0 +1,78 @@
+category: diode
+category_name: Diode
+datasheet_note: onsemi BZX84C2V4LT1/D. Style 8 and marking p. 1, C15 row p. 3, 10000
+  per reel LT3G p. 7 and package pp. 9-10.
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/bzx84c2v4lt1-d.pdf
+dimensions_mm:
+  height: 1
+  lead_pitch: 0.95
+  lead_span: 2.4
+  length: 2.9
+  width: 1.3
+distributors: []
+drawing_handoff:
+  assembly: Confirm ground at anode 1 and pad 2 floating. Verify reel and clamp current
+    before sourcing.
+  board_evidence: Eight DIO-15071 sites. Explicit symbol order, pad 1 GND, 2 open,
+    3 signal throughout. No separate MPN or assembly evidence.
+  dimensions: 2.90 x 1.30 mm body, height 1.00, span 2.40 typical.
+  land_pattern: Source 0.8 x 0.9 at 1.9 pitch across pins 1 and 2, row separation
+    2.10. P. 9 recommends 0.56 x 0.95 and 2.90 total span. Check KiCad toe and heel
+    clearance.
+  marking: Y4 p. 3. With 1 lower left as on p. 1 use the lower Pb-free microdot, omit
+    variable date code. No separate stripe in marking diagram.
+  model_reference: KiCad SOT-23 scaled to case 318 nominal length, span and height.
+    Dot placement approximate.
+  orientation: Top, pad 1 anode upper left, 2 NC lower left, 3 cathode right. Rotate
+    90 degrees counterclockwise to compare to source.
+  package_reference: Case 318 SOT-23 style 8, Pb-free LT3G.
+electrical:
+  dynamic_impedance: 30 ohm max at 5 mA
+  power: 250 mW per thermal conditions p. 1
+  reverse_leakage: 0.05 uA max at 10.5 V
+  zener_voltage: 13.8 to 15.6 V, nominal 15 V at 5 mA
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: OOMP_Custom:electronic_diode_zener_sot_23_onsemi_bzx84c15lt3g
+lcsc_search: BZX84C15LT3G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: BZX84C15LT3G
+name_proper: onsemi BZX84C15LT3G 15 V Zener diode, SOT-23
+name_readable: onsemi BZX84C15LT3G 15 V Zener diode, SOT-23
+name_readable_override: onsemi BZX84C15LT3G 15 V Zener diode, SOT-23
+name_short: onsemi BZX84C15LT3G 15 V Zener diode, SOT-23
+part_number_manufacturer: BZX84C15LT3G
+pins:
+  pin_1:
+    name: A
+    number: '1'
+    type: passive
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: K
+    number: '3'
+    type: passive
+product_url: https://www.onsemi.com/download/data-sheet/pdf/bzx84c2v4lt1-d.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: bzx84c15lt3g
+taxonomy_2: diode
+taxonomy_3: zener
+taxonomy_4: sot_23
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_zener_sot_23_onsemi_bzx84c15lt3g/working.yaml

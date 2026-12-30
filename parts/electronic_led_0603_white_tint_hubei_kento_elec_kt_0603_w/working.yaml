@@ -52,6 +52,19 @@ dimensions_mm:
   length: 1.6
   width: 0.8
 directory: parts/electronic_led_0603_white_tint_hubei_kento_elec_kt_0603_w
+display_render:
+  description: Drawing-based 1.6 x 0.8 x 0.6 mm white-emitting LED, unpowered with
+    yellow planar lens and green cathode corner. Internal square is illustrative;
+    bond wire and exact terminal contours are omitted; materials and simplified base
+    are illustrative, not manufacturer CAD. No printed code shown; the green corner
+    marks the cathode.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: ''
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756319380546568192-C2290.pdf
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2290
@@ -163,15 +176,24 @@ name_upper: ELECTRONIC LED 0603 WHITE TINT HUBEI KENTO ELEC KT 0603 W
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: file_copy
     delete_before_copy: true
@@ -181,7 +203,7 @@ oomlout_ai_roboclick_2:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -271,7 +293,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -285,7 +307,7 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -307,6 +329,19 @@ oomlout_ai_roboclick_5:
         length: 1.6
         width: 0.8
       directory: parts\electronic_led_0603_white_tint_hubei_kento_elec_kt_0603_w
+      display_render:
+        description: Drawing-based 1.6 x 0.8 x 0.6 mm white-emitting LED, unpowered
+          with yellow planar lens and green cathode corner. Internal square is illustrative;
+          bond wire and exact terminal contours are omitted; materials and simplified
+          base are illustrative, not manufacturer CAD. No printed code shown; the
+          green corner marks the cathode.
+        image: data/display_render/render.png
+        license: Project source; display only
+        marking: ''
+        model_credit: OOMP drawing-based display illustration
+        model_source: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756319380546568192-C2290.pdf
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2290
@@ -400,15 +435,24 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: file_copy
           delete_before_copy: true
@@ -418,7 +462,7 @@ oomlout_ai_roboclick_5:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -509,7 +553,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -856,7 +900,7 @@ oomlout_ai_roboclick_5:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -882,7 +926,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -1,0 +1,122 @@
+category: connector
+category_name: Connector
+datasheet_note: SOFNG TF-001B C125617 pp. 1–2. Adopt p. 2 vertical view. Use dimensioned
+  p. 1 values in preference to rounded header.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/0ebff04e99ae681d5a390b1d3cf1f7f3.pdf?productCode=C125617
+dimensions_mm:
+  contact_span: 7.7
+  detect_span: 5.75
+  height: 1.9
+  length: 14.05
+  mount_span: 13.52
+  pitch: 1.1
+  width: 15.25
+distributors:
+- key: jlcpcb
+  part_number: C125617
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C125617
+drawing_handoff:
+  assembly: Check supply current, card keepout, switch insulation and insertion clearance.
+    Source 0.7 wide lands, pitch matches but mount span 13.2 vs 13.52, detect 5.619
+    vs 5.75 and contact offset differ. Overlay before substitution.
+  board_evidence: Rank 939 Newxie Nine SD matches LCSC and MPN. 1 DAT2, 2 CS, 3 MOSI,
+    4 3V3, 5 clock, 6 GND, 7 MISO, 8 DAT1. CD1/2 unused, MT1/2 grounded.
+  dimensions: 14.05 × 15.25 nominal, height 1.85 min to 2.05 max, 1.9 illustrative.
+    Card projection 5.35 ejected, 1.85 inserted per p. 1.
+  land_pattern: P. 2 right mount centre X 6.76, bottom Y 7.825. Pad 1 X 2.18 pitch
+    −1.10. 0.8 × 1.5 lands with ±0.28 stagger read graphically. CD rear pair. No traces
+    under shell grounds.
+  marking: No fixed text seen on C125617 or p. 1. Omit photo watermark.
+  model_reference: Adapt 3M contact spring construction, redraw windows and ejector
+    to p. 1. Spring curves and wall sections estimated.
+  orientation: Top view card mouth at +Y on PCB, contact 1 on right. SD R270 in EAGLE.
+    JLC rotation attribute 90, verify independently.
+  package_reference: Black polymer bed, stamped SUS304 shell and gold flash signal
+    contacts. Push-push.
+electrical:
+  contact_rating: 25 mA 24 V DC per p. 1. Confirm applicability to VDD and switch
+    separately.
+  durability: Loaded 5500 cycles A or 4000 B
+  initial_contact_resistance: 30 mΩ level A, 50 mΩ level B maximum. Grade unspecified.
+  switch: Closed without card, open with card. Verify which terminal is grounded.
+  temperature: −35 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_sofng_tf_001b
+  symbol: OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_sofng_tf_001b
+lcsc_search: TF-001B
+manufacturer: SOFNG
+manufacturers:
+- manufacturer: SOFNG
+  part_number: TF-001B
+name_proper: SOFNG TF-001B push-push microSD socket with normally closed detect
+name_readable: SOFNG TF-001B push-push microSD socket with normally closed detect
+name_readable_override: SOFNG TF-001B push-push microSD socket with normally closed
+  detect
+name_short: SOFNG TF-001B push-push microSD socket with normally closed detect
+part_number_jlcpcb: C125617
+part_number_manufacturer: TF-001B
+pins:
+  pin_1:
+    name: DAT2
+    number: '1'
+    type: passive
+  pin_2:
+    name: CD/DAT3
+    number: '2'
+    type: passive
+  pin_3:
+    name: CMD
+    number: '3'
+    type: passive
+  pin_4:
+    name: VDD
+    number: '4'
+    type: passive
+  pin_5:
+    name: CLK
+    number: '5'
+    type: passive
+  pin_6:
+    name: VSS
+    number: '6'
+    type: passive
+  pin_7:
+    name: DAT0
+    number: '7'
+    type: passive
+  pin_8:
+    name: DAT1
+    number: '8'
+    type: passive
+  pin_CD1:
+    name: CD1
+    number: CD1
+    type: passive
+  pin_CD2:
+    name: CD2
+    number: CD2
+    type: passive
+  pin_SH:
+    name: SHIELD
+    number: SH
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C125617.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sofng
+taxonomy_15: tf_001b
+taxonomy_2: connector
+taxonomy_3: micro_sd
+taxonomy_4: surface_mount
+taxonomy_5: 8_pin
+taxonomy_6: push_push
+taxonomy_7: card_detect
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_sofng_tf_001b/working.yaml

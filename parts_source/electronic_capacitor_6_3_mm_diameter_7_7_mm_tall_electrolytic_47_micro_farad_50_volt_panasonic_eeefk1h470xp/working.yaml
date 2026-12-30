@@ -1,0 +1,90 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: Panasonic FK type V catalogue pp. 47 and 49. Size D8 row 50 V 47 µF
+  XP on p. 49, reflow group (1). Family PDF from rank 18. LCSC C168842 image in queue/601_1100/evidence/614/photo.jpg.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+dimensions_mm:
+  base_length: 6.6
+  base_width: 6.6
+  diameter: 6.3
+  height: 7.7
+  lead_width: 0.65
+  terminal_gap: 1.8
+  terminal_span_max: 7.8
+distributors:
+- key: jlcpcb
+  part_number: C168842
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C168842
+drawing_handoff:
+  assembly: Check 8.0 mm maximum height, polarity especially C86, ripple, motor transients
+    and legacy land fit. Confirm BOM before substitution.
+  board_evidence: All twelve CAP-10547 sites call for 47 µF 50 V 20% including RTK
+    EVK C86 per original device suffix. Eleven negatives grounded, C86 goes from VIN2+
+    to VIN1−. D8 appears in source library descriptions. Fitted order is unknown.
+  dimensions: Diameter 6.3 ±0.5, height 7.7 ±0.3, base 6.6 ±0.2 square and span 7.8
+    maximum in mm.
+  land_pattern: KiCad lands 3.5 × 1.6 on 5.4 mm centres. PANASONIC_D lands 3 × 1.4
+    on 4.8 mm centres, positive at right. Rotate 180° and check toe coverage.
+  marking: P. 47 and C168842 photo show 47 above H FK and a lead-free dot. H codes
+    50 V. Omit variable third line. Black print spacing and dot approximate.
+  model_reference: KiCad CP_Elec_6.3x7.7 native size. Print on the flat top beside
+    the dark negative sector.
+  orientation: KiCad positive pad 1 left, negative 2 right. Rotate lettering 180°
+    with negative sector.
+  package_reference: SMD FK type V D8. Exclude EEEFK1H470P, larger 8 mm diameter case
+    E. Separate exact Panasonic candidate from the generic Honor RVT catalogue selection.
+electrical:
+  capacitance: 47 µF ±20% at 120 Hz and 20 °C
+  dissipation_factor: 0.10 at 120 Hz and 20 °C
+  endurance: 2000 hours at 105 °C
+  impedance: 0.68 Ω at 100 kHz and 20 °C. No separate ESR rating.
+  ripple_current: 195 mA RMS at 100 kHz and 105 °C
+  temperature: −55 to +105 °C
+  voltage: 50 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_SMD:CP_Elec_6.3x7.7
+  symbol: Device:C_Polarized
+lcsc_search: 47uF
+manufacturer: Panasonic
+manufacturers:
+- manufacturer: Panasonic
+  part_number: EEEFK1H470XP
+name_proper: Panasonic EEEFK1H470XP 47 µF 50 V FK series D8 case surface mount aluminum
+  electrolytic capacitor
+name_readable: Panasonic EEEFK1H470XP 47 µF 50 V FK series D8 case surface mount aluminum
+  electrolytic capacitor
+name_readable_override: Panasonic EEEFK1H470XP 47 µF 50 V FK series D8 case surface
+  mount aluminum electrolytic capacitor
+name_short: Panasonic EEEFK1H470XP 47 µF 50 V FK series D8 case surface mount aluminum
+  electrolytic capacitor
+part_number_jlcpcb: C168842
+part_number_manufacturer: EEEFK1H470XP
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C168842.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: panasonic
+taxonomy_15: eeefk1h470xp
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 7_7_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 47_micro_farad
+taxonomy_7: 50_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_47_micro_farad_50_volt_panasonic_eeefk1h470xp/working.yaml

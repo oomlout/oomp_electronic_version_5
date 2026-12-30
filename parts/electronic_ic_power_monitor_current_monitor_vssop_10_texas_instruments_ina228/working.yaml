@@ -43,6 +43,21 @@ dimensions_mm:
   length: 3.0
   width: 3.0
 directory: parts/electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228
+display_render:
+  description: KiCad VSSOP-10 display has 3 x 3 mm body, 4.9 mm lead span, 1.1 mm
+    overall height and 0.5 mm pitch. TI and INA228 are inferred from the catalogue
+    ID and the exact orderable is unspecified. Source package drawing instead lists
+    4.9 mm body length, 6.2 mm span and 0.6 mm pitch. Not a verified mechanical model
+    or footprint. TI specifies 228I for INA228AIDGSR; this is representative because
+    the exact orderable is unspecified. Typeface, orientation, placement and variable
+    lot/date details are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: 228I
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 id: electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228
 id_no_class: electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228
@@ -94,6 +109,15 @@ name_upper: ELECTRONIC IC POWER MONITOR CURRENT MONITOR VSSOP 10 TEXAS INSTRUMEN
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
@@ -102,7 +126,7 @@ oomlout_ai_roboclick_1:
   description: Install KiCad master data for this part.
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -192,7 +216,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -206,7 +230,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -219,6 +243,21 @@ oomlout_ai_roboclick_4:
         length: 3.0
         width: 3.0
       directory: parts\electronic_ic_power_monitor_current_monitor_vssop_10_texas_instruments_ina228
+      display_render:
+        description: KiCad VSSOP-10 display has 3 x 3 mm body, 4.9 mm lead span, 1.1
+          mm overall height and 0.5 mm pitch. TI and INA228 are inferred from the
+          catalogue ID and the exact orderable is unspecified. Source package drawing
+          instead lists 4.9 mm body length, 6.2 mm span and 0.6 mm pitch. Not a verified
+          mechanical model or footprint. TI specifies 228I for INA228AIDGSR; this
+          is representative because the exact orderable is unspecified. Typeface,
+          orientation, placement and variable lot/date details are illustrative.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: 228I
+        model_credit: 2025 KiCAD
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors: []
       kicad:
         allow_project_fallback: false
@@ -248,6 +287,15 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
@@ -256,7 +304,7 @@ oomlout_ai_roboclick_4:
         description: Install KiCad master data for this part.
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -347,7 +395,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -789,7 +837,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -815,7 +863,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -51,20 +51,6 @@ dimensions_mm:
   overall_width_across_leads: 2.8
   width: 1.6
 directory: parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr
-display_render:
-  description: KiCad SOT-23-5 model is scaled to the 1.45 mm maximum height; body
-    colour, finish and marking placement are illustrative. Micrel M9999-072908-A p.
-    2 specifies QT33 with QT underlined for the 3.3 V fixed M5. Font, ink and position
-    are illustrative.
-  image: data/display_render/render.png
-  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
-  marking: QT33
-  mat_image: data/display_render/mat.png
-  mat_preview: data/display_render/mat_preview.webp
-  model_credit: 2025 KiCAD
-  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step
-  preview: data/display_render/preview.webp
-  provenance: data/display_render/manifest.json
 distributors:
 - key: jlcpcb
   part_number: C512101
@@ -185,6 +171,16 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -205,20 +201,6 @@ oomlout_ai_roboclick_4:
         overall_width_across_leads: 2.8
         width: 1.6
       directory: parts\electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr
-      display_render:
-        description: KiCad SOT-23-5 model is scaled to the 1.45 mm maximum height;
-          body colour, finish and marking placement are illustrative. Micrel M9999-072908-A
-          p. 2 specifies QT33 with QT underlined for the 3.3 V fixed M5. Font, ink
-          and position are illustrative.
-        image: data/display_render/render.png
-        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
-        marking: QT33
-        mat_image: data/display_render/mat.png
-        mat_preview: data/display_render/mat_preview.webp
-        model_credit: 2025 KiCAD
-        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step
-        preview: data/display_render/preview.webp
-        provenance: data/display_render/manifest.json
       distributors:
       - key: jlcpcb
         part_number: C512101
@@ -312,6 +294,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
       package_drawing:
@@ -688,14 +680,18 @@ oomlout_ai_roboclick_4:
       zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr/working.yaml
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
       intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -721,7 +717,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

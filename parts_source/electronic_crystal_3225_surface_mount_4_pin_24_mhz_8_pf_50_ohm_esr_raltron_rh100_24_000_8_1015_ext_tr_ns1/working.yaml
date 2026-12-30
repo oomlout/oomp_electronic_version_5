@@ -1,0 +1,92 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Raltron RH100-24.000-8-1015-EXT-TR-NS1 Rev C. Specifications, pad
+  detail and recommended land pattern p. 1, reflow and gold terminations p. 2, marking
+  format p. 3.
+datasheet_url: https://www.farnell.com/datasheets/3929562.pdf
+dimensions_mm:
+  height: 0.7
+  length: 3.2
+  maximum_height: 0.8
+  pad_length: 1
+  pad_width: 0.9
+  width: 2.5
+distributors: []
+drawing_handoff:
+  assembly: Follow Raltron case grounding for new layouts. Review open case pads on
+    original design and verify 8 pF effective load, startup margin and drive before
+    reuse.
+  board_evidence: SparkFun Thing Plus RA6M5 Y1 XTAL-20784 specifies full PN. EXTAL
+    pin 1 to U1.14, XTAL pin 3 to U1.13. Case pads 2/4 have no net on original board.
+  dimensions: 3.2 ±0.2 × 2.5 ±0.2 × 0.7 ±0.1 mm. Underbody pads 1 × 0.9. Bottom view
+    indicates a 1.2 horizontal and 0.7 vertical gap.
+  land_pattern: Exact p. 1 lands 1.4 × 1.1 at X ±1.1 and Y ±0.8 match original 4-SMD,32X25.
+    KiCad generic 3225 lands differ in height and spacing.
+  marking: Rev C p. 3 first line R24.00. Omit complete second line xx8Hyw with variable
+    ID, year and week. Listing photo is representative and p. 1 disclaims the example
+    photo.
+  model_reference: Outline p. 1 and representative lid photo. Ceramic colour, seam,
+    inset and relief illustrative. Draw chamfer per bottom view only.
+  orientation: Top view pin 1 lower left, pin 3 upper right. Pins 2 and 4 case grounds.
+    Manufacturer warns bottom chamfer location varies with carrier.
+  package_reference: RH100 3225 passive four-terminal crystal. NS1 order, gold terminations,
+    MSL 1.
+electrical:
+  aging: ±2 ppm maximum first year
+  drive_level: 50 µW typical
+  esr: 50 Ω maximum
+  frequency: 24.000 MHz fundamental
+  load_capacitance: 8 pF
+  operating_temperature: −30 to +85 °C
+  shunt_capacitance: 3 pF maximum
+  tolerance: ±10 ppm at 25 °C, ±15 ppm stability
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_crystal_3225_surface_mount_4_pin_24_mhz_8_pf_50_ohm_esr_raltron_rh100_24_000_8_1015_ext_tr_ns1
+  symbol: Device:Crystal_GND24
+lcsc_search: 3225 24MHz
+manufacturer: Raltron
+manufacturers:
+- manufacturer: Raltron
+  part_number: RH100-24.000-8-1015-EXT-TR-NS1
+name_proper: Raltron RH100-24.000-8-1015-EXT-TR-NS1 24 MHz 8 pF 3225 quartz crystal
+name_readable: Raltron RH100-24.000-8-1015-EXT-TR-NS1 24 MHz 8 pF 3225 quartz crystal
+name_readable_override: Raltron RH100-24.000-8-1015-EXT-TR-NS1 24 MHz 8 pF 3225 quartz
+  crystal
+name_short: Raltron RH100-24.000-8-1015-EXT-TR-NS1 24 MHz 8 pF 3225 quartz crystal
+part_number_manufacturer: RH100-24.000-8-1015-EXT-TR-NS1
+pins:
+  pin_1:
+    name: XTAL1
+    number: '1'
+    type: passive
+  pin_2:
+    name: CASE
+    number: '2'
+    type: passive
+  pin_3:
+    name: XTAL2
+    number: '3'
+    type: passive
+  pin_4:
+    name: CASE
+    number: '4'
+    type: passive
+product_url: https://au.element14.com/raltron/rh100-24-000-8-1015-ext-tr-ns1/crystal-24mhz-8pf-smd-3-2mm-x/dp/4165836
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: raltron
+taxonomy_15: rh100_24_000_8_1015_ext_tr_ns1
+taxonomy_2: crystal
+taxonomy_3: '3225'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 24_mhz
+taxonomy_7: 8_pf
+taxonomy_8: 50_ohm_esr
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_3225_surface_mount_4_pin_24_mhz_8_pf_50_ohm_esr_raltron_rh100_24_000_8_1015_ext_tr_ns1/working.yaml

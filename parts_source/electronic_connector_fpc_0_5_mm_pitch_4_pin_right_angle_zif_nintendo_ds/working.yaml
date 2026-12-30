@@ -1,0 +1,78 @@
+category: connector
+category_name: Connector
+dimensions_mm:
+  anchor_length: 2.6
+  anchor_pitch: 5.2
+  anchor_width: 1.85
+  height: 2
+  length: 5.5
+  pitch: 0.5
+  width: 8.5
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify flex side, tail thickness, anchor overlap, order
+    and axis mapping before procurement.
+  board_evidence: SparkFun Nintendo DS breakout U$1 DS_TOUCH_CONNECTOR. https://core-electronics.com.au/nintendo-ds-touch-screen-connector.html
+    identifies historical LCD-09105. SK Pang DS-CONN confirms 4-way 0.5 mm right-angle
+    ZIF. NintendoDSTouchConnector.pdf at SparkFun and CDN both returned 404. Maker
+    and contact side unresolved.
+  dimensions: Layer 21 rear markers span 8.5. Estimate 5.5 depth and 2 height from
+    latch photo. Signal lands 0.30 × 1.1 at y −2.75 and anchors at ±2.6, y −0.2 in
+    EAGLE.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 985 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 985. Approximate display
+    only.
+  orientation: Top view X1 at right rear, Y1 left rear. Cable enters from positive
+    local Y. Black slider and ivory housing per LCD-09105 photograph.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 985, U$1. See queue/601_1100/research.json.
+electrical:
+  pinout: Y1 N$4 to JP1.1, X2 N$3 to JP1.2, Y2 N$2 to JP1.3, X1 N$1 to JP1.4. P$5
+    and P$6 mechanical, no nets. No contact ratings verified.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: 0.5mm header 4 pin
+manufacturers: []
+name_proper: Nintendo DS touch screen ZIF connector (board reference)
+name_readable: Nintendo DS touch screen ZIF connector (board reference)
+name_readable_override: Nintendo DS touch screen ZIF connector (board reference)
+name_short: Nintendo DS touch screen ZIF connector (board reference)
+pins:
+  pin_X1:
+    name: X1
+    number: X1
+    type: passive
+  pin_X2:
+    name: X2
+    number: X2
+    type: passive
+  pin_Y1:
+    name: Y1
+    number: Y1
+    type: passive
+  pin_Y2:
+    name: Y2
+    number: Y2
+    type: passive
+procurement_notes: No manufacturer order verified. Verify flex side, tail thickness,
+  anchor overlap, order and axis mapping before procurement.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: connector
+taxonomy_3: fpc
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: 4_pin
+taxonomy_6: right_angle
+taxonomy_7: zif
+taxonomy_8: nintendo_ds
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds/working.yaml

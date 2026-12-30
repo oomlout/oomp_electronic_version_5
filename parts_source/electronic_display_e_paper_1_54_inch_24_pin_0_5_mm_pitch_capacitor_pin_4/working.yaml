@@ -1,0 +1,62 @@
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 0.5
+  contact_span: 11.5
+  estimated_thickness: 1.1
+  length: 31.8
+  width: 37.4
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Resolve 152 vs 200 pixels and the panel colour per board.
+    Check the controller and actual pin 4 function before selecting glass.
+  board_evidence: Two 24-way 0.5 pitch socket footprints with floating SPRT1/2. 31.8
+    x 37.4 outline, 27.60 square active area in Eagle. https://learn.adafruit.com/adafruit-circuit-playground-tri-color-e-ink-gizmo/arduino-code
+    covers 152 and 200 square versions. GDEY0154Z90 rev 1.1 https://manuals.plus/m/57b1614c238ae94453f58f454fbe69d48d557db769863a859696ec80aac91d6d
+    has 31.8 x 37.32 and 27 square, pin 4 NC versus connected N$9 on both boards.
+    Saved rejected_GDEY0154Z90.pdf, p. 7 explicitly requires pin 4 open. The archived
+    PDF has broken cross-references in some objects. Do not assign this panel without
+    resolving pin 4, resolution, colour, controller, boost and contact face. Need
+    panel SKU for Gizmo and EYESPI breakout separately.
+  dimensions: Panel outline and socket pitch from board. Thickness, border and flex
+    shape estimated. No resolution or contact face implied.
+  land_pattern: See ranked_intake --batch 301_600 374 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 374. Approximate illustration
+    only.
+  orientation: Board pin 4 runs to a capacitor. Exclude panels requiring an open pin
+    4. Confirm flex side and boost circuit.
+  package_reference: queue/301_600/oomp_301_600_full.json rank 374, EINK1, EINK2.
+    See queue/301_600/research.json and queue/board_references.md.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: e paper 1 54 inch 24 pin 0 5 mm pitch capacitor pin 4 display
+manufacturers: []
+name_proper: 1.54 inch e-paper panel, 24-way flex, pin 4 connected (board reference)
+name_readable: 1.54 inch e-paper panel, 24-way flex, pin 4 connected (board reference)
+name_readable_override: 1.54 inch e-paper panel, 24-way flex, pin 4 connected (board
+  reference)
+name_short: 1.54 inch e-paper panel, 24-way flex, pin 4 connected (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Resolve 152 vs 200 pixels and the panel colour per board. Check the controller
+  and actual pin 4 function before selecting glass.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: display
+taxonomy_3: e_paper
+taxonomy_4: 1_54_inch
+taxonomy_5: 24_pin
+taxonomy_6: 0_5_mm_pitch
+taxonomy_7: capacitor_pin_4
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_e_paper_1_54_inch_24_pin_0_5_mm_pitch_capacitor_pin_4/working.yaml

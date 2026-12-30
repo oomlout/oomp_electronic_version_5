@@ -1,0 +1,617 @@
+bip_39_2_word_array:
+- blue
+- kiwi
+bip_39_2_word_no_space: bluekiwi
+bip_39_2_word_space: blue kiwi
+bip_39_2_word_underscore: blue_kiwi
+bip_39_3_word_array:
+- blue
+- kiwi
+- brass
+bip_39_3_word_no_space: bluekiwibrass
+bip_39_3_word_space: blue kiwi brass
+bip_39_3_word_underscore: blue_kiwi_brass
+bip_39_4_word_array:
+- blue
+- kiwi
+- brass
+- suggest
+bip_39_4_word_no_space: bluekiwibrasssuggest
+bip_39_4_word_space: blue kiwi brass suggest
+bip_39_4_word_underscore: blue_kiwi_brass_suggest
+bip_39_full_array:
+- blue
+- kiwi
+- brass
+- suggest
+- nut
+- art
+- peasant
+- child
+- aspect
+- boring
+- cost
+- movie
+bip_39_full_no_space: bluekiwibrasssuggestnutartpeasantchildaspectboringcostmovie
+bip_39_full_space: blue kiwi brass suggest nut art peasant child aspect boring cost
+  movie
+bip_39_full_underscore: blue_kiwi_brass_suggest_nut_art_peasant_child_aspect_boring_cost_movie
+category: led
+category_name: LED
+datasheet_note: Worldsemi WS2812 Intelligent control LED integrated light source.
+  Original six-lead outline and terminal functions PDF p. 2, electrical conditions
+  p. 3, timing and GRB order pp. 4–5. Adafruit 1379 hosts the drawing but may supply
+  newer four-pin alternatives.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/WS2812.pdf
+dimensions_mm:
+  lead_span: 5.4
+  length: 5.0
+  model_height: 1.85
+  terminal_pitch: 1.6
+  width: 5.0
+directory: parts/electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+distributors: []
+drawing_handoff:
+  assembly: Confirm the fitted six-terminal part, supply isolation and cascade direction.
+    Current Adafruit inventory is not an exact-order guarantee.
+  board_evidence: Rank 19. All 53 six-pad layouts map DO to 1, DI to 2, VDD to 3,
+    NC to 4, LEDVDD to 5 and VSS to 6. NC is open, VSS grounded. Verify the single
+    N$8 controller supply. Legacy pads are 2.0 × 1.1 mm on 4.0 mm rows at 1.7 mm pitch,
+    so review solder coverage. The source name WS28115050 is ambiguous.
+  dimensions: Body 5.0 mm square, 5.4 mm terminal span. Three 1.0 mm terminals per
+    side on 1.60 mm centres. The drawing omits height. Use the 1.85 mm KiCad estimate
+    for display only.
+  land_pattern: KiCad 1.5 × 1.0 mm pads with 3.4 mm inner gap, 4.90 mm centre spacing
+    and 1.60 mm pitch per p. 2.
+  marking: The top outline shows the pin 1 chamfer. No printed part code shown. Omit
+    pin numbers, RGB labels and internal drawing annotations.
+  model_reference: KiCad six-terminal 5050 STEP. Use the recessed disk as an unlit
+    lens. White housing, neutral resin and silver terminals are illustrative. Internal
+    wires are absent.
+  orientation: Pin 1 at the chamfered lower right in the p. 2 top view. Rotate 180°
+    to KiCad pad 1 at upper left. NC is opposite DOUT.
+  package_reference: Original six-contact WS2812 with separate LED and control supplies.
+    Exclude four-contact WS2812B, bare WS2811 controller and SK6812 substitutes.
+electrical:
+  function: Integrated RGB driver and LED, control supply pin 3 and LED supply pin
+    5
+  input: VIH ≥0.7 VDD and VIL ≤0.3 VDD
+  protocol: 800 kbit/s single wire, 24 bits GRB MSB first, reset low over 50 µs
+  supply: 4.5–5.5 V electrical test range on p. 3. Use 5 V nominal. Do not use the
+    absolute maximum table as a supply recommendation.
+id: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+id_no_class: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+id_no_size: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+id_no_type: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm
+  symbol: LED:WS2812
+lcsc_search: 5050 led
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2812
+md5: 184f6c6cec797a19a8893f0d633cc2c8
+md5_10: 184f6c6cec
+md5_10_upper: 184F6C6CEC
+md5_5: 184f6
+md5_5_upper: 184F6
+md5_6: 184f6c
+md5_6_alpha: y5bgqo
+md5_6_alpha_legacy: y5bg
+md5_6_alpha_upper: Y5BGQO
+md5_6_upper: 184F6C
+name: Electronic Led 5050 Rgb Ws2812 Worldsemi Ws2812
+name_no_class: Electronic Led 5050 Rgb Ws2812 Worldsemi Ws2812
+name_no_size: Electronic Led 5050 Rgb Ws2812 Worldsemi Ws2812
+name_no_type: Electronic Led 5050 Rgb Ws2812 Worldsemi Ws2812
+name_proper: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_readable: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_readable_override: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_short: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_space: electronic led 5050 rgb ws2812 worldsemi ws2812
+name_upper: ELECTRONIC LED 5050 RGB WS2812 WORLDSEMI WS2812
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: led
+      category_name: LED
+      datasheet_note: Worldsemi WS2812 Intelligent control LED integrated light source.
+        Original six-lead outline and terminal functions PDF p. 2, electrical conditions
+        p. 3, timing and GRB order pp. 4–5. Adafruit 1379 hosts the drawing but may
+        supply newer four-pin alternatives.
+      datasheet_url: https://cdn-shop.adafruit.com/datasheets/WS2812.pdf
+      dimensions_mm:
+        lead_span: 5.4
+        length: 5.0
+        model_height: 1.85
+        terminal_pitch: 1.6
+        width: 5.0
+      directory: parts\electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+      distributors: []
+      drawing_handoff:
+        assembly: Confirm the fitted six-terminal part, supply isolation and cascade
+          direction. Current Adafruit inventory is not an exact-order guarantee.
+        board_evidence: Rank 19. All 53 six-pad layouts map DO to 1, DI to 2, VDD
+          to 3, NC to 4, LEDVDD to 5 and VSS to 6. NC is open, VSS grounded. Verify
+          the single N$8 controller supply. Legacy pads are 2.0 × 1.1 mm on 4.0 mm
+          rows at 1.7 mm pitch, so review solder coverage. The source name WS28115050
+          is ambiguous.
+        dimensions: Body 5.0 mm square, 5.4 mm terminal span. Three 1.0 mm terminals
+          per side on 1.60 mm centres. The drawing omits height. Use the 1.85 mm KiCad
+          estimate for display only.
+        land_pattern: KiCad 1.5 × 1.0 mm pads with 3.4 mm inner gap, 4.90 mm centre
+          spacing and 1.60 mm pitch per p. 2.
+        marking: The top outline shows the pin 1 chamfer. No printed part code shown.
+          Omit pin numbers, RGB labels and internal drawing annotations.
+        model_reference: KiCad six-terminal 5050 STEP. Use the recessed disk as an
+          unlit lens. White housing, neutral resin and silver terminals are illustrative.
+          Internal wires are absent.
+        orientation: Pin 1 at the chamfered lower right in the p. 2 top view. Rotate
+          180° to KiCad pad 1 at upper left. NC is opposite DOUT.
+        package_reference: Original six-contact WS2812 with separate LED and control
+          supplies. Exclude four-contact WS2812B, bare WS2811 controller and SK6812
+          substitutes.
+      electrical:
+        function: Integrated RGB driver and LED, control supply pin 3 and LED supply
+          pin 5
+        input: VIH ≥0.7 VDD and VIL ≤0.3 VDD
+        protocol: 800 kbit/s single wire, 24 bits GRB MSB first, reset low over 50
+          µs
+        supply: 4.5–5.5 V electrical test range on p. 3. Use 5 V nominal. Do not use
+          the absolute maximum table as a supply recommendation.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm
+        symbol: LED:WS2812
+      lcsc_search: 5050 led
+      manufacturer: Worldsemi
+      manufacturers:
+      - manufacturer: Worldsemi
+        part_number: WS2812
+      name: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+      name_proper: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+      name_readable: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+      name_readable_override: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+      name_short: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+      name_space: electronic led 5050 rgb ws2812 worldsemi ws2812
+      name_upper: ELECTRONIC LED 5050 RGB WS2812 WORLDSEMI WS2812
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: WS2812
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: WS2812
+        main_image: {}
+        navigation_link: ../../navigation/electronic/led/5050/rgb/ws2812/worldsemi/README.md
+        oomp_id: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+        pins:
+        - name: DOUT
+          number: '1'
+          type: output
+        - name: DIN
+          number: '2'
+          type: input
+        - name: VCC
+          number: '3'
+          type: power_in
+        - name: NC
+          number: '4'
+          type: no_connect
+        - name: VDD
+          number: '5'
+          type: power_in
+        - name: VSS
+          number: '6'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+        - title: Type
+          value: Led
+        - title: Package / style
+          value: '5050'
+        - title: Length × width
+          value: 5.0 × 5.0 mm
+        - title: Documented pins
+          value: 6
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+        summary: Worldsemi WS2812 5050 RGB addressable LED with six terminals is an
+          OOMP electronic led definition. It uses the 5050 package or form factor.
+          Its listed length and width are 5.0 × 5.0 mm. The definition includes 6
+          documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: led
+        - level: 3
+          value: '5050'
+        - level: 4
+          value: rgb
+        - level: 5
+          value: ws2812
+        - level: 14
+          value: worldsemi
+        - level: 15
+          value: ws2812
+      pins:
+        pin_1:
+          name: DOUT
+          number: '1'
+          type: output
+        pin_2:
+          name: DIN
+          number: '2'
+          type: input
+        pin_3:
+          name: VCC
+          number: '3'
+          type: power_in
+        pin_4:
+          name: NC
+          number: '4'
+          type: no_connect
+        pin_5:
+          name: VDD
+          number: '5'
+          type: power_in
+        pin_6:
+          name: VSS
+          number: '6'
+          type: power_in
+      product_url: https://www.adafruit.com/product/1379
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: worldsemi
+      taxonomy_15: ws2812
+      taxonomy_2: led
+      taxonomy_3: '5050'
+      taxonomy_4: rgb
+      taxonomy_5: ws2812
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_led_5050_rgb_ws2812_worldsemi_ws2812/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+part_number_manufacturer: WS2812
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: WS2812
+  main_image: {}
+  navigation_link: ../../navigation/electronic/led/5050/rgb/ws2812/worldsemi/README.md
+  oomp_id: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+  pins:
+  - name: DOUT
+    number: '1'
+    type: output
+  - name: DIN
+    number: '2'
+    type: input
+  - name: VCC
+    number: '3'
+    type: power_in
+  - name: NC
+    number: '4'
+    type: no_connect
+  - name: VDD
+    number: '5'
+    type: power_in
+  - name: VSS
+    number: '6'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+  - title: Type
+    value: Led
+  - title: Package / style
+    value: '5050'
+  - title: Length × width
+    value: 5.0 × 5.0 mm
+  - title: Documented pins
+    value: 6
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+  summary: Worldsemi WS2812 5050 RGB addressable LED with six terminals is an OOMP
+    electronic led definition. It uses the 5050 package or form factor. Its listed
+    length and width are 5.0 × 5.0 mm. The definition includes 6 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: led
+  - level: 3
+    value: '5050'
+  - level: 4
+    value: rgb
+  - level: 5
+    value: ws2812
+  - level: 14
+    value: worldsemi
+  - level: 15
+    value: ws2812
+pins:
+  pin_1:
+    name: DOUT
+    number: '1'
+    type: output
+  pin_2:
+    name: DIN
+    number: '2'
+    type: input
+  pin_3:
+    name: VCC
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+product_url: https://www.adafruit.com/product/1379
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_5050_rgb_ws2812_worldsemi_ws2812
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_14_capital: Worldsemi
+taxonomy_14_first_letter: w
+taxonomy_14_first_letter_upper: W
+taxonomy_14_length_1: w
+taxonomy_14_length_2: wo
+taxonomy_14_length_3: wor
+taxonomy_14_length_4: worl
+taxonomy_14_length_5: world
+taxonomy_14_upper: WORLDSEMI
+taxonomy_14_upper_length_1: W
+taxonomy_14_upper_length_2: WO
+taxonomy_14_upper_length_3: WOR
+taxonomy_14_upper_length_4: WORL
+taxonomy_14_upper_length_5: WORLD
+taxonomy_15: ws2812
+taxonomy_15_capital: Ws2812
+taxonomy_15_first_letter: w
+taxonomy_15_first_letter_upper: W
+taxonomy_15_length_1: w
+taxonomy_15_length_2: ws
+taxonomy_15_length_3: ws2
+taxonomy_15_length_4: ws28
+taxonomy_15_length_5: ws281
+taxonomy_15_upper: WS2812
+taxonomy_15_upper_length_1: W
+taxonomy_15_upper_length_2: WS
+taxonomy_15_upper_length_3: WS2
+taxonomy_15_upper_length_4: WS28
+taxonomy_15_upper_length_5: WS281
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: led
+taxonomy_2_capital: Led
+taxonomy_2_first_letter: l
+taxonomy_2_first_letter_upper: L
+taxonomy_2_length_1: l
+taxonomy_2_length_2: le
+taxonomy_2_length_3: led
+taxonomy_2_length_4: led
+taxonomy_2_length_5: led
+taxonomy_2_upper: LED
+taxonomy_2_upper_length_1: L
+taxonomy_2_upper_length_2: LE
+taxonomy_2_upper_length_3: LED
+taxonomy_2_upper_length_4: LED
+taxonomy_2_upper_length_5: LED
+taxonomy_3: '5050'
+taxonomy_3_capital: '5050'
+taxonomy_3_first_letter: '5'
+taxonomy_3_first_letter_upper: '5'
+taxonomy_3_length_1: '5'
+taxonomy_3_length_2: '50'
+taxonomy_3_length_3: '505'
+taxonomy_3_length_4: '5050'
+taxonomy_3_length_5: '5050'
+taxonomy_3_upper: '5050'
+taxonomy_3_upper_length_1: '5'
+taxonomy_3_upper_length_2: '50'
+taxonomy_3_upper_length_3: '505'
+taxonomy_3_upper_length_4: '5050'
+taxonomy_3_upper_length_5: '5050'
+taxonomy_4: rgb
+taxonomy_4_capital: Rgb
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rg
+taxonomy_4_length_3: rgb
+taxonomy_4_length_4: rgb
+taxonomy_4_length_5: rgb
+taxonomy_4_upper: RGB
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RG
+taxonomy_4_upper_length_3: RGB
+taxonomy_4_upper_length_4: RGB
+taxonomy_4_upper_length_5: RGB
+taxonomy_5: ws2812
+taxonomy_5_capital: Ws2812
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: ws
+taxonomy_5_length_3: ws2
+taxonomy_5_length_4: ws28
+taxonomy_5_length_5: ws281
+taxonomy_5_upper: WS2812
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WS
+taxonomy_5_upper_length_3: WS2
+taxonomy_5_upper_length_4: WS28
+taxonomy_5_upper_length_5: WS281
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5050_rgb_ws2812_worldsemi_ws2812/working.yaml

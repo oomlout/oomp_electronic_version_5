@@ -124,6 +124,16 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -192,6 +202,16 @@ oomlout_ai_roboclick_3:
           regenerate_pngs: false
           timeout: '600'
         description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C83291
@@ -322,14 +342,18 @@ oomlout_ai_roboclick_3:
       zcode_part_source: config/zcode_part_details/electronic_ic_sensor_barometric_pressure_lga_8_bosch_sensortec_bmp280/working.yaml
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
       intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -355,7 +379,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -593,17 +617,3 @@ taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
 zcode_part_source: config/zcode_part_details/electronic_ic_sensor_barometric_pressure_lga_8_bosch_sensortec_bmp280/working.yaml
-display_render:
-  image: data/display_render/render.png
-  preview: data/display_render/preview.webp
-  provenance: data/display_render/manifest.json
-  marking: Y
-  description: Display-only nominal BMP280 2.5 x 2.0 mm package and vent. Finish,
-    corners and internal cavity illustrative; not fabrication CAD. Bosch specifies
-    Y and vent relationship; text size, position and finish illustrative. Variable
-    codes omitted.
-  model_credit: Procedural model generated in this repository
-  model_source: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881905877573632-C83291.pdf
-  license: Project source; procedural display geometry
-  mat_image: data/display_render/mat.png
-  mat_preview: data/display_render/mat_preview.webp

@@ -1,0 +1,174 @@
+category: display
+category_name: Display
+datasheet_note: Adafruit 4520 linked Rev B. Cover ZJY133T-IF05, p.4 LH133T-IF05 with
+  ST7789VW, p.5 Limito drawing LH133T-IF05 with ST7789V. Confirm suffix and driver
+  with supplier before ordering.
+datasheet_url: https://cdn-shop.adafruit.com/product-files/4520/4520_C13462__________.pdf
+dimensions_mm:
+  active_length: 23.4
+  active_width: 23.4
+  finger_length: 3.0
+  finger_width: 0.3
+  flex_width: 12.5
+  height: 1.5
+  length: 26.16
+  panel_length: 29.22
+  pitch: 0.5
+  tail_thickness: 0.3
+  width: 44.15
+distributors: []
+drawing_handoff:
+  assembly: Check socket, contact face, backlight drive, flex fold, enclosure and
+    controller revision. Leave sites unassigned.
+  board_evidence: Rank 332. All five strap 6 high, ground 11 and DB0 through DB7,
+    leave 22 open. Two route TE, three open. Source schematic skips NC 22. No confirmed
+    manufacturer order.
+  dimensions: 26.16 x 29.22 x 1.50 max panel, 14.93 mm flex extension, 23.40 square
+    active area. P. 5.
+  land_pattern: Schematic interface only. Source PCB pads belong to socket, 24 x 0.28
+    by 1.25 at 0.50 pitch and two 2.30 by 3.10 retainers at 14.84 pitch offset 1.656.
+    Verify independently.
+  marking: P. 5 shows no fixed front legend. Omit protective film and schematic callouts.
+    Rear printing unknown.
+  model_reference: P. 5 unfolded panel. Approximate flex shoulder, holes, layer profile
+    and colours. No socket.
+  orientation: Facing display with unfolded flex down, pin 1 at right. 6 high selects
+    SPI. 9 SCLK, 10 DC and 12 MOSI. 21 TE optional and 22 NC.
+  package_reference: Panel with 24-way flex. Use a separate bottom-contact 0.50 mm
+    socket. Adafruit suggests SFV24R-2STE1HLF.
+electrical:
+  backlight: Two parallel white LEDs, 2.8 to 3 V, 30 to 40 mA
+  display: 240 x 240 normally black, 4-wire SPI or 8-bit parallel
+  operating_temperature: -20 to +70 C
+  vdd: 2.5 to 3.3 V per p.6, p.7 lists 2.4 V minimum
+  vddio: 1.65 to 3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector_Generic:Conn_01x24
+lcsc_search: ZJY133T-IF05
+manufacturer: Zhongjingyuan Technology
+manufacturers:
+- manufacturer: Zhongjingyuan Technology
+  part_number: ZJY133T-IF05
+name_proper: Zhongjingyuan ZJY133T-IF05 1.3 inch 240 x 240 TFT with 24-way flex
+name_readable: Zhongjingyuan ZJY133T-IF05 1.3 inch 240 x 240 TFT with 24-way flex
+name_readable_override: Zhongjingyuan ZJY133T-IF05 1.3 inch 240 x 240 TFT with 24-way
+  flex
+name_short: Zhongjingyuan ZJY133T-IF05 1.3 inch 240 x 240 TFT with 24-way flex
+part_number_manufacturer: ZJY133T-IF05
+pins:
+  pin_1:
+    name: LEDA
+    number: '1'
+    type: passive
+  pin_10:
+    name: WR/DC
+    number: '10'
+    type: input
+  pin_11:
+    name: RD
+    number: '11'
+    type: input
+  pin_12:
+    name: SDA
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: DB0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: DB1
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: DB2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: DB3
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: DB4
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: DB5
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: DB6
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: LEDK
+    number: '2'
+    type: passive
+  pin_20:
+    name: DB7
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: TE
+    number: '21'
+    type: output
+  pin_22:
+    name: NC
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: GND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: GND
+    number: '24'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VDDIO
+    number: '5'
+    type: power_in
+  pin_6:
+    name: IM1/2
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{RESET}
+    number: '7'
+    type: input
+  pin_8:
+    name: ~{CS}
+    number: '8'
+    type: input
+  pin_9:
+    name: DC/SCLK
+    number: '9'
+    type: input
+product_url: https://www.adafruit.com/product/4520
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: zhongjingyuan
+taxonomy_15: zjy133t_if05
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_3_inch
+taxonomy_5: 240_x_240_pixel
+taxonomy_6: 24_pin
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_1_3_inch_240_x_240_pixel_24_pin_zhongjingyuan_zjy133t_if05/working.yaml

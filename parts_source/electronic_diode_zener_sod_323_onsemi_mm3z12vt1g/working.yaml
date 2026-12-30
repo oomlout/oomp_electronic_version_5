@@ -1,0 +1,77 @@
+category: diode
+category_name: Diode
+datasheet_note: onsemi MM3Z2V4T1/D Rev. 15. P. 1 thermal conditions, band and Pb-free
+  dot, p. 3 MM3Z12VT1G row, p. 7 case 477 issue L.
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/mm3z2v4t1-d.pdf
+dimensions_mm:
+  body_length: 1.7
+  height: 0.9
+  lead_width: 0.32
+  length: 2.5
+  width: 1.25
+distributors: []
+drawing_handoff:
+  assembly: Keep original polarity despite rail names. Legacy lands at 2.30 mm pitch
+    differ by 0.035 mm per side from the recommended pattern. Check transient power
+    and copper area.
+  board_evidence: SparkFun THAT1206 InGenius Breakout D1 and D4 specify MM3Z12VT1G
+    and MM3Z12VT1GOSCT-ND. D1 K VNEG, A N$12. D4 K N$15, A VCC. Both C lands at negative
+    X. Shared input protection nodes with BAV99 D2/D3.
+  dimensions: 1.70 x 1.25 mm nominal moulding, 2.50 mm span and 0.80 to 1.00 mm mounted
+    height.
+  land_pattern: P. 7 soldering footprint. Two 0.630 x 0.830 mm lands on 2.230 mm centres.
+  marking: Pp. 1 and 3, 0N with leading zero. Use lower Pb-free dot, omit variable
+    date code. Distributor image is generic.
+  model_reference: KiCad D_SOD-323, cathode stripe at negative X. Scale 1.11 mm height
+    to 0.90 mm for case 477. Ink size illustrative.
+  orientation: Top view. Band and pad 1 cathode at left, pad 2 anode at right.
+  package_reference: SOD-323, case 477 style 1. T1G Pb-free tape and reel.
+electrical:
+  capacitance: 130 pF max at zero bias, 1 MHz
+  dynamic_impedance: 25 Ω max at 5 mA, 80 Ω max at 0.5 mA
+  forward_voltage: 0.9 V max at 10 mA
+  power: At 25 C on FR-4, 300 mW with 1 cm2 single-sided copper or 500 mW on 0.72
+    mm2 pad with 1 inch square copper heat sink. Derate per p. 1.
+  reverse_leakage: 0.1 µA max at 8 V
+  zener_voltage: 11.4 to 12.7 V, nominal 12 V at 5 mA and 25 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_diode_zener_sod_323_onsemi_mm3z12vt1g
+  symbol: Device:D_Zener
+lcsc_search: MM3Z12VT1G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: MM3Z12VT1G
+name_proper: onsemi MM3Z12VT1G 12 V Zener diode, SOD-323
+name_readable: onsemi MM3Z12VT1G 12 V Zener diode, SOD-323
+name_readable_override: onsemi MM3Z12VT1G 12 V Zener diode, SOD-323
+name_short: onsemi MM3Z12VT1G 12 V Zener diode, SOD-323
+part_number_manufacturer: MM3Z12VT1G
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/onsemi/MM3Z12VT1G/1749009
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: mm3z12vt1g
+taxonomy_2: diode
+taxonomy_3: zener
+taxonomy_4: sod_323
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_zener_sod_323_onsemi_mm3z12vt1g/working.yaml

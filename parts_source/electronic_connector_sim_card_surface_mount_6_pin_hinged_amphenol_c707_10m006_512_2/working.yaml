@@ -1,0 +1,101 @@
+category: connector
+category_name: Connector
+datasheet_note: Amphenol-Tuchel C707 10M006 512 2 sheet 1, solder lands and card motion.
+  Adafruit FONA product 1946 underside photo at queue/601_1100/evidence/617/photo.jpg
+  shows the lid and contact windows.
+datasheet_url: https://www.amphenol.co.jp/pdf/cellular_phone/C707_10M006_512_2.pdf
+dimensions_mm:
+  height: 2.5
+  land_span: 27.4
+  length: 30.1
+  maximum_operating_width: 17.3
+  open_height: 24.3
+  pitch: 2.54
+  width: 17.2
+distributors: []
+drawing_handoff:
+  assembly: Check shell swing and trace exclusion on actual mounting side, VPP wiring
+    and connector sourcing before assembly. Do not match by sequential pad number.
+  board_evidence: All five X6 sources name C707_10M006_512_2 with matching EAGLE pads.
+    Two R90 shields and three MR270 boards account for flipped rows. C1 supply, C2
+    reset, C3 clock, C5 ground, C6 unused, C7 data.
+  dimensions: Closed 30.1 max by 17.2 (+0.1/−0.2), 2.5 ±0.1 high. Max width 17.3 during
+    locking. Open height 24.3 ref, card input 4° to 180°. Allow extra room at the
+    left for the open lid.
+  land_pattern: 1.70 × 1.30 lands, 27.4 outside span. Preserve FONA origin and 2.54
+    pitch. Single enlarged front copper keepout covers all six 5.5 × 1.9 no-track
+    windows including gaps. No PCB holes.
+  marking: AMPHENOL above SIMLOCK® on upper left. Both OPEN legends run upward beside
+    the release arrow as seen in the drawing and the rotated board photo. Moulded
+    contrast illustrated.
+  model_reference: Closed black moulding and gold-coloured spring tips from FONA underside.
+    Section profiles, spring curvature, hinge and lettering relief approximate. Overall
+    length drawn at maximum.
+  orientation: Component side with hinge left and release right. C1 lower left, C3
+    upper left, C5 lower right, C7 upper right. Contact IDs follow the drawing, not
+    converted sequential pad numbers.
+  package_reference: C707 SIMLOCK 2.5 mm, six wide solder tails, no card detect. Keep
+    clear of hinge travel and provide access to slide the lid.
+electrical:
+  contact_finish: Tin at solder pin per detail A
+  insulator: Black heat-resistant thermoplastic
+  interface: GSM 11.11 Mini-SIM, six contacts
+  ratings: Electrical limits absent from the mechanical drawing.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_sim_card_surface_mount_6_pin_hinged_amphenol_c707_10m006_512_2
+  symbol: OOMP_Custom:electronic_connector_sim_card_surface_mount_6_pin_hinged_amphenol_c707_10m006_512_2
+lcsc_search: C707 10M006 512 2
+manufacturer: Amphenol
+manufacturers:
+- manufacturer: Amphenol
+  part_number: C707 10M006 512 2
+name_proper: Amphenol C707 10M006 512 2 SIMLOCK hinged six-contact Mini-SIM socket
+name_readable: Amphenol C707 10M006 512 2 SIMLOCK hinged six-contact Mini-SIM socket
+name_readable_override: Amphenol C707 10M006 512 2 SIMLOCK hinged six-contact Mini-SIM
+  socket
+name_short: Amphenol C707 10M006 512 2 SIMLOCK hinged six-contact Mini-SIM socket
+part_number_manufacturer: C707 10M006 512 2
+pins:
+  pin_C1:
+    name: VCC
+    number: C1
+    type: passive
+  pin_C2:
+    name: RST
+    number: C2
+    type: passive
+  pin_C3:
+    name: CLK
+    number: C3
+    type: passive
+  pin_C5:
+    name: GND
+    number: C5
+    type: passive
+  pin_C6:
+    name: VPP
+    number: C6
+    type: passive
+  pin_C7:
+    name: IO
+    number: C7
+    type: passive
+product_url: https://www.amphenol.co.jp/pdf/cellular_phone/C707_10M006_512_2.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: amphenol
+taxonomy_15: c707_10m006_512_2
+taxonomy_2: connector
+taxonomy_3: sim_card
+taxonomy_4: surface_mount
+taxonomy_5: 6_pin
+taxonomy_6: hinged
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_sim_card_surface_mount_6_pin_hinged_amphenol_c707_10m006_512_2/working.yaml

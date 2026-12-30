@@ -90,7 +90,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -216,9 +216,10 @@ oomlout_ai_roboclick_4:
         y: 1.0
       hole_style: round
       kicad:
-        hand_solder: ''
-        machine_solder: ''
-        symbol: ''
+        allow_project_fallback: false
+        hand_solder: OOMP_MountingHole:1_mm_round_plated
+        machine_solder: OOMP_MountingHole:1_mm_round_plated
+        symbol: Mechanical:MountingHole_Pad
       manufacturers: []
       name: mechanical_mounting_hole_1_mm_round_plated
       name_proper: Mounting Hole 1 mm Round Plated
@@ -235,7 +236,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

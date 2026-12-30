@@ -1,0 +1,79 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: TAJ manufacturer specification pp. 1–2,10. LCSC C444760. Selected
+  order for a generic value, verify stock.
+datasheet_url: https://datasheets.kyocera-avx.com/TAJ.pdf
+dimensions_mm:
+  height: 2.9
+  length: 7.3
+  maximum_height: 3.1
+  terminal_width: 2.4
+  width: 4.3
+distributors:
+- key: jlcpcb
+  part_number: C444760
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C444760
+drawing_handoff:
+  assembly: Verify VCC transients, inrush, ESR tolerance and polarity before stuffing.
+    Original voltage and vendor unspecified.
+  board_evidence: Rank 966 SparkFun ADXL345 Eval Board v11 C11 4.7uF, A right VCC,
+    C left GND from legacy Eagle intake. Binary source, XML schematic unavailable.
+  dimensions: 7.30 ±0.20 × 4.30 +0.20/−0.10 × 2.90 +0.20/−0.10.
+  land_pattern: Official KiCad centres ±3.12 lands 2.07 × 2.59 vs source ±3.17 lands
+    2.70 × 2.55. Check paste and fillets.
+  marking: 475V read left to right with anode stripe left in C444760 photo. TAJ pp.1–2
+    confirm 475 = 4.7 µF and V = 35 V. Omit logo and variable ID.
+  model_reference: Reviewed D-case STEP Z scaled 3.1 to 2.9. Yellow moulding and band
+    as photographed. Ink tone approximate.
+  orientation: Pin 1 stripe positive left, 2 negative right. Rotate 180° relative
+    to source package.
+  package_reference: TAJ D 7343-31 J-lead per manufacturer p.1.
+electrical:
+  capacitance: 4.7 µF ±10%
+  esr: 1.5 Ω maximum at 100 kHz
+  leakage: 1.6 µA maximum
+  temperature: −55 to +125 °C
+  voltage: 35 V DC through 85 °C, 23 V at 125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D
+  symbol: Device:C_Polarized
+lcsc_search: 4.7uF 35V tantalum
+manufacturer: KYOCERA AVX
+manufacturers:
+- manufacturer: KYOCERA AVX
+  part_number: TAJD475K035RNJ
+name_proper: KYOCERA AVX TAJD475K035RNJ D-case 4.7 µF 35 V tantalum capacitor
+name_readable: KYOCERA AVX TAJD475K035RNJ D-case 4.7 µF 35 V tantalum capacitor
+name_readable_override: KYOCERA AVX TAJD475K035RNJ D-case 4.7 µF 35 V tantalum capacitor
+name_short: KYOCERA AVX TAJD475K035RNJ D-case 4.7 µF 35 V tantalum capacitor
+part_number_jlcpcb: C444760
+part_number_manufacturer: TAJD475K035RNJ
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C444760.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: avx
+taxonomy_15: tajd475k035rnj
+taxonomy_2: capacitor
+taxonomy_3: 7343_avx_d
+taxonomy_4: tantalum
+taxonomy_5: 4_7_micro_farad
+taxonomy_6: 35_volt
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_7343_avx_d_tantalum_4_7_micro_farad_35_volt_avx_tajd475k035rnj/working.yaml

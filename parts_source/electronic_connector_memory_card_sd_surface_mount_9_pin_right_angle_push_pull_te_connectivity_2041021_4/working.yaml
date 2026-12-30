@@ -1,0 +1,128 @@
+category: connector
+category_name: Connector
+datasheet_note: TE Quick Reference Guide for SD Memory Cards, p. 2. 2041021-4, standard
+  top mount push/pull with posts, 10 Au, tape and reel. KiCad cites customer drawing
+  2041021 B. Obtain current print and ratings before fabrication.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590150592703197184-C593038.pdf
+dimensions_mm:
+  body_length: 25
+  body_width: 26.6
+  height: 4.3
+  height_above_board: 3.3
+  length: 28.2
+  width: 26
+distributors:
+- key: jlcpcb
+  part_number: C593038
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C593038
+drawing_handoff:
+  assembly: Candidate only. Hold pending post fit (board pitch 21.10 mm), tab overlap
+    in both layout variants, shell commoning, switch operation and slot clearance.
+    Original order unknown.
+  board_evidence: Rank 079. All three SDMMC06132 layouts use SPI on 1,2,5,7 with grounds
+    on 3 and 6, 3V3 on 4, unused 8/9, CD on 10, WP on 11. Check switch polarity. GP
+    and GP3 grounded, GP2 and GP4 unconnected. See evidence/079/README.md.
+  dimensions: Body 26.60 × 25.00 mm per TE. Height 3.30 mm based on DigiKey listing
+    index. Model envelope includes estimated tabs and 1.0 mm posts below PCB.
+  land_pattern: Use KiCad 2041021 footprint. Locator drills 1.10 and 1.60 mm on 21.00
+    mm centres. Four SH tabs and eleven signal lands. Check actual TE drawing and
+    clear insertion path.
+  marking: Family photographs on p. 1 include variable inscriptions. Page 2 identifies
+    order only. No verified fixed shell legend, leave blank.
+  model_reference: KiCad SD_TE_2041021 F.Fab outline and TE guide. Shell cutouts,
+    post sizes, insulator, internal switches and contacts simplified for display.
+    See evidence/079/README.md.
+  orientation: Signal row at rear. Pin 1 right of centre when viewed from above with
+    slot towards viewer. Pin 9 at far right.
+  package_reference: TE 2041021 standard SD, 9 card contacts plus detect, write-protect
+    and common shell. No microSD or push-push mechanism.
+electrical:
+  supply: Board uses 3.3 V. Confirm current and voltage limits from TE before release.
+  temperature: -25 to +85 °C per JLC C593038
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Connector_Card:SD_TE_2041021
+  symbol: Connector:SD_Card_Receptacle
+lcsc_search: 2041021-4
+manufacturer: TE Connectivity
+manufacturers:
+- manufacturer: TE Connectivity
+  part_number: 2041021-4
+name_proper: TE Connectivity 2041021-4 full-size SD push-pull top-mount socket with
+  locating posts
+name_readable: TE Connectivity 2041021-4 full-size SD push-pull top-mount socket with
+  locating posts
+name_readable_override: TE Connectivity 2041021-4 full-size SD push-pull top-mount
+  socket with locating posts
+name_short: TE Connectivity 2041021-4 full-size SD push-pull top-mount socket with
+  locating posts
+part_number_jlcpcb: C593038
+part_number_manufacturer: 2041021-4
+pins:
+  pin_1:
+    name: CD/DAT3
+    number: '1'
+    type: passive
+  pin_10:
+    name: CARD_DETECT
+    number: '10'
+    type: passive
+  pin_11:
+    name: WRITE_PROTECT
+    number: '11'
+    type: passive
+  pin_2:
+    name: CMD
+    number: '2'
+    type: passive
+  pin_3:
+    name: VSS
+    number: '3'
+    type: passive
+  pin_4:
+    name: VDD
+    number: '4'
+    type: passive
+  pin_5:
+    name: CLK
+    number: '5'
+    type: passive
+  pin_6:
+    name: VSS
+    number: '6'
+    type: passive
+  pin_7:
+    name: DAT0
+    number: '7'
+    type: passive
+  pin_8:
+    name: DAT1
+    number: '8'
+    type: passive
+  pin_9:
+    name: DAT2
+    number: '9'
+    type: passive
+  pin_SH:
+    name: SHELL
+    number: SH
+    type: passive
+product_url: https://jlcpcb.com/partdetail/TEConnectivity-20410214/C593038
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: te_connectivity
+taxonomy_15: '2041021_4'
+taxonomy_2: connector
+taxonomy_3: memory_card
+taxonomy_4: sd
+taxonomy_5: surface_mount
+taxonomy_6: 9_pin
+taxonomy_7: right_angle
+taxonomy_8: push_pull
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_pull_te_connectivity_2041021_4/working.yaml

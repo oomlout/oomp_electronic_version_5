@@ -1,0 +1,1293 @@
+bip_39_2_word_array:
+- enemy
+- minute
+bip_39_2_word_no_space: enemyminute
+bip_39_2_word_space: enemy minute
+bip_39_2_word_underscore: enemy_minute
+bip_39_3_word_array:
+- enemy
+- minute
+- educate
+bip_39_3_word_no_space: enemyminuteeducate
+bip_39_3_word_space: enemy minute educate
+bip_39_3_word_underscore: enemy_minute_educate
+bip_39_4_word_array:
+- enemy
+- minute
+- educate
+- bounce
+bip_39_4_word_no_space: enemyminuteeducatebounce
+bip_39_4_word_space: enemy minute educate bounce
+bip_39_4_word_underscore: enemy_minute_educate_bounce
+bip_39_full_array:
+- enemy
+- minute
+- educate
+- bounce
+- twenty
+- shaft
+- wide
+- organ
+- ahead
+- else
+- easy
+- fruit
+bip_39_full_no_space: enemyminuteeducatebouncetwentyshaftwideorganaheadelseeasyfruit
+bip_39_full_space: enemy minute educate bounce twenty shaft wide organ ahead else
+  easy fruit
+bip_39_full_underscore: enemy_minute_educate_bounce_twenty_shaft_wide_organ_ahead_else_easy_fruit
+category: other
+category_name: Other
+datasheet_note: u-blox product summary UBX-19048775 R10 pp. 1–2. Interface per UBX-20039643
+  R06 pp. 86–88 table 30 https://www.manualslib.com/manual/2920176/Ublox-Zed-F9r.html?page=86#manual
+  . UBX-19054459 R06 pp. 10-12, 20, 22 in queue/301_600/evidence/362/family.pdf.
+datasheet_url: https://cdn.sparkfun.com/assets/0/5/1/b/8/ZED-F9R_ProductSummary_UBX-19048775.pdf
+dimensions_mm:
+  ground_pitch: 2.1
+  height: 2.4
+  length: 22.0
+  pitch: 1.1
+  width: 17.0
+directory: parts/electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+distributors: []
+drawing_handoff:
+  assembly: Confirm revision, ground stitching, 50 ohm antenna feed, IMU alignment,
+    thermal isolation and stencil. Check SAFEBOOT_N, D_SEL and backup. No automatic
+    assignment or keepout.
+  board_evidence: IC-14716 pHAT, SMA and u.FL have identical land sets within 0.031
+    mm of ZED model after translation. All route 22/23 and 19/20, 10 unused, 33/34/38
+    at 3.3 V. Source SPI annotations at 42/43 conflict with slave direction. Guide
+    discusses both 00B and 01B. No revision guarantee.
+  dimensions: 17 x 22 x 2.4 mm, 1.10 peripheral pitch. Ground pitch 2.10. See also
+    SparkFun source geometry.
+  land_pattern: RF_GPS:ublox_ZED. All 48 internal 1.10 square source lands on ground
+    mapped to common pad 55. 54 outer lands 0.80 x 1.50 on 1.10 pitch. Check KiCad
+    row offset 7.50 vs nominal 7.45.
+  marking: Order prefix ZED-F9R-01B only per p.2 and SparkFun hardware overview label
+    note. Placement based on GPS_ZED-F9R_Bluetooth_3v3_Top.jpg photo of 00B. Omit
+    production suffix, QR, serial, logos and lot.
+  model_reference: Shared ZED 102-land geometry checked against summary and three
+    SparkFun packages. Shield openings and label illustrative.
+  orientation: Readable label, pin 1 at lower left. WT and DIR are inputs 22 and 23.
+    Ignore legacy F9K package description.
+  package_reference: 54 pin LGA with 48 inner ground pads. 01B version. Keep pin 10
+    open. Wake on motion is for 03B with HPS 1.30 onward per integration manual section
+    3.2.9.
+electrical:
+  antenna: Active, RF_IN on 2, VCC_RF on 7
+  backup: 1.65 to 3.6 V
+  interfaces: 2 UART, USB, I2C or shared SPI, wheel tick and direction. Dead reckoning
+    with internal gyro and accelerometer.
+  supply: 2.7 to 3.6 V, 85 mA continuous at 3.0 V per family summary. Size for peak
+    separately.
+  temperature: -40 to +85 C
+id: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+id_no_class: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+id_no_size: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+id_no_type: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_GPS:ublox_ZED
+  symbol: OOMP_Custom:electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+lcsc_search: ZED-F9R-01B
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: ZED-F9R-01B
+md5: 49f1a91a0d3eb389feace3052905172e
+md5_10: 49f1a91a0d
+md5_10_upper: 49F1A91A0D
+md5_5: 49f1a
+md5_5_upper: 49F1A
+md5_6: 49f1a9
+md5_6_alpha: 2vv6xa
+md5_6_alpha_legacy: 2vv6x
+md5_6_alpha_upper: 2VV6XA
+md5_6_upper: 49F1A9
+name: Electronic Module Gnss Rtk U Blox Zed F9R 01B
+name_no_class: Electronic Module Gnss Rtk U Blox Zed F9R 01B
+name_no_size: Electronic Module Gnss Rtk U Blox Zed F9R 01B
+name_no_type: Electronic Module Gnss Rtk U Blox Zed F9R 01B
+name_proper: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive dead reckoning
+name_readable: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive dead
+  reckoning
+name_readable_override: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive
+  dead reckoning
+name_short: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive dead reckoning
+name_space: electronic module gnss rtk u blox zed f9r 01b
+name_upper: ELECTRONIC MODULE GNSS RTK U BLOX ZED F9R 01B
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      datasheet_note: u-blox product summary UBX-19048775 R10 pp. 1–2. Interface per
+        UBX-20039643 R06 pp. 86–88 table 30 https://www.manualslib.com/manual/2920176/Ublox-Zed-F9r.html?page=86#manual
+        . UBX-19054459 R06 pp. 10-12, 20, 22 in queue/301_600/evidence/362/family.pdf.
+      datasheet_url: https://cdn.sparkfun.com/assets/0/5/1/b/8/ZED-F9R_ProductSummary_UBX-19048775.pdf
+      dimensions_mm:
+        ground_pitch: 2.1
+        height: 2.4
+        length: 22.0
+        pitch: 1.1
+        width: 17.0
+      directory: parts\electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+      distributors: []
+      drawing_handoff:
+        assembly: Confirm revision, ground stitching, 50 ohm antenna feed, IMU alignment,
+          thermal isolation and stencil. Check SAFEBOOT_N, D_SEL and backup. No automatic
+          assignment or keepout.
+        board_evidence: IC-14716 pHAT, SMA and u.FL have identical land sets within
+          0.031 mm of ZED model after translation. All route 22/23 and 19/20, 10 unused,
+          33/34/38 at 3.3 V. Source SPI annotations at 42/43 conflict with slave direction.
+          Guide discusses both 00B and 01B. No revision guarantee.
+        dimensions: 17 x 22 x 2.4 mm, 1.10 peripheral pitch. Ground pitch 2.10. See
+          also SparkFun source geometry.
+        land_pattern: RF_GPS:ublox_ZED. All 48 internal 1.10 square source lands on
+          ground mapped to common pad 55. 54 outer lands 0.80 x 1.50 on 1.10 pitch.
+          Check KiCad row offset 7.50 vs nominal 7.45.
+        marking: Order prefix ZED-F9R-01B only per p.2 and SparkFun hardware overview
+          label note. Placement based on GPS_ZED-F9R_Bluetooth_3v3_Top.jpg photo of
+          00B. Omit production suffix, QR, serial, logos and lot.
+        model_reference: Shared ZED 102-land geometry checked against summary and
+          three SparkFun packages. Shield openings and label illustrative.
+        orientation: Readable label, pin 1 at lower left. WT and DIR are inputs 22
+          and 23. Ignore legacy F9K package description.
+        package_reference: 54 pin LGA with 48 inner ground pads. 01B version. Keep
+          pin 10 open. Wake on motion is for 03B with HPS 1.30 onward per integration
+          manual section 3.2.9.
+      electrical:
+        antenna: Active, RF_IN on 2, VCC_RF on 7
+        backup: 1.65 to 3.6 V
+        interfaces: 2 UART, USB, I2C or shared SPI, wheel tick and direction. Dead
+          reckoning with internal gyro and accelerometer.
+        supply: 2.7 to 3.6 V, 85 mA continuous at 3.0 V per family summary. Size for
+          peak separately.
+        temperature: -40 to +85 C
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: RF_GPS:ublox_ZED
+        symbol: OOMP_Custom:electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+      lcsc_search: ZED-F9R-01B
+      manufacturer: u-blox
+      manufacturers:
+      - manufacturer: u-blox
+        part_number: ZED-F9R-01B
+      name: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+      name_proper: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive
+        dead reckoning
+      name_readable: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive
+        dead reckoning
+      name_readable_override: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with
+        automotive dead reckoning
+      name_short: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive dead
+        reckoning
+      name_space: electronic module gnss rtk u blox zed f9r 01b
+      name_upper: ELECTRONIC MODULE GNSS RTK U BLOX ZED F9R 01B
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: ZED-F9R-01B
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: ZED-F9R-01B
+        main_image: {}
+        navigation_link: ../../navigation/electronic/module/gnss/rtk/u_blox/README.md
+        oomp_id: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+        pins:
+        - name: GND
+          number: '1'
+          type: power_in
+        - name: RF_IN
+          number: '2'
+          type: input
+        - name: GND
+          number: '3'
+          type: power_in
+        - name: ANT_DETECT
+          number: '4'
+          type: input
+        - name: ANT_OFF
+          number: '5'
+          type: output
+        - name: ~{ANT_SHORT}
+          number: '6'
+          type: input
+        - name: VCC_RF
+          number: '7'
+          type: power_out
+        - name: Reserved
+          number: '8'
+          type: no_connect
+        - name: Reserved
+          number: '9'
+          type: no_connect
+        - name: Reserved
+          number: '10'
+          type: no_connect
+        - name: Reserved
+          number: '11'
+          type: no_connect
+        - name: GND
+          number: '12'
+          type: power_in
+        - name: Reserved
+          number: '13'
+          type: no_connect
+        - name: GND
+          number: '14'
+          type: power_in
+        - name: Reserved
+          number: '15'
+          type: no_connect
+        - name: Reserved
+          number: '16'
+          type: no_connect
+        - name: Reserved
+          number: '17'
+          type: no_connect
+        - name: Reserved
+          number: '18'
+          type: no_connect
+        - name: GEOFENCE_STAT
+          number: '19'
+          type: output
+        - name: RTK_STAT
+          number: '20'
+          type: output
+        - name: Reserved
+          number: '21'
+          type: no_connect
+        - name: WT
+          number: '22'
+          type: input
+        - name: DIR
+          number: '23'
+          type: input
+        - name: Reserved
+          number: '24'
+          type: no_connect
+        - name: Reserved
+          number: '25'
+          type: no_connect
+        - name: RXD2
+          number: '26'
+          type: input
+        - name: TXD2
+          number: '27'
+          type: output
+        - name: Reserved
+          number: '28'
+          type: no_connect
+        - name: Reserved
+          number: '29'
+          type: no_connect
+        - name: Reserved
+          number: '30'
+          type: no_connect
+        - name: Reserved
+          number: '31'
+          type: no_connect
+        - name: GND
+          number: '32'
+          type: power_in
+        - name: VCC
+          number: '33'
+          type: power_in
+        - name: VCC
+          number: '34'
+          type: power_in
+        - name: Reserved
+          number: '35'
+          type: no_connect
+        - name: V_BCKP
+          number: '36'
+          type: power_in
+        - name: GND
+          number: '37'
+          type: power_in
+        - name: V_USB
+          number: '38'
+          type: power_in
+        - name: USB_DM
+          number: '39'
+          type: bidirectional
+        - name: USB_DP
+          number: '40'
+          type: bidirectional
+        - name: GND
+          number: '41'
+          type: power_in
+        - name: TXD/SPI_MISO
+          number: '42'
+          type: output
+        - name: RXD/SPI_MOSI
+          number: '43'
+          type: input
+        - name: SDA/~{SPI_CS}
+          number: '44'
+          type: bidirectional
+        - name: SCL/SPI_CLK
+          number: '45'
+          type: bidirectional
+        - name: TX_READY
+          number: '46'
+          type: output
+        - name: D_SEL
+          number: '47'
+          type: input
+        - name: GND
+          number: '48'
+          type: power_in
+        - name: ~{RESET}
+          number: '49'
+          type: bidirectional
+        - name: ~{SAFEBOOT}
+          number: '50'
+          type: input
+        - name: EXT_INT
+          number: '51'
+          type: input
+        - name: Reserved
+          number: '52'
+          type: no_connect
+        - name: TIMEPULSE
+          number: '53'
+          type: output
+        - name: Reserved
+          number: '54'
+          type: no_connect
+        - name: GND
+          number: '55'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+        - title: Type
+          value: Module
+        - title: Package / style
+          value: gnss
+        - title: Length × width
+          value: 22.0 × 17.0 mm
+        - title: Documented pins
+          value: 55
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+        summary: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive dead
+          reckoning is an OOMP electronic module definition. It uses the gnss package
+          or form factor. Its listed length and width are 22.0 × 17.0 mm. The definition
+          includes 55 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: module
+        - level: 3
+          value: gnss
+        - level: 4
+          value: rtk
+        - level: 14
+          value: u_blox
+        - level: 15
+          value: zed_f9r_01b
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: power_in
+        pin_10:
+          name: Reserved
+          number: '10'
+          type: no_connect
+        pin_11:
+          name: Reserved
+          number: '11'
+          type: no_connect
+        pin_12:
+          name: GND
+          number: '12'
+          type: power_in
+        pin_13:
+          name: Reserved
+          number: '13'
+          type: no_connect
+        pin_14:
+          name: GND
+          number: '14'
+          type: power_in
+        pin_15:
+          name: Reserved
+          number: '15'
+          type: no_connect
+        pin_16:
+          name: Reserved
+          number: '16'
+          type: no_connect
+        pin_17:
+          name: Reserved
+          number: '17'
+          type: no_connect
+        pin_18:
+          name: Reserved
+          number: '18'
+          type: no_connect
+        pin_19:
+          name: GEOFENCE_STAT
+          number: '19'
+          type: output
+        pin_2:
+          name: RF_IN
+          number: '2'
+          type: input
+        pin_20:
+          name: RTK_STAT
+          number: '20'
+          type: output
+        pin_21:
+          name: Reserved
+          number: '21'
+          type: no_connect
+        pin_22:
+          name: WT
+          number: '22'
+          type: input
+        pin_23:
+          name: DIR
+          number: '23'
+          type: input
+        pin_24:
+          name: Reserved
+          number: '24'
+          type: no_connect
+        pin_25:
+          name: Reserved
+          number: '25'
+          type: no_connect
+        pin_26:
+          name: RXD2
+          number: '26'
+          type: input
+        pin_27:
+          name: TXD2
+          number: '27'
+          type: output
+        pin_28:
+          name: Reserved
+          number: '28'
+          type: no_connect
+        pin_29:
+          name: Reserved
+          number: '29'
+          type: no_connect
+        pin_3:
+          name: GND
+          number: '3'
+          type: power_in
+        pin_30:
+          name: Reserved
+          number: '30'
+          type: no_connect
+        pin_31:
+          name: Reserved
+          number: '31'
+          type: no_connect
+        pin_32:
+          name: GND
+          number: '32'
+          type: power_in
+        pin_33:
+          name: VCC
+          number: '33'
+          type: power_in
+        pin_34:
+          name: VCC
+          number: '34'
+          type: power_in
+        pin_35:
+          name: Reserved
+          number: '35'
+          type: no_connect
+        pin_36:
+          name: V_BCKP
+          number: '36'
+          type: power_in
+        pin_37:
+          name: GND
+          number: '37'
+          type: power_in
+        pin_38:
+          name: V_USB
+          number: '38'
+          type: power_in
+        pin_39:
+          name: USB_DM
+          number: '39'
+          type: bidirectional
+        pin_4:
+          name: ANT_DETECT
+          number: '4'
+          type: input
+        pin_40:
+          name: USB_DP
+          number: '40'
+          type: bidirectional
+        pin_41:
+          name: GND
+          number: '41'
+          type: power_in
+        pin_42:
+          name: TXD/SPI_MISO
+          number: '42'
+          type: output
+        pin_43:
+          name: RXD/SPI_MOSI
+          number: '43'
+          type: input
+        pin_44:
+          name: SDA/~{SPI_CS}
+          number: '44'
+          type: bidirectional
+        pin_45:
+          name: SCL/SPI_CLK
+          number: '45'
+          type: bidirectional
+        pin_46:
+          name: TX_READY
+          number: '46'
+          type: output
+        pin_47:
+          name: D_SEL
+          number: '47'
+          type: input
+        pin_48:
+          name: GND
+          number: '48'
+          type: power_in
+        pin_49:
+          name: ~{RESET}
+          number: '49'
+          type: bidirectional
+        pin_5:
+          name: ANT_OFF
+          number: '5'
+          type: output
+        pin_50:
+          name: ~{SAFEBOOT}
+          number: '50'
+          type: input
+        pin_51:
+          name: EXT_INT
+          number: '51'
+          type: input
+        pin_52:
+          name: Reserved
+          number: '52'
+          type: no_connect
+        pin_53:
+          name: TIMEPULSE
+          number: '53'
+          type: output
+        pin_54:
+          name: Reserved
+          number: '54'
+          type: no_connect
+        pin_55:
+          name: GND
+          number: '55'
+          type: passive
+        pin_6:
+          name: ~{ANT_SHORT}
+          number: '6'
+          type: input
+        pin_7:
+          name: VCC_RF
+          number: '7'
+          type: power_out
+        pin_8:
+          name: Reserved
+          number: '8'
+          type: no_connect
+        pin_9:
+          name: Reserved
+          number: '9'
+          type: no_connect
+      product_url: https://learn.sparkfun.com/tutorials/sparkfun-gps-rtk-dead-reckoning-zed-f9r-hookup-guide/all?print=1
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: u_blox
+      taxonomy_15: zed_f9r_01b
+      taxonomy_2: module
+      taxonomy_3: gnss
+      taxonomy_4: rtk
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_module_gnss_rtk_u_blox_zed_f9r_01b/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+part_number_manufacturer: ZED-F9R-01B
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: ZED-F9R-01B
+  main_image: {}
+  navigation_link: ../../navigation/electronic/module/gnss/rtk/u_blox/README.md
+  oomp_id: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+  pins:
+  - name: GND
+    number: '1'
+    type: power_in
+  - name: RF_IN
+    number: '2'
+    type: input
+  - name: GND
+    number: '3'
+    type: power_in
+  - name: ANT_DETECT
+    number: '4'
+    type: input
+  - name: ANT_OFF
+    number: '5'
+    type: output
+  - name: ~{ANT_SHORT}
+    number: '6'
+    type: input
+  - name: VCC_RF
+    number: '7'
+    type: power_out
+  - name: Reserved
+    number: '8'
+    type: no_connect
+  - name: Reserved
+    number: '9'
+    type: no_connect
+  - name: Reserved
+    number: '10'
+    type: no_connect
+  - name: Reserved
+    number: '11'
+    type: no_connect
+  - name: GND
+    number: '12'
+    type: power_in
+  - name: Reserved
+    number: '13'
+    type: no_connect
+  - name: GND
+    number: '14'
+    type: power_in
+  - name: Reserved
+    number: '15'
+    type: no_connect
+  - name: Reserved
+    number: '16'
+    type: no_connect
+  - name: Reserved
+    number: '17'
+    type: no_connect
+  - name: Reserved
+    number: '18'
+    type: no_connect
+  - name: GEOFENCE_STAT
+    number: '19'
+    type: output
+  - name: RTK_STAT
+    number: '20'
+    type: output
+  - name: Reserved
+    number: '21'
+    type: no_connect
+  - name: WT
+    number: '22'
+    type: input
+  - name: DIR
+    number: '23'
+    type: input
+  - name: Reserved
+    number: '24'
+    type: no_connect
+  - name: Reserved
+    number: '25'
+    type: no_connect
+  - name: RXD2
+    number: '26'
+    type: input
+  - name: TXD2
+    number: '27'
+    type: output
+  - name: Reserved
+    number: '28'
+    type: no_connect
+  - name: Reserved
+    number: '29'
+    type: no_connect
+  - name: Reserved
+    number: '30'
+    type: no_connect
+  - name: Reserved
+    number: '31'
+    type: no_connect
+  - name: GND
+    number: '32'
+    type: power_in
+  - name: VCC
+    number: '33'
+    type: power_in
+  - name: VCC
+    number: '34'
+    type: power_in
+  - name: Reserved
+    number: '35'
+    type: no_connect
+  - name: V_BCKP
+    number: '36'
+    type: power_in
+  - name: GND
+    number: '37'
+    type: power_in
+  - name: V_USB
+    number: '38'
+    type: power_in
+  - name: USB_DM
+    number: '39'
+    type: bidirectional
+  - name: USB_DP
+    number: '40'
+    type: bidirectional
+  - name: GND
+    number: '41'
+    type: power_in
+  - name: TXD/SPI_MISO
+    number: '42'
+    type: output
+  - name: RXD/SPI_MOSI
+    number: '43'
+    type: input
+  - name: SDA/~{SPI_CS}
+    number: '44'
+    type: bidirectional
+  - name: SCL/SPI_CLK
+    number: '45'
+    type: bidirectional
+  - name: TX_READY
+    number: '46'
+    type: output
+  - name: D_SEL
+    number: '47'
+    type: input
+  - name: GND
+    number: '48'
+    type: power_in
+  - name: ~{RESET}
+    number: '49'
+    type: bidirectional
+  - name: ~{SAFEBOOT}
+    number: '50'
+    type: input
+  - name: EXT_INT
+    number: '51'
+    type: input
+  - name: Reserved
+    number: '52'
+    type: no_connect
+  - name: TIMEPULSE
+    number: '53'
+    type: output
+  - name: Reserved
+    number: '54'
+    type: no_connect
+  - name: GND
+    number: '55'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+  - title: Type
+    value: Module
+  - title: Package / style
+    value: gnss
+  - title: Length × width
+    value: 22.0 × 17.0 mm
+  - title: Documented pins
+    value: 55
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+  summary: u-blox ZED-F9R-01B dual-band GNSS RTK receiver with automotive dead reckoning
+    is an OOMP electronic module definition. It uses the gnss package or form factor.
+    Its listed length and width are 22.0 × 17.0 mm. The definition includes 55 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: module
+  - level: 3
+    value: gnss
+  - level: 4
+    value: rtk
+  - level: 14
+    value: u_blox
+  - level: 15
+    value: zed_f9r_01b
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: Reserved
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: Reserved
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: Reserved
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: Reserved
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: Reserved
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: Reserved
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: Reserved
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: GEOFENCE_STAT
+    number: '19'
+    type: output
+  pin_2:
+    name: RF_IN
+    number: '2'
+    type: input
+  pin_20:
+    name: RTK_STAT
+    number: '20'
+    type: output
+  pin_21:
+    name: Reserved
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: WT
+    number: '22'
+    type: input
+  pin_23:
+    name: DIR
+    number: '23'
+    type: input
+  pin_24:
+    name: Reserved
+    number: '24'
+    type: no_connect
+  pin_25:
+    name: Reserved
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: RXD2
+    number: '26'
+    type: input
+  pin_27:
+    name: TXD2
+    number: '27'
+    type: output
+  pin_28:
+    name: Reserved
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: Reserved
+    number: '29'
+    type: no_connect
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: Reserved
+    number: '30'
+    type: no_connect
+  pin_31:
+    name: Reserved
+    number: '31'
+    type: no_connect
+  pin_32:
+    name: GND
+    number: '32'
+    type: power_in
+  pin_33:
+    name: VCC
+    number: '33'
+    type: power_in
+  pin_34:
+    name: VCC
+    number: '34'
+    type: power_in
+  pin_35:
+    name: Reserved
+    number: '35'
+    type: no_connect
+  pin_36:
+    name: V_BCKP
+    number: '36'
+    type: power_in
+  pin_37:
+    name: GND
+    number: '37'
+    type: power_in
+  pin_38:
+    name: V_USB
+    number: '38'
+    type: power_in
+  pin_39:
+    name: USB_DM
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: ANT_DETECT
+    number: '4'
+    type: input
+  pin_40:
+    name: USB_DP
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: GND
+    number: '41'
+    type: power_in
+  pin_42:
+    name: TXD/SPI_MISO
+    number: '42'
+    type: output
+  pin_43:
+    name: RXD/SPI_MOSI
+    number: '43'
+    type: input
+  pin_44:
+    name: SDA/~{SPI_CS}
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: SCL/SPI_CLK
+    number: '45'
+    type: bidirectional
+  pin_46:
+    name: TX_READY
+    number: '46'
+    type: output
+  pin_47:
+    name: D_SEL
+    number: '47'
+    type: input
+  pin_48:
+    name: GND
+    number: '48'
+    type: power_in
+  pin_49:
+    name: ~{RESET}
+    number: '49'
+    type: bidirectional
+  pin_5:
+    name: ANT_OFF
+    number: '5'
+    type: output
+  pin_50:
+    name: ~{SAFEBOOT}
+    number: '50'
+    type: input
+  pin_51:
+    name: EXT_INT
+    number: '51'
+    type: input
+  pin_52:
+    name: Reserved
+    number: '52'
+    type: no_connect
+  pin_53:
+    name: TIMEPULSE
+    number: '53'
+    type: output
+  pin_54:
+    name: Reserved
+    number: '54'
+    type: no_connect
+  pin_55:
+    name: GND
+    number: '55'
+    type: passive
+  pin_6:
+    name: ~{ANT_SHORT}
+    number: '6'
+    type: input
+  pin_7:
+    name: VCC_RF
+    number: '7'
+    type: power_out
+  pin_8:
+    name: Reserved
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: Reserved
+    number: '9'
+    type: no_connect
+product_url: https://learn.sparkfun.com/tutorials/sparkfun-gps-rtk-dead-reckoning-zed-f9r-hookup-guide/all?print=1
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_gnss_rtk_u_blox_zed_f9r_01b
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_14_capital: U Blox
+taxonomy_14_first_letter: u
+taxonomy_14_first_letter_upper: U
+taxonomy_14_length_1: u
+taxonomy_14_length_2: u_
+taxonomy_14_length_3: u_b
+taxonomy_14_length_4: u_bl
+taxonomy_14_length_5: u_blo
+taxonomy_14_upper: U_BLOX
+taxonomy_14_upper_length_1: U
+taxonomy_14_upper_length_2: U_
+taxonomy_14_upper_length_3: U_B
+taxonomy_14_upper_length_4: U_BL
+taxonomy_14_upper_length_5: U_BLO
+taxonomy_15: zed_f9r_01b
+taxonomy_15_capital: Zed F9R 01B
+taxonomy_15_first_letter: z
+taxonomy_15_first_letter_upper: Z
+taxonomy_15_length_1: z
+taxonomy_15_length_2: ze
+taxonomy_15_length_3: zed
+taxonomy_15_length_4: zed_
+taxonomy_15_length_5: zed_f
+taxonomy_15_upper: ZED_F9R_01B
+taxonomy_15_upper_length_1: Z
+taxonomy_15_upper_length_2: ZE
+taxonomy_15_upper_length_3: ZED
+taxonomy_15_upper_length_4: ZED_
+taxonomy_15_upper_length_5: ZED_F
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: module
+taxonomy_2_capital: Module
+taxonomy_2_first_letter: m
+taxonomy_2_first_letter_upper: M
+taxonomy_2_length_1: m
+taxonomy_2_length_2: mo
+taxonomy_2_length_3: mod
+taxonomy_2_length_4: modu
+taxonomy_2_length_5: modul
+taxonomy_2_upper: MODULE
+taxonomy_2_upper_length_1: M
+taxonomy_2_upper_length_2: MO
+taxonomy_2_upper_length_3: MOD
+taxonomy_2_upper_length_4: MODU
+taxonomy_2_upper_length_5: MODUL
+taxonomy_3: gnss
+taxonomy_3_capital: Gnss
+taxonomy_3_first_letter: g
+taxonomy_3_first_letter_upper: G
+taxonomy_3_length_1: g
+taxonomy_3_length_2: gn
+taxonomy_3_length_3: gns
+taxonomy_3_length_4: gnss
+taxonomy_3_length_5: gnss
+taxonomy_3_upper: GNSS
+taxonomy_3_upper_length_1: G
+taxonomy_3_upper_length_2: GN
+taxonomy_3_upper_length_3: GNS
+taxonomy_3_upper_length_4: GNSS
+taxonomy_3_upper_length_5: GNSS
+taxonomy_4: rtk
+taxonomy_4_capital: Rtk
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rt
+taxonomy_4_length_3: rtk
+taxonomy_4_length_4: rtk
+taxonomy_4_length_5: rtk
+taxonomy_4_upper: RTK
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RT
+taxonomy_4_upper_length_3: RTK
+taxonomy_4_upper_length_4: RTK
+taxonomy_4_upper_length_5: RTK
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_rtk_u_blox_zed_f9r_01b/working.yaml

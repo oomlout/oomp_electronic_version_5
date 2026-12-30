@@ -1,0 +1,1221 @@
+bip_39_2_word_array:
+- employ
+- pave
+bip_39_2_word_no_space: employpave
+bip_39_2_word_space: employ pave
+bip_39_2_word_underscore: employ_pave
+bip_39_3_word_array:
+- employ
+- pave
+- delay
+bip_39_3_word_no_space: employpavedelay
+bip_39_3_word_space: employ pave delay
+bip_39_3_word_underscore: employ_pave_delay
+bip_39_4_word_array:
+- employ
+- pave
+- delay
+- crunch
+bip_39_4_word_no_space: employpavedelaycrunch
+bip_39_4_word_space: employ pave delay crunch
+bip_39_4_word_underscore: employ_pave_delay_crunch
+bip_39_full_array:
+- employ
+- pave
+- delay
+- crunch
+- organ
+- fragile
+- hazard
+- world
+- among
+- decade
+- vacuum
+- fever
+bip_39_full_no_space: employpavedelaycrunchorganfragilehazardworldamongdecadevacuumfever
+bip_39_full_space: employ pave delay crunch organ fragile hazard world among decade
+  vacuum fever
+bip_39_full_underscore: employ_pave_delay_crunch_organ_fragile_hazard_world_among_decade_vacuum_fever
+category: other
+category_name: Other
+datasheet_note: SC0918 listing and Raspberry Pi Pico W Rev3 datasheet. PDF pages 4–5
+  and 7–12 show assembly, mechanical drawing, interface and antenna clearance. Bare
+  castellated module without fitted headers.
+datasheet_url: https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf
+dimensions_mm:
+  antenna_keepout_length: 9.0
+  antenna_keepout_width: 14.0
+  board_length: 51.0
+  board_thickness: 1.0
+  height: 3.7
+  length: 21.0
+  mounting_hole_diameter: 2.1
+  mounting_spacing_x: 11.4
+  mounting_spacing_y: 47.0
+  pitch: 2.54
+  row_spacing: 17.78
+  usb_overhang: 1.3
+  width: 52.3
+directory: parts/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+distributors: []
+drawing_handoff:
+  assembly: Retain XRP shell grounding and full antenna clearance across all layers.
+    Review stencil and edge cut before substitution. KiCad leaves shell lands floating
+    and its keepout geometry differs. Leave TP4 and TP5 open. Check USB power path
+    and clearance.
+  board_evidence: XRP Controller Beta U1 R180 COMP-18042. All 49 named land centres
+    match, 41–46 map to TP1–TP6 and 47–49 to D1–D3. TP1 and D2 grounded, TP6 BOOTSEL.
+    30 reset, 36 3.3V, 39 V_SYS, 40 N$9. A–D are grounded USB shell lands at matching
+    centres. Layers 41/42 mark 14 × 9 mm exclusion.
+  dimensions: 21 × 51 × 1 mm PCB plus 1.3 mm USB overhang. Height 3.7 from KiCad model.
+    Four Ø2.1 holes at (±5.7, ±23.5) from board centre. Header holes Ø1.
+  land_pattern: KiCad SMD. Custom symbol exposes D1–D3 and TP1–TP6 as well as 1–40.
+    Four USB shell lands are unnumbered. Keep full 14 × 9 mm antenna area clear per
+    figure 7 starting 16.5 mm from centre. Check carrier cutout separately.
+  marking: Figure 1 top photo. Illustrate fixed Raspberry Pi Pico W © 2022, BOOTSEL,
+    DEBUG, USB and LED legends. Omit processor lot and date, logos and underside marks.
+  model_reference: Figures 1, 3, 14 and KiCad Module.3dshapes/RaspberryPi_Pico_W.step
+    envelope. Green PCB, gold holes, metal shield. Connector internals, antenna, passive
+    placement and silkscreen simplified.
+  orientation: Top view USB at +Y, pin 1 upper left, 20 lower left. SWCLK, GND, SWDIO
+    run left to right. Test points underneath.
+  package_reference: SC0918 Pico W Rev3. PDF figures 1–7 and 14. The XRP suffix belongs
+    to the carrier schematic.
+electrical:
+  clock_max_mhz: 133
+  flash_mb: 2
+  io_voltage_v: 3.3
+  radio: CYW43439, 2.4 GHz
+  vsys_max_v: 5.5
+  vsys_min_v: 1.8
+id: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+id_no_class: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+id_no_size: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+id_no_type: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Module:RaspberryPi_Pico_W_SMD
+  symbol: OOMP_Custom:electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+lcsc_search: SC0918
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+manufacturer: Raspberry Pi
+manufacturers:
+- manufacturer: Raspberry Pi
+  part_number: SC0918
+md5: 48f430e79a79c6b8da7fed07e713c22a
+md5_10: 48f430e79a
+md5_10_upper: 48F430E79A
+md5_5: 48f43
+md5_5_upper: 48F43
+md5_6: 48f430
+md5_6_alpha: 2uh4gw
+md5_6_alpha_legacy: 2uh4g
+md5_6_alpha_upper: 2UH4GW
+md5_6_upper: 48F430
+name: Electronic Module Microcontroller Rp2040 Raspberry Pi Sc0918
+name_no_class: Electronic Module Microcontroller Rp2040 Raspberry Pi Sc0918
+name_no_size: Electronic Module Microcontroller Rp2040 Raspberry Pi Sc0918
+name_no_type: Electronic Module Microcontroller Rp2040 Raspberry Pi Sc0918
+name_proper: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+name_readable: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+name_readable_override: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller
+  module
+name_short: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+name_space: electronic module microcontroller rp2040 raspberry pi sc0918
+name_upper: ELECTRONIC MODULE MICROCONTROLLER RP2040 RASPBERRY PI SC0918
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      datasheet_note: SC0918 listing and Raspberry Pi Pico W Rev3 datasheet. PDF pages
+        4–5 and 7–12 show assembly, mechanical drawing, interface and antenna clearance.
+        Bare castellated module without fitted headers.
+      datasheet_url: https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf
+      dimensions_mm:
+        antenna_keepout_length: 9.0
+        antenna_keepout_width: 14.0
+        board_length: 51.0
+        board_thickness: 1.0
+        height: 3.7
+        length: 21.0
+        mounting_hole_diameter: 2.1
+        mounting_spacing_x: 11.4
+        mounting_spacing_y: 47.0
+        pitch: 2.54
+        row_spacing: 17.78
+        usb_overhang: 1.3
+        width: 52.3
+      directory: parts\electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+      distributors: []
+      drawing_handoff:
+        assembly: Retain XRP shell grounding and full antenna clearance across all
+          layers. Review stencil and edge cut before substitution. KiCad leaves shell
+          lands floating and its keepout geometry differs. Leave TP4 and TP5 open.
+          Check USB power path and clearance.
+        board_evidence: XRP Controller Beta U1 R180 COMP-18042. All 49 named land
+          centres match, 41–46 map to TP1–TP6 and 47–49 to D1–D3. TP1 and D2 grounded,
+          TP6 BOOTSEL. 30 reset, 36 3.3V, 39 V_SYS, 40 N$9. A–D are grounded USB shell
+          lands at matching centres. Layers 41/42 mark 14 × 9 mm exclusion.
+        dimensions: 21 × 51 × 1 mm PCB plus 1.3 mm USB overhang. Height 3.7 from KiCad
+          model. Four Ø2.1 holes at (±5.7, ±23.5) from board centre. Header holes
+          Ø1.
+        land_pattern: KiCad SMD. Custom symbol exposes D1–D3 and TP1–TP6 as well as
+          1–40. Four USB shell lands are unnumbered. Keep full 14 × 9 mm antenna area
+          clear per figure 7 starting 16.5 mm from centre. Check carrier cutout separately.
+        marking: Figure 1 top photo. Illustrate fixed Raspberry Pi Pico W © 2022,
+          BOOTSEL, DEBUG, USB and LED legends. Omit processor lot and date, logos
+          and underside marks.
+        model_reference: Figures 1, 3, 14 and KiCad Module.3dshapes/RaspberryPi_Pico_W.step
+          envelope. Green PCB, gold holes, metal shield. Connector internals, antenna,
+          passive placement and silkscreen simplified.
+        orientation: Top view USB at +Y, pin 1 upper left, 20 lower left. SWCLK, GND,
+          SWDIO run left to right. Test points underneath.
+        package_reference: SC0918 Pico W Rev3. PDF figures 1–7 and 14. The XRP suffix
+          belongs to the carrier schematic.
+      electrical:
+        clock_max_mhz: 133
+        flash_mb: 2
+        io_voltage_v: 3.3
+        radio: CYW43439, 2.4 GHz
+        vsys_max_v: 5.5
+        vsys_min_v: 1.8
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Module:RaspberryPi_Pico_W_SMD
+        symbol: OOMP_Custom:electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+      lcsc_search: SC0918
+      manufacturer: Raspberry Pi
+      manufacturers:
+      - manufacturer: Raspberry Pi
+        part_number: SC0918
+      name: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+      name_proper: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+      name_readable: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+      name_readable_override: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller
+        module
+      name_short: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+      name_space: electronic module microcontroller rp2040 raspberry pi sc0918
+      name_upper: ELECTRONIC MODULE MICROCONTROLLER RP2040 RASPBERRY PI SC0918
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: SC0918
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: SC0918
+        main_image: {}
+        navigation_link: ../../navigation/electronic/module/microcontroller/rp2040/raspberry_pi/README.md
+        oomp_id: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+        pins:
+        - name: GPIO0
+          number: '1'
+          type: bidirectional
+        - name: GPIO1
+          number: '2'
+          type: bidirectional
+        - name: GND
+          number: '3'
+          type: power_in
+        - name: GPIO2
+          number: '4'
+          type: bidirectional
+        - name: GPIO3
+          number: '5'
+          type: bidirectional
+        - name: GPIO4
+          number: '6'
+          type: bidirectional
+        - name: GPIO5
+          number: '7'
+          type: bidirectional
+        - name: GND
+          number: '8'
+          type: power_in
+        - name: GPIO6
+          number: '9'
+          type: bidirectional
+        - name: GPIO7
+          number: '10'
+          type: bidirectional
+        - name: GPIO8
+          number: '11'
+          type: bidirectional
+        - name: GPIO9
+          number: '12'
+          type: bidirectional
+        - name: GND
+          number: '13'
+          type: power_in
+        - name: GPIO10
+          number: '14'
+          type: bidirectional
+        - name: GPIO11
+          number: '15'
+          type: bidirectional
+        - name: GPIO12
+          number: '16'
+          type: bidirectional
+        - name: GPIO13
+          number: '17'
+          type: bidirectional
+        - name: GND
+          number: '18'
+          type: power_in
+        - name: GPIO14
+          number: '19'
+          type: bidirectional
+        - name: GPIO15
+          number: '20'
+          type: bidirectional
+        - name: GPIO16
+          number: '21'
+          type: bidirectional
+        - name: GPIO17
+          number: '22'
+          type: bidirectional
+        - name: GND
+          number: '23'
+          type: power_in
+        - name: GPIO18
+          number: '24'
+          type: bidirectional
+        - name: GPIO19
+          number: '25'
+          type: bidirectional
+        - name: GPIO20
+          number: '26'
+          type: bidirectional
+        - name: GPIO21
+          number: '27'
+          type: bidirectional
+        - name: GND
+          number: '28'
+          type: power_in
+        - name: GPIO22
+          number: '29'
+          type: bidirectional
+        - name: RUN
+          number: '30'
+          type: input
+        - name: GPIO26_ADC0
+          number: '31'
+          type: bidirectional
+        - name: GPIO27_ADC1
+          number: '32'
+          type: bidirectional
+        - name: AGND
+          number: '33'
+          type: power_in
+        - name: GPIO28_ADC2
+          number: '34'
+          type: bidirectional
+        - name: ADC_VREF
+          number: '35'
+          type: passive
+        - name: 3V3
+          number: '36'
+          type: power_out
+        - name: 3V3_EN
+          number: '37'
+          type: input
+        - name: GND
+          number: '38'
+          type: power_in
+        - name: VSYS
+          number: '39'
+          type: power_in
+        - name: VBUS
+          number: '40'
+          type: passive
+        - name: SWCLK
+          number: D1
+          type: input
+        - name: GND
+          number: D2
+          type: power_in
+        - name: SWDIO
+          number: D3
+          type: bidirectional
+        - name: GND
+          number: TP1
+          type: power_in
+        - name: USB_DM
+          number: TP2
+          type: bidirectional
+        - name: USB_DP
+          number: TP3
+          type: bidirectional
+        - name: WL_GPIO1
+          number: TP4
+          type: no_connect
+        - name: WL_GPIO0
+          number: TP5
+          type: output
+        - name: BOOTSEL
+          number: TP6
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+        - title: Type
+          value: Module
+        - title: Package / style
+          value: microcontroller
+        - title: Length × width
+          value: 21.0 × 52.3 mm
+        - title: Documented pins
+          value: 49
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+        summary: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module
+          is an OOMP electronic module definition. It uses the microcontroller package
+          or form factor. Its listed length and width are 21.0 × 52.3 mm. The definition
+          includes 49 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: module
+        - level: 3
+          value: microcontroller
+        - level: 4
+          value: rp2040
+        - level: 14
+          value: raspberry_pi
+        - level: 15
+          value: sc0918
+      pins:
+        pin_1:
+          name: GPIO0
+          number: '1'
+          type: bidirectional
+        pin_10:
+          name: GPIO7
+          number: '10'
+          type: bidirectional
+        pin_11:
+          name: GPIO8
+          number: '11'
+          type: bidirectional
+        pin_12:
+          name: GPIO9
+          number: '12'
+          type: bidirectional
+        pin_13:
+          name: GND
+          number: '13'
+          type: power_in
+        pin_14:
+          name: GPIO10
+          number: '14'
+          type: bidirectional
+        pin_15:
+          name: GPIO11
+          number: '15'
+          type: bidirectional
+        pin_16:
+          name: GPIO12
+          number: '16'
+          type: bidirectional
+        pin_17:
+          name: GPIO13
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: GND
+          number: '18'
+          type: power_in
+        pin_19:
+          name: GPIO14
+          number: '19'
+          type: bidirectional
+        pin_2:
+          name: GPIO1
+          number: '2'
+          type: bidirectional
+        pin_20:
+          name: GPIO15
+          number: '20'
+          type: bidirectional
+        pin_21:
+          name: GPIO16
+          number: '21'
+          type: bidirectional
+        pin_22:
+          name: GPIO17
+          number: '22'
+          type: bidirectional
+        pin_23:
+          name: GND
+          number: '23'
+          type: power_in
+        pin_24:
+          name: GPIO18
+          number: '24'
+          type: bidirectional
+        pin_25:
+          name: GPIO19
+          number: '25'
+          type: bidirectional
+        pin_26:
+          name: GPIO20
+          number: '26'
+          type: bidirectional
+        pin_27:
+          name: GPIO21
+          number: '27'
+          type: bidirectional
+        pin_28:
+          name: GND
+          number: '28'
+          type: power_in
+        pin_29:
+          name: GPIO22
+          number: '29'
+          type: bidirectional
+        pin_3:
+          name: GND
+          number: '3'
+          type: power_in
+        pin_30:
+          name: RUN
+          number: '30'
+          type: input
+        pin_31:
+          name: GPIO26_ADC0
+          number: '31'
+          type: bidirectional
+        pin_32:
+          name: GPIO27_ADC1
+          number: '32'
+          type: bidirectional
+        pin_33:
+          name: AGND
+          number: '33'
+          type: power_in
+        pin_34:
+          name: GPIO28_ADC2
+          number: '34'
+          type: bidirectional
+        pin_35:
+          name: ADC_VREF
+          number: '35'
+          type: passive
+        pin_36:
+          name: 3V3
+          number: '36'
+          type: power_out
+        pin_37:
+          name: 3V3_EN
+          number: '37'
+          type: input
+        pin_38:
+          name: GND
+          number: '38'
+          type: power_in
+        pin_39:
+          name: VSYS
+          number: '39'
+          type: power_in
+        pin_4:
+          name: GPIO2
+          number: '4'
+          type: bidirectional
+        pin_40:
+          name: VBUS
+          number: '40'
+          type: passive
+        pin_5:
+          name: GPIO3
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: GPIO4
+          number: '6'
+          type: bidirectional
+        pin_7:
+          name: GPIO5
+          number: '7'
+          type: bidirectional
+        pin_8:
+          name: GND
+          number: '8'
+          type: power_in
+        pin_9:
+          name: GPIO6
+          number: '9'
+          type: bidirectional
+        pin_D1:
+          name: SWCLK
+          number: D1
+          type: input
+        pin_D2:
+          name: GND
+          number: D2
+          type: power_in
+        pin_D3:
+          name: SWDIO
+          number: D3
+          type: bidirectional
+        pin_TP1:
+          name: GND
+          number: TP1
+          type: power_in
+        pin_TP2:
+          name: USB_DM
+          number: TP2
+          type: bidirectional
+        pin_TP3:
+          name: USB_DP
+          number: TP3
+          type: bidirectional
+        pin_TP4:
+          name: WL_GPIO1
+          number: TP4
+          type: no_connect
+        pin_TP5:
+          name: WL_GPIO0
+          number: TP5
+          type: output
+        pin_TP6:
+          name: BOOTSEL
+          number: TP6
+          type: passive
+      product_url: https://www.digikey.bg/en/products/detail/raspberry-pi/SC0918/16608263
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: raspberry_pi
+      taxonomy_15: sc0918
+      taxonomy_2: module
+      taxonomy_3: microcontroller
+      taxonomy_4: rp2040
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+part_number_manufacturer: SC0918
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: SC0918
+  main_image: {}
+  navigation_link: ../../navigation/electronic/module/microcontroller/rp2040/raspberry_pi/README.md
+  oomp_id: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+  pins:
+  - name: GPIO0
+    number: '1'
+    type: bidirectional
+  - name: GPIO1
+    number: '2'
+    type: bidirectional
+  - name: GND
+    number: '3'
+    type: power_in
+  - name: GPIO2
+    number: '4'
+    type: bidirectional
+  - name: GPIO3
+    number: '5'
+    type: bidirectional
+  - name: GPIO4
+    number: '6'
+    type: bidirectional
+  - name: GPIO5
+    number: '7'
+    type: bidirectional
+  - name: GND
+    number: '8'
+    type: power_in
+  - name: GPIO6
+    number: '9'
+    type: bidirectional
+  - name: GPIO7
+    number: '10'
+    type: bidirectional
+  - name: GPIO8
+    number: '11'
+    type: bidirectional
+  - name: GPIO9
+    number: '12'
+    type: bidirectional
+  - name: GND
+    number: '13'
+    type: power_in
+  - name: GPIO10
+    number: '14'
+    type: bidirectional
+  - name: GPIO11
+    number: '15'
+    type: bidirectional
+  - name: GPIO12
+    number: '16'
+    type: bidirectional
+  - name: GPIO13
+    number: '17'
+    type: bidirectional
+  - name: GND
+    number: '18'
+    type: power_in
+  - name: GPIO14
+    number: '19'
+    type: bidirectional
+  - name: GPIO15
+    number: '20'
+    type: bidirectional
+  - name: GPIO16
+    number: '21'
+    type: bidirectional
+  - name: GPIO17
+    number: '22'
+    type: bidirectional
+  - name: GND
+    number: '23'
+    type: power_in
+  - name: GPIO18
+    number: '24'
+    type: bidirectional
+  - name: GPIO19
+    number: '25'
+    type: bidirectional
+  - name: GPIO20
+    number: '26'
+    type: bidirectional
+  - name: GPIO21
+    number: '27'
+    type: bidirectional
+  - name: GND
+    number: '28'
+    type: power_in
+  - name: GPIO22
+    number: '29'
+    type: bidirectional
+  - name: RUN
+    number: '30'
+    type: input
+  - name: GPIO26_ADC0
+    number: '31'
+    type: bidirectional
+  - name: GPIO27_ADC1
+    number: '32'
+    type: bidirectional
+  - name: AGND
+    number: '33'
+    type: power_in
+  - name: GPIO28_ADC2
+    number: '34'
+    type: bidirectional
+  - name: ADC_VREF
+    number: '35'
+    type: passive
+  - name: 3V3
+    number: '36'
+    type: power_out
+  - name: 3V3_EN
+    number: '37'
+    type: input
+  - name: GND
+    number: '38'
+    type: power_in
+  - name: VSYS
+    number: '39'
+    type: power_in
+  - name: VBUS
+    number: '40'
+    type: passive
+  - name: SWCLK
+    number: D1
+    type: input
+  - name: GND
+    number: D2
+    type: power_in
+  - name: SWDIO
+    number: D3
+    type: bidirectional
+  - name: GND
+    number: TP1
+    type: power_in
+  - name: USB_DM
+    number: TP2
+    type: bidirectional
+  - name: USB_DP
+    number: TP3
+    type: bidirectional
+  - name: WL_GPIO1
+    number: TP4
+    type: no_connect
+  - name: WL_GPIO0
+    number: TP5
+    type: output
+  - name: BOOTSEL
+    number: TP6
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+  - title: Type
+    value: Module
+  - title: Package / style
+    value: microcontroller
+  - title: Length × width
+    value: 21.0 × 52.3 mm
+  - title: Documented pins
+    value: 49
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+  summary: Raspberry Pi Pico W SC0918, RP2040 wireless microcontroller module is an
+    OOMP electronic module definition. It uses the microcontroller package or form
+    factor. Its listed length and width are 21.0 × 52.3 mm. The definition includes
+    49 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: module
+  - level: 3
+    value: microcontroller
+  - level: 4
+    value: rp2040
+  - level: 14
+    value: raspberry_pi
+  - level: 15
+    value: sc0918
+pins:
+  pin_1:
+    name: GPIO0
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: GPIO7
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GPIO8
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GPIO9
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: GPIO10
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: GPIO11
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: GPIO12
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: GPIO13
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: GPIO14
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: GPIO1
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: GPIO15
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GPIO16
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: GPIO17
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: GND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: GPIO18
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: GPIO19
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GPIO20
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: GPIO21
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: GND
+    number: '28'
+    type: power_in
+  pin_29:
+    name: GPIO22
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: RUN
+    number: '30'
+    type: input
+  pin_31:
+    name: GPIO26_ADC0
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: GPIO27_ADC1
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: AGND
+    number: '33'
+    type: power_in
+  pin_34:
+    name: GPIO28_ADC2
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: ADC_VREF
+    number: '35'
+    type: passive
+  pin_36:
+    name: 3V3
+    number: '36'
+    type: power_out
+  pin_37:
+    name: 3V3_EN
+    number: '37'
+    type: input
+  pin_38:
+    name: GND
+    number: '38'
+    type: power_in
+  pin_39:
+    name: VSYS
+    number: '39'
+    type: power_in
+  pin_4:
+    name: GPIO2
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: VBUS
+    number: '40'
+    type: passive
+  pin_5:
+    name: GPIO3
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: GPIO4
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: GPIO5
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GPIO6
+    number: '9'
+    type: bidirectional
+  pin_D1:
+    name: SWCLK
+    number: D1
+    type: input
+  pin_D2:
+    name: GND
+    number: D2
+    type: power_in
+  pin_D3:
+    name: SWDIO
+    number: D3
+    type: bidirectional
+  pin_TP1:
+    name: GND
+    number: TP1
+    type: power_in
+  pin_TP2:
+    name: USB_DM
+    number: TP2
+    type: bidirectional
+  pin_TP3:
+    name: USB_DP
+    number: TP3
+    type: bidirectional
+  pin_TP4:
+    name: WL_GPIO1
+    number: TP4
+    type: no_connect
+  pin_TP5:
+    name: WL_GPIO0
+    number: TP5
+    type: output
+  pin_TP6:
+    name: BOOTSEL
+    number: TP6
+    type: passive
+product_url: https://www.digikey.bg/en/products/detail/raspberry-pi/SC0918/16608263
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_microcontroller_rp2040_raspberry_pi_sc0918
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: raspberry_pi
+taxonomy_14_capital: Raspberry Pi
+taxonomy_14_first_letter: r
+taxonomy_14_first_letter_upper: R
+taxonomy_14_length_1: r
+taxonomy_14_length_2: ra
+taxonomy_14_length_3: ras
+taxonomy_14_length_4: rasp
+taxonomy_14_length_5: raspb
+taxonomy_14_upper: RASPBERRY_PI
+taxonomy_14_upper_length_1: R
+taxonomy_14_upper_length_2: RA
+taxonomy_14_upper_length_3: RAS
+taxonomy_14_upper_length_4: RASP
+taxonomy_14_upper_length_5: RASPB
+taxonomy_15: sc0918
+taxonomy_15_capital: Sc0918
+taxonomy_15_first_letter: s
+taxonomy_15_first_letter_upper: S
+taxonomy_15_length_1: s
+taxonomy_15_length_2: sc
+taxonomy_15_length_3: sc0
+taxonomy_15_length_4: sc09
+taxonomy_15_length_5: sc091
+taxonomy_15_upper: SC0918
+taxonomy_15_upper_length_1: S
+taxonomy_15_upper_length_2: SC
+taxonomy_15_upper_length_3: SC0
+taxonomy_15_upper_length_4: SC09
+taxonomy_15_upper_length_5: SC091
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: module
+taxonomy_2_capital: Module
+taxonomy_2_first_letter: m
+taxonomy_2_first_letter_upper: M
+taxonomy_2_length_1: m
+taxonomy_2_length_2: mo
+taxonomy_2_length_3: mod
+taxonomy_2_length_4: modu
+taxonomy_2_length_5: modul
+taxonomy_2_upper: MODULE
+taxonomy_2_upper_length_1: M
+taxonomy_2_upper_length_2: MO
+taxonomy_2_upper_length_3: MOD
+taxonomy_2_upper_length_4: MODU
+taxonomy_2_upper_length_5: MODUL
+taxonomy_3: microcontroller
+taxonomy_3_capital: Microcontroller
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROCONTROLLER
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: rp2040
+taxonomy_4_capital: Rp2040
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rp
+taxonomy_4_length_3: rp2
+taxonomy_4_length_4: rp20
+taxonomy_4_length_5: rp204
+taxonomy_4_upper: RP2040
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RP
+taxonomy_4_upper_length_3: RP2
+taxonomy_4_upper_length_4: RP20
+taxonomy_4_upper_length_5: RP204
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_module_microcontroller_rp2040_raspberry_pi_sc0918/working.yaml

@@ -1,0 +1,622 @@
+bip_39_2_word_array:
+- fabric
+- view
+bip_39_2_word_no_space: fabricview
+bip_39_2_word_space: fabric view
+bip_39_2_word_underscore: fabric_view
+bip_39_3_word_array:
+- fabric
+- view
+- cycle
+bip_39_3_word_no_space: fabricviewcycle
+bip_39_3_word_space: fabric view cycle
+bip_39_3_word_underscore: fabric_view_cycle
+bip_39_4_word_array:
+- fabric
+- view
+- cycle
+- runway
+bip_39_4_word_no_space: fabricviewcyclerunway
+bip_39_4_word_space: fabric view cycle runway
+bip_39_4_word_underscore: fabric_view_cycle_runway
+bip_39_full_array:
+- fabric
+- view
+- cycle
+- runway
+- real
+- tree
+- kind
+- idle
+- discover
+- street
+- add
+- pumpkin
+bip_39_full_no_space: fabricviewcyclerunwayrealtreekindidlediscoverstreetaddpumpkin
+bip_39_full_space: fabric view cycle runway real tree kind idle discover street add
+  pumpkin
+bip_39_full_underscore: fabric_view_cycle_runway_real_tree_kind_idle_discover_street_add_pumpkin
+category: other
+category_name: Other
+datasheet_note: CD-PA1010D V.03 pp. 10–14. Adafruit 4415 photo https://cdn-shop.adafruit.com/970x728/4415-11.jpg
+  in queue/301_600/evidence/527/photo.jpg.
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/084/295/original/CD_PA1010D_Datasheet_v.03.pdf?1573833002
+dimensions_mm:
+  antenna_height: 4.0
+  board_hole_diameter: 3.0
+  height: 6.8
+  hole_offset_toward_top: 0.5
+  length: 10.0
+  pcb_thickness: 0.6
+  width: 10.0
+directory: parts/electronic_module_gnss_cdtop_pa1010d
+distributors: []
+drawing_handoff:
+  assembly: Keep all traces and vias clear of antenna feed, verify ground and sky
+    clearance. Check supply ripple, backup source and wake bias.
+  board_evidence: Adafruit Mini GPS X1 1/2 SDA/SCL, 3 1PPS, 4 TXO, 5 RXI_3V, 6 reset,
+    7 GND, 8 WAKEUP, 9 VBACKUP, 10 3.3V. All ten pads and hole match.
+  dimensions: 10 × 10, 6.8 overall with 0.3 bottom feed projection. Package tolerance
+    ±0.2. Pad layout ±0.1.
+  land_pattern: X1 copper 1.20 × 0.80 at ±4.75 on y −3.85, −2.25, 0.65, 2.25, 3.85.
+    P. 11 shows castellation widths. Ø3 NPTH at (0,−0.5) clears Ø1.2 feed.
+  marking: Adafruit 4415 image rotated 180 degrees gives PA1010D below feed and black
+    dot by SDA as on p. 12. Omit logo and serial.
+  model_reference: Stack per p. 10 with offset per p. 11. Castellations, feed fillet,
+    ink and ceramic finishes illustrative.
+  orientation: Top view pin 1 SDA upper left. Offset feed 4.5 from top. Board X1 rotated
+    180 degrees.
+  package_reference: CDTop PA1010D as listed by manufacturer and printed on module.
+    CD- prefix on data sheet. Exclude complete breakout.
+electrical:
+  backup: 2.0–4.3 V
+  interface: UART, I2C slave, 2.8 V CMOS 1PPS
+  receiver: MT3333 GPS, GLONASS, Galileo
+  supply: 3.0–4.3 V, typical 3.3 V, ripple below 50 mVpp
+id: electronic_module_gnss_cdtop_pa1010d
+id_no_class: electronic_module_gnss_cdtop_pa1010d
+id_no_size: electronic_module_gnss_cdtop_pa1010d
+id_no_type: electronic_module_gnss_cdtop_pa1010d
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_gnss_cdtop_pa1010d
+  symbol: OOMP_Custom:electronic_module_gnss_cdtop_pa1010d
+lcsc_search: PA1010D
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_cdtop_pa1010d
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_cdtop_pa1010d
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_cdtop_pa1010d
+manufacturer: CDTop Technology
+manufacturers:
+- manufacturer: CDTop Technology
+  part_number: PA1010D
+md5: 517e7cdb5ebb2fcfdea3853efadc0cd6
+md5_10: 517e7cdb5e
+md5_10_upper: 517E7CDB5E
+md5_5: 517e7
+md5_5_upper: 517E7
+md5_6: 517e7c
+md5_6_alpha: 36gzga
+md5_6_alpha_legacy: 36gzg
+md5_6_alpha_upper: 36GZGA
+md5_6_upper: 517E7C
+name: Electronic Module Gnss Cdtop Pa1010D
+name_no_class: Electronic Module Gnss Cdtop Pa1010D
+name_no_size: Electronic Module Gnss Cdtop Pa1010D
+name_no_type: Electronic Module Gnss Cdtop Pa1010D
+name_proper: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_readable: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_readable_override: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_short: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_space: electronic module gnss cdtop pa1010d
+name_upper: ELECTRONIC MODULE GNSS CDTOP PA1010D
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_module_gnss_cdtop_pa1010d
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      datasheet_note: CD-PA1010D V.03 pp. 10–14. Adafruit 4415 photo https://cdn-shop.adafruit.com/970x728/4415-11.jpg
+        in queue/301_600/evidence/527/photo.jpg.
+      datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/084/295/original/CD_PA1010D_Datasheet_v.03.pdf?1573833002
+      dimensions_mm:
+        antenna_height: 4.0
+        board_hole_diameter: 3.0
+        height: 6.8
+        hole_offset_toward_top: 0.5
+        length: 10.0
+        pcb_thickness: 0.6
+        width: 10.0
+      directory: parts\electronic_module_gnss_cdtop_pa1010d
+      distributors: []
+      drawing_handoff:
+        assembly: Keep all traces and vias clear of antenna feed, verify ground and
+          sky clearance. Check supply ripple, backup source and wake bias.
+        board_evidence: Adafruit Mini GPS X1 1/2 SDA/SCL, 3 1PPS, 4 TXO, 5 RXI_3V,
+          6 reset, 7 GND, 8 WAKEUP, 9 VBACKUP, 10 3.3V. All ten pads and hole match.
+        dimensions: 10 × 10, 6.8 overall with 0.3 bottom feed projection. Package
+          tolerance ±0.2. Pad layout ±0.1.
+        land_pattern: X1 copper 1.20 × 0.80 at ±4.75 on y −3.85, −2.25, 0.65, 2.25,
+          3.85. P. 11 shows castellation widths. Ø3 NPTH at (0,−0.5) clears Ø1.2 feed.
+        marking: Adafruit 4415 image rotated 180 degrees gives PA1010D below feed
+          and black dot by SDA as on p. 12. Omit logo and serial.
+        model_reference: Stack per p. 10 with offset per p. 11. Castellations, feed
+          fillet, ink and ceramic finishes illustrative.
+        orientation: Top view pin 1 SDA upper left. Offset feed 4.5 from top. Board
+          X1 rotated 180 degrees.
+        package_reference: CDTop PA1010D as listed by manufacturer and printed on
+          module. CD- prefix on data sheet. Exclude complete breakout.
+      electrical:
+        backup: 2.0–4.3 V
+        interface: UART, I2C slave, 2.8 V CMOS 1PPS
+        receiver: MT3333 GPS, GLONASS, Galileo
+        supply: 3.0–4.3 V, typical 3.3 V, ripple below 50 mVpp
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_module_gnss_cdtop_pa1010d
+        symbol: OOMP_Custom:electronic_module_gnss_cdtop_pa1010d
+      lcsc_search: PA1010D
+      manufacturer: CDTop Technology
+      manufacturers:
+      - manufacturer: CDTop Technology
+        part_number: PA1010D
+      name: electronic_module_gnss_cdtop_pa1010d
+      name_proper: CDTop PA1010D GNSS receiver with integrated patch antenna
+      name_readable: CDTop PA1010D GNSS receiver with integrated patch antenna
+      name_readable_override: CDTop PA1010D GNSS receiver with integrated patch antenna
+      name_short: CDTop PA1010D GNSS receiver with integrated patch antenna
+      name_space: electronic module gnss cdtop pa1010d
+      name_upper: ELECTRONIC MODULE GNSS CDTOP PA1010D
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_module_gnss_cdtop_pa1010d
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: PA1010D
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: PA1010D
+        main_image: {}
+        navigation_link: ../../navigation/electronic/module/gnss/cdtop/README.md
+        oomp_id: electronic_module_gnss_cdtop_pa1010d
+        pins:
+        - name: I2C_SDA
+          number: '1'
+          type: bidirectional
+        - name: I2C_SCL
+          number: '2'
+          type: input
+        - name: 1PPS
+          number: '3'
+          type: output
+        - name: TX
+          number: '4'
+          type: output
+        - name: RX
+          number: '5'
+          type: input
+        - name: ~{RESET}
+          number: '6'
+          type: input
+        - name: GND
+          number: '7'
+          type: power_in
+        - name: WAKE-UP
+          number: '8'
+          type: input
+        - name: VBACKUP
+          number: '9'
+          type: power_in
+        - name: VCC
+          number: '10'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_module_gnss_cdtop_pa1010d
+        - title: Type
+          value: Module
+        - title: Package / style
+          value: gnss
+        - title: Length × width
+          value: 10.0 × 10.0 mm
+        - title: Documented pins
+          value: 10
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_cdtop_pa1010d
+        summary: CDTop PA1010D GNSS receiver with integrated patch antenna is an OOMP
+          electronic module definition. It uses the gnss package or form factor. Its
+          listed length and width are 10.0 × 10.0 mm. The definition includes 10 documented
+          pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: module
+        - level: 3
+          value: gnss
+        - level: 14
+          value: cdtop
+        - level: 15
+          value: pa1010d
+      pins:
+        pin_1:
+          name: I2C_SDA
+          number: '1'
+          type: bidirectional
+        pin_10:
+          name: VCC
+          number: '10'
+          type: power_in
+        pin_2:
+          name: I2C_SCL
+          number: '2'
+          type: input
+        pin_3:
+          name: 1PPS
+          number: '3'
+          type: output
+        pin_4:
+          name: TX
+          number: '4'
+          type: output
+        pin_5:
+          name: RX
+          number: '5'
+          type: input
+        pin_6:
+          name: ~{RESET}
+          number: '6'
+          type: input
+        pin_7:
+          name: GND
+          number: '7'
+          type: power_in
+        pin_8:
+          name: WAKE-UP
+          number: '8'
+          type: input
+        pin_9:
+          name: VBACKUP
+          number: '9'
+          type: power_in
+      product_url: https://www.cdtop-tech.com/products/pa1010d
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_gnss_cdtop_pa1010d
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: cdtop
+      taxonomy_15: pa1010d
+      taxonomy_2: module
+      taxonomy_3: gnss
+      taxonomy_4: ''
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_module_gnss_cdtop_pa1010d/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_module_gnss_cdtop_pa1010d
+part_number_manufacturer: PA1010D
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: PA1010D
+  main_image: {}
+  navigation_link: ../../navigation/electronic/module/gnss/cdtop/README.md
+  oomp_id: electronic_module_gnss_cdtop_pa1010d
+  pins:
+  - name: I2C_SDA
+    number: '1'
+    type: bidirectional
+  - name: I2C_SCL
+    number: '2'
+    type: input
+  - name: 1PPS
+    number: '3'
+    type: output
+  - name: TX
+    number: '4'
+    type: output
+  - name: RX
+    number: '5'
+    type: input
+  - name: ~{RESET}
+    number: '6'
+    type: input
+  - name: GND
+    number: '7'
+    type: power_in
+  - name: WAKE-UP
+    number: '8'
+    type: input
+  - name: VBACKUP
+    number: '9'
+    type: power_in
+  - name: VCC
+    number: '10'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_module_gnss_cdtop_pa1010d
+  - title: Type
+    value: Module
+  - title: Package / style
+    value: gnss
+  - title: Length × width
+    value: 10.0 × 10.0 mm
+  - title: Documented pins
+    value: 10
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_cdtop_pa1010d
+  summary: CDTop PA1010D GNSS receiver with integrated patch antenna is an OOMP electronic
+    module definition. It uses the gnss package or form factor. Its listed length
+    and width are 10.0 × 10.0 mm. The definition includes 10 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: module
+  - level: 3
+    value: gnss
+  - level: 14
+    value: cdtop
+  - level: 15
+    value: pa1010d
+pins:
+  pin_1:
+    name: I2C_SDA
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_2:
+    name: I2C_SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: 1PPS
+    number: '3'
+    type: output
+  pin_4:
+    name: TX
+    number: '4'
+    type: output
+  pin_5:
+    name: RX
+    number: '5'
+    type: input
+  pin_6:
+    name: ~{RESET}
+    number: '6'
+    type: input
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: WAKE-UP
+    number: '8'
+    type: input
+  pin_9:
+    name: VBACKUP
+    number: '9'
+    type: power_in
+product_url: https://www.cdtop-tech.com/products/pa1010d
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_gnss_cdtop_pa1010d
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: cdtop
+taxonomy_14_capital: Cdtop
+taxonomy_14_first_letter: c
+taxonomy_14_first_letter_upper: C
+taxonomy_14_length_1: c
+taxonomy_14_length_2: cd
+taxonomy_14_length_3: cdt
+taxonomy_14_length_4: cdto
+taxonomy_14_length_5: cdtop
+taxonomy_14_upper: CDTOP
+taxonomy_14_upper_length_1: C
+taxonomy_14_upper_length_2: CD
+taxonomy_14_upper_length_3: CDT
+taxonomy_14_upper_length_4: CDTO
+taxonomy_14_upper_length_5: CDTOP
+taxonomy_15: pa1010d
+taxonomy_15_capital: Pa1010D
+taxonomy_15_first_letter: p
+taxonomy_15_first_letter_upper: P
+taxonomy_15_length_1: p
+taxonomy_15_length_2: pa
+taxonomy_15_length_3: pa1
+taxonomy_15_length_4: pa10
+taxonomy_15_length_5: pa101
+taxonomy_15_upper: PA1010D
+taxonomy_15_upper_length_1: P
+taxonomy_15_upper_length_2: PA
+taxonomy_15_upper_length_3: PA1
+taxonomy_15_upper_length_4: PA10
+taxonomy_15_upper_length_5: PA101
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: module
+taxonomy_2_capital: Module
+taxonomy_2_first_letter: m
+taxonomy_2_first_letter_upper: M
+taxonomy_2_length_1: m
+taxonomy_2_length_2: mo
+taxonomy_2_length_3: mod
+taxonomy_2_length_4: modu
+taxonomy_2_length_5: modul
+taxonomy_2_upper: MODULE
+taxonomy_2_upper_length_1: M
+taxonomy_2_upper_length_2: MO
+taxonomy_2_upper_length_3: MOD
+taxonomy_2_upper_length_4: MODU
+taxonomy_2_upper_length_5: MODUL
+taxonomy_3: gnss
+taxonomy_3_capital: Gnss
+taxonomy_3_first_letter: g
+taxonomy_3_first_letter_upper: G
+taxonomy_3_length_1: g
+taxonomy_3_length_2: gn
+taxonomy_3_length_3: gns
+taxonomy_3_length_4: gnss
+taxonomy_3_length_5: gnss
+taxonomy_3_upper: GNSS
+taxonomy_3_upper_length_1: G
+taxonomy_3_upper_length_2: GN
+taxonomy_3_upper_length_3: GNS
+taxonomy_3_upper_length_4: GNSS
+taxonomy_3_upper_length_5: GNSS
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_cdtop_pa1010d/working.yaml

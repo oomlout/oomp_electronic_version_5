@@ -1,0 +1,81 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: Panasonic FR-A specification pp. 1,3 shared with 790. Exact 6.3 V,
+  1000 µF straight lead row. Do not use suffix B for this pitch.
+datasheet_url: https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf
+dimensions_mm:
+  diameter: 8
+  height: 11.5
+  lead_diameter: 0.6
+  lead_pitch: 3.5
+  length: 8
+  width: 8
+distributors: []
+drawing_handoff:
+  assembly: Hold for 13 mm height, vent clearance, surge and ripple. Verify 5 V servo
+    peaks and regeneration stay under 6.3 V.
+  board_evidence: Rank 950 Adafruit PWM Servo Shield C2 1000uF+ 6.3V E3,5-10. + left
+    to 5.0V, − right to GND. Smaller can deliberately preserves lead spacing.
+  dimensions: Ø8 ±0.5, length 11.5 ±1.5, leads Ø0.60 ±0.05 at 3.5 ±0.5. Long positive
+    lead 14 min before trimming.
+  land_pattern: KiCad Ø0.80 drills vs board Ø0.8128 and 1.6002 pads at 3.556 pitch.
+    Confirm finished hole allowance.
+  marking: Panasonic family thumbnail shows a dark sleeve but exact lettering is unreadable.
+    Application of nominal 1000 µF and 6.3V from p.3 is illustrative. Negative stripe
+    per p.1 polarity. No lot.
+  model_reference: Reviewed KiCad D8 P3.5 STEP, sleeve extended by 3.5 with 2 mm clipped
+    leads. Vent, stripe and sleeve finish approximate.
+  orientation: Pin 1 positive on left. Stripe over pin 2 negative right.
+  package_reference: Panasonic FR-A p.3 straight leads. 8 mm case inside nominal 10
+    mm envelope. Supplier selection, original unspecified.
+electrical:
+  capacitance: 1000 µF ±20% at 120 Hz and 20 °C
+  endurance: 6000 hours at 105 °C
+  impedance: 0.056 Ω maximum at 100 kHz and 20 °C. ESR not separately specified.
+  ripple_current: 950 mA RMS at 100 kHz and 105 °C
+  temperature: −40 to +105 °C
+  voltage: 6.3 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
+  symbol: Device:C_Polarized
+lcsc_search: 1000uF
+manufacturer: Panasonic
+manufacturers:
+- manufacturer: Panasonic
+  part_number: EEUFR0J102
+name_proper: Panasonic EEUFR0J102 1000 µF 6.3 V FR-A radial aluminum electrolytic
+  capacitor
+name_readable: Panasonic EEUFR0J102 1000 µF 6.3 V FR-A radial aluminum electrolytic
+  capacitor
+name_readable_override: Panasonic EEUFR0J102 1000 µF 6.3 V FR-A radial aluminum electrolytic
+  capacitor
+name_short: Panasonic EEUFR0J102 1000 µF 6.3 V FR-A radial aluminum electrolytic capacitor
+part_number_manufacturer: EEUFR0J102
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/eeufr0j102
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: panasonic
+taxonomy_15: eeufr0j102
+taxonomy_2: capacitor
+taxonomy_3: 8_mm_diameter
+taxonomy_4: 11_5_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 1000_micro_farad
+taxonomy_7: 6_3_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_8_mm_diameter_11_5_mm_tall_electrolytic_1000_micro_farad_6_3_volt_panasonic_eeufr0j102/working.yaml

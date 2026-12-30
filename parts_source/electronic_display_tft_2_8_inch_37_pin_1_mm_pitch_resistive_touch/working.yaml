@@ -1,0 +1,58 @@
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 1
+  contact_span: 36
+  estimated_length: 69
+  estimated_thickness: 3.2
+  estimated_width: 50
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm controller version, tail and connector. Exclude
+    50-way MI0283QT-11.
+  board_evidence: Original Adafruit 2.8 TFT Breakout CN1 and Shield CN2 use a 37-way
+    1.00 mm interface. Pins 12–15 X+/Y+/X−/Y−, 16 common anode, 17–20 four cathodes,
+    23–30 eight data lines. Saved Adafruit 335 listing identifies a breakout with
+    ILI9325 or ILI9328 controller, no panel order or flex drawing. Verify original
+    37-way panel, contact side and tail dimensions. Exclude 50-pin 0.50 mm MI0283QT-11
+    at rank 700. Do not assign socket lands to glass.
+  dimensions: Contact span from board. Envelope estimated around a 2.8 inch 4:3 panel.
+    Socket mounting holes belong to the board.
+  land_pattern: See ranked_intake --batch 601_1100 713 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 713. Approximate illustration
+    only.
+  orientation: Board 12 to 15 touch, 16 common anode, 17 to 20 LED cathodes. Verify
+    flex face.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 713, CN1, CN2. See
+    queue/601_1100/research.json and queue/board_references.md.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tft 2 8 inch 37 pin 1 mm pitch resistive touch display
+manufacturers: []
+name_proper: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_readable: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_readable_override: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_short: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Confirm controller version, tail and connector. Exclude 50-way MI0283QT-11.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 2_8_inch
+taxonomy_5: 37_pin
+taxonomy_6: 1_mm_pitch
+taxonomy_7: resistive_touch
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch/working.yaml

@@ -1,0 +1,79 @@
+category: other
+category_name: Other
+datasheet_note: Pulse Finland W3062A preliminary v1.02 pp. 1-3. Terminal drawing p.
+  2. SparkFun GNSS Chip Antenna Evaluation Board Y6 supplies PWB land sizes.
+datasheet_url: https://www.mouser.com/datasheet/2/447/W3062A_PCDS-2903233.pdf
+dimensions_mm:
+  contact_length: 1.0
+  contact_width: 1.36
+  ground_clearance_depth: 5.25
+  ground_clearance_width: 7.8
+  height: 1.6
+  length: 7.0
+  width: 1.56
+distributors: []
+drawing_handoff:
+  assembly: Check ground clearance, feed line and matching network on final PCB. Test
+    board 80 x 37 with 2.2 pF shunt per p. 3. Retune for final enclosure. Verify stencil
+    and copper before fabrication.
+  board_evidence: Y6 ANT-14305. FEED6 right, GND left, 6 mm centres. EAGLE layer 41
+    restrictions extend to ±2.6 (5.20) vs specified 5.25. Review all layers.
+  dimensions: 7 ±0.10 x 1.56 ±0.05 x 1.60 ±0.10. P. 2 silver contacts 1.0 ±0.2 x 1.36
+    ±0.1.
+  land_pattern: No manufacturer land drawing in this issue. SparkFun Y6 lands 1.25
+    x 1.61 on 6.00 centres match nominal terminal centres. Manually preserve 7.80
+    x 5.25 clearance except RF connections.
+  marking: P. 1 illustration shows stepped top metallization without lettering. No
+    fixed legend evidenced.
+  model_reference: Ceramic and silver end wraps per pp. 1–2. Top electrode gap, plating
+    thickness, colour and radii approximate. Unsuitable for EM simulation.
+  orientation: Board top, local pad 1 feed on right. Pad 2 grounded on left. No component
+    polarity.
+  package_reference: Two symmetric ends. Either terminal can be feed or ground. 86
+    mg.
+electrical:
+  band: GPS L1, 1575.42 ±10 MHz
+  finish: Silver metallization
+  impedance: 50 ohm feed
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a
+  symbol: OOMP_Custom:electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a
+lcsc_search: W3062A
+manufacturer: Pulse Electronics
+manufacturers:
+- manufacturer: Pulse Electronics
+  part_number: W3062A
+name_proper: Pulse W3062A GPS L1 ceramic chip antenna, 7 x 1.56 mm
+name_readable: Pulse W3062A GPS L1 ceramic chip antenna, 7 x 1.56 mm
+name_readable_override: Pulse W3062A GPS L1 ceramic chip antenna, 7 x 1.56 mm
+name_short: Pulse W3062A GPS L1 ceramic chip antenna, 7 x 1.56 mm
+part_number_manufacturer: W3062A
+pins:
+  pin_1:
+    name: FEED
+    number: '1'
+    type: passive
+  pin_2:
+    name: GND
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/pulse-electronics/W3062A/2638117
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: pulse_electronics
+taxonomy_15: w3062a
+taxonomy_2: antenna
+taxonomy_3: chip
+taxonomy_4: 7_mm_x_1_56_mm
+taxonomy_5: 1_575_ghz
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a/working.yaml

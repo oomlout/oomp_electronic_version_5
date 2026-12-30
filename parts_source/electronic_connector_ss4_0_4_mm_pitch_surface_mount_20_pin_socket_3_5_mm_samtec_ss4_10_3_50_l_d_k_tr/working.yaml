@@ -1,0 +1,165 @@
+category: connector
+category_name: Connector
+datasheet_note: Samtec revision S sheets 1–3. Lead style 3.50 and K film, no latch
+  or alignment pins. See footprint rev K, SX4 mated views rev B and SS4/ST4 spec H
+  in queue/601_1100/evidence/792.
+datasheet_url: https://suddendocs.samtec.com/prints/ss4-xx-x.xx-x-d-x-xx-xr-mkt.pdf
+dimensions_mm:
+  body_width: 4.35
+  contact_pitch: 0.4
+  contact_span: 3.6
+  height: 4.0
+  land_row_spacing: 4.67
+  lead_width: 0.15
+  length: 7.54
+  placement_disc_diameter: 3.5
+  positions_per_row: 10
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Socket only. Remove K film before mating. A 6 mm stack requires ST4 2.50
+    per SX4 table 1. Verify fitted modem header, wipe, mounting hardware and transmit
+    peak current before assembly.
+  board_evidence: SparkFun Artemis Global Tracker J1 CONN-14689 EAGLE describes this
+    exact socket under IRIDIUM_9603N. Pins 1/2 EXT_PWR, 3/4 GND, 5 enable, 6/7 UART,
+    12 ring, 19 availability. Standoffs J8 and J9 are M2 × 6 mm, 25 mm apart, 25.6
+    mm behind J1.
+  dimensions: Reference envelope 7.54 × 5 × 4.00, central body 5.46 × 4.35. Contact
+    span 3.60, pitch 0.40. Height to contact feature 3.35 ±0.08. Film Ø3.50.
+  land_pattern: Samtec footprint sheet 1, 20 pads 0.23 × 0.93, outer span 5.60. Official
+    KiCad pin 1 at −1.80,+2.335. No PA holes. Source board uses 0.23 × 1.20 at ±2.435,
+    same pitch and numbering rotated 180°.
+  marking: No text shown on Samtec K film illustration. Show plain amber film before
+    removal.
+  model_reference: Drawing approximation in KiCad orientation. Use black moulding
+    per material callout, simplify spring curves, reliefs and key. No mating header,
+    module or mounting hardware included.
+  orientation: Pin 1 upper right in Samtec top view with projecting key on right.
+    Rotate 180° to KiCad, odd row below, 1 lower left and 2 upper left.
+  package_reference: Samtec SS4-XX-X.XX-X-D-X-XX-XR, table 1 row 10, fig. 2 for 3.50
+    lead style and fig. 4 for K pad.
+electrical:
+  housing: Black LCP UL94 V-0 per print. Listing illustration appears grey.
+  mating: ST4 styles 1.00, 1.50 and 2.50 give nominal stacks 4.5, 5 and 6 mm respectively.
+  plating: 10 µin selective gold over contact area, matte tin on tails. Phosphor bronze
+    contacts.
+  ratings: Listing max 1.6 A, 155 VAC or 219 VDC. Rev H p.2 specifies 1.4 A with one
+    contact powered per row at 4 mm stack, −55 to +125 °C. Confirm derating for actual
+    stack, simultaneous loading and temperature.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Connector_Samtec:Samtec_SS4-10-3.50-x-D-K-xR_2x10_P0.4mm_Socket
+  symbol: Connector_Generic:Conn_02x10_Odd_Even
+lcsc_search: SS4-10-3.50-L-D-K-TR
+manufacturer: Samtec
+manufacturers:
+- manufacturer: Samtec
+  part_number: SS4-10-3.50-L-D-K-TR
+name_proper: Samtec SS4-10-3.50-L-D-K-TR 20-contact 0.4 mm vertical SMT socket, 3.50
+  lead style
+name_readable: Samtec SS4-10-3.50-L-D-K-TR 20-contact 0.4 mm vertical SMT socket,
+  3.50 lead style
+name_readable_override: Samtec SS4-10-3.50-L-D-K-TR 20-contact 0.4 mm vertical SMT
+  socket, 3.50 lead style
+name_short: Samtec SS4-10-3.50-L-D-K-TR 20-contact 0.4 mm vertical SMT socket, 3.50
+  lead style
+part_number_manufacturer: SS4-10-3.50-L-D-K-TR
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_10:
+    name: '10'
+    number: '10'
+    type: passive
+  pin_11:
+    name: '11'
+    number: '11'
+    type: passive
+  pin_12:
+    name: '12'
+    number: '12'
+    type: passive
+  pin_13:
+    name: '13'
+    number: '13'
+    type: passive
+  pin_14:
+    name: '14'
+    number: '14'
+    type: passive
+  pin_15:
+    name: '15'
+    number: '15'
+    type: passive
+  pin_16:
+    name: '16'
+    number: '16'
+    type: passive
+  pin_17:
+    name: '17'
+    number: '17'
+    type: passive
+  pin_18:
+    name: '18'
+    number: '18'
+    type: passive
+  pin_19:
+    name: '19'
+    number: '19'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+  pin_20:
+    name: '20'
+    number: '20'
+    type: passive
+  pin_3:
+    name: '3'
+    number: '3'
+    type: passive
+  pin_4:
+    name: '4'
+    number: '4'
+    type: passive
+  pin_5:
+    name: '5'
+    number: '5'
+    type: passive
+  pin_6:
+    name: '6'
+    number: '6'
+    type: passive
+  pin_7:
+    name: '7'
+    number: '7'
+    type: passive
+  pin_8:
+    name: '8'
+    number: '8'
+    type: passive
+  pin_9:
+    name: '9'
+    number: '9'
+    type: passive
+product_url: https://www.samtec.com/products/ss4-10-3.50-l-d-k-tr
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: samtec
+taxonomy_15: ss4_10_3_50_l_d_k_tr
+taxonomy_2: connector
+taxonomy_3: ss4
+taxonomy_4: 0_4_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: 20_pin
+taxonomy_7: socket
+taxonomy_8: 3_5_mm
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_ss4_0_4_mm_pitch_surface_mount_20_pin_socket_3_5_mm_samtec_ss4_10_3_50_l_d_k_tr/working.yaml

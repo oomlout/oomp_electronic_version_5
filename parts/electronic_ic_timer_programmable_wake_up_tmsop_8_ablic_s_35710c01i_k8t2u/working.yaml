@@ -1,0 +1,645 @@
+bip_39_2_word_array:
+- myself
+- system
+bip_39_2_word_no_space: myselfsystem
+bip_39_2_word_space: myself system
+bip_39_2_word_underscore: myself_system
+bip_39_3_word_array:
+- myself
+- system
+- prepare
+bip_39_3_word_no_space: myselfsystemprepare
+bip_39_3_word_space: myself system prepare
+bip_39_3_word_underscore: myself_system_prepare
+bip_39_4_word_array:
+- myself
+- system
+- prepare
+- next
+bip_39_4_word_no_space: myselfsystempreparenext
+bip_39_4_word_space: myself system prepare next
+bip_39_4_word_underscore: myself_system_prepare_next
+bip_39_full_array:
+- myself
+- system
+- prepare
+- next
+- word
+- patrol
+- network
+- bracket
+- small
+- twice
+- top
+- unaware
+bip_39_full_no_space: myselfsystempreparenextwordpatrolnetworkbracketsmalltwicetopunaware
+bip_39_full_space: myself system prepare next word patrol network bracket small twice
+  top unaware
+bip_39_full_underscore: myself_system_prepare_next_word_patrol_network_bracket_small_twice_top_unaware
+category: ic
+category_name: IC
+datasheet_note: ABLIC S-35710 Series Rev. 1.1_00 pp. 1, 3-6, 24, 29. Adafruit https://www.adafruit.com/product/5959
+  specifies open-drain output. See queue/301_600/evidence/485/reference.jpg and photo.jpg.
+datasheet_url: https://www.ablic.com/en/doc/datasheet/wakeup_timer/S35710_I_E.pdf
+dimensions_mm:
+  body_width: 2.8
+  height: 0.8
+  lead_pitch: 0.65
+  length: 4.0
+  width: 2.95
+directory: parts/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+distributors: []
+drawing_handoff:
+  assembly: C version only. Check crystal CL 6 pF, reset and interrupt pull-ups, and
+    inversion switch wiring. Do not substitute B with CMOS output or integrated crystal
+    M.
+  board_evidence: Adafruit 5959 IC1. Y1 across 2 and 3. /RST external pull-up through
+    R3, INT to R4 and SW1. Adafruit states open-drain, selects C despite generic source
+    name. Confirm Y1 load capacitance.
+  dimensions: P. 29 FM008-A-P-SD. 2.90 ±0.2 by 2.8 ±0.2 body, span 4.0 ±0.2, height
+    0.8 maximum. Scene length along pin row 2.95 within tolerance.
+  land_pattern: Lead width 0.2 ±0.1 and pitch 0.65. KiCad 1.6 x 0.3 centres 3.4. Existing
+    MSOP8 1.3 x 0.4 centres 4.4. Check heel overlap and solder process on both patterns.
+  marking: No readable fixed legend on 5959-04 or -01. Drawing shows no marking key.
+    Omit lettering pending evidence. Index is indicative.
+  model_reference: KiCad SSOP-8 2.95 x 2.8 at 4 mm lead span, scaled vertically to
+    TMSOP height. Approximate mould and lead profiles.
+  orientation: Rotate p. 29 top clockwise, RST upper left, then XOUT and XIN.
+  package_reference: K8T2 TMSOP-8, type C with open-drain interrupt and no reset pull-up.
+electrical:
+  clock: External 32.768 kHz quartz, CL 6 pF
+  current: 0.2 uA typical at 3 V and 25 C
+  finish: Sn 100%, lead and halogen free
+  supply: 1.8 to 5.5 V
+  temperature: -40 to +85 C
+  timer: 24-bit, 1 second steps
+id: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+id_no_class: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+id_no_size: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+id_no_type: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SSOP-8_2.95x2.8mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+lcsc_search: S-35710C01I-K8T2U
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+manufacturer: ABLIC
+manufacturers:
+- manufacturer: ABLIC
+  part_number: S-35710C01I-K8T2U
+md5: 925b9aa7caafd7426530d6cc7d6b93f6
+md5_10: 925b9aa7ca
+md5_10_upper: 925B9AA7CA
+md5_5: 925b9
+md5_5_upper: 925B9
+md5_6: 925b9a
+md5_6_alpha: 5pl0a
+md5_6_alpha_legacy: 5pl0a
+md5_6_alpha_upper: 5PL0A
+md5_6_upper: 925B9A
+name: Electronic Ic Timer Programmable Wake Up Tmsop 8 Ablic S 35710C01I K8T2U
+name_no_class: Electronic Ic Timer Programmable Wake Up Tmsop 8 Ablic S 35710C01I
+  K8T2U
+name_no_size: Electronic Ic Timer Programmable Wake Up Tmsop 8 Ablic S 35710C01I K8T2U
+name_no_type: Electronic Ic Timer Programmable Wake Up Tmsop 8 Ablic S 35710C01I K8T2U
+name_proper: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain interrupt,
+  TMSOP-8
+name_readable: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain
+  interrupt, TMSOP-8
+name_readable_override: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain
+  interrupt, TMSOP-8
+name_short: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain interrupt,
+  TMSOP-8
+name_space: electronic ic timer programmable wake up tmsop 8 ablic s 35710c01i k8t2u
+name_upper: ELECTRONIC IC TIMER PROGRAMMABLE WAKE UP TMSOP 8 ABLIC S 35710C01I K8T2U
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: ABLIC S-35710 Series Rev. 1.1_00 pp. 1, 3-6, 24, 29. Adafruit
+        https://www.adafruit.com/product/5959 specifies open-drain output. See queue/301_600/evidence/485/reference.jpg
+        and photo.jpg.
+      datasheet_url: https://www.ablic.com/en/doc/datasheet/wakeup_timer/S35710_I_E.pdf
+      dimensions_mm:
+        body_width: 2.8
+        height: 0.8
+        lead_pitch: 0.65
+        length: 4.0
+        width: 2.95
+      directory: parts\electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+      distributors: []
+      drawing_handoff:
+        assembly: C version only. Check crystal CL 6 pF, reset and interrupt pull-ups,
+          and inversion switch wiring. Do not substitute B with CMOS output or integrated
+          crystal M.
+        board_evidence: Adafruit 5959 IC1. Y1 across 2 and 3. /RST external pull-up
+          through R3, INT to R4 and SW1. Adafruit states open-drain, selects C despite
+          generic source name. Confirm Y1 load capacitance.
+        dimensions: P. 29 FM008-A-P-SD. 2.90 ±0.2 by 2.8 ±0.2 body, span 4.0 ±0.2,
+          height 0.8 maximum. Scene length along pin row 2.95 within tolerance.
+        land_pattern: Lead width 0.2 ±0.1 and pitch 0.65. KiCad 1.6 x 0.3 centres
+          3.4. Existing MSOP8 1.3 x 0.4 centres 4.4. Check heel overlap and solder
+          process on both patterns.
+        marking: No readable fixed legend on 5959-04 or -01. Drawing shows no marking
+          key. Omit lettering pending evidence. Index is indicative.
+        model_reference: KiCad SSOP-8 2.95 x 2.8 at 4 mm lead span, scaled vertically
+          to TMSOP height. Approximate mould and lead profiles.
+        orientation: Rotate p. 29 top clockwise, RST upper left, then XOUT and XIN.
+        package_reference: K8T2 TMSOP-8, type C with open-drain interrupt and no reset
+          pull-up.
+      electrical:
+        clock: External 32.768 kHz quartz, CL 6 pF
+        current: 0.2 uA typical at 3 V and 25 C
+        finish: Sn 100%, lead and halogen free
+        supply: 1.8 to 5.5 V
+        temperature: -40 to +85 C
+        timer: 24-bit, 1 second steps
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SO:SSOP-8_2.95x2.8mm_P0.65mm
+        symbol: OOMP_Custom:electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+      lcsc_search: S-35710C01I-K8T2U
+      manufacturer: ABLIC
+      manufacturers:
+      - manufacturer: ABLIC
+        part_number: S-35710C01I-K8T2U
+      name: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+      name_proper: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain
+        interrupt, TMSOP-8
+      name_readable: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain
+        interrupt, TMSOP-8
+      name_readable_override: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer,
+        open-drain interrupt, TMSOP-8
+      name_short: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain
+        interrupt, TMSOP-8
+      name_space: electronic ic timer programmable wake up tmsop 8 ablic s 35710c01i
+        k8t2u
+      name_upper: ELECTRONIC IC TIMER PROGRAMMABLE WAKE UP TMSOP 8 ABLIC S 35710C01I
+        K8T2U
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: S-35710C01I-K8T2U
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: S-35710C01I-K8T2U
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/timer/programmable_wake_up/tmsop_8/ablic/README.md
+        oomp_id: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+        pins:
+        - name: ~{RST}
+          number: '1'
+          type: input
+        - name: XOUT
+          number: '2'
+          type: output
+        - name: XIN
+          number: '3'
+          type: input
+        - name: VSS
+          number: '4'
+          type: power_in
+        - name: INT
+          number: '5'
+          type: open_collector
+        - name: SDA
+          number: '6'
+          type: bidirectional
+        - name: SCL
+          number: '7'
+          type: input
+        - name: VDD
+          number: '8'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: tmsop 8
+        - title: Length × width
+          value: 4.0 × 2.95 mm
+        - title: Documented pins
+          value: 8
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+        summary: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain
+          interrupt, TMSOP-8 is an OOMP electronic ic definition. It uses the tmsop
+          8 package or form factor. Its listed length and width are 4.0 × 2.95 mm.
+          The definition includes 8 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: timer
+        - level: 4
+          value: programmable_wake_up
+        - level: 5
+          value: tmsop_8
+        - level: 14
+          value: ablic
+        - level: 15
+          value: s_35710c01i_k8t2u
+      pins:
+        pin_1:
+          name: ~{RST}
+          number: '1'
+          type: input
+        pin_2:
+          name: XOUT
+          number: '2'
+          type: output
+        pin_3:
+          name: XIN
+          number: '3'
+          type: input
+        pin_4:
+          name: VSS
+          number: '4'
+          type: power_in
+        pin_5:
+          name: INT
+          number: '5'
+          type: open_collector
+        pin_6:
+          name: SDA
+          number: '6'
+          type: bidirectional
+        pin_7:
+          name: SCL
+          number: '7'
+          type: input
+        pin_8:
+          name: VDD
+          number: '8'
+          type: power_in
+      product_url: https://www.ablic.com/en/semicon/datasheets/rtc/wakeup-timer/s-35710-i/
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ablic
+      taxonomy_15: s_35710c01i_k8t2u
+      taxonomy_2: ic
+      taxonomy_3: timer
+      taxonomy_4: programmable_wake_up
+      taxonomy_5: tmsop_8
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+part_number_manufacturer: S-35710C01I-K8T2U
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: S-35710C01I-K8T2U
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/timer/programmable_wake_up/tmsop_8/ablic/README.md
+  oomp_id: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+  pins:
+  - name: ~{RST}
+    number: '1'
+    type: input
+  - name: XOUT
+    number: '2'
+    type: output
+  - name: XIN
+    number: '3'
+    type: input
+  - name: VSS
+    number: '4'
+    type: power_in
+  - name: INT
+    number: '5'
+    type: open_collector
+  - name: SDA
+    number: '6'
+    type: bidirectional
+  - name: SCL
+    number: '7'
+    type: input
+  - name: VDD
+    number: '8'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: tmsop 8
+  - title: Length × width
+    value: 4.0 × 2.95 mm
+  - title: Documented pins
+    value: 8
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+  summary: ABLIC S-35710C01I-K8T2U programmable I2C wake-up timer, open-drain interrupt,
+    TMSOP-8 is an OOMP electronic ic definition. It uses the tmsop 8 package or form
+    factor. Its listed length and width are 4.0 × 2.95 mm. The definition includes
+    8 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: timer
+  - level: 4
+    value: programmable_wake_up
+  - level: 5
+    value: tmsop_8
+  - level: 14
+    value: ablic
+  - level: 15
+    value: s_35710c01i_k8t2u
+pins:
+  pin_1:
+    name: ~{RST}
+    number: '1'
+    type: input
+  pin_2:
+    name: XOUT
+    number: '2'
+    type: output
+  pin_3:
+    name: XIN
+    number: '3'
+    type: input
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: INT
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SCL
+    number: '7'
+    type: input
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://www.ablic.com/en/semicon/datasheets/rtc/wakeup-timer/s-35710-i/
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ablic
+taxonomy_14_capital: Ablic
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: ab
+taxonomy_14_length_3: abl
+taxonomy_14_length_4: abli
+taxonomy_14_length_5: ablic
+taxonomy_14_upper: ABLIC
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AB
+taxonomy_14_upper_length_3: ABL
+taxonomy_14_upper_length_4: ABLI
+taxonomy_14_upper_length_5: ABLIC
+taxonomy_15: s_35710c01i_k8t2u
+taxonomy_15_capital: S 35710C01I K8T2U
+taxonomy_15_first_letter: s
+taxonomy_15_first_letter_upper: S
+taxonomy_15_length_1: s
+taxonomy_15_length_2: s_
+taxonomy_15_length_3: s_3
+taxonomy_15_length_4: s_35
+taxonomy_15_length_5: s_357
+taxonomy_15_upper: S_35710C01I_K8T2U
+taxonomy_15_upper_length_1: S
+taxonomy_15_upper_length_2: S_
+taxonomy_15_upper_length_3: S_3
+taxonomy_15_upper_length_4: S_35
+taxonomy_15_upper_length_5: S_357
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: timer
+taxonomy_3_capital: Timer
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ti
+taxonomy_3_length_3: tim
+taxonomy_3_length_4: time
+taxonomy_3_length_5: timer
+taxonomy_3_upper: TIMER
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TI
+taxonomy_3_upper_length_3: TIM
+taxonomy_3_upper_length_4: TIME
+taxonomy_3_upper_length_5: TIMER
+taxonomy_4: programmable_wake_up
+taxonomy_4_capital: Programmable Wake Up
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: pr
+taxonomy_4_length_3: pro
+taxonomy_4_length_4: prog
+taxonomy_4_length_5: progr
+taxonomy_4_upper: PROGRAMMABLE_WAKE_UP
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PR
+taxonomy_4_upper_length_3: PRO
+taxonomy_4_upper_length_4: PROG
+taxonomy_4_upper_length_5: PROGR
+taxonomy_5: tmsop_8
+taxonomy_5_capital: Tmsop 8
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tm
+taxonomy_5_length_3: tms
+taxonomy_5_length_4: tmso
+taxonomy_5_length_5: tmsop
+taxonomy_5_upper: TMSOP_8
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TM
+taxonomy_5_upper_length_3: TMS
+taxonomy_5_upper_length_4: TMSO
+taxonomy_5_upper_length_5: TMSOP
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_timer_programmable_wake_up_tmsop_8_ablic_s_35710c01i_k8t2u/working.yaml

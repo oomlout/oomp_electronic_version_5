@@ -1,0 +1,670 @@
+bip_39_2_word_array:
+- goddess
+- hire
+bip_39_2_word_no_space: goddesshire
+bip_39_2_word_space: goddess hire
+bip_39_2_word_underscore: goddess_hire
+bip_39_3_word_array:
+- goddess
+- hire
+- possible
+bip_39_3_word_no_space: goddesshirepossible
+bip_39_3_word_space: goddess hire possible
+bip_39_3_word_underscore: goddess_hire_possible
+bip_39_4_word_array:
+- goddess
+- hire
+- possible
+- clip
+bip_39_4_word_no_space: goddesshirepossibleclip
+bip_39_4_word_space: goddess hire possible clip
+bip_39_4_word_underscore: goddess_hire_possible_clip
+bip_39_full_array:
+- goddess
+- hire
+- possible
+- clip
+- mechanic
+- debris
+- also
+- fetch
+- remind
+- jar
+- merit
+- fold
+bip_39_full_no_space: goddesshirepossibleclipmechanicdebrisalsofetchremindjarmeritfold
+bip_39_full_space: goddess hire possible clip mechanic debris also fetch remind jar
+  merit fold
+bip_39_full_underscore: goddess_hire_possible_clip_mechanic_debris_also_fetch_remind_jar_merit_fold
+category: memory
+category_name: Memory
+datasheet_note: Winbond W25Q32JV rev G PDF pp. 6, 70, 77–78. Ordering table and LCSC
+  C571260 image agree on 25Q32JVIQ. ZP denotes the smaller WSON.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/903fd4a673ec20666ddee330ce7a8214.pdf?productCode=C571260
+dimensions_mm:
+  exposed_pad_length: 4.3
+  exposed_pad_width: 3.4
+  height: 0.75
+  lead_pitch: 1.27
+  length: 4.98
+  maximum_height: 0.8
+  nominal_length: 5.0
+  width: 6.0
+directory: parts/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+distributors:
+- key: jlcpcb
+  part_number: C571260
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C571260
+drawing_handoff:
+  assembly: Review IQ fixed QE against firmware and pin states despite board net names.
+    Verify timing, bypassing and exposed pad stencil.
+  board_evidence: nRF9160 Thing Plus U6. FLASH_CS/SO/WP/SI/SCK/HOLD to U1 pads 4/86/15/16/19/18
+    respectively. GND 4, +3V3 8 and floating 9 per ZP note.
+  dimensions: 6 × 5 body ±0.10, height 0.70–0.80, pitch 1.27, EP 3.40 × 4.30 nominal.
+  land_pattern: KiCad 0.75 × 0.50 at X ±2.70, pitch 1.27. Source 0.8604 × 0.4026 at
+    ±2.8178. Pad 9 source 3.4544 × 4.3434 vs 3.4 × 4.3.
+  marking: Winbond p. 77 (PDF 78) and C571260. Lowercase winbond over 25Q32JVIQ. Omit
+    trace lines and approximate wordmark with text.
+  model_reference: Official WSON-8 as for W25Q128JVPIM. Actual model spans 6 × 4.98
+    at nominal height. Dot and print positions approximate.
+  orientation: Dot upper left at CS. Left edge pins 1–4. IO0 pin 5, IO1 pin 2. VCC
+    8 and GND 4.
+  package_reference: ZP WSON-8 section 10.4. Do not infer ZP from marking alone as
+    ZE uses the same print.
+electrical:
+  density: 32 Mbit, 4 MiB
+  exposed_pad: Internally unconnected. Float or connect to GND. Avoid exposed vias
+    beneath.
+  interface: Standard, dual and quad SPI. 256-byte pages, 4 KiB sectors.
+  quad_enable: IQ fixed QE=1 per rev G. Treat pads 3 and 7 as IO2 and IO3. Generic
+    symbol aliases do not guarantee WP or HOLD.
+  supply: 2.7 to 3.6 V
+  temperature: −40 to +85 °C
+id: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+id_no_class: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+id_no_size: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+id_no_type: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm
+  symbol: Memory_Flash:W25Q32JVZP
+lcsc_search: W25Q32JVZPIQ
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+manufacturer: Winbond
+manufacturers:
+- manufacturer: Winbond
+  part_number: W25Q32JVZPIQ
+md5: 642d82a215a8a270c1d2aab5ceea2e2d
+md5_10: 642d82a215
+md5_10_upper: 642D82A215
+md5_5: 642d8
+md5_5_upper: 642D8
+md5_6: 642d82
+md5_6_alpha: 3wps2
+md5_6_alpha_legacy: 3wps2
+md5_6_alpha_upper: 3WPS2
+md5_6_upper: 642D82
+name: Electronic Ic Memory Serial Flash 32 Megabit Wson 8 Winbond W25Q32Jvzpiq
+name_no_class: Electronic Ic Memory Serial Flash 32 Megabit Wson 8 Winbond W25Q32Jvzpiq
+name_no_size: Electronic Ic Memory Serial Flash 32 Megabit Wson 8 Winbond W25Q32Jvzpiq
+name_no_type: Electronic Ic Memory Serial Flash 32 Megabit Wson 8 Winbond W25Q32Jvzpiq
+name_proper: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+name_readable: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+name_readable_override: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+name_short: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+name_space: electronic ic memory serial flash 32 megabit wson 8 winbond w25q32jvzpiq
+name_upper: ELECTRONIC IC MEMORY SERIAL FLASH 32 MEGABIT WSON 8 WINBOND W25Q32JVZPIQ
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: memory
+      category_name: Memory
+      datasheet_note: Winbond W25Q32JV rev G PDF pp. 6, 70, 77–78. Ordering table
+        and LCSC C571260 image agree on 25Q32JVIQ. ZP denotes the smaller WSON.
+      datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/903fd4a673ec20666ddee330ce7a8214.pdf?productCode=C571260
+      dimensions_mm:
+        exposed_pad_length: 4.3
+        exposed_pad_width: 3.4
+        height: 0.75
+        lead_pitch: 1.27
+        length: 4.98
+        maximum_height: 0.8
+        nominal_length: 5.0
+        width: 6.0
+      directory: parts\electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+      distributors:
+      - key: jlcpcb
+        part_number: C571260
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C571260
+      drawing_handoff:
+        assembly: Review IQ fixed QE against firmware and pin states despite board
+          net names. Verify timing, bypassing and exposed pad stencil.
+        board_evidence: nRF9160 Thing Plus U6. FLASH_CS/SO/WP/SI/SCK/HOLD to U1 pads
+          4/86/15/16/19/18 respectively. GND 4, +3V3 8 and floating 9 per ZP note.
+        dimensions: 6 × 5 body ±0.10, height 0.70–0.80, pitch 1.27, EP 3.40 × 4.30
+          nominal.
+        land_pattern: KiCad 0.75 × 0.50 at X ±2.70, pitch 1.27. Source 0.8604 × 0.4026
+          at ±2.8178. Pad 9 source 3.4544 × 4.3434 vs 3.4 × 4.3.
+        marking: Winbond p. 77 (PDF 78) and C571260. Lowercase winbond over 25Q32JVIQ.
+          Omit trace lines and approximate wordmark with text.
+        model_reference: Official WSON-8 as for W25Q128JVPIM. Actual model spans 6
+          × 4.98 at nominal height. Dot and print positions approximate.
+        orientation: Dot upper left at CS. Left edge pins 1–4. IO0 pin 5, IO1 pin
+          2. VCC 8 and GND 4.
+        package_reference: ZP WSON-8 section 10.4. Do not infer ZP from marking alone
+          as ZE uses the same print.
+      electrical:
+        density: 32 Mbit, 4 MiB
+        exposed_pad: Internally unconnected. Float or connect to GND. Avoid exposed
+          vias beneath.
+        interface: Standard, dual and quad SPI. 256-byte pages, 4 KiB sectors.
+        quad_enable: IQ fixed QE=1 per rev G. Treat pads 3 and 7 as IO2 and IO3. Generic
+          symbol aliases do not guarantee WP or HOLD.
+        supply: 2.7 to 3.6 V
+        temperature: −40 to +85 °C
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm
+        symbol: Memory_Flash:W25Q32JVZP
+      lcsc_search: W25Q32JVZPIQ
+      manufacturer: Winbond
+      manufacturers:
+      - manufacturer: Winbond
+        part_number: W25Q32JVZPIQ
+      name: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+      name_proper: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+      name_readable: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+      name_readable_override: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm
+        WSON-8
+      name_short: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8
+      name_space: electronic ic memory serial flash 32 megabit wson 8 winbond w25q32jvzpiq
+      name_upper: ELECTRONIC IC MEMORY SERIAL FLASH 32 MEGABIT WSON 8 WINBOND W25Q32JVZPIQ
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C571260
+      part_number_manufacturer: W25Q32JVZPIQ
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: W25Q32JVZPIQ
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C571260
+          value: C571260
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/memory/serial_flash_32_megabit/wson_8/winbond/README.md
+        oomp_id: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+        pins:
+        - name: ~{CS}
+          number: '1'
+          type: input
+        - name: DO/IO_{1}
+          number: '2'
+          type: bidirectional
+        - name: ~{WP}/IO_{2}
+          number: '3'
+          type: bidirectional
+        - name: GND
+          number: '4'
+          type: power_in
+        - name: DI/IO_{0}
+          number: '5'
+          type: bidirectional
+        - name: CLK
+          number: '6'
+          type: input
+        - name: ~{HOLD}/~{RESET}/IO_{3}
+          number: '7'
+          type: bidirectional
+        - name: VCC
+          number: '8'
+          type: power_in
+        - name: EP
+          number: '9'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: wson 8
+        - title: Length × width
+          value: 4.98 × 6.0 mm
+        - title: Documented pins
+          value: 9
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+        summary: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8 is an
+          OOMP electronic ic definition. It uses the wson 8 package or form factor.
+          Its listed length and width are 4.98 × 6.0 mm. The definition includes 9
+          documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: memory
+        - level: 4
+          value: serial_flash_32_megabit
+        - level: 5
+          value: wson_8
+        - level: 14
+          value: winbond
+        - level: 15
+          value: w25q32jvzpiq
+      pins:
+        pin_1:
+          name: ~{CS}
+          number: '1'
+          type: input
+        pin_2:
+          name: DO/IO_{1}
+          number: '2'
+          type: bidirectional
+        pin_3:
+          name: ~{WP}/IO_{2}
+          number: '3'
+          type: bidirectional
+        pin_4:
+          name: GND
+          number: '4'
+          type: power_in
+        pin_5:
+          name: DI/IO_{0}
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: CLK
+          number: '6'
+          type: input
+        pin_7:
+          name: ~{HOLD}/~{RESET}/IO_{3}
+          number: '7'
+          type: bidirectional
+        pin_8:
+          name: VCC
+          number: '8'
+          type: power_in
+        pin_9:
+          name: EP
+          number: '9'
+          type: passive
+      product_url: https://www.lcsc.com/product-detail/C571260.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: winbond
+      taxonomy_15: w25q32jvzpiq
+      taxonomy_2: ic
+      taxonomy_3: memory
+      taxonomy_4: serial_flash_32_megabit
+      taxonomy_5: wson_8
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+part_number_jlcpcb: C571260
+part_number_manufacturer: W25Q32JVZPIQ
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: W25Q32JVZPIQ
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C571260
+    value: C571260
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/memory/serial_flash_32_megabit/wson_8/winbond/README.md
+  oomp_id: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+  pins:
+  - name: ~{CS}
+    number: '1'
+    type: input
+  - name: DO/IO_{1}
+    number: '2'
+    type: bidirectional
+  - name: ~{WP}/IO_{2}
+    number: '3'
+    type: bidirectional
+  - name: GND
+    number: '4'
+    type: power_in
+  - name: DI/IO_{0}
+    number: '5'
+    type: bidirectional
+  - name: CLK
+    number: '6'
+    type: input
+  - name: ~{HOLD}/~{RESET}/IO_{3}
+    number: '7'
+    type: bidirectional
+  - name: VCC
+    number: '8'
+    type: power_in
+  - name: EP
+    number: '9'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: wson 8
+  - title: Length × width
+    value: 4.98 × 6.0 mm
+  - title: Documented pins
+    value: 9
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+  summary: Winbond W25Q32JVZPIQ 32 Mbit SPI NOR flash, 6 × 5 mm WSON-8 is an OOMP
+    electronic ic definition. It uses the wson 8 package or form factor. Its listed
+    length and width are 4.98 × 6.0 mm. The definition includes 9 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: memory
+  - level: 4
+    value: serial_flash_32_megabit
+  - level: 5
+    value: wson_8
+  - level: 14
+    value: winbond
+  - level: 15
+    value: w25q32jvzpiq
+pins:
+  pin_1:
+    name: ~{CS}
+    number: '1'
+    type: input
+  pin_2:
+    name: DO/IO_{1}
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ~{WP}/IO_{2}
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: DI/IO_{0}
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: CLK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{HOLD}/~{RESET}/IO_{3}
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+  pin_9:
+    name: EP
+    number: '9'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C571260.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: winbond
+taxonomy_14_capital: Winbond
+taxonomy_14_first_letter: w
+taxonomy_14_first_letter_upper: W
+taxonomy_14_length_1: w
+taxonomy_14_length_2: wi
+taxonomy_14_length_3: win
+taxonomy_14_length_4: winb
+taxonomy_14_length_5: winbo
+taxonomy_14_upper: WINBOND
+taxonomy_14_upper_length_1: W
+taxonomy_14_upper_length_2: WI
+taxonomy_14_upper_length_3: WIN
+taxonomy_14_upper_length_4: WINB
+taxonomy_14_upper_length_5: WINBO
+taxonomy_15: w25q32jvzpiq
+taxonomy_15_capital: W25Q32Jvzpiq
+taxonomy_15_first_letter: w
+taxonomy_15_first_letter_upper: W
+taxonomy_15_length_1: w
+taxonomy_15_length_2: w2
+taxonomy_15_length_3: w25
+taxonomy_15_length_4: w25q
+taxonomy_15_length_5: w25q3
+taxonomy_15_upper: W25Q32JVZPIQ
+taxonomy_15_upper_length_1: W
+taxonomy_15_upper_length_2: W2
+taxonomy_15_upper_length_3: W25
+taxonomy_15_upper_length_4: W25Q
+taxonomy_15_upper_length_5: W25Q3
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: memory
+taxonomy_3_capital: Memory
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: me
+taxonomy_3_length_3: mem
+taxonomy_3_length_4: memo
+taxonomy_3_length_5: memor
+taxonomy_3_upper: MEMORY
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: ME
+taxonomy_3_upper_length_3: MEM
+taxonomy_3_upper_length_4: MEMO
+taxonomy_3_upper_length_5: MEMOR
+taxonomy_4: serial_flash_32_megabit
+taxonomy_4_capital: Serial Flash 32 Megabit
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: se
+taxonomy_4_length_3: ser
+taxonomy_4_length_4: seri
+taxonomy_4_length_5: seria
+taxonomy_4_upper: SERIAL_FLASH_32_MEGABIT
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SE
+taxonomy_4_upper_length_3: SER
+taxonomy_4_upper_length_4: SERI
+taxonomy_4_upper_length_5: SERIA
+taxonomy_5: wson_8
+taxonomy_5_capital: Wson 8
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: ws
+taxonomy_5_length_3: wso
+taxonomy_5_length_4: wson
+taxonomy_5_length_5: wson_
+taxonomy_5_upper: WSON_8
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WS
+taxonomy_5_upper_length_3: WSO
+taxonomy_5_upper_length_4: WSON
+taxonomy_5_upper_length_5: WSON_
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_flash_32_megabit_wson_8_winbond_w25q32jvzpiq/working.yaml

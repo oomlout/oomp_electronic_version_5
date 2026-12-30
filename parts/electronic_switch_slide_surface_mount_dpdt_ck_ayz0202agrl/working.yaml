@@ -42,12 +42,18 @@ datasheet_note: C&K AYZ series. Ratings on J–46. J–47 (p. 2) top figure cove
   contact table, board holes and top-actuated slider. J–48 covers reel packaging.
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600765671676792832-C19412894.pdf
 dimensions_mm:
+  actuator_projection: 1.0
   body_height: 1.5
-  height: 2.5
+  body_width: 3.5
+  height: 3.0
+  installed_height: 2.5
   lead_pitch: 2.5
   length: 7.2
+  locator_diameter: 0.8
+  locator_pitch: 3.0
+  locator_projection: 0.5
   terminal_span: 6
-  width: 3.5
+  width: 6.0
 directory: parts/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
 distributors:
 - key: jlcpcb
@@ -55,6 +61,8 @@ distributors:
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/C19412894
 drawing_handoff:
+  assembly: Check both poles, slider access, hole registration and state before applying
+    power. Observe 100 mA and 12 V DC maxima.
   board_evidence: Both AYZ0202 and SWITCH_DPDT_SMD_AYZ0202 use this pitch and pattern
     in the available EAGLE examples.
   dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection.
@@ -63,8 +71,10 @@ drawing_handoff:
   land_pattern: Six 1.0 × 1.15 mm lands at X = −2.5, 0, 2.5 and Y = ±2.825 mm. Two
     0.85 mm non-plated holes at X = ±1.5, Y = 0 mm. Outer span 6.8 mm and inner gap
     4.5 mm.
-  open_questions: No matching installed KiCad footprint or model identified. Create
-    and check a dedicated pattern before PCB use.
+  marking: No legible case text on AYZ0202AGRL DigiKey photo or C&K p. 2. Show white
+    slider and metal detents. No inferred codes.
+  model_reference: 7.2 × 6 × 3 overall including tips and pegs. Metal retainer, white
+    slider, black housing. Detents, folds, stops and lever offset illustrative.
   orientation: Top view with terminals 1–3 above and 4–6 below. Position 1 connects
     1–2 and 4–5. Position 2 connects 2–3 and 5–6.
   package_reference: AYZ0202AGRL, two positions, top actuation. See C&K J–47.
@@ -83,7 +93,7 @@ id_no_type: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
+  machine_solder: OOMP_Custom:electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
   symbol: Switch:SW_DPDT_x2
 lcsc_search: AYZ0202AGRL
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
@@ -137,6 +147,16 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -148,12 +168,18 @@ oomlout_ai_roboclick_3:
         reel packaging.
       datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600765671676792832-C19412894.pdf
       dimensions_mm:
+        actuator_projection: 1.0
         body_height: 1.5
-        height: 2.5
+        body_width: 3.5
+        height: 3.0
+        installed_height: 2.5
         lead_pitch: 2.5
         length: 7.2
+        locator_diameter: 0.8
+        locator_pitch: 3.0
+        locator_projection: 0.5
         terminal_span: 6
-        width: 3.5
+        width: 6.0
       directory: parts\electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
       distributors:
       - key: jlcpcb
@@ -161,6 +187,8 @@ oomlout_ai_roboclick_3:
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/C19412894
       drawing_handoff:
+        assembly: Check both poles, slider access, hole registration and state before
+          applying power. Observe 100 mA and 12 V DC maxima.
         board_evidence: Both AYZ0202 and SWITCH_DPDT_SMD_AYZ0202 use this pitch and
           pattern in the available EAGLE examples.
         dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection.
@@ -169,8 +197,10 @@ oomlout_ai_roboclick_3:
         land_pattern: Six 1.0 × 1.15 mm lands at X = −2.5, 0, 2.5 and Y = ±2.825 mm.
           Two 0.85 mm non-plated holes at X = ±1.5, Y = 0 mm. Outer span 6.8 mm and
           inner gap 4.5 mm.
-        open_questions: No matching installed KiCad footprint or model identified.
-          Create and check a dedicated pattern before PCB use.
+        marking: No legible case text on AYZ0202AGRL DigiKey photo or C&K p. 2. Show
+          white slider and metal detents. No inferred codes.
+        model_reference: 7.2 × 6 × 3 overall including tips and pegs. Metal retainer,
+          white slider, black housing. Detents, folds, stops and lever offset illustrative.
         orientation: Top view with terminals 1–3 above and 4–6 below. Position 1 connects
           1–2 and 4–5. Position 2 connects 2–3 and 5–6.
         package_reference: AYZ0202AGRL, two positions, top actuation. See C&K J–47.
@@ -185,7 +215,7 @@ oomlout_ai_roboclick_3:
       kicad:
         allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
+        machine_solder: OOMP_Custom:electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
         symbol: Switch:SW_DPDT_x2
       lcsc_search: AYZ0202AGRL
       manufacturer: C&K
@@ -219,6 +249,16 @@ oomlout_ai_roboclick_3:
           regenerate_pngs: false
           timeout: '600'
         description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C19412894
@@ -265,13 +305,13 @@ oomlout_ai_roboclick_3:
         - title: Package / style
           value: slide
         - title: Length × width
-          value: 7.2 × 3.5 mm
+          value: 7.2 × 6.0 mm
         - title: Documented pins
           value: 6
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
         summary: C&K AYZ0202AGRL DPDT surface-mount slide switch is an OOMP electronic
           switch definition. It uses the slide package or form factor. Its listed
-          length and width are 7.2 × 3.5 mm. The definition includes 6 documented
+          length and width are 7.2 × 6.0 mm. The definition includes 6 documented
           pins.
         taxonomy:
         - level: 1
@@ -284,9 +324,9 @@ oomlout_ai_roboclick_3:
           value: surface_mount
         - level: 5
           value: dpdt
-        - level: 6
+        - level: 14
           value: ck
-        - level: 7
+        - level: 15
           value: ayz0202agrl
       pins:
         pin_1:
@@ -323,28 +363,32 @@ oomlout_ai_roboclick_3:
       taxonomy_11: ''
       taxonomy_12: ''
       taxonomy_13: ''
-      taxonomy_14: ''
-      taxonomy_15: ''
+      taxonomy_14: ck
+      taxonomy_15: ayz0202agrl
       taxonomy_2: switch
       taxonomy_3: slide
       taxonomy_4: surface_mount
       taxonomy_5: dpdt
-      taxonomy_6: ck
-      taxonomy_7: ayz0202agrl
+      taxonomy_6: ''
+      taxonomy_7: ''
       taxonomy_8: ''
       taxonomy_9: ''
       url_chat: ''
       zcode_part_source: config/zcode_part_details/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl/working.yaml
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
       intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -370,7 +414,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -428,13 +472,13 @@ part_page:
   - title: Package / style
     value: slide
   - title: Length × width
-    value: 7.2 × 3.5 mm
+    value: 7.2 × 6.0 mm
   - title: Documented pins
     value: 6
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
   summary: C&K AYZ0202AGRL DPDT surface-mount slide switch is an OOMP electronic switch
     definition. It uses the slide package or form factor. Its listed length and width
-    are 7.2 × 3.5 mm. The definition includes 6 documented pins.
+    are 7.2 × 6.0 mm. The definition includes 6 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -446,9 +490,9 @@ part_page:
     value: surface_mount
   - level: 5
     value: dpdt
-  - level: 6
+  - level: 14
     value: ck
-  - level: 7
+  - level: 15
     value: ayz0202agrl
 pins:
   pin_1:
@@ -485,8 +529,36 @@ taxonomy_10: ''
 taxonomy_11: ''
 taxonomy_12: ''
 taxonomy_13: ''
-taxonomy_14: ''
-taxonomy_15: ''
+taxonomy_14: ck
+taxonomy_14_capital: Ck
+taxonomy_14_first_letter: c
+taxonomy_14_first_letter_upper: C
+taxonomy_14_length_1: c
+taxonomy_14_length_2: ck
+taxonomy_14_length_3: ck
+taxonomy_14_length_4: ck
+taxonomy_14_length_5: ck
+taxonomy_14_upper: CK
+taxonomy_14_upper_length_1: C
+taxonomy_14_upper_length_2: CK
+taxonomy_14_upper_length_3: CK
+taxonomy_14_upper_length_4: CK
+taxonomy_14_upper_length_5: CK
+taxonomy_15: ayz0202agrl
+taxonomy_15_capital: Ayz0202Agrl
+taxonomy_15_first_letter: a
+taxonomy_15_first_letter_upper: A
+taxonomy_15_length_1: a
+taxonomy_15_length_2: ay
+taxonomy_15_length_3: ayz
+taxonomy_15_length_4: ayz0
+taxonomy_15_length_5: ayz02
+taxonomy_15_upper: AYZ0202AGRL
+taxonomy_15_upper_length_1: A
+taxonomy_15_upper_length_2: AY
+taxonomy_15_upper_length_3: AYZ
+taxonomy_15_upper_length_4: AYZ0
+taxonomy_15_upper_length_5: AYZ02
 taxonomy_1_capital: Electronic
 taxonomy_1_first_letter: e
 taxonomy_1_first_letter_upper: E
@@ -561,36 +633,8 @@ taxonomy_5_upper_length_2: DP
 taxonomy_5_upper_length_3: DPD
 taxonomy_5_upper_length_4: DPDT
 taxonomy_5_upper_length_5: DPDT
-taxonomy_6: ck
-taxonomy_6_capital: Ck
-taxonomy_6_first_letter: c
-taxonomy_6_first_letter_upper: C
-taxonomy_6_length_1: c
-taxonomy_6_length_2: ck
-taxonomy_6_length_3: ck
-taxonomy_6_length_4: ck
-taxonomy_6_length_5: ck
-taxonomy_6_upper: CK
-taxonomy_6_upper_length_1: C
-taxonomy_6_upper_length_2: CK
-taxonomy_6_upper_length_3: CK
-taxonomy_6_upper_length_4: CK
-taxonomy_6_upper_length_5: CK
-taxonomy_7: ayz0202agrl
-taxonomy_7_capital: Ayz0202Agrl
-taxonomy_7_first_letter: a
-taxonomy_7_first_letter_upper: A
-taxonomy_7_length_1: a
-taxonomy_7_length_2: ay
-taxonomy_7_length_3: ayz
-taxonomy_7_length_4: ayz0
-taxonomy_7_length_5: ayz02
-taxonomy_7_upper: AYZ0202AGRL
-taxonomy_7_upper_length_1: A
-taxonomy_7_upper_length_2: AY
-taxonomy_7_upper_length_3: AYZ
-taxonomy_7_upper_length_4: AYZ0
-taxonomy_7_upper_length_5: AYZ02
+taxonomy_6: ''
+taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''

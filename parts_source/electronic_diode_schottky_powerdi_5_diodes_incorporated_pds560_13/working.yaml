@@ -1,0 +1,92 @@
+category: diode
+category_name: Diode
+datasheet_note: Diodes Incorporated DS30480 Rev. 17-2, September 2018, pp. 1, 2 and
+  4. LCSC C96109 photograph in queue/301_600/evidence/565/photo.jpg.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f8586491e6128ce53c2b5d9cbaaae6d1.pdf?productCode=C96109
+dimensions_mm:
+  anode_width: 0.89
+  body_length: 5.37
+  cathode_width: 1.78
+  exposed_pad_length: 3.549
+  exposed_pad_width: 3.054
+  height: 1.1
+  length: 6.51
+  maximum_height: 1.15
+  terminal_pitch: 1.84
+  width: 3.966
+distributors:
+- key: jlcpcb
+  part_number: C96109
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C96109
+drawing_handoff:
+  assembly: Route copper to both anode pads. Check cathode heat spreading and current
+    derating. Avoid importing raw pin numbers from a three-pin library.
+  board_evidence: Adafruit Qualia Driver D1 value PDS560-13. Cathode C connects to
+    20V. Both anodes share switch net N$25 with Q1 pad 4 and L1 P$2.
+  dimensions: Lead span 6.40–6.60, body 5.30–5.45 × 3.90–4.05, height 1.05–1.15. Anode
+    pair on 1.84 centres.
+  land_pattern: KiCad large pad 4.86 × 3.36 and two 1.40 × 1.39 on 1.84 centres. Gap
+    0.852 as p. 4. Matches the Adafruit POWERDI-5 lands after rotation and origin
+    translation.
+  marking: Page 1 and C96109 show S560 near the paired anodes and a central manufacturer
+    mark. Omit YYWW and the factory designator. No cathode stripe.
+  model_reference: Typical PowerDI5 dimensions on p. 4 with separate plated leads,
+    exposed paddle and drafted moulding. Lead tip relief, standoff, edge breaks and
+    maker mark strokes are illustrative.
+  orientation: KiCad pad 1 K is the large underside heatsink, pad 2 A occurs twice.
+    With S560 upright both anodes are at the top. Join both on the PCB. Map EAGLE
+    C to 1 and A1/A2 to 2 by function.
+  package_reference: PowerDI5 single rectifier, matte tin over copper. Order -13 is
+    a 5000 piece reel.
+electrical:
+  average_forward_current: 5 A single phase half wave at 60 Hz. Derate 20% for capacitive
+    load.
+  forward_voltage: 0.67 V max at 5 A and TS = +25 °C per p. 2. The p. 1 summary gives
+    a conflicting 0.60 V.
+  reverse_current: 150 µA max at 60 V and TS = +25 °C, short pulse
+  reverse_voltage: 60 V repetitive peak
+  surge_current: 150 A non-repetitive 8.3 ms half sine superimposed on rated load
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Diode_SMD:D_PowerDI-5
+  symbol: Device:D_Schottky
+lcsc_search: PDS560-13
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: PDS560-13
+name_proper: Diodes Incorporated PDS560-13 60 V 5 A Schottky barrier rectifier PowerDI5
+name_readable: Diodes Incorporated PDS560-13 60 V 5 A Schottky barrier rectifier PowerDI5
+name_readable_override: Diodes Incorporated PDS560-13 60 V 5 A Schottky barrier rectifier
+  PowerDI5
+name_short: Diodes Incorporated PDS560-13 60 V 5 A Schottky barrier rectifier PowerDI5
+part_number_jlcpcb: C96109
+part_number_manufacturer: PDS560-13
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C96109.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: pds560_13
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: powerdi_5
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_schottky_powerdi_5_diodes_incorporated_pds560_13/working.yaml

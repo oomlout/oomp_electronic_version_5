@@ -1,0 +1,496 @@
+bip_39_2_word_array:
+- rebel
+- trick
+bip_39_2_word_no_space: rebeltrick
+bip_39_2_word_space: rebel trick
+bip_39_2_word_underscore: rebel_trick
+bip_39_3_word_array:
+- rebel
+- trick
+- client
+bip_39_3_word_no_space: rebeltrickclient
+bip_39_3_word_space: rebel trick client
+bip_39_3_word_underscore: rebel_trick_client
+bip_39_4_word_array:
+- rebel
+- trick
+- client
+- crumble
+bip_39_4_word_no_space: rebeltrickclientcrumble
+bip_39_4_word_space: rebel trick client crumble
+bip_39_4_word_underscore: rebel_trick_client_crumble
+bip_39_full_array:
+- rebel
+- trick
+- client
+- crumble
+- energy
+- wrestle
+- exact
+- forum
+- loan
+- spike
+- flag
+- street
+bip_39_full_no_space: rebeltrickclientcrumbleenergywrestleexactforumloanspikeflagstreet
+bip_39_full_space: rebel trick client crumble energy wrestle exact forum loan spike
+  flag street
+bip_39_full_underscore: rebel_trick_client_crumble_energy_wrestle_exact_forum_loan_spike_flag_street
+category: resistor
+category_name: Resistor
+datasheet_note: VPG Foil Resistors FRSM, 4220-EN Rev 30-Mar-2026. P. 1 FRSM0805 ratings
+  and 5 to <10 Ω tolerance. P. 2 derating. P. 3 Y4022, 6R00000, D, 9, W select 0805,
+  6 Ω, ±0.5%, lead-free and waffle pack. P. 4 outline and recommended lands.
+datasheet_url: https://vpgfoilresistors.com/products/surface-mount-resistors/frsm0805/datasheet
+dimensions_mm:
+  length: 2.03
+  maximum_height: 0.64
+  termination_length: 0.38
+  width: 1.27
+directory: parts/electronic_resistor_0805_6_ohm
+distributors:
+- key: jlcpcb
+  part_number: C4115414
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C4115414
+drawing_handoff:
+  dimensions: 2.03 × 1.27 mm, each ±0.13 mm. Thickness 0.64 mm maximum.
+  land_pattern: VPG Z 3.10, G 0.71, X 1.27 mm. Check against KiCad Z 2.85, G 0.80
+    and X 1.40 mm before assembly.
+  model_reference: Generic KiCad 0805 model. VPG shows a green top without printed
+    numerals on p. 1.
+  package_reference: FRSM0805 foil wrap-around chip resistor, 4220-EN p. 4.
+  terminals: Two nonpolar wrap-around contacts, D = 0.38 ±0.13 mm.
+electrical:
+  maximum_working_voltage: Limited by rated power to 1.34 V at 6 Ω and 0.30 W
+  power_rating: 0.30 W at 70 °C per 4220-EN, confirm revision before exceeding distributor
+    rating of 0.20 W
+  resistance: 6 Ω
+  resistance_tolerance: ±0.5%
+  temperature_coefficient: ±0.2 ppm/°C typical, spread ±7.8 ppm/°C for 5 to <10 Ω
+id: electronic_resistor_0805_6_ohm
+id_no_class: electronic_resistor_0805_6_ohm
+id_no_size: electronic_resistor_0805_6_ohm
+id_no_type: electronic_resistor_0805_6_ohm
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  machine_solder: Resistor_SMD:R_0805_2012Metric
+  symbol: Device:R_Small
+lcsc_search: 0805 6Ω
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_6_ohm
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_6_ohm
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_6_ohm
+manufacturer: VPG Foil Resistors
+manufacturers:
+- manufacturer: VPG Foil Resistors
+  part_number: Y40226R00000D9W
+md5: b33d0cab1a64a1fc9392dd831a3960eb
+md5_10: b33d0cab1a
+md5_10_upper: B33D0CAB1A
+md5_5: b33d0
+md5_5_upper: B33D0
+md5_6: b33d0c
+md5_6_alpha: 6zrpor
+md5_6_alpha_legacy: 6zrpo
+md5_6_alpha_upper: 6ZRPOR
+md5_6_upper: B33D0C
+name: Electronic Resistor 0805 6 Ohm
+name_no_class: Electronic Resistor 0805 6 Ohm
+name_no_size: Electronic Resistor 0805 6 Ohm
+name_no_type: Electronic Resistor 0805 6 Ohm
+name_proper: Resistor 6 Ohm 0805
+name_readable: Resistor 6 Ohm 0805
+name_short: Resistor 6 Ohm 0805
+name_space: electronic resistor 0805 6 ohm
+name_upper: ELECTRONIC RESISTOR 0805 6 OHM
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0805_6_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: resistor
+      category_name: Resistor
+      datasheet_note: VPG Foil Resistors FRSM, 4220-EN Rev 30-Mar-2026. P. 1 FRSM0805
+        ratings and 5 to <10 Ω tolerance. P. 2 derating. P. 3 Y4022, 6R00000, D, 9,
+        W select 0805, 6 Ω, ±0.5%, lead-free and waffle pack. P. 4 outline and recommended
+        lands.
+      datasheet_url: https://vpgfoilresistors.com/products/surface-mount-resistors/frsm0805/datasheet
+      dimensions_mm:
+        length: 2.03
+        maximum_height: 0.64
+        termination_length: 0.38
+        width: 1.27
+      directory: parts\electronic_resistor_0805_6_ohm
+      distributors:
+      - key: jlcpcb
+        part_number: C4115414
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C4115414
+      drawing_handoff:
+        dimensions: 2.03 × 1.27 mm, each ±0.13 mm. Thickness 0.64 mm maximum.
+        land_pattern: VPG Z 3.10, G 0.71, X 1.27 mm. Check against KiCad Z 2.85, G
+          0.80 and X 1.40 mm before assembly.
+        model_reference: Generic KiCad 0805 model. VPG shows a green top without printed
+          numerals on p. 1.
+        package_reference: FRSM0805 foil wrap-around chip resistor, 4220-EN p. 4.
+        terminals: Two nonpolar wrap-around contacts, D = 0.38 ±0.13 mm.
+      electrical:
+        maximum_working_voltage: Limited by rated power to 1.34 V at 6 Ω and 0.30
+          W
+        power_rating: 0.30 W at 70 °C per 4220-EN, confirm revision before exceeding
+          distributor rating of 0.20 W
+        resistance: 6 Ω
+        resistance_tolerance: ±0.5%
+        temperature_coefficient: ±0.2 ppm/°C typical, spread ±7.8 ppm/°C for 5 to
+          <10 Ω
+      kicad:
+        allow_project_fallback: false
+        hand_solder: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+        machine_solder: Resistor_SMD:R_0805_2012Metric
+        symbol: Device:R_Small
+      lcsc_search: 0805 6Ω
+      manufacturer: VPG Foil Resistors
+      manufacturers:
+      - manufacturer: VPG Foil Resistors
+        part_number: Y40226R00000D9W
+      name: electronic_resistor_0805_6_ohm
+      name_proper: Resistor 6 Ohm 0805
+      name_readable: Resistor 6 Ohm 0805
+      name_short: Resistor 6 Ohm 0805
+      name_space: electronic resistor 0805 6 ohm
+      name_upper: ELECTRONIC RESISTOR 0805 6 OHM
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0805_6_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C4115414
+      part_number_manufacturer: Y40226R00000D9W
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: Y40226R00000D9W
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C4115414
+          value: C4115414
+        main_image: {}
+        navigation_link: ../../navigation/electronic/resistor/0805/README.md
+        oomp_id: electronic_resistor_0805_6_ohm
+        pins:
+        - name: Terminal 1
+          number: '1'
+          type: passive
+        - name: Terminal 2
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_resistor_0805_6_ohm
+        - title: Type
+          value: Resistor
+        - title: Package / style
+          value: 0805
+        - title: Length × width
+          value: 2.03 × 1.27 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_6_ohm
+        summary: Resistor 6 Ohm 0805 is an OOMP electronic resistor definition. It
+          uses the 0805 package or form factor. Its listed length and width are 2.03
+          × 1.27 mm. The definition includes 2 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: resistor
+        - level: 3
+          value: 0805
+        - level: 4
+          value: 6_ohm
+      pins:
+        pin_1:
+          name: Terminal 1
+          number: '1'
+          type: passive
+        pin_2:
+          name: Terminal 2
+          number: '2'
+          type: passive
+      procurement_notes: C4115414 lists Vishay Intertech and 200 mW. VPG 4220-EN specifies
+        300 mW for 0805. Confirm supplied revision and circuit dissipation. Waffle
+        pack, not a reel. Check fit before using generic KiCad lands.
+      product_url: https://jlcpcb.com/partdetail/VishayIntertech-Y40226R00000D9W/C4115414
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0805_6_ohm
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: resistor
+      taxonomy_3: 0805
+      taxonomy_4: 6_ohm
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_resistor_0805_6_ohm/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_resistor_0805_6_ohm
+part_number_jlcpcb: C4115414
+part_number_manufacturer: Y40226R00000D9W
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: Y40226R00000D9W
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C4115414
+    value: C4115414
+  main_image: {}
+  navigation_link: ../../navigation/electronic/resistor/0805/README.md
+  oomp_id: electronic_resistor_0805_6_ohm
+  pins:
+  - name: Terminal 1
+    number: '1'
+    type: passive
+  - name: Terminal 2
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_resistor_0805_6_ohm
+  - title: Type
+    value: Resistor
+  - title: Package / style
+    value: 0805
+  - title: Length × width
+    value: 2.03 × 1.27 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_6_ohm
+  summary: Resistor 6 Ohm 0805 is an OOMP electronic resistor definition. It uses
+    the 0805 package or form factor. Its listed length and width are 2.03 × 1.27 mm.
+    The definition includes 2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: resistor
+  - level: 3
+    value: 0805
+  - level: 4
+    value: 6_ohm
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: C4115414 lists Vishay Intertech and 200 mW. VPG 4220-EN specifies
+  300 mW for 0805. Confirm supplied revision and circuit dissipation. Waffle pack,
+  not a reel. Check fit before using generic KiCad lands.
+product_url: https://jlcpcb.com/partdetail/VishayIntertech-Y40226R00000D9W/C4115414
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_resistor_0805_6_ohm
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: resistor
+taxonomy_2_capital: Resistor
+taxonomy_2_first_letter: r
+taxonomy_2_first_letter_upper: R
+taxonomy_2_length_1: r
+taxonomy_2_length_2: re
+taxonomy_2_length_3: res
+taxonomy_2_length_4: resi
+taxonomy_2_length_5: resis
+taxonomy_2_upper: RESISTOR
+taxonomy_2_upper_length_1: R
+taxonomy_2_upper_length_2: RE
+taxonomy_2_upper_length_3: RES
+taxonomy_2_upper_length_4: RESI
+taxonomy_2_upper_length_5: RESIS
+taxonomy_3: 0805
+taxonomy_3_capital: 0805
+taxonomy_3_first_letter: '0'
+taxonomy_3_first_letter_upper: '0'
+taxonomy_3_length_1: '0'
+taxonomy_3_length_2: 08
+taxonomy_3_length_3: 080
+taxonomy_3_length_4: 0805
+taxonomy_3_length_5: 0805
+taxonomy_3_upper: 0805
+taxonomy_3_upper_length_1: '0'
+taxonomy_3_upper_length_2: 08
+taxonomy_3_upper_length_3: 080
+taxonomy_3_upper_length_4: 0805
+taxonomy_3_upper_length_5: 0805
+taxonomy_4: 6_ohm
+taxonomy_4_capital: 6 Ohm
+taxonomy_4_first_letter: '6'
+taxonomy_4_first_letter_upper: '6'
+taxonomy_4_length_1: '6'
+taxonomy_4_length_2: '6_'
+taxonomy_4_length_3: 6_o
+taxonomy_4_length_4: 6_oh
+taxonomy_4_length_5: 6_ohm
+taxonomy_4_upper: 6_OHM
+taxonomy_4_upper_length_1: '6'
+taxonomy_4_upper_length_2: '6_'
+taxonomy_4_upper_length_3: 6_O
+taxonomy_4_upper_length_4: 6_OH
+taxonomy_4_upper_length_5: 6_OHM
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0805_6_ohm/working.yaml

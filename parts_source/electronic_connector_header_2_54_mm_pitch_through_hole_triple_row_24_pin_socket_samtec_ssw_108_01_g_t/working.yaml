@@ -1,0 +1,177 @@
+category: connector
+category_name: Connector
+datasheet_note: Samtec SSW print CM sheets 1 and 3. SSW-T footprint A and SSW/TSW
+  product specification C p. 2 saved under queue/601_1100/evidence/631/. Manufacturer
+  model and DigiKey 7876119 listing. Adafruit production order unknown.
+datasheet_url: https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf
+dimensions_mm:
+  body_height: 8.51
+  height: 11.15
+  length: 20.32
+  pitch: 2.54
+  row_pitch: 2.54
+  tail_length: 2.64
+  tail_thickness: 0.41
+  tail_width: 0.79
+  width: 7.493
+distributors: []
+drawing_handoff:
+  assembly: Reverse column order while preserving rows. Board 1/2/3 correspond to
+    Samtec 22/23/24 and 22/23/24 to 1/2/3. Verify gender, finished drill, mating depth
+    and orientation per site before substitution. Do not transfer numbers directly
+    or rotate the power rows.
+  board_evidence: CRICKIT FeatherWing, Circuit Playground, micro:bit and HAT each
+    specify 3x8 FEMALE despite shared library description citing male 4UCON 01058.
+    All use Ø1.0 drills and Ø1.778 copper. Board pin 1 is lower left. Each column
+    runs ANALOG, 3.3 V, GND bottom to top.
+  dimensions: Length 8 × 2.54 = 20.32 mm, width 7.493 reference, housing height 8.51.
+    Style 01 tail 2.64 long by 0.79 × 0.41 nominal.
+  land_pattern: SSW-T rev A. 24 plated holes Ø1.04 on 2.54 square grid. Choose Ø1.8
+    copper. Centres span 17.78 by 5.08. No mechanical drills.
+  marking: No fixed lettering legible in either view. Leave housing plain. Pin-one
+    dot on PCB only.
+  model_reference: Samtec exact product illustration for shape. DigiKey lists black
+    insulation and gold finish. Entrance chamfers, springs, standoffs and tip bevels
+    illustrative.
+  orientation: Top mating view per sheet 3 Fig. 3 T. Pins 1, 2, 3 run from bottom
+    to top in the rightmost column. Advance by three to the left. Unkeyed.
+  package_reference: SSW with 8 positions per row, -01 solder tail, G plating, T triple
+    rows. No key, polarizing plug, latch, guide or locking lead.
+electrical:
+  contact_finish: 20 µin gold contact, 3 µin gold tail
+  current_rating: 4.7 A SSW/TSW pair with one pin powered per row
+  mating_post: 0.025 inch square
+  operating_temperature: −55 to +125 °C gold
+  positions: 24
+  rows: 3
+  voltage_rating: 465 V AC mated pair
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_24_pin_socket_samtec_ssw_108_01_g_t
+  symbol: Connector_Generic:Conn_01x24
+lcsc_search: SSW-108-01-G-T
+manufacturer: Samtec
+manufacturers:
+- manufacturer: Samtec
+  part_number: SSW-108-01-G-T
+name_proper: Samtec SSW-108-01-G-T 3 × 8 straight female header, 2.54 mm pitch
+name_readable: Samtec SSW-108-01-G-T 3 × 8 straight female header, 2.54 mm pitch
+name_readable_override: Samtec SSW-108-01-G-T 3 × 8 straight female header, 2.54 mm
+  pitch
+name_short: Samtec SSW-108-01-G-T 3 × 8 straight female header, 2.54 mm pitch
+part_number_manufacturer: SSW-108-01-G-T
+pins:
+  pin_1:
+    name: Pin_1
+    number: '1'
+    type: passive
+  pin_10:
+    name: Pin_10
+    number: '10'
+    type: passive
+  pin_11:
+    name: Pin_11
+    number: '11'
+    type: passive
+  pin_12:
+    name: Pin_12
+    number: '12'
+    type: passive
+  pin_13:
+    name: Pin_13
+    number: '13'
+    type: passive
+  pin_14:
+    name: Pin_14
+    number: '14'
+    type: passive
+  pin_15:
+    name: Pin_15
+    number: '15'
+    type: passive
+  pin_16:
+    name: Pin_16
+    number: '16'
+    type: passive
+  pin_17:
+    name: Pin_17
+    number: '17'
+    type: passive
+  pin_18:
+    name: Pin_18
+    number: '18'
+    type: passive
+  pin_19:
+    name: Pin_19
+    number: '19'
+    type: passive
+  pin_2:
+    name: Pin_2
+    number: '2'
+    type: passive
+  pin_20:
+    name: Pin_20
+    number: '20'
+    type: passive
+  pin_21:
+    name: Pin_21
+    number: '21'
+    type: passive
+  pin_22:
+    name: Pin_22
+    number: '22'
+    type: passive
+  pin_23:
+    name: Pin_23
+    number: '23'
+    type: passive
+  pin_24:
+    name: Pin_24
+    number: '24'
+    type: passive
+  pin_3:
+    name: Pin_3
+    number: '3'
+    type: passive
+  pin_4:
+    name: Pin_4
+    number: '4'
+    type: passive
+  pin_5:
+    name: Pin_5
+    number: '5'
+    type: passive
+  pin_6:
+    name: Pin_6
+    number: '6'
+    type: passive
+  pin_7:
+    name: Pin_7
+    number: '7'
+    type: passive
+  pin_8:
+    name: Pin_8
+    number: '8'
+    type: passive
+  pin_9:
+    name: Pin_9
+    number: '9'
+    type: passive
+product_url: https://www.samtec.com/products/ssw-108-01-g-t
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: samtec
+taxonomy_15: ssw_108_01_g_t
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: 2_54_mm_pitch
+taxonomy_5: through_hole
+taxonomy_6: triple_row
+taxonomy_7: 24_pin
+taxonomy_8: socket
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_24_pin_socket_samtec_ssw_108_01_g_t/working.yaml

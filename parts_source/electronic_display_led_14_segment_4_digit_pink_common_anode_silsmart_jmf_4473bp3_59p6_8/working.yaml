@@ -1,0 +1,153 @@
+category: display
+category_name: Display
+datasheet_note: Zhongshan Silsmart Optoelectronics sample Y190704-023 dated 2019-07-29
+  pp.1–3 via SparkFun GitHub. COM-16919 lists the populated breakout. This order is
+  the display only.
+datasheet_url: https://github.com/sparkfun/Qwiic_Alphanumeric_Display_Breakout/blob/main/Documents/JMF-4473BP3-59P6.8.pdf
+dimensions_mm:
+  body_height: 7.0
+  case_height: 8.0
+  digit_height: 11.95
+  digit_slant_degrees: 10.0
+  height: 14.3
+  lead_length: 6.3
+  lead_pitch: 2.54
+  lead_width: 0.51
+  length: 40.0
+  pin_1_left_inset: 9.84
+  row_spacing: 12.15
+  width: 16.0
+distributors: []
+drawing_handoff:
+  assembly: Check pin 1 from the display side, row fit and lead length. Confirm current
+    limiting and scan duty. Do not apply the breakout supply directly to segments.
+  board_evidence: Qwiic U1 MR0, -PINK. All 16 nets match digit and COM grouping. Separate
+    VK16K33 IC1. Placed COMP-14892 differs from device default COMP-15045, so confirm
+    stocked colour before assigning.
+  dimensions: 40 × 16 × 8 housing including feet, 6.3 ±0.5 protruding leads. Lead
+    section beyond 0.51 width unspecified. Row spacing 12.15, span 17.78, insets 9.84
+    and 12.38.
+  land_pattern: Use p.3 nominal positions and 0.75 drills as on source board. 1.60
+    lands. Source row spacing is 12.24 with 1.6764 and 1.524 lands. Check lead section
+    and drill tolerances.
+  marking: COM-16919 unlit top has a black mask with orange segment windows and no
+    printed text. Do not print demo characters, PCB labels or sample number.
+  model_reference: Approximate white case, support rails, round leads and bevelled
+    segment shapes. Digit height 11.95 and 10 degree slant. Pink when driven, orange
+    windows when unlit.
+  orientation: Facing digits, pin 1 bottom left, 8 bottom right, 9 top right, 16 top
+    left. Rows shifted 1.27 left of body centre. Reverse side placement mirrors this
+    pattern.
+  package_reference: Silsmart p.3 mechanical and matrix diagrams. Through-hole 0.47
+    inch LED display with four digits, centre colon and decimal after digit three.
+electrical:
+  anodes: Digits 1–4 select A–G1 on pins 16,15,11,8 and G2,H,J,K,L,M,N on 1,2,10,9
+    respectively. Pin 7 selects punctuation.
+  cathodes: 14 A/G2/D1/D2, 13 B/H/DP, 4 C/J, 3 D/K, 6 E/L, 12 F/M, 5 G1/N.
+  emission: Pink, 2.7–3.6 V at 20 mA
+  limits: Absolute maximum 20 mA continuous, 80 mA peak, 70 mW and 6 V reverse. Derate
+    above 25 °C. Pulse duty not specified.
+  operating_temperature: −20 to +80 °C
+  type: Passive multiplexed LED matrix, 9 common anodes and 7 shared cathodes. No
+    integrated controller.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+  symbol: OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+lcsc_search: JMF-4473BP3-59P6.8
+manufacturer: Silsmart
+manufacturers:
+- manufacturer: Silsmart
+  part_number: JMF-4473BP3-59P6.8
+name_proper: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode LED
+  display
+name_readable: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+  LED display
+name_readable_override: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+  LED display
+name_short: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode LED
+  display
+part_number_manufacturer: JMF-4473BP3-59P6.8
+pins:
+  pin_1:
+    name: DIG_1B
+    number: '1'
+    type: passive
+  pin_10:
+    name: DIG_3B
+    number: '10'
+    type: passive
+  pin_11:
+    name: DIG_3A
+    number: '11'
+    type: passive
+  pin_12:
+    name: K_F_M
+    number: '12'
+    type: passive
+  pin_13:
+    name: K_B_H
+    number: '13'
+    type: passive
+  pin_14:
+    name: K_A_G2
+    number: '14'
+    type: passive
+  pin_15:
+    name: DIG_2A
+    number: '15'
+    type: passive
+  pin_16:
+    name: DIG_1A
+    number: '16'
+    type: passive
+  pin_2:
+    name: DIG_2B
+    number: '2'
+    type: passive
+  pin_3:
+    name: K_D_K
+    number: '3'
+    type: passive
+  pin_4:
+    name: K_C_J
+    number: '4'
+    type: passive
+  pin_5:
+    name: K_G1_N
+    number: '5'
+    type: passive
+  pin_6:
+    name: K_E_L
+    number: '6'
+    type: passive
+  pin_7:
+    name: DIG_DOTS
+    number: '7'
+    type: passive
+  pin_8:
+    name: DIG_4A
+    number: '8'
+    type: passive
+  pin_9:
+    name: DIG_4B
+    number: '9'
+    type: passive
+product_url: https://www.sparkfun.com/sparkfun-qwiic-alphanumeric-display-pink.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: silsmart
+taxonomy_15: jmf_4473bp3_59p6_8
+taxonomy_2: display
+taxonomy_3: led_14_segment
+taxonomy_4: 4_digit
+taxonomy_5: pink
+taxonomy_6: common_anode
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8/working.yaml

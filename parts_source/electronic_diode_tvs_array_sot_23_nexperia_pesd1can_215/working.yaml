@@ -1,0 +1,95 @@
+category: diode
+category_name: Diode
+datasheet_note: NXP Semiconductors PESD1CAN Rev. 04, 2008-02-15. Pinning and marking
+  p. 2, characteristics p. 4, SOT23 and 215 reel p. 8, reflow p. 9. Historic sheet
+  linked by the Nexperia C15771 listing.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586172355907764224-C15771.pdf
+dimensions_mm:
+  height: 1.0
+  lead_span: 2.3
+  length: 2.9
+  terminal_pitch: 0.95
+  width: 1.3
+distributors:
+- key: jlcpcb
+  part_number: C15771
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C15771
+drawing_handoff:
+  assembly: Check downstream voltage limits. A 24 V standoff array does not guarantee
+    protection of low-voltage logic.
+  board_evidence: Rank 17. Pin 3 is grounded on all 22 placements. Pin 1 lower left
+    and 2 lower right on the legacy layouts. Rotate 90° clockwise for KiCad pad coordinates.
+    Row spacing is 2.10 mm on 19 and 2.20 mm on three. Some protect I2C or VIN, so
+    check actual clamp requirements.
+  dimensions: p. 8 body 2.8–3.0 × 1.2–1.4 mm, 0.9–1.1 mm tall, 2.1–2.5 mm overall
+    span and 1.90 mm outer pitch.
+  land_pattern: KiCad SOT-23 on 0.95 mm pitch, pins 1 and 2 at left. Compare NXP Fig.
+    10 reflow lands before fabrication.
+  marking: Table 4 specifies *AN. Use only AN. The prefix is a variable production
+    site, not a literal star. Orientation follows the two-lead edge of the standard
+    SOT-23 display. Confirm current production artwork if needed.
+  model_reference: KiCad SOT-23 at 2.50 × 3.00 mm, display height corrected from 1.20
+    to 1.00 mm. KiCad pin indicator is illustrative.
+  orientation: Viewed from above, rotate the two leads to the left with pin 1 upper
+    left. Either protected line on 1 or 2. Common pin 3 goes to ground. Generic symbol
+    names A1 and A2 denote the two bidirectional line terminals.
+  package_reference: SOT23 (TO-236AB) reel of 3000. Not the smaller CANU or CANFD
+    variants.
+electrical:
+  breakdown: 25.4–30.3 V at 5 mA
+  capacitance: 11 pF typical, 17 pF maximum at 0 V and 1 MHz
+  clamp: 40 V max at 1 A, 70 V max at 3 A, 8/20 µs
+  leakage: 50 nA maximum at 24 V
+  pulse: 3 A, 200 W peak per diode on non-repetitive 8/20 µs pulse
+  reverse_standoff: 24 V per line
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: Device:D_TVS_Dual_AAC
+lcsc_search: PESD1CAN,215
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: PESD1CAN,215
+name_proper: Nexperia PESD1CAN,215 dual bidirectional 24 V CAN bus protection diode,
+  SOT-23
+name_readable: Nexperia PESD1CAN,215 dual bidirectional 24 V CAN bus protection diode,
+  SOT-23
+name_readable_override: Nexperia PESD1CAN,215 dual bidirectional 24 V CAN bus protection
+  diode, SOT-23
+name_short: Nexperia PESD1CAN,215 dual bidirectional 24 V CAN bus protection diode,
+  SOT-23
+part_number_jlcpcb: C15771
+part_number_manufacturer: PESD1CAN,215
+pins:
+  pin_1:
+    name: K1
+    number: '1'
+    type: passive
+  pin_2:
+    name: K2
+    number: '2'
+    type: passive
+  pin_3:
+    name: COMMON
+    number: '3'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/Nexperia-PESD1CAN215/C15771
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_15: pesd1can_215
+taxonomy_2: diode
+taxonomy_3: tvs_array
+taxonomy_4: sot_23
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_tvs_array_sot_23_nexperia_pesd1can_215/working.yaml

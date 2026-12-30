@@ -1,0 +1,89 @@
+category: other
+category_name: Other
+datasheet_note: Molex PS-1462000001 Rev D pp. 2, 4, 6, 8–9. Drawing 1462000001 C3
+  sheet 1 saved as queue/301_600/evidence/431/drawing.pdf. Exclude mirrored 1462000011
+  on sheet 2.
+datasheet_url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/146/146200/1462000001-PS.pdf?inline
+dimensions_mm:
+  height: 5.0
+  keepout_length: 60.0
+  keepout_width: 12.0
+  length: 40.0
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: RF HOLD. Apply p. 9 asymmetric 60 x 12 mm clearance across board layers.
+    Confirm 19.4 and 5.3 margins, 50 ohm feed, grounding, jumper and matching in enclosure.
+    Review split stencil above 0.1 mm thickness and single reflow.
+  board_evidence: SparkFun SARA R4 E1 ANT-14096. Right feed to JP7.2, JP8 for U.FL,
+    C19 zero and L2 DNP. All centres match except GND shifted down 0.95 and shortened
+    to 3.7 on source. Fixing pads isolated. SparkFun https://learn.sparkfun.com/tutorials/lte-cat-m1nb-iot-shield-hookup-guide/all?print=1
+    confirms 1462000001 and default onboard routing. Check individual jumper modifications.
+  dimensions: 40 x 5 x 5. Underside fixing pads 2 x 5, ground 1 x 5, feed 1 x 2.
+  land_pattern: PS p. 8 and SD sheet 1. X centres -19, 10.5, 12.5, 19. Fix 2.6 x 5.6,
+    GND 1.4 x 5.6, FEED 1.4 x 3.7 offset 0.95 down. Stencil split on fixing pads per
+    diagram. Window sizes inferred. Board-level 60 x 12 clearance not embedded.
+  marking: PS p. 2 and SD sheet 1 show 146200 over MOLEX with downward triangle at
+    left. Typeface, size and position approximate.
+  model_reference: SD sheet 1. Underside reflected into top coordinates. Nominal 7
+    micrometre plating, edge radius and ceramic shade illustrative.
+  orientation: Top view with 146200 and MOLEX at lower left, short feed pad on right
+    toward lower edge. Fabrication dot denotes left fixing pad.
+  package_reference: Ceramic, 4–10 micrometre Ag plating. Local numbers left to right
+    for named contacts. Isolated fixing pads.
+electrical:
+  bands_mhz: 698–960 and 1710–2700
+  impedance: 50 ohm with matching
+  polarization: Linear
+  rf_power_w: 2
+  temperature: -40 to +125 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001
+  symbol: OOMP_Custom:electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001
+lcsc_search: '1462000001'
+manufacturer: Molex
+manufacturers:
+- manufacturer: Molex
+  part_number: '1462000001'
+name_proper: Molex 1462000001 ceramic LTE chip antenna, right feed, 40 × 5 × 5 mm
+name_readable: Molex 1462000001 ceramic LTE chip antenna, right feed, 40 × 5 × 5 mm
+name_readable_override: Molex 1462000001 ceramic LTE chip antenna, right feed, 40
+  × 5 × 5 mm
+name_short: Molex 1462000001 ceramic LTE chip antenna, right feed, 40 × 5 × 5 mm
+part_number_manufacturer: '1462000001'
+pins:
+  pin_1:
+    name: FIX_L
+    number: '1'
+    type: no_connect
+  pin_2:
+    name: GND
+    number: '2'
+    type: passive
+  pin_3:
+    name: FEED
+    number: '3'
+    type: passive
+  pin_4:
+    name: FIX_R
+    number: '4'
+    type: no_connect
+product_url: https://www.digikey.com/en/products/detail/molex/1462000001/6185708
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: molex
+taxonomy_15: '1462000001'
+taxonomy_2: antenna
+taxonomy_3: chip
+taxonomy_4: 40_mm_x_5_mm
+taxonomy_5: lte
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001/working.yaml

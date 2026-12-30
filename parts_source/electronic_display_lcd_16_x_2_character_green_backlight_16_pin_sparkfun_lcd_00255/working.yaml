@@ -1,0 +1,137 @@
+category: display
+category_name: Display
+datasheet_note: SparkFun LCD-00255 links Xiamen Ocular GDM1602K sheet 1. Gallery 00255-03
+  shows ADM1602K-FSY-YBS. Use the SparkFun SKU, underlying module revision varies.
+datasheet_url: https://cdn.sparkfun.com/assets/5/7/d/0/3/GDM1602K.pdf
+dimensions_mm:
+  height: 13.5
+  hole_diameter: 2.5
+  hole_spacing_x: 75
+  hole_spacing_y: 31
+  length: 80
+  pitch: 2.54
+  width: 36
+  window_length: 64.5
+  window_width: 16.4
+distributors: []
+drawing_handoff:
+  assembly: Verify 4-bit firmware and read cycles before grounding DB0–3. Confirm
+    mounting insulation, screw diameter, header length, pin orientation, backlight
+    and contrast.
+  board_evidence: Rank 940 SparkFun Serial LCD Kit U1 LCD-00255. 5 V, RS PD2, RW PD3,
+    E PD4. DB4–7 to PD5–7 and PB0. DB0–3 grounded. A via Q1, K to ground.
+  dimensions: 80 × 36. Overall 13.5 max. Viewing area 64.5 × 16.4. Four Ø2.5 holes
+    on 75 × 31.
+  land_pattern: WC1602A for pin and pattern only. Pitch 2.54, pin 1 at 8 from left
+    and 2.5 from top. Carrier drills 1.2 vs source 1.016. Mounting holes 2.5 plated
+    vs source 2.8 NPTH.
+  marking: Blank front with unpowered glass per 00255-02. Exclude demonstration text,
+    rear QC sticker, variable date and rear logo.
+  model_reference: Adapt Adafruit 398 geometry with single row, red PCB and estimated
+    rear encapsulation per 00255-03. No soldered header.
+  orientation: Looking at display, pin 1 upper left to 16 at right. KiCad origin pin
+    1. Check mounting face for backpack.
+  package_reference: LCD-00255 red PCB, LED backlight. GDM sheet 1 LED variant.
+electrical:
+  backlight: GDM reference LED 4.2 V and 120 mA typical. Check installed module, jumper
+    configuration and series resistor before driving.
+  interface: HD44780 compatible parallel, 4 or 8 bits, VO contrast input.
+  supply: 5 V version. GDM reference 4.7–5.5 V, logic 1.5 mA typical, 4 mA maximum.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Display:WC1602A
+  symbol: Display_Character:WC1602A
+lcsc_search: LCD-00255
+manufacturer: SparkFun
+manufacturers:
+- manufacturer: SparkFun
+  part_number: LCD-00255
+name_proper: SparkFun LCD-00255 black on green 16 × 2 character LCD, 5 V
+name_readable: SparkFun LCD-00255 black on green 16 × 2 character LCD, 5 V
+name_readable_override: SparkFun LCD-00255 black on green 16 × 2 character LCD, 5
+  V
+name_short: SparkFun LCD-00255 black on green 16 × 2 character LCD, 5 V
+part_number_manufacturer: LCD-00255
+pins:
+  pin_1:
+    name: VSS
+    number: '1'
+    type: power_in
+  pin_10:
+    name: DB3
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: DB4
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: DB5
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: DB6
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: DB7
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: A
+    number: '15'
+    type: passive
+  pin_16:
+    name: K
+    number: '16'
+    type: passive
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VO
+    number: '3'
+    type: input
+  pin_4:
+    name: RS
+    number: '4'
+    type: input
+  pin_5:
+    name: R/W
+    number: '5'
+    type: input
+  pin_6:
+    name: E
+    number: '6'
+    type: input
+  pin_7:
+    name: DB0
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: DB1
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: DB2
+    number: '9'
+    type: bidirectional
+product_url: https://www.sparkfun.com/basic-16x2-character-lcd-black-on-green-5v.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sparkfun
+taxonomy_15: lcd_00255
+taxonomy_2: display
+taxonomy_3: lcd
+taxonomy_4: 16_x_2_character
+taxonomy_5: green_backlight
+taxonomy_6: 16_pin
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_lcd_16_x_2_character_green_backlight_16_pin_sparkfun_lcd_00255/working.yaml

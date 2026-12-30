@@ -1,0 +1,138 @@
+category: connector
+category_name: Connector
+datasheet_note: XKB X-U261-121N-4BS2S A1 p.1, LCSC C2879827. Candidate for both Adafruit
+  boards by net map and anchor pitch. Original vendor unknown.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/91d5ed1fc9987374259cf6538a2f8571.pdf?productCode=C2879827
+dimensions_mm:
+  above_board: 2.55
+  contact_count: 12
+  height: 3.5
+  length: 8.75
+  shell_height: 2.4
+  shell_width: 8.25
+  signal_pitch: 0.5
+  stake_length: 0.95
+  stake_pitch: 8.6
+  width: 13.61
+distributors:
+- key: jlcpcb
+  part_number: C2879827
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2879827
+drawing_handoff:
+  assembly: Proposed alternate. Check tab reach, slot plating, board edge, shell straps
+    and CC wiring before any substitution. Do not infer protocol support from contact
+    count.
+  board_evidence: Adafruit 5978 breakout X1 and CC resistor fixer X2 match all 12
+    pin positions and 8.60 anchor pitch. X1 brings out superspeed and CC1 with shell
+    floating. X2 leaves these five open and grounds shell. EAGLE milled slots 0.60
+    × 1.80 with pilot holes, signal lands 0.275 × 0.80 at stake centreline.
+  dimensions: 8.75 × 13.61 overall, shell 8.25 × 2.40. Shell axis 0.95 above board.
+    Display includes sprung features up to 1.60 above axis and 0.95 stake projection
+    below seat.
+  land_pattern: Top layout p.1, origin at midpoint of stakes. 12 lands 0.30 × 1.00,
+    0.50 pitch, y −0.15. Slots 0.45 × 1.80 on 8.60 centres. Board edge y +1.40. Approximate
+    L-shaped shield copper by plated slot pads with adjacent same-net SMT rectangles.
+    Check stencil and finished hole allowance.
+  marking: XKB isometric, C2879827 underside and Adafruit 5978 reference have no fixed
+    external print. Show stamped features only.
+  model_reference: Nickel finish shell and dark insert. Contact beams, rear tabs,
+    openings and spring profiles simplified. Display only.
+  orientation: Mouth toward bottom in PCB top view. Tails left to right A12 A7 A6
+    A5 B9 B10 B11 B12 A4 A3 A2 A1. Single CC1. Shield common.
+  package_reference: XKB 12-contact male Type-C plug. X-U261-121N-4BS2S A1, p.1.
+electrical:
+  contact_resistance_max_milliohm: 40
+  durability_cycles: 10000
+  insulation_min_megohm: 100
+  materials: Black housing, gold-plated copper alloy contacts, tin solder tails and
+    stainless steel shell
+  operating_temperature: −25 to +85 °C
+  rated_current_a: 3
+  working_voltage_v: 5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_usb_c_surface_mount_12_pin_right_angle_plug_xkb_connection_u261_121n_4bs2s
+  symbol: OOMP_Custom:electronic_connector_usb_c_surface_mount_12_pin_right_angle_plug_xkb_connection_u261_121n_4bs2s
+lcsc_search: U261-121N-4BS2S
+manufacturer: XKB Connection
+manufacturers:
+- manufacturer: XKB Connection
+  part_number: U261-121N-4BS2S
+name_proper: XKB U261-121N-4BS2S USB Type-C right-angle SMT plug, 12 contacts
+name_readable: XKB U261-121N-4BS2S USB Type-C right-angle SMT plug, 12 contacts
+name_readable_override: XKB U261-121N-4BS2S USB Type-C right-angle SMT plug, 12 contacts
+name_short: XKB U261-121N-4BS2S USB Type-C right-angle SMT plug, 12 contacts
+part_number_jlcpcb: C2879827
+part_number_manufacturer: U261-121N-4BS2S
+pins:
+  pin_A1:
+    name: GND
+    number: A1
+    type: passive
+  pin_A12:
+    name: GND
+    number: A12
+    type: passive
+  pin_A2:
+    name: SSTXp1
+    number: A2
+    type: passive
+  pin_A3:
+    name: SSTXn1
+    number: A3
+    type: passive
+  pin_A4:
+    name: VBUS
+    number: A4
+    type: passive
+  pin_A5:
+    name: CC1
+    number: A5
+    type: passive
+  pin_A6:
+    name: Dp1
+    number: A6
+    type: passive
+  pin_A7:
+    name: Dn1
+    number: A7
+    type: passive
+  pin_B10:
+    name: SSRXn1
+    number: B10
+    type: passive
+  pin_B11:
+    name: SSRXp1
+    number: B11
+    type: passive
+  pin_B12:
+    name: GND
+    number: B12
+    type: passive
+  pin_B9:
+    name: VBUS
+    number: B9
+    type: passive
+  pin_SH:
+    name: Shield
+    number: SH
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C2879827.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: xkb_connection
+taxonomy_15: u261_121n_4bs2s
+taxonomy_2: connector
+taxonomy_3: usb_c
+taxonomy_4: surface_mount
+taxonomy_5: 12_pin
+taxonomy_6: right_angle_plug
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_usb_c_surface_mount_12_pin_right_angle_plug_xkb_connection_u261_121n_4bs2s/working.yaml

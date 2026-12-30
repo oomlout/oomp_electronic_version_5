@@ -1,0 +1,167 @@
+category: display
+category_name: Display
+datasheet_note: WiseChip SAS1-0D042-B PDF pp. 5–10 and 19. UT-0607-P01 drawing. Adafruit
+  guide names the driver only. LMT112ZJY22 listing lacks dimensions. Do not alias
+  the ZJY-2828TSWAG01 cover or the differing filename.
+datasheet_url: https://www.actron.de/wp-content/uploads/SAS1-0D042-B_UG-2828TSWIG01-WiseChip.pdf
+dimensions_mm:
+  active_side: 20.076
+  flex_projection: 11.1
+  height: 1.2
+  hole_pitch: 17.3
+  lead_pitch: 0.7
+  length: 25.9
+  panel_height: 30.1
+  panel_width: 25.9
+  width: 41.2
+distributors: []
+drawing_handoff:
+  assembly: Check VPP, reserved pads, D2 in I2C, bend zone and IREF. Power logic first,
+    enable VPP after initialization and wait 100 ms. Follow section 4.2 for shutdown.
+  board_evidence: Adafruit X2 outline 26 × 30, active 20 square. VPP net 12V below
+    spec. 4 and 22 grounded vs NC. 2 bypass, 3 logic, 5 mode, 6 low, 7 IREF, 8–14
+    controls and data, 15–20 low, 21 ground. No automatic match.
+  dimensions: 25.90 × 30.10 × 1.20 nominal, 41.20 overall with 11.1 projection. Tail
+    tip 19.3 wide, fingers 0.40 × 1.80 on 0.70 pitch. 1.0 mm holes at ±8.65.
+  land_pattern: Board-derived wrap-under. Solder on rear of board. 22 no-paste lands
+    0.40 × 2.50 at 0.70 mm. Row 10 mm below centre. Tooling holes 1.0 at ±8.65, y
+    13.5. Check fold allowance, contact face and 3.5 hole-to-row centres vs 3.1 nominal
+    finger centre.
+  marking: No fixed legend shown on assembled face. Omit protective tab, drawing annotations
+    and production codes.
+  model_reference: PDF p. 6 glass and holes, simplified polarizer, driver, bonding
+    layers, contact surface and tail radii.
+  orientation: Unfolded front, tail down, 1 left. Land master viewed from solder side,
+    1 right. Flip onto back copper for display on front.
+  package_reference: UG-2828TSWIG01, white 128 × 128 COG. 22 terminal solder flex
+    UT-0607-P01.
+electrical:
+  display: 13 to 14 V, nominal 13.5 V
+  driver: SH1107, SPI, I2C, 8-bit 6800 or 8080
+  logic: 1.65 to 3.5 V
+  operating_temperature: -40 to +70 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_oled_1_12_inch_128_x_128_pixel_white_22_pin_wisechip_ug_2828tswig01
+  symbol: OOMP_Custom:electronic_display_oled_1_12_inch_128_x_128_pixel_white_22_pin_wisechip_ug_2828tswig01
+lcsc_search: UG-2828TSWIG01
+manufacturer: WiseChip Semiconductor
+manufacturers:
+- manufacturer: WiseChip Semiconductor
+  part_number: UG-2828TSWIG01
+name_proper: WiseChip UG-2828TSWIG01 1.12 inch 128 × 128 white OLED with SH1107 and
+  22 solder fingers
+name_readable: WiseChip UG-2828TSWIG01 1.12 inch 128 × 128 white OLED with SH1107
+  and 22 solder fingers
+name_readable_override: WiseChip UG-2828TSWIG01 1.12 inch 128 × 128 white OLED with
+  SH1107 and 22 solder fingers
+name_short: WiseChip UG-2828TSWIG01 1.12 inch 128 × 128 white OLED with SH1107 and
+  22 solder fingers
+part_number_manufacturer: UG-2828TSWIG01
+pins:
+  pin_1:
+    name: VPP
+    number: '1'
+    type: power_in
+  pin_10:
+    name: A0
+    number: '10'
+    type: input
+  pin_11:
+    name: ~{WR}
+    number: '11'
+    type: input
+  pin_12:
+    name: E/~{RD}
+    number: '12'
+    type: input
+  pin_13:
+    name: D0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: D1
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: D2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: D3
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: D4
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: D5
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: D6
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: VCOMH
+    number: '2'
+    type: output
+  pin_20:
+    name: D7
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: NC
+    number: '22'
+    type: no_connect
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: IM1
+    number: '5'
+    type: input
+  pin_6:
+    name: IM2
+    number: '6'
+    type: input
+  pin_7:
+    name: IREF
+    number: '7'
+    type: output
+  pin_8:
+    name: ~{CS}
+    number: '8'
+    type: input
+  pin_9:
+    name: ~{RES}
+    number: '9'
+    type: input
+product_url: https://www.actron.de/wp-content/uploads/SAS1-0D042-B_UG-2828TSWIG01-WiseChip.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wisechip
+taxonomy_15: ug_2828tswig01
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_12_inch
+taxonomy_5: 128_x_128_pixel
+taxonomy_6: white
+taxonomy_7: 22_pin
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_1_12_inch_128_x_128_pixel_white_22_pin_wisechip_ug_2828tswig01/working.yaml

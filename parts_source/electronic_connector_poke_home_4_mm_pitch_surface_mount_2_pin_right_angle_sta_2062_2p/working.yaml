@@ -1,0 +1,80 @@
+category: connector
+category_name: Connector
+datasheet_note: STA 2062 PDF p. 1 ratings and p. 2 family outline, pattern, 2062-2P
+  ordering. Two-pole width independently checked against SparkFun drawing https://cdn.sparkfun.com/assets/d/e/8/5/4/HTB1Y3tTSXXXXXb4XVXXq6xXFXXXB.jpg
+  via https://www.sparkfun.com/poke-home-connector-2-pin.html
+datasheet_url: https://www.cn-sta.com/index.php?s=/Mobile/Index/pdf/id/1771.html
+dimensions_mm:
+  body_length: 12.7
+  height: 4.5
+  lead_pitch: 4.0
+  length: 13.1
+  width: 7.9
+distributors: []
+drawing_handoff:
+  assembly: Check release tool access and wire clearance, applicable voltage limit,
+    and rear stencil dimensions. Never connect the four pads as separate circuits.
+  board_evidence: Rank 314 CONN-13512. Original Eagle description explicitly gives
+    STA 2062-2P. All 26 sites agree on the two shared pairs after layer normalization.
+  dimensions: 4 mm centres. 13.10 mm total, 12.70 mm moulding, 7.90 mm wide. Current
+    STA drawing 4.50 mm high. Allow 4.60 mm for older drawing.
+  land_pattern: P. 2 lands 6 x 2 and 3.5 x 2 mm, 14 mm outer span. Separate 4 x 1.2
+    mm entry paste with 0.4 mm setback. Rear aperture 1.8 x 1.2 mm at X=5.6 estimated
+    from drawing, rectangular approximation. Verify stencil before fab.
+  marking: 2062 appears on the older drawing only. Current STA family photo does not
+    establish a fixed inscription. Leave lettering unresolved.
+  model_reference: Two-position derivative of STA family drawing. PPA tone based on
+    family photo. Port shape, internal springs, tabs and release recess details illustrative.
+  orientation: Wire entry on negative X. Upper pair 1 (P1 and P3), lower pair 2 (P2
+    and P4) by board convention.
+  package_reference: Two independent spring clamps with release buttons. Four surface
+    lands. No retaining posts.
+electrical:
+  current: 9 A
+  material: PPA GF UL94 V-0, tin plated copper alloy contacts
+  temperature: -60 to +105 C
+  voltage: STA 2062 family p. 1 gives 320 V UL and 160 V IEC. SparkFun drawing states
+    250 V. Confirm approval for intended application.
+  wire: 24 to 18 AWG solid, IEC 0.2 to 0.75 mm2, strip 7 to 9 mm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p
+  symbol: Connector_Generic:Conn_01x02
+lcsc_search: 2062-2P
+manufacturer: STA
+manufacturers:
+- manufacturer: STA
+  part_number: 2062-2P
+name_proper: STA 2062-2P two-position surface mount poke-home connector, 4 mm pitch
+name_readable: STA 2062-2P two-position surface mount poke-home connector, 4 mm pitch
+name_readable_override: STA 2062-2P two-position surface mount poke-home connector,
+  4 mm pitch
+name_short: STA 2062-2P two-position surface mount poke-home connector, 4 mm pitch
+part_number_manufacturer: 2062-2P
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.cn-sta.com/index.php?s=/Mobile/Show/index/cid/743/id/1771.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sta
+taxonomy_15: 2062_2p
+taxonomy_2: connector
+taxonomy_3: poke_home
+taxonomy_4: 4_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: 2_pin
+taxonomy_7: right_angle
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p/working.yaml

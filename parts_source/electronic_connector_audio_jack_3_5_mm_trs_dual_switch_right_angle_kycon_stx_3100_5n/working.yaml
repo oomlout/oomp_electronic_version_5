@@ -1,0 +1,100 @@
+category: connector
+category_name: Connector
+datasheet_note: Kycon drawing STX-3100-5N rev A5 dated 2011-07-14 via Adafruit. DigiKey
+  9990112 photo in queue/601_1100/evidence/670/.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/STX-3100-5N.pdf
+dimensions_mm:
+  axis_height: 5.0
+  body_height: 9.5
+  body_length: 10.6
+  bore_diameter: 3.6
+  bushing_diameter: 6.0
+  bushing_length: 3.5
+  height: 13.0
+  length: 14.1
+  tail_length: 3.5
+  width: 12.0
+distributors: []
+drawing_handoff:
+  assembly: Check post fit before assembly. All three boards use 1.5 mm holes for
+    terminals and posts and rear offsets ±2.4 and ±5.1 from axis. Confirm edge overhang,
+    mounting side, tip/ring and MIDI polarity with inserted plug.
+  board_evidence: Adafruit Brain Machine X1 grounds sleeve, MIDI FeatherWing X1 floats
+    it and X2 grounds it. All bridge 2–3 and 4–5. MIDI boards mount mirrored. Library
+    names Kycon STX3100 among possible sources. Exact fitted order unconfirmed.
+  dimensions: 10.6 × 12 × 9.5 mm body. Nose Ø6 × 3.5 mm, bore Ø3.6. Axis 5 above seating
+    plane and 4.5 below top. Terminals project 3.5 mm.
+  land_pattern: Kycon bottom pattern transformed to top. Sleeve at (3,0), four contacts
+    at X8, Y ±2.5 and ±5. Five 1.30 mm plated drills and three 1.60 mm NPTH. Match
+    by function to legacy numbers.
+  marking: DigiKey front thumbnail shows no readable legend. Drawing specifies none.
+    Leave blank, other faces unverified.
+  model_reference: Drawing p1 front and side views with DigiKey reference image. Kinked
+    tails, reliefs, three posts and top recesses approximate. No internal spring detail.
+  orientation: Mirror bottom layout across plug axis for top view. Opening faces left.
+    S=1. Rear row from top to bottom R=2, RN=3, TN=4, T=5. Normally closed pairs 2–3
+    and 5–4.
+  package_reference: STX-3100-5N horizontal 3.5 mm stereo jack, nickel brass bushing,
+    black 30% glass-filled PBT, tin switching contacts.
+electrical:
+  contact_resistance: 30 mΩ max before test, 60 mΩ max after durability test
+  current_rating_a: 0.3
+  durability_cycles: 5000
+  insulation: Over 100 MΩ at 250 V DC
+  operating_temperature: −25 to +80 °C
+  voltage_rating: 16 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_kycon_stx_3100_5n
+  symbol: Connector_Audio:AudioJack3_SwitchTR
+lcsc_search: STX-3100-5N
+manufacturer: Kycon
+manufacturers:
+- manufacturer: Kycon
+  part_number: STX-3100-5N
+name_proper: Kycon STX-3100-5N 3.5 mm right-angle TRS jack with switched tip and ring
+name_readable: Kycon STX-3100-5N 3.5 mm right-angle TRS jack with switched tip and
+  ring
+name_readable_override: Kycon STX-3100-5N 3.5 mm right-angle TRS jack with switched
+  tip and ring
+name_short: Kycon STX-3100-5N 3.5 mm right-angle TRS jack with switched tip and ring
+part_number_manufacturer: STX-3100-5N
+pins:
+  pin_R:
+    name: Ring_2
+    number: R
+    type: passive
+  pin_RN:
+    name: Ring_NC_3
+    number: RN
+    type: passive
+  pin_S:
+    name: Sleeve_1
+    number: S
+    type: passive
+  pin_T:
+    name: Tip_5
+    number: T
+    type: passive
+  pin_TN:
+    name: Tip_NC_4
+    number: TN
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/kycon-inc/STX-3100-5N/9990112
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: kycon
+taxonomy_15: stx_3100_5n
+taxonomy_2: connector
+taxonomy_3: audio_jack
+taxonomy_4: 3_5_mm
+taxonomy_5: trs
+taxonomy_6: dual_switch
+taxonomy_7: right_angle
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_kycon_stx_3100_5n/working.yaml

@@ -58,8 +58,8 @@ drawing_handoff:
     footprint.
   marking: Use the physical collector and green paint cues, no invented text.
   model_reference: No exact optical package CAD verified. Keep top unobstructed.
-  orientation: Top view, collector 1 left, emitter 2 right. Green paint is shown on
-    the right. Collector marking is shown underneath.
+  orientation: Top view, collector 1 left, emitter 2 right. Green paint at both ends.
+    Collector mark underneath.
   package_reference: Two-lead surface mount ambient light sensor, clear optical window.
 electrical:
   operating_temperature: −40 to +85 °C
@@ -73,7 +73,7 @@ id_no_type: electronic_sensor_ambient_light_phototransistor_0603_everlight_als_p
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8
   symbol: Device:Q_Photo_NPN_CE
 lcsc_search: ALS-PT19-315C/L177/TR8
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8
@@ -133,6 +133,16 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -161,8 +171,8 @@ oomlout_ai_roboclick_3:
           footprint.
         marking: Use the physical collector and green paint cues, no invented text.
         model_reference: No exact optical package CAD verified. Keep top unobstructed.
-        orientation: Top view, collector 1 left, emitter 2 right. Green paint is shown
-          on the right. Collector marking is shown underneath.
+        orientation: Top view, collector 1 left, emitter 2 right. Green paint at both
+          ends. Collector mark underneath.
         package_reference: Two-lead surface mount ambient light sensor, clear optical
           window.
       electrical:
@@ -173,7 +183,7 @@ oomlout_ai_roboclick_3:
       kicad:
         allow_project_fallback: false
         hand_solder: ''
-        machine_solder: ''
+        machine_solder: OOMP_Custom:electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8
         symbol: Device:Q_Photo_NPN_CE
       lcsc_search: ALS-PT19-315C/L177/TR8
       manufacturer: Everlight
@@ -209,6 +219,16 @@ oomlout_ai_roboclick_3:
           regenerate_pngs: false
           timeout: '600'
         description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C146233
@@ -299,14 +319,18 @@ oomlout_ai_roboclick_3:
       zcode_part_source: config/zcode_part_details/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8/working.yaml
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
       intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -332,7 +356,7 @@ oomlout_ai_roboclick_4:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

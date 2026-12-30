@@ -1,0 +1,93 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: Panasonic aluminum electrolytic catalogue, December 2017, FK type
+  V. PDF p. 47 marking, voltage table, dimensions and limits. PDF p. 48 exact EEEFK1E470P
+  line, reflow group (1). Exclude the AP variant on p. 44.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+dimensions_mm:
+  base_length: 6.6
+  base_width: 6.6
+  diameter: 6.3
+  height: 5.8
+  lead_width: 0.65
+  terminal_gap: 1.8
+  terminal_span_max: 7.8
+distributors:
+- key: jlcpcb
+  part_number: C178545
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C178545
+drawing_handoff:
+  assembly: Observe polarity, reflow group (1) and temperature-dependent ripple limits.
+  board_evidence: Rank 18. All 15 PANASONIC_D references use + to VIN or +5V and −
+    to GND. Legacy positive land is on the right, 3.556 × 1.40 mm with 5.308 mm centres.
+    Rotate 180° to match KiCad. Series is a catalogue choice. Verify voltage margin,
+    ripple and any ESR requirement.
+  dimensions: Can diameter 6.3 ±0.5 mm, height 5.8 ±0.3 mm. Base 6.6 ±0.2 mm square,
+    overall span 7.8 mm maximum.
+  land_pattern: KiCad 3.50 × 1.60 mm rectangles on 5.40 mm centres. Compare the base
+    size, span and polarity before board release.
+  marking: For Ø≤10 mm use 47 on the first line and E FK followed by a black lead-free
+    dot on the second. E is 25 V. Omit batch code. Period represents the dot. Typeface
+    and spacing approximate.
+  model_reference: KiCad CP_Elec_6.3x5.8 with negative sector on the right. Mark only
+    the flat aluminium top to its left. No scale change.
+  orientation: KiCad positive pad 1 at left. Dark negative sector at right over pad
+    2. Rotate the p. 47 print example 180° with the negative sector.
+  package_reference: D case 6.3 mm diameter, no substitution by the taller D8 or tantalum
+    case D.
+electrical:
+  capacitance: 47 µF ±20% at 120 Hz and 20 °C
+  dissipation_factor: 0.14 at 120 Hz and 20 °C
+  endurance: 2000 hours at 105 °C for this case size
+  impedance: 0.36 Ω at 100 kHz, 20 °C. Catalogue specifies impedance, not separate
+    ESR.
+  ripple_current: 240 mA RMS at 100 kHz and 105 °C
+  temperature: -55 to +105 °C
+  voltage: 25 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_SMD:CP_Elec_6.3x5.8
+  symbol: Device:C_Polarized
+lcsc_search: 47uF
+manufacturer: Panasonic
+manufacturers:
+- manufacturer: Panasonic
+  part_number: EEEFK1E470P
+name_proper: Panasonic EEEFK1E470P 47 µF 25 V FK series D case surface mount aluminum
+  electrolytic capacitor
+name_readable: Panasonic EEEFK1E470P 47 µF 25 V FK series D case surface mount aluminum
+  electrolytic capacitor
+name_readable_override: Panasonic EEEFK1E470P 47 µF 25 V FK series D case surface
+  mount aluminum electrolytic capacitor
+name_short: Panasonic EEEFK1E470P 47 µF 25 V FK series D case surface mount aluminum
+  electrolytic capacitor
+part_number_jlcpcb: C178545
+part_number_manufacturer: EEEFK1E470P
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/PANASONIC-EEEFK1E470P/C178545
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: panasonic
+taxonomy_15: eeefk1e470p
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 5_8_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 47_micro_farad
+taxonomy_7: 25_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_6_3_mm_diameter_5_8_mm_tall_electrolytic_47_micro_farad_25_volt_panasonic_eeefk1e470p/working.yaml

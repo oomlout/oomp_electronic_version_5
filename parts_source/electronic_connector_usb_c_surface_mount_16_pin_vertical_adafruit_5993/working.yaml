@@ -1,0 +1,133 @@
+category: connector
+category_name: Connector
+dimensions_mm:
+  estimated_height_above_board: 9.5
+  estimated_tail: 1.35
+  length: 4.84
+  peg_drill: 0.9
+  peg_pitch: 10.8
+  pitch: 1
+  row_spacing: 2.44
+  shell_row_spacing: 4.04
+  shell_tab_span: 8.45
+  width: 12
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Identify exact socket, confirm slot plating, pegs, shell
+    and mating height. Verify VBUS limit. 5.1 kΩ Rd resistors are for sink operation.
+  board_evidence: Adafruit 5993 X1 USB_C_VERTICAL. Lands 0.55 × 1.60 at y ±1.22, 1
+    mm pitch. NPTH Ø0.90 at ±5.4. P$1–4 pads ±4.225, ±2.02 with layer 46 slots about
+    1.7 × 0.80. Reject Shou Han 16PLT-H10.0, p.1 shows grouped 0.5 pitch and 7.5 peg
+    span. 16PLC PDF unavailable.
+  dimensions: Layer 51 base 12 × 4.84. Estimated above-board 9.5 from 11.1 assembled
+    minus assumed 1.6 PCB. Shell, contact details and tails estimated from 5993-00.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 973 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 973. Approximate display
+    only.
+  orientation: Top local A1 upper left, A12 upper right. B1 lower right. Mounted R180.
+    Four shell posts grounded.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 973, X1. See queue/601_1100/research.json.
+electrical:
+  pinout: X1 duplicated VBUS, GND, D+/D− to JP1 and JP2. CC1/CC2 separate via R1/R2
+    5.1 kΩ to GND. SBU1/SBU2 separate. No verified rating or SuperSpeed contacts.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector:USB_C_Receptacle_USB2.0_16P
+lcsc_search: header 16 pin smd
+manufacturers: []
+name_proper: USB-C vertical 16-pin receptacle on Adafruit 5993 (board reference)
+name_readable: USB-C vertical 16-pin receptacle on Adafruit 5993 (board reference)
+name_readable_override: USB-C vertical 16-pin receptacle on Adafruit 5993 (board reference)
+name_short: USB-C vertical 16-pin receptacle on Adafruit 5993 (board reference)
+pins:
+  pin_A1:
+    name: GND
+    number: A1
+    type: passive
+  pin_A12:
+    name: GND
+    number: A12
+    type: passive
+  pin_A4:
+    name: VBUS
+    number: A4
+    type: passive
+  pin_A5:
+    name: CC1
+    number: A5
+    type: passive
+  pin_A6:
+    name: D+
+    number: A6
+    type: passive
+  pin_A7:
+    name: D-
+    number: A7
+    type: passive
+  pin_A8:
+    name: SBU1
+    number: A8
+    type: passive
+  pin_A9:
+    name: VBUS
+    number: A9
+    type: passive
+  pin_B1:
+    name: GND
+    number: B1
+    type: passive
+  pin_B12:
+    name: GND
+    number: B12
+    type: passive
+  pin_B4:
+    name: VBUS
+    number: B4
+    type: passive
+  pin_B5:
+    name: CC2
+    number: B5
+    type: passive
+  pin_B6:
+    name: D+
+    number: B6
+    type: passive
+  pin_B7:
+    name: D-
+    number: B7
+    type: passive
+  pin_B8:
+    name: SBU2
+    number: B8
+    type: passive
+  pin_B9:
+    name: VBUS
+    number: B9
+    type: passive
+  pin_SH:
+    name: SHIELD
+    number: SH
+    type: passive
+procurement_notes: No manufacturer order verified. Identify exact socket, confirm
+  slot plating, pegs, shell and mating height. Verify VBUS limit. 5.1 kΩ Rd resistors
+  are for sink operation.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: connector
+taxonomy_3: usb_c
+taxonomy_4: surface_mount
+taxonomy_5: 16_pin
+taxonomy_6: vertical
+taxonomy_7: adafruit_5993
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_usb_c_surface_mount_16_pin_vertical_adafruit_5993/working.yaml

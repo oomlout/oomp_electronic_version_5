@@ -1,0 +1,79 @@
+category: other
+category_name: Other
+datasheet_note: Pulse W3011 / W3011A GPS ceramic antenna v1.1 September 2008 pp. 1–2,
+  4–5. Preliminary. Use W3011 layout on p. 2 only.
+datasheet_url: https://cdn.sparkfun.com/assets/1/a/2/4/e/W3011_W3011A.pdf
+dimensions_mm:
+  ground_clearance_depth: 4.25
+  ground_clearance_width: 4.0
+  height: 1.1
+  length: 3.2
+  width: 1.6
+distributors: []
+drawing_handoff:
+  assembly: Manually clear copper on ALL layers, via fence as Detail A. Verify feed
+    DC short to ground is safe, block bias, use 50 ohm line and tune on final board.
+    No W3011A substitution.
+  board_evidence: ANT-14304, both pad sets and nets agree. Eagle layer 51 shows 4.0
+    x 4.25 clearance, layer 42 alone cannot protect all layers.
+  dimensions: 3.20 x 1.60 x 1.10. Bottom contacts 0.62 x 1.36 per p. 2.
+  land_pattern: P. 2. PWB numbering, not separate isolated terminals. Both 0.80 x
+    0.65 pads on right at 0.95 pitch. Left 0.80 x 1.60, 3.20 apart. MANUAL keepout
+    from x -2 to 2, y -3.05 to +1.20 on every layer except intended connections.
+  marking: P. 1 family photo shows diagonal metallization gap, no visible legend.
+    Omit text.
+  model_reference: Silver electrodes on brown ceramic. Top split angle and width,
+    finish and radii illustrative. Bottom terminal dimensions from p. 2.
+  orientation: Follow Detail A. Feed pad 1 upper right, ground 2 lower right sharing
+    same metal end. Ground 3 opposite. Board edge 1.20 mm below centre.
+  package_reference: Two symmetric silver end terminals split across three PWB lands.
+    33 mg. Exclude W3011A with deeper 6.25 mm clearance.
+electrical:
+  band: GPS L1, 1575.42 ±10 MHz
+  impedance: 50 ohm feed
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_pulse_electronics_w3011
+  symbol: OOMP_Custom:electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_pulse_electronics_w3011
+lcsc_search: W3011
+manufacturer: Pulse Electronics
+manufacturers:
+- manufacturer: Pulse Electronics
+  part_number: W3011
+name_proper: Pulse W3011 GPS L1 ceramic chip antenna, 3.2 × 1.6 mm
+name_readable: Pulse W3011 GPS L1 ceramic chip antenna, 3.2 × 1.6 mm
+name_readable_override: Pulse W3011 GPS L1 ceramic chip antenna, 3.2 × 1.6 mm
+name_short: Pulse W3011 GPS L1 ceramic chip antenna, 3.2 × 1.6 mm
+part_number_manufacturer: W3011
+pins:
+  pin_1:
+    name: FEED
+    number: '1'
+    type: passive
+  pin_2:
+    name: GND
+    number: '2'
+    type: passive
+  pin_3:
+    name: GND
+    number: '3'
+    type: passive
+product_url: https://www.mouser.com/en/ProductDetail/Pulse-Electronics/W3011?qs=opBjA1TV9019dW0pSoAqdg==
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: pulse_electronics
+taxonomy_15: w3011
+taxonomy_2: antenna
+taxonomy_3: chip
+taxonomy_4: 3_2_mm_x_1_6_mm
+taxonomy_5: 1_575_ghz
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_pulse_electronics_w3011/working.yaml

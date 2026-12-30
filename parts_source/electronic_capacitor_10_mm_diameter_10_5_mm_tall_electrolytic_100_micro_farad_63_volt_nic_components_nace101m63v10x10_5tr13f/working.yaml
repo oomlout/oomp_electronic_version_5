@@ -1,0 +1,90 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: NIC NACE family via Octopart. Exact order, ratings, outline and recommended
+  pattern p. 4. Ordering on p. 1, TR13 reel on p. 5. X-On listing screenshot saved
+  for identification only.
+datasheet_url: https://datasheet.octopart.com/NACE471M4V6.3X8TR13F-NIC-Components-datasheet-68296058.pdf
+dimensions_mm:
+  base_length: 10.3
+  base_width: 10.3
+  diameter: 10.0
+  height: 10.5
+  lead_width_max: 1.4
+  lead_width_min: 0.7
+  length: 11.0
+  terminal_gap: 4.6
+  terminal_length: 3.2
+  width: 10.3
+distributors: []
+drawing_handoff:
+  assembly: Rotate 180° to align. Hold for reduced pad width at AutoDriver, ripple,
+    ESR, rail transients and 85 °C limit. Product code does not identify an exact
+    NIC series.
+  board_evidence: SparkFun CAP-08362 calls out 100 µF 63 V 20% on NIC_10X10.5_CAP.
+    L6470 AutoDriver C3 VS to PGND uses 4.5 × 1.5 lands. Flying Jalapeño C3 and C8
+    from N$22 and N$23 to GND use 4.5 × 2.5. All centres ±4.5 mm, positive right.
+  dimensions: Diameter 10 ±0.5 mm. Base 10.3 ±0.2 square, height 10.5 maximum. Nominal
+    span 2 × I + P = 11 mm using 3.2 ±0.3 and reference 4.6.
+  land_pattern: NIC p. 4 suggests 4.4 × 2.5 lands with 4.3 gap. KiCad lands 4.4 ×
+    2.5 with 4.0 gap. Check 0.15 mm inward offset per terminal.
+  marking: Polarity sector per tape view p. 5. Neither X-On placeholder nor family
+    shot p. 1 resolves exact type. Leave literal text off pending a legible sample.
+  model_reference: Drawing model with 11 mm nominal span. KiCad 10x10.5 STEP spans
+    12 mm. Can groove, crimp, base relief, finish and sector width illustrative.
+  orientation: Positive pad 1 on chamfered side at left. Dark sector over negative
+    pad 2 on right.
+  package_reference: NACE general purpose surface mount V-chip, 10 × 10.5 mm on 330
+    mm cardboard reel.
+electrical:
+  capacitance: 100 µF ±20%
+  dissipation_factor: 0.12 at 120 Hz and 20 °C
+  endurance: 2000 hours at 85 °C
+  esr: 1.99 Ω maximum at 120 Hz and 20 °C
+  ripple_current: 280 mA maximum at 120 Hz and 85 °C
+  temperature: −40 to +85 °C
+  voltage: 63 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_SMD:CP_Elec_10x10.5
+  symbol: Device:C_Polarized
+lcsc_search: 100uF
+manufacturer: NIC Components
+manufacturers:
+- manufacturer: NIC Components
+  part_number: NACE101M63V10X10.5TR13F
+name_proper: NIC NACE101M63V10X10.5TR13F 100 µF 63 V surface mount aluminium electrolytic
+  capacitor
+name_readable: NIC NACE101M63V10X10.5TR13F 100 µF 63 V surface mount aluminium electrolytic
+  capacitor
+name_readable_override: NIC NACE101M63V10X10.5TR13F 100 µF 63 V surface mount aluminium
+  electrolytic capacitor
+name_short: NIC NACE101M63V10X10.5TR13F 100 µF 63 V surface mount aluminium electrolytic
+  capacitor
+part_number_manufacturer: NACE101M63V10X10.5TR13F
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://www.xonelec.com/mpn/nic/nace101m63v10x105tr13f
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nic_components
+taxonomy_15: nace101m63v10x10_5tr13f
+taxonomy_2: capacitor
+taxonomy_3: 10_mm_diameter
+taxonomy_4: 10_5_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 100_micro_farad
+taxonomy_7: 63_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_10_mm_diameter_10_5_mm_tall_electrolytic_100_micro_farad_63_volt_nic_components_nace101m63v10x10_5tr13f/working.yaml

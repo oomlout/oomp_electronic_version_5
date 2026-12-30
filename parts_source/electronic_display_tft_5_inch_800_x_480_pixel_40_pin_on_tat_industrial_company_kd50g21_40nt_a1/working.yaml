@@ -1,0 +1,236 @@
+category: display
+category_name: Display
+datasheet_note: On Tat specification Rev A pp. 7–11 and 25, drawing A01. Adafruit
+  2260 listing saved at queue/301_600/evidence/495/product.jpg describes the host
+  with touch, not proof of the fitted panel.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/KD50G21-40NT-A1.pdf
+dimensions_mm:
+  active_height: 64.8
+  active_width: 108.0
+  flex_projection: 48.8
+  height: 3.1
+  length: 120.7
+  panel_height: 75.8
+  panel_width: 120.7
+  tail_thickness: 0.3
+  tail_width: 20.5
+  width: 124.6
+distributors: []
+drawing_handoff:
+  assembly: Board 24V is a boost net. Check current limit before use, 2260 advertises
+    50 mA while panel specifies 40 mA test. Confirm pixel timing. Keep 35 and 37–40
+    open on this suffix. Verify controller and touch requirement.
+  board_evidence: Adafruit 5in HDMI Backpack J1. LED polarity, GND 3/29/36, VDD 4,
+    RGB 5–28 via R6–11 and 30–34 agree, 35 open. Reject touch mapping on 37–40. Legacy
+    lands 1.1 x 0.25 omit mask layer, floating anchors 22.8 apart.
+  dimensions: 120.70 × 75.80 ±0.20 mm, 3.1 max, tail projects 48.8 ±0.5, tip 20.50
+    × 0.30 ±0.05. Active area 108 × 64.8 displaced 2.13 mm up.
+  land_pattern: No board lands on the panel. Use separate 40-way socket. Confirm contact
+    side after folding, cable thickness and 0.5 pitch.
+  marking: No fixed full legend verified. Omit variable matrix and optional touch
+    print. Show unpowered glass.
+  model_reference: P. 25 drawing. Approximate bezel recess, radii, hidden stack, flex
+    neck, film and plating. 0.5 pitch inferred from width and board. Component envelope
+    not populated.
+  orientation: Front glass up, flex south and left of centre. Exposed fingers on front,
+    pin 1 at left, stiffener behind.
+  package_reference: 5 inch non-touch TFT with 40-way FPC. Display only. Host ZIF
+    socket is a separate part.
+electrical:
+  backlight: 18 to 20.4 V at 40 mA, 12 white LEDs
+  driver: HX8264D and HX8664B, RGB888, falling clock edge
+  operating_temperature: -20 to +70 C
+  supply: 3.3 V nominal DVDD, see pp. 7–8
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector_Generic:Conn_01x40
+lcsc_search: KD50G21-40NT-A1
+manufacturer: On Tat Industrial Company
+manufacturers:
+- manufacturer: On Tat Industrial Company
+  part_number: KD50G21-40NT-A1
+name_proper: On Tat KD50G21-40NT-A1 5 inch 800 × 480 RGB TFT LCD, non-touch
+name_readable: On Tat KD50G21-40NT-A1 5 inch 800 × 480 RGB TFT LCD, non-touch
+name_readable_override: On Tat KD50G21-40NT-A1 5 inch 800 × 480 RGB TFT LCD, non-touch
+name_short: On Tat KD50G21-40NT-A1 5 inch 800 × 480 RGB TFT LCD, non-touch
+part_number_manufacturer: KD50G21-40NT-A1
+pins:
+  pin_1:
+    name: LEDK
+    number: '1'
+    type: passive
+  pin_10:
+    name: R5
+    number: '10'
+    type: input
+  pin_11:
+    name: R6
+    number: '11'
+    type: input
+  pin_12:
+    name: R7
+    number: '12'
+    type: input
+  pin_13:
+    name: G0
+    number: '13'
+    type: input
+  pin_14:
+    name: G1
+    number: '14'
+    type: input
+  pin_15:
+    name: G2
+    number: '15'
+    type: input
+  pin_16:
+    name: G3
+    number: '16'
+    type: input
+  pin_17:
+    name: G4
+    number: '17'
+    type: input
+  pin_18:
+    name: G5
+    number: '18'
+    type: input
+  pin_19:
+    name: G6
+    number: '19'
+    type: input
+  pin_2:
+    name: LEDA
+    number: '2'
+    type: passive
+  pin_20:
+    name: G7
+    number: '20'
+    type: input
+  pin_21:
+    name: B0
+    number: '21'
+    type: input
+  pin_22:
+    name: B1
+    number: '22'
+    type: input
+  pin_23:
+    name: B2
+    number: '23'
+    type: input
+  pin_24:
+    name: B3
+    number: '24'
+    type: input
+  pin_25:
+    name: B4
+    number: '25'
+    type: input
+  pin_26:
+    name: B5
+    number: '26'
+    type: input
+  pin_27:
+    name: B6
+    number: '27'
+    type: input
+  pin_28:
+    name: B7
+    number: '28'
+    type: input
+  pin_29:
+    name: GND
+    number: '29'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: CLK
+    number: '30'
+    type: input
+  pin_31:
+    name: DISP
+    number: '31'
+    type: input
+  pin_32:
+    name: HSYNC
+    number: '32'
+    type: input
+  pin_33:
+    name: VSYNC
+    number: '33'
+    type: input
+  pin_34:
+    name: DEN
+    number: '34'
+    type: input
+  pin_35:
+    name: NC
+    number: '35'
+    type: no_connect
+  pin_36:
+    name: GND
+    number: '36'
+    type: power_in
+  pin_37:
+    name: NC
+    number: '37'
+    type: no_connect
+  pin_38:
+    name: NC
+    number: '38'
+    type: no_connect
+  pin_39:
+    name: NC
+    number: '39'
+    type: no_connect
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_40:
+    name: NC
+    number: '40'
+    type: no_connect
+  pin_5:
+    name: R0
+    number: '5'
+    type: input
+  pin_6:
+    name: R1
+    number: '6'
+    type: input
+  pin_7:
+    name: R2
+    number: '7'
+    type: input
+  pin_8:
+    name: R3
+    number: '8'
+    type: input
+  pin_9:
+    name: R4
+    number: '9'
+    type: input
+product_url: https://cdn-shop.adafruit.com/datasheets/KD50G21-40NT-A1.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: on_tat_industrial_company
+taxonomy_15: kd50g21_40nt_a1
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 5_inch
+taxonomy_5: 800_x_480_pixel
+taxonomy_6: 40_pin
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_5_inch_800_x_480_pixel_40_pin_on_tat_industrial_company_kd50g21_40nt_a1/working.yaml

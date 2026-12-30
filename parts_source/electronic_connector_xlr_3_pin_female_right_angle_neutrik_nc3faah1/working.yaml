@@ -1,0 +1,96 @@
+category: connector
+category_name: Connector
+datasheet_note: Neutrik ST-NC3FAAH1 index B, page 1. Pin 1 bonds mating shell to front
+  panel per manufacturer product page. The PCB pattern uses two Ø1.6 locating holes.
+datasheet_url: https://www.neutrik.com/media/8331/download/st-nc3faah1.PDF?v=4
+dimensions_mm:
+  assembly_spacing_min: 23
+  behind_panel_depth: 19.5
+  body_diameter: 21.9
+  height: 32.6
+  length: 25
+  mounting_hole_diameter: 3.2
+  mounting_spacing_x: 19.8
+  mounting_spacing_y: 19.8
+  nose_projection: 2.7
+  panel_opening_diameter: 22
+  pin_protrusion: 3.4
+  width: 26.4
+distributors: []
+drawing_handoff:
+  assembly: Verify shell and panel bond to GND-ISO is intended. Confirm mounting side,
+    locator tolerances, latch clearance and panel cutout before assembly.
+  board_evidence: SparkFun ESP32 Thing Plus DMX to LED Shield J3 R270 CONN-14142.
+    Package cites NC3FAAH-1 and links NC3FAAH1. GND-ISO to 1, B/D− to 2, A/D+ to 3.
+    Original Ø1.8 locator holes are larger than Neutrik and KiCad Ø1.6.
+  dimensions: Rear view panel opening Ø22 and diagonal Ø3.2 mounting holes spaced
+    19.8 ±0.1 in X and Y. Body 25 across, 19.5 behind panel, 2.7 nose. Display envelope
+    includes estimated latch, pegs and 3.4 ±0.1 tails.
+  land_pattern: Stock KiCad horizontal footprint. With panel at top and origin at
+    midpoint of the two X columns on panel rear, 1 (−3.81,12.7), 2 (+3.81,13.335),
+    3 (0,17.15). Ø1.6 for 1, 2 and locators at (−3.81,3.81) and (+3.81,8.89). Ø1.2
+    for 3.
+  marking: PUSH, NEUTRIK and contact numbers per drawing and product photograph. Plain
+    type approximates relief. Round logos omitted.
+  model_reference: Product photograph and side elevation. Display with socket facing
+    −Y. Estimated latch projection, contact recesses, barrel ribs, peg length and
+    back contour. Do not use display extents for clearance.
+  orientation: Mating face with latch up, 2 left, 1 right and 3 below. PCB component
+    view with panel at top reverses left and right. Panel drawing is rear view.
+  package_reference: Horizontal female A series chassis connector. Neutrik ST-NC3FAAH1
+    index B, single sheet. Pin 1 includes chassis ground.
+electrical:
+  contact_resistance_max_mohm: 6
+  contacts: CuSn6 bronze
+  current_per_contact_a: 6
+  grounding: Pin 1 to front panel and mating connector shell
+  latch: Nickel plated steel
+  operating_temperature: −30 to +80 °C
+  rated_voltage: <50 V
+  shell: PA 6.6 30% GR
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Connector_Audio:Jack_XLR_Neutrik_NC3FAAH1_Horizontal
+  symbol: Connector_Audio:XLR3
+lcsc_search: NC3FAAH1
+manufacturer: Neutrik
+manufacturers:
+- manufacturer: Neutrik
+  part_number: NC3FAAH1
+name_proper: Neutrik NC3FAAH1 3-pole female XLR chassis socket, horizontal PCB mount
+name_readable: Neutrik NC3FAAH1 3-pole female XLR chassis socket, horizontal PCB mount
+name_readable_override: Neutrik NC3FAAH1 3-pole female XLR chassis socket, horizontal
+  PCB mount
+name_short: Neutrik NC3FAAH1 3-pole female XLR chassis socket, horizontal PCB mount
+part_number_manufacturer: NC3FAAH1
+pins:
+  pin_1:
+    name: 1+G
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+  pin_3:
+    name: '3'
+    number: '3'
+    type: passive
+product_url: https://www.neutrik.com/en/product/nc3faah1
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: neutrik
+taxonomy_15: nc3faah1
+taxonomy_2: connector
+taxonomy_3: xlr
+taxonomy_4: 3_pin
+taxonomy_5: female
+taxonomy_6: right_angle
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_xlr_3_pin_female_right_angle_neutrik_nc3faah1/working.yaml

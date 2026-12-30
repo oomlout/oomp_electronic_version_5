@@ -1,0 +1,104 @@
+category: connector
+category_name: Connector
+datasheet_note: Molex SD-48037-002 E p. 1 tray 48037-1000. Use drawing slot centres
+  11.40 apart, two Ø1.10 locators and four 1.20 × 2.00 signal lands. Shell copper
+  allowance estimated from figure. See queue/601_1100/evidence/834.
+datasheet_url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/480/48037/480371000_sd.pdf?inline
+dimensions_mm:
+  above_board: 3.07
+  board_thickness_max: 1.6
+  board_thickness_min: 1.2
+  body_depth: 18.8
+  edge_offset: 2.75
+  estimated_stake_depth: 2.0
+  front_height: 4.5
+  front_width: 12.0
+  height: 5.07
+  length: 12.7
+  peg_diameter: 1.0
+  peg_pitch: 4.5
+  shield_pitch: 11.4
+  tail_length: 2.48
+  tail_width: 0.6
+  width: 21.28
+distributors: []
+drawing_handoff:
+  assembly: Check slot plating, annulus, shield net, edge overhang and 1.20–1.60 PCB
+    thickness. Reposition to manufacturer edge datum and verify panel clearance before
+    substitution.
+  board_evidence: Adafruit CH55xDuino simple CH552 Type A J4 CONN-11499 cites 480371000.
+    Plug left. 1 +5V, 2 USB_D−, 3 USB_D+, 4 GND, shield open. Original uses Ø1.1 pegs,
+    0.8 × 2.5 SMT lands, 11.70 shield pitch and overlapping Ø0.8 drills.
+  dimensions: Face 12.00 × 4.50, width 12.70 across tabs, 18.80 long plus 2.48 tails.
+    PCB plane 3.07 below shell top. Pin centres spaced 2.50, 2.00, 2.50.
+  land_pattern: Origin midpoint of pegs, Y down. PCB edge Y +2.75 ±0.10. NPTH Ø1.10
+    at X ±2.25. Plated 1.00 × 2.50 slots at X ±5.70 with proposed 1.80 × 4.10 copper.
+    Signal lands 1.20 × 2.00 at Y −2.60. Apply actual board cut separately.
+  marking: Bright metal shell with lock openings, folded seam and black insert. No
+    fixed legend visible on drawing or distributor photo.
+  model_reference: Approximate formed shell, lock openings, contact relief, seam and
+    stake shape. Stake depth estimated 2.0 below PCB. Display envelope not for clearance.
+  orientation: Component view, mating end towards bottom, PCB above. Left to right
+    4 GND, 3 D+, 2 D−, 1 VBUS. Both plated slots share SH.
+  package_reference: Molex SD-48037-002 E single sheet, 48037-1000 horizontal Type
+    A plug. Distributor form 0480371000. Do not substitute the 48037-2200 land pattern.
+electrical:
+  connector_voltage_rating: 150 V AC RMS maximum, not USB bus voltage
+  contact: Brass, 0.762 µm minimum gold mating, tin alloy tails over nickel
+  current_per_contact_max_a: 1.5
+  insulator: Black glass filled thermoplastic UL94 V-0
+  shell: Nickel over copper on SPCC steel
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000
+  symbol: Connector:USB_A
+lcsc_search: '480371000'
+manufacturer: Molex
+manufacturers:
+- manufacturer: Molex
+  part_number: '480371000'
+name_proper: Molex 480371000 USB Type-A horizontal SMT plug with plated shield slots
+name_readable: Molex 480371000 USB Type-A horizontal SMT plug with plated shield slots
+name_readable_override: Molex 480371000 USB Type-A horizontal SMT plug with plated
+  shield slots
+name_short: Molex 480371000 USB Type-A horizontal SMT plug with plated shield slots
+part_number_manufacturer: '480371000'
+pins:
+  pin_1:
+    name: VBUS
+    number: '1'
+    type: passive
+  pin_2:
+    name: D-
+    number: '2'
+    type: passive
+  pin_3:
+    name: D+
+    number: '3'
+    type: passive
+  pin_4:
+    name: GND
+    number: '4'
+    type: passive
+  pin_SH:
+    name: Shield
+    number: SH
+    type: passive
+product_url: https://www.molex.com/en-us/products/part-detail/480371000
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: molex
+taxonomy_15: '480371000'
+taxonomy_2: connector
+taxonomy_3: usb_a
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: right_angle
+taxonomy_7: gold
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000/working.yaml

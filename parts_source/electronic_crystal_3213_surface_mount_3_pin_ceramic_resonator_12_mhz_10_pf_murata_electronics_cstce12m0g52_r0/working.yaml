@@ -1,0 +1,90 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Murata CSTCE12M0G52-R0 product sheet. Outline, terminal arrangement
+  and reel p. 1, ratings p. 2. Confirm current approval specification before ordering.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588950551166136320-C91580.pdf
+dimensions_mm:
+  height: 0.7
+  length: 3.2
+  terminal_pitch: 1.2
+  terminal_width: 0.4
+  width: 1.3
+distributors:
+- key: jlcpcb
+  part_number: C91580
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C91580
+drawing_handoff:
+  assembly: Do not wash. Check load, startup margin and ground net on the target oscillator.
+  board_evidence: Guide rank 23. All 12 layouts have 1.2 mm spacing and centre ground
+    or AGND. One explicitly mentions CSTCR, so do not substitute CSTCE for it without
+    a BOM check.
+  dimensions: 3.20 ±0.15 × 1.30 ±0.15 × 0.70 ±0.10 mm. Terminal width 0.40 ±0.10 mm.
+  land_pattern: Murata P17E-18 PDF p. 7, G-series 0.40 × 1.90 to 2.10 mm lands on
+    1.20 mm centres. KiCad uses 0.40 × 1.90 mm.
+  marking: Illustrative prefix Z0 on the left of the cap. The exact listing photograph
+    C91580 reads Z0E followed by a dot. Omit trailing characters and any dot, whose
+    roles are undocumented. Murata does not guarantee a fixed code in the saved specification.
+  model_reference: KiCad CSTxExxV STEP has 1.20 mm contact centres despite the filename.
+    Scale 3.20 × 1.35 × 0.90 mm to the G-series nominal envelope. Cap finish, wrap
+    and typeface approximate.
+  orientation: Centre terminal 2 is ground. Oscillator connections 1 and 3 are at
+    opposite ends. Drawing underside reads 3, 2, 1 left to right.
+  package_reference: CSTCE G-series with internal capacitors, 180 mm reel. Not the
+    V-series land pattern.
+  photo_reference: https://rs.jlcpcb.com/smt-static/inner/image/component/8822082994694131712-C91580/C91580-%E6%AD%A3%E9%9D%A2.jpg
+electrical:
+  aging: ±0.1%
+  built_in_load_capacitance: 10 pF
+  frequency: 12 MHz
+  frequency_tolerance: ±0.5%
+  operating_temperature: -20 to +80 °C
+  resonant_impedance: 30 Ω
+  temperature_characteristic: ±0.2%
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Crystal:Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm
+  symbol: Device:Resonator
+lcsc_search: 3213 12MHz
+manufacturer: Murata Electronics
+manufacturers:
+- manufacturer: Murata Electronics
+  part_number: CSTCE12M0G52-R0
+name_proper: Murata CSTCE12M0G52-R0 12 MHz ceramic resonator with 10 pF load capacitors
+name_readable: Murata CSTCE12M0G52-R0 12 MHz ceramic resonator with 10 pF load capacitors
+name_readable_override: Murata CSTCE12M0G52-R0 12 MHz ceramic resonator with 10 pF
+  load capacitors
+name_short: Murata CSTCE12M0G52-R0 12 MHz ceramic resonator with 10 pF load capacitors
+part_number_jlcpcb: C91580
+part_number_manufacturer: CSTCE12M0G52-R0
+pins:
+  pin_1:
+    name: OSC1
+    number: '1'
+    type: passive
+  pin_2:
+    name: GND
+    number: '2'
+    type: passive
+  pin_3:
+    name: OSC2
+    number: '3'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/MurataElectronics-CSTCE12M0G52R0/C91580
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: murata_electronics
+taxonomy_15: cstce12m0g52_r0
+taxonomy_2: crystal
+taxonomy_3: '3213'
+taxonomy_4: surface_mount
+taxonomy_5: 3_pin
+taxonomy_6: ceramic_resonator
+taxonomy_7: 12_mhz
+taxonomy_8: 10_pf
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_3213_surface_mount_3_pin_ceramic_resonator_12_mhz_10_pf_murata_electronics_cstce12m0g52_r0/working.yaml

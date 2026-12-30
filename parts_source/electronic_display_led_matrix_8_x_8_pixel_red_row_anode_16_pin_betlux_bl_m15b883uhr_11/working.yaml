@@ -1,0 +1,145 @@
+category: display
+category_name: Display
+datasheet_note: BetLux BL-M15X883 pp. 1–3. Adafruit TIMESQUARE guide photo 2803 and
+  Watch.cpp port definitions archived in queue/301_600/evidence/542/. BL-M15X881 comparison
+  drawing excluded.
+datasheet_url: https://www.betlux.com/product/led_dot_matrix/BL-M15A883.PDF
+dimensions_mm:
+  body_height: 10.3
+  dot_diameter: 3.7
+  drill: 0.8
+  height: 14.8
+  lead_diameter: 0.51
+  lead_length_below_seat: 4.5
+  lead_pitch: 2.54
+  length: 37.6
+  pixel_pitch: 4.7
+  row_pitch: 28.2
+  width: 37.6
+distributors: []
+drawing_handoff:
+  assembly: Inspect fitted colour, polarity and firmware before use. Verify current
+    limiting and multiplex duty, MCU limits and clearance underneath. Do not substitute
+    a common-cathode row display.
+  board_evidence: TIMESQUARE LED1 names invert polarity. Watch.cpp OFF masks B=CA
+    C=33 D=CC give rows 9/14/8/12/1/7/2/5 low on D5/B0/C2/B2/B4/C3/B5/D4. Columns
+    13/3/4/10/6/11/15/16 idle high through R1/R5/R2/R4/R3/R7/R6/R8 on D6/B6/C1/B1/C0/B7/B3/D7.
+    Thus fitted B row anodes agree with firmware. Reject schematic alias.
+  dimensions: 37.6 square, 10.3 to feet plus 4.5 ±0.5 below. 4.7 pixel pitch. 5.4
+    housing depth. Feet and seams approximate.
+  land_pattern: p. 3 pitch 2.54 and span 28.2. Ø0.51 leads. Host Ø0.80 finished holes,
+    1.6764 copper. Exclude 881 with 28.4 span.
+  marking: Side only. Adafruit matrixdot.jpg 2803 shows BL-M15B883UHR-11. Solid lettering
+    on the near wall. Omit variable T1221. No top overlay.
+  model_reference: p. 3 and photo. Dark mask over 64 unlit milky diffusers, moulded
+    feet and round pins. Ink, foot profile and lens finish illustrative.
+  orientation: Face up with side lettering towards viewer. 1 at lower left, 8 lower
+    right, 9 upper right. Install on reverse side with text facing the orientation
+    dot.
+  package_reference: Red TIMESQUARE kit 1106 as photographed. UHR ultra red, black
+    face with white diffusers. Other colours excluded.
+electrical:
+  forward_current: 30 mA absolute maximum at 25 °C
+  forward_voltage: 2.10 V typical, 2.50 V max at 20 mA
+  polarity: Rows anode, columns cathode
+  power: 75 mW maximum per LED
+  temperature: −40 to +80 °C
+  wavelength: 645 nm peak
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_led_matrix_8_x_8_pixel_red_row_anode_16_pin_betlux_bl_m15b883uhr_11
+  symbol: OOMP_Custom:electronic_display_led_matrix_8_x_8_pixel_red_row_anode_16_pin_betlux_bl_m15b883uhr_11
+lcsc_search: BL-M15B883UHR-11
+manufacturer: BetLux
+manufacturers:
+- manufacturer: BetLux
+  part_number: BL-M15B883UHR-11
+name_proper: BetLux BL-M15B883UHR-11 high brightness red 8 × 8 row-anode LED matrix
+name_readable: BetLux BL-M15B883UHR-11 high brightness red 8 × 8 row-anode LED matrix
+name_readable_override: BetLux BL-M15B883UHR-11 high brightness red 8 × 8 row-anode
+  LED matrix
+name_short: BetLux BL-M15B883UHR-11 high brightness red 8 × 8 row-anode LED matrix
+part_number_manufacturer: BL-M15B883UHR-11
+pins:
+  pin_1:
+    name: A5
+    number: '1'
+    type: passive
+  pin_10:
+    name: K4
+    number: '10'
+    type: passive
+  pin_11:
+    name: K6
+    number: '11'
+    type: passive
+  pin_12:
+    name: A4
+    number: '12'
+    type: passive
+  pin_13:
+    name: K1
+    number: '13'
+    type: passive
+  pin_14:
+    name: A2
+    number: '14'
+    type: passive
+  pin_15:
+    name: K7
+    number: '15'
+    type: passive
+  pin_16:
+    name: K8
+    number: '16'
+    type: passive
+  pin_2:
+    name: A7
+    number: '2'
+    type: passive
+  pin_3:
+    name: K2
+    number: '3'
+    type: passive
+  pin_4:
+    name: K3
+    number: '4'
+    type: passive
+  pin_5:
+    name: A8
+    number: '5'
+    type: passive
+  pin_6:
+    name: K5
+    number: '6'
+    type: passive
+  pin_7:
+    name: A6
+    number: '7'
+    type: passive
+  pin_8:
+    name: A3
+    number: '8'
+    type: passive
+  pin_9:
+    name: A1
+    number: '9'
+    type: passive
+product_url: https://learn.adafruit.com/timesquare-watch-kit/kit-assembly
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: betlux
+taxonomy_15: bl_m15b883uhr_11
+taxonomy_2: display
+taxonomy_3: led_matrix
+taxonomy_4: 8_x_8_pixel
+taxonomy_5: red
+taxonomy_6: row_anode
+taxonomy_7: 16_pin
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_led_matrix_8_x_8_pixel_red_row_anode_16_pin_betlux_bl_m15b883uhr_11/working.yaml

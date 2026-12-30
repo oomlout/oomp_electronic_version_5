@@ -1,0 +1,140 @@
+category: connector
+category_name: Connector
+datasheet_note: HanRun HR861153C Rev 00 pp. 1-2. P8 NC internally, physically absent
+  per p. 2. LCSC C19724782 listing confirms marking.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/2094541381a18a5bff6454bf5ebc1136.pdf?productCode=C19724782
+dimensions_mm:
+  body_height: 13.95
+  body_width: 16.0
+  height: 18.26
+  length: 17.98
+  post_pitch: 11.43
+  tail_length: 3.05
+  width: 21.6
+distributors:
+- key: jlcpcb
+  part_number: C19724782
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C19724782
+drawing_handoff:
+  assembly: Hold for footprint review. Revise LED and shield holes before use. Check
+    isolation, external LED resistors, PoE load and board edge. Never assign the other
+    named part on shared description alone.
+  board_evidence: Three CONN-16253 boards. Pins 1-7, 9-14 agree by function, S1 and
+    S2 grounded to GND-ISO. Unused pin 8 also tied to GND-ISO in layout. LED drill
+    0.90 below 1.02, shell pitch 15.75 not 15.49.
+  dimensions: 16 wide by 21.60 max by 13.95 max. With springs 17.98 ±0.50 wide and
+    15.21 ±0.50 above board. Tails 3.05 min.
+  land_pattern: P. 2. Nine 0.89 holes, omit 8. Four 1.02 LED holes, two 1.63 shields
+    15.49 apart and two 3.25 NPTH. Copper diameters chosen for annulus. Flange 10.92
+    forward of posts.
+  marking: HanRun and HR861153C on shield per p. 2 top view and https://assets.lcsc.com/images/lcsc/900x900/20240116_HANRUN-Zhongshan-HanRun-Elec-HR861153C_C19724782_front.jpg
+    (plain type, omit date and agency marks).
+  model_reference: Drawing p. 2. Display entry at -Y. Interpret depth and body height
+    at maximum, tail length at minimum, post shapes and spring profiles approximate.
+  orientation: P. 2 mounting view rotated 180 degrees for entry at positive PCB Y.
+    Looking into port, yellow left anode 11 and green right anode 13. Pair polarity
+    follows dotted ends 1 and 3.
+  package_reference: Tab down, integrated magnetics and rectifier. No equivalence
+    asserted to LPJ0284GDNL.
+electrical:
+  interface: 10/100BASE-TX 1CT:1CT, IEEE 802.3af, rectified PoE outputs
+  isolation: 1500 Vrms 1 minute 0.5 mA P1+P6 to J2+J3
+  led: 585 nm yellow and 568 nm green, 1.8 to 2.8 V at 20 mA
+  ocl: 350 µH minimum at 100 kHz 100 mV with 8 mA DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c
+  symbol: OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c
+lcsc_search: HR861153C
+manufacturer: HanRun
+manufacturers:
+- manufacturer: HanRun
+  part_number: HR861153C
+name_proper: HanRun HR861153C 10/100BASE-TX PoE magnetic jack, yellow and green LEDs
+name_readable: HanRun HR861153C 10/100BASE-TX PoE magnetic jack, yellow and green
+  LEDs
+name_readable_override: HanRun HR861153C 10/100BASE-TX PoE magnetic jack, yellow and
+  green LEDs
+name_short: HanRun HR861153C 10/100BASE-TX PoE magnetic jack, yellow and green LEDs
+part_number_jlcpcb: C19724782
+part_number_manufacturer: HR861153C
+pins:
+  pin_1:
+    name: TD+
+    number: '1'
+    type: passive
+  pin_10:
+    name: V-
+    number: '10'
+    type: passive
+  pin_11:
+    name: YLW+
+    number: '11'
+    type: passive
+  pin_12:
+    name: YLW-
+    number: '12'
+    type: passive
+  pin_13:
+    name: GRN+
+    number: '13'
+    type: passive
+  pin_14:
+    name: GRN-
+    number: '14'
+    type: passive
+  pin_2:
+    name: TD-
+    number: '2'
+    type: passive
+  pin_3:
+    name: RD+
+    number: '3'
+    type: passive
+  pin_4:
+    name: TCT
+    number: '4'
+    type: passive
+  pin_5:
+    name: RCT
+    number: '5'
+    type: passive
+  pin_6:
+    name: RD-
+    number: '6'
+    type: passive
+  pin_7:
+    name: GND
+    number: '7'
+    type: passive
+  pin_9:
+    name: V+
+    number: '9'
+    type: passive
+  pin_S1:
+    name: SHLD1
+    number: S1
+    type: passive
+  pin_S2:
+    name: SHLD2
+    number: S2
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C19724782.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: hanrun
+taxonomy_15: hr861153c
+taxonomy_2: connector
+taxonomy_3: rj45
+taxonomy_4: 8p8c
+taxonomy_5: through_hole
+taxonomy_6: right_angle
+taxonomy_7: poe
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c/working.yaml

@@ -1,0 +1,57 @@
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 0.8
+  contact_span: 10.4
+  estimated_length: 33
+  estimated_thickness: 2.4
+  estimated_width: 29
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Require a matching 14-way flex. Reject the 16-way drawing
+    with grounded supply pins.
+  board_evidence: Both sites require 14 contacts on 0.80 pitch with LEDK 3, LEDA 4,
+    3.3 V on 10 and 11. Adafruit guide links FPC1441609. Reject, pp. 4 and 10 show
+    16 contacts including GND on 4 and 11. See evidence/388/rejected_FPC1441609.pdf.
+    GoldenMorning GMT144-01 lists 10P. Need actual 14-way tail marking and pin drawing.
+    Do not substitute similar ST7735 glass.
+  dimensions: Pitch and contact count from board. Estimated glass envelope around
+    a roughly 26 mm square active area.
+  land_pattern: See ranked_intake --batch 301_600 388 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 388. Approximate illustration
+    only.
+  orientation: Board 3 LEDK, 4 LEDA, 10 and 11 supply. Confirm contact face.
+  package_reference: queue/301_600/oomp_301_600_full.json rank 388, TFT0, TFT2. See
+    queue/301_600/research.json and queue/board_references.md.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tft 1 44 inch 14 pin 0 8 mm pitch st7735 interface display
+manufacturers: []
+name_proper: 1.44 inch TFT, 14-way ST7735 interface (board reference)
+name_readable: 1.44 inch TFT, 14-way ST7735 interface (board reference)
+name_readable_override: 1.44 inch TFT, 14-way ST7735 interface (board reference)
+name_short: 1.44 inch TFT, 14-way ST7735 interface (board reference)
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Require a matching 14-way flex. Reject the 16-way drawing with grounded
+  supply pins.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_44_inch
+taxonomy_5: 14_pin
+taxonomy_6: 0_8_mm_pitch
+taxonomy_7: st7735_interface
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_1_44_inch_14_pin_0_8_mm_pitch_st7735_interface/working.yaml

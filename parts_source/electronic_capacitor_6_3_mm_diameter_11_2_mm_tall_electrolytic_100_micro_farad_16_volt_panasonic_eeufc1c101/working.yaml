@@ -1,0 +1,83 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: Panasonic FC-A 1 September 2025 pp. 1 and 5. EEUFC1C101 with straight
+  leads, also sold as EEU-FC1C101. Exclude B and H taped options.
+datasheet_url: https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1209.pdf
+dimensions_mm:
+  diameter: 6.3
+  height: 11.2
+  lead_diameter: 0.5
+  lead_pitch: 2.5
+  length: 6.3
+  width: 6.3
+distributors: []
+drawing_handoff:
+  assembly: Hold substitution for 6.8 mm worst-case diameter against nominal 6 mm
+    outline, 12.2 mm height, motor supply transients, actual ripple and polarity.
+  board_evidence: Adafruit Motor Shield v1.1 and v1.2 C7/C8 from V+ to ground, 100
+    µF 16 V per converted boards. Binary EAGLE identities unchecked. No BOM identity.
+  dimensions: Diameter 6.3 ±0.5, height 11.2 ±1, wire diameter 0.50 ±0.05, lead pitch
+    2.50 ±0.5 mm.
+  land_pattern: KiCad 1.60 mm pads, 0.80 drills on 2.50 centres. Legacy E2,5-6 pads
+    1.6002 mm, drills 0.8128 mm on 2.54 centres.
+  marking: Illustrative nominal value and voltage per p. 5. Panasonic thumbnail and
+    DigiKey FC case image give no reliable exact sleeve text.
+  model_reference: Use native 6.3 mm radial model, lengthen only the straight sleeve
+    by 4.9 mm. Leads clipped 2 mm. Dark sleeve with gold print in family illustration,
+    finish approximate.
+  orientation: Positive pin 1 left, negative stripe above pin 2 right. Check actual
+    rotation on each shield revision.
+  package_reference: FC-A radial with straight 2.50 mm lead spacing, 16 V 100 µF row.
+electrical:
+  capacitance: 100 µF ±20% at 120 Hz and 20 °C
+  dissipation_factor: 0.16 maximum at 120 Hz and 20 °C
+  endurance: 1000 hours at 105 °C
+  impedance: 0.35 Ω maximum at 100 kHz and 20 °C. ESR not separately specified.
+  ripple_current: 290 mA RMS at 100 kHz and 105 °C
+  temperature: −55 to +105 °C
+  voltage: 16 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_THT:CP_Radial_D6.3mm_P2.50mm
+  symbol: Device:C_Polarized
+lcsc_search: 100uF
+manufacturer: Panasonic
+manufacturers:
+- manufacturer: Panasonic
+  part_number: EEUFC1C101
+name_proper: Panasonic EEUFC1C101 FC-A 100 µF 16 V radial aluminium electrolytic,
+  6.3 × 11.2 mm
+name_readable: Panasonic EEUFC1C101 FC-A 100 µF 16 V radial aluminium electrolytic,
+  6.3 × 11.2 mm
+name_readable_override: Panasonic EEUFC1C101 FC-A 100 µF 16 V radial aluminium electrolytic,
+  6.3 × 11.2 mm
+name_short: Panasonic EEUFC1C101 FC-A 100 µF 16 V radial aluminium electrolytic, 6.3
+  × 11.2 mm
+part_number_manufacturer: EEUFC1C101
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C101
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: panasonic
+taxonomy_15: eeufc1c101
+taxonomy_2: capacitor
+taxonomy_3: 6_3_mm_diameter
+taxonomy_4: 11_2_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 100_micro_farad
+taxonomy_7: 16_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_6_3_mm_diameter_11_2_mm_tall_electrolytic_100_micro_farad_16_volt_panasonic_eeufc1c101/working.yaml

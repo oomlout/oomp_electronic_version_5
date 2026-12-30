@@ -1,0 +1,70 @@
+category: connector
+category_name: Connector
+dimensions_mm:
+  estimated_block_width: 7
+  ground_land_spacing: 8.5
+  relief_depth: 8
+  routed_depth: 7
+  routed_width: 7.2
+  signal_offset: 8.1
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify polarity, launch impedance, board thickness and
+    copper clearance around both reliefs. Exclude straddle legs.
+  board_evidence: 'MicroMod LoRa WRL-18573 E1 CONN-15101. SparkFun guide and photo.jpg
+    confirm RP-SMA jack with external thread, centre pin and recessed block. Same
+    SMA-EDGE-SMD routing as #641 but opposite centre gender. Two explicit 0.8 mm PCB
+    notes. From edge inward, shell lands 1.15 × 7 at X ±4.25 and signal 0.90 × 2.20
+    at Y 8.10, all top without paste. Layer 46 routes 7.20 wide by 7 deep with reliefs
+    to 8. Check copper clearance on all layers. Reject WRL-30232 in reference.jpg
+    with straddle legs despite thickness match. Need actual mid-mount drawing with
+    compatible launch and rout before assigning.'
+  dimensions: Route and land locations from board. Block height, thread profile and
+    projection estimated. Board notes specify 0.8 mm.
+  land_pattern: See ranked_intake --batch 601_1100 794 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 794. Approximate illustration
+    only.
+  orientation: Thread faces out over board edge. Centre pin visible in product photo.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 794, E1. See queue/601_1100/research.json
+    and queue/board_references.md.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector:Conn_Coaxial
+lcsc_search: header smd
+manufacturers: []
+name_proper: RP-SMA recessed edge jack (board reference)
+name_readable: RP-SMA recessed edge jack (board reference)
+name_readable_override: RP-SMA recessed edge jack (board reference)
+name_short: RP-SMA recessed edge jack (board reference)
+pins:
+  pin_1:
+    name: In
+    number: '1'
+    type: passive
+  pin_2:
+    name: Ext
+    number: '2'
+    type: passive
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Verify polarity, launch impedance, board thickness and copper clearance
+  around both reliefs. Exclude straddle legs.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: connector
+taxonomy_3: rp_sma
+taxonomy_4: edge_mount
+taxonomy_5: recessed
+taxonomy_6: surface_mount
+taxonomy_7: jack
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack/working.yaml

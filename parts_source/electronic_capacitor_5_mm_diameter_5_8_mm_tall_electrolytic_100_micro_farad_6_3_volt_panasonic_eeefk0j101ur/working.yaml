@@ -1,0 +1,91 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: Panasonic FK type V catalogue pp. 47 and 48. Case C, 6.3 V, 100 µF,
+  UR order on p. 48. Reused the family PDF from rank 18. Exact LCSC C336197 photo
+  in queue/601_1100/evidence/709/photo.jpg.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918486256504832-C178545.pdf
+dimensions_mm:
+  base_length: 5.3
+  base_width: 5.3
+  diameter: 5
+  height: 5.8
+  lead_width: 0.65
+  terminal_gap: 1.5
+  terminal_span_max: 6.5
+distributors:
+- key: jlcpcb
+  part_number: C336197
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C336197
+drawing_handoff:
+  assembly: Check actual VIN and overshoot below 6.3 V with margin, ESR and ripple
+    in HDMI supply. Confirm polarity and reflow group (1).
+  board_evidence: Both Adafruit 5 and 7 inch HDMI Backpack C24 sites are R180 from
+    local PANASONIC_C, + VIN, − GND. Source library describes VS series geometry.
+    FK 6.3 V is a case C candidate for generic 6 V, not proof of fitted order. Larger
+    D case EEEFK0J101P unsuitable.
+  dimensions: Diameter 5 ±0.5 mm, height 5.8 ±0.3 mm. Base 5.3 ±0.2 mm square, terminal
+    span 6.5 mm maximum.
+  land_pattern: KiCad 3 × 1.6 lands at 4.4 mm centres. PANASONIC_C positive on right,
+    rotate KiCad 180° locally. Adafruit pads 2.6 × 1.4 on 4.10 centres.
+  marking: P. 47 and C336197 photo show 100 above j FK and a lead-free dot. j codes
+    6.3 V. Omit the variable lot line. Approximate black print and dot spacing.
+  model_reference: KiCad CP_Elec_5x5.8 native scale. Print on the flat metal top to
+    the left of the negative sector.
+  orientation: KiCad pad 1 positive left, 2 negative right. Rotate print example 180°
+    to keep the negative bar aligned with pad 2.
+  package_reference: SMD FK type V size C, 6.3 V 100 µF row.
+electrical:
+  capacitance: 100 µF ±20% at 120 Hz and 20 °C
+  dissipation_factor: 0.26 at 120 Hz and 20 °C
+  endurance: 2000 hours at 105 °C
+  impedance: 0.70 Ω at 100 kHz and 20 °C. No separate ESR rating.
+  ripple_current: 160 mA RMS at 100 kHz and 105 °C
+  temperature: −55 to +105 °C
+  voltage: 6.3 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_SMD:CP_Elec_5x5.8
+  symbol: Device:C_Polarized
+lcsc_search: 100uF
+manufacturer: Panasonic
+manufacturers:
+- manufacturer: Panasonic
+  part_number: EEEFK0J101UR
+name_proper: Panasonic EEEFK0J101UR 100 µF 6.3 V FK series C case surface mount aluminum
+  electrolytic capacitor
+name_readable: Panasonic EEEFK0J101UR 100 µF 6.3 V FK series C case surface mount
+  aluminum electrolytic capacitor
+name_readable_override: Panasonic EEEFK0J101UR 100 µF 6.3 V FK series C case surface
+  mount aluminum electrolytic capacitor
+name_short: Panasonic EEEFK0J101UR 100 µF 6.3 V FK series C case surface mount aluminum
+  electrolytic capacitor
+part_number_jlcpcb: C336197
+part_number_manufacturer: EEEFK0J101UR
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C336197.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: panasonic
+taxonomy_15: eeefk0j101ur
+taxonomy_2: capacitor
+taxonomy_3: 5_mm_diameter
+taxonomy_4: 5_8_mm_tall
+taxonomy_5: electrolytic
+taxonomy_6: 100_micro_farad
+taxonomy_7: 6_3_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_5_mm_diameter_5_8_mm_tall_electrolytic_100_micro_farad_6_3_volt_panasonic_eeefk0j101ur/working.yaml

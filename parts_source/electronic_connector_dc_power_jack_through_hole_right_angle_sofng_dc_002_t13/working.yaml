@@ -1,0 +1,90 @@
+category: connector
+category_name: Connector
+datasheet_note: SOFNG DC-002 family p.1 T13 code (copper 1.3 mm). LCSC C55318107.
+  Alternative DC-002-13A is 0.5 A, XKB drawing depicts 1.0 mm pin despite order. See
+  lower_current and check_pin_diameter evidence.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/9e1aca74969df5dafb4b04739e96b4db.pdf?productCode=C55318107
+dimensions_mm:
+  axis_height: 4.5
+  body_height: 7.2
+  body_width: 5
+  contact_diameter: 1.3
+  height: 10.4
+  length: 11.2
+  opening: 4.3
+  pin_length: 3.2
+  width: 5.45
+distributors:
+- key: jlcpcb
+  part_number: C55318107
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C55318107
+drawing_handoff:
+  assembly: Hold. Check plug engagement and polarity, maximum charger plus load current
+    vs 1 A, edge clearance and sample fit. Centre spacing differs 0.4 from original.
+    Re-layout for slots if needed.
+  board_evidence: Rank 981 Adafruit MCP73871 solar CN1 DCIN. Legacy binary Eagle DCJACK_1.3MM_PTH,
+    identity unverified. PWR to N$10, GND and GNDBREAK tied GND. Original Ø1.3 at
+    10.9, 6.0, 8.3 with 2.8 offset.
+  dimensions: Body 11.2 × 5 × 7.2, axis 4.5 above PCB. Tabs 1 × 0.3 extend 3.2 below
+    board, lateral tab centre offset 2.8 gives 5.45 span.
+  land_pattern: P.1 PCB layout rotated 180°. From mouth A 10.8, B 6.3, C 8.5, offset
+    2.8. Use 1.6 × 0.8 plated slots, short axis and copper estimated for 1 × 0.3 tabs.
+  marking: No legible fixed marking on visible black mould in C55318107 photo, omit
+    text.
+  model_reference: Parametric DC-002 with inset pin, bowed contact and stepped shell.
+    Approximate face step, metal relief, depth and pin tip from photo.
+  orientation: KiCad top mouth left with C toward +Y. Schematic A centre = 1, B sleeve
+    = 2, C sleeve break = 3. Align to source by rotating mouth toward +Y.
+  package_reference: SOFNG DC-002-T13 1.3 mm centre pin with switch. Do not infer
+    mating plug OD from the 4.3 entrance.
+electrical:
+  contact_rating: 1 A at 24 V DC
+  contact_resistance_max_milliohm: 50
+  operation: Sleeve to switch normally closed, opens on plug insertion
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13
+  symbol: Connector:Barrel_Jack_Switch
+lcsc_search: DC-002-T13
+manufacturer: SOFNG
+manufacturers:
+- manufacturer: SOFNG
+  part_number: DC-002-T13
+name_proper: SOFNG DC-002-T13 switched right-angle DC jack, 1.3 mm pin
+name_readable: SOFNG DC-002-T13 switched right-angle DC jack, 1.3 mm pin
+name_readable_override: SOFNG DC-002-T13 switched right-angle DC jack, 1.3 mm pin
+name_short: SOFNG DC-002-T13 switched right-angle DC jack, 1.3 mm pin
+part_number_jlcpcb: C55318107
+part_number_manufacturer: DC-002-T13
+pins:
+  pin_1:
+    name: Centre
+    number: '1'
+    type: passive
+  pin_2:
+    name: Sleeve
+    number: '2'
+    type: passive
+  pin_3:
+    name: Sleeve_NC
+    number: '3'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C55318107.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sofng
+taxonomy_15: dc_002_t13
+taxonomy_2: connector
+taxonomy_3: dc_power_jack
+taxonomy_4: through_hole
+taxonomy_5: right_angle
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13/working.yaml

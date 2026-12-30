@@ -1,0 +1,199 @@
+category: display
+category_name: Display
+datasheet_note: WiseChip Semiconductor preliminary SAS1-0H013-B. PDF p. 5 mechanical
+  drawing and numbering, pp. 6–8 interface, p. 10 DC operating limits.
+datasheet_url: https://www.mctronic.net/wp-content/uploads/2024/08/SAS1-0H013-B-UG-2896GDEAF11-WiseChip.pdf
+dimensions_mm:
+  active_length: 19.28
+  active_width: 25.708
+  finger_length: 3.0
+  finger_width: 0.3
+  flex_width: 15.5
+  height: 1.6
+  length: 33.7
+  panel_length: 26.9
+  pitch: 0.5
+  tail_thickness: 0.3
+  width: 41.25
+distributors: []
+drawing_handoff:
+  assembly: Do not fit to a 13 V supply. Measure the actual boost rail, change it
+    if needed and resolve value conflict. Confirm straps, memory window, pin direction
+    and folded clearance.
+  board_evidence: Rank 389 1.27 inch schematic and project name agree. Its UG-2828GDEDF11
+    value is inconsistent. Reject the larger board. Reversing all 30 contacts gives
+    panel 2 on 13V, 4 and 27 on 3.3 V, 13 MOSI, 14 SCK and 28 ground.
+  dimensions: 33.7 × 26.9 × 1.60 mm panel, 14.35 mm flat flex extension. Tail stiffener
+    4 mm. 1.95 mm assembled maximum with protective layers.
+  land_pattern: Module symbol only. The 30 × 0.25 by 1.10 lands on 0.5 pitch and two
+    hold-downs belong to the board connector.
+  marking: PDF p. 5 front has no fixed legend shown. Screen off. Omit protective film,
+    drawing annotations and variable trace codes.
+  model_reference: Unfolded flex, nominal polarizer and glass, approximate shoulder
+    relief and adhesive. No socket, cover or transport film.
+  orientation: Panel front, tail down, 1 left. Board connector P$1 at right meets
+    30. Map socket i to panel 31 minus i. Verify exposed contacts before assembly.
+  package_reference: Bare 128 × 96 panel. The Omron XF2M-3015-1A socket is separate.
+electrical:
+  display: SSD1351 RGB passive matrix, parallel or 3/4-wire SPI
+  vcc: 11.5–12.5 V display rail, 12 V nominal
+  vci: 2.4–3.5 V
+  vdd: Internal 2.5 V regulator. Bypass 26 to VSS.
+  vddio: 1.65 V to VCI
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector_Generic:Conn_01x30
+lcsc_search: UG-2896GDEAF11
+manufacturer: WiseChip Semiconductor
+manufacturers:
+- manufacturer: WiseChip Semiconductor
+  part_number: UG-2896GDEAF11
+name_proper: WiseChip Semiconductor UG-2896GDEAF11 1.27 inch 128 × 96 RGB OLED with
+  30-way flex
+name_readable: WiseChip Semiconductor UG-2896GDEAF11 1.27 inch 128 × 96 RGB OLED with
+  30-way flex
+name_readable_override: WiseChip Semiconductor UG-2896GDEAF11 1.27 inch 128 × 96 RGB
+  OLED with 30-way flex
+name_short: WiseChip Semiconductor UG-2896GDEAF11 1.27 inch 128 × 96 RGB OLED with
+  30-way flex
+part_number_manufacturer: UG-2896GDEAF11
+pins:
+  pin_1:
+    name: NC(GND)
+    number: '1'
+    type: passive
+  pin_10:
+    name: D4
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: D3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: D2
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: D1/SDIN
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: D0/SCLK
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: E/RD
+    number: '15'
+    type: input
+  pin_16:
+    name: R/W
+    number: '16'
+    type: input
+  pin_17:
+    name: BS0
+    number: '17'
+    type: input
+  pin_18:
+    name: BS1
+    number: '18'
+    type: input
+  pin_19:
+    name: ~{CS}
+    number: '19'
+    type: input
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power_in
+  pin_20:
+    name: D/C
+    number: '20'
+    type: input
+  pin_21:
+    name: ~{RES}
+    number: '21'
+    type: input
+  pin_22:
+    name: IREF
+    number: '22'
+    type: passive
+  pin_23:
+    name: GPIO1
+    number: '23'
+    type: passive
+  pin_24:
+    name: GPIO0
+    number: '24'
+    type: passive
+  pin_25:
+    name: NC
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: VDD
+    number: '26'
+    type: power_out
+  pin_27:
+    name: VCI
+    number: '27'
+    type: power_in
+  pin_28:
+    name: VSS
+    number: '28'
+    type: power_in
+  pin_29:
+    name: NC
+    number: '29'
+    type: no_connect
+  pin_3:
+    name: VCOMH
+    number: '3'
+    type: passive
+  pin_30:
+    name: NC(GND)
+    number: '30'
+    type: passive
+  pin_4:
+    name: VDDIO
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VSL
+    number: '5'
+    type: passive
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: D7
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: D6
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: D5
+    number: '9'
+    type: bidirectional
+product_url: https://www.mctronic.net/wp-content/uploads/2024/08/SAS1-0H013-B-UG-2896GDEAF11-WiseChip.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wisechip
+taxonomy_15: ug_2896gdeaf11
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 1_27_inch
+taxonomy_5: 128_x_96_pixel
+taxonomy_6: rgb
+taxonomy_7: 30_pin
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_1_27_inch_128_x_96_pixel_rgb_30_pin_wisechip_ug_2896gdeaf11/working.yaml

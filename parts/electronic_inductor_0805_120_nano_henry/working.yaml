@@ -1,0 +1,482 @@
+bip_39_2_word_array:
+- spawn
+- remember
+bip_39_2_word_no_space: spawnremember
+bip_39_2_word_space: spawn remember
+bip_39_2_word_underscore: spawn_remember
+bip_39_3_word_array:
+- spawn
+- remember
+- fortune
+bip_39_3_word_no_space: spawnrememberfortune
+bip_39_3_word_space: spawn remember fortune
+bip_39_3_word_underscore: spawn_remember_fortune
+bip_39_4_word_array:
+- spawn
+- remember
+- fortune
+- soda
+bip_39_4_word_no_space: spawnrememberfortunesoda
+bip_39_4_word_space: spawn remember fortune soda
+bip_39_4_word_underscore: spawn_remember_fortune_soda
+bip_39_full_array:
+- spawn
+- remember
+- fortune
+- soda
+- sting
+- fan
+- grit
+- predict
+- violin
+- bottom
+- dune
+- truly
+bip_39_full_no_space: spawnrememberfortunesodastingfangritpredictviolinbottomdunetruly
+bip_39_full_space: spawn remember fortune soda sting fan grit predict violin bottom
+  dune truly
+bip_39_full_underscore: spawn_remember_fortune_soda_sting_fan_grit_predict_violin_bottom_dune_truly
+category: inductor
+category_name: Inductor
+datasheet_note: Fenghua VHF approval sheet PDF pp. 4–5. HR12 row, measured at 50 MHz.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175380927754240-C46435.pdf
+dimensions_mm:
+  height: 0.9
+  length: 2
+  maximum_height: 1.1
+  width: 1.2
+directory: parts/electronic_inductor_0805_120_nano_henry
+distributors:
+- key: jlcpcb
+  part_number: C46435
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C46435
+drawing_handoff:
+  dimensions: 2 × 1.2 × 0.9 mm nominal, maximum height 1.1 mm.
+  model_reference: KiCad Inductor_SMD:L_0805_2012Metric.
+  package_reference: Fenghua VHF201209HR12JT imperial 0805
+  terminals: Two nonpolar end terminations. Ni/Sn, 0.5 ±0.3 mm.
+electrical:
+  dc_resistance: 0.95 Ω maximum per drawing
+  inductance: 120 nH
+  quality_factor: 13 minimum at 50 MHz
+  rated_current: 300 mA maximum
+  self_resonant_frequency: 600 MHz minimum
+  tolerance: ±5%
+id: electronic_inductor_0805_120_nano_henry
+id_no_class: electronic_inductor_0805_120_nano_henry
+id_no_size: electronic_inductor_0805_120_nano_henry
+id_no_type: electronic_inductor_0805_120_nano_henry
+kicad:
+  allow_project_fallback: false
+  hand_solder: Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder
+  machine_solder: Inductor_SMD:L_0805_2012Metric
+  symbol: Device:L_Small
+lcsc_search: 0805 120.nanoH
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_120_nano_henry
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_120_nano_henry
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_120_nano_henry
+manufacturer: Fenghua
+manufacturers:
+- manufacturer: Fenghua
+  part_number: VHF201209HR12JT
+md5: d0b6b56e671d5ea599ad4df443491074
+md5_10: d0b6b56e67
+md5_10_upper: D0B6B56E67
+md5_5: d0b6b
+md5_5_upper: D0B6B
+md5_6: d0b6b5
+md5_6_alpha: 8567pu
+md5_6_alpha_legacy: 8567p
+md5_6_alpha_upper: 8567PU
+md5_6_upper: D0B6B5
+name: Electronic Inductor 0805 120 Nano Henry
+name_no_class: Electronic Inductor 0805 120 Nano Henry
+name_no_size: Electronic Inductor 0805 120 Nano Henry
+name_no_type: Electronic Inductor 0805 120 Nano Henry
+name_proper: Inductor VHF201209HR12JT 0805
+name_readable: Inductor VHF201209HR12JT 0805
+name_short: Inductor VHF201209HR12JT 0805
+name_space: electronic inductor 0805 120 nano henry
+name_upper: ELECTRONIC INDUCTOR 0805 120 NANO HENRY
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_inductor_0805_120_nano_henry
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: inductor
+      category_name: Inductor
+      datasheet_note: Fenghua VHF approval sheet PDF pp. 4–5. HR12 row, measured at
+        50 MHz.
+      datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175380927754240-C46435.pdf
+      dimensions_mm:
+        height: 0.9
+        length: 2
+        maximum_height: 1.1
+        width: 1.2
+      directory: parts\electronic_inductor_0805_120_nano_henry
+      distributors:
+      - key: jlcpcb
+        part_number: C46435
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C46435
+      drawing_handoff:
+        dimensions: 2 × 1.2 × 0.9 mm nominal, maximum height 1.1 mm.
+        model_reference: KiCad Inductor_SMD:L_0805_2012Metric.
+        package_reference: Fenghua VHF201209HR12JT imperial 0805
+        terminals: Two nonpolar end terminations. Ni/Sn, 0.5 ±0.3 mm.
+      electrical:
+        dc_resistance: 0.95 Ω maximum per drawing
+        inductance: 120 nH
+        quality_factor: 13 minimum at 50 MHz
+        rated_current: 300 mA maximum
+        self_resonant_frequency: 600 MHz minimum
+        tolerance: ±5%
+      kicad:
+        allow_project_fallback: false
+        hand_solder: Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder
+        machine_solder: Inductor_SMD:L_0805_2012Metric
+        symbol: Device:L_Small
+      lcsc_search: 0805 120.nanoH
+      manufacturer: Fenghua
+      manufacturers:
+      - manufacturer: Fenghua
+        part_number: VHF201209HR12JT
+      name: electronic_inductor_0805_120_nano_henry
+      name_proper: Inductor VHF201209HR12JT 0805
+      name_readable: Inductor VHF201209HR12JT 0805
+      name_short: Inductor VHF201209HR12JT 0805
+      name_space: electronic inductor 0805 120 nano henry
+      name_upper: ELECTRONIC INDUCTOR 0805 120 NANO HENRY
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_inductor_0805_120_nano_henry
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C46435
+      part_number_manufacturer: VHF201209HR12JT
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: VHF201209HR12JT
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C46435
+          value: C46435
+        main_image: {}
+        navigation_link: ../../navigation/electronic/inductor/0805/README.md
+        oomp_id: electronic_inductor_0805_120_nano_henry
+        pins:
+        - name: Terminal 1
+          number: '1'
+          type: passive
+        - name: Terminal 2
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_inductor_0805_120_nano_henry
+        - title: Type
+          value: Inductor
+        - title: Package / style
+          value: 0805
+        - title: Length × width
+          value: 2 × 1.2 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_120_nano_henry
+        summary: Inductor VHF201209HR12JT 0805 is an OOMP electronic inductor definition.
+          It uses the 0805 package or form factor. Its listed length and width are
+          2 × 1.2 mm. The definition includes 2 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: inductor
+        - level: 3
+          value: 0805
+        - level: 4
+          value: 120_nano_henry
+      pins:
+        pin_1:
+          name: Terminal 1
+          number: '1'
+          type: passive
+        pin_2:
+          name: Terminal 2
+          number: '2'
+          type: passive
+      procurement_notes: Distributor lists 1.2 Ω. Verify revision and allow for the
+        higher DCR.
+      product_url: https://jlcpcb.com/partdetail/47439-VHF201209HR12JT/C46435
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_inductor_0805_120_nano_henry
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: inductor
+      taxonomy_3: 0805
+      taxonomy_4: 120_nano_henry
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_inductor_0805_120_nano_henry/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_inductor_0805_120_nano_henry
+part_number_jlcpcb: C46435
+part_number_manufacturer: VHF201209HR12JT
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: VHF201209HR12JT
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C46435
+    value: C46435
+  main_image: {}
+  navigation_link: ../../navigation/electronic/inductor/0805/README.md
+  oomp_id: electronic_inductor_0805_120_nano_henry
+  pins:
+  - name: Terminal 1
+    number: '1'
+    type: passive
+  - name: Terminal 2
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_inductor_0805_120_nano_henry
+  - title: Type
+    value: Inductor
+  - title: Package / style
+    value: 0805
+  - title: Length × width
+    value: 2 × 1.2 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_120_nano_henry
+  summary: Inductor VHF201209HR12JT 0805 is an OOMP electronic inductor definition.
+    It uses the 0805 package or form factor. Its listed length and width are 2 × 1.2
+    mm. The definition includes 2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: inductor
+  - level: 3
+    value: 0805
+  - level: 4
+    value: 120_nano_henry
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: Distributor lists 1.2 Ω. Verify revision and allow for the higher
+  DCR.
+product_url: https://jlcpcb.com/partdetail/47439-VHF201209HR12JT/C46435
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_inductor_0805_120_nano_henry
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: inductor
+taxonomy_2_capital: Inductor
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: in
+taxonomy_2_length_3: ind
+taxonomy_2_length_4: indu
+taxonomy_2_length_5: induc
+taxonomy_2_upper: INDUCTOR
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IN
+taxonomy_2_upper_length_3: IND
+taxonomy_2_upper_length_4: INDU
+taxonomy_2_upper_length_5: INDUC
+taxonomy_3: 0805
+taxonomy_3_capital: 0805
+taxonomy_3_first_letter: '0'
+taxonomy_3_first_letter_upper: '0'
+taxonomy_3_length_1: '0'
+taxonomy_3_length_2: 08
+taxonomy_3_length_3: 080
+taxonomy_3_length_4: 0805
+taxonomy_3_length_5: 0805
+taxonomy_3_upper: 0805
+taxonomy_3_upper_length_1: '0'
+taxonomy_3_upper_length_2: 08
+taxonomy_3_upper_length_3: 080
+taxonomy_3_upper_length_4: 0805
+taxonomy_3_upper_length_5: 0805
+taxonomy_4: 120_nano_henry
+taxonomy_4_capital: 120 Nano Henry
+taxonomy_4_first_letter: '1'
+taxonomy_4_first_letter_upper: '1'
+taxonomy_4_length_1: '1'
+taxonomy_4_length_2: '12'
+taxonomy_4_length_3: '120'
+taxonomy_4_length_4: '120_'
+taxonomy_4_length_5: 120_n
+taxonomy_4_upper: 120_NANO_HENRY
+taxonomy_4_upper_length_1: '1'
+taxonomy_4_upper_length_2: '12'
+taxonomy_4_upper_length_3: '120'
+taxonomy_4_upper_length_4: '120_'
+taxonomy_4_upper_length_5: 120_N
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_0805_120_nano_henry/working.yaml

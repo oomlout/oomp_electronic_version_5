@@ -1,0 +1,111 @@
+category: connector
+category_name: Connector
+datasheet_note: Würth 65100516121 revision 001.002 dated 2023-04-27. Mechanical drawing
+  and land pattern p. 1, electrical and material specifications p. 2.
+datasheet_url: https://www.we-online.com/components/products/datasheet/65100516121.pdf
+dimensions_mm:
+  contact_pitch: 0.8
+  front_opening_width: 6.9
+  height: 3.9
+  length: 9.25
+  overall_width: 9.6
+  peg_diameter: 0.8
+  peg_length: 1.0
+  peg_pitch: 4.4
+  width: 7.7
+distributors:
+- key: jlcpcb
+  part_number: C5120592
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5120592
+drawing_handoff:
+  assembly: Do not assume all shield tabs are circuit ground. Verify VBUS and data
+    order, shell grounding, port overhang and enclosure clearance.
+  board_evidence: Guide rank 3. CONN-08193 is an internal code without a confirmed
+    manufacturer cross-reference. Thirty layouts have 2.50 mm contact offsets from
+    the peg line, nine have 3.064 mm. Würth specifies 2.60 mm. Two USB-B labels need
+    individual verification. Check board edge, shell nets and hole clearance before
+    use.
+  dimensions: 9.25 mm depth, 3.90 mm above board, 1.00 mm peg length. Use the 7.70
+    mm KiCad F.Fab width and two 0.95 mm foot projections for the display envelope.
+    Check enclosure clearance on hardware.
+  land_pattern: KiCad exact master. 0.50 × 2.50 mm pads at 0.80 mm pitch. Four 2.00
+    × 2.50 mm shield pads on an 8.80 × 5.50 mm grid. Two 0.90 mm NPTH 4.40 mm apart.
+    Front face 5.90 mm from peg line along mating axis.
+  marking: No fixed lettering shown on p. 1. Retain shell spring slots. Omit logos,
+    cavity codes and drawing callouts.
+  model_reference: Drawing-based display model with a nickel shell, black tongue and
+    five contact strips. Formed spring profiles, tongue, internal latches and seams
+    are approximate.
+  orientation: Looking into the mating face, pin 1 is left and pin 5 right. In PCB
+    top view the port opens towards +Y. SH is separate from pin 5.
+  package_reference: WR-COM Mini USB 2.0 horizontal type B receptacle. Five signals,
+    four shield feet and two locating pegs.
+electrical:
+  contact_resistance: 20 mΩ maximum
+  contacts: Selectively gold plated copper alloy
+  durability: 1500 mating cycles
+  insulator: Black LCP UL 94 V-0
+  operating_temperature: -40 to +105 °C
+  rated_current: 1 A
+  shell: Nickel-plated brass
+  working_voltage: 30 V AC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Connector_USB:USB_Mini-B_Wuerth_65100516121_Horizontal
+  symbol: Connector:USB_B_Mini
+lcsc_search: '65100516121'
+manufacturer: Würth Elektronik
+manufacturers:
+- manufacturer: Würth Elektronik
+  part_number: '65100516121'
+name_proper: Würth Elektronik 65100516121 WR-COM USB 2.0 Mini-B horizontal receptacle
+name_readable: Würth Elektronik 65100516121 WR-COM USB 2.0 Mini-B horizontal receptacle
+name_readable_override: Würth Elektronik 65100516121 WR-COM USB 2.0 Mini-B horizontal
+  receptacle
+name_short: Würth Elektronik 65100516121 WR-COM USB 2.0 Mini-B horizontal receptacle
+part_number_jlcpcb: C5120592
+part_number_manufacturer: '65100516121'
+pins:
+  pin_1:
+    name: VBUS
+    number: '1'
+    type: passive
+  pin_2:
+    name: D-
+    number: '2'
+    type: passive
+  pin_3:
+    name: D+
+    number: '3'
+    type: passive
+  pin_4:
+    name: ID
+    number: '4'
+    type: passive
+  pin_5:
+    name: GND
+    number: '5'
+    type: passive
+  pin_SH:
+    name: SHIELD
+    number: SH
+    type: passive
+product_url: https://jlcpcb.com/partdetail/WurthElektronik-65100516121/C5120592
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wurth_elektronik
+taxonomy_15: '65100516121'
+taxonomy_2: connector
+taxonomy_3: mini_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_mini_usb_surface_mount_5_pin_right_angle_wurth_elektronik_65100516121/working.yaml

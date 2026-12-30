@@ -1,0 +1,476 @@
+bip_39_2_word_array:
+- ready
+- mail
+bip_39_2_word_no_space: readymail
+bip_39_2_word_space: ready mail
+bip_39_2_word_underscore: ready_mail
+bip_39_3_word_array:
+- ready
+- mail
+- razor
+bip_39_3_word_no_space: readymailrazor
+bip_39_3_word_space: ready mail razor
+bip_39_3_word_underscore: ready_mail_razor
+bip_39_4_word_array:
+- ready
+- mail
+- razor
+- useless
+bip_39_4_word_no_space: readymailrazoruseless
+bip_39_4_word_space: ready mail razor useless
+bip_39_4_word_underscore: ready_mail_razor_useless
+bip_39_full_array:
+- ready
+- mail
+- razor
+- useless
+- derive
+- unaware
+- decorate
+- bullet
+- aunt
+- add
+- palm
+- corn
+bip_39_full_no_space: readymailrazoruselessderiveunawaredecoratebulletauntaddpalmcorn
+bip_39_full_space: ready mail razor useless derive unaware decorate bullet aunt add
+  palm corn
+bip_39_full_underscore: ready_mail_razor_useless_derive_unaware_decorate_bullet_aunt_add_palm_corn
+category: other
+category_name: Other
+dimensions_mm:
+  annulus_inside_diameter: 2.5
+  annulus_outside_diameter: 4
+  centre_pad_diameter: 1.6
+  estimated_diameter: 4
+  estimated_height: 1.6
+directory: parts/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Find a reflow-qualified concentric part. Check polarity,
+    switched return bias, current, sensitivity and stencil. Do not short the case
+    to ground.
+  board_evidence: SparkFun ISD1932 BOB-10653 U2 R90. Core Electronics photo shows
+    round silver can with dark mesh. EAGLE MIC_ELECTRET_SMD has Ø1.6 central pad,
+    pad 2 Ø0.75 at radius 1.6 tied to continuous ring on layers 1 and 31. CUI CMC-4015-40T
+    rejected per pp.1–2. Split semicircles would bridge, hand solder specified.
+  dimensions: Ø4 inferred from source copper, estimated height 1.6 and mesh/can detail
+    from BOB-10653 photo. Annulus radius 1.625 stroke 0.75. Mask radius 1.626 stroke
+    1.0.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 953 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 953. Approximate display
+    only.
+  orientation: Sound opening and dark mesh on top. Terminal 1 centre likely positive
+    from R3 bias. Terminal 2 outer ring on switched return, not a direct ground.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 953, U2. See queue/601_1100/research.json.
+electrical:
+  pinout: 1 N$2 through C8 to MIC+, 4.7 kΩ R3 to R2/C10 bias. 2 N$3 through C9 to
+    MIC−, 4.7 kΩ R4 to U1 _LED. No confirmed capsule specifications.
+id: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+id_no_class: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+id_no_size: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+id_no_type: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: microphone electret 4 mm diameter concentric sensor
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+manufacturers: []
+md5: b2d0c6caf803b7d8ce40f10f40667d18
+md5_10: b2d0c6caf8
+md5_10_upper: B2D0C6CAF8
+md5_5: b2d0c
+md5_5_upper: B2D0C
+md5_6: b2d0c6
+md5_6_alpha: 6z6bqc
+md5_6_alpha_legacy: 6z6bq
+md5_6_alpha_upper: 6Z6BQC
+md5_6_upper: B2D0C6
+name: Electronic Sensor Microphone Electret 4 Mm Diameter Surface Mount Concentric
+name_no_class: Electronic Sensor Microphone Electret 4 Mm Diameter Surface Mount Concentric
+name_no_size: Electronic Sensor Microphone Electret 4 Mm Diameter Surface Mount Concentric
+name_no_type: Electronic Sensor Microphone Electret 4 Mm Diameter Surface Mount Concentric
+name_proper: 4 mm surface-mount electret microphone with concentric terminals (board
+  reference)
+name_readable: 4 mm surface-mount electret microphone with concentric terminals (board
+  reference)
+name_readable_override: 4 mm surface-mount electret microphone with concentric terminals
+  (board reference)
+name_short: 4 mm surface-mount electret microphone with concentric terminals (board
+  reference)
+name_space: electronic sensor microphone electret 4 mm diameter surface mount concentric
+name_upper: ELECTRONIC SENSOR MICROPHONE ELECTRET 4 MM DIAMETER SURFACE MOUNT CONCENTRIC
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      dimensions_mm:
+        annulus_inside_diameter: 2.5
+        annulus_outside_diameter: 4
+        centre_pad_diameter: 1.6
+        estimated_diameter: 4
+        estimated_height: 1.6
+      directory: parts\electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Find a reflow-qualified concentric part. Check polarity,
+          switched return bias, current, sensitivity and stencil. Do not short the
+          case to ground.
+        board_evidence: SparkFun ISD1932 BOB-10653 U2 R90. Core Electronics photo
+          shows round silver can with dark mesh. EAGLE MIC_ELECTRET_SMD has Ø1.6 central
+          pad, pad 2 Ø0.75 at radius 1.6 tied to continuous ring on layers 1 and 31.
+          CUI CMC-4015-40T rejected per pp.1–2. Split semicircles would bridge, hand
+          solder specified.
+        dimensions: Ø4 inferred from source copper, estimated height 1.6 and mesh/can
+          detail from BOB-10653 photo. Annulus radius 1.625 stroke 0.75. Mask radius
+          1.626 stroke 1.0.
+        land_pattern: Original lands via ranked_intake --batch 601_1100 953 --pads.
+          No production footprint assigned.
+        marking: No verified fixed lettering. Omit production text.
+        model_reference: kicad_agents/ranked_reference_models.py rank 953. Approximate
+          display only.
+        orientation: Sound opening and dark mesh on top. Terminal 1 centre likely
+          positive from R3 bias. Terminal 2 outer ring on switched return, not a direct
+          ground.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 953, U2. See
+          queue/601_1100/research.json.
+      electrical:
+        pinout: 1 N$2 through C8 to MIC+, 4.7 kΩ R3 to R2/C10 bias. 2 N$3 through
+          C9 to MIC−, 4.7 kΩ R4 to U1 _LED. No confirmed capsule specifications.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: microphone electret 4 mm diameter concentric sensor
+      manufacturers: []
+      name: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+      name_proper: 4 mm surface-mount electret microphone with concentric terminals
+        (board reference)
+      name_readable: 4 mm surface-mount electret microphone with concentric terminals
+        (board reference)
+      name_readable_override: 4 mm surface-mount electret microphone with concentric
+        terminals (board reference)
+      name_short: 4 mm surface-mount electret microphone with concentric terminals
+        (board reference)
+      name_space: electronic sensor microphone electret 4 mm diameter surface mount
+        concentric
+      name_upper: ELECTRONIC SENSOR MICROPHONE ELECTRET 4 MM DIAMETER SURFACE MOUNT
+        CONCENTRIC
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/sensor/microphone/electret/4_mm_diameter/surface_mount/README.md
+        oomp_id: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+        - title: Type
+          value: Sensor
+        - title: Package / style
+          value: microphone
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+        summary: 4 mm surface-mount electret microphone with concentric terminals
+          (board reference) is an OOMP electronic sensor definition. It uses the microphone
+          package or form factor.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: sensor
+        - level: 3
+          value: microphone
+        - level: 4
+          value: electret
+        - level: 5
+          value: 4_mm_diameter
+        - level: 6
+          value: surface_mount
+        - level: 7
+          value: concentric
+      procurement_notes: No manufacturer order verified. Find a reflow-qualified concentric
+        part. Check polarity, switched return bias, current, sensitivity and stencil.
+        Do not short the case to ground.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: sensor
+      taxonomy_3: microphone
+      taxonomy_4: electret
+      taxonomy_5: 4_mm_diameter
+      taxonomy_6: surface_mount
+      taxonomy_7: concentric
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/sensor/microphone/electret/4_mm_diameter/surface_mount/README.md
+  oomp_id: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+  - title: Type
+    value: Sensor
+  - title: Package / style
+    value: microphone
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+  summary: 4 mm surface-mount electret microphone with concentric terminals (board
+    reference) is an OOMP electronic sensor definition. It uses the microphone package
+    or form factor.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: sensor
+  - level: 3
+    value: microphone
+  - level: 4
+    value: electret
+  - level: 5
+    value: 4_mm_diameter
+  - level: 6
+    value: surface_mount
+  - level: 7
+    value: concentric
+procurement_notes: No manufacturer order verified. Find a reflow-qualified concentric
+  part. Check polarity, switched return bias, current, sensitivity and stencil. Do
+  not short the case to ground.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: sensor
+taxonomy_2_capital: Sensor
+taxonomy_2_first_letter: s
+taxonomy_2_first_letter_upper: S
+taxonomy_2_length_1: s
+taxonomy_2_length_2: se
+taxonomy_2_length_3: sen
+taxonomy_2_length_4: sens
+taxonomy_2_length_5: senso
+taxonomy_2_upper: SENSOR
+taxonomy_2_upper_length_1: S
+taxonomy_2_upper_length_2: SE
+taxonomy_2_upper_length_3: SEN
+taxonomy_2_upper_length_4: SENS
+taxonomy_2_upper_length_5: SENSO
+taxonomy_3: microphone
+taxonomy_3_capital: Microphone
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROPHONE
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: electret
+taxonomy_4_capital: Electret
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: el
+taxonomy_4_length_3: ele
+taxonomy_4_length_4: elec
+taxonomy_4_length_5: elect
+taxonomy_4_upper: ELECTRET
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EL
+taxonomy_4_upper_length_3: ELE
+taxonomy_4_upper_length_4: ELEC
+taxonomy_4_upper_length_5: ELECT
+taxonomy_5: 4_mm_diameter
+taxonomy_5_capital: 4 mm Diameter
+taxonomy_5_first_letter: '4'
+taxonomy_5_first_letter_upper: '4'
+taxonomy_5_length_1: '4'
+taxonomy_5_length_2: '4_'
+taxonomy_5_length_3: 4_m
+taxonomy_5_length_4: 4_mm
+taxonomy_5_length_5: 4_mm_
+taxonomy_5_upper: 4_MM_DIAMETER
+taxonomy_5_upper_length_1: '4'
+taxonomy_5_upper_length_2: '4_'
+taxonomy_5_upper_length_3: 4_M
+taxonomy_5_upper_length_4: 4_MM
+taxonomy_5_upper_length_5: 4_MM_
+taxonomy_6: surface_mount
+taxonomy_6_capital: Surface Mount
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: su
+taxonomy_6_length_3: sur
+taxonomy_6_length_4: surf
+taxonomy_6_length_5: surfa
+taxonomy_6_upper: SURFACE_MOUNT
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SU
+taxonomy_6_upper_length_3: SUR
+taxonomy_6_upper_length_4: SURF
+taxonomy_6_upper_length_5: SURFA
+taxonomy_7: concentric
+taxonomy_7_capital: Concentric
+taxonomy_7_first_letter: c
+taxonomy_7_first_letter_upper: C
+taxonomy_7_length_1: c
+taxonomy_7_length_2: co
+taxonomy_7_length_3: con
+taxonomy_7_length_4: conc
+taxonomy_7_length_5: conce
+taxonomy_7_upper: CONCENTRIC
+taxonomy_7_upper_length_1: C
+taxonomy_7_upper_length_2: CO
+taxonomy_7_upper_length_3: CON
+taxonomy_7_upper_length_4: CONC
+taxonomy_7_upper_length_5: CONCE
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_microphone_electret_4_mm_diameter_surface_mount_concentric/working.yaml

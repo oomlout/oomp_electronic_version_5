@@ -1,0 +1,508 @@
+bip_39_2_word_array:
+- immense
+- advance
+bip_39_2_word_no_space: immenseadvance
+bip_39_2_word_space: immense advance
+bip_39_2_word_underscore: immense_advance
+bip_39_3_word_array:
+- immense
+- advance
+- canal
+bip_39_3_word_no_space: immenseadvancecanal
+bip_39_3_word_space: immense advance canal
+bip_39_3_word_underscore: immense_advance_canal
+bip_39_4_word_array:
+- immense
+- advance
+- canal
+- purchase
+bip_39_4_word_no_space: immenseadvancecanalpurchase
+bip_39_4_word_space: immense advance canal purchase
+bip_39_4_word_underscore: immense_advance_canal_purchase
+bip_39_full_array:
+- immense
+- advance
+- canal
+- purchase
+- filter
+- legend
+- noodle
+- asthma
+- find
+- degree
+- forest
+- bacon
+bip_39_full_no_space: immenseadvancecanalpurchasefilterlegendnoodleasthmafinddegreeforestbacon
+bip_39_full_space: immense advance canal purchase filter legend noodle asthma find
+  degree forest bacon
+bip_39_full_underscore: immense_advance_canal_purchase_filter_legend_noodle_asthma_find_degree_forest_bacon
+category: led
+category_name: LED
+dimensions_mm:
+  board_drill: 0.6
+  contact_pitch: 2.54
+  estimated_length: 9.02
+  estimated_lens_diameter: 4.83
+  estimated_width: 6.1
+  land_diameter: 1.2
+directory: parts/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify lead diagonal and plating allowance for 0.60 mm
+    drill. Exclude 0.50 mm square leads.
+  board_evidence: RedBoard Edge legacy_kicad/RedBoard_Edge.sch F4 D2 yellow DIO-13843
+    RXI, D3 green DIO-13847 TXO, D4 red DIO-13844 GND, D5 blue DIO-13890 GND. All
+    K1 at +1.27, A2 at −1.27, lens towards +Y. Board drills 0.60 mm, 1.2 lands. Dialight
+    550-xx07 p.1 matches cathode side, 6.1 × 9.02 body, 5.21 setback and 4.83 lens
+    but specifies 1.02 or 1.22 holes, no blue option shown. Rank 675 green alternate
+    WP1503CB/GD 0.50 square leads have 0.707 diagonal and cannot fit. Need BOM/production
+    drill file or independent redesign approval. Split by all four colours. See evidence/734/excluded/drawing.pdf.
+  dimensions: Board pitch, drill and land measured. Approximate the housing and lens
+    with the 550 series outline only. Lead diameter illustrative.
+  land_pattern: See ranked_intake --batch 601_1100 734 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 734. Approximate illustration
+    only.
+  orientation: RedBoard Edge D5 DIO-13890. Lens toward +Y. Pin 1 cathode at +1.27,
+    pin 2 anode at -1.27.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 734, D5. See queue/601_1100/research.json
+    and queue/board_references.md.
+electrical:
+  colour: blue
+id: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+id_no_class: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+id_no_size: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+id_no_type: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Device:LED
+lcsc_search: 5mm led
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+manufacturers: []
+md5: 71807c84571566ff25807056a7396c88
+md5_10: 71807c8457
+md5_10_upper: 71807C8457
+md5_5: '71807'
+md5_5_upper: '71807'
+md5_6: 71807c
+md5_6_alpha: 4ffjwu
+md5_6_alpha_legacy: 4ffjw
+md5_6_alpha_upper: 4FFJWU
+md5_6_upper: 71807C
+name: Electronic Led 5 Mm Blue Right Angle 2 54 Mm Pitch
+name_no_class: Electronic Led 5 Mm Blue Right Angle 2 54 Mm Pitch
+name_no_size: Electronic Led 5 Mm Blue Right Angle 2 54 Mm Pitch
+name_no_type: Electronic Led 5 Mm Blue Right Angle 2 54 Mm Pitch
+name_proper: 5 mm blue right-angle indicator (board reference)
+name_readable: 5 mm blue right-angle indicator (board reference)
+name_readable_override: 5 mm blue right-angle indicator (board reference)
+name_short: 5 mm blue right-angle indicator (board reference)
+name_space: electronic led 5 mm blue right angle 2 54 mm pitch
+name_upper: ELECTRONIC LED 5 MM BLUE RIGHT ANGLE 2 54 MM PITCH
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: led
+      category_name: LED
+      dimensions_mm:
+        board_drill: 0.6
+        contact_pitch: 2.54
+        estimated_length: 9.02
+        estimated_lens_diameter: 4.83
+        estimated_width: 6.1
+        land_diameter: 1.2
+      directory: parts\electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Verify lead diagonal and plating allowance for 0.60
+          mm drill. Exclude 0.50 mm square leads.
+        board_evidence: RedBoard Edge legacy_kicad/RedBoard_Edge.sch F4 D2 yellow
+          DIO-13843 RXI, D3 green DIO-13847 TXO, D4 red DIO-13844 GND, D5 blue DIO-13890
+          GND. All K1 at +1.27, A2 at −1.27, lens towards +Y. Board drills 0.60 mm,
+          1.2 lands. Dialight 550-xx07 p.1 matches cathode side, 6.1 × 9.02 body,
+          5.21 setback and 4.83 lens but specifies 1.02 or 1.22 holes, no blue option
+          shown. Rank 675 green alternate WP1503CB/GD 0.50 square leads have 0.707
+          diagonal and cannot fit. Need BOM/production drill file or independent redesign
+          approval. Split by all four colours. See evidence/734/excluded/drawing.pdf.
+        dimensions: Board pitch, drill and land measured. Approximate the housing
+          and lens with the 550 series outline only. Lead diameter illustrative.
+        land_pattern: See ranked_intake --batch 601_1100 734 --pads for original board
+          lands. No production footprint assigned.
+        marking: Omit production text. No verified package artwork.
+        model_reference: kicad_agents/ranked_reference_models.py rank 734. Approximate
+          illustration only.
+        orientation: RedBoard Edge D5 DIO-13890. Lens toward +Y. Pin 1 cathode at
+          +1.27, pin 2 anode at -1.27.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 734, D5. See
+          queue/601_1100/research.json and queue/board_references.md.
+      electrical:
+        colour: blue
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: Device:LED
+      lcsc_search: 5mm led
+      manufacturers: []
+      name: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+      name_proper: 5 mm blue right-angle indicator (board reference)
+      name_readable: 5 mm blue right-angle indicator (board reference)
+      name_readable_override: 5 mm blue right-angle indicator (board reference)
+      name_short: 5 mm blue right-angle indicator (board reference)
+      name_space: electronic led 5 mm blue right angle 2 54 mm pitch
+      name_upper: ELECTRONIC LED 5 MM BLUE RIGHT ANGLE 2 54 MM PITCH
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/led/5_mm/blue/right_angle/README.md
+        oomp_id: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+        pins:
+        - name: K
+          number: '1'
+          type: passive
+        - name: A
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+        - title: Type
+          value: Led
+        - title: Package / style
+          value: 5 mm
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+        summary: 5 mm blue right-angle indicator (board reference) is an OOMP electronic
+          led definition. It uses the 5 mm package or form factor. The definition
+          includes 2 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: led
+        - level: 3
+          value: 5_mm
+        - level: 4
+          value: blue
+        - level: 5
+          value: right_angle
+        - level: 6
+          value: 2_54_mm_pitch
+      pins:
+        pin_1:
+          name: K
+          number: '1'
+          type: passive
+        pin_2:
+          name: A
+          number: '2'
+          type: passive
+      procurement_notes: Generic interface for layout review only. No manufacturer
+        order verified. Verify lead diagonal and plating allowance for 0.60 mm drill.
+        Exclude 0.50 mm square leads.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: led
+      taxonomy_3: 5_mm
+      taxonomy_4: blue
+      taxonomy_5: right_angle
+      taxonomy_6: 2_54_mm_pitch
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/led/5_mm/blue/right_angle/README.md
+  oomp_id: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+  pins:
+  - name: K
+    number: '1'
+    type: passive
+  - name: A
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+  - title: Type
+    value: Led
+  - title: Package / style
+    value: 5 mm
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+  summary: 5 mm blue right-angle indicator (board reference) is an OOMP electronic
+    led definition. It uses the 5 mm package or form factor. The definition includes
+    2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: led
+  - level: 3
+    value: 5_mm
+  - level: 4
+    value: blue
+  - level: 5
+    value: right_angle
+  - level: 6
+    value: 2_54_mm_pitch
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Verify lead diagonal and plating allowance for 0.60 mm drill. Exclude
+  0.50 mm square leads.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_led_5_mm_blue_right_angle_2_54_mm_pitch
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: led
+taxonomy_2_capital: Led
+taxonomy_2_first_letter: l
+taxonomy_2_first_letter_upper: L
+taxonomy_2_length_1: l
+taxonomy_2_length_2: le
+taxonomy_2_length_3: led
+taxonomy_2_length_4: led
+taxonomy_2_length_5: led
+taxonomy_2_upper: LED
+taxonomy_2_upper_length_1: L
+taxonomy_2_upper_length_2: LE
+taxonomy_2_upper_length_3: LED
+taxonomy_2_upper_length_4: LED
+taxonomy_2_upper_length_5: LED
+taxonomy_3: 5_mm
+taxonomy_3_capital: 5 mm
+taxonomy_3_first_letter: '5'
+taxonomy_3_first_letter_upper: '5'
+taxonomy_3_length_1: '5'
+taxonomy_3_length_2: '5_'
+taxonomy_3_length_3: 5_m
+taxonomy_3_length_4: 5_mm
+taxonomy_3_length_5: 5_mm
+taxonomy_3_upper: 5_MM
+taxonomy_3_upper_length_1: '5'
+taxonomy_3_upper_length_2: '5_'
+taxonomy_3_upper_length_3: 5_M
+taxonomy_3_upper_length_4: 5_MM
+taxonomy_3_upper_length_5: 5_MM
+taxonomy_4: blue
+taxonomy_4_capital: Blue
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: bl
+taxonomy_4_length_3: blu
+taxonomy_4_length_4: blue
+taxonomy_4_length_5: blue
+taxonomy_4_upper: BLUE
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BL
+taxonomy_4_upper_length_3: BLU
+taxonomy_4_upper_length_4: BLUE
+taxonomy_4_upper_length_5: BLUE
+taxonomy_5: right_angle
+taxonomy_5_capital: Right Angle
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: ri
+taxonomy_5_length_3: rig
+taxonomy_5_length_4: righ
+taxonomy_5_length_5: right
+taxonomy_5_upper: RIGHT_ANGLE
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RI
+taxonomy_5_upper_length_3: RIG
+taxonomy_5_upper_length_4: RIGH
+taxonomy_5_upper_length_5: RIGHT
+taxonomy_6: 2_54_mm_pitch
+taxonomy_6_capital: 2.54 mm Pitch
+taxonomy_6_first_letter: '2'
+taxonomy_6_first_letter_upper: '2'
+taxonomy_6_length_1: '2'
+taxonomy_6_length_2: '2_'
+taxonomy_6_length_3: '2_5'
+taxonomy_6_length_4: '2_54'
+taxonomy_6_length_5: '2_54_'
+taxonomy_6_upper: 2_54_MM_PITCH
+taxonomy_6_upper_length_1: '2'
+taxonomy_6_upper_length_2: '2_'
+taxonomy_6_upper_length_3: '2_5'
+taxonomy_6_upper_length_4: '2_54'
+taxonomy_6_upper_length_5: '2_54_'
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5_mm_blue_right_angle_2_54_mm_pitch/working.yaml

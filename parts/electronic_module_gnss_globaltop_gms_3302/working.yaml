@@ -1,0 +1,840 @@
+bip_39_2_word_array:
+- snap
+- patrol
+bip_39_2_word_no_space: snappatrol
+bip_39_2_word_space: snap patrol
+bip_39_2_word_underscore: snap_patrol
+bip_39_3_word_array:
+- snap
+- patrol
+- loan
+bip_39_3_word_no_space: snappatrolloan
+bip_39_3_word_space: snap patrol loan
+bip_39_3_word_underscore: snap_patrol_loan
+bip_39_4_word_array:
+- snap
+- patrol
+- loan
+- hood
+bip_39_4_word_no_space: snappatrolloanhood
+bip_39_4_word_space: snap patrol loan hood
+bip_39_4_word_underscore: snap_patrol_loan_hood
+bip_39_full_array:
+- snap
+- patrol
+- loan
+- hood
+- bright
+- wide
+- panel
+- firm
+- tenant
+- usage
+- attitude
+- dragon
+bip_39_full_no_space: snappatrolloanhoodbrightwidepanelfirmtenantusageattitudedragon
+bip_39_full_space: snap patrol loan hood bright wide panel firm tenant usage attitude
+  dragon
+bip_39_full_underscore: snap_patrol_loan_hood_bright_wide_panel_firm_tenant_usage_attitude_dragon
+category: other
+category_name: Other
+datasheet_note: GlobalTop V0A pp. 1, 10–17. SparkFun GPS-14414 links this Titan X1
+  sheet, though the retail board photograph shows XA1110. Select by source device
+  and 24 lands.
+datasheet_url: https://cdn.sparkfun.com/assets/parts/1/2/2/8/0/GlobalTop_Titan_X1_Datasheet.pdf
+dimensions_mm:
+  antenna_height: 4.0
+  antenna_width: 12.0
+  height: 6.8
+  lead_pitch: 1.2
+  length: 12.5
+  pcb_thickness: 0.6
+  tolerance: 0.2
+  width: 12.5
+directory: parts/electronic_module_gnss_globaltop_gms_3302
+distributors: []
+drawing_handoff:
+  assembly: Verify populated generation and I2C firmware. Review L1 from 3.3 V to
+    J1 U.FL and pin 2 against internal antenna bias before power. Check RF routing,
+    battery charging, ground plane and antenna clearance. No numerical antenna keepout
+    established.
+  board_evidence: SparkFun Qwiic GPS Titan X1 U1 GPS-13693. All 24 pads agree. Pin
+    7 filtered 3.3 V via FB1, pin 8 B1, 12 pulled low, 13/14 Qwiic, 16 INT, 19/20
+    via 470 Ω, 21 PPS, 22 pulled high. SPI pins 15/17/18/23 open.
+  dimensions: 12.5 × 12.5 × 6.8 mm ±0.2. 12 square antenna. Feed 6.7 from antenna
+    right, 6 from top.
+  land_pattern: Fig. 2.2 top view. 24 lands 2 × 0.6 at ±6.25. Side rows 1.2 pitch.
+    Top and bottom rows skip centre. No centre pad. Keep copper clear of exposed underside
+    feed pending review.
+  marking: Cover artwork reads TITAN X1 near upper left. Illustrative placement only.
+    Omit logo and matrix. Retail board image reads XA1110 and cannot establish Titan
+    production marking.
+  model_reference: Fig. 2.1 stack. Shield detail, castellation shape, glaze, electrode
+    and solder fillet illustrative.
+  orientation: Patch up, pin 1 upper left on west edge, VCC 7 lower left on south
+    edge, 24 top left on north edge. Chamfer on lower right per Fig. 2.1.
+  package_reference: GMS-3302 tape-reel per cover, MT3333 receiver per p. 16.
+electrical:
+  antenna: GPS and GLONASS L1. EX_ANT accepts external active antenna RF and supplies
+    bias from VCC. Detect at 4 mA or above.
+  backup_voltage: 2.0 to 4.3 V or open
+  interfaces: I2C, SPI and UART dependent on firmware, 1PPS output, active-low reset
+    and chip select
+  supply_voltage: 3.0 to 4.3 V, 3.3 V typical, ripple below 50 mVpp
+  temperature: −40 to +85 °C
+id: electronic_module_gnss_globaltop_gms_3302
+id_no_class: electronic_module_gnss_globaltop_gms_3302
+id_no_size: electronic_module_gnss_globaltop_gms_3302
+id_no_type: electronic_module_gnss_globaltop_gms_3302
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_gnss_globaltop_gms_3302
+  symbol: OOMP_Custom:electronic_module_gnss_globaltop_gms_3302
+lcsc_search: GMS-3302
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_globaltop_gms_3302
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_globaltop_gms_3302
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_globaltop_gms_3302
+manufacturer: GlobalTop
+manufacturers:
+- manufacturer: GlobalTop
+  part_number: GMS-3302
+md5: cd54260c36a1c1f567e2badf1df03aa1
+md5_10: cd54260c36
+md5_10_upper: CD54260C36
+md5_5: cd542
+md5_5_upper: CD542
+md5_6: cd5426
+md5_6_alpha: 80f1if
+md5_6_alpha_legacy: 80f1i
+md5_6_alpha_upper: 80F1IF
+md5_6_upper: CD5426
+name: Electronic Module Gnss Globaltop Gms 3302
+name_no_class: Electronic Module Gnss Globaltop Gms 3302
+name_no_size: Electronic Module Gnss Globaltop Gms 3302
+name_no_type: Electronic Module Gnss Globaltop Gms 3302
+name_proper: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+name_readable: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+name_readable_override: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch
+  antenna
+name_short: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+name_space: electronic module gnss globaltop gms 3302
+name_upper: ELECTRONIC MODULE GNSS GLOBALTOP GMS 3302
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_module_gnss_globaltop_gms_3302
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      datasheet_note: GlobalTop V0A pp. 1, 10–17. SparkFun GPS-14414 links this Titan
+        X1 sheet, though the retail board photograph shows XA1110. Select by source
+        device and 24 lands.
+      datasheet_url: https://cdn.sparkfun.com/assets/parts/1/2/2/8/0/GlobalTop_Titan_X1_Datasheet.pdf
+      dimensions_mm:
+        antenna_height: 4.0
+        antenna_width: 12.0
+        height: 6.8
+        lead_pitch: 1.2
+        length: 12.5
+        pcb_thickness: 0.6
+        tolerance: 0.2
+        width: 12.5
+      directory: parts\electronic_module_gnss_globaltop_gms_3302
+      distributors: []
+      drawing_handoff:
+        assembly: Verify populated generation and I2C firmware. Review L1 from 3.3
+          V to J1 U.FL and pin 2 against internal antenna bias before power. Check
+          RF routing, battery charging, ground plane and antenna clearance. No numerical
+          antenna keepout established.
+        board_evidence: SparkFun Qwiic GPS Titan X1 U1 GPS-13693. All 24 pads agree.
+          Pin 7 filtered 3.3 V via FB1, pin 8 B1, 12 pulled low, 13/14 Qwiic, 16 INT,
+          19/20 via 470 Ω, 21 PPS, 22 pulled high. SPI pins 15/17/18/23 open.
+        dimensions: 12.5 × 12.5 × 6.8 mm ±0.2. 12 square antenna. Feed 6.7 from antenna
+          right, 6 from top.
+        land_pattern: Fig. 2.2 top view. 24 lands 2 × 0.6 at ±6.25. Side rows 1.2
+          pitch. Top and bottom rows skip centre. No centre pad. Keep copper clear
+          of exposed underside feed pending review.
+        marking: Cover artwork reads TITAN X1 near upper left. Illustrative placement
+          only. Omit logo and matrix. Retail board image reads XA1110 and cannot establish
+          Titan production marking.
+        model_reference: Fig. 2.1 stack. Shield detail, castellation shape, glaze,
+          electrode and solder fillet illustrative.
+        orientation: Patch up, pin 1 upper left on west edge, VCC 7 lower left on
+          south edge, 24 top left on north edge. Chamfer on lower right per Fig. 2.1.
+        package_reference: GMS-3302 tape-reel per cover, MT3333 receiver per p. 16.
+      electrical:
+        antenna: GPS and GLONASS L1. EX_ANT accepts external active antenna RF and
+          supplies bias from VCC. Detect at 4 mA or above.
+        backup_voltage: 2.0 to 4.3 V or open
+        interfaces: I2C, SPI and UART dependent on firmware, 1PPS output, active-low
+          reset and chip select
+        supply_voltage: 3.0 to 4.3 V, 3.3 V typical, ripple below 50 mVpp
+        temperature: −40 to +85 °C
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_module_gnss_globaltop_gms_3302
+        symbol: OOMP_Custom:electronic_module_gnss_globaltop_gms_3302
+      lcsc_search: GMS-3302
+      manufacturer: GlobalTop
+      manufacturers:
+      - manufacturer: GlobalTop
+        part_number: GMS-3302
+      name: electronic_module_gnss_globaltop_gms_3302
+      name_proper: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+      name_readable: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch
+        antenna
+      name_readable_override: GlobalTop GMS-3302 Titan X1 GNSS module with integrated
+        patch antenna
+      name_short: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+      name_space: electronic module gnss globaltop gms 3302
+      name_upper: ELECTRONIC MODULE GNSS GLOBALTOP GMS 3302
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_module_gnss_globaltop_gms_3302
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: GMS-3302
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: GMS-3302
+        main_image: {}
+        navigation_link: ../../navigation/electronic/module/gnss/globaltop/README.md
+        oomp_id: electronic_module_gnss_globaltop_gms_3302
+        pins:
+        - name: GND
+          number: '1'
+          type: power_in
+        - name: EX_ANT
+          number: '2'
+          type: passive
+        - name: GND
+          number: '3'
+          type: power_in
+        - name: GND
+          number: '4'
+          type: power_in
+        - name: GND
+          number: '5'
+          type: power_in
+        - name: GND
+          number: '6'
+          type: power_in
+        - name: VCC
+          number: '7'
+          type: power_in
+        - name: VBACKUP
+          number: '8'
+          type: power_in
+        - name: GND
+          number: '9'
+          type: power_in
+        - name: GND
+          number: '10'
+          type: power_in
+        - name: GND
+          number: '11'
+          type: power_in
+        - name: WAKE_UP
+          number: '12'
+          type: input
+        - name: SDA
+          number: '13'
+          type: bidirectional
+        - name: SCL
+          number: '14'
+          type: input
+        - name: MISO
+          number: '15'
+          type: output
+        - name: INT
+          number: '16'
+          type: output
+        - name: MOSI
+          number: '17'
+          type: input
+        - name: CLK
+          number: '18'
+          type: input
+        - name: TX0
+          number: '19'
+          type: output
+        - name: RX0
+          number: '20'
+          type: input
+        - name: 1PPS
+          number: '21'
+          type: output
+        - name: ~{RESET}
+          number: '22'
+          type: input
+        - name: ~{CS}
+          number: '23'
+          type: input
+        - name: GND
+          number: '24'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_module_gnss_globaltop_gms_3302
+        - title: Type
+          value: Module
+        - title: Package / style
+          value: gnss
+        - title: Length × width
+          value: 12.5 × 12.5 mm
+        - title: Documented pins
+          value: 24
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_globaltop_gms_3302
+        summary: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna
+          is an OOMP electronic module definition. It uses the gnss package or form
+          factor. Its listed length and width are 12.5 × 12.5 mm. The definition includes
+          24 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: module
+        - level: 3
+          value: gnss
+        - level: 14
+          value: globaltop
+        - level: 15
+          value: gms_3302
+      pins:
+        pin_1:
+          name: GND
+          number: '1'
+          type: power_in
+        pin_10:
+          name: GND
+          number: '10'
+          type: power_in
+        pin_11:
+          name: GND
+          number: '11'
+          type: power_in
+        pin_12:
+          name: WAKE_UP
+          number: '12'
+          type: input
+        pin_13:
+          name: SDA
+          number: '13'
+          type: bidirectional
+        pin_14:
+          name: SCL
+          number: '14'
+          type: input
+        pin_15:
+          name: MISO
+          number: '15'
+          type: output
+        pin_16:
+          name: INT
+          number: '16'
+          type: output
+        pin_17:
+          name: MOSI
+          number: '17'
+          type: input
+        pin_18:
+          name: CLK
+          number: '18'
+          type: input
+        pin_19:
+          name: TX0
+          number: '19'
+          type: output
+        pin_2:
+          name: EX_ANT
+          number: '2'
+          type: passive
+        pin_20:
+          name: RX0
+          number: '20'
+          type: input
+        pin_21:
+          name: 1PPS
+          number: '21'
+          type: output
+        pin_22:
+          name: ~{RESET}
+          number: '22'
+          type: input
+        pin_23:
+          name: ~{CS}
+          number: '23'
+          type: input
+        pin_24:
+          name: GND
+          number: '24'
+          type: power_in
+        pin_3:
+          name: GND
+          number: '3'
+          type: power_in
+        pin_4:
+          name: GND
+          number: '4'
+          type: power_in
+        pin_5:
+          name: GND
+          number: '5'
+          type: power_in
+        pin_6:
+          name: GND
+          number: '6'
+          type: power_in
+        pin_7:
+          name: VCC
+          number: '7'
+          type: power_in
+        pin_8:
+          name: VBACKUP
+          number: '8'
+          type: power_in
+        pin_9:
+          name: GND
+          number: '9'
+          type: power_in
+      product_url: https://www.sparkfun.com/sparkfun-gps-breakout-xa1110-qwiic.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_gnss_globaltop_gms_3302
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: globaltop
+      taxonomy_15: gms_3302
+      taxonomy_2: module
+      taxonomy_3: gnss
+      taxonomy_4: ''
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_module_gnss_globaltop_gms_3302/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_module_gnss_globaltop_gms_3302
+part_number_manufacturer: GMS-3302
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: GMS-3302
+  main_image: {}
+  navigation_link: ../../navigation/electronic/module/gnss/globaltop/README.md
+  oomp_id: electronic_module_gnss_globaltop_gms_3302
+  pins:
+  - name: GND
+    number: '1'
+    type: power_in
+  - name: EX_ANT
+    number: '2'
+    type: passive
+  - name: GND
+    number: '3'
+    type: power_in
+  - name: GND
+    number: '4'
+    type: power_in
+  - name: GND
+    number: '5'
+    type: power_in
+  - name: GND
+    number: '6'
+    type: power_in
+  - name: VCC
+    number: '7'
+    type: power_in
+  - name: VBACKUP
+    number: '8'
+    type: power_in
+  - name: GND
+    number: '9'
+    type: power_in
+  - name: GND
+    number: '10'
+    type: power_in
+  - name: GND
+    number: '11'
+    type: power_in
+  - name: WAKE_UP
+    number: '12'
+    type: input
+  - name: SDA
+    number: '13'
+    type: bidirectional
+  - name: SCL
+    number: '14'
+    type: input
+  - name: MISO
+    number: '15'
+    type: output
+  - name: INT
+    number: '16'
+    type: output
+  - name: MOSI
+    number: '17'
+    type: input
+  - name: CLK
+    number: '18'
+    type: input
+  - name: TX0
+    number: '19'
+    type: output
+  - name: RX0
+    number: '20'
+    type: input
+  - name: 1PPS
+    number: '21'
+    type: output
+  - name: ~{RESET}
+    number: '22'
+    type: input
+  - name: ~{CS}
+    number: '23'
+    type: input
+  - name: GND
+    number: '24'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_module_gnss_globaltop_gms_3302
+  - title: Type
+    value: Module
+  - title: Package / style
+    value: gnss
+  - title: Length × width
+    value: 12.5 × 12.5 mm
+  - title: Documented pins
+    value: 24
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_gnss_globaltop_gms_3302
+  summary: GlobalTop GMS-3302 Titan X1 GNSS module with integrated patch antenna is
+    an OOMP electronic module definition. It uses the gnss package or form factor.
+    Its listed length and width are 12.5 × 12.5 mm. The definition includes 24 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: module
+  - level: 3
+    value: gnss
+  - level: 14
+    value: globaltop
+  - level: 15
+    value: gms_3302
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: WAKE_UP
+    number: '12'
+    type: input
+  pin_13:
+    name: SDA
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: SCL
+    number: '14'
+    type: input
+  pin_15:
+    name: MISO
+    number: '15'
+    type: output
+  pin_16:
+    name: INT
+    number: '16'
+    type: output
+  pin_17:
+    name: MOSI
+    number: '17'
+    type: input
+  pin_18:
+    name: CLK
+    number: '18'
+    type: input
+  pin_19:
+    name: TX0
+    number: '19'
+    type: output
+  pin_2:
+    name: EX_ANT
+    number: '2'
+    type: passive
+  pin_20:
+    name: RX0
+    number: '20'
+    type: input
+  pin_21:
+    name: 1PPS
+    number: '21'
+    type: output
+  pin_22:
+    name: ~{RESET}
+    number: '22'
+    type: input
+  pin_23:
+    name: ~{CS}
+    number: '23'
+    type: input
+  pin_24:
+    name: GND
+    number: '24'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VCC
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VBACKUP
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://www.sparkfun.com/sparkfun-gps-breakout-xa1110-qwiic.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_gnss_globaltop_gms_3302
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: globaltop
+taxonomy_14_capital: Globaltop
+taxonomy_14_first_letter: g
+taxonomy_14_first_letter_upper: G
+taxonomy_14_length_1: g
+taxonomy_14_length_2: gl
+taxonomy_14_length_3: glo
+taxonomy_14_length_4: glob
+taxonomy_14_length_5: globa
+taxonomy_14_upper: GLOBALTOP
+taxonomy_14_upper_length_1: G
+taxonomy_14_upper_length_2: GL
+taxonomy_14_upper_length_3: GLO
+taxonomy_14_upper_length_4: GLOB
+taxonomy_14_upper_length_5: GLOBA
+taxonomy_15: gms_3302
+taxonomy_15_capital: Gms 3302
+taxonomy_15_first_letter: g
+taxonomy_15_first_letter_upper: G
+taxonomy_15_length_1: g
+taxonomy_15_length_2: gm
+taxonomy_15_length_3: gms
+taxonomy_15_length_4: gms_
+taxonomy_15_length_5: gms_3
+taxonomy_15_upper: GMS_3302
+taxonomy_15_upper_length_1: G
+taxonomy_15_upper_length_2: GM
+taxonomy_15_upper_length_3: GMS
+taxonomy_15_upper_length_4: GMS_
+taxonomy_15_upper_length_5: GMS_3
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: module
+taxonomy_2_capital: Module
+taxonomy_2_first_letter: m
+taxonomy_2_first_letter_upper: M
+taxonomy_2_length_1: m
+taxonomy_2_length_2: mo
+taxonomy_2_length_3: mod
+taxonomy_2_length_4: modu
+taxonomy_2_length_5: modul
+taxonomy_2_upper: MODULE
+taxonomy_2_upper_length_1: M
+taxonomy_2_upper_length_2: MO
+taxonomy_2_upper_length_3: MOD
+taxonomy_2_upper_length_4: MODU
+taxonomy_2_upper_length_5: MODUL
+taxonomy_3: gnss
+taxonomy_3_capital: Gnss
+taxonomy_3_first_letter: g
+taxonomy_3_first_letter_upper: G
+taxonomy_3_length_1: g
+taxonomy_3_length_2: gn
+taxonomy_3_length_3: gns
+taxonomy_3_length_4: gnss
+taxonomy_3_length_5: gnss
+taxonomy_3_upper: GNSS
+taxonomy_3_upper_length_1: G
+taxonomy_3_upper_length_2: GN
+taxonomy_3_upper_length_3: GNS
+taxonomy_3_upper_length_4: GNSS
+taxonomy_3_upper_length_5: GNSS
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_globaltop_gms_3302/working.yaml

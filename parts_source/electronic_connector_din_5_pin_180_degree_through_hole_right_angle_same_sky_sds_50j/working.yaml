@@ -1,0 +1,94 @@
+category: connector
+category_name: Connector
+datasheet_note: Same Sky (formerly CUI Devices) SDS-J 09/12/2024. Series data p. 1,
+  SDS-50J only, lower drawing p. 3.
+datasheet_url: https://www.sameskydevices.com/product/resource/sds-j.pdf
+dimensions_mm:
+  axis_height: 10
+  body_height: 21.1
+  height: 24.6
+  length: 20
+  terminal_length: 3.5
+  width: 15.8
+distributors: []
+drawing_handoff:
+  assembly: Redesign only. Add both 2.4 mm locating holes before considering assembly.
+    Check board edge, panel clearance and isolation of IN shield.
+  board_evidence: CP-2350 on FeatherWing. 1/3 unused, 4 source, 5 sink. 2 and inner
+    earth pair tied to GND on OUT only. Two extra outer earth holes not used. Drill
+    1.3208. Original EAGLE files match the guide hashes. Both sockets lack the required
+    post holes. Population unverified.
+  dimensions: 20 wide, 15.8 max deep, flange 21.1 high and 1.8 thick, tails 3.5 below
+    board. Contact PCD 7, mounting PCD 19 with three 1.6 holes.
+  land_pattern: Seven 1.3 drills. Earth at ±2.5, 1/2/3 at +7.5/0/-7.5 and 10 behind
+    earth, 4/5 at ±5 and 12.5 behind. Two 2.4 NPTH at ±7.5 and 5 behind.
+  marking: No fixed printed legend established. Omit drawing callouts and contact
+    numbers.
+  model_reference: SDS-50J p. 3, approximate cavity, contact section, rear cover,
+    shield, posts and tail bends. Drawing-based display only.
+  orientation: Top view. Mating edge at positive KiCad Y. Facing the socket with key
+    up, 1 on right, 3 on left, 2 below. Both E tails are one shield.
+  package_reference: 180 degree 5-pin DIN receptacle. Tin over copper, phosphor bronze
+    terminals and ground, black UL94V-0 PBT body, PE cover.
+electrical:
+  life: 1000 cycles
+  rating: 2 A at 100 VAC or 1 A at 24 VDC
+  resistance: 30 milliohms max
+  temperature: -40 to 85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j
+  symbol: OOMP_Custom:electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j
+lcsc_search: SDS-50J
+manufacturer: Same Sky
+manufacturers:
+- manufacturer: Same Sky
+  part_number: SDS-50J
+name_proper: Same Sky SDS-50J 180 degree DIN 5-pin PCB socket, right angle
+name_readable: Same Sky SDS-50J 180 degree DIN 5-pin PCB socket, right angle
+name_readable_override: Same Sky SDS-50J 180 degree DIN 5-pin PCB socket, right angle
+name_short: Same Sky SDS-50J 180 degree DIN 5-pin PCB socket, right angle
+part_number_manufacturer: SDS-50J
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+  pin_3:
+    name: '3'
+    number: '3'
+    type: passive
+  pin_4:
+    name: '4'
+    number: '4'
+    type: passive
+  pin_5:
+    name: '5'
+    number: '5'
+    type: passive
+  pin_E:
+    name: SHIELD
+    number: E
+    type: passive
+product_url: https://www.sameskydevices.com/product/interconnect/connectors/din-connectors/sds-50j
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: same_sky
+taxonomy_15: sds_50j
+taxonomy_2: connector
+taxonomy_3: din
+taxonomy_4: 5_pin
+taxonomy_5: 180_degree
+taxonomy_6: through_hole
+taxonomy_7: right_angle
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j/working.yaml

@@ -1,0 +1,78 @@
+category: diode
+category_name: Diode
+datasheet_note: Toshiba CUS05S40 Rev. 2.0 dated 2014-04-07. USC circuit p. 1, limits
+  and marking p. 2, pattern p. 3 and outline p. 5. Order CUS05S40,H3F(T exactly as
+  listed by Farnell 4415808.
+datasheet_url: https://www.farnell.com/datasheets/4249095.pdf
+dimensions_mm:
+  height: 0.9
+  length: 1.7
+  overall_length: 2.5
+  width: 1.25
+distributors: []
+drawing_handoff:
+  assembly: Hold for BOM, terminal overlap, leakage and forward drop checks. The 500
+    mA figure uses 645 mm² copper. Review thermal derating on the small backpack.
+  board_evidence: Rank 184. D1 and D3 read approximately 7A in https://cdn-shop.adafruit.com/970x728/2157-10.jpg
+    . CUS530 in Eagle is unresolved. Candidate only. Map A to 2 (COM0 or VDDIO), C
+    to 1 (N$1 or V+).
+  dimensions: 1.70 × 1.25 × 0.90 mm nominal. 2.50 ±0.20 mm overall. Nominal terminal
+    width 0.30 mm.
+  land_pattern: Toshiba Fig. 8.1 p. 3 recommends 0.8 × 0.9 mm on 2.3 mm centres. Board
+    SOD-323F lands are 0.80 × 1.00 after rotation on 2.00 mm centres.
+  marking: Toshiba Fig. 6.1 p. 2 verifies 7A with the cathode stripe on the left.
+    Omit production codes. Board identification is tentative.
+  model_reference: KiCad SOD-323 STEP, nominal USC height. Bend geometry and typeface
+    approximate.
+  orientation: Cathode band left at pin 1 K, anode right at pin 2. Rotate to match
+    physical board polarity.
+  package_reference: Toshiba USC, formed leads. Do not infer flat leads from the historical
+    footprint name.
+electrical:
+  average_rectified_current: 500 mA with specified FR4 copper area
+  forward_voltage: 0.60 V max at 500 mA pulse
+  junction_temperature: 125 °C maximum
+  nonrepetitive_peak: 5 A at 10 ms
+  peak_reverse_voltage: 40 V
+  reverse_current: 50 µA maximum at 40 V pulse and 25 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Diode_SMD:D_SOD-323
+  symbol: Device:D_Schottky
+lcsc_search: CUS05S40,H3F(T
+manufacturer: Toshiba
+manufacturers:
+- manufacturer: Toshiba
+  part_number: CUS05S40,H3F(T
+name_proper: Toshiba CUS05S40,H3F(T Schottky diode, 40 V 500 mA, USC SOD-323
+name_readable: Toshiba CUS05S40,H3F(T Schottky diode, 40 V 500 mA, USC SOD-323
+name_readable_override: Toshiba CUS05S40,H3F(T Schottky diode, 40 V 500 mA, USC SOD-323
+name_short: Toshiba CUS05S40,H3F(T Schottky diode, 40 V 500 mA, USC SOD-323
+part_number_manufacturer: CUS05S40,H3F(T
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://uk.farnell.com/toshiba/cus05s40-h3f-t/schottky-diode-40v-0-5a-sod-323/dp/4415808?gross_price=true
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: toshiba
+taxonomy_15: cus05s40_h3f_t
+taxonomy_2: diode
+taxonomy_3: schottky
+taxonomy_4: sod_323
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_schottky_sod_323_toshiba_cus05s40_h3f_t/working.yaml

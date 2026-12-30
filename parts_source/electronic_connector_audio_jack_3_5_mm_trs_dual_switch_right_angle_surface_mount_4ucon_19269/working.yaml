@@ -1,0 +1,106 @@
+category: connector
+category_name: Connector
+datasheet_note: 4UCON series 1811, 19269 B2, 439NG26801, 2023-07-26 sheet 1. Select
+  the leftmost schematic with both shunts. The other three schematics omit at least
+  one shunt.
+datasheet_url: http://www.4uconnector.com/online/object/4udrawing/19269.pdf
+dimensions_mm:
+  axis_height: 2.5
+  body_height: 5
+  body_length: 14.5
+  body_width: 6
+  bore_diameter: 3.6
+  bushing_length: 2.5
+  height: 5.8
+  length: 19
+  pcb_hole_diameter: 2
+  peg_depth: 0.8
+  peg_diameter: 1.5
+  peg_spacing: 7
+  width: 8.2
+distributors: []
+drawing_handoff:
+  assembly: Check board thickness, edge clearance, paste and switch nets before substitution.
+    Translate numbered lands to KiCad S/T/R/TN/RN in order.
+  board_evidence: Five Adafruit 4UCONN_19269 sites match hole and switch layout. MAX9744
+    leaves 4/5 open. Voice Bonnet ties both shunts like SI4713 and the two UDA1334
+    boards, and extends pads 1/2/3/5. Historical pad 1 X 2.50 versus 2.40 and pad
+    4 X 15.80 versus 15.75.
+  dimensions: 17 from nose to rear of housing plus 2 mm tail. Front overhang 2.5,
+    housing 6 wide and 5 high. Ø1.5 posts extend 0.8 below seating plane. Overall
+    width 8.2.
+  land_pattern: Top view from front housing plane, Y positive down. Ø2 NPTH at X 3.5
+    and 10.5. Y ±3.45 derived from 2.2 inner edges. Pad 4 ends at X 17. Recommended
+    board t=1.2 mm.
+  marking: No fixed legend specified in B2. Omit text. Drawing callouts and logo are
+    not body markings.
+  model_reference: B2 sheet 1. Body, bore, posts and contact exits from views. Lip
+    diameter, contact forming and recesses illustrative.
+  orientation: Top view, mouth at left. Sleeve S=1, tip T=2, ring R=3. Normally closed
+    shunts TN=4 to 2 and RN=5 to 3 open with plug inserted.
+  package_reference: Black PA10T UL94V-0 with plastic bushing and silver-plated contacts.
+    3.5 mm three-pole plug. Series 1811, 800 per reel.
+electrical:
+  contact_resistance: 50 mΩ maximum initially, 100 mΩ maximum after test
+  current_rating_a: 0.5
+  insulation: 100 MΩ minimum at 500 V DC initially
+  life_cycles_min: 5000
+  operating_temperature: −20 to +70 °C
+  voltage_rating: 30 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_surface_mount_4ucon_19269
+  symbol: Connector_Audio:AudioJack3_SwitchTR
+lcsc_search: '19269'
+manufacturer: 4UCON
+manufacturers:
+- manufacturer: 4UCON
+  part_number: '19269'
+name_proper: 4UCON 19269 switched 3.5 mm stereo jack, right-angle SMT with two locating
+  posts
+name_readable: 4UCON 19269 switched 3.5 mm stereo jack, right-angle SMT with two locating
+  posts
+name_readable_override: 4UCON 19269 switched 3.5 mm stereo jack, right-angle SMT with
+  two locating posts
+name_short: 4UCON 19269 switched 3.5 mm stereo jack, right-angle SMT with two locating
+  posts
+part_number_manufacturer: '19269'
+pins:
+  pin_R:
+    name: Ring_3
+    number: R
+    type: passive
+  pin_RN:
+    name: Ring_NC_5
+    number: RN
+    type: passive
+  pin_S:
+    name: Sleeve_1
+    number: S
+    type: passive
+  pin_T:
+    name: Tip_2
+    number: T
+    type: passive
+  pin_TN:
+    name: Tip_NC_4
+    number: TN
+    type: passive
+product_url: http://www.4uconnector.com/online/SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=19269
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: 4ucon
+taxonomy_15: '19269'
+taxonomy_2: connector
+taxonomy_3: audio_jack
+taxonomy_4: 3_5_mm
+taxonomy_5: trs
+taxonomy_6: dual_switch
+taxonomy_7: right_angle
+taxonomy_8: surface_mount
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_audio_jack_3_5_mm_trs_dual_switch_right_angle_surface_mount_4ucon_19269/working.yaml

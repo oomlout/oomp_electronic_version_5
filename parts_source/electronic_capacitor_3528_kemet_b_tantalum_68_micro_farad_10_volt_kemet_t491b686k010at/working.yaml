@@ -1,0 +1,87 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: KEMET T2005_T491 5/8/2017. Order p. 2, B dimensions p. 4, T491B686
+  010 row p. 8, derating p. 14, lands p. 15 and markings p. 17. LCSC C1953132 photo
+  in queue/601_1100/evidence/615/.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588880878731218944-C117028.pdf
+dimensions_mm:
+  height: 1.9
+  length: 3.5
+  termination_width: 2.2
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C1953132
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1953132
+drawing_handoff:
+  assembly: Check polarity and land overlap per side, converter ESR stability and
+    inrush. Verify voltage and required dielectric on four generic sites. 5 V already
+    reaches 50% of rating before transients. Confirm VCC and VOUT limits and 2.1 mm
+    height clearance.
+  board_evidence: Five 68 µF sites with grounded cathodes. Only Red Stick CAP-10790
+    explicitly calls for 10 V ±10% tantalum. Two NCP1402 sites, Mr Roboto and LilyPad
+    are generic. EAGLE 1.2 × 2.5 lands on 3.3 centres. Four packages have anode at
+    right, LilyPad below in KiCad plan view. Mr Roboto uses mirrored placement.
+  dimensions: 3.50 × 2.80 × 1.90 mm each ±0.20. Terminal width 2.2 ±0.1.
+  land_pattern: P. 15 median 1.80 × 2.23 with 1.12 gap. KiCad 1.34 × 2.39 with 1.74
+    gap. Review toe and heel coverage.
+  marking: P. 17 and C1953132 photo show 686 over 10 with a KEMET emblem. Rotate 90°
+    CCW from stripe at top to stripe left. Omit KEMET emblem and date.
+  model_reference: KiCad Kemet B, adjust 2.10 mm maximum height to 1.90 nominal. Epoxy
+    and ink shades approximate.
+  orientation: Positive stripe and bevel at left, KiCad pad 1 anode. Right pad 2 cathode.
+  package_reference: Industrial MnO₂ T491 B. K tolerance, T matte tin. Red Stick explicitly
+    requests 10 V.
+electrical:
+  application_voltage: 50% of rating through 85 °C, 33% at 125 °C recommended
+  capacitance: 68 µF ±10% at 120 Hz
+  esr: 1.0 Ω maximum at 100 kHz
+  leakage_current: 6.8 µA maximum
+  operating_temperature: −55 to +125 °C with derating
+  rated_voltage: 10 V DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B
+  symbol: Device:C_Polarized
+lcsc_search: 68uF 10V tantalum
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: T491B686K010AT
+name_proper: KEMET T491B686K010AT solid tantalum capacitor, 68 µF ±10%, 10 V, EIA
+  3528-21
+name_readable: KEMET T491B686K010AT solid tantalum capacitor, 68 µF ±10%, 10 V, EIA
+  3528-21
+name_readable_override: KEMET T491B686K010AT solid tantalum capacitor, 68 µF ±10%,
+  10 V, EIA 3528-21
+name_short: KEMET T491B686K010AT solid tantalum capacitor, 68 µF ±10%, 10 V, EIA 3528-21
+part_number_jlcpcb: C1953132
+part_number_manufacturer: T491B686K010AT
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C1953132.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: kemet
+taxonomy_15: t491b686k010at
+taxonomy_2: capacitor
+taxonomy_3: 3528_kemet_b
+taxonomy_4: tantalum
+taxonomy_5: 68_micro_farad
+taxonomy_6: 10_volt
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_3528_kemet_b_tantalum_68_micro_farad_10_volt_kemet_t491b686k010at/working.yaml

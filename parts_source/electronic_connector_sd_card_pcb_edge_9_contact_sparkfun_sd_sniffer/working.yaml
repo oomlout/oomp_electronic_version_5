@@ -1,0 +1,94 @@
+category: connector
+category_name: Connector
+dimensions_mm:
+  chamfer: 3.81
+  contacts: 9
+  estimated_thickness: 1.6
+  length: 34.29
+  width: 24.13
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Exclude U2 from BOM and stencil. Verify thickness, plating,
+    insertion and VSS2 link SJ1 before fabrication.
+  board_evidence: SparkFun SD Sniffer TOL-11468 photos 02a/04a show a red PCB tongue,
+    separate metal U1 socket on top. Schematic U2 SD_MMC_CARDSD_PCB and original layer
+    20 confirm integral edge. No discrete U2 socket. Finish unconfirmed.
+  dimensions: Layer 20 width 24.13 to shoulder at 34.29, corner 3.81. Thickness assumed
+    1.6, finish and mask relief estimated.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 967 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 967. Approximate display
+    only.
+  orientation: MR270 on underside. Viewed from contact side, tip up, cut left. Order
+    9 1 2 3 4 5 6 7 8 from left. No paste or placement.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 967, U2. See queue/601_1100/research.json.
+electrical:
+  pinout: 1 D3, 2 CMD, 3 GND, 4 VCC, 5 CLK, 6 VSS2 via SJ1.2, 7 D0, 8 D1, 9 D2. All
+    to U1 and JP4.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: header
+manufacturers: []
+name_proper: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_readable: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_readable_override: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_short: SD Sniffer integral SD card edge, nine fingers (board reference)
+pins:
+  pin_1:
+    name: CD/DAT3
+    number: '1'
+    type: passive
+  pin_2:
+    name: CMD
+    number: '2'
+    type: passive
+  pin_3:
+    name: VSS1
+    number: '3'
+    type: passive
+  pin_4:
+    name: VDD
+    number: '4'
+    type: passive
+  pin_5:
+    name: CLK
+    number: '5'
+    type: passive
+  pin_6:
+    name: VSS2
+    number: '6'
+    type: passive
+  pin_7:
+    name: DAT0
+    number: '7'
+    type: passive
+  pin_8:
+    name: DAT1
+    number: '8'
+    type: passive
+  pin_9:
+    name: DAT2
+    number: '9'
+    type: passive
+procurement_notes: No manufacturer order verified. Exclude U2 from BOM and stencil.
+  Verify thickness, plating, insertion and VSS2 link SJ1 before fabrication.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: connector
+taxonomy_3: sd_card
+taxonomy_4: pcb_edge
+taxonomy_5: 9_contact
+taxonomy_6: sparkfun_sd_sniffer
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer/working.yaml

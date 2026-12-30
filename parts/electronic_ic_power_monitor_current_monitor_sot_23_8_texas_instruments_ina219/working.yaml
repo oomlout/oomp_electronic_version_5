@@ -43,6 +43,21 @@ dimensions_mm:
   length: 2.9
   width: 1.6
 directory: parts/electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219
+display_render:
+  description: The KiCad SOT-23-8 model has 2.8 x 2.9 x 1.2 mm source bounds; it is
+    scaled vertically to 1.1 mm for display. Texas Instruments and INA219 are inferred
+    from the ID; exact orderable is unspecified. Source selects a VSSOP-8 0.5 mm pitch
+    footprint and separately depicts 0.4 mm pitch, while TI DCN uses SOT-23-8 at 0.65
+    mm pitch. Not a verified mechanical model or footprint. TI specifies A219 for
+    INA219AIDCNR; this is representative because the exact orderable is unspecified.
+    Typeface, orientation, placement and variable lot/date details are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: A219
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-8.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 id: electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219
 id_no_class: electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219
@@ -85,15 +100,24 @@ name_upper: ELECTRONIC IC POWER MONITOR CURRENT MONITOR SOT 23 8 TEXAS INSTRUMEN
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -183,7 +207,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -197,7 +221,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -210,8 +234,25 @@ oomlout_ai_roboclick_4:
         length: 2.9
         width: 1.6
       directory: parts\electronic_ic_power_monitor_current_monitor_sot_23_8_texas_instruments_ina219
+      display_render:
+        description: The KiCad SOT-23-8 model has 2.8 x 2.9 x 1.2 mm source bounds;
+          it is scaled vertically to 1.1 mm for display. Texas Instruments and INA219
+          are inferred from the ID; exact orderable is unspecified. Source selects
+          a VSSOP-8 0.5 mm pitch footprint and separately depicts 0.4 mm pitch, while
+          TI DCN uses SOT-23-8 at 0.65 mm pitch. Not a verified mechanical model or
+          footprint. TI specifies A219 for INA219AIDCNR; this is representative because
+          the exact orderable is unspecified. Typeface, orientation, placement and
+          variable lot/date details are illustrative.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: A219
+        model_credit: 2025 KiCAD
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23-8.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
         machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
         symbol: ''
@@ -229,15 +270,24 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -328,7 +378,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -744,7 +794,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -770,7 +820,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -1,0 +1,732 @@
+bip_39_2_word_array:
+- game
+- buzz
+bip_39_2_word_no_space: gamebuzz
+bip_39_2_word_space: game buzz
+bip_39_2_word_underscore: game_buzz
+bip_39_3_word_array:
+- game
+- buzz
+- october
+bip_39_3_word_no_space: gamebuzzoctober
+bip_39_3_word_space: game buzz october
+bip_39_3_word_underscore: game_buzz_october
+bip_39_4_word_array:
+- game
+- buzz
+- october
+- honey
+bip_39_4_word_no_space: gamebuzzoctoberhoney
+bip_39_4_word_space: game buzz october honey
+bip_39_4_word_underscore: game_buzz_october_honey
+bip_39_full_array:
+- game
+- buzz
+- october
+- honey
+- alien
+- pride
+- echo
+- wagon
+- bonus
+- address
+- version
+- course
+bip_39_full_no_space: gamebuzzoctoberhoneyalienprideechowagonbonusaddressversioncourse
+bip_39_full_space: game buzz october honey alien pride echo wagon bonus address version
+  course
+bip_39_full_underscore: game_buzz_october_honey_alien_pride_echo_wagon_bonus_address_version_course
+category: ic
+category_name: IC
+datasheet_note: Honeywell 32332628-F-EN via SparkFun. Order example p. 7, pads p.
+  12, I²C wiring p. 13 and absolute long port p. 20. SparkFun guide names this order.
+  Adafruit 3965 confirms MPRLS range and I²C address. See queue/601_1100/evidence/698/guides.json.
+datasheet_url: https://cdn.sparkfun.com/assets/2/e/8/0/9/honeywell-mpr-datasheet.pdf
+dimensions_mm:
+  base_thickness: 0.6
+  height: 5.8
+  lead_pitch: 1.27
+  length: 5.0
+  port_length: 3.7
+  port_outer_diameter: 2.5
+  terminal_size: 0.56
+  width: 5.0
+directory: parts/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+distributors:
+- key: jlcpcb
+  part_number: C3257154
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3257154
+drawing_handoff:
+  assembly: Both legacy boards add a Ø1 mm gauge vent. Review registration, solder
+    mask and tubing clearance. Verify Adafruit fitted suffix before assignment. Avoid
+    port contamination and stress.
+  board_evidence: SparkFun MicroPressure U1 matches nominal array. SS and MISO are
+    single-pad nets. Adafruit U$18 local numbering rotated 180° with row offsets up
+    to 0.059 mm and some differing land sizes. Both have 3.3 V, SDA 2, SCL 3, EOC
+    8, reset 9, 100 nF supply bypass and 1 nF between 4 and 6.
+  dimensions: Fig. 10. Base 5 ±0.25 square, nominal overall 5.8. Port Ø2.50 ±0.08
+    with exposed length 3.70 ±0.08 mm. Drawing dimensions for reference.
+  land_pattern: Fig. 10 absolute pattern. Rows at ±2.10 on 1.27 pitch. Horizontal
+    row pads 0.70 × 0.65 and side pads 0.65 × 0.70. Omit gauge vent.
+  marking: No top printing seen on C3257154. Use physical flat per Fig. 10. Omit underside
+    H, 1 and variable date and lot legend from display views.
+  model_reference: Green carrier, steel port, two exposed gold features per C3257154.
+    Bore, seam, finish, hole depth and internal gel approximated. Use Fig. 10 flat
+    for orientation.
+  orientation: Top view with pin 1 lower right at flat on shoulder. Pads 1–3 run right
+    to left. Table 13 diagram is viewed from below. SS and MISO left open on I²C,
+    NC 5/11. Reset active low.
+  package_reference: MPRLS long port, 12 underside lands. Absolute version. Suffix
+    1A selects address 0x18 and transfer A. Exclude breakout suffix B.
+electrical:
+  bypass: 0.1 µF at VDD and optional 1 nF across VO+ and VO−
+  interface: I²C address 0x18, transfer A maps full scale to 10–90% of 2^24 counts
+  port: 304 stainless steel long port, silicone gel
+  range_absolute: 0–25 psi
+  resolution: 14 bits minimum for transfer A in 24-bit pressure word
+  supply: 1.8–3.6 V DC, 3.3 V typical
+  temperature: −40 to +85 °C operating, 0 to +50 °C compensated
+id: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+id_no_class: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+id_no_size: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+id_no_type: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+lcsc_search: MPRLS0025PA00001A
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+manufacturer: Honeywell
+manufacturers:
+- manufacturer: Honeywell
+  part_number: MPRLS0025PA00001A
+md5: 5f23f26436906555117fb219606fcb18
+md5_10: 5f23f26436
+md5_10_upper: 5F23F26436
+md5_5: 5f23f
+md5_5_upper: 5F23F
+md5_6: 5f23f2
+md5_6_alpha: 3pn1u
+md5_6_alpha_legacy: 3pn1u
+md5_6_alpha_upper: 3PN1U
+md5_6_upper: 5F23F2
+name: Electronic Ic Sensor Pressure Smd 12 Honeywell Mprls0025Pa00001A
+name_no_class: Electronic Ic Sensor Pressure Smd 12 Honeywell Mprls0025Pa00001A
+name_no_size: Electronic Ic Sensor Pressure Smd 12 Honeywell Mprls0025Pa00001A
+name_no_type: Electronic Ic Sensor Pressure Smd 12 Honeywell Mprls0025Pa00001A
+name_proper: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure sensor
+  with long port
+name_readable: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure sensor
+  with long port
+name_readable_override: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure
+  sensor with long port
+name_short: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure sensor
+  with long port
+name_space: electronic ic sensor pressure smd 12 honeywell mprls0025pa00001a
+name_upper: ELECTRONIC IC SENSOR PRESSURE SMD 12 HONEYWELL MPRLS0025PA00001A
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: Honeywell 32332628-F-EN via SparkFun. Order example p. 7, pads
+        p. 12, I²C wiring p. 13 and absolute long port p. 20. SparkFun guide names
+        this order. Adafruit 3965 confirms MPRLS range and I²C address. See queue/601_1100/evidence/698/guides.json.
+      datasheet_url: https://cdn.sparkfun.com/assets/2/e/8/0/9/honeywell-mpr-datasheet.pdf
+      dimensions_mm:
+        base_thickness: 0.6
+        height: 5.8
+        lead_pitch: 1.27
+        length: 5.0
+        port_length: 3.7
+        port_outer_diameter: 2.5
+        terminal_size: 0.56
+        width: 5.0
+      directory: parts\electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+      distributors:
+      - key: jlcpcb
+        part_number: C3257154
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C3257154
+      drawing_handoff:
+        assembly: Both legacy boards add a Ø1 mm gauge vent. Review registration,
+          solder mask and tubing clearance. Verify Adafruit fitted suffix before assignment.
+          Avoid port contamination and stress.
+        board_evidence: SparkFun MicroPressure U1 matches nominal array. SS and MISO
+          are single-pad nets. Adafruit U$18 local numbering rotated 180° with row
+          offsets up to 0.059 mm and some differing land sizes. Both have 3.3 V, SDA
+          2, SCL 3, EOC 8, reset 9, 100 nF supply bypass and 1 nF between 4 and 6.
+        dimensions: Fig. 10. Base 5 ±0.25 square, nominal overall 5.8. Port Ø2.50
+          ±0.08 with exposed length 3.70 ±0.08 mm. Drawing dimensions for reference.
+        land_pattern: Fig. 10 absolute pattern. Rows at ±2.10 on 1.27 pitch. Horizontal
+          row pads 0.70 × 0.65 and side pads 0.65 × 0.70. Omit gauge vent.
+        marking: No top printing seen on C3257154. Use physical flat per Fig. 10.
+          Omit underside H, 1 and variable date and lot legend from display views.
+        model_reference: Green carrier, steel port, two exposed gold features per
+          C3257154. Bore, seam, finish, hole depth and internal gel approximated.
+          Use Fig. 10 flat for orientation.
+        orientation: Top view with pin 1 lower right at flat on shoulder. Pads 1–3
+          run right to left. Table 13 diagram is viewed from below. SS and MISO left
+          open on I²C, NC 5/11. Reset active low.
+        package_reference: MPRLS long port, 12 underside lands. Absolute version.
+          Suffix 1A selects address 0x18 and transfer A. Exclude breakout suffix B.
+      electrical:
+        bypass: 0.1 µF at VDD and optional 1 nF across VO+ and VO−
+        interface: I²C address 0x18, transfer A maps full scale to 10–90% of 2^24
+          counts
+        port: 304 stainless steel long port, silicone gel
+        range_absolute: 0–25 psi
+        resolution: 14 bits minimum for transfer A in 24-bit pressure word
+        supply: 1.8–3.6 V DC, 3.3 V typical
+        temperature: −40 to +85 °C operating, 0 to +50 °C compensated
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+        symbol: OOMP_Custom:electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+      lcsc_search: MPRLS0025PA00001A
+      manufacturer: Honeywell
+      manufacturers:
+      - manufacturer: Honeywell
+        part_number: MPRLS0025PA00001A
+      name: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+      name_proper: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure
+        sensor with long port
+      name_readable: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure
+        sensor with long port
+      name_readable_override: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure
+        sensor with long port
+      name_short: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure
+        sensor with long port
+      name_space: electronic ic sensor pressure smd 12 honeywell mprls0025pa00001a
+      name_upper: ELECTRONIC IC SENSOR PRESSURE SMD 12 HONEYWELL MPRLS0025PA00001A
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C3257154
+      part_number_manufacturer: MPRLS0025PA00001A
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: MPRLS0025PA00001A
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C3257154
+          value: C3257154
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/sensor/pressure/smd_12/honeywell/README.md
+        oomp_id: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+        pins:
+        - name: SS
+          number: '1'
+          type: no_connect
+        - name: SDA
+          number: '2'
+          type: bidirectional
+        - name: SCL
+          number: '3'
+          type: input
+        - name: VO+
+          number: '4'
+          type: passive
+        - name: NC
+          number: '5'
+          type: no_connect
+        - name: VO-
+          number: '6'
+          type: passive
+        - name: MISO
+          number: '7'
+          type: no_connect
+        - name: EOC
+          number: '8'
+          type: output
+        - name: ~{RES}
+          number: '9'
+          type: input
+        - name: VSS
+          number: '10'
+          type: power_in
+        - name: NC
+          number: '11'
+          type: no_connect
+        - name: VDD
+          number: '12'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: smd 12
+        - title: Length × width
+          value: 5.0 × 5.0 mm
+        - title: Documented pins
+          value: 12
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+        summary: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure sensor
+          with long port is an OOMP electronic ic definition. It uses the smd 12 package
+          or form factor. Its listed length and width are 5.0 × 5.0 mm. The definition
+          includes 12 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: sensor
+        - level: 4
+          value: pressure
+        - level: 5
+          value: smd_12
+        - level: 14
+          value: honeywell
+        - level: 15
+          value: mprls0025pa00001a
+      pins:
+        pin_1:
+          name: SS
+          number: '1'
+          type: no_connect
+        pin_10:
+          name: VSS
+          number: '10'
+          type: power_in
+        pin_11:
+          name: NC
+          number: '11'
+          type: no_connect
+        pin_12:
+          name: VDD
+          number: '12'
+          type: power_in
+        pin_2:
+          name: SDA
+          number: '2'
+          type: bidirectional
+        pin_3:
+          name: SCL
+          number: '3'
+          type: input
+        pin_4:
+          name: VO+
+          number: '4'
+          type: passive
+        pin_5:
+          name: NC
+          number: '5'
+          type: no_connect
+        pin_6:
+          name: VO-
+          number: '6'
+          type: passive
+        pin_7:
+          name: MISO
+          number: '7'
+          type: no_connect
+        pin_8:
+          name: EOC
+          number: '8'
+          type: output
+        pin_9:
+          name: ~{RES}
+          number: '9'
+          type: input
+      product_url: https://www.lcsc.com/product-detail/C3257154.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: honeywell
+      taxonomy_15: mprls0025pa00001a
+      taxonomy_2: ic
+      taxonomy_3: sensor
+      taxonomy_4: pressure
+      taxonomy_5: smd_12
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+part_number_jlcpcb: C3257154
+part_number_manufacturer: MPRLS0025PA00001A
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: MPRLS0025PA00001A
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C3257154
+    value: C3257154
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/sensor/pressure/smd_12/honeywell/README.md
+  oomp_id: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+  pins:
+  - name: SS
+    number: '1'
+    type: no_connect
+  - name: SDA
+    number: '2'
+    type: bidirectional
+  - name: SCL
+    number: '3'
+    type: input
+  - name: VO+
+    number: '4'
+    type: passive
+  - name: NC
+    number: '5'
+    type: no_connect
+  - name: VO-
+    number: '6'
+    type: passive
+  - name: MISO
+    number: '7'
+    type: no_connect
+  - name: EOC
+    number: '8'
+    type: output
+  - name: ~{RES}
+    number: '9'
+    type: input
+  - name: VSS
+    number: '10'
+    type: power_in
+  - name: NC
+    number: '11'
+    type: no_connect
+  - name: VDD
+    number: '12'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: smd 12
+  - title: Length × width
+    value: 5.0 × 5.0 mm
+  - title: Documented pins
+    value: 12
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+  summary: Honeywell MPRLS0025PA00001A 0–25 psi absolute I²C MicroPressure sensor
+    with long port is an OOMP electronic ic definition. It uses the smd 12 package
+    or form factor. Its listed length and width are 5.0 × 5.0 mm. The definition includes
+    12 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: sensor
+  - level: 4
+    value: pressure
+  - level: 5
+    value: smd_12
+  - level: 14
+    value: honeywell
+  - level: 15
+    value: mprls0025pa00001a
+pins:
+  pin_1:
+    name: SS
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: VSS
+    number: '10'
+    type: power_in
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: VDD
+    number: '12'
+    type: power_in
+  pin_2:
+    name: SDA
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SCL
+    number: '3'
+    type: input
+  pin_4:
+    name: VO+
+    number: '4'
+    type: passive
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: VO-
+    number: '6'
+    type: passive
+  pin_7:
+    name: MISO
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: EOC
+    number: '8'
+    type: output
+  pin_9:
+    name: ~{RES}
+    number: '9'
+    type: input
+product_url: https://www.lcsc.com/product-detail/C3257154.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: honeywell
+taxonomy_14_capital: Honeywell
+taxonomy_14_first_letter: h
+taxonomy_14_first_letter_upper: H
+taxonomy_14_length_1: h
+taxonomy_14_length_2: ho
+taxonomy_14_length_3: hon
+taxonomy_14_length_4: hone
+taxonomy_14_length_5: honey
+taxonomy_14_upper: HONEYWELL
+taxonomy_14_upper_length_1: H
+taxonomy_14_upper_length_2: HO
+taxonomy_14_upper_length_3: HON
+taxonomy_14_upper_length_4: HONE
+taxonomy_14_upper_length_5: HONEY
+taxonomy_15: mprls0025pa00001a
+taxonomy_15_capital: Mprls0025Pa00001A
+taxonomy_15_first_letter: m
+taxonomy_15_first_letter_upper: M
+taxonomy_15_length_1: m
+taxonomy_15_length_2: mp
+taxonomy_15_length_3: mpr
+taxonomy_15_length_4: mprl
+taxonomy_15_length_5: mprls
+taxonomy_15_upper: MPRLS0025PA00001A
+taxonomy_15_upper_length_1: M
+taxonomy_15_upper_length_2: MP
+taxonomy_15_upper_length_3: MPR
+taxonomy_15_upper_length_4: MPRL
+taxonomy_15_upper_length_5: MPRLS
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: pressure
+taxonomy_4_capital: Pressure
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: pr
+taxonomy_4_length_3: pre
+taxonomy_4_length_4: pres
+taxonomy_4_length_5: press
+taxonomy_4_upper: PRESSURE
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PR
+taxonomy_4_upper_length_3: PRE
+taxonomy_4_upper_length_4: PRES
+taxonomy_4_upper_length_5: PRESS
+taxonomy_5: smd_12
+taxonomy_5_capital: Smd 12
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: sm
+taxonomy_5_length_3: smd
+taxonomy_5_length_4: smd_
+taxonomy_5_length_5: smd_1
+taxonomy_5_upper: SMD_12
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SM
+taxonomy_5_upper_length_3: SMD
+taxonomy_5_upper_length_4: SMD_
+taxonomy_5_upper_length_5: SMD_1
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_smd_12_honeywell_mprls0025pa00001a/working.yaml

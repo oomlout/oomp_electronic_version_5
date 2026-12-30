@@ -1,0 +1,119 @@
+category: connector
+category_name: Connector
+datasheet_note: Sullins 10489 Rev F, p. 1. NPPN101BFLD-RC, 10 contacts, style D. Exact
+  order verified at https://www.digikey.co.uk/en/products/detail/sullins-connector-solutions/NPPN101BFLD-RC/810025.
+  The older family sheet https://cdn.sparkfun.com/assets/a/0/2/5/a/xbee-socket-datasheet-PRT-10030.pdf
+  lists 1 A and 20 mm. Use the order drawing for this specific socket.
+datasheet_url: https://cdn.sparkfun.com/assets/4/d/3/d/a/xbee-socket-dimensional-drawing-PRT-10030.pdf
+dimensions_mm:
+  height: 4.6
+  insulator_width: 2.4
+  lead_thickness: 0.2
+  lead_width: 0.5
+  length: 20.5
+  pitch: 2.0
+  width: 4.0
+distributors: []
+drawing_handoff:
+  board_evidence: Rank 33. Nine XBEE-1B3 footprints, two sockets each on 22 mm centres.
+    Map contacts 1–10 and 11–20 with second socket rotated 180°. Arduino Fio is on
+    the reverse. Legacy pads 1.70 × 0.85 at ±1.50 differ from drawing. Check toe solder
+    and radio keepout. CONN-09042 on four boards does not identify the order. This
+    is a socket candidate only, never an alias for a radio or pair.
+  dimensions: 20.50 ±0.35 × 2.40 mm insulator, height 4.60 ±0.25 mm, overall lead
+    span 4.00 ±0.30 mm.
+  land_pattern: KiCad Pin1Left in vertical orientation matches drawing D rotated clockwise.
+    2.0 × 0.9 mm pads at ±1.60 mm with 5.20 mm outside span.
+  marking: No printed legend on the visible surfaces of the DigiKey order photograph
+    https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/001/143/254/NPPN101BFLD-RC_sml%28200x200%29.jpg
+    or the SparkFun 10030-04.jpg socket. Do not print the SKU or a pin index.
+  model_reference: Drawing 10489 outer dimensions, 10 openings and gold contacts.
+    Throats, spring form and transition under housing illustrative. Generic library
+    STEP differs in length, height and span.
+  orientation: Drawing style D has contact 1 at bottom left in the horizontal plan.
+    Rotate clockwise to match KiCad pad 1 at upper left.
+  package_reference: One black nylon 6T socket with ten alternating SMT tails. Wave
+    or manual soldering per N material option. Do not assume the LCP thermal profile.
+electrical:
+  contact: Gold flash over nickel on phosphor bronze. 20 mΩ maximum contact resistance.
+    Accepts 0.50 mm square posts.
+  current: 2 A per drawing 10489 and DigiKey
+  temperature: −40 to +105 °C
+  voltage: 150 V AC/DC
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Connector_PinSocket_2.00mm:PinSocket_1x10_P2.00mm_Vertical_SMD_Pin1Left
+  symbol: Connector_Generic:Conn_01x10
+lcsc_search: NPPN101BFLD-RC
+manufacturer: Sullins
+manufacturers:
+- manufacturer: Sullins
+  part_number: NPPN101BFLD-RC
+name_proper: Sullins 2 mm pitch 10-way single-row surface-mount socket, gold flash
+name_readable: Sullins 2 mm pitch 10-way single-row surface-mount socket, gold flash
+name_readable_override: Sullins 2 mm pitch 10-way single-row surface-mount socket,
+  gold flash
+name_short: Sullins 2 mm pitch 10-way single-row surface-mount socket, gold flash
+part_number_manufacturer: NPPN101BFLD-RC
+pins:
+  pin_1:
+    name: Contact 1
+    number: '1'
+    type: passive
+  pin_10:
+    name: Contact 10
+    number: '10'
+    type: passive
+  pin_2:
+    name: Contact 2
+    number: '2'
+    type: passive
+  pin_3:
+    name: Contact 3
+    number: '3'
+    type: passive
+  pin_4:
+    name: Contact 4
+    number: '4'
+    type: passive
+  pin_5:
+    name: Contact 5
+    number: '5'
+    type: passive
+  pin_6:
+    name: Contact 6
+    number: '6'
+    type: passive
+  pin_7:
+    name: Contact 7
+    number: '7'
+    type: passive
+  pin_8:
+    name: Contact 8
+    number: '8'
+    type: passive
+  pin_9:
+    name: Contact 9
+    number: '9'
+    type: passive
+procurement_notes: Buy two sockets per XBee module. SparkFun PRT-10030 supplies the
+  drawing but does not specify all Sullins suffixes. Order NPPN101BFLD-RC for the
+  stated style and finish.
+product_url: https://www.sparkfun.com/2mm-10pin-xbee-socket-smd.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sullins
+taxonomy_15: nppn101bfld_rc
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: 2_mm_pitch
+taxonomy_5: surface_mount
+taxonomy_6: single_row
+taxonomy_7: 10_pin
+taxonomy_8: socket
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc/working.yaml

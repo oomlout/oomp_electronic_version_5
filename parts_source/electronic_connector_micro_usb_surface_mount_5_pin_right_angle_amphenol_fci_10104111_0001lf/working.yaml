@@ -1,0 +1,101 @@
+category: connector
+category_name: Connector
+datasheet_note: Amphenol FCI drawing 10104111 p. 1 and GS-12-641 pp. 2, 3 and 7. Exact
+  Micro A/B five-position receptacle. The KiCad Micro B symbol is used only for the
+  identical USB pin roles.
+datasheet_url: https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10104111.pdf
+dimensions_mm:
+  height: 3.07
+  length: 8.8
+  opening_width: 6.9
+  pitch: 0.65
+  shell_height: 2.5
+  shell_length: 5.0
+  shell_width: 7.5
+  width: 6.3
+distributors: []
+drawing_handoff:
+  assembly: HOLD ASSEMBLY. Redesign shell copper, stencil and board edge. Check ID
+    wiring and shell grounding individually.
+  board_evidence: Rank 315. Redesign only. Reject all nine CONN-11794 sites as drop-ins.
+    Two 0.85 mm locator holes, different setback and either three shield lands or
+    no numbered shield contacts. Identity unconfirmed.
+  dimensions: 8.80 mm across ears, 8.06 mm across mouth, 7.50 x 5.00 x 2.50 mm shield.
+    Overall 3.07 mm high. Display depth estimated at 6.30 mm with lips and tails.
+  land_pattern: Drawing PCB layout. Five 0.40 x 1.40 mm lands on 0.65 mm pitch. Shell
+    row 2.85 mm forward. Two 2.30 x 1.90 mm lands at X +/-3.75, two 1.80 x 1.90 mm
+    at X +/-1.15. Board edge Y +1.10 mm, 1.45 mm from shell row.
+  marking: No fixed legend on drawing 10104111. Omit text, pin labels and variable
+    production marks.
+  model_reference: 10104111 p. 1. Rectangular opening, 3.45 mm tongue, 4.75 mm spring
+    spacing, gray insert and gold contacts. Fold, tail and spring profiles illustrative.
+  orientation: PCB top view, opening toward lower board edge. Pin 1 VBUS at left,
+    pin 5 GND at right. Shell SH separate from GND.
+  package_reference: Micro USB Type AB female, all SMT. Four shell lands. No locator
+    posts.
+electrical:
+  contact_material: Copper alloy, 30 microinch gold over nickel
+  contacts: 5
+  current_rating: Pins 1 and 5 at 1.8 A with pins 2, 3 and 4 at 0.5 A simultaneously.
+    Signal contacts alone 1 A per contact. GS-12-641 p. 3 at 25 C.
+  housing: Gray glass-filled thermoplastic
+  operating_temperature: -30 to +80 C
+  shell: Stainless steel, tin over nickel
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10104111_0001lf
+  symbol: Connector:USB_B_Micro
+lcsc_search: 10104111-0001LF
+manufacturer: Amphenol FCI
+manufacturers:
+- manufacturer: Amphenol FCI
+  part_number: 10104111-0001LF
+name_proper: Amphenol FCI 10104111-0001LF right-angle SMT Micro USB Type AB receptacle
+name_readable: Amphenol FCI 10104111-0001LF right-angle SMT Micro USB Type AB receptacle
+name_readable_override: Amphenol FCI 10104111-0001LF right-angle SMT Micro USB Type
+  AB receptacle
+name_short: Amphenol FCI 10104111-0001LF right-angle SMT Micro USB Type AB receptacle
+part_number_manufacturer: 10104111-0001LF
+pins:
+  pin_1:
+    name: VBUS
+    number: '1'
+    type: passive
+  pin_2:
+    name: D-
+    number: '2'
+    type: passive
+  pin_3:
+    name: D+
+    number: '3'
+    type: passive
+  pin_4:
+    name: ID
+    number: '4'
+    type: passive
+  pin_5:
+    name: GND
+    number: '5'
+    type: passive
+  pin_SH:
+    name: Shield
+    number: SH
+    type: passive
+product_url: https://www.amphenol-cs.com/product/101041110001lf.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: amphenol_fci
+taxonomy_15: 10104111_0001lf
+taxonomy_2: connector
+taxonomy_3: micro_usb
+taxonomy_4: surface_mount
+taxonomy_5: 5_pin
+taxonomy_6: right_angle
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10104111_0001lf/working.yaml

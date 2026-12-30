@@ -1,0 +1,95 @@
+category: crystal
+category_name: Crystal
+datasheet_note: Murata product sheet dated 2016-12-21, outline on p. 1 and electrical
+  specification on p. 2. Candidate for SparkFun XTAL-12492. Check current approval
+  specification and oscillator matching.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/a81a058172854613aacdc0f339876db6.pdf?productCode=C22122
+dimensions_mm:
+  height: 1.15
+  length: 4.5
+  substrate_thickness: 0.4
+  terminal_pitch: 1.5
+  terminal_width: 0.8
+  width: 2
+distributors:
+- key: jlcpcb
+  part_number: C22122
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C22122
+drawing_handoff:
+  assembly: Proposed manufacturer and load value for the generic 4 MHz entry. Verify
+    startup margin, MCU fuse selection, frequency and 15 pF load across supply and
+    temperature before substitution.
+  board_evidence: SparkFun BadgerStick Y1 R90 XTAL-12492. Pad 1 to ATmega328P U2 pin
+    7 on N$5, 2 grounded and 3 to U2 pin 8 on N$6. No external load capacitors on
+    these nets.
+  dimensions: Sheet p. 1. 4.5 ±0.1 × 2 ±0.1, height 1.15 ±0.05. Cap width 1.4 maximum.
+    Substrate 0.4 ±0.05. End metallisation 0.8 ±0.1 on 1.5 ±0.1 pitch.
+  land_pattern: KiCad CSTCR master. Two outer lands and a narrow bridge per terminal.
+    SparkFun uses 0.4 × 1.6 centre strips plus six outer copper rectangles. Compare
+    complete pattern, not only imported pad extents.
+  marking: C22122 top photo shows 400 at left. Retain only the frequency digits. Omit
+    the following EIAJ monthly code and dot. Do not use the code to infer polarity.
+  model_reference: Cap, pale substrate and wrap contacts from p. 1 and exact product
+    photograph. Lid radii and plating thickness illustrative.
+  orientation: Top view as printed on p. 1 has terminal 1 at right and ground at centre.
+    KiCad footprint has 1 at the top. Rotate footprint to place 1 on the correct oscillator
+    net.
+  package_reference: Murata CERALOCK CSTCR series. Surface mount ceramic resonator
+    with two integral capacitors and three terminals.
+electrical:
+  aging: ±0.1%
+  built_in_load_capacitance_pf: 15
+  frequency: 4.000 MHz
+  initial_tolerance: ±0.5%
+  operating_temperature: −20 to +80 °C
+  resonant_impedance_ohm: 60
+  temperature_stability: ±0.2%
+  washing: Not allowed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Crystal:Resonator_SMD_Murata_CSTCR_4.5x2x1.15mm
+  symbol: Device:Resonator
+lcsc_search: 4520 4MHz
+manufacturer: Murata Electronics
+manufacturers:
+- manufacturer: Murata Electronics
+  part_number: CSTCR4M00G53-R0
+name_proper: Murata CSTCR4M00G53-R0 4 MHz ceramic resonator with 15 pF load capacitors
+name_readable: Murata CSTCR4M00G53-R0 4 MHz ceramic resonator with 15 pF load capacitors
+name_readable_override: Murata CSTCR4M00G53-R0 4 MHz ceramic resonator with 15 pF
+  load capacitors
+name_short: Murata CSTCR4M00G53-R0 4 MHz ceramic resonator with 15 pF load capacitors
+part_number_jlcpcb: C22122
+part_number_manufacturer: CSTCR4M00G53-R0
+pins:
+  pin_1:
+    name: OSC1
+    number: '1'
+    type: passive
+  pin_2:
+    name: GND
+    number: '2'
+    type: passive
+  pin_3:
+    name: OSC2
+    number: '3'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C22122.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: murata_electronics
+taxonomy_15: cstcr4m00g53_r0
+taxonomy_2: crystal
+taxonomy_3: '4520'
+taxonomy_4: surface_mount
+taxonomy_5: 3_pin
+taxonomy_6: ceramic_resonator
+taxonomy_7: 4_mhz
+taxonomy_8: 15_pf
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_crystal_4520_surface_mount_3_pin_ceramic_resonator_4_mhz_15_pf_murata_electronics_cstcr4m00g53_r0/working.yaml

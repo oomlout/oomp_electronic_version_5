@@ -1,0 +1,135 @@
+category: display
+category_name: Display
+datasheet_note: Univision SAS1-B026-B via Adafruit, PDF pp.6–10 and 12. Drawing marked
+  confidential, check rights before redistribution. Adafruit 2900 reference shows
+  an assembled FeatherWing.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/UG-2832HSWEG02.pdf
+dimensions_mm:
+  active_height: 5.584
+  active_width: 22.384
+  finger_length: 2.0
+  finger_width: 0.32
+  flex_extension: 10.5
+  flex_thickness: 0.1
+  flex_width: 9.0
+  height: 1.45
+  lead_pitch: 0.62
+  length: 40.5
+  panel_length: 30.0
+  width: 11.5
+distributors: []
+drawing_handoff:
+  assembly: Confirm regulator tolerance, pull-ups and converter capacitors against
+    p.10. Check backside pad order after flipping, adhesive stack and flex overlap
+    on sample. Review paste separately on FeatherWing. No automatic assignment.
+  board_evidence: All three use 3.2 × .35 at .62 pitch, C2P/N then C1P/N, VBREF alone,
+    390 kΩ IREF and 10 µF on both VCOMH and VCC. SCL/SDA 10/11. Pi rotated R270. Both
+    rails 3.3 V, the common boundary of the VDD and VBAT ranges.
+  dimensions: 30 × 11.50 × 1.45 glass, 10.50 extension, 22.384 × 5.584 active. Pitch
+    .62, 8.06 total span. Alignment holes Ø.8 on 6.2 centres, 6.1 from tip.
+  land_pattern: Flex termination only, centred on land row, pin 1 at Y +4.03. Back
+    copper on all source boards. In original unrotated top projection centre (-2.03,+1.27),
+    pin 1 at (-2.03,+5.30) in KiCad coordinates. Pi and Bonnet no paste, FeatherWing
+    has paste. No board holes. Check edge fold and clearance separately.
+  marking: No fixed front text shown on pp.6–7. Omit illustration callouts, demo pixels,
+    release tab and unverified production codes.
+  model_reference: Unfolded outline p.7. Approximate layer thicknesses, copper relief,
+    taper and colour. Protective films excluded. Allow up to 1.80 with films.
+  orientation: Face up with unfolded flex to right. Pin 1 at bottom. Drawing labels
+    contact side on both faces. Host lands on opposite board face from glass.
+  package_reference: COG white OLED. UT-0206-P02 wraparound solder flex. Keep distinct
+    from the SPI UG-2832HSWEG04.
+electrical:
+  driver: SSD1306, I²C, 1/32 duty
+  reference_current: Below 12.5 µA
+  supply_voltage: VDD 1.65–3.3 V, VBAT 3.3–4.2 V with internal converter, VCC 7–7.5
+    V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_14_pin_univision_ug_2832hsweg02
+  symbol: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_14_pin_univision_ug_2832hsweg02
+lcsc_search: UG-2832HSWEG02
+manufacturer: Univision Technology
+manufacturers:
+- manufacturer: Univision Technology
+  part_number: UG-2832HSWEG02
+name_proper: UG-2832HSWEG02 0.91 inch 128 × 32 white I²C OLED, 14-way flex
+name_readable: UG-2832HSWEG02 0.91 inch 128 × 32 white I²C OLED, 14-way flex
+name_readable_override: UG-2832HSWEG02 0.91 inch 128 × 32 white I²C OLED, 14-way flex
+name_short: UG-2832HSWEG02 0.91 inch 128 × 32 white I²C OLED, 14-way flex
+part_number_manufacturer: UG-2832HSWEG02
+pins:
+  pin_1:
+    name: C2P
+    number: '1'
+    type: passive
+  pin_10:
+    name: SCL
+    number: '10'
+    type: input
+  pin_11:
+    name: SDA
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IREF
+    number: '12'
+    type: passive
+  pin_13:
+    name: VCOMH
+    number: '13'
+    type: passive
+  pin_14:
+    name: VCC
+    number: '14'
+    type: passive
+  pin_2:
+    name: C2N
+    number: '2'
+    type: passive
+  pin_3:
+    name: C1P
+    number: '3'
+    type: passive
+  pin_4:
+    name: C1N
+    number: '4'
+    type: passive
+  pin_5:
+    name: VBAT
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VBREF
+    number: '6'
+    type: passive
+  pin_7:
+    name: VSS
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+  pin_9:
+    name: ~{RES}
+    number: '9'
+    type: input
+product_url: https://learn.adafruit.com/monochrome-oled-breakouts/downloads
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: univision
+taxonomy_15: ug_2832hsweg02
+taxonomy_2: display
+taxonomy_3: oled
+taxonomy_4: 0_91_inch
+taxonomy_5: 128_x_32_pixel
+taxonomy_6: 14_pin
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_14_pin_univision_ug_2832hsweg02/working.yaml

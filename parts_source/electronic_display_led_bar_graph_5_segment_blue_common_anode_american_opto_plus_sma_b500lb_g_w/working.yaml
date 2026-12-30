@@ -1,0 +1,104 @@
+category: display
+category_name: Display
+datasheet_note: American Opto Plus SMA-B500LB G/W preliminary Rev A (2013-11-26) pp.
+  2–5. Candidate for DIO-13127. DEV-13688 description confirms blue. SparkFun assembly
+  photograph supports grey face and white bars. Exact suffix inferred, confirm against
+  BOM.
+datasheet_url: https://www.aopled.com/AOP_PDFs/SMA-B500LB_GW.pdf
+dimensions_mm:
+  height: 3.1
+  length: 20.2
+  segment_length: 11.5
+  segment_pitch: 4.05
+  segment_width: 2.4
+  terminal_pitch: 5.08
+  width: 16.9
+distributors: []
+drawing_handoff:
+  assembly: Confirm grey face, pin 1 bevel and front mounting before ordering. Check
+    LED current and LM3914 headroom at low battery voltage. Keep driver dissipation
+    within limits in bar mode.
+  board_evidence: MyoWare LED Shield D3 and D4, both R180. Pin 6 SHLD_PWR. Pins 1–5
+    to LM3914V U2 pads 1/20/19/18/17 on D3 and 16/15/14/13/12 on D4. DIO-13127 specifies
+    the family only.
+  dimensions: 20.20 × 16.90 × 3.10 mm, ±0.25 unless specified. Five 2.4 × 11.5 mm
+    apertures on 4.05 mm centres. R2.10 corner by pin 1.
+  land_pattern: Front mount SparkFun pattern. Lands 2.40 × 2.88 on 5.08 pitch, rows
+    17.68 apart. Page 4 reverse mount has mirrored numbering, 3 mm pads and a reflector
+    cutout. Do not transfer that pattern.
+  marking: Page 3 places order and date on the underside. No legend on the viewing
+    face. Omit underside printing and variable codes.
+  model_reference: Page 3 outline and DEV-13688 photo. Unlit white windows, grey mask,
+    white reflector and dark PCB. Layer finishes and small edge details illustrative.
+  orientation: Look into the display. Pin 1 at lower left, 1–3 along bottom, 4–6 right
+    to left along top. Segment A nearest pin 1.
+  package_reference: SMA-B500LB G/W pp. 2–4, grey face, white bars, six castellations.
+electrical:
+  continuous_current: 30 mA absolute maximum at 25 °C, derate by 0.3 mA/°C above 25
+    °C
+  emission: Blue, 470 nm typical at 20 mA
+  forward_voltage: 3.2 V typical, 4 V maximum per die at 20 mA
+  interface: Common anode pin 6. Five separate cathode sinks, three parallel dies
+    per segment.
+  operating_temperature: −40 to +105 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_led_bar_graph_5_segment_blue_common_anode_american_opto_plus_sma_b500lb_g_w
+  symbol: OOMP_Custom:electronic_display_led_bar_graph_5_segment_blue_common_anode_american_opto_plus_sma_b500lb_g_w
+lcsc_search: SMA-B500LB G/W
+manufacturer: American Opto Plus
+manufacturers:
+- manufacturer: American Opto Plus
+  part_number: SMA-B500LB G/W
+name_proper: American Opto Plus SMA-B500LB G/W 5-segment blue common-anode LED bar
+  graph
+name_readable: American Opto Plus SMA-B500LB G/W 5-segment blue common-anode LED bar
+  graph
+name_readable_override: American Opto Plus SMA-B500LB G/W 5-segment blue common-anode
+  LED bar graph
+name_short: American Opto Plus SMA-B500LB G/W 5-segment blue common-anode LED bar
+  graph
+part_number_manufacturer: SMA-B500LB G/W
+pins:
+  pin_1:
+    name: K_A
+    number: '1'
+    type: passive
+  pin_2:
+    name: K_B
+    number: '2'
+    type: passive
+  pin_3:
+    name: K_C
+    number: '3'
+    type: passive
+  pin_4:
+    name: K_D
+    number: '4'
+    type: passive
+  pin_5:
+    name: K_E
+    number: '5'
+    type: passive
+  pin_6:
+    name: A_COMMON
+    number: '6'
+    type: passive
+product_url: https://www.aopled.com/smd-bar-graph-display.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: american_opto_plus
+taxonomy_15: sma_b500lb_g_w
+taxonomy_2: display
+taxonomy_3: led_bar_graph
+taxonomy_4: 5_segment
+taxonomy_5: blue
+taxonomy_6: common_anode
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_led_bar_graph_5_segment_blue_common_anode_american_opto_plus_sma_b500lb_g_w/working.yaml

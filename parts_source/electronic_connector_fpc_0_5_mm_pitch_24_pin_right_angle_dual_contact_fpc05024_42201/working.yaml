@@ -1,0 +1,163 @@
+category: connector
+category_name: Connector
+dimensions_mm:
+  anchor_length: 3.75
+  anchor_span: 13.5
+  anchor_width: 1.1
+  contact_count: 24
+  estimated_height: 1.2
+  length: 2.9
+  pitch: 0.5
+  width: 14
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check original dual-contact order, cable thickness, latch
+    and pad overlap. Verify 1.8 V IO interface and conflicts with audio PCLK and D1
+    trigger.
+  board_evidence: SparkFun DEV-16400 J7 CAMERA-HIMAXFACEUP. EAGLE describes contacts
+    both sides. Guide photo highlights J7. Same package name in transparent OLED library
+    cites CONN-14195 but different pad names. Reject SparkFun COM-16305 Amphenol SFV
+    bottom-only, p.3 outboard anchors 17.7 span and 1.5 signal lands. ATOM FPC05024-43200
+    listed bottom only.
+  dimensions: Layer 51 body 14 × 2.9, height estimated 1.2. Lands 0.30 × 0.80, y +0.40
+    in EAGLE. Anchors at ±6.75, y −1.0.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 972 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 972. Approximate display
+    only.
+  orientation: Local top view pin 1 upper right to 24 upper left, flex exits toward
+    negative Y. J7 mounted R180, FACEUP camera. Dark rear bar per guide.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 972, J7. See queue/601_1100/research.json.
+electrical:
+  pinout: Camera assignments per schematic only. 1,2,24 and mounting pads unconnected.
+    10,23 ground. 14,21 AVDD 3.3 V. 15 IOVDD 1.8 V. 8 shares I2S_SD, 18 shares D1.
+    No socket ratings verified.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: 0.5mm header 24 pin
+manufacturers: []
+name_proper: SparkFun Himax camera FPC05024-42201 dual-contact socket (board reference)
+name_readable: SparkFun Himax camera FPC05024-42201 dual-contact socket (board reference)
+name_readable_override: SparkFun Himax camera FPC05024-42201 dual-contact socket (board
+  reference)
+name_short: SparkFun Himax camera FPC05024-42201 dual-contact socket (board reference)
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: passive
+  pin_10:
+    name: GND
+    number: '10'
+    type: passive
+  pin_11:
+    name: D0
+    number: '11'
+    type: passive
+  pin_12:
+    name: D7
+    number: '12'
+    type: passive
+  pin_13:
+    name: D4
+    number: '13'
+    type: passive
+  pin_14:
+    name: AVDD
+    number: '14'
+    type: passive
+  pin_15:
+    name: IOVDD
+    number: '15'
+    type: passive
+  pin_16:
+    name: D2
+    number: '16'
+    type: passive
+  pin_17:
+    name: MCLK
+    number: '17'
+    type: passive
+  pin_18:
+    name: TRIG
+    number: '18'
+    type: passive
+  pin_19:
+    name: FVLD
+    number: '19'
+    type: passive
+  pin_2:
+    name: NC
+    number: '2'
+    type: passive
+  pin_20:
+    name: D3
+    number: '20'
+    type: passive
+  pin_21:
+    name: AVDD
+    number: '21'
+    type: passive
+  pin_22:
+    name: D1
+    number: '22'
+    type: passive
+  pin_23:
+    name: GND
+    number: '23'
+    type: passive
+  pin_24:
+    name: NC
+    number: '24'
+    type: passive
+  pin_3:
+    name: SDA
+    number: '3'
+    type: passive
+  pin_4:
+    name: SCL
+    number: '4'
+    type: passive
+  pin_5:
+    name: D5
+    number: '5'
+    type: passive
+  pin_6:
+    name: D6
+    number: '6'
+    type: passive
+  pin_7:
+    name: INT
+    number: '7'
+    type: passive
+  pin_8:
+    name: PCLK
+    number: '8'
+    type: passive
+  pin_9:
+    name: LVLD
+    number: '9'
+    type: passive
+procurement_notes: No manufacturer order verified. Check original dual-contact order,
+  cable thickness, latch and pad overlap. Verify 1.8 V IO interface and conflicts
+  with audio PCLK and D1 trigger.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: connector
+taxonomy_3: fpc
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: 24_pin
+taxonomy_6: right_angle
+taxonomy_7: dual_contact
+taxonomy_8: fpc05024_42201
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_24_pin_right_angle_dual_contact_fpc05024_42201/working.yaml

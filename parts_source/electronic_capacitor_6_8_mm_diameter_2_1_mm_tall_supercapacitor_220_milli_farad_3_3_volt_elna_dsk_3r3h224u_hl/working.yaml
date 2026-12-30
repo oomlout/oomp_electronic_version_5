@@ -1,0 +1,90 @@
+category: capacitor
+category_name: Capacitor
+datasheet_note: ELNA 2007/2008E p160 (PDF p3) DSK-621. DigiKey 970181 alias RSCSK2243R3D02008U,
+  obsolete. The 2022/2023 CSK comparison sheet in queue/601_1100/evidence/785 omits
+  the 220 mF variant.
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/Elna%20America%20Inc/DS,DSK.pdf
+dimensions_mm:
+  cell_height: 2.1
+  diameter: 6.8
+  height: 2.8
+  land_pitch: 10.15
+  length: 6.8
+  negative_tab_width: 3.0
+  positive_tab_width: 4.0
+  tab_thickness: 0.15
+  terminal_span_max: 11.7
+  width: 11.7
+distributors: []
+drawing_handoff:
+  assembly: Confirm charging stays ≤3.3 V at supply and diode extremes. Guide default
+    enables 0.3 V diode with 3 kΩ internally. Check JP1 before power. Disconnect supercap
+    and disable charging before fitting a non-rechargeable cell.
+  board_evidence: Qwiic RTC C1 CAP-13907 R270. EAGLE specifies ELNA DSK-621 and links
+    the saved sheet. Negative to GND. Positive N$6 through default JP1 3–2 copper
+    link to R6 1 kΩ then VBACKUP on RV-1805.
+  dimensions: Cell Ø6.8 × 2.1. H terminals give 2.8 ±0.2 mounted height and 11.7 maximum
+    tip span. Display uses maximum span.
+  land_pattern: P160 recommended land pattern with 8.30 inner gap. 5 × 2 at Y−5.15
+    positive and 4 × 1.7 at Y+5.00 negative. Exact SparkFun DSK-RADIAL-6.8MM lands.
+  marking: ELNA family photo has underside rim text, no reliable exposed order marking
+    on the SparkFun board. Show both weld dimples. Omit underside lettering and lot
+    codes.
+  model_reference: ELNA p160 H view, DigiKey series photo and SparkFun 14558 assembled
+    board. Approximate rolled metal rim, seal, folds and welds.
+  orientation: Wide 4 mm positive tab toward top of PCB drawing, 3 mm negative return
+    over cell toward bottom. Pad 1 positive.
+  package_reference: ELNA DS, DSK-621 p160, DSK 3.3 V column. DSK-3R3H224U-HL surface
+    mount despite the EAGLE radial name.
+electrical:
+  capacitance: 0.22 F −20/+80%
+  esr: 200 Ω at 1 kHz
+  status: Obsolete per DigiKey 970181
+  technology: Electric double layer, polarized, reflow H terminals
+  temperature: −10 to +60 °C
+  voltage: 3.3 V maximum
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_capacitor_6_8_mm_diameter_2_1_mm_tall_supercapacitor_220_milli_farad_3_3_volt_elna_dsk_3r3h224u_hl
+  symbol: Device:C_Polarized
+lcsc_search: 220mF
+manufacturer: ELNA
+manufacturers:
+- manufacturer: ELNA
+  part_number: DSK-3R3H224U-HL
+name_proper: ELNA DSK-3R3H224U-HL 0.22 F 3.3 V Dynacap coin supercapacitor, H terminals,
+  surface mount
+name_readable: ELNA DSK-3R3H224U-HL 0.22 F 3.3 V Dynacap coin supercapacitor, H terminals,
+  surface mount
+name_readable_override: ELNA DSK-3R3H224U-HL 0.22 F 3.3 V Dynacap coin supercapacitor,
+  H terminals, surface mount
+name_short: ELNA DSK-3R3H224U-HL 0.22 F 3.3 V Dynacap coin supercapacitor, H terminals,
+  surface mount
+part_number_manufacturer: DSK-3R3H224U-HL
+pins:
+  pin_1:
+    name: +
+    number: '1'
+    type: passive
+  pin_2:
+    name: '-'
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/elna-america/RSCSK2243R3D02008U/970181
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: elna
+taxonomy_15: dsk_3r3h224u_hl
+taxonomy_2: capacitor
+taxonomy_3: 6_8_mm_diameter
+taxonomy_4: 2_1_mm_tall
+taxonomy_5: supercapacitor
+taxonomy_6: 220_milli_farad
+taxonomy_7: 3_3_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_capacitor_6_8_mm_diameter_2_1_mm_tall_supercapacitor_220_milli_farad_3_3_volt_elna_dsk_3r3h224u_hl/working.yaml
