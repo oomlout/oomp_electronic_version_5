@@ -1,6 +1,6 @@
 # Connector Micro Sd Friction Fit Micro Sd Friction Fit
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/micro_sd/friction_fit/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`1SX0WT`** or the three words **comfort ridge blur**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`1SX0WT`** or the three words **comfort ridge
 | Package / style | micro sd |
 | Nominal size | 15.0 &#x00D7; 11.0 mm |
 | Documented pins | 10 |
+
 
 
 
@@ -135,6 +136,8 @@ Find this part by its short code **`1SX0WT`** or the three words **comfort ridge
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit)
 
 
+
+[Browse this category](../../navigation/electronic/connector/micro_sd/friction_fit/README.md)
 
 
 ---

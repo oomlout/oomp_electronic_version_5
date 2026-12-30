@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810](electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810`. [License](../LICENSE.md).

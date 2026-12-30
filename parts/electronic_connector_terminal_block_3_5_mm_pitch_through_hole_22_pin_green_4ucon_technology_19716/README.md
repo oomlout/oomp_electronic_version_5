@@ -35,6 +35,7 @@ Find this part by its short code **`3KL96W`** or the three words **fortune fresh
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -87,7 +88,7 @@ Find this part by its short code **`3KL96W`** or the three words **fortune fresh
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

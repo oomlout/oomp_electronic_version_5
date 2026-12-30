@@ -1,6 +1,6 @@
 # Connector Sma Edge Mount
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/sma/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`19KPRH`** or the three words **call movie trust**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`19KPRH`** or the three words **call movie tr
 | Type | Connector |
 | Package / style | sma |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -117,6 +118,8 @@ Find this part by its short code **`19KPRH`** or the three words **call movie tr
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sma_edge_mount)
 
 
+
+[Browse this category](../../navigation/electronic/connector/sma/README.md)
 
 
 ---

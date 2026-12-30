@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_picoblade_1_25_mm_pitch_surface_mount_3_pin_right_angle_tin_molex_532610371](electronic_connector_picoblade_1_25_mm_pitch_surface_mount_3_pin_right_angle_tin_molex_532610371.kicad_mod)
+
+Source: `Connector_Molex:Molex_PicoBlade_53261-0371_1x03-1MP_P1.25mm_Horizontal`. [License](../LICENSE.md).

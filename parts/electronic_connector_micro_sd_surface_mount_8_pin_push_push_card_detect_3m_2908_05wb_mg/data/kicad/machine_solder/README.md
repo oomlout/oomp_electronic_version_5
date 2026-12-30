@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_3m_2908_05wb_mg](electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_3m_2908_05wb_mg.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_3m_2908_05wb_mg`. [License](../LICENSE.md).

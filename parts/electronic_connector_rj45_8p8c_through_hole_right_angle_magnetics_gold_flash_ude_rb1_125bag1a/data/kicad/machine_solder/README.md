@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a](electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_magnetics_gold_flash_ude_rb1_125bag1a`. [License](../LICENSE.md).

@@ -1,0 +1,196 @@
+# W&#x00FC;rth Elektronik WR-CRD 693043020611 push-pull nano SIM socket
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/nano_sim/surface_mount/6_pin/wurth_elektronik/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`243PMA`** or the three words **account any hazard**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Confirm actual BOM, entry clearance and VPP handling. Do not map a push-push socket or add detect pins.
+- **board evidence** — CONN-14097 three sites. Source left anchor X -4.69 versus -4.67 nominal within 0.05 tolerance. VSIM 1, reset 2, clock 3, ground 5, open 6, data 7. MNT1 through 6 float. Two original schematics and boards available.
+- **dimensions** — 9.4 &#x00B1;0.2 by 12.5 &#x00B1;0.2, height 1.2 +0.10/-0.15. Tail pitch 1.27 mm.
+- **land pattern** — P. 1 drawing. Signal row at -6.25 mm. Six 0.65 x 1.30 pads on 1.27 centres. Four 0.48 x 1.80 anchors and two 1.03 x 1.00 anchors. No holes.
+- **marking** — P. 1 cover shows the clipped SIM pictogram only. No literal. C labels are callouts.
+- **model reference** — Pp. 1-2. Nickel cover with recessed card symbol, slot, notches, black carrier and gold contacts. Internal spring forms illustrative.
+- **orientation** — Component side. Entry at positive Y, contacts toward PCB. Tail order left to right C7, C3, C2, C6, C1, C5. Clipped corner toward rear left as on cover.
+- **package reference** — Six contacts, push and pull, no card detect. Six independent unnumbered anchor lands.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | W&#x00FC;rth Elektronik |
+| OOMP ID | `electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611` |
+| Type | Connector |
+| Package / style | nano sim |
+| Length &#x00D7; width | 9.4 &#x00D7; 12.5 mm |
+| Documented pins | 6 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Contact resistance | 100 milliohms max |
+| Durability | 1500 mating cycles |
+| Material | Black LCP UL94 V-0, gold flash copper alloy, nickel plated stainless shield |
+| Rated current | 1 A |
+| Temperature | -25 to +85 C |
+| Working voltage | 15 VAC connector rating |
+
+
+
+
+
+## Engineering drawings
+
+
+[![W&#x00FC;rth Elektronik WR-CRD 693043020611 push-pull nano SIM socket A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 1.2 mm |
+| Lead Pitch | 1.27 mm |
+| Lead Width | 0.3 mm |
+| Length | 9.4 mm |
+| Width | 12.5 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `693043020611` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | VCC | passive |
+| 2 | RST | passive |
+| 3 | CLK | passive |
+| 5 | GND | passive |
+| 6 | VPP | passive |
+| 7 | I/O | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.we-online.com/components/products/datasheet/693043020611.pdf)
+
+
+
+WR-CRD 693043020611 Rev 002.002 pp. 1-2 body, land pattern and pinout. Verify SIM logic voltage independently of connector rating.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `connector` |
+| 3 | `nano_sim` |
+| 4 | `surface_mount` |
+| 5 | `6_pin` |
+| 14 | `wurth_elektronik` |
+| 15 | `693043020611` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611)
+
+
+
+[Browse this category](../../navigation/electronic/connector/nano_sim/surface_mount/6_pin/wurth_elektronik/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

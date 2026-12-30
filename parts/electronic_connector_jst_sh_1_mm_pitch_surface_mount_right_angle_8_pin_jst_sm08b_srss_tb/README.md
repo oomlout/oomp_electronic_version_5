@@ -30,6 +30,7 @@ Find this part by its short code **`4K3A5U`** or the three words **inquiry mind 
 
 
 
+
 ## Purchasing notes
 
 Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj](electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj`. [License](../LICENSE.md).

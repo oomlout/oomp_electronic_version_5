@@ -1,6 +1,6 @@
 # Connector Terminal Block WJ15EDGK-3.81-04P-14-00A
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/free_hanging/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`626HUU`** or the three words **opera only novel**.
 
@@ -24,6 +24,7 @@ Find this part by its short code **`626HUU`** or the three words **opera only no
 | Type | Connector |
 | Package / style | terminal block |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -125,6 +126,8 @@ Find this part by its short code **`626HUU`** or the three words **opera only no
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_4_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/free_hanging/README.md)
 
 
 ---

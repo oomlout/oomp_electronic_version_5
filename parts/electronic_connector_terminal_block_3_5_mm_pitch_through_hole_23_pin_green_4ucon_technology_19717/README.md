@@ -35,6 +35,7 @@ Find this part by its short code **`3XV50Y`** or the three words **gossip warm d
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -88,7 +89,7 @@ Find this part by its short code **`3XV50Y`** or the three words **gossip warm d
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

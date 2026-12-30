@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_pull_te_connectivity_2041021_4](electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_pull_te_connectivity_2041021_4.kicad_mod)
+
+Source: `Connector_Card:SD_TE_2041021`. [License](../LICENSE.md).

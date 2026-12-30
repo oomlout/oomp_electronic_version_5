@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210](electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210`. [License](../LICENSE.md).

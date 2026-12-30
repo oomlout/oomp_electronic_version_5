@@ -30,6 +30,7 @@ Find this part by its short code **`80N25Q`** or the three words **sniff tourist
 
 
 
+
 ## Purchasing notes
 
 Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.

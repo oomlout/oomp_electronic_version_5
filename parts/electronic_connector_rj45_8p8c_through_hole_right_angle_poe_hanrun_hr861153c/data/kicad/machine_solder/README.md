@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c](electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_poe_hanrun_hr861153c`. [License](../LICENSE.md).

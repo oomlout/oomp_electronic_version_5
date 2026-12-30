@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_sofng_tf_001b](electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_sofng_tf_001b.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_sofng_tf_001b`. [License](../LICENSE.md).

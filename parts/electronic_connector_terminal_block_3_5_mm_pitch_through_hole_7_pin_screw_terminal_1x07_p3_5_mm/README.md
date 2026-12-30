@@ -34,6 +34,7 @@ Find this part by its short code **`7LRX3K`** or the three words **seed device v
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

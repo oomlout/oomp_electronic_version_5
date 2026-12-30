@@ -30,9 +30,10 @@ Find this part by its short code **`5S29RL`** or the three words **neglect winne
 
 
 
+
 ## Purchasing notes
 
-Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
+The GHDS 1.25 mm connector is not the BM16B-SRSS-TB SH 1.0 mm connector. No verified LCSC replacement is assigned.
 
 
 

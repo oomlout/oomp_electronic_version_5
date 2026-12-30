@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_sim_card_surface_mount_6_pin_hinged_morethanall_scv_w2523xr_06_lf](electronic_connector_sim_card_surface_mount_6_pin_hinged_morethanall_scv_w2523xr_06_lf.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_sim_card_surface_mount_6_pin_hinged_morethanall_scv_w2523xr_06_lf`. [License](../LICENSE.md).

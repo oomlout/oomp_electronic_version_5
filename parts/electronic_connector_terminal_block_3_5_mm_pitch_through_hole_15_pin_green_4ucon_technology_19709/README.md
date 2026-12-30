@@ -35,6 +35,7 @@ Find this part by its short code **`255XLA`** or the three words **dad kid harsh
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

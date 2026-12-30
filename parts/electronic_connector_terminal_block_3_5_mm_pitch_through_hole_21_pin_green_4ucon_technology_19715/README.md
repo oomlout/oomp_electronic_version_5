@@ -35,6 +35,7 @@ Find this part by its short code **`7YT6YL`** or the three words **slow kid penc
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -86,7 +87,7 @@ Find this part by its short code **`7YT6YL`** or the three words **slow kid penc
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

@@ -1,6 +1,6 @@
 # Connector Jumper Shunt 2.54Short Circuit Cap Opening
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jumper_shunt/2_54_mm_pitch/open_style/2_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5L150X`** or the three words **monitor usual cool**.
 
@@ -24,6 +24,7 @@ Find this part by its short code **`5L150X`** or the three words **monitor usual
 | Type | Connector |
 | Package / style | jumper shunt |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`5L150X`** or the three words **monitor usual
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jumper_shunt_2_54_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_54short_circuit_cap_opening)
 
 
+
+[Browse this category](../../navigation/electronic/connector/jumper_shunt/2_54_mm_pitch/open_style/2_pin/boomele_boom_precision_elec/README.md)
 
 
 ---

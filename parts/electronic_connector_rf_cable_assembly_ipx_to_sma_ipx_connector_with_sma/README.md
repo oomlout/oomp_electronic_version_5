@@ -1,6 +1,6 @@
 # Connector Rf Cable Assembly Ipx To Sma Ipx Connector With Sma
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/rf_cable_assembly/ipx_to_sma/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3EFHRI`** or the three words **fire electric virus**.
 
@@ -24,6 +24,7 @@ Find this part by its short code **`3EFHRI`** or the three words **fire electric
 | Package / style | rf cable assembly |
 | Nominal size | 30.0 &#x00D7; 5.0 mm |
 | Documented pins | 2 |
+
 
 
 
@@ -123,6 +124,8 @@ Find this part by its short code **`3EFHRI`** or the three words **fire electric
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma)
 
 
+
+[Browse this category](../../navigation/electronic/connector/rf_cable_assembly/ipx_to_sma/README.md)
 
 
 ---

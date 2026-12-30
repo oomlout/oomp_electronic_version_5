@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2](electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2`. [License](../LICENSE.md).

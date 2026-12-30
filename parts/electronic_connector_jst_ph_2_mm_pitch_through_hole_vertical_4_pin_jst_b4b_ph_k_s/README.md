@@ -35,6 +35,7 @@ Find this part by its short code **`98CQVW`** or the three words **uncle switch 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

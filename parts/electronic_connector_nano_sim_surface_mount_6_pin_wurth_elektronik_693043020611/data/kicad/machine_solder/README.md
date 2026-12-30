@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611](electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_nano_sim_surface_mount_6_pin_wurth_elektronik_693043020611`. [License](../LICENSE.md).

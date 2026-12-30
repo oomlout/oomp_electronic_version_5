@@ -1,6 +1,6 @@
 # Connector Micro Sd Push Push micro sd external pin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/micro_sd/push_push/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`3PVKWS`** or the three words **gap jungle design**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`3PVKWS`** or the three words **gap jungle de
 | Package / style | micro sd |
 | Nominal size | 15.0 &#x00D7; 11.0 mm |
 | Documented pins | 10 |
+
 
 
 
@@ -135,6 +136,8 @@ Find this part by its short code **`3PVKWS`** or the three words **gap jungle de
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_push_push_micro_sd_external_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/micro_sd/push_push/README.md)
 
 
 ---

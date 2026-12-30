@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p](electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p`. [License](../LICENSE.md).

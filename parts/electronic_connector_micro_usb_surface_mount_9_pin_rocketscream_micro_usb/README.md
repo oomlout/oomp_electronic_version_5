@@ -1,6 +1,6 @@
 # Connector Micro Usb surface-mount 9 pin Rocketscream Micro Usb
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/micro_usb/surface_mount/9_pin/rocketscream/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5GLP5P`** or the three words **message replace evil**.
 
@@ -19,6 +19,7 @@ Find this part by its short code **`5GLP5P`** or the three words **message repla
 | OOMP ID | `electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb` |
 | Type | Connector |
 | Package / style | micro usb |
+
 
 
 
@@ -111,6 +112,8 @@ Find this part by its short code **`5GLP5P`** or the three words **message repla
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb)
 
 
+
+[Browse this category](../../navigation/electronic/connector/micro_usb/surface_mount/9_pin/rocketscream/README.md)
 
 
 ---

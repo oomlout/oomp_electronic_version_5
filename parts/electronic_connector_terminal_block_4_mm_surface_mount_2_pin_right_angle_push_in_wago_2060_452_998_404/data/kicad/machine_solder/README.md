@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_terminal_block_4_mm_surface_mount_2_pin_right_angle_push_in_wago_2060_452_998_404](electronic_connector_terminal_block_4_mm_surface_mount_2_pin_right_angle_push_in_wago_2060_452_998_404.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_terminal_block_4_mm_surface_mount_2_pin_right_angle_push_in_wago_2060_452_998_404`. [License](../LICENSE.md).

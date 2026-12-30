@@ -34,6 +34,7 @@ Find this part by its short code **`XB2QSL`** or the three words **bless raw pre
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

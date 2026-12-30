@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_rj45_8p8c_through_hole_right_angle_sparkfun_prt_00643](electronic_connector_rj45_8p8c_through_hole_right_angle_sparkfun_prt_00643.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_right_angle_sparkfun_prt_00643`. [License](../LICENSE.md).

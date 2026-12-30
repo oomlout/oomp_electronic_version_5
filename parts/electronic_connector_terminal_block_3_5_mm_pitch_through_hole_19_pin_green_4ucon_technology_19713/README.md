@@ -35,6 +35,7 @@ Find this part by its short code **`2H47YM`** or the three words **disorder mind
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -84,7 +85,7 @@ Find this part by its short code **`2H47YM`** or the three words **disorder mind
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

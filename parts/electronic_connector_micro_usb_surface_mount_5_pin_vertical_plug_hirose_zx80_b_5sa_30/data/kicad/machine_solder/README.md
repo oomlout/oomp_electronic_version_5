@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30](electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30`. [License](../LICENSE.md).

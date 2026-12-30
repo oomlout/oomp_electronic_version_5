@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_mini_usb_surface_mount_5_pin_right_angle_wurth_elektronik_65100516121](electronic_connector_mini_usb_surface_mount_5_pin_right_angle_wurth_elektronik_65100516121.kicad_mod)
+
+Source: `Connector_USB:USB_Mini-B_Wuerth_65100516121_Horizontal`. [License](../LICENSE.md).

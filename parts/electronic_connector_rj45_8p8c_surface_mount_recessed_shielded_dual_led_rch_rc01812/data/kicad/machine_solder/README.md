@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812](electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812`. [License](../LICENSE.md).

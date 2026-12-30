@@ -48,6 +48,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
+
 ## Connector details
 
 | Detail | Value |
@@ -70,7 +71,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Compatible components
 
 
-- **Contact option:** [JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H)](../electronic_connector_jst_sh_1_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_ssh_003t_p0_2_h/README.md) &#x2014; quantity 5.
+- **Contact option:** [JST SH crimp socket 32&#x2013;28 AWG, tin (SSH-003T-P0.2-H)](../electronic_connector_jst_sh_1_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_ssh_003t_p0_2_h/README.md) — quantity 5.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/eSH.pdf).
 
 

@@ -35,6 +35,7 @@ Find this part by its short code **`841I0B`** or the three words **soup dynamic 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -82,7 +83,7 @@ Find this part by its short code **`841I0B`** or the three words **soup dynamic 
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

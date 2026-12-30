@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811](electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811`. [License](../LICENSE.md).

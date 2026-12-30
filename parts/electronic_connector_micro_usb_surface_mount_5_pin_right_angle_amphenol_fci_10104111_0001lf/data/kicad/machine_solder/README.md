@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10104111_0001lf](electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10104111_0001lf.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_amphenol_fci_10104111_0001lf`. [License](../LICENSE.md).

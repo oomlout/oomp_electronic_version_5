@@ -1,6 +1,6 @@
 # Connector Terminal Block WJ15EDGRC-3.81-04P-14-00A
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/right_angle/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`4GYZ7S`** or the three words **income silk venue**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`4GYZ7S`** or the three words **income silk v
 | Type | Connector |
 | Package / style | terminal block |
 | Nominal size | 16.12 &#x00D7; 7.25 mm |
+
 
 
 
@@ -130,6 +131,8 @@ Find this part by its short code **`4GYZ7S`** or the three words **income silk v
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_terminal_block_3_81_mm_pitch_right_angle_4_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/terminal_block/3_81_mm_pitch/right_angle/README.md)
 
 
 ---

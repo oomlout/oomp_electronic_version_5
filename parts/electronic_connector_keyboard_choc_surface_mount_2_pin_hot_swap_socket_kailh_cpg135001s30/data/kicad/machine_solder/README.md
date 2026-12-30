@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30](electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_push_4ucon_19646](electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_push_4ucon_19646.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_memory_card_sd_surface_mount_9_pin_right_angle_push_push_4ucon_19646`. [License](../LICENSE.md).

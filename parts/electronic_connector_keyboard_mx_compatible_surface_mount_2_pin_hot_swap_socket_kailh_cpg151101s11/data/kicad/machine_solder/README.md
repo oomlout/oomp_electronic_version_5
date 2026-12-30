@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_keyboard_mx_compatible_surface_mount_2_pin_hot_swap_socket_kailh_cpg151101s11](electronic_connector_keyboard_mx_compatible_surface_mount_2_pin_hot_swap_socket_kailh_cpg151101s11.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_keyboard_mx_compatible_surface_mount_2_pin_hot_swap_socket_kailh_cpg151101s11`. [License](../LICENSE.md).

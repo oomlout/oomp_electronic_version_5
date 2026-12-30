@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1](electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1`. [License](../LICENSE.md).

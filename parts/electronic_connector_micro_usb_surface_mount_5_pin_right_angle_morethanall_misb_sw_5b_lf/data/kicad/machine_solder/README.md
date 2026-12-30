@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_usb_surface_mount_5_pin_right_angle_morethanall_misb_sw_5b_lf](electronic_connector_micro_usb_surface_mount_5_pin_right_angle_morethanall_misb_sw_5b_lf.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_usb_surface_mount_5_pin_right_angle_morethanall_misb_sw_5b_lf`. [License](../LICENSE.md).

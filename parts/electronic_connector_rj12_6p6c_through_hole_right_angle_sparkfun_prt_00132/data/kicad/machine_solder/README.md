@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_rj12_6p6c_through_hole_right_angle_sparkfun_prt_00132](electronic_connector_rj12_6p6c_through_hole_right_angle_sparkfun_prt_00132.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_rj12_6p6c_through_hole_right_angle_sparkfun_prt_00132`. [License](../LICENSE.md).

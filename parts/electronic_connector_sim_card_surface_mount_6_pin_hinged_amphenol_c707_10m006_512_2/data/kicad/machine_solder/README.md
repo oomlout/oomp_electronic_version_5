@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_sim_card_surface_mount_6_pin_hinged_amphenol_c707_10m006_512_2](electronic_connector_sim_card_surface_mount_6_pin_hinged_amphenol_c707_10m006_512_2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_sim_card_surface_mount_6_pin_hinged_amphenol_c707_10m006_512_2`. [License](../LICENSE.md).

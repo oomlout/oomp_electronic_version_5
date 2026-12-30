@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_4ucon_technology_15882](electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_4ucon_technology_15882.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_micro_sd_surface_mount_8_pin_push_push_card_detect_4ucon_technology_15882`. [License](../LICENSE.md).

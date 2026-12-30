@@ -30,9 +30,10 @@ TE 1776275-2, catalogue 1308389 page 96. Check the approval and wire range for t
 
 | Property | Value |
 | --- | --- |
-| Ul voltage | 250 V |
 | Ul current | 7 A |
+| Ul voltage | 250 V |
 | Wire range | 18&#x2013;26 AWG |
+
 
 
 
