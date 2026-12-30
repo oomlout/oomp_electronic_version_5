@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_battery_holder_pp3_through_hole_leaf_contact_memory_protection_devices_bc9vpc](electronic_battery_holder_pp3_through_hole_leaf_contact_memory_protection_devices_bc9vpc.kicad_mod)
+
+Source: `OOMP_Custom:electronic_battery_holder_pp3_through_hole_leaf_contact_memory_protection_devices_bc9vpc`. [License](../LICENSE.md).

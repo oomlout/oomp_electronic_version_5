@@ -282,6 +282,12 @@ def cad_python():
     return sys.executable
 
 _REVIEWED_LED_RENDERERS = {
+    'electronic_inductor_2_4_mm_x_2_4_mm_2_2_micro_henry_taiyo_yuden_nrh2412t2r2mngh': 'display_render_nrh2412t2r2mngh',
+    'electronic_crystal_3225_surface_mount_4_pin_20_mhz_10_pf_40_ohm_esr_tkd_sx32y020000ba1t001': 'display_render_tkd_sx32y020',
+    'electronic_switch_dip_switch_surface_mount_spst_6_position_recessed_actuator_nidec_components_chs_06b': 'display_render_nidec_chs06b',
+    'electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001': 'display_render_stewart_ss53000',
+    'electronic_ic_sensor_infrared_receiver_smd_3_everlight_irm_v538t_tr1': 'display_render_irm_v538t',
+    'electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644': 'display_render_fpc_08644',
     'electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8': 'display_render_esp32_s3_devkitc_1_n8',
     'electronic_battery_holder_aaa_through_hole_2_cell_series_memory_protection_devices_bh2aaapc': 'display_render_mpd_bh2aaapc',
     'electronic_module_bluetooth_low_energy_nrf52832_raytac_mdbt42q_512kv2': 'display_render_raytac_mdbt42q_512kv2',

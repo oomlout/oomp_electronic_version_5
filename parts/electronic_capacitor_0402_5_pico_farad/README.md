@@ -34,6 +34,7 @@ Find this part by its short code **`7X4WJW`** or the three words **slab vacuum s
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

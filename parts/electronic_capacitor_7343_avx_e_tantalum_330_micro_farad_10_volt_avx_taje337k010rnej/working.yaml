@@ -51,6 +51,20 @@ dimensions_mm:
   length: 7.3
   width: 4.3
 directory: parts/electronic_capacitor_7343_avx_e_tantalum_330_micro_farad_10_volt_avx_taje337k010rnej
+display_render:
+  description: Generic KiCad Kemet X-case model scaled in all three dimensions to
+    the TAJ E nominal envelope; yellow body, stripe, shape and metal finish are illustrative.
+    Stripe indicates the positive anode. Marking is composited from shared material
+    passes; indirect reflections are approximate. Capacitance and voltage marking
+    are illustrative; actual ink, manufacturer logo, lot code and any higher-rated
+    substitute may differ.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: 337 A
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-43_Kemet-X.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C7232
@@ -146,15 +160,24 @@ name_upper: ELECTRONIC CAPACITOR 7343 AVX E TANTALUM 330 MICRO FARAD 10 VOLT AVX
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: file_copy
     delete_before_copy: true
@@ -164,7 +187,7 @@ oomlout_ai_roboclick_2:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -254,7 +277,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -268,7 +291,7 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -289,6 +312,20 @@ oomlout_ai_roboclick_5:
         length: 7.3
         width: 4.3
       directory: parts\electronic_capacitor_7343_avx_e_tantalum_330_micro_farad_10_volt_avx_taje337k010rnej
+      display_render:
+        description: Generic KiCad Kemet X-case model scaled in all three dimensions
+          to the TAJ E nominal envelope; yellow body, stripe, shape and metal finish
+          are illustrative. Stripe indicates the positive anode. Marking is composited
+          from shared material passes; indirect reflections are approximate. Capacitance
+          and voltage marking are illustrative; actual ink, manufacturer logo, lot
+          code and any higher-rated substitute may differ.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: 337 A
+        model_credit: 2017 kicad StepUp
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-43_Kemet-X.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C7232
@@ -364,15 +401,24 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: file_copy
           delete_before_copy: true
@@ -382,7 +428,7 @@ oomlout_ai_roboclick_5:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -473,7 +519,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -819,7 +865,7 @@ oomlout_ai_roboclick_5:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -845,7 +891,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

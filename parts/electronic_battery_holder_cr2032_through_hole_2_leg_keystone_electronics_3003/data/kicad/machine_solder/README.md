@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_battery_holder_cr2032_through_hole_2_leg_keystone_electronics_3003](electronic_battery_holder_cr2032_through_hole_2_leg_keystone_electronics_3003.kicad_mod)
+
+Source: `OOMP_Custom:electronic_battery_holder_cr2032_through_hole_2_leg_keystone_electronics_3003`. [License](../LICENSE.md).

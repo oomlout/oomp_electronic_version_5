@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_antenna_puck_16_mm_diameter_1_575_ghz_te_connectivity_1513634_1](electronic_antenna_puck_16_mm_diameter_1_575_ghz_te_connectivity_1513634_1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_antenna_puck_16_mm_diameter_1_575_ghz_te_connectivity_1513634_1`. [License](../LICENSE.md).

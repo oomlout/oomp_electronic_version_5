@@ -36,6 +36,15 @@ DIAGRAMS = {
 }
 
 TITLES = {
+    "data/drawings/a4": "A4 engineering sheet",
+    "data/drawings/dimensions": "Package envelope dimensions",
+    "data/drawings/identification": "Part identification",
+    "data/drawings/pins": "Logical pin schedule",
+    "data/drawings/placement": "Front PCB placement",
+    "data/drawings/pad_map": "PCB pad numbers",
+    "data/drawings/pads": "KiCad footprint coordinates in mm",
+    "data/drawings/contact_sheet": "Engineering drawing contact sheet",
+    "data/drawings/manifest": "Drawing sources and limitations",
     "data/display_render/mat": "Measuring-mat render",
     "data/display_render/mat_manifest": "Measuring-mat render settings",
     "data/display_render/render": "Studio render",

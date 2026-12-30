@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -141,8 +142,12 @@ def publish(directory, root=ROOT):
             if stale.is_relative_to((data / "kicad_models").resolve()) and stale.is_file():
                 stale.unlink()
     report["model_status"] = ("partial" if report["issues"] else "available") if active else "unavailable"
-    write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
-    result = render_intake_with_mat(working, report, directory)
+    if os.environ.get('_OOMP_DEFER_3D') == '1':
+        report['render_deferred'] = True
+        result = existing_render(previous, directory)
+    else:
+        write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
+        result = render_intake_with_mat(working, report, directory)
     report['display_render'] = result
     write_changed(manifest, yaml.safe_dump(report, sort_keys=False, allow_unicode=True))
     if result.get('status') == 'placeholder':
@@ -151,6 +156,25 @@ def publish(directory, root=ROOT):
         working.pop('intake_render', None)
     write_changed(directory / 'working.yaml', yaml.safe_dump(working, sort_keys=False, allow_unicode=True))
     return report
+
+
+def existing_render(previous, directory):
+    """Preserve published links without treating a deferred job as a fresh render."""
+    result = previous.get('display_render')
+    if previous.get('part_id') != directory.name or not isinstance(result, dict):
+        return {'status': 'deferred'}
+    if result.get('status') == 'placeholder':
+        folder = directory / 'data/intake_render'
+        if not all((folder / name).is_file() for name in ('render.png', 'preview.webp', 'manifest.json', 'scene.blend')):
+            return {'status': 'deferred'}
+    elif (result.get('status') not in ('detailed', 'detailed_existing')
+          or not (directory / 'data/display_render/render.png').is_file()):
+        return {'status': 'deferred'}
+    result = result.copy()
+    for key in ('mat_image', 'mat_preview'):
+        if result.get(key) and not (directory / result[key]).is_file():
+            result.pop(key)
+    return result
 
 
 def render_intake_with_mat(working, report, directory):

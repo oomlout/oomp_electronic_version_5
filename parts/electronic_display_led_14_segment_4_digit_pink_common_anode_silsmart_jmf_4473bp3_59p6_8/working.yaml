@@ -1,0 +1,812 @@
+bip_39_2_word_array:
+- drink
+- round
+bip_39_2_word_no_space: drinkround
+bip_39_2_word_space: drink round
+bip_39_2_word_underscore: drink_round
+bip_39_3_word_array:
+- drink
+- round
+- bleak
+bip_39_3_word_no_space: drinkroundbleak
+bip_39_3_word_space: drink round bleak
+bip_39_3_word_underscore: drink_round_bleak
+bip_39_4_word_array:
+- drink
+- round
+- bleak
+- rifle
+bip_39_4_word_no_space: drinkroundbleakrifle
+bip_39_4_word_space: drink round bleak rifle
+bip_39_4_word_underscore: drink_round_bleak_rifle
+bip_39_full_array:
+- drink
+- round
+- bleak
+- rifle
+- crash
+- isolate
+- twin
+- either
+- two
+- proud
+- album
+- miss
+bip_39_full_no_space: drinkroundbleakriflecrashisolatetwineithertwoproudalbummiss
+bip_39_full_space: drink round bleak rifle crash isolate twin either two proud album
+  miss
+bip_39_full_underscore: drink_round_bleak_rifle_crash_isolate_twin_either_two_proud_album_miss
+category: display
+category_name: Display
+datasheet_note: Zhongshan Silsmart Optoelectronics sample Y190704-023 dated 2019-07-29
+  pp.1–3 via SparkFun GitHub. COM-16919 lists the populated breakout. This order is
+  the display only.
+datasheet_url: https://github.com/sparkfun/Qwiic_Alphanumeric_Display_Breakout/blob/main/Documents/JMF-4473BP3-59P6.8.pdf
+dimensions_mm:
+  body_height: 7.0
+  case_height: 8.0
+  digit_height: 11.95
+  digit_slant_degrees: 10.0
+  height: 14.3
+  lead_length: 6.3
+  lead_pitch: 2.54
+  lead_width: 0.51
+  length: 40.0
+  pin_1_left_inset: 9.84
+  row_spacing: 12.15
+  width: 16.0
+directory: parts/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+distributors: []
+drawing_handoff:
+  assembly: Check pin 1 from the display side, row fit and lead length. Confirm current
+    limiting and scan duty. Do not apply the breakout supply directly to segments.
+  board_evidence: Qwiic U1 MR0, -PINK. All 16 nets match digit and COM grouping. Separate
+    VK16K33 IC1. Placed COMP-14892 differs from device default COMP-15045, so confirm
+    stocked colour before assigning.
+  dimensions: 40 × 16 × 8 housing including feet, 6.3 ±0.5 protruding leads. Lead
+    section beyond 0.51 width unspecified. Row spacing 12.15, span 17.78, insets 9.84
+    and 12.38.
+  land_pattern: Use p.3 nominal positions and 0.75 drills as on source board. 1.60
+    lands. Source row spacing is 12.24 with 1.6764 and 1.524 lands. Check lead section
+    and drill tolerances.
+  marking: COM-16919 unlit top has a black mask with orange segment windows and no
+    printed text. Do not print demo characters, PCB labels or sample number.
+  model_reference: Approximate white case, support rails, round leads and bevelled
+    segment shapes. Digit height 11.95 and 10 degree slant. Pink when driven, orange
+    windows when unlit.
+  orientation: Facing digits, pin 1 bottom left, 8 bottom right, 9 top right, 16 top
+    left. Rows shifted 1.27 left of body centre. Reverse side placement mirrors this
+    pattern.
+  package_reference: Silsmart p.3 mechanical and matrix diagrams. Through-hole 0.47
+    inch LED display with four digits, centre colon and decimal after digit three.
+electrical:
+  anodes: Digits 1–4 select A–G1 on pins 16,15,11,8 and G2,H,J,K,L,M,N on 1,2,10,9
+    respectively. Pin 7 selects punctuation.
+  cathodes: 14 A/G2/D1/D2, 13 B/H/DP, 4 C/J, 3 D/K, 6 E/L, 12 F/M, 5 G1/N.
+  emission: Pink, 2.7–3.6 V at 20 mA
+  limits: Absolute maximum 20 mA continuous, 80 mA peak, 70 mW and 6 V reverse. Derate
+    above 25 °C. Pulse duty not specified.
+  operating_temperature: −20 to +80 °C
+  type: Passive multiplexed LED matrix, 9 common anodes and 7 shared cathodes. No
+    integrated controller.
+id: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+id_no_class: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+id_no_size: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+id_no_type: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+  symbol: OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+lcsc_search: JMF-4473BP3-59P6.8
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+manufacturer: Silsmart
+manufacturers:
+- manufacturer: Silsmart
+  part_number: JMF-4473BP3-59P6.8
+md5: 43178c5e5cd326ed3ada38ebb59817c6
+md5_10: 43178c5e5c
+md5_10_upper: 43178C5E5C
+md5_5: '43178'
+md5_5_upper: '43178'
+md5_6: 43178c
+md5_6_alpha: 2m8p8y
+md5_6_alpha_legacy: 2m8p8
+md5_6_alpha_upper: 2M8P8Y
+md5_6_upper: 43178C
+name: Electronic Display Led 14 Segment 4 Digit Pink Common Anode Silsmart Jmf 4473Bp3
+  59P6 8
+name_no_class: Electronic Display Led 14 Segment 4 Digit Pink Common Anode Silsmart
+  Jmf 4473Bp3 59P6 8
+name_no_size: Electronic Display Led 14 Segment 4 Digit Pink Common Anode Silsmart
+  Jmf 4473Bp3 59P6 8
+name_no_type: Electronic Display Led 14 Segment 4 Digit Pink Common Anode Silsmart
+  Jmf 4473Bp3 59P6 8
+name_proper: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode LED
+  display
+name_readable: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+  LED display
+name_readable_override: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+  LED display
+name_short: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode LED
+  display
+name_space: electronic display led 14 segment 4 digit pink common anode silsmart jmf
+  4473bp3 59p6 8
+name_upper: ELECTRONIC DISPLAY LED 14 SEGMENT 4 DIGIT PINK COMMON ANODE SILSMART JMF
+  4473BP3 59P6 8
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: display
+      category_name: Display
+      datasheet_note: Zhongshan Silsmart Optoelectronics sample Y190704-023 dated
+        2019-07-29 pp.1–3 via SparkFun GitHub. COM-16919 lists the populated breakout.
+        This order is the display only.
+      datasheet_url: https://github.com/sparkfun/Qwiic_Alphanumeric_Display_Breakout/blob/main/Documents/JMF-4473BP3-59P6.8.pdf
+      dimensions_mm:
+        body_height: 7.0
+        case_height: 8.0
+        digit_height: 11.95
+        digit_slant_degrees: 10.0
+        height: 14.3
+        lead_length: 6.3
+        lead_pitch: 2.54
+        lead_width: 0.51
+        length: 40.0
+        pin_1_left_inset: 9.84
+        row_spacing: 12.15
+        width: 16.0
+      directory: parts\electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+      distributors: []
+      drawing_handoff:
+        assembly: Check pin 1 from the display side, row fit and lead length. Confirm
+          current limiting and scan duty. Do not apply the breakout supply directly
+          to segments.
+        board_evidence: Qwiic U1 MR0, -PINK. All 16 nets match digit and COM grouping.
+          Separate VK16K33 IC1. Placed COMP-14892 differs from device default COMP-15045,
+          so confirm stocked colour before assigning.
+        dimensions: 40 × 16 × 8 housing including feet, 6.3 ±0.5 protruding leads.
+          Lead section beyond 0.51 width unspecified. Row spacing 12.15, span 17.78,
+          insets 9.84 and 12.38.
+        land_pattern: Use p.3 nominal positions and 0.75 drills as on source board.
+          1.60 lands. Source row spacing is 12.24 with 1.6764 and 1.524 lands. Check
+          lead section and drill tolerances.
+        marking: COM-16919 unlit top has a black mask with orange segment windows
+          and no printed text. Do not print demo characters, PCB labels or sample
+          number.
+        model_reference: Approximate white case, support rails, round leads and bevelled
+          segment shapes. Digit height 11.95 and 10 degree slant. Pink when driven,
+          orange windows when unlit.
+        orientation: Facing digits, pin 1 bottom left, 8 bottom right, 9 top right,
+          16 top left. Rows shifted 1.27 left of body centre. Reverse side placement
+          mirrors this pattern.
+        package_reference: Silsmart p.3 mechanical and matrix diagrams. Through-hole
+          0.47 inch LED display with four digits, centre colon and decimal after digit
+          three.
+      electrical:
+        anodes: Digits 1–4 select A–G1 on pins 16,15,11,8 and G2,H,J,K,L,M,N on 1,2,10,9
+          respectively. Pin 7 selects punctuation.
+        cathodes: 14 A/G2/D1/D2, 13 B/H/DP, 4 C/J, 3 D/K, 6 E/L, 12 F/M, 5 G1/N.
+        emission: Pink, 2.7–3.6 V at 20 mA
+        limits: Absolute maximum 20 mA continuous, 80 mA peak, 70 mW and 6 V reverse.
+          Derate above 25 °C. Pulse duty not specified.
+        operating_temperature: −20 to +80 °C
+        type: Passive multiplexed LED matrix, 9 common anodes and 7 shared cathodes.
+          No integrated controller.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+        symbol: OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+      lcsc_search: JMF-4473BP3-59P6.8
+      manufacturer: Silsmart
+      manufacturers:
+      - manufacturer: Silsmart
+        part_number: JMF-4473BP3-59P6.8
+      name: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+      name_proper: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+        LED display
+      name_readable: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+        LED display
+      name_readable_override: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment
+        common-anode LED display
+      name_short: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+        LED display
+      name_space: electronic display led 14 segment 4 digit pink common anode silsmart
+        jmf 4473bp3 59p6 8
+      name_upper: ELECTRONIC DISPLAY LED 14 SEGMENT 4 DIGIT PINK COMMON ANODE SILSMART
+        JMF 4473BP3 59P6 8
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: JMF-4473BP3-59P6.8
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: JMF-4473BP3-59P6.8
+        main_image: {}
+        navigation_link: ../../navigation/electronic/display/led_14_segment/4_digit/pink/common_anode/silsmart/README.md
+        oomp_id: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+        pins:
+        - name: DIG_1B
+          number: '1'
+          type: passive
+        - name: DIG_2B
+          number: '2'
+          type: passive
+        - name: K_D_K
+          number: '3'
+          type: passive
+        - name: K_C_J
+          number: '4'
+          type: passive
+        - name: K_G1_N
+          number: '5'
+          type: passive
+        - name: K_E_L
+          number: '6'
+          type: passive
+        - name: DIG_DOTS
+          number: '7'
+          type: passive
+        - name: DIG_4A
+          number: '8'
+          type: passive
+        - name: DIG_4B
+          number: '9'
+          type: passive
+        - name: DIG_3B
+          number: '10'
+          type: passive
+        - name: DIG_3A
+          number: '11'
+          type: passive
+        - name: K_F_M
+          number: '12'
+          type: passive
+        - name: K_B_H
+          number: '13'
+          type: passive
+        - name: K_A_G2
+          number: '14'
+          type: passive
+        - name: DIG_2A
+          number: '15'
+          type: passive
+        - name: DIG_1A
+          number: '16'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+        - title: Type
+          value: Display
+        - title: Package / style
+          value: led 14 segment
+        - title: Length × width
+          value: 40.0 × 16.0 mm
+        - title: Documented pins
+          value: 16
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+        summary: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode
+          LED display is an OOMP electronic display definition. It uses the led 14
+          segment package or form factor. Its listed length and width are 40.0 × 16.0
+          mm. The definition includes 16 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: display
+        - level: 3
+          value: led_14_segment
+        - level: 4
+          value: 4_digit
+        - level: 5
+          value: pink
+        - level: 6
+          value: common_anode
+        - level: 14
+          value: silsmart
+        - level: 15
+          value: jmf_4473bp3_59p6_8
+      pins:
+        pin_1:
+          name: DIG_1B
+          number: '1'
+          type: passive
+        pin_10:
+          name: DIG_3B
+          number: '10'
+          type: passive
+        pin_11:
+          name: DIG_3A
+          number: '11'
+          type: passive
+        pin_12:
+          name: K_F_M
+          number: '12'
+          type: passive
+        pin_13:
+          name: K_B_H
+          number: '13'
+          type: passive
+        pin_14:
+          name: K_A_G2
+          number: '14'
+          type: passive
+        pin_15:
+          name: DIG_2A
+          number: '15'
+          type: passive
+        pin_16:
+          name: DIG_1A
+          number: '16'
+          type: passive
+        pin_2:
+          name: DIG_2B
+          number: '2'
+          type: passive
+        pin_3:
+          name: K_D_K
+          number: '3'
+          type: passive
+        pin_4:
+          name: K_C_J
+          number: '4'
+          type: passive
+        pin_5:
+          name: K_G1_N
+          number: '5'
+          type: passive
+        pin_6:
+          name: K_E_L
+          number: '6'
+          type: passive
+        pin_7:
+          name: DIG_DOTS
+          number: '7'
+          type: passive
+        pin_8:
+          name: DIG_4A
+          number: '8'
+          type: passive
+        pin_9:
+          name: DIG_4B
+          number: '9'
+          type: passive
+      product_url: https://www.sparkfun.com/sparkfun-qwiic-alphanumeric-display-pink.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: silsmart
+      taxonomy_15: jmf_4473bp3_59p6_8
+      taxonomy_2: display
+      taxonomy_3: led_14_segment
+      taxonomy_4: 4_digit
+      taxonomy_5: pink
+      taxonomy_6: common_anode
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+part_number_manufacturer: JMF-4473BP3-59P6.8
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: JMF-4473BP3-59P6.8
+  main_image: {}
+  navigation_link: ../../navigation/electronic/display/led_14_segment/4_digit/pink/common_anode/silsmart/README.md
+  oomp_id: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+  pins:
+  - name: DIG_1B
+    number: '1'
+    type: passive
+  - name: DIG_2B
+    number: '2'
+    type: passive
+  - name: K_D_K
+    number: '3'
+    type: passive
+  - name: K_C_J
+    number: '4'
+    type: passive
+  - name: K_G1_N
+    number: '5'
+    type: passive
+  - name: K_E_L
+    number: '6'
+    type: passive
+  - name: DIG_DOTS
+    number: '7'
+    type: passive
+  - name: DIG_4A
+    number: '8'
+    type: passive
+  - name: DIG_4B
+    number: '9'
+    type: passive
+  - name: DIG_3B
+    number: '10'
+    type: passive
+  - name: DIG_3A
+    number: '11'
+    type: passive
+  - name: K_F_M
+    number: '12'
+    type: passive
+  - name: K_B_H
+    number: '13'
+    type: passive
+  - name: K_A_G2
+    number: '14'
+    type: passive
+  - name: DIG_2A
+    number: '15'
+    type: passive
+  - name: DIG_1A
+    number: '16'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+  - title: Type
+    value: Display
+  - title: Package / style
+    value: led 14 segment
+  - title: Length × width
+    value: 40.0 × 16.0 mm
+  - title: Documented pins
+    value: 16
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+  summary: Silsmart JMF-4473BP3-59P6.8 pink four-digit 14-segment common-anode LED
+    display is an OOMP electronic display definition. It uses the led 14 segment package
+    or form factor. Its listed length and width are 40.0 × 16.0 mm. The definition
+    includes 16 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: display
+  - level: 3
+    value: led_14_segment
+  - level: 4
+    value: 4_digit
+  - level: 5
+    value: pink
+  - level: 6
+    value: common_anode
+  - level: 14
+    value: silsmart
+  - level: 15
+    value: jmf_4473bp3_59p6_8
+pins:
+  pin_1:
+    name: DIG_1B
+    number: '1'
+    type: passive
+  pin_10:
+    name: DIG_3B
+    number: '10'
+    type: passive
+  pin_11:
+    name: DIG_3A
+    number: '11'
+    type: passive
+  pin_12:
+    name: K_F_M
+    number: '12'
+    type: passive
+  pin_13:
+    name: K_B_H
+    number: '13'
+    type: passive
+  pin_14:
+    name: K_A_G2
+    number: '14'
+    type: passive
+  pin_15:
+    name: DIG_2A
+    number: '15'
+    type: passive
+  pin_16:
+    name: DIG_1A
+    number: '16'
+    type: passive
+  pin_2:
+    name: DIG_2B
+    number: '2'
+    type: passive
+  pin_3:
+    name: K_D_K
+    number: '3'
+    type: passive
+  pin_4:
+    name: K_C_J
+    number: '4'
+    type: passive
+  pin_5:
+    name: K_G1_N
+    number: '5'
+    type: passive
+  pin_6:
+    name: K_E_L
+    number: '6'
+    type: passive
+  pin_7:
+    name: DIG_DOTS
+    number: '7'
+    type: passive
+  pin_8:
+    name: DIG_4A
+    number: '8'
+    type: passive
+  pin_9:
+    name: DIG_4B
+    number: '9'
+    type: passive
+product_url: https://www.sparkfun.com/sparkfun-qwiic-alphanumeric-display-pink.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: silsmart
+taxonomy_14_capital: Silsmart
+taxonomy_14_first_letter: s
+taxonomy_14_first_letter_upper: S
+taxonomy_14_length_1: s
+taxonomy_14_length_2: si
+taxonomy_14_length_3: sil
+taxonomy_14_length_4: sils
+taxonomy_14_length_5: silsm
+taxonomy_14_upper: SILSMART
+taxonomy_14_upper_length_1: S
+taxonomy_14_upper_length_2: SI
+taxonomy_14_upper_length_3: SIL
+taxonomy_14_upper_length_4: SILS
+taxonomy_14_upper_length_5: SILSM
+taxonomy_15: jmf_4473bp3_59p6_8
+taxonomy_15_capital: Jmf 4473Bp3.59P6.8
+taxonomy_15_first_letter: j
+taxonomy_15_first_letter_upper: J
+taxonomy_15_length_1: j
+taxonomy_15_length_2: jm
+taxonomy_15_length_3: jmf
+taxonomy_15_length_4: jmf_
+taxonomy_15_length_5: jmf_4
+taxonomy_15_upper: JMF_4473BP3_59P6_8
+taxonomy_15_upper_length_1: J
+taxonomy_15_upper_length_2: JM
+taxonomy_15_upper_length_3: JMF
+taxonomy_15_upper_length_4: JMF_
+taxonomy_15_upper_length_5: JMF_4
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: display
+taxonomy_2_capital: Display
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dis
+taxonomy_2_length_4: disp
+taxonomy_2_length_5: displ
+taxonomy_2_upper: DISPLAY
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIS
+taxonomy_2_upper_length_4: DISP
+taxonomy_2_upper_length_5: DISPL
+taxonomy_3: led_14_segment
+taxonomy_3_capital: Led 14 Segment
+taxonomy_3_first_letter: l
+taxonomy_3_first_letter_upper: L
+taxonomy_3_length_1: l
+taxonomy_3_length_2: le
+taxonomy_3_length_3: led
+taxonomy_3_length_4: led_
+taxonomy_3_length_5: led_1
+taxonomy_3_upper: LED_14_SEGMENT
+taxonomy_3_upper_length_1: L
+taxonomy_3_upper_length_2: LE
+taxonomy_3_upper_length_3: LED
+taxonomy_3_upper_length_4: LED_
+taxonomy_3_upper_length_5: LED_1
+taxonomy_4: 4_digit
+taxonomy_4_capital: 4 Digit
+taxonomy_4_first_letter: '4'
+taxonomy_4_first_letter_upper: '4'
+taxonomy_4_length_1: '4'
+taxonomy_4_length_2: '4_'
+taxonomy_4_length_3: 4_d
+taxonomy_4_length_4: 4_di
+taxonomy_4_length_5: 4_dig
+taxonomy_4_upper: 4_DIGIT
+taxonomy_4_upper_length_1: '4'
+taxonomy_4_upper_length_2: '4_'
+taxonomy_4_upper_length_3: 4_D
+taxonomy_4_upper_length_4: 4_DI
+taxonomy_4_upper_length_5: 4_DIG
+taxonomy_5: pink
+taxonomy_5_capital: Pink
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pi
+taxonomy_5_length_3: pin
+taxonomy_5_length_4: pink
+taxonomy_5_length_5: pink
+taxonomy_5_upper: PINK
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PI
+taxonomy_5_upper_length_3: PIN
+taxonomy_5_upper_length_4: PINK
+taxonomy_5_upper_length_5: PINK
+taxonomy_6: common_anode
+taxonomy_6_capital: Common Anode
+taxonomy_6_first_letter: c
+taxonomy_6_first_letter_upper: C
+taxonomy_6_length_1: c
+taxonomy_6_length_2: co
+taxonomy_6_length_3: com
+taxonomy_6_length_4: comm
+taxonomy_6_length_5: commo
+taxonomy_6_upper: COMMON_ANODE
+taxonomy_6_upper_length_1: C
+taxonomy_6_upper_length_2: CO
+taxonomy_6_upper_length_3: COM
+taxonomy_6_upper_length_4: COMM
+taxonomy_6_upper_length_5: COMMO
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8/working.yaml

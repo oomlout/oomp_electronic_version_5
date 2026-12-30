@@ -1,0 +1,905 @@
+bip_39_2_word_array:
+- spawn
+- syrup
+bip_39_2_word_no_space: spawnsyrup
+bip_39_2_word_space: spawn syrup
+bip_39_2_word_underscore: spawn_syrup
+bip_39_3_word_array:
+- spawn
+- syrup
+- village
+bip_39_3_word_no_space: spawnsyrupvillage
+bip_39_3_word_space: spawn syrup village
+bip_39_3_word_underscore: spawn_syrup_village
+bip_39_4_word_array:
+- spawn
+- syrup
+- village
+- engage
+bip_39_4_word_no_space: spawnsyrupvillageengage
+bip_39_4_word_space: spawn syrup village engage
+bip_39_4_word_underscore: spawn_syrup_village_engage
+bip_39_full_array:
+- spawn
+- syrup
+- village
+- engage
+- jazz
+- jealous
+- squirrel
+- hundred
+- spare
+- siege
+- final
+- enforce
+bip_39_full_no_space: spawnsyrupvillageengagejazzjealoussquirrelhundredsparesiegefinalenforce
+bip_39_full_space: spawn syrup village engage jazz jealous squirrel hundred spare
+  siege final enforce
+bip_39_full_underscore: spawn_syrup_village_engage_jazz_jealous_squirrel_hundred_spare_siege_final_enforce
+category: ic
+category_name: IC
+datasheet_note: TI DP83825I Rev. C pp. 3–5, 92, 96–98 and LCSC C783599. SparkFun specifies
+  the I datasheet. RMQR 3000-piece reel candidate.
+datasheet_url: https://www.ti.com/lit/gpn/DP83825I
+dimensions_mm:
+  centre_pitch: 0.5
+  exposed_pad: 1.9
+  height: 0.8
+  lead_pitch: 0.4
+  length: 3.0
+  maximum_height: 0.8
+  width: 3.0
+directory: parts/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+distributors:
+- key: jlcpcb
+  part_number: C783599
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C783599
+drawing_handoff:
+  assembly: Confirm 50 MHz follower strap and IO32 clock, RBIAS, PHY address, reset,
+    differential routing and ground/thermal layout. Verify carrier before ordering.
+  board_evidence: SparkFun ESP32-P4 PoE power_and_network U6 IC-25004. 6/19 on 3.3
+    V, DAP GND. 13 MAC_CLK IO32, 12 open. RX pair pins 7/8, TX 10/11. MDC IO22, MDIO
+    IO21.
+  dimensions: Body 3.0 ±0.1 square, height 0.8 max, DAP 1.9 ±0.1 square. Pitch 0.4
+    and 0.5. Centre lead width 0.40, other side contacts 0.20.
+  land_pattern: TI p. 97 and SparkFun 0.45 long side copper centred at ±1.475, width
+    0.20/0.40. KiCad RMQ 0.675 at ±1.5375. Matching corners 0.25 square at ±1.325.
+    Check mask, paste windows and ground vias.
+  marking: 825I at upper left, upright to right of pin 1 dot per C783599 and p. 92.
+    Omit logo and trace lines.
+  model_reference: TI p. 96 nominal terminals and maximum height. KiCad RMQ STEP absent
+    locally. Approximate mold radii, index, EP chamfer and termination finish.
+  orientation: Top pin 1 TX_EN upper left, 6 VDDA3V3 lower left corner. Ground 9,21,25.
+    Custom symbol represents strap inputs with active outputs as bidirectional, pin
+    3 dual function, 10/11 transmit and 20 CRS_DV per TI table 4-1.
+  package_reference: RMQ0024A, TI drawing 4221088/B. NiPdAu finish. 24 perimeter terminals
+    plus grounded 25.
+electrical:
+  analog_supply: 3.0 to 3.6 V
+  bias: 6.49 kΩ ±1% from pin 14 to GND
+  interface: RMII, MDC/MDIO, 10BASE-Te and 100BASE-TX
+  io_supply: 1.62 to 1.98 or 3.0 to 3.6 V
+  reference_clock: 25 MHz leader or 50 MHz follower, ±50 ppm
+  temperature: -40 to +85 °C
+id: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+id_no_class: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+id_no_size: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+id_no_type: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_RMQ0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm
+  symbol: OOMP_Custom:electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+lcsc_search: DP83825IRMQR
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DP83825IRMQR
+md5: d0bb97d0252776ef34eb79d079015a25
+md5_10: d0bb97d025
+md5_10_upper: D0BB97D025
+md5_5: d0bb9
+md5_5_upper: D0BB9
+md5_6: d0bb97
+md5_6_alpha: 8576f
+md5_6_alpha_legacy: 8576f
+md5_6_alpha_upper: 8576F
+md5_6_upper: D0BB97
+name: Electronic Ic Interface Ethernet Phy 10 100 Wqfn 24 Texas Instruments Dp83825Irmqr
+name_no_class: Electronic Ic Interface Ethernet Phy 10 100 Wqfn 24 Texas Instruments
+  Dp83825Irmqr
+name_no_size: Electronic Ic Interface Ethernet Phy 10 100 Wqfn 24 Texas Instruments
+  Dp83825Irmqr
+name_no_type: Electronic Ic Interface Ethernet Phy 10 100 Wqfn 24 Texas Instruments
+  Dp83825Irmqr
+name_proper: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_readable: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_readable_override: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_short: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_space: electronic ic interface ethernet phy 10 100 wqfn 24 texas instruments
+  dp83825irmqr
+name_upper: ELECTRONIC IC INTERFACE ETHERNET PHY 10 100 WQFN 24 TEXAS INSTRUMENTS
+  DP83825IRMQR
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: TI DP83825I Rev. C pp. 3–5, 92, 96–98 and LCSC C783599. SparkFun
+        specifies the I datasheet. RMQR 3000-piece reel candidate.
+      datasheet_url: https://www.ti.com/lit/gpn/DP83825I
+      dimensions_mm:
+        centre_pitch: 0.5
+        exposed_pad: 1.9
+        height: 0.8
+        lead_pitch: 0.4
+        length: 3.0
+        maximum_height: 0.8
+        width: 3.0
+      directory: parts\electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+      distributors:
+      - key: jlcpcb
+        part_number: C783599
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C783599
+      drawing_handoff:
+        assembly: Confirm 50 MHz follower strap and IO32 clock, RBIAS, PHY address,
+          reset, differential routing and ground/thermal layout. Verify carrier before
+          ordering.
+        board_evidence: SparkFun ESP32-P4 PoE power_and_network U6 IC-25004. 6/19
+          on 3.3 V, DAP GND. 13 MAC_CLK IO32, 12 open. RX pair pins 7/8, TX 10/11.
+          MDC IO22, MDIO IO21.
+        dimensions: Body 3.0 ±0.1 square, height 0.8 max, DAP 1.9 ±0.1 square. Pitch
+          0.4 and 0.5. Centre lead width 0.40, other side contacts 0.20.
+        land_pattern: TI p. 97 and SparkFun 0.45 long side copper centred at ±1.475,
+          width 0.20/0.40. KiCad RMQ 0.675 at ±1.5375. Matching corners 0.25 square
+          at ±1.325. Check mask, paste windows and ground vias.
+        marking: 825I at upper left, upright to right of pin 1 dot per C783599 and
+          p. 92. Omit logo and trace lines.
+        model_reference: TI p. 96 nominal terminals and maximum height. KiCad RMQ
+          STEP absent locally. Approximate mold radii, index, EP chamfer and termination
+          finish.
+        orientation: Top pin 1 TX_EN upper left, 6 VDDA3V3 lower left corner. Ground
+          9,21,25. Custom symbol represents strap inputs with active outputs as bidirectional,
+          pin 3 dual function, 10/11 transmit and 20 CRS_DV per TI table 4-1.
+        package_reference: RMQ0024A, TI drawing 4221088/B. NiPdAu finish. 24 perimeter
+          terminals plus grounded 25.
+      electrical:
+        analog_supply: 3.0 to 3.6 V
+        bias: 6.49 kΩ ±1% from pin 14 to GND
+        interface: RMII, MDC/MDIO, 10BASE-Te and 100BASE-TX
+        io_supply: 1.62 to 1.98 or 3.0 to 3.6 V
+        reference_clock: 25 MHz leader or 50 MHz follower, ±50 ppm
+        temperature: -40 to +85 °C
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_DFN_QFN:Texas_RMQ0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm
+        symbol: OOMP_Custom:electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+      lcsc_search: DP83825IRMQR
+      manufacturer: Texas Instruments
+      manufacturers:
+      - manufacturer: Texas Instruments
+        part_number: DP83825IRMQR
+      name: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+      name_proper: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+      name_readable: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+      name_readable_override: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII
+        PHY, WQFN-24
+      name_short: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+      name_space: electronic ic interface ethernet phy 10 100 wqfn 24 texas instruments
+        dp83825irmqr
+      name_upper: ELECTRONIC IC INTERFACE ETHERNET PHY 10 100 WQFN 24 TEXAS INSTRUMENTS
+        DP83825IRMQR
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C783599
+      part_number_manufacturer: DP83825IRMQR
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: DP83825IRMQR
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C783599
+          value: C783599
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/interface/ethernet_phy_10_100/wqfn_24/texas_instruments/README.md
+        oomp_id: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+        pins:
+        - name: TX_EN
+          number: '1'
+          type: input
+        - name: 50MHzOut/LED2
+          number: '2'
+          type: bidirectional
+        - name: INTR/~{PWRDN}
+          number: '3'
+          type: bidirectional
+        - name: LED0
+          number: '4'
+          type: bidirectional
+        - name: ~{RST}
+          number: '5'
+          type: input
+        - name: VDDA3V3
+          number: '6'
+          type: power_in
+        - name: RD_M
+          number: '7'
+          type: input
+        - name: RD_P
+          number: '8'
+          type: input
+        - name: GND
+          number: '9'
+          type: power_in
+        - name: TD_M
+          number: '10'
+          type: output
+        - name: TD_P
+          number: '11'
+          type: output
+        - name: XO
+          number: '12'
+          type: output
+        - name: XI/50MHzIn
+          number: '13'
+          type: input
+        - name: RBIAS
+          number: '14'
+          type: passive
+        - name: MDIO
+          number: '15'
+          type: bidirectional
+        - name: MDC
+          number: '16'
+          type: input
+        - name: RX_D1
+          number: '17'
+          type: bidirectional
+        - name: RX_D0
+          number: '18'
+          type: bidirectional
+        - name: VDDIO
+          number: '19'
+          type: power_in
+        - name: CRS_DV
+          number: '20'
+          type: bidirectional
+        - name: GND
+          number: '21'
+          type: power_in
+        - name: RX_ER
+          number: '22'
+          type: bidirectional
+        - name: TX_D0
+          number: '23'
+          type: input
+        - name: TX_D1
+          number: '24'
+          type: input
+        - name: GND
+          number: '25'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: wqfn 24
+        - title: Length × width
+          value: 3.0 × 3.0 mm
+        - title: Documented pins
+          value: 25
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+        summary: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+          is an OOMP electronic ic definition. It uses the wqfn 24 package or form
+          factor. Its listed length and width are 3.0 × 3.0 mm. The definition includes
+          25 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: interface
+        - level: 4
+          value: ethernet_phy_10_100
+        - level: 5
+          value: wqfn_24
+        - level: 14
+          value: texas_instruments
+        - level: 15
+          value: dp83825irmqr
+      pins:
+        pin_1:
+          name: TX_EN
+          number: '1'
+          type: input
+        pin_10:
+          name: TD_M
+          number: '10'
+          type: output
+        pin_11:
+          name: TD_P
+          number: '11'
+          type: output
+        pin_12:
+          name: XO
+          number: '12'
+          type: output
+        pin_13:
+          name: XI/50MHzIn
+          number: '13'
+          type: input
+        pin_14:
+          name: RBIAS
+          number: '14'
+          type: passive
+        pin_15:
+          name: MDIO
+          number: '15'
+          type: bidirectional
+        pin_16:
+          name: MDC
+          number: '16'
+          type: input
+        pin_17:
+          name: RX_D1
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: RX_D0
+          number: '18'
+          type: bidirectional
+        pin_19:
+          name: VDDIO
+          number: '19'
+          type: power_in
+        pin_2:
+          name: 50MHzOut/LED2
+          number: '2'
+          type: bidirectional
+        pin_20:
+          name: CRS_DV
+          number: '20'
+          type: bidirectional
+        pin_21:
+          name: GND
+          number: '21'
+          type: power_in
+        pin_22:
+          name: RX_ER
+          number: '22'
+          type: bidirectional
+        pin_23:
+          name: TX_D0
+          number: '23'
+          type: input
+        pin_24:
+          name: TX_D1
+          number: '24'
+          type: input
+        pin_25:
+          name: GND
+          number: '25'
+          type: power_in
+        pin_3:
+          name: INTR/~{PWRDN}
+          number: '3'
+          type: bidirectional
+        pin_4:
+          name: LED0
+          number: '4'
+          type: bidirectional
+        pin_5:
+          name: ~{RST}
+          number: '5'
+          type: input
+        pin_6:
+          name: VDDA3V3
+          number: '6'
+          type: power_in
+        pin_7:
+          name: RD_M
+          number: '7'
+          type: input
+        pin_8:
+          name: RD_P
+          number: '8'
+          type: input
+        pin_9:
+          name: GND
+          number: '9'
+          type: power_in
+      product_url: https://www.lcsc.com/product-detail/C783599.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: texas_instruments
+      taxonomy_15: dp83825irmqr
+      taxonomy_2: ic
+      taxonomy_3: interface
+      taxonomy_4: ethernet_phy_10_100
+      taxonomy_5: wqfn_24
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+part_number_jlcpcb: C783599
+part_number_manufacturer: DP83825IRMQR
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: DP83825IRMQR
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C783599
+    value: C783599
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/interface/ethernet_phy_10_100/wqfn_24/texas_instruments/README.md
+  oomp_id: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+  pins:
+  - name: TX_EN
+    number: '1'
+    type: input
+  - name: 50MHzOut/LED2
+    number: '2'
+    type: bidirectional
+  - name: INTR/~{PWRDN}
+    number: '3'
+    type: bidirectional
+  - name: LED0
+    number: '4'
+    type: bidirectional
+  - name: ~{RST}
+    number: '5'
+    type: input
+  - name: VDDA3V3
+    number: '6'
+    type: power_in
+  - name: RD_M
+    number: '7'
+    type: input
+  - name: RD_P
+    number: '8'
+    type: input
+  - name: GND
+    number: '9'
+    type: power_in
+  - name: TD_M
+    number: '10'
+    type: output
+  - name: TD_P
+    number: '11'
+    type: output
+  - name: XO
+    number: '12'
+    type: output
+  - name: XI/50MHzIn
+    number: '13'
+    type: input
+  - name: RBIAS
+    number: '14'
+    type: passive
+  - name: MDIO
+    number: '15'
+    type: bidirectional
+  - name: MDC
+    number: '16'
+    type: input
+  - name: RX_D1
+    number: '17'
+    type: bidirectional
+  - name: RX_D0
+    number: '18'
+    type: bidirectional
+  - name: VDDIO
+    number: '19'
+    type: power_in
+  - name: CRS_DV
+    number: '20'
+    type: bidirectional
+  - name: GND
+    number: '21'
+    type: power_in
+  - name: RX_ER
+    number: '22'
+    type: bidirectional
+  - name: TX_D0
+    number: '23'
+    type: input
+  - name: TX_D1
+    number: '24'
+    type: input
+  - name: GND
+    number: '25'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: wqfn 24
+  - title: Length × width
+    value: 3.0 × 3.0 mm
+  - title: Documented pins
+    value: 25
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+  summary: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24 is an
+    OOMP electronic ic definition. It uses the wqfn 24 package or form factor. Its
+    listed length and width are 3.0 × 3.0 mm. The definition includes 25 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: interface
+  - level: 4
+    value: ethernet_phy_10_100
+  - level: 5
+    value: wqfn_24
+  - level: 14
+    value: texas_instruments
+  - level: 15
+    value: dp83825irmqr
+pins:
+  pin_1:
+    name: TX_EN
+    number: '1'
+    type: input
+  pin_10:
+    name: TD_M
+    number: '10'
+    type: output
+  pin_11:
+    name: TD_P
+    number: '11'
+    type: output
+  pin_12:
+    name: XO
+    number: '12'
+    type: output
+  pin_13:
+    name: XI/50MHzIn
+    number: '13'
+    type: input
+  pin_14:
+    name: RBIAS
+    number: '14'
+    type: passive
+  pin_15:
+    name: MDIO
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: MDC
+    number: '16'
+    type: input
+  pin_17:
+    name: RX_D1
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: RX_D0
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: VDDIO
+    number: '19'
+    type: power_in
+  pin_2:
+    name: 50MHzOut/LED2
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: CRS_DV
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: RX_ER
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: TX_D0
+    number: '23'
+    type: input
+  pin_24:
+    name: TX_D1
+    number: '24'
+    type: input
+  pin_25:
+    name: GND
+    number: '25'
+    type: power_in
+  pin_3:
+    name: INTR/~{PWRDN}
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: LED0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: ~{RST}
+    number: '5'
+    type: input
+  pin_6:
+    name: VDDA3V3
+    number: '6'
+    type: power_in
+  pin_7:
+    name: RD_M
+    number: '7'
+    type: input
+  pin_8:
+    name: RD_P
+    number: '8'
+    type: input
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C783599.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_14_capital: Texas Instruments
+taxonomy_14_first_letter: t
+taxonomy_14_first_letter_upper: T
+taxonomy_14_length_1: t
+taxonomy_14_length_2: te
+taxonomy_14_length_3: tex
+taxonomy_14_length_4: texa
+taxonomy_14_length_5: texas
+taxonomy_14_upper: TEXAS_INSTRUMENTS
+taxonomy_14_upper_length_1: T
+taxonomy_14_upper_length_2: TE
+taxonomy_14_upper_length_3: TEX
+taxonomy_14_upper_length_4: TEXA
+taxonomy_14_upper_length_5: TEXAS
+taxonomy_15: dp83825irmqr
+taxonomy_15_capital: Dp83825Irmqr
+taxonomy_15_first_letter: d
+taxonomy_15_first_letter_upper: D
+taxonomy_15_length_1: d
+taxonomy_15_length_2: dp
+taxonomy_15_length_3: dp8
+taxonomy_15_length_4: dp83
+taxonomy_15_length_5: dp838
+taxonomy_15_upper: DP83825IRMQR
+taxonomy_15_upper_length_1: D
+taxonomy_15_upper_length_2: DP
+taxonomy_15_upper_length_3: DP8
+taxonomy_15_upper_length_4: DP83
+taxonomy_15_upper_length_5: DP838
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: ethernet_phy_10_100
+taxonomy_4_capital: Ethernet Phy 10 100
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: et
+taxonomy_4_length_3: eth
+taxonomy_4_length_4: ethe
+taxonomy_4_length_5: ether
+taxonomy_4_upper: ETHERNET_PHY_10_100
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: ET
+taxonomy_4_upper_length_3: ETH
+taxonomy_4_upper_length_4: ETHE
+taxonomy_4_upper_length_5: ETHER
+taxonomy_5: wqfn_24
+taxonomy_5_capital: Wqfn 24
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: wq
+taxonomy_5_length_3: wqf
+taxonomy_5_length_4: wqfn
+taxonomy_5_length_5: wqfn_
+taxonomy_5_upper: WQFN_24
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WQ
+taxonomy_5_upper_length_3: WQF
+taxonomy_5_upper_length_4: WQFN
+taxonomy_5_upper_length_5: WQFN_
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr/working.yaml

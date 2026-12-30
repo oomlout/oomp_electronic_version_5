@@ -52,6 +52,21 @@ dimensions_mm:
   length: 1.6
   width: 1.25
 directory: parts/electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_bzt52c4v7
+display_render:
+  description: KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall; the cathode band
+    is on the pin-1 side. Its height exceeds the local drawing maximum by about 0.01
+    mm; source dimensions use a different envelope. Fine details are illustrative;
+    not manufacturing CAD or a footprint. JSCJ family table specifies W7 and a cathode
+    bar; the optional green-moulding dot is omitted. Typeface, placement and finish
+    are illustrative. The family PDF is stored with BZT52C10; exact orderable and
+    production marking variation are not independently confirmed.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: W7
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2116
@@ -156,15 +171,24 @@ name_upper: ELECTRONIC DIODE ZENER SOD 123 JIANGSU CHANGJING ELECTRONICS TECHNOL
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: file_copy
     delete_before_copy: true
@@ -174,7 +198,7 @@ oomlout_ai_roboclick_2:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -264,7 +288,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -278,7 +302,7 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -300,6 +324,22 @@ oomlout_ai_roboclick_5:
         length: 1.6
         width: 1.25
       directory: parts\electronic_diode_zener_sod_123_jiangsu_changjing_electronics_technology_co_ltd_bzt52c4v7
+      display_render:
+        description: KiCad SOD-123 model is 3.8 x 1.6 x 1.26 mm overall; the cathode
+          band is on the pin-1 side. Its height exceeds the local drawing maximum
+          by about 0.01 mm; source dimensions use a different envelope. Fine details
+          are illustrative; not manufacturing CAD or a footprint. JSCJ family table
+          specifies W7 and a cathode bar; the optional green-moulding dot is omitted.
+          Typeface, placement and finish are illustrative. The family PDF is stored
+          with BZT52C10; exact orderable and production marking variation are not
+          independently confirmed.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: W7
+        model_credit: 2025 KiCAD
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_SMD.3dshapes/D_SOD-123.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2116
@@ -381,15 +421,24 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: file_copy
           delete_before_copy: true
@@ -399,7 +448,7 @@ oomlout_ai_roboclick_5:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -490,7 +539,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -835,7 +884,7 @@ oomlout_ai_roboclick_5:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -861,7 +910,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

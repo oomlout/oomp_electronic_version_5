@@ -85,7 +85,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -205,6 +205,7 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_diode_schottky_sod_323_infineon_bat20j
       distributors: []
       kicad:
+        allow_project_fallback: false
         hand_solder: Diode_SMD:D_SOD-323
         machine_solder: Diode_SMD:D_SOD-323
         symbol: ''
@@ -225,7 +226,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

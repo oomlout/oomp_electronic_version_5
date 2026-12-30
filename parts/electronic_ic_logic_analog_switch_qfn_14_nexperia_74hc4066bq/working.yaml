@@ -50,6 +50,19 @@ dimensions_mm:
   length: 3.0
   width: 2.5
 directory: parts/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
+display_render:
+  description: Illustrative procedural SOT762-1 model uses a 2.5 x 3.0 x 0.85 mm body
+    and 14 contacts at 0.5 mm pitch. Contacts extend 0.012 mm beyond each body edge
+    for visibility; contact shape, exposed pad and pin-one indicator are approximate.
+    Not a verified mechanical model or footprint. Nexperia 74HC4066BQ,115 fixed code
+    C4066. Typeface, placement and orientation are illustrative.
+  image: data/display_render/render.png
+  license: Project source; procedural display geometry
+  marking: C4066
+  model_credit: Procedural model generated in this repository
+  model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_nexperia_sot762_1.py
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 electrical:
   recommended_supply: 2.0–10.0 V
@@ -68,7 +81,7 @@ kicad_symbol_metadata:
   Description: Nexperia 74HC4066BQ quad analog switch, exposed land floats or connects
     to VCC
 kicad_symbol_variant: nexperia_74hc4066bq_optional_exposed_land
-lcsc_search: logic analog switch qfn 14 nexperia 74hc4066bq ic
+lcsc_search: 74HC4066BQ
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
@@ -90,12 +103,21 @@ name: Electronic Ic Logic Analog Switch Qfn 14 Nexperia 74Hc4066Bq
 name_no_class: Electronic Ic Logic Analog Switch Qfn 14 Nexperia 74Hc4066Bq
 name_no_size: Electronic Ic Logic Analog Switch Qfn 14 Nexperia 74Hc4066Bq
 name_no_type: Electronic Ic Logic Analog Switch Qfn 14 Nexperia 74Hc4066Bq
-name_proper: IC Logic Analog Switch QFN_14
-name_readable: IC Logic Analog Switch QFN_14
-name_short: IC Logic Analog Switch QFN_14
+name_proper: IC 74HC4066BQ QFN 14
+name_readable: IC 74HC4066BQ QFN 14
+name_short: IC 74HC4066BQ QFN 14
 name_space: electronic ic logic analog switch qfn 14 nexperia 74hc4066bq
 name_upper: ELECTRONIC IC LOGIC ANALOG SWITCH QFN 14 NEXPERIA 74HC4066BQ
 oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
   actions:
   - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
@@ -104,9 +126,9 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -196,7 +218,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -210,7 +232,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -231,6 +253,20 @@ oomlout_ai_roboclick_4:
         length: 3.0
         width: 2.5
       directory: parts\electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
+      display_render:
+        description: Illustrative procedural SOT762-1 model uses a 2.5 x 3.0 x 0.85
+          mm body and 14 contacts at 0.5 mm pitch. Contacts extend 0.012 mm beyond
+          each body edge for visibility; contact shape, exposed pad and pin-one indicator
+          are approximate. Not a verified mechanical model or footprint. Nexperia
+          74HC4066BQ,115 fixed code C4066. Typeface, placement and orientation are
+          illustrative.
+        image: data/display_render/render.png
+        license: Project source; procedural display geometry
+        marking: C4066
+        model_credit: Procedural model generated in this repository
+        model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_nexperia_sot762_1.py
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors: []
       electrical:
         recommended_supply: 2.0–10.0 V
@@ -246,18 +282,27 @@ oomlout_ai_roboclick_4:
         Description: Nexperia 74HC4066BQ quad analog switch, exposed land floats or
           connects to VCC
       kicad_symbol_variant: nexperia_74hc4066bq_optional_exposed_land
-      lcsc_search: logic analog switch qfn 14 nexperia 74hc4066bq ic
+      lcsc_search: 74HC4066BQ
       manufacturer: Nexperia
       manufacturers:
       - manufacturer: Nexperia
         part_number: 74HC4066BQ
       name: electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
-      name_proper: IC Logic Analog Switch QFN_14
-      name_readable: IC Logic Analog Switch QFN_14
-      name_short: IC Logic Analog Switch QFN_14
+      name_proper: IC 74HC4066BQ QFN 14
+      name_readable: IC 74HC4066BQ QFN 14
+      name_short: IC 74HC4066BQ QFN 14
       name_space: electronic ic logic analog switch qfn 14 nexperia 74hc4066bq
       name_upper: ELECTRONIC IC LOGIC ANALOG SWITCH QFN 14 NEXPERIA 74HC4066BQ
       oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
         actions:
         - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
@@ -266,9 +311,9 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -359,7 +404,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -604,9 +649,9 @@ oomlout_ai_roboclick_4:
         - title: Documented pins
           value: 14
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
-        summary: IC Logic Analog Switch QFN_14 is an OOMP electronic ic definition.
-          It uses the qfn 14 package or form factor. Its nominal drawing size is 3.0
-          × 2.5 mm. The definition includes 14 documented pins.
+        summary: IC 74HC4066BQ QFN 14 is an OOMP electronic ic definition. It uses
+          the qfn 14 package or form factor. Its nominal drawing size is 3.0 × 2.5
+          mm. The definition includes 14 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -861,7 +906,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -887,7 +932,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -1132,9 +1177,9 @@ part_page:
   - title: Documented pins
     value: 14
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq
-  summary: IC Logic Analog Switch QFN_14 is an OOMP electronic ic definition. It uses
-    the qfn 14 package or form factor. Its nominal drawing size is 3.0 × 2.5 mm. The
-    definition includes 14 documented pins.
+  summary: IC 74HC4066BQ QFN 14 is an OOMP electronic ic definition. It uses the qfn
+    14 package or form factor. Its nominal drawing size is 3.0 × 2.5 mm. The definition
+    includes 14 documented pins.
   taxonomy:
   - level: 1
     value: electronic

@@ -1,0 +1,554 @@
+bip_39_2_word_array:
+- permit
+- hidden
+bip_39_2_word_no_space: permithidden
+bip_39_2_word_space: permit hidden
+bip_39_2_word_underscore: permit_hidden
+bip_39_3_word_array:
+- permit
+- hidden
+- achieve
+bip_39_3_word_no_space: permithiddenachieve
+bip_39_3_word_space: permit hidden achieve
+bip_39_3_word_underscore: permit_hidden_achieve
+bip_39_4_word_array:
+- permit
+- hidden
+- achieve
+- trip
+bip_39_4_word_no_space: permithiddenachievetrip
+bip_39_4_word_space: permit hidden achieve trip
+bip_39_4_word_underscore: permit_hidden_achieve_trip
+bip_39_full_array:
+- permit
+- hidden
+- achieve
+- trip
+- spread
+- virtual
+- chef
+- elder
+- finger
+- topic
+- fruit
+- chair
+bip_39_full_no_space: permithiddenachievetripspreadvirtualchefelderfingertopicfruitchair
+bip_39_full_space: permit hidden achieve trip spread virtual chef elder finger topic
+  fruit chair
+bip_39_full_underscore: permit_hidden_achieve_trip_spread_virtual_chef_elder_finger_topic_fruit_chair
+category: connector
+category_name: Connector
+dimensions_mm:
+  anchor_length: 2.6
+  anchor_pitch: 5.2
+  anchor_width: 1.85
+  height: 2
+  length: 5.5
+  pitch: 0.5
+  width: 8.5
+directory: parts/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify flex side, tail thickness, anchor overlap, order
+    and axis mapping before procurement.
+  board_evidence: SparkFun Nintendo DS breakout U$1 DS_TOUCH_CONNECTOR. https://core-electronics.com.au/nintendo-ds-touch-screen-connector.html
+    identifies historical LCD-09105. SK Pang DS-CONN confirms 4-way 0.5 mm right-angle
+    ZIF. NintendoDSTouchConnector.pdf at SparkFun and CDN both returned 404. Maker
+    and contact side unresolved.
+  dimensions: Layer 21 rear markers span 8.5. Estimate 5.5 depth and 2 height from
+    latch photo. Signal lands 0.30 × 1.1 at y −2.75 and anchors at ±2.6, y −0.2 in
+    EAGLE.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 985 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 985. Approximate display
+    only.
+  orientation: Top view X1 at right rear, Y1 left rear. Cable enters from positive
+    local Y. Black slider and ivory housing per LCD-09105 photograph.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 985, U$1. See queue/601_1100/research.json.
+electrical:
+  pinout: Y1 N$4 to JP1.1, X2 N$3 to JP1.2, Y2 N$2 to JP1.3, X1 N$1 to JP1.4. P$5
+    and P$6 mechanical, no nets. No contact ratings verified.
+id: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+id_no_class: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+id_no_size: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+id_no_type: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: 0.5mm header 4 pin
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+manufacturers: []
+md5: a32d6c07746d31e8c9d23a56fca17712
+md5_10: a32d6c0774
+md5_10_upper: A32D6C0774
+md5_5: a32d6
+md5_5_upper: A32D6
+md5_6: a32d6c
+md5_6_alpha: 6d7jgi
+md5_6_alpha_legacy: 6d7jg
+md5_6_alpha_upper: 6D7JGI
+md5_6_upper: A32D6C
+name: Electronic Connector Fpc 0 5 Mm Pitch 4 Pin Right Angle Zif Nintendo Ds
+name_no_class: Electronic Connector Fpc 0 5 Mm Pitch 4 Pin Right Angle Zif Nintendo
+  Ds
+name_no_size: Electronic Connector Fpc 0 5 Mm Pitch 4 Pin Right Angle Zif Nintendo
+  Ds
+name_no_type: Electronic Connector Fpc 0 5 Mm Pitch 4 Pin Right Angle Zif Nintendo
+  Ds
+name_proper: Nintendo DS touch screen ZIF connector (board reference)
+name_readable: Nintendo DS touch screen ZIF connector (board reference)
+name_readable_override: Nintendo DS touch screen ZIF connector (board reference)
+name_short: Nintendo DS touch screen ZIF connector (board reference)
+name_space: electronic connector fpc 0 5 mm pitch 4 pin right angle zif nintendo ds
+name_upper: ELECTRONIC CONNECTOR FPC 0 5 MM PITCH 4 PIN RIGHT ANGLE ZIF NINTENDO DS
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: connector
+      category_name: Connector
+      dimensions_mm:
+        anchor_length: 2.6
+        anchor_pitch: 5.2
+        anchor_width: 1.85
+        height: 2
+        length: 5.5
+        pitch: 0.5
+        width: 8.5
+      directory: parts\electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Verify flex side, tail thickness, anchor overlap,
+          order and axis mapping before procurement.
+        board_evidence: SparkFun Nintendo DS breakout U$1 DS_TOUCH_CONNECTOR. https://core-electronics.com.au/nintendo-ds-touch-screen-connector.html
+          identifies historical LCD-09105. SK Pang DS-CONN confirms 4-way 0.5 mm right-angle
+          ZIF. NintendoDSTouchConnector.pdf at SparkFun and CDN both returned 404.
+          Maker and contact side unresolved.
+        dimensions: Layer 21 rear markers span 8.5. Estimate 5.5 depth and 2 height
+          from latch photo. Signal lands 0.30 × 1.1 at y −2.75 and anchors at ±2.6,
+          y −0.2 in EAGLE.
+        land_pattern: Original lands via ranked_intake --batch 601_1100 985 --pads.
+          No production footprint assigned.
+        marking: No verified fixed lettering. Omit production text.
+        model_reference: kicad_agents/ranked_reference_models.py rank 985. Approximate
+          display only.
+        orientation: Top view X1 at right rear, Y1 left rear. Cable enters from positive
+          local Y. Black slider and ivory housing per LCD-09105 photograph.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 985, U$1. See
+          queue/601_1100/research.json.
+      electrical:
+        pinout: Y1 N$4 to JP1.1, X2 N$3 to JP1.2, Y2 N$2 to JP1.3, X1 N$1 to JP1.4.
+          P$5 and P$6 mechanical, no nets. No contact ratings verified.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: 0.5mm header 4 pin
+      manufacturers: []
+      name: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+      name_proper: Nintendo DS touch screen ZIF connector (board reference)
+      name_readable: Nintendo DS touch screen ZIF connector (board reference)
+      name_readable_override: Nintendo DS touch screen ZIF connector (board reference)
+      name_short: Nintendo DS touch screen ZIF connector (board reference)
+      name_space: electronic connector fpc 0 5 mm pitch 4 pin right angle zif nintendo
+        ds
+      name_upper: ELECTRONIC CONNECTOR FPC 0 5 MM PITCH 4 PIN RIGHT ANGLE ZIF NINTENDO
+        DS
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/connector/fpc/0_5_mm_pitch/4_pin/right_angle/zif/README.md
+        oomp_id: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+        pins:
+        - name: X1
+          number: X1
+          type: passive
+        - name: X2
+          number: X2
+          type: passive
+        - name: Y1
+          number: Y1
+          type: passive
+        - name: Y2
+          number: Y2
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+        - title: Type
+          value: Connector
+        - title: Package / style
+          value: fpc
+        - title: Length × width
+          value: 5.5 × 8.5 mm
+        - title: Documented pins
+          value: 4
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+        summary: Nintendo DS touch screen ZIF connector (board reference) is an OOMP
+          electronic connector definition. It uses the fpc package or form factor.
+          Its listed length and width are 5.5 × 8.5 mm. The definition includes 4
+          documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: connector
+        - level: 3
+          value: fpc
+        - level: 4
+          value: 0_5_mm_pitch
+        - level: 5
+          value: 4_pin
+        - level: 6
+          value: right_angle
+        - level: 7
+          value: zif
+        - level: 8
+          value: nintendo_ds
+      pins:
+        pin_X1:
+          name: X1
+          number: X1
+          type: passive
+        pin_X2:
+          name: X2
+          number: X2
+          type: passive
+        pin_Y1:
+          name: Y1
+          number: Y1
+          type: passive
+        pin_Y2:
+          name: Y2
+          number: Y2
+          type: passive
+      procurement_notes: No manufacturer order verified. Verify flex side, tail thickness,
+        anchor overlap, order and axis mapping before procurement.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: connector
+      taxonomy_3: fpc
+      taxonomy_4: 0_5_mm_pitch
+      taxonomy_5: 4_pin
+      taxonomy_6: right_angle
+      taxonomy_7: zif
+      taxonomy_8: nintendo_ds
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/connector/fpc/0_5_mm_pitch/4_pin/right_angle/zif/README.md
+  oomp_id: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+  pins:
+  - name: X1
+    number: X1
+    type: passive
+  - name: X2
+    number: X2
+    type: passive
+  - name: Y1
+    number: Y1
+    type: passive
+  - name: Y2
+    number: Y2
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+  - title: Type
+    value: Connector
+  - title: Package / style
+    value: fpc
+  - title: Length × width
+    value: 5.5 × 8.5 mm
+  - title: Documented pins
+    value: 4
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+  summary: Nintendo DS touch screen ZIF connector (board reference) is an OOMP electronic
+    connector definition. It uses the fpc package or form factor. Its listed length
+    and width are 5.5 × 8.5 mm. The definition includes 4 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: connector
+  - level: 3
+    value: fpc
+  - level: 4
+    value: 0_5_mm_pitch
+  - level: 5
+    value: 4_pin
+  - level: 6
+    value: right_angle
+  - level: 7
+    value: zif
+  - level: 8
+    value: nintendo_ds
+pins:
+  pin_X1:
+    name: X1
+    number: X1
+    type: passive
+  pin_X2:
+    name: X2
+    number: X2
+    type: passive
+  pin_Y1:
+    name: Y1
+    number: Y1
+    type: passive
+  pin_Y2:
+    name: Y2
+    number: Y2
+    type: passive
+procurement_notes: No manufacturer order verified. Verify flex side, tail thickness,
+  anchor overlap, order and axis mapping before procurement.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: connector
+taxonomy_2_capital: Connector
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: co
+taxonomy_2_length_3: con
+taxonomy_2_length_4: conn
+taxonomy_2_length_5: conne
+taxonomy_2_upper: CONNECTOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CO
+taxonomy_2_upper_length_3: CON
+taxonomy_2_upper_length_4: CONN
+taxonomy_2_upper_length_5: CONNE
+taxonomy_3: fpc
+taxonomy_3_capital: Fpc
+taxonomy_3_first_letter: f
+taxonomy_3_first_letter_upper: F
+taxonomy_3_length_1: f
+taxonomy_3_length_2: fp
+taxonomy_3_length_3: fpc
+taxonomy_3_length_4: fpc
+taxonomy_3_length_5: fpc
+taxonomy_3_upper: FPC
+taxonomy_3_upper_length_1: F
+taxonomy_3_upper_length_2: FP
+taxonomy_3_upper_length_3: FPC
+taxonomy_3_upper_length_4: FPC
+taxonomy_3_upper_length_5: FPC
+taxonomy_4: 0_5_mm_pitch
+taxonomy_4_capital: 0 5 mm Pitch
+taxonomy_4_first_letter: '0'
+taxonomy_4_first_letter_upper: '0'
+taxonomy_4_length_1: '0'
+taxonomy_4_length_2: '0_'
+taxonomy_4_length_3: '0_5'
+taxonomy_4_length_4: '0_5_'
+taxonomy_4_length_5: 0_5_m
+taxonomy_4_upper: 0_5_MM_PITCH
+taxonomy_4_upper_length_1: '0'
+taxonomy_4_upper_length_2: '0_'
+taxonomy_4_upper_length_3: '0_5'
+taxonomy_4_upper_length_4: '0_5_'
+taxonomy_4_upper_length_5: 0_5_M
+taxonomy_5: 4_pin
+taxonomy_5_capital: 4 Pin
+taxonomy_5_first_letter: '4'
+taxonomy_5_first_letter_upper: '4'
+taxonomy_5_length_1: '4'
+taxonomy_5_length_2: '4_'
+taxonomy_5_length_3: 4_p
+taxonomy_5_length_4: 4_pi
+taxonomy_5_length_5: 4_pin
+taxonomy_5_upper: 4_PIN
+taxonomy_5_upper_length_1: '4'
+taxonomy_5_upper_length_2: '4_'
+taxonomy_5_upper_length_3: 4_P
+taxonomy_5_upper_length_4: 4_PI
+taxonomy_5_upper_length_5: 4_PIN
+taxonomy_6: right_angle
+taxonomy_6_capital: Right Angle
+taxonomy_6_first_letter: r
+taxonomy_6_first_letter_upper: R
+taxonomy_6_length_1: r
+taxonomy_6_length_2: ri
+taxonomy_6_length_3: rig
+taxonomy_6_length_4: righ
+taxonomy_6_length_5: right
+taxonomy_6_upper: RIGHT_ANGLE
+taxonomy_6_upper_length_1: R
+taxonomy_6_upper_length_2: RI
+taxonomy_6_upper_length_3: RIG
+taxonomy_6_upper_length_4: RIGH
+taxonomy_6_upper_length_5: RIGHT
+taxonomy_7: zif
+taxonomy_7_capital: Zif
+taxonomy_7_first_letter: z
+taxonomy_7_first_letter_upper: Z
+taxonomy_7_length_1: z
+taxonomy_7_length_2: zi
+taxonomy_7_length_3: zif
+taxonomy_7_length_4: zif
+taxonomy_7_length_5: zif
+taxonomy_7_upper: ZIF
+taxonomy_7_upper_length_1: Z
+taxonomy_7_upper_length_2: ZI
+taxonomy_7_upper_length_3: ZIF
+taxonomy_7_upper_length_4: ZIF
+taxonomy_7_upper_length_5: ZIF
+taxonomy_8: nintendo_ds
+taxonomy_8_capital: Nintendo Ds
+taxonomy_8_first_letter: n
+taxonomy_8_first_letter_upper: N
+taxonomy_8_length_1: n
+taxonomy_8_length_2: ni
+taxonomy_8_length_3: nin
+taxonomy_8_length_4: nint
+taxonomy_8_length_5: ninte
+taxonomy_8_upper: NINTENDO_DS
+taxonomy_8_upper_length_1: N
+taxonomy_8_upper_length_2: NI
+taxonomy_8_upper_length_3: NIN
+taxonomy_8_upper_length_4: NINT
+taxonomy_8_upper_length_5: NINTE
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_4_pin_right_angle_zif_nintendo_ds/working.yaml

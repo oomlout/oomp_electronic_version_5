@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_battery_holder_aaa_through_hole_2_cell_series_memory_protection_devices_bh2aaapc](electronic_battery_holder_aaa_through_hole_2_cell_series_memory_protection_devices_bh2aaapc.kicad_mod)
+
+Source: `OOMP_Custom:electronic_battery_holder_aaa_through_hole_2_cell_series_memory_protection_devices_bh2aaapc`. [License](../LICENSE.md).

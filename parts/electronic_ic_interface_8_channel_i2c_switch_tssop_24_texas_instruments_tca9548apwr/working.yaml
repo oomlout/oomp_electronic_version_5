@@ -1,0 +1,886 @@
+bip_39_2_word_array:
+- office
+- pitch
+bip_39_2_word_no_space: officepitch
+bip_39_2_word_space: office pitch
+bip_39_2_word_underscore: office_pitch
+bip_39_3_word_array:
+- office
+- pitch
+- write
+bip_39_3_word_no_space: officepitchwrite
+bip_39_3_word_space: office pitch write
+bip_39_3_word_underscore: office_pitch_write
+bip_39_4_word_array:
+- office
+- pitch
+- write
+- enemy
+bip_39_4_word_no_space: officepitchwriteenemy
+bip_39_4_word_space: office pitch write enemy
+bip_39_4_word_underscore: office_pitch_write_enemy
+bip_39_full_array:
+- office
+- pitch
+- write
+- enemy
+- march
+- ring
+- option
+- loyal
+- nominee
+- busy
+- song
+- maze
+bip_39_full_no_space: officepitchwriteenemymarchringoptionloyalnomineebusysongmaze
+bip_39_full_space: office pitch write enemy march ring option loyal nominee busy song
+  maze
+bip_39_full_underscore: office_pitch_write_enemy_march_ring_option_loyal_nominee_busy_song_maze
+category: ic
+category_name: IC
+datasheet_note: TI SCPS207H pp. 1, 3, 28, 36–38. SparkFun BOB-16784 v1.1 specifies
+  TCA9548A despite legacy EAGLE PCA9548A and TSSOP28 names. C130026 reel candidate.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/aef9a1a9388d3f8e3356035cea2036c7.pdf?productCode=C130026
+dimensions_mm:
+  height: 0.97
+  lead_pitch: 0.65
+  length: 7.8
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+directory: parts/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+distributors:
+- key: jlcpcb
+  part_number: C130026
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C130026
+drawing_handoff:
+  assembly: Verify actual fitted IC and carrier before substitution. Check total pull-ups
+    and bus capacitance for simultaneous channels. Address straps default to 0x70.
+  board_evidence: SparkFun Qwiic Mux U2 IC-13948. Board v11 and J2/J3 sharing 22/23
+    identify pass-through BOB-16784, whose product page specifies TCA9548A. EAGLE
+    PCA9548A and TSSOP28 labels conflict with revision and 24 physical pads. 24 on
+    3.3 V, R22 pulls 3 high, R19–21 address low.
+  dimensions: 7.8 × 4.4 ±0.1 body, span 6.4 ±0.2. Height 1.2 max, pitch 0.65.
+  land_pattern: TI 1.50 × 0.45 at ±2.90, KiCad 1.475 × 0.40 at ±2.8625 and SparkFun
+    1.00 × 0.30 at ±3.00. EAGLE pin 1 offset 0.005 mm along Y. Check toe and paste.
+  marking: PW548A per p. 28 and C130026. Rotate clockwise from pin one lower left.
+    Omit logo and two variable lines.
+  model_reference: KiCad TSSOP-24 nominal at 0.97 mm. Index and typeface approximate.
+  orientation: Top fig. 4-1. 1 A0 upper left, 24 VCC upper right. 12 GND. Table 4-1
+    specifies bidirectional SCL and SC0–7, unlike KiCad TCA9548APWR ERC directions.
+    Use custom symbol.
+  package_reference: PW0024A 24-pin TSSOP. PWR reel 2000. Avoid RGE pin map.
+electrical:
+  address: 0x70 through 0x77, seven-bit
+  clock: Up to 400 kHz
+  operating_temperature: −40 to +85 °C
+  power_up: All channels off
+  supply_voltage: 1.65 to 5.5 V
+id: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+id_no_class: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+id_no_size: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+id_no_type: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+lcsc_search: TCA9548APWR
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TCA9548APWR
+md5: 9994b3fa24f87d7426ec2495e3e73cc4
+md5_10: 9994b3fa24
+md5_10_upper: 9994B3FA24
+md5_5: 9994b
+md5_5_upper: 9994B
+md5_6: 9994b3
+md5_6_alpha: 5zq9f
+md5_6_alpha_legacy: 5zq9f
+md5_6_alpha_upper: 5ZQ9F
+md5_6_upper: 9994B3
+name: Electronic Ic Interface 8 Channel I2C Switch Tssop 24 Texas Instruments Tca9548Apwr
+name_no_class: Electronic Ic Interface 8 Channel I2C Switch Tssop 24 Texas Instruments
+  Tca9548Apwr
+name_no_size: Electronic Ic Interface 8 Channel I2C Switch Tssop 24 Texas Instruments
+  Tca9548Apwr
+name_no_type: Electronic Ic Interface 8 Channel I2C Switch Tssop 24 Texas Instruments
+  Tca9548Apwr
+name_proper: Texas Instruments TCA9548APWR eight-channel I²C switch with reset, TSSOP-24
+name_readable: Texas Instruments TCA9548APWR eight-channel I²C switch with reset,
+  TSSOP-24
+name_readable_override: Texas Instruments TCA9548APWR eight-channel I²C switch with
+  reset, TSSOP-24
+name_short: Texas Instruments TCA9548APWR eight-channel I²C switch with reset, TSSOP-24
+name_space: electronic ic interface 8 channel i2c switch tssop 24 texas instruments
+  tca9548apwr
+name_upper: ELECTRONIC IC INTERFACE 8 CHANNEL I2C SWITCH TSSOP 24 TEXAS INSTRUMENTS
+  TCA9548APWR
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: TI SCPS207H pp. 1, 3, 28, 36–38. SparkFun BOB-16784 v1.1 specifies
+        TCA9548A despite legacy EAGLE PCA9548A and TSSOP28 names. C130026 reel candidate.
+      datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/aef9a1a9388d3f8e3356035cea2036c7.pdf?productCode=C130026
+      dimensions_mm:
+        height: 0.97
+        lead_pitch: 0.65
+        length: 7.8
+        maximum_height: 1.2
+        overall_width_across_leads: 6.4
+        width: 4.4
+      directory: parts\electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+      distributors:
+      - key: jlcpcb
+        part_number: C130026
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C130026
+      drawing_handoff:
+        assembly: Verify actual fitted IC and carrier before substitution. Check total
+          pull-ups and bus capacitance for simultaneous channels. Address straps default
+          to 0x70.
+        board_evidence: SparkFun Qwiic Mux U2 IC-13948. Board v11 and J2/J3 sharing
+          22/23 identify pass-through BOB-16784, whose product page specifies TCA9548A.
+          EAGLE PCA9548A and TSSOP28 labels conflict with revision and 24 physical
+          pads. 24 on 3.3 V, R22 pulls 3 high, R19–21 address low.
+        dimensions: 7.8 × 4.4 ±0.1 body, span 6.4 ±0.2. Height 1.2 max, pitch 0.65.
+        land_pattern: TI 1.50 × 0.45 at ±2.90, KiCad 1.475 × 0.40 at ±2.8625 and SparkFun
+          1.00 × 0.30 at ±3.00. EAGLE pin 1 offset 0.005 mm along Y. Check toe and
+          paste.
+        marking: PW548A per p. 28 and C130026. Rotate clockwise from pin one lower
+          left. Omit logo and two variable lines.
+        model_reference: KiCad TSSOP-24 nominal at 0.97 mm. Index and typeface approximate.
+        orientation: Top fig. 4-1. 1 A0 upper left, 24 VCC upper right. 12 GND. Table
+          4-1 specifies bidirectional SCL and SC0–7, unlike KiCad TCA9548APWR ERC
+          directions. Use custom symbol.
+        package_reference: PW0024A 24-pin TSSOP. PWR reel 2000. Avoid RGE pin map.
+      electrical:
+        address: 0x70 through 0x77, seven-bit
+        clock: Up to 400 kHz
+        operating_temperature: −40 to +85 °C
+        power_up: All channels off
+        supply_voltage: 1.65 to 5.5 V
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+        symbol: OOMP_Custom:electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+      lcsc_search: TCA9548APWR
+      manufacturer: Texas Instruments
+      manufacturers:
+      - manufacturer: Texas Instruments
+        part_number: TCA9548APWR
+      name: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+      name_proper: Texas Instruments TCA9548APWR eight-channel I²C switch with reset,
+        TSSOP-24
+      name_readable: Texas Instruments TCA9548APWR eight-channel I²C switch with reset,
+        TSSOP-24
+      name_readable_override: Texas Instruments TCA9548APWR eight-channel I²C switch
+        with reset, TSSOP-24
+      name_short: Texas Instruments TCA9548APWR eight-channel I²C switch with reset,
+        TSSOP-24
+      name_space: electronic ic interface 8 channel i2c switch tssop 24 texas instruments
+        tca9548apwr
+      name_upper: ELECTRONIC IC INTERFACE 8 CHANNEL I2C SWITCH TSSOP 24 TEXAS INSTRUMENTS
+        TCA9548APWR
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C130026
+      part_number_manufacturer: TCA9548APWR
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: TCA9548APWR
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C130026
+          value: C130026
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/interface/8_channel_i2c_switch/tssop_24/texas_instruments/README.md
+        oomp_id: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+        pins:
+        - name: A0
+          number: '1'
+          type: input
+        - name: A1
+          number: '2'
+          type: input
+        - name: ~{RESET}
+          number: '3'
+          type: input
+        - name: SD0
+          number: '4'
+          type: bidirectional
+        - name: SC0
+          number: '5'
+          type: bidirectional
+        - name: SD1
+          number: '6'
+          type: bidirectional
+        - name: SC1
+          number: '7'
+          type: bidirectional
+        - name: SD2
+          number: '8'
+          type: bidirectional
+        - name: SC2
+          number: '9'
+          type: bidirectional
+        - name: SD3
+          number: '10'
+          type: bidirectional
+        - name: SC3
+          number: '11'
+          type: bidirectional
+        - name: GND
+          number: '12'
+          type: power_in
+        - name: SD4
+          number: '13'
+          type: bidirectional
+        - name: SC4
+          number: '14'
+          type: bidirectional
+        - name: SD5
+          number: '15'
+          type: bidirectional
+        - name: SC5
+          number: '16'
+          type: bidirectional
+        - name: SD6
+          number: '17'
+          type: bidirectional
+        - name: SC6
+          number: '18'
+          type: bidirectional
+        - name: SD7
+          number: '19'
+          type: bidirectional
+        - name: SC7
+          number: '20'
+          type: bidirectional
+        - name: A2
+          number: '21'
+          type: input
+        - name: SCL
+          number: '22'
+          type: bidirectional
+        - name: SDA
+          number: '23'
+          type: bidirectional
+        - name: VCC
+          number: '24'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: tssop 24
+        - title: Length × width
+          value: 7.8 × 4.4 mm
+        - title: Documented pins
+          value: 24
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+        summary: Texas Instruments TCA9548APWR eight-channel I²C switch with reset,
+          TSSOP-24 is an OOMP electronic ic definition. It uses the tssop 24 package
+          or form factor. Its listed length and width are 7.8 × 4.4 mm. The definition
+          includes 24 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: interface
+        - level: 4
+          value: 8_channel_i2c_switch
+        - level: 5
+          value: tssop_24
+        - level: 14
+          value: texas_instruments
+        - level: 15
+          value: tca9548apwr
+      pins:
+        pin_1:
+          name: A0
+          number: '1'
+          type: input
+        pin_10:
+          name: SD3
+          number: '10'
+          type: bidirectional
+        pin_11:
+          name: SC3
+          number: '11'
+          type: bidirectional
+        pin_12:
+          name: GND
+          number: '12'
+          type: power_in
+        pin_13:
+          name: SD4
+          number: '13'
+          type: bidirectional
+        pin_14:
+          name: SC4
+          number: '14'
+          type: bidirectional
+        pin_15:
+          name: SD5
+          number: '15'
+          type: bidirectional
+        pin_16:
+          name: SC5
+          number: '16'
+          type: bidirectional
+        pin_17:
+          name: SD6
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: SC6
+          number: '18'
+          type: bidirectional
+        pin_19:
+          name: SD7
+          number: '19'
+          type: bidirectional
+        pin_2:
+          name: A1
+          number: '2'
+          type: input
+        pin_20:
+          name: SC7
+          number: '20'
+          type: bidirectional
+        pin_21:
+          name: A2
+          number: '21'
+          type: input
+        pin_22:
+          name: SCL
+          number: '22'
+          type: bidirectional
+        pin_23:
+          name: SDA
+          number: '23'
+          type: bidirectional
+        pin_24:
+          name: VCC
+          number: '24'
+          type: power_in
+        pin_3:
+          name: ~{RESET}
+          number: '3'
+          type: input
+        pin_4:
+          name: SD0
+          number: '4'
+          type: bidirectional
+        pin_5:
+          name: SC0
+          number: '5'
+          type: bidirectional
+        pin_6:
+          name: SD1
+          number: '6'
+          type: bidirectional
+        pin_7:
+          name: SC1
+          number: '7'
+          type: bidirectional
+        pin_8:
+          name: SD2
+          number: '8'
+          type: bidirectional
+        pin_9:
+          name: SC2
+          number: '9'
+          type: bidirectional
+      product_url: https://www.lcsc.com/product-detail/C130026.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: texas_instruments
+      taxonomy_15: tca9548apwr
+      taxonomy_2: ic
+      taxonomy_3: interface
+      taxonomy_4: 8_channel_i2c_switch
+      taxonomy_5: tssop_24
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+part_number_jlcpcb: C130026
+part_number_manufacturer: TCA9548APWR
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: TCA9548APWR
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C130026
+    value: C130026
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/interface/8_channel_i2c_switch/tssop_24/texas_instruments/README.md
+  oomp_id: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+  pins:
+  - name: A0
+    number: '1'
+    type: input
+  - name: A1
+    number: '2'
+    type: input
+  - name: ~{RESET}
+    number: '3'
+    type: input
+  - name: SD0
+    number: '4'
+    type: bidirectional
+  - name: SC0
+    number: '5'
+    type: bidirectional
+  - name: SD1
+    number: '6'
+    type: bidirectional
+  - name: SC1
+    number: '7'
+    type: bidirectional
+  - name: SD2
+    number: '8'
+    type: bidirectional
+  - name: SC2
+    number: '9'
+    type: bidirectional
+  - name: SD3
+    number: '10'
+    type: bidirectional
+  - name: SC3
+    number: '11'
+    type: bidirectional
+  - name: GND
+    number: '12'
+    type: power_in
+  - name: SD4
+    number: '13'
+    type: bidirectional
+  - name: SC4
+    number: '14'
+    type: bidirectional
+  - name: SD5
+    number: '15'
+    type: bidirectional
+  - name: SC5
+    number: '16'
+    type: bidirectional
+  - name: SD6
+    number: '17'
+    type: bidirectional
+  - name: SC6
+    number: '18'
+    type: bidirectional
+  - name: SD7
+    number: '19'
+    type: bidirectional
+  - name: SC7
+    number: '20'
+    type: bidirectional
+  - name: A2
+    number: '21'
+    type: input
+  - name: SCL
+    number: '22'
+    type: bidirectional
+  - name: SDA
+    number: '23'
+    type: bidirectional
+  - name: VCC
+    number: '24'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: tssop 24
+  - title: Length × width
+    value: 7.8 × 4.4 mm
+  - title: Documented pins
+    value: 24
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+  summary: Texas Instruments TCA9548APWR eight-channel I²C switch with reset, TSSOP-24
+    is an OOMP electronic ic definition. It uses the tssop 24 package or form factor.
+    Its listed length and width are 7.8 × 4.4 mm. The definition includes 24 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: interface
+  - level: 4
+    value: 8_channel_i2c_switch
+  - level: 5
+    value: tssop_24
+  - level: 14
+    value: texas_instruments
+  - level: 15
+    value: tca9548apwr
+pins:
+  pin_1:
+    name: A0
+    number: '1'
+    type: input
+  pin_10:
+    name: SD3
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: SC3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: SD4
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: SC4
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: SD5
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: SC5
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: SD6
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: SC6
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: SD7
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: A1
+    number: '2'
+    type: input
+  pin_20:
+    name: SC7
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: A2
+    number: '21'
+    type: input
+  pin_22:
+    name: SCL
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: SDA
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: VCC
+    number: '24'
+    type: power_in
+  pin_3:
+    name: ~{RESET}
+    number: '3'
+    type: input
+  pin_4:
+    name: SD0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SC0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SD1
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SC1
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SD2
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: SC2
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C130026.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_14_capital: Texas Instruments
+taxonomy_14_first_letter: t
+taxonomy_14_first_letter_upper: T
+taxonomy_14_length_1: t
+taxonomy_14_length_2: te
+taxonomy_14_length_3: tex
+taxonomy_14_length_4: texa
+taxonomy_14_length_5: texas
+taxonomy_14_upper: TEXAS_INSTRUMENTS
+taxonomy_14_upper_length_1: T
+taxonomy_14_upper_length_2: TE
+taxonomy_14_upper_length_3: TEX
+taxonomy_14_upper_length_4: TEXA
+taxonomy_14_upper_length_5: TEXAS
+taxonomy_15: tca9548apwr
+taxonomy_15_capital: Tca9548Apwr
+taxonomy_15_first_letter: t
+taxonomy_15_first_letter_upper: T
+taxonomy_15_length_1: t
+taxonomy_15_length_2: tc
+taxonomy_15_length_3: tca
+taxonomy_15_length_4: tca9
+taxonomy_15_length_5: tca95
+taxonomy_15_upper: TCA9548APWR
+taxonomy_15_upper_length_1: T
+taxonomy_15_upper_length_2: TC
+taxonomy_15_upper_length_3: TCA
+taxonomy_15_upper_length_4: TCA9
+taxonomy_15_upper_length_5: TCA95
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: 8_channel_i2c_switch
+taxonomy_4_capital: 8 Channel I2C Switch
+taxonomy_4_first_letter: '8'
+taxonomy_4_first_letter_upper: '8'
+taxonomy_4_length_1: '8'
+taxonomy_4_length_2: '8_'
+taxonomy_4_length_3: 8_c
+taxonomy_4_length_4: 8_ch
+taxonomy_4_length_5: 8_cha
+taxonomy_4_upper: 8_CHANNEL_I2C_SWITCH
+taxonomy_4_upper_length_1: '8'
+taxonomy_4_upper_length_2: '8_'
+taxonomy_4_upper_length_3: 8_C
+taxonomy_4_upper_length_4: 8_CH
+taxonomy_4_upper_length_5: 8_CHA
+taxonomy_5: tssop_24
+taxonomy_5_capital: Tssop 24
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: ts
+taxonomy_5_length_3: tss
+taxonomy_5_length_4: tsso
+taxonomy_5_length_5: tssop
+taxonomy_5_upper: TSSOP_24
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TS
+taxonomy_5_upper_length_3: TSS
+taxonomy_5_upper_length_4: TSSO
+taxonomy_5_upper_length_5: TSSOP
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr/working.yaml

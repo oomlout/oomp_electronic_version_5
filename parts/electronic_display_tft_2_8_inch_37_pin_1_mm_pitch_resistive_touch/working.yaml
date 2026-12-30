@@ -1,0 +1,456 @@
+bip_39_2_word_array:
+- menu
+- budget
+bip_39_2_word_no_space: menubudget
+bip_39_2_word_space: menu budget
+bip_39_2_word_underscore: menu_budget
+bip_39_3_word_array:
+- menu
+- budget
+- spoil
+bip_39_3_word_no_space: menubudgetspoil
+bip_39_3_word_space: menu budget spoil
+bip_39_3_word_underscore: menu_budget_spoil
+bip_39_4_word_array:
+- menu
+- budget
+- spoil
+- butter
+bip_39_4_word_no_space: menubudgetspoilbutter
+bip_39_4_word_space: menu budget spoil butter
+bip_39_4_word_underscore: menu_budget_spoil_butter
+bip_39_full_array:
+- menu
+- budget
+- spoil
+- butter
+- second
+- prison
+- truth
+- weekend
+- manual
+- connect
+- transfer
+- come
+bip_39_full_no_space: menubudgetspoilbuttersecondprisontruthweekendmanualconnecttransfercome
+bip_39_full_space: menu budget spoil butter second prison truth weekend manual connect
+  transfer come
+bip_39_full_underscore: menu_budget_spoil_butter_second_prison_truth_weekend_manual_connect_transfer_come
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 1
+  contact_span: 36
+  estimated_length: 69
+  estimated_thickness: 3.2
+  estimated_width: 50
+directory: parts/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm controller version, tail and connector. Exclude
+    50-way MI0283QT-11.
+  board_evidence: Original Adafruit 2.8 TFT Breakout CN1 and Shield CN2 use a 37-way
+    1.00 mm interface. Pins 12–15 X+/Y+/X−/Y−, 16 common anode, 17–20 four cathodes,
+    23–30 eight data lines. Saved Adafruit 335 listing identifies a breakout with
+    ILI9325 or ILI9328 controller, no panel order or flex drawing. Verify original
+    37-way panel, contact side and tail dimensions. Exclude 50-pin 0.50 mm MI0283QT-11
+    at rank 700. Do not assign socket lands to glass.
+  dimensions: Contact span from board. Envelope estimated around a 2.8 inch 4:3 panel.
+    Socket mounting holes belong to the board.
+  land_pattern: See ranked_intake --batch 601_1100 713 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 713. Approximate illustration
+    only.
+  orientation: Board 12 to 15 touch, 16 common anode, 17 to 20 LED cathodes. Verify
+    flex face.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 713, CN1, CN2. See
+    queue/601_1100/research.json and queue/board_references.md.
+id: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+id_no_class: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+id_no_size: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+id_no_type: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tft 2 8 inch 37 pin 1 mm pitch resistive touch display
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+manufacturers: []
+md5: 8b23b3490fac27563a77c88765e79c97
+md5_10: 8b23b3490f
+md5_10_upper: 8B23B3490F
+md5_5: 8b23b
+md5_5_upper: 8B23B
+md5_6: 8b23b3
+md5_6_alpha: 5ffznv
+md5_6_alpha_legacy: 5ffzn
+md5_6_alpha_upper: 5FFZNV
+md5_6_upper: 8B23B3
+name: Electronic Display Tft 2 8 Inch 37 Pin 1 Mm Pitch Resistive Touch
+name_no_class: Electronic Display Tft 2 8 Inch 37 Pin 1 Mm Pitch Resistive Touch
+name_no_size: Electronic Display Tft 2 8 Inch 37 Pin 1 Mm Pitch Resistive Touch
+name_no_type: Electronic Display Tft 2 8 Inch 37 Pin 1 Mm Pitch Resistive Touch
+name_proper: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_readable: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_readable_override: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_short: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+name_space: electronic display tft 2 8 inch 37 pin 1 mm pitch resistive touch
+name_upper: ELECTRONIC DISPLAY TFT 2 8 INCH 37 PIN 1 MM PITCH RESISTIVE TOUCH
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: display
+      category_name: Display
+      dimensions_mm:
+        contact_pitch: 1
+        contact_span: 36
+        estimated_length: 69
+        estimated_thickness: 3.2
+        estimated_width: 50
+      directory: parts\electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Confirm controller version, tail and connector. Exclude
+          50-way MI0283QT-11.
+        board_evidence: Original Adafruit 2.8 TFT Breakout CN1 and Shield CN2 use
+          a 37-way 1.00 mm interface. Pins 12–15 X+/Y+/X−/Y−, 16 common anode, 17–20
+          four cathodes, 23–30 eight data lines. Saved Adafruit 335 listing identifies
+          a breakout with ILI9325 or ILI9328 controller, no panel order or flex drawing.
+          Verify original 37-way panel, contact side and tail dimensions. Exclude
+          50-pin 0.50 mm MI0283QT-11 at rank 700. Do not assign socket lands to glass.
+        dimensions: Contact span from board. Envelope estimated around a 2.8 inch
+          4:3 panel. Socket mounting holes belong to the board.
+        land_pattern: See ranked_intake --batch 601_1100 713 --pads for original board
+          lands. No production footprint assigned.
+        marking: Omit production text. No verified package artwork.
+        model_reference: kicad_agents/ranked_reference_models.py rank 713. Approximate
+          illustration only.
+        orientation: Board 12 to 15 touch, 16 common anode, 17 to 20 LED cathodes.
+          Verify flex face.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 713, CN1, CN2.
+          See queue/601_1100/research.json and queue/board_references.md.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: tft 2 8 inch 37 pin 1 mm pitch resistive touch display
+      manufacturers: []
+      name: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+      name_proper: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+      name_readable: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+      name_readable_override: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+      name_short: 2.8 inch resistive touch TFT, 37-way flex (board reference)
+      name_space: electronic display tft 2 8 inch 37 pin 1 mm pitch resistive touch
+      name_upper: ELECTRONIC DISPLAY TFT 2 8 INCH 37 PIN 1 MM PITCH RESISTIVE TOUCH
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/display/tft/2_8_inch/37_pin/1_mm_pitch/README.md
+        oomp_id: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+        - title: Type
+          value: Display
+        - title: Package / style
+          value: tft
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+        summary: 2.8 inch resistive touch TFT, 37-way flex (board reference) is an
+          OOMP electronic display definition. It uses the tft package or form factor.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: display
+        - level: 3
+          value: tft
+        - level: 4
+          value: 2_8_inch
+        - level: 5
+          value: 37_pin
+        - level: 6
+          value: 1_mm_pitch
+        - level: 7
+          value: resistive_touch
+      procurement_notes: Generic interface for layout review only. No manufacturer
+        order verified. Confirm controller version, tail and connector. Exclude 50-way
+        MI0283QT-11.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: display
+      taxonomy_3: tft
+      taxonomy_4: 2_8_inch
+      taxonomy_5: 37_pin
+      taxonomy_6: 1_mm_pitch
+      taxonomy_7: resistive_touch
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/display/tft/2_8_inch/37_pin/1_mm_pitch/README.md
+  oomp_id: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+  - title: Type
+    value: Display
+  - title: Package / style
+    value: tft
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+  summary: 2.8 inch resistive touch TFT, 37-way flex (board reference) is an OOMP
+    electronic display definition. It uses the tft package or form factor.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: display
+  - level: 3
+    value: tft
+  - level: 4
+    value: 2_8_inch
+  - level: 5
+    value: 37_pin
+  - level: 6
+    value: 1_mm_pitch
+  - level: 7
+    value: resistive_touch
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Confirm controller version, tail and connector. Exclude 50-way MI0283QT-11.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: display
+taxonomy_2_capital: Display
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dis
+taxonomy_2_length_4: disp
+taxonomy_2_length_5: displ
+taxonomy_2_upper: DISPLAY
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIS
+taxonomy_2_upper_length_4: DISP
+taxonomy_2_upper_length_5: DISPL
+taxonomy_3: tft
+taxonomy_3_capital: Tft
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: tf
+taxonomy_3_length_3: tft
+taxonomy_3_length_4: tft
+taxonomy_3_length_5: tft
+taxonomy_3_upper: TFT
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TF
+taxonomy_3_upper_length_3: TFT
+taxonomy_3_upper_length_4: TFT
+taxonomy_3_upper_length_5: TFT
+taxonomy_4: 2_8_inch
+taxonomy_4_capital: 2.8 Inch
+taxonomy_4_first_letter: '2'
+taxonomy_4_first_letter_upper: '2'
+taxonomy_4_length_1: '2'
+taxonomy_4_length_2: '2_'
+taxonomy_4_length_3: '2_8'
+taxonomy_4_length_4: '2_8_'
+taxonomy_4_length_5: 2_8_i
+taxonomy_4_upper: 2_8_INCH
+taxonomy_4_upper_length_1: '2'
+taxonomy_4_upper_length_2: '2_'
+taxonomy_4_upper_length_3: '2_8'
+taxonomy_4_upper_length_4: '2_8_'
+taxonomy_4_upper_length_5: 2_8_I
+taxonomy_5: 37_pin
+taxonomy_5_capital: 37 Pin
+taxonomy_5_first_letter: '3'
+taxonomy_5_first_letter_upper: '3'
+taxonomy_5_length_1: '3'
+taxonomy_5_length_2: '37'
+taxonomy_5_length_3: '37_'
+taxonomy_5_length_4: 37_p
+taxonomy_5_length_5: 37_pi
+taxonomy_5_upper: 37_PIN
+taxonomy_5_upper_length_1: '3'
+taxonomy_5_upper_length_2: '37'
+taxonomy_5_upper_length_3: '37_'
+taxonomy_5_upper_length_4: 37_P
+taxonomy_5_upper_length_5: 37_PI
+taxonomy_6: 1_mm_pitch
+taxonomy_6_capital: 1 mm Pitch
+taxonomy_6_first_letter: '1'
+taxonomy_6_first_letter_upper: '1'
+taxonomy_6_length_1: '1'
+taxonomy_6_length_2: '1_'
+taxonomy_6_length_3: 1_m
+taxonomy_6_length_4: 1_mm
+taxonomy_6_length_5: 1_mm_
+taxonomy_6_upper: 1_MM_PITCH
+taxonomy_6_upper_length_1: '1'
+taxonomy_6_upper_length_2: '1_'
+taxonomy_6_upper_length_3: 1_M
+taxonomy_6_upper_length_4: 1_MM
+taxonomy_6_upper_length_5: 1_MM_
+taxonomy_7: resistive_touch
+taxonomy_7_capital: Resistive Touch
+taxonomy_7_first_letter: r
+taxonomy_7_first_letter_upper: R
+taxonomy_7_length_1: r
+taxonomy_7_length_2: re
+taxonomy_7_length_3: res
+taxonomy_7_length_4: resi
+taxonomy_7_length_5: resis
+taxonomy_7_upper: RESISTIVE_TOUCH
+taxonomy_7_upper_length_1: R
+taxonomy_7_upper_length_2: RE
+taxonomy_7_upper_length_3: RES
+taxonomy_7_upper_length_4: RESI
+taxonomy_7_upper_length_5: RESIS
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_2_8_inch_37_pin_1_mm_pitch_resistive_touch/working.yaml

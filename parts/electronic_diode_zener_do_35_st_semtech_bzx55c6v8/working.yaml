@@ -51,6 +51,20 @@ dimensions_mm:
   length: 3.6
   width: 1.8
 directory: parts/electronic_diode_zener_do_35_st_semtech_bzx55c6v8
+display_render:
+  description: Illustrative 3.6 x 1.8 mm glass body with 27.5 mm straight leads, within
+    drawing limits. Amber finish and internal appearance are illustrative; dimensions
+    are not measured values. Black part number, ST brand and cathode band follow the
+    drawing; typography and placement are illustrative.
+  image: data/display_render/render.png
+  license: Project source; display only
+  marking: 'BZX55C6V8
+
+    ST'
+  model_credit: OOMP drawing-based display illustration
+  model_source: https://www.lcsc.com/product-detail/C2515.html
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2515
@@ -145,15 +159,24 @@ name_upper: ELECTRONIC DIODE ZENER DO 35 ST SEMTECH BZX55C6V8
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -243,7 +266,7 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -257,7 +280,7 @@ oomlout_ai_roboclick_3:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -278,6 +301,20 @@ oomlout_ai_roboclick_4:
         length: 3.6
         width: 1.8
       directory: parts\electronic_diode_zener_do_35_st_semtech_bzx55c6v8
+      display_render:
+        description: Illustrative 3.6 x 1.8 mm glass body with 27.5 mm straight leads,
+          within drawing limits. Amber finish and internal appearance are illustrative;
+          dimensions are not measured values. Black part number, ST brand and cathode
+          band follow the drawing; typography and placement are illustrative.
+        image: data/display_render/render.png
+        license: Project source; display only
+        marking: 'BZX55C6V8
+
+          ST'
+        model_credit: OOMP drawing-based display illustration
+        model_source: https://www.lcsc.com/product-detail/C2515.html
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2515
@@ -353,15 +390,24 @@ oomlout_ai_roboclick_4:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -452,7 +498,7 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -769,7 +815,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -795,7 +841,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

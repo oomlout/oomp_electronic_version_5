@@ -1,6 +1,6 @@
 # Huaneng MLT-8530 passive SMD buzzer
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/buzzer/surface_mount/mu_rata/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`44K1UN`** or the three words **hawk beef produce**.
 
@@ -22,6 +22,7 @@ Find this part by its short code **`44K1UN`** or the three words **hawk beef pro
 | Package / style | surface mount |
 | Nominal size | 8.5 &#x00D7; 8.5 mm |
 | Documented pins | 2 |
+
 
 
 
@@ -147,6 +148,8 @@ Find this part by its short code **`44K1UN`** or the three words **hawk beef pro
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_buzzer_surface_mount_mu_rata_mlt_8530)
 
 
+
+[Browse this category](../../navigation/electronic/buzzer/surface_mount/mu_rata/README.md)
 
 
 ---

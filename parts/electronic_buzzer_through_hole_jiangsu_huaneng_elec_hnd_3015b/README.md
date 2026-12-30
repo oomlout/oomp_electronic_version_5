@@ -1,6 +1,6 @@
 # Buzzer HND-3015B THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/buzzer/through_hole/jiangsu_huaneng_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6R6NWI`** or the three words **pudding advance circle**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6R6NWI`** or the three words **pudding advan
 | Type | Buzzer |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -125,6 +126,8 @@ Find this part by its short code **`6R6NWI`** or the three words **pudding advan
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_buzzer_through_hole_jiangsu_huaneng_elec_hnd_3015b)
 
 
+
+[Browse this category](../../navigation/electronic/buzzer/through_hole/jiangsu_huaneng_elec/README.md)
 
 
 ---

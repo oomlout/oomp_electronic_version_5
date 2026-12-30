@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_antenna_chip_11_8_mm_x_11_5_mm_1_575_ghz_molex_1462160001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "antenna",
+    "package": "molex_1462160001",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "1462160001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_1462160001.py",
+      "sha256": "0a4f9aeb6c910181924398b5a5091e6cfb6a1112983c687411c1df8845c73fbf",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/146/146216/1462160001_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        11.8,
+        11.5,
+        5.95
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_antenna_chip_11_8_mm_x_11_5_mm_1_575_ghz_molex_1462160001/datsheet.pdf",
+        "sha256": "cb452168598afcb5da0973c21953a8ec1a81f46ab95e5505451e6ede7b4275bc",
+        "document": "Molex SD-146216-001 Rev B pp. 1\u20133 and AS-146216-001 Rev D pp. 3, 16, 19, 24\u201325. Manufacturer band data, SparkFun board archive listing and distributor photo in queue/601_1100/evidence/829.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_antenna_chip_11_8_mm_x_11_5_mm_1_575_ghz_molex_1462160001/working.yaml",
+        "rule": "Gold antenna pattern with dark central pickup square, return channel and feed stripe, per SD p. 2 and DigiKey photo. No printed text visible."
+      },
+      "appearance_status": "Gold antenna pattern with dark central pickup square, return channel and feed stripe, per SD p. 2 and DigiKey photo. No printed text visible."
+    },
+    "appearance_status": "Tapered dark LCP enclosure. Display approximation of plated pattern, side wraps and contact profiles. Do not use for RF design.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "517af6f907a11afd45dd9bcdc5e403715533ad9be763d2ef32cca8a454fe8e39",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "35e3c1cbd02b635d826c62119959dbbf97f4e70812fc54a74d6e1572cf268a99",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_1462160001.py",
+    "sha256": "0a4f9aeb6c910181924398b5a5091e6cfb6a1112983c687411c1df8845c73fbf",
+    "actual_bounds_mm": [
+      11.8,
+      11.5,
+      5.949999999999999
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 9
+    },
+    "triangle_count": 204,
+    "source_header": "\"\"\"Molex SD-146216-001. Decorative LDS geometry only, not an RF model.\"\"\"\nPART = \"electronic_antenna_chip_11_8_mm_x_11_5_mm_1_575_ghz_molex_1462160001\"\nPACKAGE = \"molex_1462160001\"\nPAGE = 1\nBOUNDS = [11.8, 11.5, 5.95]\nMATERIALS = {\"coating\": (\"plastic\", [.048, .042, .044], .44),\n             \"termination\": (\"metal\", [.82, .535, .154], .32)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(x, y, z, a, b, c):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(a, b, c, centered=(True, True, False))\n\n    def shell(inset):\n        return (cq.Workplane(\"XY\", origin=(0, 0, .015))\n                .rect(11.8-inset, 11.5-inset).workplane(offset=5.92)\n                .rect(11.51-inset, 11.21-inset).loft(ruled=True))\n\n    body = shell(.03)\n    yield \"coating\", body.union(slab(0, 0, .015, 11.8, 11.5, .015)).val()\n    skin = shell(0).cut(body)\n    for x, y, a, b in ((-3.91, 5., 2.6, 1.), (-3.91, -5., 2.6, 1.),\n                        (3.91, 5., 2.6, .77), (5.18, -3.4, .91, 1.),\n                        (3.55, -5., 1., 1.21)):\n        yield \"termination\", slab(x, y, 0, a, b, .016).val()\n    top = slab(0, 0, 5.935, 11.51, 11.21, .015)\n    for x, y, a, b in ((-.95, -.96, 5.44, 5.44), (4., .32, .84, 10.57),\n                        (.12, 3.70, 8., .84), (-3.46, 3.18, .84, 1.17)):\n        top = top.cut(slab(x, y, 5.92, a, b, .05))\n    yield \"termination\", top.val()\n    for x, y, a, b in ((5.76, -3.40, .53, 1.40), (4.88, -5.66, 1.71, .42),\n                        (3.55, -5.66, 1., .42)):\n        yield \"termination\", skin.intersect(slab(x, y, .03, a, b, 6.)).val()\n",
+    "generator_sha256": "0a4f9aeb6c910181924398b5a5091e6cfb6a1112983c687411c1df8845c73fbf",
+    "adapter_sha256": "1fd9f5a0c78aff90eda0268b931a13cb1406ca9a15ea9f810d0a169be2b6b60c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cb452168598afcb5da0973c21953a8ec1a81f46ab95e5505451e6ede7b4275bc"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 223.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 11.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "06e10a8a34959ab4e5a022ca46fb3d8d5d9620678a629899b20c8b8c24916fbc",
+      "bytes": 205478
+    },
+    "preview.webp": {
+      "sha256": "239dfddf7bcaa665592dec2d8c45518a0776ec1d77089f5a7a575ba72467e905",
+      "bytes": 9358
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82](electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82.kicad_mod)
+
+Source: `OOMP_Custom:electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82`. [License](../LICENSE.md).

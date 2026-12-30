@@ -50,6 +50,21 @@ dimensions_mm:
   length: 5.2
   width: 2.7
 directory: parts/electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_1n4007g
+display_render:
+  description: KiCad DO-41 model has bent leads at 10.16 mm pitch; the manufacturer
+    drawing shows straight leads. Its approximately 0.80 mm lead diameter exceeds
+    the 0.65 mm drawing maximum by 0.15 mm. The source drawing for non-G versions
+    calls the package A-405. Display illustration only; not manufacturing CAD or a
+    footprint. 1N4007G is an illustrative partial identifier from MDD family markings;
+    the MDD logo and production details are omitted. Typeface, placement and stripe
+    width are illustrative. No local PDF is stored for this entry; see family evidence.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: 1N4007G
+  model_credit: 2017 kicad StepUp
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors:
 - key: lcsc
   part_number: C2457
@@ -158,15 +173,24 @@ name_upper: ELECTRONIC DIODE RECTIFIER DO 41 MDD MICRODIODE SEMICONDUCTOR 1N4007
 oomlout_ai_roboclick_1:
   actions:
   - command: run_python
+    file_output: data/display_render/mat.png
+    file_python: kicad_agents/mat_render_action.py
+    timeout: '1800'
+  description: Render the reviewed package on the millimetre mat.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
     description: Copy official KiCad masters into per-part OOMP symbols and verified
       soldering footprint variants.
     file_output: data/kicad/manifest.yaml
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
-oomlout_ai_roboclick_2:
+oomlout_ai_roboclick_3:
   actions:
   - command: file_copy
     delete_before_copy: true
@@ -176,7 +200,7 @@ oomlout_ai_roboclick_2:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -266,7 +290,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -280,7 +304,7 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -300,6 +324,22 @@ oomlout_ai_roboclick_5:
         length: 5.2
         width: 2.7
       directory: parts\electronic_diode_rectifier_do_41_mdd_microdiode_semiconductor_1n4007g
+      display_render:
+        description: KiCad DO-41 model has bent leads at 10.16 mm pitch; the manufacturer
+          drawing shows straight leads. Its approximately 0.80 mm lead diameter exceeds
+          the 0.65 mm drawing maximum by 0.15 mm. The source drawing for non-G versions
+          calls the package A-405. Display illustration only; not manufacturing CAD
+          or a footprint. 1N4007G is an illustrative partial identifier from MDD family
+          markings; the MDD logo and production details are omitted. Typeface, placement
+          and stripe width are illustrative. No local PDF is stored for this entry;
+          see family evidence.
+        image: data/display_render/render.png
+        license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+        marking: 1N4007G
+        model_credit: 2017 kicad StepUp
+        model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step
+        preview: data/display_render/preview.webp
+        provenance: data/display_render/manifest.json
       distributors:
       - key: lcsc
         part_number: C2457
@@ -389,15 +429,24 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_1:
         actions:
         - command: run_python
+          file_output: data/display_render/mat.png
+          file_python: kicad_agents/mat_render_action.py
+          timeout: '1800'
+        description: Render the reviewed package on the millimetre mat.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
           description: Copy official KiCad masters into per-part OOMP symbols and
             verified soldering footprint variants.
           file_output: data/kicad/manifest.yaml
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
-      oomlout_ai_roboclick_2:
+      oomlout_ai_roboclick_3:
         actions:
         - command: file_copy
           delete_before_copy: true
@@ -407,7 +456,7 @@ oomlout_ai_roboclick_5:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_3:
+      oomlout_ai_roboclick_4:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -498,7 +547,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -839,7 +888,7 @@ oomlout_ai_roboclick_5:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -865,7 +914,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README

@@ -1,0 +1,522 @@
+bip_39_2_word_array:
+- fine
+- climb
+bip_39_2_word_no_space: fineclimb
+bip_39_2_word_space: fine climb
+bip_39_2_word_underscore: fine_climb
+bip_39_3_word_array:
+- fine
+- climb
+- siege
+bip_39_3_word_no_space: fineclimbsiege
+bip_39_3_word_space: fine climb siege
+bip_39_3_word_underscore: fine_climb_siege
+bip_39_4_word_array:
+- fine
+- climb
+- siege
+- divorce
+bip_39_4_word_no_space: fineclimbsiegedivorce
+bip_39_4_word_space: fine climb siege divorce
+bip_39_4_word_underscore: fine_climb_siege_divorce
+bip_39_full_array:
+- fine
+- climb
+- siege
+- divorce
+- dust
+- flavor
+- nephew
+- design
+- game
+- daughter
+- venture
+- capital
+bip_39_full_no_space: fineclimbsiegedivorcedustflavornephewdesigngamedaughterventurecapital
+bip_39_full_space: fine climb siege divorce dust flavor nephew design game daughter
+  venture capital
+bip_39_full_underscore: fine_climb_siege_divorce_dust_flavor_nephew_design_game_daughter_venture_capital
+category: connector
+category_name: Connector
+dimensions_mm:
+  estimated_block_width: 7
+  ground_land_spacing: 8.5
+  relief_depth: 8
+  routed_depth: 7
+  routed_width: 7.2
+  signal_offset: 8.1
+directory: parts/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify polarity, launch impedance, board thickness and
+    copper clearance around both reliefs. Exclude straddle legs.
+  board_evidence: 'MicroMod LoRa WRL-18573 E1 CONN-15101. SparkFun guide and photo.jpg
+    confirm RP-SMA jack with external thread, centre pin and recessed block. Same
+    SMA-EDGE-SMD routing as #641 but opposite centre gender. Two explicit 0.8 mm PCB
+    notes. From edge inward, shell lands 1.15 × 7 at X ±4.25 and signal 0.90 × 2.20
+    at Y 8.10, all top without paste. Layer 46 routes 7.20 wide by 7 deep with reliefs
+    to 8. Check copper clearance on all layers. Reject WRL-30232 in reference.jpg
+    with straddle legs despite thickness match. Need actual mid-mount drawing with
+    compatible launch and rout before assigning.'
+  dimensions: Route and land locations from board. Block height, thread profile and
+    projection estimated. Board notes specify 0.8 mm.
+  land_pattern: See ranked_intake --batch 601_1100 794 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 794. Approximate illustration
+    only.
+  orientation: Thread faces out over board edge. Centre pin visible in product photo.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 794, E1. See queue/601_1100/research.json
+    and queue/board_references.md.
+id: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+id_no_class: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+id_no_size: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+id_no_type: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector:Conn_Coaxial
+lcsc_search: header smd
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+manufacturers: []
+md5: 56c56320200444b16511de5f26fbc911
+md5_10: 56c5632020
+md5_10_upper: 56C5632020
+md5_5: 56c56
+md5_5_upper: 56C56
+md5_6: 56c563
+md5_6_alpha: 3dvtvd
+md5_6_alpha_legacy: 3dvtv
+md5_6_alpha_upper: 3DVTVD
+md5_6_upper: 56C563
+name: Electronic Connector Rp Sma Edge Mount Recessed Surface Mount Jack
+name_no_class: Electronic Connector Rp Sma Edge Mount Recessed Surface Mount Jack
+name_no_size: Electronic Connector Rp Sma Edge Mount Recessed Surface Mount Jack
+name_no_type: Electronic Connector Rp Sma Edge Mount Recessed Surface Mount Jack
+name_proper: RP-SMA recessed edge jack (board reference)
+name_readable: RP-SMA recessed edge jack (board reference)
+name_readable_override: RP-SMA recessed edge jack (board reference)
+name_short: RP-SMA recessed edge jack (board reference)
+name_space: electronic connector rp sma edge mount recessed surface mount jack
+name_upper: ELECTRONIC CONNECTOR RP SMA EDGE MOUNT RECESSED SURFACE MOUNT JACK
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: connector
+      category_name: Connector
+      dimensions_mm:
+        estimated_block_width: 7
+        ground_land_spacing: 8.5
+        relief_depth: 8
+        routed_depth: 7
+        routed_width: 7.2
+        signal_offset: 8.1
+      directory: parts\electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Verify polarity, launch impedance, board thickness
+          and copper clearance around both reliefs. Exclude straddle legs.
+        board_evidence: 'MicroMod LoRa WRL-18573 E1 CONN-15101. SparkFun guide and
+          photo.jpg confirm RP-SMA jack with external thread, centre pin and recessed
+          block. Same SMA-EDGE-SMD routing as #641 but opposite centre gender. Two
+          explicit 0.8 mm PCB notes. From edge inward, shell lands 1.15 × 7 at X ±4.25
+          and signal 0.90 × 2.20 at Y 8.10, all top without paste. Layer 46 routes
+          7.20 wide by 7 deep with reliefs to 8. Check copper clearance on all layers.
+          Reject WRL-30232 in reference.jpg with straddle legs despite thickness match.
+          Need actual mid-mount drawing with compatible launch and rout before assigning.'
+        dimensions: Route and land locations from board. Block height, thread profile
+          and projection estimated. Board notes specify 0.8 mm.
+        land_pattern: See ranked_intake --batch 601_1100 794 --pads for original board
+          lands. No production footprint assigned.
+        marking: Omit production text. No verified package artwork.
+        model_reference: kicad_agents/ranked_reference_models.py rank 794. Approximate
+          illustration only.
+        orientation: Thread faces out over board edge. Centre pin visible in product
+          photo.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 794, E1. See
+          queue/601_1100/research.json and queue/board_references.md.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: Connector:Conn_Coaxial
+      lcsc_search: header smd
+      manufacturers: []
+      name: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+      name_proper: RP-SMA recessed edge jack (board reference)
+      name_readable: RP-SMA recessed edge jack (board reference)
+      name_readable_override: RP-SMA recessed edge jack (board reference)
+      name_short: RP-SMA recessed edge jack (board reference)
+      name_space: electronic connector rp sma edge mount recessed surface mount jack
+      name_upper: ELECTRONIC CONNECTOR RP SMA EDGE MOUNT RECESSED SURFACE MOUNT JACK
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/connector/rp_sma/edge_mount/recessed/surface_mount/README.md
+        oomp_id: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+        pins:
+        - name: In
+          number: '1'
+          type: passive
+        - name: Ext
+          number: '2'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+        - title: Type
+          value: Connector
+        - title: Package / style
+          value: rp sma
+        - title: Documented pins
+          value: 2
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+        summary: RP-SMA recessed edge jack (board reference) is an OOMP electronic
+          connector definition. It uses the rp sma package or form factor. The definition
+          includes 2 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: connector
+        - level: 3
+          value: rp_sma
+        - level: 4
+          value: edge_mount
+        - level: 5
+          value: recessed
+        - level: 6
+          value: surface_mount
+        - level: 7
+          value: jack
+      pins:
+        pin_1:
+          name: In
+          number: '1'
+          type: passive
+        pin_2:
+          name: Ext
+          number: '2'
+          type: passive
+      procurement_notes: Generic interface for layout review only. No manufacturer
+        order verified. Verify polarity, launch impedance, board thickness and copper
+        clearance around both reliefs. Exclude straddle legs.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: connector
+      taxonomy_3: rp_sma
+      taxonomy_4: edge_mount
+      taxonomy_5: recessed
+      taxonomy_6: surface_mount
+      taxonomy_7: jack
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/connector/rp_sma/edge_mount/recessed/surface_mount/README.md
+  oomp_id: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+  pins:
+  - name: In
+    number: '1'
+    type: passive
+  - name: Ext
+    number: '2'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+  - title: Type
+    value: Connector
+  - title: Package / style
+    value: rp sma
+  - title: Documented pins
+    value: 2
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+  summary: RP-SMA recessed edge jack (board reference) is an OOMP electronic connector
+    definition. It uses the rp sma package or form factor. The definition includes
+    2 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: connector
+  - level: 3
+    value: rp_sma
+  - level: 4
+    value: edge_mount
+  - level: 5
+    value: recessed
+  - level: 6
+    value: surface_mount
+  - level: 7
+    value: jack
+pins:
+  pin_1:
+    name: In
+    number: '1'
+    type: passive
+  pin_2:
+    name: Ext
+    number: '2'
+    type: passive
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Verify polarity, launch impedance, board thickness and copper clearance
+  around both reliefs. Exclude straddle legs.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: connector
+taxonomy_2_capital: Connector
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: co
+taxonomy_2_length_3: con
+taxonomy_2_length_4: conn
+taxonomy_2_length_5: conne
+taxonomy_2_upper: CONNECTOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CO
+taxonomy_2_upper_length_3: CON
+taxonomy_2_upper_length_4: CONN
+taxonomy_2_upper_length_5: CONNE
+taxonomy_3: rp_sma
+taxonomy_3_capital: Rp Sma
+taxonomy_3_first_letter: r
+taxonomy_3_first_letter_upper: R
+taxonomy_3_length_1: r
+taxonomy_3_length_2: rp
+taxonomy_3_length_3: rp_
+taxonomy_3_length_4: rp_s
+taxonomy_3_length_5: rp_sm
+taxonomy_3_upper: RP_SMA
+taxonomy_3_upper_length_1: R
+taxonomy_3_upper_length_2: RP
+taxonomy_3_upper_length_3: RP_
+taxonomy_3_upper_length_4: RP_S
+taxonomy_3_upper_length_5: RP_SM
+taxonomy_4: edge_mount
+taxonomy_4_capital: Edge Mount
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: ed
+taxonomy_4_length_3: edg
+taxonomy_4_length_4: edge
+taxonomy_4_length_5: edge_
+taxonomy_4_upper: EDGE_MOUNT
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: ED
+taxonomy_4_upper_length_3: EDG
+taxonomy_4_upper_length_4: EDGE
+taxonomy_4_upper_length_5: EDGE_
+taxonomy_5: recessed
+taxonomy_5_capital: Recessed
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: re
+taxonomy_5_length_3: rec
+taxonomy_5_length_4: rece
+taxonomy_5_length_5: reces
+taxonomy_5_upper: RECESSED
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RE
+taxonomy_5_upper_length_3: REC
+taxonomy_5_upper_length_4: RECE
+taxonomy_5_upper_length_5: RECES
+taxonomy_6: surface_mount
+taxonomy_6_capital: Surface Mount
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: su
+taxonomy_6_length_3: sur
+taxonomy_6_length_4: surf
+taxonomy_6_length_5: surfa
+taxonomy_6_upper: SURFACE_MOUNT
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SU
+taxonomy_6_upper_length_3: SUR
+taxonomy_6_upper_length_4: SURF
+taxonomy_6_upper_length_5: SURFA
+taxonomy_7: jack
+taxonomy_7_capital: Jack
+taxonomy_7_first_letter: j
+taxonomy_7_first_letter_upper: J
+taxonomy_7_length_1: j
+taxonomy_7_length_2: ja
+taxonomy_7_length_3: jac
+taxonomy_7_length_4: jack
+taxonomy_7_length_5: jack
+taxonomy_7_upper: JACK
+taxonomy_7_upper_length_1: J
+taxonomy_7_upper_length_2: JA
+taxonomy_7_upper_length_3: JAC
+taxonomy_7_upper_length_4: JACK
+taxonomy_7_upper_length_5: JACK
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_rp_sma_edge_mount_recessed_surface_mount_jack/working.yaml

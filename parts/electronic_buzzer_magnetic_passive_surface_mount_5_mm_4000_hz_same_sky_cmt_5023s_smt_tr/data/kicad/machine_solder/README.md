@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_buzzer_magnetic_passive_surface_mount_5_mm_4000_hz_same_sky_cmt_5023s_smt_tr](electronic_buzzer_magnetic_passive_surface_mount_5_mm_4000_hz_same_sky_cmt_5023s_smt_tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_buzzer_magnetic_passive_surface_mount_5_mm_4000_hz_same_sky_cmt_5023s_smt_tr`. [License](../LICENSE.md).

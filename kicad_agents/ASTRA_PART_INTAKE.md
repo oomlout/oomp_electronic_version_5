@@ -1,5 +1,7 @@
 # Astra catalogue intake
 
+For published parts, follow [Engineering drawings](ENGINEERING_DRAWINGS.md). Make All generates each supported view automatically after KiCad. Check the A4 sheet, the logical pins against the front pad map, and the drawing manifest before marking artwork reviewed. Record any gap separately from CAD status and assembly approval.
+
 When the assignment is preparation only for a ranked JSON queue, follow [ranked preparation](RANKED_PREPARATION.md). That path uses saved evidence and the in-app browser, checks geometry without rendering and defers publication. The image and publication instructions below apply to a full build.
 
 For `--requests`, follow [the request inbox workflow](../REQUEST_PART.md#electronics-maintainer-only).

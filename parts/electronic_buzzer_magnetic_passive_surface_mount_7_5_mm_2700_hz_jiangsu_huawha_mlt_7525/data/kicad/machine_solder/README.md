@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_buzzer_magnetic_passive_surface_mount_7_5_mm_2700_hz_jiangsu_huawha_mlt_7525](electronic_buzzer_magnetic_passive_surface_mount_7_5_mm_2700_hz_jiangsu_huawha_mlt_7525.kicad_mod)
+
+Source: `OOMP_Custom:electronic_buzzer_magnetic_passive_surface_mount_7_5_mm_2700_hz_jiangsu_huawha_mlt_7525`. [License](../LICENSE.md).

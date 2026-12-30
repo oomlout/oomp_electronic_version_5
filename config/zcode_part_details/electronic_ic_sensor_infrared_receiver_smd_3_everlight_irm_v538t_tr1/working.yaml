@@ -1,0 +1,65 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_receiver
+taxonomy_5: smd_3
+taxonomy_14: everlight
+taxonomy_15: irm_v538t_tr1
+name_readable_override: Everlight IRM-V538T/TR1 38 kHz side-view infrared remote receiver
+manufacturer: Everlight
+part_number_manufacturer: IRM-V538T/TR1
+product_url: https://www.lcsc.com/product-detail/C5656560.html
+datasheet_url: https://www.novitronic.com/Datenbl%C3%A4tter/Sensoren/IRM-V538T-TR1.PDF
+datasheet_note: Everlight DMO-0000382 rev 3 (3 March 2015), pp. 1–3 and 7. Family photo p.1. Adafruit 5939
+  specifies 38 kHz and 3–5 V. C5656560 out of stock at review.
+part_number_jlcpcb: C5656560
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_receiver_smd_3_everlight_irm_v538t_tr1
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_receiver_smd_3_everlight_irm_v538t_tr1
+pins:
+  pin_1:
+    number: '1'
+    name: OUT
+    type: output
+  pin_2:
+    number: '2'
+    name: VCC
+    type: power_in
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_MT:
+    number: MT
+    name: MT
+    type: passive
+dimensions_mm:
+  length: 5.3
+  width: 3.8
+  height: 2.65
+  pitch: 1.7
+  body_depth: 2.4
+  lens_axis_height: 1.1
+electrical:
+  carrier_frequency_khz: 38
+  peak_wavelength_nm: 940
+  supply_voltage_v: 2.7–5.5
+  supply_current: 1.0 mA typical, 1.2 mA max at 3 V, idle
+  operating_temperature_c: -20 to +80
+  minimum_range_m: 8 on axis per test conditions p.3
+  half_angle_deg: 45
+  output: Demodulated, active low with internal pull-up
+drawing_handoff:
+  package_reference: Everlight IRM-V5XXT/TR1 p.7. Three terminals plus separate mechanical shield lug. MT is
+    local naming.
+  dimensions: 5.3 × 3.8 × 2.65 mm overall, optical axis 1.1 above base. Default tolerance ±0.3 mm.
+  orientation: Lens faces top of PCB plan, OUT at lower right. Facing lens directly with shield uppermost,
+    pins 1 OUT, 2 VCC, 3 GND left to right.
+  marking: No fixed legend visible in family photograph p.1 or 5939 board view. Omit text.
+  model_reference: Black optical filter, offset spherical lens and folded metallic shield per pp.1,7. Curvature,
+    feet, sheet gauge and side clips estimated.
+  land_pattern: Page 7 suggested 0.70 × 0.90 on 1.70 centres, tab 1.40 × 1.20 at X +1.68. Y separation 1.60
+    edge gap + 0.45 + 0.60 = 2.65.
+  board_evidence: Adafruit 5939 O2 IRM-V5 matches pitch, OUT to OUTH selector SW1 and JP3.1, VS to N$4 filtered
+    with R4/C1 shared with O1. Board lands 1 × 0.8 and 1.2 × 1.7 tab 2.6 apart.
+  assembly: Hold for tab grounding and paste check. Board MT on GND but Everlight specifies only three electrical
+    pins. Confirm suffix, optical clearance and protocol burst length.

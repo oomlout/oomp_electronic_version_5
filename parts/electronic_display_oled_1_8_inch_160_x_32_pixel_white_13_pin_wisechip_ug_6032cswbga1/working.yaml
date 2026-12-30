@@ -1,0 +1,792 @@
+bip_39_2_word_array:
+- denial
+- modify
+bip_39_2_word_no_space: denialmodify
+bip_39_2_word_space: denial modify
+bip_39_2_word_underscore: denial_modify
+bip_39_3_word_array:
+- denial
+- modify
+- appear
+bip_39_3_word_no_space: denialmodifyappear
+bip_39_3_word_space: denial modify appear
+bip_39_3_word_underscore: denial_modify_appear
+bip_39_4_word_array:
+- denial
+- modify
+- appear
+- ticket
+bip_39_4_word_no_space: denialmodifyappearticket
+bip_39_4_word_space: denial modify appear ticket
+bip_39_4_word_underscore: denial_modify_appear_ticket
+bip_39_full_array:
+- denial
+- modify
+- appear
+- ticket
+- ensure
+- grit
+- scare
+- educate
+- avoid
+- inquiry
+- then
+- always
+bip_39_full_no_space: denialmodifyappearticketensuregritscareeducateavoidinquirythenalways
+bip_39_full_space: denial modify appear ticket ensure grit scare educate avoid inquiry
+  then always
+bip_39_full_underscore: denial_modify_appear_ticket_ensure_grit_scare_educate_avoid_inquiry_then_always
+category: display
+category_name: Display
+datasheet_note: WiseChip SAS1-12003-B PDF pp. 4–6, 8 from SparkFun Flexible Grayscale
+  OLED guide. Flexible display module only. Panasonic Y3B is a separate board socket.
+datasheet_url: https://cdn.sparkfun.com/assets/6/9/9/9/3/SAS1-12003-B_UG-6032CSWBGA1.pdf
+dimensions_mm:
+  active_length: 45.096
+  active_width: 9.0
+  bend_radius: 40
+  contact_end_thickness: 0.2
+  contact_pitch: 0.3
+  contact_span: 3.6
+  height: 0.3
+  length: 113.3
+  no_bend_length: 6.84
+  panel_length: 55.3
+  pixel_pitch: 0.282
+  pixel_size: 0.258
+  stiffener_length: 4.0
+  tail_extension: 58.0
+  tail_width: 4.2
+  width: 14.94
+directory: parts/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+distributors: []
+drawing_handoff:
+  assembly: Respect 6.84 driver no-bend zone. Use at least 40 mm bend radius for panel.
+    Confirm contact face, latch, tail orientation and module power sequencing before
+    fitting. Never infer socket order from display ID.
+  board_evidence: SparkFun Flexible Grayscale OLED DS1 MR0 LCD-13910 with CONN-13933.
+    1 and 13 to 12 V, 2/3/8/9 grounded, 4–7 CS, RES, SCLK and SDIN via TXB0104, 10
+    at 3.3 V, 11 open, 12 bypassed by C7 2.2 µF to ground. All agree with §1.5.
+  dimensions: Panel 55.30 × 14.94 × 0.30, overall flat length 113.30. Active area
+    45.096 × 9.00. Tail end 4.20 ±0.05 wide and 0.20 ±0.03 thick. Contact centres
+    span 3.60 ±0.05.
+  land_pattern: Symbol only. Separate Panasonic Y3B connector on back of PCB. Board
+    uses 13 staggered 0.23 × 1.0 lands with 0.30 effective pitch and 0.60 per row.
+    These are not panel solder lands.
+  marking: No fixed front legend visible. Hello World and clock in SparkFun photo
+    are live pixel data. Leave inactive, omit film tab and variable codes.
+  model_reference: Illustrative inactive white OLED, reflective border, driver strip
+    and stepped amber flex laid flat. Conductor widths, contact lengths and individual
+    layer stack approximated. Socket excluded.
+  orientation: Front view with tail to right offset below centre. Contacts face viewer
+    per side detail. Pin 1 and 13 both VCC, distinguish 2 VLSS from 12 VCOMH. Verify
+    which end is pin 1 against actual socket and flex before insertion.
+  package_reference: WiseChip UG-6032CSWBGA1. Rev B mechanical drawing §1.4, pin table
+    §1.5. Use nominal active area diagonal 1.8 inch. SparkFun markets the assembly
+    as 1.81 inch.
+electrical:
+  brightness_typ_cd_m2: 600
+  controller: SSD1320
+  duty: 1/32
+  interface: 3-wire serial, MSB first with data/command bit
+  logic_vdd: 1.65 to 3.5 V, typical 2.8 V
+  operating_temperature: −40 to +60 °C
+  panel_vcc: 11.5 to 12.5 V, typical 12 V
+id: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+id_no_class: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+id_no_size: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+id_no_type: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: Connector_Generic:Conn_01x13
+lcsc_search: UG-6032CSWBGA1
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+manufacturer: WiseChip Semiconductor
+manufacturers:
+- manufacturer: WiseChip Semiconductor
+  part_number: UG-6032CSWBGA1
+md5: 3a71d42a70d4b4cd701234100e9b8083
+md5_10: 3a71d42a70
+md5_10_upper: 3A71D42A70
+md5_5: 3a71d
+md5_5_upper: 3A71D
+md5_6: 3a71d4
+md5_6_alpha: 2a3f8n
+md5_6_alpha_legacy: 2a3f8
+md5_6_alpha_upper: 2A3F8N
+md5_6_upper: 3A71D4
+name: Electronic Display Oled 1 8 Inch 160 X 32 Pixel White 13 Pin Wisechip Ug 6032Cswbga1
+name_no_class: Electronic Display Oled 1 8 Inch 160 X 32 Pixel White 13 Pin Wisechip
+  Ug 6032Cswbga1
+name_no_size: Electronic Display Oled 1 8 Inch 160 X 32 Pixel White 13 Pin Wisechip
+  Ug 6032Cswbga1
+name_no_type: Electronic Display Oled 1 8 Inch 160 X 32 Pixel White 13 Pin Wisechip
+  Ug 6032Cswbga1
+name_proper: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with 13-way
+  flex
+name_readable: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with
+  13-way flex
+name_readable_override: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED
+  with 13-way flex
+name_short: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with 13-way
+  flex
+name_space: electronic display oled 1 8 inch 160 x 32 pixel white 13 pin wisechip
+  ug 6032cswbga1
+name_upper: ELECTRONIC DISPLAY OLED 1 8 INCH 160 X 32 PIXEL WHITE 13 PIN WISECHIP
+  UG 6032CSWBGA1
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: display
+      category_name: Display
+      datasheet_note: WiseChip SAS1-12003-B PDF pp. 4–6, 8 from SparkFun Flexible
+        Grayscale OLED guide. Flexible display module only. Panasonic Y3B is a separate
+        board socket.
+      datasheet_url: https://cdn.sparkfun.com/assets/6/9/9/9/3/SAS1-12003-B_UG-6032CSWBGA1.pdf
+      dimensions_mm:
+        active_length: 45.096
+        active_width: 9.0
+        bend_radius: 40
+        contact_end_thickness: 0.2
+        contact_pitch: 0.3
+        contact_span: 3.6
+        height: 0.3
+        length: 113.3
+        no_bend_length: 6.84
+        panel_length: 55.3
+        pixel_pitch: 0.282
+        pixel_size: 0.258
+        stiffener_length: 4.0
+        tail_extension: 58.0
+        tail_width: 4.2
+        width: 14.94
+      directory: parts\electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+      distributors: []
+      drawing_handoff:
+        assembly: Respect 6.84 driver no-bend zone. Use at least 40 mm bend radius
+          for panel. Confirm contact face, latch, tail orientation and module power
+          sequencing before fitting. Never infer socket order from display ID.
+        board_evidence: SparkFun Flexible Grayscale OLED DS1 MR0 LCD-13910 with CONN-13933.
+          1 and 13 to 12 V, 2/3/8/9 grounded, 4–7 CS, RES, SCLK and SDIN via TXB0104,
+          10 at 3.3 V, 11 open, 12 bypassed by C7 2.2 µF to ground. All agree with
+          §1.5.
+        dimensions: Panel 55.30 × 14.94 × 0.30, overall flat length 113.30. Active
+          area 45.096 × 9.00. Tail end 4.20 ±0.05 wide and 0.20 ±0.03 thick. Contact
+          centres span 3.60 ±0.05.
+        land_pattern: Symbol only. Separate Panasonic Y3B connector on back of PCB.
+          Board uses 13 staggered 0.23 × 1.0 lands with 0.30 effective pitch and 0.60
+          per row. These are not panel solder lands.
+        marking: No fixed front legend visible. Hello World and clock in SparkFun
+          photo are live pixel data. Leave inactive, omit film tab and variable codes.
+        model_reference: Illustrative inactive white OLED, reflective border, driver
+          strip and stepped amber flex laid flat. Conductor widths, contact lengths
+          and individual layer stack approximated. Socket excluded.
+        orientation: Front view with tail to right offset below centre. Contacts face
+          viewer per side detail. Pin 1 and 13 both VCC, distinguish 2 VLSS from 12
+          VCOMH. Verify which end is pin 1 against actual socket and flex before insertion.
+        package_reference: WiseChip UG-6032CSWBGA1. Rev B mechanical drawing §1.4,
+          pin table §1.5. Use nominal active area diagonal 1.8 inch. SparkFun markets
+          the assembly as 1.81 inch.
+      electrical:
+        brightness_typ_cd_m2: 600
+        controller: SSD1320
+        duty: 1/32
+        interface: 3-wire serial, MSB first with data/command bit
+        logic_vdd: 1.65 to 3.5 V, typical 2.8 V
+        operating_temperature: −40 to +60 °C
+        panel_vcc: 11.5 to 12.5 V, typical 12 V
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: Connector_Generic:Conn_01x13
+      lcsc_search: UG-6032CSWBGA1
+      manufacturer: WiseChip Semiconductor
+      manufacturers:
+      - manufacturer: WiseChip Semiconductor
+        part_number: UG-6032CSWBGA1
+      name: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+      name_proper: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with
+        13-way flex
+      name_readable: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED
+        with 13-way flex
+      name_readable_override: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white
+        OLED with 13-way flex
+      name_short: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with
+        13-way flex
+      name_space: electronic display oled 1 8 inch 160 x 32 pixel white 13 pin wisechip
+        ug 6032cswbga1
+      name_upper: ELECTRONIC DISPLAY OLED 1 8 INCH 160 X 32 PIXEL WHITE 13 PIN WISECHIP
+        UG 6032CSWBGA1
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: UG-6032CSWBGA1
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: UG-6032CSWBGA1
+        main_image: {}
+        navigation_link: ../../navigation/electronic/display/oled/1_8_inch/160_x_32_pixel/white/13_pin/wisechip/README.md
+        oomp_id: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+        pins:
+        - name: VCC
+          number: '1'
+          type: power_in
+        - name: VLSS
+          number: '2'
+          type: power_in
+        - name: VSS
+          number: '3'
+          type: power_in
+        - name: ~{CS}
+          number: '4'
+          type: input
+        - name: ~{RES}
+          number: '5'
+          type: input
+        - name: SCLK
+          number: '6'
+          type: input
+        - name: SDIN
+          number: '7'
+          type: input
+        - name: VSS
+          number: '8'
+          type: power_in
+        - name: VLSS
+          number: '9'
+          type: power_in
+        - name: VDD
+          number: '10'
+          type: power_in
+        - name: NC
+          number: '11'
+          type: no_connect
+        - name: VCOMH
+          number: '12'
+          type: output
+        - name: VCC
+          number: '13'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+        - title: Type
+          value: Display
+        - title: Package / style
+          value: oled
+        - title: Length × width
+          value: 113.3 × 14.94 mm
+        - title: Documented pins
+          value: 13
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+        summary: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with
+          13-way flex is an OOMP electronic display definition. It uses the oled package
+          or form factor. Its listed length and width are 113.3 × 14.94 mm. The definition
+          includes 13 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: display
+        - level: 3
+          value: oled
+        - level: 4
+          value: 1_8_inch
+        - level: 5
+          value: 160_x_32_pixel
+        - level: 6
+          value: white
+        - level: 7
+          value: 13_pin
+        - level: 14
+          value: wisechip
+        - level: 15
+          value: ug_6032cswbga1
+      pins:
+        pin_1:
+          name: VCC
+          number: '1'
+          type: power_in
+        pin_10:
+          name: VDD
+          number: '10'
+          type: power_in
+        pin_11:
+          name: NC
+          number: '11'
+          type: no_connect
+        pin_12:
+          name: VCOMH
+          number: '12'
+          type: output
+        pin_13:
+          name: VCC
+          number: '13'
+          type: power_in
+        pin_2:
+          name: VLSS
+          number: '2'
+          type: power_in
+        pin_3:
+          name: VSS
+          number: '3'
+          type: power_in
+        pin_4:
+          name: ~{CS}
+          number: '4'
+          type: input
+        pin_5:
+          name: ~{RES}
+          number: '5'
+          type: input
+        pin_6:
+          name: SCLK
+          number: '6'
+          type: input
+        pin_7:
+          name: SDIN
+          number: '7'
+          type: input
+        pin_8:
+          name: VSS
+          number: '8'
+          type: power_in
+        pin_9:
+          name: VLSS
+          number: '9'
+          type: power_in
+      product_url: https://learn.sparkfun.com/tutorials/flexible-grayscale-oled-hookup-guide/all
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: wisechip
+      taxonomy_15: ug_6032cswbga1
+      taxonomy_2: display
+      taxonomy_3: oled
+      taxonomy_4: 1_8_inch
+      taxonomy_5: 160_x_32_pixel
+      taxonomy_6: white
+      taxonomy_7: 13_pin
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+part_number_manufacturer: UG-6032CSWBGA1
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: UG-6032CSWBGA1
+  main_image: {}
+  navigation_link: ../../navigation/electronic/display/oled/1_8_inch/160_x_32_pixel/white/13_pin/wisechip/README.md
+  oomp_id: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+  pins:
+  - name: VCC
+    number: '1'
+    type: power_in
+  - name: VLSS
+    number: '2'
+    type: power_in
+  - name: VSS
+    number: '3'
+    type: power_in
+  - name: ~{CS}
+    number: '4'
+    type: input
+  - name: ~{RES}
+    number: '5'
+    type: input
+  - name: SCLK
+    number: '6'
+    type: input
+  - name: SDIN
+    number: '7'
+    type: input
+  - name: VSS
+    number: '8'
+    type: power_in
+  - name: VLSS
+    number: '9'
+    type: power_in
+  - name: VDD
+    number: '10'
+    type: power_in
+  - name: NC
+    number: '11'
+    type: no_connect
+  - name: VCOMH
+    number: '12'
+    type: output
+  - name: VCC
+    number: '13'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+  - title: Type
+    value: Display
+  - title: Package / style
+    value: oled
+  - title: Length × width
+    value: 113.3 × 14.94 mm
+  - title: Documented pins
+    value: 13
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+  summary: WiseChip UG-6032CSWBGA1 flexible 1.8 inch 160 × 32 white OLED with 13-way
+    flex is an OOMP electronic display definition. It uses the oled package or form
+    factor. Its listed length and width are 113.3 × 14.94 mm. The definition includes
+    13 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: display
+  - level: 3
+    value: oled
+  - level: 4
+    value: 1_8_inch
+  - level: 5
+    value: 160_x_32_pixel
+  - level: 6
+    value: white
+  - level: 7
+    value: 13_pin
+  - level: 14
+    value: wisechip
+  - level: 15
+    value: ug_6032cswbga1
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: VCOMH
+    number: '12'
+    type: output
+  pin_13:
+    name: VCC
+    number: '13'
+    type: power_in
+  pin_2:
+    name: VLSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VSS
+    number: '3'
+    type: power_in
+  pin_4:
+    name: ~{CS}
+    number: '4'
+    type: input
+  pin_5:
+    name: ~{RES}
+    number: '5'
+    type: input
+  pin_6:
+    name: SCLK
+    number: '6'
+    type: input
+  pin_7:
+    name: SDIN
+    number: '7'
+    type: input
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VLSS
+    number: '9'
+    type: power_in
+product_url: https://learn.sparkfun.com/tutorials/flexible-grayscale-oled-hookup-guide/all
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wisechip
+taxonomy_14_capital: Wisechip
+taxonomy_14_first_letter: w
+taxonomy_14_first_letter_upper: W
+taxonomy_14_length_1: w
+taxonomy_14_length_2: wi
+taxonomy_14_length_3: wis
+taxonomy_14_length_4: wise
+taxonomy_14_length_5: wisec
+taxonomy_14_upper: WISECHIP
+taxonomy_14_upper_length_1: W
+taxonomy_14_upper_length_2: WI
+taxonomy_14_upper_length_3: WIS
+taxonomy_14_upper_length_4: WISE
+taxonomy_14_upper_length_5: WISEC
+taxonomy_15: ug_6032cswbga1
+taxonomy_15_capital: Ug 6032Cswbga1
+taxonomy_15_first_letter: u
+taxonomy_15_first_letter_upper: U
+taxonomy_15_length_1: u
+taxonomy_15_length_2: ug
+taxonomy_15_length_3: ug_
+taxonomy_15_length_4: ug_6
+taxonomy_15_length_5: ug_60
+taxonomy_15_upper: UG_6032CSWBGA1
+taxonomy_15_upper_length_1: U
+taxonomy_15_upper_length_2: UG
+taxonomy_15_upper_length_3: UG_
+taxonomy_15_upper_length_4: UG_6
+taxonomy_15_upper_length_5: UG_60
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: display
+taxonomy_2_capital: Display
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dis
+taxonomy_2_length_4: disp
+taxonomy_2_length_5: displ
+taxonomy_2_upper: DISPLAY
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIS
+taxonomy_2_upper_length_4: DISP
+taxonomy_2_upper_length_5: DISPL
+taxonomy_3: oled
+taxonomy_3_capital: Oled
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ol
+taxonomy_3_length_3: ole
+taxonomy_3_length_4: oled
+taxonomy_3_length_5: oled
+taxonomy_3_upper: OLED
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OL
+taxonomy_3_upper_length_3: OLE
+taxonomy_3_upper_length_4: OLED
+taxonomy_3_upper_length_5: OLED
+taxonomy_4: 1_8_inch
+taxonomy_4_capital: 1.8 Inch
+taxonomy_4_first_letter: '1'
+taxonomy_4_first_letter_upper: '1'
+taxonomy_4_length_1: '1'
+taxonomy_4_length_2: '1_'
+taxonomy_4_length_3: '1_8'
+taxonomy_4_length_4: '1_8_'
+taxonomy_4_length_5: 1_8_i
+taxonomy_4_upper: 1_8_INCH
+taxonomy_4_upper_length_1: '1'
+taxonomy_4_upper_length_2: '1_'
+taxonomy_4_upper_length_3: '1_8'
+taxonomy_4_upper_length_4: '1_8_'
+taxonomy_4_upper_length_5: 1_8_I
+taxonomy_5: 160_x_32_pixel
+taxonomy_5_capital: 160 x 32 Pixel
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '16'
+taxonomy_5_length_3: '160'
+taxonomy_5_length_4: '160_'
+taxonomy_5_length_5: 160_x
+taxonomy_5_upper: 160_X_32_PIXEL
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '16'
+taxonomy_5_upper_length_3: '160'
+taxonomy_5_upper_length_4: '160_'
+taxonomy_5_upper_length_5: 160_X
+taxonomy_6: white
+taxonomy_6_capital: White
+taxonomy_6_first_letter: w
+taxonomy_6_first_letter_upper: W
+taxonomy_6_length_1: w
+taxonomy_6_length_2: wh
+taxonomy_6_length_3: whi
+taxonomy_6_length_4: whit
+taxonomy_6_length_5: white
+taxonomy_6_upper: WHITE
+taxonomy_6_upper_length_1: W
+taxonomy_6_upper_length_2: WH
+taxonomy_6_upper_length_3: WHI
+taxonomy_6_upper_length_4: WHIT
+taxonomy_6_upper_length_5: WHITE
+taxonomy_7: 13_pin
+taxonomy_7_capital: 13 Pin
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '13'
+taxonomy_7_length_3: '13_'
+taxonomy_7_length_4: 13_p
+taxonomy_7_length_5: 13_pi
+taxonomy_7_upper: 13_PIN
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '13'
+taxonomy_7_upper_length_3: '13_'
+taxonomy_7_upper_length_4: 13_P
+taxonomy_7_upper_length_5: 13_PI
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_1_8_inch_160_x_32_pixel_white_13_pin_wisechip_ug_6032cswbga1/working.yaml

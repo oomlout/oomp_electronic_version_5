@@ -1,0 +1,482 @@
+bip_39_2_word_array:
+- awake
+- under
+bip_39_2_word_no_space: awakeunder
+bip_39_2_word_space: awake under
+bip_39_2_word_underscore: awake_under
+bip_39_3_word_array:
+- awake
+- under
+- swim
+bip_39_3_word_no_space: awakeunderswim
+bip_39_3_word_space: awake under swim
+bip_39_3_word_underscore: awake_under_swim
+bip_39_4_word_array:
+- awake
+- under
+- swim
+- ladder
+bip_39_4_word_no_space: awakeunderswimladder
+bip_39_4_word_space: awake under swim ladder
+bip_39_4_word_underscore: awake_under_swim_ladder
+bip_39_full_array:
+- awake
+- under
+- swim
+- ladder
+- force
+- error
+- enforce
+- lottery
+- dish
+- rate
+- melt
+- review
+bip_39_full_no_space: awakeunderswimladderforceerrorenforcelotterydishratemeltreview
+bip_39_full_space: awake under swim ladder force error enforce lottery dish rate melt
+  review
+bip_39_full_underscore: awake_under_swim_ladder_force_error_enforce_lottery_dish_rate_melt_review
+category: connector
+category_name: Connector
+dimensions_mm:
+  contact_drill: 0.9144
+  contact_setback: 2.5
+  locator_drill: 1.1
+  locator_spacing: 4.5
+  shell_drill: 2.2
+  shell_spacing: 11.6
+directory: parts/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify shell staking, insertion depth and contact alignment.
+    AM90 has a different setback.
+  board_evidence: SparkFun WRL-11697 XBee Explorer Dongle JP4 CONN-08367 is a male
+    plug per photo and guide, despite jack title. Need exact drawing for Ø2.20 shell
+    holes at ±5.80, Ø1.10 pegs at ±2.25 and Ø0.9144 signals at ±3.50 and ±1.127, 2.50
+    back from pegs. AM90 rank 701 places that row 2.00 back. Molex 0480370001, Adam
+    Tech USB-AP-S-RA and Assmann A-USB/2-A-LP also differ in spacing and shell slots.
+    See evidence/761/excluded. Do not substitute a receptacle.
+  dimensions: Board drills and pitch from USB-A-H. Housing and tongue envelope estimated
+    from Type A geometry.
+  land_pattern: See ranked_intake --batch 601_1100 761 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 761. Approximate illustration
+    only.
+  orientation: Plug projects toward negative X. VBUS and GND outside the data pair.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 761, JP4. See queue/601_1100/research.json
+    and queue/board_references.md.
+id: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+id_no_class: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+id_no_size: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+id_no_type: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: header through hole
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+manufacturers: []
+md5: 103d9b6fbe35b099928c203f36462adc
+md5_10: 103d9b6fbe
+md5_10_upper: 103D9B6FBE
+md5_5: 103d9
+md5_5_upper: 103D9
+md5_6: 103d9b
+md5_6_alpha: mt97oz
+md5_6_alpha_legacy: mt97
+md5_6_alpha_upper: MT97OZ
+md5_6_upper: 103D9B
+name: Electronic Connector Usb Type A Through Hole Right Angle Male 2 5 Mm Setback
+name_no_class: Electronic Connector Usb Type A Through Hole Right Angle Male 2 5 Mm
+  Setback
+name_no_size: Electronic Connector Usb Type A Through Hole Right Angle Male 2 5 Mm
+  Setback
+name_no_type: Electronic Connector Usb Type A Through Hole Right Angle Male 2 5 Mm
+  Setback
+name_proper: USB Type A plug, 2.5 mm contact setback (board reference)
+name_readable: USB Type A plug, 2.5 mm contact setback (board reference)
+name_readable_override: USB Type A plug, 2.5 mm contact setback (board reference)
+name_short: USB Type A plug, 2.5 mm contact setback (board reference)
+name_space: electronic connector usb type a through hole right angle male 2 5 mm setback
+name_upper: ELECTRONIC CONNECTOR USB TYPE A THROUGH HOLE RIGHT ANGLE MALE 2 5 MM SETBACK
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: connector
+      category_name: Connector
+      dimensions_mm:
+        contact_drill: 0.9144
+        contact_setback: 2.5
+        locator_drill: 1.1
+        locator_spacing: 4.5
+        shell_drill: 2.2
+        shell_spacing: 11.6
+      directory: parts\electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Verify shell staking, insertion depth and contact
+          alignment. AM90 has a different setback.
+        board_evidence: SparkFun WRL-11697 XBee Explorer Dongle JP4 CONN-08367 is
+          a male plug per photo and guide, despite jack title. Need exact drawing
+          for Ø2.20 shell holes at ±5.80, Ø1.10 pegs at ±2.25 and Ø0.9144 signals
+          at ±3.50 and ±1.127, 2.50 back from pegs. AM90 rank 701 places that row
+          2.00 back. Molex 0480370001, Adam Tech USB-AP-S-RA and Assmann A-USB/2-A-LP
+          also differ in spacing and shell slots. See evidence/761/excluded. Do not
+          substitute a receptacle.
+        dimensions: Board drills and pitch from USB-A-H. Housing and tongue envelope
+          estimated from Type A geometry.
+        land_pattern: See ranked_intake --batch 601_1100 761 --pads for original board
+          lands. No production footprint assigned.
+        marking: Omit production text. No verified package artwork.
+        model_reference: kicad_agents/ranked_reference_models.py rank 761. Approximate
+          illustration only.
+        orientation: Plug projects toward negative X. VBUS and GND outside the data
+          pair.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 761, JP4. See
+          queue/601_1100/research.json and queue/board_references.md.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: header through hole
+      manufacturers: []
+      name: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+      name_proper: USB Type A plug, 2.5 mm contact setback (board reference)
+      name_readable: USB Type A plug, 2.5 mm contact setback (board reference)
+      name_readable_override: USB Type A plug, 2.5 mm contact setback (board reference)
+      name_short: USB Type A plug, 2.5 mm contact setback (board reference)
+      name_space: electronic connector usb type a through hole right angle male 2
+        5 mm setback
+      name_upper: ELECTRONIC CONNECTOR USB TYPE A THROUGH HOLE RIGHT ANGLE MALE 2
+        5 MM SETBACK
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/connector/usb/type_a/through_hole/right_angle/male/README.md
+        oomp_id: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+        - title: Type
+          value: Connector
+        - title: Package / style
+          value: usb
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+        summary: USB Type A plug, 2.5 mm contact setback (board reference) is an OOMP
+          electronic connector definition. It uses the usb package or form factor.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: connector
+        - level: 3
+          value: usb
+        - level: 4
+          value: type_a
+        - level: 5
+          value: through_hole
+        - level: 6
+          value: right_angle
+        - level: 7
+          value: male
+        - level: 8
+          value: 2_5_mm_setback
+      procurement_notes: Generic interface for layout review only. No manufacturer
+        order verified. Verify shell staking, insertion depth and contact alignment.
+        AM90 has a different setback.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: connector
+      taxonomy_3: usb
+      taxonomy_4: type_a
+      taxonomy_5: through_hole
+      taxonomy_6: right_angle
+      taxonomy_7: male
+      taxonomy_8: 2_5_mm_setback
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/connector/usb/type_a/through_hole/right_angle/male/README.md
+  oomp_id: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+  - title: Type
+    value: Connector
+  - title: Package / style
+    value: usb
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+  summary: USB Type A plug, 2.5 mm contact setback (board reference) is an OOMP electronic
+    connector definition. It uses the usb package or form factor.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: connector
+  - level: 3
+    value: usb
+  - level: 4
+    value: type_a
+  - level: 5
+    value: through_hole
+  - level: 6
+    value: right_angle
+  - level: 7
+    value: male
+  - level: 8
+    value: 2_5_mm_setback
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Verify shell staking, insertion depth and contact alignment. AM90 has
+  a different setback.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: connector
+taxonomy_2_capital: Connector
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: co
+taxonomy_2_length_3: con
+taxonomy_2_length_4: conn
+taxonomy_2_length_5: conne
+taxonomy_2_upper: CONNECTOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CO
+taxonomy_2_upper_length_3: CON
+taxonomy_2_upper_length_4: CONN
+taxonomy_2_upper_length_5: CONNE
+taxonomy_3: usb
+taxonomy_3_capital: Usb
+taxonomy_3_first_letter: u
+taxonomy_3_first_letter_upper: U
+taxonomy_3_length_1: u
+taxonomy_3_length_2: us
+taxonomy_3_length_3: usb
+taxonomy_3_length_4: usb
+taxonomy_3_length_5: usb
+taxonomy_3_upper: USB
+taxonomy_3_upper_length_1: U
+taxonomy_3_upper_length_2: US
+taxonomy_3_upper_length_3: USB
+taxonomy_3_upper_length_4: USB
+taxonomy_3_upper_length_5: USB
+taxonomy_4: type_a
+taxonomy_4_capital: Type A
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: ty
+taxonomy_4_length_3: typ
+taxonomy_4_length_4: type
+taxonomy_4_length_5: type_
+taxonomy_4_upper: TYPE_A
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TY
+taxonomy_4_upper_length_3: TYP
+taxonomy_4_upper_length_4: TYPE
+taxonomy_4_upper_length_5: TYPE_
+taxonomy_5: through_hole
+taxonomy_5_capital: Through Hole
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: th
+taxonomy_5_length_3: thr
+taxonomy_5_length_4: thro
+taxonomy_5_length_5: throu
+taxonomy_5_upper: THROUGH_HOLE
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TH
+taxonomy_5_upper_length_3: THR
+taxonomy_5_upper_length_4: THRO
+taxonomy_5_upper_length_5: THROU
+taxonomy_6: right_angle
+taxonomy_6_capital: Right Angle
+taxonomy_6_first_letter: r
+taxonomy_6_first_letter_upper: R
+taxonomy_6_length_1: r
+taxonomy_6_length_2: ri
+taxonomy_6_length_3: rig
+taxonomy_6_length_4: righ
+taxonomy_6_length_5: right
+taxonomy_6_upper: RIGHT_ANGLE
+taxonomy_6_upper_length_1: R
+taxonomy_6_upper_length_2: RI
+taxonomy_6_upper_length_3: RIG
+taxonomy_6_upper_length_4: RIGH
+taxonomy_6_upper_length_5: RIGHT
+taxonomy_7: male
+taxonomy_7_capital: Male
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: ma
+taxonomy_7_length_3: mal
+taxonomy_7_length_4: male
+taxonomy_7_length_5: male
+taxonomy_7_upper: MALE
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MA
+taxonomy_7_upper_length_3: MAL
+taxonomy_7_upper_length_4: MALE
+taxonomy_7_upper_length_5: MALE
+taxonomy_8: 2_5_mm_setback
+taxonomy_8_capital: 2.5 mm Setback
+taxonomy_8_first_letter: '2'
+taxonomy_8_first_letter_upper: '2'
+taxonomy_8_length_1: '2'
+taxonomy_8_length_2: '2_'
+taxonomy_8_length_3: '2_5'
+taxonomy_8_length_4: '2_5_'
+taxonomy_8_length_5: 2_5_m
+taxonomy_8_upper: 2_5_MM_SETBACK
+taxonomy_8_upper_length_1: '2'
+taxonomy_8_upper_length_2: '2_'
+taxonomy_8_upper_length_3: '2_5'
+taxonomy_8_upper_length_4: '2_5_'
+taxonomy_8_upper_length_5: 2_5_M
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_usb_type_a_through_hole_right_angle_male_2_5_mm_setback/working.yaml

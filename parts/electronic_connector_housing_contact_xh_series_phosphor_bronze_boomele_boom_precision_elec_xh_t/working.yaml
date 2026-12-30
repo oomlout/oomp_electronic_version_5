@@ -131,7 +131,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -200,13 +200,6 @@ oomlout_ai_roboclick_2:
     resample: lanczos
   - allow_upscale: false
     command: image_resize
-    file_destination: data/working_svg_square_schematic_300.png
-    file_source: data/working_svg_square_schematic.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
     file_destination: data/working_svg_dimensioned_300.png
     file_source: data/working_svg_dimensioned.png
     maximum_dimension: 300
@@ -245,20 +238,6 @@ oomlout_ai_roboclick_2:
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
-  actions:
-  - command: run_python
-    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
-      build a labelled contact sheet.
-    file_output: data/kicad/manifest.yaml
-    file_python: kicad_agents/kicad_render_action.py
-    part_id: electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t
-    regenerate_pngs: false
-    timeout: '600'
-  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
-    sheet.
-  file_test: ''
-  retries_until_complete: 0
-oomlout_ai_roboclick_4:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -308,8 +287,12 @@ oomlout_ai_roboclick_4:
         verified_on: '2026-09-30'
         visual_review: pending
       kicad:
+        allow_project_fallback: false
+        applicability: not_applicable
         hand_solder: ''
         machine_solder: ''
+        reason: Loose wire crimp contact for an XH housing. The mating PCB header
+          is separate.
         symbol: ''
       lcsc_search: XH-T
       manufacturer: BOOMELE(Boom Precision Elec)
@@ -333,7 +316,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:
@@ -403,13 +386,6 @@ oomlout_ai_roboclick_4:
           resample: lanczos
         - allow_upscale: false
           command: image_resize
-          file_destination: data/working_svg_square_schematic_300.png
-          file_source: data/working_svg_square_schematic.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
           file_destination: data/working_svg_dimensioned_300.png
           file_source: data/working_svg_dimensioned.png
           maximum_dimension: 300
@@ -446,20 +422,6 @@ oomlout_ai_roboclick_4:
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
-        retries_until_complete: 0
-      oomlout_ai_roboclick_3:
-        actions:
-        - command: run_python
-          description: Render this part's KiCad symbol and footprints to SVG and PNG,
-            and build a labelled contact sheet.
-          file_output: data/kicad/manifest.yaml
-          file_python: kicad_agents/kicad_render_action.py
-          part_id: electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t
-          regenerate_pngs: false
-          timeout: '600'
-        description: Render KiCad symbol and footprint SVG and PNG views with a review
-          contact sheet.
-        file_test: ''
         retries_until_complete: 0
       part_id: J1
       part_number_jlcpcb: C5670
@@ -503,10 +465,6 @@ oomlout_ai_roboclick_4:
           preview: data/working_svg_square_300.png
           svg: data/working_svg_square.svg
           title: Square summary
-        - png: data/working_svg_square_schematic.png
-          preview: data/working_svg_square_schematic_300.png
-          svg: data/working_svg_square_schematic.svg
-          title: Square schematic
         - png: data/working_svg_dimensioned.png
           preview: data/working_svg_dimensioned_300.png
           svg: data/working_svg_dimensioned.svg
@@ -544,8 +502,6 @@ oomlout_ai_roboclick_4:
           title: BIP 39 words
         - preview: data/working_svg_square_300.png
           title: Square summary
-        - preview: data/working_svg_square_schematic_300.png
-          title: Square schematic
         - preview: data/working_svg_dimensioned_300.png
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
@@ -603,6 +559,7 @@ oomlout_ai_roboclick_4:
           value: boomele_boom_precision_elec
         - level: 15
           value: xh_t
+      pcb_mountable: false
       product_url: https://jlcpcb.com/partdetail/BOOMELE_Boom_Precision_Elec-XHT/C5670
       project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t
       regenerate_pngs: false
@@ -681,16 +638,6 @@ oomlout_ai_roboclick_4:
         stylesheet: style_oomp
         svg_name: oomp_component_square_pins
         write_yaml: false
-      - filename_extra: square_schematic
-        make_a4: false
-        output_formats:
-        - svg
-        - png
-        padding: 0
-        png_minimum_size_px: 600
-        stylesheet: style_oomp
-        svg_name: oomp_component_square_schematic
-        write_yaml: false
       - filename_extra: dimensioned
         make_a4: false
         output_formats:
@@ -708,56 +655,6 @@ oomlout_ai_roboclick_4:
         padding: 0
         stylesheet: style_oomp
         svg_name: oomp_component_dimensioned_titles
-        write_yaml: false
-      - filename_extra: schematic
-        make_a4: false
-        output_formats:
-        - svg
-        - png
-        padding: 0
-        png_minimum_size_px: 600
-        stylesheet: style_oomp
-        svg_name: oomp_component_schematic
-        write_yaml: false
-      - filename_extra: schematic_pins
-        make_a4: false
-        output_formats:
-        - svg
-        - png
-        padding: 0
-        png_minimum_size_px: 600
-        stylesheet: style_oomp
-        svg_name: oomp_component_schematic_pins
-        write_yaml: false
-      - filename_extra: schematic_part_id
-        make_a4: false
-        output_formats:
-        - svg
-        - png
-        padding: 0
-        png_minimum_size_px: 600
-        stylesheet: style_oomp
-        svg_name: oomp_component_schematic_part_id
-        write_yaml: false
-      - filename_extra: schematic_md5_6_alpha
-        make_a4: false
-        output_formats:
-        - svg
-        - png
-        padding: 0
-        png_minimum_size_px: 600
-        stylesheet: style_oomp
-        svg_name: oomp_component_schematic_md5_6_alpha
-        write_yaml: false
-      - filename_extra: schematic_bip_39_3_word
-        make_a4: false
-        output_formats:
-        - svg
-        - png
-        padding: 0
-        png_minimum_size_px: 600
-        stylesheet: style_oomp
-        svg_name: oomp_component_schematic_bip_39_3_word
         write_yaml: false
       - filename_extra: top
         make_a4: false
@@ -810,7 +707,7 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -836,7 +733,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -892,10 +789,6 @@ part_page:
     preview: data/working_svg_square_300.png
     svg: data/working_svg_square.svg
     title: Square summary
-  - png: data/working_svg_square_schematic.png
-    preview: data/working_svg_square_schematic_300.png
-    svg: data/working_svg_square_schematic.svg
-    title: Square schematic
   - png: data/working_svg_dimensioned.png
     preview: data/working_svg_dimensioned_300.png
     svg: data/working_svg_dimensioned.svg
@@ -933,8 +826,6 @@ part_page:
     title: BIP 39 words
   - preview: data/working_svg_square_300.png
     title: Square summary
-  - preview: data/working_svg_square_schematic_300.png
-    title: Square schematic
   - preview: data/working_svg_dimensioned_300.png
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
@@ -992,6 +883,7 @@ part_page:
     value: boomele_boom_precision_elec
   - level: 15
     value: xh_t
+pcb_mountable: false
 product_url: https://jlcpcb.com/partdetail/BOOMELE_Boom_Precision_Elec-XHT/C5670
 project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t
 regenerate_pngs: false
@@ -1070,16 +962,6 @@ svg_details:
   stylesheet: style_oomp
   svg_name: oomp_component_square_pins
   write_yaml: false
-- filename_extra: square_schematic
-  make_a4: false
-  output_formats:
-  - svg
-  - png
-  padding: 0
-  png_minimum_size_px: 600
-  stylesheet: style_oomp
-  svg_name: oomp_component_square_schematic
-  write_yaml: false
 - filename_extra: dimensioned
   make_a4: false
   output_formats:
@@ -1097,56 +979,6 @@ svg_details:
   padding: 0
   stylesheet: style_oomp
   svg_name: oomp_component_dimensioned_titles
-  write_yaml: false
-- filename_extra: schematic
-  make_a4: false
-  output_formats:
-  - svg
-  - png
-  padding: 0
-  png_minimum_size_px: 600
-  stylesheet: style_oomp
-  svg_name: oomp_component_schematic
-  write_yaml: false
-- filename_extra: schematic_pins
-  make_a4: false
-  output_formats:
-  - svg
-  - png
-  padding: 0
-  png_minimum_size_px: 600
-  stylesheet: style_oomp
-  svg_name: oomp_component_schematic_pins
-  write_yaml: false
-- filename_extra: schematic_part_id
-  make_a4: false
-  output_formats:
-  - svg
-  - png
-  padding: 0
-  png_minimum_size_px: 600
-  stylesheet: style_oomp
-  svg_name: oomp_component_schematic_part_id
-  write_yaml: false
-- filename_extra: schematic_md5_6_alpha
-  make_a4: false
-  output_formats:
-  - svg
-  - png
-  padding: 0
-  png_minimum_size_px: 600
-  stylesheet: style_oomp
-  svg_name: oomp_component_schematic_md5_6_alpha
-  write_yaml: false
-- filename_extra: schematic_bip_39_3_word
-  make_a4: false
-  output_formats:
-  - svg
-  - png
-  padding: 0
-  png_minimum_size_px: 600
-  stylesheet: style_oomp
-  svg_name: oomp_component_schematic_bip_39_3_word
   write_yaml: false
 - filename_extra: top
   make_a4: false
@@ -1289,4 +1121,3 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 url_chat: ''
-pcb_mountable: false

@@ -606,7 +606,7 @@ def render_square_variant(svg_path, inkscape, regenerate):
     return destination
 
 
-def retire_inactive_footprint_previews(kicad_directory, active_variants):
+def retire_inactive_footprint_previews(kicad_directory, active_variants, *, keep_3d=False):
     """Archive generated previews for variants no longer selected for this part."""
     from kicad_agents.kicad_library_agent import retire_obsolete
     removed = False
@@ -617,6 +617,8 @@ def retire_inactive_footprint_previews(kicad_directory, active_variants):
         for suffix in (".svg", ".png", "_square.svg", "_square.png",
                        "_bare.svg", "_bare.png", "_bare_square.svg", "_bare_square.png",
                        ".step", "_3d.png"):
+            if keep_3d and suffix in (".step", "_3d.png"):
+                continue
             path = kicad_directory / f"{stem}{suffix}"
             if path.is_file():
                 retire_obsolete(kicad_directory, [path.name], [])
@@ -637,6 +639,7 @@ def unavailable_intake_models(part_directory):
 
 
 def build(details):
+    defer_3d = os.environ.get('_OOMP_DEFER_3D') == '1'
     part_directory = Path(details.get("directory", "")).resolve()
     part_id = str(details.get("part_id", "")).strip()
     if part_id == "":
@@ -667,7 +670,8 @@ def build(details):
             raise ValueError('Zero KiCad assets require an explicit review or applicability reason')
         from kicad_agents.kicad_library_agent import retire_obsolete
         old = [p.name for p in kicad_directory.glob('kicad_symbol_unit_*') if p.is_file()]
-        old += [p.name for p in kicad_directory.glob('kicad_footprint_*') if p.is_file()]
+        old += [p.name for p in kicad_directory.glob('kicad_footprint_*') if p.is_file()
+                and not (defer_3d and p.name.endswith(('.step', '_3d.png')))]
         old += ['contact_sheet.png']
         retire_obsolete(kicad_directory, old, [])
         print(f'No verified KiCad assets to render for {part_id}; {manifest["status"]}')
@@ -685,7 +689,8 @@ def build(details):
                                  + '\n'.join(sorted(unavailable)).encode()).hexdigest()
     if not regenerate and stamp_path.is_file():
         stamp = json.loads(stamp_path.read_text(encoding='utf-8'))
-        if (stamp.get('source_sha256') == source_hash and stamp.get('outputs') and
+        if ((defer_3d or not stamp.get('deferred_3d')) and
+            stamp.get('source_sha256') == source_hash and stamp.get('outputs') and
             all((kicad_directory / name).resolve().is_relative_to(kicad_directory.resolve()) and (kicad_directory / name).is_file() and hashlib.sha256((kicad_directory / name).read_bytes()).hexdigest() == digest
                 for name, digest in stamp['outputs'].items()) and 'contact_sheet.png' in stamp['outputs']):
             print(f'Reused verified KiCad contact sheet for {part_id}')
@@ -716,7 +721,7 @@ def build(details):
     else:
         identical_hand_solder = False
 
-    removed_previews = retire_inactive_footprint_previews(kicad_directory, footprint_files)
+    removed_previews = retire_inactive_footprint_previews(kicad_directory, footprint_files, keep_3d=defer_3d)
 
     rendered_models = set()
     for variant, footprint_file in footprint_files.items():
@@ -741,6 +746,8 @@ def build(details):
             )
         )
 
+        if defer_3d:
+            continue
         # The 3D model belongs to the package, not the pad set, so variants
         # sharing one model reference share one STEP and render.
         model_reference = footprint_model_reference(footprint_file)
@@ -767,7 +774,9 @@ def build(details):
     if not contact_sheet.is_file():
         raise RuntimeError(f"Contact sheet was not created: {contact_sheet}.")
     outputs = [p for p in kicad_directory.glob('kicad_*') if p.is_file()] + [contact_sheet]
-    write_changed(stamp_path, json.dumps({'source_sha256': source_hash, 'outputs': {
+    if defer_3d:
+        outputs = [p for p in outputs if not p.name.endswith(('.step', '_3d.png'))]
+    write_changed(stamp_path, json.dumps({'source_sha256': source_hash, 'deferred_3d': defer_3d, 'outputs': {
         p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in outputs}}, indent=2) + '\n')
     print(
         f"rendered {len(symbol_files)} symbol library with {len(cells)} views "

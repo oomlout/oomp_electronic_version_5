@@ -34,6 +34,7 @@ Find this part by its short code **`6D7RBJ`** or the three words **permit injury
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

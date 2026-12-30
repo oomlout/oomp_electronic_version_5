@@ -1,0 +1,784 @@
+bip_39_2_word_array:
+- mango
+- fun
+bip_39_2_word_no_space: mangofun
+bip_39_2_word_space: mango fun
+bip_39_2_word_underscore: mango_fun
+bip_39_3_word_array:
+- mango
+- fun
+- critic
+bip_39_3_word_no_space: mangofuncritic
+bip_39_3_word_space: mango fun critic
+bip_39_3_word_underscore: mango_fun_critic
+bip_39_4_word_array:
+- mango
+- fun
+- critic
+- torch
+bip_39_4_word_no_space: mangofuncritictorch
+bip_39_4_word_space: mango fun critic torch
+bip_39_4_word_underscore: mango_fun_critic_torch
+bip_39_full_array:
+- mango
+- fun
+- critic
+- torch
+- ripple
+- vibrant
+- away
+- pottery
+- faith
+- immense
+- purpose
+- grass
+bip_39_full_no_space: mangofuncritictorchripplevibrantawaypotteryfaithimmensepurposegrass
+bip_39_full_space: mango fun critic torch ripple vibrant away pottery faith immense
+  purpose grass
+bip_39_full_underscore: mango_fun_critic_torch_ripple_vibrant_away_pottery_faith_immense_purpose_grass
+category: logic
+category_name: Logic
+datasheet_note: Nexperia 74HC_HCT165 rev 8 pp. 2–5 and 14. LCSC C80696 exact HC order
+  and photograph. Select HC for 3.3 V. HCT requires 4.5–5.5 V.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/581a3a30f07ab5fec4b563321f834e05.pdf?productCode=C80696
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 5.0
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+directory: parts/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+distributors:
+- key: jlcpcb
+  part_number: C80696
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C80696
+drawing_handoff:
+  assembly: Manufacturer and HC subfamily proposed for generic 74*165. Check logic
+    levels, button pull resistors and timing against the board firmware. Verify reel
+    and fit before use.
+  board_evidence: PyBadge and PyGamer IC1 PL BUTTON_LATCH, CP BUTTON_CLK, Q7 BUTTON_OUT,
+    pin 7 open, DS and CE grounded, +3V3 supply. D4–7 BUTTON4–7. D0–3 BUTTON0–3 on
+    PyBadge and grounded on PyGamer. Verified missing names by pad number.
+  dimensions: 4.4 × 5.0 body, pitch 0.65, span 6.4 ±0.2, maximum height 1.20. Display
+    height 1.10.
+  land_pattern: Official footprint pad 1 at −2.8625,−2.275, 1.475 × 0.4. Both boards
+    use 0.3048 × 0.9906 lands on 5.8356 rows in original orientation. Pitch and numbering
+    agree.
+  marking: C80696 reads HC165 with dimple at lower left. Omit all remaining trace
+    lines. First line shifts to the right after clockwise rotation.
+  model_reference: Verified TSSOP-16 KiCad geometry as for 74HC595PW. Marking typeface
+    and offset approximate.
+  orientation: Pin 1 PL lower left in p.14, rotate clockwise into KiCad. Pin 9 Q7
+    is true output. CE and PL active low.
+  package_reference: SOT403-1 PW TSSOP16 per fig.12. Order suffix 118 selected by
+    listing.
+electrical:
+  function: PL low loads D0–D7 asynchronously. PL high and CE low shift from DS toward
+    Q7 on rising CP. Q7 presents D7 after load. Pin 7 is complementary.
+  logic_family: HC CMOS
+  supply_voltage: 2 to 6 V
+  temperature: −40 to +125 °C
+  thresholds: Table 6 at 4.5 V specifies VIH ≥3.15 V and VIL ≤1.35 V. Use rail-referenced
+    CMOS signals at 3.3 V.
+id: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+id_no_class: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+id_no_size: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+id_no_type: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  symbol: 74xx:74HC165
+lcsc_search: 74HC165PW,118
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: 74HC165PW,118
+md5: 872bc0cf72aba5e6c41d47520e32b9b2
+md5_10: 872bc0cf72
+md5_10_upper: 872BC0CF72
+md5_5: 872bc
+md5_5_upper: 872BC
+md5_6: 872bc0
+md5_6_alpha: 59vb4
+md5_6_alpha_legacy: 59vb4
+md5_6_alpha_upper: 59VB4
+md5_6_upper: 872BC0
+name: Electronic Ic Logic Parallel In Serial Out Shift Register Tssop 16 Nexperia
+  74Hc165Pw 118
+name_no_class: Electronic Ic Logic Parallel In Serial Out Shift Register Tssop 16
+  Nexperia 74Hc165Pw 118
+name_no_size: Electronic Ic Logic Parallel In Serial Out Shift Register Tssop 16 Nexperia
+  74Hc165Pw 118
+name_no_type: Electronic Ic Logic Parallel In Serial Out Shift Register Tssop 16 Nexperia
+  74Hc165Pw 118
+name_proper: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register, TSSOP-16
+name_readable: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register,
+  TSSOP-16
+name_readable_override: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift
+  register, TSSOP-16
+name_short: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register, TSSOP-16
+name_space: electronic ic logic parallel in serial out shift register tssop 16 nexperia
+  74hc165pw 118
+name_upper: ELECTRONIC IC LOGIC PARALLEL IN SERIAL OUT SHIFT REGISTER TSSOP 16 NEXPERIA
+  74HC165PW 118
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: logic
+      category_name: Logic
+      datasheet_note: Nexperia 74HC_HCT165 rev 8 pp. 2–5 and 14. LCSC C80696 exact
+        HC order and photograph. Select HC for 3.3 V. HCT requires 4.5–5.5 V.
+      datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/581a3a30f07ab5fec4b563321f834e05.pdf?productCode=C80696
+      dimensions_mm:
+        height: 1.1
+        lead_pitch: 0.65
+        length: 5.0
+        maximum_height: 1.2
+        overall_width_across_leads: 6.4
+        width: 4.4
+      directory: parts\electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+      distributors:
+      - key: jlcpcb
+        part_number: C80696
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C80696
+      drawing_handoff:
+        assembly: Manufacturer and HC subfamily proposed for generic 74*165. Check
+          logic levels, button pull resistors and timing against the board firmware.
+          Verify reel and fit before use.
+        board_evidence: PyBadge and PyGamer IC1 PL BUTTON_LATCH, CP BUTTON_CLK, Q7
+          BUTTON_OUT, pin 7 open, DS and CE grounded, +3V3 supply. D4–7 BUTTON4–7.
+          D0–3 BUTTON0–3 on PyBadge and grounded on PyGamer. Verified missing names
+          by pad number.
+        dimensions: 4.4 × 5.0 body, pitch 0.65, span 6.4 ±0.2, maximum height 1.20.
+          Display height 1.10.
+        land_pattern: Official footprint pad 1 at −2.8625,−2.275, 1.475 × 0.4. Both
+          boards use 0.3048 × 0.9906 lands on 5.8356 rows in original orientation.
+          Pitch and numbering agree.
+        marking: C80696 reads HC165 with dimple at lower left. Omit all remaining
+          trace lines. First line shifts to the right after clockwise rotation.
+        model_reference: Verified TSSOP-16 KiCad geometry as for 74HC595PW. Marking
+          typeface and offset approximate.
+        orientation: Pin 1 PL lower left in p.14, rotate clockwise into KiCad. Pin
+          9 Q7 is true output. CE and PL active low.
+        package_reference: SOT403-1 PW TSSOP16 per fig.12. Order suffix 118 selected
+          by listing.
+      electrical:
+        function: PL low loads D0–D7 asynchronously. PL high and CE low shift from
+          DS toward Q7 on rising CP. Q7 presents D7 after load. Pin 7 is complementary.
+        logic_family: HC CMOS
+        supply_voltage: 2 to 6 V
+        temperature: −40 to +125 °C
+        thresholds: Table 6 at 4.5 V specifies VIH ≥3.15 V and VIL ≤1.35 V. Use rail-referenced
+          CMOS signals at 3.3 V.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+        symbol: 74xx:74HC165
+      lcsc_search: 74HC165PW,118
+      manufacturer: Nexperia
+      manufacturers:
+      - manufacturer: Nexperia
+        part_number: 74HC165PW,118
+      name: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+      name_proper: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register,
+        TSSOP-16
+      name_readable: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register,
+        TSSOP-16
+      name_readable_override: Nexperia 74HC165PW,118 8-bit parallel-in serial-out
+        shift register, TSSOP-16
+      name_short: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register,
+        TSSOP-16
+      name_space: electronic ic logic parallel in serial out shift register tssop
+        16 nexperia 74hc165pw 118
+      name_upper: ELECTRONIC IC LOGIC PARALLEL IN SERIAL OUT SHIFT REGISTER TSSOP
+        16 NEXPERIA 74HC165PW 118
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C80696
+      part_number_manufacturer: 74HC165PW,118
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: 74HC165PW,118
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C80696
+          value: C80696
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/logic/parallel_in_serial_out_shift_register/tssop_16/nexperia/README.md
+        oomp_id: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+        pins:
+        - name: ~{PL}
+          number: '1'
+          type: input
+        - name: CP
+          number: '2'
+          type: input
+        - name: D4
+          number: '3'
+          type: input
+        - name: D5
+          number: '4'
+          type: input
+        - name: D6
+          number: '5'
+          type: input
+        - name: D7
+          number: '6'
+          type: input
+        - name: ~{Q7}
+          number: '7'
+          type: output
+        - name: GND
+          number: '8'
+          type: power_in
+        - name: Q7
+          number: '9'
+          type: output
+        - name: DS
+          number: '10'
+          type: input
+        - name: D0
+          number: '11'
+          type: input
+        - name: D1
+          number: '12'
+          type: input
+        - name: D2
+          number: '13'
+          type: input
+        - name: D3
+          number: '14'
+          type: input
+        - name: ~{CE}
+          number: '15'
+          type: input
+        - name: VCC
+          number: '16'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: tssop 16
+        - title: Length × width
+          value: 5.0 × 4.4 mm
+        - title: Documented pins
+          value: 16
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+        summary: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register,
+          TSSOP-16 is an OOMP electronic ic definition. It uses the tssop 16 package
+          or form factor. Its listed length and width are 5.0 × 4.4 mm. The definition
+          includes 16 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: logic
+        - level: 4
+          value: parallel_in_serial_out_shift_register
+        - level: 5
+          value: tssop_16
+        - level: 14
+          value: nexperia
+        - level: 15
+          value: 74hc165pw_118
+      pins:
+        pin_1:
+          name: ~{PL}
+          number: '1'
+          type: input
+        pin_10:
+          name: DS
+          number: '10'
+          type: input
+        pin_11:
+          name: D0
+          number: '11'
+          type: input
+        pin_12:
+          name: D1
+          number: '12'
+          type: input
+        pin_13:
+          name: D2
+          number: '13'
+          type: input
+        pin_14:
+          name: D3
+          number: '14'
+          type: input
+        pin_15:
+          name: ~{CE}
+          number: '15'
+          type: input
+        pin_16:
+          name: VCC
+          number: '16'
+          type: power_in
+        pin_2:
+          name: CP
+          number: '2'
+          type: input
+        pin_3:
+          name: D4
+          number: '3'
+          type: input
+        pin_4:
+          name: D5
+          number: '4'
+          type: input
+        pin_5:
+          name: D6
+          number: '5'
+          type: input
+        pin_6:
+          name: D7
+          number: '6'
+          type: input
+        pin_7:
+          name: ~{Q7}
+          number: '7'
+          type: output
+        pin_8:
+          name: GND
+          number: '8'
+          type: power_in
+        pin_9:
+          name: Q7
+          number: '9'
+          type: output
+      product_url: https://www.lcsc.com/product-detail/C80696.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: nexperia
+      taxonomy_15: 74hc165pw_118
+      taxonomy_2: ic
+      taxonomy_3: logic
+      taxonomy_4: parallel_in_serial_out_shift_register
+      taxonomy_5: tssop_16
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+part_number_jlcpcb: C80696
+part_number_manufacturer: 74HC165PW,118
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: 74HC165PW,118
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C80696
+    value: C80696
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/logic/parallel_in_serial_out_shift_register/tssop_16/nexperia/README.md
+  oomp_id: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+  pins:
+  - name: ~{PL}
+    number: '1'
+    type: input
+  - name: CP
+    number: '2'
+    type: input
+  - name: D4
+    number: '3'
+    type: input
+  - name: D5
+    number: '4'
+    type: input
+  - name: D6
+    number: '5'
+    type: input
+  - name: D7
+    number: '6'
+    type: input
+  - name: ~{Q7}
+    number: '7'
+    type: output
+  - name: GND
+    number: '8'
+    type: power_in
+  - name: Q7
+    number: '9'
+    type: output
+  - name: DS
+    number: '10'
+    type: input
+  - name: D0
+    number: '11'
+    type: input
+  - name: D1
+    number: '12'
+    type: input
+  - name: D2
+    number: '13'
+    type: input
+  - name: D3
+    number: '14'
+    type: input
+  - name: ~{CE}
+    number: '15'
+    type: input
+  - name: VCC
+    number: '16'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: tssop 16
+  - title: Length × width
+    value: 5.0 × 4.4 mm
+  - title: Documented pins
+    value: 16
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+  summary: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register, TSSOP-16
+    is an OOMP electronic ic definition. It uses the tssop 16 package or form factor.
+    Its listed length and width are 5.0 × 4.4 mm. The definition includes 16 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: logic
+  - level: 4
+    value: parallel_in_serial_out_shift_register
+  - level: 5
+    value: tssop_16
+  - level: 14
+    value: nexperia
+  - level: 15
+    value: 74hc165pw_118
+pins:
+  pin_1:
+    name: ~{PL}
+    number: '1'
+    type: input
+  pin_10:
+    name: DS
+    number: '10'
+    type: input
+  pin_11:
+    name: D0
+    number: '11'
+    type: input
+  pin_12:
+    name: D1
+    number: '12'
+    type: input
+  pin_13:
+    name: D2
+    number: '13'
+    type: input
+  pin_14:
+    name: D3
+    number: '14'
+    type: input
+  pin_15:
+    name: ~{CE}
+    number: '15'
+    type: input
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: CP
+    number: '2'
+    type: input
+  pin_3:
+    name: D4
+    number: '3'
+    type: input
+  pin_4:
+    name: D5
+    number: '4'
+    type: input
+  pin_5:
+    name: D6
+    number: '5'
+    type: input
+  pin_6:
+    name: D7
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{Q7}
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: Q7
+    number: '9'
+    type: output
+product_url: https://www.lcsc.com/product-detail/C80696.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_14_capital: Nexperia
+taxonomy_14_first_letter: n
+taxonomy_14_first_letter_upper: N
+taxonomy_14_length_1: n
+taxonomy_14_length_2: ne
+taxonomy_14_length_3: nex
+taxonomy_14_length_4: nexp
+taxonomy_14_length_5: nexpe
+taxonomy_14_upper: NEXPERIA
+taxonomy_14_upper_length_1: N
+taxonomy_14_upper_length_2: NE
+taxonomy_14_upper_length_3: NEX
+taxonomy_14_upper_length_4: NEXP
+taxonomy_14_upper_length_5: NEXPE
+taxonomy_15: 74hc165pw_118
+taxonomy_15_capital: 74Hc165Pw 118
+taxonomy_15_first_letter: '7'
+taxonomy_15_first_letter_upper: '7'
+taxonomy_15_length_1: '7'
+taxonomy_15_length_2: '74'
+taxonomy_15_length_3: 74h
+taxonomy_15_length_4: 74hc
+taxonomy_15_length_5: 74hc1
+taxonomy_15_upper: 74HC165PW_118
+taxonomy_15_upper_length_1: '7'
+taxonomy_15_upper_length_2: '74'
+taxonomy_15_upper_length_3: 74H
+taxonomy_15_upper_length_4: 74HC
+taxonomy_15_upper_length_5: 74HC1
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: logic
+taxonomy_3_capital: Logic
+taxonomy_3_first_letter: l
+taxonomy_3_first_letter_upper: L
+taxonomy_3_length_1: l
+taxonomy_3_length_2: lo
+taxonomy_3_length_3: log
+taxonomy_3_length_4: logi
+taxonomy_3_length_5: logic
+taxonomy_3_upper: LOGIC
+taxonomy_3_upper_length_1: L
+taxonomy_3_upper_length_2: LO
+taxonomy_3_upper_length_3: LOG
+taxonomy_3_upper_length_4: LOGI
+taxonomy_3_upper_length_5: LOGIC
+taxonomy_4: parallel_in_serial_out_shift_register
+taxonomy_4_capital: Parallel In Serial Out Shift Register
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: pa
+taxonomy_4_length_3: par
+taxonomy_4_length_4: para
+taxonomy_4_length_5: paral
+taxonomy_4_upper: PARALLEL_IN_SERIAL_OUT_SHIFT_REGISTER
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PA
+taxonomy_4_upper_length_3: PAR
+taxonomy_4_upper_length_4: PARA
+taxonomy_4_upper_length_5: PARAL
+taxonomy_5: tssop_16
+taxonomy_5_capital: Tssop 16
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: ts
+taxonomy_5_length_3: tss
+taxonomy_5_length_4: tsso
+taxonomy_5_length_5: tssop
+taxonomy_5_upper: TSSOP_16
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TS
+taxonomy_5_upper_length_3: TSS
+taxonomy_5_upper_length_4: TSSO
+taxonomy_5_upper_length_5: TSSOP
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118/working.yaml

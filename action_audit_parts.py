@@ -317,7 +317,9 @@ def audit(folder):
     checks.update(
         readme=key in readme,
         web=web.get("id") == key,
-        drawing=any(starts_with(data / f"working_svg_{s}.svg", b"<svg") for s in ("dimensioned", "assembly")),
+        drawing=any(starts_with(data / path, b"<svg") for path in (
+            "working_svg_dimensioned.svg", "working_svg_assembly.svg",
+            "drawings/dimensions.svg", "drawings/placement.svg")),
     )
     if not hole:
         checks["label"] = any(starts_with(folder / f"label_drawer_{s}.svg", b"<svg") for s in ("1_5x1", "3x2"))

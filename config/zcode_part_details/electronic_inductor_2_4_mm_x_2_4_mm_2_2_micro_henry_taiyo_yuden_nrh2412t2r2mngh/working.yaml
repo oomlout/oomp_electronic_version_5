@@ -1,0 +1,53 @@
+taxonomy_2: inductor
+taxonomy_3: 2_4_mm_x_2_4_mm
+taxonomy_4: 2_2_micro_henry
+taxonomy_14: taiyo_yuden
+taxonomy_15: nrh2412t2r2mngh
+name_readable_override: Taiyo Yuden NRH2412T2R2MNGH 2.2 µH 1 A power inductor
+manufacturer: Taiyo Yuden
+part_number_manufacturer: NRH2412T2R2MNGH
+product_url: https://www.lcsc.com/product-detail/C89149.html
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/413/NRH2412T2R2MNGH_SS.pdf
+datasheet_note: Taiyo Yuden NRH2412T2R2MNGH Spec Sheet 2022-06-01 page 1. 2500 per embossed tape. New PN available
+  per sheet. DigiKey 587-3443-1-ND cut tape listed active. C89149 photo.
+part_number_jlcpcb: C89149
+part_number_digikey: 587-3443-1-ND
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_2_4_mm_x_2_4_mm_2_2_micro_henry_taiyo_yuden_nrh2412t2r2mngh
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 2.4
+  width: 2.4
+  height: 1.2
+  maximum_height: 1.2
+  termination_length: 0.6
+  termination_width: 1.45
+electrical:
+  inductance: 2.2 µH ±20% at 100 kHz
+  dc_resistance: 140 mΩ typical, 168 mΩ maximum
+  rated_current: 1 A at ΔT 40 °C, typical 1.19 A
+  saturation_current: 1.7 A at 30% drop, typical 1.94 A
+  self_resonant_frequency_min_mhz: 72
+  operating_temperature: −25 to +120 °C including self-heating
+drawing_handoff:
+  package_reference: NRH2412T two-terminal SMD power inductor. Use exact MNGH data.
+  dimensions: 2.4 ±0.1 square, H 1.2 max. e 0.60 ±0.2, f 1.45 ±0.2.
+  orientation: Nonpolar, terminal axis horizontal as mounted in local pattern. Pin 1 left.
+  marking: C89149 shows pale circular dot on octagonal face. No readable value. Dot position illustrative,
+    no polarity inferred.
+  model_reference: Estimated core recess, corner flats, silver termination wrap and pale dot per C89149 and
+    p.1. Use maximum height.
+  land_pattern: Taiyo page 1 lands 0.70 × 2.00 on 1.45 centres. Board uses 1.00 × 2.00 on same centres.
+  board_evidence: LM3671 Adafruit buck L1 explicitly names NRH2412T2R2MNGH. 1 on N$1 U1.SW, 2 on 3.3V with
+    FB, C1 and JP1.3.
+  assembly: Check solder volume on wider source pads. Verify peak current, thermal rise and derating at maximum
+    load.

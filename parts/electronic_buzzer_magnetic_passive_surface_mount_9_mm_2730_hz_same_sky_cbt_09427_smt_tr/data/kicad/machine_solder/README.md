@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr](electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_buzzer_magnetic_passive_surface_mount_9_mm_2730_hz_same_sky_cbt_09427_smt_tr`. [License](../LICENSE.md).

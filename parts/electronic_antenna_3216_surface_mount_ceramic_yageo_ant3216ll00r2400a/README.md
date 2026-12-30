@@ -1,6 +1,6 @@
 # Antenna ANT3216LL00R2400A 3216
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/antenna/3216/surface_mount/ceramic/yageo/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`34DQEG`** or the three words **exotic around network**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`34DQEG`** or the three words **exotic around
 | Type | Antenna |
 | Package / style | 3216 |
 | Nominal size | 3.2 &#x00D7; 1.6 mm |
+
 
 
 
@@ -135,6 +136,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a)
 
 
+
+[Browse this category](../../navigation/electronic/antenna/3216/surface_mount/ceramic/yageo/README.md)
 
 
 ---

@@ -1,0 +1,947 @@
+bip_39_2_word_array:
+- loud
+- rug
+bip_39_2_word_no_space: loudrug
+bip_39_2_word_space: loud rug
+bip_39_2_word_underscore: loud_rug
+bip_39_3_word_array:
+- loud
+- rug
+- quality
+bip_39_3_word_no_space: loudrugquality
+bip_39_3_word_space: loud rug quality
+bip_39_3_word_underscore: loud_rug_quality
+bip_39_4_word_array:
+- loud
+- rug
+- quality
+- lounge
+bip_39_4_word_no_space: loudrugqualitylounge
+bip_39_4_word_space: loud rug quality lounge
+bip_39_4_word_underscore: loud_rug_quality_lounge
+bip_39_full_array:
+- loud
+- rug
+- quality
+- lounge
+- economy
+- parade
+- analyst
+- equal
+- list
+- claim
+- item
+- leopard
+bip_39_full_no_space: loudrugqualityloungeeconomyparadeanalystequallistclaimitemleopard
+bip_39_full_space: loud rug quality lounge economy parade analyst equal list claim
+  item leopard
+bip_39_full_underscore: loud_rug_quality_lounge_economy_parade_analyst_equal_list_claim_item_leopard
+category: display
+category_name: Display
+datasheet_note: RiTdisplay RGS15128128WR000 P22102 A03, Adafruit 4741 element link.
+  pp. 5–7, 10–11 and 18–19. Use 26.86 per dimensions and pitch calculation despite
+  p. 18 note typo. Check distribution rights before sharing.
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/114/045/original/P22102_oled.pdf?1660090388
+dimensions_mm:
+  active_length: 26.86
+  active_width: 26.86
+  finger_length: 2
+  finger_width: 0.35
+  flex_width: 18.9
+  height: 1.41
+  length: 33.8
+  panel_length: 36.5
+  panel_thickness: 1.22
+  pitch: 0.65
+  width: 43.7
+directory: parts/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Board 12V outside specified operating rail. Saved application.pdf
+    pp. 3, 6–7 uses 15V and internal VDD regulator. Do not enable it blindly on a
+    driven pin 6. Confirm actual boost setting and module revision. Verify VDD strap
+    vs capacitor instruction, GPIO state, IREF, sequence, fold and narrower source
+    lands.
+  board_evidence: Rank 960 Adafruit Grayscale 1.5 OLED X1. MR0 lands 0.35 × 2.5. VCC
+    2/24 12V, VCI 5 and VDD 6 both 3.3V. GPIO and BS2 grounded, BS1 SJ2, D1/D2 SJ1.
+    CS, reset and D/C translated.
+  dimensions: Glass 33.8 × 36.5, overall 43.7 unfolded. 1.41 ±0.1 including polarizer.
+    Active area square 26.86 at 1.9 from top. Alignment holes Ø0.8 on 17.5 span.
+  land_pattern: Page 19 direct solder row, 0.45 × 3 lands on 0.65 pitch. Footprint
+    locates tail only, reserve folded panel and bend space separately. No socket.
+  marking: Page 18 and assembled breakout. Screen off. Omit display content, drawing
+    callouts and uncertain tail legends.
+  model_reference: Nominal flat panel, estimated seal, tail neck and flex thickness.
+    Omit film pull tab and adhesives.
+  orientation: Front view unfolded tail down. 1 left. Row axis shifted 0.5 left of
+    glass centre. Contacts on both faces. For MR0 reverse side use board flip once
+    and confirm fold.
+  package_reference: Bare panel P22102 with Ni/Au direct solder tail. Adafruit 4741
+    is the host breakout.
+electrical:
+  current: 32 mA typical, 34 mA maximum panel current all pixels on at 15 V, 0x77,
+    105 Hz
+  display: SSD1327, 128 × 128 × 4 bits, white. 0.21 mm pitch.
+  interface: BS1 and BS2 select interface. Adafruit supports I²C and SPI.
+  vcc: 14.5–15.5 V at 25 °C, 15 V nominal
+  vci: 2.6–3.5 V at 25 °C
+  vdd: Pin 6 capacitor to VSS per p. 10. Verify regulator configuration.
+id: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+id_no_class: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+id_no_size: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+id_no_type: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+  symbol: OOMP_Custom:electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+lcsc_search: RTD9922102000
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+manufacturer: RiTdisplay
+manufacturers:
+- manufacturer: RiTdisplay
+  part_number: RTD9922102000
+md5: 8437a2bcc2246340021260826535db40
+md5_10: 8437a2bcc2
+md5_10_upper: 8437A2BCC2
+md5_5: 8437a
+md5_5_upper: 8437A
+md5_6: 8437a2
+md5_6_alpha: 55pyaa
+md5_6_alpha_legacy: 55pya
+md5_6_alpha_upper: 55PYAA
+md5_6_upper: 8437A2
+name: Electronic Display Oled 1 5 Inch 128 X 128 Pixel White 25 Pin Ritdisplay Rtd9922102000
+name_no_class: Electronic Display Oled 1 5 Inch 128 X 128 Pixel White 25 Pin Ritdisplay
+  Rtd9922102000
+name_no_size: Electronic Display Oled 1 5 Inch 128 X 128 Pixel White 25 Pin Ritdisplay
+  Rtd9922102000
+name_no_type: Electronic Display Oled 1 5 Inch 128 X 128 Pixel White 25 Pin Ritdisplay
+  Rtd9922102000
+name_proper: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED with
+  25-way solder flex
+name_readable: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED with
+  25-way solder flex
+name_readable_override: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale
+  OLED with 25-way solder flex
+name_short: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED with
+  25-way solder flex
+name_space: electronic display oled 1 5 inch 128 x 128 pixel white 25 pin ritdisplay
+  rtd9922102000
+name_upper: ELECTRONIC DISPLAY OLED 1 5 INCH 128 X 128 PIXEL WHITE 25 PIN RITDISPLAY
+  RTD9922102000
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: display
+      category_name: Display
+      datasheet_note: RiTdisplay RGS15128128WR000 P22102 A03, Adafruit 4741 element
+        link. pp. 5–7, 10–11 and 18–19. Use 26.86 per dimensions and pitch calculation
+        despite p. 18 note typo. Check distribution rights before sharing.
+      datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/114/045/original/P22102_oled.pdf?1660090388
+      dimensions_mm:
+        active_length: 26.86
+        active_width: 26.86
+        finger_length: 2
+        finger_width: 0.35
+        flex_width: 18.9
+        height: 1.41
+        length: 33.8
+        panel_length: 36.5
+        panel_thickness: 1.22
+        pitch: 0.65
+        width: 43.7
+      directory: parts\electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Board 12V outside specified operating rail. Saved
+          application.pdf pp. 3, 6–7 uses 15V and internal VDD regulator. Do not enable
+          it blindly on a driven pin 6. Confirm actual boost setting and module revision.
+          Verify VDD strap vs capacitor instruction, GPIO state, IREF, sequence, fold
+          and narrower source lands.
+        board_evidence: Rank 960 Adafruit Grayscale 1.5 OLED X1. MR0 lands 0.35 ×
+          2.5. VCC 2/24 12V, VCI 5 and VDD 6 both 3.3V. GPIO and BS2 grounded, BS1
+          SJ2, D1/D2 SJ1. CS, reset and D/C translated.
+        dimensions: Glass 33.8 × 36.5, overall 43.7 unfolded. 1.41 ±0.1 including
+          polarizer. Active area square 26.86 at 1.9 from top. Alignment holes Ø0.8
+          on 17.5 span.
+        land_pattern: Page 19 direct solder row, 0.45 × 3 lands on 0.65 pitch. Footprint
+          locates tail only, reserve folded panel and bend space separately. No socket.
+        marking: Page 18 and assembled breakout. Screen off. Omit display content,
+          drawing callouts and uncertain tail legends.
+        model_reference: Nominal flat panel, estimated seal, tail neck and flex thickness.
+          Omit film pull tab and adhesives.
+        orientation: Front view unfolded tail down. 1 left. Row axis shifted 0.5 left
+          of glass centre. Contacts on both faces. For MR0 reverse side use board
+          flip once and confirm fold.
+        package_reference: Bare panel P22102 with Ni/Au direct solder tail. Adafruit
+          4741 is the host breakout.
+      electrical:
+        current: 32 mA typical, 34 mA maximum panel current all pixels on at 15 V,
+          0x77, 105 Hz
+        display: SSD1327, 128 × 128 × 4 bits, white. 0.21 mm pitch.
+        interface: BS1 and BS2 select interface. Adafruit supports I²C and SPI.
+        vcc: 14.5–15.5 V at 25 °C, 15 V nominal
+        vci: 2.6–3.5 V at 25 °C
+        vdd: Pin 6 capacitor to VSS per p. 10. Verify regulator configuration.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+        symbol: OOMP_Custom:electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+      lcsc_search: RTD9922102000
+      manufacturer: RiTdisplay
+      manufacturers:
+      - manufacturer: RiTdisplay
+        part_number: RTD9922102000
+      name: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+      name_proper: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED
+        with 25-way solder flex
+      name_readable: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED
+        with 25-way solder flex
+      name_readable_override: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale
+        OLED with 25-way solder flex
+      name_short: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED
+        with 25-way solder flex
+      name_space: electronic display oled 1 5 inch 128 x 128 pixel white 25 pin ritdisplay
+        rtd9922102000
+      name_upper: ELECTRONIC DISPLAY OLED 1 5 INCH 128 X 128 PIXEL WHITE 25 PIN RITDISPLAY
+        RTD9922102000
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: RTD9922102000
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: RTD9922102000
+        main_image: {}
+        navigation_link: ../../navigation/electronic/display/oled/1_5_inch/128_x_128_pixel/white/25_pin/ritdisplay/README.md
+        oomp_id: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+        pins:
+        - name: VSS
+          number: '1'
+          type: power_in
+        - name: VCC
+          number: '2'
+          type: power_in
+        - name: VCOMH
+          number: '3'
+          type: power_out
+        - name: GPIO
+          number: '4'
+          type: bidirectional
+        - name: VCI
+          number: '5'
+          type: power_in
+        - name: VDD
+          number: '6'
+          type: passive
+        - name: BS1
+          number: '7'
+          type: input
+        - name: BS2
+          number: '8'
+          type: input
+        - name: VSS
+          number: '9'
+          type: power_in
+        - name: IREF
+          number: '10'
+          type: passive
+        - name: CS#
+          number: '11'
+          type: input
+        - name: RES#
+          number: '12'
+          type: input
+        - name: D/C
+          number: '13'
+          type: input
+        - name: WR#
+          number: '14'
+          type: input
+        - name: RD#
+          number: '15'
+          type: input
+        - name: D0
+          number: '16'
+          type: bidirectional
+        - name: D1
+          number: '17'
+          type: bidirectional
+        - name: D2
+          number: '18'
+          type: bidirectional
+        - name: D3
+          number: '19'
+          type: bidirectional
+        - name: D4
+          number: '20'
+          type: bidirectional
+        - name: D5
+          number: '21'
+          type: bidirectional
+        - name: D6
+          number: '22'
+          type: bidirectional
+        - name: D7
+          number: '23'
+          type: bidirectional
+        - name: VCC
+          number: '24'
+          type: power_in
+        - name: VSS
+          number: '25'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+        - title: Type
+          value: Display
+        - title: Package / style
+          value: oled
+        - title: Length × width
+          value: 33.8 × 43.7 mm
+        - title: Documented pins
+          value: 25
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+        summary: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED
+          with 25-way solder flex is an OOMP electronic display definition. It uses
+          the oled package or form factor. Its listed length and width are 33.8 ×
+          43.7 mm. The definition includes 25 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: display
+        - level: 3
+          value: oled
+        - level: 4
+          value: 1_5_inch
+        - level: 5
+          value: 128_x_128_pixel
+        - level: 6
+          value: white
+        - level: 7
+          value: 25_pin
+        - level: 14
+          value: ritdisplay
+        - level: 15
+          value: rtd9922102000
+      pins:
+        pin_1:
+          name: VSS
+          number: '1'
+          type: power_in
+        pin_10:
+          name: IREF
+          number: '10'
+          type: passive
+        pin_11:
+          name: CS#
+          number: '11'
+          type: input
+        pin_12:
+          name: RES#
+          number: '12'
+          type: input
+        pin_13:
+          name: D/C
+          number: '13'
+          type: input
+        pin_14:
+          name: WR#
+          number: '14'
+          type: input
+        pin_15:
+          name: RD#
+          number: '15'
+          type: input
+        pin_16:
+          name: D0
+          number: '16'
+          type: bidirectional
+        pin_17:
+          name: D1
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: D2
+          number: '18'
+          type: bidirectional
+        pin_19:
+          name: D3
+          number: '19'
+          type: bidirectional
+        pin_2:
+          name: VCC
+          number: '2'
+          type: power_in
+        pin_20:
+          name: D4
+          number: '20'
+          type: bidirectional
+        pin_21:
+          name: D5
+          number: '21'
+          type: bidirectional
+        pin_22:
+          name: D6
+          number: '22'
+          type: bidirectional
+        pin_23:
+          name: D7
+          number: '23'
+          type: bidirectional
+        pin_24:
+          name: VCC
+          number: '24'
+          type: power_in
+        pin_25:
+          name: VSS
+          number: '25'
+          type: power_in
+        pin_3:
+          name: VCOMH
+          number: '3'
+          type: power_out
+        pin_4:
+          name: GPIO
+          number: '4'
+          type: bidirectional
+        pin_5:
+          name: VCI
+          number: '5'
+          type: power_in
+        pin_6:
+          name: VDD
+          number: '6'
+          type: passive
+        pin_7:
+          name: BS1
+          number: '7'
+          type: input
+        pin_8:
+          name: BS2
+          number: '8'
+          type: input
+        pin_9:
+          name: VSS
+          number: '9'
+          type: power_in
+      product_url: https://learn.adafruit.com/adafruit-grayscale-1-5-128x128-oled-display/downloads
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ritdisplay
+      taxonomy_15: rtd9922102000
+      taxonomy_2: display
+      taxonomy_3: oled
+      taxonomy_4: 1_5_inch
+      taxonomy_5: 128_x_128_pixel
+      taxonomy_6: white
+      taxonomy_7: 25_pin
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+part_number_manufacturer: RTD9922102000
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: RTD9922102000
+  main_image: {}
+  navigation_link: ../../navigation/electronic/display/oled/1_5_inch/128_x_128_pixel/white/25_pin/ritdisplay/README.md
+  oomp_id: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+  pins:
+  - name: VSS
+    number: '1'
+    type: power_in
+  - name: VCC
+    number: '2'
+    type: power_in
+  - name: VCOMH
+    number: '3'
+    type: power_out
+  - name: GPIO
+    number: '4'
+    type: bidirectional
+  - name: VCI
+    number: '5'
+    type: power_in
+  - name: VDD
+    number: '6'
+    type: passive
+  - name: BS1
+    number: '7'
+    type: input
+  - name: BS2
+    number: '8'
+    type: input
+  - name: VSS
+    number: '9'
+    type: power_in
+  - name: IREF
+    number: '10'
+    type: passive
+  - name: CS#
+    number: '11'
+    type: input
+  - name: RES#
+    number: '12'
+    type: input
+  - name: D/C
+    number: '13'
+    type: input
+  - name: WR#
+    number: '14'
+    type: input
+  - name: RD#
+    number: '15'
+    type: input
+  - name: D0
+    number: '16'
+    type: bidirectional
+  - name: D1
+    number: '17'
+    type: bidirectional
+  - name: D2
+    number: '18'
+    type: bidirectional
+  - name: D3
+    number: '19'
+    type: bidirectional
+  - name: D4
+    number: '20'
+    type: bidirectional
+  - name: D5
+    number: '21'
+    type: bidirectional
+  - name: D6
+    number: '22'
+    type: bidirectional
+  - name: D7
+    number: '23'
+    type: bidirectional
+  - name: VCC
+    number: '24'
+    type: power_in
+  - name: VSS
+    number: '25'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+  - title: Type
+    value: Display
+  - title: Package / style
+    value: oled
+  - title: Length × width
+    value: 33.8 × 43.7 mm
+  - title: Documented pins
+    value: 25
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+  summary: RiTdisplay RTD9922102000 1.5 inch 128 × 128 white grayscale OLED with 25-way
+    solder flex is an OOMP electronic display definition. It uses the oled package
+    or form factor. Its listed length and width are 33.8 × 43.7 mm. The definition
+    includes 25 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: display
+  - level: 3
+    value: oled
+  - level: 4
+    value: 1_5_inch
+  - level: 5
+    value: 128_x_128_pixel
+  - level: 6
+    value: white
+  - level: 7
+    value: 25_pin
+  - level: 14
+    value: ritdisplay
+  - level: 15
+    value: rtd9922102000
+pins:
+  pin_1:
+    name: VSS
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IREF
+    number: '10'
+    type: passive
+  pin_11:
+    name: CS#
+    number: '11'
+    type: input
+  pin_12:
+    name: RES#
+    number: '12'
+    type: input
+  pin_13:
+    name: D/C
+    number: '13'
+    type: input
+  pin_14:
+    name: WR#
+    number: '14'
+    type: input
+  pin_15:
+    name: RD#
+    number: '15'
+    type: input
+  pin_16:
+    name: D0
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: D1
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: D2
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: D3
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power_in
+  pin_20:
+    name: D4
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: D5
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: D6
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: D7
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: VCC
+    number: '24'
+    type: power_in
+  pin_25:
+    name: VSS
+    number: '25'
+    type: power_in
+  pin_3:
+    name: VCOMH
+    number: '3'
+    type: power_out
+  pin_4:
+    name: GPIO
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: VCI
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VDD
+    number: '6'
+    type: passive
+  pin_7:
+    name: BS1
+    number: '7'
+    type: input
+  pin_8:
+    name: BS2
+    number: '8'
+    type: input
+  pin_9:
+    name: VSS
+    number: '9'
+    type: power_in
+product_url: https://learn.adafruit.com/adafruit-grayscale-1-5-128x128-oled-display/downloads
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ritdisplay
+taxonomy_14_capital: Ritdisplay
+taxonomy_14_first_letter: r
+taxonomy_14_first_letter_upper: R
+taxonomy_14_length_1: r
+taxonomy_14_length_2: ri
+taxonomy_14_length_3: rit
+taxonomy_14_length_4: ritd
+taxonomy_14_length_5: ritdi
+taxonomy_14_upper: RITDISPLAY
+taxonomy_14_upper_length_1: R
+taxonomy_14_upper_length_2: RI
+taxonomy_14_upper_length_3: RIT
+taxonomy_14_upper_length_4: RITD
+taxonomy_14_upper_length_5: RITDI
+taxonomy_15: rtd9922102000
+taxonomy_15_capital: Rtd9922102000
+taxonomy_15_first_letter: r
+taxonomy_15_first_letter_upper: R
+taxonomy_15_length_1: r
+taxonomy_15_length_2: rt
+taxonomy_15_length_3: rtd
+taxonomy_15_length_4: rtd9
+taxonomy_15_length_5: rtd99
+taxonomy_15_upper: RTD9922102000
+taxonomy_15_upper_length_1: R
+taxonomy_15_upper_length_2: RT
+taxonomy_15_upper_length_3: RTD
+taxonomy_15_upper_length_4: RTD9
+taxonomy_15_upper_length_5: RTD99
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: display
+taxonomy_2_capital: Display
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dis
+taxonomy_2_length_4: disp
+taxonomy_2_length_5: displ
+taxonomy_2_upper: DISPLAY
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIS
+taxonomy_2_upper_length_4: DISP
+taxonomy_2_upper_length_5: DISPL
+taxonomy_3: oled
+taxonomy_3_capital: Oled
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ol
+taxonomy_3_length_3: ole
+taxonomy_3_length_4: oled
+taxonomy_3_length_5: oled
+taxonomy_3_upper: OLED
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OL
+taxonomy_3_upper_length_3: OLE
+taxonomy_3_upper_length_4: OLED
+taxonomy_3_upper_length_5: OLED
+taxonomy_4: 1_5_inch
+taxonomy_4_capital: 1.5 Inch
+taxonomy_4_first_letter: '1'
+taxonomy_4_first_letter_upper: '1'
+taxonomy_4_length_1: '1'
+taxonomy_4_length_2: '1_'
+taxonomy_4_length_3: '1_5'
+taxonomy_4_length_4: '1_5_'
+taxonomy_4_length_5: 1_5_i
+taxonomy_4_upper: 1_5_INCH
+taxonomy_4_upper_length_1: '1'
+taxonomy_4_upper_length_2: '1_'
+taxonomy_4_upper_length_3: '1_5'
+taxonomy_4_upper_length_4: '1_5_'
+taxonomy_4_upper_length_5: 1_5_I
+taxonomy_5: 128_x_128_pixel
+taxonomy_5_capital: 128 x 128 Pixel
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '12'
+taxonomy_5_length_3: '128'
+taxonomy_5_length_4: '128_'
+taxonomy_5_length_5: 128_x
+taxonomy_5_upper: 128_X_128_PIXEL
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '12'
+taxonomy_5_upper_length_3: '128'
+taxonomy_5_upper_length_4: '128_'
+taxonomy_5_upper_length_5: 128_X
+taxonomy_6: white
+taxonomy_6_capital: White
+taxonomy_6_first_letter: w
+taxonomy_6_first_letter_upper: W
+taxonomy_6_length_1: w
+taxonomy_6_length_2: wh
+taxonomy_6_length_3: whi
+taxonomy_6_length_4: whit
+taxonomy_6_length_5: white
+taxonomy_6_upper: WHITE
+taxonomy_6_upper_length_1: W
+taxonomy_6_upper_length_2: WH
+taxonomy_6_upper_length_3: WHI
+taxonomy_6_upper_length_4: WHIT
+taxonomy_6_upper_length_5: WHITE
+taxonomy_7: 25_pin
+taxonomy_7_capital: 25 Pin
+taxonomy_7_first_letter: '2'
+taxonomy_7_first_letter_upper: '2'
+taxonomy_7_length_1: '2'
+taxonomy_7_length_2: '25'
+taxonomy_7_length_3: '25_'
+taxonomy_7_length_4: 25_p
+taxonomy_7_length_5: 25_pi
+taxonomy_7_upper: 25_PIN
+taxonomy_7_upper_length_1: '2'
+taxonomy_7_upper_length_2: '25'
+taxonomy_7_upper_length_3: '25_'
+taxonomy_7_upper_length_4: 25_P
+taxonomy_7_upper_length_5: 25_PI
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000/working.yaml

@@ -1,6 +1,6 @@
 # Buzzer HYG-9605B 5V SURFACE MOUNT
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/buzzer/surface_mount/hydz/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1Q809L`** or the three words **clump gate garment**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`1Q809L`** or the three words **clump gate ga
 | Type | Buzzer |
 | Package / style | surface mount |
 | Nominal size | 9.6 &#x00D7; 9.6 mm |
+
 
 
 
@@ -138,6 +139,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_buzzer_surface_mount_hydz_hyg9605b)
 
 
+
+[Browse this category](../../navigation/electronic/buzzer/surface_mount/hydz/README.md)
 
 
 ---

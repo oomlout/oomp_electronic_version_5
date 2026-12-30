@@ -41,6 +41,7 @@ Ratings apply to CL05A475KP5NRNC from [LCSC C368809](https://www.lcsc.com/produc
 
 
 
+
 ## Purchasing notes
 
 Confirm the assembly BOM before substituting CL05A475KP5NRNC. OSHCamp23 C25 and C27 specify C23733. Bus Pirate 5 C402 uses a different supplier link from C401 on both reviewed revisions. Check voltage, dielectric, tolerance and effective capacitance at operating bias. See the [board review](../../report/part_priority_evidence.md).

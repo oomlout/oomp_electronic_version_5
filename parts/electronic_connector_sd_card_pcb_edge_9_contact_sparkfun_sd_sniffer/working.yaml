@@ -1,0 +1,578 @@
+bip_39_2_word_array:
+- loop
+- group
+bip_39_2_word_no_space: loopgroup
+bip_39_2_word_space: loop group
+bip_39_2_word_underscore: loop_group
+bip_39_3_word_array:
+- loop
+- group
+- taste
+bip_39_3_word_no_space: loopgrouptaste
+bip_39_3_word_space: loop group taste
+bip_39_3_word_underscore: loop_group_taste
+bip_39_4_word_array:
+- loop
+- group
+- taste
+- add
+bip_39_4_word_no_space: loopgrouptasteadd
+bip_39_4_word_space: loop group taste add
+bip_39_4_word_underscore: loop_group_taste_add
+bip_39_full_array:
+- loop
+- group
+- taste
+- add
+- express
+- accuse
+- army
+- shaft
+- army
+- afford
+- bubble
+- fall
+bip_39_full_no_space: loopgrouptasteaddexpressaccusearmyshaftarmyaffordbubblefall
+bip_39_full_space: loop group taste add express accuse army shaft army afford bubble
+  fall
+bip_39_full_underscore: loop_group_taste_add_express_accuse_army_shaft_army_afford_bubble_fall
+category: connector
+category_name: Connector
+dimensions_mm:
+  chamfer: 3.81
+  contacts: 9
+  estimated_thickness: 1.6
+  length: 34.29
+  width: 24.13
+directory: parts/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Exclude U2 from BOM and stencil. Verify thickness, plating,
+    insertion and VSS2 link SJ1 before fabrication.
+  board_evidence: SparkFun SD Sniffer TOL-11468 photos 02a/04a show a red PCB tongue,
+    separate metal U1 socket on top. Schematic U2 SD_MMC_CARDSD_PCB and original layer
+    20 confirm integral edge. No discrete U2 socket. Finish unconfirmed.
+  dimensions: Layer 20 width 24.13 to shoulder at 34.29, corner 3.81. Thickness assumed
+    1.6, finish and mask relief estimated.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 967 --pads. No production
+    footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 967. Approximate display
+    only.
+  orientation: MR270 on underside. Viewed from contact side, tip up, cut left. Order
+    9 1 2 3 4 5 6 7 8 from left. No paste or placement.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 967, U2. See queue/601_1100/research.json.
+electrical:
+  pinout: 1 D3, 2 CMD, 3 GND, 4 VCC, 5 CLK, 6 VSS2 via SJ1.2, 7 D0, 8 D1, 9 D2. All
+    to U1 and JP4.
+id: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+id_no_class: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+id_no_size: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+id_no_type: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: header
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+manufacturers: []
+md5: 83ecdf7881950c034306270c008c7529
+md5_10: 83ecdf7881
+md5_10_upper: 83ECDF7881
+md5_5: 83ecd
+md5_5_upper: 83ECD
+md5_6: 83ecdf
+md5_6_alpha: 55b6nf
+md5_6_alpha_legacy: 55b6n
+md5_6_alpha_upper: 55B6NF
+md5_6_upper: 83ECDF
+name: Electronic Connector Sd Card Pcb Edge 9 Contact Sparkfun Sd Sniffer
+name_no_class: Electronic Connector Sd Card Pcb Edge 9 Contact Sparkfun Sd Sniffer
+name_no_size: Electronic Connector Sd Card Pcb Edge 9 Contact Sparkfun Sd Sniffer
+name_no_type: Electronic Connector Sd Card Pcb Edge 9 Contact Sparkfun Sd Sniffer
+name_proper: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_readable: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_readable_override: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_short: SD Sniffer integral SD card edge, nine fingers (board reference)
+name_space: electronic connector sd card pcb edge 9 contact sparkfun sd sniffer
+name_upper: ELECTRONIC CONNECTOR SD CARD PCB EDGE 9 CONTACT SPARKFUN SD SNIFFER
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: connector
+      category_name: Connector
+      dimensions_mm:
+        chamfer: 3.81
+        contacts: 9
+        estimated_thickness: 1.6
+        length: 34.29
+        width: 24.13
+      directory: parts\electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Exclude U2 from BOM and stencil. Verify thickness,
+          plating, insertion and VSS2 link SJ1 before fabrication.
+        board_evidence: SparkFun SD Sniffer TOL-11468 photos 02a/04a show a red PCB
+          tongue, separate metal U1 socket on top. Schematic U2 SD_MMC_CARDSD_PCB
+          and original layer 20 confirm integral edge. No discrete U2 socket. Finish
+          unconfirmed.
+        dimensions: Layer 20 width 24.13 to shoulder at 34.29, corner 3.81. Thickness
+          assumed 1.6, finish and mask relief estimated.
+        land_pattern: Original lands via ranked_intake --batch 601_1100 967 --pads.
+          No production footprint assigned.
+        marking: No verified fixed lettering. Omit production text.
+        model_reference: kicad_agents/ranked_reference_models.py rank 967. Approximate
+          display only.
+        orientation: MR270 on underside. Viewed from contact side, tip up, cut left.
+          Order 9 1 2 3 4 5 6 7 8 from left. No paste or placement.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 967, U2. See
+          queue/601_1100/research.json.
+      electrical:
+        pinout: 1 D3, 2 CMD, 3 GND, 4 VCC, 5 CLK, 6 VSS2 via SJ1.2, 7 D0, 8 D1, 9
+          D2. All to U1 and JP4.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: header
+      manufacturers: []
+      name: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+      name_proper: SD Sniffer integral SD card edge, nine fingers (board reference)
+      name_readable: SD Sniffer integral SD card edge, nine fingers (board reference)
+      name_readable_override: SD Sniffer integral SD card edge, nine fingers (board
+        reference)
+      name_short: SD Sniffer integral SD card edge, nine fingers (board reference)
+      name_space: electronic connector sd card pcb edge 9 contact sparkfun sd sniffer
+      name_upper: ELECTRONIC CONNECTOR SD CARD PCB EDGE 9 CONTACT SPARKFUN SD SNIFFER
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/connector/sd_card/pcb_edge/9_contact/README.md
+        oomp_id: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+        pins:
+        - name: CD/DAT3
+          number: '1'
+          type: passive
+        - name: CMD
+          number: '2'
+          type: passive
+        - name: VSS1
+          number: '3'
+          type: passive
+        - name: VDD
+          number: '4'
+          type: passive
+        - name: CLK
+          number: '5'
+          type: passive
+        - name: VSS2
+          number: '6'
+          type: passive
+        - name: DAT0
+          number: '7'
+          type: passive
+        - name: DAT1
+          number: '8'
+          type: passive
+        - name: DAT2
+          number: '9'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+        - title: Type
+          value: Connector
+        - title: Package / style
+          value: sd card
+        - title: Length × width
+          value: 34.29 × 24.13 mm
+        - title: Documented pins
+          value: 9
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+        summary: SD Sniffer integral SD card edge, nine fingers (board reference)
+          is an OOMP electronic connector definition. It uses the sd card package
+          or form factor. Its listed length and width are 34.29 × 24.13 mm. The definition
+          includes 9 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: connector
+        - level: 3
+          value: sd_card
+        - level: 4
+          value: pcb_edge
+        - level: 5
+          value: 9_contact
+        - level: 6
+          value: sparkfun_sd_sniffer
+      pins:
+        pin_1:
+          name: CD/DAT3
+          number: '1'
+          type: passive
+        pin_2:
+          name: CMD
+          number: '2'
+          type: passive
+        pin_3:
+          name: VSS1
+          number: '3'
+          type: passive
+        pin_4:
+          name: VDD
+          number: '4'
+          type: passive
+        pin_5:
+          name: CLK
+          number: '5'
+          type: passive
+        pin_6:
+          name: VSS2
+          number: '6'
+          type: passive
+        pin_7:
+          name: DAT0
+          number: '7'
+          type: passive
+        pin_8:
+          name: DAT1
+          number: '8'
+          type: passive
+        pin_9:
+          name: DAT2
+          number: '9'
+          type: passive
+      procurement_notes: No manufacturer order verified. Exclude U2 from BOM and stencil.
+        Verify thickness, plating, insertion and VSS2 link SJ1 before fabrication.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: connector
+      taxonomy_3: sd_card
+      taxonomy_4: pcb_edge
+      taxonomy_5: 9_contact
+      taxonomy_6: sparkfun_sd_sniffer
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/connector/sd_card/pcb_edge/9_contact/README.md
+  oomp_id: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+  pins:
+  - name: CD/DAT3
+    number: '1'
+    type: passive
+  - name: CMD
+    number: '2'
+    type: passive
+  - name: VSS1
+    number: '3'
+    type: passive
+  - name: VDD
+    number: '4'
+    type: passive
+  - name: CLK
+    number: '5'
+    type: passive
+  - name: VSS2
+    number: '6'
+    type: passive
+  - name: DAT0
+    number: '7'
+    type: passive
+  - name: DAT1
+    number: '8'
+    type: passive
+  - name: DAT2
+    number: '9'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+  - title: Type
+    value: Connector
+  - title: Package / style
+    value: sd card
+  - title: Length × width
+    value: 34.29 × 24.13 mm
+  - title: Documented pins
+    value: 9
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+  summary: SD Sniffer integral SD card edge, nine fingers (board reference) is an
+    OOMP electronic connector definition. It uses the sd card package or form factor.
+    Its listed length and width are 34.29 × 24.13 mm. The definition includes 9 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: connector
+  - level: 3
+    value: sd_card
+  - level: 4
+    value: pcb_edge
+  - level: 5
+    value: 9_contact
+  - level: 6
+    value: sparkfun_sd_sniffer
+pins:
+  pin_1:
+    name: CD/DAT3
+    number: '1'
+    type: passive
+  pin_2:
+    name: CMD
+    number: '2'
+    type: passive
+  pin_3:
+    name: VSS1
+    number: '3'
+    type: passive
+  pin_4:
+    name: VDD
+    number: '4'
+    type: passive
+  pin_5:
+    name: CLK
+    number: '5'
+    type: passive
+  pin_6:
+    name: VSS2
+    number: '6'
+    type: passive
+  pin_7:
+    name: DAT0
+    number: '7'
+    type: passive
+  pin_8:
+    name: DAT1
+    number: '8'
+    type: passive
+  pin_9:
+    name: DAT2
+    number: '9'
+    type: passive
+procurement_notes: No manufacturer order verified. Exclude U2 from BOM and stencil.
+  Verify thickness, plating, insertion and VSS2 link SJ1 before fabrication.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: connector
+taxonomy_2_capital: Connector
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: co
+taxonomy_2_length_3: con
+taxonomy_2_length_4: conn
+taxonomy_2_length_5: conne
+taxonomy_2_upper: CONNECTOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CO
+taxonomy_2_upper_length_3: CON
+taxonomy_2_upper_length_4: CONN
+taxonomy_2_upper_length_5: CONNE
+taxonomy_3: sd_card
+taxonomy_3_capital: Sd Card
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: sd
+taxonomy_3_length_3: sd_
+taxonomy_3_length_4: sd_c
+taxonomy_3_length_5: sd_ca
+taxonomy_3_upper: SD_CARD
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SD
+taxonomy_3_upper_length_3: SD_
+taxonomy_3_upper_length_4: SD_C
+taxonomy_3_upper_length_5: SD_CA
+taxonomy_4: pcb_edge
+taxonomy_4_capital: Pcb Edge
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: pc
+taxonomy_4_length_3: pcb
+taxonomy_4_length_4: pcb_
+taxonomy_4_length_5: pcb_e
+taxonomy_4_upper: PCB_EDGE
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PC
+taxonomy_4_upper_length_3: PCB
+taxonomy_4_upper_length_4: PCB_
+taxonomy_4_upper_length_5: PCB_E
+taxonomy_5: 9_contact
+taxonomy_5_capital: 9 Contact
+taxonomy_5_first_letter: '9'
+taxonomy_5_first_letter_upper: '9'
+taxonomy_5_length_1: '9'
+taxonomy_5_length_2: '9_'
+taxonomy_5_length_3: 9_c
+taxonomy_5_length_4: 9_co
+taxonomy_5_length_5: 9_con
+taxonomy_5_upper: 9_CONTACT
+taxonomy_5_upper_length_1: '9'
+taxonomy_5_upper_length_2: '9_'
+taxonomy_5_upper_length_3: 9_C
+taxonomy_5_upper_length_4: 9_CO
+taxonomy_5_upper_length_5: 9_CON
+taxonomy_6: sparkfun_sd_sniffer
+taxonomy_6_capital: Sparkfun Sd Sniffer
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sp
+taxonomy_6_length_3: spa
+taxonomy_6_length_4: spar
+taxonomy_6_length_5: spark
+taxonomy_6_upper: SPARKFUN_SD_SNIFFER
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SP
+taxonomy_6_upper_length_3: SPA
+taxonomy_6_upper_length_4: SPAR
+taxonomy_6_upper_length_5: SPARK
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_sd_card_pcb_edge_9_contact_sparkfun_sd_sniffer/working.yaml

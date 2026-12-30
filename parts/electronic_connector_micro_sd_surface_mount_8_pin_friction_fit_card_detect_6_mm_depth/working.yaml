@@ -1,0 +1,493 @@
+bip_39_2_word_array:
+- sketch
+- nominee
+bip_39_2_word_no_space: sketchnominee
+bip_39_2_word_space: sketch nominee
+bip_39_2_word_underscore: sketch_nominee
+bip_39_3_word_array:
+- sketch
+- nominee
+- rebuild
+bip_39_3_word_no_space: sketchnomineerebuild
+bip_39_3_word_space: sketch nominee rebuild
+bip_39_3_word_underscore: sketch_nominee_rebuild
+bip_39_4_word_array:
+- sketch
+- nominee
+- rebuild
+- paddle
+bip_39_4_word_no_space: sketchnomineerebuildpaddle
+bip_39_4_word_space: sketch nominee rebuild paddle
+bip_39_4_word_underscore: sketch_nominee_rebuild_paddle
+bip_39_full_array:
+- sketch
+- nominee
+- rebuild
+- paddle
+- kingdom
+- mix
+- fame
+- slogan
+- staff
+- bracket
+- ghost
+- toy
+bip_39_full_no_space: sketchnomineerebuildpaddlekingdommixfamesloganstaffbracketghosttoy
+bip_39_full_space: sketch nominee rebuild paddle kingdom mix fame slogan staff bracket
+  ghost toy
+bip_39_full_underscore: sketch_nominee_rebuild_paddle_kingdom_mix_fame_slogan_staff_bracket_ghost_toy
+category: connector
+category_name: Connector
+dimensions_mm:
+  land_length: 1
+  land_width: 0.5
+  length: 6
+  shield_spacing_x: 10.2
+  shield_spacing_y: 4.45
+  width: 11.25
+directory: parts/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check switch state, common contact, shell clearance and
+    card travel. Exclude push-push sockets.
+  board_evidence: Thing Plus RP2350 J6 CONN-20948. SparkFun guide and assembled underside
+    photo saved in evidence/766. Friction-fit microSD, MR0 on board. No readable order
+    on shell. EAGLE MICROSD_ATOM body 11.25 × 6.00, nine 0.5 × 1 rear pads including
+    SD_DET 9 between 5 and 4 at X +0.20, shield lands 0.95 × 1.2 at ±5.1, ±2.225 all
+    GND, no pegs. Need exact ATOM order, drawing, height and switch common/state.
+    Exclude ATOM MR01A-01239 push-push, Molex 104031-0811 and Hirose DM3D-SF with
+    different depth and switch lands.
+  dimensions: Body outline and lands from MICROSD_ATOM. Height and internal leaf shapes
+    estimated.
+  land_pattern: See ranked_intake --batch 601_1100 766 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 766. Approximate illustration
+    only.
+  orientation: Underside of board. Detect pad 9 between 5 and 4. Four grounded shield
+    lands.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 766, J6. See queue/601_1100/research.json
+    and queue/board_references.md.
+id: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+id_no_class: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+id_no_size: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+id_no_type: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: header 8 pin smd
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+manufacturers: []
+md5: ca32becd4f67ab1c149e5fd403598673
+md5_10: ca32becd4f
+md5_10_upper: CA32BECD4F
+md5_5: ca32b
+md5_5_upper: CA32B
+md5_6: ca32be
+md5_6_alpha: 7w0qmn
+md5_6_alpha_legacy: 7w0qm
+md5_6_alpha_upper: 7W0QMN
+md5_6_upper: CA32BE
+name: Electronic Connector Micro Sd Surface Mount 8 Pin Friction Fit Card Detect 6
+  Mm Depth
+name_no_class: Electronic Connector Micro Sd Surface Mount 8 Pin Friction Fit Card
+  Detect 6 Mm Depth
+name_no_size: Electronic Connector Micro Sd Surface Mount 8 Pin Friction Fit Card
+  Detect 6 Mm Depth
+name_no_type: Electronic Connector Micro Sd Surface Mount 8 Pin Friction Fit Card
+  Detect 6 Mm Depth
+name_proper: Shallow microSD friction socket with detect (board reference)
+name_readable: Shallow microSD friction socket with detect (board reference)
+name_readable_override: Shallow microSD friction socket with detect (board reference)
+name_short: Shallow microSD friction socket with detect (board reference)
+name_space: electronic connector micro sd surface mount 8 pin friction fit card detect
+  6 mm depth
+name_upper: ELECTRONIC CONNECTOR MICRO SD SURFACE MOUNT 8 PIN FRICTION FIT CARD DETECT
+  6 MM DEPTH
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: connector
+      category_name: Connector
+      dimensions_mm:
+        land_length: 1
+        land_width: 0.5
+        length: 6
+        shield_spacing_x: 10.2
+        shield_spacing_y: 4.45
+        width: 11.25
+      directory: parts\electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Check switch state, common contact, shell clearance
+          and card travel. Exclude push-push sockets.
+        board_evidence: Thing Plus RP2350 J6 CONN-20948. SparkFun guide and assembled
+          underside photo saved in evidence/766. Friction-fit microSD, MR0 on board.
+          No readable order on shell. EAGLE MICROSD_ATOM body 11.25 × 6.00, nine 0.5
+          × 1 rear pads including SD_DET 9 between 5 and 4 at X +0.20, shield lands
+          0.95 × 1.2 at ±5.1, ±2.225 all GND, no pegs. Need exact ATOM order, drawing,
+          height and switch common/state. Exclude ATOM MR01A-01239 push-push, Molex
+          104031-0811 and Hirose DM3D-SF with different depth and switch lands.
+        dimensions: Body outline and lands from MICROSD_ATOM. Height and internal
+          leaf shapes estimated.
+        land_pattern: See ranked_intake --batch 601_1100 766 --pads for original board
+          lands. No production footprint assigned.
+        marking: Omit production text. No verified package artwork.
+        model_reference: kicad_agents/ranked_reference_models.py rank 766. Approximate
+          illustration only.
+        orientation: Underside of board. Detect pad 9 between 5 and 4. Four grounded
+          shield lands.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 766, J6. See
+          queue/601_1100/research.json and queue/board_references.md.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: header 8 pin smd
+      manufacturers: []
+      name: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+      name_proper: Shallow microSD friction socket with detect (board reference)
+      name_readable: Shallow microSD friction socket with detect (board reference)
+      name_readable_override: Shallow microSD friction socket with detect (board reference)
+      name_short: Shallow microSD friction socket with detect (board reference)
+      name_space: electronic connector micro sd surface mount 8 pin friction fit card
+        detect 6 mm depth
+      name_upper: ELECTRONIC CONNECTOR MICRO SD SURFACE MOUNT 8 PIN FRICTION FIT CARD
+        DETECT 6 MM DEPTH
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/connector/micro_sd/surface_mount/8_pin/friction_fit/card_detect/README.md
+        oomp_id: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+        - title: Type
+          value: Connector
+        - title: Package / style
+          value: micro sd
+        - title: Length × width
+          value: 6 × 11.25 mm
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+        summary: Shallow microSD friction socket with detect (board reference) is
+          an OOMP electronic connector definition. It uses the micro sd package or
+          form factor. Its listed length and width are 6 × 11.25 mm.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: connector
+        - level: 3
+          value: micro_sd
+        - level: 4
+          value: surface_mount
+        - level: 5
+          value: 8_pin
+        - level: 6
+          value: friction_fit
+        - level: 7
+          value: card_detect
+        - level: 8
+          value: 6_mm_depth
+      procurement_notes: Generic interface for layout review only. No manufacturer
+        order verified. Check switch state, common contact, shell clearance and card
+        travel. Exclude push-push sockets.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: connector
+      taxonomy_3: micro_sd
+      taxonomy_4: surface_mount
+      taxonomy_5: 8_pin
+      taxonomy_6: friction_fit
+      taxonomy_7: card_detect
+      taxonomy_8: 6_mm_depth
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/connector/micro_sd/surface_mount/8_pin/friction_fit/card_detect/README.md
+  oomp_id: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+  - title: Type
+    value: Connector
+  - title: Package / style
+    value: micro sd
+  - title: Length × width
+    value: 6 × 11.25 mm
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+  summary: Shallow microSD friction socket with detect (board reference) is an OOMP
+    electronic connector definition. It uses the micro sd package or form factor.
+    Its listed length and width are 6 × 11.25 mm.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: connector
+  - level: 3
+    value: micro_sd
+  - level: 4
+    value: surface_mount
+  - level: 5
+    value: 8_pin
+  - level: 6
+    value: friction_fit
+  - level: 7
+    value: card_detect
+  - level: 8
+    value: 6_mm_depth
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Check switch state, common contact, shell clearance and card travel. Exclude
+  push-push sockets.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: connector
+taxonomy_2_capital: Connector
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: co
+taxonomy_2_length_3: con
+taxonomy_2_length_4: conn
+taxonomy_2_length_5: conne
+taxonomy_2_upper: CONNECTOR
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CO
+taxonomy_2_upper_length_3: CON
+taxonomy_2_upper_length_4: CONN
+taxonomy_2_upper_length_5: CONNE
+taxonomy_3: micro_sd
+taxonomy_3_capital: Micro Sd
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICRO_SD
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: surface_mount
+taxonomy_4_capital: Surface Mount
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: su
+taxonomy_4_length_3: sur
+taxonomy_4_length_4: surf
+taxonomy_4_length_5: surfa
+taxonomy_4_upper: SURFACE_MOUNT
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SU
+taxonomy_4_upper_length_3: SUR
+taxonomy_4_upper_length_4: SURF
+taxonomy_4_upper_length_5: SURFA
+taxonomy_5: 8_pin
+taxonomy_5_capital: 8 Pin
+taxonomy_5_first_letter: '8'
+taxonomy_5_first_letter_upper: '8'
+taxonomy_5_length_1: '8'
+taxonomy_5_length_2: '8_'
+taxonomy_5_length_3: 8_p
+taxonomy_5_length_4: 8_pi
+taxonomy_5_length_5: 8_pin
+taxonomy_5_upper: 8_PIN
+taxonomy_5_upper_length_1: '8'
+taxonomy_5_upper_length_2: '8_'
+taxonomy_5_upper_length_3: 8_P
+taxonomy_5_upper_length_4: 8_PI
+taxonomy_5_upper_length_5: 8_PIN
+taxonomy_6: friction_fit
+taxonomy_6_capital: Friction Fit
+taxonomy_6_first_letter: f
+taxonomy_6_first_letter_upper: F
+taxonomy_6_length_1: f
+taxonomy_6_length_2: fr
+taxonomy_6_length_3: fri
+taxonomy_6_length_4: fric
+taxonomy_6_length_5: frict
+taxonomy_6_upper: FRICTION_FIT
+taxonomy_6_upper_length_1: F
+taxonomy_6_upper_length_2: FR
+taxonomy_6_upper_length_3: FRI
+taxonomy_6_upper_length_4: FRIC
+taxonomy_6_upper_length_5: FRICT
+taxonomy_7: card_detect
+taxonomy_7_capital: Card Detect
+taxonomy_7_first_letter: c
+taxonomy_7_first_letter_upper: C
+taxonomy_7_length_1: c
+taxonomy_7_length_2: ca
+taxonomy_7_length_3: car
+taxonomy_7_length_4: card
+taxonomy_7_length_5: card_
+taxonomy_7_upper: CARD_DETECT
+taxonomy_7_upper_length_1: C
+taxonomy_7_upper_length_2: CA
+taxonomy_7_upper_length_3: CAR
+taxonomy_7_upper_length_4: CARD
+taxonomy_7_upper_length_5: CARD_
+taxonomy_8: 6_mm_depth
+taxonomy_8_capital: 6 mm Depth
+taxonomy_8_first_letter: '6'
+taxonomy_8_first_letter_upper: '6'
+taxonomy_8_length_1: '6'
+taxonomy_8_length_2: '6_'
+taxonomy_8_length_3: 6_m
+taxonomy_8_length_4: 6_mm
+taxonomy_8_length_5: 6_mm_
+taxonomy_8_upper: 6_MM_DEPTH
+taxonomy_8_upper_length_1: '6'
+taxonomy_8_upper_length_2: '6_'
+taxonomy_8_upper_length_3: 6_M
+taxonomy_8_upper_length_4: 6_MM
+taxonomy_8_upper_length_5: 6_MM_
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_micro_sd_surface_mount_8_pin_friction_fit_card_detect_6_mm_depth/working.yaml

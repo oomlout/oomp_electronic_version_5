@@ -1,7 +1,9 @@
 
 param(
-    [int]$BatchSize = 5000,
-    [string]$Remote = "origin"
+    [ValidateRange(1, 100000)][int]$BatchSize = 5000,
+    [string]$Remote = "origin",
+    [string]$PathsFile = "",
+    [string]$ExpectedBranch = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -17,6 +19,9 @@ $Branch = (git branch --show-current).Trim()
 if (-not $Branch) {
     throw "Cannot determine current branch."
 }
+if ($ExpectedBranch -and $ExpectedBranch -cne $Branch) {
+    throw "Branch changed during the build. Expected $ExpectedBranch, found $Branch."
+}
 
 # Check for unfinished merges/rebases
 $GitDir = (git rev-parse --git-dir).Trim()
@@ -24,6 +29,30 @@ if ((Test-Path "$GitDir/MERGE_HEAD") -or
     (Test-Path "$GitDir/rebase-merge") -or
     (Test-Path "$GitDir/rebase-apply")) {
     throw "Finish the current merge or rebase first."
+}
+
+# Make All passes an explicit list of completed outputs. Never fall back to
+# staging the whole checkout, even for an empty checkpoint.
+$Scoped = $PSBoundParameters.ContainsKey('PathsFile')
+if ($Scoped) {
+    if (-not $PathsFile) { throw "Missing checkpoint manifest." }
+    $Files = @([IO.File]::ReadAllLines($PathsFile, [Text.Encoding]::UTF8))
+    $StagedRaw = git -c core.quotepath=false diff --cached --name-only --no-renames -z
+    if ($LASTEXITCODE -ne 0) { throw "Cannot inspect the staging area." }
+    $Existing = @{}
+    foreach ($Name in ($StagedRaw -split "`0")) {
+        if ($Name) { $Existing[$Name] = $true }
+    }
+    foreach ($File in $Files) {
+        if ($File -notmatch '^(parts|parts_source|navigation|kicad_libraries|helper|report)/' -or
+            $File -match '(^|/)\.\.?(/|$)|[:\\]|//|/$' -or
+            (Test-Path -LiteralPath $File -PathType Container)) {
+            throw "Invalid checkpoint output path: $File"
+        }
+        if ($Existing.ContainsKey($File)) {
+            throw "Output already has staged edits. Resolve before syncing: $File"
+        }
+    }
 }
 
 # Push existing commits first, so batching starts
@@ -34,27 +63,17 @@ if ($LASTEXITCODE -ne 0) {
     throw "Initial push failed. No files changed."
 }
 
-# Get all changed files as NUL-delimited names.
-# Includes untracked files, modifications and deletions.
-$Raw = & git -c core.quotepath=false ls-files `
-    --modified --deleted --others --exclude-standard -z
-
-if ($LASTEXITCODE -ne 0) {
-    throw "Failed to list changed files."
+if (-not $Scoped) {
+    # Manual mode includes everything in the checkout, including staged files.
+    $Raw = & git -c core.quotepath=false ls-files `
+        --modified --deleted --others --exclude-standard -z
+    if ($LASTEXITCODE -ne 0) { throw "Failed to list changed files." }
+    $Files = @($Raw -split "`0" | Where-Object { $_ -ne "" })
+    $StagedRaw = & git -c core.quotepath=false diff --cached --name-only -z
+    if ($LASTEXITCODE -ne 0) { throw "Failed to list staged files." }
+    $Staged = @($StagedRaw -split "`0" | Where-Object { $_ -ne "" })
+    $Files = @($Files + $Staged | Sort-Object -Unique)
 }
-
-$Files = @($Raw -split "`0" | Where-Object { $_ -ne "" })
-
-# Include already-staged files, without duplicates.
-$StagedRaw = & git -c core.quotepath=false diff `
-    --cached --name-only -z
-
-if ($LASTEXITCODE -ne 0) {
-    throw "Failed to list staged files."
-}
-
-$Staged = @($StagedRaw -split "`0" | Where-Object { $_ -ne "" })
-$Files = @($Files + $Staged | Sort-Object -Unique)
 
 $Total = $Files.Count
 
@@ -71,9 +90,11 @@ Write-Host "Processing $TotalBatches batches of up to $BatchSize files (commit +
 
 # Ensure batching is strict even if something was already staged before running.
 # This only resets the index (staging area), not working-tree file contents.
-git reset
-if ($LASTEXITCODE -ne 0) {
-    throw "Failed to reset index before batch processing."
+if (-not $Scoped) {
+    git reset
+    if ($LASTEXITCODE -ne 0) {
+        throw "Failed to reset index before batch processing."
+    }
 }
 
 for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
@@ -88,19 +109,21 @@ for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
     Write-Host "========================================" -ForegroundColor Yellow
 
     # Skip stale paths that no longer exist and are not tracked.
-    $ValidBatch = @()
-    foreach ($File in $Batch) {
-        if (Test-Path -LiteralPath $File) {
-            $ValidBatch += $File
-            continue
-        }
-
-        git ls-files --error-unmatch -- "$File" *> $null
-        if ($LASTEXITCODE -eq 0) {
-            $ValidBatch += $File
-        }
-        else {
-            Write-Host "Skipping stale path: $File" -ForegroundColor DarkYellow
+    $ValidBatch = $Batch
+    if (-not $Scoped) {
+        $ValidBatch = @()
+        foreach ($File in $Batch) {
+            if (Test-Path -LiteralPath $File) {
+                $ValidBatch += $File
+                continue
+            }
+            git ls-files --error-unmatch -- "$File" *> $null
+            if ($LASTEXITCODE -eq 0) {
+                $ValidBatch += $File
+            }
+            else {
+                Write-Host "Skipping stale path: $File" -ForegroundColor DarkYellow
+            }
         }
     }
 
@@ -111,17 +134,8 @@ for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
 
     $TempFile = [IO.Path]::GetTempFileName()
     try {
-        $PathBytes = foreach ($File in $ValidBatch) {
-            [Text.Encoding]::UTF8.GetBytes(
-                ":(literal)$File"
-            )
-            [byte]0
-        }
-
-        [IO.File]::WriteAllBytes(
-            $TempFile,
-            [byte[]]@($PathBytes)
-        )
+        $Pathspecs = ":(literal)" + ($ValidBatch -join "`0:(literal)") + "`0"
+        [IO.File]::WriteAllBytes($TempFile, [Text.Encoding]::UTF8.GetBytes($Pathspecs))
 
         git add -A `
             --pathspec-from-file="$TempFile" `
@@ -130,30 +144,28 @@ for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
         if ($LASTEXITCODE -ne 0) {
             throw "Git add failed while staging batch $BatchNumber of $TotalBatches."
         }
+        $Names = git -c core.quotepath=false diff --cached --name-only --no-renames -z
+        if ($LASTEXITCODE -ne 0) { throw "Cannot verify staged files." }
+        $StagedCount = @($Names -split "`0" | Where-Object {
+            $_ -and (-not $Scoped -or -not $Existing.ContainsKey($_))
+        }).Count
+        if ($StagedCount -gt $ValidBatch.Count) {
+            throw "Batch $BatchNumber staged $StagedCount files, expected at most $($ValidBatch.Count)."
+        }
+        if ($StagedCount -eq 0) {
+            Write-Host "No staged changes in this batch."
+            continue
+        }
+        $Message = "Batch $BatchNumber of $TotalBatches - $StagedCount files"
+        if ($Scoped) {
+            git commit --only -m "Make All - $Message" --pathspec-from-file="$TempFile" --pathspec-file-nul
+        } else {
+            git commit -m $Message
+        }
+        if ($LASTEXITCODE -ne 0) { throw "Commit failed at batch $BatchNumber" }
     }
     finally {
-        Remove-Item $TempFile -ErrorAction SilentlyContinue
-    }
-
-    $StagedCount = @(
-        git diff --cached --name-only | Where-Object { $_ -ne "" }
-    ).Count
-
-    if ($StagedCount -gt $ValidBatch.Count) {
-        throw "Batch $BatchNumber staged $StagedCount files, expected at most $($ValidBatch.Count). Stopping to avoid oversized commit."
-    }
-
-    git diff --cached --quiet
-    if ($LASTEXITCODE -eq 0) {
-        Write-Host "No staged changes in this batch."
-        continue
-    }
-
-    $Message = "Batch $BatchNumber of $TotalBatches - $($ValidBatch.Count) files"
-    git commit -m $Message
-
-    if ($LASTEXITCODE -ne 0) {
-        throw "Commit failed at batch $BatchNumber"
+        Remove-Item -LiteralPath $TempFile -ErrorAction SilentlyContinue
     }
 
     Write-Host "Pushing batch $BatchNumber..." -ForegroundColor Cyan

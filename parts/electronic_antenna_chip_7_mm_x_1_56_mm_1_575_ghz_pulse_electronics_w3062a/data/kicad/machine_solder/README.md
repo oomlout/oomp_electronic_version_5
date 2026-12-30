@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a](electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a.kicad_mod)
+
+Source: `OOMP_Custom:electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a`. [License](../LICENSE.md).

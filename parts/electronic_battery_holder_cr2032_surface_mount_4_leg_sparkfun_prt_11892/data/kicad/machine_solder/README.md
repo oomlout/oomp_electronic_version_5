@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_battery_holder_cr2032_surface_mount_4_leg_sparkfun_prt_11892](electronic_battery_holder_cr2032_surface_mount_4_leg_sparkfun_prt_11892.kicad_mod)
+
+Source: `OOMP_Custom:electronic_battery_holder_cr2032_surface_mount_4_leg_sparkfun_prt_11892`. [License](../LICENSE.md).

@@ -34,6 +34,7 @@ Find this part by its short code **`M9AMGX`** or the three words **average settl
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

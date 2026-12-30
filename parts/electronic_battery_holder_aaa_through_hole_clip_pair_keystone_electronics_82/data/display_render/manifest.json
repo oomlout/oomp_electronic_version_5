@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "battery_holder",
+    "package": "keystone_82_pair",
+    "represented_manufacturer": "Keystone Electronics",
+    "represented_mpn": "82",
+    "model": {
+      "relative_path": "kicad_agents/display_model_keystone_82.py",
+      "sha256": "09cbbdbe706de750ac6053c1372e696b5daaa8be9e284b27f266b5f55403a7bd",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Prototyping/M60-2p9.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        46.372,
+        10.5,
+        17.28
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82/datsheet.pdf",
+        "sha256": "ce09a19ac4338592a10f752f72d3a5aa3f9cb5a2bcf3ab467724a8efd825b9f9",
+        "document": "Keystone M60-2 p.9 Fig.2 order 82 via SparkFun PRT-12718. See queue/601_1100/evidence/740/drawing.pdf for Keystone 82 rev N via Conrad, including required AAA hole spacing.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82/working.yaml",
+        "rule": "Product image shows faint KEYSTONE embossing on side. Omitted from the top marking layer. No printed polarity or part code visible."
+      },
+      "appearance_status": "Product image shows faint KEYSTONE embossing on side. Omitted from the top marking layer. No printed polarity or part code visible."
+    },
+    "appearance_status": "Two sprung clips, no cell. Arm flare, dimple depth, stamped bends, side relief and retention kinks illustrative. Width and tip position vary with deflection.",
+    "disable_bump_for": [
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a5558c951cf6abe2f5cc005bf2770727aa02cb384c09519d2497b8737e702bca",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "15e71a6c3a63f10379398bc04c3960a139ca1ea89119d3442905ddaff47d035f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_keystone_82.py",
+    "sha256": "09cbbdbe706de750ac6053c1372e696b5daaa8be9e284b27f266b5f55403a7bd",
+    "actual_bounds_mm": [
+      46.372,
+      10.499065218124077,
+      17.28
+    ],
+    "source_face_colours": {
+      "termination": 14
+    },
+    "triangle_count": 17324,
+    "source_header": "\"\"\"Keystone 82 rev N, two opposed spring-steel clips at AAA spacing.\"\"\"\nPART = \"electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronics_82\"\nPACKAGE = \"keystone_82_pair\"\nBOUNDS = [46.372, 10.50, 17.28]\nPAGE = 1\nMATERIALS = {\"termination\": (\"metal\", [.73, .72, .68], .27)}\n\n\ndef clip(cq):\n    # X runs from the inner foot to the battery end stop.\n    yield cq.Workplane(\"XY\", origin=(4.735, 0, .125)).box(9.47, 7.52, .25).val()\n    for x, sign in ((0., 1.), (7.62, -1.)):\n        tail = [(0., 0.), (.78, -1.78), (-.04, -3.94), (-.31, -3.94),\n                (.50, -1.78), (-.26, 0.)]\n        yield (cq.Workplane(\"XZ\", origin=(0, .785, 0))\n               .polyline([(x+sign*u, z) for u,z in tail]).close().extrude(1.57)\n               .edges(\"|X and <Z\").fillet(.59).val())\n    # Approximate the spring flare with tangent arcs.\n    arm = (cq.Workplane(\"YZ\").moveTo(3.51, .22).lineTo(3.51, 3.1)\n           .threePointArc((4.99173, 7.2), (3.47, 10.71))\n           .threePointArc((3.19, 11.37), (4.30, 12.30)).lineTo(4.45, 12.08)\n           .threePointArc((3.44, 11.35), (3.66, 10.87))\n           .threePointArc((5.24173, 7.20), (3.76, 3.02)).lineTo(3.76, .22)\n           .close().extrude(6.35))\n    yield arm.val()\n    yield arm.mirror(\"XZ\").val()\n    wall = (cq.Workplane(\"XZ\", origin=(0, 3.175, 0))\n            .polyline([(9.22,.24),(9.47,.24),(8.45,10.81),(9.46,13.23),\n                       (9.23,13.34),(8.2,10.85)]).close().extrude(6.35))\n    hole = cq.Workplane(\"YZ\", origin=(7., -1.55, 2.98)).circle(.785).extrude(3.)\n    yield wall.cut(hole).val()\n    yield (cq.Workplane(\"YZ\", origin=(7.59, 0., 7.11)).circle(.48)\n           .workplane(offset=.4).circle(1.45).workplane(offset=.85).circle(1.905)\n           .loft().val())\n\n\ndef solids():\n    import cadquery as cq\n\n    for piece in clip(cq):\n        item = piece.translate((13.716, 0, 0))\n        yield \"termination\", item\n        yield \"termination\", item.rotate((0,0,0), (0,0,1), 180)\n",
+    "generator_sha256": "09cbbdbe706de750ac6053c1372e696b5daaa8be9e284b27f266b5f55403a7bd",
+    "adapter_sha256": "9e471262947ece878442733270f9aebe4be514b3d1ba66b0bc49db9624883b33"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ce09a19ac4338592a10f752f72d3a5aa3f9cb5a2bcf3ab467724a8efd825b9f9"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 166.99,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 46.372,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "09a31fb7e65e3065d784205a069c9955f0649d92e7bd50a1f96cef0114cef73a",
+      "bytes": 113248
+    },
+    "preview.webp": {
+      "sha256": "8eb4014b24bb21bf1cd0587f9b0e6fa09d4633368652e249b3815dc05d73cdea",
+      "bytes": 3328
+    }
+  }
+}

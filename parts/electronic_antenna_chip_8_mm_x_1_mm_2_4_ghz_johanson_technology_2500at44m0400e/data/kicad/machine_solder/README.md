@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e](electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e.kicad_mod)
+
+Source: `OOMP_Custom:electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e`. [License](../LICENSE.md).

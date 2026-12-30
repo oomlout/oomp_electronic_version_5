@@ -1,0 +1,811 @@
+bip_39_2_word_array:
+- sound
+- silly
+bip_39_2_word_no_space: soundsilly
+bip_39_2_word_space: sound silly
+bip_39_2_word_underscore: sound_silly
+bip_39_3_word_array:
+- sound
+- silly
+- seat
+bip_39_3_word_no_space: soundsillyseat
+bip_39_3_word_space: sound silly seat
+bip_39_3_word_underscore: sound_silly_seat
+bip_39_4_word_array:
+- sound
+- silly
+- seat
+- cruel
+bip_39_4_word_no_space: soundsillyseatcruel
+bip_39_4_word_space: sound silly seat cruel
+bip_39_4_word_underscore: sound_silly_seat_cruel
+bip_39_full_array:
+- sound
+- silly
+- seat
+- cruel
+- prevent
+- glow
+- episode
+- umbrella
+- peasant
+- skin
+- future
+- mystery
+bip_39_full_no_space: soundsillyseatcruelpreventglowepisodeumbrellapeasantskinfuturemystery
+bip_39_full_space: sound silly seat cruel prevent glow episode umbrella peasant skin
+  future mystery
+bip_39_full_underscore: sound_silly_seat_cruel_prevent_glow_episode_umbrella_peasant_skin_future_mystery
+category: display
+category_name: Display
+datasheet_note: SparkFun TeensyView product 14048 specifies white, 128 × 32 and SSD1306
+  and links EastRising Rev 1.0. White ordering p. 2, panel and pinout pp. 4–7, internal
+  pump p. 9, voltages p. 11. WiseChip UG-2832TSWGG01 drawing rules out the legacy
+  footprint name.
+datasheet_url: https://cdn.sparkfun.com/assets/d/a/8/d/2/SparkFun_TeensyView_ER-OLED0.91-1_Datasheet.pdf
+dimensions_mm:
+  active_height: 5.584
+  active_width: 22.384
+  flex_thickness: 0.1
+  height: 1.45
+  lead_pitch: 0.65
+  length: 46.3
+  panel_length: 30
+  pixel_pitch: 0.175
+  tail_length: 16.3
+  width: 11.5
+directory: parts/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+distributors: []
+drawing_handoff:
+  assembly: Verify tail side and pin 1 before hand soldering. Check glass placement
+    separately. Pins 5 and 7 share the nominal 3.3 V rail at the touching limits of
+    VBAT and VDD. Confirm tolerances and pump enable. Pin 15 is the boosted rail,
+    distinct from board VCC.
+  board_evidence: TeensyView OLED1 LCD-13577. Actual bottom copper, holes, C2P through
+    VCC and 32x128 value match EastRising. Ignore OLED128X64SIDE and legacy package
+    text. WiseChip comparison has 30 ways at 0.70 and holes 16 apart. C3/C4 are pump
+    capacitors, R1 390k to IREF.
+  dimensions: Glass 30 × 11.50 × 1.45. Extended span 46.30. Active window 22.384 ×
+    5.584 at X/Y offsets 2.10 mm from top left. Two Ø0.8 holes 9.25 apart.
+  land_pattern: Flex termination only. 15 paste-free 2.50 × 0.35 lands at 0.65 pitch.
+    Two Ø0.8 NPTH 5.05 from land centres vs 4.90 from finger centres. Recheck 0.15
+    mm offset and alignment tolerance.
+  marking: Show unpowered black display. Sample pixels on p. 2 are demo content. No
+    verified fixed flex text for this revision. SparkFun board photo shows plain copper
+    tail.
+  model_reference: Unfolded panel per p. 5. Approximate glass layers, adhesive, neck
+    transitions, traces and finishes. Installed bend radius and folded envelope not
+    specified.
+  orientation: Viewing face up with flex on right, fingers underneath, 1 at bottom.
+    Master is viewed from solder side. Mirror X onto PCB back to reproduce TeensyView.
+    In top board coordinates the holes must be right of the lands and pin 1 below
+    pin 15.
+  package_reference: Bare white glass and solder flex, not the TeensyView PCB. Order
+    1W per SparkFun listing and EastRising p. 2. No order suffix legible on the installed
+    panel.
+electrical:
+  driver: SSD1306, four-wire SPI
+  logic_input_high_min: 0.8 × VDD
+  resolution: 128 × 32 white, 1/32 duty
+  supply_voltage: VDD 1.65–3.3 V, VBAT 3.3–4.2 V, VCC 7–7.5 V generated or external
+id: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+id_no_class: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+id_no_size: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+id_no_type: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+  symbol: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+lcsc_search: ER-OLED0.91-1W
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+manufacturer: EastRising
+manufacturers:
+- manufacturer: EastRising
+  part_number: ER-OLED0.91-1W
+md5: cfd917091a4aa4c792ff61a239517a49
+md5_10: cfd917091a
+md5_10_upper: CFD917091A
+md5_5: cfd91
+md5_5_upper: CFD91
+md5_6: cfd917
+md5_6_alpha: 83yfrl
+md5_6_alpha_legacy: 83yfr
+md5_6_alpha_upper: 83YFRL
+md5_6_upper: CFD917
+name: Electronic Display Oled 0 91 Inch 128 X 32 Pixel White 15 Pin Eastrising Er
+  Oled0 91 1W
+name_no_class: Electronic Display Oled 0 91 Inch 128 X 32 Pixel White 15 Pin Eastrising
+  Er Oled0 91 1W
+name_no_size: Electronic Display Oled 0 91 Inch 128 X 32 Pixel White 15 Pin Eastrising
+  Er Oled0 91 1W
+name_no_type: Electronic Display Oled 0 91 Inch 128 X 32 Pixel White 15 Pin Eastrising
+  Er Oled0 91 1W
+name_proper: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way
+  solder tail
+name_readable: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way
+  solder tail
+name_readable_override: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch,
+  15-way solder tail
+name_short: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way solder
+  tail
+name_space: electronic display oled 0 91 inch 128 x 32 pixel white 15 pin eastrising
+  er oled0 91 1w
+name_upper: ELECTRONIC DISPLAY OLED 0 91 INCH 128 X 32 PIXEL WHITE 15 PIN EASTRISING
+  ER OLED0 91 1W
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: display
+      category_name: Display
+      datasheet_note: SparkFun TeensyView product 14048 specifies white, 128 × 32
+        and SSD1306 and links EastRising Rev 1.0. White ordering p. 2, panel and pinout
+        pp. 4–7, internal pump p. 9, voltages p. 11. WiseChip UG-2832TSWGG01 drawing
+        rules out the legacy footprint name.
+      datasheet_url: https://cdn.sparkfun.com/assets/d/a/8/d/2/SparkFun_TeensyView_ER-OLED0.91-1_Datasheet.pdf
+      dimensions_mm:
+        active_height: 5.584
+        active_width: 22.384
+        flex_thickness: 0.1
+        height: 1.45
+        lead_pitch: 0.65
+        length: 46.3
+        panel_length: 30
+        pixel_pitch: 0.175
+        tail_length: 16.3
+        width: 11.5
+      directory: parts\electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+      distributors: []
+      drawing_handoff:
+        assembly: Verify tail side and pin 1 before hand soldering. Check glass placement
+          separately. Pins 5 and 7 share the nominal 3.3 V rail at the touching limits
+          of VBAT and VDD. Confirm tolerances and pump enable. Pin 15 is the boosted
+          rail, distinct from board VCC.
+        board_evidence: TeensyView OLED1 LCD-13577. Actual bottom copper, holes, C2P
+          through VCC and 32x128 value match EastRising. Ignore OLED128X64SIDE and
+          legacy package text. WiseChip comparison has 30 ways at 0.70 and holes 16
+          apart. C3/C4 are pump capacitors, R1 390k to IREF.
+        dimensions: Glass 30 × 11.50 × 1.45. Extended span 46.30. Active window 22.384
+          × 5.584 at X/Y offsets 2.10 mm from top left. Two Ø0.8 holes 9.25 apart.
+        land_pattern: Flex termination only. 15 paste-free 2.50 × 0.35 lands at 0.65
+          pitch. Two Ø0.8 NPTH 5.05 from land centres vs 4.90 from finger centres.
+          Recheck 0.15 mm offset and alignment tolerance.
+        marking: Show unpowered black display. Sample pixels on p. 2 are demo content.
+          No verified fixed flex text for this revision. SparkFun board photo shows
+          plain copper tail.
+        model_reference: Unfolded panel per p. 5. Approximate glass layers, adhesive,
+          neck transitions, traces and finishes. Installed bend radius and folded
+          envelope not specified.
+        orientation: Viewing face up with flex on right, fingers underneath, 1 at
+          bottom. Master is viewed from solder side. Mirror X onto PCB back to reproduce
+          TeensyView. In top board coordinates the holes must be right of the lands
+          and pin 1 below pin 15.
+        package_reference: Bare white glass and solder flex, not the TeensyView PCB.
+          Order 1W per SparkFun listing and EastRising p. 2. No order suffix legible
+          on the installed panel.
+      electrical:
+        driver: SSD1306, four-wire SPI
+        logic_input_high_min: 0.8 × VDD
+        resolution: 128 × 32 white, 1/32 duty
+        supply_voltage: VDD 1.65–3.3 V, VBAT 3.3–4.2 V, VCC 7–7.5 V generated or external
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+        symbol: OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+      lcsc_search: ER-OLED0.91-1W
+      manufacturer: EastRising
+      manufacturers:
+      - manufacturer: EastRising
+        part_number: ER-OLED0.91-1W
+      name: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+      name_proper: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way
+        solder tail
+      name_readable: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch,
+        15-way solder tail
+      name_readable_override: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91
+        inch, 15-way solder tail
+      name_short: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way
+        solder tail
+      name_space: electronic display oled 0 91 inch 128 x 32 pixel white 15 pin eastrising
+        er oled0 91 1w
+      name_upper: ELECTRONIC DISPLAY OLED 0 91 INCH 128 X 32 PIXEL WHITE 15 PIN EASTRISING
+        ER OLED0 91 1W
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: ER-OLED0.91-1W
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: ER-OLED0.91-1W
+        main_image: {}
+        navigation_link: ../../navigation/electronic/display/oled/0_91_inch/128_x_32_pixel/white/15_pin/eastrising/README.md
+        oomp_id: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+        pins:
+        - name: C2P
+          number: '1'
+          type: passive
+        - name: C2N
+          number: '2'
+          type: passive
+        - name: C1P
+          number: '3'
+          type: passive
+        - name: C1N
+          number: '4'
+          type: passive
+        - name: VBAT
+          number: '5'
+          type: power_in
+        - name: VSS
+          number: '6'
+          type: power_in
+        - name: VDD
+          number: '7'
+          type: power_in
+        - name: ~{CS}
+          number: '8'
+          type: input
+        - name: ~{RES}
+          number: '9'
+          type: input
+        - name: D/~{C}
+          number: '10'
+          type: input
+        - name: SCLK
+          number: '11'
+          type: input
+        - name: SDIN
+          number: '12'
+          type: input
+        - name: IREF
+          number: '13'
+          type: passive
+        - name: VCOMH
+          number: '14'
+          type: passive
+        - name: VCC
+          number: '15'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+        - title: Type
+          value: Display
+        - title: Package / style
+          value: oled
+        - title: Length × width
+          value: 46.3 × 11.5 mm
+        - title: Documented pins
+          value: 15
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+        summary: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way
+          solder tail is an OOMP electronic display definition. It uses the oled package
+          or form factor. Its listed length and width are 46.3 × 11.5 mm. The definition
+          includes 15 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: display
+        - level: 3
+          value: oled
+        - level: 4
+          value: 0_91_inch
+        - level: 5
+          value: 128_x_32_pixel
+        - level: 6
+          value: white
+        - level: 7
+          value: 15_pin
+        - level: 14
+          value: eastrising
+        - level: 15
+          value: er_oled0_91_1w
+      pins:
+        pin_1:
+          name: C2P
+          number: '1'
+          type: passive
+        pin_10:
+          name: D/~{C}
+          number: '10'
+          type: input
+        pin_11:
+          name: SCLK
+          number: '11'
+          type: input
+        pin_12:
+          name: SDIN
+          number: '12'
+          type: input
+        pin_13:
+          name: IREF
+          number: '13'
+          type: passive
+        pin_14:
+          name: VCOMH
+          number: '14'
+          type: passive
+        pin_15:
+          name: VCC
+          number: '15'
+          type: passive
+        pin_2:
+          name: C2N
+          number: '2'
+          type: passive
+        pin_3:
+          name: C1P
+          number: '3'
+          type: passive
+        pin_4:
+          name: C1N
+          number: '4'
+          type: passive
+        pin_5:
+          name: VBAT
+          number: '5'
+          type: power_in
+        pin_6:
+          name: VSS
+          number: '6'
+          type: power_in
+        pin_7:
+          name: VDD
+          number: '7'
+          type: power_in
+        pin_8:
+          name: ~{CS}
+          number: '8'
+          type: input
+        pin_9:
+          name: ~{RES}
+          number: '9'
+          type: input
+      product_url: https://www.sparkfun.com/sparkfun-teensyview.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: eastrising
+      taxonomy_15: er_oled0_91_1w
+      taxonomy_2: display
+      taxonomy_3: oled
+      taxonomy_4: 0_91_inch
+      taxonomy_5: 128_x_32_pixel
+      taxonomy_6: white
+      taxonomy_7: 15_pin
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+part_number_manufacturer: ER-OLED0.91-1W
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: ER-OLED0.91-1W
+  main_image: {}
+  navigation_link: ../../navigation/electronic/display/oled/0_91_inch/128_x_32_pixel/white/15_pin/eastrising/README.md
+  oomp_id: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+  pins:
+  - name: C2P
+    number: '1'
+    type: passive
+  - name: C2N
+    number: '2'
+    type: passive
+  - name: C1P
+    number: '3'
+    type: passive
+  - name: C1N
+    number: '4'
+    type: passive
+  - name: VBAT
+    number: '5'
+    type: power_in
+  - name: VSS
+    number: '6'
+    type: power_in
+  - name: VDD
+    number: '7'
+    type: power_in
+  - name: ~{CS}
+    number: '8'
+    type: input
+  - name: ~{RES}
+    number: '9'
+    type: input
+  - name: D/~{C}
+    number: '10'
+    type: input
+  - name: SCLK
+    number: '11'
+    type: input
+  - name: SDIN
+    number: '12'
+    type: input
+  - name: IREF
+    number: '13'
+    type: passive
+  - name: VCOMH
+    number: '14'
+    type: passive
+  - name: VCC
+    number: '15'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+  - title: Type
+    value: Display
+  - title: Package / style
+    value: oled
+  - title: Length × width
+    value: 46.3 × 11.5 mm
+  - title: Documented pins
+    value: 15
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+  summary: EastRising ER-OLED0.91-1W white 128 × 32 SPI OLED, 0.91 inch, 15-way solder
+    tail is an OOMP electronic display definition. It uses the oled package or form
+    factor. Its listed length and width are 46.3 × 11.5 mm. The definition includes
+    15 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: display
+  - level: 3
+    value: oled
+  - level: 4
+    value: 0_91_inch
+  - level: 5
+    value: 128_x_32_pixel
+  - level: 6
+    value: white
+  - level: 7
+    value: 15_pin
+  - level: 14
+    value: eastrising
+  - level: 15
+    value: er_oled0_91_1w
+pins:
+  pin_1:
+    name: C2P
+    number: '1'
+    type: passive
+  pin_10:
+    name: D/~{C}
+    number: '10'
+    type: input
+  pin_11:
+    name: SCLK
+    number: '11'
+    type: input
+  pin_12:
+    name: SDIN
+    number: '12'
+    type: input
+  pin_13:
+    name: IREF
+    number: '13'
+    type: passive
+  pin_14:
+    name: VCOMH
+    number: '14'
+    type: passive
+  pin_15:
+    name: VCC
+    number: '15'
+    type: passive
+  pin_2:
+    name: C2N
+    number: '2'
+    type: passive
+  pin_3:
+    name: C1P
+    number: '3'
+    type: passive
+  pin_4:
+    name: C1N
+    number: '4'
+    type: passive
+  pin_5:
+    name: VBAT
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: ~{CS}
+    number: '8'
+    type: input
+  pin_9:
+    name: ~{RES}
+    number: '9'
+    type: input
+product_url: https://www.sparkfun.com/sparkfun-teensyview.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: eastrising
+taxonomy_14_capital: Eastrising
+taxonomy_14_first_letter: e
+taxonomy_14_first_letter_upper: E
+taxonomy_14_length_1: e
+taxonomy_14_length_2: ea
+taxonomy_14_length_3: eas
+taxonomy_14_length_4: east
+taxonomy_14_length_5: eastr
+taxonomy_14_upper: EASTRISING
+taxonomy_14_upper_length_1: E
+taxonomy_14_upper_length_2: EA
+taxonomy_14_upper_length_3: EAS
+taxonomy_14_upper_length_4: EAST
+taxonomy_14_upper_length_5: EASTR
+taxonomy_15: er_oled0_91_1w
+taxonomy_15_capital: Er Oled0 91.1W
+taxonomy_15_first_letter: e
+taxonomy_15_first_letter_upper: E
+taxonomy_15_length_1: e
+taxonomy_15_length_2: er
+taxonomy_15_length_3: er_
+taxonomy_15_length_4: er_o
+taxonomy_15_length_5: er_ol
+taxonomy_15_upper: ER_OLED0_91_1W
+taxonomy_15_upper_length_1: E
+taxonomy_15_upper_length_2: ER
+taxonomy_15_upper_length_3: ER_
+taxonomy_15_upper_length_4: ER_O
+taxonomy_15_upper_length_5: ER_OL
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: display
+taxonomy_2_capital: Display
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dis
+taxonomy_2_length_4: disp
+taxonomy_2_length_5: displ
+taxonomy_2_upper: DISPLAY
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIS
+taxonomy_2_upper_length_4: DISP
+taxonomy_2_upper_length_5: DISPL
+taxonomy_3: oled
+taxonomy_3_capital: Oled
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ol
+taxonomy_3_length_3: ole
+taxonomy_3_length_4: oled
+taxonomy_3_length_5: oled
+taxonomy_3_upper: OLED
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OL
+taxonomy_3_upper_length_3: OLE
+taxonomy_3_upper_length_4: OLED
+taxonomy_3_upper_length_5: OLED
+taxonomy_4: 0_91_inch
+taxonomy_4_capital: 0 91 Inch
+taxonomy_4_first_letter: '0'
+taxonomy_4_first_letter_upper: '0'
+taxonomy_4_length_1: '0'
+taxonomy_4_length_2: '0_'
+taxonomy_4_length_3: 0_9
+taxonomy_4_length_4: 0_91
+taxonomy_4_length_5: 0_91_
+taxonomy_4_upper: 0_91_INCH
+taxonomy_4_upper_length_1: '0'
+taxonomy_4_upper_length_2: '0_'
+taxonomy_4_upper_length_3: 0_9
+taxonomy_4_upper_length_4: 0_91
+taxonomy_4_upper_length_5: 0_91_
+taxonomy_5: 128_x_32_pixel
+taxonomy_5_capital: 128 x 32 Pixel
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '12'
+taxonomy_5_length_3: '128'
+taxonomy_5_length_4: '128_'
+taxonomy_5_length_5: 128_x
+taxonomy_5_upper: 128_X_32_PIXEL
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '12'
+taxonomy_5_upper_length_3: '128'
+taxonomy_5_upper_length_4: '128_'
+taxonomy_5_upper_length_5: 128_X
+taxonomy_6: white
+taxonomy_6_capital: White
+taxonomy_6_first_letter: w
+taxonomy_6_first_letter_upper: W
+taxonomy_6_length_1: w
+taxonomy_6_length_2: wh
+taxonomy_6_length_3: whi
+taxonomy_6_length_4: whit
+taxonomy_6_length_5: white
+taxonomy_6_upper: WHITE
+taxonomy_6_upper_length_1: W
+taxonomy_6_upper_length_2: WH
+taxonomy_6_upper_length_3: WHI
+taxonomy_6_upper_length_4: WHIT
+taxonomy_6_upper_length_5: WHITE
+taxonomy_7: 15_pin
+taxonomy_7_capital: 15 Pin
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '15'
+taxonomy_7_length_3: '15_'
+taxonomy_7_length_4: 15_p
+taxonomy_7_length_5: 15_pi
+taxonomy_7_upper: 15_PIN
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '15'
+taxonomy_7_upper_length_3: '15_'
+taxonomy_7_upper_length_4: 15_P
+taxonomy_7_upper_length_5: 15_PI
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w/working.yaml

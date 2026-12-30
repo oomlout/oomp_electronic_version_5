@@ -1,6 +1,6 @@
 # Battery 6 8 Mm Maxell ML414H COIN CELL
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/battery/coin_cell/6_8_mm/maxell/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5F9GZH`** or the three words **mention better solve**.
 
@@ -19,6 +19,7 @@ Find this part by its short code **`5F9GZH`** or the three words **mention bette
 | OOMP ID | `electronic_battery_coin_cell_6_8_mm_maxell_ml414h` |
 | Type | Battery |
 | Package / style | coin cell |
+
 
 
 
@@ -107,6 +108,8 @@ Find this part by its short code **`5F9GZH`** or the three words **mention bette
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_battery_coin_cell_6_8_mm_maxell_ml414h)
 
 
+
+[Browse this category](../../navigation/electronic/battery/coin_cell/6_8_mm/maxell/README.md)
 
 
 ---

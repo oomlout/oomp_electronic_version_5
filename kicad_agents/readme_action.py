@@ -45,6 +45,12 @@ def render_component(directory, working, template_name):
             part["intake_render"] = dict(part["intake_render"])
             part["intake_render"].pop("mat_image", None)
     if template_name == COMPONENT_TEMPLATE:
+        for key, name in (("drawing_contact_file", "contact_sheet.png"),
+                          ("engineering_sheet_file", "a4.pdf"),
+                          ("pad_map_file", "pad_map.svg"),
+                          ("pin_schedule_file", "pins.svg")):
+            path = "data/drawings/" + name
+            part[key] = path if path in paths else ""
         # Match Roboclick's text encoding for generated component descriptions.
         part = fix_search_replace_special_characters(part)
         page = part["part_page"]

@@ -1,0 +1,64 @@
+taxonomy_2: crystal
+taxonomy_3: '3225'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 20_mhz
+taxonomy_7: 10_pf
+taxonomy_8: 40_ohm_esr
+taxonomy_14: tkd
+taxonomy_15: sx32y020000ba1t001
+name_readable_override: TKD SX32Y020000BA1T001 20 MHz 10 pF 3225 crystal
+manufacturer: TKD
+part_number_manufacturer: SX32Y020000BA1T001
+product_url: https://www.lcsc.com/product-detail/C5341010.html
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f40995fb0fb57e2df3f0b24f16bfcd1b.pdf?productCode=C5341010
+datasheet_note: M3225 family p.10 (PDF p.1). Exact selection and ratings per LCSC C5341010, saved product and
+  reference tables and front photo under queue/601_1100/evidence/994.
+part_number_jlcpcb: C5341010
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: CASE
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: CASE
+    type: passive
+dimensions_mm:
+  length: 3.2
+  width: 2.5
+  height: 0.7
+  pad_length: 0.9
+  pad_width: 0.8
+electrical:
+  frequency: 20 MHz
+  load_capacitance_pf: 10
+  esr: 40 Ω listed for C5341010, 60 Ω maximum family at 20 MHz
+  tolerance: ±10 ppm at room temperature, ±30 ppm stability
+  operating_temperature_c: −30 to +85
+  drive_level: 100 µW typical family
+  shunt_capacitance_max_pf: 3
+drawing_handoff:
+  package_reference: M3225 four-contact quartz resonator. Passive, not powered.
+  dimensions: 3.2 × 2.5 × 0.7 mm ±0.1. Pad 0.9 × 0.8 with C0.4 index at 1.
+  orientation: Top view 1 lower left, 3 upper right active. Connect 2 and 4 to ground.
+  marking: Upper line 20.000 verified on C5341010 front image, upright in top view. Omit second line of uncertain
+    significance.
+  model_reference: Adapt RH100 seam outline for TKD underside. Rim and lid thickness estimated.
+  land_pattern: Suggested 1.30 × 1.10 on 2.30 × 1.90 centres. KiCad 1.40 × 1.20 on 2.20 × 1.70. Source same
+    size as KiCad on 2.20 × 1.60.
+  board_evidence: Adafruit RA8875 Y1 pad 1 to XO N$28, pad 2 to XI N$2 maps to physical 3. R3 1 MΩ across.
+    15 pF C2/C3 give 7.5 pF plus assumed 2.5 pF stray. MPN unspecified.
+  assembly: Hold for unconnected case pads GND1/GND2. Ground 2 and 4, verify actual load, safe drive and oscillator
+    startup margin including family 60 Ω.

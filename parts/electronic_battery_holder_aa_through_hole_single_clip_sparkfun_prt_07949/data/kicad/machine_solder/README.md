@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_battery_holder_aa_through_hole_single_clip_sparkfun_prt_07949](electronic_battery_holder_aa_through_hole_single_clip_sparkfun_prt_07949.kicad_mod)
+
+Source: `OOMP_Custom:electronic_battery_holder_aa_through_hole_single_clip_sparkfun_prt_07949`. [License](../LICENSE.md).

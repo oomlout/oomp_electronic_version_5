@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42](electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42.kicad_mod)
+
+Source: `OOMP_Custom:electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42`. [License](../LICENSE.md).

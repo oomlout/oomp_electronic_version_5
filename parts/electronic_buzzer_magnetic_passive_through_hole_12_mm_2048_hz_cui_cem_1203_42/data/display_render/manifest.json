@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "buzzer",
+    "package": "cem_1203_42",
+    "represented_manufacturer": "CUI Inc.",
+    "represented_mpn": "CEM-1203(42)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_cem_1203_42.py",
+      "sha256": "239a731bce71ebe11fc60e3bdc952442776f14645aa72398e1e38d447187565e",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Components/General/cem-1203-42-.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        12.0,
+        12.0,
+        14.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42/datsheet.pdf",
+        "sha256": "77483b58ab9f3ed3d22eb3effa1b8557ca0062ec68af8012227cb30029b43f6a",
+        "document": "CUI Inc. 8/11/2006 pp. 1\u20133 via SparkFun COM-07950. Both assembly guides link the buzzer to product 7950. Historical drawing variant, exact kit production lot unconfirmed.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42/working.yaml",
+        "rule": "Model carries p. 2 curved CEM-1203(42), CUI and positive indicator as geometry. Omit uncertain trailing character. Kit photo shows curved print. Current store photo shows side print, use only as finish reference."
+      },
+      "appearance_status": "Model carries p. 2 curved CEM-1203(42), CUI and positive indicator as geometry. Omit uncertain trailing character. Kit photo shows curved print. Current store photo shows side print, use only as finish reference."
+    },
+    "appearance_status": "Drawing p. 2 nominal envelope including leads. Recess depth, port interior, seam depth, letter shapes and ink colour illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a397a0d5b6550acb633e653fb8483b7a592ce335db7f00f4e03c28267e3a269d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "e24ea6d179dcc395a394535c28aa6f809f94548592f7aec1024271577a1d636a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_cem_1203_42.py",
+    "sha256": "239a731bce71ebe11fc60e3bdc952442776f14645aa72398e1e38d447187565e",
+    "actual_bounds_mm": [
+      12.0,
+      12.0,
+      14.0
+    ],
+    "source_face_colours": {
+      "coating": 4,
+      "termination": 2,
+      "legend": 16
+    },
+    "triangle_count": 29994,
+    "source_header": "\"\"\"CUI CEM-1203(42), appearance drawing rotated to the kit polarity.\"\"\"\nPART = \"electronic_buzzer_magnetic_passive_through_hole_12_mm_2048_hz_cui_cem_1203_42\"\nPACKAGE = \"cem_1203_42\"\nPAGE = 2\nBOUNDS = [12., 12., 14.]\nMATERIALS = {\"coating\": (\"plastic\", [.014, .014, .017], .41),\n             \"termination\": (\"metal\", [.77, .57, .21], .3),\n             \"legend\": (\"plastic\", [.70, .68, .62], .4)}\n\n\ndef solids():\n    import cadquery as cq\n\n    case = (cq.Workplane(\"XY\").circle(6).extrude(8.494)\n            .edges().fillet(.09).faces(\">Z\").workplane().hole(2.3, 4.0))\n    relief = cq.Workplane(\"XY\").circle(5.05).extrude(.75)\n    seam = cq.Workplane(\"XY\", origin=(0, 0, 2.48)).circle(6.1).circle(5.74).extrude(.52)\n    # Preserve both diameter extrema when tessellating circular edges.\n    case = case.cut(relief).cut(seam)\n    quarter = cq.Workplane(\"XY\", origin=(4, 4, 4)).box(8, 8, 12)\n    shell = case.intersect(quarter).val()\n    for angle in (0, 90, 180, 270):\n        yield \"coating\", shell.rotate((0, 0, 0), (0, 0, 1), angle)\n    for x in (-3.25, 3.25):\n        lead = cq.Workplane(\"XY\", origin=(x, 0, -5.5)).circle(.3).extrude(6.25)\n        yield \"termination\", lead.val()\n\n    # Print directly on the port face. No second decal on the flat top.\n    for label, radius, start, step in ((\"CEM-1203(42)\", 4., 178., -16.), (\"CUI\", -4., 42., 15.)):\n        face = cq.Workplane(\"XY\", origin=(0, radius, 8.494))\n        for i, ch in enumerate(label):\n            glyph = face.text(ch, 1.61, .006, font=\"Arial\", combine=False)\n            for solid in glyph.val().Solids():\n                yield \"legend\", solid.rotate((0, 0, 0), (0, 0, 1), start + step*i)\n    plus = cq.Workplane(\"XY\", origin=(3.55, 0, 8.494))\n    yield \"legend\", plus.rect(.18, 1.55).extrude(.006).union(plus.rect(1.55, .18).extrude(.006)).val()\n",
+    "generator_sha256": "239a731bce71ebe11fc60e3bdc952442776f14645aa72398e1e38d447187565e",
+    "adapter_sha256": "e06f0184b0038df9546363965af31684a33bc056688bbe045e55a56951911f4f"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "77483b58ab9f3ed3d22eb3effa1b8557ca0062ec68af8012227cb30029b43f6a"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 210.01,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.7,
+            0.68,
+            0.62
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 14.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "61246e6fcdfe47c3f95f3c65ec69c323df2ba74557374a69f36f4583d5484657",
+      "bytes": 187018
+    },
+    "preview.webp": {
+      "sha256": "3bd80a1e530562d3e7fd505278d3f6ef531b5f1f31b6ed492d437074d1829ee5",
+      "bytes": 5862
+    }
+  }
+}

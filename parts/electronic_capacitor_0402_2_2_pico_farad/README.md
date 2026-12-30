@@ -34,6 +34,7 @@ Find this part by its short code **`20M1VZ`** or the three words **crisp minimum
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

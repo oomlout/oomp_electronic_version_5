@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "antenna",
+    "package": "pulse_w3062a",
+    "represented_manufacturer": "Pulse Electronics",
+    "represented_mpn": "W3062A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pulse_w3062a.py",
+      "sha256": "902ee6bf5446e6b37a790b6dd0e9e3e79346af7a6a675e38b9e98cdbf802d763",
+      "source_url": "https://www.mouser.com/datasheet/2/447/W3062A_PCDS-2903233.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.0,
+        1.56,
+        1.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a/datsheet.pdf",
+        "sha256": "5e751d564232d229d71bd482476253c433aaa2dac363d9a0b4445a0e006f6d40",
+        "document": "Pulse Finland W3062A preliminary v1.02 pp. 1-3. Terminal drawing p. 2. SparkFun GNSS Chip Antenna Evaluation Board Y6 supplies PWB land sizes.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a/working.yaml",
+        "rule": "P. 1 illustration shows stepped top metallization without lettering. No fixed legend evidenced."
+      },
+      "appearance_status": "P. 1 illustration shows stepped top metallization without lettering. No fixed legend evidenced."
+    },
+    "appearance_status": "Ceramic and silver end wraps per pp. 1\u20132. Top electrode gap, plating thickness, colour and radii approximate. Unsuitable for EM simulation.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1cbf98dc0bd4efb0ae72c6b9a27dbd865e1d6d2f8318660c52b63a710cc4380e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c1348bb07d4dd6e2ae538ebf0c8d42ebb80b5472bc3fd1bd0d1658b163b616f7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pulse_w3062a.py",
+    "sha256": "902ee6bf5446e6b37a790b6dd0e9e3e79346af7a6a675e38b9e98cdbf802d763",
+    "actual_bounds_mm": [
+      7.0,
+      1.56,
+      1.6
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 6
+    },
+    "triangle_count": 12860,
+    "source_header": "\"\"\"Pulse W3062A pp. 1\u20132. The stepped top pattern is illustrative only.\"\"\"\nPART = \"electronic_antenna_chip_7_mm_x_1_56_mm_1_575_ghz_pulse_electronics_w3062a\"\nPACKAGE = \"pulse_w3062a\"\nPAGE = 1\nBOUNDS = [7., 1.56, 1.6]\nMATERIALS = {\"ceramic\": (\"plastic\", [.39, .34, .30], .53),\n             \"termination\": (\"metal\", [.81, .78, .74], .34)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"ceramic\", box(0, .018, 6.964, 1.56, 1.564).edges().fillet(.031).val()\n    for sign in (-1, 1):\n        yield \"termination\", box(sign*3, 0, 1., 1.36, .018).edges(\"|Z\").fillet(.027).val()\n        yield \"termination\", box(sign*3.491, .018, .018, 1.36, 1.564).val()\n        edge = [(sign*x, sign*y) for x, y in ((-3.5, -.68), (.78, -.68),\n                (.78, -.117), (-1., -.117), (-1., .68), (-3.5, .68))]\n        yield \"termination\", cq.Workplane(\"XY\", origin=(0, 0, 1.582)).polyline(edge).close().extrude(.018).val()\n",
+    "generator_sha256": "902ee6bf5446e6b37a790b6dd0e9e3e79346af7a6a675e38b9e98cdbf802d763",
+    "adapter_sha256": "cfac2dbdb7314910274774561a5414b9e7d8c82f4943749f81ba33e2ff32abab"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5e751d564232d229d71bd482476253c433aaa2dac363d9a0b4445a0e006f6d40"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 179.03,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 7.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "da5a87946e9ea27e0c2a6ab9bae028e619e29014376ef3ce364e2bb447360886",
+      "bytes": 105668
+    },
+    "preview.webp": {
+      "sha256": "9dfaec9ffad13c4a97f1b86bc55444dc284d1859ad4ca6097ca6b732e29f2cef",
+      "bytes": 3356
+    }
+  }
+}

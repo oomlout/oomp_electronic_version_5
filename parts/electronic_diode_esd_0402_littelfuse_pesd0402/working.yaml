@@ -89,7 +89,7 @@ oomlout_ai_roboclick_1:
     file_python: kicad_agents/kicad_library_agent.py
     timeout: '600'
   description: Install KiCad master data for this part.
-  file_test: ''
+  file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
@@ -209,9 +209,10 @@ oomlout_ai_roboclick_4:
       directory: parts\electronic_diode_esd_0402_littelfuse_pesd0402
       distributors: []
       kicad:
-        hand_solder: ''
+        allow_project_fallback: false
+        hand_solder: Diode_SMD:D_0402_1005Metric_Pad0.77x0.64mm_HandSolder
         machine_solder: Diode_SMD:D_0402_1005Metric
-        symbol: Power_Protection:TVS
+        symbol: ''
       lcsc_research_status: rejected
       lcsc_search: PESD0402
       manufacturer: Littelfuse
@@ -233,7 +234,7 @@ oomlout_ai_roboclick_4:
           file_python: kicad_agents/kicad_library_agent.py
           timeout: '600'
         description: Install KiCad master data for this part.
-        file_test: ''
+        file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
         actions:

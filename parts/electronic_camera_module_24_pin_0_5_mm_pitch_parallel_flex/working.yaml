@@ -1,0 +1,440 @@
+bip_39_2_word_array:
+- nice
+- palm
+bip_39_2_word_no_space: nicepalm
+bip_39_2_word_space: nice palm
+bip_39_2_word_underscore: nice_palm
+bip_39_3_word_array:
+- nice
+- palm
+- enhance
+bip_39_3_word_no_space: nicepalmenhance
+bip_39_3_word_space: nice palm enhance
+bip_39_3_word_underscore: nice_palm_enhance
+bip_39_4_word_array:
+- nice
+- palm
+- enhance
+- oyster
+bip_39_4_word_no_space: nicepalmenhanceoyster
+bip_39_4_word_space: nice palm enhance oyster
+bip_39_4_word_underscore: nice_palm_enhance_oyster
+bip_39_full_array:
+- nice
+- palm
+- enhance
+- oyster
+- rug
+- wise
+- source
+- best
+- oxygen
+- attract
+- aim
+- green
+bip_39_full_no_space: nicepalmenhanceoysterrugwisesourcebestoxygenattractaimgreen
+bip_39_full_space: nice palm enhance oyster rug wise source best oxygen attract aim
+  green
+bip_39_full_underscore: nice_palm_enhance_oyster_rug_wise_source_best_oxygen_attract_aim_green
+category: other
+category_name: Other
+dimensions_mm:
+  contact_pitch: 0.5
+  contact_span: 11.5
+  estimated_head_height: 6
+  estimated_head_width: 8.5
+directory: parts/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Match the actual flex, autofocus option and lens. The OV2640
+    library name conflicts with OV5640 documentation.
+  board_evidence: Reject CAMERA_OV2640 as an order. https://learn.adafruit.com/adafruit-memento-camera-board?view=all
+    and https://www.adafruit.com/product/5945 both specify OV5640 autofocus 72 degrees.
+    https://learn.adafruit.com/adafruit-ov5640-camera-breakout/downloads supplies
+    sensor documents only, several lens versions use this breakout. Three 24 x 0.50
+    mm sockets with grounded supports, slim differs. Pin 1 open MEMENTO, pin 24 open
+    PiCowbell. 2.8/1.5/3.3 V on pins 4/10/11. Need exact camera flex order and OEM
+    drawing, separately identify socket. No board, sensor or lens substitution.
+  dimensions: Pitch from board sockets. Camera head and flex length estimated for
+    illustration. Socket variants differ.
+  land_pattern: See ranked_intake --batch 301_600 360 --pads for original board lands.
+    No production footprint assigned.
+  marking: Omit production text. No verified package artwork.
+  model_reference: kicad_agents/ranked_reference_models.py rank 360. Approximate illustration
+    only.
+  orientation: Check the flex contact side. Board pins 4, 10 and 11 carry 2.8, 1.5
+    and 3.3 V respectively.
+  package_reference: queue/301_600/oomp_301_600_full.json rank 360, X1, X2. See queue/301_600/research.json
+    and queue/board_references.md.
+id: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+id_no_class: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+id_no_size: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+id_no_type: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: module 24 pin 0 5 mm pitch parallel flex camera
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+manufacturers: []
+md5: 9573e92a4f3bd1f8f400aa9e41d81533
+md5_10: 9573e92a4f
+md5_10_upper: 9573E92A4F
+md5_5: 9573e
+md5_5_upper: 9573E
+md5_6: 9573e9
+md5_6_alpha: 5txiht
+md5_6_alpha_legacy: 5txih
+md5_6_alpha_upper: 5TXIHT
+md5_6_upper: 9573E9
+name: Electronic Camera Module 24 Pin 0 5 Mm Pitch Parallel Flex
+name_no_class: Electronic Camera Module 24 Pin 0 5 Mm Pitch Parallel Flex
+name_no_size: Electronic Camera Module 24 Pin 0 5 Mm Pitch Parallel Flex
+name_no_type: Electronic Camera Module 24 Pin 0 5 Mm Pitch Parallel Flex
+name_proper: Parallel camera module, 24-way flex (board reference)
+name_readable: Parallel camera module, 24-way flex (board reference)
+name_readable_override: Parallel camera module, 24-way flex (board reference)
+name_short: Parallel camera module, 24-way flex (board reference)
+name_space: electronic camera module 24 pin 0 5 mm pitch parallel flex
+name_upper: ELECTRONIC CAMERA MODULE 24 PIN 0 5 MM PITCH PARALLEL FLEX
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      dimensions_mm:
+        contact_pitch: 0.5
+        contact_span: 11.5
+        estimated_head_height: 6
+        estimated_head_width: 8.5
+      directory: parts\electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Match the actual flex, autofocus option and lens.
+          The OV2640 library name conflicts with OV5640 documentation.
+        board_evidence: Reject CAMERA_OV2640 as an order. https://learn.adafruit.com/adafruit-memento-camera-board?view=all
+          and https://www.adafruit.com/product/5945 both specify OV5640 autofocus
+          72 degrees. https://learn.adafruit.com/adafruit-ov5640-camera-breakout/downloads
+          supplies sensor documents only, several lens versions use this breakout.
+          Three 24 x 0.50 mm sockets with grounded supports, slim differs. Pin 1 open
+          MEMENTO, pin 24 open PiCowbell. 2.8/1.5/3.3 V on pins 4/10/11. Need exact
+          camera flex order and OEM drawing, separately identify socket. No board,
+          sensor or lens substitution.
+        dimensions: Pitch from board sockets. Camera head and flex length estimated
+          for illustration. Socket variants differ.
+        land_pattern: See ranked_intake --batch 301_600 360 --pads for original board
+          lands. No production footprint assigned.
+        marking: Omit production text. No verified package artwork.
+        model_reference: kicad_agents/ranked_reference_models.py rank 360. Approximate
+          illustration only.
+        orientation: Check the flex contact side. Board pins 4, 10 and 11 carry 2.8,
+          1.5 and 3.3 V respectively.
+        package_reference: queue/301_600/oomp_301_600_full.json rank 360, X1, X2.
+          See queue/301_600/research.json and queue/board_references.md.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: module 24 pin 0 5 mm pitch parallel flex camera
+      manufacturers: []
+      name: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+      name_proper: Parallel camera module, 24-way flex (board reference)
+      name_readable: Parallel camera module, 24-way flex (board reference)
+      name_readable_override: Parallel camera module, 24-way flex (board reference)
+      name_short: Parallel camera module, 24-way flex (board reference)
+      name_space: electronic camera module 24 pin 0 5 mm pitch parallel flex
+      name_upper: ELECTRONIC CAMERA MODULE 24 PIN 0 5 MM PITCH PARALLEL FLEX
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/camera/module/24_pin/0_5_mm_pitch/README.md
+        oomp_id: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+        - title: Type
+          value: Camera
+        - title: Package / style
+          value: module
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+        summary: Parallel camera module, 24-way flex (board reference) is an OOMP
+          electronic camera definition. It uses the module package or form factor.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: camera
+        - level: 3
+          value: module
+        - level: 4
+          value: 24_pin
+        - level: 5
+          value: 0_5_mm_pitch
+        - level: 6
+          value: parallel_flex
+      procurement_notes: Generic interface for layout review only. No manufacturer
+        order verified. Match the actual flex, autofocus option and lens. The OV2640
+        library name conflicts with OV5640 documentation.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: camera
+      taxonomy_3: module
+      taxonomy_4: 24_pin
+      taxonomy_5: 0_5_mm_pitch
+      taxonomy_6: parallel_flex
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/camera/module/24_pin/0_5_mm_pitch/README.md
+  oomp_id: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+  - title: Type
+    value: Camera
+  - title: Package / style
+    value: module
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+  summary: Parallel camera module, 24-way flex (board reference) is an OOMP electronic
+    camera definition. It uses the module package or form factor.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: camera
+  - level: 3
+    value: module
+  - level: 4
+    value: 24_pin
+  - level: 5
+    value: 0_5_mm_pitch
+  - level: 6
+    value: parallel_flex
+procurement_notes: Generic interface for layout review only. No manufacturer order
+  verified. Match the actual flex, autofocus option and lens. The OV2640 library name
+  conflicts with OV5640 documentation.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: camera
+taxonomy_2_capital: Camera
+taxonomy_2_first_letter: c
+taxonomy_2_first_letter_upper: C
+taxonomy_2_length_1: c
+taxonomy_2_length_2: ca
+taxonomy_2_length_3: cam
+taxonomy_2_length_4: came
+taxonomy_2_length_5: camer
+taxonomy_2_upper: CAMERA
+taxonomy_2_upper_length_1: C
+taxonomy_2_upper_length_2: CA
+taxonomy_2_upper_length_3: CAM
+taxonomy_2_upper_length_4: CAME
+taxonomy_2_upper_length_5: CAMER
+taxonomy_3: module
+taxonomy_3_capital: Module
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mo
+taxonomy_3_length_3: mod
+taxonomy_3_length_4: modu
+taxonomy_3_length_5: modul
+taxonomy_3_upper: MODULE
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MO
+taxonomy_3_upper_length_3: MOD
+taxonomy_3_upper_length_4: MODU
+taxonomy_3_upper_length_5: MODUL
+taxonomy_4: 24_pin
+taxonomy_4_capital: 24 Pin
+taxonomy_4_first_letter: '2'
+taxonomy_4_first_letter_upper: '2'
+taxonomy_4_length_1: '2'
+taxonomy_4_length_2: '24'
+taxonomy_4_length_3: '24_'
+taxonomy_4_length_4: 24_p
+taxonomy_4_length_5: 24_pi
+taxonomy_4_upper: 24_PIN
+taxonomy_4_upper_length_1: '2'
+taxonomy_4_upper_length_2: '24'
+taxonomy_4_upper_length_3: '24_'
+taxonomy_4_upper_length_4: 24_P
+taxonomy_4_upper_length_5: 24_PI
+taxonomy_5: 0_5_mm_pitch
+taxonomy_5_capital: 0 5 mm Pitch
+taxonomy_5_first_letter: '0'
+taxonomy_5_first_letter_upper: '0'
+taxonomy_5_length_1: '0'
+taxonomy_5_length_2: '0_'
+taxonomy_5_length_3: '0_5'
+taxonomy_5_length_4: '0_5_'
+taxonomy_5_length_5: 0_5_m
+taxonomy_5_upper: 0_5_MM_PITCH
+taxonomy_5_upper_length_1: '0'
+taxonomy_5_upper_length_2: '0_'
+taxonomy_5_upper_length_3: '0_5'
+taxonomy_5_upper_length_4: '0_5_'
+taxonomy_5_upper_length_5: 0_5_M
+taxonomy_6: parallel_flex
+taxonomy_6_capital: Parallel Flex
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pa
+taxonomy_6_length_3: par
+taxonomy_6_length_4: para
+taxonomy_6_length_5: paral
+taxonomy_6_upper: PARALLEL_FLEX
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PA
+taxonomy_6_upper_length_3: PAR
+taxonomy_6_upper_length_4: PARA
+taxonomy_6_upper_length_5: PARAL
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_camera_module_24_pin_0_5_mm_pitch_parallel_flex/working.yaml

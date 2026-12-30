@@ -54,6 +54,9 @@ def test_full_build_packages_existing_assets_and_indexes(build_root, monkeypatch
     assert json.loads((root / 'run.summary.json').read_text()) == result
     assert result['reviews'] == [{'id': part_id}]
     assert result['build']['status'] == 'complete'
+    assert result['drawing_coverage']['parts'] == 1
+    assert result['drawing_coverage']['missing']['dimensions'] == 1
+    assert part_id in (root / 'report/drawing_coverage.csv').read_text(encoding='utf-8-sig')
     stages = result['build']['completed']
     assert list(stages) == ['components', 'kicad_package', 'navigation', 'helper_documentation']
     assert stages['kicad_package'] == {'parts': 1, 'assets': 2, 'needs_review': 1}

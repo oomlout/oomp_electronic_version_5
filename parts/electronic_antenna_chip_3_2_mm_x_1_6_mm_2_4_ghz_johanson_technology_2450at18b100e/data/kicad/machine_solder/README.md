@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_antenna_chip_3_2_mm_x_1_6_mm_2_4_ghz_johanson_technology_2450at18b100e](electronic_antenna_chip_3_2_mm_x_1_6_mm_2_4_ghz_johanson_technology_2450at18b100e.kicad_mod)
+
+Source: `OOMP_Custom:electronic_antenna_chip_3_2_mm_x_1_6_mm_2_4_ghz_johanson_technology_2450at18b100e`. [License](../LICENSE.md).

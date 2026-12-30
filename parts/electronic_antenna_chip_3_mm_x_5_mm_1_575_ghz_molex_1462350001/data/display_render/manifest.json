@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_antenna_chip_3_mm_x_5_mm_1_575_ghz_molex_1462350001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "antenna",
+    "package": "molex_1462350001",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "1462350001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_1462350001.py",
+      "sha256": "757c7356f2bce8e0a80d66b5a06ae2ca73be01d611eda9946c1faa6cd68f669b",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/146/146235/1462350001_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        5.0,
+        4.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_antenna_chip_3_mm_x_5_mm_1_575_ghz_molex_1462350001/datsheet.pdf",
+        "sha256": "6dc1924b6148563bf71ee975e69a23fdfb704539c4f19cff1001ef84f3aecb69",
+        "document": "Molex SD-1462350001 Rev B pp. 1\u20132. Manufacturer listing for band and gain data, SparkFun archive and DigiKey photo saved under queue/601_1100/evidence/821. Use manufacturer band-specific gains over distributor headline.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_antenna_chip_3_mm_x_5_mm_1_575_ghz_molex_1462350001/working.yaml",
+        "rule": "Moulded side notch, central circular pickup area, gold helical metallization and underside dot per SD p. 1. No printed text visible in DigiKey photo."
+      },
+      "appearance_status": "Moulded side notch, central circular pickup area, gold helical metallization and underside dot per SD p. 1. No printed text visible in DigiKey photo."
+    },
+    "appearance_status": "Dark LCP with four recessed cells. Approximate pocket depth, band profiles and helix returns for display only. Do not use to reproduce antenna geometry.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "946339b0c06559a344d87bc28f94ea6f5c614dc050593f7cdfde69d774f17ed9",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f79cd1ff8137eeeacab79bcc9743f8e2e3258353503ea9c6b044df1765669506",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_1462350001.py",
+    "sha256": "757c7356f2bce8e0a80d66b5a06ae2ca73be01d611eda9946c1faa6cd68f669b",
+    "actual_bounds_mm": [
+      3.0,
+      5.0,
+      4.0
+    ],
+    "source_face_colours": {
+      "termination": 12,
+      "coating": 1
+    },
+    "triangle_count": 6360,
+    "source_header": "\"\"\"SD-1462350001 p. 1. Illustrative LDS bands and wells, not an RF model.\"\"\"\nPART = \"electronic_antenna_chip_3_mm_x_5_mm_1_575_ghz_molex_1462350001\"\nPACKAGE = \"molex_1462350001\"\nPAGE = 1\nBOUNDS = [3., 5., 4.]\nMATERIALS = {\"coating\": (\"plastic\", [.047, .044, .045], .43),\n             \"termination\": (\"metal\", [.82, .535, .154], .32)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, a, b, c):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(a, b, c, centered=(True, True, False))\n\n    def rim(z, h, w):\n        return box(0, 0, z, 3-2*w, 5-2*w, h).edges(\"|Z\").fillet(.18-w)\n\n    body = rim(.014, 3.986, .008)\n    hub = cq.Workplane(\"XY\", origin=(0, 0, 2.9)).circle(.77).extrude(1.2)\n    for i in (-1, 1):\n        for j in (-1, 1):\n            well = box(i*.69, j*1.19, 3.07, 1.14, 2.14, 1.).edges(\"|Z\").fillet(.098)\n            body = body.cut(well.cut(hub))\n            yield \"termination\", box(i*.95, j*1.95, 0, .7, .7, .017).val()\n    body = body.cut(box(1.40, 0, 3.70, .33, 1.51, .4))\n    yield \"coating\", body.val()\n    for z in (.50, 1.91, 3.32):\n        band = rim(z, .30, 0).cut(rim(z-.01, .32, .012))\n        yield \"termination\", band.cut(box(1.49, 0, z-.01, .1, 3.9, .33)).val()\n    for z in (.50, 1.91):\n        ramp = (cq.Workplane(\"YZ\", origin=(1.488, 0, 0)).moveTo(1.95, z)\n                .lineTo(-1.95, z+1.41).lineTo(-1.95, z+1.71)\n                .lineTo(1.95, z+.30).close().extrude(.012))\n        yield \"termination\", ramp.val()\n    yield \"termination\", box(1.494, -1.95, .014, .012, .31, .74).val()\n    yield \"termination\", box(1.21, -1.95, .002, .58, .31, .018).val()\n    yield \"termination\", cq.Workplane(\"XY\", origin=(.88, 0, 0)).circle(.20).extrude(.016).val()\n",
+    "generator_sha256": "757c7356f2bce8e0a80d66b5a06ae2ca73be01d611eda9946c1faa6cd68f669b",
+    "adapter_sha256": "409de1f426629170341eafd7969d77d33769a80e1de3b391b2fd24c6c6a57217"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6dc1924b6148563bf71ee975e69a23fdfb704539c4f19cff1001ef84f3aecb69"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 240.43,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "bded192530059a4aca88339a8401adef7cff6abc0fa68d8c198ad6af5908d3d4",
+      "bytes": 276828
+    },
+    "preview.webp": {
+      "sha256": "57b93b1e6cb582dd4e296e89da71bded4d9c15b2d11ead9a2b2d3ef3344f6772",
+      "bytes": 9768
+    }
+  }
+}

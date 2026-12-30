@@ -1,5 +1,7 @@
 # Preparing ranked project parts
 
+Prepare the inputs for [automatic engineering drawings](ENGINEERING_DRAWINGS.md) without running the drawing action. Use physical length, width and known height in `dimensions_mm`, complete pin numbers and names, and verified KiCad selections. Put estimates, package limits and the mounting face in `drawing_handoff`. Leave unavailable measurements absent. The new views do not require `diagram_evidence`.
+
 Use this path when the assignment asks for catalogue and display preparation without renders. Work from the electronics repository root in UTF-8 PowerShell. Use one writer. Leave the project checkout, publication, library packaging and image generation alone. A prepared scene is a candidate for later rendering. Board substitution and visual approval require separate reviews.
 
 [Batch ledger](../queue/301_600/progress.csv) · [Definition schema](../config/zcode_part_details/README.md) · [Checks and recovery](../queue/301_600/README.md) · [Drawing inspection](CAD_RESEARCH.md)

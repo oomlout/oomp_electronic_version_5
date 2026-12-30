@@ -8,6 +8,14 @@ from pathlib import Path
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 
 
+class CheckpointFailure(RuntimeError):
+    """The component succeeded but publishing its batch stopped the build."""
+
+    def __init__(self, part_id, summary, cause):
+        self.summary = summary
+        super().__init__(f"Git sync failed after {part_id}. Check the log before restarting. {cause}")
+
+
 class PartBuildFailures(RuntimeError):
     """Folder processing finished and the individual failures were reported."""
 

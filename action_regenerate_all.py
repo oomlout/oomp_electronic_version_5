@@ -9,6 +9,7 @@ import yaml
 import oomlout_roboclick
 import working_oomp
 import working_oomp_populate
+from working_action import defer_render_action
 from kicad_agents.migrate_part_data_layout import migrate_parts
 from kicad_agents.run_error_report import PartBuildFailures, append_run_summary, cad_review, log_run_error
 
@@ -137,7 +138,7 @@ def run_actions(filter_text="", regenerate_pngs=True, honour_normal_gates=False,
             ran_non_browser_action = False
             last_action = {}
             for action in actions:
-                if not isinstance(action, dict):
+                if not isinstance(action, dict) or defer_render_action(action):
                     continue
                 last_action = action
                 if _is_browser_action(action):

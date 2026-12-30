@@ -35,6 +35,7 @@ Find this part by its short code **`5IKNGS`** or the three words **minute vacant
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

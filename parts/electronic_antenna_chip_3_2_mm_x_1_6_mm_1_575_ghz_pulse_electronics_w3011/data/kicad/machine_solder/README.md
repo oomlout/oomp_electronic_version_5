@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_pulse_electronics_w3011](electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_pulse_electronics_w3011.kicad_mod)
+
+Source: `OOMP_Custom:electronic_antenna_chip_3_2_mm_x_1_6_mm_1_575_ghz_pulse_electronics_w3011`. [License](../LICENSE.md).

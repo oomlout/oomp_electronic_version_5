@@ -1,0 +1,593 @@
+bip_39_2_word_array:
+- festival
+- bottom
+bip_39_2_word_no_space: festivalbottom
+bip_39_2_word_space: festival bottom
+bip_39_2_word_underscore: festival_bottom
+bip_39_3_word_array:
+- festival
+- bottom
+- trash
+bip_39_3_word_no_space: festivalbottomtrash
+bip_39_3_word_space: festival bottom trash
+bip_39_3_word_underscore: festival_bottom_trash
+bip_39_4_word_array:
+- festival
+- bottom
+- trash
+- come
+bip_39_4_word_no_space: festivalbottomtrashcome
+bip_39_4_word_space: festival bottom trash come
+bip_39_4_word_underscore: festival_bottom_trash_come
+bip_39_full_array:
+- festival
+- bottom
+- trash
+- come
+- smoke
+- ecology
+- pipe
+- real
+- pulse
+- spawn
+- area
+- long
+bip_39_full_no_space: festivalbottomtrashcomesmokeecologypiperealpulsespawnarealong
+bip_39_full_space: festival bottom trash come smoke ecology pipe real pulse spawn
+  area long
+bip_39_full_underscore: festival_bottom_trash_come_smoke_ecology_pipe_real_pulse_spawn_area_long
+category: diode
+category_name: Diode
+datasheet_note: Nexperia BAV70S 1 July 2022. Tables 1–5 pp. 1–3, Fig. 7 p. 6 and C455031
+  photograph.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589836162346225664-C455031.pdf
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.65
+  length: 2.1
+  overall_width_across_leads: 2
+  width: 1.25
+directory: parts/electronic_diode_switching_sot_363_nexperia_bav70s_115
+distributors:
+- key: jlcpcb
+  part_number: C455031
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C455031
+drawing_handoff:
+  assembly: Verify pad 1 and both diode pairs. Check leakage and voltage drop against
+    enable thresholds.
+  board_evidence: Rank 192 exact order. Board connects both cathodes 3 and 6 to PS_EN_CC.
+    Anodes 1 and 2 feed 6. Anodes 4 and 5 feed 3.
+  dimensions: 2.1 × 1.25 mm nominal body, 0.95 mm height, 2.0 mm span, 0.65 mm pitch.
+  land_pattern: KiCad SOT-363, 1.025 × 0.35 mm lands. Compare rotated original 0.7
+    × 0.3 mm before reuse.
+  marking: Table 4 A4% specifies A4 followed by a site code. Only A4 is fixed. C455031
+    photo shows print between the rows.
+  model_reference: KiCad SC-70-6 scaled to nominal Nexperia width, length and height.
+    Index and finish illustrative.
+  orientation: Pin 1 A1 at upper left on KiCad model. Rotate reading view clockwise.
+  package_reference: TSSOP6, SOT363. Two pairs with separate common cathodes.
+electrical:
+  forward_current: 250 mA per diode at Ts = 60 °C, observe total dissipation
+  reverse_recovery: 4 ns maximum under Table 1 test conditions
+  reverse_voltage: 100 V
+id: electronic_diode_switching_sot_363_nexperia_bav70s_115
+id_no_class: electronic_diode_switching_sot_363_nexperia_bav70s_115
+id_no_size: electronic_diode_switching_sot_363_nexperia_bav70s_115
+id_no_type: electronic_diode_switching_sot_363_nexperia_bav70s_115
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-363_SC-70-6
+  symbol: Diode:BAV70S
+lcsc_search: BAV70S,115
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_switching_sot_363_nexperia_bav70s_115
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_switching_sot_363_nexperia_bav70s_115
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_switching_sot_363_nexperia_bav70s_115
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: BAV70S,115
+md5: 55234b9d970ccc8c295597ad9a142d41
+md5_10: 55234b9d97
+md5_10_upper: 55234B9D97
+md5_5: '55234'
+md5_5_upper: '55234'
+md5_6: 55234b
+md5_6_alpha: 3bl8rf
+md5_6_alpha_legacy: 3bl8r
+md5_6_alpha_upper: 3BL8RF
+md5_6_upper: 55234B
+name: Electronic Diode Switching Sot 363 Nexperia Bav70S 115
+name_no_class: Electronic Diode Switching Sot 363 Nexperia Bav70S 115
+name_no_size: Electronic Diode Switching Sot 363 Nexperia Bav70S 115
+name_no_type: Electronic Diode Switching Sot 363 Nexperia Bav70S 115
+name_proper: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363
+name_readable: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363
+name_readable_override: Nexperia BAV70S,115 two common-cathode switching diode pairs,
+  SOT363
+name_short: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363
+name_space: electronic diode switching sot 363 nexperia bav70s 115
+name_upper: ELECTRONIC DIODE SWITCHING SOT 363 NEXPERIA BAV70S 115
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_diode_switching_sot_363_nexperia_bav70s_115
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: diode
+      category_name: Diode
+      datasheet_note: Nexperia BAV70S 1 July 2022. Tables 1–5 pp. 1–3, Fig. 7 p. 6
+        and C455031 photograph.
+      datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589836162346225664-C455031.pdf
+      dimensions_mm:
+        height: 0.95
+        lead_pitch: 0.65
+        length: 2.1
+        overall_width_across_leads: 2
+        width: 1.25
+      directory: parts\electronic_diode_switching_sot_363_nexperia_bav70s_115
+      distributors:
+      - key: jlcpcb
+        part_number: C455031
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/C455031
+      drawing_handoff:
+        assembly: Verify pad 1 and both diode pairs. Check leakage and voltage drop
+          against enable thresholds.
+        board_evidence: Rank 192 exact order. Board connects both cathodes 3 and 6
+          to PS_EN_CC. Anodes 1 and 2 feed 6. Anodes 4 and 5 feed 3.
+        dimensions: 2.1 × 1.25 mm nominal body, 0.95 mm height, 2.0 mm span, 0.65
+          mm pitch.
+        land_pattern: KiCad SOT-363, 1.025 × 0.35 mm lands. Compare rotated original
+          0.7 × 0.3 mm before reuse.
+        marking: Table 4 A4% specifies A4 followed by a site code. Only A4 is fixed.
+          C455031 photo shows print between the rows.
+        model_reference: KiCad SC-70-6 scaled to nominal Nexperia width, length and
+          height. Index and finish illustrative.
+        orientation: Pin 1 A1 at upper left on KiCad model. Rotate reading view clockwise.
+        package_reference: TSSOP6, SOT363. Two pairs with separate common cathodes.
+      electrical:
+        forward_current: 250 mA per diode at Ts = 60 °C, observe total dissipation
+        reverse_recovery: 4 ns maximum under Table 1 test conditions
+        reverse_voltage: 100 V
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_TO_SOT_SMD:SOT-363_SC-70-6
+        symbol: Diode:BAV70S
+      lcsc_search: BAV70S,115
+      manufacturer: Nexperia
+      manufacturers:
+      - manufacturer: Nexperia
+        part_number: BAV70S,115
+      name: electronic_diode_switching_sot_363_nexperia_bav70s_115
+      name_proper: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363
+      name_readable: Nexperia BAV70S,115 two common-cathode switching diode pairs,
+        SOT363
+      name_readable_override: Nexperia BAV70S,115 two common-cathode switching diode
+        pairs, SOT363
+      name_short: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363
+      name_space: electronic diode switching sot 363 nexperia bav70s 115
+      name_upper: ELECTRONIC DIODE SWITCHING SOT 363 NEXPERIA BAV70S 115
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_diode_switching_sot_363_nexperia_bav70s_115
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_jlcpcb: C455031
+      part_number_manufacturer: BAV70S,115
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: BAV70S,115
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/C455031
+          value: C455031
+        main_image: {}
+        navigation_link: ../../navigation/electronic/diode/switching/sot_363/nexperia/README.md
+        oomp_id: electronic_diode_switching_sot_363_nexperia_bav70s_115
+        pins:
+        - name: A1
+          number: '1'
+          type: passive
+        - name: A2
+          number: '2'
+          type: passive
+        - name: K3/K4
+          number: '3'
+          type: passive
+        - name: A3
+          number: '4'
+          type: passive
+        - name: A4
+          number: '5'
+          type: passive
+        - name: K1/K2
+          number: '6'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_diode_switching_sot_363_nexperia_bav70s_115
+        - title: Type
+          value: Diode
+        - title: Package / style
+          value: sot 363
+        - title: Length × width
+          value: 2.1 × 1.25 mm
+        - title: Documented pins
+          value: 6
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_switching_sot_363_nexperia_bav70s_115
+        summary: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363
+          is an OOMP electronic diode definition. It uses the sot 363 package or form
+          factor. Its listed length and width are 2.1 × 1.25 mm. The definition includes
+          6 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: diode
+        - level: 3
+          value: switching
+        - level: 4
+          value: sot_363
+        - level: 14
+          value: nexperia
+        - level: 15
+          value: bav70s_115
+      pins:
+        pin_1:
+          name: A1
+          number: '1'
+          type: passive
+        pin_2:
+          name: A2
+          number: '2'
+          type: passive
+        pin_3:
+          name: K3/K4
+          number: '3'
+          type: passive
+        pin_4:
+          name: A3
+          number: '4'
+          type: passive
+        pin_5:
+          name: A4
+          number: '5'
+          type: passive
+        pin_6:
+          name: K1/K2
+          number: '6'
+          type: passive
+      product_url: https://jlcpcb.com/partdetail/Nexperia-BAV70S115/C455031
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_switching_sot_363_nexperia_bav70s_115
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: nexperia
+      taxonomy_15: bav70s_115
+      taxonomy_2: diode
+      taxonomy_3: switching
+      taxonomy_4: sot_363
+      taxonomy_5: ''
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_diode_switching_sot_363_nexperia_bav70s_115/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_diode_switching_sot_363_nexperia_bav70s_115
+part_number_jlcpcb: C455031
+part_number_manufacturer: BAV70S,115
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: BAV70S,115
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/C455031
+    value: C455031
+  main_image: {}
+  navigation_link: ../../navigation/electronic/diode/switching/sot_363/nexperia/README.md
+  oomp_id: electronic_diode_switching_sot_363_nexperia_bav70s_115
+  pins:
+  - name: A1
+    number: '1'
+    type: passive
+  - name: A2
+    number: '2'
+    type: passive
+  - name: K3/K4
+    number: '3'
+    type: passive
+  - name: A3
+    number: '4'
+    type: passive
+  - name: A4
+    number: '5'
+    type: passive
+  - name: K1/K2
+    number: '6'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_diode_switching_sot_363_nexperia_bav70s_115
+  - title: Type
+    value: Diode
+  - title: Package / style
+    value: sot 363
+  - title: Length × width
+    value: 2.1 × 1.25 mm
+  - title: Documented pins
+    value: 6
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_switching_sot_363_nexperia_bav70s_115
+  summary: Nexperia BAV70S,115 two common-cathode switching diode pairs, SOT363 is
+    an OOMP electronic diode definition. It uses the sot 363 package or form factor.
+    Its listed length and width are 2.1 × 1.25 mm. The definition includes 6 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: diode
+  - level: 3
+    value: switching
+  - level: 4
+    value: sot_363
+  - level: 14
+    value: nexperia
+  - level: 15
+    value: bav70s_115
+pins:
+  pin_1:
+    name: A1
+    number: '1'
+    type: passive
+  pin_2:
+    name: A2
+    number: '2'
+    type: passive
+  pin_3:
+    name: K3/K4
+    number: '3'
+    type: passive
+  pin_4:
+    name: A3
+    number: '4'
+    type: passive
+  pin_5:
+    name: A4
+    number: '5'
+    type: passive
+  pin_6:
+    name: K1/K2
+    number: '6'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/Nexperia-BAV70S115/C455031
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_diode_switching_sot_363_nexperia_bav70s_115
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_14_capital: Nexperia
+taxonomy_14_first_letter: n
+taxonomy_14_first_letter_upper: N
+taxonomy_14_length_1: n
+taxonomy_14_length_2: ne
+taxonomy_14_length_3: nex
+taxonomy_14_length_4: nexp
+taxonomy_14_length_5: nexpe
+taxonomy_14_upper: NEXPERIA
+taxonomy_14_upper_length_1: N
+taxonomy_14_upper_length_2: NE
+taxonomy_14_upper_length_3: NEX
+taxonomy_14_upper_length_4: NEXP
+taxonomy_14_upper_length_5: NEXPE
+taxonomy_15: bav70s_115
+taxonomy_15_capital: Bav70S 115
+taxonomy_15_first_letter: b
+taxonomy_15_first_letter_upper: B
+taxonomy_15_length_1: b
+taxonomy_15_length_2: ba
+taxonomy_15_length_3: bav
+taxonomy_15_length_4: bav7
+taxonomy_15_length_5: bav70
+taxonomy_15_upper: BAV70S_115
+taxonomy_15_upper_length_1: B
+taxonomy_15_upper_length_2: BA
+taxonomy_15_upper_length_3: BAV
+taxonomy_15_upper_length_4: BAV7
+taxonomy_15_upper_length_5: BAV70
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: diode
+taxonomy_2_capital: Diode
+taxonomy_2_first_letter: d
+taxonomy_2_first_letter_upper: D
+taxonomy_2_length_1: d
+taxonomy_2_length_2: di
+taxonomy_2_length_3: dio
+taxonomy_2_length_4: diod
+taxonomy_2_length_5: diode
+taxonomy_2_upper: DIODE
+taxonomy_2_upper_length_1: D
+taxonomy_2_upper_length_2: DI
+taxonomy_2_upper_length_3: DIO
+taxonomy_2_upper_length_4: DIOD
+taxonomy_2_upper_length_5: DIODE
+taxonomy_3: switching
+taxonomy_3_capital: Switching
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: sw
+taxonomy_3_length_3: swi
+taxonomy_3_length_4: swit
+taxonomy_3_length_5: switc
+taxonomy_3_upper: SWITCHING
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SW
+taxonomy_3_upper_length_3: SWI
+taxonomy_3_upper_length_4: SWIT
+taxonomy_3_upper_length_5: SWITC
+taxonomy_4: sot_363
+taxonomy_4_capital: Sot 363
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: so
+taxonomy_4_length_3: sot
+taxonomy_4_length_4: sot_
+taxonomy_4_length_5: sot_3
+taxonomy_4_upper: SOT_363
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SO
+taxonomy_4_upper_length_3: SOT
+taxonomy_4_upper_length_4: SOT_
+taxonomy_4_upper_length_5: SOT_3
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_diode_switching_sot_363_nexperia_bav70s_115/working.yaml

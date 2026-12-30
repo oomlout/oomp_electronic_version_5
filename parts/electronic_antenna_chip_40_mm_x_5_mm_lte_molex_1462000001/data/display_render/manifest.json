@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "antenna",
+    "package": "molex_1462000001",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "1462000001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_1462000001.py",
+      "sha256": "c0f893ac9225292478764df7617b1bd3c493595a4c48cf6b364e5debb722b740",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/146/146200/1462000001-PS.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        40.0,
+        5.0,
+        5.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "coating",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "146200\nMOLEX",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001/datsheet.pdf",
+        "sha256": "04756473097a3abd95c830559c8c61c5a3ffad09d73a2584418d4f66841faa8e",
+        "document": "Molex PS-1462000001 Rev D pp. 2, 4, 6, 8\u20139. Drawing 1462000001 C3 sheet 1 saved as queue/301_600/evidence/431/drawing.pdf. Exclude mirrored 1462000011 on sheet 2.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001/working.yaml",
+        "rule": "PS p. 2 and SD sheet 1 show 146200 over MOLEX with downward triangle at left. Typeface, size and position approximate."
+      },
+      "appearance_status": "PS p. 2 and SD sheet 1 show 146200 over MOLEX with downward triangle at left. Typeface, size and position approximate.",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.2,
+      "maximum_height_mm": 2.4,
+      "offset_x_mm": -16.8,
+      "offset_y_mm": -0.79
+    },
+    "appearance_status": "SD sheet 1. Underside reflected into top coordinates. Nominal 7 micrometre plating, edge radius and ceramic shade illustrative.",
+    "disable_bump_for": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f56a03aa6d7c2e183300d8345f3c05c32d5760ef16040c5f7f684a45b5da67fb",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4805fcb2665334281c3cf27f520f1ef7a105c1c626713f310c2cb786e10ee146",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_1462000001.py",
+    "sha256": "c0f893ac9225292478764df7617b1bd3c493595a4c48cf6b364e5debb722b740",
+    "actual_bounds_mm": [
+      40.0,
+      5.0,
+      5.0005
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 4,
+      "pin_indicator": 1
+    },
+    "triangle_count": 11820,
+    "source_header": "\"\"\"Molex SD-1462000001 C3 sheet 1. Right feed, left marking.\"\"\"\nPART = \"electronic_antenna_chip_40_mm_x_5_mm_lte_molex_1462000001\"\nPACKAGE = \"molex_1462000001\"\nPAGE = 2\nBOUNDS = [40., 5., 5.]\nMARKING = dict(policy=\"verified_literal\", text=\"146200\\nMOLEX\", physical_aspect=True,\n               maximum_width_mm=3.20, maximum_height_mm=2.4, offset_x_mm=-16.8, offset_y_mm=-.79)\nINK = (\"plastic\", [.018, .017, .019], .51)\nMATERIALS = {\n    \"termination\": (\"metal\", [.85, .83, .78], .35),\n    \"coating\": (\"plastic\", [.84, .81, .72], .40),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\", origin=(0,0,.007)).box(40,5,4.993,centered=(True,True,False))\n    yield \"coating\", body.edges().fillet(.038).val()\n    for x,y,w,d in [(-19,0,2,5), (10.5,0,1,5), (12.5,-1.5,1,2), (19,0,2,5)]:\n        yield \"termination\", cq.Workplane(\"XY\").center(x,y).box(w,d,.007,centered=(True,True,False)).val()\n    tri = cq.Workplane(\"XY\",origin=(-19,-1.47,5)).polyline([(-.39,.34),(.39,.34),(0,-.34)]).close()\n    yield \"pin_indicator\", tri.polyline([(-.27,.26),(.27,.26),(0,-.21)]).close().extrude(.0005).val()\n",
+    "generator_sha256": "c0f893ac9225292478764df7617b1bd3c493595a4c48cf6b364e5debb722b740",
+    "adapter_sha256": "db60705fa9280abf2a40e6015cf9c3aa3c82b0c148cc133679ac689d1e0bbe4a"
+  },
+  "marking": {
+    "text": "146200\nMOLEX",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "04756473097a3abd95c830559c8c61c5a3ffad09d73a2584418d4f66841faa8e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "scalar_rgb",
+    "seconds": 159.18,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.84,
+              0.81,
+              0.72
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.017,
+              0.019
+            ]
+          },
+          "alpha": 0.51,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 40.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f9c6db8288772df570e5b23e979c6b93a97cf50ec22918d610d19f132aa872b2",
+      "bytes": 69300
+    },
+    "preview.webp": {
+      "sha256": "a29e5702c15c67ba490269fa3a010ecf145d3a9a20f61b068e889c56533205ab",
+      "bytes": 1918
+    }
+  }
+}
