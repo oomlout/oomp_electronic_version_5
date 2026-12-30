@@ -35,6 +35,7 @@ Find this part by its short code **`28RECV`** or the three words **defense volca
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

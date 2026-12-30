@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips](electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_tft_1_14_inch_135_x_240_pixel_13_pin_zhongjingyuan_zjy114ips`. [License](../LICENSE.md).

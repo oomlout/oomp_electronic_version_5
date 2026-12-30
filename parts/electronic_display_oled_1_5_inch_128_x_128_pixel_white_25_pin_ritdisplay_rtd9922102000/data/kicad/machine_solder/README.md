@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000](electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_oled_1_5_inch_128_x_128_pixel_white_25_pin_ritdisplay_rtd9922102000`. [License](../LICENSE.md).

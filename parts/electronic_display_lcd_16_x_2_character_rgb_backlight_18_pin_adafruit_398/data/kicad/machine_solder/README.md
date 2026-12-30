@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_lcd_16_x_2_character_rgb_backlight_18_pin_adafruit_398](electronic_display_lcd_16_x_2_character_rgb_backlight_18_pin_adafruit_398.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_lcd_16_x_2_character_rgb_backlight_18_pin_adafruit_398`. [License](../LICENSE.md).

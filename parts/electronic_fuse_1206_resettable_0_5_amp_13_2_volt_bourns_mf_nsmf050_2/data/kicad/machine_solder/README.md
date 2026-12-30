@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_fuse_1206_resettable_0_5_amp_13_2_volt_bourns_mf_nsmf050_2](electronic_fuse_1206_resettable_0_5_amp_13_2_volt_bourns_mf_nsmf050_2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_fuse_1206_resettable_0_5_amp_13_2_volt_bourns_mf_nsmf050_2`. [License](../LICENSE.md).

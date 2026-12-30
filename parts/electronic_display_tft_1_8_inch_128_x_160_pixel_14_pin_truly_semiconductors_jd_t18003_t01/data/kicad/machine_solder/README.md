@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_tft_1_8_inch_128_x_160_pixel_14_pin_truly_semiconductors_jd_t18003_t01](electronic_display_tft_1_8_inch_128_x_160_pixel_14_pin_truly_semiconductors_jd_t18003_t01.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_tft_1_8_inch_128_x_160_pixel_14_pin_truly_semiconductors_jd_t18003_t01`. [License](../LICENSE.md).

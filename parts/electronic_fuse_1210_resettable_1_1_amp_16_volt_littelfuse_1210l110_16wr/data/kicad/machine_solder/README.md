@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_fuse_1210_resettable_1_1_amp_16_volt_littelfuse_1210l110_16wr](electronic_fuse_1210_resettable_1_1_amp_16_volt_littelfuse_1210l110_16wr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_fuse_1210_resettable_1_1_amp_16_volt_littelfuse_1210l110_16wr`. [License](../LICENSE.md).

@@ -44,6 +44,7 @@ Toshiba DF5A5.6LFU, PDF page 1. This device is for ESD protection only.
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_diplexer_0805_698_to_960_mhz_1710_to_2700_mhz_tdk_dpx202700dt_4162a1](electronic_diplexer_0805_698_to_960_mhz_1710_to_2700_mhz_tdk_dpx202700dt_4162a1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_diplexer_0805_698_to_960_mhz_1710_to_2700_mhz_tdk_dpx202700dt_4162a1`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04](electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04`. [License](../LICENSE.md).

@@ -1,6 +1,6 @@
 # Display QT200H1201 TFT
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/display/tft/2_inch/240_x_320_pixel/ips/spi/12_pin/szhtc/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`82T8SZ`** or the three words **someone dutch chalk**.
 
@@ -22,6 +22,7 @@ Find this part by its short code **`82T8SZ`** or the three words **someone dutch
 | Package / style | tft |
 | Nominal size | 34.6 &#x00D7; 47.8 mm |
 | Documented pins | 12 |
+
 
 
 
@@ -154,6 +155,8 @@ Find this part by its short code **`82T8SZ`** or the three words **someone dutch
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201)
 
 
+
+[Browse this category](../../navigation/electronic/display/tft/2_inch/240_x_320_pixel/ips/spi/12_pin/szhtc/README.md)
 
 
 ---

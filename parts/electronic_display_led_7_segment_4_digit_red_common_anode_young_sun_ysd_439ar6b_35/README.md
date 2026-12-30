@@ -1,0 +1,211 @@
+# Young Sun YSD-439AR6B-35 red four-digit common-anode 7-segment LED display, 10 mm digits
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/display/led_7_segment/4_digit/red/common_anode/young_sun/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`6OHM0M`** or the three words **private power bicycle**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Verify drill, installed colour, face orientation and under-body clearance. Provide current limiting, multiplex timing and safe shared return drive. Do not substitute 12-pin display.
+- **board evidence** — SparkFun Big Time LED1 standard orientation. Serial7 LED1 MR0 underside reverses rows, drill 0.80, pad 1.778. Library calls out Young Sun RED. Both match all 16 names. Serial7 ties 9 to F and 12 to C.
+- **dimensions** — 40.18 &#x00D7; 12.80 &#x00D7; 7.00, leads extend 3.90. 10 mm digits on 10.16 pitch with 10&#x00B0; lean. Epoxy may extend 1.5 down leads.
+- **land pattern** — 2 &#x00D7; 8 at 2.54 pitch and 10.16 row span. 1.88 land, 1.07 drill rounded from Big Time KIT 1.8796 and 1.0668. Standard mask openings. Verify actual lead diameter.
+- **marking** — SparkFun 09483 front and oblique photos. Four slanted seven-segment groups with four decimal points, two colon dots and upper apostrophe. No front printing. Back lot details omitted.
+- **model reference** — White housing and dark unlit face per product photos. Segment shapes, corner feet and 0.5 diameter leads illustrative. p.2 gives pitch and projection only.
+- **orientation** — Pin 1 bottom left viewed from face. 1,2,6,8 are digit anodes. A to G cathodes at 14,16,13,3,5,11,15 and DP at 7. Colon 4+/12&#x2212;. Apostrophe 10+/9&#x2212;.
+- **package reference** — 16-pin through-hole YSD-439AR6B-35. Display face and LED matrix p.2.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | China Young Sun LED Technology |
+| OOMP ID | `electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35` |
+| Type | Display |
+| Package / style | led 7 segment |
+| Length &#x00D7; width | 40.18 &#x00D7; 12.8 mm |
+| Documented pins | 16 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Colour | Red |
+| Configuration | 4 multiplexed common anodes, shared A&#x2013;G and decimal cathodes, separate colon and apostrophe |
+| Max forward current ma | 20 |
+| Operating temperature | &#x2212;25 to +85 &#x00B0;C |
+| Typical forward voltage v at 20ma | 2.1 |
+| Typical wavelength nm | 642 |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Young Sun YSD-439AR6B-35 red four-digit common-anode 7-segment LED display, 10 mm digits A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Body Height | 7.0 mm |
+| Digit Height | 10.0 mm |
+| Digit Pitch | 10.16 mm |
+| Height | 10.9 mm |
+| Lead Extension | 3.9 mm |
+| Length | 40.18 mm |
+| Pitch | 2.54 mm |
+| Row Spacing | 10.16 mm |
+| Width | 12.8 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `YSD-439AR6B-35` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | DIG1_A | passive |
+| 2 | DIG2_A | passive |
+| 3 | D_K | passive |
+| 4 | COL_A | passive |
+| 5 | E_K | passive |
+| 6 | DIG3_A | passive |
+| 7 | DP_K | passive |
+| 8 | DIG4_A | passive |
+| 9 | APOS_K | passive |
+| 10 | APOS_A | passive |
+| 11 | F_K | passive |
+| 12 | COL_K | passive |
+| 13 | C_K | passive |
+| 14 | A_K | passive |
+| 15 | G_K | passive |
+| 16 | B_K | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.sparkfun.com/7-segment-display-4-digit-red.html)
+
+
+
+Young Sun YSD-439AR6B-35 pp.1&#x2013;2 via SparkFun COM-09483. Listing links this order, unlit and illuminated product photos. Use p.1 model over generic p.3 code example.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `display` |
+| 3 | `led_7_segment` |
+| 4 | `4_digit` |
+| 5 | `red` |
+| 6 | `common_anode` |
+| 14 | `young_sun` |
+| 15 | `ysd_439ar6b_35` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35)
+
+
+
+[Browse this category](../../navigation/electronic/display/led_7_segment/4_digit/red/common_anode/young_sun/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

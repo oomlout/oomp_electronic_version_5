@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_oled_0_95_inch_96_x_64_pixel_23_pin_univision_ug_9664hddag01](electronic_display_oled_0_95_inch_96_x_64_pixel_23_pin_univision_ug_9664hddag01.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_oled_0_95_inch_96_x_64_pixel_23_pin_univision_ug_9664hddag01`. [License](../LICENSE.md).

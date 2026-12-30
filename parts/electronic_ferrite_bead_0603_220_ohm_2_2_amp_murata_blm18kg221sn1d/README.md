@@ -1,4 +1,4 @@
-# Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603
+# Ferrite Bead BLM18KG221SN1D 0603
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ferrite_bead/0603/220_ohm/2_2_amp/murata/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
@@ -6,7 +6,7 @@ Find this part by its short code **`8JO0JP`** or the three words **swallow dream
 
 
 
-![Ferrite Bead 220 Ohm 2 2 Amp Murata BLM18KG221SN1D 0603 pinout](data/working_svg_square_pins.svg)
+![Ferrite Bead BLM18KG221SN1D 0603 pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -22,6 +22,7 @@ Find this part by its short code **`8JO0JP`** or the three words **swallow dream
 | Package / style | 0603 |
 | Nominal size | 1.6 &#x00D7; 0.8 mm |
 | Documented pins | 2 |
+
 
 
 

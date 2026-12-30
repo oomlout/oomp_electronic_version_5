@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b](electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_oled_0_66_inch_64_x_48_pixel_blue_28_pin_eastrising_er_oled0_66_1b`. [License](../LICENSE.md).

@@ -1,6 +1,6 @@
 # Display Character 16 By 2 Backlight Yellow LCD
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/display/lcd/character/16_by_2/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`98SRTA`** or the three words **undo grab harbor**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`98SRTA`** or the three words **undo grab har
 | Type | Display |
 | Package / style | lcd |
 | Nominal size | 80.0 &#x00D7; 36.0 mm |
+
 
 
 
@@ -121,6 +122,8 @@ The C965802 listing is a discrete 0603 yellow LED, not a 16x2 LCD module. No ver
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_display_lcd_character_16_by_2_backlight_yellow)
 
 
+
+[Browse this category](../../navigation/electronic/display/lcd/character/16_by_2/README.md)
 
 
 ---

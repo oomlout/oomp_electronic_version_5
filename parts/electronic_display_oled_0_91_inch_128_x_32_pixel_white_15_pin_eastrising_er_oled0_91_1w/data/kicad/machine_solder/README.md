@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w](electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w`. [License](../LICENSE.md).

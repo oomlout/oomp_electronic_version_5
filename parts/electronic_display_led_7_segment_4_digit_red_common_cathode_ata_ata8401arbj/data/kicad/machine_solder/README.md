@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_7_segment_4_digit_red_common_cathode_ata_ata8401arbj](electronic_display_led_7_segment_4_digit_red_common_cathode_ata_ata8401arbj.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_7_segment_4_digit_red_common_cathode_ata_ata8401arbj`. [License](../LICENSE.md).

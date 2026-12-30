@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_tft_1_28_inch_240_x_240_pixel_round_12_pin_zhongjingyuan_zjy128r_ig01](electronic_display_tft_1_28_inch_240_x_240_pixel_round_12_pin_zhongjingyuan_zjy128r_ig01.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_tft_1_28_inch_240_x_240_pixel_round_12_pin_zhongjingyuan_zjy128r_ig01`. [License](../LICENSE.md).

@@ -1,6 +1,6 @@
 # XC BLX-A fuse holder for 5.2 x 20 mm fuse
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/5_x_20_mm/bracket_fuseholder/xucheng_elec/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1C9UGV`** or the three words **car uphold arrive**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`1C9UGV`** or the three words **car uphold ar
 | OOMP ID | `electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7` |
 | Type | Fuse |
 | Package / style | 5 x 20 mm |
+
 
 
 
@@ -132,6 +133,8 @@ Find this part by its short code **`1C9UGV`** or the three words **car uphold ar
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_5_x_20_mm_bracket_fuseholder_xucheng_elec_5x20_blx_atype_fuse_holder_xc_7)
 
 
+
+[Browse this category](../../navigation/electronic/fuse/5_x_20_mm/bracket_fuseholder/xucheng_elec/README.md)
 
 
 ---

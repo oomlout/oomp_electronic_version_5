@@ -29,6 +29,7 @@ Find this part by its short code **`8SDOXY`** or the three words **thrive tip fi
 
 
 
+
 ## Purchasing notes
 
 The board value only gives 2 A. Verify the required impedance and test frequency before using the 0805 BLM21PG221SN1D, listed here as 220 &#x03A9;.

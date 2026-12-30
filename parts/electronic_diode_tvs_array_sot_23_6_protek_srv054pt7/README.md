@@ -1,6 +1,6 @@
 # Diode SRV05-4-P-T7 SOT-23-6
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_23_6/protek/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9J12WF`** or the three words **vintage prefer clay**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`9J12WF`** or the three words **vintage prefe
 | Type | Diode |
 | Package / style | sot 23 6 |
 | Nominal size | 2.925 &#x00D7; 1.625 mm |
+
 
 
 
@@ -139,6 +140,8 @@ Find this part by its short code **`9J12WF`** or the three words **vintage prefe
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_tvs_array_sot_23_6_protek_srv054pt7)
 
 
+
+[Browse this category](../../navigation/electronic/diode/tvs_array/sot_23_6/protek/README.md)
 
 
 ---

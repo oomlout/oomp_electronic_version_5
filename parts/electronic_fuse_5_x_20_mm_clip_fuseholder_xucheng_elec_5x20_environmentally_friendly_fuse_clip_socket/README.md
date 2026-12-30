@@ -1,6 +1,6 @@
 # XC single end clip for 5.2 x 20 mm fuse
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/5_x_20_mm/clip_fuseholder/xucheng_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7TR40H`** or the three words **silk project carbon**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`7TR40H`** or the three words **silk project 
 | Type | Fuse |
 | Package / style | 5 x 20 mm |
 | Documented pins | 1 |
+
 
 
 
@@ -146,6 +147,8 @@ Find this part by its short code **`7TR40H`** or the three words **silk project 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_5_x_20_mm_clip_fuseholder_xucheng_elec_5x20_environmentally_friendly_fuse_clip_socket)
 
 
+
+[Browse this category](../../navigation/electronic/fuse/5_x_20_mm/clip_fuseholder/xucheng_elec/README.md)
 
 
 ---

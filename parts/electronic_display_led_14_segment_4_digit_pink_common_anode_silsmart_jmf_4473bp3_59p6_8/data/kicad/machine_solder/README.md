@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8](electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_14_segment_4_digit_pink_common_anode_silsmart_jmf_4473bp3_59p6_8`. [License](../LICENSE.md).

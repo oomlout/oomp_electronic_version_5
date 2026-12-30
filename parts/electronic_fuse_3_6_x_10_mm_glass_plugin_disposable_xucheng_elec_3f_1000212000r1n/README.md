@@ -1,6 +1,6 @@
 # Fuse 3F.1000212000R1N 3 6 X 10 MM GLASS PLUGIN
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/fuse/3_6_x_10_mm_glass_plugin/disposable/xucheng_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6TDQTZ`** or the three words **push mammal hint**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6TDQTZ`** or the three words **push mammal h
 | Type | Fuse |
 | Package / style | 3 6 x 10 mm glass plugin |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -126,6 +127,8 @@ Find this part by its short code **`6TDQTZ`** or the three words **push mammal h
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_fuse_3_6_x_10_mm_glass_plugin_disposable_xucheng_elec_3f_1000212000r1n)
 
 
+
+[Browse this category](../../navigation/electronic/fuse/3_6_x_10_mm_glass_plugin/disposable/xucheng_elec/README.md)
 
 
 ---

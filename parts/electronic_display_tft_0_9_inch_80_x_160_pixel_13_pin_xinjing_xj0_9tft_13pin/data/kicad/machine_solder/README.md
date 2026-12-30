@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin](electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_tft_0_9_inch_80_x_160_pixel_13_pin_xinjing_xj0_9tft_13pin`. [License](../LICENSE.md).

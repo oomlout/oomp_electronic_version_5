@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_bar_graph_5_segment_blue_common_anode_american_opto_plus_sma_b500lb_g_w](electronic_display_led_bar_graph_5_segment_blue_common_anode_american_opto_plus_sma_b500lb_g_w.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_bar_graph_5_segment_blue_common_anode_american_opto_plus_sma_b500lb_g_w`. [License](../LICENSE.md).

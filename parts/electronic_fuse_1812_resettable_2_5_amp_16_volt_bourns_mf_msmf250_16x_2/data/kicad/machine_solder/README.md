@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2](electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2`. [License](../LICENSE.md).

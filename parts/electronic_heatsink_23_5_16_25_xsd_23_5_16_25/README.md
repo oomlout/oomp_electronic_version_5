@@ -34,6 +34,7 @@ Find this part by its short code **`6G25FY`** or the three words **afraid reopen
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

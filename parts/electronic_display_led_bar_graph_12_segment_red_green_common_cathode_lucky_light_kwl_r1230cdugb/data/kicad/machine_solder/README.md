@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb](electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb`. [License](../LICENSE.md).

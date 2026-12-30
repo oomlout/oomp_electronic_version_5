@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025](electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025.kicad_mod)
+
+Source: `OOMP_Custom:electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025`. [License](../LICENSE.md).

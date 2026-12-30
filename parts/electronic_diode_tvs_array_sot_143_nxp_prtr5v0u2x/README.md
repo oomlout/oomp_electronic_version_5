@@ -1,4 +1,4 @@
-# Diode Tvs Array SOT-143
+# Diode PRTR5V0U2X SOT-143
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/tvs_array/sot_143/nxp/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
@@ -6,7 +6,7 @@ Find this part by its short code **`6I9FSK`** or the three words **plug crane di
 
 
 
-![Diode Tvs Array SOT-143 pinout](data/working_svg_square_pins.svg)
+![Diode PRTR5V0U2X SOT-143 pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -32,6 +32,7 @@ PRTR5V0U2X protects two signal lines. Connect pin 1 to ground and pin 4 to the s
 | --- | --- |
 | Protected lines | 2 |
 | Reverse standoff voltage | 5 V |
+
 
 
 

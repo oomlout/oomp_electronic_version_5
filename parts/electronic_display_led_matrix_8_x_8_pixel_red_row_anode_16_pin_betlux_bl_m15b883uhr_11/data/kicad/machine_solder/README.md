@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_matrix_8_x_8_pixel_red_row_anode_16_pin_betlux_bl_m15b883uhr_11](electronic_display_led_matrix_8_x_8_pixel_red_row_anode_16_pin_betlux_bl_m15b883uhr_11.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_matrix_8_x_8_pixel_red_row_anode_16_pin_betlux_bl_m15b883uhr_11`. [License](../LICENSE.md).

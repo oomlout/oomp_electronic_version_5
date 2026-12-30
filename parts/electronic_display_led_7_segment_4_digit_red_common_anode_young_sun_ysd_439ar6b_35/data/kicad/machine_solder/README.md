@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35](electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35`. [License](../LICENSE.md).
