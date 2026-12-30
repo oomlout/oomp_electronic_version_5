@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1](electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1`. [License](../LICENSE.md).

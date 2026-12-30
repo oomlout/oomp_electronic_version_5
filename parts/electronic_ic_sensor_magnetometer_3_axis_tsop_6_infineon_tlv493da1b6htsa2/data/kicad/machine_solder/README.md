@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_magnetometer_3_axis_tsop_6_infineon_tlv493da1b6htsa2](electronic_ic_sensor_magnetometer_3_axis_tsop_6_infineon_tlv493da1b6htsa2.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_magnetometer_3_axis_tsop_6_infineon_tlv493da1b6htsa2`. [License](../LICENSE.md).

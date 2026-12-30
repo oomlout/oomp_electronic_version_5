@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus](electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus`. [License](../LICENSE.md).

@@ -1,0 +1,199 @@
+# Vishay VCNL4020 16-bit proximity and ambient light sensor with IR emitter
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/sensor/proximity_ambient_light/vdfn_10/vishay/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`4SGGK`** or the three words **kiss crawl abuse**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Leave 6 and 7 unconnected and do not drive 10. Check VCC and pull-ups, optical isolation, clearances, MSL4 handling and cover glass.
+- **board evidence** — Adafruit 5810 U1 exact MP field. All ten rotated pads match. 1 VCC, 5 regulated 3.3 V. Both grounds grounded. NC 6 and 7 open. Cathode brought to JP2 only. I2C and INT pulled up.
+- **dimensions** — Drawing 6.550-5319, 4.90 x 2.40 x 0.83. Window centres 0.69, 2.03 and 4.15 from left.
+- **land pattern** — P. 14 proposed footprint rotated clockwise. Two rows 2.0 apart. Left centres -1.80 to +0.94 at 0.685. Right 6 to 10 at +1.83, +1.15, +0.15, -0.50, -1.665. Width 0.83 on 10 vs 0.40, depth 0.80.
+- **marking** — VCNL42 only per p. 1 and https://cdn-shop.adafruit.com/970x728/5810-04.jpg . Remaining characters vary. Omit them and the packing suffix.
+- **model reference** — P. 14 and manufacturer photograph. Filter depth, corner radii, edge metal, leadframe outline and ink placement approximate.
+- **orientation** — Model as p. 14 with emitter left, pin 1 lower left, text below windows. Rotate clockwise for footprint with pin 1 at upper left.
+- **package reference** — Asymmetric surface mount optics, 10 lands. VDFN-10 is source shorthand. No generic DFN substitution.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Vishay |
+| OOMP ID | `electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08` |
+| Type | IC |
+| Package / style | vdfn 10 |
+| Length &#x00D7; width | 4.9 &#x00D7; 2.4 mm |
+| Documented pins | 10 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Interface | I2C 1.7&#x2013;5 V high, interrupt open drain |
+| Moisture | MSL 4 |
+| Resolution bits | 16 |
+| Supply | VDD 2.5 to 3.6 V, IR anode 2.5 to 5 V |
+| Temperature | -25 to +85 C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Vishay VCNL4020 16-bit proximity and ambient light sensor with IR emitter A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 0.83 mm |
+| Length | 4.9 mm |
+| Pitch | 0.685 mm |
+| Row Spacing | 2.0 mm |
+| Width | 2.4 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `VCNL4020-GS08` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | IR_ANODE | passive |
+| 2 | SDA | bidirectional |
+| 3 | INT | open_collector |
+| 4 | SCL | input |
+| 5 | VDD | power_in |
+| 6 | NC | no_connect |
+| 7 | NC | no_connect |
+| 8 | GND | power_in |
+| 9 | GND | power_in |
+| 10 | IR_CATHODE | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.vishay.com/en/product/83476/)
+
+
+
+Vishay 83476 pp. 1&#x2013;3, 5, 14. GS08 tape and reel MOQ 3300. GS18 is different packing.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `sensor` |
+| 4 | `proximity_ambient_light` |
+| 5 | `vdfn_10` |
+| 14 | `vishay` |
+| 15 | `vcnl4020_gs08` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08)
+
+
+
+[Browse this category](../../navigation/electronic/ic/sensor/proximity_ambient_light/vdfn_10/vishay/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

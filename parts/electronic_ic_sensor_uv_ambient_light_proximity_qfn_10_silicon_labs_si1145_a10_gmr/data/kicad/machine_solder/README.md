@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr](electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr`. [License](../LICENSE.md).

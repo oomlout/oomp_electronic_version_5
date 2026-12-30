@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus](electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus`. [License](../LICENSE.md).

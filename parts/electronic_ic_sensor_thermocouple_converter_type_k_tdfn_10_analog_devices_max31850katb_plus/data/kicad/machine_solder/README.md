@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_thermocouple_converter_type_k_tdfn_10_analog_devices_max31850katb_plus](electronic_ic_sensor_thermocouple_converter_type_k_tdfn_10_analog_devices_max31850katb_plus.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_thermocouple_converter_type_k_tdfn_10_analog_devices_max31850katb_plus`. [License](../LICENSE.md).

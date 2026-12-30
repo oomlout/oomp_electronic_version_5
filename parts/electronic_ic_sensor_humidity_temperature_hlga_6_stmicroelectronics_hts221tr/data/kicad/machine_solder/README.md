@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_humidity_temperature_hlga_6_stmicroelectronics_hts221tr](electronic_ic_sensor_humidity_temperature_hlga_6_stmicroelectronics_hts221tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_humidity_temperature_hlga_6_stmicroelectronics_hts221tr`. [License](../LICENSE.md).

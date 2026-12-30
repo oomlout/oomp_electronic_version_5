@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re](electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re`. [License](../LICENSE.md).

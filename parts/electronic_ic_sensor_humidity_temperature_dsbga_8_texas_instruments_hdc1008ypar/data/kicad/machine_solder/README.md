@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar](electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_humidity_temperature_dsbga_8_texas_instruments_hdc1008ypar`. [License](../LICENSE.md).

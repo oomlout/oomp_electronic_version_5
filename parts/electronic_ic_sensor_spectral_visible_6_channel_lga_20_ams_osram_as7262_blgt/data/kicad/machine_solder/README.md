@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as7262_blgt](electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as7262_blgt.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as7262_blgt`. [License](../LICENSE.md).

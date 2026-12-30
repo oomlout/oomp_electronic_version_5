@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr](electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s](electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1](electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1`. [License](../LICENSE.md).

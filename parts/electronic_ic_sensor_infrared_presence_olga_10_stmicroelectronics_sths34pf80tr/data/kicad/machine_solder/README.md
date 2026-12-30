@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr](electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr`. [License](../LICENSE.md).

@@ -1,6 +1,6 @@
 # IC Trusted Platform Module Trusted Platform Module QFN_32_5_MM_X_5_MM
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/trusted_platform_module/trusted_platform_module/qfn_32_5_mm_x_5_mm/infineon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`78F54`** or the three words **ride coil air**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`78F54`** or the three words **ride coil air*
 | Type | IC |
 | Package / style | qfn 32 5 mm x 5 mm |
 | Nominal size | 5.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -123,6 +124,8 @@ Find this part by its short code **`78F54`** or the three words **ride coil air*
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9670)
 
 
+
+[Browse this category](../../navigation/electronic/ic/trusted_platform_module/trusted_platform_module/qfn_32_5_mm_x_5_mm/infineon/README.md)
 
 
 ---

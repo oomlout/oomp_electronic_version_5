@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_inertial_measurement_unit_9_axis_lga_24_stmicroelectronics_lsm9ds0tr](electronic_ic_sensor_inertial_measurement_unit_9_axis_lga_24_stmicroelectronics_lsm9ds0tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_inertial_measurement_unit_9_axis_lga_24_stmicroelectronics_lsm9ds0tr`. [License](../LICENSE.md).

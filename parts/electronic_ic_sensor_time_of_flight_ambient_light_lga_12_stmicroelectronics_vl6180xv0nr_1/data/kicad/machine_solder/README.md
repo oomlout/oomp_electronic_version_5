@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1](electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1`. [License](../LICENSE.md).

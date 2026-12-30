@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_temperature_digital_wson_6_texas_instruments_tmp117aidrvr](electronic_ic_sensor_temperature_digital_wson_6_texas_instruments_tmp117aidrvr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_temperature_digital_wson_6_texas_instruments_tmp117aidrvr`. [License](../LICENSE.md).

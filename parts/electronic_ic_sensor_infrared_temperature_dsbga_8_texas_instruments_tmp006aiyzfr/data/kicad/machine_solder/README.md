@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_infrared_temperature_dsbga_8_texas_instruments_tmp006aiyzfr](electronic_ic_sensor_infrared_temperature_dsbga_8_texas_instruments_tmp006aiyzfr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_infrared_temperature_dsbga_8_texas_instruments_tmp006aiyzfr`. [License](../LICENSE.md).

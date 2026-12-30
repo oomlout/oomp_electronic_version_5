@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_proximity_ambient_light_llp_12_vishay_vcnl4000_gs08](electronic_ic_sensor_proximity_ambient_light_llp_12_vishay_vcnl4000_gs08.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_llp_12_vishay_vcnl4000_gs08`. [License](../LICENSE.md).

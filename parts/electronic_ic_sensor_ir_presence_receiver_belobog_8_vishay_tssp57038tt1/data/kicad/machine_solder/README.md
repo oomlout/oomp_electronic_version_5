@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_ir_presence_receiver_belobog_8_vishay_tssp57038tt1](electronic_ic_sensor_ir_presence_receiver_belobog_8_vishay_tssp57038tt1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_ir_presence_receiver_belobog_8_vishay_tssp57038tt1`. [License](../LICENSE.md).

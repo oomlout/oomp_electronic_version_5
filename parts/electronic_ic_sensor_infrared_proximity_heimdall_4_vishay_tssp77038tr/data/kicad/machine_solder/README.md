@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_infrared_proximity_heimdall_4_vishay_tssp77038tr](electronic_ic_sensor_infrared_proximity_heimdall_4_vishay_tssp77038tr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_infrared_proximity_heimdall_4_vishay_tssp77038tr`. [License](../LICENSE.md).
