@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_4520_surface_mount_3_pin_ceramic_resonator_4_mhz_15_pf_murata_electronics_cstcr4m00g53_r0](electronic_crystal_4520_surface_mount_3_pin_ceramic_resonator_4_mhz_15_pf_murata_electronics_cstcr4m00g53_r0.kicad_mod)
+
+Source: `Crystal:Resonator_SMD_Murata_CSTCR_4.5x2x1.15mm`. [License](../LICENSE.md).

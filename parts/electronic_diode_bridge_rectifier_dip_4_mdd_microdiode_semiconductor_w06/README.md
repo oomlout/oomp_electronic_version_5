@@ -8,7 +8,27 @@ Find this part by its short code **`68DL0M`** or the three words **panic tower c
 > **Package review required before layout or assembly.** MDD page 1 shows a round WOM bridge with opposite DC terminals and two AC terminals. The current DIP-4 footprint has 5.08 by 7.62 mm pad spacing. Verify the WOM lead pattern and polarity before layout.
 
 
-![Diode W06 DIP-4 pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode W06 DIP-4 on the millimetre mat](data/display_render/mat.png) | ![Diode W06 DIP-4 studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Procedural round WOM body 8.8 mm diameter x 5.5 mm tall with 0.75 mm leads on 5.1 mm centres; the positive lead is longer. The source record specifies a rectangular DIP footprint and 8.6 x 6.5 x 3.6 mm dimensions, which conflict with the manufacturer round-body drawing. This image follows the drawing; verify the source footprint before use. Display illustration only; not manufacturing CAD or a PCB footprint. W06 is a partial manufacturer family identifier; the MDD logo is omitted. The +, ~, ~, - positions follow the drawing connection arrangement, but their placement on the top face, typeface and production artwork are illustrative.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_mdd_w06.py)
+
+Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,6 +44,7 @@ Find this part by its short code **`68DL0M`** or the three words **panic tower c
 | Package / style | dip 4 |
 | Nominal size | 8.6 &#x00D7; 6.5 mm |
 | Documented pins | 4 |
+
 
 
 
@@ -109,6 +130,8 @@ This table describes the current KiCad symbol only. The tilde marks each AC inpu
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -143,6 +166,8 @@ This table describes the current KiCad symbol only. The tilde marks each AC inpu
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_bridge_rectifier_dip_4_mdd_microdiode_semiconductor_w06.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

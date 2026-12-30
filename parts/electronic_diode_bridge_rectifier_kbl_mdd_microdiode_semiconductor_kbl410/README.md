@@ -8,7 +8,27 @@ Find this part by its short code **`9OHRCC`** or the three words **way shrug cra
 > **Package review required before layout or assembly.** MDD page 1 shows positive, AC, AC, negative from left to right on the marked face. The current inline footprint puts negative on pad 3 and AC on pad 4. Check the lead stagger and replace the pairing before layout.
 
 
-![Diode KBL410 KBL pinout](data/working_svg_square_pins.svg)
+
+
+| Millimetre mat | Studio close-up |
+| :---: | :---: |
+| ![Diode KBL410 KBL on the millimetre mat](data/display_render/mat.png) | ![Diode KBL410 KBL studio render](data/display_render/render.png) |
+
+[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
+
+
+<details>
+<summary>Model sources, markings and limitations</summary>
+
+Generic KiCad KBL model shown with its broad face up; its 19.5 mm body width is at the MDD drawing maximum. Model leads project about 14 mm rather than the drawing minimum 16.4 mm. Source 28.6 x 7.3 x 4.0 mm dimensions differ from the drawing body envelope. Display illustration only; not manufacturer CAD or a PCB footprint. KBL410 is a partial MDD family identifier; the logo is omitted. The +, ~, ~, - layout follows the manufacturer drawing and selected KiCad pad numbering. Typeface, placement and finish are illustrative. No local KBL410 PDF is stored; the KBL406 family PDF covers it.
+
+[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Diode_THT.3dshapes/Diode_Bridge_Vishay_KBL.step)
+
+Model credit: KiCad 3D Model Libraries contributors. CC-BY-SA 4.0 with KiCad library exception.
+
+</details>
+
+*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
 
 
 
@@ -24,6 +44,7 @@ Find this part by its short code **`9OHRCC`** or the three words **way shrug cra
 | Package / style | kbl |
 | Nominal size | 28.6 &#x00D7; 7.3 mm |
 | Documented pins | 4 |
+
 
 
 
@@ -109,6 +130,8 @@ This table describes the current KiCad symbol only. The tilde marks each AC inpu
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
@@ -143,6 +166,8 @@ This table describes the current KiCad symbol only. The tilde marks each AC inpu
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl410.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

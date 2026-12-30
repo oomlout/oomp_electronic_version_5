@@ -1,6 +1,6 @@
 # Connector Xh XH-6A
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/xh/2_5_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`1Q1MVG`** or the three words **club funny utility**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`1Q1MVG`** or the three words **club funny ut
 | Type | Connector |
 | Package / style | xh |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -129,6 +130,8 @@ Find this part by its short code **`1Q1MVG`** or the three words **club funny ut
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/xh/2_5_mm_pitch/through_hole/README.md)
 
 
 ---

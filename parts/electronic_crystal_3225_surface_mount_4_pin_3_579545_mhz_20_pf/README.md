@@ -1,6 +1,6 @@
 # Crystal 3.579545 MHz 20 pF 3225 4-pin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/3225/surface_mount/4_pin/3_579545_mhz/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`65NYMR`** or the three words **oven inner rebuild**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`65NYMR`** or the three words **oven inner re
 | Type | Crystal |
 | Package / style | 3225 |
 | Nominal size | 3.2 &#x00D7; 2.5 mm |
+
 
 
 
@@ -117,6 +118,8 @@ Find this part by its short code **`65NYMR`** or the three words **oven inner re
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf)
 
 
+
+[Browse this category](../../navigation/electronic/crystal/3225/surface_mount/4_pin/3_579545_mhz/README.md)
 
 
 ---

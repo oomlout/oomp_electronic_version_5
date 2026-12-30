@@ -35,6 +35,7 @@ Find this part by its short code **`68IT8A`** or the three words **panther rigid
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

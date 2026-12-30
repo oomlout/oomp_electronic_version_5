@@ -29,6 +29,7 @@ Find this part by its short code **`45L11M`** or the three words **heavy unit ex
 
 
 
+
 ## Purchasing notes
 
 The board value D_Schottky and 0402 footprint do not identify a diode. Confirm reverse voltage, forward drop at load current and polarity before selecting a supplier.

@@ -35,6 +35,7 @@ Find this part by its short code **`DDL3ZX`** or the three words **another coral
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -88,7 +89,7 @@ Find this part by its short code **`DDL3ZX`** or the three words **another coral
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

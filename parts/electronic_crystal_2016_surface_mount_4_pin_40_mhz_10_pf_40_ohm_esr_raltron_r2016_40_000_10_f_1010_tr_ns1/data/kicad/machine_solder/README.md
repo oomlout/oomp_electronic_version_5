@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_2016_surface_mount_4_pin_40_mhz_10_pf_40_ohm_esr_raltron_r2016_40_000_10_f_1010_tr_ns1](electronic_crystal_2016_surface_mount_4_pin_40_mhz_10_pf_40_ohm_esr_raltron_r2016_40_000_10_f_1010_tr_ns1.kicad_mod)
+
+Source: `Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm`. [License](../LICENSE.md).

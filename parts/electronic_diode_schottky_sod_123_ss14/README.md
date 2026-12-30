@@ -30,8 +30,9 @@ LCSC C190475 lists SS14L in SOD-123FL. Verify the land pattern and thermal limit
 
 | Property | Value |
 | --- | --- |
-| Listed reverse voltage | 40 V |
 | Listed current | 1 A |
+| Listed reverse voltage | 40 V |
+
 
 
 

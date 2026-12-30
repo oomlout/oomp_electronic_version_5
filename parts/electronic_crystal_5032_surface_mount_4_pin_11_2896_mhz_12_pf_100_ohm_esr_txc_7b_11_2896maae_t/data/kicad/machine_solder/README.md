@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_5032_surface_mount_4_pin_11_2896_mhz_12_pf_100_ohm_esr_txc_7b_11_2896maae_t](electronic_crystal_5032_surface_mount_4_pin_11_2896_mhz_12_pf_100_ohm_esr_txc_7b_11_2896maae_t.kicad_mod)
+
+Source: `OOMP_Custom:electronic_crystal_5032_surface_mount_4_pin_11_2896_mhz_12_pf_100_ohm_esr_txc_7b_11_2896maae_t`. [License](../LICENSE.md).

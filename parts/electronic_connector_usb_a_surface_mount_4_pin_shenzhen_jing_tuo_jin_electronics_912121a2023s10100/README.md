@@ -1,6 +1,6 @@
 # Connector USB-A 912-121A2023S10100
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_a/surface_mount/4_pin/shenzhen_jing_tuo_jin_electronics/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`4IGWLG`** or the three words **add reduce bridge**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`4IGWLG`** or the three words **add reduce br
 | Package / style | usb a |
 | Nominal size | 14.3 &#x00D7; 10.6 mm |
 | Documented pins | 6 |
+
 
 
 
@@ -148,6 +149,8 @@ Find this part by its short code **`4IGWLG`** or the three words **add reduce br
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100)
 
 
+
+[Browse this category](../../navigation/electronic/connector/usb_a/surface_mount/4_pin/shenzhen_jing_tuo_jin_electronics/README.md)
 
 
 ---

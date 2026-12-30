@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01](electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01`. [License](../LICENSE.md).

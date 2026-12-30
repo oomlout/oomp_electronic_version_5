@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_8038_surface_mount_4_pin_32_768_khz_12_5_pf_50000_ohm_esr_abracon_abs25_32_768khz_t](electronic_crystal_8038_surface_mount_4_pin_32_768_khz_12_5_pf_50000_ohm_esr_abracon_abs25_32_768khz_t.kicad_mod)
+
+Source: `Crystal:Crystal_SMD_Abracon_ABS25-4Pin_8.0x3.8mm`. [License](../LICENSE.md).

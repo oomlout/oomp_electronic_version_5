@@ -1,6 +1,6 @@
 # Connector USB-A 901-211A1021D10100
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_a/through_hole/4_pin/right_angle/jing_extension_of_the_electronic_co/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5QEJTZ`** or the three words **napkin matter icon**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`5QEJTZ`** or the three words **napkin matter
 | Type | Connector |
 | Package / style | usb a |
 | Nominal size | 14.4 &#x00D7; 14.1 mm |
+
 
 
 
@@ -131,6 +132,8 @@ Find this part by its short code **`5QEJTZ`** or the three words **napkin matter
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_4_pin_right_angle_jing_extension_of_the_electronic_co_901_211a1021d10100)
 
 
+
+[Browse this category](../../navigation/electronic/connector/usb_a/through_hole/4_pin/right_angle/jing_extension_of_the_electronic_co/README.md)
 
 
 ---

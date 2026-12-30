@@ -1,6 +1,6 @@
 # Connector USB-A 907-111A1012D10200
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_a/through_hole/8_pin/right_angle/jing_extension_of_the_electronic_co/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`48W97A`** or the three words **holiday ski weather**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`48W97A`** or the three words **holiday ski w
 | Type | Connector |
 | Package / style | usb a |
 | Nominal size | 14.6 &#x00D7; 17.3 mm |
+
 
 
 
@@ -131,6 +132,8 @@ Find this part by its short code **`48W97A`** or the three words **holiday ski w
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_a_through_hole_8_pin_right_angle_jing_extension_of_the_electronic_co_907_111a1012d10200)
 
 
+
+[Browse this category](../../navigation/electronic/connector/usb_a/through_hole/8_pin/right_angle/jing_extension_of_the_electronic_co/README.md)
 
 
 ---

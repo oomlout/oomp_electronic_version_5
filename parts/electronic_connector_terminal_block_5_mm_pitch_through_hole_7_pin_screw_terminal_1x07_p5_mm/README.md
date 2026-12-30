@@ -34,6 +34,7 @@ Find this part by its short code **`883FGT`** or the three words **spot foot any
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

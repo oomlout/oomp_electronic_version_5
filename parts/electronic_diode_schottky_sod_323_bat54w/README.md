@@ -29,6 +29,7 @@ Find this part by its short code **`634ZPM`** or the three words **orchard awake
 
 
 
+
 ## Purchasing notes
 
 Project values BAT60A and PMEG4005EJ identify different diodes. Keep both separate from BAT54W and compare reverse voltage, current and forward drop before substitution.

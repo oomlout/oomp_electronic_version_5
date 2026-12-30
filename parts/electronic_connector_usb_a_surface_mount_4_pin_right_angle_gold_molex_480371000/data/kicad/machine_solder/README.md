@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000](electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000`. [License](../LICENSE.md).

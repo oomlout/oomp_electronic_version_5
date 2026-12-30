@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_shou_han_am90](electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_shou_han_am90.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_shou_han_am90`. [License](../LICENSE.md).

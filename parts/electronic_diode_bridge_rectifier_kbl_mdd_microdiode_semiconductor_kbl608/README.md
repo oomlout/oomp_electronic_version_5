@@ -1,6 +1,6 @@
 # Diode KBL608 KBL
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbl/mdd_microdiode_semiconductor/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6PEE9N`** or the three words **profit suit hood**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6PEE9N`** or the three words **profit suit h
 | Type | Diode |
 | Package / style | kbl |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -126,6 +127,8 @@ Find this part by its short code **`6PEE9N`** or the three words **profit suit h
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_bridge_rectifier_kbl_mdd_microdiode_semiconductor_kbl608)
 
 
+
+[Browse this category](../../navigation/electronic/diode/bridge_rectifier/kbl/mdd_microdiode_semiconductor/README.md)
 
 
 ---

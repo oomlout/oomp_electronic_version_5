@@ -1,6 +1,6 @@
 # Connector U Fl surface-mount I Pex U Fl R SMT 1
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/u_fl/surface_mount/i_pex/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`3G1I8P`** or the three words **flame insect dad**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`3G1I8P`** or the three words **flame insect 
 | Type | Connector |
 | Package / style | u fl |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -119,6 +120,8 @@ Find this part by its short code **`3G1I8P`** or the three words **flame insect 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1)
 
 
+
+[Browse this category](../../navigation/electronic/connector/u_fl/surface_mount/i_pex/README.md)
 
 
 ---

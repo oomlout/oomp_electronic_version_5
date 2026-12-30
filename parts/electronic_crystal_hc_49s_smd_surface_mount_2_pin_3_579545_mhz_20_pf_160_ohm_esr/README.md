@@ -1,4 +1,4 @@
-# Crystal 3.57954 MHz 20 pF HC_49S_SMD 2-pin
+# Crystal 3.579545 MHz 20 pF HC_49S_SMD 2-pin
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/hc_49s_smd/surface_mount/2_pin/3_579545_mhz/20_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
@@ -6,7 +6,7 @@ Find this part by its short code **`2ZPY6M`** or the three words **erosion liber
 
 
 
-![Crystal 3.57954 MHz 20 pF HC_49S_SMD 2-pin pinout](data/working_svg_square_pins.svg)
+![Crystal 3.579545 MHz 20 pF HC_49S_SMD 2-pin pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -22,6 +22,7 @@ Find this part by its short code **`2ZPY6M`** or the three words **erosion liber
 | Package / style | hc 49s smd |
 | Nominal size | 11.4 &#x00D7; 4.8 mm |
 | Documented pins | 2 |
+
 
 
 

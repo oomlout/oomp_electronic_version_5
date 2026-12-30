@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_2016_surface_mount_4_pin_32_mhz_10_pf_80_ohm_esr_yxc_crystal_oscillators_x201632mmb4si](electronic_crystal_2016_surface_mount_4_pin_32_mhz_10_pf_80_ohm_esr_yxc_crystal_oscillators_x201632mmb4si.kicad_mod)
+
+Source: `Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm`. [License](../LICENSE.md).

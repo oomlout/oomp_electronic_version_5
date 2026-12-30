@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_3225_surface_mount_4_pin_26_mhz_10_pf_50_ohm_esr_yxc_crystal_oscillators_x322526mmb4si](electronic_crystal_3225_surface_mount_4_pin_26_mhz_10_pf_50_ohm_esr_yxc_crystal_oscillators_x322526mmb4si.kicad_mod)
+
+Source: `Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm`. [License](../LICENSE.md).

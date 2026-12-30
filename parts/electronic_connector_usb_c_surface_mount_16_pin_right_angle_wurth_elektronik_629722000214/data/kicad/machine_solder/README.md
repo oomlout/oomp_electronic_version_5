@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_usb_c_surface_mount_16_pin_right_angle_wurth_elektronik_629722000214](electronic_connector_usb_c_surface_mount_16_pin_right_angle_wurth_elektronik_629722000214.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_usb_c_surface_mount_16_pin_right_angle_wurth_elektronik_629722000214`. [License](../LICENSE.md).

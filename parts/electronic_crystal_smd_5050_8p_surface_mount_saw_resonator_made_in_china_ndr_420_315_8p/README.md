@@ -1,6 +1,6 @@
 # NDR 420 315 8P SAW resonator
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/smd_5050_8p/surface_mount/saw_resonator/made_in_china/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7TDWYT`** or the three words **sign night rug**.
 
@@ -34,6 +34,7 @@ Find this part by its short code **`7TDWYT`** or the three words **sign night ru
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -54,6 +55,12 @@ Find this part by its short code **`7TDWYT`** or the three words **sign night ru
 
 
 
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -115,6 +122,7 @@ Find this part by its short code **`7TDWYT`** or the three words **sign night ru
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -127,6 +135,8 @@ Find this part by its short code **`7TDWYT`** or the three words **sign night ru
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p)
 
 
+
+[Browse this category](../../navigation/electronic/crystal/smd_5050_8p/surface_mount/saw_resonator/made_in_china/README.md)
 
 
 ---

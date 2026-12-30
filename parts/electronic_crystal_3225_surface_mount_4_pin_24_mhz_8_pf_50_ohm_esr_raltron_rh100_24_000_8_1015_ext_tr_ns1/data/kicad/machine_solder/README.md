@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_3225_surface_mount_4_pin_24_mhz_8_pf_50_ohm_esr_raltron_rh100_24_000_8_1015_ext_tr_ns1](electronic_crystal_3225_surface_mount_4_pin_24_mhz_8_pf_50_ohm_esr_raltron_rh100_24_000_8_1015_ext_tr_ns1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_crystal_3225_surface_mount_4_pin_24_mhz_8_pf_50_ohm_esr_raltron_rh100_24_000_8_1015_ext_tr_ns1`. [License](../LICENSE.md).

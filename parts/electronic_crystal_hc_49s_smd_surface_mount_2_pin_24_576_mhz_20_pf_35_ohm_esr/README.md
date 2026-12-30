@@ -35,6 +35,7 @@ Find this part by its short code **`92OLTU`** or the three words **trigger mount
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

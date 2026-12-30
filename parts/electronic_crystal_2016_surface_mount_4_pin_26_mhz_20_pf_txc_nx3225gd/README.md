@@ -1,6 +1,6 @@
 # Crystal 26 MHz 20 pF 2016 4-pin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/2016/surface_mount/4_pin/26_mhz/20_pf/txc/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`6MRJMS`** or the three words **prepare stuff project**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6MRJMS`** or the three words **prepare stuff
 | Package / style | 2016 |
 | Nominal size | 2.0 &#x00D7; 1.6 mm |
 | Documented pins | 4 |
+
 
 
 
@@ -131,6 +132,8 @@ Find this part by its short code **`6MRJMS`** or the three words **prepare stuff
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd)
 
 
+
+[Browse this category](../../navigation/electronic/crystal/2016/surface_mount/4_pin/26_mhz/20_pf/txc/README.md)
 
 
 ---

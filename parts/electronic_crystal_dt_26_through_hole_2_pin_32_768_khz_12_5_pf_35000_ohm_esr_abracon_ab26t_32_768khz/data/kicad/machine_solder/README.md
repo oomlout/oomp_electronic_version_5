@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz](electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz.kicad_mod)
+
+Source: `OOMP_Custom:electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz`. [License](../LICENSE.md).

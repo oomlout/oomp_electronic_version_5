@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_2520_surface_mount_4_pin_40_mhz_10_pf_40_ohm_esr_epson_fa_20h_40_0000mf10z_k3](electronic_crystal_2520_surface_mount_4_pin_40_mhz_10_pf_40_ohm_esr_epson_fa_20h_40_0000mf10z_k3.kicad_mod)
+
+Source: `OOMP_Custom:electronic_crystal_2520_surface_mount_4_pin_40_mhz_10_pf_40_ohm_esr_epson_fa_20h_40_0000mf10z_k3`. [License](../LICENSE.md).

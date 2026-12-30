@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_usb_c_surface_mount_12_pin_right_angle_plug_xkb_connection_u261_121n_4bs2s](electronic_connector_usb_c_surface_mount_12_pin_right_angle_plug_xkb_connection_u261_121n_4bs2s.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_usb_c_surface_mount_12_pin_right_angle_plug_xkb_connection_u261_121n_4bs2s`. [License](../LICENSE.md).

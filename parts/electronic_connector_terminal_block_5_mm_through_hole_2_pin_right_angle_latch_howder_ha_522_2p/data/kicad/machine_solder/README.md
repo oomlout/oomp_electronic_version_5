@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_terminal_block_5_mm_through_hole_2_pin_right_angle_latch_howder_ha_522_2p](electronic_connector_terminal_block_5_mm_through_hole_2_pin_right_angle_latch_howder_ha_522_2p.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_terminal_block_5_mm_through_hole_2_pin_right_angle_latch_howder_ha_522_2p`. [License](../LICENSE.md).

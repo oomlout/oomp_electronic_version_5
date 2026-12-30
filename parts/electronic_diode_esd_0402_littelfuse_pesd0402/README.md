@@ -30,6 +30,7 @@ Find this part by its short code **`8EBK6N`** or the three words **strong south 
 
 
 
+
 ## Purchasing notes
 
 Supplier research manufacturer does not match the established component identity. No verified LCSC replacement is assigned.

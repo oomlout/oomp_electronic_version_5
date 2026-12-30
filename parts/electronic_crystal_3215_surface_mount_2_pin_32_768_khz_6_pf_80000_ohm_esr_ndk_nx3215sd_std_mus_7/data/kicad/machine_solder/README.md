@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_3215_surface_mount_2_pin_32_768_khz_6_pf_80000_ohm_esr_ndk_nx3215sd_std_mus_7](electronic_crystal_3215_surface_mount_2_pin_32_768_khz_6_pf_80000_ohm_esr_ndk_nx3215sd_std_mus_7.kicad_mod)
+
+Source: `OOMP_Custom:electronic_crystal_3215_surface_mount_2_pin_32_768_khz_6_pf_80000_ohm_esr_ndk_nx3215sd_std_mus_7`. [License](../LICENSE.md).

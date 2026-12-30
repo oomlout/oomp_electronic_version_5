@@ -35,6 +35,7 @@ Find this part by its short code **`3CS4OQ`** or the three words **field today b
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -67,7 +68,7 @@ Find this part by its short code **`3CS4OQ`** or the three words **field today b
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.cnkefa.com/products/7138.html)
 
 
 

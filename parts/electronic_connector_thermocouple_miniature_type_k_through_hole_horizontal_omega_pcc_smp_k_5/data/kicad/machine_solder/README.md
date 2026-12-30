@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5](electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_thermocouple_miniature_type_k_through_hole_horizontal_omega_pcc_smp_k_5`. [License](../LICENSE.md).

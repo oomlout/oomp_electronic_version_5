@@ -35,6 +35,7 @@ Find this part by its short code **`6B2OXB`** or the three words **payment drink
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -86,7 +87,7 @@ Find this part by its short code **`6B2OXB`** or the three words **payment drink
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](http://www.4uconnector.com/online/itemagrid.asp)
 
 
 

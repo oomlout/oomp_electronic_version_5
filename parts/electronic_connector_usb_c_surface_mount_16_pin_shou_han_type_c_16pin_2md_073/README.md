@@ -1,6 +1,6 @@
 # Connector USB-C TYPE-C 16PIN 2MD(073)
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/16_pin/shou_han/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5IAAJW`** or the three words **minor error total**.
 
@@ -22,6 +22,7 @@ Find this part by its short code **`5IAAJW`** or the three words **minor error t
 | Package / style | usb c |
 | Nominal size | 8.94 &#x00D7; 7.35 mm |
 | Documented pins | 17 |
+
 
 
 
@@ -161,6 +162,8 @@ Find this part by its short code **`5IAAJW`** or the three words **minor error t
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073)
 
 
+
+[Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/16_pin/shou_han/README.md)
 
 
 ---

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_5032_surface_mount_4_pin_12_288_mhz_18_pf_70_ohm_esr_abracon_abm3b_12_288mhz_b2_t](electronic_crystal_5032_surface_mount_4_pin_12_288_mhz_18_pf_70_ohm_esr_abracon_abm3b_12_288mhz_b2_t.kicad_mod)
+
+Source: `Crystal:Crystal_SMD_Abracon_ABM3B-4Pin_5.0x3.2mm`. [License](../LICENSE.md).

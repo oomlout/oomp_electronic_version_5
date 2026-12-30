@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_te_connectivity_292303_1](electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_te_connectivity_292303_1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_usb_a_through_hole_4_pin_right_angle_gold_te_connectivity_292303_1`. [License](../LICENSE.md).

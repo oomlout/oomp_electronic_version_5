@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_crystal_2520_surface_mount_4_pin_16_mhz_12_pf_80_ohm_esr_raltron_r2520_16_000_12_2030_ext_t_ns1](electronic_crystal_2520_surface_mount_4_pin_16_mhz_12_pf_80_ohm_esr_raltron_r2520_16_000_12_2030_ext_t_ns1.kicad_mod)
+
+Source: `Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm`. [License](../LICENSE.md).

@@ -1,4 +1,4 @@
-# Crystal 14.3182 MHz 20 pF HC_49S 2-pin
+# Crystal 14.31818 MHz 20 pF HC_49S 2-pin
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/crystal/hc_49s/through_hole/2_pin/14_31818_mhz/20_pf/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
@@ -6,7 +6,7 @@ Find this part by its short code **`4CUCRM`** or the three words **hurry earn vi
 
 
 
-![Crystal 14.3182 MHz 20 pF HC_49S 2-pin pinout](data/working_svg_square_pins.svg)
+![Crystal 14.31818 MHz 20 pF HC_49S 2-pin pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -22,6 +22,7 @@ Find this part by its short code **`4CUCRM`** or the three words **hurry earn vi
 | Package / style | hc 49s |
 | Nominal size | 11.5 &#x00D7; 4.5 mm |
 | Documented pins | 2 |
+
 
 
 

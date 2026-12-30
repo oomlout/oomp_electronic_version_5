@@ -1,0 +1,12 @@
+# KiCad assets: electronic_crystal_2016_surface_mount_4_pin_32_mhz_10_pf_80_ohm_esr_yxc_crystal_oscillators_x201632mmb4si
+
+- [Symbol](electronic_crystal_2016_surface_mount_4_pin_32_mhz_10_pf_80_ohm_esr_yxc_crystal_oscillators_x201632mmb4si.kicad_sym) — `Device:Crystal_GND24`
+- [Machine Solder](machine_solder/electronic_crystal_2016_surface_mount_4_pin_32_mhz_10_pf_80_ohm_esr_yxc_crystal_oscillators_x201632mmb4si.kicad_mod) — `Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `3XWAMO`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

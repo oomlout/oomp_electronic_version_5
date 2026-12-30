@@ -34,6 +34,7 @@ Find this part by its short code **`8ALTBT`** or the three words **stand polar t
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

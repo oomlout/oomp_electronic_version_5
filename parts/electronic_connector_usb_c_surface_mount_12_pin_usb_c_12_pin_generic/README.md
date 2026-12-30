@@ -1,6 +1,6 @@
 # Connector USB-C surface-mount 12 pin Usb C 12 Pin Generic
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/12_pin/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`1GONCT`** or the three words **cereal atom cook**.
 
@@ -19,6 +19,7 @@ Find this part by its short code **`1GONCT`** or the three words **cereal atom c
 | OOMP ID | `electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic` |
 | Type | Connector |
 | Package / style | usb c |
+
 
 
 
@@ -110,6 +111,8 @@ Find this part by its short code **`1GONCT`** or the three words **cereal atom c
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic)
 
 
+
+[Browse this category](../../navigation/electronic/connector/usb_c/surface_mount/12_pin/README.md)
 
 
 ---

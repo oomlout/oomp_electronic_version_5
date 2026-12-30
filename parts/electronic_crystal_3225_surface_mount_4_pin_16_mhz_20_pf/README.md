@@ -31,8 +31,9 @@ Listing for SX3B16.000F2010F30 from [LCSC C2901671](https://www.lcsc.com/product
 | --- | --- |
 | Frequency | 16 MHz |
 | Frequency tolerance | &#x00B1;10 ppm |
-| Load capacitance | 20 pF |
 | Listed resistance | 60 &#x03A9; |
+| Load capacitance | 20 pF |
+
 
 
 

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_test_point_surface_mount_compact_silver_plated_keystone_electronics_5016](electronic_connector_test_point_surface_mount_compact_silver_plated_keystone_electronics_5016.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_test_point_surface_mount_compact_silver_plated_keystone_electronics_5016`. [License](../LICENSE.md).

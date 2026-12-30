@@ -35,6 +35,7 @@ Find this part by its short code **`VBWSUV`** or the three words **bind idea dic
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

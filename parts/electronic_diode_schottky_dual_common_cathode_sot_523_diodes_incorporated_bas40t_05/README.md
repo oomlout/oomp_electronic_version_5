@@ -30,6 +30,7 @@ Find this part by its short code **`54CZ6B`** or the three words **lobster work 
 
 
 
+
 ## Purchasing notes
 
 Supplier research manufacturer does not match the established component identity. No verified LCSC replacement is assigned. Select the dual common-cathode BAS40T-05 in SOT-523. Check the -05 topology and manufacturer against the drawing before accepting a supplier equivalent.
